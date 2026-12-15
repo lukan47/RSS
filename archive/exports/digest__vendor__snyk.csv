@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 80fe50ae7a01,80fe50ae7a01,2026-12-10 04:00 UTC,General Security News,Snyk,Snyk Blog,Network Security; AI Security; Container Security; Code Security,Article,"Contained, and Visible: Bringing Agentic Development Security and Dependency Firewall Into Docker",https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/,Isolation only solves half that equation,"Agentic software factories are starting to take shape: instead of one developer pairing with one agent, teams now run many coding agents at once, each picking up tasks, writing code, and opening pull requests in parallel. Sandboxes are what let that model scale safely. Docker Sandboxes put each agent in its own microVM, so a rogue command can’t reach the host and every new agent runs without adding risk to the developer’s machine.
 
 Isolation only solves half that equation. It controls where an agent can reach, but it doesn’t show which MCP servers the agent has installed, what skills it pulled in, whether a tool call should have been blocked, or whether the code it just wrote and the package it just installed are safe. Every sandbox raises those questions independently, so the need for visibility grows with each agent you add.
@@ -113,7 +113,7 @@ SEE EVO IN ACTION
 
 Secure AI adoption at scale with Evo
 
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.",first-party,1,full
 65a7ed232382,65a7ed232382,2026-12-09 04:00 UTC,General Security News,Snyk,Snyk Blog,Vulnerability Management; AI Security,Article,Snyk builds a 180-run security benchmark with Cursor,https://snyk.io/blog/180-run-security-benchmark-cursor/,"0, a public benchmark of 108 attacker-reachable vulnerabilities across 20 applications","Snyk used Cursor to build and run VulnBench 2.0, a public benchmark of 108 attacker-reachable vulnerabilities across 20 applications. One researcher led most of the build, moving between six models in a single workspace while agents handled the repetitive work and people made the calls.
 
 VulnBench 2.0 at a glance
@@ -218,7 +218,7 @@ SEE EVO IN ACTION
 
 Secure AI adoption at scale with Evo
 
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.",first-party,1,full
 19ded8b07c35,19ded8b07c35,2026-12-07 04:00 UTC,"Attacks, Breaches & Threat Intel",Snyk,Snyk Blog,Endpoint Security; Identity Security Posture Management,Article,Secret Validation Can Leak the Secret It's Checking,https://snyk.io/blog/secret-validation-credential-leak/,"A first scan across a few hundred repositories usually returns more findings than a team can triage in a week, and knowing which keys still work is the fastest way to sort them","During our research, we committed a working API key from a third-party email provider to a private repository monitored by a widely used commercial secret scanner. The scanner identified the key as a Snyk credential and sent it to Snyk's API to check whether it was live. Because that endpoint is ours, we saw the request arrive. That test sits at the center of the question we hear most in Snyk Secrets evaluations: does Snyk validate the secrets it detects?
 
 It's a reasonable thing to want. A first scan across a few hundred repositories usually returns more findings than a team can triage in a week, and knowing which keys still work is the fastest way to sort them. Snyk Secrets doesn't validate detected secrets today, and that's a deliberate decision. We’ll explain how active validation works, what we found when we tested it, and how Snyk is approaching the live-key signal without sending your credentials outside your environment.
@@ -281,7 +281,7 @@ SEE EVO IN ACTION
 
 Secure AI adoption at scale with Evo
 
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.",first-party,1,full
 4cea4af16464,4cea4af16464,2026-12-02 04:00 UTC,Vulnerabilities & Patching,Snyk,Snyk Blog,Vulnerability Management,Article,Django4shell (CVE 2026 124827) Why GeoDjango Apps Patched In August Still Need An Update,https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/,Django's advisories cover only its supported release series,"On December 2, 2026, the Django project released versions 6.1.4, 6.0.11 and 5.2.20, which fix seven vulnerabilities. The most significant is CVE-2026-124827, which Mohammed Fathy of Robusta Technology Group reported and named Django4shell. It affects applications that use GeoDjango (django.contrib.gis) with a model that has a RasterField. A signed-in user who can submit data to a form exposing that field can make the server write a file to a path they choose, which can lead to remote code execution.
 
 Snyk rates the vulnerability High, with a CVSS 4.0 score of 8.7. Exploitation requires staff-level access, and as of publication we are not aware of reported exploitation.
@@ -494,7 +494,7 @@ SEE EVO IN ACTION
 
 Secure AI adoption at scale with Evo
 
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.",first-party,4,full
 37a0fca34095,37a0fca34095,2026-12-02 00:00 UTC,"Policy, Legal & Compliance",Snyk,Snyk Blog,AI Security; Vulnerability Management,Article,CISA Just Warned About Agentic Offensive Frameworks: Here's What It Takes To Run One Safely,https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/,"Alongside these capability gains, we've seen a sharp rise in published CVE records: the CVE program published 48,244 vulnerability records in 2025 and 72,812 in the first three...","An AI pentester has to know when to stop
 
 On November 30th, CISA warned that attackers are using agentic offensive frameworks such as ARTEX, Cairn, PentAGI, HexStrike, and CyberStrikeAI. It says that it has “observed and responded to numerous incidents” involving them. These tools don’t change what attackers do, but they let attackers “operate at greater speed and scale”.
@@ -717,7 +717,7 @@ SEE EVO IN ACTION
 
 Secure AI adoption at scale with Evo
 
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.",first-party,1,full
 4511f1818ba5,4511f1818ba5,2026-12-01 05:00 UTC,"Attacks, Breaches & Threat Intel",Snyk,Snyk Blog,Endpoint Security; Code Security; Network Security; Identity Security Posture Management,Article,Stop Malicious Dependencies Before they Execute: Evo Dependency Firewall is Launching to Open Preview,https://snyk.io/blog/evo-dependency-firewall-open-preview/,"Attackers exploit this functionality to steal credentials, access source code, compromise build infrastructure, and propagate malware to other packages","In August 2026, attackers compromised keyv and a number of related npm packages, distributing malicious code through seemingly legitimate releases. The attack subsequently evolved into a self-propagating worm affecting hundreds of packages across the npm ecosystem.
 
 What made this attack particularly concerning wasn't just its scale. The malicious releases carried valid build provenance, and the code could execute the moment an unsuspecting developer installed a dependency.
@@ -918,7 +918,7 @@ SEE EVO IN ACTION
 
 Secure AI adoption at scale with Evo
 
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.",first-party,1,full
 2da76c031fe3,2da76c031fe3,2026-12-01 04:00 UTC,Business & Industry News,Snyk,Snyk Blog,AI Security; Code Security; Vulnerability Management,Article,Snyk Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing (AST),https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/,"Continuously tests applications and AI agents, leveraging Agent Red Teaming, and returns validated proof of what an attacker could actually exploit, so no loop grades its own work","We are excited to share that Snyk has been recognized as a Leader in the 2026 Gartner Magic Quadrant for Application Security Testing (AST).
 
 This recognition, we believe, reflects our focus on securing software at every stage of its development, from the code AI writes to the agents and applications it runs. Developers are building alongside AI coding assistants and agents, organizations are shipping AI-native applications, and the software supply chain now includes models, MCP servers, and agent skills alongside open source packages.
@@ -959,7 +959,7 @@ SEE EVO IN ACTION
 
 Secure AI adoption at scale with Evo
 
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.",first-party,10,full
 b0bb359e007a,b0bb359e007a,2026-11-24 04:00 UTC,General Security News,Snyk,Snyk Blog,Network Security; AI Security; Code Security; File Security,Article,Evo Agentic Development Security and Evo Dependency Firewall Inside NVIDIA OpenShell,https://snyk.io/blog/secure-ai-coding-agents-nvidia-openshell/,"Every agent starts with no network access, no host files and no credentials, and it gets only what a policy grants","Agentic software factories are taking shape with teams starting to run fleets of coding agents the way they run CI jobs: in parallel, each one reading files, installing packages, calling APIs and opening pull requests. At that scale, the sandbox each agent runs in becomes a core security control. NVIDIA OpenShell takes the idea further than most. Every agent starts with no network access, no host files and no credentials, and it gets only what a policy grants.
 
 A sandbox decides what an agent can reach, but once the agent is working, a second set of four questions takes over:
@@ -1066,7 +1066,7 @@ SEE EVO IN ACTION
 
 Secure AI adoption at scale with Evo
 
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.",first-party,1,full
 a98b0a614bfb,a98b0a614bfb,2026-11-19 04:00 UTC,General Security News,Snyk,Snyk Blog,AI Security; Vulnerability Management,Article,Why the Harness Matters: Early Lessons From the Evo Code Scanning Agent Preview,https://snyk.io/blog/why-harness-matters-evo-code-scanning-agent/,"It found 13% of the known vulnerabilities, and only about three in five of its first attempts produced a usable result","Evo Code Scanning Agent is in experimental preview with select Snyk customers. We’re building it to bring together AI reasoning, specialized models, deterministic analysis, security knowledge, and a context layer that draws on insights from across Snyk’s products to find vulnerabilities that are difficult to detect with any one approach alone. There’s a lot that goes into that system; we’re taking a closer look at one of its building blocks, the security harness that guides how an AI model explores code, investigates potential vulnerabilities, and reports findings.
 
 To see what the harness contributes on its own, we paired it with the same off-the-shelf models used by Claude Security and Codex Security. At the same compute budget, Evo Code Scanning Agent found more known vulnerabilities than either, though both tools achieved higher precision. These are early results, and the agent is still evolving. If you’re a Snyk customer and want to try it, join the preview / talk to your Snyk account team.
@@ -1193,4 +1193,4 @@ SEE EVO IN ACTION
 
 Secure AI adoption at scale with Evo
 
-Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build."
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.",first-party,1,full

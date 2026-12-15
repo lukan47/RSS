@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 3bec5a21d311,3bec5a21d311,2026-12-14 16:57 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Vulnerability Management,Article,NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks,https://www.rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks,"Rapid7 vulnerability management solutions track each finding down to the network interface, port, and protocol where it was found","Networks don’t stand still. Operating systems rename interfaces, laptops move between docking stations, and network adapters get replaced. Each change can leave a vulnerability finding attached to an interface that no longer exists: an orphaned vulnerability.
 
 With the 8.64 release, Rapid7 vulnerability management introduces the NIC Inventory Model. On every authenticated scan, it refreshes each asset’s inventory of network interfaces, recognizes when an interface is gone, and closes the findings left behind. Your vulnerability data stays in line with your environment, and asset history is maintained.
@@ -119,7 +119,7 @@ The NIC Inventory Model is included in release 8.64 of the Security Console and 
 
 Already using InsightVM or Nexpose? Upgrade to 8.64 and contact Rapid7 Support to get steps to turn it on for your Security Console.
 
-Once it is turned on, existing orphaned findings close on each asset’s next authenticated scan. There is no bulk cleanup job, and the cleanup itself needs no maintenance window. Assets that are not rescanned with authentication keep their existing findings."
+Once it is turned on, existing orphaned findings close on each asset’s next authenticated scan. There is no bulk cleanup job, and the cleanup itself needs no maintenance window. Assets that are not rescanned with authentication keep their existing findings.",first-party,1,full
 b841a3d08197,747ae08aa600,2026-12-11 16:27 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Vulnerability Management; File Security; Server & Workload Protection; Threat Intelligence,Article,Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero,https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero,"Across more than 80 customer incidents, detections including Webshell - Discovery and User Enumeration, Webshell - IIS Spawns CMD For Reconnaissance, and Webshell - Commands...","Overview
 
 On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 (NemesIIS), a critical unauthenticated remote code execution vulnerability affecting ASP.NET on Microsoft .NET Framework (CVSSv3.1 9.8, CWE-94). Following reports of in-the-wild exploitation on December 9 and its addition to the CISA Known Exploited Vulnerabilities (KEV) catalog, Rapid7 observed active exploitation across customer environments.
@@ -220,7 +220,7 @@ WebShell - Java Staging and Post-Exploitation
 
 WebShell - Linux Reconnaissance and Network Discovery
 
-WebShell - System Enumeration and Credential Harvesting"
+WebShell - System Enumeration and Credential Harvesting",first-party,36,full
 b215abf93223,b215abf93223,2026-12-11 14:00 UTC,"Attacks, Breaches & Threat Intel",Rapid7,Rapid7 Blog,Threat Intelligence; Threat and Exposure Management; AI Security; Vulnerability Management,Article,"2027 Cybersecurity Predictions: AI, Attackers, and Exposure",https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure,"Now available on demand, the session connects changes in the threat landscape with practical questions about governance, defensive priorities, and business risk, offering a...","As AI gains more authority inside organizations and accelerates vulnerability discovery, security leaders face decisions that reach well beyond adopting new technology. They need to establish what automated systems can do, recognize attacks carried out through legitimate access, and respond to emerging vulnerabilities without creating unnecessary disruption.
 
 Rapid7’s 2027 Security Predictions webinar brought together Sabeen Malik, Christiaan Beek, and Rik Ferguson, hosted by cybersecurity journalist Dan Raywood, to explore those challenges. Now available on demand, the session connects changes in the threat landscape with practical questions about governance, defensive priorities, and business risk, offering a useful starting point for the year ahead.
@@ -249,7 +249,7 @@ Bring a clearer set of priorities into 2027
 
 Across these predictions, familiar security responsibilities take on greater urgency: setting boundaries around access, recognizing harmful behavior, and understanding the consequences of action. AI increases the speed and scale at which those responsibilities must be fulfilled, while leaving organizations accountable for the outcomes.
 
-Watch Rapid7’s 2027 Security Predictions webinar to explore the reasoning behind the forecasts and identify where your approach to AI oversight, threat intelligence, and exposure assessment may need to evolve."
+Watch Rapid7’s 2027 Security Predictions webinar to explore the reasoning behind the forecasts and identify where your approach to AI oversight, threat intelligence, and exposure assessment may need to evolve.",first-party,1,full
 4cc8ecf3b164,4cc8ecf3b164,2026-12-10 18:00 UTC,"Attacks, Breaches & Threat Intel",Rapid7,Rapid7 Blog,Data Security Posture Management; AI Security,Article,SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot,https://www.rapid7.com/blog/post/ai-fraud-stolen-data-strengthening-christmas-scams,"Breached data gives the attacker the opening line, and you decide what happens next","This post isn’t really for cybersecurity professionals. You’ve seen all of this before, and you’ll probably spend half of December explaining it to relatives anyway. It’s for everyone else, because Christmas is better spent arguing over dinner plans than arguing with the bank after a very convincing “booking verification” message turns out to be fraud.
 
 Names, email addresses, phone numbers, loyalty details, travel dates, and booking histories give scammers enough real context to make a message feel familiar, while generative AI makes it easier to turn that information into polished, personalized content quickly and at scale. With good data, good timing, and better automation behind it, a fraudulent message can land in the middle of an already busy December looking remarkably similar to the genuine updates, offers, and confirmations people are expecting.
@@ -274,7 +274,7 @@ The same tools can also help create convincing websites, images, customer servic
 
 Recent cyberattacks can fuel follow-on scams long after the breach
 
-A steady stream of cybersecurity headlines over the past few days has included Nestlé investigating a possible cybersecurity incident after two separate extortion groups published claims relating to the company within days of each other, Woolworths taking online services offline while investigating further suspicious activity following its customer-data breach, and LG Energy Solution suspending production across factories globally after detecting an external cyberattack. The groups targeting Nestlé have alleged access to corporate, employee, and customer information, although Nestlé has not confirmed the scale or nature of the claimed data theft."
+A steady stream of cybersecurity headlines over the past few days has included Nestlé investigating a possible cybersecurity incident after two separate extortion groups published claims relating to the company within days of each other, Woolworths taking online services offline while investigating further suspicious activity following its customer-data breach, and LG Energy Solution suspending production across factories globally after detecting an external cyberattack. The groups targeting Nestlé have alleged access to corporate, employee, and customer information, although Nestlé has not confirmed the scale or nature of the claimed data theft.",first-party,1,full
 34ba3b4a5fd6,34ba3b4a5fd6,2026-12-10 14:00 UTC,General Security News,Rapid7,Rapid7 Blog,AI Security; Data Security Posture Management,Article,Put Your Security Data to Work in the AI Tools You Choose,https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools,"Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team’s approved AI tools","Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team’s approved AI tools.
 
 Security teams face a steady stream of activity to investigate, often with limited time to determine what needs attention. A suspicious login could be harmless, or it could be the start of an account compromise. To tell the difference, an analyst needs to find the relevant records, check for related activity, and understand what the evidence shows before deciding what to do next.
@@ -305,7 +305,7 @@ Start with a question your team already asks
 
 A good first use case is a recurring investigation question, such as “What happened around this unfamiliar login?” Identify the records an analyst normally gathers, connect an approved AI tool, and see whether the workflow helps them reach the evidence and an informed next step.
 
-The Gateway will launch with Rapid7 SIEM capabilities. Stay tuned for additional capabilities, including planned Exposure Management workflows in 2027. For current availability, supported tools, and setup guidance, see the MCP Gateway documentation."
+The Gateway will launch with Rapid7 SIEM capabilities. Stay tuned for additional capabilities, including planned Exposure Management workflows in 2027. For current availability, supported tools, and setup guidance, see the MCP Gateway documentation.",first-party,1,full
 6fdadb44d52c,6fdadb44d52c,2026-12-10 13:13 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Vulnerability Management; File Security; Email and Collaboration Security,Article,Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3),https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3,"In the Network Edition releases examined here, users could open supported Office documents through a bundled OnlyOffice DocumentServer","Overview
 
 Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox access. Part 2 covered calendar forgery, stored cross-site scripting (XSS) and persistent mailbox delegation. This third part examines four vulnerabilities in Zimbra's external-account and document-editing services.
@@ -638,7 +638,7 @@ An ordinary mailbox user, or an anonymous visitor with a supported public docume
 
 Fix
 
-The patch in ZCS 10.1.21 added an earlier [truncated for CSV - full text is in the JSON export]"
+The patch in ZCS 10.1.21 added an earlier [truncated for CSV - full text is in the JSON export]",first-party,1,full
 0018bc9800c1,747ae08aa600,2026-12-09 10:44 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Vulnerability Management; Endpoint Security,Article,NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework,https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework,The following detection rules are deployed and alerting on activity related to exploitation: Webshell - Discovery and User Enumeration Webshell - Commands Launched by Webserver...,"Overview
 
 On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748, a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9.8 and is classified as improper control of generation of code (CWE-94). An unauthenticated attacker can send a specially crafted HTTP request to an affected application that uses ASP.NET runtime compilation, and execute code with the permissions of the web application, without user interaction. CVE-2026-142748 was added to CISA KEV on December 9, 2026.
@@ -855,7 +855,7 @@ December 9, 2026: Added Intelligence Hub coverage.
 
 December 9, 2026: Added the Rapid7 observed exploitation and Indicators of compromise section, added InsightIDR and Managed Detection and Response coverage.
 
-December 9, 2026: Updated Overview section to reflect CVE addition to CISA KEV."
+December 9, 2026: Updated Overview section to reflect CVE addition to CISA KEV.",first-party,36,full
 acc9ef1583c1,acc9ef1583c1,2026-12-08 21:50 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Patch Tuesday - December 2026,https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026,"Exchange admins should be aware of CVE-2026-145693, a spoofing vulnerability published on December 6, 2026, and marked as already exploited in the wild at that time","Microsoft is publishing 1,329 own-product vulnerabilities on December 2026 Patch Tuesday, including 811 vulnerabilities in Windows. December has historically been a quieter month where Microsoft often avoided publishing large swathes of updates, but as 2026 draws to a close, that now seems like a quaint tradition from the distant past. Nothing published today is known to be exploited, although Microsoft has published two exploited vulnerabilities out of band since last Patch Tuesday. Microsoft is aware of public disclosure for two other vulnerabilities published today.
 
 Exchange OWA: zero-day spoofing
@@ -878,7 +878,7 @@ Almost sixty years ago, the sci-fi movie “2001: A Space Odyssey” imagined a 
 
 Microsoft lifecycle update
 
-There are no significant Microsoft product lifecycle changes this month, which is standard for December. However, January 2027 will be the last Patch Tuesday for Windows 10 Enterprise LTSC 2021 and Windows Server 2016, unless you’re willing to pay for ESU; in a break with tradition, ESU for Server 2017 will now be pay-to-play in Azure. Also in January 2027, .NET Framework 4.6.2 will receive its final update."
+There are no significant Microsoft product lifecycle changes this month, which is standard for December. However, January 2027 will be the last Patch Tuesday for Windows 10 Enterprise LTSC 2021 and Windows Server 2016, unless you’re willing to pay for ESU; in a break with tradition, ESU for Server 2017 will now be pay-to-play in Azure. Also in January 2027, .NET Framework 4.6.2 will receive its final update.",first-party,1,full
 9e7b7bfd85cb,9e7b7bfd85cb,2026-12-04 15:31 UTC,General Security News,Rapid7,Rapid7 Blog,Identity Security Posture Management; Server & Workload Protection; Data Security Posture Management; Email and Collaboration Security,Article,"Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release,"This release includes six Emergent Threat Response (ETR) modules covering actively exploited vulnerabilities across Cisco, Atlassian, and Zimbra products","This release includes six Emergent Threat Response (ETR) modules covering actively exploited vulnerabilities across Cisco, Atlassian, and Zimbra products.
 
 Cisco gets three new modules. Two target Cisco IOS XE via authorized SNMP write access: one uses the Call Home feature to execute arbitrary CLI commands and exfiltrate their output via SMTP (also capable of creating a privilege-15 user account), and the other configures GuestShell to execute Linux payloads directly on the host. Both modules also add SNMPv3 USM support to the shared SNMP client. The third Cisco module targets Cisco Catalyst SD-WAN Manager via CVE-2026-76504, an authentication bypass leading to remote code execution.
@@ -1173,7 +1173,7 @@ Pull Requests 6.5.11...6.5.14
 
 Full diff 6.5.11...6.5.14
 
-If you are a git user, you can clone the Metasploit Framework repo (master branch) for the latest. To install fresh without using git, you can use the open-source-only Nightly Installers or the commercial edition Metasploit Pro"
+If you are a git user, you can clone the Metasploit Framework repo (master branch) for the latest. To install fresh without using git, you can use the open-source-only Nightly Installers or the commercial edition Metasploit Pro",first-party,1,full
 e328ffaf2e1c,e328ffaf2e1c,2026-12-03 15:23 UTC,"Attacks, Breaches & Threat Intel",Rapid7,Rapid7 Blog,AI Security,Article,"AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar",https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar,Changes in attacker behavior also challenge familiar ways of understanding threats,"Who is accountable when an AI agent acts on its own? How do you investigate an attack that uses legitimate accounts and shared tools? When new vulnerabilities surface faster than teams can assess them, where should you intervene first?
 
 Rapid7’s annual Security Predictions webinar returns on December 10 to take on those questions and set out what they mean for 2027 planning. Our panel brings together expertise in threat intelligence, emerging technology, business strategy, and geopolitical risk, and will discuss the forces influencing cybersecurity.
@@ -1202,7 +1202,7 @@ The conversation will be hosted by cybersecurity journalist Dan Raywood, whose c
 
 Join Dan, Rik, Christiaan, and Sabeen on December 10 to explore Rapid7’s outlook for 2027 and consider what the year ahead could mean for your security priorities.
 
-Save your place at the webinar."
+Save your place at the webinar.",first-party,1,full
 53c278c87f18,292764c48b45,2026-12-02 14:31 UTC,Business & Industry News,Rapid7,Rapid7 Blog,Threat and Exposure Management,Article,Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems,https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs,"The importance of exposure management in the SOC Rapid7 Incident Command, part of the Rapid7 Command Platform, brings together SIEM, SOAR, DFIR, attack surface management and...","Recognized for Completeness of Vision and Ability to Execute.
 
 We are proud to share that Rapid7 has been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems.
@@ -1229,7 +1229,7 @@ Gartner, Magic Quadrant for Integrated Security Operations Center Systems, Angel
 
 Gartner does not endorse any vendor, product or service depicted in its research publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner research publications consist of the opinions of Gartner’s research organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this research, including any warranties of merchantability or fitness for a particular purpose.
 
-GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally. MAGIC QUADRANT is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved."
+GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its affiliates in the U.S. and internationally. MAGIC QUADRANT is a registered trademark of Gartner, Inc. and/or its affiliates and is used herein with permission. All rights reserved.",first-party,6,full
 218167c5d7bc,218167c5d7bc,2026-12-02 10:18 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Email and Collaboration Security; Vulnerability Management; File Security; Identity Security Posture Management,Article,Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2),https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2,Cancellation and modification of an existing event (CVE-2026-93627) Technical analysis An attacker exploits CVE-2026-93627 by emailing a forged iCalendar cancellation or update...,"Overview
 
 Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). We are publishing the research as a four-part blog series because the findings have different patch and disclosure timelines. Part 1, published in October, examined account compromise, email impersonation and unauthorized mailbox access. This second blog post covers nine vulnerabilities: three involving calendar forgery, four stored cross-site scripting (XSS) flaws and two affecting mailbox delegation.
@@ -1718,7 +1718,7 @@ Persistent mailbox access through delegation (CVE-2026-50054 and CVE-2026-137843
 
 Zimbra's loginAs right lets one account access another user's mailbox while authenticating with its own credentials. The delegate can read, send or delete mail without knowing the mailbox owner's password. CVE-2026-50054 lets an XSS payload grant this right to an attacker-controlled account, preserving mailbox access after the victim's session ends.
 
-The grant request must run with authority over the victim's account, and the attacker needs an existing local account to receive it. The XSS findings provide the victim's authe [truncated for CSV - full text is in the JSON export]"
+The grant request must run with authority over the victim's account, and the attacker needs an existing local account to receive it. The XSS findings provide the victim's authe [truncated for CSV - full text is in the JSON export]",first-party,1,full
 53167c552815,53167c552815,2026-11-25 13:48 UTC,General Security News,Rapid7,Rapid7 Blog,AI Security,Article,"Our 2026 Cybersecurity Predictions: What We Got Right, What We Got Wrong, and What Changed",https://www.rapid7.com/blog/post/it-2026-cybersecurity-predictions-wrong-or-right,"During a year shaped by AI-driven vulnerability discovery, however, the ability to connect a new finding with exposed systems, attacker activity, and business consequences...","Rapid7’s annual Security Predictions webinar returns on December 10, bringing our experts together to explore what the year ahead could hold for cybersecurity. Before sharing our predictions for 2027, we’re grading last year’s calls: that geopolitical tensions would reshape cyber threats, insider threats would dominate breach root causes, and context would become the new currency of cyber performance.
 
 Register here for the 2027 Security Predictions webinar.
@@ -1755,7 +1755,7 @@ Across all three themes, the year reinforced how closely security decisions depe
 
 Join Rapid7’s Security Predictions webinar on December 10 to explore those shifts with our experts and consider what they could mean for your priorities in the year ahead.
 
-Register for the webinar."
+Register for the webinar.",first-party,1,full
 e83b61225166,f3cd79ca4ab0,2026-11-25 12:19 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Identity Security Posture Management; Vulnerability Management; Server & Workload Protection,Article,CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter,https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter,"Overview On November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903, a critical...","Overview
 
 On November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903, a critical authentication bypass in the VMware Directory Service component of vCenter. Broadcom assigned it a CVSSv3.1 score of 9.8 Critical. An attacker who can reach an affected vCenter’s VMware Directory Service (vmdir) over the network can gain access without authenticating.
@@ -1844,7 +1844,7 @@ Updates
 
 November 25, 2026: Initial publication.
 
-November 25, 2026: Add Intelligence Hub section."
+November 25, 2026: Add Intelligence Hub section.",first-party,12,full
 d7bec2d3b140,d7bec2d3b140,2026-11-24 15:51 UTC,General Security News,Rapid7,Rapid7 Blog,Other/General,Article,How to compare MDR providers when every proposal looks promising,https://www.rapid7.com/blog/post/dr-comparing-mdr-providers-scorecard,"Confirm the proposed service tier, supported integrations, response responsibilities, and total costs before comparing scores","Choosing a managed detection and response (MDR) provider means committing budget, connecting systems, and trusting another team to act when your organization is under pressure. Yet a proposal promising 24x7 coverage, expert analysts, and fast response can leave important questions unanswered. Which systems will actually be monitored? What will analysts investigate before contacting you? What happens when an incident needs more work?
 
 Before choosing a provider or renewing your current agreement, ask for evidence of how the service operates. Rapid7’s MDR Evaluation Scorecard gives you 18 checks to structure that conversation and record what still needs proving.
@@ -1879,7 +1879,7 @@ The scorecard covers six areas: exposure-aware detection, intelligence, response
 
 The total helps organize your comparison, but essential requirements deserve individual attention. A strong overall score cannot compensate for a response capability your organization needs and the proposed service excludes.
 
-Download the MDR Evaluation Scorecard before your next provider review, shortlist meeting, or renewal discussion. Use it to make the evidence comparable and identify exactly what needs resolving before you commit."
+Download the MDR Evaluation Scorecard before your next provider review, shortlist meeting, or renewal discussion. Use it to make the evidence comparable and identify exactly what needs resolving before you commit.",first-party,1,full
 94ebc5824a8d,f3cd79ca4ab0,2026-11-24 13:01 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Identity Security Posture Management; Server & Workload Protection; Vulnerability Management,Article,Rapid7 Analysis: VMware vCenter SRP Authentication Bypass to Root (CVE-2026-123890),https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890,"The attack recovered the directory database and its Security Token Service (STS) signing key, forged an administrator API session, and used appliance administration features to...","Overview
 
 An unauthenticated attacker can retrieve the session key for an in-progress administrator login to VMware vCenter's directory service. The attacker then uses that key to complete the login without knowing the account's password. The vulnerable interface is exposed through DCE/RPC on TCP port 2012.
@@ -2090,8 +2090,8 @@ Mitigation
 
 Broadcom identifies vCenter 8.0 U3m as the fixed release for the 8.0 branch in VMSA-2026-0009 and its accompanying FAQ. Other release branches have their own guidance. Apply the vendor's supported update for the deployed product and keep the directory-service management interfaces reachable only by the systems that need them.
 
-The failed boundary spans both the SRP helper and the RPC runtime: a pending authentication key is exposed, and a connection can resolve a context that it does not own. Replacing predictable UUIDs alone leaves that ownership problem in place. We did not compare the vendor's fixed binaries, so this analysis does not attribute a particular code change to the patch."
-d71ae41430d6,d71ae41430d6,2026-11-24 08:00 UTC,"Attacks, Breaches & Threat Intel",Rapid7,Google News: SonicWall,Data Security Posture Management,Article,Rapid7: How NEXT Data Breach Exposes Retail Supplier Risk,https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmUzSmRwemFaZnpnRXJ6dUdid0w1dkdTUFJNWHVwNTktVlVFTjNtZ19rOW05cU84emF0bmJnTTd1cW4zQVJaZm1RbDRIbnNsYWFtQWF4bWFJdXZyTzkzX1dBRVgyN1VtemhqUmFaM3FFdWd4TWFQdEl6OElmRGJvckNlYTZNUVQ1NWZr?oc=5,,
+The failed boundary spans both the SRP helper and the RPC runtime: a pending authentication key is exposed, and a connection can resolve a context that it does not own. Replacing predictable UUIDs alone leaves that ownership problem in place. We did not compare the vendor's fixed binaries, so this analysis does not attribute a particular code change to the patch.",first-party,12,full
+d71ae41430d6,d71ae41430d6,2026-11-24 08:00 UTC,"Attacks, Breaches & Threat Intel",Rapid7,Google News: SonicWall,Data Security Posture Management,Article,Rapid7: How NEXT Data Breach Exposes Retail Supplier Risk,https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmUzSmRwemFaZnpnRXJ6dUdid0w1dkdTUFJNWHVwNTktVlVFTjNtZ19rOW05cU84emF0bmJnTTd1cW4zQVJaZm1RbDRIbnNsYWFtQWF4bWFJdXZyTzkzX1dBRVgyN1VtemhqUmFaM3FFdWd4TWFQdEl6OElmRGJvckNlYTZNUVQ1NWZr?oc=5,,,aggregator,0,none
 01ffc03ec7da,01ffc03ec7da,2026-11-20 10:30 UTC,General Security News,Rapid7,Rapid7 Blog,Identity Security Posture Management; Email and Collaboration Security; Vulnerability Management; File Security,Article,Metasploit Wrap Up: Breaking Zimbra's Identity Boundaries,https://www.rapid7.com/blog/post/pt-metasploit-wrap-up-breaking-zimbra-s-identity-boundaries,The vulnerability is a file write in the Advanced Malware Protection (AMP) File Reputation feature,"This release we have three pull requests from jburgess-r7 building out coverage for the identity-boundary issues detailed in Rapid7's Breaking Zimbra Identity Boundaries, Part One research.
 
 First up is a new shared mixin, Msf::Exploit::Remote::HTTP::Zimbra, which gives every current and future Zimbra module a common foundation for account/admin SOAP authentication, canonical identity resolution, mailbox-server lookup, and version parsing, allowing future modules to stay focused on the vulnerability instead of re-implementing Zimbra's SOAP plumbing.
@@ -2260,7 +2260,7 @@ Pull Requests 6.5.9…6.5.11
 
 Full diff 6.5.9…6.5.11
 
-If you are a git user, you can clone the Metasploit Framework repo (master branch) for the latest. To install fresh without using git, you can use the open-source-only Nightly Installers or the commercial edition Metasploit Pro"
+If you are a git user, you can clone the Metasploit Framework repo (master branch) for the latest. To install fresh without using git, you can use the open-source-only Nightly Installers or the commercial edition Metasploit Pro",first-party,1,full
 47042b131059,f3cd79ca4ab0,2026-11-19 21:06 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Identity Security Posture Management; Vulnerability Management; Server & Workload Protection; Threat Intelligence,Article,CVE-2026-123890: Critical Authentication Bypass in VMware vCenter,https://www.rapid7.com/blog/post/etr-cve-2026-123890-critical-authentication-bypass-vmware-vcenter,Broadcom assigned the vulnerability a critical CVSSv3 score of 9,"Overview
 
 On November 19, 2026, Broadcom published VMware Security Advisory VMSA-2026-0009, addressing five vulnerabilities in VMware products. The most severe of these, CVE-2026-123890, is an authentication bypass using an alternate path or channel (CWE-288) in the VMware Directory Service component of vCenter. Broadcom assigned the vulnerability a critical CVSSv3 score of 9.8.
@@ -2333,4 +2333,4 @@ Exposure Command, InsightVM, and Nexpose customers can assess exposure to CVE-20
 
 Updates
 
-November 19, 2026: Initial publication."
+November 19, 2026: Initial publication.",first-party,12,full

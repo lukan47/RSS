@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 bcd1e0ac1b41,747ae08aa600,2026-12-14 19:05 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Vulnerability Management; File Security; Server & Workload Protection,Article,Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS,https://arcticwolf.com/resources/blog/matching-machine-speed-the-arctic-wolf-agentic-soc-response-to-nemesiis/,"On Tuesday, December 8, 2026, shortly after Microsoft released its patch, Arctic Wolf started to see the first wave of exploitation of NemesIIS (CVE-2026-142748) and our SOC...","On Tuesday, December 8, 2026, shortly after Microsoft released its patch, Arctic Wolf started to see the first wave of exploitation of NemesIIS (CVE-2026-142748) and our SOC began responding. NemesIIS is a critical, unauthenticated remote code execution (RCE) vulnerability affecting ASP.NET applications running on Microsoft .NET Framework. We’ve continued to monitor, respond to exploitation attempts, and update detections as the campaign evolved.
 
 For an overview on how this vulnerability works you can view the embedded video below, along with a detailed breakdown that can be found here.
@@ -71,7 +71,7 @@ The Arctic Wolf Agentic SOC was built for times like these
 
 As this campaign continues, Arctic Wolf will continue to monitor, respond, and evolve to match the speed and scope of this threat, and the next wave of threats that are sure to follow. Customers with questions about NemesIIS activity in their environment can review activity within their console, monitor SwarmView for agentic actions, and contact their Concierge Security Team with questions and concerns.
 
-This blog is provided for informational purposes only and does not constitute a guarantee of detection or prevention. Defensive effectiveness varies by environment, configuration, and available telemetry."
+This blog is provided for informational purposes only and does not constitute a guarantee of detection or prevention. Defensive effectiveness varies by environment, configuration, and available telemetry.",first-party,36,full
 767846c63dcd,767846c63dcd,2026-12-11 19:01 UTC,"Attacks, Breaches & Threat Intel",Arctic Wolf,Arctic Wolf Blog,Professional Services; Threat Intelligence; AI Security,Article,AI-Driven Attacks Are Surging. Why an Incident Response Retainer Matters Now,https://arcticwolf.com/resources/blog/why-an-incident-response-retainer-matters-now/,Monthly threat intelligence updates on emerging attacks and vulnerabilities help your team decide what to fix first,"Incident response demand is surging across the industry. Here’s what that means for your response plan.
 
 Attackers are now operating at machine speed, and the need for incident response (IR) is climbing with them. October was the busiest month on record for our IR team, which handled 78% more cases from organizations not protected by Arctic Wolf® than in an average month. And demand since has continued to outpace even October’s.
@@ -112,7 +112,7 @@ Monthly threat intelligence updates on emerging attacks and vulnerabilities help
 
 And because we sit on 30-plus insurance panels around the globe, you don’t have to choose between access and a commitment.
 
-Response capacity across the industry won’t catch up overnight. If your organization is ready to know who answers the call, reach out to us or contact your broker to learn more about the Aurora Incident360 Retainer."
+Response capacity across the industry won’t catch up overnight. If your organization is ready to know who answers the call, reach out to us or contact your broker to learn more about the Aurora Incident360 Retainer.",first-party,1,full
 af0f0fa12bf0,747ae08aa600,2026-12-09 23:29 UTC,Vulnerabilities & Patching,Arctic Wolf,Arctic Wolf Blog,Vulnerability Management; Threat Intelligence,Article,"NemesIIS (CVE-2026-142748), Unauthenticated Remote Code Execution in ASP.NET on .NET Framework, Exploited Within Hours of Disclosure",https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/,Arctic Wolf Detection Coverage Arctic Wolf maintains layered detection coverage for activity associated with NemesIIS exploitation through a combination of first-party...,"Executive Summary
 
 Arctic Wolf has observed successful exploitation of CVE-2026-142748 (NemesIIS), a critical-severity vulnerability impacting the ASP.NET component of the .NET Framework. Following successful exploitation, threat actors have executed commands to enumerate compromised systems, attempted to retrieve ASP.NET machine key configurations, and searched for credentials, API keys, and other sensitive information.
@@ -655,7 +655,7 @@ GreyNoise Visualizer: NemesIIS tracker
 
 CVE record
 
-Legal disclaimer: Attribution reflects Arctic Wolf Labs’ assessment as of the report period and may evolve with new evidence. References to threat actor identity, nexus, and intent are analytical judgments, not statements of legal fact. This alert is provided for informational purposes only and does not constitute a guarantee of detection or prevention. Defensive effectiveness varies by environment, configuration, and available telemetry."
+Legal disclaimer: Attribution reflects Arctic Wolf Labs’ assessment as of the report period and may evolve with new evidence. References to threat actor identity, nexus, and intent are analytical judgments, not statements of legal fact. This alert is provided for informational purposes only and does not constitute a guarantee of detection or prevention. Defensive effectiveness varies by environment, configuration, and available telemetry.",first-party,36,full
 15bf945a922e,15bf945a922e,2026-12-08 17:00 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security,Article,Behind the Matrix: Arctic Wolf and the Shift Toward Autonomous Security Operations,https://arcticwolf.com/resources/blog/behind-the-matrix-arctic-wolf-and-the-shift-toward-autonomous-security-operations/,"As attackers increasingly leverage AI to develop new techniques and exploit emerging vulnerabilities, rapidly translating threat intelligence into operational detections may...","Andrew Aken (AVP & Principal Advisor)​, Sofia Ali (Practice Director & Principal Analyst)​ | QKS Group
 
 Imagine a security analyst beginning the day with hundreds of alerts awaiting investigation. While some may indicate genuine threats, many result from routine activities or behavior that appears suspicious without being malicious. Identifying which events matter requires analysts to examine evidence across multiple tools, connect related activities, and understand the context behind each alert. Despite significant advances in threat detection, this investigative workload continues to consume valuable SOC resources.
@@ -748,7 +748,7 @@ Ultimately, the strongest AI SOC platforms will not necessarily be those that au
 
 The future SOC will not be defined by how many decisions AI can make independently, but by how confidently organizations can trust those decisions.
 
-To see how Arctic Wolf and other leading vendors compare across technology excellence and customer impact, read the full QKS Group SPARK Matrix™ for AI SOC Automation (AI SOC), Q4 2026"
+To see how Arctic Wolf and other leading vendors compare across technology excellence and customer impact, read the full QKS Group SPARK Matrix™ for AI SOC Automation (AI SOC), Q4 2026",first-party,1,full
 de8f5f8f1158,12a9114c5574,2026-12-07 18:59 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Compliance Management,Article,Preparing for a Post-Quantum Cryptography World,https://arcticwolf.com/resources/blog/preparing-for-a-post-quantum-cryptography-world/,"Preparing for post-quantum cryptography should happen alongside efforts to reduce data exposure, strengthen asset inventories, and limit the amount of long-lived sensitive...","Last week offered a reminder of how quickly the conversation around quantum security is evolving. Rumors on X falsely suggested AI had cracked RSA-2048, a widely used public-key encryption and digital signature standard built on a 2,048-bit key. Anthropic also published four papers focused on post-quantum mathematics, and the National Security Agency (NSA) called on national security systems to “immediately accelerate” their transition to post-quantum cryptography.
 
 None of that means your encryption suddenly stopped working. Today, RSA remains secure, and Anthropic’s research focused instead on a theoretical quantum attack against the lattice mathematics that underpin ML-KEM and ML-DSA, the NIST standards selected to replace RSA and other public-key cryptography in a post-quantum future. Independent reviewers were quick to note the practical limitations of the work, describing the computational cost required to carry out the attack as “galactic.”
@@ -821,7 +821,7 @@ Because the guidance comes from the security operations partner customers alread
 
 Legal Disclaimers
 
-This post reflects the author’s views as of the publication date and contains forward-looking statements and opinions about technology trends. Actual outcomes may differ based on attacker behavior, customer environments, and broader market and regulatory developments."
+This post reflects the author’s views as of the publication date and contains forward-looking statements and opinions about technology trends. Actual outcomes may differ based on attacker behavior, customer environments, and broader market and regulatory developments.",first-party,2,full
 8e1c70b7d5a3,8e1c70b7d5a3,2026-12-03 19:58 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security,Article,How SwarmView Provides Visibility into the Agentic SOC,https://arcticwolf.com/resources/blog/how-swarmview-provides-visibility-into-the-agentic-soc/,"In the Arctic Wolf® Portal, SwarmView™ shows Aurora® Managed Detection and Response (MDR) customers how the agentic security operations center (SOC) reached each conclusion","In the Arctic Wolf® Portal, SwarmView™ shows Aurora® Managed Detection and Response (MDR) customers how the agentic security operations center (SOC) reached each conclusion. Admins can see which AI agents contributed to an investigation, what each agent concluded, how confident each agent was, and when a human expert stepped in.
 
 Why Admins Need Proof, Not Just Outcomes
@@ -854,7 +854,7 @@ SwarmView will reflect a variety of steps and actions based on the organization 
 
 See the Work for Yourself
 
-SwarmView gives Aurora MDR customers a clear record to review before they act on an AI-driven decision. Trust in AI comes from evidence, and SwarmView provides that evidence on every case. Admins can see how AI contributes to each investigation, validate the reasoning, and know when human experts step in."
+SwarmView gives Aurora MDR customers a clear record to review before they act on an AI-driven decision. Trust in AI comes from evidence, and SwarmView provides that evidence on every case. Admins can see how AI contributes to each investigation, validate the reasoning, and know when human experts step in.",first-party,1,full
 8065fa630e40,8065fa630e40,2026-12-03 18:53 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,Compliance Management; Data Security Posture Management,Article,Accessing and Analyzing Security Telemetry with Arctic Wolf’s Data Explorer,https://arcticwolf.com/resources/blog/unlocking-security-insights-with-arctic-wolf-data-explorer/,Some managed detection and response (MDR) providers share findings but leave customers without an easy way to examine the underlying data,"Security operations teams face a large volume of telemetry. Turning that data into answers takes time, and many teams struggle to apply it well. Traditional security information and event management (SIEM) platforms require tuning, maintenance, and ongoing care. Some managed detection and response (MDR) providers share findings but leave customers without an easy way to examine the underlying data.
 
 Technical security leaders need full visibility into the signals behind each detection. They also want to avoid the operational load of running their own log analytics platform. Arctic Wolf® Data Explorer addresses that gap.
@@ -897,7 +897,7 @@ Summary
 
 Data Explorer gives your team visibility into security activity without the overhead of running a SIEM platform. It turns enriched data and raw logs into answers for threat investigation, operational troubleshooting, and audit questions. It also gives you a shared investigation surface for working with our security teams, who continue to manage detection and response.
 
-To see Data Explorer in action, watch the demo video:"
+To see Data Explorer in action, watch the demo video:",first-party,1,full
 3c0c9b80708f,3c0c9b80708f,2026-12-02 20:26 UTC,Product & Roadmap,Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; Vulnerability Management; AI Security; Endpoint Security,Article,Aurora® Adaptive Threat Protection is Now Generally Available,https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/,"Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability...","Built to meet the moment, with AI-powered intent detection that is designed to disrupt attacks mid-flight and reverse them
 
 Ask a security practitioner how the work feels right now. You won’t hear fear. You’ll hear that they’re overwhelmed. Alerts are arriving faster than anyone can read them, new exploits are being published every day, and patching is getting even harder because the velocity at which vulnerabilities are discovered is accelerating. So too is the rate of innovation in the threat landscape. Simply put, exploits land before the patches ship. On top of all that, the budget to do something about it hasn’t moved.
@@ -966,7 +966,7 @@ All of it runs on the Aurora Superintelligence Platform, which processes more th
 
 Available today
 
-Aurora Adaptive Threat Protection is generally available now, and it’s designed to meet the moment. Check out what Aurora Adaptive Threat Protection can do here and reach out to your Arctic Wolf representative to request a demo."
+Aurora Adaptive Threat Protection is generally available now, and it’s designed to meet the moment. Check out what Aurora Adaptive Threat Protection can do here and reach out to your Arctic Wolf representative to request a demo.",first-party,1,full
 89c8e03565bc,89c8e03565bc,2026-12-02 19:17 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Threat Intelligence,Article,Agentic Intrusions in the Wild: Familiar Tactics at an Unprecedented Speed,https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/,"From October 2026 to present, Arctic Wolf tracked threat actors using these frameworks to probe and exploit internet-facing applications, move laterally in compromised...","Summary
 
 Agentic penetration testing frameworks are changing the economics and tempo of offensive cyber operations. From October 2026 to present, Arctic Wolf tracked threat actors using these frameworks to probe and exploit internet-facing applications, move laterally in compromised environments, and access sensitive data.
@@ -1431,7 +1431,7 @@ Arctic Wolf Tech Den
 
 Arctic Wolf Blog
 
-Legal disclaimer: Attribution reflects Arctic Wolf Labs’ assessment as of the report period and may evolve with new evidence. References to threat actor identity, nexus, and intent are analytical judgments, not statements of legal fact. This alert is provided for informational purposes only and does not constitute a guarantee of detection or prevention. Defensive effectiveness varies by environment, configuration, and available telemetry."
+Legal disclaimer: Attribution reflects Arctic Wolf Labs’ assessment as of the report period and may evolve with new evidence. References to threat actor identity, nexus, and intent are analytical judgments, not statements of legal fact. This alert is provided for informational purposes only and does not constitute a guarantee of detection or prevention. Defensive effectiveness varies by environment, configuration, and available telemetry.",first-party,1,full
 6d58b33ed68c,6d58b33ed68c,2026-12-02 18:36 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,Mobile Security,Article,Managing Security Operations from Anywhere with the Arctic Wolf Mobile App,https://arcticwolf.com/resources/blog/managing-security-operations-from-anywhere-with-the-arctic-wolf-mobile-app/,It surfaces summaries first and lets admins drill into details only when a detail matters,"Security operations do not stop when an admin leaves the office. An investigation can open during a board meeting, and a critical patch can need approval during a customer visit. Waiting for a laptop to review these items slows the response, and in security, time matters. The Arctic Wolf® Mobile app gives admins mobile access to key views from the Aurora® Superintelligence Platform, so they can stay informed and act from anywhere.
 
 Why Admins Need Security Visibility on the Move
@@ -1470,4 +1470,4 @@ The Arctic Wolf Mobile app is available in the Apple App Store and on Google Pla
 
 Seeing the app in action is the fastest way to judge its value. Watch the demo to witness these workflows in action.
 
-This blog may include forward-looking statements. These reflect our current views and are subject to change. They are not guarantees, and actual results may vary."
+This blog may include forward-looking statements. These reflect our current views and are subject to change. They are not guarantees, and actual results may vary.",first-party,1,full

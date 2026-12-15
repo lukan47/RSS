@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 894387b7b66b,894387b7b66b,2026-12-14 22:11 UTC,General Security News,Qualys,Qualys Blog,Vulnerability Management,Article,NSPM-19: What Security Leaders at Federal Agencies Need to Know,https://blog.qualys.com/product-tech/2026/12/14/nspm-19-what-security-leaders-at-federal-agencies-need-to-know,"Tools that find and exploit weaknesses at machine speed are now in attackers’ hands, and they shrink the time defenders have between a flaw appearing and an adversary exploiting it","On December 11, the White House issued National Security Presidential Memorandum 19, “Strengthening American Cybersecurity in the Era of Super Intelligence.” It gives every federal civilian agency a set of dated cybersecurity tasks, and it puts the Office of the National Cyber Director (ONCD), part of the White House, in charge of tracking them.
 
 If you lead security at an agency or a component, most of what the memo asks will look familiar. A few things are new, and those deserve your attention first. This post covers why the memo exists, what it requires, a summary of the parts you are already doing, and what has changed.
@@ -187,7 +187,7 @@ Map your existing BOD and FISMA data to the memo’s tasks, and note the gaps.
 
 Watch for ONCD guidance on the format and timing of the two summaries, and on how the memo squares with existing CISA reporting.
 
-The recent run of intrusions shows the stakes. Whether this memo changes outcomes will depend on the follow-through at ONCD and inside each agency."
+The recent run of intrusions shows the stakes. Whether this memo changes outcomes will depend on the follow-through at ONCD and inside each agency.",first-party,1,full
 022d5208c8d8,022d5208c8d8,2026-12-14 17:57 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Server & Workload Protection; Endpoint Security,Article,Windows 11 Update Boot Loops: Identify Patch Risk Before You Deploy,https://blog.qualys.com/product-tech/2026/12/14/windows-11-update-boot-loops-identify-patch-risk-before-you-deploy,"Executive Summary Microsoft has confirmed that Windows 11 updates released on or after October 28, 2026, can stop some PCs from starting, leaving them in repeated reboots or...","Executive Summary
 
 Microsoft has confirmed that Windows 11 updates released on or after October 28, 2026, can stop some PCs from starting, leaving them in repeated reboots or recovery screens. The cause is an older disc-burning driver that many teams don’t know is still installed. KB5127936 is the latest in a run of updates that fixed one problem and caused another. Below, we explain why it happens and how to tell which patches you can trust before you deploy. Qualys TruRisk Eliminate 2.0 scores the reliability of every patch in its catalog as soon as the vendor releases it, so IT Operations teams can see which patches are likely to cause trouble before they deploy. Patch urgency and patch reliability belong in the same conversation.
@@ -308,7 +308,7 @@ Every patch closes one risk and can open another. KB5127936 won’t be the last 
 
 TruRisk Eliminate gives teams the confidence to remediate at machine speed. It shows how reliable each patch is before it goes out, so IT Operations teams can roll out high-reliability patches broadly, stage the rest, and remove the software that makes a patch risky in the first place.
 
-See how TruRisk Eliminate scores every patch before you deploy it. Start a free trial of Qualys TruRisk Eliminate."
+See how TruRisk Eliminate scores every patch before you deploy it. Start a free trial of Qualys TruRisk Eliminate.",first-party,1,full
 31729d196584,747ae08aa600,2026-12-09 21:49 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Server & Workload Protection,Article,"NemesIIS, iis2bleed, and CVE-2026-105519: A Dual-Patch Remediation Guide for Microsoft IIS",https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now,"Public proof-of-concept code is already available, and the UK National Cyber Security Centre (NCSC) confirmed active exploitation on December 9 and is urging organizations to...","Executive Summary
 
 CVE-2026-142748, nicknamed NemesIIS, is a critical (CVSS 9.8) code injection vulnerability in Microsoft .NET Framework. It can let an unauthenticated attacker run code remotely (remote code execution, or RCE) on servers using the vulnerable ASP.NET functionality. Microsoft fixed it in its December 8, 2026 security updates. Public proof-of-concept code is already available, and the UK National Cyber Security Centre (NCSC) confirmed active exploitation on December 9 and is urging organizations to act immediately. CISA added it to its Known Exploited Vulnerabilities (KEV) catalog on December 9, with a December 12 deadline for US federal agencies. Any internet-facing IIS server running ASP.NET on an affected .NET Framework version should be treated as a priority. Patch and restart now. Where you cannot patch today, restrict access to the service and plan an isolate-and-rebuild if compromise is suspected.
@@ -561,7 +561,7 @@ CERT-EU: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys
 
 NHS England Digital: cyber alert CC-4911 (NemesIIS)
 
-Qualys: Microsoft Patch Tuesday, December 2026 Security Update Review"
+Qualys: Microsoft Patch Tuesday, December 2026 Security Update Review",first-party,36,full
 586d45993c7f,586d45993c7f,2026-12-08 20:25 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,"Microsoft Patch Tuesday, December 2026 Security Update Review",https://blog.qualys.com/vulnerabilities-threat-research/2026/12/08/microsoft-patch-tuesday-december-2026-security-update-review,An attacker who successfully exploited this vulnerability could escalate from write privileges on a synced on-premises Entra account to administrator privileges in the Entra...,"As organizations prepare to wrap up the year, Microsoft’s December 2026 Patch Tuesday serves as a reminder that attackers do not take holidays. This month’s release addresses a broad range of security vulnerabilities, including high-severity flaws that could enable remote code execution, privilege escalation, and credential compromise.
 
 Microsoft Patch Tuesday for December 2026
@@ -1336,7 +1336,7 @@ During the webcast, we’ll cover this month’s high-impact vulnerabilities, in
 
 Join the webinar
 
-This Month in Vulnerabilities & Patches"
+This Month in Vulnerabilities & Patches",first-party,1,full
 ddcca3747bc4,ddcca3747bc4,2026-12-07 20:40 UTC,General Security News,Qualys,Qualys Blog,AI Security,Article,The Pre-Quantum Review: Seven Questions to Answer Before You Migrate,https://blog.qualys.com/qualys-insights/2026/12/07/the-pre-quantum-review-seven-questions-to-answer-before-you-migrate,"The two threats run on different clocks, and the difference between them decides what you migrate first","Post-quantum migration will take years. But you can start planning today with the evidence already in your security tools.
 
 Most post-quantum conversations start with the algorithms: which one, which key size, which vendor supports it. That is the second half of the work. The first half is knowing what you have, and very few organizations do.
@@ -1617,7 +1617,7 @@ Is my HTTPS already post-quantum? Possibly, between a modern browser and a large
 
 Do I need to replace my certificates because of Chrome and Edge?Only if a CA in the chain uses a P-256 key and the certificate is still valid on March 15, 2027. Your own key type does not matter. Check the chain your servers actually send, and ask your CA or platform when it will switch its default.
 
-Do I need to act if I don’t sell to government? Yes. Traffic recorded today can be decrypted later. The NSA advisory applies only to US national security systems, but these dates reach everyone else through contracts, customer security reviews and audits, and regulators in the EU, UK and Saudi Arabia have set their own."
+Do I need to act if I don’t sell to government? Yes. Traffic recorded today can be decrypted later. The NSA advisory applies only to US national security systems, but these dates reach everyone else through contracts, customer security reviews and audits, and regulators in the EU, UK and Saudi Arabia have set their own.",first-party,1,full
 8d329e4395c1,8d329e4395c1,2026-12-02 17:29 UTC,General Security News,Qualys,Qualys Blog,Vulnerability Management; Threat Intelligence; AI Security,Article,Cybersecurity Predictions for 2027: Speed and Proof Redefine Cyber Risk,https://blog.qualys.com/product-tech/2026/12/02/cybersecurity-predictions-2027-speed-and-proof,Boards will stop asking how many critical vulnerabilities exist and start asking how long exploitable exposures survive,"Key Takeaways
 
 Tempo replaces volume. Boards will stop asking how many critical vulnerabilities exist and start asking how long exploitable exposures survive.
@@ -1778,7 +1778,7 @@ The calm team measures exposure in time and money rather than vulnerability coun
 
 In 2027, speed and proof will no longer be signs of an advanced security program. They will be the baseline.
 
-Ready to see where your organization stands? Measure your risk the way this year’s predictions describe it: in time, in money, and with proof that each fix held."
+Ready to see where your organization stands? Measure your risk the way this year’s predictions describe it: in time, in money, and with proof that each fix held.",first-party,1,full
 bcb3bf1bd462,bcb3bf1bd462,2026-11-26 05:33 UTC,"Attacks, Breaches & Threat Intel",Qualys,Qualys Blog,AI Security; Network Security; Code Security; Endpoint Security,Article,What Two Million Canary Prompts Reveal About AI Supply Chain Security,https://blog.qualys.com/product-tech/2026/11/25/ai-prompt-leaks-dragos-canary-study-ai-supply-chain,"Qualys detects known vulnerabilities and default credentials in servers such as Ollama, vLLM and LiteLLM, and AI detection and response (AI-DR)¹, an extension of Qualys EDR to...","Executive Summary
 
 To evaluate the security of the AI supply chain, Dragos seeded approximately two million AI prompts with canary URLs and credentials. The investigation revealed that prompt data was stolen from at least three AI hosting providers and from the system of a Chinese AI lab, which accessed secret URLs from prompts marked for zero data retention. No security team can audit the providers its prompts pass through, whether they are foreign or domestic. Every team can test its own side: the models it calls and what goes into each prompt. Qualys TotalAI maps the models and AI services in use, red-teams any model with a chat completion endpoint (including foreign models), and detects secrets before they reach a prompt.
@@ -1881,7 +1881,7 @@ How should organizations secure self-hosted AI models?
 
 Treat model servers such as Ollama, vLLM and LiteLLM like any other exposed service: patch known vulnerabilities, remove default credentials and require authentication on every API. Qualys publishes detections for specific issues with Ollama, vLLM, and LiteLLM.
 
-¹ Features expected to be available by the end of Q4 2026. Product features, functionality, and release dates may change at any time at Qualys’s sole discretion."
+¹ Features expected to be available by the end of Q4 2026. Product features, functionality, and release dates may change at any time at Qualys’s sole discretion.",first-party,1,full
 7be1bf257c27,499f95774333,2026-11-23 15:27 UTC,"Attacks, Breaches & Threat Intel",Qualys,Qualys Blog,Code Security; Identity Security Posture Management; Container Security; Network Security,Article,LiteLLM 1.107.0 Supply Chain Attack: How to Secure AI Gateways Beyond Code Signatures,https://blog.qualys.com/product-tech/2026/11/23/litellm-1-107-0-supply-chain-attack-ai-gateway-security-primary-keyword-litellm-1-107-0-supply-chain-attack-litellm-1-10,0 from an attacker-controlled lookalike fork,"On October 21, 2026, LiteLLM’s official release pipeline built, signed, and published version 1.107.0 from an attacker-controlled lookalike fork. The v1.107.0 source tag on GitHub was clean, and the compromised images carried a valid signature. The maintainers have since published their root cause analysis and moved to keyless signing, so security teams can now check two things: whether a compromised artifact ever ran in their environment, and whether their deployment policies would catch the next one.
 
 Which LiteLLM Artifacts Were Affected?
@@ -1984,7 +1984,7 @@ Yes. Any image built on an affected base image or with an affected wheel carries
 
 Were LiteLLM Enterprise customers affected?
 
-According to the maintainers, customers running the private enterprise release were not affected."
+According to the maintainers, customers running the private enterprise release were not affected.",first-party,4,full
 7edc7b86416a,7edc7b86416a,2026-11-23 13:49 UTC,General Security News,Qualys,Qualys Blog,Identity Security Posture Management,Article,Upgrade to Qualys’ Learning Management System (LMS),https://blog.qualys.com/product-tech/2026/11/23/upgrade-to-qualys-learning-management-system-lms,All other training and certification will only be available if a work email address is provided,"Key Takeaways
 
 Plan around the downtime: The learning platform will be unavailable from 7 AM PT on November 29, 2026, to 12 PM PT on December 1, 2026. Instructor-led training will continue as scheduled.
@@ -2091,5 +2091,5 @@ This upgrade to the learning system does not impact your Qualys Platform (vulner
 
 Who do I contact if I have additional questions?
 
-If you have any remaining questions, please reach out to training@qualys.com."
-53570e236ed3,53570e236ed3,2026-11-18 09:00 UTC,Business & Industry News,Qualys,Qualys IR News,Cloud Risk Management,Article,Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era,https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk,"(NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an","Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping enterprises detect, prioritize and remediate cyber risk at AI speed FOSTER CITY, Calif., Nov. 18, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an"
+If you have any remaining questions, please reach out to training@qualys.com.",first-party,1,full
+53570e236ed3,53570e236ed3,2026-11-18 09:00 UTC,Business & Industry News,Qualys,Qualys IR News,Cloud Risk Management,Article,Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era,https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk,"(NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an","Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping enterprises detect, prioritize and remediate cyber risk at AI speed FOSTER CITY, Calif., Nov. 18, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an",first-party,1,excerpt

@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 f3fbcdfe2de8,f3fbcdfe2de8,2026-12-10 21:56 UTC,General Security News,Delinea,Delinea Blog,AI Security,Article,Quantum Computing: The Impact on AI and Cybersecurity,https://delinea.com/blog/quantum-computing-the-impact-on-ai-and-cybersecurity,Mid-term (2030s) The 2030s are commonly viewed as the decade when quantum computing may achieve a practical impact on cybersecurity for both attackers and defenders,"What you will learn
 
 Who could misuse quantum computing, and when? Learn about the risks of quantum-enhanced AI and how to prepare for emerging cyber threats.
@@ -99,7 +99,7 @@ The same technologies could transform threat detection and prevention if harness
 
 Extend privileged access, everywhere, with Delinea Platform
 
-Ensure least privilege best practices and improve your security posture across the enterprise, even as roles, permissions, and IT resources change."
+Ensure least privilege best practices and improve your security posture across the enterprise, even as roles, permissions, and IT resources change.",first-party,1,full
 590fdb3038a6,590fdb3038a6,2026-12-10 13:00 UTC,General Security News,Delinea,Delinea Blog,AI Security; Identity Security Posture Management,Article,AI Agent Access Podcasts: Why Inherited Permissions Raise Your Risk,https://delinea.com/blog/is-your-access-model-ready-for-ai-agents,An agent given a goal will use whatever access is available to reach it,"What you will learn
 
 How inherited permissions turn over-provisioned accounts into over-provisioned agents, why one-time verification falls short and how to start reducing agent risk.
@@ -202,7 +202,7 @@ Episode 4: Attackers Don't Break In, They Log In with Matt Johansen
 
 WHITEPAPER The AI Enforcement Gap
 
-See where the gaps are and how to extend control from the point of access to the moment of action."
+See where the gaps are and how to extend control from the point of access to the moment of action.",first-party,1,full
 92ab89e5a903,92ab89e5a903,2026-12-09 18:00 UTC,General Security News,Delinea,Delinea Blog,AI Security,Article,Transitioning to quantum-safe encryption,https://delinea.com/blog/quantum-safe-encryption,"When this post was first published in 2024, the quantum threat to cryptography had a clear shape: a large-scale quantum computer running Shor’s algorithm against the factoring...","When this post was first published in 2024, the quantum threat to cryptography had a clear shape: a large-scale quantum computer running Shor’s algorithm against the factoring and discrete-logarithm problems that protect public-key encryption.
 
 In December 2026, the picture changed. The NSA, CISA and the Office of the National Cyber Director stated that frontier AI models can now solve complex, previously unsolved mathematical problems, and that disclosures from AI developers affect the security of some cryptography in use today.
@@ -221,7 +221,7 @@ The analysis below still holds, and the timeline for acting on it has shortened.
 
 Encryption is the foundation of the internet. Encryption plays a foundational role in nearly everything we do today with computers on the internet.
 
-Ever since the creation of the SSL Internet Protocol by Taher Elgamal while he was working as Chief Scientist at Netscape Communications, we have been able to use the internet securely to connect with websites, companies and people. Over the years, SSL has been upgraded to Transport Layer Security (TLS) using asymmetric encryption to increase security further using algorithms such as RSA, Diffie Hellman and Elliptic Curve."
+Ever since the creation of the SSL Internet Protocol by Taher Elgamal while he was working as Chief Scientist at Netscape Communications, we have been able to use the internet securely to connect with websites, companies and people. Over the years, SSL has been upgraded to Transport Layer Security (TLS) using asymmetric encryption to increase security further using algorithms such as RSA, Diffie Hellman and Elliptic Curve.",first-party,1,full
 520a7b97318a,520a7b97318a,2026-12-09 13:00 UTC,General Security News,Delinea,Delinea Blog,AI Security; Identity Security Posture Management,Article,Access Is the Real AI Risk in 2027 | Cybersecurity Predictions,https://delinea.com/blog/ai-agent-risk-in-2027-cybersecurity-predictions,"According to our VP of Technology Strategy & Research, Dmitriy Ayrapetov, “Exploitation is virtually free,’ so work that used to take a skilled attacker weeks can now take a...","What you will learn
 
 Three 2027 predictions from Delinea experts: how identity debt comes due, why controlling access beats chasing every agent and why blast radius and containment speed will replace block counts as the measure of success.
@@ -314,7 +314,7 @@ We are interested in how that goes for you, so let us know.
 
 WHITEPAPER The AI Enforcement Gap
 
-See where the gaps are and how to extend control from the point of access to the moment of action."
+See where the gaps are and how to extend control from the point of access to the moment of action.",first-party,1,full
 7c86f782f4d0,7c86f782f4d0,2026-12-08 12:59 UTC,General Security News,Delinea,Delinea Blog,AI Security; Identity Security Posture Management,Article,Runtime Authorization: Where the Seven Laws of Privilege Meet,https://delinea.com/blog/runtime-authorization-where-the-seven-laws-of-privilege-meet,"Three levels follow the Foundational, Enhanced and Adaptive phases of the Delinea Identity Security Maturity Model, applied to the moment of action, and a team can reach the...","What you will learn
 
 How runtime authorization enforces five of the seven privilege laws in one decision, why AI agents need it at the moment of action, and three levels to start brokering and bounding access.
@@ -499,7 +499,7 @@ An agent can’t outrun runtime authorization
 
 IAM decides at the door, IGA decides on a schedule, and runtime authorization decides while the work is happening. That's the decision an agent can't outrun, and where the credential, identity, scope, recording and check come together.
 
-Read the full version of this post on LinkedIn for the complete law-by-law table, the incident details and every step of the three levels."
+Read the full version of this post on LinkedIn for the complete law-by-law table, the incident details and every step of the three levels.",first-party,1,full
 6ddbd05bab58,6ddbd05bab58,2026-12-07 13:00 UTC,General Security News,Delinea,Delinea Blog,Identity Security Posture Management,Article,Faster Access Decisions with your Security Team Still in Control,https://delinea.com/blog/iris-approver-faster-access-decisions,Approver powered by Delinea Iris AI is now generally available on the Delinea Platform and it puts those answers in front of your approver,"What you will learn
 
 How Iris Approver checks requester risk, MFA use, justification, duration and tickets, how Recommend and Decide modes differ and how to roll it out one Secret Server workflow at a time, with every decision on record.
@@ -564,7 +564,7 @@ See how Iris Approver works on the Delinea Platform.
 
 Delinea Platform Powered by Delinea Iris AI
 
-Reduce risk across human and machine identities with intelligent, centralized authorization."
+Reduce risk across human and machine identities with intelligent, centralized authorization.",first-party,1,full
 071aec94a9e5,071aec94a9e5,2026-12-01 13:00 UTC,General Security News,Delinea,Delinea Blog,Identity Security Posture Management; AI Security; Server & Workload Protection; Cloud Risk Management,Article,Cloud IAM vs. Runtime Authorization: Secure the Data Plane,https://delinea.com/blog/iam-gets-you-to-the-door,"The attacker escaped build isolation and picked up a build credential meant only to push images, which an internal service trusted for far more","What you will learn
 
 Why cloud IAM stops at the control plane, how the Railway breach played out through valid credentials, and how to scope AI agent access with credential injection, per-action policy, just-in-time access, and a revocation drill.
@@ -689,4 +689,4 @@ Cloud IAM got the cloud control plane right, and it should stay in charge there.
 
 WHITEPAPER The AI Enforcement Gap
 
-See where the gaps are and how to extend control from the point of access to the moment of action."
+See where the gaps are and how to extend control from the point of access to the moment of action.",first-party,1,full

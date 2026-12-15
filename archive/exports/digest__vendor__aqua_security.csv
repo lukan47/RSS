@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 4e750d03a174,4e750d03a174,2026-12-11 14:19 UTC,General Security News,Aqua Security,Aqua Security Blog,Container Security; Threat Intelligence,Article,Integrate Aquasec and JFrog Artifactory for Automated Container Image Security,https://www.aquasec.com/blog/integrate-aquasec-and-jfrog-artifactory-for-automated-container-image-security/,"The integration also recognizes the differences between Local, Remote and Virtual repositories, allowing teams to control how images are discovered and assessed","What does the Aquasec integration with JFrog Artifactory do?
 
 JFrog Artifactory serves as a central repository for container images, including internally developed applications and images sourced from external registries. For organizations deploying across multiple clusters, this creates an important security consideration. Images can become available for deployment before security teams have assessed them, particularly when scanning depends on scheduled processes.
@@ -9,7 +9,7 @@ The integration also recognizes the differences between Local, Remote and Virtua
 
 The value extends beyond identifying security issues. Aquasec evaluates scanned images against Image Assurance Policies to determine whether they meet organizational security requirements. When the appropriate runtime enforcement controls are configured, the Aquasec Enforcer can prevent containers from running images identified as noncompliant.
 
-This connects image security assessment with enforcement at the point of execution, helping organizations maintain control over what runs in production."
+This connects image security assessment with enforcement at the point of execution, helping organizations maintain control over what runs in production.",first-party,1,full
 c97d9dce2f80,c97d9dce2f80,2026-12-10 13:20 UTC,General Security News,Aqua Security,Aqua Security Blog,AI Security,Article,"How Is Aquasec Expanding AI Agent Security with Governance, Visibility and Runtime Control?",https://www.aquasec.com/blog/ai-agent-security-runtime-control/,"The tool view provides another level of detail, showing the tools available to AI applications and which applications each tool is available to","AI governance: How can enterprises discover and govern AI agents?
 
 AI governance becomes difficult when security teams cannot account for where AI is being used across their organization. As developers incorporate agent functionality into existing applications, enterprises may find themselves running AI agents that have never been through a formal security review.
@@ -30,7 +30,7 @@ Figure 4. Preview: An AI agent ran a command to disable security tools, and runt
 
 Security teams will be able to enable activity tracking for individual agents or groups of agents and apply existing AI usage policies to the models those agents interact with.
 
-By understanding how agents operate in production, security teams have a better basis for establishing appropriate security policies. For example, an agent designed to process internal business records may have no legitimate reason to communicate with certain external services or access sensitive credentials. Observing its actual behavior helps teams identify where additional controls may be needed."
+By understanding how agents operate in production, security teams have a better basis for establishing appropriate security policies. For example, an agent designed to process internal business records may have no legitimate reason to communicate with certain external services or access sensitive credentials. Observing its actual behavior helps teams identify where additional controls may be needed.",first-party,1,full
 d281d02bb572,d281d02bb572,2026-12-08 14:05 UTC,"Attacks, Breaches & Threat Intel",Aqua Security,Aqua Security Blog,Server & Workload Protection; Network Security,Article,Post-Quantum Cryptography: How Do You Know Where Your Cloud Workloads Are Exposed?,https://www.aquasec.com/blog/post-quantum-cryptography-how-do-you-know-where-your-cloud-workloads-are-exposed/,"Payment terminals, IoT gateways, mainframe integrations and older Java or vendor runtimes often support only TLS 1","Why Is Moving to TLS 1.3 Not Always Straightforward?
 
 Much of the practical guidance starts at the network edge, and for good reason. The NSA describes upgrading TLS servers as one of the quickest ways to reduce exposure, and the hybrid post-quantum key exchange methods now being deployed are defined only for TLS 1.3. Servers that stay on TLS 1.2 cannot use them.
@@ -47,7 +47,7 @@ Library and platform versions. Hybrid post-quantum groups need recent crypto lib
 
 The guidance recognizes this. Where TLS 1.3 isn’t yet possible, the NSA’s interim advice is to use TLS 1.2 with the strongest available algorithms, record those servers in a mitigation plan, isolate what can’t be upgraded and monitor it. NIST is also revising its TLS guidelines (SP 800-52) to tighten TLS 1.2 rather than ban it overnight.
 
-This is exactly where a runtime view earns its keep. Knowing which connections actually negotiate TLS 1.2, with which cipher suites and which counterparties, turns a blanket mandate into a sequenced plan. You can move the services you control first, run hybrid where clients support it and document a dated exception, with compensating controls, for the rest."
+This is exactly where a runtime view earns its keep. Knowing which connections actually negotiate TLS 1.2, with which cipher suites and which counterparties, turns a blanket mandate into a sequenced plan. You can move the services you control first, run hybrid where clients support it and document a dated exception, with compensating controls, for the rest.",first-party,1,full
 0ad91711fb89,0ad91711fb89,2026-12-04 14:34 UTC,"Policy, Legal & Compliance",Aqua Security,Aqua Security Blog,Other/General,Article,How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?,https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/,How does Aqua Assist complement Aquasec Support,"How does Aqua Assist complement Aquasec Support?
 
 Aqua Assist extends the ways you can engage with our Support team. You can explore product guidance independently through the Success portal and, when you need additional assistance, ask Aqua Assist to initiate a new support case directly from the conversation. Describe the issue. Explain the behavior and provide relevant environment details.
@@ -62,7 +62,7 @@ Continue with Support. Use the Support portal to add logs, screenshots or diagno
 
 Aqua Assist can create new cases. To check the status of an existing case, share additional diagnostic information or communicate directly with our Support team, continue through the Support portal.
 
-For urgent production incidents, service outages or Severity 1 issues, continue to contact Support directly through the established support and escalation process."
+For urgent production incidents, service outages or Severity 1 issues, continue to contact Support directly through the established support and escalation process.",first-party,1,full
 d21a489cfa0a,d21a489cfa0a,2026-11-30 16:00 UTC,"Attacks, Breaches & Threat Intel",Aqua Security,Aqua Security Blog,Vulnerability Management,Article,What Do ARTEX Attacks Reveal About the Need for Runtime Security?,https://www.aquasec.com/blog/artex-runtime-security-ai-attacks/,"Vulnerability scanning, identity controls and threat detection remain essential to reducing exposure","Why are traditional security approaches insufficient against ARTEX?
 
 Vulnerability scanning, identity controls and threat detection remain essential to reducing exposure. However, organizations are already struggling to keep pace with the volume of vulnerabilities that need to be addressed.
@@ -77,7 +77,7 @@ ARTEX makes this problem more difficult by accelerating the attacker’s ability
 
 The FBI documented attackers exploiting public facing applications, deploying web shells and executing commands to establish persistence. These activities can occur while security teams are still investigating the initial compromise or working to address the underlying vulnerability.
 
-Organizations cannot assume that every vulnerability will be identified and fixed before exploitation. Prevention and remediation remain essential, but they must be complemented by controls capable of stopping attacks against vulnerabilities that have not yet been addressed."
+Organizations cannot assume that every vulnerability will be identified and fixed before exploitation. Prevention and remediation remain essential, but they must be complemented by controls capable of stopping attacks against vulnerabilities that have not yet been addressed.",first-party,1,full
 04ff3fdbbd86,04ff3fdbbd86,2026-11-23 15:06 UTC,General Security News,Aqua Security,Aqua Security Blog,Container Security; Server & Workload Protection,Article,AI Runtime Security in Kubernetes: How Do You Prove Enforcement Works?,https://www.aquasec.com/blog/ai-runtime-security-in-kubernetes-how-do-you-prove-enforcement-works/,How should the first 90 days establish AI runtime enforcement,"How should the first 90 days establish AI runtime enforcement?
 
 Use three signed approval gates to turn a limited pilot into a tested enforcement scope. The calendar organizes the work; reviewed evidence determines whether each stage is complete.
@@ -96,7 +96,7 @@ Days 61 to 90: Enforce and test the controls
 
 Enable reviewed policies and conduct a controlled exercise using test transactions. Demonstrate that a prohibited action is denied by the intended control and that an approved workflow completes. Test application approval checks separately from workload restrictions.
 
-Validate containment and recovery, then retrieve the relevant evidence. The final gate requires documented results and security leadership approval before expanding to additional namespaces."
+Validate containment and recovery, then retrieve the relevant evidence. The final gate requires documented results and security leadership approval before expanding to additional namespaces.",first-party,1,full
 d76703c91355,d76703c91355,2026-11-18 23:43 UTC,Vulnerabilities & Patching,Aqua Security,Aqua Security Blog,Server & Workload Protection; Vulnerability Management,Article,NGINX HTTP/2 Vulnerabilities: How to Identify Affected Images and Apply Security Updates,https://www.aquasec.com/blog/nginx-http2-vulnerabilities-affected-images/,"Aquasec products are not affected, and detection for both vulnerabilities is available in Aquasec’s Online and Offline CyberCenter vulnerability feeds to help customers identify...","TL;DR: Two critical vulnerabilities in NGINX’s HTTP/2 implementation, CVE-2026-123633 and CVE-2026-123007, could allow unauthenticated attackers to execute code remotely on affected servers. Both vulnerabilities carry a CVSS v4.0 score of 9.2 and require HTTP/2 to be enabled. Organizations should identify affected NGINX deployments and apply available security updates immediately.
 
 Aquasec products are not affected, and detection for both vulnerabilities is available in Aquasec’s Online and Offline CyberCenter vulnerability feeds to help customers identify potentially vulnerable container images.
@@ -211,7 +211,7 @@ Potentially. Products that incorporate vulnerable NGINX versions may be affected
 
 Does a clean Aquasec vulnerability scan mean an NGINX image is unaffected?
 
-Not necessarily. Detection coverage depends on available vulnerability information from operating system and package vendors. Organizations should verify installed NGINX versions and HTTP/2 configurations even when no matching CVE finding appears."
+Not necessarily. Detection coverage depends on available vulnerability information from operating system and package vendors. Organizations should verify installed NGINX versions and HTTP/2 configurations even when no matching CVE finding appears.",first-party,1,full
 3db030961d38,a3d815e35bcf,2026-11-17 23:15 UTC,Vulnerabilities & Patching,Aqua Security,Aqua Security Blog,Vulnerability Management; Threat and Exposure Management; Container Security,Article,Java4Shell Vulnerability: How Should Security Teams Identify and Reduce Exposure?,https://www.aquasec.com/blog/java4shell-vulnerability-how-should-security-teams-identify-and-reduce-exposure/,"Even after CVE-2026-114938 becomes available in Aquasec vulnerability feeds, detection coverage may vary depending on the Java distribution and package format","TL;DR: Java4Shell (CVE-2026-114938) is a high severity vulnerability affecting the OpenJDK HotSpot compiler, with a CVSS v3.1 score of 8.1. The published advisory identifies Java 17, 21, 25 and 27 release lines as affected, although exact vulnerable versions vary by distributor. Security teams should identify affected Java installations, prioritize production workloads and apply available security updates.
 
 Aquasec expects CVE-2026-114938 to be available in its vulnerability feeds around 04:00 UTC on November 18, 2026 (Online CyberCenter) and 07:00 UTC on November 18, 2026 (Offline CyberCenter), after which customers can use native vulnerability scanning and Image Assurance Policies to identify images with matching findings.
@@ -336,7 +336,7 @@ Aquasec customers should update Java to the fixed version recommended by their d
 
 Does a missing Java4Shell finding mean an image is unaffected?
 
-No. A missing finding does not confirm that an image is unaffected. Vulnerability content may not yet be available, and detection coverage can vary by Java distribution or package format. Organizations should verify installed Java versions against their distributor’s advisory."
+No. A missing finding does not confirm that an image is unaffected. Vulnerability content may not yet be available, and detection coverage can vary by Java distribution or package format. Organizations should verify installed Java versions against their distributor’s advisory.",first-party,38,full
 9ded5313adb2,9ded5313adb2,2026-11-17 13:40 UTC,"Attacks, Breaches & Threat Intel",Aqua Security,Aqua Security Blog,Endpoint Security; Code Security,Article,Uncovering GhostMap: The Rootkit Behind Shai-Hulud’s Rusty Cousin,https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/,Watching only the installer’s child processes would therefore have missed the actual loader,"How does IronWorm install and load GhostMap?
 
 GhostMap runs as part of a larger implant. IronWorm handles installation, service persistence and collection; the rootkit provides concealment and anti-debugging. The sequence below follows the tested npm specimen from installation into those kernel mechanisms. It does not represent a complete infection followed through external command and control.
@@ -393,4 +393,4 @@ The Netlink path produced a different result. GhostMap changed the listener’s 
 
 The concealment code ran, but it did not hide the socket from that reader. The result applies to the tested ss package, iproute2 6.1.0-1ubuntu6.4; other consumers may handle the modified message differently.
 
-Figure 7. Terminal reconstruction of the separate listener experiment: port 8738 is absent from /proc/net/tcp but visible to the tested ss utility; control port 8739 is visible in both. The hidden inode in this run was 18544, not the 23875 shown in Figure 3."
+Figure 7. Terminal reconstruction of the separate listener experiment: port 8738 is absent from /proc/net/tcp but visible to the tested ss utility; control port 8739 is visible in both. The hidden inode in this run was 18544, not the 23875 shown in Figure 3.",first-party,1,full

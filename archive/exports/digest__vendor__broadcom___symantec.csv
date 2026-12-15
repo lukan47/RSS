@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 7bcb3a75e77c,747ae08aa600,2026-12-09 17:36 UTC,Vulnerabilities & Patching,Broadcom / Symantec,Broadcom/Symantec Blog,Server & Workload Protection; Vulnerability Management,Article,NemesIIS and IIS2Bleed: Critical Microsoft IIS Flaws Put Web Servers at Risk,https://www.security.com/threat-intelligence/nemesiis-iis2bleed-iis-vulnerabilities,"The IIS2Bleed researchers said their exploit is not yet public and will be released later, but they published a detailed technical description of the flaw and a recording of...","Why these flaws are so serious
 
 Neither flaw requires credentials. NemesIIS sits in the platform rather than in a particular website, and the researchers who discovered it said it does not depend on a specific application, a non-default configuration or prior access to the server.
@@ -39,7 +39,7 @@ The researchers also gave detection pointers for IIS2Bleed. These include 404 re
 
 Protection
 
-For the latest protection updates, please visit the Symantec Protection Bulletin for further information on NemesIIS and IIS2Bleed."
+For the latest protection updates, please visit the Symantec Protection Bulletin for further information on NemesIIS and IIS2Bleed.",first-party,36,full
 90f65870d895,90f65870d895,2026-12-09 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,Endpoint Security; Network Security; Threat Intelligence,Article,"One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",https://www.security.com/threat-intelligence/emperador-ransomware-pivots-affiliate,"The attackers breached the financial institution first, used what they found there to pivot to the second company, and prepared both for encryption at the same time","Lateral movement and delivery
 
 In the first attack we investigated, the attackers ran commands through scheduled tasks, and the output file names and task names matched those from Impacket-style tooling (smbexec, wmiexec and atexec).
@@ -172,7 +172,7 @@ f9f16a36f2c13b6764aaee0ce8b71fdfd7f277f1501cdaddc729493dafe2fb1f -- suspicious f
 
 Network IOCs
 
-emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad[.]onion"
+emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad[.]onion",first-party,1,full
 6402c741468d,6402c741468d,2026-11-19 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,AI Security; Identity Security Posture Management; Data Security Posture Management; Server & Workload Protection,Article,Major African Stock Exchange Targeted in AI-Assisted Attack,https://www.security.com/threat-intelligence/african-stock-exchange-ai-assisted-attack,"In those attacks the group exploited the ProxyShell and ProxyLogon vulnerabilities in public-facing Microsoft Exchange servers to install web shells, and it used a backdoor that...","What the commands revealed
 
 The commands used to run the modules give us an indication of what the attackers targeting this organization were interested in. In the modules’ commands, data is exfiltrated to a DNS server, and there's a sub-domain that changes according to what the command does – such as ‘spid1’ for Host and Process Enumeration and ‘awslocal1’ for Cloud and Devops Hunting, and so on. The functionalities of the modules included:
@@ -291,7 +291,7 @@ af295b5081ccdfd601a0aaecaa81fe1aa92125b548063863dbca2011cef658ce – Not availab
 
 Network IOCs
 
-danoam334iqjo0ap2scg6ofosjxfgqhsa[.]oast[.]pro"
+danoam334iqjo0ap2scg6ofosjxfgqhsa[.]oast[.]pro",first-party,1,full
 f28ec1324dd9,a3d815e35bcf,2026-11-18 11:39 UTC,Vulnerabilities & Patching,Broadcom / Symantec,Broadcom/Symantec Blog,Vulnerability Management; Identity Security Posture Management,Article,Java4Shell: Critical OpenJDK Flaw Allows Unauthenticated Remote Code Execution,https://www.security.com/threat-intelligence/java4shell-cve2026114938-patch-now,"2 (Critical), according to Calif, which discovered the flaw, and 8","Key findings
 
 CVE-2026-114938, which has been dubbed Java4Shell, is a critical heap overflow in the Base64 decoder of the OpenJDK HotSpot Java Virtual Machine (JVM) on x86-64. It has a Common Vulnerability Scoring System (CVSS) v4.0 score of 9.2 (Critical), according to Calif, which discovered the flaw, and 8.1 (High) on CVSS 3.1 per OpenJDK's advisory.
@@ -358,7 +358,7 @@ CISA also recommended compensating controls such as validating Base64 input at t
 
 Protection
 
-Symantec and Carbon Black Security Response is investigating this vulnerability, guidance and reproduction steps. Full protection information is in the Symantec Protection Bulletin for Java4Shell. The bulletin will be updated continuously as new information becomes available."
+Symantec and Carbon Black Security Response is investigating this vulnerability, guidance and reproduction steps. Full protection information is in the Symantec Protection Bulletin for Java4Shell. The bulletin will be updated continuously as new information becomes available.",first-party,38,full
 000a1c6998b0,000a1c6998b0,2026-11-17 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,AI Security; Identity Security Posture Management; Vulnerability Management; Endpoint Security,Article,"Attackers Pick the Target, AI Does the Rest: Cyber Predictions for 2027",https://www.security.com/threat-intelligence/cyber-ai-predictions-2027,"We expect more of the same in 2027: encrypting ransomware as the steady baseline, with extortion-only waves arriving whenever an attacker finds a zero-day in widely used software","Key points
 
 Humans will pick the target, but AI will run most of the attack.
@@ -447,7 +447,7 @@ Several of the trends above share one answer: reduce what attackers can do once 
 
 Learn more in our predictions webinar
 
-Catch a live breakdown of what’s ahead in our 2027 Threat Predictions webinar with Principal Intelligence Analyst Dick O'Brien and Threat Analyst Alan Neville on December 16, 2026. Register now to gain expert insights into the key AI, ransomware, and espionage trends to plan for in 2027."
+Catch a live breakdown of what’s ahead in our 2027 Threat Predictions webinar with Principal Intelligence Analyst Dick O'Brien and Threat Analyst Alan Neville on December 16, 2026. Register now to gain expert insights into the key AI, ransomware, and espionage trends to plan for in 2027.",first-party,1,full
 6eb5edcd7238,6eb5edcd7238,2026-11-16 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,Code Security; Threat Intelligence,Article,Typosquatters Copy Big Brands’ New Domains Within a Day of Registration,https://www.security.com/threat-intelligence/typosquatting-new-brand-domains,Only two pairs did anything else,"The name changes were small. Classic typosquatting techniques such as keyboard-adjacent swaps, homoglyphs or hyphen insertion were absent. Instead, the actors favored edits that kept the name readable and plausible, which a hurried reader would be unlikely to notice.
 
 Of the 27 pairs, 15 dropped a plural or possessive “s” (fyzadasavings became fyzadasaving), six left out a single letter (greystarbenefits became greystarbenfits) and four collapsed a double letter (mywayconnect became mywayconect). That makes 25 plain deletions. Only two pairs did anything else. One added a letter (tradealgotcpasettlement became tradealgotcpassettlement) and one swapped a vowel (yourmsdbenefits became yourmsdbenifits).
@@ -508,4 +508,4 @@ kmxclaim[.]com
 
 aildatasettlment[.]com
 
-tradealgotcpassettlement[.]com"
+tradealgotcpassettlement[.]com",first-party,2,full

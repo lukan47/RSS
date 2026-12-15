@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 4274c536e75b,4274c536e75b,2026-12-10 12:20 UTC,Vulnerabilities & Patching,F5,CSO Online,Vulnerability Management; AI Security,Article,F5 warns of actively exploited bugs in its BIG-IP and AI security products,https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html,"F5 administrators have two new security vulnerabilities to worry about, with the network and application security company warning that attackers are already exploiting both in...","F5 administrators have two new security vulnerabilities to worry about, with the network and application security company warning that attackers are already exploiting both in the wild.
 
 The vulnerabilities affect F5’s BIG-IP Access Policy Manager (APM) and its AI Guardrails and AI Red Team products. F5 disclosed the issue in two separate security advisories published on December 9, identifying them as CVE-2026-145717 and CVE-2026-144435, respectively.
@@ -35,7 +35,7 @@ The vulnerability carries a CVSS score of 8.5 out of 10 and affects versions 10.
 
 “As this attack is conducted by legitimate, authenticated users, there is no viable mitigation that also allows users access to the F5 AI Guardrails and F5 AI Red Team system,” F5 said in the advisory. “The only mitigation is to remove access for users who are not completely trusted.”
 
-CISA has added CVE-2026-144435 to its KEV catalog with a remediation deadline of December 23 for federal agencies. Unlike the BIG-IP APM flaw, the entry does not specify a separate forensic triage requirement."
+CISA has added CVE-2026-144435 to its KEV catalog with a remediation deadline of December 23 for federal agencies. Unlike the BIG-IP APM flaw, the entry does not specify a separate forensic triage requirement.",press,1,full
 6cfa32f7c9c1,6cfa32f7c9c1,2026-12-10 11:55 UTC,Vulnerabilities & Patching,F5,The Hacker News,Vulnerability Management,Article,"F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html,"""This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the...","Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.
 
 The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.
@@ -58,4 +58,4 @@ The shortcoming affects the following versions of BIG-IP APM -
 
 In both cases, F5 said ""we have learned that this vulnerability has been exploited"" but did not share any further details of the activity, who may be behind it, and the scale of those efforts.
 
-On December 9, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added both flaws to its Known Exploited Vulnerabilities (KEV) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes for CVE-2026-145717 by December 12, 2026, and for CVE-2026-144435 by December 23, 2026."
+On December 9, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added both flaws to its Known Exploited Vulnerabilities (KEV) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes for CVE-2026-145717 by December 12, 2026, and for CVE-2026-144435 by December 23, 2026.",press,1,full

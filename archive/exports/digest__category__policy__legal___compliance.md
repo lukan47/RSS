@@ -1,9 +1,11 @@
-# CI Overwatch digest: 2026-12-15 09:22 PHT
-70 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-15 12:06 PHT
+70 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
 ## Policy, Legal & Compliance (70)
 ### [FTC Rescinds Policy Statement On Breaches Suffered By Health Apps](https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/)
 2026-12-15 · Databreaches.net
+Evidence: press · single source · excerpt only
 
 > Metnick, Megan Miller, and Michael D
 
@@ -11,6 +13,7 @@ Carolyn V. Metnick, Megan Miller, and Michael D. Sutton or Sheppard, Mullin, Ric
 
 ### [White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help](https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management)
 2026-12-14 · Tenable Blog · Tenable
+Evidence: first-party · single source · full text
 
 > Go deeper with credentialed scanning, use Vulnerability Priority Rating (VPR) to forecast which vulnerabilities are most likely to be exploited, and use CISA’s Known Exploited...
 
@@ -200,6 +203,7 @@ CISA Known Exploited Vulnerabilities Catalog
 
 ### [Akira Ransomware Gang Disrupted: One Arrest and EUR 3 Million Seized](https://securityaffairs.com/205549/cyber-crime/akira-ransomware-gang-disrupted-one-arrest-and-eur-3-million-seized.html)
 2026-12-14 · Security Affairs
+Evidence: press · single source · full text
 
 > The gang is linked to thousands of attacks on large corporations, smaller businesses, schools, hospitals and government bodies
 
@@ -243,9 +247,11 @@ Pierluigi Paganini
 
 ### [Operation Dystopia Disrupts Akira Infrastructure; Romanian Suspect Arrested · cyber.hendryadrian.com](https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5UTA0Y0hJSmNqbVV5MGo5NldveWQzaVQ2WmIzWFdpbU5EZlJvdzhZb3dVZHB6WHZQQlhV?oc=5)
 2026-12-14 · Google News: SonicWall · Secureworks
+Evidence: aggregator · aggregator only · no text
 
 ### [A Child Safety Bill Would Make Using Encryption a Liability for Companies](https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/)
 2026-12-14 · Wired Security
+Evidence: press · single source · full text
 
 > The legislation targets child sexual abuse material (CSAM), which tech companies must by law report to the National Center for Missing & Exploited Children (NCMEC), a nonprofit...
 
@@ -265,6 +271,7 @@ A survivor who wins could collect either their actual damages or $300,000, plus 
 
 ### [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
 2026-12-14 · The Hacker News
+Evidence: press · 4 sources · full text
 
 > "We have worked closely with law enforcement on Akira since 2023, providing malware analysis, infrastructure mapping, monitoring, and forensics," Alexandru Nicola Stoica, senior...
 
@@ -294,6 +301,7 @@ Bitdefender's cybercrime unit, the DracoTeam, which provided cybersecurity consu
 
 ### [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
 2026-12-14 · Bleeping Computer
+Evidence: press · 4 sources · full text
 
 > Cisco later disclosed that a zero-day vulnerability tracked as CVE-2023-20269 in its ASA and FTD software was being exploited in ransomware attacks
 
@@ -399,6 +407,7 @@ DoorDash hack allegedly exposed 274 million email addresses
 
 ### [Bitdefender Supports Europol Takedown of Akira Ransomware Infrastructure](https://businessinsights.bitdefender.com/bitdefender-supports-europol-takedown-of-akira-ransomware-infrastructure)
 2026-12-14 · Bitdefender Business Insights · Microsoft Security
+Evidence: first-party · single source · full text
 
 > Europol announced today the results of a coordinated operation against the Akira ransomware group, and Bitdefender is named among the private partners that supported it
 
@@ -434,6 +443,7 @@ We will keep sharing what Bitdefender Labs learns with investigators and with th
 
 ### [Global Law Enforcement Operation Targets Akira Ransomware Gang](https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/)
 2026-12-14 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Commenting on the action, Alexandru Nicola Stoica, senior threat researcher at Bitdefender DracoTeam, revealed that the company has worked closely with law enforcement on Akira...
 
@@ -491,6 +501,7 @@ The firm also revealed the group had added two other US-based victims to its dat
 
 ### [Suspected Kazu Ransomware Operator Arrested in Morocco](https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/)
 2026-12-14 · SecurityWeek
+Evidence: press · 2 sources · full text
 
 > Authorities have announced the arrest of a Moroccan national suspected of operating the Kazu ransomware group
 
@@ -518,6 +529,7 @@ Authorities continue to examine the seized digital evidence to identify other in
 
 ### [Merge pull request #315 from cloudflare/docs/cf-1-0-guidance](https://github.com/cloudflare/skills/commit/26a7b484ceb2a820a38febe110d190e8cefc7913)
 2026-12-14 · Cloudflare skills (commits/main) · Cloudflare
+Evidence: first-party · single source · full text
 
 > Run `cf migrate` only with the user's approval
 
@@ -525,6 +537,7 @@ Authorities continue to examine the seized digital evidence to identify other in
 
 ### [International Law Enforcement Dismantles Kazu Ransomware Operation](https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/)
 2026-12-14 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Together, they took down infrastructure and digital evidence linked to the ransomware group, including an internet domain and servers allegedly used to attack critical US...
 
@@ -554,6 +567,7 @@ Read now: New Zealand Orders Review of Manage My Health Breach Affecting 100,000
 
 ### [Digital identity bribery is possible with EU wallet credentials, researchers show](https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/)
 2026-12-14 · Help Net Security
+Evidence: press · single source · full text
 
 > Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the...
 
@@ -589,12 +603,15 @@ The Austrian Interior Ministry could drop the signature on support receipts, and
 
 ### [International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
 2026-12-11 · Dark Reading
+Evidence: press · single source · no text
 
 ### [To the Point - FASB proposes guidance on transfers and lending of digital assets](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGRfTVNDd1h2UmxCQVZOanEyNmd4WlVwcHBuN0E5Q1dYLU5reTk4Z1pvQVpFWmJMbFdCRGpZbXhTaEp6QkJ4UDE3NEVZMjhIT3k2bG5LUDBwN3ZxRC1vREZCUmlIajdxUlJZaHRRZERSUXc4OWNoZDZkaHMyeWlucFQyRElyMTJLczE3VUI3T2ZIUHZzZThTUXkyZURqa2ZsR2JuaWpiUnpvNEhuXzQzRkpZd2YzWTNHaVZmNFE2eDBHUzZhMmhj?oc=5)
 2026-12-11 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [ShinyHunters FBI data raid affected 100,000+ people, congressman reveals](https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143)
 2026-12-11 · The Register Security
+Evidence: press · single source · full text
 
 > Describing the breach as "the result of extreme negligence," Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months,...
 
@@ -602,6 +619,7 @@ ShinyHunters’ September cyberattack on the FBI compromised the data of "at lea
 
 ### [Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies](https://www.catonetworks.com/blog/turning-early-signals-into-operational-resilience-and-regulatory-readiness-microsoft-and-aws-outage-case-studies/)
 2026-12-11 · Cato Networks Blog · Cato Networks
+Evidence: first-party · single source · full text
 
 > Australia’s APRA CPS 230 similarly requires APRA-regulated entities to maintain critical operations within tolerance levels through severe disruptions and manage service-...
 
@@ -679,6 +697,7 @@ The post Turning Early Signals into Operational Resilience and Regulatory Readin
 
 ### [Hackers reportedly breached two Pentagon networks](https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks)
 2026-12-11 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android
 
@@ -732,6 +751,7 @@ Available with Malwarebytes Premium Security for all your devices, and in the Ma
 
 ### [Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/)
 2026-12-11 · Krebs on Security
+Evidence: press · single source · full text
 
 > Canada’s financial regulators charged that Xeltox/Cryptomus emerged as a frequent conduit for payments originating from Iran in the latter half of 2024, and that it failed to...
 
@@ -793,6 +813,7 @@ In February 2026, Sanders applied for the license with OFAC, but a copy of the r
 
 ### [Updated joint guidance on careful adoption of agentic AI services](https://www.cyber.gov.au/news/updated-joint-guidance-on-careful-adoption-of-agentic-ai-services)
 2026-12-11 · Australian ACSC
+Evidence: first-party · single source · full text
 
 > As organisations increasingly adopt agentic AI, it is important to understand how AI agents can move beyond their intended operating environment when appropriate safeguards are...
 
@@ -812,6 +833,7 @@ Learn more through the Careful adoption of agentic AI services publication.
 
 ### [Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday](https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday)
 2026-12-10 · Malwarebytes Labs · Anthropic
+Evidence: first-party · single source · full text
 
 > The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that...
 
@@ -873,6 +895,7 @@ Available with Malwarebytes Premium Security for all your devices, and in the Ma
 
 ### [CMMC Change Control: Block Attacks Without Delay | Huntress](https://www.huntress.com/blog/cmmc-change-control)
 2026-12-09 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > ESPM Attack Reduction Huntress Managed ESPM Attack Reduction shows which commonly abused Windows functions each user never uses
 
@@ -968,6 +991,7 @@ Learn more about how Huntress helps you achieve and maintain CMMC compliance.
 
 ### [CISA Malcolm](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02)
 2026-12-08 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak...
 
@@ -1869,15 +1893,19 @@ Initial Release Date: 2026-12-08
 
 ### [FBI: Artex Won't Wait for Human-Speed Containment Measures](https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures)
 2026-12-07 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)
 2026-12-07 · Dark Reading · Secureworks
+Evidence: press · single source · no text
 
 ### [From compliance to confidence: Why cyber governance is becoming a growth imperative for CEOs in India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3RtTEwwUTVBaWc2V081SHJneDlQZ08wVFRub09XaFRlQjNIdURIcVFmQ0pzdGVHdThCcjAzT1gtU211M3J0Q0pNczdBbVZTc01NZ3h6blA1aHUzVVprT1NPeDFNYU13ZnBPejUxQlM5UHphRk5ieUVMU2ZVVzJGQ2djVzdvbzNYZ1I5VFBRMlQ0RDFEVDhTck5wNEFPVVlzaFhXblNSTkx6X2xjYlkzQkdkbTNWbEQ0YnVBemNScGdMbS1JMl9vU2w2cW5NWHBfSjBOeGZENXE2Zw?oc=5)
 2026-12-07 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [Advancing International Cooperation Against AI-Enabled Crime at the INTERPOL General Assembly](https://feeds.fortinet.com/~/976134080/0/fortinet/blogs~Advancing-International-Cooperation-Against-AIEnabled-Crime-at-the-INTERPOL-General-Assembly)
 2026-12-07 · Fortinet Blog · Fortinet
+Evidence: first-party · single source · full text
 
 > Fortinet remains committed to advancing that work through threat intelligence, collaborative research, and operational partnerships that turn shared understanding into action
 
@@ -1935,6 +1963,7 @@ Learn more about Fortinet’s collaboration with INTERPOL and the Cybercrime Atl
 
 ### [Reddit Withdraws Appeal Over £14.5m Data Privacy Fine](https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/)
 2026-12-07 · Infosecurity Magazine · Microsoft Security
+Evidence: press · single source · full text
 
 > Second, the ICO found that Reddit failed to carry out a data protection impact assessment (DPIA) to assess and then mitigate risks to children on the platform before January 2025
 
@@ -1970,6 +1999,7 @@ The regulator is currently looking at mobile gaming sector and has signalled its
 
 ### [Everything You Need to Know About Post-Quantum Cryptography After the National Security Agency Warning](https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/)
 2026-12-04 · Cyble
+Evidence: first-party · single source · full text
 
 > It protects against future quantum attackers and against undiscovered flaws in the newer math, which is why browsers, CDNs and cloud providers adopted it first
 
@@ -2369,6 +2399,7 @@ The post Post-Quantum Cryptography After the NSA Warning appeared first on Cyble
 
 ### [How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?](https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/)
 2026-12-04 · Aqua Security Blog · Aqua Security
+Evidence: first-party · single source · full text
 
 > How does Aqua Assist complement Aquasec Support
 
@@ -2390,6 +2421,7 @@ For urgent production incidents, service outages or Severity 1 issues, continue 
 
 ### [Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4](https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622)
 2026-12-04 · The Register Security
+Evidence: press · single source · full text
 
 > The UK most recently announced more drastic steps, confirming it will go ahead with a polarizing ransomware payments ban, which it described this week as a first-of-its-kind...
 
@@ -2397,6 +2429,7 @@ A European police operation has drilled into the core of a veteran money launder
 
 ### [How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means](https://cyble.com/blog/aof-cisa-alert/)
 2026-12-04 · Cyble
+Evidence: first-party · single source · full text
 
 > Exploitation-aware vulnerability intelligence: prioritization based on what is being actively exploited, not only on severity scores
 
@@ -2516,6 +2549,7 @@ The post How Can Security Teams Defend Against Agentic Offensive Frameworks? Wha
 
 ### [ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program](https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/)
 2026-12-04 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The European institution ascends to Top-Level Root (TL-Root), a rank only the US Cybersecurity and Infrastructure Security Agency (CISA) and MITRE have held until now
 
@@ -2567,6 +2601,7 @@ The announcement was followed by the addition of new European CNAs, including pa
 
 ### [Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss](https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463)
 2026-12-04 · The Register Security
+Evidence: press · single source · full text
 
 > ” Also on Thursday, Ciaran Martin, who founded the UK’s NCSC and served as its first CEO, weighed in on all the AI and Q-day doomerism (cough: Matthew Prince)
 
@@ -2574,6 +2609,7 @@ A few voices of sanity have entered the encryption-is-broken, sky-is-falling cha
 
 ### [NSA Advises Inventorying Your Cryptography First: Here's How to Start Today](https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/)
 2026-12-04 · Snyk Blog · SentinelOne
+Evidence: first-party · single source · full text
 
 > And as NSA puts it, "adversaries are already collecting encrypted information to decrypt once the capabilities become available
 
@@ -2677,6 +2713,7 @@ Try the Agentic CBOM toolkit on GitHub
 
 ### [Risky Bulletin: NSA urges immediate PQC transition](https://risky.biz/RBNEWS642/)
 2026-12-04 · Risky Business News
+Evidence: press · single source · full text
 
 > Risky Bulletin: NSA urges immediate PQC transition 0:00 / 7:45 Subscribe Brought to you by Knocknoc Knocknoc removes the attack surface of your assets
 
@@ -2716,6 +2753,7 @@ Risky Bulletin: NSA urges immediate PQC transition
 
 ### [Turn NSA’s PQC guidance into action with Vectra AI by Campbell Robertson](https://www.vectra.ai/blog/nsa-post-quantum-cryptography-guidance)
 2026-12-04 · Vectra AI Blog · Vectra AI
+Evidence: first-party · single source · full text
 
 > That urgency has broad industry backing: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle have jointly supported the U
 
@@ -2771,9 +2809,11 @@ See our Product Briefing or Demo Video to see how Vectra AI approaches PQC readi
 
 ### [Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes](https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought)
 2026-12-03 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption](https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/)
 2026-12-03 · SentinelOne Blog · SentinelOne
+Evidence: first-party · single source · full text
 
 > An outside panel of cryptographers found the attack far too costly to threaten those standards and recommended continuing the transition
 
@@ -3117,9 +3157,11 @@ Any forward-looking statements made in this publication are based on our beliefs
 
 ### [UK to Ban Ransom Payments & Mandate Incident Reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)
 2026-12-03 · Dark Reading
+Evidence: press · single source · no text
 
 ### [How to Understand the NSA’s and Big Tech’s AI Encryption Warnings](https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/)
 2026-12-03 · Wired Security
+Evidence: press · single source · full text
 
 > Instead, it suggests that the frontier AI firms may have found and privately demonstrated progress toward breaking the same encryption systems that were already understood to be...
 
@@ -3139,6 +3181,7 @@ That means everyone in the tech world who uses these older encryption systems—
 
 ### [NSA Calls for “Immediate” Transition to Post-Quantum Cryptography](https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/)
 2026-12-03 · Infosecurity Magazine
+Evidence: press · 10 sources · full text
 
 > However, it also claimed that threat actors are already performing harvest now decrypt later (HNDL) attacks, where encrypted information is scooped up now with a view to...
 
@@ -3186,6 +3229,7 @@ The timeline for PQC migration from the National Cyber Security Centre (NCSC) ur
 
 ### [ARTEX is being used by attackers: What the FBI alert means for your Identity Security](https://www.silverfort.com/blog/artex-is-being-used-by-attackers-what-the-fbi-alert-means-for-your-identity-security/)
 2026-12-03 · Silverfort Blog
+Evidence: first-party · single source · full text
 
 > Identity is an attacker’s golden ticket (pun intended), here’s why Typically, an established security stack includes vulnerability management with a patching cadence, AppSec, a...
 
@@ -3325,6 +3369,7 @@ The post ARTEX is being used by attackers: What the FBI alert means for your Ide
 
 ### [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
 2026-12-02 · Krebs on Security
+Evidence: press · 2 sources · full text
 
 > These are covert security features that document readers check, and experts warned that a stolen set of these images could function as a template for crafting license forgeries...
 
@@ -3378,6 +3423,7 @@ Unless and until states or the federal government step in, Keefner said, consume
 
 ### [LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute](https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/)
 2026-12-02 · SentinelLabs · SentinelOne
+Evidence: first-party · single source · full text
 
 > This talk speaks to threat intelligence analysts, policymakers and researchers interested in export controls, illicit procurement networks, or the geopolitics of AI compute
 
@@ -3401,6 +3447,7 @@ Keep up with all the latest on LABScon here.
 
 ### [Start with exposure: a BOD 26-04 compliance playbook for federal agencies](https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies)
 2026-12-02 · Tenable Blog · SentinelOne
+Evidence: first-party · single source · full text
 
 > Vulnerability Priority Rating (VPR), Asset Criticality Rating (ACR), and Asset Exposure Score (AES) add KEV status, exploit maturity, and exposure context to each finding
 
@@ -3776,6 +3823,7 @@ Java4Shell (CVE-2026-114938): OpenJDK RCE vulnerability FAQ: what the flaw is, w
 
 ### [NCSC advises urgent action on migration to post-quantum cryptography](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
 2026-12-02 · NCSC UK
+Evidence: first-party · single source · full text
 
 > “Keeping to these deadlines will significantly increase the likelihood that your systems will be protected from any potential threats
 
@@ -3785,6 +3833,7 @@ Richard Horne, NCSC CEO, said:
 
 ### [CISA 2030: From Cyber Compliance to Mission Resilience](https://www.guidepointsecurity.com/blog/cisa-2030-from-cyber-compliance-to-mission-resilience/)
 2026-12-02 · GuidePoint Security Blog · GuidePoint Security
+Evidence: first-party · single source · full text
 
 > A vulnerability with a severe technical score is important, but technical severity alone does not tell a CISO what to do first
 
@@ -4010,6 +4059,7 @@ OMB M-26-14: Why Federal Logging Just Got Cheaper, Faster and Harder to Ignore
 
 ### [CISA Just Warned About Agentic Offensive Frameworks: Here's What It Takes To Run One Safely](https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/)
 2026-12-02 · Snyk Blog · Snyk
+Evidence: first-party · single source · full text
 
 > Alongside these capability gains, we've seen a sharp rise in published CVE records: the CVE program published 48,244 vulnerability records in 2025 and 72,812 in the first three...
 
@@ -4239,6 +4289,7 @@ Get a suite of agent-native security solutions that secure, protect, and govern 
 
 ### [FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools](https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/)
 2026-12-01 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The Trump administration has launched a 90-day campaign to help government institutions and businesses protect critical infrastructure from AI-driven cyber-attacks
 
@@ -4276,6 +4327,7 @@ More recently, on December 1, the US Cybersecurity and Infrastructure Security A
 
 ### [NCSC statement on recent post-quantum cryptography research](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research)
 2026-12-01 · NCSC UK
+Evidence: first-party · single source · full text
 
 > While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA
 
@@ -4287,6 +4339,7 @@ While this is significant theoretical work, it does not represent a threat to th
 
 ### [Home Office Reprimanded After GDPR Failure at the Border](https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/)
 2026-11-26 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > “Our investigation found the Home Office introduced a new system without ensuring staff had a clear, effective process for reporting and correcting inaccurate personal...
 
@@ -4326,6 +4379,7 @@ Article 25(1) of the UK GDPR states that organizations must “implement appropr
 
 ### [NCSC Shares Guidance to Tackle Agentic Threat From ARTEX-Like Tools](https://www.infosecurity-magazine.com/news/ncsc-tips-tackle-agentic-threat/)
 2026-11-25 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > However, they’ve been rapidly adopted by threat actors to carry out automated attacks at low cost, often in combination with open models or illegal API resellers
 
@@ -4371,6 +4425,7 @@ Critical infrastructure providers in particular should consult the NCSC’s Cybe
 
 ### [“Do Good Security” and Other Lessons from Wiz’s FedRAMP VDR & VER Event](https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways)
 2026-11-24 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > Wiz recently hosted an event focused around FedRAMP’s new Vulnerability Detection and Response (VDR) and Vulnerability Evaluation and Reporting (VER) requirements
 
@@ -4398,6 +4453,7 @@ Disclaimer: This content is provided for informational purposes only, does not c
 
 ### [Introducing CORNERSTONE: delivering external services for the NCSC](https://www.ncsc.gov.uk/blogs/introducing-cornerstone-delivering-external-services-for-the-ncsc)
 2026-11-24 · NCSC UK
+Evidence: first-party · single source · full text
 
 > We want to create an operating model that enables NCSC services to achieve greater impact, reach more organisations, respond more quickly to changing threats and technology, and...
 
@@ -4409,6 +4465,7 @@ CORNERSTONE is a multi-year project to develop a more scalable relationship betw
 
 ### [Huntress EU Data Hosting: What Phase 1 Means](https://www.huntress.com/blog/eu-data-hosting)
 2026-11-23 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > A first step: ingesting product data in the EU We've already kicked off our EU data hosting initiative, and we're halfway through Phase 1, which will continue through the end of...
 
@@ -4448,6 +4505,7 @@ For the complete scope and latest details, please refer to the official EU Data 
 
 ### [US Lawmakers Propose CISA Board to Review Major Cyber Incidents](https://www.infosecurity-magazine.com/news/us-lawmakers-bill-cisa-review/)
 2026-11-23 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > It would also set out criteria for selecting incidents for review, require a majority vote to launch investigations and provide for regular congressional oversight
 
@@ -4481,9 +4539,11 @@ Read now: UK Cyber Monitoring Centre Sets Its Sights on US Expansion One Year Af
 
 ### [FIOR AI Gateway Completes NCSC Cyber Resilience Assessment With No Unmet Security Claims](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaC1XS21UdHlmdGE5YkZudWdOdjRDS3JjS3hGTC1pNWlkLWRYNFI5TDgwQzB1MkNVLUduY2VnVTcxUUF5LTRoeUwxYmVkaHhta3pDMFk2WHl3OWk0d1ozR3kwNms5RS1ZeDVPTnBpMjcyajREQ3ZRczlmRzJPQkhZbjZQc202QlR2LU4wTnJfY0lmMHlvUVhuNVNvRVJsWHhGbE1adkxqVVJMWWRCdE5rNDNfdnpHMHVPR0hkWWxWSERKd3otdGQ4?oc=5)
 2026-11-22 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
 ### [CTO of ‘RansomwareHelp’ Indicted for Wire Fraud](https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/)
 2026-11-21 · Krebs on Security
+Evidence: press · 2 sources · full text
 
 > But Ihme said a review of the company’s network at the time found only one copy of the ransom note, which was unearthed from a backup snapshot on one of the infected computers
 
@@ -4547,6 +4607,7 @@ In July, Angelo Martino, a 41-year-old ransomware negotiator from Land O’Lakes
 
 ### [Handling the NIST 800-171 Rev 3 Transition](https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition)
 2026-11-20 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > However, the current requirements for defense contractors, found in DFARS 252
 
@@ -4608,6 +4669,7 @@ Learn more about how Huntress helps you achieve and maintain CMMC compliance.
 
 ### [From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder](https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder)
 2026-11-19 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > On Elastic Cloud Serverless, these capabilities are available on supported project feature tiers (such as Serverless Security Complete)
 
@@ -4991,6 +5053,7 @@ Centralizing compliance findings in Elasticsearch and putting Agent Builder on t
 
 ### [European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline](https://www.infosecurity-magazine.com/news/commission-ai-attack-systems/)
 2026-11-19 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > He said the intrusion was detected on October 22, 2026, and confirmed as a cyber-attack on October 26, which triggered mitigation steps being carried out and an investigation...
 
@@ -5036,9 +5099,11 @@ Commenting on the incident, Chris Dimitriadis, chief global strategy officer at 
 
 ### [The Cyber Resilience Act explained: requirements and timeline](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNXYwZlBNUUpwWlRJRmtaeWl4YTBrVDNCcThieWJJUWFHNkdLamIxOS1DMWdONWplTkt4YkdsT3dtNzEzRlhqZE9nSkFKYVJIQ2ktVUNwX0hpUEo2dDR1MWZ3RHFfSnAyS0FXa0E3MU5vUFNsV0Uxd3lrbWVsTUc3STNqOGlZZmtDcnoyR0E4VWN0enBweTZYQ1NWQU13LXNEOVBjelh2Q0t2N0FxNWszZUhjVEk2cnNIeU9fNF9ZdVZ6ckM5b3A0a2VhbGEtMWVj?oc=5)
 2026-11-19 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
 
 ### [Srsly Risky Biz: Regulatory relief for AI hacks is a good first step](https://risky.biz/SRB191/)
 2026-11-19 · Risky Business News
+Evidence: press · single source · full text
 
 > This episode is also available on YouTube
 
@@ -5078,6 +5143,7 @@ Know. When it Matters!
 
 ### [ICO Issues GTA 6 Scam Warning as Release Date Nears](https://www.infosecurity-magazine.com/news/ico-gta-6-scam-warning-release/)
 2026-11-17 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The UK’s data protection regulator has warned gamers to be on the lookout for phishing and other cyber-attacks designed to exploit excitement around the imminent release of...
 
@@ -5119,9 +5185,11 @@ In June this year, it was revealed that scammers had registered a number of fake
 
 ### [Strengthening NATO and allied cyber defenses with AI](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai)
 2026-11-17 · OpenAI Blog
+Evidence: first-party · single source · no text
 
 ### [FBI Highlights Growing Abuse of AI-Driven Pentesting Framework ARTEX](https://www.infosecurity-magazine.com/news/fbi-growing-abuse-ai-pentesting/)
 2026-11-16 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Read more about ARTEX: India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses ARTEX Origins and LLM Integration ARTEX is an open-source, AI model-...
 
@@ -5173,6 +5241,7 @@ Read now: ARTEX Offensive AI Tool Activity Far Exceeds Reported Campaigns, Censy
 
 ### [Information Commissioner’s Office Receives 300+ Reports of Medical Snooping](https://www.infosecurity-magazine.com/news/ico-300-reports-of-medical-snooping/)
 2026-11-16 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > In May, 11 staff were sacked and 14 given written warnings after unlawfully accessing the records of victims of the 2023 Nottingham knife attacks
 
@@ -5218,7 +5287,9 @@ Investigating suspected unauthorized access promptly and taking appropriate acti
 
 ### [FIOR’s NCSC-Tested Gateway Gives AI Agents Quantum Passports](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjVyVkkwWFpQY2ZFMlhhdDVaX0h5QnRYUnVGcVZBVTRicWVpd3ZmbGJ2NWxpem5pWWZRYVlFaDFPQkY3VmtiVlVuT0VscU1GbnBabFlidXpaYWI2TW9YWHdLeW9DZ1pxdC1sam1DaWVTWGw2WlI0QWtDQ2xfcWFvQy1FM2QyRmRtTl9yWjZQZ0U?oc=5)
 2026-11-16 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
 ### [2026 midterm elections shift control of Congress to Democrats](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkNlOVI3RVcwdnR4NXJlSjB5YVlsVFJCWjlXMFJFV0VoVVdxQWktWUZObFR6NFE4QWpZajhFSjkwSld6QnVJa3luellUNFloV011Ny1vTURSRGxleWNGQ0d2YmhfZWZWVHpaejdRbmlaN1o3TmdxTGlOMFk5VnBocEpTT0hOcTBpcmJiQXJsbU5CZw?oc=5)
 2026-11-16 · Google News: EY · EY
+Evidence: aggregator · single source · no text
 

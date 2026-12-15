@@ -1,12 +1,15 @@
-# CI Overwatch digest: 2026-12-15 09:22 PHT
-77 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-15 12:06 PHT
+76 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (77)
+## Product & Roadmap (76)
 ### [Bitdefender Launches New Security Bundle for Managed Service Providers Combining Endpoint and Email Protection Plus... - IT Security / Anti-Spam / Cybersecurity - Bitdefender](https://news.google.com/rss/articles/CBMimAJBVV95cUxONXE3RU1TbTFuWnkteHVoY2g1ZERlQktmQ0p4Tm40c2FuSk5rUlhaV1VZMGU3VnR6VU9KbmVjeVlxVVRDR2tKVDdTTFpaOEptbmhtX0ozZGhmeFZtWDRaa2huTkJrdzNVOXBkOVBhQS1iYjViSzlFRGpWQ0RjcTR0TmhSQmx1TTBYWjk2a2lVclNicU5ZeEo5MkVqeEtMcGRka3hhU1hhemNlRjdmckFDcDZnSm13THhPNi05NDhJczVLRG56ODlNUmEwUWQwV2JvRU42eXNXM2diTzU1c2RkTHB1aVlPQV9HVWlRam4tT195ODlkcmxZQnpkYzJPNnNuclRtNWU1UUJkQndqdjJnUlpJUG5SeWZp?oc=5)
 2026-12-14 · Google News: Kudelski Security · Microsoft Security
+Evidence: aggregator · aggregator only · no text
 
 ### [Programmable Flow Protection is now generally available](https://blog.cloudflare.com/programmable-flow-protection-ga/)
 2026-12-14 · Cloudflare Blog · Cloudflare
+Evidence: first-party · single source · full text
 
 > Running your own code on live traffic only works if you can check that code first, so that's where most of our work since the beta has gone
 
@@ -134,6 +137,7 @@ To write your first program, start with the Get started guide, which goes from a
 
 ### [Proofpoint Announces Pricing of $320 million of Additional 8.500% Senior Secured Notes due 2031](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-announces-pricing-320-million-additional-8500-senior-secured)
 2026-12-14 · Proofpoint Blog · Proofpoint
+Evidence: first-party · single source · full text
 
 > If the issue date occurs prior to the closing of the Merger, the Notes will be secured only by a first-priority security interest in the escrow account and all funds deposited...
 
@@ -159,6 +163,7 @@ This press release contains forward-looking statements within the meaning of the
 
 ### [Microsoft: Windows Server 2016 reaches end of support next month](https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/)
 2026-12-14 · Bleeping Computer
+Evidence: press · single source · full text
 
 > Windows Server 2016 reached general availability in October 2016, one month after Microsoft officially released it at its annual Ignite conference
 
@@ -212,9 +217,11 @@ Microsoft resolves SQL Server issues caused by Windows updates
 
 ### [Rubrik Launches Virtual Vault for Immutable Cyber Recovery](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbUtHajQ3QXJGN1FUQzFHRS16UGo1c2NJcS1yUVVkOUxaS1V3TnpmRm9CUmM5RHNadnBIT2RwRTdBWEF3UW9vRUZlTGJnOEpRVV90NWNZdm5nZ0NQV2lxMWY3UExwNXRKQjZVbXEzYVF0MHJZMWVwMXNYNW9jUzJVRlV2clJhSmlLRklTQUNzN19yUmtPUUw0RUVvdjZpNUhzdFpiNE9lOE9odXNveUNPbUtMOTVibGhUSVY5ZHl4WGZfeU9tQkpGN2pRbjBTVDBaRTVTM0cxeEg?oc=5)
 2026-12-14 · Google News: SonicWall · Rubrik
+Evidence: aggregator · aggregator only · no text
 
 ### [Proofpoint Launches Offer of $320 million of Additional 8.500% Senior Secured Notes due 2031](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-launches-offer-320-million-additional-8500-senior-secured-notes)
 2026-12-14 · Proofpoint Blog · Proofpoint
+Evidence: first-party · single source · full text
 
 > (“Proofpoint”) announced today that it has launched a private offering of $320 million aggregate principal amount of additional 8
 
@@ -240,6 +247,7 @@ This press release contains forward-looking statements within the meaning of the
 
 ### [Introducing Kangal: Open source macOS forensics for incident response and threat hunting](https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/)
 2026-12-14 · Datadog Security Labs
+Evidence: first-party · single source · full text
 
 > Agent-driven attack tooling, such as ARTEX, shrinks the time between first access and impact
 
@@ -361,6 +369,7 @@ Contributing: https://datadoghq.dev/kangal/CONTRIBUTING/
 
 ### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
 2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
 
 > We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
 
@@ -392,6 +401,7 @@ Expanding the Claude Partner Network offers more choice for businesses and partn
 
 ### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
 2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
 
 > ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
 
@@ -445,9 +455,11 @@ Visit the Help Center to learn how to turn on Auto for your organization.
 
 ### [Rubrik expands Project Hourglass with Code Guardian for AI security](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXhBYWt5MVBrbEhEMzUyc0dxeVg4WnY5VDdqbmd0TVJUYjR2RmFLTy1zV2J0aExKaHJJVENpU0dhNGpmd3Q3bzgtYnBsMHFUYkt3cl9BSVk5RzdsT2RVZlF3MktUT05wZzhORVAwS1VpcXU2OW5NcXRrSHhnYmdpcXdhX3ZVazJha0JTNG9RdVREUk1mXy1TZTNjWnA3TktHWjl0UnhEZnJvSkZyNGlfYUZYUHpPUQ?oc=5)
 2026-12-12 · Google News: WWT · Rubrik
+Evidence: aggregator · aggregator only · no text
 
 ### [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
 2026-12-11 · OpenAI Blog
+Evidence: first-party · single source · full text
 
 > In our tests, OpenAI video perception performed best at spotting details that only show up in motion, like a camera moving past a product label faster than viewers can read it
 
@@ -483,6 +495,7 @@ OpenAI’s audio perception in the Responses API makes it possible to evaluate v
 
 ### [Introducing Wiz Supply Chain Gateway](https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway)
 2026-12-11 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > In March 2026, attackers took over an axios maintainer's account and published two malicious versions that dropped a remote access trojan, and those versions stayed live for...
 
@@ -570,6 +583,7 @@ To see how Supply Chain Gateway works in your environment, install it via Sensor
 
 ### [Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment](https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/)
 2026-12-10 · AWS Security Blog
+Evidence: first-party · single source · full text
 
 > The knowledge base can’t currently be deployed in the ap-southeast-1 or us-west-1 AWS Regions, because the Amazon Bedrock features it uses aren’t available there
 
@@ -735,9 +749,11 @@ Kartik is a Senior Technical Program Manager in AWS Security, leading programs t
 
 ### [Transitioning to post-quantum cryptography: A practical roadmap for organizations](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGkzc0lOV1dEZlJCbS1uUkY2NlM4NGRLU0hwYVV1NDJCVzExN2haSks4SmNvU0NlMlNUUUtNcTVtTWpTbVNTMGtlS01nSGVUdU9hUThfejhzUjBndGZ2RTRRTlpCNk5BT1BWSUxYWWNmQmczLUt2OGI4RWNWV1hrLUt6c3RoVVBHUjh4NzFqOERFSDdLS1RZZHpXVVRDeXVqQmlEWFhXY3VXLXJxVE1SaW1pZ3RlaHFjMmJJaTBoWnhDMjRjWEV0cXNUQllWTlh3?oc=5)
 2026-12-10 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [Introducing Cloud Workload Security: A policy check before cloud changes](https://blog.cloudflare.com/introducing-cloud-workload-security/)
 2026-12-10 · Cloudflare Blog · Cloudflare
+Evidence: first-party · single source · full text
 
 > While detection still has an important role in a layered security model, CWS reduces alert and remediation toil by preventing the misconfiguration in the first place
 
@@ -811,12 +827,15 @@ Cloud Workload Security is available in open beta to all Cloudflare customers. S
 
 ### [EY announces next-gen AI-powered smart contract review tool | EY - Netherlands](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTh6YmVWRmZCR0NQOU41dS1JemNsdmo0Z3Jmd2x2LVVJWkpMQ1IweHprRnNaSXF2MndQaTJzSUdtWERsMk5xM2lWa1cxczNmeVdzeDUyQ1NKeXVoamNZSE43X3RmMmY0eUVDcENWeDFuaWhjWU5md1BlS1pyZ0R4SEpncHRyS1p6VTlYMzgwNTZhV3BnTGRDV3RWZlFZR2Rkc2hN?oc=5)
 2026-12-10 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group Announces Chris Stone To Retire As Chair](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
 ### [December 10, 2026](https://docs.taegis.secureworks.com/release/notes/#3931-december-10-2026)
 2026-12-10 · Secureworks Taegis Release Notes · Secureworks
+Evidence: first-party · 3 sources · full text
 
 > 22 (October 1, 2026)🔗 Features AI Expression Assistant: The new AI Expression Assistant, which helps you create CEL expressions from natural language descriptions in supported...
 
@@ -2152,9 +2171,11 @@ On the Agent Status Options table filter, instead of filtering by all agents see
 
 ### [Former Optiv cybersecurity consulting business launches AI implementation services](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHhpZ0hXTWw3Z3BLTlZuT3Nud1lzZTlNSGdtMHBDeTJUMjdRaUVIUjJNWjFXYnRzX2ZDVGRMT0pVNXU1VHN1MXB0VGJQQkJxd1pxa3l3VjNJNVp4UEJVZVBYQUhCVGRya3RoSXNxNC1US2g1cWlTeUFpYzNhMy1LNFNpQXowUWhPTVNJbUZsOGhqa0loRzJIVEFRaXZUb0Frb2M0dkVGNjhOdDVuZFYtWDV2MUdzUmpqSXlzQzlB?oc=5)
 2026-12-09 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
 
 ### [npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits](https://socket.dev/blog/npm-batch-approval?utm_medium=feed)
 2026-12-09 · Socket
+Evidence: first-party · single source · full text
 
 > Released November 30, the feature makes coordinated releases easier for projects that previously had to approve every staged package individually
 
@@ -2202,6 +2223,7 @@ With January's token restrictions approaching, more maintainers who cannot or ch
 
 ### [Simplify MSP Operations with the Bitdefender GravityZone Integration for Datto Autotask PSA](https://businessinsights.bitdefender.com/simplify-msp-operations-bitdefender-gravityzone-integration-datto-autotask-psa)
 2026-12-09 · Bitdefender Business Insights · Microsoft Security
+Evidence: first-party · single source · full text
 
 > The integration automatically creates Autotask tickets from supported GravityZone security alerts, bringing those notifications into the service desk’s existing workflow
 
@@ -2253,6 +2275,7 @@ Explore the GravityZone–Autotask integration documentation to learn how to con
 
 ### [docs: update cf CLI references for 1.0 GA](https://github.com/cloudflare/skills/commit/d1b6ab277bdf0f94aceec27d697b67a1df4a2e4d)
 2026-12-09 · Cloudflare skills (commits/main)
+Evidence: first-party · single source · full text
 
 > Run `cf migrate` only with the user's approval
 
@@ -2260,16 +2283,15 @@ Explore the GravityZone–Autotask integration documentation to learn how to con
 
 ### [Okta launches in-line blocking of known malicious infrastructure](https://sec.okta.com/articles/okta-launches-blocking-of-known-phishing-infrastructure/)
 2026-12-09 · Okta Blog · Okta
+Evidence: first-party · single source · full text
 
 > This free feature within Okta Identity Engine decreases exposure to phishing attacks
 
 Okta is on a mission to defeat phishing attacks. Starting December 7, 2026, Okta will evaluate inbound authentication traffic and automatically deny requests from adversary infrastructure. This free feature within Okta Identity Engine decreases exposure to phishing attacks. For more information, see this post on the Okta Threat Intelligence blog.
 
-### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
-2026-12-09 · Google News: SonicWall · SonicWall
-
 ### [UK Government Unveils National Cyber Action Plan with Urgent Call to Action](https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/)
 2026-12-09 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > “This means they need to know how they can launch their ‘lifeboats,' keep essential operations running, and recover safely if their critical systems go down,” he added
 
@@ -2321,6 +2343,7 @@ Accenture managing director for cybersecurity in the UK, Oliver Neuberger, urged
 
 ### [AWS Organizations adds one-time passcode verification for accepting organization invitations](https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/)
 2026-12-08 · AWS Security Blog
+Evidence: first-party · single source · full text
 
 > How account invitations worked before this launch Three roles take part when an account moves into an organization: The inviter, an administrator in the organization’s...
 
@@ -2476,6 +2499,7 @@ Matej is a Senior Solutions Architect at AWS based in Munich. He helps organizat
 
 ### [2026 ISO and CSA STAR certificates now available with two additional services](https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/)
 2026-12-08 · AWS Security Blog · SentinelOne
+Evidence: first-party · single source · full text
 
 > The objective of the audit was to enable AWS to expand their ISO and CSA STAR certifications to include two additional services
 
@@ -2505,6 +2529,7 @@ Chinmaee is a Compliance Program Manager at AWS. She has 6 years of experience i
 
 ### [Check Point Exposure Management Adds Post-Quantum Readiness Scanning](https://blog.checkpoint.com/exposure-management/check-point-exposure-management-adds-post-quantum-readiness-scanning/)
 2026-12-08 · Check Point Blog · Check Point
+Evidence: first-party · single source · full text
 
 > Connecting cryptographic assessment with the attack surface The new capability adds cryptographic readiness findings to the external assets already monitored through Check Point...
 
@@ -2590,6 +2615,7 @@ Request a Free Post-Quantum Readiness Scan to identify gaps in post-quantum TLS 
 
 ### [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
 2026-12-08 · OpenAI Blog
+Evidence: first-party · single source · full text
 
 > Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise
 
@@ -2597,6 +2623,7 @@ Millennium, a global alternative investment firm, is deepening its collaboration
 
 ### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
 2026-12-08 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
 
 > Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
 
@@ -2640,6 +2667,7 @@ Start with a busy triage or on-call channel: add Claude there and tag it on the 
 
 ### [Same Playbooks, Greater Scale: Introducing the Insikt Group Agent](https://www.recordedfuture.com/blog/insikt-group-agent)
 2026-12-08 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > Defenders need to understand what’s happening quickly enough to act on it, and a rapid summary of a threat can make a big difference
 
@@ -2707,6 +2735,7 @@ To learn more about the Insikt Group Agent and labels, visit our support documen
 
 ### [Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools](https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists)
 2026-12-08 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > AI is speeding up familiar attacks As part of its AI threat trends research, Insikt Group reviewed 103 real-world AI-enabled incidents from July 2025 to July 2026
 
@@ -2756,6 +2785,7 @@ Figure 1: Fields in each entry of the Agentic Offensive Framework Risk Lists
 
 ### [Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS](https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/)
 2026-12-07 · AWS Security Blog · Splunk
+Evidence: first-party · single source · full text
 
 > Together, these services cover threat detection, compliance, and incident investigation across a wide range of workloads
 
@@ -2825,6 +2855,7 @@ Marshall is a Worldwide Security Specialist Solutions Architect at AWS. His back
 
 ### [Fortinet Expands Unified SASE for Secure AI Adoption and Network Modernization](https://feeds.fortinet.com/~/976142660/0/fortinet/blogs~Fortinet-Expands-Unified-SASE-for-Secure-AI-Adoption-and-Network-Modernization)
 2026-12-07 · Fortinet Blog · Fortinet
+Evidence: first-party · single source · full text
 
 > A key concern is the “harvest-now, decrypt-later” attack, in which adversaries collect encrypted communications today and decrypt them once sufficiently powerful quantum...
 
@@ -2920,6 +2951,7 @@ Learn more about Fortinet Unified SASE and how it helps organizations securely c
 
 ### [Introducing AWS Credential Daemon](https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/)
 2026-12-04 · AWS Security Blog
+Evidence: first-party · single source · full text
 
 > Today, we’re announcing the open source release of AWS Credential Daemon (credsd), along with preview integration in the AWS Command Line Interface (AWS CLI), bringing hardware-...
 
@@ -3053,6 +3085,7 @@ Jeff is a Solutions Architect expert in identity and access managment, applicati
 
 ### [Preparing For The Quantum Era: An Executive Roadmap For Post-Quantum Cryptography](https://www.zscaler.com/blogs/security-research/preparing-quantum-era-executive-roadmap-post-quantum-cryptography)
 2026-12-04 · Zscaler ThreatLabz · Zscaler
+Evidence: first-party · single source · full text
 
 > Organizations must not introduce new security blind spots that threat actors can exploit for malware delivery and data exfiltration
 
@@ -3060,6 +3093,7 @@ IntroductionPost-quantum cryptography (PQC) has been on the radar of enterprise 
 
 ### [Socket Zero Introduces Automated Remediation PRs](https://socket.dev/blog/automated-remediation-prs?utm_medium=feed)
 2026-12-04 · Socket
+Evidence: first-party · single source · full text
 
 > As new vulnerabilities are discovered and new patches become available, these automations continue running in the background
 
@@ -3197,6 +3231,7 @@ Explore our Remediation PRs documentation to configure your first automation, or
 
 ### [Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available](https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available)
 2026-12-04 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > Wiz Cloud Remediation and Response, now generally available, gives teams a fast, governed way to break attack paths before a patch exists or a permanent fix ships
 
@@ -3250,9 +3285,11 @@ Wiz Cloud Remediation is generally available today across all major clouds. Chec
 
 ### [AWS Announces New Continuum Capabilities to Boost AI Security](https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent)
 2026-12-03 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Aurora® Adaptive Threat Protection is Now Generally Available](https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/)
 2026-12-02 · Arctic Wolf Blog · Arctic Wolf
+Evidence: first-party · single source · full text
 
 > Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability...
 
@@ -3328,6 +3365,7 @@ Aurora Adaptive Threat Protection is generally available now, and it’s designe
 
 ### [Introducing Wiz for SaaS: Protect Critical Business Platforms with the Security Graph](https://www.wiz.io/blog/introducing-wiz-for-saas-security)
 2026-12-02 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > Find Sensitive Data and Secrets in SaaS In August 2025, attackers used OAuth tokens stolen from the Salesloft Drift integration to pull data from Salesforce orgs, then searched...
 
@@ -3391,6 +3429,7 @@ If you're a Wiz customer, visit the SaaS Security documentation (login required)
 
 ### [Google Adds New Security Features to Android Advanced Protection](https://www.infosecurity-magazine.com/news/google-updates-android-advanced/)
 2026-12-02 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > Android now blocks access to Developer Options during calls with unknown contacts, helping prevent attackers from exploiting these settings during social engineering attempts
 
@@ -3426,6 +3465,7 @@ Read now: Google Introduces New AI-Powered Scam Detection Features for Android
 
 ### [Claude Managed Agents for Amazon Bedrock is now available in public preview](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)
 2026-12-02 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
 
 > Manage incidents, patch vulnerabilities, and write detection rules to protect against threats
 
@@ -3469,6 +3509,7 @@ Early access customers include Above Security, Ripple, Nomura Research Institute
 
 ### [Announcing the general availability of AWS Assurance](https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/)
 2026-12-01 · AWS Security Blog
+Evidence: first-party · single source · full text
 
 > As organizations adopt AI in more critical workloads, new governance requirements are emerging and the pace of regulatory change will only accelerate
 
@@ -3544,6 +3585,7 @@ Rudra is a Vice President at Amazon Web Services (AWS), where he leads product i
 
 ### [CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-expands-strategic-collaboration-aws-through-multi)
 2026-12-01 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · single source · excerpt only
 
 > 1, 2026-- AWS re:Invent 2026 – CrowdStrike (NASDAQ: CRWD) today announced an expansion of its collaboration with Amazon Web Services (AWS), backed by a
 
@@ -3551,6 +3593,7 @@ Aligning technology, investment, and go-to-market to make security foundational 
 
 ### [Wiz Green Agent is now generally available: Remediate risks at AI speed](https://www.wiz.io/blog/wiz-green-agent-generally-available)
 2026-12-01 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > Now, autonomous attack software can read that patch, deduce the flaw it fixes, and launch a working exploit without human intervention, as Google Threat Intelligence Group...
 
@@ -3630,9 +3673,11 @@ Green Agent is now generally available to Wiz customers. To see it in action, re
 
 ### [EY announces the development and demonstration of an implementation of AI agent controls and execution evidence using NVIDIA technologies](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcTcxY3BtbUFZTjNLaWtHNFBWQUt2cUdTRkpIcW00WDA4Z0RuRS1xT21jV1Z6UkN2ZHhoSlZYeHlpX2pDazczNVY4OXphUUZ1ak5qandLcnl1NjRRMjh5VTJObWdIc0RQa01yM2FVclRFY0xYZmU5UXV2b3VJTk4xcnRTQ1ExQnhhRXkyRF9hTE8wX0NXWUU5QkdTQjd6NHdFV3FncVV0azZoT0FQNmJEZXh6TElPZDdydGdLQVA1YTh4Vjg2QUo2S1IwY0FBX0xLOW9KRjItUHdHRkc1WUVPVXBlRHBkNkI0U3gtZFVVSEJYQk5QWkNqTWJXbzJ0NWg3UkE3aW9xRVYwN2s?oc=5)
 2026-12-01 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview](https://www.wiz.io/blog/wiz-workstation-sensor-public-preview)
 2026-11-30 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > Why Agentic Endpoints Break Traditional Security Boundaries Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and...
 
@@ -3688,8 +3733,13 @@ From there, security and IT teams can strategize a phased rollout by team or ris
 
 The Wiz Workstation Sensor is available today in Public Preview for Windows and macOS. Check out the documentation to start a rollout with your existing MDM, or request a live demo to see how Wiz protects agentic endpoints from laptop to production.
 
+### [TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026](https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026)
+2026-11-30 · Trend Micro Newsroom · TrendAI
+Evidence: first-party · single source · no text
+
 ### [Cisco Launches Security Operations Solution with AWS for the Agentic Era](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss)
 2026-11-30 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · full text
 
 > " Built in collaboration with AWS to reduce setup work and expand security visibility Splunk SecOps on AWS helps teams use the telemetry they already have through guided setup,...
 
@@ -3751,11 +3801,9 @@ Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing 
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company.
 
-### [TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026](https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026)
-2026-11-30 · Trend Micro Newsroom · TrendAI
-
 ### [CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR, Introduces New Innovations to Secure AI Across the Cloud](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-cloud-security-surpasses-1-billion-ending-arr)
 2026-11-30 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · single source · excerpt only
 
 > 30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud
 
@@ -3763,6 +3811,7 @@ As runtime becomes the standard for cloud security, CrowdStrike extends unified 
 
 ### [Claude projects are now in beta on Team and Enterprise plans](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
 2026-11-30 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
 
 > Upgrading a classic project is optional and only the member who created it can do so, though shared projects and some others can't be upgraded, and organizations with custom...
 
@@ -3808,9 +3857,11 @@ Once an Owner turns projects on (opens in new tab) for your organization, open P
 
 ### [KPMG rolls out three new AI cybersecurity offerings](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5)
 2026-11-27 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context](https://www.wiz.io/blog/introducing-wiz-adr)
 2026-11-26 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > AI-assisted attacks have dramatically compressed the time from vulnerability disclosure to active exploitation–meaning attackers routinely reach execution faster than...
 
@@ -3852,6 +3903,7 @@ Existing Wiz customers can learn more about Wiz ADR in our documentation, and if
 
 ### [Introducing Search for Agents](https://blog.cloudflare.com/search-for-agents/)
 2026-11-25 · Cloudflare Blog · Cloudflare
+Evidence: first-party · single source · full text
 
 > Still, setting up an AI Search instance for your website requires manually creating and configuring it initially, and then doing all the integration work to get the search...
 
@@ -3935,6 +3987,7 @@ Check out the Search for Agents developer docs for more information. Follow us o
 
 ### [Introducing context-aware rules for AWS Network Firewall](https://aws.amazon.com/blogs/security/introducing-context-aware-rules-for-aws-network-firewall/)
 2026-11-25 · AWS Security Blog
+Evidence: first-party · single source · full text
 
 > A rule that names a subnet or VPC applies to each new resource that you launch in it
 
@@ -4036,6 +4089,7 @@ Mahesh is a Senior Software Development Engineer at AWS, where he has spent 10 y
 
 ### [Introducing AWS Network Firewall Next Generation policy](https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/)
 2026-11-25 · AWS Security Blog
+Evidence: first-party · single source · full text
 
 > They want to allow only the traffic each application needs, and they want each allowed connection checked for known threats
 
@@ -4265,6 +4319,7 @@ Aneesh is a Software Development Engineer at AWS, based in Herndon, Virginia. He
 
 ### [AWS Network Firewall introduces automated internet firewall mode (Preview)](https://aws.amazon.com/blogs/security/aws-network-firewall-introduces-automated-internet-firewall-mode-preview/)
 2026-11-24 · AWS Security Blog
+Evidence: first-party · single source · full text
 
 > For outbound-only connectivity, the firewall first inspects the traffic and then performs NAT, so your rules and logs see each workload’s private IP address
 
@@ -4420,6 +4475,7 @@ Akshay is a Principal Product Manager in the Networking and Security Services Te
 
 ### [Zero data retention with Enterprise Frontier Safeguards is now in beta](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
 2026-11-23 · Claude Blog
+Evidence: first-party · single source · full text
 
 > For example, our September threat intelligence report describes an operation against roughly fifty organizations in which an AI agent divided the work of an attack among many...
 
@@ -4459,6 +4515,7 @@ Eligible customers will be notified with instructions on how to get started. Rea
 
 ### [Introducing Claude Ship](https://claude.com/resources/articles/introducing-claude-ship)
 2026-11-23 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
 
 > For most customers, we recommend enabling this first in observe-only mode to build confidence before configuring branch protection to require Claude Approvals' green light
 
@@ -4506,6 +4563,7 @@ Recently, a customer was confused because our Analytics API documentation implie
 
 ### [Introducing Database Identities in Varonis Next-Gen DAM](https://www.varonis.com/blog/database-identities-feature)
 2026-11-23 · Varonis Blog · Varonis
+Evidence: first-party · single source · full text
 
 > A newly appointed CISO at a bank once reviewed permissions on his core banking application and found roughly 3,000 database users
 
@@ -4587,21 +4645,27 @@ Yes. Database Identities discovers service accounts, service principals, and sha
 
 ### [SonicWall urges retirement of generation 6 firewalls due to security risks](https://news.google.com/rss/articles/CBMipwFBVV95cUxPYU1xNXdLYjRRTEdwRjgzbWtpMEhFazFPM0VBckR2Y2NVb21EMWp4VUJjN25BRXFKS3lDWk5hYWt2YXBDQWRKYkt0ZGtySWxEd3psM19BOTZld2c2R1J4LXpUTXFQeUdNZGJWb1B0WHZPcE1JNlF4V0dKR2lyRWdxak9sTGJsc2hlNmNMSl93T0tZaFd4eTlxWEJqM3J2N0JFTHVxN0pFUQ?oc=5)
 2026-11-20 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
 
 ### [Agentic SOC Alliance launches nine CISO-led groups](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTl9HcDBQSGx2eVhjTW55YUlYM0pSQzA0QVZ1MTNDRXBPQWtBY09hSURzR3dKYkc1UklHSW1fMU9wWlJNei1YZ0FkcUJuNURvY1p4aXU2dUpxcjF6eGp4MmNvcXNSZXFxYWhuT2N3bXU0NTA1Sng3Q3lzLU82Y1EzOG9SOUdUbFlIV0s5Yg?oc=5)
 2026-11-19 · Google News: WWT · ExtraHop
+Evidence: aggregator · aggregator only · no text
 
 ### [EY US introduces Assurance Forward Deployed Engineers](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjFCZHZtVGhMRU5PYXFUQ0RwRUJsYk5Lb1ZCVDR3YnhCSzlyTVFpWUg5T2FlbkhJamJOUS1PMHFTRkVUTlByY2U0S3l6RE5hU1RtdE8tUzJ3ay1OWG82MGM4TVZiZlBhRmJHdFVDZ3lnNkFiV2NjZE1JMlE2UEg0WS1UUXU2WUFzaGZSMGwzNXQwWktGbEszeW5COA?oc=5)
 2026-11-19 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense](https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5)
 2026-11-18 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [EY announces EY Agentic Cyber Defense Center to help AI-powered enterprises scale secure operations](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWxtX3Z6Slp5N3YwV0oyWmhqNmRtOGtBVmpCaTJWQldxS3lDQmprNnNNa1FLcUxad3pHRzBsVWp6WlBkLUNNRnFXZUJMSllaSHlfRjQ2MTRObWlScDlXaC1udzlMQWh6U2NFUWRpaHc5RXJmLTlEM1A2NjliS2IyLXFCUjJjYzc3a1dKZnhxdHAzd195amRuWGJSQ0doZmNRNlRBd05vM1h1TXhwRXU5a0JmSmttQ2E4ZldocGRtV1ZqYjliLTRCUVFVWV9zWjhSOHlzdUw1LTI?oc=5)
 2026-11-18 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [Recorded Future Launches New Automation Capabilities for Tech Stack Watch List](https://www.recordedfuture.com/blog/tech-stack-automation)
 2026-11-18 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for...
 
@@ -4625,9 +4689,11 @@ Figure 1: The Tech Stack Watch List populated automatically from the tools you a
 
 ### [Introducing GPT-6.2 Astra and Sol](https://openai.com/index/introducing-gpt-6-2-astra-sol)
 2026-11-17 · OpenAI Blog
+Evidence: first-party · single source · no text
 
 ### [Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Execute](https://www.catonetworks.com/blog/cato-agentsense-stop-unsafe-agent-actions-before-they-execute/)
 2026-11-17 · Cato Networks Blog · Cato Networks
+Evidence: first-party · single source · full text
 
 > AgentSense stops unsafe actions before an agent acts, starting with Untrusted Influence Detection, which targets one of the most exploited weaknesses in agents today: they can’t...
 
@@ -4699,12 +4765,15 @@ The post Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Exec
 
 ### [SonicWall introduces AI-driven firewall assessment tool](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkFyRlFnR2pnUVc4UXFMOXNyeWZfYlZnaGpVeFR4YTY0YllveHFMM0p5R3NOZHJtS2hSeU9qZ1Z5ejNidTJjRjFwY0tVTVgyQ1RtY3RZbExVWmptaEV2a0xZN1B5c0o5eXhvRXFVeE94UzN1LWhTOWx6ZDUzU1lyV0s3MDVQODhRaG9ka2VvSWM?oc=5)
 2026-11-17 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
 
 ### [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales)
 2026-11-17 · OpenAI Blog
+Evidence: first-party · single source · no text
 
 ### [Varonis Expands Microsoft 365 Automations to Reduce Stale Access in SharePoint and OneDrive](https://www.varonis.com/blog/varonis-new-automations-sharepoint-and-onedrive)
 2026-11-17 · Varonis Blog · Varonis
+Evidence: first-party · single source · full text
 
 > Varonis now automatically removes stale permissions and group memberships across SharePoint Online and OneDrive, reducing the blast radius before an attacker can exploit them
 
@@ -4756,9 +4825,11 @@ Want to see automation-first remediation in action? Request a demo to learn how 
 
 ### [Introducing OpenAI for Chile](https://openai.com/index/introducing-openai-for-chile)
 2026-11-17 · OpenAI Blog
+Evidence: first-party · single source · no text
 
 ### [Introducing the Wiz AI Security Agent](https://www.wiz.io/blog/introducing-wiz-ai-security-agent)
 2026-11-16 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > Together, these findings show how an external attacker could exploit the flaw to hijack the agent's tools and access sensitive data
 
@@ -4860,12 +4931,15 @@ Wiz AI Security Agent, is now available in Public Preview through the Wiz Previe
 
 ### [SonicWall Launches AI-Powered Firewall Security Check](https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2NyQkFZMUZ0QzhPQktHVUtMUW90ai02cmZVUGlQTHFsWUQ0UG5aZVAtQUJUdkM5QzM5eHpUaVJTX21rMndiRHB5ZDJQYkQ5NTZiaWVmLUxianNGZl9OeHVuTnlCeFFMcVZURUFScHZ1azh1ZEtFRndEeHBZcUxfMA?oc=5)
 2026-11-16 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
 
 ### [EY announces alliance with Stuut to help organizations modernize order-to-cash processes | EY - Global](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZTdIejA0Z1RxdEJGbVdMZGpBbnFQQ1lSSl8tV3hIbHZlQWw3ODB2alZ3ZzZjRTdzSGVRQUxHNmpvbmdXRm4td0o1eDcyRUtjWVJzemVBVnZYMzJ3NFZpbW9CVndJOXBoWXJoYnBhZ1JWeU1xUHo0ZnlDQTNkcmotRDFwc1FYY0RWMF96bHFHZ19BUUhuVjRydmxodlQ5NmhxY20wY1p2RlMyMG1HWXA5a1hLLUx1dmREVlRZbDdpT0xJRkR4N2F2ZDZR?oc=5)
 2026-11-16 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [Making software safer: Introducing the Software Safety Institute. (Special Edition)](https://thecyberwire.com/podcasts/special-edition/111/notes)
 2026-11-15 · CyberWire Daily
+Evidence: press · single source · full text
 
 > Dave Bittner is joined by guests ⁠Lauren Zabierek⁠ and ⁠Bob Lord⁠, co-founders of the ⁠Software Safety Institute⁠
 

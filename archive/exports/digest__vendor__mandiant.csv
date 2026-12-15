@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 8ed780835989,f3cd79ca4ab0,2026-11-19 14:00 UTC,Vulnerabilities & Patching,Mandiant,Google Threat Intel (Mandiant),Vulnerability Management; Identity Security Posture Management; Server & Workload Protection; Threat Intelligence,Article,ARMORY CASTLE Exploits vSphere,https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/,"ARMORY CASTLE exploited a zero-day vulnerability to gain access to the VMware server, and likely used an additional set of malware customized to this environment to conduct...","Written by: Jayson Frost, Bryce Greathouse, Dhanesh Kizhakkinan, John Palmisano, Steve Rasch, Daniel Sislo, John Wolfram
 
 Introduction
@@ -315,7 +315,7 @@ rule G_Hunting_Webshell_SLIMSAVAGE_1 { meta: author = ""Google Threat Intelligen
 
 rule G_Hunting_Webshell_CAGEMATCH_1 { meta: author = ""Google Threat Intelligence Group"" strings: $s1 = ""request.getContentType().split(\""boundary=\"")"" ascii wide $s2 = ""String s=new String(d,\""ISO-8859-1\"");int fi=s.indexOf(\""filename=\\\""\"");"" ascii wide $s3 = ""String fname=new File(s.substring(fs,fe)).getName();"" ascii wide $s4 = ""int so=s.substring(0,ds).getBytes(\""ISO-8859-1\"").length;"" ascii wide $s5 = ""File f=new File(\""/tmp\"");f.mkdirs();File fout=new File(f,fname);"" ascii wide condition: 4 of ($s*) }
 
-rule G_Hunting_Utility_SAWSNAKE_2 { meta: author = ""Google Threat Intelligence Group"" strings: $src1 = ""saml_login/mdb.go"" ascii $src2 = ""saml_login/saml.go"" ascii $src3 = ""saml_login/c14n.go"" ascii $s1 = ""[+] Successfully ob [truncated for CSV - full text is in the JSON export]"
+rule G_Hunting_Utility_SAWSNAKE_2 { meta: author = ""Google Threat Intelligence Group"" strings: $src1 = ""saml_login/mdb.go"" ascii $src2 = ""saml_login/saml.go"" ascii $src3 = ""saml_login/c14n.go"" ascii $s1 = ""[+] Successfully ob [truncated for CSV - full text is in the JSON export]",first-party,12,full
 45b2455fbaf2,45b2455fbaf2,2026-11-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Mandiant,Google Threat Intel (Mandiant),Threat Intelligence; Email and Collaboration Security,Article,COLD RELIC: A Case Study in Impersonation and Compromise,https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/,"While Google Threat Intelligence Group (GTIG) has tracked and disrupted COLD RELIC phishing campaigns since 2015, recent Mandiant incident response investigations have uncovered...","Written by: Josh Murchie, John Wolfram, Joseph Spero, Peter Ukhanov, Fernando Tomlinson, Jr., Wesley Shields
 
 Introduction
@@ -498,7 +498,7 @@ Google Workspace Drive Bulk External or Freemail File Sharing
 
 Google Workspace Device or Passkey Enrollment Following MFA Fatigue
 
-Google Workspace OAuth Broad Mail Scope Granted to Unapproved Client"
+Google Workspace OAuth Broad Mail Scope Granted to Unapproved Client",first-party,4,full
 7b13bb3432d5,7b13bb3432d5,2026-11-16 14:00 UTC,"Attacks, Breaches & Threat Intel",Mandiant,Google Threat Intel (Mandiant),AI Security; Threat Intelligence; Vulnerability Management,Article,GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold,https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/,"We found that LLMs are transforming not only the speed of vulnerability discovery and exploitation, but also the types and risk profiles of the flaws being uncovered","Written by: Aurora Blum, Kelli Vanderlee, Jess Xia, David Mainor
 
 Executive Summary
@@ -690,4 +690,4 @@ GTIG analyzed numerous LLMJacking vendor advertisements on Russian- and Chinese-
 Figure 6: APIMart advertised prices
 
 Threat Actors Continue Using AI for Productivity Gains
- [truncated for CSV - full text is in the JSON export]"
+ [truncated for CSV - full text is in the JSON export]",first-party,1,full

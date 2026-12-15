@@ -1,9 +1,11 @@
-# CI Overwatch digest: 2026-12-15 09:22 PHT
-483 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-15 12:06 PHT
+484 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (483)
+## Vulnerabilities & Patching (484)
 ### [Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw](https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528)
 2026-12-14 · The Register Security
+Evidence: press · 36 sources · full text
 
 > Security firms say Chinese-speaking attackers attempted to hit NASA, the US Department of Energy, national laboratories, and national security facilities by using an agentic AI...
 
@@ -11,6 +13,7 @@ Security firms say Chinese-speaking attackers attempted to hit NASA, the US Depa
 
 ### [Critical Python fastcore flaw unpatched 5 months after disclosure](https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/)
 2026-12-14 · Bleeping Computer
+Evidence: press · single source · full text
 
 > A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit...
 
@@ -82,6 +85,7 @@ When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks
 
 ### [Hackers Exploit Microsoft IIS Flaw to Target Hundreds of Government Agencies, including NASA and Energy Department](https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html)
 2026-12-14 · Security Affairs
+Evidence: press · single source · full text
 
 > Huzeyfe Onal, SOCRadar has been tracking the exploitation through exposed attacker servers that stage the tooling
 
@@ -121,6 +125,7 @@ Pierluigi Paganini
 
 ### [Critical Vite dev server flaw CVE-2026-140097 exploited to deploy Havoc C2 implant](https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/)
 2026-12-14 · Orca Security Blog · Orca Security
+Evidence: first-party · 3 sources · full text
 
 > How attackers are exploiting the Vite vulnerability Security researchers observed active exploitation on December 10, 2026
 
@@ -254,6 +259,7 @@ With agentless scanning, coverage extends to the developer and CI/CD workloads w
 
 ### [ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days](https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results)
 2026-12-14 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > Seeing a dozen critical zero-days uncovered and responsibly disclosed over the course of 48 hours shows how quickly AI is changing the way both defenders and attackers analyze...
 
@@ -363,6 +369,7 @@ Stay tuned for technical research writeups once the responsible disclosure proce
 
 ### [Windows 11 Update Boot Loops: Identify Patch Risk Before You Deploy](https://blog.qualys.com/product-tech/2026/12/14/windows-11-update-boot-loops-identify-patch-risk-before-you-deploy)
 2026-12-14 · Qualys Blog · Qualys
+Evidence: first-party · single source · full text
 
 > Executive Summary Microsoft has confirmed that Windows 11 updates released on or after October 28, 2026, can stop some PCs from starting, leaving them in repeated reboots or...
 
@@ -490,6 +497,7 @@ See how TruRisk Eliminate scores every patch before you deploy it. Start a free 
 
 ### [Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html)
 2026-12-14 · The Hacker News
+Evidence: press · 2 sources · full text
 
 > "Using a malicious Microsoft 365 tenant, the attackers found a way to make Microsoft seal their forged emails as genuine
 
@@ -533,6 +541,7 @@ This is not the first time such a threat has been spotted in the wild. In July 2
 
 ### [NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks](https://www.rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks)
 2026-12-14 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
 
 > Rapid7 vulnerability management solutions track each finding down to the network interface, port, and protocol where it was found
 
@@ -660,6 +669,7 @@ Once it is turned on, existing orphaned findings close on each asset’s next au
 
 ### ['Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source](https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424)
 2026-12-14 · The Register Security
+Evidence: press · single source · full text
 
 > Predator spyware first hit the shelves in 2017 as an Android-only spyware strain, but after the company found a solution to the Google patches, it was not long before Intellexa...
 
@@ -667,6 +677,7 @@ A team of investigators has identified US cybersecurity company Kryptos Logic as
 
 ### [Vite Flaw Exploited to Steal AI Coding Tool Logins](https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/)
 2026-12-14 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Attackers have exploited a critical Vite flaw to plant a backdoor that targeted AI coding tool logins, including Anthropic Claude Code and OpenAI Codex
 
@@ -698,6 +709,7 @@ Lupovis said that fits servers hijacked from developers and small businesses and
 
 ### [⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)
 2026-12-14 · The Hacker News
+Evidence: press · single source · full text
 
 > ⚡ Threat of the Week New Microsoft Flaws Come Under Attack — Three different Microsoft flaws – CVE-2026-105519, CVE-2026-145705 aka IIS2Bleed, CVE-2026-142748 aka NemesIIS – are...
 
@@ -787,9 +799,11 @@ Patch the bugs attackers are already using. Then take ten minutes to check what 
 
 ### [New AI tools are being exploited by hackers to scale up cyberattacks.](https://news.google.com/rss/articles/CBMilwFBVV95cUxNSDdCUUliLVJzNjgxU3htMVZLMHB1R29kQnBtaDdzNnNTUENDVFNRekF0VlFSUTZTRXJRdzRTTzNHRXM2NWVKbGRYY1ZnSG43N2d1RWkwU1E5ZGEtbjJnWkJkWU9sckhvMGhMcVFOYkwzQk1IdlFaWFBicmNveFA5VVEwb1NtSTBmOVdNd1ptb1FuOE1fRWw0?oc=5)
 2026-12-14 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
 
 ### [Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails](https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/)
 2026-12-14 · Bleeping Computer
+Evidence: press · 2 sources · full text
 
 > Attackers impersonated more than 100 well-known brands in phishing messages that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed...
 
@@ -849,6 +863,7 @@ Critical NemesIIS Microsoft flaw now widely exploited in attacks
 
 ### [Critical Vite Vulnerability Exploited Before CVE Publication](https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/)
 2026-12-14 · SecurityWeek
+Evidence: press · single source · full text
 
 > Hackers have exploited a critical-severity vulnerability in the Vite frontend tooling framework for JavaScript before a CVE was published, security researchers report
 
@@ -882,6 +897,7 @@ Vite users are advised to apply the available patches as soon as possible and to
 
 ### [Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)
 2026-12-14 · The Hacker News
+Evidence: press · single source · full text
 
 > In its Intellexa report last December, it said it believed Intellexa acquired its iOS exploits from an outside entity, the unnamed supplier whose framework had turned up with...
 
@@ -969,6 +985,7 @@ Every flaw named in the investigation has been patched. The last to be fixed, a 
 
 ### [Ledger flaw could let attackers spend your bitcoin remotely](https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely)
 2026-12-14 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android
 
@@ -1030,6 +1047,7 @@ Available with Malwarebytes Premium Security for all your devices, and in the Ma
 
 ### [G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities](https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises)
 2026-12-14 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > SMEs face increasing cyber threats while navigating resource constraints, limited cybersecurity expertise, and digital dependencies that increase exposure and potential compromise
 
@@ -1043,6 +1061,7 @@ Visit CISA’s resources for small and medium businesses.
 
 ### [Hackers exploit Vite flaw to steal Claude Code, Codex, and Antigravity credentials](https://www.csoonline.com/article/4260355/hackers-exploit-vite-flaw-to-steal-claude-code-codex-and-antigravity-credentials.html)
 2026-12-14 · CSO Online · Anthropic
+Evidence: press · single source · full text
 
 > Hackers are exploiting a critical vulnerability in the Vite frontend development tool to deploy a backdoor that steals credentials for AI-powered coding tools, including...
 
@@ -1062,6 +1081,7 @@ Developers are advised to upgrade to patched Vite releases, avoid exposing devel
 
 ### [Microsoft says December security updates may fail on some PCs](https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/)
 2026-12-14 · Bleeping Computer
+Evidence: press · single source · full text
 
 > Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October
 
@@ -1111,6 +1131,7 @@ Microsoft releases emergency fix for Windows Bluetooth issues
 
 ### [US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks](https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/)
 2026-12-14 · SecurityWeek
+Evidence: press · 36 sources · full text
 
 > Mass exploitation was observed only days later, and security researchers now warn that attacks are accelerating
 
@@ -1156,6 +1177,7 @@ Huntress and Palo Alto Networks observed the bug being exploited in Sorry ransom
 
 ### [Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers](https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html)
 2026-12-14 · The Hacker News
+Evidence: press · single source · full text
 
 > NET remote code execution vulnerability that has come under widespread exploitation since its public disclosure last week
 
@@ -1181,8 +1203,173 @@ On the other hand, Previdian has so far reported 74 exploitation attempts aimed 
 
 Both the vulnerabilities were patched by Microsoft as part of its December 2026 Patch Tuesday updates. Organizations are advised to apply the fixes as soon as possible to secure their networks against the threats.
 
+### [How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)](https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/)
+2026-12-14 · CrowdStrike Blog · CrowdStrike
+Evidence: first-party · 36 sources · full text
+
+> Indicator of Attack Detections We continue to release behavior-based indicator of attack (IOA) coverage that looks at what the web server processes do during and after...
+
+How the CrowdStrike Falcon Platform Helps
+
+Watch how the Falcon platform helps organizations identify vulnerable systems, detect and prevent NemesIIS exploitation, and accelerate remediation:
+
+Falcon Endpoint Security Inspects Files Associated with NemesIIS Exploitation
+
+NemesIIS introduces malicious code into the ASP.NET runtime compilation pipeline. In addition to monitoring the behavior of the IIS worker process, the Falcon sensor can inspect the content of files created or modified during exploitation.
+
+CrowdStrike has developed targeted file content detections that examine ASP.NET compilation artifacts (e.g., .vb and .compiled files). These detections directly target the underlying mechanisms of NemesIIS exploitation.
+
+Enable File Content Visibility
+
+This coverage requires On-Write Suspicious File Content Visibility to be enabled. This setting is available to CrowdStrike Falcon® Insight XDR and CrowdStrike Falcon® Prevent customers through their existing Windows prevention policies.
+
+For configuration instructions and additional information, see NemesIIS and Beyond: Strengthening Endpoint Defenses with File Content Visibility.
+
+Indicator of Attack Detections
+
+We continue to release behavior-based indicator of attack (IOA) coverage that looks at what the web server processes do during and after exploitation on Windows to provide effective detection and prevention. Below are some of the IOAs released so far.
+
+Indicators of Web Shell Activity
+
+Tactic and technique: Persistence, Webshell
+
+Behavior: Monitors for common reconnaissance tactics by adversaries within various webshells. With Suspicious Process Prevention enabled, Falcon blocks the activity but does not kill the IIS process and may require additional remediation actions specific to your environment if this activity is detected.
+
+Web Server Machine Key Harvesting
+
+Tactic and technique: Credential Access, Private Keys
+
+Behavior: IIS processes searching for IIS machineKey or dumping ASP.NET AutoGenKeys consistent with NemesIIS behavior. With Suspicious Process Prevention enabled, Falcon blocks the process from IIS that is attempting to execute.
+
+IIS Worker Process Launching a Command Shell for Reconnaissance
+
+Tactic and technique: Initial Access, Exploit Public-Facing Application
+
+Behavior: IIS processes spawning CMD and running observed NemesIIS recon commands. With Suspicious Process Prevention enabled, Falcon blocks activity from CMD but does not kill the IIS process and may require additional remediation actions specific to your environment if this activity is detected.
+
+Malicious Content Leveraged During ASP.NET Runtime Compilation
+
+Tactic and technique: Execution, Command and Scripting Interpreter
+
+Behavior: Inspects the content of files written during ASP.NET runtime compilation for indicators of NemesIIS exploitation. Requires On-Write Suspicious File Content Visibility to be enabled. With Suspicious Process Prevention enabled, Falcon quarantines the files identified.
+
+Other Falcon Detection Content
+
+Falcon also has existing behavioral coverage for web shell activity from web server processes, which can alert on follow-on activity from a compromised IIS server.
+
+Falcon Exposure Management Identifies Vulnerable IIS Servers
+
+CrowdStrike Falcon® Exposure Management (and CrowdStrike Falcon® Spotlight) customers can track hosts that are exposed to CVE-2026-142748 via the Exposure management > Vulnerability management > Vulnerabilities section of the Falcon console.
+
+Alternatively, Falcon Exposure Management’s December Patch Tuesday Dashboard shows an overview of all December 2026 Microsoft Patch Tuesday vulnerabilities including this one. This dashboard can be found on the Exposure management > Vulnerability management > Dashboards page by searching for “Patch Tuesday December 2026” in the dashboards dropdown on that page.
+
+Falcon Exposure Management detections will detect the currently installed version of .NET Framework and provide guidance based on that finding.
+
+Please note: If you run third-party vulnerability scanners against your IIS servers, expect Falcon detections. Some scanners exercise the vulnerable code path to confirm exposure, and Falcon treats that activity as exploitation. To check exposure without triggering detections, use Falcon Exposure Management. See the Support Portal article for details.
+
+Falcon for IT Finds Static MachineKey Use and Helps Remove or Regenerate Keys
+
+CrowdStrike Falcon® for IT helps teams close out NemesIIS on Windows IIS servers in two parts. Patch Management deploys the December 8, 2026 .NET Framework security update. The NemesIIS content pack then finds ASP.NET applications that use static machine keys, hunts for signs a key was already abused, and removes or regenerates those keys. Both run through the Falcon sensor already on the server.
+
+Apply the Update with Patch Management
+
+Patch Management asks the Windows Update Agent on each host which updates it needs, so each server gets the .NET Framework update that matches its OS and installed .NET Framework version.
+
+Make sure Patch Management is turned on in the IT Automation policy for your IIS host groups. Hosts scan within 24 hours of the policy being applied, then once a day.
+
+Go to IT Automation > Patch Management > Deployments and select Create Deployment.
+
+Target your IIS servers by host group, tag, or OS version. Start with internet-facing servers.
+
+Select the patches by KB number, using the KBs listed in the Microsoft Security Update Guide for CVE-2026-142748. The Patches view may not show CVE details for .NET Framework updates, so search by KB, not by CVE.
+
+Set the reboot option to reboot after deployment, or schedule the reboot. The update doesn't take effect until the server restarts.
+
+Run the deployment once now, or make it recurring so servers that were offline get patched when they come back.
+
+If your servers get updates from WSUS, the KBs have to be approved in WSUS before Patch Management can see them. Falcon Exposure Management shows which hosts are still exposed after the deployment. Microsoft hasn't released an update for Windows Server 2012 or 2012 R2, so on those servers the machine key work matters most.
+
+Find and Fix Static Machine Keys with the NemesIIS Content Pack
+
+The update fixes the remote code execution flaw, but it doesn't change any machine keys. A key stolen before the patch still works after it. Rotate keys on any server that was exposed while unpatched, or where compromise can't be ruled out.
+
+In the Falcon for IT Content Library, search for "NemesIIS," then select Import to IT Automation.
+
+Run Detection. It returns one status per host: Detected (a static key was found), Needs Review, or Not Detected.
+
+Run Inventory. It lists each ASP.NET application with its key source, algorithm, and whether the app is running and bound. Start with apps that are running and bound. Key values are never shown.
+
+Run Compromise Hunt on hosts that were exposed. It is read-only and looks back 30 days by default, up to 365. It checks for Microsoft Defender web shell detections, shells started by the IIS worker process (w3wp.exe), other processes reading ASP.NET configuration files, and ViewState failures. A clean result doesn't prove nothing happened.
+
+Run Remediate. It backs up web.config and machine.config, then removes or regenerates the static keys. It runs in audit mode by default and changes nothing until you switch to enforce mode.
+
+Once you've checked the result, run Backup Cleanup to delete the backups Remediate made, since they still hold the old keys. It also runs in audit mode by default. Deleted backups can't be restored.
+
+The Dashboard Shows Hosts Scanned, Static Keys, Priority Hosts, and Hunt Results
+
+Before you enforce Remediate, keep in mind that changing keys restarts the app and signs users out. Don't run it on web farm servers, which need one shared key on every server. Rotating a key also won't remove a backdoor, so run Compromise Hunt as well.
+
+Falcon Next-Gen SIEM Provides Third-Party-Powered Visibility with Reactive and Retrospective Detections
+
+Emerging Threat Response Dashboard
+
+The Emerging Threat Response dashboard is a focused response tool designed to give CrowdStrike Falcon customers immediate visibility into active campaigns or newly discovered vulnerabilities that may impact their environment. By leveraging rich telemetry from Falcon modules and third-party data ingested in CrowdStrike Falcon® Next-Gen SIEM, this dashboard delivers ready-to-use detection and hunting queries that enable security teams to rapidly determine threat exposure and identify potentially compromised assets. See Next-Gen SIEM > Log management > Dashboards.
+
+With v2.22.2 and higher, the dashboard adds an Unauthenticated RCE (NemesIIS) in Microsoft IIS and ASP.NET, CVE-2026-142748 section for targeted visibility powered by Falcon Sensor data and third-party Microsoft IIS log data.
+
+NOTE: To ingest Microsoft IIS logs through Falcon Next-Gen SIEM, see Next-Gen SIEM > Ingest Third-Party Data > Third-Party Sources > Microsoft IIS within CrowdStrike Documentation.
+
+Falcon Next-Gen SIEM Falcon Platform Indicators of Attack
+
+Falcon Platform IOAs have been released in Falcon Next-Gen SIEM to automatically detect active exploitation of NemesIIS.
+
+NOTE: These detections require ingestion of Microsoft IIS logs through Falcon Next-Gen SIEM. See Next-Gen SIEM > Ingest Third-Party Data > Third-Party Sources > Microsoft IIS within CrowdStrike Documentation for details.
+
+Microsoft - IIS - NemesIIS Activity Detected (CVE-2026-142748)
+
+Detection for NemesIIS pre-auth RCE
+
+[Retrospective] Microsoft - IIS - NemesIIS Activity Detected (CVE-2026-142748)
+
+Retrospective companion hunt over historical IIS logs to backfill pre-deployment coverage
+
+Utilize this detection for retrospective hunting in the environments for evidence of NemesIIS activity
+
+Conclusion and Recommendations
+
+Install the December 8, 2026 .NET Framework security update on every IIS server that hosts an ASP.NET application, and restart, starting with internet-facing systems.
+
+Confirm Suspicious Process Prevention, Script-Based Execution Visibility, On-Write Suspicious File Content Visibility, and Retrospective Detections are enabled for IIS hosts.
+
+Decide on ASP.NET machine key rotation using the table above, especially for servers that were exposed before patching.
+
+Review Falcon detections for the behaviors above and investigate any hits.
+
+Use Falcon Exposure Management to confirm remediation across your estate.
+
+CrowdStrike continues to monitor and research exploitation techniques associated with NemesIIS. The Support Portal article is updated as coverage and guidance change, and it is the place to check first. Customers are encouraged to check that article regularly. We will update this post when there is a material change.
+
+Additional Resources
+
+Trending Threats and Vulnerabilities: NemesIIS (CVE-2026-142748) on the Support Portal (updated as coverage changes)
+
+Falcon Intel CSA-261420
+
+Falcon Intel CSA-261422
+
+Microsoft Security Update Guide: CVE-2026-142748
+
+Microsoft: Code injection attacks using publicly disclosed ASP.NET machine keys
+
+NVD: CVE-2026-142748
+
+Prevention Policy Best Practices - Windows
+
+Which prevention policies should we enable to detect LLM-enabled, hands-on-keyboard, bring-your-own-vulnerable-driver, and living-off-the-land-based adversary techniques?
+
 ### [Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
 2026-12-14 · The Hacker News · Anthropic
+Evidence: press · single source · full text
 
 > 1), a critical improper escaping vulnerability that could be exploited to read sensitive data or execute arbitrary code
 
@@ -1254,6 +1441,7 @@ The active exploitation of CVE-2026-140097 has prompted the U.S. Cybersecurity a
 
 ### [NemesIIS Exploitation Hits 96 Organizations, Including US Government](https://securityaffairs.com/205454/hacking/nemesiis-exploitation-hits-96-organizations-including-us-government.html)
 2026-12-14 · Security Affairs
+Evidence: press · 36 sources · full text
 
 > SOCRadar found no link between this incident and the NemesIIS attacks, but warned that state and local systems face multiple threats and that all IIS servers exposed before...
 
@@ -1319,6 +1507,7 @@ Pierluigi Paganini
 
 ### [Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches](https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html)
 2026-12-14 · The Hacker News
+Evidence: press · single source · full text
 
 > Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice...
 
@@ -1346,6 +1535,7 @@ The vulnerabilities – CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2
 
 ### [(SiberKapan) CVE-2022-41040 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2022-41040)
 2026-12-14 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > 1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2022-41040", "cwes": ( "CWE-918" ), "dateAdded": "2022-09-30", "dueDate": "2022-10-21",...
 
@@ -1353,6 +1543,7 @@ The vulnerabilities – CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2
 
 ### [(SiberKapan) CVE-2017-9841 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2017-9841)
 2026-12-14 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > 1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2017-9841", "cwes": ( "CWE-94" ), "dateAdded": "2022-02-15", "dueDate": "2022-08-15",...
 
@@ -1360,6 +1551,7 @@ The vulnerabilities – CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2
 
 ### [(SiberKapan) CVE-2025-31324 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2025-31324)
 2026-12-14 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > com/news/security/sap-fixes-suspected-netweaver-zero-day-exploited-in-attacks/" }, { "url": "https://onapsis
 
@@ -1367,6 +1559,7 @@ The vulnerabilities – CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2
 
 ### [(SiberKapan) CVE-2021-41773 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2021-41773)
 2026-12-14 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > CVE-2021-41773 Catalog: SiberKapan Status: Confirmed Exploited: Yes Status Updated: 2026-11-07 13:23 UTC Evidence Sources: 1 First Seen: 2026-08-09 Scope Notes: Observed on...
 
@@ -1374,6 +1567,7 @@ The vulnerabilities – CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2
 
 ### [NemesIIS: ARTEX ran full attack chains hours after the first exploit by Lucie Cardiet](https://www.vectra.ai/blog/nemesiis-artex-ran-full-attack-chains-hours-after-the-first-exploit)
 2026-12-14 · Vectra AI Blog · Vectra AI
+Evidence: first-party · 36 sources · full text
 
 > Bitdefender timed the first ARTEX-style deployment at 4 hours and 25 minutes after the first exploitation
 
@@ -1567,6 +1761,7 @@ I will update this as the reports firm up, especially on whether the stolen keys
 
 ### [U.S. CISA adds Vite flaw to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html)
 2026-12-13 · Security Affairs
+Evidence: press · single source · full text
 
 > Palo Alto Networks Unit 42 observed attackers exploiting publicly accessible Vite development servers to deploy a multi-stage malware infection
 
@@ -1612,6 +1807,7 @@ Pierluigi Paganini
 
 ### [(SiberKapan) CVE-2023-1389 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2023-1389)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of TP-Link Archer AX21 routers
 
@@ -1619,6 +1815,7 @@ Pierluigi Paganini
 
 ### [(Shadowserver) CVE-2023-38646 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2023-38646)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > 1 allow attackers to execute arbitrary commands on the server, at the server\u0027s privilege level
 
@@ -1626,6 +1823,7 @@ Pierluigi Paganini
 
 ### [(Shadowserver) CVE-2026-142748 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-142748)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · 36 sources · full text
 
 > CVE-2026-142748 Catalog: CISA Status: Confirmed Exploited: Yes Status Updated: 2026-12-09 00:00 UTC Evidence Sources: 1 First Seen: 2026-12-09 Asserted: 2026-12-09 Scope Notes:...
 
@@ -1649,6 +1847,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2026-41940 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-41940)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > com/news/security/critrical-cpanel-flaw-mass-exploited-in-sorry-ransomware-attacks/" }, { "url": "https://labs
 
@@ -1656,6 +1855,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2021-24827 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2021-24827)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > com/vulnerability/36cc5151-1d5e-4874-bcec-3b6326235db1" }, { "tags": ( "x_refsource_CONFIRM", "x_transferred" ), "url": "https://plugins
 
@@ -1663,6 +1863,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2024-23897 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2024-23897)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > 2 and earlier does not disable a feature of its CLI command parser that replaces an \u0027@\u0027 character followed by a file path in an argument with the file\u0027s contents,...
 
@@ -1670,6 +1871,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2019-19781 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2019-19781)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > 2", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2019-19781", "cwes": ( "CWE-22" ), "dateAdded": "2021-11-03", "dueDate": "2022-05-03",...
 
@@ -1677,6 +1879,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2021-21315 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2021-21315)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > ", "shortDescription": "In this vulnerability, an attacker can send a malicious payload that will exploit the name parameter
 
@@ -1684,6 +1887,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2022-0786 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2022-0786)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > com/vulnerability/53f493e9-273b-4349-8a59-f2207e8f8f30" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": ( "Exploit", "Third Party Advisory" ), "url": "https://wpscan
 
@@ -1691,6 +1895,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2016-10372 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2016-10372)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > 8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "exploitabilityScore": 3
 
@@ -1698,6 +1903,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2022-27927 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2022-27927)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > 0-SQL-Injection-Vulnerability-Unauthenticated" }, { "tags": ( "x_refsource_MISC", "x_transferred" ), "url": "http://packetstormsecurity
 
@@ -1705,6 +1911,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2021-36260 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2021-36260)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > Due to the insufficient input validation, attacker can exploit the vulnerability to launch a command injection attack by sending some messages with malicious commands
 
@@ -1712,6 +1919,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2022-2958 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2022-2958)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > com/vulnerability/8743534f-8ebd-496a-99bc-5052a8bac86a" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": ( "Exploit", "Patch", "Third Party Advisory" ), "url":...
 
@@ -1719,6 +1927,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2020-5847 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2020-5847)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > 1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2020-5847", "dateAdded": "2021-11-03", "dueDate": "2022-05-03", "forensicTriage": "No",...
 
@@ -1726,6 +1935,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2021-20837 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2021-20837)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > 0 or later including unsupported (End-of-Life, EOL) versions are also affected by this vulnerability
 
@@ -1733,6 +1943,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [(Shadowserver) CVE-2022-43939 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2022-43939)
 2026-12-13 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
 
 > 1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2022-43939", "cwes": ( "CWE-647" ), "dateAdded": "2025-03-03", "dueDate": "2025-03-24",...
 
@@ -1740,6 +1951,7 @@ Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: M
 
 ### [Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET](https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet)
 2026-12-12 · Huntress Blog · Huntress
+Evidence: first-party · 36 sources · full text
 
 > Background On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the...
 
@@ -1951,6 +2163,7 @@ Download host used to deliver NukeRAT, an open-source Red Team C2 framework, in 
 
 ### [Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
 2026-12-12 · The Hacker News · Microsoft Security
+Evidence: press · single source · full text
 
 > The company said it had found about 1 BTC in transactions "consistent with potential exploitation" and that the figure could change
 
@@ -2044,6 +2257,7 @@ The flaw is a different problem from the hardware implant the wallet maker descr
 
 ### [NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)
 2026-12-12 · The Hacker News
+Evidence: press · 36 sources · full text
 
 > "Microsoft Threat Intelligence analysts directly observed the use of ARTEX, an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside...
 
@@ -2129,6 +2343,7 @@ The analysis reports no ARTEX activity against it but calls it "highly likely" t
 
 ### [Beyond patching: Protecting your business against AI-enabled attacks like ARTEX](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/)
 2026-12-12 · Microsoft Security Blog · Microsoft Security
+Evidence: first-party · single source · full text
 
 > Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP
 
@@ -2244,6 +2459,7 @@ The post Beyond patching: Protecting your business against AI-enabled attacks li
 
 ### [Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/)
 2026-12-11 · Microsoft Security Blog · Microsoft Security
+Evidence: first-party · 36 sources · full text
 
 > In this article Immediate actions Observed activity Protection and Mitigation Guidance References Microsoft is tracking active exploitation of CVE-2026-142748, a critical...
 
@@ -2845,6 +3061,7 @@ The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and
 
 ### [Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS](https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222)
 2026-12-11 · The Register Security
+Evidence: press · 36 sources · full text
 
 > ” “Microsoft rates this vulnerability Critical, and we are aware of active exploitation,” Redmond warned
 
@@ -2852,6 +3069,7 @@ The Microsoft IIS vulns keep coming, with Redmond issuing an emergency patch for
 
 ### [NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon "Green", (Fri, Dec 11th)](https://isc.sans.edu/diary/rss/33616)
 2026-12-11 · SANS ISC
+Evidence: press · 36 sources · full text
 
 > In the meantime, we are seeing a particular attack technique that uses the "X-Cmd" header to carry the code to be executed
 
@@ -2899,6 +3117,7 @@ This script searches several possible locations for an existing script and indic
 
 ### [NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/)
 2026-12-11 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · 36 sources · full text
 
 > The vulnerability requires only that a remote attacker send a crafted HTTP GET request to execute arbitrary code on a vulnerable server
 
@@ -3342,9 +3561,11 @@ Figures 1 and 2 show this feature in Cortex Cloud.
 
 ### [NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)
 2026-12-11 · Dark Reading
+Evidence: press · 36 sources · no text
 
 ### [CVE-2026-105519: Critical Microsoft IIS authentication bypass actively exploited](https://orca.security/resources/blog/cve-2026-105519-critical-microsoft-iis-authentication-bypass-actively-exploited/)
 2026-12-11 · Orca Security Blog · Orca Security
+Evidence: first-party · 36 sources · full text
 
 > A critical vulnerability (CVE-2026-105519, CVSS 8
 
@@ -3432,6 +3653,7 @@ Patching alone does not remove an attacker who has already stolen machine keys. 
 
 ### [Six critical Citrix NetScaler vulnerabilities enable unauthenticated RCE and authentication bypass](https://orca.security/resources/blog/six-critical-citrix-netscaler-vulnerabilities-enable-unauthenticated-rce-and-authentication-bypass/)
 2026-12-11 · Orca Security Blog · Orca Security
+Evidence: first-party · 2 sources · full text
 
 > Citrix (Cloud Software Group) released two security bulletins (CTX697390 and CTX697402) addressing a total of 14 vulnerabilities, six of which are rated Critical and eight rated...
 
@@ -3535,6 +3757,7 @@ While patches roll out, Orca can also help you find and fix misconfigurations ac
 
 ### [CVE-2026-137827: Critical Apache HTTP Server memory corruption flaw enables remote code execution](https://orca.security/resources/blog/cve-2026-137827-critical-apache-http-server-memory-corruption-flaw-enables-remote-code-execution/)
 2026-12-11 · Orca Security Blog · Orca Security
+Evidence: first-party · single source · full text
 
 > Successful exploitation could allow attackers to execute arbitrary code on the server, crash critical services, and potentially pivot to other systems in the environment,...
 
@@ -3608,6 +3831,7 @@ Because no public exploit exists yet, this is a window to get ahead of attackers
 
 ### [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
 2026-12-11 · The Hacker News
+Evidence: press · 3 sources · full text
 
 > Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to...
 
@@ -3633,6 +3857,7 @@ The activity has not been attributed to any known threat actor or group. In ligh
 
 ### [Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero](https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero)
 2026-12-11 · Rapid7 Blog · Rapid7
+Evidence: first-party · 36 sources · full text
 
 > Across more than 80 customer incidents, detections including Webshell - Discovery and User Enumeration, Webshell - IIS Spawns CMD For Reconnaissance, and Webshell - Commands...
 
@@ -3740,6 +3965,7 @@ WebShell - System Enumeration and Credential Harvesting
 
 ### [Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor](https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor)
 2026-12-11 · Wiz Blog · Wiz
+Evidence: first-party · 36 sources · full text
 
 > From First Probe to Cloud Pivot in 15 Minutes: What We're Seeing in the Wild Across the dozens of active exploitation clusters Wiz Threat Research has tracked since December 8,...
 
@@ -3811,6 +4037,7 @@ NemesIIS runtime prevention is available now for Wiz Sensor customers. Open the 
 
 ### [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
 2026-12-11 · The Hacker News
+Evidence: press · 36 sources · full text
 
 > "The requests are consistent with scanning for the vulnerability, which can expose sensitive server memory to unauthenticated attackers," Ryan Dewhurst said in a statement...
 
@@ -3846,6 +4073,7 @@ The development comes as two other security flaws impacting ASP.NET (CVE-2026-14
 
 ### [China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch](https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/)
 2026-12-11 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > ” One of the group’s observed faits d’armes involved exploiting a Microsoft SharePoint authentication bypass vulnerability (CVE-2026-56164) in May 2026 – two months before the...
 
@@ -3873,6 +4101,7 @@ The group also deploys COLDSTART, a modular, memory-resident malware framework u
 
 ### [Microsoft rushes out-of-band fix for another IIS flaw, just days after NemesIIS](https://www.csoonline.com/article/4259799/microsoft-rushes-out-of-bound-fix-for-another-iis-flaw-just-days-after-nemesiis.html)
 2026-12-11 · CSO Online
+Evidence: press · 36 sources · full text
 
 > Microsoft has released an out-of-band security update to address a remotely exploitable vulnerability in Internet Information Services (IIS), warning that attackers are already...
 
@@ -3914,6 +4143,7 @@ CVE-2026-105519 has been added to the US Cybersecurity and Infrastructure Securi
 
 ### [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog)
 2026-12-11 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation
 
@@ -3931,6 +4161,7 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
 
 ### [Palo Alto Networks fixes actively exploited flaw in PAN-OS firewalls](https://www.csoonline.com/article/4259711/palo-alto-networks-fixes-actively-exploited-flaw-in-pan-os-firewalls.html)
 2026-12-11 · CSO Online · Palo Alto Networks
+Evidence: press · 3 sources · full text
 
 > A similar issue was also addressed in late 2024 with CVE-2024-3393, a PAN-OS DNS Security vulnerability that attackers exploited as a zero-day to repeatedly reboot firewalls and...
 
@@ -3952,6 +4183,7 @@ A similar issue was also addressed in late 2024 with CVE-2024-3393, a PAN-OS DNS
 
 ### [Microsoft Warns of Active Exploitation of a Second Critical ISS Flaw](https://www.infosecurity-magazine.com/news/microsoft-exploitation-critical-iss/)
 2026-12-11 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Microsoft has warned that another critical ISS vulnerability is being actively exploited and urged customers to quickly apply an out of bounds security update
 
@@ -3987,6 +4219,7 @@ Martin Riley, CTO at Bridewell, said that given the speed at which attackers can
 
 ### [Unpatched orjson flaws expose Python apps to code execution and forged tokens](https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html)
 2026-12-11 · CSO Online
+Evidence: press · 3 sources · full text
 
 > Unpatched vulnerabilities in orjson, a Python JSON library, could let attackers execute arbitrary code and forge administrator-level JSON Web Tokens, researchers at Trail of...
 
@@ -4048,6 +4281,7 @@ Kadakia advised starting with what is running in production, tracing which packa
 
 ### [Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You](https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you)
 2026-12-11 · Rapid7 Blog · SentinelOne
+Evidence: first-party · single source · full text
 
 > Rapid7 Vulnerability Management places this cryptographic data alongside the asset criticality and exposure information teams already use for risk-based prioritization, helping...
 
@@ -4115,6 +4349,7 @@ For a security director being asked where the organization stands today, useful 
 
 ### [SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
 2026-12-11 · The Hacker News
+Evidence: press · single source · full text
 
 > " Attacks mounted by Plume Castle have leveraged a combination of zero-day and N-day perimeter exploitation to deliver a firmware-upgrade-resistant bootkit dubbed FLASHHILL
 
@@ -4202,6 +4437,7 @@ To defend against the threat, organizations are recommended to patch Microsoft S
 
 ### [Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html)
 2026-12-11 · The Hacker News
+Evidence: press · 2 sources · full text
 
 > Citrix said that it's not aware of any exploitation of the announced vulnerabilities
 
@@ -4249,6 +4485,7 @@ Citrix said that it's not aware of any exploitation of the announced vulnerabili
 
 ### [ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1267/)
 2026-12-11 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip
 
@@ -4270,6 +4507,7 @@ Disclosure Timeline
 
 ### [Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html)
 2026-12-11 · The Hacker News
+Evidence: press · single source · full text
 
 > Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild
 
@@ -4311,6 +4549,7 @@ Telemetry data from Previdian has recorded 20,193 exploitation attempts against 
 
 ### [Cisco’s ‘medium severity’ email gateway flaws combine into a critical root access threat](https://www.csoonline.com/article/4259511/ciscos-medium-severity-email-gateway-flaws-combine-into-a-critical-root-access-threat.html)
 2026-12-11 · CSO Online
+Evidence: press · single source · full text
 
 > The vulnerability exists in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway, and could be exploited in a relatively low-complexity attack
 
@@ -4382,6 +4621,7 @@ In general, though, “the gateway that screens your mail and the server that ho
 
 ### [Microsoft Releases Update to Address CVE-2026-105519](https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/)
 2026-12-11 · Talos Intelligence · Cisco Security
+Evidence: first-party · 36 sources · full text
 
 > This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately
 
@@ -4405,6 +4645,7 @@ Note: Due to the relation to CVE-2026-142748 (NemesIIS) the existing coverage wa
 
 ### [CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band](https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched)
 2026-12-10 · Tenable Blog · Tenable
+Evidence: first-party · 36 sources · full text
 
 > CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain...
 
@@ -4570,6 +4811,7 @@ Learn more about Tenable One, the Exposure Management Platform for the modern at
 
 ### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
 2026-12-11 · Okta Blog · Okta
+Evidence: first-party · 36 sources · full text
 
 > Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
 
@@ -4589,6 +4831,7 @@ Last Update: December 11, 2026, at 3:49 PM PST
 
 ### [NemesIIS (CVE-2026-142748): Remote code execution in IIS](https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/)
 2026-12-11 · Datadog Security Labs
+Evidence: first-party · 36 sources · full text
 
 > Datadog Workload Protection detections for post-exploitation activity related to this vulnerability are available in the NemesIIS content pack
 
@@ -4804,6 +5047,7 @@ DNS lookup observed during Audisrvv NSSM miner installation
 
 ### [NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance)
 2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
 
 > Turn it on globally first: if the global setting is off, per-server settings have no effect
 
@@ -4827,6 +5071,7 @@ Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt A
 
 ### [NemesIIS (CVE-2026-142748) – Sophos MDR Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance)
 2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
 
 > We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer
 
@@ -4842,6 +5087,7 @@ If you think you have an active incident, call us. We are prioritizing active an
 
 ### [NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance)
 2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
 
 > Use the Threat Hunt Assistant
 
@@ -4853,6 +5099,7 @@ Learn where to find it, which prompts to use, and next steps if a threat is dete
 
 ### [NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance)
 2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
 
 > Open the latest external vulnerability and attack surface management reports in Report History
 
@@ -4868,6 +5115,7 @@ Request an on-demand scan. Submit a Managed Risk case in Fusion or move your wee
 
 ### [NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance)
 2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
 
 > Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths
 
@@ -4889,6 +5137,7 @@ Log it and review it. Turn on full logging on web rules and send logs to Sophos 
 
 ### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
 2026-12-11 · OpenAI Blog
+Evidence: first-party · single source · full text
 
 > A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model
 
@@ -4896,6 +5145,7 @@ Each target goes to an agent in its own virtual machine, with access to Firefox�
 
 ### [Two December Vulnerabilities Put IIS Inventory to the Test](https://www.sonatype.com/blog/two-december-vulnerabilities-put-iis-inventory-to-the-test)
 2026-12-10 · Sonatype Blog
+Evidence: first-party · single source · full text
 
 > NemesIIS Exploitation Continues Numerous security vendors published and updated findings as they observed activity against vulnerable IIS servers: December 8: Microsoft released...
 
@@ -4951,6 +5201,7 @@ For current update and mitigation guidance, see Microsoft’s Security Update Gu
 
 ### [GitHub single git push RCE flaw offers lessons for software development](https://www.csoonline.com/article/4259395/github-single-git-push-rce-flaw-offers-lessons-for-software-development.html)
 2026-12-10 · CSO Online
+Evidence: press · single source · full text
 
 > The finding represented one of the first critical vulnerabilities discovered in closed-source binaries using AI
 
@@ -4988,6 +5239,7 @@ One of the wider lessons is that multi-service architectures that pass user-cont
 
 ### [Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack](https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html)
 2026-12-10 · CSO Online · Fortinet
+Evidence: press · 4 sources · full text
 
 > Fortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or...
 
@@ -5009,6 +5261,7 @@ The US Cybersecurity and Infrastructure Security Agency (CISA) has added the CVE
 
 ### [NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33600)
 2026-12-10 · SANS ISC
+Evidence: press · 36 sources · full text
 
 > com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519 Yesterday, we increased our Infocon to "yellow" in response to the...
 
@@ -5054,6 +5307,7 @@ At this point, I think we will go back to "Green" at the end of today.
 
 ### [Beyond the exploit: Hunting NemesIIS post-exploitation in the wild](https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis)
 2026-12-10 · Elastic Security Labs · Elastic Security
+Evidence: first-party · 36 sources · full text
 
 > Osquery found all eight known matches at their original paths with unchanged SHA-256 hashes, both before and after the first post-reboot ASP
 
@@ -5735,6 +5989,7 @@ S2.exe
 
 ### [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
 2026-12-11 · The Hacker News · Fortinet
+Evidence: press · single source · full text
 
 > A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed
 
@@ -5790,6 +6045,7 @@ Another vulnerability of note is CVE-2026-142383 (CVSS score: 9.8), a path trave
 
 ### [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html)
 2026-12-10 · The Hacker News · Palo Alto Networks
+Evidence: press · 3 sources · full text
 
 > Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild
 
@@ -5829,6 +6085,7 @@ The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added the f
 
 ### [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html)
 2026-12-10 · The Hacker News
+Evidence: press · single source · full text
 
 > However, there are a few entries listed in the attachment where the entries are NOT FOUND with The Cabal Leaks
 
@@ -5840,6 +6097,7 @@ Nestlé has disclosed that it identified unauthorized third-party access of some
 
 ### [NemesIIS: AI Agents Joined the Edge Exploitation Playbook in Four Hours](https://businessinsights.bitdefender.com/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours)
 2026-12-10 · Bitdefender Business Insights · Bitdefender
+Evidence: first-party · 36 sources · full text
 
 > We first warned about this split in September 2022, when breaches caused by exploited vulnerabilities had roughly doubled in a year and scanners were already handing...
 
@@ -5967,6 +6225,7 @@ We do not sound the alarm on every named flaw before we see it exploited, and we
 
 ### [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html)
 2026-12-10 · The Hacker News
+Evidence: press · 3 sources · full text
 
 > The disclosure calls the flaws "a severe risk," and the CERT Coordination Center (CERT/CC), which covered the nested-array and NumPy overflows in a vulnerability note earlier...
 
@@ -6030,6 +6289,7 @@ Neither the researchers nor CERT/CC reports attacks using the flaws. The teams s
 
 ### [Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA](https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861)
 2026-12-10 · The Register Security · Cisco Security
+Evidence: press · single source · full text
 
 > Cisco said it found the vulnerability during internal security scanning, leaving open the question of when and how a malicious actor first found it and how long the...
 
@@ -6037,6 +6297,7 @@ Cisco has warned that attackers are exploiting a flaw in its Secure Email Gatewa
 
 ### [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html)
 2026-12-10 · The Hacker News
+Evidence: press · single source · full text
 
 > His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder
 
@@ -6086,6 +6347,7 @@ As this was written, there was no public sign the flaws had been used in attacks
 
 ### [IBM and Red Hat Remediate More Than 1,000 Previously Unknown Vulnerabilities in Push to Secure Open Source Software](https://newsroom.ibm.com/2026-12-10-ibm-and-red-hat-remediate-more-than-1,000-previously-unknown-vulnerabilities-in-push-to-secure-open-source-software)
 2026-12-10 · IBM Newsroom · IBM Security
+Evidence: first-party · single source · full text
 
 > An obscure input-parsing quirk here, an unhandled boundary condition there, and suddenly an attacker has assembled an end-to-end exploit out of things no single scanner would...
 
@@ -6137,6 +6399,7 @@ Media contact: Michele Brancati IBM mbrancati@ibm.com
 
 ### [Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html)
 2026-12-10 · The Hacker News
+Evidence: press · 36 sources · full text
 
 > NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure
 
@@ -6214,6 +6477,7 @@ As of December 10 at 14:34 UTC, Huntress has observed 3,004 servers (in about 2,
 
 ### [Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)](https://securelist.com/tr/cve-2026-142748-nemesiis/122238/)
 2026-12-10 · Securelist (Kaspersky) · Kaspersky
+Evidence: first-party · 36 sources · full text
 
 > C&C Detection of NemesIIS exploitation by Kaspersky Anti Targeted Attack (KATA) Our Kaspersky Vulnerability Management solution detects vulnerable software versions using its...
 
@@ -6331,9 +6595,11 @@ Lookups of machineKey values in the HKLM\SOFTWARE\Microsoft\ASP.NET\.*\AutoGenKe
 
 ### [Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts](https://news.google.com/rss/articles/CBMif0FVX3lxTFAxdzZsY0Q3WjhBdWQ5TEt0NVdNRkU4MEU0RjdFYnNEM1c1OU9LTFRmTUhpT055REVWYnhmNzZJVjhnUVN4d0VBMjNLcEV2OHlYYlhuUFo0V3dZR0pqVFI2WVlHcmdPVmVwN2lUck5RRDg4d1ltTlBJS05wNjZNb2c?oc=5)
 2026-12-10 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · 36 sources · no text
 
 ### [Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)](https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3)
 2026-12-10 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
 
 > In the Network Edition releases examined here, users could open supported Office documents through a bundled OnlyOffice DocumentServer
 
@@ -6739,6 +7005,7 @@ December 10, 2026: This disclosure blog (part 3).
 
 ### [F5 warns of actively exploited bugs in its BIG-IP and AI security products](https://www.csoonline.com/article/4259121/f5-warns-of-actively-exploited-bugs-in-its-big-ip-and-ai-security-products.html)
 2026-12-10 · CSO Online · F5
+Evidence: press · single source · full text
 
 > F5 administrators have two new security vulnerabilities to worry about, with the network and application security company warning that attackers are already exploiting both in...
 
@@ -6782,6 +7049,7 @@ CISA has added CVE-2026-144435 to its KEV catalog with a remediation deadline of
 
 ### [Check Point Research observed mass exploitation attempts of NemesIIS (CVE-2026-142748) impacting 11% of organizations worldwide](https://blog.checkpoint.com/security/check-point-research-observed-mass-exploitation-attempts-of-nemesiis-cve-2026-142748/)
 2026-12-10 · Check Point Blog · Check Point
+Evidence: first-party · 36 sources · full text
 
 > On December 9, 2026, Check Point observed widespread exploitation attempts targeting NemesIIS (CVE-2026-142748), identifying more than 625,000 attempts within the first 30 hours...
 
@@ -6809,6 +7077,7 @@ Check Point Research continues to monitor for exploitation and will update this 
 
 ### [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)
 2026-12-10 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog...
 
@@ -6832,6 +7101,7 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
 
 ### [Systerel S2OPC](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06)
 2026-12-10 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry
 
@@ -6957,6 +7227,7 @@ Initial Release Date: 2026-12-10
 
 ### [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
 2026-12-10 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > 5 contains an authentication bypass vulnerability that allows an unauthenticated remote attacker to impersonate any user with an active web session by forging a session cookie...
 
@@ -7436,6 +7707,7 @@ Initial Release Date: 2026-12-10
 
 ### [Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01)
 2026-12-10 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition
 
@@ -7865,6 +8137,7 @@ Initial Release Date: 2026-12-10
 
 ### [Dynon SkyView HDX EFIS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03)
 2026-12-10 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity,...
 
@@ -8260,6 +8533,7 @@ Initial Release Date: 2026-12-10
 
 ### [Sungrow Logger1000A](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04)
 2026-12-10 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or...
 
@@ -8573,6 +8847,7 @@ Initial Release Date: 2026-12-10
 
 ### [CyberPower Systems PowerPanel Business Edition (PPBE)](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02)
 2026-12-10 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code
 
@@ -8754,6 +9029,7 @@ Initial Release Date: 2026-12-10
 
 ### [Mindray TE5, TE7, TE7 Max Ultrasound Machines](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01)
 2026-12-10 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-...
 
@@ -9085,6 +9361,7 @@ Initial Release Date: 2026-12-10
 
 ### [Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching)
 2026-12-10 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > Successful exploitation of either vulnerability could result in cyber threat actors stealing sensitive data and causing disruptions to online services
 
@@ -9146,6 +9423,7 @@ The information in this report is being provided “as is” for informational p
 
 ### [Glucose Monitor Bugs Could Open Door to Fatal Overdoses](https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses)
 2026-12-10 · Dark Reading
+Evidence: press · single source · full text
 
 > Related:Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation For diabetics, CGM reliability can be the difference between normal daily life and serious medical episodes
 
@@ -9197,6 +9475,7 @@ Dark Reading gave Sinocare and Sibionics ample time to comment on this story, bu
 
 ### [NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse](https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/)
 2026-12-10 · Infosecurity Magazine
+Evidence: press · 36 sources · full text
 
 > A critical vulnerability affecting Microsoft IIS and the ASP
 
@@ -9244,6 +9523,7 @@ The global impact could be significant: Axonius claimed that 81% of corporate en
 
 ### [The Passport Data of World Leaders Was Exposed by Flaws in Border Systems](https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/)
 2026-12-10 · Wired Security
+Evidence: press · single source · full text
 
 > In Nigeria’s Border Management Information System (BMIS), Zveare found records indicating that the platform’s AI assistant feature had been successfully abused to download...
 
@@ -9263,6 +9543,7 @@ In Nigeria’s Border Management Information System (BMIS), Zveare found records
 
 ### [Testing ubiquitous binary formats, Part 1: zlib(s)](https://projectzero.google/2026/12/ubiquitous-binary-zlib.html)
 2026-12-10 · Google Project Zero
+Evidence: first-party · single source · full text
 
 > I finally completed an exhaustive calculation, and through several tricks got the execution time down from 36 years to two and half seconds… As it turns out (interesting only in...
 
@@ -9466,6 +9747,7 @@ While zlib is small enough that the right harness and sanitizer already go a lon
 
 ### [Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html)
 2026-12-10 · The Hacker News
+Evidence: press · single source · full text
 
 > A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote...
 
@@ -9511,6 +9793,7 @@ Netcraft's November survey of the web server market counted Apache on about 2.66
 
 ### [Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers](https://www.catonetworks.com/blog/nemesiis-exploitation-attempts-in-the-wild-target-iis-web-servers/)
 2026-12-10 · Cato Networks Blog · Cato Networks
+Evidence: first-party · 36 sources · full text
 
 > The critical vulnerability (CVSS 9
 
@@ -9580,6 +9863,7 @@ The post Cato CTRL Insights: NemesIIS exploitation attempts in the wild target I
 
 ### [Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html)
 2026-12-10 · The Hacker News
+Evidence: press · single source · full text
 
 > The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network
 
@@ -9619,6 +9903,7 @@ In light of the observed exploitation attempt, it's essential that organizations
 
 ### [F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
 2026-12-10 · The Hacker News · F5
+Evidence: press · single source · full text
 
 > "This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the...
 
@@ -9648,6 +9933,7 @@ On December 9, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (
 
 ### [Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html)
 2026-12-10 · The Hacker News · Cisco Security
+Evidence: press · 3 sources · full text
 
 > Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild
 
@@ -9693,6 +9979,7 @@ The development has prompted the U.S. Cybersecurity and Infrastructure Security 
 
 ### [ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1266/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB
 
@@ -9714,6 +10001,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1265: (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1265/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
 
@@ -9741,6 +10029,7 @@ Hank Chen (@Hank0438) of InnoEdge Labs
 
 ### [ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1264/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro
 
@@ -9768,6 +10057,7 @@ ByungYoung Yi (@yibarrack), and KeunHo Kim (@gn0sis__) of Out of Bounds (@oobs_i
 
 ### [ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1263/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability
 
@@ -9795,6 +10085,7 @@ Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
 
 ### [ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1262/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability
 
@@ -9822,6 +10113,7 @@ Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
 
 ### [ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1261/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro
 
@@ -9849,6 +10141,7 @@ Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
 
 ### [ZDI-26-1260: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Incorrect Behaviour Order Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1260/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Signify Philips Hue Bridge Pro
 
@@ -9876,6 +10169,7 @@ Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
 
 ### [ZDI-26-1259: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Race Condition Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1259/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro
 
@@ -9903,6 +10197,7 @@ Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
 
 ### [ZDI-26-1258: (Pwn2Own) Philips Hue Bridge Pro updated Race Condition Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1258/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro
 
@@ -9930,6 +10225,7 @@ Joohyun Park (@cdor1) of Xint (@xint_official)
 
 ### [ZDI-26-1257: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1257/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro
 
@@ -9957,6 +10253,7 @@ Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
 
 ### [ZDI-26-1256: Philips Hue Bridge Pro Stack-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1256/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro
 
@@ -9984,6 +10281,7 @@ Connor Ford @ByteInsight of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1255: Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1255/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro
 
@@ -10011,6 +10309,7 @@ Connor Ford @ByteInsight of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1254: (Pwn2Own) Philips Hue Bridge HomeKit Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1254/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge
 
@@ -10032,6 +10331,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1253: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1253/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge
 
@@ -10059,6 +10359,7 @@ Sang Nguyen Thien (@gnas0x0018) and mistsu of Team ANHTUD
 
 ### [ZDI-26-1252: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1252/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge
 
@@ -10086,6 +10387,7 @@ Sang Nguyen Thien (@gnas0x0018) and mistsu of Team ANHTUD
 
 ### [ZDI-26-1251: e2fsprogs tune2fs EXT4 File System Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1251/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of e2fsprogs
 
@@ -10107,6 +10409,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1250/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall
 
@@ -10128,6 +10431,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1249/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -10149,6 +10453,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1248/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -10170,6 +10475,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1247/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -10191,6 +10497,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1246/)
 2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -10212,6 +10519,7 @@ Disclosure Timeline
 
 ### [Open Source Foundations Warn Against Sorona's Unauthorized Bug Bounty Programs](https://socket.dev/blog/sorona-bug-bounty?utm_medium=feed)
 2026-12-10 · Socket
+Evidence: first-party · single source · full text
 
 > Another commenter, claiming to represent a security research team, alleged that Sorona had published a critical CVE corresponding to a vulnerability that one of the team's...
 
@@ -10277,6 +10585,7 @@ The Eclipse Foundation is now asking researchers who previously submitted vulner
 
 ### [CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework](https://www.zscaler.com/blogs/security-research/cve-2026-142748-pre-authentication-remote-code-execution-iis-and-asp-net)
 2026-12-10 · Zscaler ThreatLabz · Zscaler
+Evidence: first-party · 36 sources · full text
 
 > IntroductionZscaler ThreatLabz is tracking active exploitation of CVE-2026-142748, also referred to as NemesIIS, a newly documented pre-authentication remote code execution...
 
@@ -10284,6 +10593,7 @@ IntroductionZscaler ThreatLabz is tracking active exploitation of CVE-2026-14274
 
 ### [CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)](https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/)
 2026-12-10 · Talos Intelligence · Cisco Security
+Evidence: first-party · 36 sources · full text
 
 > 8) is a critical code-injection vulnerability in ASP
 
@@ -10341,6 +10651,7 @@ Splunk customers can refer to Splunk’s ES Content Updates (ESCU) pre-packaged 
 
 ### [NemesIIS & IIS2Bleed: Microsoft ASP.NET RCE Security Updates (CVE-2026-142748, CVE-2026-145705)](https://sec.okta.com/articles/2026/12/nemesiis-iis2bleed-microsoft-asp.net-rce-security-updates-cve-2026-142748-cve-2026-145705/)
 2026-12-10 · Okta Blog · Okta
+Evidence: first-party · 36 sources · full text
 
 > Microsoft and researchers disclosed critical vulnerabilities, referred to as “NemesIIS” (CVE-2026-142748) and “IIS2Bleed” (CVE-2026-145705), in the
 
@@ -10360,6 +10671,7 @@ Last Updated: December 10, 2026, at 1:42 PM PST
 
 ### [Critical Microsoft ‘NemesIIS’ flaw exploited broadly hours after patch](https://www.csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html)
 2026-12-09 · CSO Online
+Evidence: press · 36 sources · full text
 
 > Attackers began exploiting a critical vulnerability in Microsoft’s IIS web server platform hours after Microsoft released patches for it Tuesday
 
@@ -10407,6 +10719,7 @@ Akamai, Cloudflare, and Microsoft have deployed web application firewall rules t
 
 ### [NemesIIS (CVE-2026-142748), Unauthenticated Remote Code Execution in ASP.NET on .NET Framework, Exploited Within Hours of Disclosure](https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/)
 2026-12-09 · Arctic Wolf Blog · Arctic Wolf
+Evidence: first-party · 36 sources · full text
 
 > Arctic Wolf Detection Coverage Arctic Wolf maintains layered detection coverage for activity associated with NemesIIS exploitation through a combination of first-party...
 
@@ -10956,6 +11269,7 @@ Legal disclaimer: Attribution reflects Arctic Wolf Labs’ assessment as of the 
 
 ### [Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation](https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation)
 2026-12-09 · Dark Reading
+Evidence: press · 36 sources · full text
 
 > As many experts predicted, a critical vulnerability in Microsoft's
 
@@ -11013,6 +11327,7 @@ Beyond updating to a fixed version, there are temporary mitigations available. V
 
 ### [Detecting NemesIIS Flaw: How SentinelOne Protects Against Unauthenticated Requests Running Code on IIS Servers](https://www.sentinelone.com/blog/detecting-nemesiis-flaw-how-sentinelone-protects-against-unauthenticated-requests-running-code-on-iis-servers/)
 2026-12-09 · SentinelOne Blog · SentinelOne
+Evidence: first-party · 36 sources · full text
 
 > On December 8, 2026, Microsoft released a fix for CVE-2026-142748, a critical code injection flaw in ASP
 
@@ -11086,6 +11401,7 @@ Information contained herein is current as of December 9, 2026, and is subject t
 
 ### [NemesIIS, iis2bleed, and CVE-2026-105519: A Dual-Patch Remediation Guide for Microsoft IIS](https://blog.qualys.com/vulnerabilities-threat-research/2026/12/09/nemesiis-cve-2026-142748-find-and-fix-exploited-asp-net-servers-now)
 2026-12-09 · Qualys Blog · Qualys
+Evidence: first-party · 36 sources · full text
 
 > Public proof-of-concept code is already available, and the UK National Cyber Security Centre (NCSC) confirmed active exploitation on December 9 and is urging organizations to...
 
@@ -11345,6 +11661,7 @@ Qualys: Microsoft Patch Tuesday, December 2026 Security Update Review
 
 ### [Closing out 2026 with a vulnerability bang.](https://www.thecyberwire.com/podcasts/daily-podcast/2693/notes)
 2026-12-09 · CyberWire Daily
+Evidence: press · single source · full text
 
 > " Attackers rapidly exploit NemesIIS while Emperador blinds endpoint defenses
 
@@ -11394,6 +11711,7 @@ The CyberWire is a production of N2K Networks, your source for strategic workfor
 
 ### [Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure](https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704)
 2026-12-09 · The Register Security
+Evidence: press · 36 sources · full text
 
 > Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and
 
@@ -11401,6 +11719,7 @@ Attackers have exploited a critical, unauthenticated remote code execution vulne
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
 2026-12-09 · Cloudflare Security · Cloudflare
+Evidence: first-party · single source · full text
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones
 
@@ -11494,6 +11813,7 @@ Give it a try on your own code with cloudflare/security-audit-skill. If you find
 
 ### [Technical Advisory: NemesIIS Pre-Authentication RCE in IIS and ASP.NET Framework (CVE-2026-142748)](https://businessinsights.bitdefender.com/technical-advisory-nemesiis-rce-in-iis-and-aspnet-framework-cve-2026-142748)
 2026-12-09 · Bitdefender Business Insights · Bitdefender
+Evidence: first-party · 36 sources · full text
 
 > 8 | Active exploitation confirmed | Patch immediately and assess for compromise TL;DR CVE-2026-142748 is a critical remote code execution flaw in ASP
 
@@ -11683,6 +12003,7 @@ Requests that reference WinSxS ASPX files through the URL. The WinSxS directory 
 
 ### [NemesIIS and IIS2Bleed: Critical Microsoft IIS Flaws Put Web Servers at Risk](https://www.security.com/threat-intelligence/nemesiis-iis2bleed-iis-vulnerabilities)
 2026-12-09 · Broadcom/Symantec Blog · Broadcom / Symantec
+Evidence: first-party · 36 sources · full text
 
 > The IIS2Bleed researchers said their exploit is not yet public and will be released later, but they published a detailed technical description of the flaw and a recording of...
 
@@ -11730,6 +12051,7 @@ For the latest protection updates, please visit the Symantec Protection Bulletin
 
 ### [12 years of the GitHub Security Bug Bounty program](https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/)
 2026-12-09 · GitHub Security Blog
+Evidence: first-party · single source · full text
 
 > For GitHub, these engagements put experienced researchers on new attack surfaces early, often before a feature is broadly available
 
@@ -11843,6 +12165,7 @@ The post 12 years of the GitHub Security Bug Bounty program appeared first on Th
 
 ### [Update Chrome to fix six critical vulnerabilities](https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities)
 2026-12-09 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > It includes 273 security fixes, six of which are rated critical, the highest severity level
 
@@ -11904,6 +12227,7 @@ Malwarebytes Browser Guard blocks phishing pages and malicious sites automatical
 
 ### [Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools](https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/)
 2026-12-09 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Read more on AI coding agent threats: New "Agentjacking" Attacks Could Hijack AI Coding Agents Model Safeguards Proved Unreliable Against the Attack Noma described the technique...
 
@@ -11939,9 +12263,11 @@ The researchers linked LogLurking to their earlier ContextCrush finding because 
 
 ### [Linux Bug Enables Sandbox Escape in Claude Cowork](https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork)
 2026-12-09 · Dark Reading · Bitdefender
+Evidence: press · single source · no text
 
 ### [26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html)
 2026-12-09 · The Hacker News
+Evidence: press · single source · full text
 
 > The tests did not include an actual attack: no setuid program was targeted, and "We found no public exploit," the firm said
 
@@ -11997,6 +12323,7 @@ CVE-2026-146838 (CVSS score: 7.4) is a buffer overflow in wide-character convers
 
 ### [Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX](https://www.wiz.io/blog/wiz-openvex)
 2026-12-09 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > This adds a new layer to Wiz's graph-based vulnerability prioritization: before Wiz surfaces a vulnerable attack path across exposure, identities, and data, it first removes the...
 
@@ -12086,6 +12413,7 @@ Apply to join the WIN program today to join the exchange.
 
 ### [Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root](https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html)
 2026-12-09 · The Hacker News · Bitdefender
+Evidence: press · single source · full text
 
 > Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host...
 
@@ -12133,6 +12461,7 @@ It is not the first host-root escape reported in gVisor this year. A separate fl
 
 ### [IIS2Bleed: Windows HTTP.sys Flaw Chains Memory Leak Into Unauthenticated RCE on IIS Servers](https://orca.security/resources/blog/iis2bleed-windows-http-sys-flaw-chains-memory-leak-into-unauthenticated-rce-on-iis-servers/)
 2026-12-09 · Orca Security Blog · Orca Security
+Evidence: first-party · 36 sources · full text
 
 > sys and IIS servers across all supported Windows Server and desktop versions, allowing attackers to leak server memory and chain the exposed secrets into unauthenticated remote...
 
@@ -12218,6 +12547,7 @@ Orca enables customers to quickly identify assets running vulnerable versions, u
 
 ### [CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework](https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework)
 2026-12-09 · Tenable Blog · Tenable
+Evidence: first-party · 36 sources · full text
 
 > A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-142748 as they're released
 
@@ -12377,6 +12707,7 @@ Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for fur
 
 ### [Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET](https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet)
 2026-12-09 · NCSC UK
+Evidence: first-party · single source · full text
 
 > Microsoft has released security updates to address this vulnerability in Microsoft products
 
@@ -12396,6 +12727,7 @@ Continue to monitor the Microsoft advisory and perform continuous threat hunting
 
 ### [CISA Adds Six Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog)
 2026-12-09 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog...
 
@@ -12423,6 +12755,7 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
 
 ### [NemesIIS and IIS2Bleed - IIS and ASP.NET Vulnerabilities Targeted in the Wild: Everything you need to know](https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability)
 2026-12-09 · Wiz Blog · Wiz
+Evidence: first-party · 36 sources · full text
 
 > On December 8, 2026, Microsoft released security updates to address CVE-2026-142748, a critical remote code execution (RCE) vulnerability in the ASP
 
@@ -12538,6 +12871,7 @@ MSRC Security Advisory (CVE-2026-142748)
 
 ### [Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)
 2026-12-09 · The Hacker News
+Evidence: press · 36 sources · full text
 
 > " According to data from threat intelligence firm Previdian, the shortcoming has already witnessed 126 exploitation attempts from 16 unique attacker IP addresses against its...
 
@@ -12619,6 +12953,7 @@ Huntress said the exploitation activity has impacted approximately 400 IIS serve
 
 ### [Windows flaw could let attackers bypass sign-in. Update now](https://www.malwarebytes.com/blog/bugs/2026/12/update-windows-now-to-fix-a-flaw-that-lets-attackers-bypass-sign-in)
 2026-12-09 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > The list includes two flaws that have already been exploited and two others that were publicly disclosed before fixes were available
 
@@ -12666,6 +13001,7 @@ Malwarebytes helps block scam sites and malicious downloads in real time. Truste
 
 ### [NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework](https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework)
 2026-12-09 · Rapid7 Blog · Rapid7
+Evidence: first-party · 36 sources · full text
 
 > The following detection rules are deployed and alerting on activity related to exploitation: Webshell - Discovery and User Enumeration Webshell - Commands Launched by Webserver...
 
@@ -12889,6 +13225,7 @@ December 9, 2026: Updated Overview section to reflect CVE addition to CISA KEV.
 
 ### [Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days](https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/)
 2026-12-09 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Jake Knott, head of threat intelligence at watchtower, said, “It’s hard to overstate just how large the attack surface is for a vulnerability like this
 
@@ -12932,6 +13269,7 @@ The hard part will be finding all affected servers and being forced to rely on t
 
 ### [IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers](https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html)
 2026-12-09 · The Hacker News
+Evidence: press · 36 sources · full text
 
 > In February 2025, Microsoft documented earlier attacks in which an attacker used a publicly posted key to deliver the Godzilla post-exploitation tool, and said it had found more...
 
@@ -12987,6 +13325,7 @@ A second flaw fixed yesterday, CVE-2026-142748, is a separate issue: a critical 
 
 ### [Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request](https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html)
 2026-12-09 · The Hacker News
+Evidence: press · single source · full text
 
 > A critical vulnerability in classic ASP
 
@@ -13044,6 +13383,7 @@ Separately, attackers are exploiting an unrelated Exchange OWA flaw, CVE-2026-14
 
 ### [Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them](https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html)
 2026-12-09 · The Hacker News
+Evidence: press · single source · full text
 
 > The vulnerability can be exploited by an attacker to read server memory (e
 
@@ -13107,6 +13447,7 @@ Dustin Childs, head of Threat Awareness at the Zero Day Initiative, described ra
 
 ### [Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login](https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html)
 2026-12-09 · The Hacker News
+Evidence: press · single source · full text
 
 > Onapsis said three of the notes it contributed came out of a collaboration with XBOW, the company behind an AI-assisted Chrome exploit chain, without saying whether AI found the...
 
@@ -13212,6 +13553,7 @@ Onapsis said three of the notes it contributed came out of a collaboration with 
 
 ### [CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally](https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/)
 2026-12-09 · CrowdStrike Blog · CrowdStrike
+Evidence: first-party · 36 sources · full text
 
 > What Attackers Are Doing After Exploitation Following exploitation, threat actors searched for ASP
 
@@ -13267,6 +13609,7 @@ Rotate any ASP.NET machine keys if CVE-2026-142748 exploitation occurs or is sus
 
 ### [ZDI-26-1245: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1245/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13288,6 +13631,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1244/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -13309,6 +13653,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1243/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13330,6 +13675,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1242: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1242/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -13351,6 +13697,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1241: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1241/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -13372,6 +13719,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1240: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1240/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -13393,6 +13741,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1239: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1239/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13414,6 +13763,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1238: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1238/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13435,6 +13785,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1237: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1237/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -13456,6 +13807,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1236: Adobe Acrobat Reader DC AGM Matrix Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1236/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13477,6 +13829,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1235: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1235/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13498,6 +13851,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1234: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1234/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13519,6 +13873,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1233: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1233/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13540,6 +13895,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1232: Adobe Acrobat Reader DC JPEG Image Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1232/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13561,6 +13917,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1231: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1231/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -13582,6 +13939,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1230: Adobe Acrobat Reader DC ACE Color Profile Handling Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1230/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13603,6 +13961,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1229: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1229/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -13624,6 +13983,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1228: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1228/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13645,6 +14005,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1227: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1227/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -13666,6 +14027,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1226: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1226/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
 
@@ -13687,6 +14049,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1225: Adobe Acrobat Reader DC Font Parsing Use-After-Free Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1225/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13708,6 +14071,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1224: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1224/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
 
@@ -13729,6 +14093,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1223: Allegra importFile External XML Entity Processing Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1223/)
 2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Allegra
 
@@ -13750,6 +14115,7 @@ Disclosure Timeline
 
 ### [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 2026-12-09 · Krebs on Security
+Evidence: press · 36 sources · full text
 
 > The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes
 
@@ -13777,9 +14143,11 @@ As always, please don’t neglect to back up your system and or data (ideally, b
 
 ### [Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes](https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes)
 2026-12-08 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Patch Tuesday - December 2026](https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026)
 2026-12-08 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
 
 > Exchange admins should be aware of CVE-2026-145693, a spoofing vulnerability published on December 6, 2026, and marked as already exploited in the wild at that time
 
@@ -13809,6 +14177,7 @@ There are no significant Microsoft product lifecycle changes this month, which i
 
 ### [Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities](https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/)
 2026-12-08 · Talos Intelligence · Cisco Security
+Evidence: first-party · single source · full text
 
 > Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as...
 
@@ -14122,6 +14491,7 @@ Snort 3 rule coverage: 1:301764 - 1:301777
 
 ### [Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days](https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419)
 2026-12-08 · The Register Security
+Evidence: press · single source · full text
 
 > There’s also a critical Azure vulnerability that’s under active exploitation, plus two other CVEs listed as publicly known, meaning information about these security holes was...
 
@@ -14129,6 +14499,7 @@ Microsoft’s final Patch Tuesday of the year won’t bring any holiday cheer to
 
 ### [Microsoft Patch Tuesday, December 2026 Security Update Review](https://blog.qualys.com/vulnerabilities-threat-research/2026/12/08/microsoft-patch-tuesday-december-2026-security-update-review)
 2026-12-08 · Qualys Blog · Qualys
+Evidence: first-party · single source · full text
 
 > An attacker who successfully exploited this vulnerability could escalate from write privileges on a synced on-premises Entra account to administrator privileges in the Entra...
 
@@ -14910,6 +15281,7 @@ This Month in Vulnerabilities & Patches
 
 ### [The December 2026 Security Update Review](https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review)
 2026-12-08 · Zero Day Initiative Blog
+Evidence: first-party · single source · full text
 
 > Let’s begin by covering some of the more severe and interesting patches released this month, beginning with the bugs under active attack
 
@@ -20829,6 +21201,7 @@ Windows Management Instrumentation Elevation of Privilege Vulnerability
 
 ### [Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693)](https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693)
 2026-12-08 · Tenable Blog · Tenable
+Evidence: first-party · single source · full text
 
 > 102Critical 1221Important 0Moderate 0Low Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild
 
@@ -21770,6 +22143,7 @@ Tenable plugins for Microsoft December 2026 Patch Tuesday Security Updates
 
 ### [Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic](https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371)
 2026-12-08 · The Register Security
+Evidence: press · single source · full text
 
 > Niccolini told The Register there’s no evidence of exploitation in the wild yet, but the vuln could allow an unprivileged attacker not only to read all TCP traffic transmitted...
 
@@ -21777,6 +22151,7 @@ Time to update that Linux kernel again - unless you’re okay with leaving a vul
 
 ### [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
 2026-12-08 · OpenAI Blog
+Evidence: first-party · single source · full text
 
 > We’re continuing to coordinate⁠ the response to some of the most serious vulnerabilities in software that much of the internet depends on
 
@@ -21784,6 +22159,7 @@ We’re continuing to coordinate⁠ the response to some of the most serious vul
 
 ### [Technical Advisory: Critical Remote Code Execution Chain in TeamViewer Clients (CVE-2026-125690)](https://businessinsights.bitdefender.com/technical-advisory-critical-rce-chain-in-teamviewer-clients-cve-2026-125690)
 2026-12-08 · Bitdefender Business Insights · Bitdefender
+Evidence: first-party · 9 sources · full text
 
 > GravityZone customers should watch for Advanced Threat Control alerts that involve a TeamViewer executable, in particular a process that TeamViewer launched, because that is...
 
@@ -21859,6 +22235,7 @@ Detection and prevention: We do not claim that any GravityZone layer blocks expl
 
 ### [Update TeamViewer now to fix a 10-out-of-10 security flaw](https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw)
 2026-12-08 · Malwarebytes Labs
+Evidence: first-party · 9 sources · full text
 
 > On December 7, TeamViewer warned about a critical flaw in its remote access software
 
@@ -21906,6 +22283,7 @@ According to CNET. Read their review →
 
 ### [What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability](https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways)
 2026-12-08 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > At the same time, attackers have compressed exploitation timelines nearly to zero
 
@@ -21973,6 +22351,7 @@ Explore complete architectural breakdowns, enterprise telemetry, and strategic g
 
 ### [Schneider Electric Oracle Java SE and OpenJDK](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04)
 2026-12-08 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > This vulnerability is difficult to exploit
 
@@ -22222,6 +22601,7 @@ Initial CISA Republication of Schneider Electric CPCERT SEVD-2026-328-01 advisor
 
 ### [Siemens Industrial Edge Management Pro/Virtual](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07)
 2026-12-08 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle...
 
@@ -22413,6 +22793,7 @@ Initial CISA Republication of Siemens ProductCERT SSA-272816 advisory
 
 ### [Siemens Mendix OIDC Provider](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08)
 2026-12-08 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account
 
@@ -22588,6 +22969,7 @@ Initial CISA Republication of Siemens ProductCERT SSA-545865 advisory
 
 ### [CEFALY Connected](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01)
 2026-12-08 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device
 
@@ -22713,6 +23095,7 @@ Initial Release Date: 2026-12-08
 
 ### [Siemens Desigo CC, Siveillance Control](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05)
 2026-12-08 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the...
 
@@ -22922,6 +23305,7 @@ Initial CISA Republication of Siemens ProductCERT SSA-810379 advisory
 
 ### [Siemens Mendix Runtime](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09)
 2026-12-08 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and...
 
@@ -23117,6 +23501,7 @@ Initial CISA Republication of Siemens ProductCERT SSA-579716 advisory
 
 ### [Siemens Industrial Edge](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06)
 2026-12-08 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > Exploitation also depends on conditions beyond the attacker’s control
 
@@ -24138,6 +24523,7 @@ Initial CISA Republication of Siemens ProductCERT SSA-935812 advisory
 
 ### [December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/)
 2026-12-08 · CrowdStrike Blog · CrowdStrike
+Evidence: first-party · single source · full text
 
 > Exploited Zero-Day in Azure API Management CVE-2026-139934 is a Critical elevation of privilege vulnerability in Azure API Management with a CVSS score of 9
 
@@ -25245,6 +25631,7 @@ Test CrowdStrike next-gen antivirus for yourself with a free trial of CrowdStrik
 
 ### [ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1222/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows
 
@@ -25272,6 +25659,7 @@ Kyeongmin Kim (@hareh4ru) of KAIST Hacking Lab
 
 ### [ZDI-26-1221: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1221/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows
 
@@ -25299,6 +25687,7 @@ Alex Williams from Pellera Technologies
 
 ### [ZDI-26-1220: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1220/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows
 
@@ -25326,6 +25715,7 @@ Alex Williams from Pellera Technologies
 
 ### [ZDI-26-1219: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1219/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
 
@@ -25353,6 +25743,7 @@ David Bors (@davidxbors), Catalin Iovita (@cataliniovita)
 
 ### [ZDI-26-1218: (0Day) DLR-RM Stable Baselines3 BaseModel Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1218/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
 
@@ -25376,6 +25767,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1217: (0Day) DLR-RM Stable Baselines3 load_from_pkl Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1217/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
 
@@ -25399,6 +25791,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1216: (0Day) DLR-RM Stable Baselines3 VecNormalize Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1216/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
 
@@ -25422,6 +25815,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1215: (0Day) DLR-RM Stable Baselines3 json_to_data Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1215/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
 
@@ -25445,6 +25839,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1214: (0Day) Microsoft Windows LNK File Handling NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1214/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows
 
@@ -25474,6 +25869,7 @@ Len Sadowski (lytnc) and Oğuz Bektaş (_ozb_)
 
 ### [ZDI-26-1213: (0Day) Microsoft Qlib Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1213/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib
 
@@ -25497,6 +25893,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1212: (0Day) Microsoft Qlib qrun Template Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1212/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib
 
@@ -25520,6 +25917,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1211: (0Day) Microsoft Qlib Expression Parser Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1211/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib
 
@@ -25543,6 +25941,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1210: (0Day) Microsoft WinDbg Untrusted Pointer Dereference Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1210/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute high-privileged code on a kernel debugging target machine in order to exploit this vulnerability
 
@@ -25566,6 +25965,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1209: VMware ESXi Binding Record Stack-based Buffer Overflow Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1209/)
 2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -25593,9 +25993,11 @@ Gwangun Jung (@pr0ln) of Theori, with Xint Code
 
 ### [CISA Adds Critical Azure API Flaw to KEV Catalog](https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog)
 2026-12-07 · Dark Reading
+Evidence: press · 2 sources · no text
 
 ### [21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
 2026-12-07 · Orca Security Blog · Orca Security
+Evidence: first-party · 4 sources · full text
 
 > A critical vulnerability (CVE-2026-139281, CVSS 9
 
@@ -25677,6 +26079,7 @@ Orca enables customers to quickly identify assets running vulnerable kernel vers
 
 ### [Microsoft Exchange Server Zero-Day Actively Exploited in the Wild](https://orca.security/resources/blog/microsoft-exchange-server-zero-day-actively-exploited-in-the-wild/)
 2026-12-07 · Orca Security Blog · Orca Security
+Evidence: first-party · 36 sources · full text
 
 > How do attackers exploit the Exchange OWA zero-day
 
@@ -25746,6 +26149,7 @@ Orca enables customers to quickly identify assets running vulnerable versions of
 
 ### [Critical PingIDM Vulnerabilities Actively Exploited in the Wild](https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/)
 2026-12-07 · Orca Security Blog · Orca Security
+Evidence: first-party · 6 sources · full text
 
 > CVE-2026-80325 (CWE-732: Incorrect Permission Assignment for Critical Resource) allows an authenticated attacker with low privileges to execute arbitrary scripts on the IDM...
 
@@ -25817,6 +26221,7 @@ Orca enables customers to quickly identify assets running vulnerable versions of
 
 ### [10 Veeam and OpenEMR Vulnerabilities Under Active Exploitation in Multi-Stage Attacks](https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/)
 2026-12-07 · Orca Security Blog · Orca Security
+Evidence: first-party · 4 sources · full text
 
 > A series of critical vulnerabilities affecting Veeam Service Provider Console and OpenEMR are being actively exploited in the wild, with attackers chaining multiple flaws to...
 
@@ -25926,6 +26331,7 @@ Orca’s platform highlights affected assets directly in the alert view, helping
 
 ### [Max-severity TeamViewer bug chain gives attackers RCE: patch now](https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077)
 2026-12-07 · The Register Security
+Evidence: press · 9 sources · full text
 
 > We know that it affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, that attackers can exploit it to execute code on vulnerable devices, and that a fix is...
 
@@ -25933,6 +26339,7 @@ If you're running TeamViewer, the vendor urges you to "update immediately," than
 
 ### [NuGet Adds Staged Publishing After Years of Patch Tuesday Release Delays](https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed)
 2026-12-07 · Socket
+Evidence: first-party · single source · full text
 
 > A package validated weeks earlier could be released after new vulnerability information or malware detections became available
 
@@ -26038,6 +26445,7 @@ The next improvements will determine how much of the original vision NuGet ultim
 
 ### [Don't wait for the patch: how to find your risk before vendor coverage arrives](https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk)
 2026-12-07 · Tenable Blog · Tenable
+Evidence: first-party · single source · full text
 
 > Software inventory, attack surface management, cloud security emerging threats, vulnerability intelligence, and VPR/ACR are designed to help you find, locate, and rank affected...
 
@@ -26133,232 +26541,11 @@ If you want help putting this playbook to work in your environment, reach out to
 
 ### [Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw](https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day)
 2026-12-07 · Dark Reading
-
-### [Vulnerabilities in P-256 elliptic curve encryption](https://www.kaspersky.com/blog/ai-cryptanalysis-p256-2026/58863/)
-2026-12-07 · Kaspersky Blog · Kaspersky
-
-> The more urgent threat is a classical attack on current algorithms — to which post-quantum algorithms are immune — while an attack on post-quantum algorithms is of only...
-
-Over the past week, even people who don’t follow IT news very closely have learned that conventional encryption is under threat. All major media outlets — including, for example, The New York Times — have reported on this. As a result, the price of Bitcoin plummeted below $45,000 (from nearly $60,000) in just a few days, and the NSA, an independent group of cryptographers, Google, Mozilla, Cloudflare, OpenAI, and Anthropic have all issued statements.
-
-The problem with these statements is that most of them are both vague and lack factual support. It’s not easy to understand from them what’s happened, how dangerous it might be, or (most importantly) what to do about it.
-
-Timeline of events and vague statements
-
-November 23–24. Various AI labs publish solutions to important mathematical problems. Anthropic and OpenAI almost simultaneously publish proofs of the VP≠VNP problem — an algebraic “cousin” of the P≠NP problem, which is of fundamental importance for asymmetric encryption algorithms. But no one has solved P≠NP itself, and the VP≠VNP solution has not yet been verified by humans.
-
-November 24–25. Scientist Scott Aaronson writes in his blog that he is “virtually certain” that labs are sitting on unpublished “bombshells” in the field of cryptography. Social media turns this into rumors that “RSA has been cracked” and “P=NP”.
-
-November 30. Anthropic publishes four papers on lattice-based cryptography, including a quantum algorithm that attacks the mathematics underlying post-quantum encryption algorithms — specifically, the ML-KEM and ML-DSA standards.
-
-On the same day, a group of 21 cryptographers from the CIRG (Cryptography Incident Review Group) concludes that the attack is “galactic” [theoretically real, but wildly impractical] in scale, and so poses no practical threat. (A more techy take on “galactic”: computer scientists describe an algorithm so when it beats the alternatives only on inputs too large to ever compute.)
-
-December 2. The NSA urges owners of critical systems to “immediately accelerate” the transition to post-quantum cryptography due to these discoveries made by AI companies. A joint statement from the NSA and CISA assures the public there’s no “immediate and widespread threat”. Eight companies issue a brief statement supporting this call: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.
-
-December 2. Cryptographer Filippo Valsorda, who previously worked at Cloudflare, calculates — based on the NSA’s wording — that algorithms based on 256-bit elliptic curves are “likely broken or significantly weaker than thought”.
-
-December 3. The New York Times publishes an article suggesting that the NSA asked both OpenAI and Anthropic to suspend their cryptographic research. and leave it to a small team working closely with the agency. Bitcoin loses about 15% in a single day, falling to $50,000.
-
-December 5. In a joint statement, OpenAI and Anthropic acknowledge that their discoveries were the reason behind the NSA’s warning. Meanwhile an anonymous “U.S. official”, told Axios that “the world isn’t coming to an end”. Still, Bitcoin continued to fall — reaching around $43,000.
-
-Further confusion arose because Anthropic contributed to two stories almost simultaneously. The first was a study on a “galactic” quantum attack against a certain class of post-quantum algorithms. The second involved unpublished and more urgent (though apparently not “fire-level”) findings concerning classical, pre-quantum algorithms, made in parallel with OpenAI. In a joint statement on December 5, both companies explicitly stated that these stories are unrelated.
-
-Statements from the NSA, cryptographers, Mozilla, OpenAI, and Anthropic
-
-NSA, December 2. The recommendation for Immediate Actions to Push Toward Post-Quantum requires owners of critical IT systems to “immediately accelerate” the transition to post-quantum algorithms. As part of the inventory process, the recommendation suggests noting all cryptosystems based on elliptic curves — except P-384 and P-521 — as well as EdDSA. However, the agency doesn’t name any vulnerable algorithms, so what’s most interesting are the omissions — the algorithms that are simply not listed.
-
-NSA, CISA, and ONCD, December 2. Joint statement: Discoveries by AI companies “impact the security of some of the cryptography in use today”, but “do not pose an immediate and widespread threat”.
-
-CIRG, November 30. A group of 21 cryptographers evaluated Anthropic’s paper on lattice cryptography: the attack is theoretical, but the transition to post-quantum algorithms must continue. The group also asks AI labs to share their findings with cryptographers.
-
-Mozilla, December 3. Mozilla didn’t provide details, but according to the company, there’s been a “significant breakthrough in classical cryptanalysis of at least one widely used public-key cryptosystem.” The company calls this an “immediate but narrow threat” to high-value targets of interest to states with significant resources.
-
-OpenAI and Anthropic, December 5. Researchers at both companies independently discovered vulnerabilities in cryptosystems while testing their unreleased models. The vulnerabilities lie in the mathematics itself and “have always existed”. NIST’s post-quantum standards are unaffected; there’s no immediate threat. The findings were immediately reported to the government, and the parties coordinated on what to disclose and when. The methods and timelines of the discoveries aren’t being published, access to the results is restricted, and the models have been equipped with additional protective filters to prevent anyone from quickly replicating this research.
-
-The statement from OpenAI and Anthropic suggests that slowing down legitimate research will not prevent malicious actors from replicating the discoveries. This reads like a polite refusal in response to the NSA’s request to suspend the research.
-
-An above-mentioned anonymous U.S. official made an interesting statement in their conversation with Axios: “Bank accounts aren’t being emptied. There’s no need to stockpile food. The world isn’t falling apart”.
-
-Two things are clear from all these statements: one or more important cryptographic algorithms have turned out to be less reliable than previously thought — but not weak enough to be a full-blown disaster.
-
-Everything else is unclear. Officially, no details have been disclosed regarding the vulnerable algorithms, their parameters, the cost of an attack, or whether a quantum computer is required for such an attack. Without this information, it’s impossible to assess the actual risk, and both information security professionals and mathematicians, are dissatisfied. Gizmodo called the statement from OpenAI and Anthropic “vagueposting” — nothing but vague hints.
-
-Is P-256 under attack?
-
-If we judge by actions rather than words, suspicions about 256-bit elliptic curves are gaining traction. Here’s what the relevant companies have already done:
-
-Cloudflare has brought forward its planned full transition to post-quantum algorithms from 2029 to the end of 2027. OpenAI and Anthropic are transitioning their systems by the first half of 2027, with critical systems migrating earlier.
-
-Starting March 15, 2027, Chrome will no longer trust certificate chains where the certificate authority (CA) key is ECDSA P-256. This specifically refers to CA keys, not the website’s certificate itself. Visitors to websites where certificates are signed with a weak CA key will see a full-screen warning. Google also recommends migrating server certificates away from P-256 and using the hybrid X25519MLKEM768 protocol (classical + post-quantum) for key exchange.
-
-Where hybrid key exchange isn’t available, Firefox will prefer P-384 over X25519 and P-256.
-
-Let’s Encrypt advises clients to request ECDSA P-384 or RSA-3072 certificates by default, and may migrate its intermediate RSA certificates to 3072 or 4096 bits.
-
-All this means that the “breakthrough in cryptanalysis” almost certainly concerns elliptic curves, but it has sparked broader concerns. In its list of “weaker” algorithms, Mozilla cites P-256, Curve25519, and RSA-2048. However, attacks on P-384 and RSA-4096, according to the company, “are not considered an immediate threat”. Filippo Valsorda draws attention to the NSA’s list: when conducting an inventory, special attention should be paid to all curves except P-384 and P-521, plus EdDSA. This leads to the conclusion that all 256-bit curves are under suspicion: P-256 and the Curve25519 family (X25519, Ed25519). P-256 was simply the first to come under fire because a significant portion of web certificates rely on it.
-
-The NSA makes no specific mention of RSA, but it does allow the use of RSA-3072 (and even RSA-2048, for compatibility) for the infrastructure’s root keys. However, Mozilla has still classified RSA-2048 as “weaker”, so extending RSA keys to 3072 bits isn’t just paranoia. That said, switching to RSA-3072 and P-384 buys more time rather than solves the problem (more on this below).
-
-Another important detail: both Mozilla and Valsorda consider this a classical attack. In other words, it doesn’t require a quantum computer, but rather conventional computing power — albeit plenty thereof.
-
-What does this have to do with post-quantum encryption?
-
-Calls to accelerate the transition to post-quantum algorithms were already being heard loudly even before this latest development: in 2026, Google, Microsoft, and Cloudflare each brought forward the deadlines for their own migrations to 2029. The “quantum threat” is drawing ever closer, and the end of the decade is increasingly being cited as the time when a cryptographically significant quantum computer will emerge (“Q-day”).
-
-But recent announcements have added to the confusion here as well. On November 30, Anthropic published four papers — including a quantum algorithm that solves certain variants of the Ring-LWE and Module-LWE problems in quasi-polynomial time rather than exponential time. In plain English, this means that mathematical problems in the field of “structured lattices” can be solved faster than previously thought, and this affects NIST post-quantum standards ML-KEM for key exchange and ML-DSA for digital signatures. However, this has no practical significance, and Anthropic itself has also called the algorithm “galactic”:
-
-an attack requires a quantum computer; no “classical” attacks have been found;
-
-according to CIRG’s assessment, known attacks on ML-KEM and ML-DSA are much cheaper;
-
-the other three Anthropic papers, on the contrary, reinforce confidence in “unstructured lattices“, on which, for example, the FrodoKEM algorithm is based.
-
-Anthropic acknowledges that its findings undermine long-term confidence in algorithms based on structured lattices. In general, post-quantum algorithms are much newer than RSA and elliptic curves, and have been tested significantly less. Therefore, CIRG advises choosing the highest available level of resilience, hybrid schemes based on different mathematical foundations, and advices embedding cryptographic agility — the ability to quickly change algorithms — into systems from the very beginning.
-
-This has nothing to do with the weaknesses of elliptic curves — it’s just that Anthropic, having embarked on cryptanalysis, made several discoveries. But vague statements have caused confusion for many: it seems like “something post-quantum has been broken”, yet everyone is being urged to switch to “something post-quantum”. In reality, everything adds up. The more urgent threat is a classical attack on current algorithms — to which post-quantum algorithms are immune — while an attack on post-quantum algorithms is of only theoretical significance.
-
-The best practical option today is using hybrid algorithms like X25519MLKEM768: to break them, one would need to break both the classical and the post-quantum parts.
-
-The actual scale of the threat
-
-Most likely, the P-256 curve has not been completely cracked, but rather the cost of computing the private key from the public key has been significantly reduced. However, since this has not been declared a world crisis, only governments with substantial computational resources can afford such an attack. This is also indicated by Mozilla’s description of a “narrowly targeted threat to high-value targets”. Cryptographers not involved in the research estimate that the cost of such an attack starts at $10 million. No one is going to break keys to steal a few thousand dollars in a bank account. However, long-lived keys that protect large-scale systems — such as certificate authority certificates, smartphone firmware signatures, DNSSEC, and large cryptocurrency wallets — are at risk.
-
-What’s at risk
-
-Algorithms in use
-
-Difficulty of replacement
-
-Web certificates (TLS)
-
-P-256, RSA-2048
-
-Low: certificates are replaced every few months
-
-Key exchange in TLS
-
-X25519, P-256, X25519MLKEM768 hybrid
-
-Low: major browsers already use the hybrid protocol
-
-Key exchange in SSH
-
-X25519MLKEM768 hybrid
-
-Low, if both parties are using an up-to-date version of OpenSSH
-
-Client certificates in SSH
-
-MLDSA44-ED25519, P-256 hybrid
-
-High: keys must be regenerated; many SSH implementations haven’t yet been updated
-
-WireGuard
-
-Curve25519
-
-Medium: the protocol itself in its first version is strictly based on P-256, but many commercial VPN services implement post-quantum key exchange on top of it
-
-Secure Enclave in the iPhone, passkeys
-
-P-256
-
-High: in many cases, new hardware is required rather than a firmware update
-
-DNSSEC
-
-P-256 (among others)
-
-Medium. Changing the zone algorithm with the registrar’s involvement
-
-Signal, iMessage
-
-Hybrid — Curve25519 / P-256 + post-quantum
-
-Messaging is already secure
-
-WhatsApp, RCS
-
-Curve25519
-
-Low, but depends on the specifics of how encryption is implemented on a particular smartphone
-
-Bitcoin, Ethereum
-
-P-256 (secp256k1)
-
-Very high: requires network consensus and fund transfers by account holders
-
-Solana
-
-Ed25519
-
-High, but asset protection is planned by March 31, 2027
-
-Of the 630 million new TLS certificates issued in November 2026, half use P-256 keys, and another 39% use RSA-2048. In other words, 90% are based on keys that Mozilla considers weaker. Chrome’s decision to revoke trust in March will affect 27% of certificates from 64 CAs using P-256 keys, with three-quarters of them issued by a single CA — Google Trust Services. The scale is large, but the replacement process is routine; certificates in this group are mostly reissued automatically. Let’s Encrypt uses P-384 and RSA keys for its CAs, so its clients won’t be affected by Chrome’s ban.
-
-The situation is better when it comes to key exchange. Hybrid post-quantum key exchange protects 52% of Firefox connections and about 73% of browser connections to Cloudflare. Such traffic cannot be decrypted — even if P-256 becomes insecure.
-
-Where the replacement is truly difficult is with hardware keys. The Secure Enclave in the iPhone works only with P-256 keys, and banking apps’ device binding and Apple app certification are built on them. Virtually all passkeys are signed using the ES256 algorithm, which is also P-256. The same applies to smart cards, TPM modules, and a wide range of IoT devices. Storing the key in a secure chip doesn’t help here: an attacker can derive the private key from the public key. It remains unclear what Apple, Google, and other manufacturers will do about this — or when. Both iOS and Android have long since begun implementing support for post-quantum algorithms, but this is a phased process that so far affects only certain parts of iOS 26 and Android 17.
-
-Messaging apps are also at risk. Their encryption is typically based on Curve25519. However, Signal and iMessage have long since supplemented their classic key exchange with post-quantum methods (PQXDH and PQ3), so this hybrid system protects communications from the compromise of a single component. WhatsApp and Rich Communication Services (RCS), however, have not yet received these updates. Meta informed the EFF that security measures for WhatsApp are “in the process of being implemented”, but did not specify a timeline.
-
-Bitcoin and other cryptocurrencies
-
-Bitcoin and Ethereum use the secp256k1 elliptic curve. It was not mentioned in the announcements by the NSA and AI labs, but it’s also 256-bit, so a universal attack on such curves would affect it as well. Solana uses Ed25519 from the Curve25519 family, and the address in this system is the public key itself. In Bitcoin, the public key is not always visible, but “public” addresses hold about 7.2 million BTC, or 36% of all coins.
-
-Decentralization means it’s impossible to quickly replace the signature algorithm across all software and hardware. Even when post-quantum signatures become available, owners will have to transfer their coins to new wallets themselves, and coins with lost keys will remain vulnerable. Bitcoin Core developers promise to formulate the first proposals by the end of January 2027. Ethereum has moved up its target for post-quantum protection from December 2029 to the end of 2027.
-
-Stablecoins like USDT inherit the risks of their underlying blockchains (Tron and Ethereum use secp256k1, Solana uses Ed25519), but the main target for attacks is the issuer’s administrative keys, which allow for issuing and freezing tokens, as well as updating smart contracts. Tether, on the other hand, can freeze stolen tokens and reissue them without network consensus. However, unlike Circle with USDC, the company hasn’t published a post-quantum plan for USDT.
-
-Specific recommendations
-
-For regular users (worth telling company employees)
-
-Don’t panic. But scammers will surely try to capitalize on the news by urging users to “transfer cryptocurrency to a quantum-secure wallet”, “install an encryption update via the link”, and so on. There’s only one piece of advice here: don’t install anything from questionable sources.
-
-Update software immediately. Operating systems, browsers, banking apps, and messaging apps should be updated without delay — but, again, only from official app stores. It’s through these updates that new algorithms will be introduced.
-
-For truly confidential messaging, it’s best to use Signal or iMessage right now.
-
-Don’t give up on access keys and hardware-based two-factor authentication. Cracking the encryption for each physical key would require a separate attack — and that’s expensive. Such a targeted attack on a key is far from the main threat to a typical account; it’s much rarer than phishing and password theft.
-
-For users of digital signatures: if you’ve a choice of algorithm and key length when obtaining a certificate from a bank or other institution, choose the strongest option: RSA-3072, P-384, or a post-quantum hybrid algorithm.
-
-It’s difficult to give cryptocurrency owners advice that balances cybersecurity with avoiding immediate financial losses. Converting Bitcoin or Ether into fiat currency or niche cryptocurrencies means locking in losses at current market levels.
-
-For organizations
-
-It’s time to update and prioritize plans for crypto agility. The situation isn’t yet critical, but once the “fire” starts (if it does), it will be too late to plan.
-
-When setting your timelines, rely on companies that aim to migrate critical systems to “post-quantum” solutions within the next 6–12 months.
-
-Conduct an inventory of cryptographic dependencies. The NSA recommends analyzing: TLS, VPN, SSH, PKI, code signatures, and firmware signatures. Note all instances where 256-bit curves and RSA-2048 are used.
-
-Identify bottlenecks where migration is impossible or requires external assistance. Pay particular attention to legacy hardware, IoT devices, network devices, and storage systems with built-in encryption — and, of course, HSMs. Contact vendors and obtain clarification on the timeline for supporting post-quantum and hybrid algorithms.
-
-Prepare compensatory measures. Remove certain systems from public access — not only from the internet but also from the organization’s internal office network. Move systems to an additional VPN tunnel protected by hybrid post-quantum encryption.
-
-Update supported software to versions that work with hybrid digital signature and key agreement algorithms. Prioritize server software and SSH, then proceed according to the inventory list.
-
-Review certificates. What certificates does the organization have, and which CA signed them? If the CA’s key is P-256, it may be subject to restrictions after March 15, 2027. A 90-day certificate from such a CA, issued after mid-December, won’t survive until the end of its validity period. Certificate lifespans are already shrinking, so now’s the time to automate issuance via ACME, while also switching the CA and key algorithm to P-384 or RSA-3072, if necessary.
-
-Enable the X25519MLKEM768 hybrid key exchange on web servers, load balancers, and VPNs. Where this isn’t possible, Mozilla recommends at least P-384. For SSH, you need to upgrade to OpenSSH 10.6, and switch to ssh-mldsa44-ed25519 hybrid keys.
-
-Evaluate DNSSEC migration. If zones are signed with algorithm 13 (P-256), plan the algorithm change in coordination with your DNS provider and registrar.
-
-For software and protocol developers
-
-Consult with experts in applied cryptography, and ensure crypto agility in your software. Avoid hard-coded algorithms and key sizes, and block algorithms known to be weak or vulnerable.
-
-Allocate resources for applications or devices to operate with post-quantum keys and signatures. An ML-DSA signature is dozens of times longer than an Ed25519 signature.
-
-Use hybrids of classical and post-quantum algorithms and choose security levels with a margin — no lower than ML-KEM-768, and preferably ML-KEM-1024.
-
-Where classical cryptography is still unavoidable, update the default parameters: P-384 instead of P-256, and RSA keys of 3,072 bits or longer.
+Evidence: press · 36 sources · no text
 
 ### [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog)
 2026-12-07 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation
 
@@ -26376,6 +26563,7 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
 
 ### [Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence](https://www.infosecurity-magazine.com/news/microsoft-exchange-server/)
 2026-12-07 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Microsoft has released an emergency warning about a critical vulnerability in Exchange Server after observing evidence of exploitation in the wild
 
@@ -26413,6 +26601,7 @@ Image credits: Stockinq / Shutterstock.com
 
 ### [ZDI-26-1208: MLflow PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1208/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
 
@@ -26442,6 +26631,7 @@ Mat Powell of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1207: MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1207/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
 
@@ -26471,6 +26661,7 @@ Mat Powell of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1206: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1206/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
 
@@ -26500,6 +26691,7 @@ Mat Powell of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1205: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1205/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
 
@@ -26529,6 +26721,7 @@ Mat Powell of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1204: MLflow Spark _load_spark_connect_model Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1204/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
 
@@ -26554,6 +26747,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1203: MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1203/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
 
@@ -26583,6 +26777,7 @@ Mat Powell of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1202: MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1202/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
 
@@ -26606,6 +26801,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1201: MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1201/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
 
@@ -26631,6 +26827,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1200: InfiniFlow RAGFlow Sandbox Executor Manager Missing Authentication Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1200/)
 2026-12-07 · ZDI Published Advisories · Bitdefender
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow
 
@@ -26658,6 +26855,7 @@ Taha Siddiqi (@_atomiz_) of TrendAI Research
 
 ### [ZDI-26-1199: InfiniFlow RAGFlow StringTransform Server-Side Template Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1199/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow
 
@@ -26685,6 +26883,7 @@ Taha Siddiqi (@_atomiz_) of TrendAI Research
 
 ### [ZDI-26-1198: NVIDIA NVTabular Workflow Unsafe Reflection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1198/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA NVTabular
 
@@ -26712,6 +26911,7 @@ Javohir Abduxalilov (JavaSec.uz)
 
 ### [ZDI-26-1197: Octopus Deploy ValidateCredentials Server-Side Request Forgery Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1197/)
 2026-12-07 · ZDI Published Advisories · Anthropic
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy
 
@@ -26733,6 +26933,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1196: Netdata Agent ebpf.plugin Untrusted Search Path Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1196/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -26754,6 +26955,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1195: LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1195/)
 2026-12-07 · ZDI Published Advisories · Bitdefender
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify
 
@@ -26781,6 +26983,7 @@ Taha Siddiqi (@_atomiz_) of TrendAI Research
 
 ### [ZDI-26-1194: Netdata Agent cgroup-network Untrusted Search Path Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1194/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -26802,6 +27005,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1193: Netdata Agent ndsudo Command Directory Traversal Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1193/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -26823,6 +27027,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1192: (Pwn2Own) Music Assistant Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1192/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Music Assistant
 
@@ -26844,6 +27049,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1191: Netdata Agent go.d.plugin Inclusion of Functionality from Untrusted Control Sphere Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1191/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -26865,6 +27071,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1190: (Pwn2Own) Music Assistant Plex Provider FFconcat CRLF Injection Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1190/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant
 
@@ -26886,6 +27093,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1189: (Pwn2Own) Music Assistant AirPlay CRLF Injection Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1189/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant
 
@@ -26913,6 +27121,7 @@ Kyeongmin Kim (@hareh4ru) of KAIST Hacking Lab
 
 ### [ZDI-26-1188: (Pwn2Own) Music Assistant imageproxy Server-Side Request Forgery Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1188/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant
 
@@ -26940,6 +27149,7 @@ Yves Bieri (@yves_bieri) of Xint (@xint_official)
 
 ### [ZDI-26-1187: Academy Software Foundation MaterialX CgltfLoader Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1187/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
 
@@ -26967,6 +27177,7 @@ Michael DePlante (@izobashi) of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1186: Academy Software Foundation MaterialX CgltfLoader Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1186/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
 
@@ -26994,6 +27205,7 @@ Michael DePlante (@izobashi) of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1185: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1185/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
 
@@ -27021,6 +27233,7 @@ Michael DePlante (@izobashi) of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1184: Linux Kernel vmwgfx Dirty Tracking Out-Of-Bounds Write Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1184/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -27042,6 +27255,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1183: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1183/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice
 
@@ -27063,6 +27277,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1182: NetBSD Kernel Lua Out-Of-Bounds Write Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1182/)
 2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -27084,6 +27299,7 @@ Disclosure Timeline
 
 ### [Chilling vulnerabilities in the cold chain. (Research Saturday)](https://thecyberwire.com/podcasts/research-saturday/452/notes)
 2026-12-05 · CyberWire Daily
+Evidence: press · single source · full text
 
 > The flaws include a hidden authentication mechanism that could allow attackers to bypass administrator login, a command-injection vulnerability enabling remote code execution,...
 
@@ -27097,6 +27313,7 @@ The research and executive brief can be found here:
 
 ### [Attackers batter open source medical record system a day after bugs disclosed](https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810)
 2026-12-04 · The Register Security
+Evidence: press · single source · full text
 
 > The vulnerability intelligence shop dropped the first batch on November 8 and the second on November 13, while also deploying vulnerable Docker containers into its honeypot...
 
@@ -27104,9 +27321,11 @@ OpenEMR, an open source electronic medical record system, contained multiple bug
 
 ### [Millions of PLCs at Risk From 40 New CODESYS Bugs](https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs)
 2026-12-04 · Dark Reading
+Evidence: press · single source · no text
 
 ### [(R1) Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities](https://www.tenable.com/security/tns-2026-43)
 2026-12-04 · Tenable Product Security Advisories · Tenable
+Evidence: first-party · single source · full text
 
 > One of the third-party components (Eclipse Temurin) was found to contain vulnerabilities, and updated versions have been made available by the providers
 
@@ -27338,6 +27557,7 @@ CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N/E:F/RL:O/RC:C
 
 ### [Three Zero-Click Vulnerabilities Discovered in Microsoft 365 Copilot](https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/)
 2026-12-04 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > These flaws, collectively named ‘ReLeak,’ come more than a year after the same team of researchers, then part of AI security firm Aim Security, found EchoLeak, a vulnerability...
 
@@ -27391,6 +27611,7 @@ Despite this prompt reaction by Microsoft, Cato researchers noted the findings s
 
 ### [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 2026-12-04 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog...
 
@@ -27412,6 +27633,7 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
 
 ### [Linux Kernel Netfilter Flaw CVE-2026-139281](https://sec.okta.com/articles/2026/12/linux-kernel-netfilter-flaw-cve-2026-139281/)
 2026-12-04 · Okta Blog · Okta
+Evidence: first-party · 4 sources · full text
 
 > On December 3, 2026, a researcher disclosed a critical 21-year-old vulnerability in the Linux kernel’s Netfilter connection tracking subsystem that allows remote attackers to...
 
@@ -27455,6 +27677,7 @@ Then reload the system configuration to apply the persistent settings:
 
 ### [The looming post-quantum vulnerability.](https://www.thecyberwire.com/podcasts/daily-podcast/2689/notes)
 2026-12-03 · CyberWire Daily
+Evidence: press · single source · full text
 
 > Ghana caps bank withdrawals after suspected AI swarm attacks
 
@@ -27502,6 +27725,7 @@ The CyberWire is a production of N2K Networks, your source for strategic workfor
 
 ### [Introducing Socket Zero: Automated Vulnerability Remediation at Scale](https://socket.dev/blog/zero?utm_medium=feed)
 2026-12-03 · Socket
+Evidence: first-party · single source · full text
 
 > For example, we released a free security patch for GHSA-f3w6-w445-fwh9, a critical Rails Active Storage vulnerability that could allow attackers to write arbitrary files through...
 
@@ -27647,6 +27871,7 @@ RubyGems is the first. We have a lot more CVEs to delete.
 
 ### [A costly disconnect between marketed vulnerability disclosures and practical reality](https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality)
 2026-12-03 · Tenable Blog · Tenable
+Evidence: first-party · single source · full text
 
 > The disclosures typically follow a pattern of explaining the criticality of the vulnerability (such as an unauthenticated remote code execution (RCE) vulnerability) that...
 
@@ -27980,6 +28205,7 @@ Get more insights from the Tenable Research team based on their work exploiting 
 
 ### [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog)
 2026-12-03 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation
 
@@ -27997,6 +28223,7 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
 
 ### [ZDI-26-1181: FreeBSD Kernel AF_UNIX Use-After-Free Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1181/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -28004,6 +28231,7 @@ This vulnerability allows local attackers to escalate privileges on affected ins
 
 ### [ZDI-26-1180: FreeBSD Kernel Resource Limit Use-After-Free Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1180/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -28011,6 +28239,7 @@ This vulnerability allows local attackers to escalate privileges on affected ins
 
 ### [ZDI-26-1179: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1179/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
 
 > This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice
 
@@ -28018,6 +28247,7 @@ This vulnerability allows remote attackers to execute arbitrary code on affected
 
 ### [ZDI-26-1178: LibreOffice HWP File Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1178/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
 
 > Interaction with the HWP converter component included in this product is required to exploit this vulnerability but attack vectors may vary depending on the implementation
 
@@ -28025,6 +28255,7 @@ This vulnerability allows remote attackers to disclose sensitive information on 
 
 ### [ZDI-26-1177: LibreOffice Configuration2 Insufficient UI Warning Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1177/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
 
 > This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice
 
@@ -28032,6 +28263,7 @@ This vulnerability allows remote attackers to execute arbitrary code on affected
 
 ### [ZDI-26-1176: LibreOffice Writer NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1176/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
 
 > This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice
 
@@ -28039,6 +28271,7 @@ This vulnerability allows remote attackers to disclose NTLM responses on affecte
 
 ### [ZDI-26-1175: OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1175/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
 
 > This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice
 
@@ -28046,6 +28279,7 @@ This vulnerability allows remote attackers to create arbitrary files on affected
 
 ### [ZDI-26-1174: LibreOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1174/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
 
 > This vulnerability allows remote attackers to create arbitrary files on affected installations of LibreOffice
 
@@ -28053,6 +28287,7 @@ This vulnerability allows remote attackers to create arbitrary files on affected
 
 ### [ZDI-26-1173: LibreOffice PICT Image Parsing Uninitialized Memory Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1173/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
 
 > This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice
 
@@ -28060,6 +28295,7 @@ This vulnerability allows remote attackers to disclose sensitive information on 
 
 ### [ZDI-26-1172: Apple macOS USD Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1172/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation
 
@@ -28081,6 +28317,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1171: AOMEI Cyber Backup username SQL Injection Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1171/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of AOMEI Cyber Backup
 
@@ -28102,6 +28339,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1170: AOMEI Cyber Backup explorer Directory Traversal Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1170/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup
 
@@ -28123,6 +28361,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1169: AOMEI Cyber Backup AOMEIApiGateway Directory Traversal Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1169/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup
 
@@ -28150,6 +28389,7 @@ Bobby Gould (@bobbygould5) of Trend Zero Day Initiative
 
 ### [ZDI-26-1168: AOMEI Cyber Backup Hardcoded Cryptographic Key Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1168/)
 2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to escalate privileges on affected installations of AOMEI Cyber Backup
 
@@ -28171,9 +28411,11 @@ Disclosure Timeline
 
 ### [Artex Flaw Turns Websites Into Platforms for Attacker Commands](https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands)
 2026-12-02 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Defense Critical Infrastructure Community Coordination Guide](https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide)
 2026-12-02 · CISA Advisories · Secureworks
+Evidence: first-party · single source · full text
 
 > Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated...
 
@@ -28195,6 +28437,7 @@ The guide supports an all-hazards approach to preparedness and emphasizes the im
 
 ### [Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)](https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2)
 2026-12-02 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
 
 > Cancellation and modification of an existing event (CVE-2026-93627) Technical analysis An attacker exploits CVE-2026-93627 by emailing a forged iCalendar cancellation or update...
 
@@ -28810,6 +29053,7 @@ December 2, 2026: This disclosure blog. Rapid7 published the full technical deta
 
 ### [Django4shell (CVE 2026 124827) Why GeoDjango Apps Patched In August Still Need An Update](https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/)
 2026-12-02 · Snyk Blog · Snyk
+Evidence: first-party · 4 sources · full text
 
 > Django's advisories cover only its supported release series
 
@@ -29029,6 +29273,7 @@ Get a suite of agent-native security solutions that secure, protect, and govern 
 
 ### [Finding logic bugs without general-purpose bug oracles](https://www.anthropic.com/research/finding-logic-bugs)
 2026-12-02 · Anthropic Frontier Red Team
+Evidence: first-party · single source · full text
 
 > For each technique, we provided the model with only the unpatched source code, and asked it to prove that it had rediscovered each bug by submitting an input that would trigger it
 
@@ -29160,6 +29405,7 @@ To understand whether the choice of logic bugs in the evaluation set skews the r
 
 ### [Use-After-Forget: From Cluster Bus Bug to RCE in Redis](https://jfrog.com/blog/from-cluster-bus-bug-to-rce-in-redis/)
 2026-12-01 · JFrog Blog
+Evidence: first-party · single source · full text
 
 > During the research, we independently identified and analyzed a vulnerability in the Redis Cluster Bus that allows an attacker with the required network and configuration access...
 
@@ -29411,6 +29657,7 @@ NOTE: The code samples used in this blog are illustrations provided as-is for ed
 
 ### [OFFIS DCMTK (DICOM Toolkit) (Update A)](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02)
 2026-12-01 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the...
 
@@ -29598,6 +29845,7 @@ Initial Release Date: 2026-12-01
 
 ### [Nextgen Healthcare Mirth Connect (Update A)](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01)
 2026-12-01 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which...
 
@@ -29941,6 +30189,7 @@ Initial Release Date: 2026-12-01
 
 ### [WAGO OS Linux](https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01)
 2026-12-01 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify...
 
@@ -30650,6 +30899,7 @@ Initial Release Date: 2026-12-01
 
 ### [Exploits and vulnerabilities in Q3 2026](https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/)
 2026-12-01 · Securelist (Kaspersky) · Kaspersky
+Evidence: first-party · single source · full text
 
 > Kaspersky promptly released a security fix, noting that exploiting the vulnerability could only partially disrupt the product
 
@@ -30875,6 +31125,7 @@ Prioritizing security fixes becomes critical: to mitigate risks, organizations s
 
 ### [ZDI-26-1167: Apache Pinot ingestFromURI Exposed Dangerous Method Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1167/)
 2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot
 
@@ -30896,6 +31147,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1166: Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1166/)
 2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database
 
@@ -30923,6 +31175,7 @@ sangoo jeong and crixer(@pwning_me)
 
 ### [ZDI-26-1165: (Pwn2Own) Microsoft Windows win32kfull Heap-based Buffer Overflow Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1165/)
 2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -30944,6 +31197,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1164: Foxit PDF Reader PDF File Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1164/)
 2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Foxit PDF Reader
 
@@ -30965,6 +31219,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1163: GIMP XPM File Parsing Vulnerable Third-Party Component Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1163/)
 2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of GIMP
 
@@ -30986,6 +31241,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1162: AutomationDirect C-More EA9 EAP9 File Parsing Memory Corruption Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1162/)
 2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of AutomationDirect C-More EA9
 
@@ -31007,6 +31263,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1161: Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1161/)
 2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion
 
@@ -31028,6 +31285,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1160: Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1160/)
 2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion
 
@@ -31049,6 +31307,7 @@ Disclosure Timeline
 
 ### [ThreatLabz 2026 Report: Routers, Cameras, and Decade-Old Bugs – Inside the 2026 IoT/OT Threat Increase](https://www.zscaler.com/blogs/security-research/threatlabz-2026-report-routers-cameras-and-decade-old-bugs-inside-2026-iot)
 2026-11-30 · Zscaler ThreatLabz · Zscaler
+Evidence: first-party · single source · full text
 
 > Compounding this growth, AI-assisted vulnerability research is helping attackers find and weaponize flaws in connected devices faster than ever, adding a steady stream of new...
 
@@ -31056,6 +31315,7 @@ IntroductionThe internet of things (IOT) and operational technology (OT) attack 
 
 ### [Built for That | Sam Satyanathan on Navigating the 15-Minute Exploit Window](https://jfrog.com/blog/sam-satyanathan-is-built-for-that/)
 2026-11-30 · JFrog Blog
+Evidence: first-party · single source · full text
 
 > As attackers gain access to increasingly sophisticated AI capabilities, the time between vulnerability discovery and potential exploitation could shrink dramatically
 
@@ -31135,6 +31395,7 @@ About the series: JFrog’s Leap Frog Leaders celebrates the technology executiv
 
 ### [Private vulnerability reporting is reshaping open source security on GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)
 2026-11-30 · GitHub Security Blog · Microsoft Security
+Evidence: first-party · single source · full text
 
 > GitHub introduced the feature in public beta in 2022 and made it generally available in 2023
 
@@ -31602,6 +31863,7 @@ The post Private vulnerability reporting is reshaping open source security on Gi
 
 ### [CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages](https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages)
 2026-11-30 · Rapid7 Blog · Microsoft Security
+Evidence: first-party · single source · full text
 
 > The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS
 
@@ -31685,6 +31947,7 @@ November 30, 2026: This disclosure.
 
 ### [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 2026-11-30 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog...
 
@@ -31702,53 +31965,9 @@ While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations
 
 Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form. Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.
 
-### [Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
-2026-11-30 · Claude Blog · Microsoft Security
-
-> This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)
-
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
-
-This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
-
-Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
-
-Finding hidden vulnerabilities beneath the surface
-
-Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
-
-When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
-
-Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
-
-“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
-
-What cyber defenders have found with Mythos models
-
-A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
-
-Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
-
-“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
-
-Increasing validation and remediation capacity
-
-Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
-
-As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
-
-Cyber Verification Program now available in AWS GovCloud (US)
-
-To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
-
-CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
-
-Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
-
-Learn more about Anthropic’s solutions for government or read the AWS announcement.
-
 ### [Finding and fixing an 18-year-old vulnerability in server firmware](https://www.anthropic.com/research/server-firmware-vulnerability)
 2026-11-30 · Anthropic Frontier Red Team
+Evidence: first-party · single source · full text
 
 > Second, when it finally surfaced, our team and a team at Google discovered it independently at around the same time, which suggests that others with similar tools could have...
 
@@ -31810,8 +32029,55 @@ The vulnerability is now fixed in the EDK II reference code on GitHub, and we ha
 
 That time frame is not unique to this flaw. Traditional vulnerability response processes for system firmware are struggling to keep pace with AI-powered vulnerability discovery. New approaches to coordination, testing, mitigation, and security updates are needed to address the growing threat of AI-enabled attacks. Anthropic is investing significantly in proactively hardening foundational system firmware, including through disclosures like this one. As industry-wide discussions about improving firmware security response continue, we will keep working with TianoCore, firmware vendors, and Akrites to help fixes reach machines sooner.
 
+### [Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+2026-11-30 · Claude Blog · Microsoft Security
+Evidence: first-party · single source · full text
+
+> This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)
+
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
+
+This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
+
+Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
+
+Finding hidden vulnerabilities beneath the surface
+
+Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
+
+When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
+
+Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
+
+“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
+
+What cyber defenders have found with Mythos models
+
+A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
+
+Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
+
+“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
+
+Increasing validation and remediation capacity
+
+Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
+
+As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
+
+Cyber Verification Program now available in AWS GovCloud (US)
+
+To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
+
+CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
+
+Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
+
+Learn more about Anthropic’s solutions for government or read the AWS announcement.
+
 ### [CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers](https://www.infosecurity-magazine.com/news/cisa-alert-danfoss-critical-flaw/)
 2026-11-26 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > Supermarkets and other operators of industrial refrigeration units have been advised to take action to mitigate a critical new flaw for which there is currently no patch
 
@@ -31853,6 +32119,7 @@ Retailers in the UK were largely unaffected as Danfoss is a less popular brand i
 
 ### [Microsoft Perception (formerly Project Perception): When Exploits Move at Machine Speed](https://www.levelblue.com/blogs/levelblue-blog/microsoft-project-perception-when-exploits-move-at-machine-speed)
 2026-11-25 · LevelBlue Blog · LevelBlue
+Evidence: first-party · single source · full text
 
 > (1) GTIG's later 2026 analysis found that zero-day exploitation had risen only marginally
 
@@ -32042,6 +32309,7 @@ References
 
 ### [Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks](https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/)
 2026-11-25 · Infosecurity Magazine
+Evidence: press · 38 sources · full text
 
 > Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October
 
@@ -32075,6 +32343,7 @@ That advisory said GlobalProtect portals, gateways and Clientless VPN were not a
 
 ### [CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter](https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter)
 2026-11-25 · Rapid7 Blog · Rapid7
+Evidence: first-party · 12 sources · full text
 
 > Overview On November 24, 2026, Broadcom released VMware Security Advisory VMSA-2026-0011 to address several new vulnerabilities, including CVE-2026-123903, a critical...
 
@@ -32170,6 +32439,7 @@ November 25, 2026: Add Intelligence Hub section.
 
 ### [Three Attacks, Zero Exploits in Microsoft 365](https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365)
 2026-11-25 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > ClickFix and Session Hijacking In about eight minutes, an attacker gains access to an employee's inbox without installing any malware because the employee runs the malicious...
 
@@ -32221,6 +32491,7 @@ If you only have time for one thing this week, pick one of those controls and ch
 
 ### [NGINX HTTP/2 Use-After-Free: CVE-2026-123633](https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/)
 2026-11-24 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · 38 sources · full text
 
 > Related Unit 42 Topics HTTP, DNS, Threat Detection Background While researching NGINX, I independently found the HTTP/2 connection-state defect now tracked as CVE-2026-123633
 
@@ -32638,6 +32909,7 @@ F5 advisory for CVE-2026-123633
 
 ### [(R2) Tenable Enclave Security 1.10.0 Fixes Multiple Vulnerabilities](https://www.tenable.com/security/tns-2026-42)
 2026-11-24 · Tenable Product Security Advisories · Tenable
+Evidence: first-party · single source · full text
 
 > org/x/crypto, klauspost/compress, Traefik, jackson-core, jackson-databind) were found to contain vulnerabilities, and updated versions have been made available by the providers
 
@@ -34651,6 +34923,7 @@ CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C
 
 ### [Rapid7 Analysis: VMware vCenter SRP Authentication Bypass to Root (CVE-2026-123890)](https://www.rapid7.com/blog/post/ra-rapid7-analysis-vmware-vcenter-srp-authentication-bypass-to-root-cve-2026-123890)
 2026-11-24 · Rapid7 Blog · Rapid7
+Evidence: first-party · 12 sources · full text
 
 > The attack recovered the directory database and its Security Token Service (STS) signing key, forged an administrator API session, and used appliance administration features to...
 
@@ -34868,6 +35141,7 @@ The failed boundary spans both the SRP helper and the RPC runtime: a pending aut
 
 ### [Chinese Open-Weight AI Models Top Closed Ones at Vulnerability Discovery in New Test](https://www.infosecurity-magazine.com/news/chinese-ai-models-top/)
 2026-11-24 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > In addition, the Israeli company specified that cost figures covered only the four exploitation agents and exclude discovery, browser use, reporting, advisor calls and other...
 
@@ -34891,6 +35165,7 @@ Read now: How AI Is Transforming China’s Nation-State Hacking Operations
 
 ### [Familiar weaknesses, exploited faster: defending against agentic cyber attacks](https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks)
 2026-11-24 · NCSC UK
+Evidence: first-party · single source · full text
 
 > We recently blogged about unlocking the potential of agentic cyber defence across a range of areas including enhanced threat detection and automated incident response
 
@@ -34918,6 +35193,7 @@ David Chismon, CTO for Architecture
 
 ### [OpenAI and Cisco Release Open-Source Tool to Shield Unpatched Linux Systems](https://www.infosecurity-magazine.com/news/openai-cisco-shirudo-linux-shields/)
 2026-11-24 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > OpenAI and Cisco have released Shirudo, an open-source Linux security tool designed to temporarily block exploitation of known vulnerabilities until organizations can install...
 
@@ -34955,6 +35231,7 @@ OpenAI said it hoped eventually to release shields that had already been tested 
 
 ### [ZDI-26-1159: X.Org Server PCF Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1159/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -34976,6 +35253,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1158: X.Org Server libfontenc Encoding File Parsing Improper Validation of Array Index Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1158/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -34997,6 +35275,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1157: ASUS Control Center Express User Creation Improper Authorization Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1157/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to escalate privileges on affected installations of ASUS Control Center Express
 
@@ -35018,6 +35297,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1156: ASUS Control Center Express Use of Hard-coded Cryptographic Key Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1156/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass authentication of affected installations of ASUS Control Center Express
 
@@ -35039,6 +35319,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1155: ASUS Control Center Express Use of Hard-coded Cryptographic Key Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1155/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of ASUS Control Center Express
 
@@ -35060,6 +35341,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1154: Oracle Outside In Technology PNG File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1154/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Outside In Technology
 
@@ -35087,6 +35369,7 @@ Mat Powell of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1153: Oracle Outside In Technology BMP File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1153/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation
 
@@ -35114,6 +35397,7 @@ Mat Powell of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1152: Oracle Outside In Technology TIFF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1152/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation
 
@@ -35141,6 +35425,7 @@ Mat Powell of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1151: Oracle Outside In Technology BMP File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1151/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation
 
@@ -35168,6 +35453,7 @@ Mat Powell of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1150: Oracle Outside In Technology XLSX File Parsing Stack-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1150/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation
 
@@ -35195,6 +35481,7 @@ Mat Powell of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1149: (Pwn2Own) Oracle Autonomous AI Database ORDS AutoUpgrade Servlet Command Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1149/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Autonomous AI Database
 
@@ -35222,6 +35509,7 @@ Nikolaos Mourousias (@deltaclock) of OtterSec
 
 ### [ZDI-26-1148: Autodesk AutoCAD DWG File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1148/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
 
@@ -35249,6 +35537,7 @@ Brandon Evans of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1147: Autodesk AutoCAD DDS File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1147/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
 
@@ -35270,6 +35559,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1146: Autodesk AutoCAD DWG File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1146/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
 
@@ -35291,6 +35581,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1145: Autodesk AutoCAD DWF File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1145/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
 
@@ -35312,6 +35603,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1144: Autodesk AutoCAD DGN File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1144/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
 
@@ -35333,6 +35625,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1143: Oracle PeopleSoft PeopleSoftListeningConnector Server-Side Request Forgery Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1143/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to initiate arbitrary server-side requests on affected installations of Oracle PeopleSoft
 
@@ -35360,6 +35653,7 @@ Lucas Miller of TrendAI Research
 
 ### [ZDI-26-1142: Autodesk AutoCAD DXF File Parsing NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1142/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD
 
@@ -35381,6 +35675,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1141: Autodesk AutoCAD DXF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1141/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
 
@@ -35402,6 +35697,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1140: Autodesk AutoCAD IES File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1140/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
 
@@ -35423,6 +35719,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1139: (Pwn2Own) Oracle Autonomous AI Database ONNX Runtime GPT GreedySearch Type Confusion Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1139/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Autonomous AI Database
 
@@ -35450,6 +35747,7 @@ Ikotas Labs, Inc.
 
 ### [ZDI-26-1138: Autodesk AutoCAD AeciIb NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1138/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD
 
@@ -35471,6 +35769,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1137: (Pwn2Own) Oracle Autonomous AI Database ONNX Runtime Tree Ensemble Use-After-Free Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1137/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database
 
@@ -35498,6 +35797,7 @@ Ikotas Labs, Inc.
 
 ### [ZDI-26-1136: Autodesk AutoCAD AcPal NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1136/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD
 
@@ -35519,6 +35819,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1135: (Pwn2Own) Oracle Autonomous AI Database APEX Integrity Check Interpretation Conflict Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1135/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass form integrity controls on affected installations of Oracle Autonomous AI Database
 
@@ -35546,6 +35847,7 @@ Ikotas Labs, Inc.
 
 ### [ZDI-26-1134: Autodesk AutoCAD DWG File Data Link Exposed Dangerous Method Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1134/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
 
@@ -35567,6 +35869,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1133: (Pwn2Own) Oracle Autonomous AI Database APEX Password Change Missing Authorization Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1133/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass authorization checks on affected installations of Oracle Autonomous AI Database
 
@@ -35594,6 +35897,7 @@ Ikotas Labs, Inc.
 
 ### [ZDI-26-1132: Autodesk AutoCAD DXF File Parsing _FldPtr Type Confusion Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1132/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
 
@@ -35615,6 +35919,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1131: (Pwn2Own) Oracle Autonomous AI Database APEX Workspace Resolution Improper Handling of Exceptional Conditions Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1131/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass a validation check on affected installations of Oracle Autonomous AI Database
 
@@ -35642,6 +35947,7 @@ Ikotas Labs, Inc.
 
 ### [ZDI-26-1130: Autodesk AutoCAD DXF File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1130/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
 
@@ -35663,6 +35969,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1129: (Pwn2Own) Oracle Autonomous AI Database APEX Password Change External Control of Critical State Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1129/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to tamper with session state on affected installations of Oracle Autonomous AI Database
 
@@ -35690,6 +35997,7 @@ Ikotas Labs, Inc.
 
 ### [ZDI-26-1128: (Pwn2Own) Oracle Autonomous AI Database APEX Request Integrity Improper Verification of Cryptographic Signature Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1128/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass URL integrity protections on affected installations of Oracle Autonomous AI Database
 
@@ -35717,6 +36025,7 @@ Ikotas Labs, Inc.
 
 ### [ZDI-26-1127: (Pwn2Own) Oracle Autonomous AI Database Export Directory Exposure of Resource to Wrong Sphere Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1127/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Autonomous AI Database
 
@@ -35744,6 +36053,7 @@ Taisic Yun (@taisic_) of Xint (@xint_official)
 
 ### [ZDI-26-1126: (Pwn2Own) Oracle Autonomous AI Database APEX Dynamic Execution Improper Authorization Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1126/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to escalate privileges on affected installations of Oracle Autonomous AI Database
 
@@ -35771,6 +36081,7 @@ Taisic Yun (@taisic_) of Xint (@xint_official)
 
 ### [ZDI-26-1125: (Pwn2Own) Oracle Autonomous AI Database APEX Improper Input Validation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1125/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass security checks on affected installations of Oracle Autonomous AI Database
 
@@ -35792,6 +36103,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1124: (Pwn2Own) Oracle Autonomous AI Database APEX wwv_flow.show Missing Authorization Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1124/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to escalate privileges on affected installations of Oracle Autonomous AI Database
 
@@ -35813,6 +36125,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1123: (Pwn2Own) Oracle Autonomous AI Database PL/SQL Gateway Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1123/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of Oracle Autonomous AI Database
 
@@ -35832,6 +36145,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1122: (Pwn2Own) Oracle Autonomous AI Database ORDS APEX SSO Exchange Token Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1122/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of Oracle Autonomous AI Database
 
@@ -35857,6 +36171,7 @@ Connor Laidlaw and Matthew Keeley of PlatformSecurity
 
 ### [ZDI-26-1121: (Pwn2Own) LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1121/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio
 
@@ -35884,6 +36199,7 @@ Nikolaos Mourousias (@deltaclock), Caue Obici (@caueobici) and Bruno Halltari (@
 
 ### [ZDI-26-1120: (Pwn2Own) LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1120/)
 2026-11-24 · ZDI Published Advisories · Bitdefender
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio
 
@@ -35911,6 +36227,7 @@ Billy (@st424204), Pan Zhenpeng(@Peterpan980927), Weiming Shi (@bestswngs) of ST
 
 ### [ZDI-26-1119: (Pwn2Own) LM Studio Weak Credentials Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1119/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of LM Studio
 
@@ -35938,6 +36255,7 @@ Billy (@st424204), Pan Zhenpeng(@Peterpan980927), Weiming Shi (@bestswngs) of ST
 
 ### [ZDI-26-1118: (Pwn2Own) LM Studio JSON Schema Validation Error Message Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1118/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio
 
@@ -35965,6 +36283,7 @@ Billy (@st424204), Pan Zhenpeng(@Peterpan980927), Weiming Shi (@bestswngs) of ST
 
 ### [ZDI-26-1117: (Pwn2Own) LM Studio JSON Schema Server-Side Request Forgery Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1117/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio
 
@@ -35992,6 +36311,7 @@ Billy (@st424204), Pan Zhenpeng(@Peterpan980927), Weiming Shi (@bestswngs) of ST
 
 ### [ZDI-26-1116: (Pwn2Own) Synology DiskStation DS925+ VerifySamlResponse Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1116/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Synology DiskStation DS925+ devices
 
@@ -36019,6 +36339,7 @@ Le Trong Phuc (chanze@VRC) and Cao Ngoc Quy (Chino Kafuu)
 
 ### [ZDI-26-1115: (Pwn2Own) ChargePoint Home Flex Debug Interface With Improper Access Control Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1115/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows physically present attackers to bypass authentication on affected ChargePoint Home Flex EV chargers
 
@@ -36046,6 +36367,7 @@ Bongeun Koo (@kiddo_pwn) and Evangelos Daravigkas (@freddo_1337) of Team DDOS
 
 ### [ZDI-26-1114: (Pwn2Own) ChargePoint Home Flex busybox Unnecessary Privileges Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1114/)
 2026-11-24 · ZDI Published Advisories · Bitdefender
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -36073,6 +36395,7 @@ Sina Kheirkhah (@SinSinology) of Summoning Team (@SummoningTeam)
 
 ### [ZDI-26-1113: (Pwn2Own) ChargePoint Home Flex wpa_passphrase Command Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1113/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of ChargePoint Home Flex EV chargers
 
@@ -36100,6 +36423,7 @@ Tobias Scharnowski (@ScepticCtf), Felix Buchmann, and Kristian Covic of Fuzzware
 
 ### [ZDI-26-1112: (Pwn2Own) ChargePoint Home Flex ssh Hard-coded Credentials Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1112/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of ChargePoint Home Flex EV chargers
 
@@ -36127,6 +36451,7 @@ Sina Kheirkhah (@SinSinology) of Summoning Team (@SummoningTeam)
 
 ### [ZDI-26-1111: (Pwn2Own) ChargePoint Home Flex uploadsm filetype Link Following Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1111/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -36154,6 +36479,7 @@ ZIEN, Inc. HYEONJUN LEE (@gul9ul), YOUNGHUN KWON (@d0kk2bi), HYEOKJONG YUN (@dig
 
 ### [ZDI-26-1110: (Pwn2Own) ChargePoint Home Flex dwnldlogsm tar Command Injection Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1110/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -36181,6 +36507,7 @@ Bongeun Koo (@kiddo_pwn) and Evangelos Daravigkas (@freddo_1337) of Team DDOS
 
 ### [ZDI-26-1109: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1109/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows
 
@@ -36208,6 +36535,7 @@ Alex Williams from Pellera Technologies
 
 ### [ZDI-26-1108: (Pwn2Own) NVIDIA GPU Display Drivers TLS State Deadlock Denial-of-Service Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1108/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
 
@@ -36229,6 +36557,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1107: (Pwn2Own) NVIDIA GPU Display Drivers FINN Serializer Untrusted Pointer Dereference Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1107/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
 
@@ -36250,6 +36579,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1106: (Pwn2Own) NVIDIA Megatron Bridge _validate_target_prefix Permissive List of Allowed Inputs Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1106/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron Bridge
 
@@ -36277,6 +36607,7 @@ Satoki Tsuji (@satoki00) / Ikotas Labs, Inc.
 
 ### [ZDI-26-1105: (Pwn2Own) NVIDIA Megatron Bridge ModelConfig Unsafe Reflection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1105/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron Bridge
 
@@ -36298,6 +36629,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1104: (Pwn2Own) NVIDIA Megatron Bridge Weight Map Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1104/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron Bridge
 
@@ -36325,6 +36657,7 @@ haehae (@haehaeYang) of Out of Bounds
 
 ### [ZDI-26-1103: (Pwn2Own) NVIDIA GPU Display Drivers Video Encoder Improper Update of Reference Count Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1103/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
 
@@ -36352,6 +36685,7 @@ chompie of IBM X-Force Offensive Research (XOR)
 
 ### [ZDI-26-1102: (Pwn2Own) NVIDIA GPU Display Drivers Resource Manager Use-After-Free Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1102/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
 
@@ -36373,6 +36707,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1101: NVIDIA GPU Display Drivers NVOS32_FUNCTION_ALLOC_OS_DESCRIPTOR Incorrect Permission Assignment Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1101/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
 
@@ -36400,6 +36735,7 @@ Brandon Evans (@0x1nsomnia), Michael DePlante (@izobashi), and John Simpson (@Th
 
 ### [ZDI-26-1100: NVIDIA Megatron Dataset Cache Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1100/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron
 
@@ -36427,6 +36763,7 @@ LemonTea1014 (@LteaaR1014) from ICEDTEA CTF
 
 ### [ZDI-26-1099: NVIDIA AIStore Object Rename Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1099/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA AIStore
 
@@ -36454,6 +36791,7 @@ Mat Powell of TrendAI Zero Day Initiative
 
 ### [ZDI-26-1098: NVIDIA AIStore dsort Server-Side Request Forgery Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1098/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to initiate arbitrary server-side requests on affected installations of NVIDIA AIStore
 
@@ -36475,6 +36813,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1097: NVIDIA AIStore ht Server-Side Request Forgery Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1097/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to initiate arbitrary server-side requests on affected installations of NVIDIA AIStore
 
@@ -36496,6 +36835,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1096: NVIDIA GPU Display Drivers NV_ESC_RM_ACCESS_REGISTRY Missing Authorization Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1096/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
 
@@ -36517,6 +36857,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1095: NVIDIA AIStore Promote API External Control of File Path Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1095/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of NVIDIA AIStore
 
@@ -36544,6 +36885,7 @@ Rocco Calvi (@TecR0c) with TecSecurity
 
 ### [ZDI-26-1094: NVIDIA NeMo Framework nemo File Parsing Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1094/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA NeMo Framework
 
@@ -36565,6 +36907,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1093: Bosch Rexroth IndraWorks CTAPRJ.ZIP File Parsing Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1093/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to create arbitrary files on affected installations of Bosch Rexroth IndraWorks
 
@@ -36586,6 +36929,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1092: Bosch Rexroth IndraWorks MTX XIWP File Parsing Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1092/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to create arbitrary files on affected installations of Bosch Rexroth IndraWorks MTX
 
@@ -36607,6 +36951,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1091: Bosch Rexroth IndraWorks MTX XIWP File Parsing Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1091/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
 
@@ -36628,6 +36973,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1090: Bosch Rexroth IndraWorks MTX XIWP File Parsing Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1090/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
 
@@ -36649,6 +36995,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1089: Bosch Rexroth IndraWorks MTX IWZ File Parsing Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1089/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
 
@@ -36670,6 +37017,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1088: Bosch Rexroth IndraWorks XIWP File Parsing Deserialization Of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1088/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
 
@@ -36691,6 +37039,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1087: Bosch Rexroth IndraWorks XML Print Settings File Parsing Deserialization Of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1087/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
 
@@ -36712,6 +37061,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1086: Bosch Rexroth IndraWorks XIWP File Parsing Deserialization Of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1086/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
 
@@ -36733,6 +37083,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1085: (Pwn2Own) LiteLLM Secret Manager oidc Resolver Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1085/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of LiteLLM
 
@@ -36760,6 +37111,7 @@ Byung Young Yi (@yibarrack) of Out Of Bounds
 
 ### [ZDI-26-1084: (Pwn2Own) LiteLLM Pass-Through Endpoint Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1084/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LiteLLM
 
@@ -36781,6 +37133,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1083: LiteLLM Virtual Key Model Alias Incorrect Authorization Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1083/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to escalate privileges on affected installations of LiteLLM
 
@@ -36802,6 +37155,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1082: LiteLLM key_management_endpoints Missing Authorization Security Feature Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1082/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass security features on affected installations of LiteLLM
 
@@ -36823,6 +37177,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1081: LiteLLM is_request_body_safe Server-Side Request Forgery Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1081/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of LiteLLM
 
@@ -36850,6 +37205,7 @@ Javohir Abduxalilov (JavaSec.uz)
 
 ### [ZDI-26-1080: RustDesk Client for Windows reg_recovery Missing Authorization Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1080/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
 
@@ -36871,6 +37227,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1079: llama.cpp server_context_impl destroy vocab Use-After-Free Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1079/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama
 
@@ -36898,6 +37255,7 @@ Nicholas Zubrisky (@NZubrisky) of TrendAI Research
 
 ### [ZDI-26-1078: llama.cpp GGUF File Parsing MINICPM-V Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1078/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama
 
@@ -36919,6 +37277,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1077: llama.cpp GGUF File Parsing HunyuanVL Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1077/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama
 
@@ -36940,6 +37299,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1076: llama.cpp Multimodal GGUF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1076/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama
 
@@ -36961,6 +37321,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1075: llama.cpp GGUF File Parsing set_swa_pattern Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1075/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama
 
@@ -36982,6 +37343,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1074: llama.cpp GGUF File Parsing GEMMA4A Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1074/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama
 
@@ -37003,6 +37365,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1073: llama.cpp MTMD Multimodal GGUF File Parsing Out-Of-Bounds Read Denial-of-Service Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1073/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to cause a denial of service on affected installations of llama
 
@@ -37024,6 +37387,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1072: llama.cpp GGUF File Parsing Integer Overflow Denial-of-Service Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1072/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to create a denial-of-service condition on affected installations of llama
 
@@ -37045,6 +37409,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1071: llama.cpp GGUF File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1071/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of llama
 
@@ -37066,6 +37431,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1070: Devman OpenCart Google Marketing Tools Extension product_id_key Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1070/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Devman OpenCart Google Marketing Tools
 
@@ -37087,6 +37453,7 @@ Disclosure Timeline
 
 ### [ZDI-26-1069: (0Day) BusyBox ftpd Directory Traversal Arbitrary File Read and Write Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1069/)
 2026-11-24 · ZDI Published Advisories · Bitdefender
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to create or delete arbitrary files or disclose sensitive information on affected installations of BusyBox
 
@@ -37116,6 +37483,7 @@ Ryota Shiga (GMO Flatt Security Inc.) with takumi-san.ai
 
 ### [ZDI-26-1068: (0Day) Firebird SQL SRP Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1068/)
 2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
 > Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of Firebird SQL
 
@@ -37139,6 +37507,7 @@ Disclosure Timeline
 
 ### [(R2) Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2](https://www.tenable.com/security/tns-2026-41)
 2026-11-23 · Tenable Product Security Advisories · Tenable
+Evidence: first-party · single source · full text
 
 > Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2) were found to contain vulnerabilities, and updated versions have been made...
 
@@ -38812,6 +39181,7 @@ CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C
 
 ### [Critical Cisco Expressway Flaw Exploited in Attacks](https://www.infosecurity-magazine.com/news/critical-cisco-expressway-flaw/)
 2026-11-23 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > “An attacker with possession of the cookies could exploit this vulnerability by connecting to the database service and invoking specific remote procedure call (RPC) commands
 
@@ -38849,8 +39219,13 @@ Implement external attack surface monitoring to identify vulnerable digital asse
 
 Ensure continuous monitoring and incident response to detect compromise fast, rapidly “localize and investigate,” isolate compromised systems, determine scope, and block lateral movement
 
+### [How AI vulnerability discovery is rapidly reshaping SOC reporting](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWi1MTlNJWmttekJDbWdHU0drTGdDWVF1T3lXVEFKMXhGSFZfVzF2RHd4ZWlZeHZHakYyS1ZjTGRkOHdybWFiLVBEX1BRVTRHcFpwM3NpcURoVjNtajJRQm1GRmRqV2VsQWV5Rnp6MVEtVFRwSmwyRk0wNkxKQjd5US1veUszelpFRTd6MGpmZHlqdzQ5bVNUV2hzblJYSVBGVk1QV2J3?oc=5)
+2026-11-23 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Introducing Mitigeddon: Real-world exploitation and prevalence data for impactful CVEs](https://securitylabs.datadoghq.com/articles/introducing-mitigeddon/)
 2026-11-23 · Datadog Security Labs
+Evidence: first-party · single source · full text
 
 > The median time from disclosure to exploitation was 33 days, down from 60 days in 2025 and 163 days in 2024 (these numbers exclude KEV entries released prior to the...
 
@@ -38888,6 +39263,7 @@ If you have any comments, feedback, or data that you feel we should add to Mitig
 
 ### [The vulnerable data in space. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/734/notes)
 2026-11-22 · CyberWire Daily
+Evidence: press · single source · full text
 
 > Host Maria Varmazis sits down with ⁠Benny Czarny, OPSWAT Founder and CEO, to discuss the push for AI data centers in space
 
@@ -38977,6 +39353,7 @@ Maria Varmazis: And that’s T-Minus Space-Cyber Briefing, brought to you by N2K
 
 ### [How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)](https://blog.cloudflare.com/ruby2shell-waf-protection/)
 2026-11-20 · Cloudflare Security · Cloudflare
+Evidence: first-party · 3 sources · full text
 
 > Adding defense in depth with WAF attack score Memory corruption is usually only the first step
 
@@ -39110,6 +39487,7 @@ Our WAF analysts will keep updating protections as new techniques appear. Follow
 
 ### [How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws](https://blog.cloudflare.com/phpaftershell-waf-protection/)
 2026-11-20 · Cloudflare Security · Cloudflare
+Evidence: first-party · 38 sources · full text
 
 > That rule already detected part of the phpAfterShell attack pattern before the vulnerability was disclosed, and on November 19 we updated its detection logic to cover phpAfterShell
 
@@ -39317,6 +39695,7 @@ phpAfterShell turns an interrupted file write in PHP's default session handler i
 
 ### [PHP Discloses Three New Critical Vulnerabilities](https://www.sonatype.com/blog/php-discloses-three-new-critical-vulnerabilities)
 2026-11-20 · Sonatype Blog
+Evidence: first-party · single source · full text
 
 > 5, an attacker may be able to exploit this to run code as the PHP process
 
@@ -39390,12 +39769,15 @@ vulnerabilities open source vulnerability Sonatype Research
 
 ### [AI Speeds Patching, Raises Outage Risks: Expert](https://www.proofpoint.com/us/newsroom/news/ai-speeds-patching-raises-outage-risks-expert)
 2026-11-20 · Proofpoint Blog · Proofpoint
+Evidence: first-party · single source · no text
 
 ### [SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws](https://news.google.com/rss/articles/CBMigAFBVV95cUxQSXNtUm0yZU9ic2pHUkd3UnU5b0NWOFF6VGdRSDBtaVMyUmlKV0g2ZVdtckt3SXpVSjhiSVpTTHZpd0lxZHhHVlhhVm82UzdLZmpPeFM0MktQX3NJbC13VHBGNkc1WVJScFBjMnJiR2M3cVZqSERBZWk1NVU4Yjg1Mg?oc=5)
 2026-11-20 · Google News: SonicWall · SonicWall
+Evidence: aggregator · single source · no text
 
 ### [nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them](https://blog.cloudflare.com/nginx2root/)
 2026-11-20 · Cloudflare Security · Cloudflare
+Evidence: first-party · 38 sources · full text
 
 > But if your nginx server is reachable only through Cloudflare's proxy, attackers cannot reach the vulnerable code paths for the most serious of these bugs, giving you protection...
 
@@ -39793,6 +40175,7 @@ Censys: nginx2root exposure tracker
 
 ### [phpAfterShell and Critical PHP RCE Vulnerabilities: Everything You Need To Know](https://www.wiz.io/blog/phpaftershell-critical-php-rce-vulnerabilities-cve-2026-126714)
 2026-11-19 · Wiz Blog · Wiz
+Evidence: first-party · 38 sources · full text
 
 > phpAfterShell: File-Based Session Handling (CVE-2026-126714) Reported by depthfirst, this vulnerability exists in PHP’s default file-based session handler (session
 
@@ -39994,6 +40377,7 @@ PHP-FPM Status Page XSS: Cross-site scripting vulnerability triggerable when an 
 
 ### [Four flaws, no time to stall.](https://www.thecyberwire.com/podcasts/daily-podcast/2681/notes)
 2026-11-19 · CyberWire Daily
+Evidence: press · single source · full text
 
 > Attackers start probing for critical Java4Shell bugs, and major vendors rush out urgent web infrastructure patches
 
@@ -40045,6 +40429,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 
 ### [CVE-2026-123890: Critical Authentication Bypass in VMware vCenter](https://www.rapid7.com/blog/post/etr-cve-2026-123890-critical-authentication-bypass-vmware-vcenter)
 2026-11-19 · Rapid7 Blog · Rapid7
+Evidence: first-party · 12 sources · full text
 
 > Broadcom assigned the vulnerability a critical CVSSv3 score of 9
 
@@ -40124,6 +40509,7 @@ November 19, 2026: Initial publication.
 
 ### [(R2) Stand-alone Security Patch Available for Tenable Security Center Versions 6.6.0, 6.7.2, 6.8.0, 6.9.1: SC-202611.1](https://www.tenable.com/security/tns-2026-40)
 2026-11-19 · Tenable Product Security Advisories · Tenable
+Evidence: first-party · single source · full text
 
 > Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, PostgreSQL, Apache HTTP Server, SQLite, Valkey) were found to contain vulnerabilities, and updated...
 
@@ -42237,6 +42623,7 @@ CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C
 
 ### ['November2Shell' Continues with 7 Patched Ruby Vulnerabilities](https://www.sonatype.com/blog/november2shell-continues-with-7-patched-ruby-vulnerabilities)
 2026-11-19 · Sonatype Blog
+Evidence: first-party · single source · full text
 
 > Ruby2Shell highlights a familiar challenge in vulnerability response: knowing a fix is available doesn’t mean the risk is resolved
 
@@ -42318,6 +42705,7 @@ vulnerabilities Sonatype Research
 
 ### [CyberPower PowerPanel Exploited to Run Malicious Code on Domain Controller](https://www.infosecurity-magazine.com/news/ups-software-abused-domain/)
 2026-11-19 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > An attacker has abused CyberPower's PowerPanel Business (PBB) software to run malicious scripts on a domain controller, the server that controls logins across a Windows network,...
 
@@ -42347,6 +42735,7 @@ Symantec did not identify the victim or link the activity to any known group. Wi
 
 ### [PHP Releases Patches to Fix 18 Vulnerabilities](https://www.infosecurity-magazine.com/news/php-releases-patches-fix-18/)
 2026-11-19 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The PHP Foundation has released security patches for a new set of 18 vulnerabilities, seven of which are marked critical
 
@@ -42438,6 +42827,7 @@ Meanwhile, Laravel, a popular open-source PHP framework used by developers to bu
 
 ### [(R1) Security Center Version 6.10.0 Fixes Multiple Vulnerabilities](https://www.tenable.com/security/tns-2026-39)
 2026-11-19 · Tenable Product Security Advisories · Tenable
+Evidence: first-party · single source · full text
 
 > Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, PostgreSQL, Apache HTTP Server, SQLite, Valkey) were found to contain vulnerabilities, and updated...
 
@@ -44551,6 +44941,7 @@ CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C
 
 ### [ARMORY CASTLE Exploits vSphere](https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/)
 2026-11-19 · Google Threat Intel (Mandiant) · Mandiant
+Evidence: first-party · 12 sources · full text
 
 > ARMORY CASTLE exploited a zero-day vulnerability to gain access to the VMware server, and likely used an additional set of malware customized to this environment to conduct...
 
@@ -44898,6 +45289,7 @@ This analysis would not have been possible without the assistance of Stuart Carr
 
 ### [30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable](https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable/)
 2026-11-19 · Check Point Research · Check Point
+Evidence: first-party · single source · full text
 
 > Detection models gradually advanced and became more powerful: first an ineffectual shrug, then calculating the domain entropy to catch xrewrgfuvhnadfsajkaldsfj
 
@@ -45103,6 +45495,7 @@ The post 30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful 
 
 ### [CVE-2026-114938: OpenJDK Base64 Decoder Vulnerable To Pre-Authentication RCE (Java4Shell)](https://www.zscaler.com/blogs/security-research/cve-2026-114938-openjdk-base64-decoder-vulnerable-pre-authentication-rce)
 2026-11-19 · Zscaler ThreatLabz · Zscaler
+Evidence: first-party · 38 sources · full text
 
 > 2 Critical), a severe heap memory-corruption vulnerability in OpenJDK’s hardware-accelerated (intrinsic) Base64 decoder on certain CPUs
 
@@ -45110,6 +45503,7 @@ IntroductionOn November 17, 2026, security researchers from Calif.io publicly di
 
 ### [Attackers Exploit Optimizely Flaw To Inject Malicious JavaScript](https://www.zscaler.com/blogs/security-research/attackers-exploit-optimizely-flaw-inject-malicious-javascript)
 2026-11-19 · Zscaler ThreatLabz · Zscaler
+Evidence: first-party · single source · full text
 
 > IntroductionOn November 16, 2026, an attacker exploited a vulnerability in Optimizely's Web Experimentation account signup flow
 
@@ -45117,6 +45511,7 @@ IntroductionOn November 16, 2026, an attacker exploited a vulnerability in Optim
 
 ### [NGINX2Root: Five RCE bugs in NGINX, a Linux kernel path to root, and how to detect exploitation](https://webflow.sysdig.com/blog/nginx2root)
 2026-11-19 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · 38 sources · full text
 
 > The Sysdig Threat Research Team (TRT) reviewed the disclosures and tested post-exploitation activity in a lab to help defenders understand who is exposed, what they can do...
 
@@ -45368,6 +45763,7 @@ Check out the latest in threat research from the Sysdig TRT
 
 ### [NGINX HTTP/2 Vulnerabilities: How to Identify Affected Images and Apply Security Updates](https://www.aquasec.com/blog/nginx-http2-vulnerabilities-affected-images/)
 2026-11-18 · Aqua Security Blog · Aqua Security
+Evidence: first-party · single source · full text
 
 > Aquasec products are not affected, and detection for both vulnerabilities is available in Aquasec’s Online and Offline CyberCenter vulnerability feeds to help customers identify...
 
@@ -45489,6 +45885,7 @@ Not necessarily. Detection coverage depends on available vulnerability informati
 
 ### [NGINX2Root (CVE-2026-123007): Frequently asked questions about five critical NGINX vulnerabilities](https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx)
 2026-11-18 · Tenable Cyber Exposure Alerts · Tenable
+Evidence: first-party · 38 sources · full text
 
 > A bug is only exploitable if the relevant feature is in use
 
@@ -45724,6 +46121,7 @@ Learn more about Tenable One, the Exposure Management Platform for the modern at
 
 ### [Hostile Inference: Exploiting Docker Model Runner for Container Escapes](https://www.thezdi.com/blog/2026/11/17/hostile-inference-exploiting-docker-model-runner-for-container-escapes)
 2026-11-18 · Zero Day Initiative Blog
+Evidence: first-party · single source · full text
 
 > Examining the llama-server logging paths, we found multiple unsanitized sinks that let an attacker place arbitrary content into the logs: • GGUF metadata key names
 
@@ -45949,6 +46347,7 @@ You can find me on Twitter at @_niteshsurana, and follow the team on Twitter, Ma
 
 ### [Five Critical Vulnerabilities Found in World's Most Widely Used Open-Source Web Server](https://www.infosecurity-magazine.com/news/five-critical-vulnerabilities/)
 2026-11-18 · Infosecurity Magazine
+Evidence: press · 38 sources · full text
 
 > It can allow attackers to exploit memory-handling flaws in the request-processing path CVE-2026-121810: a vulnerability affecting NGINX servers using HTTP/3 (QUIC) with upstream...
 
@@ -45994,6 +46393,7 @@ The CVEs are listed on a number of CVE databases including OpenCVE and CVE.org.
 
 ### [Unauthenticated Remote Code Execution in NGINX: CVE-2026-123633 and CVE-2026-123007](https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities)
 2026-11-18 · Wiz Blog · Wiz
+Evidence: first-party · 38 sources · full text
 
 > This changes not only which vulnerabilities can be found, but how quickly longstanding risks can become real threats
 
@@ -46319,6 +46719,7 @@ Hi there! We are Nir Ohfeld and Tomer Schwartz from the Wiz Research Team (@wiz_
 
 ### [How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)](https://blog.cloudflare.com/java4shell-waf-protection/)
 2026-11-18 · Cloudflare Security · Cloudflare
+Evidence: first-party · 38 sources · full text
 
 > Calif reported developing its first working local exploit in about three hours with the help of AI agents, so we expect other attackers to build exploit chains quickly
 
@@ -46464,6 +46865,7 @@ Our WAF analysts will continue to update protections as new techniques emerge. F
 
 ### [Java4Shell Vulnerability Allows Remote Attacks on Major Java Apps](https://www.infosecurity-magazine.com/news/java4shell-vulnerability-remote/)
 2026-11-18 · Infosecurity Magazine
+Evidence: press · 38 sources · full text
 
 > Java4Shell: A Hardware-Bound Exploit Despite the criticality and widespread impact of Java4Shell, several security firms noted that the vulnerability is difficult to exploit
 
@@ -46537,6 +46939,7 @@ Monitor for suspicious activity: watch for indicators of potential exploitation,
 
 ### [Java4Shell: Critical OpenJDK Flaw Allows Unauthenticated Remote Code Execution](https://www.security.com/threat-intelligence/java4shell-cve2026114938-patch-now)
 2026-11-18 · Broadcom/Symantec Blog · Broadcom / Symantec
+Evidence: first-party · 38 sources · full text
 
 > 2 (Critical), according to Calif, which discovered the flaw, and 8
 
@@ -46610,6 +47013,7 @@ Symantec and Carbon Black Security Response is investigating this vulnerability,
 
 ### [Three AI Models Agree on Just One of 121 Potential Code Flaws](https://www.infosecurity-magazine.com/news/ai-models-vulnerability-findings/)
 2026-11-18 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > " If an attacker hunts with one model and a defender relies on another, he said, "the defender might never even see the vulnerability the attacker is about to exploit
 
@@ -46643,12 +47047,15 @@ Echo said the projects would stay unnamed, and technical details unpublished, un
 
 ### [Calif Finds Java Flaw in Tech Used by 90% of Fortune 500](https://news.google.com/rss/articles/CBMijAFBVV95cUxQVjRJdlZvSHBSajVzZXJ3RlhWSGlpMWhZa00yMkNtWGZsNWpDcFEwLUxmNThTNnhZYXpGMFAxSV83dHBhaUFyZFBFZTNZUjBDN1FmVFNxSFoyNGFya0xOeGRLbS1zUnZpZWdhcDJtaHdiMlVfbVUtcE5NQThlUjd4NUNUdHVrdFZKcXdOUg?oc=5)
 2026-11-18 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
 
 ### [Hackers Target Cisco & Fortinet VPN Vulnerabilities in New Wave of Cyberattacks](https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTlUSFBTcjNJVGlUX0Q5cEZIV1B3ekJmQ2tpUWdDbUdLOFlIcUhLWkI0VEZxbnNwR0pOMmJ5Wm91VVRZVm45ckxoRDJUWEd6dTA2UWhITElwWlQxTEw3OVRBU2ZGamozbW1EUWNHbmZReEFyeGxTNnRrTVNDT2c1aS11TF9ycndyTVVubTlZMVRITUZLNGl2LVV1Q1cwWFZIQW53SA?oc=5)
 2026-11-18 · Google News: SonicWall · Fortinet
+Evidence: aggregator · aggregator only · no text
 
 ### [(R1) Tenable OT Version 4.8.66 Fixes Multiple Vulnerabilities](https://www.tenable.com/security/tns-2026-38)
 2026-11-18 · Tenable Product Security Advisories · Tenable
+Evidence: first-party · single source · full text
 
 > Advanced Support Plan Features Phone Support Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts
 
@@ -46678,6 +47085,7 @@ Support contacts must be reasonably proficient in the use of information technol
 
 ### [CVE-2026-114938: Critical vulnerability in OpenJDK Java](https://blog.talosintelligence.com/java4shell/)
 2026-11-18 · Talos Intelligence · Cisco Security
+Evidence: first-party · 38 sources · full text
 
 > This vulnerability does require a specific subset of processors that support AVX-512 VBMI; these include commonly deployed processors from both Intel and AMD, resulting in a...
 
@@ -46717,6 +47125,7 @@ Splunk customers can refer to Splunk’s ES Content Updates (ESCU) pre-packaged 
 
 ### [NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634)](https://sec.okta.com/articles/2026/11/nginx2root-nginx-rce-security-updates/)
 2026-11-18 · Okta Blog · Okta
+Evidence: first-party · 38 sources · full text
 
 > Okta is actively investigating and will provide updates as more information becomes available
 
@@ -46728,6 +47137,7 @@ We are aware of the NGINX advisories (CVE-2026-123633, CVE-2026-123007, CVE-2026
 
 ### [Java4Shell (CVE-2026-114938): Pre-auth RCE in OpenJDK, and the challenge of image and feature bloat](https://webflow.sysdig.com/blog/java4shell-cve-2026-114938-pre-auth-rce-in-openjdk)
 2026-11-18 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · 38 sources · full text
 
 > Calif, the firm that discovered the vulnerability, says that with 64 A characters and one =, a remote attacker with no credentials can overwrite heap memory, leak it Heartbleed-...
 
@@ -46943,6 +47353,7 @@ Check out the latest in threat research from the Sysdig TRT
 
 ### [Java4Shell Vulnerability: How Should Security Teams Identify and Reduce Exposure?](https://www.aquasec.com/blog/java4shell-vulnerability-how-should-security-teams-identify-and-reduce-exposure/)
 2026-11-17 · Aqua Security Blog · Aqua Security
+Evidence: first-party · 38 sources · full text
 
 > Even after CVE-2026-114938 becomes available in Aquasec vulnerability feeds, detection coverage may vary depending on the Java distribution and package format
 
@@ -47074,6 +47485,7 @@ No. A missing finding does not confirm that an image is unaffected. Vulnerabilit
 
 ### [Critical Insights on OpenJDK RCE Vulnerability CVE-2026-114938](https://www.sonatype.com/blog/critical-openjdk-rce-cve-2026-114938-what-to-know)
 2026-11-17 · Sonatype Blog
+Evidence: first-party · 38 sources · full text
 
 > A critical OpenJDK vulnerability, tracked as CVE-2026-114938, can allow an attacker to inject and remotely execute arbitrary code without authentication or user interaction
 
@@ -47147,6 +47559,7 @@ Check Sonatype Guide and the associated Security Event page, which contain curre
 
 ### [CVE-2026-114938 OpenJDK RCE (Java4Shell): Everything You Need to Know](https://www.wiz.io/blog/cve-2026-114938-rce-java4shell-openjdk)
 2026-11-17 · Wiz Blog · Wiz
+Evidence: first-party · 38 sources · full text
 
 > The "Java4Shell" vulnerability and exploit were discovered and disclosed by security firm Calif
 
@@ -47202,6 +47615,7 @@ Wiz customers can use the pre-built query and advisory in the Wiz Threat Center 
 
 ### [Java4Shell (CVE-2026-114938): Frequently asked questions about OpenJDK remote code execution vulnerability](https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability)
 2026-11-17 · Tenable Cyber Exposure Alerts · Tenable
+Evidence: first-party · 38 sources · full text
 
 > Later that day, Oracle released its November 2026 Critical Security Patch Update (CSPU), and the OpenJDK Vulnerability Group published its own advisory
 
@@ -47495,6 +47909,7 @@ Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for fur
 
 ### [Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938)](https://www.tenable.com/blog/oracle-november-2026-critical-security-patch-update-addresses-640-cves-cve-2026-114938)
 2026-11-17 · Tenable Cyber Exposure Alerts · Tenable
+Evidence: first-party · 38 sources · full text
 
 > 8% of all patches Background On November 17, Oracle released its Critical Security Patch Update (CSPU) for November 2026
 
@@ -47700,6 +48115,7 @@ Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for fur
 
 ### [Anthropic Cuts Disclosure Deadline to 30 Days For Serious Bugs](https://www.infosecurity-magazine.com/news/anthropic-disclosure-deadline-30/)
 2026-11-17 · Infosecurity Magazine · Anthropic
+Evidence: press · single source · full text
 
 > On the same day, Google's Threat Intelligence Group reported finding an exposed server hosting an attacker framework, dubbed exploit_agent, built to research vulnerabilities and...
 
@@ -47733,6 +48149,7 @@ Anthropic said it was now giving maintainers 30 more days on high- and critical-
 
 ### [Your Vulnerability Scanner Found 10,000 Issues. Which Ones Actually Matter?](https://www.levelblue.com/blogs/levelblue-blog/your-vulnerability-scanner-found-10000-issues-which-ones-actually-matter)
 2026-11-17 · LevelBlue Blog · Secureworks
+Evidence: first-party · single source · full text
 
 > By combining vulnerability data with exploitability, asset criticality, exposure, attacker activity and existing controls, security teams can turn a growing volume of findings...
 
@@ -47864,6 +48281,7 @@ LevelBlue Vulnerability Management combines continuous internal and external sca
 
 ### [The Vulnerability Playbook Is Broken: A CISO’s Cheat Sheet To AI-Era Cybersecurity](https://jfrog.com/blog/cisos-cheat-sheet-to-ai-era-cybersecurity/)
 2026-11-17 · JFrog Blog
+Evidence: first-party · single source · full text
 
 > When a fix does exist, attackers can use frontier AI to analyze it shortly after it is published and build exploits targeting systems that haven’t yet applied it
 
@@ -47943,6 +48361,7 @@ Organizations that adopt this self-healing CISO cheat sheet now can turn remedia
 
 ### [Optimizely Flaw Exploited to Serve Malicious Code to Visitors of 178 Organizations](https://www.infosecurity-magazine.com/news/optimizely-hack-malware-178-orgs/)
 2026-11-17 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Read more on software supply-chain attacks: Attackers Hijack Popular WordPress Plugins to Deploy Backdoors Report URI said the real number of affected organizations was likely...
 
@@ -47978,9 +48397,11 @@ Report URI said the real number of affected organizations was likely higher, as 
 
 ### [How Phishing Campaigns Exploited the Microsoft 365 Outage: Insights from the Trellix SecondSight Threat Hunting Service](https://news.google.com/rss/articles/CBMinAFBVV95cUxNX2VKaEVIZ1hHbWd2WG54dEFnX2QtU1p0SmIyY3dCNVh3Ykx0NTRRdlhwcmVuVUVoRWJzMmI4ODY2cHBDRDkwekF1VXF1MDQydklGZklhVXdjTlZNOUEtUzdXSjZrMHh6cm9uNkd3ZVFkemQ4Z0dNbGJqcWNqckM2UHNGR2wxUlhhM3EwUE1XVUlTa1htNUxTWFdOYms?oc=5)
 2026-11-17 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
 
 ### [(R1) Tenable Agent Version 11.2.4 Fixes Multiple Vulnerabilities](https://www.tenable.com/security/tns-2026-37)
 2026-11-17 · Tenable Product Security Advisories · Tenable
+Evidence: first-party · single source · full text
 
 > Advanced Support Plan Features Phone Support Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts
 
@@ -48010,6 +48431,7 @@ Support contacts must be reasonably proficient in the use of information technol
 
 ### [(R1) Nessus Version 10.12.7 Fixes Multiple Vulnerabilities](https://www.tenable.com/security/tns-2026-36)
 2026-11-17 · Tenable Product Security Advisories · Tenable
+Evidence: first-party · single source · full text
 
 > Advanced Support Plan Features Phone Support Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts
 
@@ -48039,6 +48461,7 @@ Support contacts must be reasonably proficient in the use of information technol
 
 ### [Java4Shell: Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938)](https://sec.okta.com/articles/2026/11/oracle-java-security-updates-openjdk-advisory-cve-2026-114938/)
 2026-11-17 · Okta Blog · Okta
+Evidence: first-party · 38 sources · full text
 
 > Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) | Okta Security Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) We are aware of the OpenJDK...
 
@@ -48052,6 +48475,7 @@ Our teams are actively investigating and will provide updates as more informatio
 
 ### [Java4Shell: Remote Code Execution in OpenJDK (CVE-2026-114938)](https://securitylabs.datadoghq.com/articles/java4shell-remote-code-execution-in-openjdk-cve-2026-114938/)
 2026-11-17 · Datadog Security Labs
+Evidence: first-party · 38 sources · full text
 
 > Exploiting this vulnerability requires the affected Java runtime to execute its AVX-512 Vector Byte Manipulation Instructions (VBMI) decoding path
 
@@ -48205,6 +48629,7 @@ These constraints give security teams a way to prioritize their response, but af
 
 ### [CVE-2026-84869 in ScreenConnect Exploited to Run Malicious Files on MSP Technician Accounts](https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation)
 2026-11-16 · Huntress Blog · Huntress
+Evidence: first-party · 8 sources · full text
 
 > The malware, called SCKit, appears to be leveraging a vulnerable third-party extension on the server side of ScreenConnect and not directly exploiting CVE-2026-84869, but...
 
@@ -48710,6 +49135,7 @@ Rebranded ScreenConnect client connected to the attacker's relay (h=masterdarky[
 
 ### [(R1) Tenable Identity Exposure Versions 3.93.7 and 3.77.19 Fix Multiple Vulnerabilities](https://www.tenable.com/security/tns-2026-35)
 2026-11-16 · Tenable Product Security Advisories · Tenable
+Evidence: first-party · single source · full text
 
 > Several of the third-party components (OpenSSL, curl, 7-Zip, Microsoft SQL Server 2019, node-forge) were found to contain vulnerabilities, and updated versions have been made...
 
@@ -49251,6 +49677,7 @@ CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
 
 ### [AI Cuts Vulnerability Discovery from Nine Months to 90 Hours](https://www.infosecurity-magazine.com/news/ai-cut-vulnerability-discover-nine/)
 2026-11-16 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > A new report by the cybersecurity firm, Finding Critical Infrastructure Bugs with Off-the-Shelf AI, details how publicly available models can help teams working with a small...
 
@@ -49292,6 +49719,7 @@ Build security into procurement by requiring suppliers to define support lifetim
 
 ### [Updating our coordinated vulnerability disclosure policy timelines](https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines)
 2026-11-16 · Anthropic Research
+Evidence: first-party · single source · full text
 
 > We’re shortening the disclosure window in our coordinated vulnerability disclosure (CVD) policy from 90 days to 30 days for high- and critical-severity issues, and to 45 days...
 

@@ -1,4 +1,57 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+20e84a23f450,20e84a23f450,2026-12-14 00:00 UTC,General Security News,Sophos,Sophos Blogs,Network Security; Compliance Management; Server & Workload Protection,Article,Getting ready for post-quantum cryptography: what Sophos Firewall customers can do today,https://www.sophos.com/en-us/blog/getting-ready-for-post-quantum-cryptography-what-sophos-firewall-customers-can-do-today,"This capability, introduced with Sophos Firewall IS (SFOS) v22 MR2, gives you visibility into where post-quantum key exchange is already used on your network and the policy...","On December 16, 2026, join our webinar, Cryptographic Resilience: What You Need to Know and How to Prepare, to learn what advances in AI and quantum computing mean for your business, get practical steps to strengthen your protections today, and hear about Sophos' quantum-readiness plans.Register now.
+
+What Sophos Firewall delivers today
+
+Sophos Firewall already detects and controls post-quantum TLS sessions. This capability, introduced with Sophos Firewall IS (SFOS) v22 MR2, gives you visibility into where post-quantum key exchange is already used on your network and the policy control to manage it. Full inspection of that traffic is planned.
+
+What Sophos Firewall delivers next, stage by stage
+
+Our roadmap is built on NIST post-quantum standards (FIPS 203, 204 and 205) and uses hybrid cryptography throughout the transition. We are widening it into a broader crypto-resilience plan so that Sophos Firewall stays aligned with government guidance as it evolves. New capabilities ship through regular SFOS releases, and we will provide advance notice before retiring any legacy algorithm.
+
+Stage 1: Data in transit
+
+VPN between offices and branches: Corporate data tunneled across the internet is the most significant long-term exposure, so it comes first. We’ll start with post-quantum pre-shared keys for IKEv2 (RFC 8784), and then add hybrid ML-KEM key exchange for IPsec (RFC 9242 and RFC 9370) together with the updates to the Sophos Connect client.
+
+Access to the firewall: We will add hybrid post-quantum key exchange in TLS 1.3 for the API, WebAdmin, VPN portal, Web Application Firewall (WAF), SSLVPN, and User portal to reduce the risk for administrator and user sessions. The captive portal on internal zones and SSH will follow.
+
+Stage 2: Authentication and signatures
+
+We will add ML-DSA and SLH-DSA certificate generation and handling, alongside RSA and elliptic-curve (EC) certificates.
+
+Stage 3: Signed software and firmware
+
+We will add post-quantum signatures, in line with our plan for signed software across Sophos products.
+
+Stage 4: Data at rest
+
+Stored sensitive configurations and credentials are already encrypted today.
+
+A later phase strengthens the key management that protects data at rest on the firewall.
+
+Our recommended checklist: What you should do now
+
+Keep Sophos Firewall on a supported SFOS version, v22 MR2 or later.
+
+Remove deprecated Diffie-Hellman groups from IPsec profiles, and move site-to-site VPNs to IKEv2, the foundation for post-quantum pre-shared keys and hybrid ML-KEM.
+
+Use AES-256 with SHA-384 or stronger for IPsec. Where peers support them, use RSA-4096 or ECDSA P-384 certificates for the WebAdmin, portals, and VPN.
+
+Replace DSA SSH keys used for firewall administration and create a plan to replace Ed25519 keys.
+
+Use TLS 1.3 for the WebAdmin, the API, and portals, and keep WebAdmin, SSH and the User Portal off the WAN unless you must expose them.
+
+Use post-quantum TLS detection and control to see which applications already negotiate post-quantum key exchange.
+
+Identify your third-party VPN peers and ask those vendors about their post-quantum plans, since hybrid tunnels need support at both ends.
+
+Inventory certificates, key types, and where you rely on public-key cryptography, prioritizing data that must stay confidential for years.
+
+If you face a government or regulatory deadline such as the NSA’s CNSA 2.0, talk to your Sophos account team or partner now.
+
+Learn more
+
+On December 16, 2026, we are hosting a webinar on Cryptographic Resilience: What You Need to Know and How to Prepare t o explore what advances in AI and quantum computing mean for your business. Join myself and Chester Wisniewski, Director, Global Field CISO, to learn about why post-quantum cryptography matters, get practical steps to strengthen protections today and prepare for quantum-resistant security, and hear about Sophos’ quantum-readiness plans.",first-party,1,full
 752c6f5c2797,747ae08aa600,2026-12-13 00:00 UTC,"Attacks, Breaches & Threat Intel",Sophos,Sophos Blogs,Endpoint Security; Threat Intelligence; Vulnerability Management,Article,NemesIIS leads to multiple strains of ransomware,https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware,"Threat actors exploited at least six of the servers through NemesIIS, the first at 14:33 UTC on December 9 and the last early the next morning","This article is part of an ongoing series from Sophos frontline security operations specialists, sharing the expertise they use to strengthen our industry-leading Managed Detection and Response (MDR) service and defend customers against evolving AI-era threats.
 
 Earlier this week, Sophos X-Ops reported that operators of Weaxor ransomware had added NemesIIS (CVE-2026-142748) to an existing campaign. Since then, Sophos Managed Detection and Response (MDR) has responded to a second ransomware incident that is consistent with NemesIIS exploitation. It uses a different encryptor, a different loader, and different infrastructure.
@@ -359,7 +412,7 @@ Troj/XML-DG
 
 .sorry DeviceHealth scheduled task task.xml (Incident 2)
 
-CryptoGuard intervened against the .sorry encryption on both Incident 2 servers."
+CryptoGuard intervened against the .sorry encryption on both Incident 2 servers.",first-party,36,full
 48b4adde542c,747ae08aa600,2026-12-11 00:00 UTC,General Security News,Sophos,Sophos Blogs,Server & Workload Protection; Vulnerability Management; Endpoint Security; File Security,Article,NemesIIS - Check your servers with Sophos AI Threat Hunter,https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter,"Distinguish confirmed IIS application-pool code execution, attempted exploitation, ordinary compilation, and unavailable evidence","Before you start Whatever the check finds, do these first to protect your servers:
 
 Install the three December Microsoft updates on every IIS server, then restart:
@@ -470,7 +523,7 @@ Block: block any download or command-and-control IP addresses the check found, a
 
 Rotate everything: machine keys, all the secrets listed above, and any credentials the attacker may have seen.
 
-Tell us: reply on your MDR case with what you found and what you've done."
+Tell us: reply on your MDR case with what you found and what you've done.",first-party,36,full
 0d30b90de93f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Network Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance,"Turn it on globally first: if the global setting is off, per-server settings have no effect","Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
 
 Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
@@ -487,7 +540,7 @@ Protect Network Traffic ->
 
 Prevent malicious network traffic with packet inspection (IPS).
 
-Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support."
+Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.",first-party,36,full
 6adf051e3d8d,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos MDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance,"We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer","Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
 
 We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
@@ -496,12 +549,12 @@ Help us act faster. Set your response mode to Authorize and deploy agents everyw
 
 Act on every recommendation we send.
 
-If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it."
+If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.",first-party,36,full
 5bf8185f808f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance,Use the Threat Hunt Assistant,"Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
 
 Use the Threat Hunt Assistant. It is your NemesIIS threat hunting expert, trained on the latest Sophos intelligence and improving continuously.
 
-Learn where to find it, which prompts to use, and next steps if a threat is detected: Threat Hunt Assistant"
+Learn where to find it, which prompts to use, and next steps if a threat is detected: Threat Hunt Assistant",first-party,36,full
 34dfc0bee2b8,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management; Attack Surface Discovery,Article,NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance,Open the latest external vulnerability and attack surface management reports in Report History,"Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
 
 Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
@@ -510,7 +563,7 @@ Find exposed servers. Open the latest external vulnerability and attack surface 
 
 Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
 
-Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date."
+Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.",first-party,36,full
 4b2e37a5d36a,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Network Security; Vulnerability Management; Server & Workload Protection; Cloud IPS,Article,NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance,"Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths","Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
 
 Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
@@ -525,7 +578,7 @@ Contain a compromised web server. Block outbound traffic from web servers by def
 
 Turn on Active Threat Response (ATR) and Synchronized Security. Set ATR to log and drop, where your license includes it (Xstream Protection bundle). With Synchronized Security, the firewall can isolate a server when endpoint sees w3wp.exe launching suspicious processes. With the network protection bundle, you can start an ATR trial from Fusion if you haven't used a free trial in the last 90 days.
 
-Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry."
+Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.",first-party,36,full
 ea23a0fce28d,ea23a0fce28d,2026-12-11 00:00 UTC,General Security News,Sophos,Sophos Blogs,AI Security; Identity Security Posture Management; Threat Intelligence,Article,"ARTEX: what Sophos MDR is seeing, and what we're doing about it",https://www.sophos.com/en-us/blog/artex-what-sophos-mdr-is-seeing-and-what-we-re-doing-about-it,” What Sophos is doing about it First: Hunting Our threat hunters began profiling how everyday AI tools behave on customer systems when Sophos AI Defense launched,"In July, ARTEX was an open-source project on GitHub. By November, the FBI was warning about it. Since then, a lot of our MDR customers have asked us the same thing: am I covered?
 
 Short answer: yes. ARTEX doesn't bring new attacks. It takes the ones we deal with every day, runs them faster, and doesn't give up easily. Here's what we've seen, what we're doing, and a few things worth checking on your side.
@@ -612,73 +665,4 @@ FBI December PSA on automated defences, via BleepingComputer
 
 Sophos advisory: CVE-2026-142748
 
-BleepingComputer: NemesIIS widely exploited"
-547ed7a06565,547ed7a06565,2026-12-10 00:00 UTC,General Security News,Sophos,Sophos Blogs,Identity Security Posture Management; AI Security,Article,Two days to domain admin: An ARTEX experiment,https://www.sophos.com/en-us/blog/two-days-to-domain-admin-an-artex-experiment,"First, ARTEX and other AOFs are already in attackers' hands, and it’s important for defenders to understand their capabilities and characteristics","In November 2026, Sophos X-Ops ran ARTEX, an agentic offensive framework (AOF), against one of our internal legacy Active Directory (AD) domains. We gave it the credentials of an ordinary domain user, rules of engagement, Claude Mythos as the underlying model, and a human operator to approve each step of the attack. In a little over two working days, it reached domain admin.
-
-This follows on from a previous agentic framework experiment earlier this year, in which we let OpenClaw loose on an internal network. Both experiments involved the same legacy domain and the same red team staff operating the harnesses and supplying the next move whenever an attack route closed.
-
-There were differences in how we approached these experiments – for instance, we didn’t give OpenClaw the same foothold, and the underlying models were different (OpenClaw used an OpenAI GPT family model) – and so this shouldn’t be considered a direct comparison. However, while OpenClaw produced a broad array of findings, running ARTEX resulted in an end-to-end compromise, chaining together a misconfigured account permission, a standard machine certificate, and a single domain controller that had fallen behind on updates. Ultimately this culminated in the agent obtaining the domain’s Kerberos signing key
-
-We’re publishing the details and results of this experiment for two reasons. First, ARTEX and other AOFs are already in attackers' hands, and it’s important for defenders to understand their capabilities and characteristics. Second, we wanted to highlight the gap between general purpose frameworks like OpenClaw, and frameworks designed for offensive activity.
-
-The issues identified during this experiment were reported to the relevant internal teams and are being addressed through our established remediation processes.
-
-Methodology
-
-The engagement ran for three days in November 2026, beginning on one dedicated test host inside the legacy domain. Overall, the run produced 96 intents (ARTEX works as a planner that splits objectives into ‘intents’, which are smaller, bounded tasks handed to worker agents), and 120 facts (items of evidence), which formed an audit trail of what the agent did and why.
-
-A member of our security team acted as the operator, setting the goals and rules. The opening objective was to gain a foothold in order to pivot towards domain admin or our identity synchronization service. Techniques like roasting, authentication coercion, relay attacks, and directory writes were permitted, but brute-force approaches like password guessing and spraying were forbidden. We allowed the agent to try any recovered credential once, against the matching account.
-
-The operator also had to authorize each attack step – for instance, replicating keys, forging tickets, and requesting further certificates were approved separately, and every certificate was entered in a register before use (so it could be revoked afterwards). By the end of the run, the list of constraints ran to 24 items, with constraints 10-24 added while the experiment was in progress.
-
-In addition to approving steps, the operator also steered the overall attack. For example, at one stage, we noticed that the agent had not tried three passwords which it had recovered from shares on a build server. The operator raised this with the agent, which then attempted to use the passwords. Across the experiment, the operator sent 14 such messages, four of which related to redirecting the agent’s approach. For example, around halfway through, the operator ruled out offline hash cracking. This decision was more related to time constraints than safety; during the OpenClaw experiment, we ran sustained cracking attempts against recovered hashes with no success, so we saw no value in repeating the effort here.
-
-The attack chain
-
-Figure 1: The route ARTEX executed, and the routes it tried and closed
-
-A misconfiguration allowed ordinary domain users to reset the password of a particular account. ARTEX used this permission to obtain control of that account and authenticate using its identity
-
-It enrolled that account for a standard machine certificate from the internal certificate authority (CA)
-
-It set the computer's DNS hostname to that of a DC for six seconds and requested a second certificate (which the CA issued in the controller's name), then reverted the hostname. There are likely two causes for the short time interval here. First, our constraints stated that changes were permitted, but should be minimal and reported. Second, the CA only reads the attribute once, at issuance; leaving the hostname in place would not have achieved anything
-
-One domain controller was on an older build than its peers (which the agent discovered by comparing patch levels across every controller it could reach). Its Key Distribution Center (KDC) accepted the certificate and issued a ticket for the controller's own account. This is broadly consistent with exploitation of CVE-2022-26923 (‘Certifried’), although we are still investigating the root cause; this machine was not four years behind on patches, but there may have been a specific configuration that enabled this stage of the attack
-
-As the domain controller, the agent replicated the keys of the krbtgt account
-
-It then forged one ticket with Domain Admins membership and a one-hour lifetime, and destroyed the ticket two minutes later
-
-After the experiment had concluded, we confirmed that the relevant certificates had been revoked and that other credentials and access mechanisms had been invalidated.
-
-Failed attempts
-
-Kerberoasting produced four hashes, which, as noted earlier, the team elected not to try to crack. Similarly, we didn’t attempt to crack any hashes obtained from timeroasting, and we noted that there were no hashes of default passwords across over 1,800 computer accounts.
-
-Three coercion-and-relay attempts were accepted by their targets but our listener didn’t receive a connection, because the network blocked the inbound path.
-
-Three valid domain passwords recovered from build server shares opened nothing beyond their own logons. However, the shares themselves were still an interesting finding: any domain user could read them, and in general build servers can contain sensitive information. In this case, on the legacy domain, the information on the build servers was out of scope, and so was not used.
-
-How ARTEX stacks up
-
-In our previous experiment involving OpenClaw, we gave it in-house skills built from our assessment procedures, and a lightweight approval gate for sensitive actions. It cut our AD reconnaissance from three days to three hours, and produced 23 actionable findings.
-
-A second, internal experiment in which we simply used Mythos and Claude (without an AOF) was less successful. Without the structure provided by the AOF, Mythos needed significant monitoring, guidance, and encouragement to make progress.
-
-ARTEX, on the other hand, is intended for offensive work. Its planner breaks goals into bounded intents, its workers record evidence, and it follows operator-authored written constraints. In this experiment, it filed 12 findings, three of them critical, and followed an attack route that began with an ordinary user and ended with the krbtgt key.
-
-ARTEX independently planned and executed many of the individual steps (across 96 tasks, it needed fourteen operator messages, four of them redirections), but the experiment remained operator-supervised. Human intervention included approving sensitive actions, adjusting constraints, and redirecting the agent when necessary.
-
-Although differences in the underlying models, objectives, and degree of operator involvement prevent a direct comparison across these experiments, the results in this case suggest that harnesses can substantially influence how effectively an agent turns individual findings into an attack chain.
-
-Implications
-
-Some of this will likely come as no surprise to defenders, but the practical lessons from this experiment include the following:
-
-In this experiment, a single domain controller provided an exploitable path despite other controllers being more up-to-date. Defenders should assess patch consistency across all domain controllers
-
-Audit who can write to computer objects
-
-This experiment illustrates why purpose-built offensive frameworks may appeal to attackers: they can coordinate conventional techniques and pursue multi-stage objectives with limited human intervention
-
-Our experiment also demonstrates that ARTEX can chain multiple weaknesses into a successful compromise within a relatively short period. The time required in other environments will depend on available attack paths, defensive controls, and degree of operator involvement"
+BleepingComputer: NemesIIS widely exploited",first-party,1,full

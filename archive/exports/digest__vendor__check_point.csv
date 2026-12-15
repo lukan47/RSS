@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 76261245712f,76261245712f,2026-12-14 15:52 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Data Security Posture Management; Vulnerability Management; AI Security,Article,14th December– Threat Intelligence Report,https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/,The group restored malware on Citrix NetScaler appliances after firmware upgrades and exploited a SharePoint zero-day to steal credentials and proprietary files,"For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES
@@ -41,7 +41,7 @@ Researchers outlined how suspected China-affiliated APT group Plume Castle maint
 
 Researchers uncovered the Contracon ransomware operation, which used rebranded malware and had administrator access to 238 FortiGate devices across 27 countries. The campaign compromised nine organizations, planted hidden administrator backdoors designed to survive password resets, targeted backup and virtual-machine systems, and prepared encryption across 14 VMware hosts.
 
-The post 14th December– Threat Intelligence Report appeared first on Check Point Research."
+The post 14th December– Threat Intelligence Report appeared first on Check Point Research.",first-party,1,full
 6c3925ac98bf,6c3925ac98bf,2026-12-14 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security; Vulnerability Management,Article,Check Point’s Cybersecurity Predictions 2027: Security at Machine Speed and the Ten Shifts CISOs and Boards Must Prepare For,https://blog.checkpoint.com/security/check-points-cybersecurity-predictions-2027-security-at-machine-speed-and-the-ten-shifts-cisos-and-boards-must-prepare-for/,"Attackers will exploit consumption-based pricing with “Denial-of-Wallet” attacks that run up token bills on public-facing AI services, and will try to trick autonomous defenses...","In 2027, AI will push cybersecurity to machine speed. Vulnerabilities will be found and exploited faster than human teams can patch them, AI agents will become the most powerful and least governed workforce inside the enterprise, and organizations will have to prove to boards and regulators that they are in control. That is the central message of Check Point’s Cybersecurity Predictions 2027, drawn from insights shared by our executives, security architects and Check Point Research teams around the world.
 
 The full report, Check Point Cybersecurity Predictions 2027, sets out ten predictions, a timeline of the events that shaped them and practical steps for security leaders.
@@ -176,7 +176,7 @@ Cryptographic agility is the ability to change the algorithms that protect data 
 
 What regulatory deadlines matter for cybersecurity and AI in 2027?
 
-In the EU, Cyber Resilience Act reporting already applies and AI Act obligations for high-risk AI systems apply from December 2, 2027. NIS2 enforcement continues to expand across member states, and the UK’s Cyber Security and Resilience Bill is expected to extend obligations to managed service providers and data centers."
+In the EU, Cyber Resilience Act reporting already applies and AI Act obligations for high-risk AI systems apply from December 2, 2027. NIS2 enforcement continues to expand across member states, and the UK’s Cyber Security and Resilience Bill is expected to extend obligations to managed service providers and data centers.",first-party,1,full
 118c7ae5e042,ae2b09775577,2026-12-10 15:38 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,AI Security; Zero Trust Secure Access,Article,Zero Trust Is Not Enough for AI Security: How Agents Fail Together,https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/,"Even when every agent is authenticated and authorized, legitimate interactions can cause inaccurate information to spread, critical instructions to disappear and unsafe...","As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the wider system. Even when every agent is authenticated and authorized, legitimate interactions can cause inaccurate information to spread, critical instructions to disappear and unsafe behaviors to propagate across the system, without an external attacker or compromised identity.
 
 New research from Check Point Research identifies 10 failure modes that can emerge when AI agents work together and introduces the GSF-Risk Framework, which connects system architecture with agent behavior to explain how these failures occur. The findings highlight a growing challenge for enterprise AI security: understanding not only whether individual agents can be trusted, but also whether their collective actions produce safe outcomes.
@@ -197,7 +197,7 @@ Securing multi-agent systems requires both design-time and runtime measures. Sec
 
 To explore all 10 failure modes and the GSF-Risk Framework, read the full Zero Trust Is Not Enough for AI Security white paper from Check Point Research.
 
-The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appeared first on Check Point Research."
+The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appeared first on Check Point Research.",first-party,2,full
 ae2b09775577,ae2b09775577,2026-12-10 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security; Zero Trust Secure Access,Article,Zero Trust Is Not Enough for AI Security: How Agents Fail Together,https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/,"Check Point Research identifies 10 failure modes that can emerge from interactions between AI agents, without requiring an attacker or compromised identity","Zero Trust Is Not Enough for AI Security: How Agents Fail Together
 
 As companies move from individual AI agents to teams of agents working together, securing each agent individually does not guarantee that the wider system will behave safely. Authorized agents can share inaccurate information, influence one another or make decisions that compound into larger failures.
@@ -318,7 +318,7 @@ As AI systems become more autonomous and interconnected, organizations will need
 
 The GSF-Risk Framework provides a way to separate those concerns. By identifying the Paths created through system design, the Pushes that emerge through agent behavior and the potential Impact, security teams can determine which risks should be reduced before deployment and which behaviors need to be monitored once the system is operating.
 
-Read the full Zero Trust Is Not Enough for AI Security white paper to explore all nine Genome properties, 13 Social Forces and 10 failure modes, including their application to an enterprise accounts-payable system and how GSF-Risk relates to existing security frameworks."
+Read the full Zero Trust Is Not Enough for AI Security white paper to explore all nine Genome properties, 13 Social Forces and 10 failure modes, including their application to an enterprise accounts-payable system and how GSF-Risk relates to existing security frameworks.",first-party,2,full
 d186d6e28a08,747ae08aa600,2026-12-10 12:09 UTC,Vulnerabilities & Patching,Check Point,Check Point Blog,Vulnerability Management,Article,Check Point Research observed mass exploitation attempts of NemesIIS (CVE-2026-142748) impacting 11% of organizations worldwide,https://blog.checkpoint.com/security/check-point-research-observed-mass-exploitation-attempts-of-nemesiis-cve-2026-142748/,"On December 9, 2026, Check Point observed widespread exploitation attempts targeting NemesIIS (CVE-2026-142748), identifying more than 625,000 attempts within the first 30 hours...","Check Point customers remain protected.
 
 Check Point has released IPS protections against this CVE
@@ -339,7 +339,7 @@ Huge focus on the US
 
 In terms of geographic distribution of exploitation our findings show a great focus on the US as can be seen in the attached graph
 
-Check Point Research continues to monitor for exploitation and will update this post as more becomes known."
+Check Point Research continues to monitor for exploitation and will update this post as more becomes known.",first-party,36,full
 fbb42a6c8150,414d1dcfa160,2026-12-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Email and Collaboration Security; Network Security; Server & Workload Protection; Threat Intelligence,Article,Caspian Raven Targets Energy and Defense Across the Caucasus,https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/,"A threat actor who already has access to a host can abuse the same capability to maintain remote access, reach Remote Desktop Protocol (RDP) or internal web applications, and...","Key Notes
 
 Check Point Research has been tracking Caspian Raven activity since April 2026. The actor conducts cyber espionage against government entities and organizations in the energy, defense, and aviation sectors. The activity focuses on the broader Caspian region, with observed targets in Armenia, Kazakhstan, Uzbekistan, Türkiye, Georgia, and Azerbaijan.
@@ -458,7 +458,7 @@ IOCs
 
 5[.]180.20.229 45[.]11.181.125 185[.]32.124.201 185[.]120.78.88 143[.]20.97.146 145[.]224.109.36 - Starlink Bulgaria (benign) 46[.]30.188.124 regiontoday[.]com - c2 5dfa47b84bb4738e7ec7b38c9bf853bb - maldoc 4cd50ab93b32ec271abf5d7248a31d8f - download.py 63680900b42bf3f41f71c3a4cff80e15 - c:\programdata\plink.exe (benign) bccf1142ac13d64ffcdc03524654dce6 - cloudflared-windows-amd64.msi (benign)
 
-The post Caspian Raven Targets Energy and Defense Across the Caucasus appeared first on Check Point Research."
+The post Caspian Raven Targets Energy and Defense Across the Caucasus appeared first on Check Point Research.",first-party,2,full
 089f37dbef89,089f37dbef89,2026-12-09 13:00 UTC,General Security News,Check Point,Check Point Blog,Email and Collaboration Security; AI Security,Article,What 2026 Gartner Email Security Critical Capabilities Means for Your Shortlist,https://blog.checkpoint.com/security/what-2026-gartner-email-security-critical-capabilities-means-for-your-shortlist/,"Instead, it scores each product against five Use Cases: Core Email Protection, Outbound Security, Integrated Email Security, AI-Era Threat Defense and Observability, and...","Why buyers should evaluate email security by Use Case, not feature counts, and how Check Point Email Security scored across all five Gartner Use Cases
 
 Phishing, business email compromise, fraud and data loss keep landing in the same place: the inbox, and increasingly the collaboration tools and AI workflows around it. The newly published Gartner Critical Capabilities for Email Security evaluates 19 providers across five Use Cases and 12 capabilities, such as Content Analysis, Artifact Analysis, Outbound Protection and AI Defense. We are pleased that Check Point Email Security (formerly Harmony Email & Collaboration) is included. The research is useful because it pushes buyers to ask better questions.
@@ -523,7 +523,7 @@ Gartner Disclaimer: Gartner, Critical Capabilities for Email Security, Franz Hin
 
 Gartner is a trademark of Gartner, Inc. and/or its affiliates.
 
-Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose."
+Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.",first-party,1,full
 825525f39a26,825525f39a26,2026-12-09 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security; Compliance Management; Vulnerability Management,Article,The Biggest Takeaway from the AI Cryptography News: Build for the Next Change,https://blog.checkpoint.com/security/the-biggest-takeaway-from-the-ai-cryptography-news-build-for-the-next-change/,"On November 30, Anthropic published research describing a theoretical quantum attack on the lattice math that underpins ML-KEM and ML-DSA, the NIST post-quantum standards...","AI has already changed how we write code, find vulnerabilities, and defend networks. This week, it reached cryptography, the layer most of security depends on. Let’s look at the facts. On November 30, Anthropic published research describing a theoretical quantum attack on the lattice math that underpins ML-KEM and ML-DSA, the NIST post-quantum standards organizations are being asked to adopt. Two days later, the NSA told the owners, operators, and vendors of national security systems to immediately accelerate their move to post-quantum cryptography, citing discoveries that frontier AI companies had privately disclosed to the U.S. government. That same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a rare joint statement backing the guidance.
 
 It’s tempting to read these as one story, but they’re two different developments: one concerns the math behind the next generation of encryption, the other the encryption we use today. Neither is an emergency. The NSA, CISA, and the Office of the National Cyber Director stressed there is no immediate, widespread threat, and nothing published shows a break in the current encryption.
@@ -578,7 +578,7 @@ Even a well-prepared bank may rely on systems or partners that are upgrading at 
 
 That’s why this week’s joint industry statement matters. This is an industry-wide challenge, not a problem any single company can solve on their own.
 
-The question every board and executive team should be asking is not just “are we ready?” but, also, when a security assumption changes, how quickly can the organizations that hold and transmit our data respond?"
+The question every board and executive team should be asking is not just “are we ready?” but, also, when a security assumption changes, how quickly can the organizations that hold and transmit our data respond?",first-party,1,full
 d579e1ed42d5,d579e1ed42d5,2026-12-09 13:00 UTC,General Security News,Check Point,Check Point Blog,Cloud Risk Management; Network Security; Server & Workload Protection; Compliance Management,Article,"When the Cloud Changes by the Minute, Shouldn’t Your Security Policy Too?",https://blog.checkpoint.com/security/when-the-cloud-changes-by-the-minute-shouldnt-your-security-policy-too/,"Hybrid Mesh Network Security places enforcement close to cloud workloads while connecting policy, visibility, and threat intelligence across the enterprise","Static Controls Create Risk in Environments Built to Change
 
 Cloud capabilities set organizations up for success in the long term by being able to evolve and adapt without requiring security teams to manually perform every step behind the scenes. Workloads can rise and fall, applications can expand into new regions or accounts, teams can adopt new services and connect new APIs — all without requiring infrastructure to be built at every turn.
@@ -621,7 +621,7 @@ Hybrid Mesh Network Security places enforcement close to cloud workloads while c
 
 Protect your cloud environments without slowing down how they grow or how you work.
 
-Explore Check Point Cloud Firewall"
+Explore Check Point Cloud Firewall",first-party,1,full
 c5c833a05e99,c5c833a05e99,2026-12-08 13:00 UTC,Product & Roadmap,Check Point,Check Point Blog,Threat and Exposure Management; Endpoint Security,Article,Check Point Exposure Management Adds Post-Quantum Readiness Scanning,https://blog.checkpoint.com/exposure-management/check-point-exposure-management-adds-post-quantum-readiness-scanning/,Connecting cryptographic assessment with the attack surface The new capability adds cryptographic readiness findings to the external assets already monitored through Check Point...,"Organizations accelerating their move to post-quantum cryptography need to identify which services require changes. For internet-facing applications, that means checking more than whether a connection is encrypted. Security teams need to understand the key exchange a service supports and whether its certificate chain faces an upcoming trust restriction.
 
 Check Point Exposure Management’s new Post-Quantum Readiness capability scans monitored domains and subdomains for these conditions. A dedicated dashboard lists the affected services, their technical details, and finding status, helping teams identify where upgrades require follow-up.
@@ -700,7 +700,7 @@ The new capability adds cryptographic readiness findings to the external assets 
 
 Security teams can identify services requiring attention, inspect the connection details, and track the findings in the same environment used to assess their external attack surface. That provides a concrete starting point for assigning upgrades and reporting what remains outstanding.
 
-Request a Free Post-Quantum Readiness Scan to identify gaps in post-quantum TLS support and certificate-chain risks across your external services."
+Request a Free Post-Quantum Readiness Scan to identify gaps in post-quantum TLS support and certificate-chain risks across your external services.",first-party,1,full
 ff10c86f52fe,ff10c86f52fe,2026-12-08 13:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,AI Security; Endpoint Security; Data Security Posture Management; Email and Collaboration Security,Article,"November 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n0n Taking the Top Spot",https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot/,"n0n, a new extortion group relying heavily on AI-assisted tooling, ranked first by share of published attacks only two months after its first appearance","Key takeaways
 
 Organizations experienced 2,332 weekly cyber attacks on average in November, down 9% month over month but up 16% year over year.
@@ -881,7 +881,7 @@ What November Tells Us
 
 November’s figures show the average cyber risk easing month over month but remaining high year over year. Weekly attacks per organization fell 9% from October, and phishing became less frequent, yet attacks are 16% higher than a year ago, high-risk GenAI prompts exposing organizations to data leakage continued to rise, and ransomware reached a new all-time high. The rapid rise of n0n, whose operators relied heavily on commercial generative-AI platforms, illustrates how adoption of AI tools accelerates and amplifies the operations and threats posed by attackers.
 
-Organizations should focus on reducing exposure early, before attackers can act on it. Check Point’s prevention-first approach brings together AI-powered protection, shared intelligence and consistent governance across hybrid networks, cloud environments, digital workspaces and AI systems. As established and emerging risks converge, a unified security architecture can help teams prevent threats earlier, reduce complexity and secure AI adoption with greater confidence."
+Organizations should focus on reducing exposure early, before attackers can act on it. Check Point’s prevention-first approach brings together AI-powered protection, shared intelligence and consistent governance across hybrid networks, cloud environments, digital workspaces and AI systems. As established and emerging risks converge, a unified security architecture can help teams prevent threats earlier, reduce complexity and secure AI adoption with greater confidence.",first-party,1,full
 b9488a1b6243,b9488a1b6243,2026-12-07 15:08 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Vulnerability Management; Endpoint Security; Identity Security Posture Management,Article,7th December– Threat Intelligence Report,https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/,"WP Rocket has addressed CVE-2026-125812, a critical, actively exploited remote code execution vulnerability in its WordPress caching plugin","For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES
@@ -924,7 +924,7 @@ Check Point researchers have identified a phishing operation using fake Adobe up
 
 Researchers have documented KmeX, a large-scale intrusion campaign affecting at least 14 Mexican organizations across multiple sectors. The attackers used custom malware, exploited vulnerable Oracle systems, and leveraged compromised VPN credentials. The operation reportedly resulted in the exfiltration of over 280 million records associated with Mexican government systems.
 
-The post 7th December– Threat Intelligence Report appeared first on Check Point Research."
+The post 7th December– Threat Intelligence Report appeared first on Check Point Research.",first-party,1,full
 85dd0ce85233,85dd0ce85233,2026-12-04 14:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Endpoint Security; Data Security Posture Management,Article,Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players,https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/,"Alongside their visible features, the extensions act as infostealers, collecting sensitive data from the browser and sending it to attackers","Research by: Alexey Bukhteyev
 
 Key Takeaways
@@ -1241,7 +1241,7 @@ rbxnexus[.]com
 
 RBXNEXUS – Multiple Roblox / 1.4.105
 
-• Steals accessible browser-profile cookies, including Roblox and other website sessions.• Extracts additional Roblox sessions through Account Switcher.• Extracts and exfiltrates Discord web-session tokens.• Collects and exfiltrates email addresses from session data and open account pages.• Collects channel information and statis [truncated for CSV - full text is in the JSON export]"
+• Steals accessible browser-profile cookies, including Roblox and other website sessions.• Extracts additional Roblox sessions through Account Switcher.• Extracts and exfiltrates Discord web-session tokens.• Collects and exfiltrates email addresses from session data and open account pages.• Collects channel information and statis [truncated for CSV - full text is in the JSON export]",first-party,1,full
 c4083e264024,c4083e264024,2026-11-30 14:54 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Data Security Posture Management; Identity Security Posture Management; Vulnerability Management; Threat Intelligence,Article,30th November – Threat Intelligence Report,https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/,TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability,"For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES
@@ -1284,7 +1284,7 @@ Researchers have uncovered WeaveLotus, a suspected Vietnam-linked cyberespionage
 
 Researchers have analyzed a new tool associated with the Hyadina ransomware operation that incorporates 61 Windows drivers to disable endpoint security products. Attackers employ the tool alongside credential theft and persistent access techniques before encrypting virtual machine disks hosted on VMware ESXi servers, disrupting enterprise infrastructure.
 
-The post 30th November – Threat Intelligence Report appeared first on Check Point Research."
+The post 30th November – Threat Intelligence Report appeared first on Check Point Research.",first-party,1,full
 13635075d056,13635075d056,2026-11-24 14:13 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Endpoint Security,Article,Volant Manticore: Flying Under the Radar,https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/,"Based on our observations, we believe this is the first Iranian group to designate Cyprus as a primary espionage target, focusing on telecommunications companies, airlines, and...","Key Points
 
 Check Point Research identified Volant Manticore, a previously undocumented Iranian threat group linked to Iran’s Ministry of Intelligence and Security (MOIS). Based on our observations, we believe this is the first Iranian group to designate Cyprus as a primary espionage target, focusing on telecommunications companies, airlines, and critical infrastructure.
@@ -1727,7 +1727,7 @@ However, both explanations seem less likely in our case. If shared training thro
 
 Why We Favor the Spin-off Hypothesis
 
-Legacy tradecraft – Volant Manticore relies on an  [truncated for CSV - full text is in the JSON export]"
+Legacy tradecraft – Volant Manticore relies on an  [truncated for CSV - full text is in the JSON export]",first-party,1,full
 ad373359b834,ad373359b834,2026-11-23 15:16 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; AI Security; Vulnerability Management; Data Security Posture Management,Article,23rd November – Threat Intelligence Report,https://research.checkpoint.com/2026/23rd-november-threat-intelligence-report/,Check Point IPS provides protection against this threat (OpenJDK Base64 Decoder Memory Corruption PoC (CVE-2026-114938)) Drupal has released security updates addressing...,"For the latest discoveries in cyber research for the week of 23rd November, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES
@@ -1772,7 +1772,7 @@ Check Point Research has identified a 28% increase in weekly cyberattacks agains
 
 Researchers exposed how Russian cyberespionage group Cold Relic exploited a cloud compromise at one US organization to infiltrate another through trusted-contact impersonation. Across both intrusions, attackers stole employee directories, emails, cloud files, and credentials, using the information to develop convincing phishing messages targeting connected organizations.
 
-The post 23rd November – Threat Intelligence Report appeared first on Check Point Research."
+The post 23rd November – Threat Intelligence Report appeared first on Check Point Research.",first-party,1,full
 db3005fbf30b,db3005fbf30b,2026-11-19 13:19 UTC,Vulnerabilities & Patching,Check Point,Check Point Research,AI Security; Endpoint Security; File Security,Article,30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful LLMs More Vulnerable,https://research.checkpoint.com/2026/30-years-of-gatekeeper-asymmetry-doom-the-paradox-that-makes-powerful-llms-more-vulnerable/,"Detection models gradually advanced and became more powerful: first an ineffectual shrug, then calculating the domain entropy to catch xrewrgfuvhnadfsajkaldsfj","Abstract
 
 We give an exposition for a principle of gatekeeper asymmetry doom in information security, which states that “If the system vetting adversarial input has strictly less power than the system processing that input, without leveraging some hard problem, this will inevitably lead to doom.” We list a variety of examples where one can see this principle in action, including the limits of static binary classification, the proliferation of sandbox evasions and our own ‘PuzzleMask’ research for bypassing external AI guardrails, as well as a short exposition of how the Time Hierarchy Theorem also exemplifies this same principle. We conclude with a recommendation that “doomed” attack surfaces should be noticed and the gap be narrowed down as much as possible, by upgrading gatekeeper power or making use of its existing power more comprehensively. We note that frontier LLMs (with scaffolding, extended reasoning, code execution in the chain of thought, and so on) have significant power in this sense and can meaningfully contribute to narrowing “doom” gaps, though ultimately, they themselves are still subject to this principle.
@@ -1919,7 +1919,7 @@ Conclusion: Cancel More Doom, Build More Doomed Mitigations
 
 If one is not careful, it’s very easy to look at all these examples and come to the conclusion that the moment gatekeeper asymmetry applies, mitigations are useless. The crowning moment of a script deciphering every “please enable macros” never came. Neither did the static analysis framework that overcame every single possible obfuscation, or the airtight sandbox that could not be evaded. Still, all of this does not imply that improving gatekeepers is useless. To the contrary, it is extremely useful, because fundamentally gatekeeper asymmetry doom is a property of perfect play, and the world is full of non-perfect play. This might be a good time to quote Frank Lantz’s Donkey Space [20]:
 
-You can look at every game as a problem to be solved. We say a game is solved when we can describe how to play perfectly play from any position. Tic Tac Toe is solved. Connect Four is solved. Checkers is solved. [..]But what does it mean to solve Rock Paper Scissors? It’s easy to articulate a strategy which will guarantee that you can’t be beaten, just pick randomly. When I say you “can’t b [truncated for CSV - full text is in the JSON export]"
+You can look at every game as a problem to be solved. We say a game is solved when we can describe how to play perfectly play from any position. Tic Tac Toe is solved. Connect Four is solved. Checkers is solved. [..]But what does it mean to solve Rock Paper Scissors? It’s easy to articulate a strategy which will guarantee that you can’t be beaten, just pick randomly. When I say you “can’t b [truncated for CSV - full text is in the JSON export]",first-party,1,full
 f0d63d97442d,f0d63d97442d,2026-11-17 22:01 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Endpoint Security; Data Security Posture Management,Article,The State of Ransomware Q3 2026,https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/,"Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed","Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed. The ecosystem producing those attacks is becoming increasingly fragmented: more ransomware brands are claiming victims, the top groups account for a smaller share of overall activity, and several major organizations are pushing back against high-value ransom demands. At the same time, established operators such as Qilin and The Gentlemen remain firmly at the top, creating a landscape where strong leaders coexist with an increasingly crowded field of ransomware groups.
 
 Key observed findings
@@ -1942,7 +1942,7 @@ The ShinyHunters-Clop dispute exposed rivalry within the ransomware ecosystem. S
 
 To read the full findings, access the State of Ransomware Q2 2026 report from Check Point Research here.
 
-The post The State of Ransomware Q3 2026 appeared first on Check Point Research."
+The post The State of Ransomware Q3 2026 appeared first on Check Point Research.",first-party,1,full
 051837786a2f,051837786a2f,2026-11-16 14:44 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Data Security Posture Management; Endpoint Security; Server & Workload Protection,Article,16th November – Threat Intelligence Report,https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/,"The first wave of attacks targeted Israeli organizations before expanding worldwide, and the tooling shows similarities to China-linked malware","For the latest discoveries in cyber research for the week of 16th November, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES
@@ -1985,4 +1985,4 @@ Check Point Research has summarized the activity of Shahid Kaveh, an IRGC-affili
 
 Researchers analyzed Russia-linked Turla’s Cereal toolset, a cyberespionage platform discovered on compromised government Microsoft Exchange servers in Kazakhstan and Romania. The malware enables operators to extract emails, credentials, and system information. Romanian operations reportedly targeted communications involving NATO and European Union organizations.
 
-The post 16th November – Threat Intelligence Report appeared first on Check Point Research."
+The post 16th November – Threat Intelligence Report appeared first on Check Point Research.",first-party,1,full

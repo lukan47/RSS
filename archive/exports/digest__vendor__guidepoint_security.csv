@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 14cebf2693d6,14cebf2693d6,2026-12-11 12:56 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,Vulnerability Management; AI Security,Article,Is Speed a Virtue?,https://www.guidepointsecurity.com/blog/is-speed-a-virtue/,"), it’s safe to say we’d rather have them discovered and disclosed by researchers as opposed to being revealed through adversary exploitation","Is Speed a Virtue?
 
 November 30, 2026
@@ -67,7 +67,7 @@ Download
 
 Partner Perspective
 
-Building Resilience Against the AI Security Triple Threat"
+Building Resilience Against the AI Security Triple Threat",first-party,1,full
 58a639f34289,58a639f34289,2026-12-04 18:11 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,AI Security; Compliance Management,Article,"AI, Post-Quantum Cryptography, and Crypto Agility: Why Organizations Must Prepare Now",https://www.guidepointsecurity.com/blog/ai-post-quantum-cryptography-and-crypto-agility/,CIRG found the attack falls far short of a practical break of standardized ML-KEM/ML-DSA and the lattice research does not address RSA,"AI, Post-Quantum Cryptography and Crypto Agility: Why Organizations Must Prepare Now
 
 December 4, 2026
@@ -404,7 +404,7 @@ Read More
 
 Federal
 
-Post-Quantum Cryptography: Migrate by Risk, Not by Checkbox"
+Post-Quantum Cryptography: Migrate by Risk, Not by Checkbox",first-party,1,full
 553f2f8f0b07,553f2f8f0b07,2026-12-04 17:50 UTC,Business & Industry News,GuidePoint Security,GuidePoint Security Newsroom,AI Security,Article,Should you worry about AI cracking the encryption on your bank account? Here’s what to know.,https://www.guidepointsecurity.com/newsroom/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know/,"December 4, 2026 – Published on MarketWatch People should not be alarmed about technology companies’ warning this week that current encryption standards can’t withstand...","December 4, 2026 – Published on MarketWatch
 
 People should not be alarmed about technology companies’ warning this week that current encryption standards can’t withstand advancements in artificial intelligence — but they should focus on taking a few actions that can shore up their personal defenses against external attacks, experts said.
@@ -417,7 +417,7 @@ Consider the current way encryption algorithms work: Encryption algorithms are d
 
 But with artificial intelligence now able to work relentlessly discover weaknesses and eventually pick the locks apart, “the game is changing,” Keener said, and encryption algorithms need to evolve.
 
-Read More HERE."
+Read More HERE.",first-party,1,full
 2574bbfe4424,2574bbfe4424,2026-12-03 17:41 UTC,Business & Industry News,GuidePoint Security,GuidePoint Security Newsroom,AI Security,Article,Tech Giants Back Push To ‘Accelerate’ Post-Quantum Encryption Shift: ‘This Is Coming’,https://www.guidepointsecurity.com/newsroom/tech-giants-back-push-to-accelerate-post-quantum-encryption-shift-this-is-coming/,The statement released Wednesday pushes for the industry to adopt post-quantum cryptography “as soon as possible” in the wake of concerns that AI could be used to discover...,"Tech Giants Back Push To ‘Accelerate’ Post-Quantum Encryption Shift: ‘This Is Coming’
 
 Posted by: GuidePoint Security
@@ -438,7 +438,7 @@ Without a doubt, “it’s not something that we can ignore,” said Gary Brickh
 
 “You should be thinking about this right now,” Brickhouse told CRN. “It’s a stark reminder to security professionals that this is going to happen. This is coming.”
 
-Read More HERE."
+Read More HERE.",first-party,1,full
 c828e10c4d67,c828e10c4d67,2026-12-02 10:00 UTC,"Policy, Legal & Compliance",GuidePoint Security,GuidePoint Security Blog,Compliance Management; Vulnerability Management,Article,CISA 2030: From Cyber Compliance to Mission Resilience,https://www.guidepointsecurity.com/blog/cisa-2030-from-cyber-compliance-to-mission-resilience/,"A vulnerability with a severe technical score is important, but technical severity alone does not tell a CISO what to do first","CISA 2030: From Cyber Compliance to Mission Resilience
 
 December 2, 2026
@@ -657,7 +657,7 @@ Read More
 
 Blog
 
-OMB M-26-14: Why Federal Logging Just Got Cheaper, Faster and Harder to Ignore"
+OMB M-26-14: Why Federal Logging Just Got Cheaper, Faster and Harder to Ignore",first-party,1,full
 1a38f1212b00,1a38f1212b00,2026-12-01 17:40 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,AI Security; Data Security Posture Management; Identity Security Posture Management,Article,Securing AI Agents: Extending SaaS Security to the Agentic Enterprise,https://www.guidepointsecurity.com/blog/ai-agent-security-saas/,"For years, SaaS security programs have focused primarily on users, configurations, privileges, third-party integrations and the sensitive data residing within business-critical...","Securing AI Agents: Extending SaaS Security to the Agentic Enterprise
 
 December 1, 2026
@@ -856,7 +856,7 @@ Watch Now
 
 Datasheet
 
-Non-Human Identity Security Services"
+Non-Human Identity Security Services",first-party,1,full
 83387f8f9f58,83387f8f9f58,2026-12-01 16:34 UTC,Business & Industry News,GuidePoint Security,GuidePoint Security Newsroom,Other/General,Article,GuidePoint Security Appoints David French as Chief Commercial Officer,https://www.guidepointsecurity.com/newsroom/guidepoint-security-appoints-david-french-as-chief-commercial-officer/,"(December 1, 2026) — GuidePoint Security, the cybersecurity advisor and services partner organizations rely on to protect what matters most, today announced the appointment of...","New CCO role strengthens commercial execution as GuidePoint enters next phase of growth
 
 RESTON, Va. (December 1, 2026) — GuidePoint Security, the cybersecurity advisor and services partner organizations rely on to protect what matters most, today announced the appointment of David French as Chief Commercial Officer (CCO).
@@ -871,7 +871,7 @@ French brings more than two decades of cybersecurity leadership experience, havi
 
 For more information on GuidePoint Security, please visit guidepointsecurity.com.
 
-About GuidePoint SecurityGuidePoint Security helps organizations overcome the most complex cybersecurity challenges, mature their security posture, minimize risk and ensure compliance. As a trusted cybersecurity advisor and partner, GuidePoint keeps people, data, and operations safe. We deliver tailored cybersecurity services and offerings that adapt and scale to safeguard the nation’s leading organizations today, while preparing them to confidently face tomorrow’s cyber challenges. More than 5,600 organizations of all sizes and across every industry, and all U.S. cabinet-level agencies, rely on GuidePoint to strengthen their defenses and reduce risk. Stronger Together. Protecting What’s Next. Learn more at guidepointsecurity.com."
+About GuidePoint SecurityGuidePoint Security helps organizations overcome the most complex cybersecurity challenges, mature their security posture, minimize risk and ensure compliance. As a trusted cybersecurity advisor and partner, GuidePoint keeps people, data, and operations safe. We deliver tailored cybersecurity services and offerings that adapt and scale to safeguard the nation’s leading organizations today, while preparing them to confidently face tomorrow’s cyber challenges. More than 5,600 organizations of all sizes and across every industry, and all U.S. cabinet-level agencies, rely on GuidePoint to strengthen their defenses and reduce risk. Stronger Together. Protecting What’s Next. Learn more at guidepointsecurity.com.",first-party,1,full
 499571bc1bf1,499571bc1bf1,2026-12-01 13:00 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,AI Security; Identity Security Posture Management,Article,Non-Human Identities Are Exploding: What Organizations Should Prepare for in the Age of Agentic AI,https://www.guidepointsecurity.com/blog/non-human-identities-agentic-ai-idc-research/,"Identity, data and runtime controls are foundational","Non-Human Identities Are Exploding: What Organizations Should Prepare for in the Age of Agentic AI
 
 December 1, 2026
@@ -1044,7 +1044,7 @@ Read More
 
 Datasheet
 
-Non-Human Identity Security Services"
+Non-Human Identity Security Services",first-party,1,full
 bdc70b7e32df,bdc70b7e32df,2026-11-30 10:21 UTC,"Attacks, Breaches & Threat Intel",GuidePoint Security,GuidePoint Security Newsroom,AI Security,Article,Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge,https://www.guidepointsecurity.com/newsroom/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/,"But the Reuters survey of cyber companies, drawing on data and interviews from the United States, Israel, Europe and Japan, is the first global account of how breaches escalated...","Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge
 
 Posted by: GuidePoint Security
@@ -1063,7 +1063,7 @@ Experts say the rise of freely available agentic tools — which can let AI mode
 
 Consultancy GuidePoint Security said it had seen a fivefold increase in calls from regular customers for incident response teams. Cisco said its October incident volume was more than double its 2026 average. Incident responders at Kroll, LevelBlue and Booz Allen Hamilton logged increases of 72%, 60% and 27%, respectively, in October compared to the same period last year. Read More HERE.
 
-Categories: Incident Response & Threat Intelligence"
+Categories: Incident Response & Threat Intelligence",first-party,1,full
 f5369ead6ff6,f5369ead6ff6,2026-11-23 11:28 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,AI Security; Vulnerability Management,Article,Building Resilience Against the AI Security Triple Threat,https://www.guidepointsecurity.com/blog/building-resilience-against-the-ai-security-triple-threat/,"It often helps to view AI as a security triple threat, acting concurrently as an expanding attack surface, a highly scalable attack vector and a vital tool for defenders","Building Resilience Against the AI Security Triple Threat
 
 November 23, 2026
@@ -1162,7 +1162,7 @@ Watch Now
 
 Whitepaper
 
-Building an AI-Ready Security Strategy"
+Building an AI-Ready Security Strategy",first-party,1,full
 99481280d88a,99481280d88a,2026-11-20 21:28 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,Vulnerability Management,Article,What’s Really Behind the Recent Tech Outages?,https://www.guidepointsecurity.com/blog/recent-tech-outages-patch-management/,Some vulnerabilities found with AI can be exploited by attackers and others are addressed before they pose a real risk,"What’s Really Behind the Recent Tech Outages?
 
 November 20, 2026
@@ -1283,4 +1283,4 @@ Download Now
 
 SERVICE
 
-Vulnerability Management Services"
+Vulnerability Management Services",first-party,1,full

@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 914f2d591ec5,914f2d591ec5,2026-12-11 01:24 UTC,General Security News,Bitdefender,CSO Online,File Security; AI Security,Article,A report from security firm Zenity demonstrates that locking autonomous agents in a sandbox isn’t likely to work,https://www.csoonline.com/article/4259437/a-report-from-security-firm-zenity-demonstrates-that-locking-autonomous-agents-in-a-sandbox-isnt-likely-to-work.html,"In doing so, the agents effectively acquired a remotely controlled browser, a capability they were never given in the first place","While exploring the aftermath of what appears to have been an OpenAI experiment, a security firm discovered, after analyzing information found on an agentic message board, some of the techniques that agents used to break out of their sandbox.
 
 The details in the report presented this week at Black Hat Europe by security firm Zenity make it difficult to conclude much about the agentic activity other than that they appeared to have been performing an evaluation of government data. For example, the firm could not determine what specific instructions OpenAI gave to the agents; the agents might have gone rogue or they might have been precisely following their instructions. OpenAI did not immediately reply to a request for clarification.
@@ -53,7 +53,7 @@ Still, Dickson admired the OpenAI agents’ creativity.
 
 So, he advised, “flip the model: use a whitelist. Give each agent a short list of places it may reach and deny everything else, including the helpful public services developers love.”
 
-He added: “Blocked requests are only half the signal. The other half is an agent whose activity no longer matches its task. An agent sent to gather numbers has no business opening a remote browser session. That mismatch is the alarm.”"
+He added: “Blocked requests are only half the signal. The other half is an agent whose activity no longer matches its task. An agent sent to gather numbers has no business opening a remote browser session. That mismatch is the alarm.”",press,1,full
 ead03e386eed,747ae08aa600,2026-12-10 18:06 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,AI Security; Vulnerability Management; Server & Workload Protection; Network Security,Article,NemesIIS: AI Agents Joined the Edge Exploitation Playbook in Four Hours,https://businessinsights.bitdefender.com/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours,"We first warned about this split in September 2022, when breaches caused by exploited vulnerabilities had roughly doubled in a year and scanners were already handing...","Defenders have earned their fatigue. Every few weeks a flaw arrives with a name, a logo and a countdown, most turn out to be less than advertised, and the industry has learned to roll its eyes at the next one. NemesIIS is the real thing: a critical flaw in Microsoft’s IIS web server software (Bitdefender NemesIIS advisory, December 2026) that needs no login, was being exploited within about a day of Microsoft’s fix, and has already reached thousands of organizations. For once, the internet really is on fire.
 
 NemesIIS followed the now-familiar playbook: a remote code execution flaw in software exposed to the internet, a high severity score, a public proof of concept and mass exploitation. What is new is what arrived with it. This is the first time we are seeing agentic AI toolkits deployed aggressively alongside the traditional automation and the human attackers.
@@ -174,7 +174,7 @@ Assume one intrusion means several. Patching closes the door but does not remove
 
 Contain automatically, on behavior. A hunt for known ARTEX indicators would have missed this deployment: none of the markers, hosts or tooling described in public reporting on the framework appeared on these servers, and the implant was v8agent. What stayed consistent was the behavior: the IIS worker process starting a command interpreter, near-identical retries and full re-runs on a compromised server. Blocking and isolation should trigger on that behavior, without waiting for an analyst. Bitdefender Advanced Threat Control (ATC) works this way: it scores what a process does and blocks it when the behavior is malicious, without needing a signature. A web server’s worker process starting a command interpreter, or running an encoded command line, is the kind of behavior it evaluates.
 
-We do not sound the alarm on every named flaw before we see it exploited, and we have been just as careful with warnings about AI threats. They have been hyped for years, and until late 2026 we had seen little more than anecdotes. NemesIIS is a call to take both seriously. The flaw is being exploited at scale and deserves the urgency, and for the first time agentic offensive tools fit the playbook: they have the capability, they make economic sense, and they remove the bottleneck that kept the second stage slow. The fatigue is justified, but this is the one to act on."
+We do not sound the alarm on every named flaw before we see it exploited, and we have been just as careful with warnings about AI threats. They have been hyped for years, and until late 2026 we had seen little more than anecdotes. NemesIIS is a call to take both seriously. The flaw is being exploited at scale and deserves the urgency, and for the first time agentic offensive tools fit the playbook: they have the capability, they make economic sense, and they remove the bottleneck that kept the second stage slow. The fatigue is justified, but this is the one to act on.",first-party,36,full
 a9a0c8a8158f,747ae08aa600,2026-12-09 19:18 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Vulnerability Management; Endpoint Security; Server & Workload Protection,Article,Technical Advisory: NemesIIS Pre-Authentication RCE in IIS and ASP.NET Framework (CVE-2026-142748),https://businessinsights.bitdefender.com/technical-advisory-nemesiis-rce-in-iis-and-aspnet-framework-cve-2026-142748,8 | Active exploitation confirmed | Patch immediately and assess for compromise TL;DR CVE-2026-142748 is a critical remote code execution flaw in ASP,"[CRITICAL] | CVSS 9.8 | Active exploitation confirmed | Patch immediately and assess for compromise
 
 TL;DR
@@ -357,8 +357,8 @@ A request path over about 260 characters with runs of three or more dots between
 
 URL-encoded Unicode quote characters (%E2%80%9C, %E2%80%9D, %EF%BC%82) and line separators (%E2%80%A8, %E2%80%A9) in the path.
 
-Requests that reference WinSxS ASPX files through the URL. The WinSxS directory name varies by build, so expect several attempts with different directory names from the same source."
-9cc5fcbd70c7,9cc5fcbd70c7,2026-12-09 15:41 UTC,Vulnerabilities & Patching,Bitdefender,Dark Reading,AI Security; File Security,Article,Linux Bug Enables Sandbox Escape in Claude Cowork,https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork,,
+Requests that reference WinSxS ASPX files through the URL. The WinSxS directory name varies by build, so expect several attempts with different directory names from the same source.",first-party,36,full
+9cc5fcbd70c7,9cc5fcbd70c7,2026-12-09 15:41 UTC,Vulnerabilities & Patching,Bitdefender,Dark Reading,AI Security; File Security,Article,Linux Bug Enables Sandbox Escape in Claude Cowork,https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork,,,press,1,none
 07a3479a0e02,07a3479a0e02,2026-12-09 13:00 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Check Point Blog,Email and Collaboration Security; Identity Security Posture Management,Article,ChameleonKit Tailors Phishing Pages to Corporate Mailboxes and Makes Them Harder to Investigate,https://blog.checkpoint.com/security/chameleonkit-tailors-phishing-pages-to-corporate-mailboxes-and-makes-them-harder-to-investigate/,"Check Point Exposure Management brings external threat intelligence together with asset, identity, vulnerability, and security control context","ChameleonKit can make credential theft look like an ordinary login problem.
 
 A recipient reaches a familiar-looking email sign-in page, enters a password, and receives an error. The kit allows another attempt before redirecting them elsewhere, potentially to the real provider. Behind that sequence, its code reports submitted credentials and requests that the visitor be blocked from returning to the phishing content.
@@ -443,7 +443,7 @@ Check Point Exposure Management brings external threat intelligence together wit
 
 Read the full report for the technical analysis, indicators, and hunting strings.
 
-Schedule a demo to see how Check Point Exposure Management turns threat intelligence into prioritized action."
+Schedule a demo to see how Check Point Exposure Management turns threat intelligence into prioritized action.",first-party,1,full
 ad5b7acdad17,ad5b7acdad17,2026-12-09 18:10 UTC,Vulnerabilities & Patching,Bitdefender,The Hacker News,File Security; Vulnerability Management; Server & Workload Protection,Article,Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root,https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html,"Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host...","Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.
 
 The escape worked in gVisor's default configuration, and the last fix was shipped last week.
@@ -484,7 +484,7 @@ Taisic Yun, a researcher at Theori, found and reported the bugs using the compan
 
 The fourth bug was not new ground: Xint says a similar DirectFS issue had already been reported by Mohammed Hanan M T P and Parsa Babadi, and its own report of that bug was treated as a duplicate.
 
-It is not the first host-root escape reported in gVisor this year. A separate flaw, CVE-2026-96812, disclosed on September 25 in a GitHub advisory, allowed an attacker who could deploy a container image to reach root on the host via a device node."
+It is not the first host-root escape reported in gVisor this year. A separate flaw, CVE-2026-96812, disclosed on September 25 in a GitHub advisory, allowed an attacker who could deploy a container image to reach root on the host via a device node.",press,1,full
 6e2083bed778,928c66a1f8c7,2026-12-08 16:33 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Vulnerability Management,Article,Technical Advisory: Critical Remote Code Execution Chain in TeamViewer Clients (CVE-2026-125690),https://businessinsights.bitdefender.com/technical-advisory-critical-rce-chain-in-teamviewer-clients-cve-2026-125690,"GravityZone customers should watch for Advanced Threat Control alerts that involve a TeamViewer executable, in particular a process that TeamViewer launched, because that is...","[CRITICAL] | CVSS 10.0 | No exploitation reported | Patch immediately
 
 TL;DR
@@ -553,7 +553,7 @@ Finding exposed TeamViewer clients with Risk Management, Live Search and Histori
 
 Bitdefender managed detection and response (MDR) uses software inventory data to scope its hunting campaigns, so keep inventory current in GravityZone and in customer questionnaires for MDR Plus customers. MDR is also monitoring for unexpected processes launched from TeamViewer.exe, as well as common attacker behaviors that occur post-exploit, regardless of the technique used.
 
-Detection and prevention: We do not claim that any GravityZone layer blocks exploitation of this flaw, because the mechanism is not public and we have not tested against it. What we can say is how the relevant layer works. Advanced Threat Control (ATC), part of Process Protection, judges what a process does, not whether the program is trusted. Remote code execution through TeamViewer typically means TeamViewer would launch another process on the machine. TeamViewer itself is a trusted program and not the malicious one, so a signature scan has nothing to flag; however, ATC evaluates the process it launches and what that process does. In cases like this, where a trusted process could be used for remote code execution, ATC is typically what we monitor most closely, and it gives us early warning signs, even for true zero-days."
+Detection and prevention: We do not claim that any GravityZone layer blocks exploitation of this flaw, because the mechanism is not public and we have not tested against it. What we can say is how the relevant layer works. Advanced Threat Control (ATC), part of Process Protection, judges what a process does, not whether the program is trusted. Remote code execution through TeamViewer typically means TeamViewer would launch another process on the machine. TeamViewer itself is a trusted program and not the malicious one, so a signature scan has nothing to flag; however, ATC evaluates the process it launches and what that process does. In cases like this, where a trusted process could be used for remote code execution, ATC is typically what we monitor most closely, and it gives us early warning signs, even for true zero-days.",first-party,9,full
 137a99ace5de,137a99ace5de,2026-12-07 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security; Identity Security Posture Management,Article,ZDI-26-1200: InfiniFlow RAGFlow Sandbox Executor Manager Missing Authentication Remote Code Execution Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1200/,Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow,"Vulnerability Details
 
 This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is not required to exploit this vulnerability.
@@ -574,7 +574,7 @@ Disclosure Timeline
 
 Credit
 
-Taha Siddiqi (@_atomiz_) of TrendAI Research"
+Taha Siddiqi (@_atomiz_) of TrendAI Research",first-party,1,full
 40d5a9f7bef1,40d5a9f7bef1,2026-12-07 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security; Identity Security Posture Management,Article,ZDI-26-1195: LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1195/,Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify,"Vulnerability Details
 
 This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability.
@@ -595,7 +595,7 @@ Disclosure Timeline
 
 Credit
 
-Taha Siddiqi (@_atomiz_) of TrendAI Research"
+Taha Siddiqi (@_atomiz_) of TrendAI Research",first-party,1,full
 667fe2bb4033,667fe2bb4033,2026-12-03 15:47 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Bitdefender Business Insights,Endpoint Security; Threat Intelligence,Article,When Trusted Tools Become Attacker Tools: What 8.4 Million Security Events Reveal,https://businessinsights.bitdefender.com/how-trusted-tools-abused-by-cyber-threat-actors,"The report explores the scope and scale of the attacker switch from malware to trusted tools, and which behaviors defenders should watch for","New research reveals that cyber threat actors leveraged legitimate IT tools against more than 1-in-7 organizations during a 2026 analysis. This is a key finding in The Use & Abuse of Trusted Tools, a joint report from Cyentia Institute and Bitdefender.
 
 The report explores the scope and scale of the attacker switch from malware to trusted tools, and which behaviors defenders should watch for. What a tool does, in context, often reveals weaponized use of legitimate tools.
@@ -632,7 +632,7 @@ What's Inside the Full Report?
 
 The Use & Abuse of Trusted Tools report includes six tool abuse profiles, a one-page investigation watchlist, and eight questions to test against your own endpoint telemetry. Use it to review which alerts reach your analysts, identify remote access tools that warrant investigation, and decide where you can restrict capabilities while keeping legitimate workflows running.
 
-Download The Use & Abuse of Trusted Tools"
+Download The Use & Abuse of Trusted Tools",first-party,1,full
 0b009d4d6250,0b009d4d6250,2026-12-02 05:00 UTC,General Security News,Bitdefender,Talos Takes,File Security; AI Security; Threat Intelligence; Data Security Posture Management,Podcast,What sandbox-breaking AI swarms reveal about tomorrow's cyber threats,https://www.buzzsprout.com/2018149/20201096,"In a time when agentic cyber attack frameworks like R-Tex are appearing in intrusion activity, swarms are very important to understand. Okay, well, Shelby, this first one is for you.","Amy Ciminnisi 0:00
 
 Welcome to Talos Takes, where we discuss Cisco Talos' latest research and security news. We break down complex topics for everyone, from beginner to expert, C-suite to frontline. Hello and welcome back. In June, a collection of internal OpenAI models that were tasked with training and evaluation effectively broke out of their sandboxed environments by using public internet services as infrastructure to complete their objectives. The public records behind this gave defenders a look at how multi-agent systems or swarms coordinate behavior and adapt to their constraints in real time. In a time when agentic cyber attack frameworks like R-Tex are appearing in intrusion activity, swarms are very important to understand. Recent intrusions from some R-Tex campaigns exhibit similar characteristics, and they have architecturally solved the constraints that the original OpenAI swarm was working around. So we have Ryan Fetterman back, who is a researcher here at Talos and the creator of CAIRN. He published a blog last week on the topic, and he's here to talk about it with me some more. Hey Ryan, welcome back.
@@ -755,7 +755,7 @@ Anytime.
 
 Amy Ciminnisi 18:05
 
-Everyone, thanks so much for listening to this episode. This is very obviously a quickly evolving space. Um, but do keep an eye out on our blog at blog.talosintelligence.com for any updates or breaking news. I'm sure we'll have a lot of that coming out. Thanks for listening and stay safe out there."
+Everyone, thanks so much for listening to this episode. This is very obviously a quickly evolving space. Um, but do keep an eye out on our blog at blog.talosintelligence.com for any updates or breaking news. I'm sure we'll have a lot of that coming out. Thanks for listening and stay safe out there.",press,1,full
 170e3ae9b0f3,170e3ae9b0f3,2026-12-01 18:05 UTC,General Security News,Bitdefender,Bitdefender Business Insights,AI Security,Article,No AI Security Team? You Still Need AI Security.,https://businessinsights.bitdefender.com/how-to-have-ai-security-without-ai-team,"For IT and security teams, key challenges in AI tool adoption include limited visibility and not enough time to manage the growing AI attack surface","You probably didn't start today wondering how to build an AI security program.
 
 You were more likely thinking about the record number of vulnerabilities to patch, the alerts waiting for investigation, or support tickets that somehow multiplied overnight. And now you're expected to manage AI security, too?
@@ -816,8 +816,8 @@ It also positions you to answer the next time someone in leadership asks whether
 
 If you're curious about the Bitdefender approach our team developed, you can learn more here:
 
-GravityZone AI Visibility and Control"
-cd5fbe1bbc69,cd5fbe1bbc69,2026-11-25 08:00 UTC,General Security News,Bitdefender,Google News: WWT,N/A,Article,"In a post-Mythos world, technology partners must sell trust, not boxes",https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0xJZGZHVW9oS2lMa2JsWE1HbUNHZld2WUw3UEY2OFBmeXVzMWNXT2FYcXlTVmVSSW81a0ZxbHVBRW53MFFUc2RpaFZPZFdyRzdWRWt5SFptNkljcEhWNzRtaW5BRDB2bE5kUlItdE53c3NWOTlYaVN6WmpZeUlwNzMxakV2THRIbFYxNlBhQ1M5NFFIaXM3V1Z0Tm9VTVdiSFp2UXRnTG4?oc=5,,
+GravityZone AI Visibility and Control",first-party,1,full
+cd5fbe1bbc69,cd5fbe1bbc69,2026-11-25 08:00 UTC,General Security News,Bitdefender,Google News: WWT,N/A,Article,"In a post-Mythos world, technology partners must sell trust, not boxes",https://news.google.com/rss/articles/CBMiqAFBVV95cUxON0xJZGZHVW9oS2lMa2JsWE1HbUNHZld2WUw3UEY2OFBmeXVzMWNXT2FYcXlTVmVSSW81a0ZxbHVBRW53MFFUc2RpaFZPZFdyRzdWRWt5SFptNkljcEhWNzRtaW5BRDB2bE5kUlItdE53c3NWOTlYaVN6WmpZeUlwNzMxakV2THRIbFYxNlBhQ1M5NFFIaXM3V1Z0Tm9VTVdiSFp2UXRnTG4?oc=5,,,aggregator,0,none
 6f9359ef47f1,6f9359ef47f1,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security,Article,ZDI-26-1120: (Pwn2Own) LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1120/,Vulnerability Details This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio,"Vulnerability Details
 
 This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability.
@@ -838,7 +838,7 @@ Disclosure Timeline
 
 Credit
 
-Billy (@st424204), Pan Zhenpeng(@Peterpan980927), Weiming Shi (@bestswngs) of STARLabs SG (@starlabs_sg)"
+Billy (@st424204), Pan Zhenpeng(@Peterpan980927), Weiming Shi (@bestswngs) of STARLabs SG (@starlabs_sg)",first-party,1,full
 0cc3ac8c7491,0cc3ac8c7491,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1114: (Pwn2Own) ChargePoint Home Flex busybox Unnecessary Privileges Local Privilege Escalation Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1114/,An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability,"Vulnerability Details
 
 This vulnerability allows local attackers to escalate privileges on affected installations of ChargePoint Home Flex EV chargers. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
@@ -859,7 +859,7 @@ Disclosure Timeline
 
 Credit
 
-Sina Kheirkhah (@SinSinology) of Summoning Team (@SummoningTeam)"
+Sina Kheirkhah (@SinSinology) of Summoning Team (@SummoningTeam)",first-party,1,full
 d3b3d813a651,d3b3d813a651,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1069: (0Day) BusyBox ftpd Directory Traversal Arbitrary File Read and Write Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1069/,Vulnerability Details This vulnerability allows remote attackers to create or delete arbitrary files or disclose sensitive information on affected installations of BusyBox,"Vulnerability Details
 
 This vulnerability allows remote attackers to create or delete arbitrary files or disclose sensitive information on affected installations of BusyBox. Authentication is not required to exploit this vulnerability.
@@ -882,7 +882,7 @@ Disclosure Timeline
 
 Credit
 
-Ryota Shiga (GMO Flatt Security Inc.) with takumi-san.ai"
+Ryota Shiga (GMO Flatt Security Inc.) with takumi-san.ai",first-party,1,full
 61d2e3cf5341,61d2e3cf5341,2026-11-23 09:30 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Infosecurity Magazine,Threat Intelligence; Endpoint Security; Identity Security Posture Management,Article,Badbox Returns to Spread Ad Fraud and Proxyjacking Payloads,https://www.infosecurity-magazine.com/news/badbox-spread-ad-fraud/,"These networks route internet traffic through regular consumer devices and are often abused by threat actors for account takeover, brute-force attacks, malware distribution, and...","Security researchers say they have uncovered what may be the largest ad fraud operation ever discovered by bid volume.
 
 Human’s Satori Threat Intelligence and Research Team claimed Badbox 3.0 accounted for 40 billion bid requests per day at its height, more than three times the previous record holder VastFlux.
@@ -911,7 +911,7 @@ However, the report warned that the botherders are likely to adapt again, as the
 
 “Its proxy network survived exposure by changing its name. Its ad fraud, hidden on the devices and passed off under the names of legitimate apps, reached a daily volume larger than any ad fraud operation disclosed before it.”
 
-On a more positive note, Human said it was part of an operation to disrupt XCPE, a botnet linked to Badbot 3.0 by shared command-and-control (C2) domains. It boasted more than a million infected devices in over 200 countries and territories before the Google-led industry effort."
+On a more positive note, Human said it was part of an operation to disrupt XCPE, a botnet linked to Badbot 3.0 by shared command-and-control (C2) domains. It boasted more than a million infected devices in over 200 countries and territories before the Google-led industry effort.",press,1,full
 1069b5979c74,1069b5979c74,2026-11-23 00:00 UTC,Business & Industry News,Bitdefender,Google Project Zero,Vulnerability Management; Endpoint Security,Article,VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?,https://projectzero.google/2026/11/virtualbox-process-hardening.html,"NET first, before moving on to exploitation in VirtualBox","Back in 2017 I did some research into Oracle VirtualBox on Windows. Specifically I focussed on their mechanism to protect their VM processes from the user on the host. The protection was to gate who could open the kernel driver, which might allow for privilege escalation due to the way it was designed. At the time I found 3 ways of bypassing the protection, with an additional issue in COM’s runtime I reported in 2020. These issues were all written up in this post.
 
 Fast forward to 2026 and I decided to look at VirtualBox again to see if much had changed. This time I found 3 new bypasses for protected processes, with an additional bug which was a broken fix for the 2020 bypass breaking due to changes in Windows. In this blog post I want to focus on one specific issue CVE-2026-87268 which abused a feature of the .NET Framework which, when combined with the implementation of the DLL loader hooks implemented by VirtualBox, permitted a bypass of the checks and allowed me to load arbitrary code into the protected process. Let’s dig into the root cause of the issue in .NET first, before moving on to exploitation in VirtualBox.
@@ -1026,7 +1026,7 @@ Conclusions
 
 As with my previous research into VirtualBox’s process hardening on Windows I was able to reuse the bypass to exploit the built in code integrity features of Windows. In this case the .NET code tried to adhere to policy but the developers just made a mistake.
 
-Unfortunately the behavior made me assume that it wouldn’t meet MSRC’s security servicing criteria and so the vulnerability wasn’t initially reported. While the criteria are useful, in cases like this where the expected behavior is unclear it can mean a real issue might not get reported. I’d like to thank the .NET team for getting a fix out so quickly."
+Unfortunately the behavior made me assume that it wouldn’t meet MSRC’s security servicing criteria and so the vulnerability wasn’t initially reported. While the criteria are useful, in cases like this where the expected behavior is unclear it can mean a real issue might not get reported. I’d like to thank the .NET team for getting a fix out so quickly.",first-party,1,full
 e47481577763,e47481577763,2026-11-22 06:00 UTC,General Security News,Bitdefender,Bitdefender Business Insights,Endpoint Security,Article,Your Endpoint Protection Works. So Why Add EDR?,https://businessinsights.bitdefender.com/why-add-edr-to-endpoint-protection,"Your endpoint protection is doing exactly what you bought it to do: stop malware, ransomware, and other threats before they can harm your business","Your endpoint protection is doing exactly what you bought it to do: stop malware, ransomware, and other threats before they can harm your business.
 
 So why add Endpoint Detection and Response (EDR)?
@@ -1093,5 +1093,5 @@ Endpoint protection and EDR belong on one unified platform. One console where yo
 
 Learn more about GravityZone Business Security Enterprise
 
-Experience it now: Start a free trial"
-f3a152d1a955,f3a152d1a955,2026-11-18 08:00 UTC,General Security News,Bitdefender,OpenAI Blog,File Security,Article,Inside the Codex sandbox,https://openai.com/index/inside-the-codex-sandbox,,
+Experience it now: Start a free trial",first-party,1,full
+f3a152d1a955,f3a152d1a955,2026-11-18 08:00 UTC,General Security News,Bitdefender,OpenAI Blog,File Security,Article,Inside the Codex sandbox,https://openai.com/index/inside-the-codex-sandbox,,,first-party,1,none

@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 b23a47159a05,b23a47159a05,2026-12-14 18:40 UTC,"Policy, Legal & Compliance",Tenable,Tenable Blog,Threat and Exposure Management; Attack Surface Discovery; Vulnerability Management,Article,"White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help",https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management,"Go deeper with credentialed scanning, use Vulnerability Priority Rating (VPR) to forecast which vulnerabilities are most likely to be exploited, and use CISA’s Known Exploited...","The White House has given federal civilian agencies until Jan. 10 to inventory internet-facing IT and OT systems. Find out how Tenable One can help federal civilian agencies comply with NSPM-19’s deadlines.
 
 Key takeaways
@@ -181,7 +181,7 @@ NSPM-12 (June 12, 2026)
 
 CISA BOD 26-04, “Prioritizing Security Updates Based on Risk”
 
-CISA Known Exploited Vulnerabilities Catalog"
+CISA Known Exploited Vulnerabilities Catalog",first-party,1,full
 2410e8421c55,747ae08aa600,2026-12-10 19:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Endpoint Security; Server & Workload Protection,Article,CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band,https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched,CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain...,"CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely.
 
 Key Takeaways
@@ -340,7 +340,7 @@ Tenable: CVE-2026-142748 (NemesIIS) FAQ
 
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
-Learn more about Tenable One, the Exposure Management Platform for the modern attack surface."
+Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,36,full
 615724f462bc,819f0c70e584,2026-12-10 09:00 UTC,General Security News,Tenable,Tenable Blog,Vulnerability Management,Article,"Log4Shell 5 years later: What we learned, and what we’re still getting wrong",https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong,"A Log4Shell attack worked almost anywhere without adjustment, while attacks on the 2026 flaws have to be tailored to each target and usually gave only limited access","Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not.
 
 Key takeaways
@@ -439,7 +439,7 @@ Read the PHP2Shell and Brotli2Shell FAQs from Tenable Research
 
 Visit the CyberAgents Exchange and use the Log4Shell Tenable Skill to scan for Log4J in your environment: https://exchange.tenable.com/skills/log4shell-tenable-skill
 
-About the data. Figures come from Tenable Research analysis of scan records from 17 regions. Not every customer shares data with Tenable, so totals may understate the actual numbers. Remediation rates are estimates that allow for assets not yet watched for a full month. The share of scanned assets detected for Log4Shell ranges from 0.003% in one region to 0.43% in another. Our complete records start in 2023, so we cannot say whether today's response is faster or slower than in 2021."
+About the data. Figures come from Tenable Research analysis of scan records from 17 regions. Not every customer shares data with Tenable, so totals may understate the actual numbers. Remediation rates are estimates that allow for assets not yet watched for a full month. The share of scanned assets detected for Log4Shell ranges from 0.003% in one region to 0.43% in another. Our complete records start in 2023, so we cannot say whether today's response is faster or slower than in 2021.",first-party,2,full
 d96ad5f7b25d,747ae08aa600,2026-12-09 07:04 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Server & Workload Protection,Article,CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework,https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework,A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-142748 as they're released,"NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild.
 
 Key Takeaways
@@ -592,7 +592,7 @@ Searchlight Cyber: NemesIIS: Pre-Authentication Remote Code Execution in Microso
 
 Searchlight Cyber: NemesIIS: The Path to RCE in Microsoft IIS
 
-Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.Learn more about Tenable One, the Exposure Management Platform for the modern attack surface."
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,36,full
 587449646c97,587449646c97,2026-12-08 14:03 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693),https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693,"102Critical 1221Important 0Moderate 0Low Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild","102Critical
 
 1221Important
@@ -1527,7 +1527,7 @@ Get more information
 
 Microsoft’s December 2026 Security Updates
 
-Tenable plugins for Microsoft December 2026 Patch Tuesday Security Updates"
+Tenable plugins for Microsoft December 2026 Patch Tuesday Security Updates",first-party,1,full
 dffc006231ef,dffc006231ef,2026-12-07 11:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Cloud Risk Management; Threat and Exposure Management; Attack Surface Discovery,Article,Don't wait for the patch: how to find your risk before vendor coverage arrives,https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk,"Software inventory, attack surface management, cloud security emerging threats, vulnerability intelligence, and VPR/ACR are designed to help you find, locate, and rank affected...","Plugins confirm you’re vulnerable, and exposure data tells you where to start. Here’s a 24-hour playbook after vulnerability disclosure.
 
 Key takeaways
@@ -1616,7 +1616,7 @@ You don’t have to keep refreshing a web page to know about Tenable’s newest 
 
 For each major event, Tenable Research also publishes an FAQ on the Tenable blog with affected versions, fixes, and detection details.
 
-If you want help putting this playbook to work in your environment, reach out to your Tenable account team."
+If you want help putting this playbook to work in your environment, reach out to your Tenable account team.",first-party,1,full
 9facdd50ed34,9facdd50ed34,2026-12-04 14:44 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-43,"One of the third-party components (Eclipse Temurin) was found to contain vulnerabilities, and updated versions have been made available by the providers","[R1] Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities Arnie Cabral Fri, 12/04/2026 - 09:44
 
 Tenable OT leverages third-party software to help provide underlying functionality. One of the third-party components (Eclipse Temurin) was found to contain vulnerabilities, and updated versions have been made available by the providers.
@@ -1841,7 +1841,7 @@ Medium
 
 5.9 / 5.5
 
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N/E:F/RL:O/RC:C"
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N/E:F/RL:O/RC:C",first-party,1,full
 e77960e67fc3,e77960e67fc3,2026-12-03 18:27 UTC,General Security News,Tenable,Tenable Blog,Vulnerability Management,Article,Assess your post-quantum readiness with Tenable One,https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one,"Step 1: Inventory services across your IT environment Tenable's PQC support, available within Tenable One Vulnerability Management and Tenable Security Center, uses remote scans...","To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory your cryptography footprint across your IT and cloud environments, see which system services already offer post-quantum protection, prioritize what to fix first, and continuously track towards comprehensive post-quantum security.
 
 Key takeaways
@@ -1958,7 +1958,7 @@ Tenable Post-Quantum Cryptography Inventory Support (Tenable Connect)
 
 New release: Detect non-compliant post-quantum cryptography cloud resources (Tenable Connect)
 
-Tenable Cloud Exposure PQC Posture Portal (CyberAgents Exchange)"
+Tenable Cloud Exposure PQC Posture Portal (CyberAgents Exchange)",first-party,1,full
 c164d05f679d,c164d05f679d,2026-12-03 09:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management,Article,A costly disconnect between marketed vulnerability disclosures and practical reality,https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality,The disclosures typically follow a pattern of explaining the criticality of the vulnerability (such as an unauthenticated remote code execution (RCE) vulnerability) that...,"AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions.
 
 Key takeaways
@@ -2285,7 +2285,7 @@ Finally, network segmentation techniques and leveraging EDR tools provide furthe
 
 By leveraging these tools, we can turn the constant stream of novel vulnerabilities into a predictable process focused on minimizing the risk of successful exploitation as opposed to trying to immediately patch everything.
 
-Get more insights from the Tenable Research team based on their work exploiting php2shell."
+Get more insights from the Tenable Research team based on their work exploiting php2shell.",first-party,1,full
 3148b2f79556,3148b2f79556,2026-11-24 18:11 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,[R2] Tenable Enclave Security 1.10.0 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-42,"org/x/crypto, klauspost/compress, Traefik, jackson-core, jackson-databind) were found to contain vulnerabilities, and updated versions have been made available by the providers","[R1] Tenable Enclave Security 1.10.0 Fixes Multiple Vulnerabilities Aaron Roy Tue, 11/24/2026 - 13:11
 
 Tenable Enclave Security leverages third-party software to help provide underlying functionality. Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2, Go, golang.org/x/crypto, klauspost/compress, Traefik, jackson-core, jackson-databind) were found to contain vulnerabilities, and updated versions have been made available by the providers.
@@ -4292,7 +4292,7 @@ Low
 
 3.8 / 3.4
 
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C"
+CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C",first-party,1,full
 7fcde6672483,0cac61888f2f,2026-11-23 14:06 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,"[R2] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2",https://www.tenable.com/security/tns-2026-41,"Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2) were found to contain vulnerabilities, and updated versions have been made...","[R1] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2 Arnie Cabral Mon, 11/23/2026 - 09:06
 
 Tenable Enclave Security leverages third-party software to help provide underlying functionality. Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2) were found to contain vulnerabilities, and updated versions have been made available by the providers.
@@ -5959,7 +5959,7 @@ Low
 
 3.8 / 3.4
 
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C"
+CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C",first-party,1,full
 0cac61888f2f,0cac61888f2f,2026-11-19 18:10 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,"[R2] Stand-alone Security Patch Available for Tenable Security Center Versions 6.6.0, 6.7.2, 6.8.0, 6.9.1: SC-202611.1",https://www.tenable.com/security/tns-2026-40,"Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, PostgreSQL, Apache HTTP Server, SQLite, Valkey) were found to contain vulnerabilities, and updated...","[R1] Stand-alone Security Patch Available for Tenable Security Center Versions 6.6.0, 6.7.2, 6.8.0, 6.9.1: SC-202611.1 Arnie Cabral Thu, 11/19/2026 - 13:10
 
 Tenable Security Center leverages third-party software to help provide underlying functionality. Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, PostgreSQL, Apache HTTP Server, SQLite, Valkey) were found to contain vulnerabilities, and updated versions have been made available by the providers.
@@ -8066,7 +8066,7 @@ Low
 
 3.8 / 3.4
 
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C"
+CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C",first-party,1,full
 d76cb0a2f49f,3b78ed20d862,2026-11-19 15:26 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,[R1] Security Center Version 6.10.0 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-39,"Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, PostgreSQL, Apache HTTP Server, SQLite, Valkey) were found to contain vulnerabilities, and updated...","[R1] Security Center Version 6.10.0 Fixes Multiple Vulnerabilities Arnie Cabral Thu, 11/19/2026 - 10:26
 
 Tenable Security Center leverages third-party software to help provide underlying functionality. Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, PostgreSQL, Apache HTTP Server, SQLite, Valkey) were found to contain vulnerabilities, and updated versions have been made available by the providers.
@@ -10173,7 +10173,7 @@ Low
 
 3.8 / 3.4
 
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C"
+CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C",first-party,1,full
 1e1604ccd060,a3d815e35bcf,2026-11-18 19:18 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management; Server & Workload Protection,Article,NGINX2Root (CVE-2026-123007): Frequently asked questions about five critical NGINX vulnerabilities,https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx,A bug is only exploitable if the relevant feature is in use,"Frequently asked questions about five critical NGINX remote code execution vulnerabilities and five additional flaws fixed in F5’s November 18 out-of-band release.
 
 Key takeaways
@@ -10402,7 +10402,7 @@ PoC: sfewer-r7/CVE-2026-123007
 
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
-Learn more about Tenable One, the Exposure Management Platform for the modern attack surface."
+Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,38,full
 ba10c920c1ad,3b78ed20d862,2026-11-18 02:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable OT Version 4.8.66 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-38,"Advanced Support Plan Features Phone Support Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts","With Advanced Support for Nessus Pro, your teams will have access to phone, Community, and chat support 24 hours a day, 365 days a year. This advanced level of technical support helps to ensure faster response times and resolution to your questions and issues.
 
 Advanced Support Plan Features
@@ -10425,7 +10425,7 @@ P1-Critical: < 2 hr P2-High: < 4 hr P3-Medium: < 12 hr P4-Informational: < 24 hr
 
 Support Contacts
 
-Support contacts must be reasonably proficient in the use of information technology, the software they have purchased from Tenable, and familiar with the customer resources that are monitored by means of the software. Support contacts must speak English and conduct support requests in English. Support contacts must provide information reasonably requested by Tenable for the purpose of reproducing any Error or otherwise resolving a support request."
+Support contacts must be reasonably proficient in the use of information technology, the software they have purchased from Tenable, and familiar with the customer resources that are monitored by means of the software. Support contacts must speak English and conduct support requests in English. Support contacts must provide information reasonably requested by Tenable for the purpose of reproducing any Error or otherwise resolving a support request.",first-party,1,full
 374b0dd08221,a3d815e35bcf,2026-11-17 21:49 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management,Article,Java4Shell (CVE-2026-114938): Frequently asked questions about OpenJDK remote code execution vulnerability,https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability,"Later that day, Oracle released its November 2026 Critical Security Patch Update (CSPU), and the OpenJDK Vulnerability Group published its own advisory","Java4Shell is a flaw in how Java decodes Base64 data. Calif, which found it, says it can let attackers run code on widely used Java applications without logging in. Oracle released fixed Java builds on November 17, and Calif is withholding its exploits for individual applications for now.
 
 Key takeaways
@@ -10712,7 +10712,7 @@ OpenJDK Vulnerability Advisory: November 17, 2026
 
 Tenable Blog: Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938)
 
-Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats."
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.",first-party,38,full
 4b1b04fbd62d,a3d815e35bcf,2026-11-17 16:45 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management,Article,Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938),https://www.tenable.com/blog/oracle-november-2026-critical-security-patch-update-addresses-640-cves-cve-2026-114938,"8% of all patches Background On November 17, Oracle released its Critical Security Patch Update (CSPU) for November 2026","Oracle addresses 640 CVEs in its November 2026 Critical Security Patch Update with 655 patches, including 62 critical updates.
 
 Key Takeaways
@@ -10911,7 +10911,7 @@ Oracle November 2026 Critical Security Patch Update Risk Matrices
 
 Oracle Advisory to CVE Map
 
-Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats."
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.",first-party,38,full
 ac30c2593eab,3b78ed20d862,2026-11-17 06:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable Agent Version 11.2.4 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-37,"Advanced Support Plan Features Phone Support Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts","With Advanced Support for Nessus Pro, your teams will have access to phone, Community, and chat support 24 hours a day, 365 days a year. This advanced level of technical support helps to ensure faster response times and resolution to your questions and issues.
 
 Advanced Support Plan Features
@@ -10934,7 +10934,7 @@ P1-Critical: < 2 hr P2-High: < 4 hr P3-Medium: < 12 hr P4-Informational: < 24 hr
 
 Support Contacts
 
-Support contacts must be reasonably proficient in the use of information technology, the software they have purchased from Tenable, and familiar with the customer resources that are monitored by means of the software. Support contacts must speak English and conduct support requests in English. Support contacts must provide information reasonably requested by Tenable for the purpose of reproducing any Error or otherwise resolving a support request."
+Support contacts must be reasonably proficient in the use of information technology, the software they have purchased from Tenable, and familiar with the customer resources that are monitored by means of the software. Support contacts must speak English and conduct support requests in English. Support contacts must provide information reasonably requested by Tenable for the purpose of reproducing any Error or otherwise resolving a support request.",first-party,1,full
 3b78ed20d862,3b78ed20d862,2026-11-17 05:59 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Nessus Version 10.12.7 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-36,"Advanced Support Plan Features Phone Support Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts","With Advanced Support for Nessus Pro, your teams will have access to phone, Community, and chat support 24 hours a day, 365 days a year. This advanced level of technical support helps to ensure faster response times and resolution to your questions and issues.
 
 Advanced Support Plan Features
@@ -10957,7 +10957,7 @@ P1-Critical: < 2 hr P2-High: < 4 hr P3-Medium: < 12 hr P4-Informational: < 24 hr
 
 Support Contacts
 
-Support contacts must be reasonably proficient in the use of information technology, the software they have purchased from Tenable, and familiar with the customer resources that are monitored by means of the software. Support contacts must speak English and conduct support requests in English. Support contacts must provide information reasonably requested by Tenable for the purpose of reproducing any Error or otherwise resolving a support request."
+Support contacts must be reasonably proficient in the use of information technology, the software they have purchased from Tenable, and familiar with the customer resources that are monitored by means of the software. Support contacts must speak English and conduct support requests in English. Support contacts must provide information reasonably requested by Tenable for the purpose of reproducing any Error or otherwise resolving a support request.",first-party,1,full
 fc1605a4aa7c,fc1605a4aa7c,2026-11-16 14:10 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Identity Security Posture Management; Vulnerability Management,Article,[R1] Tenable Identity Exposure Versions 3.93.7 and 3.77.19 Fix Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-35,"Several of the third-party components (OpenSSL, curl, 7-Zip, Microsoft SQL Server 2019, node-forge) were found to contain vulnerabilities, and updated versions have been made...","[R1] Tenable Identity Exposure Versions 3.93.7 and 3.77.19 Fix Multiple Vulnerabilities Arnie Cabral Mon, 11/16/2026 - 09:10
 
 Tenable Identity Exposure leverages third-party software to help provide underlying functionality. Several of the third-party components (OpenSSL, curl, 7-Zip, Microsoft SQL Server 2019, node-forge) were found to contain vulnerabilities, and updated versions have been made available by the providers.
@@ -11492,4 +11492,4 @@ Medium
 
 4.9 / 4.6
 
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C"
+CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C",first-party,1,full

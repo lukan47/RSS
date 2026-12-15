@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 2db31963cd8b,2db31963cd8b,2026-12-09 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Server & Workload Protection; Vulnerability Management,Article,November 2026 CVE Landscape,https://www.recordedfuture.com/blog/november-2026-cve-landscape,"November reporting also documented Cairn agents discovering and exploiting a zero-day, CVE-2026-133968 (MONAI Label), on a university server","In November 2026, Insikt Group® identified 85 high-impact vulnerabilities to prioritize for remediation, 62 of which had a Very Critical Recorded Future Risk Score. This represents a 4% increase from the 82 vulnerabilities reported in October.
 
 The 85 vulnerabilities identified this month affected products from 54 vendors and projects, with Apple, Microsoft, and Mitel together accounting for approximately 19% of the vulnerabilities. Security, network, and virtualization platforms accounted for 24 vulnerabilities, followed by web applications and servers with nineteen.
@@ -801,7 +801,7 @@ Insikt Group reporting detailed CVE-2026-114938 (OpenJDK / Oracle Java SE), know
 
 GreyNoise observed 261 Java4Shell-shaped sessions from seven IP addresses (as of November 30). The requests were consistent with exploitation attempts; successful compromise was not confirmed.
 
-Figure 1: Vulnerability Intelligence Card® for CVE-2026-109618 (Java4Shell) in Recorded Future (Source: Recorded Future)"
+Figure 1: Vulnerability Intelligence Card® for CVE-2026-109618 (Java4Shell) in Recorded Future (Source: Recorded Future)",first-party,1,full
 8b462c8d0ca5,8b462c8d0ca5,2026-12-09 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,AI Security; Threat Intelligence; Endpoint Security,Article,AI-Enabled Cybercrime: The Race to Autonomy,https://www.recordedfuture.com/blog/ai-enabled-cybercrime,"While using AI for deception predominates in 2023 and 2024, in mid-2025, a different band starts to fill: “AI doing the work,” where AI writes malware, steers it while it runs,...","While using AI for deception predominates in 2023 and 2024, in mid-2025, a different band starts to fill: “AI doing the work,” where AI writes malware, steers it while it runs, or carries out the attack itself. By the second half of 2026, agents run about a quarter of newly reported operations.
 
 These are counts of what was reported, not of everything that happened, and reporting on AI has grown sharply as analysts and vendors watch it more closely. A rising total, therefore, says little on its own. The change in proportions is harder to explain by attention alone. In 2023 and 2024, operations in which AI made the deception were 84% of those reported, and operations in which AI did the work were 6%. Among operations first reported since July 2026, AI doing the work accounts for 48% and deception for 28%.
@@ -818,7 +818,7 @@ When newer models refused some requests, the operator switched to others. The re
 
 In October 2026, TrendAI reported on an attack against organizations mostly located in Japan. An unattributed threat actor used a modified build of CyberStrikeAI, a free, open-source agent framework, that split the attack across 44 kinds of specialized agents (Figure 2). The framework drove every step, from reconnaissance to exfiltration, across at least nineteen organizations. Because AIM3 rates who drives an attack, not whether it succeeds, that makes this a Level 5 attack, showing that the machinery for autonomous attacks is already in circulation.
 
-Figure 2: How the human's role shrinks from Level 3 to Level 5, featuring LAMEHUG, a retail skimming campaign, and CyberStrikeAI (Source: Recorded Future)"
+Figure 2: How the human's role shrinks from Level 3 to Level 5, featuring LAMEHUG, a retail skimming campaign, and CyberStrikeAI (Source: Recorded Future)",first-party,1,full
 edad8c7fe00c,edad8c7fe00c,2026-12-08 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,Threat Intelligence,Article,"Same Playbooks, Greater Scale: Introducing the Insikt Group Agent",https://www.recordedfuture.com/blog/insikt-group-agent,"Defenders need to understand what’s happening quickly enough to act on it, and a rapid summary of a threat can make a big difference","The moment we’re in
 
 Vulnerabilities are disclosed, adversaries shift techniques, and new sources and leads surface every day. Defenders need to understand what’s happening quickly enough to act on it, and a rapid summary of a threat can make a big difference. Given how fast things are moving, Recorded Future developed the Insikt Group Agent to better support defenders and help close that gap.
@@ -879,7 +879,7 @@ Note previews, including previews in Alerts, Intelligence Cards™, query result
 
 Where can I find more information?
 
-To learn more about the Insikt Group Agent and labels, visit our support documentation."
+To learn more about the Insikt Group Agent and labels, visit our support documentation.",first-party,1,full
 00a195832854,00a195832854,2026-12-08 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,AI Security,Article,"Recorded Future Announces Agentic Offensive Framework Risk Lists, Identifying the Servers Behind AI Pentesting Tools",https://www.recordedfuture.com/blog/agentic-offensive-framework-risk-lists,"AI is speeding up familiar attacks As part of its AI threat trends research, Insikt Group reviewed 103 real-world AI-enabled incidents from July 2025 to July 2026","Today, Recorded Future is announcing Agentic Offensive Framework Risk Lists, a set of daily-updated lists of IP addresses that Recorded Future's threat research team, Insikt Group®, has validated as the control servers behind AI penetration testing tools. The lists include infrastructure running ARTEX, an open-source tool the FBI recently warned about.
 
 These tools, known as Agentic Offensive Frameworks (AOF), use large language models to automate stages of an intrusion, from reconnaissance to exploitation, and are run from a web management panel. In the wrong hands, they can enable attackers, even those with limited technical expertise, to carry out complex intrusions much faster.
@@ -922,7 +922,7 @@ The AI framework lists cover ARTEX, CyberStrikeAI, PentAGI, and others, and new 
 
 Each entry carries the details that assist an analyst to decide what to do next:
 
-Figure 1: Fields in each entry of the Agentic Offensive Framework Risk Lists"
+Figure 1: Fields in each entry of the Agentic Offensive Framework Risk Lists",first-party,1,full
 451ae0808b21,451ae0808b21,2026-12-07 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,"What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path",https://www.recordedfuture.com/blog/threat-intelligence-analyst,"Foundational security certifications: CompTIA Security+ covers core security concepts, while CompTIA CySA+ focuses on security analysis and operations work that often overlaps...","Cybersecurity teams have access to large amounts of information about vulnerabilities, malicious infrastructure, threat actors, and active campaigns. Someone still has to determine which threats matter to the organization, what the available evidence means, and what security teams should do with it. That is where a threat intelligence analyst comes in.
 
 A threat intelligence analyst researches and evaluates cyber threats to determine what they mean for an organization and help security teams make informed decisions. Analysts examine threat activity, assess its relevance, and turn findings into intelligence that technical teams and business leaders can use.
@@ -1143,7 +1143,7 @@ Look beyond the title and review what the position actually asks you to do. Role
 
 How can you keep your threat intelligence skills current?
 
-Follow credible security research and practice assessing new findings rather than only reading them. Threat reports, public research, and analyst-focused resources can provide material for practicing source evaluation and intelligence writing. Recorded Future's research provides examples of how researchers examine emerging security questions and communicate their findings."
+Follow credible security research and practice assessing new findings rather than only reading them. Threat reports, public research, and analyst-focused resources can provide material for practicing source evaluation and intelligence writing. Recorded Future's research provides examples of how researchers examine emerging security questions and communicate their findings.",first-party,1,full
 ec9c865e7de3,ec9c865e7de3,2026-12-03 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Data Security Posture Management,Article,Quantum Risk: What Security Leaders Need to Know,https://www.recordedfuture.com/research/post-quantum-cryptography-migration,"Inventory vulnerable cryptography, prioritize sensitive data and critical systems, coordinate migration plans with vendors, and pilot PQC before expanding deployment","Note: The research in this report predates this week’s NSA/NCSC advisories, which reinforce our findings but do not change our recommendations.
 
 Summary
@@ -1168,7 +1168,7 @@ The US is not the only country racing to adopt quantum-safe technology. The EU s
 
 Quantum readiness timelines are accelerating for two reasons: first, data that must remain secret for long periods may already be at risk of quantum decryption, as adversaries can steal it today and use future quantum technology to decrypt it later. The second, more positive driver is that advances in post-quantum cryptography make it increasingly feasible for organizations to transition to more secure encryption.
 
-Figure 1: A brief introduction to quantum computing and encryption (Source: Recorded Future)"
+Figure 1: A brief introduction to quantum computing and encryption (Source: Recorded Future)",first-party,1,full
 506eecb0b422,506eecb0b422,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,Threat Intelligence Lifecycle: 6 Phases,https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases,"Threat Detection and Response Actionable intelligence gives security tools and analysts the context to distinguish genuine threats from noise, helping teams respond to incidents...","Threat intelligence is most useful when it answers a specific security question and reaches the people who can act on it. The threat intelligence lifecycle organizes that work into six phases: direction, collection, processing, analysis, dissemination and feedback. Together, these phases help security teams move from raw information to intelligence that supports decisions.
 
 Editor’s Note: This article is adapted from Chapter Two, “The Threat Intelligence Lifecycle,” in the second edition of The Threat Intelligence Handbook: Moving Toward a Security Intelligence Program.
@@ -1287,7 +1287,7 @@ Measurement should connect to the use case and the decision the intelligence was
 
 What Is the Difference Between a Threat Intelligence Platform and the Threat Intelligence Lifecycle?
 
-The threat intelligence lifecycle describes the process of turning information into intelligence and delivering it to a consumer. A threat intelligence platform is technology that can support parts of that process, such as gathering data, adding context, organizing intelligence and connecting it with security tools. The platform supports the lifecycle; it is not the lifecycle itself."
+The threat intelligence lifecycle describes the process of turning information into intelligence and delivering it to a consumer. A threat intelligence platform is technology that can support parts of that process, such as gathering data, adding context, organizing intelligence and connecting it with security tools. The platform supports the lifecycle; it is not the lifecycle itself.",first-party,1,full
 b5af2d99a6bf,b5af2d99a6bf,2026-11-30 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Data Security Posture Management; Identity Security Posture Management; Threat Intelligence; Endpoint Security,Article,When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence,https://www.recordedfuture.com/blog/digital-organizational-risk,"Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted...","Anticipating ransomware before encryption can come down to getting the right alert at the right time, even on infrastructure you may not know you own. This was the case for one Recorded Future customer.
 
 It started as one alert among the countless alerts a SOC handles each day: likely data exfiltration from a subsidiary to a Cobalt Strike C2 server associated with ransomware groups. The security team triaged it immediately and cut off exfiltration to cloud storage. That early detection prevented a potential encryption event. When the organization later appeared on a ransomware group’s leak site, the team knew the extortion claim traced back to an incident they had already contained.
@@ -1326,7 +1326,7 @@ IABs often vaguely reference their target organization by mentioning details suc
 
 This type of activity has historically been extremely difficult to detect. Now organizations can set up an alert rule and use the AI filter capability based on a specific set of criteria (see Figure 1).
 
-Figure 1: AI Alert filtering only surfaces IAB listings within defined parameters"
+Figure 1: AI Alert filtering only surfaces IAB listings within defined parameters",first-party,1,full
 1e4820df7c5c,3e2aaad46985,2026-11-26 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,What is Strategic Threat Intelligence? | Recorded Future,https://www.recordedfuture.com/blog/strategic-threat-intelligence-explained,"For the most part, strategic threat intelligence comes from freely available sources","Key Takeaways
 
 Threat intelligence is often thought of as a single function, but in reality, it can be broken down into four categories: strategic, tactical, operational, and technical.
@@ -1483,7 +1483,7 @@ Timelines vary by scope, but since most strategic intelligence is made-to-order 
 
 How can Recorded Future help produce strategic threat intelligence?
 
-Recorded Future’s Cyber Ops solution, powered by the Intelligence Graph®, automatically indexes and translates open-source intelligence at scale, giving analysts the bandwidth to focus on high-level analysis instead of manual data gathering."
+Recorded Future’s Cyber Ops solution, powered by the Intelligence Graph®, automatically indexes and translates open-source intelligence at scale, giving analysts the bandwidth to focus on high-level analysis instead of manual data gathering.",first-party,1,full
 526171308355,526171308355,2026-11-24 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Other/General,Article,The Cyber Threats Behind Space Race 2.0,https://www.recordedfuture.com/blog/cyber-threats-space-race,"From the 2022 Viasat attack to hacktivists blinding Iran's tanker fleet, cyberattacks on ground stations, vendors, and terminals are a serious threat","The new space race isn't just rockets and lunar bases. From the 2022 Viasat attack to hacktivists blinding Iran's tanker fleet, cyberattacks on ground stations, vendors, and terminals are a serious threat. As Earth’s orbit fills with satellites and possibly even AI data centers, securing space matters as much as reaching it.
 
 Background
@@ -1496,7 +1496,7 @@ The first space race ended with the Cold War, but now that geopolitical competit
 
 This is because thousands of new satellites are computers running software written by people. So is every lander, rover, and relay that follows them to the Moon. They also all have a connection to a ground station on Earth, which is connected to the internet. Therefore, as the second space race accelerates, the risk of cyberattacks affecting space operations is rising exponentially year after year.
 
-Figure 1: A Long March-10B carrier rocket takes off from China's Hainan province in July 2026 (Source: CNN)"
+Figure 1: A Long March-10B carrier rocket takes off from China's Hainan province in July 2026 (Source: CNN)",first-party,1,full
 3e2aaad46985,3e2aaad46985,2026-11-23 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence; Threat and Exposure Management,Article,What are threat intelligence feeds?,https://www.recordedfuture.com/blog/what-are-threat-intelligence-feeds,"Threat intelligence feeds also provide vital data on vulnerabilities, exploits, and attack methods, which can be prioritized to improve patch management efforts within an...","What are threat intelligence feeds, and why do they matter for your cyber defenses? These real-time data streams are vital for pre-empting cyberattacks, providing the latest information on potential threats.
 
 By informing you of dangers before they strike, threat intelligence feeds are your first line of digital defense. This article will explore their types, impacts, and integration with your cybersecurity measures.
@@ -1725,7 +1725,7 @@ Move beyond manual threat feeds with Recorded Future
 
 To sum it up, threat intelligence feeds provide real-time insights into potential threats, enabling organizations to shift from a reactive to proactive approach. Implementing the right threat intelligence feed involves careful evaluation and selection, as well as effective integration with the existing infrastructure.
 
-Level up your organization’s security by fully integrating Recorded Future’s Threat Intelligence solutions into your cybersecurity program. To see how our platform can transform your threat detection and response strategies, book a demo with us today."
+Level up your organization’s security by fully integrating Recorded Future’s Threat Intelligence solutions into your cybersecurity program. To see how our platform can transform your threat detection and response strategies, book a demo with us today.",first-party,1,full
 3b7d8c62c3dd,3b7d8c62c3dd,2026-11-20 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,AI Security; Threat Intelligence; Network Security,Article,AI Joins the Industrial Attack Workflow,https://www.recordedfuture.com/blog/ai-industrial-attack-workflow,"The recent cyberattack on French refrigerators and our tracking of the malicious AI framework ARTEX show that threat actors are increasingly using AI to accelerate attacks,...","The recent cyberattack on French refrigerators and our tracking of the malicious AI framework ARTEX show that threat actors are increasingly using AI to accelerate attacks, expand their reach, and improve their effectiveness. GreenJuliett, the group behind OT cyberattacks similar to those in France, has begun incorporating AI into its operational technology (OT) attack chain. Understanding the scale AI offers financially motivated and state-sponsored threat actors helps us see it as more than a tool: it’s something that can fill an operator’s role, even while humans remain in control.
 
 On October 11 and 12, 2026, someone changed the defrost settings on refrigeration controllers at more than 700 retail locations in France. This resulted in fires, damaged equipment, and food losses estimated in the tens of millions of euros, highlighting the physical impacts of attacks against operational technology (OT). On November 9, France attributed the attack to Shahid Kaveh, a unit of Iran's Islamic Revolutionary Guard Corps Cyber Electronic Command (IRGC-CEC). We track activity that likely belongs to an element of Shahid Kaveh as GreenJuliett.
@@ -1742,7 +1742,7 @@ However, in 2026, the picture is different. In October, we found a configuration
 
 While we have not confirmed specific instances of misuse in this research, both OpenAI and Anthropic have reported publicly on detecting and disrupting misuse by Iranian government operators. AI shortens the time it takes to identify vulnerable device types and write targeting scripts, and GreenJuliett has moved it from individual accounts into its operating environment.
 
-Figure 1: The GreenJuliett operation path, as observed from August to October 2026"
+Figure 1: The GreenJuliett operation path, as observed from August to October 2026",first-party,1,full
 edff96726cd3,edff96726cd3,2026-11-19 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,Regional Insights: 2027 State of Threat Intelligence,https://www.recordedfuture.com/blog/2027-soti-regional-summaries,"Only 21% combine that external intelligence with their own internal telemetry in a single platform, where analysts can see which threats apply to their environment","Recorded Future’s 2027 State of Threat Intelligence report surveyed 768 security professionals worldwide on how they use threat intelligence today, how they apply AI to it, and where they plan to invest. The report presents the global findings. The regional executive summaries in this blog cover insights from the same survey, breaking data down by global region into dedicated briefs covering the specific conclusions for cybersecurity leaders in North America, EMEA, APJ, and LATAM. Start with your region to see how your peers are approaching threat intelligence, and read the others for a wider view.
 
 North America (United States and Canada)
@@ -1763,7 +1763,7 @@ North America Field CISO at Recorded Future
 
 This summary draws on responses from 347 North American security professionals. They were part of a global survey of 768 that asked how organizations use threat intelligence, apply AI to it, and plan future investments.
 
-The full report covers how intelligence is expanding across the business, what full visibility requires, and what stands between teams and proven impact."
+The full report covers how intelligence is expanding across the business, what full visibility requires, and what stands between teams and proven impact.",first-party,1,full
 a1301a239891,a1301a239891,2026-11-18 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,Attack Surface Discovery; Vulnerability Management,Article,Recorded Future Launches New Automation Capabilities for Tech Stack Watch List,https://www.recordedfuture.com/blog/tech-stack-automation,"The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for...","Recorded Future Launches the Tech Stack Watch List Connector
 
 Today, Recorded Future is announcing the Tech Stack Watch List Connector, an automation that helps to keep a customer’s Tech Stack Watch List in sync with the products running in their environment. The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for Microsoft Defender XDR.
@@ -1780,7 +1780,7 @@ The Tech Stack Watch List Connector is designed to put that data to work. It dra
 
 The connector adds to Recorded Future’s Watch List automation capabilities. Customers can already automate their IP, Domain, and Vulnerability Watch Lists, including with the Watch List Connector for Tenable Vulnerability Management, and the Tech Stack Watch List now joins them. Together, these connectors help teams get more from their Watch Lists with less manual effort.
 
-Figure 1: The Tech Stack Watch List populated automatically from the tools you already run. Attack Surface Intelligence in this example. Products appear as they’re discovered, with no manual updates."
+Figure 1: The Tech Stack Watch List populated automatically from the tools you already run. Attack Surface Intelligence in this example. Products appear as they’re discovered, with no manual updates.",first-party,1,full
 7d55f93e6742,7d55f93e6742,2026-11-17 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,What Is Threat Intelligence Worth? 142 Security Teams Did the Math.,https://www.recordedfuture.com/blog/threat-intelligence-roi,Visibility comes first: 75% found risks they didn't know they had Security teams can't act on what they can't see,"Your board doesn't ask how many alerts your team closed. It wants to know what your security investments are worth in terms it already uses: revenue protected, losses avoided, and costs reduced.
 
 That question is hard to answer when attacks are faster and cheaper to scale, the attack surface reaches well past the perimeter, and teams are expected to do more without more headcount. We wanted real numbers on the value Recorded Future customers have experienced, so we partnered with UserEvidence to publish our 2027 ROI Report. It was built from a survey that asked 142 Recorded Future customers about the returns they're seeing.
@@ -1793,4 +1793,4 @@ Visibility comes first: 75% found risks they didn't know they had
 
 Security teams can't act on what they can't see. Many of the biggest blind spots sit outside the corporate network, where typosquatted domains, leaked credentials, and vendor exposure never trigger an internal alert.
 
-Of the customers surveyed, 75% gained visibility into previously unknown risks, the most commonly reported outcome. Among those who gained new visibility, 72% identified lookalike domains before they were weaponized, and 67% caught compromised credentials circulating on dark web markets. For Citizens Financial Group, that outside-in view of exposed credentials means a smaller attack surface and fewer openings for attackers:"
+Of the customers surveyed, 75% gained visibility into previously unknown risks, the most commonly reported outcome. Among those who gained new visibility, 72% identified lookalike domains before they were weaponized, and 67% caught compromised credentials circulating on dark web markets. For Citizens Financial Group, that outside-in view of exposed credentials means a smaller attack surface and fewer openings for attackers:",first-party,1,full

@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 5995c31285d8,5995c31285d8,2026-12-10 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,AI Security,Article,The AI Security Tipping Point | 2027 Predictions: Part 1,https://www.levelblue.com/blogs/levelblue-blog/the-ai-security-tipping-point-2027-predictions-part-1,Attackers are accelerating and the pressure to delegate will grow Threat actors are adopting AI as quickly as defenders,"In 2027, every enterprise will decide how much authority to hand to software. Most will decide by default, one permission at a time. Our experts expect the organizations that decide on purpose to move the fastest.
 
 That view runs through every prediction in this series. AI has moved past pilots and into business operations, customer experiences, software development, and security programs themselves. The decisions organizations make about models, agents, and acceptable risk now shape regulatory exposure, customer trust, and competitive position. Security leaders sit at the center of that shift, and so do the providers they rely on to run security day to day. For organizations that work with a managed security services provider (MSSP), the delegation question has two layers: what the business enables with AI and what it hands to the partner operating security on its behalf.
@@ -95,7 +95,7 @@ Buyers should be asking for these answers in 2027 and weigh them alongside detec
 
 In 2027, the most successful organizations won't necessarily be the ones with the most AI tools or the largest AI budgets. They'll be the ones that establish governance early, treat AI agents as privileged identities, choose security partners that can show their work, combine automation with human expertise, and build trust alongside innovation. Cybersecurity's role will expand beyond protection.
 
-Sundaresan summarizes the prediction in one line: ""The machines are arriving by the thousand. Make sure someone still owns the outcome."""
+Sundaresan summarizes the prediction in one line: ""The machines are arriving by the thousand. Make sure someone still owns the outcome.""",first-party,1,full
 9a6f3a45b053,9a6f3a45b053,2026-12-07 21:36 UTC,General Security News,LevelBlue,LevelBlue Blog,Other/General,Article,Quantum Computing Is a Threat; the Real Risk Is Inadequate Cryptographic Risk Management,https://www.levelblue.com/blogs/levelblue-blog/quantum-computing-is-a-threat-the-real-risk-is-inadequate-cryptographic-risk-management,"When is a commercially viable quantum computer going to be available, when will a governmental agency or proxy report breakthroughs pull the timeline closer, when will AI defeat...","Those understanding the Post-Quantum Cryptography (PQC) problem first focus on the when. When is a commercially viable quantum computer going to be available, when will a governmental agency or proxy report breakthroughs pull the timeline closer, when will AI defeat cryptographic systems thought to be secure even against quantum-level algorithms? The PQC problem is fraught with uncertainty, especially related to timelines. One thing is for certain, however, the time to act is now.
 
 Quantum computers are a threat, not a risk
@@ -150,7 +150,7 @@ Organizations that successfully execute a PQC migration should emerge with far m
 
 For higher education institutions looking to move from strategy to execution, these topics will be discussed in greater depth during an upcoming AT&T and LevelBlue webinar on quantum readiness on December 9, 2026. We'll examine why high-fidelity cryptographic discovery must come first, how organizations are structuring PQC initiatives through PMOs, and what practical actions security leaders should be taking today to prepare for the years ahead. Register now to attend and receive the recording.
 
-LevelBlue's Cyber Advisory team helps organizations assess cryptographic risk, establish migration strategies, and build the governance structures needed to execute large-scale transformation programs effectively."
+LevelBlue's Cyber Advisory team helps organizations assess cryptographic risk, establish migration strategies, and build the governance structures needed to execute large-scale transformation programs effectively.",first-party,1,full
 7e9a25f90a2f,7e9a25f90a2f,2026-12-02 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,AI Security; Identity Security Posture Management,Article,2027: The Year Your Most Trusted Employee Doesn't Have a Heartbeat,https://www.levelblue.com/blogs/levelblue-blog/2027-the-year-your-most-trusted-employee-doesnt-have-a-heartbeat,"According to research, expect AI-driven vulnerability discovery to push exploitation past phishing as the favorite way in","Every year the predictions pretty much write themselves. AI will change everything, ransomware will get worse, and the skills shortage will deepen. All true, all safe, and all a little beside the point.
 
 I've spent the last few weeks reading the 2027 forecasts from Gartner Inc., the UK's NCSC and a dozen other vendors. They agree on where we're headed: agentic AI on both sides of the fence, attacks at machine speed, identity under siege. Fine. But almost all of them tell 2027 as a story about technology outpacing people.
@@ -263,7 +263,7 @@ AhnLab ISF 2026 (Gartner ThreatScape coverage), July 22, 2026
 
 Security Operations 2027 Predictions (Cybersecurityos), October 21, 2026
 
-LevelBlue TTP Briefing Q3 2026, October 28, 2026"
+LevelBlue TTP Briefing Q3 2026, October 28, 2026",first-party,1,full
 adc82ae9b4ae,adc82ae9b4ae,2026-11-25 15:00 UTC,Vulnerabilities & Patching,LevelBlue,LevelBlue Blog,Vulnerability Management; Threat Intelligence; Attack Path Prediction,Article,Microsoft Perception (formerly Project Perception): When Exploits Move at Machine Speed,https://www.levelblue.com/blogs/levelblue-blog/microsoft-project-perception-when-exploits-move-at-machine-speed,[1] GTIG's later 2026 analysis found that zero-day exploitation had risen only marginally,"What Microsoft Perception Means for Security Teams
 
 The bottom line
@@ -446,7 +446,7 @@ References
 
 11. LevelBlue, ""LevelBlue Services for Microsoft Security"", accessed 5 November 2026.
 
-12. Microsoft Security Blog, ""Security for the agentic era, powered by Microsoft Perception"", 17 November 2026. 13. Microsoft, ""Microsoft Ignite 2026 Book of News"", 17 November 2026."
+12. Microsoft Security Blog, ""Security for the agentic era, powered by Microsoft Perception"", 17 November 2026. 13. Microsoft, ""Microsoft Ignite 2026 Book of News"", 17 November 2026.",first-party,1,full
 606ce08173ad,606ce08173ad,2026-11-24 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,Threat and Exposure Management,Article,You Can't Defend What You Can't See: Pairing AI-Driven Security with CTEM,https://www.levelblue.com/blogs/levelblue-blog/you-cant-defend-what-you-cant-see-pairing-ai-driven-security-with-ctem,"It helps teams: Identify vulnerabilities, misconfigurations, and exposures across the environment Assess how each one could realistically be exploited Prioritize the risks...","AI can speed up how we detect and respond. Resilience still starts with knowing where we are exposed.
 
 Speed is not the same as readiness
@@ -527,7 +527,7 @@ The bottom line
 
 AI makes our teams faster. CTEM makes sure that speed is aimed at the right things. By closing critical gaps, reducing the attack surface, and staying in a constant state of readiness, we make sure that when an attack does occur, we are starting from strength, not from zero.
 
-Interested in how this works in practice? Connect with us to learn how combining AI-enhanced detection with a proactive CTEM approach can strengthen your security program."
+Interested in how this works in practice? Connect with us to learn how combining AI-enhanced detection with a proactive CTEM approach can strengthen your security program.",first-party,1,full
 964e994beacc,964e994beacc,2026-11-23 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,Other/General,Article,LevelBlue Takes the Top Spot on MSSP Alert's 2026 Top 250 Rankings,https://www.levelblue.com/blogs/levelblue-blog/levelblue-takes-the-top-spot-on-mssp-alerts-2026-top-250-rankings,"When the business was part of AT&T, AT&T Cybersecurity finished first in 2021","LevelBlue has been named the No. 1 Managed Security Services Provider (MSSP) in the world on MSSP Alert's Top 250 MSSPs list for 2026. This marks LevelBlue’s third consecutive year in the top five of the MSSP 250.
 
 The Industry Benchmark for Managed Security
@@ -564,7 +564,7 @@ The 2026 Top 250 honorees were unveiled at MSSP Alert Live, a two-day virtual co
 
 Kory Daniels, LevelBlue's Chief Security & Trust Officer, joined MSSP Alert Publisher Michael Siggins, Philip de Souza of Aurora and Theresa Lanowitz of Omdia on the opening panel. The discussion set up this year's expanded Top 250 program by looking at what distinguishes leading providers, from the markets they serve to how they run their security operations.
 
-Discover how our team can tailor a security program to fit the needs of your organization."
+Discover how our team can tailor a security program to fit the needs of your organization.",first-party,1,full
 34af2524a157,34af2524a157,2026-11-18 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,Other/General,Article,New Gartner® Research Explores the Evolution of Co-Managed Threat Detection Services and Why Organizations Are Embracing a Co-Managed Model,https://www.levelblue.com/blogs/levelblue-blog/new-gartner-research-explores-the-evolution-of-co-managed-threat-detection-services-and-why-organizations-are-embracing-a-co-managed-model,"The new Gartner® Market Overview for Co-Managed Threat Detection Services, which names LevelBlue an Example Vendor","Security leaders have long faced what looked like a two-way choice: build and run every piece of security operations in-house, or hand significant operational responsibility to a managed security provider. That choice has been loosening.
 
 Many security teams have spent years and serious budget on their own SIEM, EDR, identity security, and detection tooling. Along the way, they wrote custom detections, built workflows around them and shaped processes to fit the business. The platforms are in place and the institutional knowledge is hard-won. Finding and keeping the specialists to run it all around the clock remains a constant struggle.
@@ -613,4 +613,4 @@ Gartner, Market Overview for Co-Managed Threat Detection Services, Darren Living
 
 Gartner is a trademark of Gartner, Inc. and/or its affiliates.
 
-All rights reserved. Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose."
+All rights reserved. Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.",first-party,1,full

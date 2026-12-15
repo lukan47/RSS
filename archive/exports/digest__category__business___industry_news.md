@@ -1,9 +1,11 @@
-# CI Overwatch digest: 2026-12-15 09:22 PHT
-63 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-15 12:06 PHT
+65 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (63)
+## Business & Industry News (65)
 ### [U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows](https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/)
 2026-12-14 · Databreaches.net
+Evidence: press · single source · excerpt only
 
 > Raphael Satter reports: A fresh wave of AI-powered hacks has hit the U
 
@@ -11,9 +13,11 @@ Raphael Satter reports: A fresh wave of AI-powered hacks has hit the U.S. space 
 
 ### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbnR5U0xTSW0tYUZuUnB5dHkzaERqQTVVSGJzbzBxQUlOZTBBUHNHTkFTSlVEOFYya2tCcXBsX3BFVUo2cGJVSUVNMnVkSHpyeDg5M2FSdWpYakZsdlBSdFY2aGotd2xpVlBaYWRFS21PSEgtQ25oeld1N3JrOUdKT1N3UzRnNFItM1RBbUpYSW1hN1VoMVk0TEw1TTZNa1dobU13bDBWbXpWb1VNdUxrTW02X2lMaTlIUEpSTEpMel9JaV9QV0ZfNkF1UnBEdDliM1ZHZ1Rod3RvbHVCaHhxNzBCTm4tQQ?oc=5)
 2026-12-14 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
 ### [AI hacking agents can be derailed by a game of Tetris, researchers find](https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris)
 2026-12-14 · Graham Cluley
+Evidence: press · single source · full text
 
 > If you've been feeling anxious lately about the rise of AI-powered cyber attacks, there might be a sliver of good news
 
@@ -59,6 +63,7 @@ As AI-powered cyber attacks continue to evolve, we are likely to see more and mo
 
 ### [LiteLLM raises $24.7 million to expand its enterprise AI platform](https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/)
 2026-12-14 · Help Net Security
+Evidence: press · single source · full text
 
 > 7 million in Series A funding from investors including Kleiner Perkins, First Harmonic, Y Combinator, Calvin French-Owen and Shay Banon
 
@@ -84,6 +89,7 @@ LiteLLM is also recruiting additional talent as it continues developing its plat
 
 ### [AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds](https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/)
 2026-12-11 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > This represents an increase from 2025, when 20% of organizations were found to have made such moves
 
@@ -145,24 +151,31 @@ Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of 
 
 ### [Optiv consulting unit rebrands as Vobis ARC following acquisition](https://news.google.com/rss/articles/CBMingFBVV95cUxNbkhrUkFVQUVzakRGaTE0SWdweUtLSlczZEhtTUZYMFZXM3o5aEd2UkhJTk9mX0pQcGNUcndHSkJzbzctWXNxUnVHT1o5cHB1SVVIQUpRMEZIWXQ1eGRWUVZMWndtdk1tYzR6VG9aWWpKekRZbVAxb0h4aHRjZGotR3lsZ0NqYzBtU1VWQjgwcTlMNDBaLUVnODFES25LZw?oc=5)
 2026-12-10 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVDBVam5OM19UM3k2THdIRFhzcDhIeHRrWWdZVWw0RmFrbmNoSl9HckhZc0ZpdE9aQzJiOGVKcTB5TmpiNzVtQTkzQ1gtbUhfbWd0SjhXNzBsWExfRE5uYjRqa2FMcHJlbUxQaUZKczBqcFlzdU94VkgzYm8ydEd2MjF4U2t1S2lRaVZpSl9QOEM1S1VpS0J5cEFSb1N3djQ?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
 ### [Accenture Survey: 73% Travel leaders see AI as more beneficial to revenue growth than cost reduction](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjFRTVdldFJDYkJ6dXRZT3JSLTB3NUFudzh1NUNkczBVRXJ1bEdycXpPeTF0cXVXU3VZbXMtam9ONEJlNGs2OVF5TWhRWkNnX05oN0NYbXNDQTBKNmJUXzZtSGdyZjJOV1lFc0tELVNXRVVhQng0Z250T01TMVNadTV3ZHBxUEVIVlBMUWhMSGh5TFBKNHQ0VWNmRXdnTnlNMHlydHRPdXhwQVNZV2tocHltR0tvcXp4TXdHcmpUVEU2OXNjTzY3bjZqdEVmZ1hjSlZvZ19QSFJMQQ?oc=5)
 2026-12-10 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
 ### [Earnings call transcript: NCC Group posts FY 2026 turnaround as shares sink 18.8%](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMllTM0dvV3hGR2h6U0JWektKWGlhRTVhM0FhMVd0RGQ4X01oREczZzdqS0VpbEp0Y1A4YVFwRzBVVFdoejdwWWVBU2RZRmcyX3VqZ09EWDdxQXBFRExoa3E0SllPbF9XUGJxaDk2NEV2MWJoTF85dUxRZnNTZ3hlLWFHMlpKVkxUM3ZqdUFueXpjNUdjRUVVbm9xVFBYcU5QSy13Vy1zWDFYVGsySGIxMWg3NmtwWEcxTDZ6NVA3bU1UdkotOEV6RHVsN0twb1pZREZfcmx3?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (OTCMKTS:NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-market-shaper-inaugural-gartnerr-emerging)
 2026-12-09 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · 2 sources · excerpt only
 
 > We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver...
 
@@ -170,9 +183,11 @@ We believe CrowdStrike is the only pure-play cybersecurity company in the upper-
 
 ### [WWT opens new Singapore office, expands Singapore Technology Centre and ramps up digital hires](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGw1QU0yT3JfSXc3bEQ1T1E0c1ZQWnVlaVdRWG9Ddk9oc2JjYkxWYTlDekY0SU43SlJJRGhGNmxzc2I4RmFJRUtiZTlwellrYS1pM3RRUUlyRmpVbnJnX2pUR0J5cDR3YXBhbk9zLW8zc3lsR01xa0ZYY3lWNmZKNkxqb2lWZ05fcUQ4YkQ3UGZvdTdtdjhIYjA1QjlNcnBwZE8tRHdBTkNrY0tsbWc5NmVPZThzQXJBeGpQeEZ1NndiX0xQZ2paNU5tMlBtczQ?oc=5)
 2026-12-09 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
 
 ### [Fortinet to Host OT Security Deep Dive Webcast for Investors](https://investor.fortinet.com/news-releases/news-release-details/fortinet-host-ot-security-deep-dive-webcast-investors)
 2026-12-08 · Fortinet IR News · Fortinet
+Evidence: first-party · single source · excerpt only
 
 > 08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT), a global cybersecurity leader driving the convergence of networking and security, today announced that it will conduct a...
 
@@ -180,9 +195,11 @@ SUNNYVALE, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT),
 
 ### [Accenture fires Americas CEO over undisclosed relationship, names replacement](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVkxaWs3aWZoVndtdzlmM0d3aTk1SGtMS3ktS1dkUTRUTVFoUUFNZnVZU0xXSnZYU1JpT1RaQmVYZ1paRnpmVlJFTUVBTXNfaE5wV21WLUN2QVdTM25aa2hTV3JGNlFZVzBtWFBCdnd4azVyZlJGQ0IxcnV0WS14T1pTUm56alBkRE5aUWV0cWtMVF9zb3ZNYTVWdnZUa1lBdG11OUlfbnBqVVR3QUJkRktyZ9IBuAFBVV95cUxNNkFqaFRVWkhxdmdRY0tnX3g0VklBYlBxdkVIUC1MS0Q5clBTMHAyb2JEQk9BRVZ4T3YxeHpOSGFBVjY0X0JtMTNDaXhTMEMzRWIzWll5bllZQmZIUFdIRmYzVkxRaDJDel9uajg4YVFhQlZocFRwLWozbGdfMnhaUUlxZmRDVkk4R3dkM1IzWGdyRmktbF9LSVp5WmxLbVo5WF93cnVSUEJ6dVFiS2pWVkFIaHRqeG04?oc=5)
 2026-12-08 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [Hitachi Energy RTU500 series CMU](https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03)
 2026-12-08 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > Exploiting this vulnerability may result in sensitive memory disclosure and denial of service
 
@@ -3032,6 +3049,7 @@ Vendor fixUpdate to CMU Firmware version 13.9.2
 
 ### [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 2026-12-08 · CrowdStrike Blog · CrowdStrike
+Evidence: first-party · single source · full text
 
 > AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted
 
@@ -3079,6 +3097,7 @@ Additional research: When AI Guardrails Expose Vulnerabilities
 
 ### [OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix](https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073)
 2026-12-07 · The Register Security · Microsoft Security
+Evidence: press · single source · full text
 
 > Securonix is only stumping up half of the $800 million in cash
 
@@ -3086,6 +3105,7 @@ Users of Carbonite's backup software and Webroot's antivirus tools are set to tr
 
 ### [Data centers in space. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/735/notes)
 2026-12-06 · CyberWire Daily
+Evidence: press · single source · full text
 
 > However, what was once though of as at least several years away could now see prototypes being set to launch by the end of 2027
 
@@ -3101,15 +3121,19 @@ T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠�
 
 ### [3M expands AWS partnership for AI transformation](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXdsc1VLM1VpNzluRjNJZUlDbVc1RnRwdUpDbEljUkFXMnA2M1R2ZUFRRHRkV0YyemlZSGJtT094bzN1c2wxM1k2cXZPcFpaUTRrQmJXMmFrbGUzNHJsTDVCT203U0cxVzd4TnEya1Q3NWJ6amhBN0F2c20zOW1MZ0dQMG9UZ1R5NF9BbF9RQlp5UGhuaXc?oc=5)
 2026-12-05 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
 
 ### [PwC partners with agentic cybersecurity provider Armadin](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5)
 2026-12-05 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
 
 ### [PwC appoints Zia Paton as Workforce Transformation leader for South East Asia](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjd1SW54YmNXSTY5NXN5TTNKXzZkaHJpWmxXbGItdkdDMmlzNmRNdGNRRU83V1IxU0dYQ3RKakRROTg5QjJqYnl3MEppY25SLTZxUTZadmVoRmUyemdPSGMxVkRTaks4amFxZmFFa3pDWkVrX1J5aW1Dc3N5UFhZR3gxelNuLVZQa1BRN1VPLWNJQ1BFTUFLLTczSHF4NHJhZHZld3NpU2hpQ1c0aUV1RVBiYUdESVHSAbwBQVVfeXFMUGFSYzZ6MU9kU080cnV4bkE5TEdkcVBGcUpjY3lVNXY0MGplbDhuaGJkbXZlTElkdzhLU00tTFBtWkxkMThrWmJEWHpuU2w4LXU5TG0yazcyM1J0TlVrcVMydzRfWllSVzdoLW1Sek12eThhc3VaVU1ad3VlemItYl80dkQ3OURfbGJRekxyTWE3MkUyalBCNlY5UVVaNnBPWEhpTHVIN2RqX08zUjE0WjJGR2V6anZwekpUUDk?oc=5)
 2026-12-04 · Google News: PwC · Zscaler
+Evidence: aggregator · aggregator only · no text
 
 ### [Should you worry about AI cracking the encryption on your bank account? Here’s what to know.](https://www.guidepointsecurity.com/newsroom/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know/)
 2026-12-04 · GuidePoint Security Newsroom · GuidePoint Security
+Evidence: first-party · single source · full text
 
 > December 4, 2026 – Published on MarketWatch People should not be alarmed about technology companies’ warning this week that current encryption standards can’t withstand...
 
@@ -3129,6 +3153,7 @@ Read More HERE.
 
 ### [IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today](https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today)
 2026-12-03 · IBM Newsroom · IBM Security
+Evidence: first-party · single source · full text
 
 > We already know that AI is helping find newer and faster attacks than previously understood, in addition to the “harvest now, decrypt later” attacks that are already underway
 
@@ -3140,6 +3165,7 @@ Steve Tomasco IBM stomasc@us.ibm.com
 
 ### [Tech Giants Back Push To ‘Accelerate’ Post-Quantum Encryption Shift: ‘This Is Coming’](https://www.guidepointsecurity.com/newsroom/tech-giants-back-push-to-accelerate-post-quantum-encryption-shift-this-is-coming/)
 2026-12-03 · GuidePoint Security Newsroom · GuidePoint Security
+Evidence: first-party · single source · full text
 
 > The statement released Wednesday pushes for the industry to adopt post-quantum cryptography “as soon as possible” in the wake of concerns that AI could be used to discover...
 
@@ -3167,6 +3193,7 @@ Read More HERE.
 
 ### [CrowdStrike Named the Frost Radar™ Visionary Leader for Endpoint Security](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-frost-radartm-visionary-leader-endpoint)
 2026-12-03 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · 2 sources · excerpt only
 
 > 3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost
 
@@ -3174,6 +3201,7 @@ CrowdStrike ranked highest in Growth and Innovation among all vendors, defining 
 
 ### [Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security)
 2026-12-03 · Proofpoint Blog · Proofpoint
+Evidence: first-party · 10 sources · full text
 
 > “As malicious actors increasingly leverage agentic AI, attacks are getting better at emulating normal behavior, making them harder for behavioral detection models to identify
 
@@ -3229,9 +3257,11 @@ Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S
 
 ### [Shubham Awasthi takes charge as CISO and DPO at Axis Direct](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNTh1cTEtNV9rZmxfMmZaMkY4cXp6S0NjckJtakMxVklFaVRhaFBlNG9CaUtNUVA0QmVzcnVpN05UTl9tcVZTbjQwRURZMDBOaW5ZMHFJb19pNmdnbkhDZThDOGhZOENfZTJ0Ni00WUtMM0hiSUFtWUZzaGhVVGNYQ2RnODd1anc4Mld0aFJKbDQ4SEpZempfQlVQY253X2lnTzRyYQ?oc=5)
 2026-12-03 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
 
 ### [They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway](https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/)
 2026-12-02 · Wired Security
+Evidence: press · single source · full text
 
 > The autopsy found seven gunshot wounds, several of them from behind
 
@@ -3251,6 +3281,7 @@ Five of the agents DHS hired, including Gibson, had fatally shot someone. One wa
 
 ### [CrowdStrike Named a Leader in the Inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems (ISOC) and a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-leader-inaugural-2026-gartnerr-magic-0)
 2026-12-02 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · 10 sources · excerpt only
 
 > Positioned furthest right for Completeness of Vision and highest for Ability to Execute among all vendors evaluated in the 2026 Gartner® Magic Quadrant™ for ISOC, we believe...
 
@@ -3258,6 +3289,7 @@ Positioned furthest right for Completeness of Vision and highest for Ability to 
 
 ### [Rapid7 Named a Leader in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems](https://www.rapid7.com/blog/post/so-rapid7-named-leader-2026-gartner-magic-quadrant-integrated-security-operations-center-systems-isocs)
 2026-12-02 · Rapid7 Blog · Rapid7
+Evidence: first-party · 6 sources · full text
 
 > The importance of exposure management in the SOC Rapid7 Incident Command, part of the Rapid7 Command Platform, brings together SIEM, SOAR, DFIR, attack surface management and...
 
@@ -3291,6 +3323,7 @@ GARTNER is a registered trademark and service mark of Gartner, Inc. and/or its a
 
 ### [Fortinet and Crime Stoppers International Expand Partnership to Help Keep Students Safe Online Worldwide](https://investor.fortinet.com/news-releases/news-release-details/fortinet-and-crime-stoppers-international-expand-partnership)
 2026-12-02 · Fortinet IR News · Fortinet
+Evidence: first-party · single source · excerpt only
 
 > Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and...
 
@@ -3298,6 +3331,7 @@ Collaboration brings together Crime Stoppers International’s global crime prev
 
 ### [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](https://openai.com/index/expanding-our-salesforce-partnership)
 2026-12-02 · OpenAI Blog
+Evidence: first-party · single source · full text
 
 > With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s...
 
@@ -3305,6 +3339,7 @@ With the enhanced Salesforce plugin now in beta, go-to-market teams can talk thr
 
 ### [Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems](https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/)
 2026-12-01 · Microsoft Security Blog · Microsoft Security
+Evidence: first-party · 10 sources · full text
 
 > Integrated for defense On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender, with the goal of making a strong security...
 
@@ -3364,6 +3399,7 @@ The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ 
 
 ### [GuidePoint Security Appoints David French as Chief Commercial Officer](https://www.guidepointsecurity.com/newsroom/guidepoint-security-appoints-david-french-as-chief-commercial-officer/)
 2026-12-01 · GuidePoint Security Newsroom · GuidePoint Security
+Evidence: first-party · single source · full text
 
 > (December 1, 2026) — GuidePoint Security, the cybersecurity advisor and services partner organizations rely on to protect what matters most, today announced the appointment of...
 
@@ -3385,6 +3421,7 @@ About GuidePoint SecurityGuidePoint Security helps organizations overcome the mo
 
 ### [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
 2026-12-01 · OpenAI Blog
+Evidence: first-party · single source · full text
 
 > Pairing Continuum’s vulnerability discovery and proposed fixes with OpenAI Daybreak independent review helped us improve the quality of those fixes in our evaluations
 
@@ -3392,6 +3429,7 @@ About GuidePoint SecurityGuidePoint Security helps organizations overcome the mo
 
 ### [CrowdStrike Surpasses $5 Billion in AWS Marketplace Sales](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-surpasses-5-billion-aws-marketplace-sales)
 2026-12-01 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · single source · excerpt only
 
 > 1, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced it has surpassed $5 billion in
 
@@ -3399,6 +3437,7 @@ CrowdStrike adds $3 billion in AWS Marketplace sales in less than two years; AI 
 
 ### [CrowdStrike Named AWS Global Security Partner of the Year for the Second Consecutive Year](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-aws-global-security-partner-year-second)
 2026-12-01 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · single source · excerpt only
 
 > 1, 2026-- AWS re:Invent 2026 – CrowdStrike (NASDAQ: CRWD) today announced it has won five AWS Partner Awards, including the Global
 
@@ -3406,6 +3445,7 @@ Five AWS Partner Awards recognize CrowdStrike's leadership in security, AI innov
 
 ### [CrowdStrike and NVIDIA Bring High-Performance AI Inference to Falcon Guardian](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-and-nvidia-bring-high-performance-ai-inference)
 2026-12-01 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · single source · excerpt only
 
 > 1, 2026-- NVIDIA GTC 2026 – CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with
 
@@ -3413,6 +3453,7 @@ Expanded collaboration aims to accelerate Falcon Guardian with NVIDIA Groq 3 LPX
 
 ### [CrowdStrike Brings the AI Kill Switch to OpenShell with NVIDIA](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-brings-ai-kill-switch-openshell-nvidia)
 2026-12-01 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · single source · excerpt only
 
 > 1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with
 
@@ -3420,6 +3461,7 @@ Expanded integration brings Falcon Guardian's AI Kill Switch to OpenShell, givin
 
 ### [Snyk Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing (AST)](https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/)
 2026-12-01 · Snyk Blog · Snyk
+Evidence: first-party · 10 sources · full text
 
 > Continuously tests applications and AI agents, leveraging Agent Red Teaming, and returns validated proof of what an attacker could actually exploit, so no loop grades its own work
 
@@ -3467,6 +3509,7 @@ Get a suite of agent-native security solutions that secure, protect, and govern 
 
 ### [Fortinet Advances AI and Cloud Security at AWS re:Invent 2026](https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-ai-and-cloud-security-aws-reinvent-2026)
 2026-11-30 · Fortinet IR News · Fortinet
+Evidence: first-party · single source · excerpt only
 
 > New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif
 
@@ -3474,9 +3517,15 @@ New cloud-delivered AI security, application threat detection, and native AWS co
 
 ### [World Wide Technology expands Mizzou partnership](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5)
 2026-11-28 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
+### [Women in Tech Excellence Awards 2026: All the winners](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5)
+2026-11-27 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
 
 ### [Google Cloud Requires AI Agents to Access Workspace Through Approved Methods](https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/)
 2026-11-26 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > First, the tech giant has unveiled its own Workspace model context protocol (MCP) servers, which are dedicated remote servers for Gmail, Google Drive, Docs, Sheets, Slides,...
 
@@ -3504,6 +3553,7 @@ Image credits: Julia Perova / Vladimka production / Shutterstock.com
 
 ### [CrowdStrike to Participate in Upcoming Investor Conferences](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8)
 2026-11-25 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · 2 sources · excerpt only
 
 > (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date:...
 
@@ -3511,6 +3561,7 @@ AUSTIN, Texas --(BUSINESS WIRE)--Nov. 25, 2026-- CrowdStrike Holdings, Inc. (NAS
 
 ### [From vision to reality: agentic AI at Cisco Live Melbourne](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/from-vision-to-reality-agentic-ai-at-cisco-live-melbourne.html?source=rss)
 2026-11-25 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · full text
 
 > Attendees saw real-time threat detection and autonomous response operating across the Cisco Live network
 
@@ -3560,15 +3611,19 @@ Over the next 12 months, as Agentic Operations move from sandbox pilots into liv
 
 ### [Global Private Equity Operating Partner and Value Creation Study](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5)
 2026-11-25 · Google News: EY · Microsoft Security
+Evidence: aggregator · aggregator only · no text
 
 ### [SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed](https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5)
 2026-11-23 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
 
 ### [4 companies outside security bought cybersecurity firms in 2026, ranked by deal size](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5)
 2026-11-23 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?](https://projectzero.google/2026/11/virtualbox-process-hardening.html)
 2026-11-23 · Google Project Zero · Bitdefender
+Evidence: first-party · single source · full text
 
 > NET first, before moving on to exploitation in VirtualBox
 
@@ -3690,9 +3745,11 @@ Unfortunately the behavior made me assume that it wouldn’t meet MSRC’s secur
 
 ### [The promises and challenges of space-based data centers.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sUzJoUVlzN042WUJwRW5IYmFscGhjeENpUl9sN2NJX1gtdmNQOFlfYUtZaUVFVVlORlVaLWZ3SFVtOGM4Zjhhc21RV3FpeXFLWmYyRmMzVEVINmg5U01JRk55S21HNTRwTTRuVw?oc=5)
 2026-11-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Palo Alto Networks to Present at Upcoming Investor Event](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-present-upcoming-investor-event-14)
 2026-11-20 · Palo Alto IR News · Palo Alto Networks
+Evidence: first-party · 2 sources · excerpt only
 
 > 20, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, announced today that members of its management team will be presenting at the...
 
@@ -3700,6 +3757,7 @@ SANTA CLARA, Calif., Nov. 20, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: P
 
 ### [Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement](https://www.anthropic.com/news/ipo-close)
 2026-11-20 · Anthropic News · Microsoft Security
+Evidence: first-party · single source · full text
 
 > Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83
 
@@ -3717,6 +3775,7 @@ Today’s announcement does not constitute an offer to sell or the solicitation 
 
 ### [Westlands Advisory Names Fortinet a Leader in OT Cybersecurity Platforms](https://investor.fortinet.com/news-releases/news-release-details/westlands-advisory-names-fortinet-leader-ot-cybersecurity)
 2026-11-19 · Fortinet IR News · Fortinet
+Evidence: first-party · single source · excerpt only
 
 > Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif
 
@@ -3724,9 +3783,11 @@ Fortinet’s fourth straight leader recognition highlights its work to strengthe
 
 ### [PWC Revenue](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHMlNGV0RHUlhGTU1hek9pTU9MS0RYdWhBZUJHcGZ0RDdZbmV1VW4yZ1dEUDVBcVBvZFFxRVMwcGpuZTlaY3FmdDJFd2c?oc=5)
 2026-11-19 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
 
 ### [Palo Alto Networks to Acquire Applied Compute, Bringing Secure Open-Weight AI to the Enterprise](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open)
 2026-11-18 · Palo Alto IR News · Palo Alto Networks
+Evidence: first-party · 4 sources · excerpt only
 
 > 18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a
 
@@ -3734,6 +3795,7 @@ Combination will help enterprises train, adapt, and deploy open-source and open-
 
 ### [Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial)
 2026-11-18 · Palo Alto IR News · Palo Alto Networks
+Evidence: first-party · 2 sources · excerpt only
 
 > 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October...
 
@@ -3741,6 +3803,7 @@ SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ
 
 ### [Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era](https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk)
 2026-11-18 · Qualys IR News · Qualys
+Evidence: first-party · single source · excerpt only
 
 > (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an
 
@@ -3748,6 +3811,7 @@ Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping e
 
 ### [Anthropic prices initial public offering](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
 2026-11-18 · Anthropic News · Anthropic
+Evidence: first-party · single source · full text
 
 > The offering is being made only by means of a prospectus
 
@@ -3759,14 +3823,21 @@ A registration statement relating to these securities was declared effective by 
 
 Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.
 
+### [What Research Solutions (RSSS) Said on Its Q1 Earnings Call](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcThGLUxhT2k5VEF5dlZ1NmxsenhtWHBPV2VUVjVoaHFQZ2J2YWtwWEd1UC0zRmZ6eFU1ZjBtTUxXOUJYTWxJT1RrRmlVbl9OVk9sVjZEcl80TFhhNGYtODFGNi1DVnFBSVZKVEtBaW9wYkxJZVk4eEhLdThOc2tnbjRjMTlfSjVvN2hLUHdaakZvRlJZOTQxTjBMcENXU0VxaWU1R0pCYThmaDZCd0VsTFUyelZrZHlXcEE?oc=5)
+2026-11-17 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [LVMH’s Media Division announces strategic partnership with OpenAI](https://openai.com/index/lvmh-media-division-partnership)
 2026-11-16 · OpenAI Blog
+Evidence: first-party · single source · no text
 
 ### [The King’s Trust and OpenAI launch £1m partnership](https://openai.com/index/the-kings-trust-and-openai)
 2026-11-16 · OpenAI Blog
+Evidence: first-party · single source · no text
 
 ### [Thinkst on the defensive AI cyber space](https://risky.biz/RBNEWSSI151/)
 2026-11-16 · Risky Business News
+Evidence: press · single source · full text
 
 > Risky Bulletin Podcast November 16, 2026 Thinkst on the defensive AI cyber space Presented by Catalin Cimpanu News Editor In this Risky Business sponsored interview, Catalin...
 
@@ -3808,6 +3879,7 @@ BMC vulnerabilities, runZero Research
 
 ### [Satellite hacking enters the AI era. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/733/notes)
 2026-11-15 · CyberWire Daily
+Evidence: press · single source · full text
 
 > As AI becomes advances, the technology is creating opportunities for both attackers and defenders alike significantly changing the threat landscape
 

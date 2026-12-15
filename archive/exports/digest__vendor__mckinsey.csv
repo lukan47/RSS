@@ -1,5 +1,5 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
-474ec0fce918,474ec0fce918,,"Attacks, Breaches & Threat Intel",McKinsey,McKinsey Insights,Other/General,Article,Supply chain resilience in a semiconductor-powered world,https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world,"Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a...","Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage."
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+474ec0fce918,474ec0fce918,,"Attacks, Breaches & Threat Intel",McKinsey,McKinsey Insights,Other/General,Article,Supply chain resilience in a semiconductor-powered world,https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world,"Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a...","Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.",first-party,1,excerpt
 83898de621f0,83898de621f0,,General Security News,McKinsey,McKinsey Insights,Other/General,Article,Why fair financing matters for economic mobility,https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility,"He convened the 2007 meeting at which the term “impact investing” was coined, cofounded the Global Impact Investing Network, and led the Nonprofit Finance Fund for a decade","DOWNLOADS
 
 Article
@@ -104,5 +104,5 @@ Second, take care of your place. Kaiser Permanente lends to affordable housing d
 
 Third, think about your cash. Most businesses do better when Americans do better. So why not deposit your treasury assets in a local community bank?
 
-Finally, orient yourself around the outcome you want. Ask yourself: If we were serious about winning, what would we do?"
-420de4921a5b,420de4921a5b,,"Attacks, Breaches & Threat Intel",McKinsey,McKinsey Insights,AI Security,Article,Agentic supply chain: A new operating model for a volatile world,https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world,,
+Finally, orient yourself around the outcome you want. Ask yourself: If we were serious about winning, what would we do?",first-party,1,full
+420de4921a5b,420de4921a5b,,"Attacks, Breaches & Threat Intel",McKinsey,McKinsey Insights,AI Security,Article,Agentic supply chain: A new operating model for a volatile world,https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world,,,first-party,1,none

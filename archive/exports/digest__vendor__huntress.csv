@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 20b97a857936,20b97a857936,2026-12-14 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Identity Security Posture Management; Email and Collaboration Security,Article,Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress,https://www.huntress.com/blog/hostile-harbor-phishing-kit,"As soon as 18 seconds after the first attacker sign-in, the kit registers its own code-only authenticator on the account","Acknowledgments: Special thanks to Tanner Filip, Rich Mozeleski, and Matt Anderson for their contributions to this investigation and writeup.
 
 What is Hostile Harbor?
@@ -563,7 +563,7 @@ Following automated session hand-off to separate virtual desktop infrastructure,
 
 Command and Control
 
-Application Layer Pr [truncated for CSV - full text is in the JSON export]"
+Application Layer Pr [truncated for CSV - full text is in the JSON export]",first-party,1,full
 f24b2b605d6b,747ae08aa600,2026-12-12 16:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Vulnerability Management; Threat Intelligence; Endpoint Security; Server & Workload Protection,Article,Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET,https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet,"Background On December 8, Microsoft released fixes for a critical remote code execution vulnerability dubbed NemesIIS (CVE-2026-142748) impacting some websites running on the...","Acknowledgements: Special thanks to Mark O'Halloran, Olly Maxwell, Amelia Casley, Dray Agha, Harry Godridge, Jamie Dumas, Sam Proudfoot, Susannah Matt, Ethan Williams, Andrew Schwartz, and the entire Huntress SOC team for their contributions to this investigation and write-up.
 
 Background
@@ -768,7 +768,7 @@ Arithmetic operation to display to the Threat actor command execution (e.g. set 
 
 kaquanhao.oss-cn-hongkong[.]aliyuncs[.]com
 
-Download host used to deliver NukeRAT, an open-source Red Team C2 framework, in multiple incidents."
+Download host used to deliver NukeRAT, an open-source Red Team C2 framework, in multiple incidents.",first-party,36,full
 3f735d04cb46,3f735d04cb46,2026-12-11 14:00 UTC,General Security News,Huntress,Huntress Blog,AI Security,Article,Shadow AI: How MSPs Lead the AI Security Conversation,https://www.huntress.com/blog/shadow-ai-msp-security-conversation,New AI apps launch so often that any blocklist is outdated the moment you publish it,"My job keeps me on the road, talking with MSPs nearly every other week. Lately, a lot of those conversations have felt like Groundhog Day. Nearly every one of them lands on AI, how to monetize it, and how to use it to crank out content faster.
 
 Meanwhile, something quieter is happening inside your clients' businesses. Employees are pasting contracts, pricing sheets, and customer records into public chatbots, usually without waiting for a policy that most companies haven't written yet. This is called Shadow AI, which means using AI tools without the approval or oversight of the business or its IT provider, and it can put your clients' data and your own reputation at serious risk.
@@ -859,7 +859,7 @@ Bring a draft acceptable use policy for your own company as proof that you're pr
 
 If you want company while you figure it out, find a peer group. I think peer groups are the absolute best thing an MSP can do for their business, and AI is a perfect example of why. Conversations about AI security are still too rare in this industry, and every MSP (and vendor, for that matter) that joins in makes our whole community safer for the businesses we protect.
 
-Not sure where to start on guidance for using AI safely at work? Check out our AI security policy guide."
+Not sure where to start on guidance for using AI safely at work? Check out our AI security policy guide.",first-party,1,full
 ebcb5311e8f5,ebcb5311e8f5,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Phishing Simulations; Threat Intelligence; AI Security; Email and Collaboration Security,Article,Deepfake Awareness Training | Managed SAT Episode Generator for Employees,https://www.huntress.com/blog/deepfake-awareness-training-episode-generator,"AI-generated deepfakes have become more accessible to threat actors, giving them a powerful tool to manipulate employees, steal credentials, enable fraud, or deliver malware","For many years, security awareness best practices advised end users to verify any suspicious requests out of band, whether in person, on the phone, or via video call. But when in-person isn't an option, what happens when you can no longer trust that the face or voice on the other end of the line is who they say they are? With AI deepfake threats on the rise, this question has become a reality.
 
 In November, the FBI seized the cloud infrastructure behind FaceStealer, a North Korean operation that stole more than $400 million in cryptocurrency over 18 months. Brett Leatherman, Operations Director of the FBI's Cyber Branch, said the attackers used deceptive social engineering to target people in the crypto and Web3 sectors. The delivery method was a video meeting, with targets joining what appeared to be a Zoom or Teams call featuring deepfake videos of people they thought they knew.
@@ -888,7 +888,7 @@ Deepfake Episode Generator also includes slides with information on how to ident
 
 Want to keep your people safe from deepfakes? Take Managed SAT for a spin with a free trial!
 
-Learn more about Huntress Managed SAT."
+Learn more about Huntress Managed SAT.",first-party,1,full
 d02a84441ff6,d02a84441ff6,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Endpoint Security; Threat Intelligence,Article,GTA VI Release Sparks a New Wave of Malware,https://www.huntress.com/blog/gta-vi-malware,"At the time, an actor known as ""Cyberleek"" had been leaking images, video, and an alleged early build of the game, and threat actors used that attention to push ISOs and other...","Background
 
 In September, we wrote about fake GTA VI downloads circulating before the game was released. At the time, an actor known as ""Cyberleek"" had been leaking images, video, and an alleged early build of the game, and threat actors used that attention to push ISOs and other malicious downloads stuffed with years-old commodity malware. We investigated these downloads and found that they were malicious scams.
@@ -1073,7 +1073,7 @@ Conclusion
 
 With the recent release of GTA VI (coupled with a real leak and subsequent community projects), these types of malicious fakes are even more convincing. At the same time, the volume of repositories and what we assess as AI-generated lure content suggest generative AI may be helping threat actors make these offers easier to produce at scale. We expect this to continue until an official PC release and probably beyond, as mods, trainers, and DLC give threat actors new targets to imitate.
 
-The malware will keep changing. The three cases we highlighted didn’t share any code or infrastructure, and new repos pop up as quickly as the old ones get pulled. What doesn't change is what the attackers want victims to do: grab something from an unofficial source, click through the prompt, ignore the warning. Saying no to that is still the best defense we've got."
+The malware will keep changing. The three cases we highlighted didn’t share any code or infrastructure, and new repos pop up as quickly as the old ones get pulled. What doesn't change is what the attackers want victims to do: grab something from an unofficial source, click through the prompt, ignore the warning. Saying no to that is still the best defense we've got.",first-party,1,full
 4bbcd0531704,4bbcd0531704,2026-12-09 19:30 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Compliance Management; Endpoint Security; Threat Intelligence; Email and Collaboration Security,Article,CMMC Change Control: Block Attacks Without Delay | Huntress,https://www.huntress.com/blog/cmmc-change-control,ESPM Attack Reduction Huntress Managed ESPM Attack Reduction shows which commonly abused Windows functions each user never uses,"Defense contractors want to stop new attacks fast. But NIST SP 800-171, required for CMMC assessments, also requires them to ""track, review, approve or disapprove, and log changes"" (3.4.3). How do you block an attack today without breaking change control? Pre-approve system changes that improve security.
 
 You Already Pre-Approve Security Changes
@@ -1162,7 +1162,7 @@ The Huntress capabilities listed above contribute to these NIST SP 800-171 requi
 
 3.4.6[b]: the system is configured to provide only the defined essential capabilities. Disabling a Windows function for users who don't need it limits the system to essential capabilities.
 
-Learn more about how Huntress helps you achieve and maintain CMMC compliance."
+Learn more about how Huntress helps you achieve and maintain CMMC compliance.",first-party,1,full
 14b7be700ad7,14b7be700ad7,2026-12-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,File Security; Email and Collaboration Security; Server & Workload Protection; Endpoint Security,Article,Drupal Webshell Attack Builds a Microsoft 365 Phishing Page,https://www.huntress.com/blog/drupal-webshell-attack,"Background An attacker with a valid Drupal administrator login installed a webshell via a disguised module, and within about eight and a half minutes of the first command,...","Background
 
 An attacker with a valid Drupal administrator login installed a webshell via a disguised module, and within about eight and a half minutes of the first command, deployed a custom Microsoft 365 phishing proxy on the victim's own domain.
@@ -1745,7 +1745,7 @@ Credential Access
 
 Input Capture: Web Portal Capture (T1056.003)
 
-Kit logs sign-in request bodies, cookies, and token-call replies to .d/ev.jsonl"
+Kit logs sign-in request bodies, cookies, and token-call replies to .d/ev.jsonl",first-party,1,full
 23e779ed6eb7,23e779ed6eb7,2026-12-09 05:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,AI Security; Email and Collaboration Security; Identity Security Posture Management; Data Security Posture Management,Article,"43 Deepfake Fraud Statistics for 2027: Fake Faces, Real Fraud | Huntress",https://www.huntress.com/blog/deepfake-fraud-statistics,"Recent deepfake statistics show these calls are on the rise, but the fake voice is just a new way to launch the same old attacks, such as account takeovers","A client's project lead calls your help desk, saying they're locked out of the shared portal. They know the project name, your account manager's name, and last week's invoice number. You'd probably believe them and offer to help them regain access.
 
 But with voice-cloning tools just a few clicks away, that caller could easily be a deepfake. An attacker could copy the project lead's voice from a 30-second webinar clip and pull the rest of the details from a compromised inbox. Recent deepfake statistics show these calls are on the rise, but the fake voice is just a new way to launch the same old attacks, such as account takeovers. That's why the Huntress Tragic Quadrant report files deepfakes under ""overhyped, for now.""
@@ -1912,7 +1912,7 @@ To round out your deepfake cybersecurity plan, Huntress Managed SAT trains your 
 
 Are deepfakes now illegal?
 
-Making a deepfake isn't illegal in most places, but using one to commit fraud is. The federal TAKE IT DOWN Act also criminalizes publishing nonconsensual intimate deepfakes, and 46 states have passed deepfake laws since 2022, mostly covering sexual content, elections, and fraud."
+Making a deepfake isn't illegal in most places, but using one to commit fraud is. The federal TAKE IT DOWN Act also criminalizes publishing nonconsensual intimate deepfakes, and 46 states have passed deepfake laws since 2022, mostly covering sexual content, elections, and fraud.",first-party,1,full
 0d6767559e33,0d6767559e33,2026-12-08 16:00 UTC,General Security News,Huntress,Huntress Blog,Identity Security Posture Management; Email and Collaboration Security,Article,The MSP Playbook for the Huntress Tragic Quadrant,https://www.huntress.com/blog/msp-tragic-quadrant-playbook,"When the business stops operating In November, attackers used ScreenConnect's own Run Command feature to install rogue ScreenConnect clients on at least 288 endpoints across 48...","You've probably had this QBR with a client. You walk through common threats like rogue tools and risky sign-ins. The business owner hears a line item, and the answer is a polite request to revisit it next quarter. The ""no"" usually comes from a missing translation. Nobody has turned the threat into something they can weigh against business outcomes.
 
 This blog shows MSPs how to make that translation, starting with the Huntress Tragic Quadrant and working through two examples drawn from real-world incidents.
@@ -2013,7 +2013,7 @@ Put the formula to work
 
 Get started with the Threat to Business Case: An MSP Cybersecurity Selling Success Kit. You'll find a three-step framework for turning any threat into a business conversation with new prospects and existing clients, discovery questions, a conversation guide for each of the Tragic Quadrant threats, and a blank, white-label Business Risk Quadrant to fill in and share with clients.
 
-Dive deeper and watch the experts walk through the Tragic Quadrant and how to translate its technical risks into business decisions for MSP clients."
+Dive deeper and watch the experts walk through the Tragic Quadrant and how to translate its technical risks into business decisions for MSP clients.",first-party,1,full
 eafbeb2265a6,c3934b211788,2026-12-08 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Threat Intelligence; Identity Security Posture Management,Article,QuickBooks Tech Support Scam Hides an Account in QBO,https://www.huntress.com/blog/quickbooks-tech-support-scam,"This blog walks through the intrusion, from the user typing a URL the attacker read to them over the phone, to what happened during the remote session, and closes with detection...","Background
 
 Most tech support scams end when the phone call does. The scammer gets paid, the remote session closes, and the victim is left with a lighter bank account and some junk software to clean up. We recently encountered a case where the attacker maintained access long after the victim hung up.
@@ -2504,7 +2504,7 @@ Impact
 
 Financial Theft (T1657)
 
-Fake billing app pushes victims through attacker payment links, hides Google/Samsung Pay to force card entry, and routes to an e-sign page to fight chargebacks"
+Fake billing app pushes victims through attacker payment links, hides Google/Samsung Pay to force card entry, and routes to an e-sign page to fight chargebacks",first-party,2,full
 7bfbdec072e6,7bfbdec072e6,2026-12-04 21:00 UTC,General Security News,Huntress,Huntress Blog,AI Security,Article,Huntress Selected to Help Protect America's Critical Infrastructure,https://www.huntress.com/blog/huntress-blue-team-resilient-si,"The Transportation Security Administration (TSA) and the federal Super Intelligence Force have launched Resilient SI, a program that helps operators of critical infrastructure...","The Transportation Security Administration (TSA) and the federal Super Intelligence Force have launched Resilient SI, a program that helps operators of critical infrastructure find their security gaps and close them fast. Huntress is one of the Blue Team providers, named alongside industry titans CrowdStrike, Palo Alto Networks, and Cloudflare.
 
 Google, OpenAI, and Anthropic are also part of the initiative, supplying the SI models that power the work. By the way, if you're curious, SI stands for ""Super Intelligence,"" which is the new name the White House gave to AI.
@@ -2583,7 +2583,7 @@ If you're an operator who could be potentially impacted, start with the Resilien
 
 And if you want to see what defending forward looks like in practice, watch our episode of _declassified with FBI Assistant Director Brett Leatherman. John Hammond and Huntress CEO Kyle Hanslovan join FBI Cyber Division Assistant Director Brett Leatherman to discuss Operation Riptide and the five-year manhunt that led to an arrest tied to Silk Typhoon, the state-backed group behind the 2021 Microsoft Exchange campaign. During that campaign, our team was inside the attackers' infrastructure, mapping every compromised system and all 88,000 web shells in real time.
 
-That's the kind of partnership we hope to keep building through Resilient SI."
+That's the kind of partnership we hope to keep building through Resilient SI.",first-party,1,full
 19ce14766167,2da76c031fe3,2026-12-04 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Endpoint Security; Identity Security Posture Management; Container Security,Article,ClickFix Incident Response: A No-Shame Playbook | Huntress,https://www.huntress.com/blog/clickfix-incident-response,The attacker then added persistence through ordinary Windows features: a Run key and a scheduled task that checks in every 5 minutes and relaunches the backdoor if it dies,"You Clicked. Now What? A No-Shame Playbook for ClickFix Incident Response Playbook
 
 Modern cybercrime scams are designed to trick anyone, even careful users who practice good security hygiene and stay on top of security awareness training. Attackers are experts at hiding lures inside the tools and workflows you rely on every day. ClickFix is a perfect example of how they hijack our most trusted online habits without needing traditional malware or exploits.
@@ -2666,7 +2666,7 @@ Ask whether people actually need the Windows Run dialog or Win+R in their day-to
 
 Train people with real-world, interactive scenarios built from live attacks like Huntress Defense Drill Interventions so awareness shows up during actual incidents, not as a one-and-done course, and reinforces that everyone plays a part every single day.
 
-Ready to get ahead of ClickFix compromises? Join us for ""Left of Boom: Stop ClickFix and Rogue RMMs Before They Run"" to learn how Managed Endpoint Security Posture Management (ESPM) cuts off the source of sneaky attacks that turn trusted tools and habits against your team."
+Ready to get ahead of ClickFix compromises? Join us for ""Left of Boom: Stop ClickFix and Rogue RMMs Before They Run"" to learn how Managed Endpoint Security Posture Management (ESPM) cuts off the source of sneaky attacks that turn trusted tools and habits against your team.",first-party,10,full
 baef73735edb,baef73735edb,2026-12-03 18:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Other/General,Article,Operation Broken Ledger: Scrambaiters Take on Cybercrime,https://www.huntress.com/blog/operation-broken-ledger,"Their plan was to bring scambaiters together with leading cyber companies to identify threats, trace them back to the attackers, protect people's money and bring criminals to...","In one week in Tampa, scambaiters, hackers and law enforcement saved more than $28 million, shut down 190 scammer systems and arrested five money mules, the people who move stolen money for scammers. They also logged 118 victim saves, cases where someone was stopped from completing the transaction a scammer was asking them to make.
 
 Every industry has its hackathons, where people come together to build software and solve problems. Matt Caldwell AnyDesk, Jim Browning and Scammer Payback asked what would happen if they built an anti-hackathon: a room full of people working together against the criminals who are robbing people blind right under our noses.
@@ -2761,7 +2761,7 @@ Erin described the event this way: ""This is like a lab. This is a meeting of th
 
 More than $28 million is a small number next to a $10 trillion industry. But cybercrime can look like an ocean no one can boil, and a business that depends on never being stopped runs dry if enough people keep turning up the heat. Until then, we're going to keep exposing the adversary and inspiring people to defend forward.
 
-If you're interested in reading more about the business of cybercrime, check out our feature on the 2026 Business of the Year: Organized Cybercrime. Or if you're interested in learning more about the tools used in the scammer takedowns above, see how the Huntress platform stops cybercriminals."
+If you're interested in reading more about the business of cybercrime, check out our feature on the 2026 Business of the Year: Organized Cybercrime. Or if you're interested in learning more about the tools used in the scammer takedowns above, see how the Huntress platform stops cybercriminals.",first-party,1,full
 fa08ece0de6f,fa08ece0de6f,2026-12-02 14:00 UTC,General Security News,Huntress,Huntress Blog,Identity Security Posture Management,Article,AD RMS Part 3: The Forgery Crosses the Trust,https://www.huntress.com/blog/ad-rms-the-forgery-crosses-the-trust,"The weaker shape: publishing trust The first experiment looks like the attack but is not quite, and it is the only one that uses a Trusted Publishing Domain","Where Part 2 left off
 
 Part 2 of our AD RMS series ended with one deployment owned completely. A member of the AD RMS Service Group, a small and highly privileged group, exported the private key behind the deployment's Server Licensor Certificate (SLC) over the web-services interface, with no interactive logon to the server. That private key signs everything the deployment issues. With a copy of it I decrypted protected documents offline and forged a Rights Account Certificate (RAC) for any user the deployment would ever certify. On the deployment that issued the key, you could read any protected document as anyone.
@@ -3030,7 +3030,7 @@ The central problem highlighted in this series cannot be fixed by a routine in-p
 
 Audit and minimize trust, and govern every trust as a highly-privileged grant
 
-The two trust types carry different risks. A Trusted User Domain transfers no private key; it enables your deployment to process license requests based on Rights Account Certificates issued by another deployment, subject to the trusted email-domain and SID settings you configure. If that deployment's SLC private key is stolen, an attacker who can forge certificates that chain to that SLC can assert identities permitted by those settings. With the TUD left at its default all-email-domain setting in this lab, New York accepted a New Jersey-signed certificate naming a New York user and issued a use license for a document that granted rights to that identity. This do [truncated for CSV - full text is in the JSON export]"
+The two trust types carry different risks. A Trusted User Domain transfers no private key; it enables your deployment to process license requests based on Rights Account Certificates issued by another deployment, subject to the trusted email-domain and SID settings you configure. If that deployment's SLC private key is stolen, an attacker who can forge certificates that chain to that SLC can assert identities permitted by those settings. With the TUD left at its default all-email-domain setting in this lab, New York accepted a New Jersey-signed certificate naming a New York user and issued a use license for a document that granted rights to that identity. This do [truncated for CSV - full text is in the JSON export]",first-party,1,full
 ebadb90d2464,ebadb90d2464,2026-12-01 21:00 UTC,General Security News,Huntress,Huntress Blog,Threat Intelligence; Endpoint Security; Cloud IPS,Article,"Threat Hunting: What It Is, How It Works, & Why It Matters",https://www.huntress.com/blog/what-is-threat-hunting,"threat intelligence Threat intelligence tells you what attackers are doing out there, threat detection catches known activity in your environment, and threat hunting looks for...","Most security tools catch what they already know: known signatures, known patterns, known behaviors.
 
 The threats that do the most damage don't match anything in the rulebook. They show up with stolen credentials, built-in Windows tools, and quiet moves that look like a normal Tuesday. Yet in our 2025 cybercrime survey, 57% of IT professionals said they're very confident their defenses can catch an advanced attack that doesn't rely on malware signatures. Confidence is nice. Evidence is better.
@@ -3245,7 +3245,7 @@ The security operations center (SOC) is the central, general-purpose team respon
 
 What are four main types of threats?
 
-Cyber threats are usually divided into four main types: malware, social engineering, network attacks, and application or web attacks."
+Cyber threats are usually divided into four main types: malware, social engineering, network attacks, and application or web attacks.",first-party,1,full
 44bf61885edf,44bf61885edf,2026-12-01 15:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Endpoint Security; Vulnerability Management; Zero Trust Secure Access,Article,Endpoint Attack Prevention with Huntress Managed ESPM,https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention,"It's fun to talk about advanced attacks like zero-day exploits, custom malware, and nation-state tradecraft","It's fun to talk about advanced attacks like zero-day exploits, custom malware, and nation-state tradecraft. Those attacks are real. But they're not what most organizations run into on a normal Tuesday.
 
 Most attacks are a lot less exciting. They exploit known gaps, abuse tools IT teams already trust, and manipulate unsuspecting users into doing something that seems reasonable. In a lot of ways, organizations are leaving their digital front doors unlocked, and attackers are happy to just walk in.
@@ -3370,7 +3370,7 @@ How ESPM and EDR work together, so you're stopping attacks, not just cleaning th
 
 You can sign up to attend the livestream here.
 
-See you there!"
+See you there!",first-party,1,full
 c13a3ed330c6,c13a3ed330c6,2026-11-25 08:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,Email and Collaboration Security; Identity Security Posture Management; Endpoint Security,Article,"Three Attacks, Zero Exploits in Microsoft 365",https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365,"ClickFix and Session Hijacking In about eight minutes, an attacker gains access to an employee's inbox without installing any malware because the employee runs the malicious...","Most of us think of a breach as something technical, like an unpatched server or a zero day. We figure MFA makes a stolen password worthless. That thinking assumes the attacker breaks in using their own tools.
 
 This blog breaks down three attacks that skip all of that. They work because an employee does something perfectly ordinary, like clicking a link or approving a login. The attacker gets in by abusing the victim's own tools and habits. We show how each one works so you can recognize the tradecraft before it's used against you.
@@ -3415,7 +3415,7 @@ For your users, that means knowing what these moments look like. A web page tell
 
 For admins, it means checking your tenant for the settings in the second attack, like who owns app registrations and which apps hold directory-wide permissions. Every one of those settings could have been closed.
 
-If you only have time for one thing this week, pick one of those controls and check it in your own tenant."
+If you only have time for one thing this week, pick one of those controls and check it in your own tenant.",first-party,1,full
 bdb9b0086a77,bdb9b0086a77,2026-11-23 15:00 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Data Security Posture Management; Identity Security Posture Management,Article,Huntress EU Data Hosting: What Phase 1 Means,https://www.huntress.com/blog/eu-data-hosting,"A first step: ingesting product data in the EU We've already kicked off our EU data hosting initiative, and we're halfway through Phase 1, which will continue through the end of...","For some organizations, EU data hosting is a requirement before they can choose a security partner. For others, it may not be required, but is strongly desired. Huntress has gained a significant number of partners and customers in Europe over the last three years, and we're incredibly grateful for their feedback on data hosting and how we can tailor our platform for their unique needs.
 
 We're now actively working toward EU data hosting. But getting there will take time. It requires significant changes to how our platform is built and operated, so we'll move in phases and share more as the work progresses.
@@ -3448,7 +3448,7 @@ Interested in testing?
 
 If you're a partner or customer interested in taking part in Phase 1 testing, let your Huntress account manager know. We welcome your feedback as we work through this in stages.
 
-For the complete scope and latest details, please refer to the official EU Data Hosting statement (if anything in this post differs from that statement, the statement takes precedence)."
+For the complete scope and latest details, please refer to the official EU Data Hosting statement (if anything in this post differs from that statement, the statement takes precedence).",first-party,1,full
 bb76389af105,bb76389af105,2026-11-23 08:00 UTC,General Security News,Huntress,Huntress Blog,Network Security,Article,Why Resilience Has to Come First,https://www.huntress.com/blog/why-resilience-has-to-come-first,"Whether the disruption is a cyberattack or a technology failure, a business is only as resilient as its recovery plan","Acknowledgments: Special thanks to Bryson Byrd and Muhammad Yahya Patel for their contributions to this write-up.
 
 Microsoft Outlook went down, US flights were grounded, and Chase banking customers reported problems accessing their accounts, all within a week. Even the National Security Agency's classified network, NSANet, was disrupted. Outages are dominating the headlines, and speculation is running wild. Tinfoil hats are having a moment.
@@ -3481,7 +3481,7 @@ Make recovery the priority
 
 Ask your leadership team what the business does when systems go down. Compare the answers. If they differ, bring the group together to agree on the services the business can't function without. That list is where you start working out what downtime costs and which providers each service depends on.
 
-The next outage may have a different cause, but customers will ask the same thing: can you keep running? The answer should be ready before they ask."
+The next outage may have a different cause, but customers will ask the same thing: can you keep running? The answer should be ready before they ask.",first-party,1,full
 e970e0798067,e970e0798067,2026-11-20 14:00 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Compliance Management; Endpoint Security,Article,Handling the NIST 800-171 Rev 3 Transition,https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition,"However, the current requirements for defense contractors, found in DFARS 252","The June 2026 proposed FAR CUI rule requires Revision 3 of NIST Special Publication 800-171 for contractors safeguarding Controlled Unclassified Information. However, the current requirements for defense contractors, found in DFARS 252.204-7012 and 252.204-7021, stipulate Revision 2. This creates a transition period between the two revisions, where defense contractors may need documentation for both revisions, until multi-year contracts with Rev 2 fade out.
 
 What differs in Rev 3
@@ -3536,7 +3536,7 @@ How Huntress is handling the transition
 
 Huntress has partnered with DEFCERT to chart an upgrade path to 800-171 Revision 3. This includes an updated Shared Responsibility Matrix, Operations Plan, SSP statements, and evidence. Since Revision 2 remains important for existing contracts, any new documentation will map back to Rev 2.
 
-Learn more about how Huntress helps you achieve and maintain CMMC compliance."
+Learn more about how Huntress helps you achieve and maintain CMMC compliance.",first-party,1,full
 0f671ee8d8f8,0f671ee8d8f8,2026-11-19 14:00 UTC,General Security News,Huntress,Huntress Blog,Identity Security Posture Management,Article,Detecting Timeroasting the Hard Way,https://www.huntress.com/blog/detecting-timeroasting,"The important finding at this layer: the attacker-controlled fields from the packet, the RID at offset 48 and the flag byte at offset 53, flow through w32time only as a RID...","Most detection rules come from one of two places: a vendor feed or a breach report. There is a third source that stays underused, and it is the one that actually teaches you something. Read the protocol spec, then read the binary that implements it. Not the attacker's tool, and not the vendor's marketing page: the target's own code.
 
 This post is what happened when I did that for timeroasting. The detection you can copy for it today is a volumetric counter of connections to UDP/123 that understands nothing about the protocol. Nobody keys on what actually separates an attacker from a member, and the extended form has no coverage at all. So I reversed the binary to understand the protocol well enough to detect it properly. This is the walk from the bytes in netlogon.dll to detection that works against a real fleet. Reversing the crypto that precisely also hands you a working cracker, which is a nice bonus, but detection is the point. That is the ""hard way"" in the title: there is no public documentation for the extended crypto and no hashcat module for it, so you recover both by reading the binary.
@@ -3801,7 +3801,7 @@ Fingerprinting the tools, and the rule not to write
 
 I ran the two public timeroast tools against a DC in the lab, SecuraBV's timeroast.py and timeroast-ng, and diffed their packets against a real NTP client byte for byte, to see whether there is a tool fingerprint worth keying on. There is, with one trap.
 
-The trap first, because it is the tempting rule and it is wrong. Do not alert on a zero 16-byte MAC in [truncated for CSV - full text is in the JSON export]"
+The trap first, because it is the tempting rule and it is wrong. Do not alert on a zero 16-byte MAC in [truncated for CSV - full text is in the JSON export]",first-party,1,full
 d364d752172b,d364d752172b,2026-11-19 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Endpoint Security,Article,RMM Alerts at 2 AM: An MSP and SOC Incident Response Story,https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response,"Once Huntress confirmed the attacker still had access, TruePath locked down the client's environment again and finished the cleanup it had started after the first incident","Cybercriminals don't check the clock before they go hunting for gaps. In early September, a 2am alert in the Huntress Security Operations Center (SOC) flagged suspicious remote monitoring and management (RMM) activity. It was in the client network of a managed service provider (MSP), TruePath IT, and close to 1,000 endpoints were at risk. Twelve days later, the alert queue lit up again, indicating that the attacker still had access to the environment. These two incidents cost the client an estimated $3 million in downtime and a lot of stress.
 
 Learn how TruePath IT worked with Huntress to contain two rogue ScreenConnect deployments in less than two weeks, and how recovery plans shifted after the second incident was discovered.
@@ -3866,7 +3866,7 @@ Watch what normally runs in your environment before you enforce anything, then c
 
 Look at your network from the outside. Find which ports and services are exposed to the internet, and decide which need tighter protection, such as a hardened firewall policy.
 
-Watch the full livestream, ""Inside the Incident: What Happens When Our SOC Calls"", to learn what good SOC support at 2am looks like."
+Watch the full livestream, ""Inside the Incident: What Happens When Our SOC Calls"", to learn what good SOC support at 2am looks like.",first-party,1,full
 714f06e2952b,714f06e2952b,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Email and Collaboration Security; Identity Security Posture Management,Article,What Business Email Compromise (BEC) Looks Like & How to Catch It,https://www.huntress.com/blog/what-bec-looks-like,"6% of Identity Threat Detection and Response (ITDR) signals so far in 2026, according to the Huntress Tragic Quadrant, our ranking of the top attacker techniques by impact","If you're looking for a history lesson on your company's finances, start in your inbox, where you might find invoices and vendor details, along with the renewal haggling that shows exactly what you pay and to whom.
 
 Cybercriminals can be history buffs too. Digging through old email threads shows them exactly who to impersonate and how money actually moves. In 2025 alone, the FBI logged more than $20.8 billion in cybercrime losses, with roughly $3 billion tied to business email compromise (BEC), second only to investment fraud.
@@ -3929,7 +3929,7 @@ Managed Security Awareness Training (SAT) helps your people recognize when to pa
 
 Figure 3: Example of BEC activity flagged by ITDR
 
-The most dangerous BEC email looks exactly like the one you were expecting. Start defending your identities against BEC today with a free trial of Huntress Managed ITDR."
+The most dangerous BEC email looks exactly like the one you were expecting. Start defending your identities against BEC today with a free trial of Huntress Managed ITDR.",first-party,1,full
 2282b1ac0cd8,890ee50f8873,2026-11-16 18:00 UTC,Vulnerabilities & Patching,Huntress,Huntress Blog,File Security; Vulnerability Management; Endpoint Security,Article,CVE-2026-84869 in ScreenConnect Exploited to Run Malicious Files on MSP Technician Accounts,https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation,"The malware, called SCKit, appears to be leveraging a vulnerable third-party extension on the server side of ScreenConnect and not directly exploiting CVE-2026-84869, but...","What Is CVE-2026-84869?
 
 ConnectWise disclosed CVE-2026-84869 on September 8, 2026, with a CVSS score of 9.9, and CISA added the CVE to its Known Exploited Vulnerabilities catalog on September 11. ConnectWise's advisory stated that in both Support and Access sessions, a guest could trigger file-transfer actions that the technician's host client processed without authorization or confirmation, including running the file with elevated rights. ConnectWise listed 26.6.5 as the fixed version for host clients and Access agents, and recommended removing the TransferFiles permission as an interim mitigation.
@@ -4428,7 +4428,7 @@ Command and Control
 
 Remote Access Tools: Remote Desktop Software (T1219.002)
 
-Rebranded ScreenConnect client connected to the attacker's relay (h=masterdarky[.]com&p=8041)"
+Rebranded ScreenConnect client connected to the attacker's relay (h=masterdarky[.]com&p=8041)",first-party,8,full
 cddde8ceb47b,cddde8ceb47b,2026-11-16 15:00 UTC,General Security News,Huntress,Huntress Blog,Endpoint Security; Threat Intelligence,Article,New Huntress Security Insights Report & Reporting Center,https://www.huntress.com/blog/security-insights-report,We renamed it because it has been completely redesigned and now contains information on security posture and other key stats in addition to threats discovered,"Huntress has built a reputation for delivering outcomes without all the noise. But on the flip side, we haven't always been great at showing all the work happening behind the scenes. We've received consistent feedback from partners and customers that our reporting could be improved.
 
 It's time for that to change. That's why we've been hard at work rebuilding our reporting capabilities from the ground up. We've quietly rolled out several updates over the last few months, and today we're taking things further with a completely redesigned set of monthly and quarterly reports, plus a better way to find and manage them. Here's a quick summary of what's new, with more details below:
@@ -4491,7 +4491,7 @@ We want your feedback
 
 This is an important step toward making Huntress more transparent about the work happening behind the scenes, but it's not the last one. If you have requests, ideas, or feedback on any of these reporting updates, let us know at feedback.huntress.io.
 
-We're listening. And we'll keep evolving the Huntress portal to make our work—and your value to your customers—even clearer."
+We're listening. And we'll keep evolving the Huntress portal to make our work—and your value to your customers—even clearer.",first-party,1,full
 ff2e36b56f37,ff2e36b56f37,2026-11-16 14:00 UTC,General Security News,Huntress,Huntress Blog,AI Security; Phishing Simulations,Article,The AI Arena: Huntress CTF 2026 Retro,https://www.huntress.com/blog/ai-arena-huntress-ctf-2026-retro,"Figure 3: ""Time trial"" mode showing Hall of Fame speeds Highlights from Huntress Capture the Flag 2026 This year's competition featured hands-on malware analysis, threat...","It's that time of the year again! No, not cybersecurity awareness month, Black October, of whatever they're calling it these days. It's the fourth installment of the Huntress Capture the Flag (CTF) competition.
 
 Over the last three years this event has drawn fierce competition. This year's event was no different, with 2,715 registered users and 1,602 teams.
@@ -4560,4 +4560,4 @@ Together, these player-created resources show what made this year's format diffe
 
 A successful CTF year
 
-Thanks to everyone who played Huntress CTF 2026 and helped make this year's competition such a lively place to learn, experiment, and compete. The AI Arena showed that new tools can change how quickly we work, but curiosity, careful validation, and sharing what you learn still make the difference. From creative solutions to detailed player writeups, the community made this CTF more than a leaderboard. We're grateful you joined us, and we're already looking forward to building on what we learned together next year."
+Thanks to everyone who played Huntress CTF 2026 and helped make this year's competition such a lively place to learn, experiment, and compete. The AI Arena showed that new tools can change how quickly we work, but curiosity, careful validation, and sharing what you learn still make the difference. From creative solutions to detailed player writeups, the community made this CTF more than a leaderboard. We're grateful you joined us, and we're already looking forward to building on what we learned together next year.",first-party,1,full

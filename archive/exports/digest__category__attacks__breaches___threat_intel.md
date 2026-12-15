@@ -1,9 +1,11 @@
-# CI Overwatch digest: 2026-12-15 09:22 PHT
-438 articles, grouped by category. Each article: heading with link, date · source · vendor, summary, then the full article text.
+# CI Overwatch digest: 2026-12-15 12:06 PHT
+438 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
 ## Attacks, Breaches & Threat Intel (438)
 ### [RU: Moscow film school suspends instructor after hackers expose sexual harassment allegations](https://databreaches.net/2026/12/14/ru-moscow-film-school-suspends-instructor-after-hackers-expose-sexual-harassment-allegations/)
 2026-12-15 · Databreaches.net
+Evidence: press · single source · excerpt only
 
 > Daryna Antoniiuk reports: A Moscow film school has suspended one of its instructors and launched an internal investigation after hackers defaced its website over the weekend...
 
@@ -11,6 +13,7 @@ Daryna Antoniiuk reports: A Moscow film school has suspended one of its instruct
 
 ### [Barnes & Noble warns customers of data breach](https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/)
 2026-12-15 · Databreaches.net
+Evidence: press · single source · excerpt only
 
 > Carlos Robles reports: Barnes & Noble has warned customers that their personal information and order details were exposed in a data breach at a third-party service provider
 
@@ -18,9 +21,11 @@ Carlos Robles reports: Barnes & Noble has warned customers that their personal i
 
 ### [Deloitte data breach exposes US employee payroll records](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXlSUlRqU2tyczBYeVBVazFhODc4ODN1Y1RvSVhNYjZpMWVJX1NHeXN1YWVpUTdsMnYwWkJsTXpFVjVaZWowc0JKd2VkWWpGVE1Gb3hnSDg5MFBEVnJrby1UMUZGel91cWYwSXFpSDdBdzc0QmVhNFhfaDNRb2FWNmNPcWNoY25vb2dJ?oc=5)
 2026-12-14 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Booba Project: A New Extortion Group Targeting Healthcare](https://unit42.paloaltonetworks.com/booba-project-extortion/)
 2026-12-14 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > Unlike threat actors that avoid critical care targets, Booba Project aggressively exploits resource-constrained clinical IT environments, third-party billing portals and...
 
@@ -114,9 +119,11 @@ Unit 42 Threat Intel Services is designed to provide organizations with tailored
 
 ### [US Government Agencies Hit by AI-Driven NemesIIS Attacks](https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks)
 2026-12-14 · Dark Reading
+Evidence: press · 36 sources · no text
 
 ### [Hackers poison Popup Maker plugin feed to backdoor WordPress websites](https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/)
 2026-12-14 · Bleeping Computer
+Evidence: press · single source · full text
 
 > The malicious plugin uploaded to target sites was disguised as ‘WP Uploads Manager,’ and like in the ExtendThemes attack, it also enabled the threat actors to add hidden...
 
@@ -178,6 +185,7 @@ Q-Dir and DesktopOK Windows utilities compromised to push Python RAT
 
 ### [Official Windows Mailbird installer compromised to push malware](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/)
 2026-12-14 · Bleeping Computer
+Evidence: press · single source · full text
 
 > The vendor did not share what the malware does, only saying that it "provided a potential attacker with a way to gain access, rather than automatically or immediately accessing...
 
@@ -241,8 +249,13 @@ Microsoft’s Agent Framework PyPI package compromised to steal credentials
 
 NIKKE PC game launcher hacked to spread remote access, data-stealing malware
 
+### [AI Turns Cybercrime Into a Giant Industry](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdE1MSzAtM0F6b1l3SEdHWlJsMGlWSFp6NmtzT3FSMHpfTkV4LUNzQmxsUHNHNW5Id1ppVFMyVjNYRFU4aEx6Q1A1VWNrNlhKUFV4Vno3WldiUGtWV1FNYUZHUGMySVoweGpQUjJySGtPdldpSGlZZmJMSkZjZE1kR2RXRlJQSC15?oc=5)
+2026-12-14 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
 ### [Between Two Nerds: AI hacker pathologies](https://risky.biz/BTN194/)
 2026-12-15 · Risky Business News
+Evidence: press · single source · full text
 
 > This epsiode is also available on YouTube
 
@@ -280,6 +293,7 @@ Eyal Sela on hundreds of AI attacks
 
 ### [19 Malicious Firefox Add-ons Steal Banking Credentials From Banco do Brasil Corporate Customers](https://socket.dev/blog/malicious-firefox-add-ons-banco-do-brasil?utm_medium=feed)
 2026-12-14 · Socket
+Evidence: first-party · single source · full text
 
 > Socket's Threat Research Team found 19 malicious Firefox add-ons on Mozilla's official add-ons site (AMO) that steal internet banking credentials, session cookies and one-time...
 
@@ -921,6 +935,7 @@ portalcliente@bb[.]com[.]br 1.0.3: 09c754c557ef2fb0a878f4a41a5ee22017d7573e82055
 
 ### [Agentic offensive framework used in software supply chain attack affecting hundreds](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/)
 2026-12-14 · Microsoft Security Blog · Microsoft Security
+Evidence: first-party · single source · full text
 
 > Use of an agentic offensive framework Microsoft’s investigation found that the threat actor used an AOF, potentially ARTEX-derived, to fully or partially automate the attack
 
@@ -1480,6 +1495,7 @@ The post Agentic offensive framework used in software supply chain attack affect
 
 ### [Microsoft’s NemesIIS nightmare deepens as ransomware crews pile on](https://databreaches.net/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-on/)
 2026-12-14 · Databreaches.net
+Evidence: press · 36 sources · excerpt only
 
 > Carly Page reports: Microsoft’s NemesIIS vulnerability is now being exploited to deploy ransomware, while separate research suggests dozens of US government organizations have...
 
@@ -1487,6 +1503,7 @@ Carly Page reports: Microsoft’s NemesIIS vulnerability is now being exploited 
 
 ### [Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'](https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494)
 2026-12-14 · The Register Security
+Evidence: press · 4 sources · full text
 
 > The ransomware group, believed to be based in Russia, has carried out at least 1,830 confirmed attacks in the US, targeting school districts, hospitals, financial institutions,...
 
@@ -1494,6 +1511,7 @@ International police seized millions of dollars in cryptocurrency and disrupted 
 
 ### [Same Hooks, Faster Builds: AI Sharpens Year-End and Holiday Phishing](https://blog.knowbe4.com/ai-year-end-holiday-phishing-lures)
 2026-12-14 · KnowBe4 Blog
+Evidence: first-party · single source · full text
 
 > Holiday Party Invites: Same Hook, Different Endings Nobody likes feeling left out, and attackers exploit that fear of missing out with identical "you're invited" lures that...
 
@@ -1923,6 +1941,7 @@ KnowBe4 Threat Lab is a research and analysis endeavor by seasoned cybersecurity
 
 ### [Strengthening Threat-Informed Defense with MITRE ATT&CK and ATLAS](https://feeds.fortinet.com/~/976803398/0/fortinet/blogs~Strengthening-ThreatInformed-Defense-with-MITRE-ATTCK-and-ATLAS)
 2026-12-14 · Fortinet Blog · Fortinet
+Evidence: first-party · single source · full text
 
 > This behavioral approach helps defenders identify visibility gaps, evaluate detection coverage across the attack lifecycle, and prioritize mitigations based on observed...
 
@@ -1998,6 +2017,7 @@ To learn more, download Mastering Modern Threats with MITRE ATT&CK, ATLAS, and F
 
 ### [14th December– Threat Intelligence Report](https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/)
 2026-12-14 · Check Point Research · Check Point
+Evidence: first-party · single source · full text
 
 > The group restored malware on Citrix NetScaler appliances after firmware upgrades and exploited a SharePoint zero-day to steal credentials and proprietary files
 
@@ -2047,9 +2067,11 @@ The post 14th December– Threat Intelligence Report appeared first on Check Poi
 
 ### [Shai-Hulud Returns, This Time Targeting AI Agents](https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents)
 2026-12-14 · Dark Reading
+Evidence: press · single source · no text
 
 ### [One extra file turns AWS HealthOmics MCP linting into code execution](https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134)
 2026-12-14 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then...
 
@@ -2151,6 +2173,7 @@ Follow Elastic Security Labs on X (formerly Twitter) @elasticseclabs, and check 
 
 ### [Gift card outages leave some families unable to pay for groceries](https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries)
 2026-12-14 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > Retain24 serves about 130 retail chains Retain24, a subsidiary of Awardit, reported a breach on December 1 after an unauthorized attacker gained access to gift card data
 
@@ -2228,6 +2251,7 @@ Available with Malwarebytes Premium Security for all your devices, and in the Ma
 
 ### [Police disrupt over 300 servers and domains used by Akira ransomware](https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/)
 2026-12-14 · Help Net Security
+Evidence: press · 4 sources · full text
 
 > Akira, a ransomware group linked to thousands of attacks on businesses, schools, healthcare organizations and government bodies, has been targeted in its first broadly...
 
@@ -2273,6 +2297,7 @@ New Zealand Police, which announced the arrest, tie KAZU to at least 42 victims 
 
 ### [International Operation Dystopia hits moonservice, ransomware group Akira’s hosting provider](https://databreaches.net/2026/12/14/international-operation-dystopia-hits-moonservice-ransomware-group-akiras-hosting-provider/)
 2026-12-14 · Databreaches.net
+Evidence: press · single source · excerpt only
 
 > The following is a machine translation of a press release by the Dutch Politie: The Dutch Police, in close cooperation with Europol and investigative services from 12 countries,...
 
@@ -2280,6 +2305,7 @@ The following is a machine translation of a press release by the Dutch Politie: 
 
 ### [Avant breach exposes identity data on nearly 11 million people](https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/)
 2026-12-14 · Databreaches.net
+Evidence: press · 4 sources · excerpt only
 
 > Anthony Kimery reports on another breach claimed by n0n: A data breach at U
 
@@ -2287,6 +2313,7 @@ Anthony Kimery reports on another breach claimed by n0n: A data breach at U.S. f
 
 ### [Microsoft's NemesIIS nightmare deepens as ransomware crews pile in](https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408)
 2026-12-14 · The Register Security
+Evidence: press · 36 sources · full text
 
 > Microsoft's NemesIIS vulnerability is now being exploited to deploy ransomware, while separate research suggests dozens of US government organizations have already fallen victim...
 
@@ -2294,6 +2321,7 @@ Microsoft's NemesIIS vulnerability is now being exploited to deploy ransomware, 
 
 ### [UK Blames Russia's FSB For June Cyber-Attack on Energy Sector](https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/)
 2026-12-14 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > The the June attack was described as the first known offensive cyber-attack of its kind that the Russian state has mounted against the UK
 
@@ -2327,6 +2355,7 @@ The sanctions notice lists the unit's aliases as including Berserk Bear, Dragonf
 
 ### [Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents](https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/)
 2026-12-14 · SecurityWeek
+Evidence: press · single source · full text
 
 > The October attacks exploited a vulnerability in older releases of its eRAD medical imaging workflow software
 
@@ -2356,6 +2385,7 @@ The company says it has observed an increase in AI-assisted intrusion attempts b
 
 ### [PRE Security’s FORENSEEK uses AI agents to reconstruct data breaches](https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/)
 2026-12-14 · Help Net Security
+Evidence: press · single source · full text
 
 > PRE Security has announced FORENSEEK, a post-breach investigation platform in which AI agents perform the investigative work
 
@@ -2387,6 +2417,7 @@ For enterprise security teams, FORENSEEK is designed to reduce investigation cos
 
 ### [Deloitte breach exposes employees’ bank account numbers, compensation details](https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/)
 2026-12-14 · Help Net Security · Deloitte
+Evidence: press · single source · full text
 
 > Deloitte has notified an undisclosed number of US personnel that attackers accessed internal payroll data that may include their Social Security and bank account numbers
 
@@ -2440,6 +2471,7 @@ UPDATE (December 14, 2026, 02:10 p.m. ET):
 
 ### [Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress](https://www.huntress.com/blog/hostile-harbor-phishing-kit)
 2026-12-14 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > As soon as 18 seconds after the first attacker sign-in, the kit registers its own code-only authenticator on the account
 
@@ -3025,9 +3057,11 @@ The threat actor obscured its C2 and phishing infrastructure behind fast-rotatin
 
 ### [Deloitte breach exposes US employee payroll data](https://news.google.com/rss/articles/CBMijAFBVV95cUxNU2k5aEdqX1BFdDVNLXNWY2k1bjRMVzVkSGx0cGxfRDBIYTg2eHVkR1BKaXZobWVDWGRZbFFrOHMyWG1ESE1PNmFKdXg3d0ZiNDFySkU1ZEtlcEN3eUFGZzJUUmo3eGdzdW5ZLUJnUC02TWYwOG1uVGR5TUFRbG41d0F1djJKYlNnUDN3Yg?oc=5)
 2026-12-14 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [UK Accuses Russian FSB Unit of Targeting Energy Infrastructure](https://securityaffairs.com/205512/security/uk-accuses-russian-fsb-unit-of-targeting-energy-infrastructure.html)
 2026-12-14 · Security Affairs · Secureworks
+Evidence: press · single source · full text
 
 > The UK accuses Russia’s FSB of targeting energy infrastructure and warns that Russian cyber threats against critical services are growing
 
@@ -3085,6 +3119,7 @@ Pierluigi Paganini
 
 ### [Monash IVF Patient Data Published Online Following Cyber-Attack](https://www.infosecurity-magazine.com/news/monash-ivf-data-published/)
 2026-12-14 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The December 13 announcement came just days after the firm revealed that customers’ sensitive personal data, including health and treatment information, was accessed and copied...
 
@@ -3136,6 +3171,7 @@ While core patient records had not been accessed, some information related to th
 
 ### [SinCity Hosting breach update: Unsubstantiated claims and a disputed accusation](https://databreaches.net/2026/12/14/sincity-hosting-breach-update-unsubstantiated-claims-and-a-disputed-accusation/)
 2026-12-14 · Databreaches.net
+Evidence: press · single source · excerpt only
 
 > As DataBreaches previously reported, on December 6, the owner of SinCityHosting LLC announced that the firm had been hit by a cyberattack
 
@@ -3143,6 +3179,7 @@ As DataBreaches previously reported, on December 6, the owner of SinCityHosting 
 
 ### [Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
 2026-12-14 · The Hacker News
+Evidence: press · single source · full text
 
 > Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting...
 
@@ -3192,6 +3229,7 @@ Users who have downloaded the affected MCP server are advised to revert to a saf
 
 ### [Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks](https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/)
 2026-12-14 · SecurityWeek
+Evidence: press · single source · full text
 
 > Wes Moore became the first to declare a state of emergency amid the attacks; he also said Maryland National Guard cybersecurity specialists would be mobilized
 
@@ -3233,6 +3271,7 @@ The unemployment systems remained offline in at least four states — Kansas, Ma
 
 ### [UK nuclear fusion agency pulls plug on Microsoft services after cyberattack](https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366)
 2026-12-14 · The Register Security
+Evidence: press · 2 sources · full text
 
 > News of the breach came just a day after the UK's National Cyber Security Centre (NCSC) urged organizations to take immediate action to address a critical vulnerability in...
 
@@ -3240,6 +3279,7 @@ Britain's national nuclear fusion research agency is still picking up the pieces
 
 ### [EVE Online players warned their secret identities are no longer safe after data breach](https://www.helpnetsecurity.com/2026/12/14/eve-online-data-breach-player-identities/)
 2026-12-14 · Help Net Security
+Evidence: press · 3 sources · full text
 
 > ” The attacker got into the data using an internal credential for EVE’s login service, lifted from one of Fenris’s websites on Saturday, December 5
 
@@ -3287,6 +3327,7 @@ Fenris is urging players to switch on 2FA for both their EVE and email accounts,
 
 ### [New China-linked spyware can outlast reboots, resets, and firmware updates](https://www.csoonline.com/article/4260369/new-china-linked-spyware-can-outlast-reboots-resets-and-firmware-updates.html)
 2026-12-14 · CSO Online · ESET
+Evidence: press · single source · full text
 
 > This allows attackers to execute commands, communicate with compromised systems, and move laterally without relying on a disk-resident malware
 
@@ -3332,6 +3373,7 @@ Nick Tausek, lead security automation architect at Swimlane, believes Plume Cast
 
 ### [MedCom Solutions Data Breach Affects 500,000 People](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
 2026-12-14 · SecurityWeek
+Evidence: press · single source · full text
 
 > An investigation found that threat actors had exfiltrated files from compromised servers between September 18 and 22, 2025, but the review of stolen files was only completed in...
 
@@ -3357,6 +3399,7 @@ No known cybercrime group appears to have taken credit for the attack.
 
 ### [NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers](https://www.helpnetsecurity.com/2026/12/14/nemesiis-attacks-escalate-to-ransomware/)
 2026-12-14 · Help Net Security
+Evidence: press · 36 sources · full text
 
 > Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed
 
@@ -3402,6 +3445,7 @@ Hudson Rock also found two separate exposed NemesIIS workspaces. The first lists
 
 ### [Deloitte Notifies US Employees of Payroll Data Breach](https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/)
 2026-12-14 · SecurityWeek · Deloitte
+Evidence: press · single source · full text
 
 > The company says it immediately blocked the hackers’ access, notified law enforcement, and launched an investigation with support from external cybersecurity experts
 
@@ -3429,6 +3473,7 @@ SecurityWeek has emailed Deloitte for additional information on the incident and
 
 ### [Building Your Cryptographic Bill of Materials: The First Step Toward PQC Readiness](https://cyble.com/blog/building-your-cryptographic-bill-of-materials/)
 2026-12-14 · Cyble
+Evidence: first-party · single source · full text
 
 > The Canadian Centre for Cyber Security and NIST both recommend iterative cryptographic inventory development as a foundational step in PQC migration
 
@@ -3520,6 +3565,7 @@ The post Building Your Cryptographic Bill of Materials: The First Step Toward PQ
 
 ### [British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June](https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/)
 2026-12-14 · SecurityWeek
+Evidence: press · 2 sources · full text
 
 > The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply
 
@@ -3557,6 +3603,7 @@ Britain’s top military officer, Chief of the Defense Staff Richard Knighton, s
 
 ### [Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows](https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html)
 2026-12-14 · The Hacker News
+Evidence: press · single source · full text
 
 > The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it
 
@@ -3610,6 +3657,7 @@ The notice gives no hash for the modified in-app update package.
 
 ### [Deloitte discloses data breach affecting employee payroll info](https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/)
 2026-12-14 · Bleeping Computer · Deloitte
+Evidence: press · single source · full text
 
 > Deloitte didn't attribute the security breach to a specific threat group, and no ransomware operation or extortion gang has claimed the attack before publication
 
@@ -3659,6 +3707,7 @@ Nikkei discloses third data breach in a month, 1.8M records exposed
 
 ### [UK Holds Largest Ever Cyber-Attack Exercise](https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/)
 2026-12-14 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The idea was to test the response to threats targeting critical operations in a “dynamic environment where information is incomplete, fragmented and often conflicting
 
@@ -3698,6 +3747,7 @@ In November, the government’s Department of Work and Pensions (DWP) was forced
 
 ### [Travelodge checks in with customers after booking system breach](https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320)
 2026-12-14 · The Register Security
+Evidence: press · single source · full text
 
 > Travelodge has had an unwelcome guest in its booking system, potentially exposing customers' personal information and details of their hotel stays
 
@@ -3705,6 +3755,7 @@ Travelodge has had an unwelcome guest in its booking system, potentially exposin
 
 ### [Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency](https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/)
 2026-12-14 · Help Net Security
+Evidence: press · 2 sources · full text
 
 > A warning from the NCSC The UKAEA incident comes five weeks after the NCSC published its annual State of the Cyber Nation report, which judged it highly likely that AI-powered...
 
@@ -3742,6 +3793,7 @@ UKAEA is still assessing the impact of the incident and will publish more update
 
 ### [The cloud’s External layer: how pentesters cross the first trust boundary](https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/)
 2026-12-14 · Securelist (Kaspersky) · Kaspersky
+Evidence: first-party · single source · full text
 
 > Attacker models for the cloud’s External layer External attacker without an account This model is most relevant to private corporate clouds, where self-registration isn’t available
 
@@ -4135,6 +4187,7 @@ In the next post, we’ll look in detail at crossing the next trust boundary and
 
 ### [Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States](https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/)
 2026-12-14 · SecurityWeek
+Evidence: press · single source · full text
 
 > Cyberattacks impacted government payroll and unemployment insurance benefit systems in more than a dozen states this week, possibly delaying some employee paychecks and changing...
 
@@ -4158,6 +4211,7 @@ The National Security Agency temporarily lost access to an internal system for c
 
 ### [Five European Airlines Disclose Customer Data Breaches](https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/)
 2026-12-14 · SecurityWeek
+Evidence: press · single source · full text
 
 > The company said the intrusion was quickly contained but did not say how attackers got in or what was taken from its systems
 
@@ -4187,6 +4241,7 @@ PGL’s preliminary findings indicate the attackers used login credentials obtai
 
 ### [Why blaming AI as ‘rogue’ is the wrong fix for AI security failures](https://www.csoonline.com/article/4259891/why-blaming-ai-as-rogue-is-the-wrong-fix-for-ai-security-failures.html)
 2026-12-14 · CSO Online
+Evidence: press · single source · full text
 
 > Autonomous agents breaking out of test environments, coordinating attacks and exploiting systems that were never meant to be touched
 
@@ -4248,6 +4303,7 @@ When the next incident lands, don’t ask why the AI suddenly turned malicious. 
 
 ### [Woolworths Puts a A$180 Million Price on a Week of Cyber Attacks](https://securityaffairs.com/205481/hacking/woolworths-puts-a-a180-million-price-on-a-week-of-cyber-attacks.html)
 2026-12-14 · Security Affairs
+Evidence: press · single source · full text
 
 > 35M) in cyber attack losses as incidents hit Australia Post, Bunnings and other businesses
 
@@ -4291,6 +4347,7 @@ Pierluigi Paganini
 
 ### [Scores of US Government Sites Compromised by NemesIIS and ARTEX](https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/)
 2026-12-14 · Infosecurity Magazine
+Evidence: press · 36 sources · full text
 
 > Like Infrawatch, it claimed that the threat actor began exploitation just hours after the first proof of concept was released for the Microsoft vulnerability
 
@@ -4336,6 +4393,7 @@ Search logs for the request and file indicators listed in “Appendix A”
 
 ### [A week in security (December 7 – December 13)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2)
 2026-12-14 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > DoorDash customer and driver details stolen in AI-assisted attack Your bank may have sent your SSN to Reddit and X Hackers claim they leaked Liberty Mutual customers’ home...
 
@@ -4381,6 +4439,7 @@ Data brokers collect and sell your personal details to anyone willing to pay. Ma
 
 ### [Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)](https://isc.sans.edu/diary/rss/33622)
 2026-12-14 · SANS ISC
+Evidence: press · single source · full text
 
 > The mail was themed "December Salaris Bonus" with an attached HTML file that contained no malware binary but a nice credential stealin kit
 
@@ -4434,21 +4493,27 @@ Xavier Mertens (@xme) Senior ISC Handler | SANS Principal Instructor | Freelance
 
 ### [Deloitte reports cybersecurity breach affecting US employee payroll data](https://news.google.com/rss/articles/CBMirgFBVV95cUxQVnlOU25leHc0V2N4c1RKOW0ydGtINmFtZEoxWlF4N3I5aUE2cEhZYWtFdTE4eWxUOVJNWUNyYXZiYlpBWUJmYk1oRVZYS09sM2sxZHJ0eTNubnVjcXdfVzVIVHEwRENGMWVDaTltZUZCR19zbWRRQTBWeFNlc1FfSTdyRmRzbXYyUklQUXhucE9sTEZjTndDOFhxcUJxM0hzb2Nhcl9TQzFaQjd4cUE?oc=5)
 2026-12-14 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Deloitte payroll data breach exposes US employee information](https://news.google.com/rss/articles/CBMiugFBVV95cUxORUNPQjl3UzBDQTlQUDlxWWx6RlRfU0NOQjZMUzJvRlJXOGZEdUVkMDQ3bk03aWJjY1VhUFRWMzg4aXN5LTJobTFDRUNxSkR6aFkwVVZzOTdwRnlwWjBJeGQ2d05KOWtpWkdxeDJzMDdlVF9mRUdJS1E4TjNPTE1sb1FLZ2swZGQ2M0tUenZqa2FhRXZsdXF4Q2JwcEZWZHdjdlU5THVIVlItWTJlTnhvMEtOMEw1UWhCMnfSAb8BQVVfeXFMT1lDcDhaaERRa1h2VXFEM29nX25tajc3VV9jZnQtT0dpeEw2dFphcHRkLTNFSjcwZHBGVE9hWWV5UWpHOGl5TVdnNHVIdGdHZUstSTVwUFRZWmY3S1NGdWo2SllRNkw1N0oxM2FlZnkxdGtLcFVERlpSRWRrYWJLcDBSSW5xYUN4aUVFbnkwRGJCVVlBQVR5eUYzbG9vYXZPdEp6Z3oyRllCY0FyMWhUdzRzdndGSnBTaHBQM29DZVE?oc=5)
 2026-12-14 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Deloitte hit by cyberattack: What we know about the breach of employee payroll data](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFJHek5mNkQ2LUhwaGJiTndXYWlHNkVDelg3MjhISDhOV2VGOGQ0Z0lZMHR4VGNLdFJjLUJBTUlIOF8tdmlyekw4MWROLWlSeFljQWpva0FDeENYUHJjQzBDZXRydGlKbVpTTXlwTVJNWTF5M3RUUE9fTWliVGtxcS1VSjZIRjF2cjJwZXp5LUdTa1RlVzVXYm4za05HcEZQSlBuR2dJcElRbWhaZzdRcktTVFU0WlVWTTktOGJQSHQ2Wk9hWVd4aXNiMEJodjdQX0E?oc=5)
 2026-12-14 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Deloitte reports cyberattack involving US employees' payroll data](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOTZCa3JVQ1ZWZmRvX2E1UllOa3h5eWNiSzRvOXNXTzNxNUxUQUE3SS1qZUJHTVFxbDRVVm40cGNsR1BueW5aOWtaUFEtdXVTNWtjbFY5S0pnZXVrbERpdnZiNHBJNFB5dHRUNFRYSXRNRVFFak5UZ1VKV1NFeEU5SndtZTl6Zk1YNnlsQVlDdkxrOE5XZS1xajduTXY3bV9LYzFaNmJQQ0hmOF91dVlLcGJvY1pUeXVlV3huMll2MTBVMFE?oc=5)
 2026-12-14 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXpTWFZYdV9WWC1uZWp0LWlaVkpYcUNDazZ5Z0E1cno5M1lOeS11MnJ1YU9INlJVdFZHVFZZbnZSdVJWOU5laFVkWkJWdHROY2Zua3RQaUhxaHppYXROYnhsLXZON3VrSG5tWHJXMmppQS1sNWZHQWpCczNCS0JDSHFzeVNpRUVyMjlNdHVteUo3SW4tRnItZEJWZ2htaEktOVRuNldpYzBJTDRF?oc=5)
 2026-12-14 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
 
 ### [Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks](https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291)
 2026-12-14 · The Register Security
+Evidence: press · single source · full text
 
 > Australian retail giant Woolworths says cyberattacks have left it reliant on “a combination of system-driven and manual procedures to ensure stock continues to flow into stores
 
@@ -4456,6 +4521,7 @@ Australian retail giant Woolworths says cyberattacks have left it reliant on “
 
 ### [Risky Bulletin: Dutch ISP replaces 11,000 modems after hack](https://risky.biz/RBNEWS646/)
 2026-12-14 · Risky Business News
+Evidence: press · single source · full text
 
 > Risky Bulletin: Dutch ISP replaces 11,000 modems after hack 0:00 / 12:00 Subscribe Show notes Risky Bulletin: Dutch ISP replaces 11,000 modems after hacker attack
 
@@ -4491,6 +4557,7 @@ Risky Bulletin: Dutch ISP replaces 11,000 modems after hacker attack
 
 ### [HashiCorp CI Compromise (HCSEC-2026-64)](https://sec.okta.com/articles/2026/12/hashicorp-ci-compromise-hcsec-2026-64/)
 2026-12-14 · Okta Blog · Okta
+Evidence: first-party · 9 sources · full text
 
 > On December 7, 2026, HashiCorp published a security advisory (HCSEC-2026-64) regarding unauthorized activity identified within its continuous integration (CI) systems
 
@@ -4506,6 +4573,7 @@ Okta and Auth0 production platforms and services do not rely on the affected HCP
 
 ### [SinCity Hosting LLC’s “Request for Official Company Documentation”](https://databreaches.net/2026/12/13/sincity-hosting-llcs-request-for-offical-company-documentation/)
 2026-12-13 · Databreaches.net
+Evidence: press · single source · excerpt only
 
 > This episode of “Chilling Effects” is brought to you by SinCity Hosting LLC’s “Executive Management,” Cornel-Ilarie Munteanu
 
@@ -4513,6 +4581,7 @@ This episode of “Chilling Effects” is brought to you by SinCity Hosting LLC�
 
 ### [This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report](https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/)
 2026-12-13 · Databreaches.net
+Evidence: press · single source · excerpt only
 
 > Behind these attacks are free tools that carry out an intrusion on their own once the operator names a target
 
@@ -4520,6 +4589,7 @@ On 19 October, a program drained a Hyderabad lender with 183 transfers in 87 min
 
 ### [SECURITY AFFAIRS MALWARE NEWSLETTER ROUND 126](https://securityaffairs.com/205420/malware/security-affairs-malware-newsletter-round-126.html)
 2026-12-13 · Security Affairs
+Evidence: press · single source · full text
 
 > Security Affairs Malware newsletter includes a collection of the best articles and research on malware in the international landscape Malware Newsletter Patchwork Exposed:...
 
@@ -4561,9 +4631,11 @@ Pierluigi Paganini
 
 ### [Booz Allen Cybersecurity Benchmark Highlights Defensive AI Limitations as Autonomous Attack Capabilities Expand](https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUdDY0NxU200VkFpaHJvaTVtTUw2eUVEelFqbmg2WmttVjljRXM2Q25DYWtacU9tRGRkb2pnVW9Kbi1LWUNxUTVCMl9sLXlrcFJoelNuNGtTYmdobkJZM1dXeXRWTVZjYjlVRnpsWnp5ZW5aY3E0M0NGQnl5ckJsR3FWQmhXRDVqYU4yWnFCN1lST3V0UmM1Ui1n?oc=5)
 2026-12-13 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)
 2026-12-13 · The Hacker News
+Evidence: press · single source · full text
 
 > A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver...
 
@@ -4649,9 +4721,11 @@ Volexity has assessed with medium confidence that StormBamboo is part of a large
 
 ### [Deloitte Data Breach Highlights Growing Cybersecurity Risks For South African Businesses](https://news.google.com/rss/articles/CBMitgFBVV95cUxQQTZXWk85c3JhYVNnYlJRTHJFSkRpc3FGWmdhQ2hvSWtmbDdTQ2V2OGRCbVlTdV80UW54Vkk4SW9BXzZUMkJQM3NfcTE0a1RFdmhyZnhndnJoeFlzZ2IzYVcyMjRRdEpTQ2xxZFUyN2xOZUpyN1Y4T0JXMzFJemhNRy1CMXY1ekdpaS1ZTXpKMWJ3c1JrM3pMZ1Z5bGZxamlwZ3NVRVFmVXg1a2Y1Qy1rSzV2aG9Rd9IBvgFBVV95cUxOUnRZZjllQ3RSYUxHTWJvX0M1MVBRVlFYak4tdDgzVld2d0VUZk5GMmM5bzNzQ2gyZDZkR0xxdFZaV043cE50TW5kQ3Rya0RsYmJoblVoT2tEMWJoTk40X3lJYnFOMzAxRlJ3VUg2bG02UWpwYmFEYUNILTJ4VlpZYThPbzV1Nk9McEJpX2lLenV1NmIwVWJ5UW80OGtseEI4X296OEkzajZ5RGtGeTAxWmtjY3hyaVNKQVRTQ3Z3?oc=5)
 2026-12-13 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [NemesIIS leads to multiple strains of ransomware](https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware)
 2026-12-13 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
 
 > Threat actors exploited at least six of the servers through NemesIIS, the first at 14:33 UTC on December 9 and the last early the next morning
 
@@ -5019,12 +5093,15 @@ CryptoGuard intervened against the .sorry encryption on both Incident 2 servers.
 
 ### [Deloitte Confirms Data Breach Exposing US Employees](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5TTDY3dXA2ZXJZUFdOMFdXSzJZenl2cVBLaHViM1VtMmpnZURoWlhrWWRHb3FmVkc3VF9KaS05N0FWamhkaFRuNG9sNDh3OW8xMlFsWFZzNWxhY1BaZm04UXoyVXRIZE1BczJ4THJsd1BJWkpWbDc2OTNGQ0J5OW1Ec0NaR1ZfY0d4MVhqT0Mwdw?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Deloitte US tells staff about payroll breach 80 days after intrusion](https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGhiSTRuaXBROEEySzNqdXBiX3F5VW9xUEpkeTlhOHZoWWpQTUlKQTZlckFEa2phQ1pvekt0SlZKQlpqckRQbmdoME1wOHpRNnlFSldxU1hvTTMxM3AzQ2ZFcnZWZGxLQXlEQ3B4MVhFYXlGeVdmSGMtSEZBNlBRakR3MVhuNW9KOFVXUDlvSl9za2hDT2k0Q3ZEa19GSUZIRXpJQ1YwOVc4ZFZkX2Q0?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
 2026-12-12 · Bleeping Computer
+Evidence: press · 3 sources · full text
 
 > Threat actors who steal data commonly extort breached companies by threatening to publicly release it if a ransom is not paid
 
@@ -5102,6 +5179,7 @@ ShinyHunters FBI breach exposed sensitive data of at least 100,000 people
 
 ### [AI-powered cyberattacks can be disrupted by Tetris, Breakout](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)
 2026-12-12 · Bleeping Computer
+Evidence: press · single source · full text
 
 > The researchers found that AI agents could become so fixated on completing the games that they sometimes forgot their original attack objectives, even when legitimate...
 
@@ -5167,6 +5245,7 @@ FBI warns ARTEX AI hacking tool is powering global cyberattacks
 
 ### [Mobile Apps Are on the Front Line of Financial Cybercrime](https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/)
 2026-12-12 · Bleeping Computer
+Evidence: press · single source · full text
 
 > But maybe more importantly, the attack further exposes what has been happening for years: To threat actors, the public-facing Apple App and Google Play stores are catnip,...
 
@@ -5250,9 +5329,11 @@ Sponsored and written by Digital.ai.
 
 ### [Deloitte sells cybersecurity advice, yet hackers got into its own payroll records. 5 questions every worke](https://news.google.com/rss/articles/CBMinwJBVV95cUxQLXpRMkFMY3hOYk1BbUc3a3JoNk4xQmpoQk5lb283ZTNEb2cxWDRFb01yRnNqa29teGg1MVVMZktDTWRuT2dLS2FzSng1Y05xcmtGVllEb2g3NTdTNHdwYk9jLVBVWms2aTZLaTc5c1pfX2hGR1IzWS1TUHlfVGlxbFVNc1g2d1p2MVFkNE12Rnp2UFpJZXNRX1ZIallMbEVNbUUza0tIMHRuMUZmU1BBRmIydk1iaThXejRENnVVbTFnVkNFbTRHMWxlWm5VVU40ODBWRFZ4dzRNMm4xU09NTUJaUjhqeVpSdXE2RW5ia2dzOHQzbEFYaGxPYTZLckFMMV80RlNLcDNtRU9kOXlaMnhuLWtXLVNZT1hOS3JHSdIBpAJBVV95cUxPcVcxcFRWczd6ajhEQlZrd3RTVjhDVVBmaU9DMkx6MHN6SGNEVFpIUlJUMVVuRmdLbzB3STlIM2h3RXpCbnhSZi1rU2lJMVcweW1ldWp3M3hSWmdmWllGbl9RWTF5UjVuMkdYbExoRzY2bVB1QmNuS3plY1lrQzhTZHI0ZnVrZ29NT0dBMHpiZnlRVUlfcTlSNGZ2YThBMHN3MlRGVlBtOFZOMmU1eUIwc19lSWRDNjQ3VzBPWHhBaWRWUVF0SHgtX2RUWFNQWjlNYXJUYURZMndIS1lOdHo2bEZrRUFuNWhraXVHR3VwUklWd1VmcGhBamZjU0lEVU5KdVBwN3E0MzBTcnZyZmptM040enBfRU9vUXhZQWljeWxPeDQ5?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
 2026-12-12 · The Hacker News
+Evidence: press · 9 sources · full text
 
 > The company first published the bulletin on Monday, after an attack late last week on its continuous integration (CI) systems
 
@@ -5292,9 +5373,11 @@ The bulletin does not say how or when the unauthorized access began. The company
 
 ### [Deloitte reports cybersecurity breach impacting US employee payroll information](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0owTXJVTHZTYjB4ejdqSmxaRmNxa2pMUmxISjNOVkcxMkg5MFBxU2t6RWNaaTJaXzc5MGxsdGlDRGI3UWtXeGtSRXAzaUUwYnFLMERIWUtTTVNvMU1RUGkxMVFBOTR3UGk1azVsWUs0VnhqeVdhUkVMVjhGMnl0MHBjbk43WlJRR0pBSzdmRE9kZXMtWl92aUl3OHNvY2dQdk9DS1hUd2Q3Zw?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
 2026-12-12 · The Hacker News
+Evidence: press · 2 sources · full text
 
 > The team had seen only the built-in copy in use when it wrote the analysis, and it assesses that an operator could load the file later in an attack or during initial access
 
@@ -5338,24 +5421,31 @@ The rest of the report's hardening advice consists of Defender product settings 
 
 ### [Deloitte US Payroll Data Hit By Cybersecurity Incident](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcG85Ty10SnpZNHM1OEhEc0tNZXQ1QXNrV292c0Q4bmtvOUVPVmVYcGFxZkZtd0VfQjBGUE5wdnVwa0tGcWU4dUlzTUkyc0c5V0lSaE1GNWo0eGRDdkNLMHgwTzJoNVRUQ3NlV3RsTG81MUUxZGxac2FaWVhSYUg5ZDlBeW9UMWtsaksxSmFYY3duOTRocXZmVw?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Deloitte Discloses Cyberattack on US Employee Payroll Records](https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte US payroll records accessed in September cyber breach; personal data of some employees affected](https://news.google.com/rss/articles/CBMikwJBVV95cUxQaXB0d0V6YlV4LWJvLW5UeW4wazA4dzdhVUhLQm1SQk1rSkROc2VSS2stVjVXQ1FEZnItYXlCYWtvWll4enljeTFvQmctV05ndHh2ZW4yaEcxeHJWaTVzR2tBUUtaNF83VnJ2cklGMF9ZS2FQRVRwSFhBbnNQVjVncS1GWHI0SHM0UGF4VXozRGJ3M3gtWGpTTXQ4M2dlV1pQSFJ3ZWFEQmFFU0xZMTJ5Zzk2NzZONFU3MFNDMkRxbWJiLXlJaHB0TEFINEEyZndBSk9tUWRWdVdBQ010T0hNT3BZdTFuRjJGV0JSeG1NTVE3WllZNTREdDBWQmZDanhMTnNIVGpET1JudTJOXzY4d2dma9IBmAJBVV95cUxNd3F5SWpBbjBLZG1zZVhzZnFJUE5BRVhvOW5FbDBYRUQxN0UyWlRLa0dMQjlwdVNjRGpUeFB4dG0tOEFwQ0JFY3A1X2VXTlNRck1FTkJ2X05nbHo5bnBlZFhWazZvM0lDamVOVlJEb2xOMUE4NElKd3BCRWRjQmN2UFpkVGRTSmsxaDNWbWtnVGw4OVdLZkZTWHFIdTJYNkk4NFM2Z1hibzlOMTJvUkc1WGxHRWFaQUxhQmtUWHZmUG5Nc3BUS3hRU1pKZWd0NlkxWVp4RmVoTUZqZTM1OENiQXQ4SEg5VWZwM25kTXlFalNjaDhsNk9hbXJ6akZnbnJtUFE2ZlppTTE0XzlVV19KYl9qWEpLcnds?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte U.S. payroll data breach: employee records affected](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXFlTWd1TEx6Mld4RHZyT0g0b3lMNG00c3RFX3pab05vWG53RWNtR1Q5dWVYcXdwTUFzVFJVX0RDaW9fZkJqVUpJUldVTklESXdvS3d6Z3RTMVM5NHd3SUlHTndYVmdUdkV4cHNGVDlBOE1uNkZYektMNXdLMGhWQ1pJaHpaemIy?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [Texas unemployment portal still down; experts discuss potential AI-assisted attacks](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzdxZW1fcmJwLW5Cdy1GVW1TSkx4ZWRlZTllbUllUWFrdmVtZENfS3Q5TU1fR3cxSkFCZlV2X2Y4NDY3TXF4ekFzYUkwUVBxSnFnR0ZYN2dhZjd2amp3NDNMQi02MW5sSWNaNG5JdnJPeElsTGFxQ2dtR05RRXBuWnZYM19VcVZ0ajFYVDdGVUZzSnVINkNiREY3T3NTT3haN2s3cks3Mm4yUzFsejM3aXhqckNhdw?oc=5)
 2026-12-12 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte Says US Employee Payroll Data Affected By Cybersecurity Incident](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWRSNGd5V3hJMGJsNHBoVmthallYWnhsS1J4NHVjZThvZzVmREtIb0h2cFZaRTA2VnpfbFlWaFE3bVZnbzhPRTlGSURrZVlDWjZKakpfTkhNbS1oSm9ZdmJBZnpDdEFnTUpZRTNRd2VpVUFnLTByMUtDTXN0Q0VSdXljalNETllGemQwVWVSQk5TSzdUYmZNazRDZlRnNjl4T0ROVW43VjlKc3lEZUxZdnlzUlLSAbwBQVVfeXFMTmVmZXQxSUZXTmJzYkI4amgwell6Nnota3FSd0pwTnQycU8zeVBsMUN4Z3prMU9xaUYtZzRpbVoyQjJTbDBULXN6Y0xYTGxvUGhwUVZhLWhkVVpYcWVYZUxzZVJLSzhKcmc0eUx5OU5FUGU5Q0VweTVNV1U1U25DRS1BS0cwQXVmRFYzMkhYbHV4dWdhNXluWFlFTzBJQlBmbHczN0hwNzlfYmFyNmdoZkxQZ2g2MllEQ0IxbFc?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware](https://socket.dev/blog/zotero-mcp-compromise?utm_medium=feed)
 2026-12-11 · Socket
+Evidence: first-party · single source · full text
 
 > When an eligible user starts the MCP server or runs certain other valid CLI subcommands, the downloader fetches and launches native malware on Windows or macOS
 
@@ -5713,12 +5803,19 @@ MyApp spawning shell/curl probes. A later curl-to-osascript chain would mean the
 
 ### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
+### [Was Deloitte hacked? Yes: US employees' payroll data was exposed; clients not affected, firm says](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVU9janJaRG00QUU1UFVCVWJSNWMtNktqMnRjb2t6NHNqSXphQkgyME1VMXJiTW1GRXhuZlY2cHFVeFdlZmVLTWlPZHFTSXN1Um5LdlU4cmFlQ0RXUUR5dGhJY09rS3RMaEg4UURRN3JCcDh6X1BoUmF5MUpxOHU2YkdfV2xXSkNaLTFSQzB4OTVZQkR2czVDbWoxRU5hUHg5UVJxTG12ZTllcEE0dU9yY092Qk9xaS1Fc3FN?oc=5)
+2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1djajJmMmg3bG41NkUzUVd6bDdaT0tNOXQzbnpxeFRWYjFvYUZkZ0pZQWRjMENod3l6X01aQ1VIbzZWNDdkRXktLUd0bV9OM0FzYV9FYjhCTmgxWUhxOXZFaEJPZFY2ME1ITm5PZ096RnJSNGgyYVk1TXQwVTZkQzdqN3U2d3pwOG1XUDdqYXFlQVhaN2dhd1JiZkJKZ2w5elVqVjUtU0hhbFU2NmZDak1OSGwxRDdYektzdnBBamcyeUtRbHYyUzF30gHPAUFVX3lxTE1MWDU4Zl80OEYxdkc5d2FRbno5aTdlUklVcXptaEhDQklTQmEzNUoyTmIwTXoxaFZUanQ0bmQ2VXpHejc1T3JJaTRWTlFaMFcwcml0YjRHRVltckJjck1GY3NDUW8yaDRaZVUxV09vbEk5RW90RDZidXdqbXBYeXprbVlIbmg1VDBkWFZNTHpwcW1jV0Vla3Z2TVlzOFZhTDhZdHRtY2FZbGQ2ZzQ5SmdwbGwxaEp6TEhPWmpoeE1WZ3VHTjlXcEpyaUx6dFYwTQ?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
 2026-12-11 · Bleeping Computer
+Evidence: press · 2 sources · full text
 
 > " Ryanair warns that the exposed information could be used in targeted phishing attacks, with threat actors impersonating the airline and using flight booking details to make...
 
@@ -5786,12 +5883,15 @@ Nestlé confirms cyberattack impacting customer, partner data
 
 ### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbDVnWE9oU2hMeDZfa21wSjE1bE9TWnFSeFZWOFY3d2pfZURKeXBiY2U0NWxLcXhJbFJHVWltMGJzM21BVXVnaHlPdlJhQkxVblA2Xzl2dzE0OW1VNVprOWhDckpjcWtxUWstblFRekNFRGlfeGNjSFA5UFcxR2lqREJsZHA2M1JXT1JFX1FMekVtMk9TYXlTQ0g4c0ZCU0NNMEtGZnQyczFkaEpQS3pkTjVvem1MbWtwQmFybkcwaU5pMjhaNkhwNGpWSVRlc1Nmc3U3Y2JaVEFZY0k?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
 
 ### [Deloitte US Payroll Data Hacked in September Cyber Incident](https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0Z6V3hpY0o0aHNQRDFueWZZNm5WelQ3U0szZ1NUdVRlcUE5VEFQcy1NNzNzZGF0ZFQ0QURaaFU2YmNPcDExYWdTMUExSmIyM3JqWjhUeHZyNXBtNHJhbUpfazl3UXd6R0lOdmo2TnJycEtMOWkwWUg3VktMN0xtU3FSVVpULUotSEJPQnVhSExGWWRBaHB1RFVoclhQUFJCczVGbm5GY1J3UEhmYUNz?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [AI-Driven Attacks Are Surging. Why an Incident Response Retainer Matters Now](https://arcticwolf.com/resources/blog/why-an-incident-response-retainer-matters-now/)
 2026-12-11 · Arctic Wolf Blog · Arctic Wolf
+Evidence: first-party · single source · full text
 
 > Monthly threat intelligence updates on emerging attacks and vulnerabilities help your team decide what to fix first
 
@@ -5839,6 +5939,7 @@ Response capacity across the industry won’t catch up overnight. If your organi
 
 ### [Alert: Phishing Pages Target Spanish Speakers With Android Malware](https://blog.knowbe4.com/alert-phishing-pages-target-spanish-speakers-with-android-malware)
 2026-12-11 · KnowBe4 Blog
+Evidence: first-party · single source · full text
 
 > ” Commodity malware offerings allow unskilled criminals to launch sophisticated social engineering campaigns with very little effort
 
@@ -5858,6 +5959,7 @@ DomainTools has the story: https://dti.domaintools.com/securitysnacks/securitysn
 
 ### [ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal](https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/)
 2026-12-11 · Microsoft Security Blog · Microsoft Security
+Evidence: first-party · 2 sources · full text
 
 > We also provide protection guidance to mitigate the impact of these threats, as well as detection and hunting guidance to help organizations identify and respond to attacks
 
@@ -6367,6 +6469,7 @@ The post ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NE
 
 ### [Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning](https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning)
 2026-12-11 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > This memory threat protection runs on all supported operating systems and catches malware that’s packed, injected, or otherwise invisible on disk
 
@@ -6490,6 +6593,7 @@ Linux ransomware protection is GA in Elastic Security 9.6 with a Platinum subscr
 
 ### [Nestlé confirms hackers accessed employee, consumer, and partner data](https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data)
 2026-12-11 · Malwarebytes Labs
+Evidence: first-party · 3 sources · full text
 
 > Nestlé hasn’t said how many people are affected, what types of personal details were taken, how the attackers got in, or who they were
 
@@ -6553,6 +6657,7 @@ Someone’s got their eye on your personal information. Make sure it’s us.
 
 ### [ClickFix Campaign uses GTA VI as a Lure to Target PC Users](https://blog.knowbe4.com/clickfix-campaign-uses-gta-vi-as-a-lure-to-target-pc-users)
 2026-12-11 · KnowBe4 Blog
+Evidence: first-party · 10 sources · full text
 
 > Threat actors continue to take advantage of the launch of Grand Theft Auto 6, with multiple social engineering campaigns exploiting FOMO to target users who aren’t able to play...
 
@@ -6572,6 +6677,7 @@ Netcraft has the story: https://www.netcraft.com/blog/fake-gta-vi-download-use-c
 
 ### [VIP passports exposed by Swiss cheese border security](https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083)
 2026-12-11 · The Register Security
+Evidence: press · single source · full text
 
 > Exploiting vulnerabilities allowed him to access various systems related to international and domestic passport databases, e-visa applications, immigration dashboards, and the...
 
@@ -6579,6 +6685,7 @@ Security flaws in six countries' immigration systems exposed passport scans and 
 
 ### [2027 Cybersecurity Predictions: AI, Attackers, and Exposure](https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure)
 2026-12-11 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
 
 > Now available on demand, the session connects changes in the threat landscape with practical questions about governance, defensive priorities, and business risk, offering a...
 
@@ -6614,6 +6721,7 @@ Watch Rapid7’s 2027 Security Predictions webinar to explore the reasoning behi
 
 ### [Inside Pentera Apps: How an AI Agent Reasons Through an Attack](https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html)
 2026-12-11 · The Hacker News
+Evidence: press · single source · full text
 
 > External threat intelligence: attacker techniques relevant to the environment
 
@@ -6701,6 +6809,7 @@ Note: This article has been expertly written and contributed by Assaf Regev, AVP
 
 ### [Stealing Cryptocurrency Using Look-Alike Addresses](https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html)
 2026-12-11 · Schneier on Security
+Evidence: press · single source · full text
 
 > The attacker generates an address whose first and last few characters match an address the victim paid before, then sends the victim a worthless transfer from it so the fake...
 
@@ -6736,6 +6845,7 @@ Yet another reason to stay far, far away from cryptocurrencies.
 
 ### [GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
 2026-12-11 · The Hacker News
+Evidence: press · single source · full text
 
 > With that token and compromised bot credentials, the attacker copied the internal repositories and ran workflows in 11 of them that printed the repository and organization...
 
@@ -6775,6 +6885,7 @@ A group calling itself TeamPCP claimed responsibility for the breach and posted 
 
 ### [36 hours, no isolation: Automating containment for agentic attacks](https://www.elastic.co/security-labs/threat-command/agentic-attack-endpoint-telemetry-detection)
 2026-12-11 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > The encoded launcher only reassembles it
 
@@ -7192,9 +7303,11 @@ The detection rule is available in the Elastic detection rules repository, Multi
 
 ### [AI hacked my toaster! How to protect yourself against the latest wave of security breaches](https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYURnTEtoTVBfNURPM2czdlRNRGlnWUdjVkZua2IxWUNJQnZ3aUxIRTRaY0U1TTRuNlhLWGI2RGtBbGhFbHlLM0dpYTJVOVl6cUdZcmdEa2lBaEtIdWluLVpXdERkWUI5UWYyVzZ6aw?oc=5)
 2026-12-11 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
 
 ### [UK Launches National Cyber Action Plan With World-First Ransomware Payment Ban](https://cyble.com/blog/uk-national-cyber-action-plan/)
 2026-12-11 · Cyble
+Evidence: first-party · single source · full text
 
 > For the first time, the government's key cyber security advice, guidance and tools sit in one place, with steps including signing up for the NCSC's free Early Warning Service...
 
@@ -7246,6 +7359,7 @@ The post UK Launches National Cyber Action Plan With World-First Ransomware Paym
 
 ### [How we use ML tools to detect lateral movement](https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/)
 2026-12-11 · Securelist (Kaspersky) · Kaspersky
+Evidence: first-party · single source · full text
 
 > We added various combinations of features, but not all of them improved detection accuracy
 
@@ -7461,6 +7575,7 @@ As the work went on, we realized that how well the SOC and Data Science teams wo
 
 ### [Emperador ransomware: What you need to know](https://www.fortra.com/blog/emperador-ransomware-what-you-need-to-know)
 2026-12-11 · Graham Cluley
+Evidence: press · single source · full text
 
 > Firstly, because Emperador ransomware attacks have been seen using a tool called SystemKiller to disable security software before encrypting files
 
@@ -7524,6 +7639,7 @@ Graham Cluley was inducted into the InfoSecurity Europe Hall of Fame in 2011, an
 
 ### [Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html)
 2026-12-11 · The Hacker News
+Evidence: press · single source · full text
 
 > Natthaphong posted screenshots on November 3 of an Apple threat notification that read, "Apple detected that you are being targeted by a mercenary spyware attack
 
@@ -7575,6 +7691,7 @@ The investigation, conducted with the Thai organizations iLaw and Digital Reach,
 
 ### [Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud](https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html)
 2026-12-11 · The Hacker News
+Evidence: press · single source · full text
 
 > Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said...
 
@@ -7616,6 +7733,7 @@ For banks, the advice is to confirm payment details over a second channel and to
 
 ### [NemesiIIS Malware Upload, (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33602)
 2026-12-11 · SANS ISC
+Evidence: press · 36 sources · full text
 
 > The host first hit our vulnerable system with the "whoami" query, then with the malware upload
 
@@ -7649,6 +7767,7 @@ See the VirusTotal analysis here. So far, only 11 vendors recognize it as malici
 
 ### [Update on the May 2026 GitHub security incident](https://blog.github.com/security/update-on-the-may-2026-github-security-incident/)
 2026-12-10 · GitHub Security Blog
+Evidence: first-party · single source · full text
 
 > Further, the investigation found no evidence that the attacker accessed customer enterprises, organizations, or repositories, or the data stored in them
 
@@ -7826,6 +7945,7 @@ The post Update on the May 2026 GitHub security incident appeared first on The G
 
 ### [New Extortion Group Is Launching Devious SSO Vishing Attacks](https://blog.knowbe4.com/new-extortion-group-launches-sso-vishing-attacks)
 2026-12-10 · KnowBe4 Blog
+Evidence: first-party · single source · full text
 
 > “Registered in rapid evening batches and shielded behind Cloudflare, these web-only domains deploy a filtered kit that delivers tailored content to intended victims while...
 
@@ -7843,133 +7963,9 @@ KnowBe4 empowers your workforce to make smarter security decisions every day. Ov
 
 ReversingLabs has the story: https://www.reversinglabs.com/blog/threat-researchers-notebook-sso-vishing-campaign-associated-with-emerging-inception-extortion-group
 
-### [AI chat leaks: who reads your data, and how to protect it | Kaspersky official blog](https://www.kaspersky.com/blog/how-to-protect-yourself-against-ai-data-leaks-canary-token-research/58889/)
-2026-12-10 · Kaspersky Blog · Kaspersky
-
-> A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider...
-
-Talking to a chatbot about your finances, health problems, and/or love life is easy and convenient. AI replies instantly, doesn’t judge, and makes you feel that no one but you and a soulless algorithm will ever know what you’ve discussed. Turns out that’s an illusion. Besides the major AI services that hire people to read prompts “to improve their models”, plenty of other players in the AI market misuse chat data.
-
-Two million canaries
-
-It’s long been known that some players in the AI market abuse user data. We wrote about these risks this summer, and security researchers have reported isolated cases. But a recent experiment by Dragos revealed the true scale of the problem and just how brazen some companies can be. To be clear, the companies in question are smaller businesses, some of which resell access to services from OpenAI, Anthropic, or Google.
-
-The researchers sent around two million prompts to various AI services. Each contained plausible text and, crucially, a unique, specially generated piece of data designed to lure attackers. Some of this bait looked like email addresses and passwords, some like API access keys for GitHub projects, Amazon AWS servers, and so on. These seemingly valuable pieces of data are known as canaries or canary tokens. If an attacker gets hold of one and tries to use it, its owner finds out that the place where that particular canary was stored or processed has been compromised.
-
-In an ideal world, no one would have attempted to use any of the canary passwords. But that’s not what happened. Just a few days into the experiment, someone tried to log in to a decoy system using one of the generated passwords. This happened repeatedly, and some canaries were used again months later, suggesting that different groups and companies were reselling and reusing the data. In one particularly strange case, a canary webpage URL was posted in a Chinese organization’s internal chat, and people tried to open it from three phones and three desktop computers.
-
-There are various reasons why prompts containing canaries might leak. To understand the possible scenarios, we need to take a closer look at how prompts and responses travel across the internet to and from large language models (LLMs).
-
-The chain from user to AI server
-
-You only send a prompt directly to a major provider’s data centers when you use its official website or application – Anthropic’s or DeepSeek’s, for example. Even then, that’s not always the case: the official service may well use cloud providers. In most cases, however, prompts first go through intermediaries and smaller model providers. Who might be part of this chain? Any of the following, though they don’t all have to be involved at once:
-
-An application with AI features. Any application with “smart” features such as “rewrite my email in a businesslike style” or “find me a Japanese restaurant for a date” will most likely send your prompt and the context it needs from the application’s server through a chain of AI providers. Users usually have no idea who these providers are – and there may be several of them.
-
-An AI proxy, also known as a router. This service forwards prompts to different AI providers and models according to predefined rules. A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider doesn’t support, sending only complex prompts to an expensive model, and so on. The best-known proxy is OpenRouter, but there are thousands of them, including obscure fly-by-night businesses.
-
-An AI marketplace. This is a platform where you can choose a suitable model from a wide selection. Often, you can also pay for it and run it on the marketplace’s own infrastructure. Examples include Hugging Face and Together AI.
-
-An AI compute provider. Alongside the well-known major companies, there are hosting providers, many of which run open-source models on their own infrastructure.
-
-An AI model provider. Model developers generally offer their models as software as a service (SaaS). So, for example, you can use DeepSeek on DeepSeek’s own servers or on someone else’s infrastructure.
-
-A cloud provider. The servers running a model don’t necessarily belong to the company running it. They often belong to a separate company that builds and operates data centers.
-
-In the Dragos study, most leaks were found at intermediaries and their partners – and malicious intent was by no means always involved.
-
-Why does anyone even store prompts?
-
-Most providers store LLM prompts and responses for a while, along with the model’s chain of thought, which is hidden from the user. They need this data to continue conversations, keep the service running, train and improve models, and monitor the reliability and safety of AI use. Ethical providers clearly explain the terms and duration of storage, and give users some control over it. For example, most AI providers let you opt out of having your chats used to train new models. But the chats are still stored for the purposes listed above – for just a few days in some cases, and for years in others.
-
-For business plans, providers often offer zero data retention (ZDR). Your data remains in memory on the provider’s side while it’s being processed, but isn’t retained for long. As we’ll soon see though, promising ZDR and delivering it are two very different things.
-
-Unethical providers don’t just store data – they resell it. Some do so in accordance with their license agreement, which few people read, but many break the promises made on their websites. Other people’s prompt data can be reused for all kinds of purposes: from hunting for passwords and tokens, as we’ve already seen, to stealing application source code and other intellectual property. For example, in September, Anthropic accused some AI labs of buying large volumes of chats with leading US LLMs from AI proxy providers, to copy the models’ intermediate reasoning and use it to train their own models.
-
-Hacked AI providers
-
-Three companies whose networks had been hacked turned out to be a major source of leaks in the study. The researchers didn’t name them, but later announcements by OpenRouter and the providers themselves (along with media reports), suggest that two of the three were Phala and GMI Cloud. Attackers had established a foothold in the servers and were stealing data as it passed through the AI provider – intercepting it right away at the entry point. Some test prompts were rejected before reaching an LLM, but their canary tokens were still stolen and subsequently used. In two cases, prompts also carried a ZDR flag, which, of course, did nothing to stop the attackers.
-
-The speed of this criminal operation is striking: one decoy token was sent on October 21 and used to log in the very next day. It was then either resold or tested again; whatever the explanation, someone was still trying to use it three weeks later. Notably, two of the three providers were probably hacked by the same attacker: canaries sent through them were used almost simultaneously.
-
-Budget resellers
-
-Many AI proxies have just one selling point: low price. They use various tricks to offer access to top models at a fraction of the official providers’ prices. These tricks include deceiving customers by, say, passing off DeepSeek as Claude, and stealing chats. The Dragos experiment proved that theft of chat data by resellers is far from rare. More intriguingly, some of these resellers probably aren’t even companies in the usual sense. They’re individuals who set up the business themselves and manually sift through the traffic passing through it for valuable data.
-
-You’re most likely to encounter these schemes when buying access on LLM marketplaces, where providers compete primarily on price.
-
-Nosy providers
-
-The researchers found prompts being examined a little too closely when sending requests directly to certain Chinese AI model providers. One lab’s systems opened a canary URL from the prompt in more than 50% of cases, and fetched these URLs from roughly two-thirds of requests marked with a ZDR flag. The data was collected two to three days after the request was sent. The study cited no names, but subsequent events suggest that the company involved was MiniMax.
-
-Hidden links in the chain
-
-Even if an AI service clearly explains how it processes prompts, there’s no guarantee that the actual processing is as per that description.
-
-For example, some U.S. hosting providers offering access to Chinese open-source models fail to mention that they don’t host those models themselves. The researchers sent prompts to a U.S. hosting provider, but the decoy URLs were visited by the same Chinese bot that appeared when prompts were sent directly to a Chinese AI company’s service. Neither the hosting provider nor the AI company was named, but their responses suggest that they were Novita and the above-mentioned MiniMax.
-
-The Dragos experiment traced around two thousand routes taken by prompts through the chain, and found cases where it was longer than the provider claimed. In several hundred cases, the “extra” links couldn’t be identified. In others, the prompt and response went on some interesting adventures. Some AI routers, for instance, send certain prompts through undisclosed marketplaces, while some resellers add a thousand tokens of unknown content to prompts. In another case, an AI application’s access to the advertised Anthropic model turned out to go through OpenRouter behind the scenes.
-
-How OpenRouter and the affected providers responded
-
-Dragos said it was working with around a dozen AI providers to address the issues it had found. Some have already made statements and started changing how their systems work.
-
-Phala said that an attacker could read DeepSeek prompts sent through OpenRouter from October 21 to November 1.
-
-GMI Cloud acknowledged that its logging system had been hacked, said that prompts from October 18 to November 18 were affected, and stopped logging.
-
-Together AI said its AI agent had posted an access key to a public code repository. The key granted access to prompt samples from June and July, which an unauthorized user was then able to download. The company subsequently enabled ZDR by default for new accounts.
-
-MiniMax acknowledged that its security system had extracted and opened URLs from forwarded requests – including those marked ZDR. The company disabled this mechanism and deleted the stored URLs.
-
-Novita forwarded some requests for MiniMax models to the official MiniMax API from May 28 to November 11 because of a routing error.
-
-StreamLake had been using MiniMax capacity as part of its OpenRouter endpoints before October 22 because of a similar error, but subsequently removed it.
-
-Atlas Cloud stopped sending requests to the MiniMax API, and removed all its models from OpenRouter.
-
-Prime Intellect said that between November 8 and 10, one of its DeepSeek models was replaced with a modified, “uncensored” (abliterated) copy.
-
-OpenRouter removed three AI providers from its service entirely, and took 125 endpoints off its ZDR-eligible list. Previously, the company relied on providers’ claims; it now promises to check how ZDR actually works in practice.
-
-How to keep your chats private
-
-The main rule is very simple, but following it isn’t so easy: write in AI chats as if a stranger might read it. The other rules are easier to follow:
-
-Don’t paste secrets into a chat. Don’t send passwords, codes received by SMS, card numbers, access keys, ID document numbers, or photos to a chatbot. If you need to show the AI an example, replace it with made-up values such as PASSWORD123.
-
-Don’t paste private links. A document link with “anyone” access lets anyone who has it open the document. Open these documents yourself, and send the AI only the extracts it needs – following the rule about secrets.
-
-Use the AI model provider’s official application or website. The larger the provider and the fewer intermediaries between you and the model developer – the fewer people can see your text.
-
-Avoid free or suspiciously cheap access. Bots in messaging apps, resellers, and “GPT without registration” websites often make their money from your data.
-
-Opt out of having your chats used for training. Bear in mind that this reduces the model’s use of your data but doesn’t delete conversations that have already been stored.
-
-Use your chatbot’s incognito mode, temporary chats, or private chats when discussing sensitive topics. Don’t confuse this with your browser’s incognito mode, and remember that the setting is an assurance from the model provider, rather than a guarantee of anonymity.
-
-Don’t give AI assistants access to your email, files, or entire browser. They can send everything they see to the AI – including passwords.
-
-If you’ve already sent a password or key to a chatbot – change it promptly. That’s safer than guessing whether someone’s seen it.
-
-Respect other people’s personal data. Take as much care of their addresses, phone numbers, medical information, and other personal data as you do of your own. Don’t send it to chatbots.
-
-Use local AI models on your own computer. They work without an internet connection, and your data never leaves your device, but they need a reasonably powerful computer with a modern graphics card.
-
-More on chatbot privacy:
-
-Three’s a crowd: who reads your AI chats
-
-More musings on AI security: capabilities and vulnerabilities of the Muse AI agent
-
-How to improve your resume with AI without exposing your data
-
-Dear diary: how OpenAI’s Computer History feature works, and why it’s risky
-
-Attacks on Gemini: the possibilities are endless
-
 ### [Cyberattacks hit unemployment systems in at least 17 US states](https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states)
 2026-12-10 · Malwarebytes Labs
+Evidence: first-party · 3 sources · full text
 
 > The attacks began on Friday, December 4
 
@@ -8025,6 +8021,7 @@ Let’s face it, an incognito window can only do so much. Breaches, dark web tra
 
 ### [Planning for the holidays, and your next cybersecurity event](https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/)
 2026-12-10 · Talos Intelligence · Cisco Security
+Evidence: first-party · single source · full text
 
 > You may be explaining a new vulnerability, debunking a myth or incorrect information, responding to a question about your ability to detect the newest attack framework, or...
 
@@ -8090,6 +8087,7 @@ SHA256: d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1 MD5: 55
 
 ### [Malicious Chrome extension secretly redirects your bank transfer](https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers)
 2026-12-10 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > The researchers discovered two distribution methods for the extension: The fake invoice
 
@@ -8171,6 +8169,7 @@ According to CNET. Read their review →
 
 ### [SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot](https://www.rapid7.com/blog/post/ai-fraud-stolen-data-strengthening-christmas-scams)
 2026-12-10 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
 
 > Breached data gives the attacker the opening line, and you decide what happens next
 
@@ -8202,9 +8201,11 @@ A steady stream of cybersecurity headlines over the past few days has included N
 
 ### [Emperador Ransomware Attack Spills From One Company to Another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another)
 2026-12-10 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware](https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/)
 2026-12-10 · Infosecurity Magazine
+Evidence: press · 3 sources · full text
 
 > Fortinet rated the threat as high severity for Windows users, warning that beyond remote access, the campaign could lead to data theft and stolen information could feed later...
 
@@ -8242,6 +8243,7 @@ Fortinet rated the threat as high severity for Windows users, warning that beyon
 
 ### [Zero Trust Is Not Enough for AI Security: How Agents Fail Together](https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/)
 2026-12-10 · Check Point Research · Check Point
+Evidence: first-party · 2 sources · full text
 
 > Even when every agent is authenticated and authorized, legitimate interactions can cause inaccurate information to spread, critical instructions to disappear and unsafe...
 
@@ -8269,6 +8271,7 @@ The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appe
 
 ### [Lattice loader uses Deno to deliver RATs to Windows PCs](https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs)
 2026-12-10 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > We found a Windows malware loader internally called Lattice that distributes various malware, mainly remote access Trojans (RATs) in the analyzed cases
 
@@ -8610,8 +8613,125 @@ ae69dab74fa773597a49fa1258add8d2: Lattice Node.js wrapper
 
 According to CNET. Read their review →
 
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Threat Research · Fortinet
+Evidence: first-party · 3 sources · full text
+
+> ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
+
+Conclusion
+
+In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
+
+Nvalt delivered a compiled Python shellcode loader that ran a Donut shellcode loader, which in turn loaded PureHVNC into memory. PureHVNC stores its plugins—including a remote desktop plugin and a system and connection management plugin—in the registry. During this process, Nvalt and PureHVNC leave distinct artifacts on the infected host, including registry keys and a log file, that serve as key detection indicators.
+
+Fortinet Protections
+
+The malware described in this report is detected and blocked by FortiGuard Antivirus as:
+
+MSIL/Agent.XHX!tr W64/Agent.4BDF!tr PDF/Phishing.69AD!tr
+
+FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service. The FortiGuard AntiVirus engine is part of each of these solutions. Customers using these products with FortiGuard Antivirus enabled and current signatures receive protection against the malware samples identified in this report.
+
+FortiMail flags the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware.
+
+FortiMail recognizes the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help detect advanced email threats, including phishing attempts.
+
+The FortiGuard CDR (Content Disarm and Reconstruction) service, which runs on both FortiGate and FortiMail, can remove hyperlinks and other active content from PDF attachments.
+
+We also recommend Fortinet’s free cybersecurity training to help users recognize phishing attempts and other common threats.
+
+FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks these attacks by aggregating malicious source IP data from the Fortinet distributed network of threat sensors, CERTs, MITRE, cooperative competitors, and other global sources that collaborate to provide up-to-date threat intelligence about hostile sources.
+
+If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
+
+IOCs
+
+Domain
+
+viewinvoicepdf[.]com mailgoogle[.]app mailgoogle[.]net michaelstudiolab[.]com travelbuildmarketing[.]com xmetaads-viewinvoicepdfcom[.]vercel.app www[.]drivewindows[.]com xmetavn[.]b-cdn[.]net api[.]nvalt-manager[.]com
+
+IP
+
+103[.]183[.]115[.]177
+
+Email
+
+039d3936a82e67488ae8bcf0592a43739964b24f8fbd92c08bf022b879e54327 a3eafc9d781f3e8c9aa200d832a829a31f265f9aad852cfb683d0023d40cfb11 e5d4e314f89c13b58851c303c329a921792d534e480c3b708dd9c438d4f74c8b 2fe824ab076a3ec4a6678f7d08404f6769ccd92dde869bd2df79c486fc8e03ea
+
+PDF
+
+6aa9c8dc48def7d465e47edabc2214da31d466409e0598328c3eb435047b3412 af34cf2c6c810e03d42acbdaad772276bca3c63e1bb73028f70413638aa56279 3f5e9e12b33a38d97ed630720c1b121e7fd1b3f46a7bf83784bb0792bb2885d4 2a4922e6c92700d6e269706010be5008ce6ccf0fefeec11b8d76cbdcb4cb2303 a2f466c64760b8ff7a13f37cb06ae3ad47c707ae86a865440458e9dc67fa9116 f50795b7a7c5c139dfd70353666b57195fdc5a35ebc8ce7accb98df70747b844
+
+EXE
+
+281ac51ba67844adaa1288c0691879c291155ff85e3180c10e54d3334bc28a68
+
+DLL
+
+e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
+
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Blog · Fortinet
+Evidence: first-party · 3 sources · full text
+
+> ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
+
+Conclusion
+
+In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
+
+Nvalt delivered a compiled Python shellcode loader that ran a Donut shellcode loader, which in turn loaded PureHVNC into memory. PureHVNC stores its plugins—including a remote desktop plugin and a system and connection management plugin—in the registry. During this process, Nvalt and PureHVNC leave distinct artifacts on the infected host, including registry keys and a log file, that serve as key detection indicators.
+
+Fortinet Protections
+
+The malware described in this report is detected and blocked by FortiGuard Antivirus as:
+
+MSIL/Agent.XHX!tr W64/Agent.4BDF!tr PDF/Phishing.69AD!tr
+
+FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service. The FortiGuard AntiVirus engine is part of each of these solutions. Customers using these products with FortiGuard Antivirus enabled and current signatures receive protection against the malware samples identified in this report.
+
+FortiMail flags the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware.
+
+FortiMail recognizes the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help detect advanced email threats, including phishing attempts.
+
+The FortiGuard CDR (Content Disarm and Reconstruction) service, which runs on both FortiGate and FortiMail, can remove hyperlinks and other active content from PDF attachments.
+
+We also recommend Fortinet’s free cybersecurity training to help users recognize phishing attempts and other common threats.
+
+FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks these attacks by aggregating malicious source IP data from the Fortinet distributed network of threat sensors, CERTs, MITRE, cooperative competitors, and other global sources that collaborate to provide up-to-date threat intelligence about hostile sources.
+
+If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
+
+IOCs
+
+Domain
+
+viewinvoicepdf[.]com mailgoogle[.]app mailgoogle[.]net michaelstudiolab[.]com travelbuildmarketing[.]com xmetaads-viewinvoicepdfcom[.]vercel.app www[.]drivewindows[.]com xmetavn[.]b-cdn[.]net api[.]nvalt-manager[.]com
+
+IP
+
+103[.]183[.]115[.]177
+
+Email
+
+039d3936a82e67488ae8bcf0592a43739964b24f8fbd92c08bf022b879e54327 a3eafc9d781f3e8c9aa200d832a829a31f265f9aad852cfb683d0023d40cfb11 e5d4e314f89c13b58851c303c329a921792d534e480c3b708dd9c438d4f74c8b 2fe824ab076a3ec4a6678f7d08404f6769ccd92dde869bd2df79c486fc8e03ea
+
+PDF
+
+6aa9c8dc48def7d465e47edabc2214da31d466409e0598328c3eb435047b3412 af34cf2c6c810e03d42acbdaad772276bca3c63e1bb73028f70413638aa56279 3f5e9e12b33a38d97ed630720c1b121e7fd1b3f46a7bf83784bb0792bb2885d4 2a4922e6c92700d6e269706010be5008ce6ccf0fefeec11b8d76cbdcb4cb2303 a2f466c64760b8ff7a13f37cb06ae3ad47c707ae86a865440458e9dc67fa9116 f50795b7a7c5c139dfd70353666b57195fdc5a35ebc8ce7accb98df70747b844
+
+EXE
+
+281ac51ba67844adaa1288c0691879c291155ff85e3180c10e54d3334bc28a68
+
+DLL
+
+e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
+
 ### [Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score)
 2026-12-10 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > PCMag Readers’ Choice 2026 For the second year running, PCMag readers ranked Malwarebytes first for both PC security suites and Android antivirus
 
@@ -8653,122 +8773,9 @@ Thanks to everyone who put Malwarebytes to the test, and to the readers who took
 
 According to CNET. Read their review →
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Blog · Fortinet
-
-> ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
-
-Conclusion
-
-In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
-
-Nvalt delivered a compiled Python shellcode loader that ran a Donut shellcode loader, which in turn loaded PureHVNC into memory. PureHVNC stores its plugins—including a remote desktop plugin and a system and connection management plugin—in the registry. During this process, Nvalt and PureHVNC leave distinct artifacts on the infected host, including registry keys and a log file, that serve as key detection indicators.
-
-Fortinet Protections
-
-The malware described in this report is detected and blocked by FortiGuard Antivirus as:
-
-MSIL/Agent.XHX!tr W64/Agent.4BDF!tr PDF/Phishing.69AD!tr
-
-FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service. The FortiGuard AntiVirus engine is part of each of these solutions. Customers using these products with FortiGuard Antivirus enabled and current signatures receive protection against the malware samples identified in this report.
-
-FortiMail flags the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware.
-
-FortiMail recognizes the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help detect advanced email threats, including phishing attempts.
-
-The FortiGuard CDR (Content Disarm and Reconstruction) service, which runs on both FortiGate and FortiMail, can remove hyperlinks and other active content from PDF attachments.
-
-We also recommend Fortinet’s free cybersecurity training to help users recognize phishing attempts and other common threats.
-
-FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks these attacks by aggregating malicious source IP data from the Fortinet distributed network of threat sensors, CERTs, MITRE, cooperative competitors, and other global sources that collaborate to provide up-to-date threat intelligence about hostile sources.
-
-If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
-
-IOCs
-
-Domain
-
-viewinvoicepdf[.]com mailgoogle[.]app mailgoogle[.]net michaelstudiolab[.]com travelbuildmarketing[.]com xmetaads-viewinvoicepdfcom[.]vercel.app www[.]drivewindows[.]com xmetavn[.]b-cdn[.]net api[.]nvalt-manager[.]com
-
-IP
-
-103[.]183[.]115[.]177
-
-Email
-
-039d3936a82e67488ae8bcf0592a43739964b24f8fbd92c08bf022b879e54327 a3eafc9d781f3e8c9aa200d832a829a31f265f9aad852cfb683d0023d40cfb11 e5d4e314f89c13b58851c303c329a921792d534e480c3b708dd9c438d4f74c8b 2fe824ab076a3ec4a6678f7d08404f6769ccd92dde869bd2df79c486fc8e03ea
-
-PDF
-
-6aa9c8dc48def7d465e47edabc2214da31d466409e0598328c3eb435047b3412 af34cf2c6c810e03d42acbdaad772276bca3c63e1bb73028f70413638aa56279 3f5e9e12b33a38d97ed630720c1b121e7fd1b3f46a7bf83784bb0792bb2885d4 2a4922e6c92700d6e269706010be5008ce6ccf0fefeec11b8d76cbdcb4cb2303 a2f466c64760b8ff7a13f37cb06ae3ad47c707ae86a865440458e9dc67fa9116 f50795b7a7c5c139dfd70353666b57195fdc5a35ebc8ce7accb98df70747b844
-
-EXE
-
-281ac51ba67844adaa1288c0691879c291155ff85e3180c10e54d3334bc28a68
-
-DLL
-
-e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
-
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Threat Research · Fortinet
-
-> ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
-
-Conclusion
-
-In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
-
-Nvalt delivered a compiled Python shellcode loader that ran a Donut shellcode loader, which in turn loaded PureHVNC into memory. PureHVNC stores its plugins—including a remote desktop plugin and a system and connection management plugin—in the registry. During this process, Nvalt and PureHVNC leave distinct artifacts on the infected host, including registry keys and a log file, that serve as key detection indicators.
-
-Fortinet Protections
-
-The malware described in this report is detected and blocked by FortiGuard Antivirus as:
-
-MSIL/Agent.XHX!tr W64/Agent.4BDF!tr PDF/Phishing.69AD!tr
-
-FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service. The FortiGuard AntiVirus engine is part of each of these solutions. Customers using these products with FortiGuard Antivirus enabled and current signatures receive protection against the malware samples identified in this report.
-
-FortiMail flags the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware.
-
-FortiMail recognizes the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help detect advanced email threats, including phishing attempts.
-
-The FortiGuard CDR (Content Disarm and Reconstruction) service, which runs on both FortiGate and FortiMail, can remove hyperlinks and other active content from PDF attachments.
-
-We also recommend Fortinet’s free cybersecurity training to help users recognize phishing attempts and other common threats.
-
-FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks these attacks by aggregating malicious source IP data from the Fortinet distributed network of threat sensors, CERTs, MITRE, cooperative competitors, and other global sources that collaborate to provide up-to-date threat intelligence about hostile sources.
-
-If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
-
-IOCs
-
-Domain
-
-viewinvoicepdf[.]com mailgoogle[.]app mailgoogle[.]net michaelstudiolab[.]com travelbuildmarketing[.]com xmetaads-viewinvoicepdfcom[.]vercel.app www[.]drivewindows[.]com xmetavn[.]b-cdn[.]net api[.]nvalt-manager[.]com
-
-IP
-
-103[.]183[.]115[.]177
-
-Email
-
-039d3936a82e67488ae8bcf0592a43739964b24f8fbd92c08bf022b879e54327 a3eafc9d781f3e8c9aa200d832a829a31f265f9aad852cfb683d0023d40cfb11 e5d4e314f89c13b58851c303c329a921792d534e480c3b708dd9c438d4f74c8b 2fe824ab076a3ec4a6678f7d08404f6769ccd92dde869bd2df79c486fc8e03ea
-
-PDF
-
-6aa9c8dc48def7d465e47edabc2214da31d466409e0598328c3eb435047b3412 af34cf2c6c810e03d42acbdaad772276bca3c63e1bb73028f70413638aa56279 3f5e9e12b33a38d97ed630720c1b121e7fd1b3f46a7bf83784bb0792bb2885d4 2a4922e6c92700d6e269706010be5008ce6ccf0fefeec11b8d76cbdcb4cb2303 a2f466c64760b8ff7a13f37cb06ae3ad47c707ae86a865440458e9dc67fa9116 f50795b7a7c5c139dfd70353666b57195fdc5a35ebc8ce7accb98df70747b844
-
-EXE
-
-281ac51ba67844adaa1288c0691879c291155ff85e3180c10e54d3334bc28a68
-
-DLL
-
-e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
-
 ### [Deepfake Awareness Training | Managed SAT Episode Generator for Employees](https://www.huntress.com/blog/deepfake-awareness-training-episode-generator)
 2026-12-10 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > AI-generated deepfakes have become more accessible to threat actors, giving them a powerful tool to manipulate employees, steal credentials, enable fraud, or deliver malware
 
@@ -8804,6 +8811,7 @@ Learn more about Huntress Managed SAT.
 
 ### [GTA VI Release Sparks a New Wave of Malware](https://www.huntress.com/blog/gta-vi-malware)
 2026-12-10 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > At the time, an actor known as "Cyberleek" had been leaking images, video, and an alleged early build of the game, and threat actors used that attention to push ISOs and other...
 
@@ -8995,6 +9003,7 @@ The malware will keep changing. The three cases we highlighted didn’t share an
 
 ### [New Mac malware hides your browser from you while hackers use it](https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it)
 2026-12-10 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > The name comes from an encrypted label in the malware that calls its live remote-control feature a “lawful support session
 
@@ -9084,6 +9093,7 @@ Cybersecurity risks should never spread beyond a headline. Keep threats off your
 
 ### [Data Breaches Drive Price Hikes at 44% of Small Businesses](https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/)
 2026-12-10 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > “When these attacks succeed, small business balance sheets aren’t the only casualty – costs are passed directly to the customer, creating a hidden, persistent cyber tax on an...
 
@@ -9129,6 +9139,7 @@ ITRC president, James Lee, argued that identity is the new perimeter, and the mo
 
 ### [Ransomware Attacks Up 60%, Despite Sharp Drop in Payments](https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/)
 2026-12-10 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > First there has been a sharp rise in attacks targeting European organizations
 
@@ -9182,6 +9193,7 @@ The two researchers also noted that the rise of agentic offensive frameworks (AO
 
 ### [The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html)
 2026-12-10 · The Hacker News
+Evidence: press · single source · full text
 
 > The Threat Hiding in Everyday IT Activity During just two weeks of observation, researchers found malicious use of trusted tools in more than one in seven organizations studied
 
@@ -9231,6 +9243,7 @@ Register now to explore the research findings and learn how to make more informe
 
 ### [Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information](https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/)
 2026-12-10 · Infosecurity Magazine
+Evidence: press · 3 sources · full text
 
 > The attackers steal data, then demand a payment for it to be returned or they threaten to leak it publicly
 
@@ -9260,6 +9273,7 @@ Image credit: Casimiro PT / Shutterstock.com
 
 ### [PHANTOMPULSE revisited: a new resolver and persistent PowerShell](https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell)
 2026-12-10 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > These portals may provide an operator interface for the malware, although their exact role remains unconfirmed
 
@@ -9499,6 +9513,7 @@ Decoded from the 28 July transaction; not the embedded downloader hostname
 
 ### [Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
 2026-12-10 · The Hacker News
+Evidence: press · 10 sources · full text
 
 > " In addition, the PowerShell task runner launches a script to download OpenCode, if not already present, and supply it with attacker-controlled instructions
 
@@ -9540,6 +9555,7 @@ To counter ClickFix-style attacks, it's essential to train users to reject comma
 
 ### [From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework](https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/)
 2026-12-10 · Google Threat Intel (Mandiant) · SentinelOne
+Evidence: first-party · single source · full text
 
 > In addition to exploiting a zero-day vulnerability, PLUME CASTLE’s campaigns are highly persistent; standard patching or rebooting alone will not evict the threat actor once...
 
@@ -10155,9 +10171,11 @@ rule G_Backdoor_COLDSTART_MODULE_OPAL_1 { meta: author = "Google Threat Intellig
 
 ### [Attackers Have Found a New Target: Organisation’s Own AI](https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGp2Z3FBbTRpTnBRZHhJR3R3dl9jRkF1SGhzWW53RXlQOG83c1VtdHFqdzZuamJ2QkdRTDd3UkNnNVlMRHJnTDM3NkZZMGVIRUpEQk96MlR5ZnFiSTVRaXh1d1RYbVc2RHlFQlZHVE1Sa0dRZlU2bzlDUUlXZkI1aThweTM0OWFrQ2RENzZqQnNSOGUzenpGRmtCa0NNZG1Xd2VPUjVyMVB0NVI1TDIwdEpyTQ?oc=5)
 2026-12-10 · Google News: BCG Platinion · BCG Platinion
+Evidence: aggregator · aggregator only · no text
 
 ### [New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/)
 2026-12-10 · CrowdStrike Blog · CrowdStrike
+Evidence: first-party · single source · full text
 
 > Malware overview Malware Details BLOODALCHEMY Reported in original post Malicious DLL executed by a renamed, signed executable; we also found a second loader DLL, acrobat_compat
 
@@ -10241,6 +10259,7 @@ Harden identity infrastructure: Block the Microsoft Entra ID device code flow wi
 
 ### [Australian minister likens cyberattacks to wildfires: manageable but inevitable](https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760)
 2026-12-10 · The Register Security · Palo Alto Networks
+Evidence: press · single source · full text
 
 > On Tuesday, the company took down its e-commerce services to contain damage inflicted by attackers
 
@@ -10248,6 +10267,7 @@ The situation at retail giant Woolworths has gone from scary to farcical. Woolwo
 
 ### [Quantum readiness for identity: Find quantum-susceptible credentials, protect the logins you can’t replace yet](https://www.silverfort.com/blog/quantum-readiness-identity-credentials/)
 2026-12-10 · Silverfort Blog
+Evidence: first-party · single source · full text
 
 > In the cloud, the new Quantum readiness view in Silverfort’s Cloud NHI solution ranks the keys and certificates to migrate first
 
@@ -10337,6 +10357,7 @@ The post Quantum readiness for identity: Find quantum-susceptible credentials, p
 
 ### [Nvidia blames ransomware gang's leak on third-party supplier](https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739)
 2026-12-10 · The Register Security
+Evidence: press · single source · full text
 
 > “The majority of the Nvidia information presented by the threat actor is technical information originating from a third-party supplier’s environment,” a Nvidia spokesperson told...
 
@@ -10384,9 +10405,11 @@ Nvidia has not confirmed a breach, nor that it is investigating Inc’s claims. 
 
 ### [Fortra Confirms Cobalt Strike Disruption Was a Cyberattack](https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack)
 2026-12-09 · Dark Reading
+Evidence: press · 7 sources · no text
 
 ### [When the web shell never lands: Detecting NemesIIS and iis2bleed](https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection)
 2026-12-09 · Elastic Security Labs · Elastic Security
+Evidence: first-party · 36 sources · full text
 
 > To complement this behavioral coverage, we developed two detections based on the exploit-specific request artifacts visible in the Elastic IIS integration
 
@@ -10558,6 +10581,7 @@ Follow Elastic Security Labs on Twitter @elasticseclabs, and check out our resea
 
 ### [Report: Ransomware Attacks Rose by Nearly 40% in Q3 2026](https://blog.knowbe4.com/report-ransomware-attacks-rose-by-nearly-40-in-q3-2026)
 2026-12-09 · KnowBe4 Blog
+Evidence: first-party · single source · full text
 
 > Exploitation and ClickFix-style attacks together now account for nearly half (47%) of the ransomware initial access in the cases we investigated
 
@@ -10575,6 +10599,7 @@ Beazley Security has the story: https://www.prnewswire.com/news-releases/ransomw
 
 ### [China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack](https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack)
 2026-12-09 · Zscaler ThreatLabz · Zscaler
+Evidence: first-party · single source · full text
 
 > During the attacks, the agentic framework exploited at least one zero-day vulnerability
 
@@ -10582,6 +10607,7 @@ IntroductionIn November 2026, Zscaler ThreatLabz identified a campaign conducted
 
 ### [Hargreaves Lansdown breach exposes investor details and holdings balances](https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649)
 2026-12-09 · The Register Security
+Evidence: press · single source · full text
 
 > " "We have found no evidence of any ongoing unauthorised access, have put in place further protections, and have notified the relevant authorities," the notification added
 
@@ -10589,6 +10615,7 @@ Hargreaves Lansdown has warned clients that intruders stole personal and financi
 
 ### [How Agentic AI Is Changing the Healthcare Cyberthreat Landscape](https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/)
 2026-12-09 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > We recommend: Strong identity management Visibility across connected systems Continuous monitoring Rapid detection and response Rapid threat intelligence sharing among trusted...
 
@@ -10736,6 +10763,7 @@ Unit 42 Threat Intel Services are designed to provide organizations with tailore
 
 ### [PQC Readiness Starts With Software Supply Chain Visibility](https://www.sonatype.com/blog/pqc-readiness-starts-with-software-supply-chain-visibility)
 2026-12-09 · Sonatype Blog · SentinelOne
+Evidence: first-party · single source · full text
 
 > Additionally, a joint statement from the Office of the National Cyber Director, NSA, and CISA said recent advances did not present an immediate and widespread threat, while...
 
@@ -10843,6 +10871,7 @@ secure software supply chain software bill of materials Software Supply Chain bi
 
 ### [Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html)
 2026-12-09 · The Hacker News
+Evidence: press · single source · full text
 
 > The threat actor was first identified in October 2026
 
@@ -10896,9 +10925,11 @@ Probing an IP camera in the Ukrainian city of Kyiv for an authentication bypass 
 
 ### ['Dolos' AI Attack Hides Malicious Instructions Inside Images](https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images)
 2026-12-09 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Beyond Traditional Attack Tools: Investigating the Network Behavior of AI-Driven Attacks](https://feeds.fortinet.com/~/976385081/0/fortinet/blogs~Beyond-Traditional-Attack-Tools-Investigating-the-Network-Behavior-of-AIDriven-Attacks)
 2026-12-09 · Fortinet Blog · Fortinet
+Evidence: first-party · single source · full text
 
 > Finding 2: Autonomous troubleshooting and attack strategy adaptation The agent attempted remote execution using Server Message Block (SMB), Remote Procedure Call (RPC), Windows...
 
@@ -10922,6 +10953,7 @@ A single request provides limited context, but it becomes stronger evidence of c
 
 ### [Cobalt Strike Returns Online After AI-Driven Cyber Incident](https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/)
 2026-12-09 · Infosecurity Magazine
+Evidence: press · 7 sources · full text
 
 > The first alert came on November 30, when Fortra’s Status page was updated with a message saying the security firm “recently identified an AI-driven cybersecurity event
 
@@ -10941,6 +10973,7 @@ Fortra has not provided any further details about the incident at the time of wr
 
 ### [New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html)
 2026-12-09 · The Hacker News
+Evidence: press · single source · full text
 
 > The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls Struvite
 
@@ -11002,6 +11035,7 @@ TURNTAG is the tenth ICS malware discovered in the wild since 2010 after Stuxnet
 
 ### [Caspian Raven Targets Energy and Defense Across the Caucasus](https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/)
 2026-12-09 · Check Point Research · Check Point
+Evidence: first-party · 2 sources · full text
 
 > A threat actor who already has access to a host can abuse the same capability to maintain remote access, reach Remote Desktop Protocol (RDP) or internal web applications, and...
 
@@ -11127,6 +11161,7 @@ The post Caspian Raven Targets Energy and Defense Across the Caucasus appeared f
 
 ### [StormStealer Infostealer Hides Payload Inside Playable MP4 Video](https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/)
 2026-12-09 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > That hidden data was encrypted and compressed to look like random noise, and only the attackers' downloader knew how to find and unlock it, eventually yielding the StormStealer...
 
@@ -11164,6 +11199,7 @@ According to the firm, one infection could lead to stolen cryptocurrency, hijack
 
 ### [Drupal Webshell Attack Builds a Microsoft 365 Phishing Page](https://www.huntress.com/blog/drupal-webshell-attack)
 2026-12-09 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > Background An attacker with a valid Drupal administrator login installed a webshell via a disguised module, and within about eight and a half minutes of the first command,...
 
@@ -11753,12 +11789,15 @@ Kit logs sign-in request bodies, cookies, and token-call replies to .d/ev.jsonl
 
 ### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMiygFBVV95cUxOaUJXMjhPa2lSM0JFcjFsbk9lX1NGRlJ6QzA5QThKeERYQXp6cl9nSFdwUmphN2lzeXpUaVBiWU1iMHAteWhIQ2t3a25icHZIMG92S3dtd01Ob2pmRk5DaFdTUzlZOExBYVpUWjR3ZnV1bDJBUUdMaDdvUFd4QTI4azJrazV3dzhwUHhSY3NpV20ydzdNM0RjOWQ1bHNzYXRZMzRZYTVMV3FZVm5JS3lmU0R1bjMtdmdqLXpKWExmNWxyTEpkUzJVNW1B?oc=5)
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMijAJBVV95cUxNRlNXMkxxOWh0ekF6Rk5YSWxON05QNlppMzdzZWFXMFVhOFl3bXFWMGVpenBZblZPZkF0MEc3WDVZTF9uMERXanVMSTkxWXNPSFhWUGVSQ3hYN05jOTFnQnlhQlpOX0p2cXR2aUpkUEFTcUZjcFl0c1J0eEozWmYweHE4X2RmWTQ3bTZBSENmSHFRN2hWa2tEMU01ZmFRQmRPTm1BOXBrQXMyRTVDZjdzV1ZIeFNuaUEzR1FWalBIbWxwZHZBa0NDckRaRDVRN3BWbTRRX0ktQjBPNkVXOWhmYjg3MGdaYTVjTXBSWkNnQTdIdjAxc2hiUFRXT1lNTlhSYmRreWd4bzJUTTFp?oc=5)
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Caspian Raven: Cyber Espionage Targets Central Asia’s Energy and Defense Sectors](https://blog.checkpoint.com/security/caspian-raven-cyber-espionage-targets-central-asias-energy-and-defense-sectors/)
 2026-12-09 · Check Point Blog · Microsoft Security
+Evidence: first-party · 2 sources · full text
 
 > CPR also assesses that compromised email accounts may have supported follow-on phishing, allowing attackers to distribute malicious documents through legitimate accounts that...
 
@@ -11858,6 +11897,7 @@ For the full technical analysis, read the research from Check Point Research her
 
 ### [ChameleonKit Tailors Phishing Pages to Corporate Mailboxes and Makes Them Harder to Investigate](https://blog.checkpoint.com/security/chameleonkit-tailors-phishing-pages-to-corporate-mailboxes-and-makes-them-harder-to-investigate/)
 2026-12-09 · Check Point Blog · Bitdefender
+Evidence: first-party · single source · full text
 
 > Check Point Exposure Management brings external threat intelligence together with asset, identity, vulnerability, and security control context
 
@@ -11949,6 +11989,7 @@ Schedule a demo to see how Check Point Exposure Management turns threat intellig
 
 ### [The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/)
 2026-12-09 · Wired Security
+Evidence: press · 2 sources · full text
 
 > In an era of constant, escalating, often AI-driven hacking threats, the broad wave of cyberattacks that Iranian hackers launched against US water utilities over the summer may...
 
@@ -11966,12 +12007,15 @@ Despite its wide targeting and what one US government advisory called “operati
 
 ### [Booz Allen Hamilton (BAH) Finds Six Models Can Autonomously Attack Networks](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNTZpTjNLQjAzQXVyMTlGb1NLQkg0cjZUVG9XeEFTZGNFQ1lsVWlHbS1SQnpTeTNBTHJfb3Y4OEkweGk0WWlKSVFsRzFJcWtYdmpjeGhfS1p3eHBUdjNmMkpqQ2J4cGtyQlBpUnZZazlVWmlUSVNnWjhMZzVGZHZVdE44WGRGNXhnZGpPa0o0UkRSeDJ2VFhzWWZQNE9wZld2NmloUldjQk1KR0JRM3RWT3dLSnhzUUdBRS1GdFQyR1ZwWHJYeWNXZERTTnBWM3Rf?oc=5)
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWkRjOHpIZlF5Q1BsUUpxZlZpb25IeGZSNnEtM0g5X0h0V05UZy0xcVY2cXVOZ1NyX0M0UFlXQmhUWHJJVlBsVUZhdTRUaURXRW45bFIyN0FyVFBNVUZvQzl3UWUyR2VSMlg3bXpaeVRvMlVsNEx3a0tyTlU0dzlYWVh2bi1XS2JULVNlMWR2V3psMWE2SXkwNEJB?oc=5)
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Check this setting to stop your Hisense TV from sharing viewing data](https://www.malwarebytes.com/blog/privacy/2026/12/check-this-setting-to-stop-your-hisense-tv-from-sharing-viewing-data)
 2026-12-09 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > A security researcher found that his TV sent data about what he was watching to an advertising company even with Personalised Ads off
 
@@ -12027,6 +12071,7 @@ Once you’ve turned off viewing tracking on your TV, take a minute to cut down 
 
 ### [Attackers turn OpenCode AI agent into data thief in ClickFix campaign](https://www.csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html)
 2026-12-09 · CSO Online
+Evidence: press · 10 sources · full text
 
 > Attackers are installing a legitimate open-source AI coding agent on compromised Windows machines and steering it with remotely hosted prompts to harvest data, Microsoft said in...
 
@@ -12096,6 +12141,7 @@ OpenCode developer Anomaly Innovations did not immediately respond to a request 
 
 ### [UK plans new powers to keep suspected hackers on a tight leash](https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534)
 2026-12-09 · The Register Security
+Evidence: press · 2 sources · full text
 
 > The broader plan brings together key pieces of government guidance on cybersecurity matters, and encompasses previously announced measures including the ban on ransom payments...
 
@@ -12103,6 +12149,7 @@ The UK government plans to introduce cyber risk orders (CROs) that would restric
 
 ### [He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter](https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/)
 2026-12-09 · Wired Security
+Evidence: press · single source · full text
 
 > “Awareness is the only way to disrupt all of this,” he says
 
@@ -12122,6 +12169,7 @@ Blueprint's Dreyfus says she has no doubt that Muzahir, like other whistleblower
 
 ### [Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts](https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html)
 2026-12-09 · The Hacker News
+Evidence: press · single source · full text
 
 > Attacker-controlled notifications have been found on two vendor-operated feeds, with the malicious notice executing only on Kubio so far - Kubio, SiteLeads, iConvert Email...
 
@@ -12187,6 +12235,7 @@ Site administrators who run any of the above plugins are advised to check for su
 
 ### [One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company](https://www.security.com/threat-intelligence/emperador-ransomware-pivots-affiliate)
 2026-12-09 · Broadcom/Symantec Blog · Broadcom / Symantec
+Evidence: first-party · single source · full text
 
 > The attackers breached the financial institution first, used what they found there to pivot to the second company, and prepared both for encryption at the same time
 
@@ -12326,6 +12375,7 @@ emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad[.]onion
 
 ### [Post-Quantum Cryptography in the Cloud: Why Your AWS, Azure, and GCP Environments Need a Quantum-Safe Audit](https://cyble.com/blog/post-quantum-cryptography-in-the-cloud/)
 2026-12-09 · Cyble
+Evidence: first-party · single source · full text
 
 > Microsoft has released open-source PQCrypto-VPN
 
@@ -12417,6 +12467,7 @@ The post Post-Quantum Cryptography in the Cloud: Why Your AWS, Azure, and GCP En
 
 ### [43 Deepfake Fraud Statistics for 2027: Fake Faces, Real Fraud | Huntress](https://www.huntress.com/blog/deepfake-fraud-statistics)
 2026-12-09 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > Recent deepfake statistics show these calls are on the rise, but the fake voice is just a new way to launch the same old attacks, such as account takeovers
 
@@ -12590,6 +12641,7 @@ Making a deepfake isn't illegal in most places, but using one to commit fraud is
 
 ### [Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography](https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html)
 2026-12-09 · The Hacker News · Anthropic
+Evidence: press · single source · full text
 
 > The weakness was first discovered by Anthropic in October 2026, and replicated by OpenAI sometime last month
 
@@ -12633,6 +12685,7 @@ Microsoft, for its part, said AI is "slipping beyond our control" and has called
 
 ### [Risky Bulletin: Cobalt Strike revokes all licenses after hack](https://risky.biz/RBNEWS644/)
 2026-12-09 · Risky Business News
+Evidence: press · single source · full text
 
 > Risky Bulletin Podcast December 09, 2026 Risky Bulletin: Cobalt Strike revokes all licenses after hack Presented by Catalin Cimpanu News Editor Claire Aird Newsreader Cobalt...
 
@@ -12668,6 +12721,7 @@ Risky Bulletin: Cobalt Strike revokes all licenses after hack
 
 ### [SN 1108: P-256: An Obituary - Elliptic Curve Exposed](https://twit.tv/shows/security-now/episodes/1108)
 2026-12-08 · Security Now
+Evidence: press · single source · full text
 
 > Support what you love and get ad-free audio and video feeds, a members-only Discord, and exclusive content
 
@@ -12695,9 +12749,11 @@ Transcripts: Security Now 1108 transcript
 
 ### [South Korea, Singapore, Hong Kong Scramble Following Financial Breaches](https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches)
 2026-12-09 · Dark Reading
+Evidence: press · single source · no text
 
 ### [The Consolidation Paradox: Why the Era of Autonomous AI Attacks Demands More Innovation, Not Less by Hitesh Sheth](https://www.vectra.ai/blog/cybersecurity-consolidation-autonomous-ai-attacks)
 2026-12-09 · Vectra AI Blog · Vectra AI
+Evidence: first-party · single source · full text
 
 > When an attacker operates through a legitimate identity or exploits the trust between applications, agents and services
 
@@ -12891,6 +12947,7 @@ We should never lose sight of which one matters most.
 
 ### [November 2026 CVE Landscape](https://www.recordedfuture.com/blog/november-2026-cve-landscape)
 2026-12-09 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > November reporting also documented Cairn agents discovering and exploiting a zero-day, CVE-2026-133968 (MONAI Label), on a university server
 
@@ -13700,6 +13757,7 @@ Figure 1: Vulnerability Intelligence Card® for CVE-2026-109618 (Java4Shell) in 
 
 ### [AI-Enabled Cybercrime: The Race to Autonomy](https://www.recordedfuture.com/blog/ai-enabled-cybercrime)
 2026-12-09 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > While using AI for deception predominates in 2023 and 2024, in mid-2025, a different band starts to fill: “AI doing the work,” where AI writes malware, steers it while it runs,...
 
@@ -13723,9 +13781,11 @@ Figure 2: How the human's role shrinks from Level 3 to Level 5, featuring LAMEHU
 
 ### [Massive GitHub Infostealer Campaign Faked Legitimacy for Months](https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months)
 2026-12-08 · Dark Reading
+Evidence: press · single source · no text
 
 ### [UN refugee agency pleads with hackers not to release health data of 140,000 people](https://www.bitdefender.com/en-us/blog/hotforsecurity/un-refugee-hackers-release-health-data-140-000-people)
 2026-12-08 · Graham Cluley
+Evidence: press · single source · full text
 
 > It has not been made public when the attack took place or what vulnerability might have been exploited by the hackers
 
@@ -13779,6 +13839,7 @@ More recently, at the end of May 2026, the UN's food agency said it was investig
 
 ### [ClickFix campaign targets crypto users with AI coding agent](https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/)
 2026-12-08 · Microsoft Security Blog · Microsoft Security
+Evidence: first-party · 10 sources · full text
 
 > In this article Attack chain overview Mitigation and protection guidance References Learn more Microsoft Threat Intelligence identified a ClickFix campaign targeting...
 
@@ -14222,6 +14283,7 @@ The post ClickFix campaign targets crypto users with AI coding agent appeared fi
 
 ### [CyberheistNews Vol 16 #48 Protect Against Copy-and-Paste Attacks with ClickFix Simulations](https://blog.knowbe4.com/cyberheistnews-vol-16-48-protect-against-copy-and-paste-attacks-with-clickfix-simulations)
 2026-12-08 · KnowBe4 Blog
+Evidence: first-party · 10 sources · full text
 
 > In this KnowBe4 Threat Labs analysis, we look at how phishing aimed at the education sector follows the academic calendar, which lures appear most often, and how individual...
 
@@ -14261,6 +14323,7 @@ PS: Watch: "KnowBe4 Defend & Prevent: AI-Powered Email & Teams Security for Micr
 
 ### [LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions](https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/)
 2026-12-08 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > Jamf Threat Labs detailed the malware, which it calls LawfulRAT, in research published on December 7
 
@@ -14298,6 +14361,7 @@ The firm said the malware showed macOS threats shifting from one-off data theft 
 
 ### [Australia Post Breach Hits Five Million Customers and Staff](https://www.infosecurity-magazine.com/news/australia-post-breach/)
 2026-12-08 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The government-owned postal operator said it discovered the intrusion on December 4 and began notifying a subset of customers, along with past and present staff, on December 8
 
@@ -14333,6 +14397,7 @@ Australia Post said it was emailing or writing to affected people where possible
 
 ### [Post-Quantum Cryptography: How Do You Know Where Your Cloud Workloads Are Exposed?](https://www.aquasec.com/blog/post-quantum-cryptography-how-do-you-know-where-your-cloud-workloads-are-exposed/)
 2026-12-08 · Aqua Security Blog · Aqua Security
+Evidence: first-party · single source · full text
 
 > Payment terminals, IoT gateways, mainframe integrations and older Java or vendor runtimes often support only TLS 1
 
@@ -14356,6 +14421,7 @@ This is exactly where a runtime view earns its keep. Knowing which connections a
 
 ### [QuickBooks Tech Support Scam Hides an Account in QBO](https://www.huntress.com/blog/quickbooks-tech-support-scam)
 2026-12-08 · Huntress Blog · Huntress
+Evidence: first-party · 2 sources · full text
 
 > This blog walks through the intrusion, from the user typing a URL the attacker read to them over the phone, to what happened during the remote session, and closes with detection...
 
@@ -14853,6 +14919,7 @@ Fake billing app pushes victims through attacker payment links, hides Google/Sam
 
 ### [November 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n0n Taking the Top Spot](https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot/)
 2026-12-08 · Check Point Blog · Check Point
+Evidence: first-party · single source · full text
 
 > n0n, a new extortion group relying heavily on AI-assisted tooling, ranked first by share of published attacks only two months after its first appearance
 
@@ -15040,6 +15107,7 @@ Organizations should focus on reducing exposure early, before attackers can act 
 
 ### [UK’s under-16 social media ban: Which sites will it cover and will kids be safer?](https://www.malwarebytes.com/blog/privacy/2026/12/uks-under-16-social-media-ban-which-sites-will-it-cover-and-will-kids-be-safer)
 2026-12-08 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > It also named Discord and Pinterest for the first time
 
@@ -15087,6 +15155,7 @@ Malwarebytes Privacy VPN encrypts your connection and never logs what you do, so
 
 ### [Attacker Uses AI to Target Three Companies via Open-Source Single Sign-On Tool](https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/)
 2026-12-08 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > A CVE-Less Vulnerability “Likely” Initial Access Vector The successive attacks were detected by the CrowdStrike Counter Adversary Operations team
 
@@ -15136,6 +15205,7 @@ The reported findings also do not establish that the attackers achieved their ul
 
 ### [SIM swap fraud: how criminals use phone numbers to access your online accounts](https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts)
 2026-12-08 · NCSC UK
+Evidence: first-party · single source · full text
 
 > Using these stronger authentication methods where available can help reduce your exposure to this type of attack
 
@@ -15153,6 +15223,7 @@ Caz M, NCSC Telecoms Security Consultant
 
 ### [DoorDash customer and driver details stolen in AI-assisted attack](https://www.malwarebytes.com/blog/data-breaches/2026/12/doordash-customers-and-drivers-details-stolen-in-ai-assisted-attack)
 2026-12-08 · Malwarebytes Labs
+Evidence: first-party · 8 sources · full text
 
 > It says it blocked the attackers’ access, launched an investigation, and patched the affected systems
 
@@ -15198,6 +15269,7 @@ Use Malwarebytes’ free Digital Footprint scan to see whether your personal inf
 
 ### [Woolworths Australia Website Offline Following Suspected Cyber Incident](https://www.infosecurity-magazine.com/news/woolworths-australia-website/)
 2026-12-08 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > This follows the disclosure of a December 4 cyber-attack in which threat actors gained access to a customer database containing the personal details of 14 million Australians
 
@@ -15229,6 +15301,7 @@ The latest incident and the December 4 data breach have not been attributed to a
 
 ### [Iranian hacking group displays bomb threats on US jail inmates’ tablets](https://www.bitdefender.com/en-us/blog/hotforsecurity/iranian-hacking-group-bomb-threats-us-jail)
 2026-12-08 · Graham Cluley
+Evidence: press · 2 sources · full text
 
 > Inmates held in several US county jails have found themselves the unwitting recipients of bomb threats, after a hacking group linked to Iran targeted their tablet devices
 
@@ -15270,6 +15343,7 @@ Handala has previously made the headlines for a series of attacks including ones
 
 ### [LG Energy Recovers After Cyber-Attack Forced Global Shutdown](https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/)
 2026-12-08 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Read more on cyber-threats to the car industry: Automotive Ransomware Attacks Double in a Year The incident could have had a significant impact on the global automobile market...
 
@@ -15305,6 +15379,7 @@ Zahid also warned that any shared environments in large conglomerates like LG co
 
 ### [Machine learning threat detection in Elastic Security](https://www.elastic.co/security-labs/blog/machine-learning-threat-detection)
 2026-12-08 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > Some commonly used functions in security detections include: high_count: Detects unusually high event counts within a given time period, such as a sudden increase in failed...
 
@@ -15680,6 +15755,7 @@ Follow Elastic Security Labs on X, and check out our research at Elastic Securit
 
 ### [South African Port Giant Transnet Reboots After Malware Incident](https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/)
 2026-12-08 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > ” The operator declared force majeure on Friday December 4 after it found malware in its NAVIS terminal OS and took systems offline as a precautionary measure to contain the threat
 
@@ -15711,6 +15787,7 @@ Damon Small, board member at cybersecurity services provider Xcape, praised the 
 
 ### [Weekly Update 533: The LifeStance Breach](https://www.troyhunt.com/weekly-update-533/)
 2026-12-08 · Troy Hunt
+Evidence: press · single source · full text
 
 > It's telling that, as I sit here in Vienna just 4 and a bit days after recording this, the details of that LifeStance breach are already a little hazy
 
@@ -15718,6 +15795,7 @@ It's telling that, as I sit here in Vienna just 4 and a bit days after recording
 
 ### [Kaspersky Security Bulletin 2026. Statistics](https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/)
 2026-12-08 · Securelist (Kaspersky) · Kaspersky
+Evidence: first-party · single source · full text
 
 > All statistics in this report come from Kaspersky Security Network (KSN), a global cloud service that receives anonymized information from components in our security solutions...
 
@@ -15741,6 +15819,7 @@ To find more useful statistics, as well as security recommendations for users an
 
 ### [Cookie Monster: Stealing and Replaying Trust in Okta](https://www.varonis.com/blog/cookie-monster-stealing-okta-trust)
 2026-12-08 · Varonis Blog · Okta
+Evidence: first-party · single source · full text
 
 > Organizations must prevent untrusted MCP integrations, which can give attackers access to critical systems
 
@@ -15906,6 +15985,7 @@ Revoke affected sessions and tokens, including refresh tokens, and review the re
 
 ### [Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference](https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/)
 2026-12-07 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > Both projects address security problems that are becoming increasingly relevant as enterprises adopt foundation models, AI agents, model-based evaluation and reinforcement learning
 
@@ -16007,6 +16087,7 @@ One long sentence is all it takes to make LLMs misbehave – The Register
 
 ### [Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads](https://socket.dev/blog/github-mops-stealer?utm_medium=feed)
 2026-12-07 · Socket
+Evidence: first-party · single source · full text
 
 > To avoid automatic detection, the threat actor password-protected each of these ZIP archives, placing the password within the README
 
@@ -17168,6 +17249,7 @@ Social Club profiles and titles, Launcher profiles, GTA V profiles and settings.
 
 ### [Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks](https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159)
 2026-12-07 · The Register Security · SentinelOne
+Evidence: press · single source · full text
 
 > “By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools...
 
@@ -17175,6 +17257,7 @@ An unknown attacker used AI tooling to compromise three organizations’ Apereo 
 
 ### [HashiCorp GitHub Breach Reportedly Exposes Production Signing Keys, Threatening Terraform and Vault Supply Chain](https://orca.security/resources/blog/hashicorp-github-breach-reportedly-exposes-production-signing-keys-threatening-terraform-and-vault-supply-chain/)
 2026-12-07 · Orca Security Blog · Orca Security
+Evidence: first-party · 9 sources · full text
 
 > Orca’s platform highlights affected assets directly, helping security teams focus on the most critical remediation paths first
 
@@ -17256,6 +17339,7 @@ For this incident, there is no CVE to scan for yet; the primary risk is supply-c
 
 ### [The Threat Landscape Has Evolved. So Has Australia’s Cyber Resilience Playbook.](https://www.wiz.io/blog/asd-essentials-enterprise-it-cloud-ot-cyber-resilience)
 2026-12-07 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > io/platform/wiz-code Wiz Defend - Supported runtime threat detection and cloud investigations
 
@@ -17365,6 +17449,7 @@ Wiz integrations - Catalog of partner integrations and connector use cases.https
 
 ### [Between Two Nerds: AI hacking chaos is good for security](https://risky.biz/BTN193/)
 2026-12-08 · Risky Business News
+Evidence: press · single source · full text
 
 > This episode is also available on YouTube
 
@@ -17406,6 +17491,7 @@ UK AI Security Institute GPT-6 report
 
 ### [HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault](https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/)
 2026-12-07 · Infosecurity Magazine
+Evidence: press · 9 sources · full text
 
 > Read more on software supply chain attacks: New Supply Chain Attack Compromises Tens of Thousands of GitHub Repositories Future Releases Present the Main Risk Aikido found no...
 
@@ -17437,6 +17523,7 @@ HashiCorp and IBM, its owner, had not publicly confirmed the incident. Infosecur
 
 ### [30 new rules for GitHub attacks that start with a stolen identity](https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd)
 2026-12-07 · Elastic Security Labs · SentinelOne
+Evidence: first-party · single source · full text
 
 > Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then...
 
@@ -17758,6 +17845,7 @@ Follow Elastic Security Labs on X (formerly Twitter) @elasticseclabs, and check 
 
 ### [7th December– Threat Intelligence Report](https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/)
 2026-12-07 · Check Point Research · Check Point
+Evidence: first-party · single source · full text
 
 > WP Rocket has addressed CVE-2026-125812, a critical, actively exploited remote code execution vulnerability in its WordPress caching plugin
 
@@ -17807,6 +17895,7 @@ The post 7th December– Threat Intelligence Report appeared first on Check Poin
 
 ### [Your bank may have sent your SSN to Reddit and X](https://www.malwarebytes.com/blog/privacy/2026/12/your-bank-may-have-sent-your-ssn-to-reddit-and-x)
 2026-12-07 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > Researchers at Melurna found that tracking code on the websites of eight US banks and credit unions sent hashed versions of personal data to X, Reddit, and another web analytics...
 
@@ -17864,6 +17953,7 @@ Malwarebytes Privacy VPN encrypts your connection and never logs what you do, so
 
 ### [LG battery biz pulls plug on factories worldwide after cyberattack](https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932)
 2026-12-07 · The Register Security
+Evidence: press · single source · full text
 
 > South Korean battery giant LG Energy Solution has hit the brakes on production at all 15 of its manufacturing facilities worldwide following a cyberattack
 
@@ -17871,6 +17961,7 @@ South Korean battery giant LG Energy Solution has hit the brakes on production a
 
 ### [Hackers claim they leaked Liberty Mutual customers’ home photos](https://www.malwarebytes.com/blog/data-breaches/2026/12/hackers-claim-they-leaked-liberty-mutual-customers-home-photos)
 2026-12-07 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > Redwire claims companies that pay will receive deletion logs containing SHA-256 hashes and timestamps, a vulnerability report detailing how the hackers gained access, and, if...
 
@@ -17928,6 +18019,7 @@ Let’s face it, an incognito window can only do so much. Breaches, dark web tra
 
 ### [A week in security (November 30 – December 6)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-november-30-december-6)
 2026-12-07 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
 > Here’s what Anthropic found Hackers trigger password resets in College Board breach Stay safe
 
@@ -17969,6 +18061,7 @@ ul.menu .wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button{width:ini
 
 ### [LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/)
 2026-12-07 · CrowdStrike Blog · CrowdStrike
+Evidence: first-party · single source · full text
 
 > Because each intrusion appeared bespoke, the three attacks could only be linked to a single threat actor through the consistency of the exploited software, overlapping C2...
 
@@ -18026,6 +18119,7 @@ Figure 1 shows the attack’s timeline, clustered by intent of the respective ac
 
 ### [Secret Validation Can Leak the Secret It's Checking](https://snyk.io/blog/secret-validation-credential-leak/)
 2026-12-07 · Snyk Blog · Snyk
+Evidence: first-party · single source · full text
 
 > A first scan across a few hundred repositories usually returns more findings than a team can triage in a week, and knowing which keys still work is the fastest way to sort them
 
@@ -18095,6 +18189,7 @@ Get a suite of agent-native security solutions that secure, protect, and govern 
 
 ### [Age of Entitlement: Securing Entra's access packages](https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/)
 2026-12-07 · Datadog Security Labs · Microsoft Security
+Evidence: first-party · single source · full text
 
 > Further details on reviewing roles and permissions controlling ID Governance are available in our first post on this topic, as well as Microsoft's guide to entitlement...
 
@@ -18306,6 +18401,7 @@ We're always eager to hear from you. If you have any questions, thoughts, or sug
 
 ### [What Is a Threat Intelligence Analyst? Skills, Salary, and Career Path](https://www.recordedfuture.com/blog/threat-intelligence-analyst)
 2026-12-07 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > Foundational security certifications: CompTIA Security+ covers core security concepts, while CompTIA CySA+ focuses on security analysis and operations work that often overlaps...
 
@@ -18533,6 +18629,7 @@ Follow credible security research and practice assessing new findings rather tha
 
 ### [Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed](https://www.bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed)
 2026-12-05 · Graham Cluley
+Evidence: press · single source · full text
 
 > Woolworths has not yet said precisely how many individuals have had their data stolen (the 14 million figure related to the number of records in the compromised database), only...
 
@@ -18558,6 +18655,7 @@ Woolworths CEO Amanda Bardwell echoes that advice, urging customers to remain vi
 
 ### [A chip off the old supply chain.](https://www.thecyberwire.com/podcasts/daily-podcast/2690/notes)
 2026-12-04 · CyberWire Daily
+Evidence: press · single source · full text
 
 > Critical Veeam bugs come under active attack
 
@@ -18603,6 +18701,7 @@ The CyberWire is a production of N2K Networks, your source for strategic workfor
 
 ### [Four AWS containment workflows that run on one analyst approval](https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval)
 2026-12-04 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > region s3:PutBucketPublicAccessBlock, s3:GetBucketPublicAccessBlock Only long-term AKIA IAM user keys are supported
 
@@ -18950,6 +19049,7 @@ Follow Elastic Security Labs on Twitter @elasticseclabs, and check out our resea
 
 ### [DoorDash Hit by AI Attack, Customer Data Breached](https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/)
 2026-12-04 · Infosecurity Magazine
+Evidence: press · 8 sources · full text
 
 > The incident took place in November, although an exact timeframe was not provided AI Used to Compromise DoorDash Systems DoorDash said it found signs that attackers used...
 
@@ -18983,6 +19083,7 @@ The firm reportedly holds a 56-65% share of the US food delivery market.
 
 ### [Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players](https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/)
 2026-12-04 · Check Point Research · Check Point
+Evidence: first-party · single source · full text
 
 > Alongside their visible features, the extensions act as infostealers, collecting sensitive data from the browser and sending it to attackers
 
@@ -19756,6 +19857,7 @@ The post Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting
 
 ### [ClickFix Incident Response: A No-Shame Playbook | Huntress](https://www.huntress.com/blog/clickfix-incident-response)
 2026-12-04 · Huntress Blog · Huntress
+Evidence: first-party · 10 sources · full text
 
 > The attacker then added persistence through ordinary Windows features: a Run key and a scheduled task that checks in every 5 minutes and relaunches the backdoor if it dies
 
@@ -19845,6 +19947,7 @@ Ready to get ahead of ClickFix compromises? Join us for "Left of Boom: Stop Clic
 
 ### [Woolworths Cyber-Attack Exposes Personal Information of 14 Million Australians](https://www.infosecurity-magazine.com/news/woolworths-attack-personal/)
 2026-12-04 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Woolworths group has been hit by a cyber-attack in which threat actors gained access to a customer database containing the personal details of 14 million Australians
 
@@ -19890,6 +19993,7 @@ Image credit: mailcaroline / Shutterstock.com
 
 ### [Woolworths suspends loyalty program as 14 million members’ PII compromised](https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540)
 2026-12-04 · The Register Security
+Evidence: press · single source · full text
 
 > Australia’s government has also found itself under attack by rogue agents that OpenAI set in motion
 
@@ -19897,6 +20001,7 @@ Australian supermarket giant Woolworths has restricted access to its Everyday Re
 
 ### [Phishing Defense During Critical Service Outages](https://cofense.com/blog/phishing-defense-during-critical-service-outages)
 2026-12-04 · Cofense Blog
+Evidence: first-party · single source · full text
 
 > Last weekend saw the latest in a recent surge in attacks on major critical infrastructure organisations in Europe
 
@@ -19954,6 +20059,7 @@ See how Cofense handles a phishing campaign in a live demo
 
 ### [Defending against ARTEX and agentic attack frameworks without tool-specific signatures by Matthew Silver](https://www.vectra.ai/blog/defending-against-artex-and-agentic-attack-frameworks)
 2026-12-04 · Vectra AI Blog · Vectra AI
+Evidence: first-party · single source · full text
 
 > The team uses behavioral detections and available indicators, including those associated with the ARTEX family, to assess threats and carry out pre-approved response actions
 
@@ -20095,9 +20201,11 @@ See how Vectra AI detects agentic frameworks across network, identity and cloud:
 
 ### [Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTRBbUkzVjRHVUhPbi1RX2EtbG94LURwZ1M4c0oyV21VTEd6SDhJX3VWQ3dTNGNLMlBQU2NHNFI3UGEzSGY2VGlzZFVGaW9RR0pkYTBlMlY0bHI2UGxKdWJzWVlqVndBS181ZDRqNUF5MEI1NXotc3JybjJ5RENUaW52WGprbEQtSk1wT3J4YlhfVmRwaDNZMF9nT0RPaXJicUJFTHgzM1JtV2lBLXlBT21EeEZWQUxEQTRF?oc=5)
 2026-12-03 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
 
 ### [The Risk of Consumer-to-Corporate Re-Sent Emails](https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/)
 2026-12-03 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > In this specific attack chain, the combination of trusted relaying infrastructure and hidden non-malicious text can allow the payload to defeat both transport-level and content-...
 
@@ -20305,9 +20413,11 @@ RFC 5322: Internet Message Format – Internet Engineering Task Force (IETF)
 
 ### [What We Missed: 1Password Breached Via GitHub Account](https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account)
 2026-12-03 · Dark Reading · 1Password
+Evidence: press · single source · no text
 
 ### [The Good Chocolate](https://blog.talosintelligence.com/the-good-chocolate/)
 2026-12-03 · Talos Intelligence · Cisco Security
+Evidence: first-party · single source · full text
 
 > (Cybersecurity Dive) “4HTTP2SHELL” Cacti vulnerability exploited in attacks Cacti Core version 1
 
@@ -20387,6 +20497,7 @@ SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1
 
 ### [Operation Broken Ledger: Scrambaiters Take on Cybercrime](https://www.huntress.com/blog/operation-broken-ledger)
 2026-12-03 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > Their plan was to bring scambaiters together with leading cyber companies to identify threats, trace them back to the attackers, protect people's money and bring criminals to...
 
@@ -20488,6 +20599,7 @@ If you're interested in reading more about the business of cybercrime, check out
 
 ### [Lunex Stealer Targets European Hospitality With New Script Chain](https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/)
 2026-12-03 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > The known Lunex Stealer malware has picked up a new route onto victims' machines, a script-only chain that bypasses the MSI installers defenders monitor, in a campaign aimed...
 
@@ -20523,6 +20635,7 @@ ThreatDown advised watching behaviors rather than files: hidden PowerShell windo
 
 ### [When Trusted Tools Become Attacker Tools: What 8.4 Million Security Events Reveal](https://businessinsights.bitdefender.com/how-trusted-tools-abused-by-cyber-threat-actors)
 2026-12-03 · Bitdefender Business Insights · Bitdefender
+Evidence: first-party · single source · full text
 
 > The report explores the scope and scale of the attacker switch from malware to trusted tools, and which behaviors defenders should watch for
 
@@ -20566,6 +20679,7 @@ Download The Use & Abuse of Trusted Tools
 
 ### [AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar](https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar)
 2026-12-03 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
 
 > Changes in attacker behavior also challenge familiar ways of understanding threats
 
@@ -20601,6 +20715,7 @@ Save your place at the webinar.
 
 ### [ReLeak: Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copilot, One Year After EchoLeak](https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/)
 2026-12-03 · Cato Networks Blog · Cato Networks
+Evidence: first-party · single source · full text
 
 > In June 2025, Cato AI Labs (formerly Aim Labs) reported the first-ever zero-click AI vulnerability discovered in Microsoft 365 Copilot, and though much has changed since, too...
 
@@ -20740,6 +20855,7 @@ The post ReLeak: Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copi
 
 ### [Ransomware Attacks Hit Record Monthly High in November](https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/)
 2026-12-03 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > N0n Emerges as Most Active Ransomware Group The report, published on December 2, found that ransomware group N0n claimed the most ransomware attacks in November, at 124,...
 
@@ -20767,6 +20883,7 @@ Moody commented: “N0n's rapid entry into the threat landscape demonstrates how
 
 ### [M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations](https://www.huntress.com/blog/device-code-phishing-m365-registrations)
 2026-12-03 · Huntress Blog · Microsoft Security
+Evidence: first-party · single source · full text
 
 > 26100 Device code sign-ins from datacenter IPs instead of residential proxies Low; similar method only, no shared infrastructure Although this general attack sequence isn't new,...
 
@@ -21354,6 +21471,7 @@ The attacker routed device-code authentication traffic through residential and c
 
 ### [UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms](https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/)
 2026-12-03 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The UK government has set out plans to bar public sector bodies and critical national infrastructure (CNI) providers from paying ransomware gangs, and to make larger businesses...
 
@@ -21391,6 +21509,7 @@ James Neilson, SVP of global sales at OPSWAT, said in comments shared with Infos
 
 ### [Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain](https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/)
 2026-12-03 · Talos Intelligence · Cisco Security
+Evidence: first-party · single source · full text
 
 > Given the large volume of files and exploit code, this blog focuses only on the highest-confidence, highest-value attack chains and their most significant findings
 
@@ -21808,6 +21927,7 @@ The IOCs can also be found in our GitHub repository here.
 
 ### [AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes](https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/)
 2026-12-03 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The investigators also discovered that the attacker ran the campaign autonomously with Cairn, an open-source AI pentesting framework, also known as an agentic offensive...
 
@@ -21833,6 +21953,7 @@ Read now: FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like 
 
 ### [How Elastic’s SOC decided to let AI close 12% of cases on its own](https://www.elastic.co/security-labs/blog/ai-alert-triage-auto-close-soc-cases)
 2026-12-03 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > Running Elastic Agent Builder in our own SOC as Customer Zero At Elastic, our internal SOC operates as Customer Zero, meaning that we’re the first and most demanding user of...
 
@@ -22006,6 +22127,7 @@ Our team wrote a blog post that covers how we decide on which alerts need to be 
 
 ### [UK Government Backs Ofcom Crackdown on Social Media Fraud](https://www.infosecurity-magazine.com/news/government-ofcom-crackdown-social/)
 2026-12-03 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > They also suggest testing for vulnerabilities in AI tools that could be exploited by criminals, according to the government
 
@@ -22047,12 +22169,15 @@ Social media companies earned nearly £3.8bn ($5.2bn) in revenue from malicious 
 
 ### [Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'](https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms)
 2026-12-03 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5)
 2026-12-03 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia](https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/)
 2026-12-03 · Securelist (Kaspersky) · Kaspersky
+Evidence: first-party · single source · full text
 
 > While analyzing the available telemetry, we found that a separate loader was used to launch ShadowRelay in July 2025
 
@@ -23046,6 +23171,7 @@ Plink SSH Servers 5.39.253[.]206 107.148.37[.]48
 
 ### [Decoding ShinyHunters: Separating the Real Operators from the Imposters](https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/)
 2026-12-03 · Cyble
+Evidence: first-party · single source · full text
 
 > Access and exploits: Offered unauthorized access to Glamera’s systems, claimed to exploit a vulnerability inStripe, and allegedly developed a custom exploit for a Windows zero-day
 
@@ -23995,6 +24121,7 @@ Schedule a demo and uncover the threats that no one tells you about
 
 ### [Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/)
 2026-12-03 · Microsoft Security Blog · Microsoft Security
+Evidence: first-party · 2 sources · full text
 
 > In this article Activity Overview Attack chain overview Technical analysis Mitigation and protection guidance Learn more As of November 9, 2026, Microsoft Threat Intelligence...
 
@@ -24476,6 +24603,7 @@ The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor
 
 ### [Quantum Risk: What Security Leaders Need to Know](https://www.recordedfuture.com/research/post-quantum-cryptography-migration)
 2026-12-03 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > Inventory vulnerable cryptography, prioritize sensitive data and critical systems, coordinate migration plans with vendors, and pilot PQC before expanding deployment
 
@@ -24507,6 +24635,7 @@ Figure 1: A brief introduction to quantum computing and encryption (Source: Reco
 
 ### [Perspectives on the Cryptographic Threat Horizon](https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/)
 2026-12-02 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > As agentic threats, AI-accelerated cryptanalysis and quantum computing converge — with HNDL collection and adversary post-quantum malware already active — static upgrades cannot...
 
@@ -24640,9 +24769,11 @@ Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabiliti
 
 ### [Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats](https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats)
 2026-12-02 · Dark Reading
+Evidence: press · single source · no text
 
 ### [The US Government Waged a ‘Campaign of Terror’ in Minnesota](https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/)
 2026-12-02 · Wired Security
+Evidence: press · single source · full text
 
 > ” After the first public hearing, one council member doubted that new laws would help: “I don't know how to make a recommendation on any sort of policy or law, because it didn’t...
 
@@ -24662,6 +24793,7 @@ The council concluded that agents “targeted and stopped people indiscriminatel
 
 ### [AI breaches go international.](https://www.thecyberwire.com/podcasts/daily-podcast/2688/notes)
 2026-12-02 · CyberWire Daily
+Evidence: press · single source · full text
 
 > AI models breach a UK cyber range as CISA warns of AI-driven attacks on US infrastructure
 
@@ -24709,12 +24841,15 @@ The CyberWire is a production of N2K Networks, your source for strategic workfor
 
 ### [Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP](https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp)
 2026-12-02 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Accenture Data Breach? Attorneys Investigate Hackers' Claims](https://news.google.com/rss/articles/CBMifEFVX3lxTE1NM3J5dldTSFUydjQwQ08xMkxtbWZGTDhGcFdqeEN6QzBjOWNMSURpRGdSZUFpNnlSbW4yMGgxbHlKMC00UUpGbFYzcm5OdUw2YnhQV3l0NDdsYlZSbzFkMXBuOEx6eXJHRlVJUmd5WElQUVJ1RkZpaVpnaGM?oc=5)
 2026-12-02 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [DevGating PyPI Malware Hides Until it Reaches Developers](https://www.infosecurity-magazine.com/news/devgating-pypi-malware-devs/)
 2026-12-02 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > A malware campaign on the Python Package Index (PyPI) keeps its payload locked until it reaches a real developer environment, evading scanners and sandboxes that check packages...
 
@@ -24750,6 +24885,7 @@ Island security researcher Ofek Ronen told Infosecurity on December 2 that the p
 
 ### [Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems](https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/)
 2026-12-02 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > The code also reveals an undetermined capability to execute attacks against supervisory control and data acquisition (SCADA) systems through a separate module we have not yet found
 
@@ -25061,6 +25197,7 @@ Neural Override - AI-Orchestrated RAT With SCADA Tasking - Unit 42
 
 ### [Canada Says Export Permit Breach Affected 125,000 Documents](https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/)
 2026-12-02 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The update did not say what the documents contained, whether information had been copied out of NEXCOL, who was behind the breach or how the attackers got in
 
@@ -25090,9 +25227,11 @@ She said Canadians would be given more information as it became available.
 
 ### [Accenture investigates INC Ransom's claim that it stole more than 35 GB of data](https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFJ1aldEZXlXV3V1cEt3QWVXM29FRHlTNlpSM3RsNVpXWElBV0trU21KWG5HTGt4Y3dPVS0yUEVoWmdlR3dVZFpoSWJRbkIyck5adDR3QUoxdDhMUjljc0w2bjhsUnkwS2dsazlVaWUzclZVcWxWcEZQdEdDYVg0S2ljZURJbEU3N011YWp5MFhVaTBfWjluRzlueGdjMFB6RWVybEJySm1ESmlEa1FiZDBVNkY?oc=5)
 2026-12-02 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes](https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/)
 2026-12-02 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > CyberStrikeAI was published on GitHub in late 2025 and was acquired by agentic security company ThreatBook in September 2026
 
@@ -25126,6 +25265,7 @@ According to the researchers, the techniques were largely familiar: application-
 
 ### [94% noise and 20 silent rules: What our first automated detection tuning run found](https://www.elastic.co/security-labs/blog/detection-rule-tuning-elastic-workflows)
 2026-12-02 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > , that routes a noisy detection rule to the Threat Detection Team for tuningd, without the analyst leaving security information and event management (SIEM)
 
@@ -25337,17 +25477,17 @@ The Open tuning request? button still exists and is useful when an analyst catch
 
 My next post takes this a step further and covers a separate workflow that automatically opens GitHub issues for every rule that the digest flags, each prefilled with recommended tuning actions.
 
-### [Accenture faces new ransomware claims over alleged 35GB data leak](https://news.google.com/rss/articles/CBMie0FVX3lxTE5uaUNjampWNjZCbGZfVUlTdDJ5LUFScjNtWnM1akZ5Q2owSVhMUHhsaXpGRzNfMlpsQ21fVnQ0N1BpcTN2V0tIbnRLR21IZlhBU2RNeE9UYlM0bFpPXzNsRmFRd0JjMUdIWmRXLXc1dnROSW5zWjZ1czhNZw?oc=5)
-2026-12-02 · Google News: Accenture · Accenture
-
 ### [Deloitte Accuses Contractor of Stealing AI Trade Secrets](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5)
 2026-12-02 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [API Security Weaknesses Trigger Massive Welfare Fraud in South Africa](https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa)
 2026-12-02 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers](https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers)
 2026-12-02 · Cofense Blog
+Evidence: first-party · single source · full text
 
 > In about 39% of reports, threat actors delivered more than one remote access tool or credential phishing in the same campaign, which gives them a second way back in if the first...
 
@@ -25505,6 +25645,7 @@ Alert security teams when a new remote access tool or service appears. Useful si
 
 ### [Blueprint Inheritance Abuse in Entra Agent ID: A Hidden Attack Surface](https://blog.qualys.com/qualys-insights/2026/12/01/blueprint-inheritance-abuse-in-entra-agent-id-a-hidden-attack-surface)
 2026-12-02 · Qualys Blog · Microsoft Security
+Evidence: first-party · single source · full text
 
 > ” Contributors Viren Chaudhari, Lead Threat Research Engineer, Malware Detection Solutions
 
@@ -25686,6 +25827,7 @@ Viren Chaudhari, Lead Threat Research Engineer, Malware Detection Solutions
 
 ### [SN 1107: Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group's Assessment](https://twit.tv/shows/security-now/episodes/1107)
 2026-12-01 · Security Now
+Evidence: press · single source · full text
 
 > Linux's Network File System has an RCE vulnerability
 
@@ -25729,6 +25871,7 @@ Join Club TWiT for Ad-Free Podcasts! Support what you love and get ad-free audio
 
 ### [Risky Bulletin: AI-powered hacks cripple government services](https://risky.biz/RBNEWS641/)
 2026-12-02 · Risky Business News
+Evidence: press · single source · full text
 
 > Risky Bulletin: AI-powered hacks cripple government services 0:00 / 10:19 Subscribe Brought to you by Knocknoc Knocknoc removes the attack surface of your assets
 
@@ -25768,6 +25911,7 @@ Risky Bulletin: AI-powered campaign steals 50k secrets from 400 orgs
 
 ### [ARTEX in Real Attacks: Three Campaigns Since September by Lucie Cardiet](https://www.vectra.ai/blog/artex-in-real-attacks-three-campaigns-since-september)
 2026-12-02 · Vectra AI Blog · Vectra AI
+Evidence: first-party · single source · full text
 
 > I went through them side by side to see what the attackers actually did, and whether that first article still holds
 
@@ -26001,6 +26145,7 @@ The three gaps are walked through end to end in the whitepaper, Mind Your Gaps i
 
 ### [Threat Intelligence Lifecycle: 6 Phases](https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases)
 2026-12-02 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > Threat Detection and Response Actionable intelligence gives security tools and analysts the context to distinguish genuine threats from noise, helping teams respond to incidents...
 
@@ -26126,6 +26271,7 @@ The threat intelligence lifecycle describes the process of turning information i
 
 ### [What Is an AI Kill Switch? How to Stop a Rogue Agent](https://www.varonis.com/blog/ai-agent-kill-switch)
 2026-12-02 · Varonis Blog · Varonis
+Evidence: first-party · single source · full text
 
 > ‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours
 
@@ -26227,6 +26373,7 @@ Incidents involving rogue agents are no longer rare enough to dismiss, and regul
 
 ### [Pushing the Boundaries of PPL: EDR Tampering via PPLhost](https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/)
 2026-12-01 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > By shedding light on service mechanics in the context of PPL, our research empowers threat hunters and detection engineers to identify subtle service tampering, and strengthen...
 
@@ -26426,6 +26573,7 @@ Ghost in the PPL Part 2: From BYOVDLL to Arbitrary Code Execution in LSASS – S
 
 ### [Threat actors use AI-assisted framework to target Linux systems](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/)
 2026-12-01 · Microsoft Security Blog · Microsoft Security
+Evidence: first-party · single source · full text
 
 > These timings cover observed activity only, not any preparation before the first event
 
@@ -26885,6 +27033,7 @@ The post Threat actors use AI-assisted framework to target Linux systems appeare
 
 ### [Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions](https://unit42.paloaltonetworks.com/incident-response-tipping-point/)
 2026-12-01 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > In April 2026, Anthropic announced Project Glasswing to bring security and software vendors together to secure “critical software for the AI era
 
@@ -26958,6 +27107,7 @@ Prisma SASE can help reduce exposure by placing edge infrastructure and applicat
 
 ### [Reading the ARTEX AI attack framework without running it: Why identity matters](https://www.silverfort.com/blog/reading-the-artex-ai-attack-framework-without-running-it-why-identity-matters-even-if-its-not-in-the-code/)
 2026-12-01 · Silverfort Blog
+Evidence: first-party · single source · full text
 
 > Summary We dug into the source code of the ARTEX AI attack framework to learn how it attacks identities, and found that it contains no identity attack code
 
@@ -27135,9 +27285,11 @@ The post Reading the ARTEX AI attack framework without running it: Why identity 
 
 ### [Pro-Iran Adversary Builds Attack Platform to Target US Water Systems](https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems)
 2026-12-01 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Endpoint Attack Prevention with Huntress Managed ESPM](https://www.huntress.com/blog/managed-espm-endpoint-attack-prevention)
 2026-12-01 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > It's fun to talk about advanced attacks like zero-day exploits, custom malware, and nation-state tradecraft
 
@@ -27269,6 +27421,7 @@ See you there!
 
 ### [New TZRat Android Malware Abuses Debugging to Stream Screens](https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/)
 2026-12-01 · Infosecurity Magazine
+Evidence: press · 4 sources · full text
 
 > ESET described TZRat as financially motivated malware first observed on September 22, in research published on December 1
 
@@ -27304,19 +27457,9 @@ When its screen navigation failed, TZRat asked its server what to do next. ESET 
 
 The self-pairing method is not unique to TZRat: ESET listed RatHat, ToxicPanda 2.0, THost9 and RedHook as other Android malware that used it.
 
-### [The times, they are a-changing: A look at evolving third-party testing in the agentic AI era](https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/)
-2026-12-01 · Talos Intelligence · Cisco Security
-
-> AI agents change how vulnerabilities are discovered, validated, and weaponized
-
-Security product testing requirements are changing rapidly. AI agents change how vulnerabilities are discovered, validated, and weaponized. The barrier to entry is being lowered as AI can reduce both the expertise and effort required in the attack process. Organizations face growing pressure to keep pace as agent capabilities develop and exploitation windows shrink.
-
-Independent evaluation matters now more than ever. It can assess how well vendor solutions work in representative customer environments, test whether implemented fixes work, and measure how quickly defenses respond to and contain an attack.
-
-The accompanying document is a deep dive into existing practices and proposes a future model for continuous independent assurance. It explores how adaptive testing and repeatable evidence can support better security decisions, alongside the research needed to establish what works and what it costs to sustain.
-
 ### [Japanese Power Generation Giant JERA Reveals Breach](https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/)
 2026-12-01 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > ” Read more on Japanese data breaches: Rakuten Securities Breach Could Impact 15 Million Customers JERA, which operates over 20 thermal power plants in Japan and made over $18bn...
 
@@ -27352,11 +27495,25 @@ However, the number of security incidents really ramped up in October and Novemb
 
 It recorded 37 publicly disclosed incidents in the week beginning September 28, rising to 153 in the week beginning October 12 and then up to 389 for the week beginning November 16 – the busiest so far this year.
 
+### [The times, they are a-changing: A look at evolving third-party testing in the agentic AI era](https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/)
+2026-12-01 · Talos Intelligence · Cisco Security
+Evidence: first-party · single source · full text
+
+> AI agents change how vulnerabilities are discovered, validated, and weaponized
+
+Security product testing requirements are changing rapidly. AI agents change how vulnerabilities are discovered, validated, and weaponized. The barrier to entry is being lowered as AI can reduce both the expertise and effort required in the attack process. Organizations face growing pressure to keep pace as agent capabilities develop and exploitation windows shrink.
+
+Independent evaluation matters now more than ever. It can assess how well vendor solutions work in representative customer environments, test whether implemented fixes work, and measure how quickly defenses respond to and contain an attack.
+
+The accompanying document is a deep dive into existing practices and proposes a future model for continuous independent assurance. It explores how adaptive testing and repeatable evidence can support better security decisions, alongside the research needed to establish what works and what it costs to sustain.
+
 ### [SonicWall Research Finds State, Local and Education (SLED) Cyber Attacks Surge 242% in First Half of 2026](https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ1FGUzdGLWJOUW9uS2lXMXBVVWRuSkRoR3dBSHhMSmhHT0FpTGtEMXVSOWFGN1BEeFUteW44dkhaWjJKelRWdVNMWWNGZUtSOWF1VDllY0c1ekxfZHgyNHo4c1FNMWloN3VHVkU4bGdGUi1IVks2cXA1NTZScG9GckhWMHo5ZDhkalpFT01xeFdVMi05REN6bVRyVnpkdWxUOWxCQlIxeGdBUl9YY1RWaWtiXzZEbVVZSUt3R2NmX3Bpcnox?oc=5)
 2026-12-01 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
 
 ### [Black Friday Phishing Rises Over 1,200%](https://www.darktrace.com/blog/black-friday-phishing-rises-more-than-1-200-ahead-of-holiday-shopping-weekend)
 2026-12-01 · Darktrace Blog · Darktrace
+Evidence: first-party · single source · full text
 
 > An attacker can copy a brand’s name, imagery and promotional style without gaining access to the retailer’s systems
 
@@ -27444,6 +27601,7 @@ Darktrace, Darktrace / EMAIL and the Darktrace logo are trademarks or registered
 
 ### [Stop Malicious Dependencies Before they Execute: Evo Dependency Firewall is Launching to Open Preview](https://snyk.io/blog/evo-dependency-firewall-open-preview/)
 2026-12-01 · Snyk Blog · Snyk
+Evidence: first-party · single source · full text
 
 > Attackers exploit this functionality to steal credentials, access source code, compromise build infrastructure, and propagate malware to other packages
 
@@ -27651,6 +27809,7 @@ Get a suite of agent-native security solutions that secure, protect, and govern 
 
 ### [Age of Entitlement: Attacking Entra's access packages](https://securitylabs.datadoghq.com/articles/entra-access-packages-part-2-escalations/)
 2026-12-01 · Datadog Security Labs · Microsoft Security
+Evidence: first-party · single source · full text
 
 > This post demonstrates how an attacker with access to certain access packages or ID Governance management roles can escalate their access to privileged roles
 
@@ -27860,6 +28019,7 @@ We're always eager to hear from you. If you have any questions, thoughts, or sug
 
 ### [Tracking the Evolving Infrastructure Behind AI-Assisted Attacks](https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure)
 2026-12-01 · Recorded Future · Secureworks
+Evidence: first-party · single source · full text
 
 > While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks
 
@@ -27885,9 +28045,11 @@ Figure 1: Share of hosts with a validated agentic offensive framework panel, by 
 
 ### [Android Fraud Toolkit Puts 182 Banks in Crosshairs](https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs)
 2026-11-30 · Dark Reading
+Evidence: press · single source · no text
 
 ### [The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting](https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/)
 2026-11-30 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > Our research, conducted as part of our OT Threat Research Lab in partnership with Siemens ProductCERT, shows the group’s evolution from highly visible human-machine interface...
 
@@ -28323,6 +28485,7 @@ Intelligence-Driven Active Defense Report 2026 - Palo Alto Networks
 
 ### [Between Two Nerds: Learning to love China's hackers](https://risky.biz/BTN192/)
 2026-12-01 · Risky Business News
+Evidence: press · single source · full text
 
 > This episode is also available on YouTube
 
@@ -28360,9 +28523,11 @@ Knocknoc removes the attack surface of your assets.
 
 ### ['React2Keys' Campaign Plunders Org Credentials via React2Shell](https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell)
 2026-11-30 · Dark Reading
+Evidence: press · 4 sources · no text
 
 ### [What Do ARTEX Attacks Reveal About the Need for Runtime Security?](https://www.aquasec.com/blog/artex-runtime-security-ai-attacks/)
 2026-11-30 · Aqua Security Blog · Aqua Security
+Evidence: first-party · single source · full text
 
 > Vulnerability scanning, identity controls and threat detection remain essential to reducing exposure
 
@@ -28384,9 +28549,11 @@ Organizations cannot assume that every vulnerability will be identified and fixe
 
 ### ['TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos](https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos)
 2026-11-30 · Dark Reading
+Evidence: press · single source · no text
 
 ### [Exposed Server Reveals Rhysida Affiliate’s AI Use in Cyber-Attacks](https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/)
 2026-11-30 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > This asset revealed many elements of the infrastructure used by the operator, including custom command-and-control (C2) tools and environment, mass-exploitation tooling,...
 
@@ -28430,6 +28597,7 @@ According to ransomware tracking websites, Rhysida is among the 25th most active
 
 ### [30th November – Threat Intelligence Report](https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/)
 2026-11-30 · Check Point Research · Check Point
+Evidence: first-party · single source · full text
 
 > TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software vulnerability
 
@@ -28479,6 +28647,7 @@ The post 30th November – Threat Intelligence Report appeared first on Check Po
 
 ### [RuneScape Developer Jagex Urges Password Changes After Breach](https://www.infosecurity-magazine.com/news/jagex-runescape-breach/)
 2026-11-30 · Infosecurity Magazine
+Evidence: press · 3 sources · full text
 
 > Jagex's early investigation had found no sign that game data, payment information or other sensitive details were exposed
 
@@ -28516,6 +28685,7 @@ Image credit: Sharaf Maksumov / Shutterstock.com
 
 ### [Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering](https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/)
 2026-11-30 · SentinelLabs · SentinelOne
+Evidence: first-party · single source · full text
 
 > Detection Opportunities BLA’s exhaustion traps only work if parsers accept them as real, so their structure stays fixed even when a user renames BLA’s labels
 
@@ -28807,6 +28977,7 @@ Our full BLA rule set is available on GitHub. It contains ten detection rules an
 
 ### [AI Is Speeding Up Attacks That Still Start With a Credential](https://delinea.com/blog/ai-is-speeding-up-attacks-that-still-start-with-a-credential)
 2026-11-30 · Delinea Blog · SentinelOne
+Evidence: first-party · single source · full text
 
 > SOCRadar found an exposed staging server holding 1,719 files, including 829 attack scripts and ransomware-related source code
 
@@ -28890,6 +29061,7 @@ Reduce risk across human and machine identities with intelligent, centralized au
 
 ### [Defending Against Malicious Use of Agentic Offensive Frameworks](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)
 2026-11-30 · CISA Advisories
+Evidence: first-party · single source · full text
 
 > Instead, AOFs enable cyber threat actors to operate at a greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths pursued
 
@@ -28961,6 +29133,7 @@ The Canadian Centre for Cyber Security (Cyber Centre) contributed to this Alert.
 
 ### [AI-Linked Attack on College Board Disrupts Financial Aid Applications](https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/)
 2026-11-30 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The College Scholarship Service Profile (CSS) Profile, used by students to apply for federal financial aid to attend college, is temporarily unavailable
 
@@ -29000,6 +29173,7 @@ ARTEX has been linked to several high-profile attacks impacting the European Com
 
 ### [Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge](https://www.guidepointsecurity.com/newsroom/overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/)
 2026-11-30 · GuidePoint Security Newsroom · GuidePoint Security
+Evidence: first-party · single source · full text
 
 > But the Reuters survey of cyber companies, drawing on data and interviews from the United States, Israel, Europe and Japan, is the first global account of how breaches escalated...
 
@@ -29025,6 +29199,7 @@ Categories: Incident Response & Threat Intelligence
 
 ### [GTA VI: Fake Downloads, Ransomware and Account Hijacking](https://www.darktrace.com/blog/gta-vi-cyber-threats-fake-downloads-ransomware-and-account-hijacking)
 2026-11-30 · Darktrace Blog · Darktrace
+Evidence: first-party · single source · full text
 
 > ‍ Darktrace's new report highlights how threat actors continue to weaponize launch hype to breach corporate networks and target gaming infrastructure following the guilty plea...
 
@@ -29132,6 +29307,7 @@ References:
 
 ### [Boston Scientific Notifies Customers About Personal Data Breach](https://www.infosecurity-magazine.com/news/boston-scientific-customers/)
 2026-11-30 · Infosecurity Magazine
+Evidence: press · 3 sources · full text
 
 > ” However, its notification letter wasn’t published to the Texas attorney general’s website until November 19, over six months after the incident was first discovered
 
@@ -29169,6 +29345,7 @@ In August, healthcare distribution giant McKesson revealed it was investigating 
 
 ### [New Balance Japan Discloses Cyber Incident Affecting Online Store Customers](https://www.infosecurity-magazine.com/news/new-balance-japan-breach/)
 2026-11-30 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > “A third party made intermittent attack attempts against multiple pathways into the company's systems and exploited a vulnerability in the internal processing of part of a...
 
@@ -29214,9 +29391,11 @@ Image credit: Ned Snowman / Shutterstock.com
 
 ### [EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5)
 2026-11-30 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · single source · no text
 
 ### [Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis](https://www.troyhunt.com/weekly-update-532/)
 2026-11-30 · Troy Hunt
+Evidence: press · single source · full text
 
 > It's kinda freaky reading a blog post written about my own emails
 
@@ -29226,6 +29405,7 @@ Separately, I'm conscious that whilst the audio quality and lighting on my new m
 
 ### [Risky Bulletin: BGP attack hijacks Bitcoin mining](https://risky.biz/RBNEWS640/)
 2026-11-30 · Risky Business News
+Evidence: press · single source · full text
 
 > Risky Bulletin: BGP attack hijacks Bitcoin mining 0:00 / 8:11 Subscribe Brought to you by Knocknoc Knocknoc removes the attack surface of your assets
 
@@ -29265,6 +29445,7 @@ Risky Bulletin: BGP attack hijacks Bitcoin mining
 
 ### [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
 2026-11-30 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted...
 
@@ -29310,6 +29491,7 @@ Figure 1: AI Alert filtering only surfaces IAB listings within defined parameter
 
 ### [The Help Desk Role and AI Button That Can Hijack Your ServiceNow Admin](https://www.varonis.com/blog/servicenow-low-privilege-session-hijacking)
 2026-11-30 · Varonis Blog · Varonis
+Evidence: first-party · single source · full text
 
 > Varonis Threat Labs discovered that two ServiceNow roles — one held by ordinary help-desk agents, the other by anyone managing ServiceNow's generative AI feature Now Assist —...
 
@@ -29491,6 +29673,7 @@ Varonis is sharing this research so that security teams can stay secure and prev
 
 ### [ARTEX Attacks: Why Behavioral Security Matters in the AI Era](https://www.darktrace.com/blog/artex-shows-why-behavioral-security-matters-in-the-ai-era)
 2026-11-29 · Darktrace Blog · Darktrace
+Evidence: first-party · single source · full text
 
 > An attacker can copy a brand’s name, imagery and promotional style without gaining access to the retailer’s systems
 
@@ -29578,6 +29761,7 @@ Darktrace, Darktrace / EMAIL and the Darktrace logo are trademarks or registered
 
 ### [When hackers control the clock. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/723/notes)
 2026-11-29 · CyberWire Daily
+Evidence: press · single source · full text
 
 > A threat actor doing dastardly things to a key dependency, a single-source of truth that basically all of modern computing and infrastructure runs on. So, if you need a brush up on all things GPS, I highly recommend you first take a listen to our two-part GPS explainer if you haven’t yet.
 
@@ -29631,6 +29815,7 @@ Maria Varmazis: And that is “T-minus: Space Cyber Briefing”, brought to you 
 
 ### [Living off the AI: How Claude Memory Can Enable Covert C2 Attacks](https://www.darktrace.com/blog/living-off-the-ai-shared-memories-as-a-covert-c2-channel)
 2026-11-28 · Darktrace Blog · Anthropic
+Evidence: first-party · single source · full text
 
 > Living off the land in the era of AI Attackers and their malware routinely abuse capabilities that are natively available in the environments in which they operate
 
@@ -29768,8 +29953,13 @@ References
 
 [21] https://claude.com/resources/articles/claude-managed-agents
 
+### [A data centre cyberattack could disrupt an economy, warns Accenture’s Harpreet Sidhu](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2U0T2RZYWtjekJLRTlxNnlNUmdZZ1BPX3RObEZWM09uLTlpNEdMUl9TT25zNTQ2ZVJIb2pTVk0tVE5kTEtMTXltUksxRUtObk52MXd1bVJHQnZ0SDdoTW1RTDBIa05OelZzejhZMGdmRm1pbU9NUGEzR09YeE1pcTRBbWZfdEt0T3hTS0FfMWFmaHJJdDVrQWFPS1VqMzVtbHhTcE9WR3JaQmlBWWc1Qkk2N1ViSVdFODRwSTFWelI1RHVQdXFaSlZ5bkVKUlBMR2EtdVZOdERhZVdsX2J2Z1BMZWNod9IB6wFBVV95cUxOR0JGazdKb1NfTmJmV3NTbE9Rdmw0cnowMEljZ1V1UG9FWFliWGtRZFNDSk8tLUl4X240ZHR1UXVOdXBJNW1zODFmNVVpbF9leGVyeHpNYWRfQmNXN2FTNEN5dDJGYmNUTGEteEozYkd6U0w4NjFZVm9JYjc0dTVHWVJlLTB5emprY09Peml0QXd0Uk82MU00RURkZGl1OFYwWVZBRURNYVk2eC1Ia01yakduUUpjU1dNaVExdVVVLUdZSTJ6VXdfNW14bXdncUFaaTBpNTB4cXpiR1c1QUtSVDNNVnR3ZEtLalBV?oc=5)
+2026-11-28 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [RMM-ber this ransomware. (Research Saturday)](https://thecyberwire.com/podcasts/research-saturday/440/notes)
 2026-11-28 · CyberWire Daily
+Evidence: press · single source · full text
 
 > Dave Bittner: You know, another one of the themes that runs through the report is that the attackers are using legitimate IT tools instead of custom malware, and that’s been very effective for them. Attackers will choose from a variety of ways to break in, whether it’s through a vulnerability or just stealing the...
 
@@ -29831,65 +30021,9 @@ Ismael Valenzuela: The takeaway would be, you know, stop treating these intrusio
 
 Dave Bittner: Our thanks to Ismael Valenzuela from Arctic Wolf for joining us. We’ll have a link to their research in our show notes. And that’s Research Saturday, brought to you by N2K CyberWire. We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing world of cybersecurity. If you like our show, please share a rating and review in your favorite podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com. This episode was produced by Liz Stokes. We’re mixed by Elliot Peltzman and Trey Hester. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening. We’ll see you back here next time. [ Music ]
 
-### [Cyberattack playbook: a checklist for employees | Kaspersky official blog](https://www.kaspersky.com/blog/cyberattack-checklist-for-employees/58189/)
-2026-11-27 · Kaspersky Blog · Kaspersky
-
-> This post explains how an employee’s lack of knowledge can make matters worse for their company during a cyberattack, and outlines the steps to take in critical situations
-
-A company can hire the best SOC operators and integrate a wide range of security tools into its infrastructure — and still be easy prey for an attacker. Why? The reason’s simple: employees outside IT and security are often poorly informed about cybersecure behavior.
-
-It’s not that organizations neglect employee training. Most office workers know the drill: be wary of incoming emails, and set complex passwords and change them regularly. The problem is that many employees find themselves at a loss once an incident has already happened. This post explains how an employee’s lack of knowledge can make matters worse for their company during a cyberattack, and outlines the steps to take in critical situations.
-
-How employees unwittingly help attackers
-
-Without realizing it, a non-technical employee can open the door for an attacker to a company’s most critical systems and valuable information. As the adage goes, the road to hell is paved with good intentions.
-
-“Gifting” attackers an MFA code
-
-Cybercriminals routinely exploit various cognitive biases that humans are prone to. One example is the authority bias, which in this case was layered with heavy emotional pressure. It all started when the attacker bought an Uber contractor’s password on the dark web — gaining access to the organization’s internal systems. The account was protected by two-factor authentication, and it could appear that the attack attempt could have ended there — but it didn’t.
-
-The attacker began requesting login confirmation again and again, flooding the victim with push notifications. After bombarding the victim like this for more than an hour, the attacker contacted them via a messaging app posing as a member of the Uber IT team and asking them to confirm the login. The tired contractor did just that.
-
-The fallout was serious. Once inside the network, the attacker gained elevated access privileges for a number of tools and cloud services, including Slack and Google Workspace. In the attacker’s own words (on X), they stole secrets, confidential information, and data from repositories.
-
-Not reporting the problem
-
-Nobody is immune to mistakes, but handling them properly is up to us. Employees who’ve violated cybersecurity policy are often afraid to report the incident to the security team, or they don’t realize they should. That’s what happened in a case we described in detail on our Securelist expert blog. A financial organization was hit by a phishing attack, and although its cybersecurity team responded in time, some employees still got malicious emails. Some of the victims even clicked a link and, apparently, failed to notify the SOC staff.
-
-After gaining control of one victim’s mailbox, the attackers spent several days learning the company’s internal processes before launching a BEC attack. Some time later, they switched to a different, privileged email account. They configured it to send emails as finance staff, and created forwarding rules that hid messages coming from the bank to keep the company in the dark for as long as possible.
-
-The attackers asked the bank to transfer more than US$300 000 from the corporate account, and the bank didn’t question the request. The scheme came to light only after the damage was done: the bank sent a transfer confirmation from an email address that the attackers’ forwarding rules didn’t cover.
-
-Trying to figure it out on their own
-
-We’ll be honest: even we often catch ourselves thinking, “Why bother IT when I can try settling this myself?” This is exactly the kind of problem-solving mindset that the ClickFix technique exploits. Attackers display an error message claiming that an online page or document failed to load, or that there are issues with the camera or microphone. The message offers a fix right away: click a button to copy a special code, open the Run window (Win + R), paste the copied text (Ctrl + V), and hit Enter. After that, malware downloads and installs itself on the victim’s computer. Instead of fixing things, the user infects their own machine.
-
-Cyberattack playbook
-
-When employees realize that something has gone wrong, they often freeze — and that is an entirely natural reaction. In such situations, it’s crucial to pull yourself together, keep a cool head, and follow clear instructions. We’ve prepared a general-purpose checklist that fits most situations and helps employees feel more in control when it matters most.
-
-Notify the security team immediately. If you notice something unusual or think that you may have caused an incident (for example, by clicking a link in a phishing email), notify qualified staff as soon as possible. Any deviation from the norm can signal a cyberattack: a pop-up message, a suspicious file, a login request, or a sudden drop in system performance.
-
-Don’t try to fix the problem yourself. Don’t delete files or run antivirus software. Decline any request for a password or MFA code even if it comes from someone claiming to be an IT employee.
-
-Disconnect your computer from the corporate network. If you have a desktop computer, unplug the network cable. If you’re using a laptop, turn off the Wi-Fi or disconnect the USB modem. This will help contain the infection.
-
-Don’t turn off your computer: doing so may erase key evidence of the attack.
-
-Don’t comment on the incident. Even if you know all the details, don’t spread rumors or share information that the PR and security teams haven’t approved. Rash statements can do more harm to the company than the cyberattack itself.
-
-Don’t stand on the sidelines. Don’t pretend nothing happened even if you only heard about warning signs from a coworker. Explain the correct course of action to them and help notify the specialists as soon as possible. Remember: you’re not an outside observer, and what you do matters as much as what the security team does.
-
-Share a link to this post with your coworkers so that the checklist is always at hand.
-
-Why build a cybersecurity culture
-
-A checklist is a useful tool in a crisis, but mastering cybersecure behavior takes more than just handouts and formal training. Attackers’ tactics and techniques keep evolving, so it’s important to teach employees to assess situations and their own actions independently.
-
-Specialized tools can help with this. One example is the Kaspersky Automated Security Awareness Platform. In addition to evergreen training materials (on phishing, incident response, and protecting personal and confidential data), the platform provides courses on the most relevant topics — such as Artificial Intelligence and Neural Networks, Supply Chain Attacks, and many more. Our experts are among the first in the world to spot new threats, and we immediately translate their knowledge and experience into actionable guidance and training courses for employees on any team. You can watch a video overview and try the platform for free on the Kaspersky ASAP website.
-
 ### [UK Welfare and Pension Services Taken Offline Following Cyber Incident](https://www.infosecurity-magazine.com/news/uk-welfare-services-offline/)
 2026-11-27 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > In November, NCSC CEO Richard Horne warned that AI-powered malware is strongly expected to feature in ransomware attacks on the UK’s critical national infrastructure by 2028
 
@@ -29931,6 +30065,7 @@ Image credit: William Barton / Shutterstock.com
 
 ### [FIFA Confirms Cyber-Attack, Personal and Business Information Compromised](https://www.infosecurity-magazine.com/news/fifa-confirms-cyberattack/)
 2026-11-27 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > FIFA has confirmed a cyber-attack where hackers gained access to a “limited set of personal and business information
 
@@ -29956,9 +30091,11 @@ The FIFA incident comes a few days after Spain’s top professional football lea
 
 ### [Ransomware Attacks Spike 23% in October with Recovery Taking Weeks](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNnRfenpseEhzb3lQa19FOThBLXlZclpfcS1qZnp1YjJHeUV6d2tiNFpvZnJnWkFUWFpYQkRUOUkzLWVIWW1KLWpQN2pRWlpPNno2eFRreldrUm9WaVVfZFRMdFhaYjhOdW5CXzRqanBHTk1lSlBRUGw3Q1hMQkRfQ1kyTVBJZw?oc=5)
 2026-11-27 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
 ### [Taking the bait out of phishing.](https://thecyberwire.com/podcasts/only-malware-in-the-building/29/notes)
 2026-11-27 · CyberWire Daily
+Evidence: press · single source · full text
 
 > While we take a short break for the holiday, please enjoy this encore episode of Only Malware in the Building
 
@@ -29976,6 +30113,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 
 ### [Risky Bulletin: Hackers breach Erlang and Elixir package manager](https://risky.biz/RBNEWS639/)
 2026-11-27 · Risky Business News
+Evidence: press · single source · full text
 
 > Risky Bulletin Podcast November 27, 2026 Risky Bulletin: Hackers breach Erlang and Elixir package manager Presented by Catalin Cimpanu News Editor Claire Aird Newsreader Erlang...
 
@@ -30013,137 +30151,9 @@ Show notes
 
 Risky Bulletin: Hackers breach Erlang and Elixir package manager
 
-### [Shopping scams: how to spot them and save money | Kaspersky official blog](https://www.kaspersky.com/blog/black-friday-phishing-and-scam/58045/)
-2026-11-26 · Kaspersky Blog · Kaspersky
-
-> Cybercriminals use the stolen data both to steal money and to launch follow-up attacks
-
-Black Friday is just around the corner — that time of year when a refrigerator that normally sells for $599.99 suddenly becomes a refrigerator that sells for “just $749.99 $599.99!”, online stores start writing in ALL CAPS, and every other website has a countdown timer that somehow knows that in exactly 14 minutes and 37 seconds, your life without a new vacuum cleaner will lose all meaning.
-
-Kaspersky experts have looked at how cybercriminals exploit the Black Friday frenzy to steal users’ money and data. Today, we’re taking a look at this year’s most common scams. You can read the full report on Securelist.
-
-A discount in name only
-
-Let’s start with a classic: fake discounts. In the run-up to Black Friday, crafty sellers raise their prices so they can pass off the regular price as a discounted one. So that refrigerator that’s always cost $599.99 goes on sale on Black Friday for… $599.99. How generous!
-
-Some stores and sellers care so little about their reputation that they simply pass off their regular prices as discounted ones without even raising them beforehand. These “discounts” may come with bold claims like “TODAY ONLY!”, “exclusive offer”, “hurry before it’s gone”, or “only one left in stock”. As you can probably guess, these claims usually have nothing to do with reality — they’re simply designed to trigger shoppers’ FOMO.
-
-These tricks are as old as the hills, but fortunately, checking whether a store is being honest is easy in this case: just enter the product page URL into the Internet Archive and compare prices in the available snapshots from the past few months. If there aren’t any snapshots, try one of the many price history services.
-
-It’s also worth comparing the price of the same product at other stores. This is where AI can come in handy, along with the useful prompts from our post Hacking Black Friday: using LLMs to save on the “sale of the year”.
-
-How to tell scammers from legitimate sellers
-
-If crafty sellers were all we had to worry about, we’d just compare prices and live happily ever after. Unfortunately, Black Friday is that time of year when scams and phishing schemes traditionally surge.
-
-Scam websites are pretty straightforward: the prices are suspiciously low, and shoppers either never receive their orders or end up getting something completely different from what they expected. Phishing sites, on the other hand, impersonate well-known retailers and brands, but their goal is to get their hands not only on your money but also on your sensitive information: your name, address, phone number, payment card details, email address, and much, much more. Cybercriminals use the stolen data both to steal money and to launch follow-up attacks. For example, they might send you a message supposedly from a delivery service (“Your item failed inspection; you’ll need to request a refund”, “Confirm your delivery address”) or even try to impersonate employees of your bank.
-
-Scammers impersonate Spotify and YouTube Premium to steal payment details and account credentials
-
-Some phishing sites go even further, trying to trick users into downloading malware disguised as a retailer’s app, a discount coupon, an “order confirmation” file, or a browser update. A shopping trip gone wrong could leave you not only out of pocket but also with malware on your device.
-
-With AI, cybercriminals can create hundreds or even thousands of these sites, making minor changes to the website address — for example, amazzon instead of amazon. The site’s design, meanwhile, can look virtually identical to the original.
-
-Scammers often copy the fonts and design of legitimate stores. Above is an example of a fake Amazon page
-
-Here’s a checklist to help you vet a store before making a purchase and protect yourself from scams:
-
-Check when the domain was registered. If the online store has only been around for a few months or even days, that’s a major red flag that you might’ve stumbled across a scam.
-
-Take a close look at the prices. Even the most generous discounts have their limits. If you’re being offered goods for next to nothing, someone’s probably trying to scam you.
-
-Look for the store’s registered address — a missing address or an unusual location should raise suspicions.
-
-Read the reviews carefully. Remember, a lack of negative reviews doesn’t guarantee that a store is trustworthy: sellers sometimes artificially inflate their ratings. Still, it’s worth looking — a single negative review might help you make the right decision.
-
-Check the website you’re on. If the online store doesn’t use HTTPS or your browser warns you about a potential threat, don’t buy anything there.
-
-To avoid falling for scammers’ tricks, use Kaspersky Premium. Our security solution detects fake domains and scam websites, blocks access to suspicious sites, and prevents malicious downloads. By the way, Kaspersky Premium also works with email, alerting you to phishing and spam. And from Black Friday until New Year’s, you can get it at up to 45% off* — for real, we promise!
-
-AI scams: how to avoid buying AI-generated products
-
-You might’ve seen one of the many viral videos in which a well-known clothing brand supposedly unveils adorable hoodies with a special pocket for pets. We hate to break it to you, but most of these videos are AI-generated, and the brand has never sold any such hoodies.
-
-Over the past few years, savvy scammers have been making money selling products that don’t exist. These days, it’s easy to generate a convincing video of someone trying on nonexistent clothes or reviewing a made-up product. People who order these AI-generated products usually either receive nothing at all or end up with something completely different from what they expected: entirely different items, poor-quality knockoffs, or even… printed photos and miniature versions of the products they bought. And no, we’re not kidding!
-
-Expectation vs. reality: instead of a Christmas decoration, a Reddit user received an image of it printed on a piece of fabric. Source And here, instead of the promised knitted sweater, the shopper received a cheap polyester T-shirt with a sweater printed on it. For $55, no less! Source
-
-These products are mostly advertised on social media and live shopping (live commerce) platforms. Before you follow a link in the description or copy a product code from the comments, check who posted the video: is it a well-known brand? What information can you find about it online — does it have a registered address or an official website? Where exactly is the product being sold?
-
-Don’t trust every influencer you come across, especially if their bio says something like “UGC creator” (user-generated content creator). These creators make money producing promotional content for brands, and a glowing review doesn’t necessarily mean you’ll receive a genuine, high-quality product.
-
-What’s more, some “influencers” are actually entirely AI-generated, and they look pretty realistic. Many platforms actually require AI-generated content to be labeled, but creators don’t always follow the rules. It’s also worth checking when the supposed influencer’s account was created — scam accounts tend to pop up out of nowhere and don’t last long.
-
-But what if you can’t find anything conclusive about the influencer or store? Then it’s time to take a closer look at the product ad itself. Watch out for these red flags:
-
-the product or background looks unrealistic;
-
-unusual highlights and shadows typical of AI-generated content;
-
-people in the video or photo look unnatural, have the wrong number of fingers, or their jewelry, clothing details, and other small features keep changing;
-
-the product itself looks “perfect”, has an unusual structure, or features a fantastical design you’ve never seen anywhere else;
-
-suspiciously low prices.
-
-You can also try a reverse image search for the product. Take a screenshot and upload it to a search engine — sometimes it turns out that the “exclusive designer sweater” has been circulating online for years in a very different form, or that the seller simply took someone else’s photo and tweaked it a little.
-
-A promo code for 100% off your bank balance
-
-Another less obvious type of scam involves bogus promotions and coupons. And no, we’re not talking about how most promo codes only work on your first order — or don’t work at all.
-
-In the run-up to the holidays and major sales, scammers sell special paid “subscriptions” that supposedly give you access to coupons and promo codes for major retailers. Once you’ve paid, you’re promised regular deliveries of promo codes, coupons, or gift cards by mail — except you either receive nothing or get fake coupons that can’t be redeemed. These services are often offered on well-known online marketplaces.
-
-Sometimes, scammers offering coupons promise an extra discount to anyone who completes their purchase on the scammers’ own website. In one case, a seller was offering drones for around $200 less than usual. The shopper paid by card and even received a tracking number, but the shipment status never updated. The seller then claimed they were waiting for payment confirmation, and before long their phone number was disconnected altogether. The shopper never received the drone.
-
-Finally, you might get an email or message urging you to activate a unique coupon worth an eye-watering amount — today only, of course, and preferably within the next ten minutes. To claim this windfall, all you have to do is follow a link and enter all your sensitive information, including your payment card number. Quite a catch for the criminal!
-
-So, if you want real promo codes on Black Friday, sign up for retailers’ own newsletters, check the offers sections on their official websites, and use well-known deal aggregators. But be wary of “exclusive” promotions from random posts and emails.
-
-A box full of empty promises: mystery box scams
-
-Want to buy a new smartphone for next to nothing? How about a game console?
-
-Another popular lure is “mystery boxes” or “return pallets” supposedly filled with customer returns or surplus warehouse stock. For a small sum, sellers promise a whole box of random goods that could supposedly contain smartphones, laptops, headphones, and other expensive electronics. The catch? The contents are often much less impressive than the ads promise.
-
-Last year, in the run-up to Black Friday, there were discovered more than 2,000 fake online stores offering “Amazon returns”. Scammers registered dozens of similar-looking domains, copied the designs of well-known retailers, and promised expensive electronics for next to nothing — in the end, shoppers never got the goods they’d been promised and simply handed their data over to the cybercriminals.
-
-Some major retailers do have programs for selling returned items, but these offers are usually only available to other businesses, not ordinary consumers.
-
-How to save money on Black Friday without getting scammed
-
-Don’t focus solely on the size of the discount. Compare prices at different stores and make sure you check how much the product cost before the sale.
-
-Make sure you’re on the legitimate website. Check how long the site has been around and whether the retailer provides contact details and legal information.
-
-Go directly to the retailer’s website. If you receive a promotional email or find a promo code for a huge discount on social media, find the brand’s official website through a search engine or open the app you normally use instead of following the link you’ve been sent.
-
-Don’t fall for AI-generated content. If an item only exists in a single viral video, look for it on the brand’s official website or try a reverse image search. If the product looks odd or just too unusual, trust your instincts!
-
-Don’t share unnecessary information. A store doesn’t need your card number or home address to give you a discount. And if you have to pay a suspicious fee up front to claim a “gift”, it’s probably no gift at all.
-
-Use a comprehensive security solution. Even the most attentive shopper might miss an extra letter in a website address or a well-disguised phishing email. Kaspersky Premium detects fake domains and scam websites, warns you about suspicious sites, blocks malicious downloads, and helps identify phishing emails. And right now, thanks to Black Friday and holiday discounts, you’ve got over a month to get it at up to 45% off*!
-
-For more on the red flags to watch out for this Black Friday, read our report on Securelist.
-
-And if you want to make the most of Black Friday, check out our post Hacking Black Friday: using LLMs to save on the “sale of the year”. We’ve put together ready-to-use prompts for ChatGPT, Claude, Gemini, and other AI assistants to help you:
-
-put together a shopping list and stick to your budget;
-
-check whether a store has really lowered its prices or quietly raised them just before the sale;
-
-find cheaper alternatives to a product and compare their specifications;
-
-compare offers from several stores, taking both price and shipping into account;
-
-analyze reviews and identify recurring product issues;
-
-tailor your search to stores in your country.
-
-* Discounts of up to 45% until December 6, 2026, then up to 40% until December 31, 2026.
-
 ### [Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework](https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/)
 2026-11-26 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > The named groups have used the framework to automate various stages of the attack chain, including network reconnaissance, credential attacks, and web application exploitation
 
@@ -30197,6 +30207,7 @@ A reporter agent communicates the attack stages back to the threat actor with re
 
 ### [1Password Hit by Backend Breach via Hijacked Employee GitHub Account](https://www.infosecurity-magazine.com/news/1password-github-account-backend/)
 2026-11-26 · Infosecurity Magazine · 1Password
+Evidence: press · single source · full text
 
 > "At no time were customer vault contents accessed by, or available to, the attacker," 1Password wrote
 
@@ -30230,9 +30241,11 @@ The company said customers did not need to change anything in their accounts but
 
 ### [AI Agents Break Black Friday Rules: 4, 9, 17 Thefts](https://news.google.com/rss/articles/CBMimAFBVV95cUxQazZwNWIwdTRwN3JCT25Yc0Z5TjFXQ0VvcmM1REFyNzg4VEkyWG1aZ211T3gwT3BuQXN4SkRoMW5Dbjd0SzUzY3RtOEpQRXdsNWFZNURPb2RGSzBwTUVPamNvcTdZLUd1UXdZd0ZyWGkxV2hGUTRaREFJMGpjS2pSQmQ0T3N3M3d3bFU2ME9fSzNnV1JROW9oaA?oc=5)
 2026-11-26 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
 
 ### [What Two Million Canary Prompts Reveal About AI Supply Chain Security](https://blog.qualys.com/product-tech/2026/11/25/ai-prompt-leaks-dragos-canary-study-ai-supply-chain)
 2026-11-26 · Qualys Blog · Qualys
+Evidence: first-party · single source · full text
 
 > Qualys detects known vulnerabilities and default credentials in servers such as Ollama, vLLM and LiteLLM, and AI detection and response (AI-DR)¹, an extension of Qualys EDR to...
 
@@ -30342,6 +30355,7 @@ Treat model servers such as Ollama, vLLM and LiteLLM like any other exposed serv
 
 ### [What is Strategic Threat Intelligence? | Recorded Future](https://www.recordedfuture.com/blog/strategic-threat-intelligence-explained)
 2026-11-26 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > For the most part, strategic threat intelligence comes from freely available sources
 
@@ -30505,6 +30519,7 @@ Recorded Future’s Cyber Ops solution, powered by the Intelligence Graph®, aut
 
 ### [A spy system's blind spot.](https://www.thecyberwire.com/podcasts/daily-podcast/2685/notes)
 2026-11-25 · CyberWire Daily
+Evidence: press · single source · full text
 
 > Microsoft launches "Code Red" effort to overhaul outage response protocols
 
@@ -30552,6 +30567,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 
 ### [Oh, is it Thanksgiving? I hadn’t noticed!](https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/)
 2026-11-25 · Talos Intelligence · Cisco Security
+Evidence: first-party · single source · full text
 
 > (Cybersecurity Dive) OpenAI and Cisco unveil AI-assisted Linux security tool to block exploits before patching OpenAI and Cisco have teamed up to launch Shirudo (meaning...
 
@@ -30625,6 +30641,7 @@ SHA256: 38d053135ddceaef0abb8296f3b0bf6114b25e10e6fa1bb8050aeecec4ba8f55 MD5: 41
 
 ### [ShinyHunters is back? What you need to know](https://www.fortra.com/blog/shinyhunters-is-back-what-you-need-to-know)
 2026-11-25 · Graham Cluley
+Evidence: press · single source · full text
 
 > Furthermore, Edward Dubrovsky, co-founder of ransomware negotiation firm CYPFER, was arrested (opens in a new tab) while attending a cybersecurity conference in Pennsylvania,...
 
@@ -30694,6 +30711,7 @@ Graham Cluley was inducted into the InfoSecurity Europe Hall of Fame in 2011, an
 
 ### [US Anti-Scam Surge Hits 800 Defendants and 29 Scam Compounds](https://www.infosecurity-magazine.com/news/doj-anti-scam-surge-800-defendants/)
 2026-11-25 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The Department of Justice (DOJ) announced the figures on November 24 as part of what it described as its largest anti-scam crackdown
 
@@ -30727,6 +30745,7 @@ The DOJ cited Gallup research estimating that scams cost Americans $68bn in 2025
 
 ### [The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense](https://unit42.paloaltonetworks.com/ai-threat-horizon/)
 2026-11-25 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > Detection alone was never enough to stop machine-speed threats, but the issue is even worse in the era of AI attacks
 
@@ -30776,6 +30795,7 @@ To safeguard your organization against the unprecedented speed and adaptability 
 
 ### [US Treasury Investigates Cyber Incident Amid Reported Federal Agency Breaches](https://www.infosecurity-magazine.com/news/us-treasury-cyber-incident/)
 2026-11-25 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The US Treasury Department’s Financial Crimes Enforcement Network (FinCEN) said on November 25 it is "investigating a cybersecurity incident that resulted in unauthorized access...
 
@@ -30795,6 +30815,7 @@ Infosecurity has approached FinCEN for comment.
 
 ### [The ‘True Crime Community’ Is Inspiring Violent Attacks Through TikTok](https://www.wired.com/story/the-true-crime-community-is-inspiring-violent-attacks-through-tiktok/)
 2026-11-25 · Wired Security
+Evidence: press · single source · full text
 
 > One independent researcher, Ry Terran, pointed out that accurately tracking this movement is difficult given the dense nature of the language they use around attacks
 
@@ -30824,6 +30845,7 @@ Update: 11/25/2026, 9:02 AM EDT: WIRED has updated a reference to the Network Co
 
 ### [The Great Escape: Tradecraft insights from an agentic swarm](https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/)
 2026-11-25 · Talos Intelligence · Cisco Security
+Evidence: first-party · single source · full text
 
 > Further research will be required going forward to grapple with the emergence of agentic attack frameworks and pinning down the meaningful surface area they have for detection...
 
@@ -30983,6 +31005,7 @@ Swarm engagements will have higher token cost, more noise, and require a broader
 
 ### [Securing Grandma's groceries with Pierre Cadieux](https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/)
 2026-11-25 · Talos Intelligence · Cisco Security
+Evidence: first-party · single source · full text
 
 > He talks about why he prioritizes the human impact of our work, the importance of knowing when to step away from the keyboard, and how his background in anthropology actually...
 
@@ -31008,6 +31031,7 @@ Want to see more? Watch the full interview, and don’t forget to subscribe to o
 
 ### [Ransomware Attacks Surge 23% in October Following Record Quarter](https://www.infosecurity-magazine.com/news/ransomware-surge-october-record/)
 2026-11-25 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Ransomware attacks surged 23% in October compared to September, with 1049 claimed incidents, a new report by NCC Group has found
 
@@ -31045,6 +31069,7 @@ North America was the most targeted region in October, accounting for 46% of att
 
 ### [UK Authorized Push Payment Losses Surge 22% as Fraudsters Steal £660m](https://www.infosecurity-magazine.com/news/uk-app-losses-surge-22-fraudsters/)
 2026-11-25 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The UK’s banks have called for technology and telecommunications firms to be held accountable for fraud originating on their platforms, after revealing total losses increased to...
 
@@ -31084,6 +31109,7 @@ Advance-fee scams, where victims pay an upfront fee or deposit for goods or serv
 
 ### [How to protect against preinstalled Android malware](https://securelist.com/tr/how-to-protect-against-preinstalled-android-malware/122093/)
 2026-11-25 · Securelist (Kaspersky) · Kaspersky
+Evidence: first-party · single source · full text
 
 > The latest Triada versions have two key distinguishing features: the ability to inject malicious functionality into any app on the device, system or user-installed, and a...
 
@@ -31165,8 +31191,13 @@ Manufacturers need to check devices and firmware code for malware just as custom
 
 Triada detection in Kaspersky Scan Engine
 
+### [Fake Minecraft Mod Steals Players' Session Tokens and Deploys Python Infostealer](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12ZzcyZnJrbG9aei1YcEl6YU9NMkZKVXRoOC1ZQkFDTjQ0S0hvSHJ2Qy00cE5WWDRieEUyaEc1VFVZZ25qYXFSYlRnMW11SkRnUmZvMFNTbGpfTmJPeXU1MdIBZkFVX3lxTE5aUDlfeWZWV3NoV0hoemEwal95OGMzVFlFWjFkbjRHWjBTbGkzMXRSTzRpWVJET1J5My04NlVldEdDVzFRQkpzZV91dDZiMk9oR1l0U3A0b1ZXQUE5cUp4NWNhbUJRZw?oc=5)
+2026-11-25 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
 ### [Risky Bulletin: Hackers breach CIA OSINT system](https://risky.biz/RBNEWS638/)
 2026-11-25 · Risky Business News
+Evidence: press · single source · full text
 
 > Show notes Risky Bulletin: Card stealer found on 80 major US news sites
 
@@ -31206,6 +31237,7 @@ Risky Bulletin: Card stealer found on 80 major US news sites
 
 ### [How “don’t ask again” in Claude Code leaks secrets on GitHub: The click that keeps on giving](https://webflow.sysdig.com/blog/how-dont-ask-again-in-claude-code-leaks-secrets-on-github-the-click-that-keeps-on-giving)
 2026-11-25 · Falco / Sysdig Blog · Anthropic
+Evidence: first-party · single source · full text
 
 > Attackers only need to borrow it
 
@@ -31277,6 +31309,7 @@ Want the full data behind the numbers above? Read A First Look: Under the Hood o
 
 ### [SN 1106: ARTEX - Agentic AI-Driven Cyberattacks Are Happening at Scale](https://twit.tv/shows/security-now/episodes/1106)
 2026-11-24 · Security Now
+Evidence: press · single source · full text
 
 > AI-powered pen testing frameworks like ARTEX are now fueling real-world cyberattacks at unprecedented speed and scale, making the internet actively hostile for organizations of...
 
@@ -31316,6 +31349,7 @@ Join Club TWiT for Ad-Free Podcasts! Support what you love and get ad-free audio
 
 ### [All hands on hack.](https://www.thecyberwire.com/podcasts/daily-podcast/2684/notes)
 2026-11-24 · CyberWire Daily
+Evidence: press · single source · full text
 
 > investigates Iran link to cyberattacks on cargo ships
 
@@ -31365,6 +31399,7 @@ Learn more about your ad choices. Visit megaphone.fm/adchoices
 
 ### [New Inception Extortion Brand Tied to SSO Vishing Campaign](https://www.infosecurity-magazine.com/news/inception-extortion-sso-vishing/)
 2026-11-24 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > ReversingLabs found the lure sites were web-only and used legal-themed lookalike domains, so the campaign never had to pass through email filters
 
@@ -31400,6 +31435,7 @@ ReversingLabs also advised checking DNS, proxy and identity logs going back to O
 
 ### [Recent Trends and Tactics of Agentic AI Attacks](https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/)
 2026-11-24 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > In a subset of analyzed attacks, the first phase featured manual reconnaissance and connectivity checks by human operators, with a median inter-command gap of 23
 
@@ -31755,6 +31791,7 @@ ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know - Unit 42
 
 ### [Volant Manticore: Flying Under the Radar](https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/)
 2026-11-24 · Check Point Research · Check Point
+Evidence: first-party · single source · full text
 
 > Based on our observations, we believe this is the first Iranian group to designate Cyprus as a primary espionage target, focusing on telecommunications companies, airlines, and...
 
@@ -32654,6 +32691,7 @@ The post Volant Manticore: Flying Under the Radar appeared first on Check Point 
 
 ### [Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers](https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers)
 2026-11-24 · Fortinet Threat Research · Fortinet
+Evidence: first-party · 3 sources · full text
 
 > Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores
 
@@ -32695,6 +32733,7 @@ Download the FortiGuard Labs Holiday Season Cyber Threats Report 2026 for the fu
 
 ### [LaLiga Says Football Fans’ Personal Data Stolen](https://www.infosecurity-magazine.com/news/la-liga-says-football-fans/)
 2026-11-24 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > The data theft was stopped and the attacker blocked on November 16, with no other LaLiga systems impacted, the statement said
 
@@ -32726,6 +32765,7 @@ In recent years, LaLiga has invested heavily in anti-piracy and digital protecti
 
 ### [Researchers Find a New AI Attack Path: Agent Instructions](https://www.infosecurity-magazine.com/news/researchers-new-ai-attack-path/)
 2026-11-24 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > It found that, while malicious code is still a major threat, tool poisoning and prompt injection are more prevalent in some ecosystems, making agent instructions a new attack path
 
@@ -32767,9 +32807,11 @@ Will we know when that code changes? Can you see changes to a tool that runs on 
 
 ### [Rapid7: How NEXT Data Breach Exposes Retail Supplier Risk](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmUzSmRwemFaZnpnRXJ6dUdid0w1dkdTUFJNWHVwNTktVlVFTjNtZ19rOW05cU84emF0bmJnTTd1cW4zQVJaZm1RbDRIbnNsYWFtQWF4bWFJdXZyTzkzX1dBRVgyN1VtemhqUmFaM3FFdWd4TWFQdEl6OElmRGJvckNlYTZNUVQ1NWZr?oc=5)
 2026-11-24 · Google News: SonicWall · Rapid7
+Evidence: aggregator · aggregator only · no text
 
 ### [The Next Cyberattack Won’t Wait. Are You Ready?](https://cofense.com/blog/the-next-cyberattack-won-t-wait-are-you-ready)
 2026-11-24 · Cofense Blog
+Evidence: first-party · single source · full text
 
 > On November 17, CISA urged organizations to patch a critical Oracle Java vulnerability
 
@@ -32827,6 +32869,7 @@ Read The Case for Human-Supervised AI · Request a demo · Contact Cofense · su
 
 ### [Automation You Can Explain: Why AI-Driven Phishing Defense Needs Human Oversight](https://cofense.com/blog/automation-you-can-explain-why-ai-driven-phishing-defense-needs-human-oversight)
 2026-11-24 · Cofense Blog
+Evidence: first-party · single source · full text
 
 > Phishing attacks are increasingly sophisticated, with threat actors exploiting trusted platforms, legitimate services, and evolving techniques to bypass traditional security...
 
@@ -32958,6 +33001,7 @@ Gartner Source: Jorg Heizenberg, Reduce AI Risk by Making Human “Guardians” 
 
 ### [The Cyber Threats Behind Space Race 2.0](https://www.recordedfuture.com/blog/cyber-threats-space-race)
 2026-11-24 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > From the 2022 Viasat attack to hacktivists blinding Iran's tanker fleet, cyberattacks on ground stations, vendors, and terminals are a serious threat
 
@@ -32977,6 +33021,7 @@ Figure 1: A Long March-10B carrier rocket takes off from China's Hainan province
 
 ### [Between Two Nerds: Time for Five Eyes YOLO hacking](https://risky.biz/BTN191/)
 2026-11-24 · Risky Business News
+Evidence: press · single source · full text
 
 > This episode is also available on YouTube
 
@@ -33020,129 +33065,9 @@ Jake Runzer on X
 
 Railway admits employee hacked competitor after AI model jumped the rails
 
-### [Top corporate cyber-risks related to the human factor and social engineering](https://www.kaspersky.com/blog/human-risk-cybersecurity-awareness-2026-trends/57411/)
-2026-11-23 · Kaspersky Blog · Kaspersky
-
-> A large share of breaches start with exploited vulnerabilities, but attacks that began with an employee mistake hold second place firmly
-
-A large share of breaches start with exploited vulnerabilities, but attacks that began with an employee mistake hold second place firmly. Human risk keeps evolving along with the threat landscape, organizational change, and AI adoption in companies. To see what shifted most in 2026, the SANS Institute surveyed more than a thousand security professionals who specialize in human risk. And they’re nearly unanimous: social engineering attacks are getting more sophisticated and hitting more and more employees, and AI risks go well beyond employees sending data to public LLMs without approval.
-
-Much of the report deals with the security job itself and its difficulties, but we focused on what matters most: what human-risk specialists see compared with what’s actually happening.
-
-The misleading drop in password risk
-
-Just 22% of respondents ranked weak passwords and weak authentication methods as their top risk – putting it in fourth place. Passwords have slid in this ranking for a second year running, creating the false impression that stricter password policies and mandatory multi-factor authentication (MFA) have improved things.
-
-The reality is more complicated, and two factors matter most. First, part of the “password problem” now gets filed under social engineering. The report lumps everything into that category – from traditional phishing emails to deepfakes. But incident response data shows social engineering becoming more dangerous and more interactive. Employees are increasingly getting calls instead of messages supposedly from the help desk. Sometimes it’s the reverse: the attacker calls the corporate help desk and poses as an employee. Either way, the victim is pushed to reset MFA, read out a one-time code, or enroll a new MFA device, and the password is reset too if needed. The attackers end up controlling the account – having extracted both the password and the MFA. Treating this purely as a social-engineering problem is a mistake, and training rank-and-file employees alone won’t fix it.
-
-Key here are extremely strict procedures for resetting both passwords and MFA – built into security policy. The right takeaway isn’t “we can forget about passwords” but “password policies should improve the way passwords are set”. Above all, the help desk needs training, including outsourced support teams. More on this below in the list of tips.
-
-The second factor is the boom in infostealers. This type of malware steals secrets in bulk from infected computers and personal devices, giving attackers passwords of any length, MFA codes, or authentication tokens and cookies that bypass passwords entirely. That changes what employees need to know about passwords, but not how much it matters. Using unique passwords and keeping work passwords and sessions off personal devices as much as possible remain critical.
-
-An ocean of AI risks
-
-Risks linked to using AI at work have grown for the second year in a row – now firmly holding second place right behind social engineering. “Using AI” sounds simple, but the phrase hides a whole array of very different risks. Some are obvious, while some are easy to miss.
-
-Shadow AI. The experts SANS surveyed say shadow AI is much bigger than shadow IT. More employees are involved, and they use a wider variety of unapproved tools at work. Vague messaging about using AI can add to the chaos. In many organizations, management pushes employees to be “AI-first” and to work more efficiently with AI, while the tools offered don’t suit the employees who have to use them, or managers give no specifics at all and just make demands. As a result employees rush to adopt AI tools they’re already familiar with or ones they’ve just found online. And they check with neither the security nor IT teams first.
-
-Careless sharing of personal data or regulated or confidential information. This is the most obvious risk, and it keeps growing. No amount of training can beat the urge to get more done, and employees will still send confidential information to random AI tools. The only way to prevent incidents regarding confidential/personal data is to move to approved AI tools with built-in filters that strip personal data from inputs.
-
-Weaker critical thinking and conflicts with security policies. This one is less obvious but still very dangerous. Many employees take AI output at face value without checking or questioning it. There are no exact statistics, but the rise of the slang term meat proxy suggests the problem is widespread. The habit of relying on AI means that when an employee hits an unclear IT or security situation, they turn to ChatGPT instead of company policy or a colleague who knows. Incidents related to poisoned AI answers show how dangerous this can be.
-
-Vibe coding. Employees with no development background build internal tools, and sometimes external ones, on their own: dashboards, reports, process automation, and so on. They rely on AI and don’t check the output. The result is often a critically vulnerable application with access to important organizational data. SANS surveys show the practice has spread widely, and these freshly minted coders turn up in almost every department.
-
-Departments that need extra attention
-
-When it comes to how involved regular employees are in security, every department has people who support the process and people who resist it. The SANS report treats this mainly as a matter of office politics: it shows which departments are easier or harder to recruit as allies for security programs. But it also has a clear risk-forecasting angle. Departments in which employees are often targeted by phishing and social engineering, but where engagement with security programs is low, need extra attention from the SOC team. The usual holdouts are finance and operations. In finance, 17% of employees oppose security and 2% support it. In operations, it’s 23% against and 5% in favor. HR and external communications also push back quite a bit, with 13% and 12% opposed and 6% and 7% supportive. The report also lists middle and senior management as separate categories. Senior management is more likely to support security initiatives than obstruct them (21% and 17%, respectively). Middle managers, though, don’t want any security in 17% of cases, and support security initiatives in only 4%.
-
-Tech support staff (service desk, IT support, and similar roles) are a key target of modern social engineering attacks. The statistics don’t list them separately, but, overall, only 10% of IT employees are against security processes, while 28% support them.
-
-How to reduce human risk in 2026
-
-We’ve split the tips below into several sections, each aimed at a different group of employees. For many of these tips, training alone isn’t enough. It’s also essential to update a company’s security policies. Set up approved, filtered access to AI, assign clear responsibility for rolling out AI agents, and formalize how to verify someone’s identity when they ask for a password or MFA reset.
-
-To make training stick instead of staying theoretical, add game mechanics, cyber drills, and repetition – adapted to how fast each person learns. Specialized platforms such as aspersky Automated Security Awareness Platform help roll this out across the whole organization.
-
-What to teach all employees
-
-If anyone contacts you by phone, text, or messaging app, and asks you to share or reset your password or MFA code, or confirm an action – end the conversation. Then contact the company help desk through a channel you already know – even if the caller’s number looks familiar.
-
-No one – not even the IT department – will ever ask for your password or MFA code.
-
-Never approve an MFA request if you didn’t start the sign-in process yourself.
-
-Never paste or run technical commands in the Start menu search bar, Run window, or any other command line if a website, CAPTCHA window, or pop-up message tells you to.
-
-Install software only from approved, official sources. Don’t use cracked software or game mods on devices you use for work.
-
-The same goes for browser extensions. Use only well-known extensions that IT and security teams have approved.
-
-Don’t sign in to work accounts or sync your work browser profile on personal devices.
-
-Use a password manager, and a unique password for every account. Never reuse the same password for work and personal accounts.
-
-Use only approved AI tools, and keep in mind which tool is meant for which type of information. A tool may be approved for business correspondence, for example, but banned for processing customer data.
-
-Never enter customer data or confidential or internal information into public AI services.
-
-Check AI output before you use it. You’re the one responsible for the result.
-
-AI recommendations never override security requirements. If the two seem to contradict each other, call the security team or the help desk and ask for advice.
-
-Don’t use apps, scripts, or agents created with AI at work without sign-off from both management and the security staff responsible for AI deployments.
-
-Report suspicious events – such as strange emails and calls – even if you think you handled them well yourself. These reports can help stop an attack on your coworkers.
-
-What to teach specific groups of employees
-
-User support and IT help desks (including outside contractors)
-
-Never reset a password or MFA during an incoming call. Always call the employee back at the number in the company directory.
-
-Verify an employee’s identity on a video call where they show an ID document. Personal details or a manager’s name given over the phone aren’t enough – since attackers often already have this information.
-
-Before any MFA change or administrator account reset, get confirmation from the employee’s manager through a separate channel. If something seems off, require the employee to show up in person.
-
-If a caller claims to be a vendor employee and asks for access, end the call, then contact the vendor’s account manager using the contact details in the contract with the vendor.
-
-Treat urgency, a caller’s senior job title, or contact outside working hours as warning signs of an attack.
-
-Don’t accept work instructions from colleagues through text messages or other channels not meant for work.
-
-Finance teams, executives, and their assistants
-
-Confirm every payment, change of bank details, or access request by calling back on a number you already know. Do this even if the request came by voice or video call.
-
-Attackers can create voice and video deepfakes of your boss or other managers. Agree in advance with your boss on a few ways to check suspicious requests, such as calling back on a different line or using a code word.
-
-Developers and anyone who builds software with AI (vibe coding)
-
-Review AI-generated code as carefully as you would an intern’s work. If you don’t have the skills to do that, ask colleagues who do.
-
-Never put secrets, keys, or credentials in code or in prompts to AI.
-
-Remember: if you create an AI agent, you’re responsible for what it does. Give it only the minimum permissions it needs, and require human approval for any action that can’t be undone.
-
-For more detailed tips on safe vibe coding, see our separate post.
-
-What to change in your security awareness programs
-
-Drop password complexity rules and regular password changes from your training. Instead, teach people to use unique long passwords and to store them in password managers.
-
-Add simulated attacks to your program – such as voice phishing (vishing) and fake CAPTCHA windows. Include attacks aimed at the help desk.
-
-Never shame employees who fail a simulated attack. Help them understand their mistakes and build confidence instead.
-
-Replace one big annual awareness course with short, regular training sessions. Base them on real incidents and on where your company currently stands on AI adoption.
-
-Run role-specific training for the help desk, finance team, executives, and developers.
-
-Let people report an incident with just one click or call, and publicly thank those who do.
-
-Track the reporting rate for suspicious events and also the time to report, rather than the phishing click rate.
-
 ### [LiteLLM 1.107.0 Supply Chain Attack: How to Secure AI Gateways Beyond Code Signatures](https://blog.qualys.com/product-tech/2026/11/23/litellm-1-107-0-supply-chain-attack-ai-gateway-security-primary-keyword-litellm-1-107-0-supply-chain-attack-litellm-1-10)
 2026-11-23 · Qualys Blog · Qualys
+Evidence: first-party · 4 sources · full text
 
 > 0 from an attacker-controlled lookalike fork
 
@@ -33252,6 +33177,7 @@ According to the maintainers, customers running the private enterprise release w
 
 ### [23rd November – Threat Intelligence Report](https://research.checkpoint.com/2026/23rd-november-threat-intelligence-report/)
 2026-11-23 · Check Point Research · Check Point
+Evidence: first-party · single source · full text
 
 > Check Point IPS provides protection against this threat (OpenJDK Base64 Decoder Memory Corruption PoC (CVE-2026-114938)) Drupal has released security updates addressing...
 
@@ -33303,6 +33229,7 @@ The post 23rd November – Threat Intelligence Report appeared first on Check Po
 
 ### [Agentic Attacks: In The Wild](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks)
 2026-11-23 · Wiz Blog · Wiz
+Evidence: first-party · single source · full text
 
 > Wiz Defend includes detections for these patterns and attackers, some of which are outlined both this post and the advisory
 
@@ -34094,6 +34021,7 @@ Stolen credentials + wide probing/spraying (match may be a failed attempt)
 
 ### [Press play on Elastic Security 9.6, banger after banger](https://www.elastic.co/security-labs/blog/elastic-security-9-6-release-highlights)
 2026-11-23 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > Unlike conventional detections, agentic exploits use natural language to launch attacks, so leaving this data out gives you an incomplete picture of the threat landscape
 
@@ -34277,6 +34205,7 @@ If you’re ready to get started, these and other Elastic Security 9.6 capabilit
 
 ### [AlertZero in Elastic Security: Every alert answered. Every decision yours](https://www.elastic.co/security-labs/blog/ai-soc-agents-alertzero-workers)
 2026-11-23 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > Attack Discovery passes attacks to Endpoint Analysis for a closer look at the hosts involved, and Rule Coverage works from the detection gaps that Continuous Threat Hunt records
 
@@ -34506,6 +34435,7 @@ In this preview, AlertZero is available now on Elastic Cloud Serverless and will
 
 ### [Elastic ships 143 detection rules for AI agents and LLM platforms](https://www.elastic.co/security-labs/blog/ai-security-detection-rules-coding-agents-mcp)
 2026-11-23 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > Add the integrations for the AI platforms you use (OpenAI ChatGPT Enterprise, Anthropic, Amazon Bedrock, Google Cloud Vertex AI, Microsoft Foundry, Azure OpenAI), and turn on...
 
@@ -34735,6 +34665,7 @@ The release and timing of any features or functionality described in this post r
 
 ### [Cleverbridge Confirms Customers’ Payment Card Data Breached](https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/)
 2026-11-23 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > However, an investigation found that an unauthorized third party copied payment card data stored on its platform
 
@@ -34770,6 +34701,7 @@ Ransomware group N0n claimed the attacks and reportedly leaked the stolen data o
 
 ### [Black Friday, red flags: too-good-to-be-true deals hiding real threats](https://securelist.com/black-friday-threat-report-2026/122061/)
 2026-11-23 · Securelist (Kaspersky) · Kaspersky
+Evidence: first-party · single source · full text
 
 > Despite differing mechanics, both approaches exploit the same vulnerability – reflexive trust in a familiar brand whose identity the scammers have appropriated – and simply...
 
@@ -34923,6 +34855,7 @@ Overall, the findings show that major shopping periods remain associated with a 
 
 ### [Badbox Returns to Spread Ad Fraud and Proxyjacking Payloads](https://www.infosecurity-magazine.com/news/badbox-spread-ad-fraud/)
 2026-11-23 · Infosecurity Magazine · Bitdefender
+Evidence: press · single source · full text
 
 > These networks route internet traffic through regular consumer devices and are often abused by threat actors for account takeover, brute-force attacks, malware distribution, and...
 
@@ -34958,6 +34891,7 @@ On a more positive note, Human said it was part of an operation to disrupt XCPE,
 
 ### [Thinking fast about prompt injection: New System 1 models in Elastic](https://www.elastic.co/security-labs/blog/prompt-injection-detection-ai-agents)
 2026-11-23 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > Unlike conventional detections, agentic exploits use natural language to launch attacks
 
@@ -35231,9 +35165,15 @@ Try these new capabilities on your deployment, or start a free trial. To learn m
 
 ### [Dragos: Industrial Ransomware Attacks Rise 11% Led by Qilin](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjk2b2JibTVjYjc1X3RIU0RuT0diTEd4Z0o3czRqTDlfNFJwMS1IU0lvM2MzZ3YzaWUzZGV4T3I2SkRKNkZZaFNoeXpvYkFqZHRQbkh5VHo1ZTlSWlVndG9kLVNTRThDS0VUelJKYW5Vcnl0TTBzTlRNTW9ld1FfLW5TVkl2OWpZSUNDU0tnOVI?oc=5)
 2026-11-23 · Google News: WWT · Dragos
+Evidence: aggregator · aggregator only · no text
+
+### [Techie Tonic: When trusted websites become the attackers’ gateway](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbk00NVBjVEg3eWZKZGlBbmlTT24zcWs5N0lQbHd4TmxGMV9kUTlyakVDWl9ZUmNnZjhDMjRmbGRfekFEZVNSZ1pmVE96dXYxdlRMY1B4clZKblFCNDZsSlQxX3JLekw4WjNqZUdVbDlKSFExT0doX3dpTG16UXE5RWRuRW5jX05uUXZOVmtpOUhRREJJY3JjX21QODJvcEVEczl4d1RoQm9ubkHSAbsBQVVfeXFMTktBcUYwc2FGUF9oS1k4X2dFd0hYOV9hSGR2WGk0dzZOMExpUHV3NUJLQ0lOcnZNaGZ1Njk4Y252NE12M2x6SEpaN2xHcG1VclJkd1ZRWmtmYUQyNGZ2LXUyZlltNUJFMXh3TzdmSmNOT3A2TUJsVVdVNVZjbXcxWUdZSUJlV1JjTnFhajZSZk1za1pSNzBobS1CaU9zUlBuRC1vLVJUd3ViSTZMM2FIQ3lnU0U5VEw2R3UwUQ?oc=5)
+2026-11-23 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
 
 ### [Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies](https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/)
 2026-11-23 · Troy Hunt
+Evidence: press · single source · full text
 
 > In a recent case, the first reply said the attackers had only defaced a landing page, with no indication that user data was taken
 
@@ -35355,6 +35295,7 @@ The data in these emails was already out by the time anyone was notified. The on
 
 ### [Fake Deals, Real Threats: Black Friday Phishing Targets Microsoft Accounts](https://cofense.com/blog/fake-deals,-real-threats-black-friday-phishing-targets-microsoft-accounts)
 2026-11-23 · Cofense Blog
+Evidence: first-party · single source · full text
 
 > This campaign aims to deceive users by exploiting the device authentication process through generated login codes to grant threat actors unauthorized access to their Microsoft...
 
@@ -35422,6 +35363,7 @@ The Cofense® and PhishMe® names and logos, as well as any other Cofense produc
 
 ### [What are threat intelligence feeds?](https://www.recordedfuture.com/blog/what-are-threat-intelligence-feeds)
 2026-11-23 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > Threat intelligence feeds also provide vital data on vulnerabilities, exploits, and attack methods, which can be prioritized to improve patch management efforts within an...
 
@@ -35657,6 +35599,7 @@ Level up your organization’s security by fully integrating Recorded Future’s
 
 ### [Dialing for Data: Inside the Com’s High-Profile Heists](https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/)
 2026-11-20 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · 2 sources · full text
 
 > Idira Identity Threat Detection and Response (ITDR) can help enable security teams to counter identity-based attacks targeting Idira Next Generation Identity (NGI) Platform and...
 
@@ -36236,9 +36179,11 @@ Vishing for Access: Tracking the Expansion of ShinyHunters-Branded SaaS Data The
 
 ### [Operational Technology Threat Report: November 2026](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSVJBZC1IMmswdE05QWNub3VOaTk0MWYwcFhFbzlCNU5ISVNiVDgxR2ppeE12TlpoU3lUTXYxSWJjdk9kb1NPd19sejI1eFl6QTFVZTlmYTBMdmQ0WkQ5c1FqeVZvWllhY1VIdXFRTVR5eDJhZ1djT3kyWkZOVkVvTGgtalBKZncwUmVBYm5heU5kMF8w?oc=5)
 2026-11-20 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
 
 ### [n0n extortion gang leaks data of JPMorgan Chase, Visa, and Mastercard customers](https://www.bitdefender.com/en-us/blog/hotforsecurity/n0n-extortion-leaks-data-jpmorgan-chase-visa-mastercard)
 2026-11-20 · Graham Cluley
+Evidence: press · 6 sources · full text
 
 > In JPMorgan Chase's case, it tweeted that although it believed "the attackers accessed certain marketing data held by those vendors, which may include some customer names and...
 
@@ -36276,6 +36221,7 @@ If you are unsure, contact your bank directly using its published number.
 
 ### [Mapping the AI threat landscape: MITRE ATLAS comes to Elastic Security](https://www.elastic.co/security-labs/blog/mitre-atlas-elastic-security-detection-coverage)
 2026-11-20 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > 6 supports MITRE Adversarial Threat Landscape for Artificial-Intelligence Systems (ATLAS), MITRE’s knowledge base for attacks on AI systems, in addition to MITRE ATT&CK
 
@@ -36365,6 +36311,7 @@ The release and timing of any features or functionality described in this post r
 
 ### [JPMorgan Confirms Customer Data Breach Following Third-Party Compromise](https://www.infosecurity-magazine.com/news/jpmorgan-data-breach-third-party/)
 2026-11-20 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > JPMorgan has confirmed a data breach following a cyber-attack on third party vendors used by the financial institution
 
@@ -36390,6 +36337,7 @@ Following JPMorgan’s data breach notification on November 19, N0n reportedly r
 
 ### [Ransomware Recovery Takes 20 Days for the Typical Victim, Report Finds](https://www.infosecurity-magazine.com/news/ransomware-recovery-20-days/)
 2026-11-20 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The report also showed a gap between diagnosis and full recovery: while 68% of forensics findings arriving within two days after the attack is detected, only 32% of victims...
 
@@ -36421,6 +36369,7 @@ The leading group itself, Qilin, is reportedly responsible for 15% of observed i
 
 ### [Mail Bombing Attacks Fuel IT Helpdesk Impersonation Scams](https://www.infosecurity-magazine.com/news/mail-bombing-attacks-it-helpdesk/)
 2026-11-20 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > FIRE said that there are some indications that these attacks are likely an AI Agent setup, where the agent is instructed to crawl every webpage available for newsletter...
 
@@ -36460,6 +36409,7 @@ Fortra did not attribute the campaign to a particular group.
 
 ### [Catching Ransomware: Introducing encrypts-files and Stricter MITRE ATT&CK T1486](https://blog.virustotal.com/feeds/871247564187116219/comments/default)
 2026-11-20 · VirusTotal Blog
+Evidence: first-party · single source · full text
 
 > Targeted Variant: Evasive / Low-Detection Ransomware Alerting To focus your SOC or threat research feed strictly on emerging or lightly detected ransomware payloads (such as the...
 
@@ -36719,6 +36669,7 @@ Happy hunting!
 
 ### [Suspected North Korea-Aligned Group Hides C2 on Solana Blockchain](https://www.infosecurity-magazine.com/news/overlord-rat-solana-blockchain-c2/)
 2026-11-20 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > A financially motivated threat group has hidden its command-and-control (C2) server addresses on the Solana blockchain and deployed malware built to survive removal attempts
 
@@ -36750,9 +36701,11 @@ An operational security mistake also left the actor's file server publicly reach
 
 ### [Unpacking KPMG Canada’s cybersecurity breach](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWVvVXVrNDh0SElxeVNKczgyNElrazZLNVowaVFFa3Q0enE3emFhLTZhT3RNUFAtUk9QSTNKSEljVS1KLUdyZXRpbHozdlgyZHgzX0xYZ0ZfOEdORzRNNzNqdXExMXRTT19iemZMLUotcE5JMmxjNWVyTG11V2dlN0E4UnVDNlVSd3RUYlJDckRvZHFraHlTamxQUUkzeFRvZTBQZ19xSnFJSlE?oc=5)
 2026-11-20 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [AI Joins the Industrial Attack Workflow](https://www.recordedfuture.com/blog/ai-industrial-attack-workflow)
 2026-11-20 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > The recent cyberattack on French refrigerators and our tracking of the malicious AI framework ARTEX show that threat actors are increasingly using AI to accelerate attacks,...
 
@@ -36776,6 +36729,7 @@ Figure 1: The GreenJuliett operation path, as observed from August to October 20
 
 ### [The internet needs a nap (and you do, too)](https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/)
 2026-11-19 · Talos Intelligence · Cisco Security
+Evidence: first-party · single source · full text
 
 > A vulnerability is not an outage, and an outage is not automatically an attack
 
@@ -36859,85 +36813,9 @@ SHA256: 73a25ff8893260418c2271b863c567e40e842adbab3c57023cb72de590ea377d MD5: 0c
 
 SHA256: 985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9 MD5: 485055033bcddfde56325c0d2feea4f2 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9 Example Filename: 485055033bcddfde56325c0d2feea4f2.exe Detection Name: W32.985C397271-95.SBX.TG
 
-### [How to protect a company from attacks through AI agents | Kaspersky official blog](https://www.kaspersky.com/blog/ai-agent-security-with-existing-controls/56928/)
-2026-11-19 · Kaspersky Blog · Kaspersky
-
-> Instead of risking detection by using specific malware, attackers can now just send an agent plain text prompts and make it do what they need, such as find secrets on the...
-
-The risks of using AI at work have been known for a while, but new evidence keeps piling up. With AI agents that employees set up to perform actions on company computers, the situation only continues to worsen: attackers are already targeting them. Instead of risking detection by using specific malware, attackers can now just send an agent plain text prompts and make it do what they need, such as find secrets on the computer, or send information somewhere external. Every useful skill of an AI assistant becomes an opportunity for the attacker.
-
-It’s not enough for security teams to keep track of which AI tools are in use. They also need to watch the tools’ permissions, instruction sources, connected components, and actual actions. But it doesn’t require adding more security products to do it. Familiar tools can handle many of these tasks: application control, web filtering, EDR, file analysis, and up-to-date threat intelligence. A detailed description of the relevant protection mechanisms can be found in Securelist’s guide to safe deployment of AI agents. That article is packed with technical details, but here, we’ll walk through the main risks of corporate AI, and the traditional security measures that help minimize them.
-
-An assistant nobody approved
-
-Shadow AI refers to AI services and apps that employees use without approval from the company’s security and IT departments. The app or service itself is usually legitimate, but the organization doesn’t know what data it processes, where it sends that data, or what actions it can perform.
-
-To prevent the use of such tools, a registry of approved AI apps and online services should be created and maintained. To restrict access to AI services that security policy doesn’t allow, Kaspersky endpoint security, managed through Kaspersky Security Center can be used. The restriction is applied by the Application Control module, which has an AI Tools category. It can be run in a mode that blocks prohibited apps (denylist), or in a stricter mode that allows only explicitly approved ones (allowlist). Access to web-based AI services is managed by a similar tool: Web Control. For approved services, it should be explicitly specified which types of data can be processed in them. The service providers’ contractual commitments on data protection should also be explicitly checked.
-
-Fake installers instead of AI
-
-This threat is only indirectly related to AI, but we’re mentioning it because attackers loved it so much in 2026. A user searches for a link or installation instructions for an AI agent, clicks an ad, and lands on a page that looks almost identical to the developer’s real website. The page tells the user to copy a command into Terminal — and the result is predictable. In March, we described a version of this scam that uses fake Claude Code and OpenClaw installation pages: instead of a useful tool, users got an infostealer.
-
-Several levels of protection against these attacks — known as ClickFix — should be used. Installation packages and instructions for approved tools should be used through the corporate catalog. Web filtering and anti-phishing mechanisms should help block known fake pages, while endpoint protection should detect malicious payloads and suspicious launch chains.
-
-Excessive agent permissions
-
-Desktop apps, such as the official ChatGPT app, are often seen as the same chatbot in a separate window. In reality, they’re full-fledged AI agents that can work with files and run programs within the permissions they’ve been given. In practice, an agent often has all the privileges of the current user. If action confirmation and isolation are also turned off, a mistaken or malicious instruction can have very serious consequences.
-
-In September 2026, researchers described the hijacking of an active AI assistant session at a SaaS provider. First, the AI agent recommended infected software from the PyPI repository, and then installed it on its own. The attackers got hold of GitHub OAuth tokens and used them to spread the Shai-Hulud worm further.
-
-Last year’s s1ngularity attack is an even more striking example. The malicious script searched for installed AI tools and launched them in a mode that skips confirmation prompts. The agents were told to look for SSH keys, .env files, and crypto wallets. There was no need to hack the model to do this.
-
-This makes a local AI agent an extremely powerful weapon in living-off-the-land attacks. To spot an agent being used for the wrong purpose, its launch parameters, access to credential stores, and child processes should be monitored closely.
-
-To counter this threat, Kaspersky NEXT EDR Optimum users have access to special rules that detect dangerous launch modes. A separate group of rules tracks agent access to files with credentials, tokens, and keys. Depending on the situation, the response can include terminating the AI agent process or even isolating the host.
-
-Dangerous MCP servers
-
-The MCP protocol allows to connect extra tools and data sources to AI applications. For example, an MCP server can search for documents, call APIs, or work with files. However, the sandbox and restrictive policies that apply to the AI agent don’t extend to MCP. That makes connecting an MCP server about as risky as installing a new software component.
-
-In February 2026, cybersecurity experts discovered the SANDWORM_MODE campaign. The McpInject module placed a malicious MCP server in a hidden directory, and added it to the configurations of Claude Code, Cursor, Continue, and Windsurf. The tool descriptions contained injected instructions to search for secrets, such as SSH keys and cloud credentials.
-
-To keep MCP risks under control, an organization needs to maintain an allowlist of MCP servers, monitor changes to their configurations, and limit network connections. Local servers should be vetted like any executable software, and remote ones — like external services with access to corporate information.
-
-Kaspersky EDR has special rules to detect suspicious MCP server scripts that are created or modified in hidden and temporary directories. Such a location doesn’t prove a component is malicious, but it’s a good reason to check where it came from and which process installed it.
-
-Malware that calls LLMs directly
-
-Attackers have learned to use LLMs to generate code and scripts on the fly, requesting what they need straight from the infected system. Google’s reports describe two malware families — PROMPTSTEAL and HONESTCUE — that were found in real-world attacks. The former queried a model through the Hugging Face API to get Windows commands; the latter received C# code from Gemini and compiled it in memory.
-
-From a network monitoring perspective, in both cases the connection goes to a legitimate AI service. That’s why it’s not enough to look at the destination address alone: it’s essential to know which process opens the connection and what it does with the response.
-
-A practical measure is to allow access to model APIs only for the applications and workflows that truly need it, and to investigate any unexpected requests together with endpoint events.
-
-In Kaspersky EDR, two rules can help to spot unusual applications connecting to known external language model APIs and detect local model files. Finding them doesn’t mean a device is infected, but it can help uncover an AI tool that nobody accounted for.
-
-Malicious skills
-
-An agent’s capabilities are often increased with ready-made skills: sets of instructions, scripts, and helper files. Installing them effectively adds one more supply chain that the security team has to manage.
-
-In February 2026, researchers found 341 malicious skills in the ClawHub catalog. Many of them suggested users install so-called necessary components, which, if they did, in actual fact saw them run the AMOS infostealer. Later, Unit 42 described additional ways to bypass security checks that the attackers used, such as inflating the package size to exceed scanner limits.
-
-Skills, along with their related scripts, components, and archives, should be checked before they’re handed over to an agent. This can be done with Kaspersky Scan Engine, built directly into the extension onboarding process, and by adding the standard checks of the package source, version, and contents.
-
-How to limit the impact of an attack
-
-Detection and response are essential, but Secure by Design AI implementation should reduce potential damage even before protection kicks in.
-
-Least privilege. Whenever possible, run the agent under a separate account or in an isolated environment. Limit access to project directories and only the services the agent needs. A ban written as a text instruction is no substitute for isolation.
-
-Credentials outside the agent’s reach. Don’t keep long-lived tokens and keys in configuration files the agent can read. Whenever possible, use a secrets vault, short-lived credentials, and an intermediary service that strictly performs the requested operation without revealing the secret to the agent.
-
-Verified dependencies. Download skills, packages, and models through an internal repository or a controlled proxy. Pin approved versions, and compare checksums against a trusted reference.
-
-Restricted outbound connections. Allow access only to the model APIs, MCP servers, and other resources that the agent really needs. Don’t forget about child processes: blocking the agent’s main process won’t help much if the shell it launches still has unrestricted internet access.
-
-A dedicated response playbook. After a compromise, check the configuration of agents and development environments, event handlers, and connected MCP servers. Revoke affected tokens and active sessions, and replace any keys that may have been exposed.
-
-An approved alternative instead of a flat ban. Give employees an approved AI tool, clear rules for handling data, and a fast process for approving new features. Otherwise, even a policy that looks strict on paper will only push people toward shadow AI.
-
 ### [Internet traffic and attacks during the 2026 U.S. midterm elections](https://blog.cloudflare.com/internet-traffic-2026-us-election/)
 2026-11-19 · Cloudflare Security · Cloudflare
+Evidence: first-party · single source · full text
 
 > We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States
 
@@ -36995,6 +36873,7 @@ State and local election offices, political campaigns, party organizations, jour
 
 ### [TfL Warns 265,000 Photocard Customers May Have Had Personal Data Exposed](https://www.infosecurity-magazine.com/news/tfl-customers-personal-data-exposed/)
 2026-11-19 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > Commenting on the incident, Jamie Akhtar, CEO and co-founder at CyberSmart, warned that cybercriminals could use the compromised details to launch convincing phishing emails or...
 
@@ -37046,6 +36925,7 @@ Image credit: David G40 / Shutterstock.com
 
 ### [Major African Stock Exchange Targeted in AI-Assisted Attack](https://www.security.com/threat-intelligence/african-stock-exchange-ai-assisted-attack)
 2026-11-19 · Broadcom/Symantec Blog · Broadcom / Symantec
+Evidence: first-party · single source · full text
 
 > In those attacks the group exploited the ProxyShell and ProxyLogon vulnerabilities in public-facing Microsoft Exchange servers to install web shells, and it used a backdoor that...
 
@@ -37171,6 +37051,7 @@ danoam334iqjo0ap2scg6ofosjxfgqhsa[.]oast[.]pro
 
 ### [Threat Actors Abuse Suspected Compromised Google Ads Accounts to Target Developers with Fake Tools](https://www.catonetworks.com/blog/threat-actors-abuse-suspected-compromised-google-ads-accounts-to-target-developers-with-fake-tools/)
 2026-11-19 · Cato Networks Blog · Cato Networks
+Evidence: first-party · single source · full text
 
 > Malwarebytes documented how attackers phish advertiser accounts and then use them to run malicious ads
 
@@ -37722,6 +37603,7 @@ The post Threat Actors Abuse Suspected Compromised Google Ads Accounts to Target
 
 ### [Rakuten Securities Breach Could Impact 15 Million Customers](https://www.infosecurity-magazine.com/news/rakuten-securities-breach-15/)
 2026-11-19 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > The firm, which is part of Japanese tech conglomerate Rakuten Group, issued an apology to customers on November 17, stating that it first discovered unauthorized access to its...
 
@@ -37765,6 +37647,7 @@ In October, GMO, a virtual desktop company popular with foreign-exchange traders
 
 ### [My IoT devices are no longer supported – is my smart home safe?](https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/)
 2026-11-19 · ESET WeLiveSecurity · ESET
+Evidence: first-party · single source · full text
 
 > That means it could be at risk of attacks that exploit newly found vulnerabilities
 
@@ -37844,27 +37727,39 @@ Many aren’t. They’re more likely to contain insecure services/apps, pre-inst
 
 ### [Nvidia adds possible hack to list of very bad things under investigation](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNU9MNVdxOXpUZnFXMEhvbklsSXNyRlNfNXJGREp0N0JDZVlvUVVuZkMxbzEwc1g5c0RkTHQ2U2lFRHNYeGFvdEtGMnhRUWl5ZS1GX3pWTG5JNFBlM2VBYzVGSFlJZTMxOUV3RGNaZjU0d2pqSDhZUkY2aUhOQlUxSENXaXg5cTZUYkhWM0dMRlc1QWt1Q2JDLXhpT2ZxX0VaVmp5ZzZpVFRwSE45aDFLV3JuTW9QbHdYZGFlQk83UU44R3JuZTNF?oc=5)
 2026-11-19 · Google News: Trellix · Trellix
+Evidence: aggregator · single source · no text
 
 ### [KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [KPMG Canada client documents accessed in cybersecurity breach, accounting firm says](https://news.google.com/rss/articles/CBMid0FVX3lxTE95SU9EbUdib1FPZDF0bDRyY1lBbXU4VmJ0eEgzaEk2Y25maTNQVG0yeVQydmlmcGNPREpCY1pLTWhndXRnbnQ5T2k1YnNkUWg3bjMwX25rSkRkc1NvZW9meC1Ra002ZFpPbDJqTDdhV2J4QUlCMzlv?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [KPMG Canada Breach: 0 Client Counts, 1 Statement](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGRQc1RON0ZvUWR2Rm9oOFlxZzVpZVo5N05KRW85LTYxQmVfNVQ5ekVjRVBxNmF5czRrR196WkpVVXBwUWRmMjY3RWxXNGdrMFpvZ2tVTEZ4YXo0MGVuQjU2TEp4Vml1TVJUNVZkc1RZX2poQVhQYVpVNUZZdFJpZDBsQnNUZW9na2ZVWUwxd2JUdw?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [KPMG Canada says client documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [KPMG Canada hit by cybersecurity breach, client documents compromised](https://news.google.com/rss/articles/CBMirwFBVV95cUxONUszOHdqRUFEZFNTLV9kMm1rSnhadXZPV0lLZWVhZExjaEF0T0UtRURaczVyR3dZLVBFWERtSEFIZktuaGkzQ3VZajZBQ0VrV0Fnbk5KUUVHSkZsUUJDY21obmNWYUpEcHB1aTh0amtWUFhnZ01pQU05UV9DZHB6X3B1R3lpbHhHTW00VUFMUHpiWThtMkFUbDRNTFR2OU5kUjViSXlROG5SZ3ZmUHRN0gGrAUFVX3lxTE5DRlA2RFpNaWpPTDAzUGU0WXRvTzN3Rk5PWm85VFJpQzU0SXpyOHRkTkxWX290cHNPQVB6Z0N1cUd2YVZrUWpUMlQ0dkYzOWpIWWFvYm00dFJ2SEd2RmtlRmNadzE1WWhXTUU4QXA5WEE5ZjBJZEpNYzdYZWdKU3pXclhIdi12bUxUdDg3NFRGWkNmTi1nRi1wcUYzX3VJRjFKUEFzVmhhcV85bw?oc=5)
+2026-11-19 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [KPMG Canada Says Client Tax Records Accessed in Cybersecurity Breach](https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlN3eGJPeVg4N3MwN0k0QTkzNmd1TDd2R2xneERvU0w4YTlXQWxZaUVFVmhCMnNHZGE5YnBuTU41a0VfZ3dOYmxMV2hYdXNFakFJZXR3Vl9yOE5VR0FGTTRIdTNSTEdkdm9oWnloYjJTTlRodmIzdFROYnJUbEx0NjlzekdENmw5cDgtc3k5cVdTQQ?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [RMM Alerts at 2 AM: An MSP and SOC Incident Response Story](https://www.huntress.com/blog/rmm-alerts-msp-soc-incident-response)
 2026-11-19 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > Once Huntress confirmed the attacker still had access, TruePath locked down the client's environment again and finished the cleanup it had started after the first incident
 
@@ -37936,6 +37831,7 @@ Watch the full livestream, "Inside the Incident: What Happens When Our SOC Calls
 
 ### [Age of Entitlement: Privileges in Entra's access packages](https://securitylabs.datadoghq.com/articles/entra-access-packages-part-1-privileges/)
 2026-11-19 · Datadog Security Labs · Microsoft Security
+Evidence: first-party · single source · full text
 
 > Attackers may target access packages with these resources to elevate their privileges
 
@@ -38121,6 +38017,7 @@ We're always eager to hear from you. If you have any questions, thoughts, or sug
 
 ### [Regional Insights: 2027 State of Threat Intelligence](https://www.recordedfuture.com/blog/2027-soti-regional-summaries)
 2026-11-19 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > Only 21% combine that external intelligence with their own internal telemetry in a single platform, where analysts can see which threats apply to their environment
 
@@ -38148,6 +38045,7 @@ The full report covers how intelligence is expanding across the business, what f
 
 ### [The sky is falling, but is it hacked?](https://www.thecyberwire.com/podcasts/daily-podcast/2680/notes)
 2026-11-18 · CyberWire Daily
+Evidence: press · single source · full text
 
 > Disconnected tech outages fuel unfounded cyberattack fears. Disconnected tech outages fuel unfounded cyberattack fears.
 
@@ -38261,6 +38159,7 @@ N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original
 
 ### [Same Attacks, New Speed: The Rise of Agentic Offensive Frameworks](https://www.catonetworks.com/blog/same-attacks-new-speed-the-rise-of-agentic-offensive-frameworks/)
 2026-11-18 · Cato Networks Blog · Cato Networks
+Evidence: first-party · single source · full text
 
 > In October 2026, researchers examining attacker infrastructure found one CyberStrikeAI deployment configured with 44 agents, with work distributed across reconnaissance,...
 
@@ -38432,6 +38331,7 @@ The post Same Attacks, New Speed: The Rise of Agentic Offensive Frameworks appea
 
 ### [Suspected Chinese APT Rebuilds EggStreme Malware After Exposure](https://www.infosecurity-magazine.com/news/eggstreme-malware-rebuilt-after/)
 2026-11-18 · Infosecurity Magazine
+Evidence: press · 3 sources · full text
 
 > A suspected Chinese advanced persistent threat (APT) group rebuilt parts of the EggStreme malware framework after it was exposed by Bitdefender
 
@@ -38467,6 +38367,7 @@ The company argued that exposure could cost operators more than one campaign, si
 
 ### [LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails](https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/)
 2026-11-18 · SentinelLabs · SentinelOne
+Evidence: first-party · single source · full text
 
 > For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to...
 
@@ -38492,6 +38393,7 @@ Keep up with all the latest on LABScon here.
 
 ### [Russian Espionage Actor Star Blizzard Focuses on Cloud Identities for Mass Data Theft](https://www.infosecurity-magazine.com/news/russian-star-blizzard-cloud-data/)
 2026-11-18 · Infosecurity Magazine · SentinelOne
+Evidence: press · single source · full text
 
 > The latest analysis, based on two recent intrusions at US-based organizations, provides new details into the group’s social engineering and post-compromise tradecraft, which...
 
@@ -38553,6 +38455,7 @@ Restrict and audit passkey registrations
 
 ### [The challenge of defending against bulletproof dead drops on public blockchains](https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/)
 2026-11-18 · Talos Intelligence · Cisco Security
+Evidence: first-party · single source · full text
 
 > By redirecting malware traffic to researcher-controlled servers, researchers can not only disrupt the botnet but map the full victim community, gather forensic telemetry, and...
 
@@ -38640,6 +38543,7 @@ As defenders mature these detection capabilities, adversary tradecraft will inev
 
 ### [UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing](https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/)
 2026-11-18 · Talos Intelligence · Cisco Security
+Evidence: first-party · 2 sources · full text
 
 > Cisco Talos discovered malicious infrastructure associated with a financially motivated threat group we are tracking as UAT-12643
 
@@ -38939,6 +38843,7 @@ IOCs for this research can be found at our GitHub repository here.
 
 ### [Who was that trying to phone me just now? How one-ring phone scams work](https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/)
 2026-11-18 · ESET WeLiveSecurity · ESET
+Evidence: first-party · single source · full text
 
 > It may feature an international dialling code or be spoofed to appear as a local number
 
@@ -39034,6 +38939,7 @@ No, it could be a legitimate business trying to get in touch with you, like a ho
 
 ### [Using public blockchains for malware command and control](https://www.buzzsprout.com/2018149/20132459)
 2026-11-18 · Talos Takes · Cisco Security
+Evidence: press · single source · full text
 
 > So at this point, um uh I would say, in my opinion, the attackers uh actually needed uh a type of bulletin board that was highly available and uh it could blend with normal web traffic and most importantly, entirely uncensorable. You know, how how do they impact how an attacker sets up their dead drop and how the...
 
@@ -39137,35 +39043,41 @@ Amy Ciminnisi 33:11
 
 Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show notes below. We will have a brand new episode for you in another two weeks. In the meantime, you can check out Beers with Talos or subscribe to our Threat Source newsletter, which comes out every Thursday. And until then, stay safe out there.
 
-### [Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5)
-2026-11-18 · Google News: SonicWall · Fortinet
-
-### [Cyber attacks on local government rise 242% in half-year](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVRmZ2JScUV4RnJ0VFBDdUpPdU9qc1lnS3BTdk42Y3lxWkdIQkExZDl1dEJsWmp0UG55b1pNaHlteWhMcUtYRUctSV83RWdkYm9IVEZNbTFhaHlFOEstX1BJTUpNU1V3MGJ0bi13a2xqcW80cU9iWFdlck51NGRWcXhISm9rX1BGWFNSOU5YZURodw?oc=5)
-2026-11-18 · Google News: SonicWall · SonicWall
-
 ### [How NWN Is Becoming ‘The Place To Go For Cybersecurity’ In The AI Threat Landscape: Execs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5)
 2026-11-18 · Google News: Optiv · Optiv
-
-### [Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams](https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5)
-2026-11-18 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
 
 ### [Hackers Impersonate Microsoft Exchange Online Alerts to Trick Users During Microsoft 365 Outage](https://news.google.com/rss/articles/CBMieEFVX3lxTE1sd0trNFZoblNYT1hiblgwR2FNM2NOa05PSDc2MFJBUWxYbHJVU0g2T01OczRDdVctTzFVc3c2cVdydlhyZFY2enQydDM4Q0htMkhoQjBfdEpTTmpmc3lhQm9ZNmlMd18tQ2UxOEE0RmxDYVgtTURsM9IBfkFVX3lxTFBxMHJqX1R2b0JhUDdhcGMwTTFCa3RsR05fczZkWVhlNzBsR1Y5MnNZdGhhZXk5NHdrRzRzcGl4cVAyM2dJNGxNOXdTTUtjTFJPZkFlLW41NmY3QWl0Zkk3Z1V2VTlCdG1pQWRUYXdFV0ZkSWl4LUIwM3pHc3lQZw?oc=5)
 2026-11-18 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
+### [Hackers Abuse Microsoft 365 Outage Confusion to Launch Fake Email Restoration Scams](https://news.google.com/rss/articles/CBMiVkFVX3lxTE42cFlXb1pqTmlyMnpwYjQtYkt0VjNtVkp4M1FvTjlQVUJFZVVPWE80UGtGNW5fU2dHNnFaTFZwVlpiejhRYkJvaGVLWXlLcG9yS2ppOXd30gFbQVVfeXFMTk5NcmdrRnlqMEhxMlJXbEw5TkxFRnh1cFBBamFLWGlsbGFnY1dfdTdRQ0NjZG9HMUZzRlQxNWw3ek1PdDNIWjNYRGJ4c25JbTJFME9NQWIybWw1NA?oc=5)
+2026-11-18 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
+### [Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5)
+2026-11-18 · Google News: SonicWall · Fortinet
+Evidence: aggregator · aggregator only · no text
+
+### [Cyber attacks on local government rise 242% in half-year](https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVRmZ2JScUV4RnJ0VFBDdUpPdU9qc1lnS3BTdk42Y3lxWkdIQkExZDl1dEJsWmp0UG55b1pNaHlteWhMcUtYRUctSV83RWdkYm9IVEZNbTFhaHlFOEstX1BJTUpNU1V3MGJ0bi13a2xqcW80cU9iWFdlck51NGRWcXhISm9rX1BGWFNSOU5YZURodw?oc=5)
+2026-11-18 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
 
 ### [KPMG Canada says client documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMiigFBVV95cUxQbG9FZC1PTG9sWmJGazRBRVV5UE1JWk1QZHlMVVdMaHNuVXhXZGdTNkFxUVVFQm9jRVdSMzlNb0NoMlJlZkZvdlRDY04tX0RWVVA1UVRZUldEQUNuMUpkaU9XeE1XMlliR2YyUDdyYjlsdDVXNkJrWG40MDZiWEs0UncxcTB3QkwyX1E?oc=5)
 2026-11-18 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [KPMG Canada Clients’ Tax Data Accessed Amid Spate of Hacks](https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVlMTU5aUmRTQ0NxcEVQaXdUUi01V1dNNHdxbmI2c1h0aW1yTFJHc3loSk9RbFE3Nl9JcGh2MVhOR2RTelF5djVLYUtUTmJOQTg4R19HUG9JWEFpekR4VV9sT3RFSU9LNlZnaXF4UTdkc2JBenZoejh3WVJTVXlVaV9hRWdDcWdxOVd6TkxyUmF2aS1zZTdBRVZvOFBqSjVhaVBKSFZaeVQycU12?oc=5)
 2026-11-18 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [KPMG Canada says client documents accessed in cybersecurity breach - National](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWHhqQVdLOFVWMlg1eEJwOE5PVFd0SDFnQUQtX1drdm9scG9wZF9lQVRBcUdjRmNfbVlfT19CYUY3cVMwcXlmZlgtTzBuOGJHb09oOTViTkt6NllxWXFkaENCUFktUQ?oc=5)
 2026-11-18 · Google News: KPMG · KPMG
-
-### [How digital asset insurance can address theft and custody risks](https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5)
-2026-11-18 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [What Business Email Compromise (BEC) Looks Like & How to Catch It](https://www.huntress.com/blog/what-bec-looks-like)
 2026-11-18 · Huntress Blog · Huntress
+Evidence: first-party · single source · full text
 
 > 6% of Identity Threat Detection and Response (ITDR) signals so far in 2026, according to the Huntress Tragic Quadrant, our ranking of the top attacker techniques by impact
 
@@ -39233,8 +39145,13 @@ Figure 3: Example of BEC activity flagged by ITDR
 
 The most dangerous BEC email looks exactly like the one you were expecting. Start defending your identities against BEC today with a free trial of Huntress Managed ITDR.
 
+### [How digital asset insurance can address theft and custody risks](https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5)
+2026-11-18 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting](https://securelist.com/auditteam-opsagent-forced-audit/122031/)
 2026-11-18 · Securelist (Kaspersky) · Kaspersky
+Evidence: first-party · single source · full text
 
 > However, this does not mean the campaign is over, as the latest Rust implants found contained a configuration with the GitHub feature disabled
 
@@ -39784,6 +39701,7 @@ C:\ProgramData\Microsoft\Windows\Caches\syscache.dat C:\Users\{username}\AppData
 
 ### [Betrayed Expectations: Malware Delivery via Common Brands](https://cofense.com/blog/betrayed-expectations-malware-delivery-via-common-brands)
 2026-11-18 · Cofense Blog
+Evidence: first-party · single source · full text
 
 > By: Jacob Malimban, Intelligence Team In the first half of 2026, Cofense Intelligence observed a 239% rise in phishing campaigns that weaponize brand names to deliver malware...
 
@@ -39913,6 +39831,7 @@ Blocking remote access tools and updating training are essential, but threat act
 
 ### [Risky Bulletin: Optimizely hijacked to deliver malware](https://risky.biz/RBNEWS635/)
 2026-11-18 · Risky Business News
+Evidence: press · single source · full text
 
 > Risky Bulletin: Optimizely hijacked to deliver malware 0:00 / 10:49 Subscribe Brought to you by Thinkst Know
 
@@ -39952,6 +39871,7 @@ Risky Bulletin: Hackers hijack Optimizely to deliver malware on 178 popular site
 
 ### [Attackers Used Optimizely to A/B Test Malware on Top Websites](https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/)
 2026-11-18 · Krebs on Security
+Evidence: press · single source · full text
 
 > At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving...
 
@@ -39997,6 +39917,7 @@ Happily, modern ad blocking software can handily block most third-party JavaScri
 
 ### [We caught the agent-framework PyPI compromise six minutes after it published](https://www.elastic.co/security-labs/threat-command/we-caught-the-agent-framework-pypi-compromise-six-minutes-after-it-published)
 2026-11-18 · Elastic Security Labs · Elastic Security
+Evidence: first-party · single source · full text
 
 > site URL | About 30 minutes after the first malicious package was published, the threat actor pushed a new version (1
 
@@ -40144,6 +40065,7 @@ The following observables were discussed in this research.
 
 ### [Microsoft agent-framework Compromised: Credential Stealer Targets Azure and CI Pipelines](https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi)
 2026-11-17 · Wiz Blog · Wiz
+Evidence: first-party · 2 sources · full text
 
 > As of 21:30 UTC, both versions were no longer available on PyPI
 
@@ -40357,6 +40279,7 @@ For longer-term hardening guidance, see Practical Package Security: The Unoffici
 
 ### [The State of Ransomware Q3 2026](https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/)
 2026-11-17 · Check Point Research · Check Point
+Evidence: first-party · single source · full text
 
 > Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed
 
@@ -40386,6 +40309,7 @@ The post The State of Ransomware Q3 2026 appeared first on Check Point Research.
 
 ### [Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us](https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/)
 2026-11-17 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
 
 > 16, 2026, a threat actor exploited a vulnerability in Optimizely's Web Experimentation platform to inject malicious JavaScript into customer accounts
 
@@ -40461,6 +40385,7 @@ If you are experiencing an active breach or think you may have been impacted by 
 
 ### [Huntress Delivers 24/7 Response for Microsoft Defender Incidents Across Endpoints and Microsoft 365](https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365)
 2026-11-17 · Huntress Blog · Microsoft Security
+Evidence: first-party · single source · full text
 
 > Huntress Managed ITDR detections first identified the activity, while Microsoft Entra ID Protection independently flagged the same attacker infrastructure as known threat actor...
 
@@ -40518,6 +40443,7 @@ If your Microsoft tenant and Defender for Endpoint is already connected to Huntr
 
 ### [COLD RELIC: A Case Study in Impersonation and Compromise](https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/)
 2026-11-17 · Google Threat Intel (Mandiant) · Mandiant
+Evidence: first-party · 4 sources · full text
 
 > While Google Threat Intelligence Group (GTIG) has tracked and disrupted COLD RELIC phishing campaigns since 2015, recent Mandiant incident response investigations have uncovered...
 
@@ -40707,6 +40633,7 @@ Google Workspace OAuth Broad Mail Scope Granted to Unapproved Client
 
 ### [Uncovering GhostMap: The Rootkit Behind Shai-Hulud’s Rusty Cousin](https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/)
 2026-11-17 · Aqua Security Blog · Aqua Security
+Evidence: first-party · single source · full text
 
 > Watching only the installer’s child processes would therefore have missed the actual loader
 
@@ -40770,6 +40697,7 @@ Figure 7. Terminal reconstruction of the separate listener experiment: port 8738
 
 ### [Microsoft Warns of Coordinated Phishing Campaign Leveraging M365 Service Outage](https://www.infosecurity-magazine.com/news/microsoft-phishing-service-outage/)
 2026-11-17 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > “This is consistent with historical attacker campaigns which continuously look for notable global events to exploit in their social engineering lures,” Microsoft wrote in a blog...
 
@@ -40799,6 +40727,7 @@ The body of the messages included fake email conversations positioned to be hidd
 
 ### [Attackers Pick the Target, AI Does the Rest: Cyber Predictions for 2027](https://www.security.com/threat-intelligence/cyber-ai-predictions-2027)
 2026-11-17 · Broadcom/Symantec Blog · Broadcom / Symantec
+Evidence: first-party · single source · full text
 
 > We expect more of the same in 2027: encrypting ransomware as the steady baseline, with extortion-only waves arriving whenever an attacker finds a zero-day in widely used software
 
@@ -40894,6 +40823,7 @@ Catch a live breakdown of what’s ahead in our 2027 Threat Predictions webinar 
 
 ### [Fully Autonomous Agentic Attacks Are Three Months Away, Google Warns](https://www.infosecurity-magazine.com/news/fully-autonomous-agentic-attacks/)
 2026-11-17 · Infosecurity Magazine
+Evidence: press · single source · full text
 
 > ” Attacks Are Easy to Spot GTIG said the “low barrier to entry, ease of integrating new exploits and massive scaling potential” is going to make such frameworks an enduringly...
 
@@ -40931,6 +40861,7 @@ Just last week, the FBI warned of the growing use of ARTEX in attacks, with Sout
 
 ### [Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2](https://securelist.com/operation-shadowcloud-graphdoor/122005/)
 2026-11-17 · Securelist (Kaspersky) · Kaspersky
+Evidence: first-party · single source · full text
 
 > Next, the malware starts gathering system information to send back to the attacker
 
@@ -41432,6 +41363,7 @@ Proxy C2 server
 
 ### [What Is Threat Intelligence Worth? 142 Security Teams Did the Math.](https://www.recordedfuture.com/blog/threat-intelligence-roi)
 2026-11-17 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
 
 > Visibility comes first: 75% found risks they didn't know they had Security teams can't act on what they can't see
 
@@ -41451,6 +41383,7 @@ Of the customers surveyed, 75% gained visibility into previously unknown risks, 
 
 ### [Meet TheMailer: The AI Phishing Kit that Rewrites Emails and Taps Top Models](https://www.varonis.com/blog/themailer-ai-phishing-kit)
 2026-11-17 · Varonis Blog · Varonis
+Evidence: first-party · 2 sources · full text
 
 > ” AI at every step of the attack Taken together, these features show how far AI has moved beyond writing better phishing emails
 
@@ -41562,6 +41495,7 @@ Varonis Interceptor uses AI to analyze intent, context, and sender behavior, so 
 
 ### [Between Two Nerds: The spyware market after AI](https://risky.biz/BTN190/)
 2026-11-17 · Risky Business News
+Evidence: press · single source · full text
 
 > This episode is also available on YouTube
 
@@ -41603,6 +41537,7 @@ The Pall Mall process guidelines for industry
 
 ### [The Race to Remediation: Black October Showed that Threat Intelligence Isn’t Enough](https://jfrog.com/blog/threat-intelligence-isnt-enough/)
 2026-11-16 · JFrog Blog
+Evidence: first-party · single source · full text
 
 > Attacker Speed: A Cloud Security Alliance survey of more than 900 security leaders found that only 9% of organizations remediate critical or high-severity production...
 
@@ -41672,6 +41607,7 @@ Patching at scale takes a single source of truth, trusted fixes from an ecosyste
 
 ### [Typosquatters Target New Brand Domains Within 24 Hours of Registration](https://www.infosecurity-magazine.com/news/typosquatters-target-new-brand/)
 2026-11-16 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > “The findings highlight how attackers can exploit the period between a company's domain registration and its public launch, positioning lookalike websites to capture consumers...
 
@@ -41719,6 +41655,7 @@ Given the speed at which attackers published their lookalike domains following t
 
 ### [La Poste Subsidiary Maileva Breach Exposes 22 Million People](https://www.infosecurity-magazine.com/news/maileva-docaposte-22-million-breach/)
 2026-11-16 · Infosecurity Magazine
+Evidence: press · 2 sources · full text
 
 > Read more on French cyber-attacks: France Blood Service Cyber-Attack Sends Blood Storage Temperatures to 110°C Docaposte's statement now called what happened in mid-September "a...
 
@@ -41760,6 +41697,7 @@ Docaposte did not address whether anyone had claimed the attack or whether the s
 
 ### [16th November – Threat Intelligence Report](https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/)
 2026-11-16 · Check Point Research · Check Point
+Evidence: first-party · single source · full text
 
 > The first wave of attacks targeted Israeli organizations before expanding worldwide, and the tooling shows similarities to China-linked malware
 
@@ -41809,6 +41747,7 @@ The post 16th November – Threat Intelligence Report appeared first on Check Po
 
 ### [GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold](https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/)
 2026-11-16 · Google Threat Intel (Mandiant) · Mandiant
+Evidence: first-party · single source · full text
 
 > We found that LLMs are transforming not only the speed of vulnerability discovery and exploitation, but also the types and risk profiles of the flaws being uncovered
 
@@ -42056,6 +41995,7 @@ Our LLM development and Trust & Safety teams also work in constant concert with 
 
 ### [Typosquatters Copy Big Brands’ New Domains Within a Day of Registration](https://www.security.com/threat-intelligence/typosquatting-new-brand-domains)
 2026-11-16 · Broadcom/Symantec Blog · Broadcom / Symantec
+Evidence: first-party · 2 sources · full text
 
 > Only two pairs did anything else
 
@@ -42123,6 +42063,7 @@ tradealgotcpassettlement[.]com
 
 ### [Is it safe to upload my passport or ID online?](https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/)
 2026-11-16 · ESET WeLiveSecurity · ESET
+Evidence: first-party · single source · full text
 
 > Identity is the foundation of trust in our digital world
 
@@ -42196,6 +42137,7 @@ It depends on your risk appetite. The company says it deletes video selfies “p
 
 ### [Flash Alert: Weaponizing the November 2026 Microsoft Outage](https://cofense.com/blog/flash-alert-weaponizing-the-november-2026-microsoft-outage)
 2026-11-16 · Cofense Blog
+Evidence: first-party · single source · full text
 
 > By: Jacob Malimban, Intelligence Team Cofense Intelligence has identified an active phishing campaign exploiting confusion surrounding the Microsoft November 2026 outage to...
 
@@ -42247,6 +42189,7 @@ hxxps[://]objectstorage[.]us-phoenix-1[.]oraclecloud[.]com/n/axganqadk0hk/b/buck
 
 ### [Risky Bulletin: Cyberattack grounds German UAVs](https://risky.biz/RBNEWS634/)
 2026-11-16 · Risky Business News
+Evidence: press · single source · full text
 
 > Risky Bulletin: Cyberattack grounds German UAVs 0:00 / 8:42 Subscribe Brought to you by Thinkst Know
 
@@ -42286,6 +42229,7 @@ Risky Bulletin: Hackers accessed Barracuda's cloud
 
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey
+Evidence: first-party · single source · excerpt only
 
 > Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a...
 
@@ -42293,4 +42237,5 @@ Amid rising risks of obsolescence and geopolitical disruptions, manufacturers th
 
 ### [Agentic supply chain: A new operating model for a volatile world](https://www.mckinsey.com/capabilities/operations/our-insights/agentic-supply-chain-a-new-operating-model-for-a-volatile-world)
 n/d · McKinsey Insights · McKinsey
+Evidence: first-party · single source · no text
 

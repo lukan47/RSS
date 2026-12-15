@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 e94878cb0983,e94878cb0983,2026-12-11 14:43 UTC,"Policy, Legal & Compliance",Cato Networks,Cato Networks Blog,Compliance Management; Email and Collaboration Security,Article,"Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies",https://www.catonetworks.com/blog/turning-early-signals-into-operational-resilience-and-regulatory-readiness-microsoft-and-aws-outage-case-studies/,Australia’s APRA CPS 230 similarly requires APRA-regulated entities to maintain critical operations within tolerance levels through severe disruptions and manage service-...,"In November 2026, Microsoft and AWS confirmed separate service disruptions. Microsoft’s post-incident report records Exchange Online mailbox access and dependent Microsoft 365 issues from November 12 at 16:20 UTC to November 13 at 16:10 UTC. AWS’s incident record describes authentication, signup, and connectivity problems in the AWS US East (N. Virginia) Region (us-east-1) on November 15 from 11:05 to 14:10 UTC, with some Network Load Balancers affected until 14:21 UTC.
 
 For CIOs and CISOs, these disruptions connect service availability to operational resilience and regulatory responsibilities. DORA, NIS2, the FCA’s rules, and APRA CPS 230 address continuity and supplier risk for organizations in scope. The selected examples, taken from one site in Cato’s own monitoring environment, illustrate how disruption can appear in application measurements and how earlier degradation may become visible before broader public reporting. Such signals can help teams investigate, assess affected workflows, and prepare a response. Customer observations depend on active usage, available traffic, monitoring coverage, and configuration.
@@ -69,7 +69,7 @@ Lessons from the monitoring examples
 
 For CIOs and CISOs, earlier visibility can create time to protect critical work. Combined with provider updates, Cato DEM observations help teams investigate likely causes, identify affected users and sites, and check recovery. These insights inform continuity decisions and resilience reviews within a wider risk and compliance program.
 
-The post Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies appeared first on Cato Networks."
+The post Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies appeared first on Cato Networks.",first-party,1,full
 0a790638b50f,747ae08aa600,2026-12-10 06:58 UTC,Vulnerabilities & Patching,Cato Networks,Cato Networks Blog,Server & Workload Protection; Vulnerability Management; Cloud IPS,Article,Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers,https://www.catonetworks.com/blog/nemesiis-exploitation-attempts-in-the-wild-target-iis-web-servers/,The critical vulnerability (CVSS 9,"Executive summary
 
 Microsoft disclosed and patched NemesIIS on December 8, 2026. The critical vulnerability (CVSS 9.8) lets a remote attacker execute code on an unpatched, vulnerable server with a single HTTP request and no login. The crafted request path can inject code into what classic ASP.NET compiles at runtime, giving the injected code the web application’s privileges. Default IIS installations can be exposed when classic ASP.NET is enabled on an affected .NET Framework version. See Microsoft’s technical guidance.
@@ -132,7 +132,7 @@ Cato has deployed the NemesIIS signature through its cloud-delivered IPS. It is 
 
 Figure 2. Cato IPS blocks matching requests at the PoP when policy is set to Block.
 
-The post Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers appeared first on Cato Networks."
+The post Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers appeared first on Cato Networks.",first-party,36,full
 c5ef5d532074,c5ef5d532074,2026-12-08 03:35 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security; Data Security Posture Management; Mobile Security; Network Security,Article,Cato AI Gateway controls and secures AI apps and agents from one place,https://www.catonetworks.com/blog/cato-ai-gateway-controls-and-secures-ai-apps-and-agents-from-one-place/,"Applications can only use the models IT approves, and provider keys stay in the gateway, so apps hold no key an attacker could steal and use","AI used to be a chat app employees opened in a browser tab. Today, teams also build AI into their own apps and agents, from a support assistant that answers customer questions to an agent that reconciles invoices overnight.
 
 In many organizations, each of those apps calls its model provider directly, with its own API key. Costs are spread across provider invoices with no link to a team or a person.
@@ -207,7 +207,7 @@ Call to action
 
 For more detail, read the solution brief or book a demo.
 
-The post Cato AI Gateway controls and secures AI apps and agents from one place appeared first on Cato Networks."
+The post Cato AI Gateway controls and secures AI apps and agents from one place appeared first on Cato Networks.",first-party,1,full
 2c3dbaa69479,2c3dbaa69479,2026-12-08 01:01 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security; Data Security Posture Management,Article,Zero-shot classification: how one sentence becomes a custom detector,https://www.catonetworks.com/blog/zero-shot-classification-how-one-sentence-becomes-a-custom-detector/,The information your organization most needs to protect may not be on any vendor’s standard detection list,"The information your organization most needs to protect may not be on any vendor’s standard detection list. Predefined detectors don’t know your confidential project details or proprietary formulas, and keyword lists can miss the same information expressed in different words.
 
 With zero-shot classification, an AI model judges whether text matches a description written in plain language. In Cato AI Security, an admin describes the data only their organization has in one sentence and, with the AI wizard, turns it into a policy. A zero-shot classifier then judges each prompt against that policy.
@@ -272,7 +272,7 @@ The zero-shot classifier is one of several models inside the Cato AI Engine. The
 
 Custom detectors are now generally available in Cato AI Security. If a sentence can describe the data only your organization has, a custom detector can protect it. Ask your Cato team to help you build your first detector and test it on your own prompts.
 
-The post Zero-shot classification: how one sentence becomes a custom detector appeared first on Cato Networks."
+The post Zero-shot classification: how one sentence becomes a custom detector appeared first on Cato Networks.",first-party,1,full
 ec1ca1dfbeab,ec1ca1dfbeab,2026-12-03 15:11 UTC,"Attacks, Breaches & Threat Intel",Cato Networks,Cato Networks Blog,Data Security Posture Management; AI Security; Email and Collaboration Security,Article,"ReLeak: Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copilot, One Year After EchoLeak",https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot/,"In June 2025, Cato AI Labs (formerly Aim Labs) reported the first-ever zero-click AI vulnerability discovered in Microsoft 365 Copilot, and though much has changed since, too...","Intro
 
 More than a year after EchoLeak, the déjà vu comes with an upgrade. In June 2025, Cato AI Labs (formerly Aim Labs) reported the first-ever zero-click AI vulnerability discovered in Microsoft 365 Copilot, and though much has changed since, too little progress has been made when it comes to preventing prompt injection attacks.
@@ -405,7 +405,7 @@ August 20, 2026 – Triaged by Microsoft
 
 September 17, 2026 – Patch released
 
-The post ReLeak: Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copilot, One Year After EchoLeak appeared first on Cato Networks."
+The post ReLeak: Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copilot, One Year After EchoLeak appeared first on Cato Networks.",first-party,1,full
 0a4a79c85288,0a4a79c85288,2026-12-03 14:52 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security,Article,The Joint Statement and Cato’s Path to Post-Quantum Readiness,https://www.catonetworks.com/blog/the-joint-statement-and-catos-path-to-post-quantum-readiness/,"Anthropic’s AI-assisted research found a new theoretical approach, but applying it to today’s standards would require even more computation than attacks already beyond practical...","We began building post-quantum protection into Cato Cloud more than a year ago and outlined our approach in The Post-Quantum Journey Begins. We’ve accelerated development as recent advances have made the transition more urgent and highlighted the complexity of deploying new cryptography across different kinds of connections. That work spans the transport underlay that carries traffic for users, sites, applications, and AI agents, and the application TLS overlay, where TLS Inspection provides visibility and policy controls for inspected traffic.
 
 Customers can already use post-quantum cryptography (PQC) for supported remote access, site-to-site IPsec, and inspected TLS traffic. We support the joint call to accelerate cryptographic upgrades and are expanding protection through a gradual rollout. Anthropic’s AI-assisted research found a new theoretical approach, but applying it to today’s standards would require even more computation than attacks already beyond practical reach. The UK National Cyber Security Centre continues to advise organizations to prepare for migration. Since attackers can capture encrypted traffic today and try to decrypt it later, start with connections that carry data you need to keep confidential for years. Here’s what Cato supports today and how to put those protections to work.
@@ -474,7 +474,7 @@ When a relevant release becomes available, consider using a Cato Client pilot gr
 
 As the industry’s transition continues, we’re following developments at NIST and the IETF and using that work to guide updates across the platform. Our focus is to help you strengthen protection for the data that matters most while keeping users, sites, and applications connected.
 
-The post The Joint Statement and Cato’s Path to Post-Quantum Readiness appeared first on Cato Networks."
+The post The Joint Statement and Cato’s Path to Post-Quantum Readiness appeared first on Cato Networks.",first-party,1,full
 3e0c70dc3295,3e0c70dc3295,2026-11-26 10:18 UTC,General Security News,Cato Networks,Cato Networks Blog,Zero Trust Secure Access; Identity Security Posture Management; AI Security,Article,Zero Trust Isn’t Enough for Agent Security,https://www.catonetworks.com/blog/zero-trust-isnt-enough-for-agent-security/,"Pattern-based detection looks for recognizable attack characteristics, making unfamiliar attacks harder to catch","An AI agent can have the right identity, the right privileges, and an approved connection, and still take an unsafe action.
 
 That’s the challenge as enterprises move from AI that answers questions to agents that do work. Agents retrieve information, invoke tools, send messages, and update business systems. They need privileges to be useful. But those privileges can also let them carry out an attacker’s instructions.
@@ -557,7 +557,7 @@ Cato AI Security also protects the applications enterprises build, inspecting pr
 
 Zero Trust establishes the boundaries of an agent’s access. AgentSense verifies how the agent operates within them, at runtime, before unsafe influence becomes harmful action.
 
-The post Zero Trust Isn’t Enough for Agent Security appeared first on Cato Networks."
+The post Zero Trust Isn’t Enough for Agent Security appeared first on Cato Networks.",first-party,1,full
 a0a17c830b12,a0a17c830b12,2026-11-19 10:21 UTC,"Attacks, Breaches & Threat Intel",Cato Networks,Cato Networks Blog,Identity Security Posture Management; Endpoint Security; Threat Intelligence; AI Security,Article,Threat Actors Abuse Suspected Compromised Google Ads Accounts to Target Developers with Fake Tools,https://www.catonetworks.com/blog/threat-actors-abuse-suspected-compromised-google-ads-accounts-to-target-developers-with-fake-tools/,Malwarebytes documented how attackers phish advertiser accounts and then use them to run malicious ads,"Executive summary
 
 We investigated malicious Google ads promoting fake Codex, Claude Code, and Homebrew installers. The ads appeared under identities associated with apparently legitimate businesses unrelated to the advertised tools, suggesting compromised Google Ads accounts or misuse of advertiser identities. By combining familiar software brands with routine installation steps, the lures targeted developers and technically experienced users with instructions to run unsafe commands.
@@ -1102,7 +1102,7 @@ pirloz[.]com
 
 Cloudflare edge service
 
-The post Threat Actors Abuse Suspected Compromised Google Ads Accounts to Target Developers with Fake Tools appeared first on Cato Networks."
+The post Threat Actors Abuse Suspected Compromised Google Ads Accounts to Target Developers with Fake Tools appeared first on Cato Networks.",first-party,1,full
 76415f50e0e7,a3d815e35bcf,2026-11-18 18:10 UTC,General Security News,Cato Networks,Cato Networks Blog,Vulnerability Management; Network Security; AI Security,Article,Cato CTRL Threat Brief on How Java4Shell Turns Base64 Decoding Into an Enterprise Risk,https://www.catonetworks.com/blog/cato-ctrl-threat-brief-on-how-java4shell-turns-base64-decoding-into-an-enterprise-risk/,The post Cato CTRL Threat Brief on How Java4Shell Turns Base64 Decoding Into an Enterprise Risk appeared first on Cato Networks,"Executive summary
 
 Java4Shell (CVE-2026-114938), disclosed on 17 November 2026, is a memory-corruption flaw in Java’s accelerated Base64 decoder. Malformed input can crash an affected JVM, and external researchers have demonstrated application-specific remote code execution. Exposure requires an affected JVM on an x86-64 processor with AVX-512 VBMI and BW support, with the vulnerable decoding path enabled and reachable by untrusted input. Potential business consequences include service disruption, exposure of application secrets and access to connected systems.
@@ -1141,7 +1141,7 @@ Central protection supports distributed remediation
 
 Java4Shell remediation spans application owners, runtime suppliers and deployment environments. Cato’s centralized architecture helps security teams distribute protections and enforce access policies across covered users, sites and cloud resources while application owners plan and validate runtime updates. The value is a shorter, more consistent protection window across inspected traffic. Confirming coverage and coordinating runtime updates completes the response, with centrally delivered protection helping manage exposure throughout the process.
 
-The post Cato CTRL Threat Brief on How Java4Shell Turns Base64 Decoding Into an Enterprise Risk appeared first on Cato Networks."
+The post Cato CTRL Threat Brief on How Java4Shell Turns Base64 Decoding Into an Enterprise Risk appeared first on Cato Networks.",first-party,38,full
 cf3d07f02931,a3d815e35bcf,2026-11-18 15:54 UTC,General Security News,Cato Networks,Cato Networks Blog,Vulnerability Management; Endpoint Security; Mobile Security,Article,Cato CTRL Threat Brief and Insights on OPTIMJACK,https://www.catonetworks.com/blog/cato-ctrl-threat-brief-and-insights-on-optimjack/,"Anti-Malware inspects supported files using signatures and heuristics, while NG Anti-Malware adds machine-learning detection","Executive summary
 
 On 16 November 2026, malicious JavaScript inserted into Optimizely Web Experimentation projects reached visitors through trusted websites in a campaign publicly referred to as OPTIMJACK. Public research identified affected snippets associated with 178 organizations. The payload could divert cryptocurrency payments, skim card details and deliver exploits targeting vulnerable iPhones and iPads. Optimizely says it has fixed the vulnerability and removed the injected code. The extent of successful theft and device compromise remains uncertain.
@@ -1286,7 +1286,7 @@ Attribution unverified
 
 Reported post-disclosure registration. Operator ownership is unconfirmed.
 
-The post Cato CTRL Threat Brief and Insights on OPTIMJACK appeared first on Cato Networks."
+The post Cato CTRL Threat Brief and Insights on OPTIMJACK appeared first on Cato Networks.",first-party,38,full
 fb0a8c159ce9,fb0a8c159ce9,2026-11-18 14:25 UTC,"Attacks, Breaches & Threat Intel",Cato Networks,Cato Networks Blog,AI Security; Threat Intelligence; Data Security Posture Management,Article,"Same Attacks, New Speed: The Rise of Agentic Offensive Frameworks",https://www.catonetworks.com/blog/same-attacks-new-speed-the-rise-of-agentic-offensive-frameworks/,"In October 2026, researchers examining attacker infrastructure found one CyberStrikeAI deployment configured with 44 agents, with work distributed across reconnaissance,...","Executive Summary
 
 Agentic cyberattacks are no longer theoretical. In 2026, frameworks such as ARTEX, Cairn, CyberStrikeAI, and PentAGI moved from research and red team use into real-world attacker operations.
@@ -1451,7 +1451,7 @@ That makes relying on static protections alone increasingly difficult. Defenders
 
 The tools may keep changing, but the goal for defenders remains the same: detect the attack as it develops, understand how the different stages connect, and stop it before the attacker reaches the objective.
 
-The post Same Attacks, New Speed: The Rise of Agentic Offensive Frameworks appeared first on Cato Networks."
+The post Same Attacks, New Speed: The Rise of Agentic Offensive Frameworks appeared first on Cato Networks.",first-party,1,full
 5b0990234ddb,5b0990234ddb,2026-11-17 13:14 UTC,Product & Roadmap,Cato Networks,Cato Networks Blog,AI Security; Data Security Posture Management; Email and Collaboration Security,Article,Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Execute,https://www.catonetworks.com/blog/cato-agentsense-stop-unsafe-agent-actions-before-they-execute/,"AgentSense stops unsafe actions before an agent acts, starting with Untrusted Influence Detection, which targets one of the most exploited weaknesses in agents today: they can’t...","Zero Trust was built for people. It assumes that once a verified person has the right access, their judgment governs what they do with it. And it works for humans: an employee who gets an email asking them to send the customer list to an unknown address would at least pause.
 
 AI agents don’t have that judgment. They run commands, move data, and change systems on their own, faster than anyone can review, and they act on instructions they pick up along the way, including ones an attacker planted. An agent can hold valid privileges and still take unsafe actions outside its authorized task.
@@ -1516,4 +1516,4 @@ Think you can steer it anyway? AgentSense has already been tested and validated 
 
 AgentSense is available as part of Cato AI Security for Users and Local Agents. To learn more, visit catonetworks.com/platform/agentsense/
 
-The post Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Execute appeared first on Cato Networks."
+The post Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Execute appeared first on Cato Networks.",first-party,1,full

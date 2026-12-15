@@ -1,4 +1,4 @@
-ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text
+ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 4402e26a8b33,be14729efc1b,2026-12-14 00:00 UTC,"Attacks, Breaches & Threat Intel",Okta,Okta Blog,Identity Security Posture Management; Vulnerability Management,Article,HashiCorp CI Compromise (HCSEC-2026-64),https://sec.okta.com/articles/2026/12/hashicorp-ci-compromise-hcsec-2026-64/,"On December 7, 2026, HashiCorp published a security advisory (HCSEC-2026-64) regarding unauthorized activity identified within its continuous integration (CI) systems","What happened?
 
 On December 7, 2026, HashiCorp published a security advisory (HCSEC-2026-64) regarding unauthorized activity identified within its continuous integration (CI) systems. In subsequent updates, HashiCorp confirmed unauthorized access within the hosted HCP Terraform environment (formerly Terraform Cloud) and temporarily suspended HCP Terraform services while conducting security remediation.
@@ -7,7 +7,7 @@ Okta’s response
 
 Our Security team has reviewed HashiCorp’s security bulletin (HCSEC-2026-64) and evaluated potential exposure across our infrastructure. We have confirmed that Okta and Auth0 platforms are not impacted.
 
-Okta and Auth0 production platforms and services do not rely on the affected HCP Terraform environment. HashiCorp has independently confirmed this assessment. We will continue to monitor HashiCorp’s ongoing investigation and provide updates if new material information is disclosed."
+Okta and Auth0 production platforms and services do not rely on the affected HCP Terraform environment. HashiCorp has independently confirmed this assessment. We will continue to monitor HashiCorp’s ongoing investigation and provide updates if new material information is disclosed.",first-party,9,full
 f05aa442a6d9,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Microsoft IIS Security Vulnerability (CVE-2026-105519),https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/,"Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS","What happened?
 
 Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
@@ -20,7 +20,7 @@ Action for Okta IWA Web Agent Customers
 
 Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
 
-Last Update: December 11, 2026, at 3:49 PM PST"
+Last Update: December 11, 2026, at 3:49 PM PST",first-party,36,full
 2605938c8e3d,747ae08aa600,2026-12-10 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,"NemesIIS & IIS2Bleed: Microsoft ASP.NET RCE Security Updates (CVE-2026-142748, CVE-2026-145705)",https://sec.okta.com/articles/2026/12/nemesiis-iis2bleed-microsoft-asp.net-rce-security-updates-cve-2026-142748-cve-2026-145705/,"Microsoft and researchers disclosed critical vulnerabilities, referred to as “NemesIIS” (CVE-2026-142748) and “IIS2Bleed” (CVE-2026-145705), in the","What happened?
 
 Microsoft and researchers disclosed critical vulnerabilities, referred to as “NemesIIS” (CVE-2026-142748) and “IIS2Bleed” (CVE-2026-145705), in the .NET Framework’s ASP.NET runtime compilation pipeline and HTTP.sys that allow unauthenticated remote attackers to execute arbitrary code on Microsoft IIS servers. The flaw stems from logic errors in legacy path handling and dynamic code generation. By sending a single HTTP request containing specially crafted URL characters, a threat actor can break out of ASP.NET’s compiler directives and inject malicious code directly into the dynamic page generation process, causing it to be compiled and executed within the IIS worker process.
@@ -33,8 +33,8 @@ Action for Okta IWA Web Agent Customers
 
 Customers who run the Okta IWA Web Agent should apply the latest Microsoft security updates to all Windows servers that host the agent. Since the Okta IWA Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
 
-Last Updated: December 10, 2026, at 1:42 PM PST"
-476ded247eba,476ded247eba,2026-12-09 13:00 UTC,Product & Roadmap,Okta,Okta Blog,Identity Security Posture Management; Email and Collaboration Security,Article,Okta launches in-line blocking of known malicious infrastructure,https://sec.okta.com/articles/okta-launches-blocking-of-known-phishing-infrastructure/,This free feature within Okta Identity Engine decreases exposure to phishing attacks,"Okta is on a mission to defeat phishing attacks. Starting December 7, 2026, Okta will evaluate inbound authentication traffic and automatically deny requests from adversary infrastructure. This free feature within Okta Identity Engine decreases exposure to phishing attacks. For more information, see this post on the Okta Threat Intelligence blog."
+Last Updated: December 10, 2026, at 1:42 PM PST",first-party,36,full
+476ded247eba,476ded247eba,2026-12-09 13:00 UTC,Product & Roadmap,Okta,Okta Blog,Identity Security Posture Management; Email and Collaboration Security,Article,Okta launches in-line blocking of known malicious infrastructure,https://sec.okta.com/articles/okta-launches-blocking-of-known-phishing-infrastructure/,This free feature within Okta Identity Engine decreases exposure to phishing attacks,"Okta is on a mission to defeat phishing attacks. Starting December 7, 2026, Okta will evaluate inbound authentication traffic and automatically deny requests from adversary infrastructure. This free feature within Okta Identity Engine decreases exposure to phishing attacks. For more information, see this post on the Okta Threat Intelligence blog.",first-party,1,full
 2e643ee0a0bf,2e643ee0a0bf,2026-12-08 00:00 UTC,"Attacks, Breaches & Threat Intel",Okta,Varonis Blog,Identity Security Posture Management,Article,Cookie Monster: Stealing and Replaying Trust in Okta,https://www.varonis.com/blog/cookie-monster-stealing-okta-trust,"Organizations must prevent untrusted MCP integrations, which can give attackers access to critical systems","In Cookie-Bite, we showed how stolen browser cookies let attackers reuse authenticated access and maintain persistence without a victim's sign-in or MFA. With Cookie Monster, we applied that research to Okta and examined three types of access: ordinary browser sessions, protected Admin Console sessions, and application access tokens.
 
 In our tests, an ordinary session worked from a second network, leaving the same session identifier in logs from two IP addresses. Okta's roaming protection denied Admin Console replay. In a separate OAuth test, a collected access token allowed successful reads of users and applications from another context.
@@ -193,7 +193,7 @@ Use DPoP, where supported, to bind tokens to a signing key and protect that key.
 
 Restrict untrusted integrations, extensions, and browser automation from handling authentication.
 
-Revoke affected sessions and tokens, including refresh tokens, and review the resources accessed."
+Revoke affected sessions and tokens, including refresh tokens, and review the resources accessed.",first-party,1,full
 e2f32f88a357,6c6127fba28d,2026-12-04 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Network Security,Article,Linux Kernel Netfilter Flaw CVE-2026-139281,https://sec.okta.com/articles/2026/12/linux-kernel-netfilter-flaw-cve-2026-139281/,"On December 3, 2026, a researcher disclosed a critical 21-year-old vulnerability in the Linux kernel’s Netfilter connection tracking subsystem that allows remote attackers to...","What happened?
 
 On December 3, 2026, a researcher disclosed a critical 21-year-old vulnerability in the Linux kernel’s Netfilter connection tracking subsystem that allows remote attackers to bypass stateful IPv6 firewall rules. The flaw, tracked as CVE-2026-139281, stems from an integer overflow during the reassembly of fragmented IPv6 packets with long extension header chains. Because the kernel truncates the header offset calculation to an 8-bit variable, the position wraps around and overwrites a preceding byte, causing the system to record the traffic under a different destination port than the one delivered to local services.
@@ -230,19 +230,19 @@ Add the following lines to
 
 net.ipv6.conf.all.disable_ipv6 = 1 net.ipv6.conf.default.disable_ipv6 = 1
 
-Then reload the system configuration to apply the persistent settings:"
+Then reload the system configuration to apply the persistent settings:",first-party,4,full
 614dd5c0e091,7dbf4c61b442,2026-12-03 00:00 UTC,General Security News,Okta,Okta Blog,Identity Security Posture Management,Article,Okta’s Response to the 2 December Joint Statement on Post-Quantum Cryptography,https://sec.okta.com/articles/2026/12/Oktas-response-to-the-2-December-joint-statement-on-post-quantum-cryptography/,"While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to...","Okta is aware of the joint statement issued on 2 December 2026 by the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, and of NSA’s accompanying guidance on the transition to post-quantum cryptography. While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to accelerate the transition to post-quantum cryptography.
 
-Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure."
+Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure.",first-party,10,full
 2dadcfb91869,a3d815e35bcf,2026-11-18 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Server & Workload Protection; Vulnerability Management; Identity Security Posture Management,Article,"NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634)",https://sec.okta.com/articles/2026/11/nginx2root-nginx-rce-security-updates/,Okta is actively investigating and will provide updates as more information becomes available,"NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634) | Okta Security
 
 NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634)
 
-We are aware of the NGINX advisories (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634). Okta is actively investigating and will provide updates as more information becomes available."
+We are aware of the NGINX advisories (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634). Okta is actively investigating and will provide updates as more information becomes available.",first-party,38,full
 e2b146fba2a7,a3d815e35bcf,2026-11-17 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management,Article,Java4Shell: Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938),https://sec.okta.com/articles/2026/11/oracle-java-security-updates-openjdk-advisory-cve-2026-114938/,Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) | Okta Security Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) We are aware of the OpenJDK...,"Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) | Okta Security
 
 Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938)
 
 We are aware of the OpenJDK advisory (CVE-2026-114938) and Oracle’s newly released Java security updates.
 
-Our teams are actively investigating and will provide updates as more information becomes available."
+Our teams are actively investigating and will provide updates as more information becomes available.",first-party,38,full
