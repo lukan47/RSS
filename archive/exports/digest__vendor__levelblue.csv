@@ -1,4 +1,81 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+4b5900321ddd,4b5900321ddd,2026-12-15 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,Other/General,Article,The Technology Stayed. The Expertise Did Not.,https://www.levelblue.com/blogs/levelblue-blog/the-technology-stayed-the-expertise-did-not,That work has shown me how architectures evolve and what happens when technology outlasts the people and knowledge that built and supported it,"I have spent much of my career evaluating, building, operating, tuning, upgrading, replacing, and modernizing network and security environments. That work has shown me how architectures evolve and what happens when technology outlasts the people and knowledge that built and supported it.
+
+Imagine an organization that has accumulated diverse firewall technologies over time. One was implemented for perimeter protection, another for an internal data center or server environment where different controls and visibility were needed. Acquisitions added more networks, devices, configurations, and policies. Remote access, manufacturing, and operational technology (OT) introduced additional requirements.
+
+Most of those decisions may have been completely reasonable when they were made. Years later, the environment looks different. Hardware is aging. Support agreements come up for renewal. Applications and users have moved. Business requirements have changed. Some products are approaching end of life, but their configurations, dependencies, and operational requirements remain.
+
+At the same time, many of the people who understood why everything was designed that way have retired, changed roles, or left the organization. Every technology the organization keeps still needs someone who understands why it is there, what depends on it, how to safely change it, and what happens if it fails.
+
+Technical debt has a human cost
+
+That cost becomes very real when only one person is confident in making configuration changes. Teams can become hesitant to patch systems or even reboot devices because nobody is completely sure they will come back up or that the team can recover the environment if a device or change fails. In some organizations, that entire team is now just one person.
+
+Organizations can rebuild that expertise, and sometimes they should. But experienced people are expensive and take time to find or develop. Meanwhile, security and infrastructure teams are often smaller and being asked to support increasingly complicated environments.
+
+The same people may now be expected to maintain today’s environment, deal with its technical debt, design its replacement, support a migration, and develop the skills required for whatever comes next. Those realities determine how quickly and safely modernization can happen. Keeping the lights on can consume the very resources needed to move forward.
+
+Scale operations and strengthen your defenses with LevelBlue.
+
+Learn More
+
+Start with where you want to end up
+
+I start with the future vision and work backward. What does the business need the environment to do, and what will it take to operate it? From there, I work with the organization to identify the changes, dependencies, technology, and expertise required to get there.
+
+As discovery reveals more about the current environment, I refine that vision with the people responsible for delivering and operating it. I do not need every technical answer yet. I need to understand where the organization wants to go.
+
+How should people and applications connect? What needs to happen at manufacturing and remote locations? How should OT and Internet of Things (IoT) devices fit into the security model? How should acquisitions be integrated? What level of resilience is required? What does the organization want to operate internally, and what expertise does it want to develop and retain?
+
+Zero Trust provides useful principles for thinking about that future environment by challenging implicit trust and placing greater emphasis on identity, devices, applications, resources, least privilege, and context. Those principles can inform different architectures and technology choices. The appropriate degree of platform consolidation depends on the organization’s requirements.
+
+The important part is defining what the future environment needs to accomplish before allowing everything that exists today to define the answer.
+
+Then figure out where you really are
+
+Once there is a vision, discovery has context. A modernization plan requires an accurate understanding of the environment that actually exists. The last architecture diagram is a starting point, and yes, updated diagrams are still needed!
+
+That means understanding the technology, applications, identity, network dependencies, manufacturing and OT requirements, telemetry, policies, procedures, standards, infrastructure inherited through acquisitions, technical debt, and the people who still understand how those pieces fit together. Age alone does not determine what should stay.
+
+The more important question is whether the technology still supports the organization’s future requirements.
+
+Consider those firewall platforms again. One may still provide unique functionality or enable additional visibility in a manufacturing environment. Another may have arrived through an acquisition and be approaching end of life. Another could be supporting remote access functions that can now be delivered elsewhere. Each needs to be evaluated against the future architecture, not simply its age or replacement cost.
+
+The future-state architecture gives me a basis for working through those decisions with the organization. What function does each platform provide? Is that function still required? Is there a better way to deliver it? Who is responsible for supporting it? What has to happen before it can safely change?
+
+The requirements should drive the architecture, and the architecture should drive the technology decisions.
+
+Build the path between the two
+
+Once the future vision and current environment are understood, I can help build the path between them.
+
+Hardware and software lifecycles matter. Existing investments matter. Budget matters. Risk and business priorities matter. The roadmap also needs to account for the risks of maintaining the existing environment alongside the risks introduced by changing it.
+
+Staffing, training, available expertise, and the organization’s ability to absorb change matter just as much.
+
+The people plan needs to develop alongside the technology plan
+
+Some expertise may be worth developing or rebuilding internally. Hiring may make sense where the organization wants to retain deep expertise. Outside specialists can provide skills needed during a transition, while managed services may make sense for operational responsibilities the organization chooses to entrust to a provider.
+
+The right combination depends on the organization. Whatever its size or geographic reach, the journey will likely involve several phases. A future-state architecture may take years to fully reach.
+
+The roadmap needs to reflect that reality
+
+I look for a sequence that develops people for the future environment while ensuring the stability of what those critical operational assets. Changes need to account for risk, lifecycle, budget, and business requirements, with each phase making practical progress toward the agreed direction.
+
+The answer may use more of what the organization already owns. It may require something new. Some technologies may remain for years. Others may no longer make sense in the future architecture. What matters is making those decisions intentionally.
+
+A successful transformation should reduce the operational burden that made change difficult in the first place. It should simplify what the organization has to operate, stabilize what still matters, improve protection and visibility, establish clear ownership, develop the expertise needed for the future, and create room to continue improving.
+
+The technology stayed, the expertise did not
+
+Deciding what comes next requires considering the technology plan, people plan, and operating model together.
+
+My starting question is simple: Where does the organization want to go?
+
+From there, I can help establish where the organization is today and work with its people to build a clear path to that future. The goal is an architecture that the organization can secure, operate, support, and continue improving as the business changes.
+
+If your organization is interested in how LevelBlue can help build and action that plan, reach out to our team here.",first-party,1,full
 5995c31285d8,5995c31285d8,2026-12-10 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,AI Security,Article,The AI Security Tipping Point | 2027 Predictions: Part 1,https://www.levelblue.com/blogs/levelblue-blog/the-ai-security-tipping-point-2027-predictions-part-1,Attackers are accelerating and the pressure to delegate will grow Threat actors are adopting AI as quickly as defenders,"In 2027, every enterprise will decide how much authority to hand to software. Most will decide by default, one permission at a time. Our experts expect the organizations that decide on purpose to move the fastest.
 
 That view runs through every prediction in this series. AI has moved past pilots and into business operations, customer experiences, software development, and security programs themselves. The decisions organizations make about models, agents, and acceptable risk now shape regulatory exposure, customer trust, and competitive position. Security leaders sit at the center of that shift, and so do the providers they rely on to run security day to day. For organizations that work with a managed security services provider (MSSP), the delegation question has two layers: what the business enables with AI and what it hands to the partner operating security on its behalf.

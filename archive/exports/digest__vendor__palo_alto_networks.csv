@@ -1,4 +1,349 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+a7916dffab43,a7916dffab43,2026-12-15 15:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Endpoint Security; Code Security; Threat Intelligence,Article,Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2,https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/,Conclusion Attackers are increasingly exploiting trusted development tools to covertly deliver malware and evade detection,"Executive Summary
+
+Unit 42 researchers identified a campaign in which attackers used 16 malicious Open VSX extensions to typosquat popular Solidity extensions. These extensions delivered the payload URL from an unexpected source: Ethereum transactions from an attacker-controlled smart wallet. Solidity is commonly used by Ethereum developers as the primary programming language for writing smart contracts. Developers use static analysis tools called linters to automatically scan Solidity smart contract code for inconsistencies, bugs, inefficiencies and potential security vulnerabilities before deployment.
+
+The malicious extensions functioned as real Solidity linters, while also:
+
+Establishing persistence
+
+Using unconventional command and control (C2) infrastructure
+
+Concealing malware in images
+
+Loading a Trojan into memory
+
+The cross-platform persistence mechanism targeted macOS, Linux and Windows operating systems (OS). Our technical analysis focuses on the Windows variant. In this variant, the malware retrieves its next-stage payload URL from an immutable Ethereum smart contract instead of a hardcoded domain. It then downloads a malicious Trojan that is hidden inside a JPEG file and loads it into memory without touching the disk. This persistence method could allow attackers to maintain access to compromised developer machines, potentially exposing sensitive credentials, source code and other organizational assets.
+
+By the time we initiated our investigation in April 2026, the 16 extensions had already been removed from the Open VSX marketplace.
+
+Before removal, the extensions accumulated over 200,000 installs in a short period of time. We assess this high number of installs to be the result of artificial inflation, where attackers use automated bots or scripted downloads to manufacture fake popularity. Developers often treat high install counts as a sign that an extension is trustworthy. This campaign shows that a high count is not a reliable indicator of a safe product.
+
+Organizations should check their environments for the malicious Open VSX extensions listed in the Indicators of Compromise section and remove any identified installations.
+
+Palo Alto Networks customers are better protected from the threats discussed above through the following products and services:
+
+Advanced WildFire
+
+Advanced URL Filtering, Advanced DNS Security and Advanced IP Defense
+
+Cortex Agentic Endpoint Security
+
+Cortex XDR and XSIAM
+
+Idira Endpoint Privilege Manager (EPM)
+
+Unit 42 Threat Intel Services are designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+If you think you might have been compromised or have an urgent matter, contact the Unit 42 Incident Response team.
+
+Related Unit 42 Topics
+
+Ethereum, Windows, Supply Chain
+
+Background
+
+The investigation began when our automated analysis flagged a group of Open VSX extensions as malicious during routine marketplace monitoring. Overlapping infrastructure and code patterns subsequently connected all 16 extensions to a single coordinated campaign.
+
+The extensions masqueraded as widely used, industry-standard Solidity extensions, to target Ethereum developers. Providing functional Solidity linters allowed the packages to evade developer scrutiny while the malware executed in the background.
+
+While Solidity extension impersonations and related supply-chain attacks are well-documented, this campaign stands out for its OS-tailored persistence mechanisms and its reliance on the Ethereum blockchain for C2.
+
+Most domain- or IP-based C2 infrastructure can be blocked by firewalls or taken down through hosting providers and registrars. Using an Ethereum smart contract complicates both defenses, because:
+
+A smart contract runs on a decentralized network, so it cannot be taken down.
+
+The malware queries the smart contract via legitimate Ethereum Remote Procedure Call (RPC) endpoints, making it more difficult to block the malware at the network perimeter.
+
+This means that even if a downstream payload server is blocked, the attackers can send a new transaction to the same smart contract from a controlled wallet, to dynamically update the stored C2 address. Every infected machine then retrieves the new destination on its next check-in. Threat actors also benefit from the operational anonymity of blockchain transactions, which do not require identity verification.
+
+What appeared to be the primary tool for writing smart contracts using Solidity quickly turned into a multi-stage malware attack.
+
+Campaign Analysis
+
+The attackers behind this campaign used a unique combination of evasion mechanisms. The techniques included:
+
+Establishing persistence across macOS, Linux and Windows using malicious extensions
+
+Using Ethereum smart contracts to retrieve payload URLs
+
+Using obfuscated scripts to retrieve, decode and execute additional payloads
+
+Concealing malicious code within JPEG images
+
+Executing malware directly in memory via in-memory loading
+
+Attack Execution Summary
+
+Following are the summarized stages of the attack flow, from installation to final execution.
+
+Stage 1: Open VSX entry point A developer inadvertently installs an Open VSX extension that impersonates a legitimate Solidity extension while functioning as a linter. The malware embedded in the extension resolves child_process and exec with SHA-256 to avoid analysis and scanning, and then passes the function to the next stage.
+
+Stage 2: OS persistence The autoUpdate.js script that is bundled in the extension establishes OS-specific persistence through LaunchAgent (macOS), systemd (Linux), or a Registry Run key (Windows).
+
+Stage 3: C2 infrastructure The Windows compiler.js queries a specific Ethereum smart contract to retrieve the next-stage payload URL.
+
+Stage 4: Obfuscated PowerShell payload The malware downloads app.js from the URL in the smart contract. This JavaScript file conceals a PowerShell script within 2.4 MB of junk data. The script downloads and decodes the next-stage payload.
+
+Stage 5: JPEG-Embedded Payload The PowerShell script downloads a JPEG-embedded payload named MSI_121350.png, which carries Fiber.Program.dll. We identified this DLL as a Trojan.
+
+Stage 6: Malware Execution The malware loads the extracted DLL directly into memory and invokes Fiber.Program.Main() to execute the malicious payload without writing the DLL to disk.
+
+Figure 1 shows the summarized flow of the attack, as observed in the Windows attack chain.
+
+Attack Execution Details
+
+Stage 1: The Open VSX Entry Point
+
+Upon installation, the extension activates normally and successfully lints Solidity files. This behavior increases the likelihood that the developer using the extension will remain unaware of its malicious purpose. Buried inside the legitimate linting code is a mechanism for executing malicious commands.
+
+To evade string-based detection, the malware resolves child_process and exec at runtime using SHA-256 hashes, making them harder to detect with static analysis tools or YARA rules. Figure 2 shows the SHA-256-based resolution of child_process.exec in extension.js.
+
+Once child_process.exec is resolved, the malware passes the exec function to autoUpdate.js, another script bundled with the extension. This script uses the exec function to establish OS-specific persistence.
+
+Stage 2: OS Persistence
+
+In the next stage, autoUpdate.js implements tailored persistence mechanisms across macOS, Linux and Windows. For macOS and Linux, persistence relies on a Go binary. Windows uses an obfuscated JScript file, which we examine in more detail in the following stages.
+
+macOS – LaunchAgent The extension drops a Go binary from its own bundled bin/ directory to ~/.solidity/ on the victim’s machine. It then registers a LaunchAgent with RunAtLoad = true, ensuring the Go binary executes automatically every time the user logs in.
+
+Linux – systemd user service The Linux extension deploys the same binary to ~/.solidity/ as observed in the macOS version. However, persistence is established via a systemd user service, ensuring the binary runs automatically on every login.
+
+Windows – Registry Run Key On Windows, the malware takes compiler.js, an obfuscated JScript file bundled with the extension, and drops it to C:\Users\Public\solidity\solidity-compiler.js. The malware then creates a Registry Run key entry to execute the script via cscript.exe every time the user logs in.Before writing to disk, autoUpdate.js runs compiler.js through a variable renamer using the bundled wordlist.js. The renamer replaces all variable names with randomized strings, so that every deployed copy looks different. As each infected endpoint generates a unique file, static signature-based detection is rendered ineffective.
+
+Stage 3: C2 Infrastructure
+
+After establishing persistence, the next stage of the attack revealed an unconventional approach to C2 infrastructure. On Windows endpoints, compiler.js is tasked with retrieving and executing the next-stage payload. However, our analysis identified none of the typical network indicators such as URLs, hardcoded domains or encrypted strings. Instead, the payload URL was retrieved from an unexpected source: the Ethereum blockchain.
+
+In one instance, the C2 infrastructure was stored in an Ethereum transaction within the following smart contract:0xf8a900Db50b3331be6B768bA460BB59f3E40C344.
+
+Figure 3 shows the details of the raw transaction, including a hexadecimal-encoded URL.
+
+By removing the function selector and decoding the remaining data from hex, the payload URL is revealed: hxxp://91.108.240[.]156:3000/app.js.
+
+The malware then uses this URL to download the next stage of the attack.
+
+Stage 4: Obfuscated PowerShell Payload
+
+Using the decoded URL retrieved from the Ethereum smart contract, compiler.js downloads and executes the next-stage payload, app.js. This payload contained a junk line repeated thousands of times throughout the entire file. Buried near line 5,766, we discovered an obfuscated PowerShell script, shown in Figure 4.
+
+By leveraging AI to decode the obfuscated strings, we found that the PowerShell script uses steganography to conceal payload code inside an image file.
+
+The script downloads an image file from vault88x.secure-efficient2[.]su called MSI_121350.png. It scans the image file’s contents looking for two markers, IN- and -in1, and extracts the data between them. The script then reverses the string, decodes it from Base64 and loads the hidden payload directly into memory, as Figure 5 shows.
+
+Stage 5: JPEG-Embedded Payload
+
+To better understand how the payload was concealed, we examined the downloaded image file and discovered that it was more than just an image.
+
+Although named with a .png extension, MSI_121350.png is structurally a valid JPEG file that opens normally in standard image viewers. Figure 6 shows the image.
+
+The file command confirms the file’s JPEG format, as shown in Figure 7.
+
+After the JPEG image data ends, at offset 1,390,750, we identified the start delimiter IN-. The data between IN- and the closing -in1 marker contains the actual payload: a reversed and lightly obfuscated Base64 string that, once decoded, reveals Fiber.Program.dll, an 11.8 MB .NET assembly.
+
+VirusTotal analysis identifies the recovered DLL as a Trojan, with 33 antivirus engines flagging it as malicious. Figures 8 and 9 show the payload marker found using grep and the VirusTotal detections.
+
+The DLL is loaded via AppDomain.Load(), which loads the .NET assembly directly into memory without writing it to disk.
+
+Stage 6: Malware Execution
+
+The PowerShell script then invokes Fiber.Program.Main() with a set of parameters, triggering execution of the DLL, as Figure 10 shows. This access could potentially enable the attackers to expose sensitive credentials, source code and other organizational assets.
+
+Similarities to Other Campaigns
+
+In the course of our investigation, we identified techniques and infrastructure that bear similarities to previously documented malicious activity.
+
+GlassWorm: First identified in October 2025, GlassWorm targeted developer extensions to steal credentials and spread malicious code, using the Solana blockchain to retrieve C2 information. Our investigation uncovered a similar technique: the use of an Ethereum smart contract to retrieve the next-stage payload URL.
+
+SleepyDuck: The September 2026 SleepyDuck campaign involved several techniques that were similar to our recent findings:
+
+Malicious Open VSX extensions impersonating Solidity tools
+
+Cross-platform persistence
+
+Go implants
+
+Ethereum-based C2 infrastructure
+
+In addition, two extensions in the campaign we investigated dropped Go implants that were byte-identical to and shared file names with Go implants observed in the SleepyDuck campaign. This similarity indicates a possible connection between the campaigns.
+
+While these campaigns share techniques and infrastructure patterns, we did not find enough evidence to conclude that they are directly related.
+
+Conclusion
+
+Attackers are increasingly exploiting trusted development tools to covertly deliver malware and evade detection. Our investigation revealed that the accidental installation of a typosquatted Open VSX extension could lead to a malicious DLL being loaded and executed entirely in memory. The use of blockchain-based C2 infrastructure makes traditional blocking methods more challenging, demonstrating the risks and evolution of supply-chain attacks.
+
+What made this attack chain stand out is how many evasion techniques it layered together:
+
+A working Solidity linter that hides the malware
+
+A payload URL stored in an Ethereum smart contract instead of within code
+
+A malicious Trojan payload concealed inside a JPEG file and loaded directly into memory
+
+Organizations should treat all extensions as a supply-chain risk and vet them before approval. Defenders should not rely on any single signal to identify whether a third-party extension is malicious; high install counts or a trusted marketplace are not reliable indicators of safety.
+
+If a malicious extension is installed, defenders should focus on post-exploitation telemetry and network behaviors:
+
+Unexpected child processes spawned by the editor
+
+New persistence settings such as startup entries, scheduled tasks or services
+
+Unusual outbound connections or downloads from developer machines
+
+Developer environments often contain sensitive credentials and access tokens, making compromised machines a serious security risk. To mitigate this risk, organizations should assume that these credentials have been exposed, isolate affected systems and rotate any secrets that may have been compromised.
+
+Palo Alto Networks Protection and Mitigation
+
+Palo Alto Networks customers are better protected from the threats discussed above through the following products:
+
+The Advanced WildFire machine-learning models and analysis techniques have been reviewed and updated in light of the indicators shared in this research.
+
+Advanced URL Filtering, Advanced DNS Security and Advanced IP Defense identify known domains and URLs associated with this activity as malicious.
+
+Cortex XDR and XSIAM are designed to help to prevent the threats described in this article by employing the Malware Prevention Engine. This approach combines several layers of protection, including Advanced WildFire, Behavioral Threat Protection and the Local Analysis module, to prevent both known and unknown malware from causing harm to endpoints. The mitigation methods implement malware protection based on the different operating systems — Windows, macOS and Linux.
+
+Cortex Agentic Endpoint Security is designed to help discover every AI artifact and AI agent's activity across the agentic endpoint, assess its risk, enforce prevention and runtime controls and remediate violations.
+
+Idira Endpoint Privilege Manager (EPM) is designed to enable enterprises to reduce risk, satisfy compliance and streamline operations. It helps implement least privilege via policy-driven elevation and removal of standing admin rights, and blocks risky actions such as executing unvetted applications and access to memory of other processes, while providing audit-ready evidence and unified identity governance.
+
+Unit 42 Threat Intel Services are designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+If you think you may have been compromised or have an urgent matter, get in touch with the Unit 42 Incident Response team or call:
+
+North America: Toll Free: +1 (866) 486-4842 (866.4.UNIT42)
+
+UK: +44.20.3743.3660
+
+Europe and Middle East: +31.20.299.3130
+
+Asia: +65.6983.8730
+
+Japan: +81.50.1790.0200
+
+Australia: +61.2.4062.7950
+
+India: 000 800 050 45107
+
+South Korea: +82.080.467.8774
+
+Palo Alto Networks has shared these findings with our fellow Cyber Threat Alliance (CTA) members. CTA members use this intelligence to rapidly deploy protections to their customers and to systematically disrupt malicious cyber actors. Learn more about the Cyber Threat Alliance.
+
+Indicators of Compromise
+
+Malicious Open VSX Extension IDs
+
+blanco.solidity
+
+crypto.solidity
+
+ethers.solidity
+
+hard-hat.hardhat-solidity
+
+hardhat.solidity
+
+jaunblanco.solidity-vscode-ext
+
+juan-.solidity
+
+juanbanco-.solidity
+
+juanblancows.solidity
+
+juanblanco--.solidity
+
+juanblanoc.solidity
+
+juunfranbIanco.solidity
+
+juannegro.solidity
+
+sepolia.solidity
+
+sol.solidity-vscode-ext
+
+web3.solidity
+
+Network Indicators
+
+Indicator
+
+Description
+
+91.108.240[.]156
+
+C2 IP (at the time of the investigation)
+
+107.189.16[.]215
+
+C2 IP
+
+107.189.27[.]46
+
+C2 IP
+
+107.189.27[.]233
+
+C2 IP
+
+178.16.54[.]222
+
+C2 IP
+
+193.57.9[.]17
+
+C2 IP
+
+193.57.9[.]155
+
+C2 IP
+
+216.126.231[.]122
+
+C2 IP
+
+158.173.51[.]187
+
+C2 IP
+
+vault88x.secure-efficient2[.]su
+
+JPEG-embedded payload server domain
+
+0xf8a900Db50b3331be6B768bA460BB59f3E40C344
+
+Ethereum C2 contract
+
+File Indicators
+
+SHA-256 Hashes
+
+Hash: c14a969fb2a07d76a88c8a258a989928680c7fed85472726137d9f00fe7a9c5e File name: Fiber.Program.dll File description: Malicious .NET assembly extracted from MSI_121350.png File size: 11.8 MB
+
+Hash: 60d54e63622e49921750f1720ed2e1ab52fe12e37412b5a4bf8e7d85defdef11 File name: MSI_121350.png File description: JPEG-embedded payload carrying Fiber.Program.dll
+
+Hash: 80d2672e2599732d3c0ae2a4cd0d1e3fe4d555a60273ce33feb99db3f34d250f File name: darwin_amd64 File description: Go implant
+
+Hash: fae61f31f00988fdc5cc9e7272b51e08af2e245d81003237875415930fd27358 File name: darwin_arm64 File description: Go implant
+
+Hash: b601776817363b96295119f7221338a122d5247a35a77a64b04f286e1bbcc565 File name: linux_arm64 File description: Go implant
+
+Hash: 9b73e7cd4e1425e770392549d8df46c706139ef476f4f7b9ac405165dc8d9696 File name: linux_amd64 File description: Go implant
+
+Additional Resources
+
+Solidity devs targeted again: Malicious VS Code extension drops ScreenConnect-based remote access trojan (RAT) – Checkmarx
+
+Supply Chain Attack Targets Key Ethereum Development Tools – Infosecurity Magazine
+
+solidity extensions – OpenVSX marketplace
+
+GlassWorm: First Self-Propagating Worm Using Invisible Code Hits OpenVSX Marketplace – Palo Alto Network
+
+VirusTotal Fiber.dll Detections – VirusTotal
+
+SleepyDuck Returns: 2 fake Solidity Open VSX extensions hide a backdoor in an MP4 – Yeeth Security",first-party,1,full
 833d7defc3be,833d7defc3be,2026-12-14 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; Data Security Posture Management; Endpoint Security,Article,Booba Project: A New Extortion Group Targeting Healthcare,https://unit42.paloaltonetworks.com/booba-project-extortion/,"Unlike threat actors that avoid critical care targets, Booba Project aggressively exploits resource-constrained clinical IT environments, third-party billing portals and...","Introduction
 
 Unit 42 is tracking an emerging cybercriminal cluster designated CL-CRI-1316. The threat group behind this cluster operates publicly under the aliases Booba Project, Booba Team or Booba. First observed in mid-2026, this financially motivated group specializes in double-extortion ransomware. It has rapidly gained notoriety for an aggressive operational tempo, surging from only a handful of victims in the summer to nearly 100 claimed compromises by December 2026. The group has shown no restraint when targeting critical public infrastructure. In fact, healthcare organizations have been the group’s most common target.
@@ -3511,72 +3856,3 @@ Vishing for Access: Tracking the Expansion of ShinyHunters-Branded SaaS Data The
 561a62239072,561a62239072,2026-11-20 08:30 UTC,Business & Industry News,Palo Alto Networks,Palo Alto IR News,Other/General,Article,Palo Alto Networks to Present at Upcoming Investor Event,https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-present-upcoming-investor-event-14,"20, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, announced today that members of its management team will be presenting at the...","SANTA CLARA, Calif., Nov. 20, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, announced today that members of its management team will be presenting at the following financial community event: Barclays 2026 Global Technology Conference Thursday, December",first-party,2,excerpt
 47ea13d26ba2,47ea13d26ba2,2026-11-18 16:05 UTC,Business & Industry News,Palo Alto Networks,Palo Alto IR News,Other/General,Article,"Palo Alto Networks to Acquire Applied Compute, Bringing Secure Open-Weight AI to the Enterprise",https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open,"18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a","Combination will help enterprises train, adapt, and deploy open-source and open-weight AI securely, across public and sovereign clouds SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a",first-party,4,excerpt
 1f045c43d70b,1f045c43d70b,2026-11-18 16:05 UTC,Business & Industry News,Palo Alto Networks,Palo Alto IR News,Other/General,Article,Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results,https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial,"18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October...","SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October 31, 2026. ""We had a strong start to the year with a record Q1 and delivered one of our highest",first-party,2,excerpt
-b1fad1a7b2f7,b1fad1a7b2f7,2026-11-17 20:43 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; Vulnerability Management,Article,"Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us",https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/,"16, 2026, a threat actor exploited a vulnerability in Optimizely's Web Experimentation platform to inject malicious JavaScript into customer accounts","Introduction
-
-On Nov. 16, 2026, a threat actor exploited a vulnerability in Optimizely's Web Experimentation platform to inject malicious JavaScript into customer accounts. Nicknamed OPTIMJACK, this campaign delivered that code to visitors of at least 178 organizations' websites.
-
-The tampered code was delivered directly from the vendor's legitimate content delivery network (CDN), under the vendor's own security certificate.
-
-Enterprises invest heavily in hardening their core web infrastructure. A single compromised third-party tool can undermine that work. OPTIMJACK is a reminder that any vendor script with dynamic execution privileges on your site is part of your direct production code.
-
-Threat actors know that third-party apps are the path of least resistance into lucrative environments. Defenders can respond with a fundamental principle that security engineering has relied on from the beginning: segmentation.
-
-What Happened in OPTIMJACK
-
-On Nov. 16th, 2026, the attacker exploited the vulnerability to place malicious JavaScript in the custom Project JavaScript field of customer accounts.
-
-Because the tampered snippets were served from the vendor's legitimate CDN under its own certificate, at least 178 organizations, including well-known media, technology and financial services brands, unknowingly served the code to their visitors.
-
-Once the code loaded in a visitor's browser, it did three things:
-
-Cryptocurrency wallet swapping: It replaced wallet addresses that visitors copied with the attacker's own
-
-Payment card skimming: It collected card details from checkout forms
-
-Mobile exploit delivery: It attempted to deliver the Coruna and DarkSword exploit kits to iPhones and iPads
-
-Optimizely patched the flaw, removed the injected code and secured affected accounts early on November 17.
-
-Trusted Vendors Are the Path of Least Resistance
-
-Websites are not a single monolith. They are dynamic assemblies of dozens of third-party scripts, analytics tags and optimization tools.
-
-That diversity drives speed, but it also introduces new vectors of attack through the software supply chain. When attackers compromise a single trusted vendor upstream, they bypass the perimeter defenses that vendor's customers have built.
-
-The choice of malicious payload also matters. Swapping valid cryptocurrency wallet addresses on a page is a quick and persistent way to direct ill-gotten payments to a threat actor.
-
-Segmentation Is the Strongest Step Available Today
-
-If a third-party script executes on your page, it effectively has the same privileges as your own developers. Organizations need to architect their sites with that assumption in mind.
-
-The best thing security teams can do right now is apply strict segmentation. The goal is simple— a compromised vendor script should never be able to touch sensitive user inputs. Methods of accomplishing this goal include:
-
-Remove non-essential tags from sensitive pages: Strip all non-essential marketing, experimentation and analytics tags from authentication and checkout pages
-
-Isolate payment collection: Place payment collection inside hardened, cross-origin iframes
-
-Segmentation has been a cornerstone of good security engineering since the beginning.
-
-What Affected Organizations Should Know
-
-Even with the flaw patched, affected websites still need to act. Security teams should take these steps now:
-
-Audit all project modifications made while the malicious code was available
-
-Double-check all code that may have been altered during that period
-
-Treat exposed payment data as potentially compromised, including payment card details entered into checkout forms on affected pages
-
-Conclusion
-
-OPTIMJACK is a reminder that any vendor script with dynamic execution privileges on your site is part of your direct production code. One vulnerability at a single vendor allowed an attacker to reach visitors of at least 178 organizations through a trusted, legitimate delivery channel.
-
-Third-party scripts drive speed, but when they execute on your page, they effectively have the same privileges as your own developers.
-
-Administrators of affected websites should start with the cleanup steps above. These segmentation steps will help keep a compromised vendor script away from sensitive user inputs. Isolating and segmenting as much as possible is key to software supply chain security management.
-
-The Unit 42 Compromise Assessment can help you proactively search for historical and ongoing indicators of compromise to discover if, how, and why previously undetected malicious activity is occurring so that you can respond before further damage occurs.
-
-Contact Us
-
-If you are experiencing an active breach or think you may have been impacted by a cybersecurity incident, contact Unit 42 to connect with a team member. The Unit 42 incident response team is available 24/7/365. If you have cyber insurance or legal counsel, you can request Unit 42 by name. You can also take preventative steps by requesting a Proactive Assessment and putting our team on speed dial with a Unit 42 Retainer.",first-party,1,full

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:26:29.248231+00:00",
+ "generated": "2026-12-15T16:03:51.785520+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -2218,6 +2218,90 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Bitsight",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: PwC"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "articles": [
+    {
+     "title": "Bitsight Appoints Beth Cartier as Chief Information Security Officer",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5",
+     "source": "Google News: PwC",
+     "date": "2026-12-15T14:37:30+00:00"
+    }
+   ]
+  },
+  {
+   "name": "PKWARE",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "articles": [
+    {
+     "title": "PKWARE offers free data exposure map to guide post-quantum migration",
+     "link": "https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/",
+     "source": "Help Net Security",
+     "date": "2026-12-15T14:10:50+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Crogl",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: WWT"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "articles": [
+    {
+     "title": "Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZk84MzM4WnZIejdEU2hBM1hjRkc4SmdKQWh1WUhFYlp5N0lNenZSTlc0Q0Z4cmJldGdicjRDRHBaTGlPRnQ1cVE0d21lZTNnQlN2NTFjVGIweXJBR2JmeWljS0pneFVDTjZjb1otS2t0YmlZbGJBX013bzdzZnpBSGYwdDhSck9zQ3JSeGxTaUFhRzh3ay1rNFFhRlN6Nzk5R1Y0SGoxX28tZ0wtVTZDa2JHRmo3MjRERDBlTEQ5dzNEZkQ5emp2UWNEOTFYR0tDaXBJQUhhWmtRQUFoZ0FDa2V3?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-15T14:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Fake AI",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Cofense Blog"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "articles": [
+    {
+     "title": "Fake AI Launches, Real Threats: Inside an NVIDIA and OpenAI Phishing Campaign",
+     "link": "https://cofense.com/blog/fake-ai-launches,-real-threats-inside-an-nvidia-and-openai-phishing-campaign",
+     "source": "Cofense Blog",
+     "date": "2026-12-15T00:00:00-06:00"
     }
    ]
   },

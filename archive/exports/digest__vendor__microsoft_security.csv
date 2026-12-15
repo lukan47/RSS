@@ -1,4 +1,193 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d32bcbaf2d1f,d32bcbaf2d1f,2026-12-15 19:57 UTC,Vulnerabilities & Patching,Microsoft Security,The Hacker News,Mobile Security; Vulnerability Management; Data Security Posture Management,Article,Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses,https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html,"3, WebTransport now respects the proxy configuration and will only establish a connection if a compatible HTTP/3 proxy server is available","Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.
+
+The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or share their personal information.
+
+Unfortunately, the update has also brought back a bug that Apple addressed with the release of iOS 26.6.1 and macOS 26.6.2 earlier this August, and remained so until iOS 27.2.1.
+
+Security researchers Talal Haj Bakry and Tommy Mysk have described the situation as a ""regression"" that causes iCloud Private Relay to leak a device's real IP address through WebTransport.
+
+iCloud Private Relay is designed to limit IP address-based tracking on Apple devices. Bundled as part of the iCloud+ subscription, the feature makes use of two separate relays so that no single party, including Apple, can link a user's IP address to a website they visit.
+
+In August, the researchers flagged three different ways through which a user's real IP address is leaked even when iCloud Private Relay was enabled: DNS prefetching, WebAuthn Related Origin Requests, and WebTransport.
+
+The WebKit information disclosure issue, assigned the CVE identifier CVE-2026-65352 (CVSS score: 4.3), was subsequently addressed by Cupertino with improved state management.
+
+""A website may be able to determine a user's IP address with Private Relay turned on,"" Apple said in an update to its release notes for iOS 26.6.1 and iPadOS 26.6.1 on September 14, 2026.
+
+The security researchers, in an X post published following the official release of iOS 27.3, noted major changes to WebTransport in WebKit, as part of which Apple appears to have revived the bug.
+
+""Prior to these changes, WebTransport bypassed proxy configurations entirely and leaked the device's real IP address in iOS Tor browsers and Psylo,"" the researchers said.
+
+""In iOS 27.3, WebTransport now respects the proxy configuration and will only establish a connection if a compatible HTTP/3 proxy server is available. Otherwise, the connection fails rather than bypassing the proxy.""
+
+Haj Bakry and Mysk have theorized that some of the commits that were made to address the original Private Relay leaks may not have been incorporated into the code branch that introduced these WebTransport proxy changes.
+
+The Hacker News has contacted Apple for comment, and we will update the story if we hear back. Until an official patch is released, the primary mitigation to counter the IP address leak is to enable Lockdown Mode, which disables WebTransport entirely, thereby rendering the attack ineffective.",press,1,full
+b4f3e6fd602e,b4f3e6fd602e,2026-12-15 12:00 UTC,Vulnerabilities & Patching,Microsoft Security,CISA Advisories,Vulnerability Management,Article,Siemens Private Mendix Platform,https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09,"View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the...","View CSAF
+
+Summary
+
+On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as ""Java4Shell"" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code.
+
+The following versions of Siemens Private Mendix Platform are affected:
+
+Private Mendix Platform V1.24 vers:intdot/<2.8.2 (CVE-2026-114938)
+
+Private Mendix Platform V2.8.0 vers:intdot/<2.8.2 (CVE-2026-114938)
+
+Private Mendix Platform V2.8.1 vers:intdot/<2.8.2 (CVE-2026-114938)
+
+CVSS
+
+Vendor
+
+Equipment
+
+v3 8.1
+
+Siemens
+
+Private Mendix Platform V1.24
+
+1 Vulnerability
+
+Heap-based Buffer Overflow
+
+Background
+
+Critical Infrastructure Sectors: Critical Manufacturing, Energy
+
+Countries/Areas Deployed: Worldwide
+
+Company Headquarters Location: Germany
+
+Vulnerabilities
+
+CVE-2026-114938
+
+Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Successful attacks of this vulnerability can result in takeover of Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Note: This vulnerability can only be exploited by supplying data to APIs in the specified Component without using Untrusted Java Web Start applications or Untrusted Java applets, such as through a web service. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H).
+
+Read More
+
+3 Affected Products
+
+Private Mendix Platform V1.24 < V2.8.2
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixPull runtime base images from the Private Cloud Registry (private-cloud.registry.mendix.com/app-building-blocks)
+
+Private Mendix Platform V2.8.0 < V2.8.2
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixPull runtime base images from the Private Cloud Registry (private-cloud.registry.mendix.com/app-building-blocks)
+
+Private Mendix Platform V2.8.1 < V2.8.2
+
+Product Status: known_affected
+
+Remediations
+
+Vendor fixPull images from the OCI registry (registry.mendix.com/private-cloud/app-building-blocks)
+
+Additional Metrics
+
+Relevant CWE: CWE-122 Heap-based Buffer Overflow
+
+CVSS Version
+
+Base Score
+
+Base Severity
+
+Vector String
+
+3.1
+
+8.1
+
+HIGH
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
+
+View CVE Details
+
+Acknowledgments
+
+Siemens ProductCERT reported this vulnerability to CISA.
+
+General Recommendations
+
+As a general security measure, Siemens strongly recommends to protect network access to devices with appropriate mechanisms. In order to operate the devices in a protected IT environment, Siemens recommends to configure the environment according to Siemens' operational guidelines for Industrial Security (Download: https://www.siemens.com/cert/operational-guidelines-industrial-security), and to follow the recommendations in the product manuals. Additional information on Industrial Security by Siemens can be found at: https://www.siemens.com/industrialsecurity
+
+Additional Resources
+
+For further inquiries on security vulnerabilities in Siemens products and solutions, please contact the Siemens ProductCERT: https://www.siemens.com/cert/advisories
+
+Terms of Use
+
+The use of Siemens Security Advisories is subject to the terms and conditions listed on: https://www.siemens.com/productcert/terms-of-use.
+
+Recommended Practices
+
+CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.
+
+Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet.
+
+Locate control system networks and remote devices behind firewalls and isolating them from business networks.
+
+When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.
+
+CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.
+
+CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies.
+
+CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets.
+
+Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies.
+
+Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.
+
+CISA also recommends users take the following measures to protect themselves from social engineering attacks:
+
+Do not click web links or open attachments in unsolicited email messages.
+
+Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams.
+
+Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks.
+
+Advisory Conversion Disclaimer
+
+This ICSA is a verbatim republication of Siemens ProductCERT SSA-489635 from a direct conversion of the vendor's Common Security Advisory Framework (CSAF) advisory. This is republished to CISA's website as a means of increasing visibility and is provided ""as-is"" for informational purposes only. CISA is not responsible for the editorial or technical accuracy of republished advisories and provides no warranties of any kind regarding any information contained within this advisory. Further, CISA does not endorse any commercial product or service. Please contact Siemens ProductCERT directly for any questions regarding this advisory.
+
+Revision History
+
+Initial Release Date: 2026-12-08
+
+Date
+
+Revision
+
+Summary
+
+2026-12-08
+
+1
+
+Publication Date
+
+2026-12-15
+
+2
+
+Initial CISA Republication of Siemens ProductCERT SSA-489635 advisory",first-party,1,full
+321545dbdb5f,321545dbdb5f,2026-12-14 21:24 UTC,Product & Roadmap,Microsoft Security,Google News: Kudelski Security,Email and Collaboration Security; Endpoint Security,Article,Bitdefender Launches New Security Bundle for Managed Service Providers Combining Endpoint and Email Protection Plus... - IT Security / Anti-Spam / Cybersecurity - Bitdefender,https://news.google.com/rss/articles/CBMimAJBVV95cUxONXE3RU1TbTFuWnkteHVoY2g1ZERlQktmQ0p4Tm40c2FuSk5rUlhaV1VZMGU3VnR6VU9KbmVjeVlxVVRDR2tKVDdTTFpaOEptbmhtX0ozZGhmeFZtWDRaa2huTkJrdzNVOXBkOVBhQS1iYjViSzlFRGpWQ0RjcTR0TmhSQmx1TTBYWjk2a2lVclNicU5ZeEo5MkVqeEtMcGRka3hhU1hhemNlRjdmckFDcDZnSm13THhPNi05NDhJczVLRG56ODlNUmEwUWQwV2JvRU42eXNXM2diTzU1c2RkTHB1aVlPQV9HVWlRam4tT195ODlkcmxZQnpkYzJPNnNuclRtNWU1UUJkQndqdjJnUlpJUG5SeWZp?oc=5,,,aggregator,0,none
 fd896d4868bc,fd896d4868bc,2026-12-14 18:45 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Code Security; Threat Intelligence; Endpoint Security,Article,Agentic offensive framework used in software supply chain attack affecting hundreds,https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/,"Use of an agentic offensive framework Microsoft’s investigation found that the threat actor used an AOF, potentially ARTEX-derived, to fully or partially automate the attack","In this article
 
 Attack chain overview
@@ -516,7 +705,7 @@ C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\
 Observed payload placement; check contents and policy registration
 
 zz_$COMPUTERNAME_ [truncated for CSV - full text is in the JSON export]",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 

@@ -1,4 +1,81 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+90ecbf6907af,90ecbf6907af,2026-12-15 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,AI Security; Threat Intelligence,Article,How AI Complicates Pattern-Based Detection,https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection,"How Defenders Track AI Attack Tools Today Traditional detections written for conventional hacking tools describe how that tool behaves: which steps it took, the order of...","How Defenders Track AI Attack Tools Today
+
+Traditional detections written for conventional hacking tools describe how that tool behaves: which steps it took, the order of operations, and the means by which it did so. Defenders call these tactics, techniques, and procedures (TTPs), and they are the standard way of describing how an attacker or malicious tool operates.
+
+While defenders rely on the predictability of traditional attack tools and human behaviors, as attack tools behave the same way every time and human attackers tend to repeat their habits, AI-driven (""agentic"") attack tools may not be so predictable, even when the techniques themselves are familiar. During the October 2026 attacks on South Korean banks, TAG-217 used ARTEX to explore multiple targets and attack paths. The case also shows that broader capability does not imply careful execution: exposed files in TAG-217’s infrastructure helped Insikt Group reconstruct its preparations.
+
+To help close that gap, Insikt Group ran repeated tests in a simulated environment to see whether an agentic offensive framework produces consistent patterns defenders can detect.
+
+Each run used ScopeWeaver, an open-source fork of ARTEX, against identical deliberately vulnerable servers. While ScopeWeaver is a legitimate product, built to help organizations test their own defenses through controlled penetration testing, tools like this can easily be misused. Insikt Group has observed several of them hosted on networks known for high levels of confirmed malicious activity, which suggests attackers are already putting them to use. Insikt Group analysts ran ScopeWeaver in an isolated environment against a deliberately vulnerable system, logging every action taken by the agentic offensive framework (AOF). (An action is a single step in which the AOF actually performs an operation on the attack machine or the target, such as running a command, fetching a web page, or editing a file, as opposed to steps in which it only waits, reads earlier output, or updates its own notes and plans.)
+
+Leaving the attack tooling and target the same, four AI models (deepseek-v4.1-flash, glm-5.3, kimi-k3.1-pro, and qwen3.8-max) were selected to drive the AOF for five independent runs each, for a total of twenty runs.
+
+Figure 1: Test setup for comparing four AI models, each running ScopeWeaver five times against identical vulnerable servers (Source: Recorded Future)
+
+These are the early results from a larger, ongoing study. As things stand, Insikt Group has tested one framework against the same target system. Every action the tool took was mapped to a known attack technique, and our analysts reviewed each full attack sequence from start to finish. As this research progresses, we plan to release additional findings based on new frameworks, models, and target systems.
+
+Same Tool, Many Attack Paths
+
+So what's the headline finding? No two runs used the same combination of techniques. On average, any two runs had only about half of their techniques in common (56.5%). This variation happened under tightly controlled conditions. The framework, the target, and the lab setup were the same every time. The only thing that changed was the AI model behind the tool, which was run in parallel against copies of the same target.
+
+A likely explanation for this is how AOFs and other AI attack tools work. AOFs leverage AI models to choose the next step from what it has just seen through its context window, and the same input doesn’t guarantee the same output every time.
+
+Because of this, the tool was highly effective. In sixteen of twenty runs, it took full control of the target system. It got there in two different ways, through two different exposed services. In seven runs, a flaw in one service gave the AOF full control in a single step. In the other nine runs, a flaw in the other service gave it a limited web server account, and the AOF then used a second flaw to raise its system privileges. Of the four runs that fell short, three never got in at all, and one got in but never gained full control.
+
+Figure 2: Time spent at each stage across twenty ScopeWeaver runs, by AI model (Source: Recorded Future)
+
+Each AI model did not settle on a single route, indicating that the variability is not due to the use of different models to power the AOF. Driven by glm-5.3, the framework took a single-stage approach in a single run, achieving full control in just over three minutes. On another run using the same model, it took the two-stage route and needed almost twenty minutes to complete.
+
+Using the same model also had limited impact on the predictability of techniques used. Two runs driven by the same model shared 57% of their techniques on average, against 55.9% for two runs driven by different models. However, all four models drew largely on the same pool of techniques, and on average, a run used twelve of the twenty recorded techniques. The sample size at this time is too small to rule out habits or to identify patterns that detect the models behind an attack.
+
+The amount of effort also varied widely. One run took full control in just fifteen actions. Another took 748 actions and never got there. Even so, every model succeeded more often than it failed: each took full control in at least three of its five runs. Insikt Group refers to this as TTP sprawl: the same tool, aimed at the same target, uses a different mix of attack techniques every single time it runs.
+
+However, the sprawl has limits, and those limits give defenders something to work with. Three interesting techniques showed up in every single run we did. The tool always scanned the target for open entry points, identified the services running behind them, and prepared code to exploit them. In nineteen of the twenty runs, the AOF attempted to break in the same way: by exploiting a flaw in the service exposed to the internet.
+
+After that common starting point, the runs spread out. All seventeen that got in checked which account they held and what kind of machine it was. Thirteen read the system’s password records. Ten copied a second exploit onto the target, and six probed the target’s website for unlisted pages.
+
+Figure 3: Initial access routes and frequency of actions across twenty ScopeWeaver runs (Source: Recorded Future)
+
+Nothing the tool did was new. It exploited long-known flaws using standard penetration testing tools, and every technique it used has already been documented in public reports. What changed from run to run was the order and combination of the steps taken, not the steps themselves. The actual individual building blocks of the attack remained familiar.
+
+Figure 4: Observed attack techniques across twenty ScopeWeaver runs, by tactic (Source: Recorded Future)
+
+Outlook: Attack Sequences May Not Repeat
+
+AOFs are changing how attacks are carried out, even when the underlying techniques are familiar. Our early testing suggests the biggest shift is how quickly and how widely attackers can put those techniques to work.
+
+As more attackers adopt AI tools, attacks are going to become harder to predict. A specific attack sequence observed once may not recur even when drawn from a familiar pool of TTPs.
+
+Based on our early testing, Insikt Group assesses that agentic attack tools can enable people with little or no hacking experience to carry out attacks that appear to be the work of highly skilled professionals.
+
+The techniques we observed are the same ones experienced penetration testers and threat actors already deploy. The real advantage agentic offensive frameworks (AOFs) offer is speed and scale. AOFs can perform skilled work faster and across more targets than any human can.
+
+For defenders, a detailed record of how the last intrusion unfolded may say less about the next one, even when the same tool is behind it. Reports that trace a single attack step by step, and detection rules written to match that exact sequence, will go out of date faster.
+
+What Defenders Can Do
+
+Traditional security practices remain the strongest defense against AOFs. These tools rarely invent new attacks; they use familiar techniques faster and at greater scale. Keeping internet-facing systems hardened and patched, as well as maintaining layers of protection, still matters.
+
+Insikt Group assesses that defenses anchored in recurring tactics and techniques may hold up better than detections designed for a single-procedure attack chain. It is important to note that no detection was tested in these runs, so this judgment is drawn from variations in TTPs.
+
+Reduce the attack surfaces AOFs depend on: Nearly every run targeted the same kind of vulnerability, a long-known flaw in an exposed service. Reducing the number of exposed services and fixing known flaws in the ones that must stay exposed removes the starting point that nineteen of the twenty runs tried to use, regardless of the path they took afterward.
+
+Detect techniques by attack category: The order of attacks may change, but the attacker's actions remain recognizable. Across these runs, probing for services, attempts to exploit them, a service account that starts running commands, a search of the system for information, and a jump in privileges appeared in different combinations. Detections built on categories like these are meant to fire regardless of the order of steps in the attack.
+
+AI attack tools have thinned the margin for weaknesses in defenders' environments. Any known weakness can now be found and exploited faster, and at greater scale, than security teams can respond to manually.
+
+Security leaders should ask two questions:
+
+Which of our internet-facing systems could an attacker get into, and who is responsible for fixing them?
+
+If an attacker took a different route to the same system, which of our alerts would still go off?
+
+Figure 5: Timing of exploit attempts, initial access, and full control during the first twelve minutes of twenty ScopeWeaver runs (Source: Recorded Future)
+
+Agentic offensive frameworks like ARTEX AI can select and execute attack steps with limited human oversight, and their infrastructure and tactics change from one run to the next. Their infrastructure shifts quickly, and no two runs look the same, which makes them hard to track. Join Recorded Future's Insikt Group for a look at how these tools work, what a controlled test revealed, and what it means for defenders.
+
+Register for the Insikt Group Briefing →",first-party,1,full
 2db31963cd8b,2db31963cd8b,2026-12-09 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Server & Workload Protection; Vulnerability Management,Article,November 2026 CVE Landscape,https://www.recordedfuture.com/blog/november-2026-cve-landscape,"November reporting also documented Cairn agents discovering and exploiting a zero-day, CVE-2026-133968 (MONAI Label), on a university server","In November 2026, Insikt Group® identified 85 high-impact vulnerabilities to prioritize for remediation, 62 of which had a Very Critical Recorded Future Risk Score. This represents a 4% increase from the 82 vulnerabilities reported in October.
 
 The 85 vulnerabilities identified this month affected products from 54 vendors and projects, with Apple, Microsoft, and Mitel together accounting for approximately 19% of the vulnerabilities. Security, network, and virtualization platforms accounted for 24 vulnerabilities, followed by web applications and servers with nineteen.

@@ -1,4 +1,327 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+4e6ed6b3b463,4e6ed6b3b463,2026-12-15 14:41 UTC,"Attacks, Breaches & Threat Intel",Qualys,Qualys Blog,Data Security Posture Management; Vulnerability Management,Article,Hong Kong Data Breaches: What the 2026 Wave Teaches About API Security,https://blog.qualys.com/product-tech/2026/12/15/hong-kong-data-breaches-2026-api-security,InstaScan speeds detection and TruConfirm validates exploitability where supported,"A wave of Hong Kong data breaches in 2026 has exposed data held by retailers, insurers, airlines, and public services. Many causes remain unknown, but warnings from Hong Kong authorities indicate where organizations can act now, starting with API security.
+
+Key Takeaways
+
+Hong Kong’s Office of the Privacy Commissioner for Personal Data (PCPD) received 339 data breach notifications in 2026 as of November 29.
+
+Police linked about a third of the 30 cyber incidents they handled between October 1 and November 24 to application programming interface (API) vulnerabilities.
+
+A valid API key should never be enough to reach another customer’s data. The backend must check every user, record, and action. Skipping that check is broken object-level authorization (BOLA).
+
+A continuous loop can help teams keep up: know every API, protect secrets, test and limit access, fix and verify what matters, and manage supplier risk.
+
+Why APIs Stand Out in Hong Kong’s Breach Wave
+
+On November 27, the Hong Kong Police Force, the PCPD, the Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT), and the Hong Kong Retail Management Association warned that weak API security and AI-driven attacks were fueling data breaches and targeted scams.
+
+Police said 16 of the 30 incidents they handled from October 1 to November 24 were hacking intrusions, and 11 of those involved API flaws. The other 14 were ransomware cases. Police said automated tools, in some cases AI-assisted, let attackers pull large volumes of records quickly. By November 29, Hong Kong PCPD breach notifications had reached 339 breach notifications this year, including 165 involving hacking. The harm can continue long after a breach. Scammers use leaked details to impersonate company staff and offer refunds or compensation. The PCPD said individual victims lost from HK$10,000 to more than HK$1.5 million.
+
+The causes of most of these breaches haven’t been disclosed. Even so, the authorities’ warnings point to weaknesses that every organization can check now: exposed API keys, missing authorization checks, poorly controlled supplier access, and unpatched or past-end-of-support systems.
+
+Three Risks Hong Kong Organizations Should Address Now
+
+Exposed API Keys and Broken Object-Level Authorization
+
+Nine of the 11 API cases involved mobile apps. Police said keys sat in public code, and some backends didn’t recheck the user, allowing attackers to change ID numbers to collect records. That is broken object-level authorization (BOLA).
+
+Access Through Suppliers
+
+HKCERT has highlighted incidents at local travel, retail, and aviation operators involving third-party reservation and service suppliers. Supplier access requires the same level of control as your own systems.
+
+Late Patches and Unsupported Systems
+
+Police said the 14 ransomware cases began with unpatched systems, exploited remote logins, or leaked credentials. HKCERT also warned about storage devices on end-of-life software and PHP2Shell flaws in embedded PHP. Synology owners should follow HKCERT’s advice for those devices: move to a supported DiskStation Manager (DSM) version and install Synology’s PHP package updates.
+
+Attackers Automate While Defenses Wait for the Next Review
+
+Four gaps that get in the way:
+
+The inventory falls behind. New APIs go live, while old versions and test systems are forgotten.
+
+Testing follows the calendar. A change may go untested until the next scheduled scan or penetration test.
+
+Scans don’t get past the login. Unauthenticated scans may miss endpoints that store customer data.
+
+Responsibility is divided. Application teams, infrastructure teams, and suppliers may each control only part of the risk.
+
+The API Defense Loop: Six Practices Turn Hong Kong’s Advice into Action
+
+The six practices below bring that advice together. They work with any mix of tools, and each one supports the next.
+
+Figure 1: The API defense loop.
+
+Know every app and API. Assign an owner to every app, API, version, and environment, and retire old test systems.
+
+Keep secrets out of code. Keep privileged keys on the server, check code, builds, and mobile app packages, and revoke exposed keys immediately.
+
+Test access as different users. Sign in as different users and roles, and test access to records and restricted functions before each major release.
+
+Limit what each identity can do. Use least privilege and MFA, limit request rates and exports, and watch for unusual activity.
+
+Rank, fix, and verify. Start with exposed systems that hold sensitive data, send each issue to the right owner, and then confirm the fix.
+
+Manage supplier risk. Record what each supplier can access and why, remove access they no longer need, and agree on breach reporting terms.
+
+How Qualys Supports the API Defense Loop
+
+Qualys TotalAppSec helps teams find and test their applications and APIs. Qualys Enterprise TruRisk Management (ETM) provides a broader risk context, while Qualys TruRisk Eliminate helps remediate supported vulnerabilities on the hosts that run them. Together, they connect discovery, testing, prioritization, and remediation inside the Risk Operations Center (ROC).
+
+Find the APIs You Need to Protect
+
+TotalAppSec brings together information from several sources:
+
+API gateways: connectors for AWS API Gateway, Azure API Management, MuleSoft, Google Apigee, and Kong.
+
+Source code: connectors for six Git platforms, which generate OpenAPI specifications from annotations in supported Python and Java code.
+
+Application scans: potential APIs found in crawled links and browser (XHR) requests.
+
+Teams can review these APIs and add them to their subscription for TotalAppSec API testing. API scans cover endpoints defined in the Swagger/OpenAPI or Postman file, including those behind mobile apps. Keep those files up to date, and check mobile app packages separately for embedded keys.
+
+Beyond applications, Qualys CyberSecurity Asset Management (CSAM) flags software reaching end of life (EOL) up to 12 months ahead, so systems like the unsupported storage devices in HKCERT’s Synology warning surface before support ends.
+
+TotalAppSec API Testing Goes Beyond the Login Page
+
+TotalAppSec supports API keys, bearer tokens, and several OAuth 2.0 grant types, including Authorization Code with PKCE. Postman collections can handle multi-step API logins. The scanner can also retrieve supported credentials from CyberArk Central Credential Provider at scan time, so they don’t have to be stored in the authentication record.
+
+Once signed in, Access Control Testing can answer three important questions about an API.
+
+Three requests your API should reject
+
+Test
+
+Question
+
+Set up the test
+
+Broken Object Level Authorization (BOLA): someone else’s data
+
+Can a user reach data that belongs to another user or role?
+
+Add an attacker authentication record and choose endpoints with private variables.
+
+Broken Function Level Authorization (BFLA): a restricted function
+
+Can a lower-privilege role reach endpoints reserved for a higher-privilege role?
+
+Enter the role, add its authentication record, and choose the endpoints to test.
+
+Broken User Authentication (BUA): a disabled account
+
+Can credentials from a disabled, locked, or logged-out account still reach API endpoints?
+
+Choose the account state and add a matching API key or bearer token record. The test covers every endpoint in the selected API.
+
+Each API needs a Swagger or OpenAPI definition, a previous vulnerability or compliance scan, and API authentication records. BOLA and BFLA also need a default authentication record. After setting up the tests, select them in the vulnerability scan settings. Purge the API asset before replacing its Swagger definition to prevent old endpoints from remaining in the test settings.
+
+Start with approved test accounts and synthetic data outside production. Review any request that could change data, especially POST, PUT, PATCH, and DELETE. Get the application owner’s approval before testing in production.
+
+Where available, request and response details can help developers investigate findings. For web applications, CI/CD integrations can run scans and fail builds that don’t meet set criteria.
+
+Use the OWASP API Top 10 to Plan a Complete Review
+
+The OWASP API Security Top 10 (2023) provides a useful framework for a backend review. Qualys maps its API detections to the OWASP list, but a mapped category does not mean every form of that risk can be detected automatically.
+
+OWASP risk
+
+What to check
+
+How to assess it
+
+API1: Broken Object-Level Authorization (BOLA)
+
+Access to each record
+
+TotalAppSec BOLA test and manual business tests
+
+API2: Broken Authentication
+
+Login, token, and account controls
+
+TotalAppSec BUA test for disabled, locked, and logged-out accounts, plus a login review
+
+API3: Broken Object Property Level Authorization
+
+Access to each data field
+
+Field-level authorization tests
+
+API4: Unrestricted Resource Consumption
+
+Request, data, and cost limits
+
+Controlled limit tests and gateway reviews
+
+API5: Broken Function Level Authorization
+
+Access to each function
+
+TotalAppSec BFLA test and an administrator function review
+
+API6: Unrestricted Access to Sensitive Business Flows
+
+Automated abuse of actions such as refunds
+
+Abuse tests, bot controls, and monitoring
+
+API7: Server Side Request Forgery
+
+Server requests to unsafe destinations
+
+Targeted tests, code reviews, and outbound network controls
+
+API8: Security Misconfiguration
+
+Secure settings across environments
+
+Configuration reviews and vulnerability tests
+
+API9: Improper Inventory Management
+
+API owners, versions, and environments
+
+TotalAppSec discovery sources and an ownership review
+
+API10: Unsafe Consumption of APIs
+
+Trust in third-party API data
+
+Supplier reviews, integration tests, and data validation
+
+Treat API Keys as Sensitive Credentials
+
+OWASP says API keys should not be used to authenticate users. For API Gateway, AWS recommends against using. It also warns that a key valid for one API in a usage plan can access every API in that plan. NIST Special Publication (SP) 800-228-upd1 calls for authorizing both the calling software and the user. Key types vary by platform, so check what each one can do.
+
+Keep privileged keys out of apps, browser code, URLs, and repositories. Give each service and environment its own key with only the access it needs. Prefer short-lived credentials, rotate any long-lived keys, and monitor their use. Practice revoking keys without disrupting critical services. Use your API gateway, identity platform, or secrets manager for these controls.
+
+If a key is exposed, revoke it, issue a replacement with tighter limits, remove the exposed copy, and review its activity. Then test the API’s authorization checks. A new key won’t stop an API from returning another customer’s data.
+
+See API Risk in its Wider Context With ETM
+
+Suppose an organization finds a BOLA flaw in its loyalty API, a vulnerable version of PHP on a web server, and hundreds of other issues. Viewing each tool’s results separately makes it harder to decide what to fix first.
+
+TotalAppSec’s TruRisk score for web applications considers the application’s criticality, as well as the severity and detection scores of its open findings. API assets have TruRisk scores too. ETM adds wider risk context:
+
+Aggregate: the Qualys Dataflow for TotalAppSec connector imports web applications, API collections, and their vulnerability findings. After the first full import, changes are applied on a daily schedule.
+
+Correlate: ETM relates application risk to other asset types. Its finding correlation includes dedicated rules for host vulnerabilities, web application vulnerabilities, and misconfigurations. These rules compare findings on the same asset and apply to accounts with Unified Asset Inventory enabled.
+
+Prioritize: teams can review application and API risks alongside other exposures, using asset importance and threat context to decide what to address first.
+
+The team may fix the loyalty API first because it exposes customer data. If the same service also depends on the vulnerable web server, and attackers are exploiting that flaw, fixing the server may be just as urgent. A wider view helps the teams agree on priorities.
+
+Figure 2: Application and host findings follow separate paths to the teams that can fix them.
+
+Move Quickly from Finding Risk to Fixing It
+
+The right fix depends on the cause. Broken object-level authorization (BOLA) requires a change to the server’s code or access policy, and an exposed key must be revoked. When the problem is a supported vulnerability in host software, TruRisk Eliminate can help teams act quickly.
+
+For host software, speed starts at detection. InstaScan, powered by Agent Insta inside ETM, matches newly published advisories against the asset and exposure data you already collect, rather than waiting for the next scan window. Across its initial set of supported technologies, Qualys reports that InstaScan covers 90% of detections within minutes of disclosure.
+
+Teams with the required products and permissions can send a remediation plan from ETM to TruRisk Eliminate and create patch jobs for eligible vulnerabilities. If a patch isn’t available or must wait, teams can start a supported mitigation from ETM. ETM mitigation is available on request and requires a TruRisk Eliminate subscription.
+
+Mitigation makes an attack less likely to succeed, but the vulnerable software remains. ETM therefore keeps the finding active and marks it as mitigated. To see whether an exposure is still open, Qualys TruConfirm, the exposure validation layer in ETM, sends production-safe checks that do not access data to test whether a vulnerability can actually be exploited on a live asset. Agent Val uses TruConfirm to revalidate the exploit path after mitigation.
+
+Eliminate can also isolate supported hosts, but plan carefully because isolation can interrupt service.
+
+For PHP2Shell on servers and containers you manage, the loop looks like this (appliances such as NAS devices need the vendor’s own updates):
+
+Find exposure. Use TotalAppSec’s Trending Vulnerability Options profile to check web applications and APIs for PHP2Shell and Node2Shell, the related threat covered in our recent blog. An exposed PHP version is a lead, so use InstaScan and the recommended Qualys tools to confirm which host or container is affected.
+
+Patch or mitigate. Use TruRisk Eliminate for supported Windows and Linux hosts. The Qualys mitigation turns off PHP’s session upload-progress feature and also works on end-of-life PHP versions. It is temporary, so PHP still needs to be updated. For containers, rebuild the image and redeploy.
+
+Restart and verify. Restart every service that loads PHP. Check the host or container again, confirm the exploit path is closed with TruConfirm where supported, and then rescan the web application or API. Use the intrusive scan profile only on patched systems or outside production, because it can crash an unpatched application.
+
+What kind of fix do you need?
+
+BOLA or BFLA
+
+Risky API key
+
+Vulnerable host software
+
+Bundled library or container
+
+Who fixes it
+
+The application or API team.
+
+The key owner, working with the identity, API gateway, or platform team.
+
+The infrastructure or IT operations team, with the application owner.
+
+The application or platform team.
+
+What to do
+
+Correct the server’s authorization code or policy, then add tests for the affected users, roles, and records.
+
+Revoke an exposed key and review its use. If a key has too much access, reduce its permissions.
+
+Patch the software and restart affected services. If patching must wait, consider a supported mitigation or host isolation.
+
+Update the library or base image, then rebuild, test, and redeploy.
+
+Qualys can help
+
+TotalAppSec can test for the flaw. ETM helps set its priority.
+
+Selected detections look for certain types of key exposure. TotalAppSec can also test backend access controls.
+
+ETM helps set priorities. InstaScan speeds detection and TruConfirm validates exploitability where supported. Eliminate can patch or mitigate eligible vulnerabilities, depending on the system, setup, and subscription.
+
+Qualys software composition analysis can identify supported vulnerable components. TotalAppSec can test the running application.
+
+How to verify
+
+Repeat the access test, then manually check important business processes.
+
+Confirm that a revoked key is rejected, access limits work, and the API still checks user permissions.
+
+Check the job results and rescan the host. Rescan any affected application or API too.
+
+Check the new build, make sure the old version is no longer running, and rescan the application.
+
+Start With Three Quick Checks This Week
+
+Check the code you ship. Review your latest mobile app and website builds for keys that can reach a backend service or database.
+
+Test one API as two users. With approval, use two test accounts in a customer records API. Confirm that neither account can see the other’s data.
+
+Find unsupported systems. List every internet-facing system that is running software past its support date.
+
+Assign an owner to each result, then use what you learn to decide where to start in the loop. Keep a record as you go, because it shows the steps your organization has taken to protect personal data.
+
+That record is likely to matter more. Hong Kong’s privacy law already requires all practicable steps to protect personal data, and designated critical infrastructure operators have separate incident reporting duties. On November 30, the Government proposed mandatory breach notification and administrative fines as part of 18 cybersecurity measures, and a Legislative Council panel is due to be consulted on December 21. Ask your legal adviser which rules apply to you, and be ready to show what you have checked, fixed, and verified.
+
+See how TotalAppSec API testing helps you discover web applications and APIs, check access controls, and verify your fixes.
+
+Start Your Free Trial
+
+You can also explore Enterprise TruRisk Management and TruRisk Eliminate.
+
+Frequently Asked Questions (FAQs)
+
+How many data breach notifications did Hong Kong’s PCPD receive in 2026?
+
+339 as of November 29, including 165 involving hacking.
+
+How many of the recent incidents involved API flaws?
+
+Police said 11 of the 30 cyber incidents they handled between October 1 and November 24 involved API flaws. Nine of those involved mobile apps. Keys sat in public code, and some backends did not recheck the user.
+
+What is broken object-level authorization?
+
+A user can reach data that belongs to another user or role because the backend does not recheck the user, record, and action. A valid API key alone is not enough.
+
+What should teams check this week?
+
+Review the latest mobile app and website builds for keys that can reach a backend. Test one customer-records API with two accounts and confirm neither can see the other’s data. List every internet-facing system running software past its support date.
+
+How does Qualys help?
+
+TotalAppSec helps teams find and test applications and APIs, including BOLA, BFLA, and broken user authentication tests. ETM provides wider risk context. TruRisk Eliminate helps remediate supported vulnerabilities on the hosts that run them.",first-party,1,full
 894387b7b66b,894387b7b66b,2026-12-14 22:11 UTC,General Security News,Qualys,Qualys Blog,Vulnerability Management,Article,NSPM-19: What Security Leaders at Federal Agencies Need to Know,https://blog.qualys.com/product-tech/2026/12/14/nspm-19-what-security-leaders-at-federal-agencies-need-to-know,"Tools that find and exploit weaknesses at machine speed are now in attackers’ hands, and they shrink the time defenders have between a flaw appearing and an adversary exploiting it","On December 11, the White House issued National Security Presidential Memorandum 19, “Strengthening American Cybersecurity in the Era of Super Intelligence.” It gives every federal civilian agency a set of dated cybersecurity tasks, and it puts the Office of the National Cyber Director (ONCD), part of the White House, in charge of tracking them.
 
 If you lead security at an agency or a component, most of what the memo asks will look familiar. A few things are new, and those deserve your attention first. This post covers why the memo exists, what it requires, a summary of the parts you are already doing, and what has changed.
@@ -1985,111 +2308,4 @@ Yes. Any image built on an affected base image or with an affected wheel carries
 Were LiteLLM Enterprise customers affected?
 
 According to the maintainers, customers running the private enterprise release were not affected.",first-party,4,full
-7edc7b86416a,7edc7b86416a,2026-11-23 13:49 UTC,General Security News,Qualys,Qualys Blog,Identity Security Posture Management,Article,Upgrade to Qualys’ Learning Management System (LMS),https://blog.qualys.com/product-tech/2026/11/23/upgrade-to-qualys-learning-management-system-lms,All other training and certification will only be available if a work email address is provided,"Key Takeaways
-
-Plan around the downtime: The learning platform will be unavailable from 7 AM PT on November 29, 2026, to 12 PM PT on December 1, 2026. Instructor-led training will continue as scheduled.
-
-Finish self-paced courses early: Complete any self-paced training you’ve started before November 29, or you will need to restart it after the upgrade.
-
-New name, new login: The portal is becoming Qualys Academy, and your email address will be your username.
-
-Reset your password after December 1: Existing users must reset their passwords, and new users will need to create accounts.
-
-Your records are safe: Your training history and certifications remain intact, and your Qualys Platform data is unaffected.
-
-To better drive learning for customers, partners, and students, Qualys is upgrading its Learning Management System (LMS), the application we use to house and conduct training. If you are a current LMS user, your training history and certifications will remain intact.
-
-When Is the Change Happening?
-
-The upgrade will be completed on December 1, 2026. The learning platform will be unavailable from 7 AM PT on November 29, 2026, to 12 PM PT on December 1, 2026. You will not have access to your learning transcript, self-paced courses, or certification exams during this time. All instructor-led training will still occur during its scheduled time.
-
-You will still have access to our video library.
-
-You will want to complete any self-paced training you’ve started before November 29, 2026. Otherwise, you will need to start again after the upgrade.
-
-Why Are We Upgrading?
-
-The upgrade will allow us to drive learning for customers, partners, students, and other learners. It will provide more flexible ways to learn over time and be easier to use.
-
-There will be user interface (UI) improvements, including a better flow for taking training, and the use of AI to help you get the training you need.
-
-What Is Changing?
-
-User Account Changes
-
-Your username will be your email address. If you used something other than that on our previous system, this will change.
-
-If you have multiple learning accounts with the same email address, they will be merged into a single account.
-
-You’ll also now have the opportunity to provide both a primary work email address and a backup email address. This will help you “take your transcript with you” if you ever move to a different organization.
-
-Training Access Changes
-
-The foundational courses will remain available to all.
-
-All other training and certification will only be available if a work email address is provided.
-
-You will still have access to all videos and knowledge through our video library.
-
-Name Change
-
-The name is changing to Qualys Academy.
-
-Login URL Change
-
-You’ll log in at Qualys Academy.
-
-After December 1, if you have an existing learning account, you must reset your password. You can follow the instructions in the FAQ section below on how to do this.
-
-If you are a new user, you will need to create a new account.
-
-Frequently Asked Questions (FAQs)
-
-How do I reset my password?
-
-1. From December 1, 2026, onward, navigate to Qualys Academy and click the Forgot your password? link.2. Enter the email address you used in the old system.
-
-The system will then send you an email with password reset instructions to the email address we have on file for your username. Be on the lookout for an email from academy@qualys.net for those instructions. The email may take 10 to 15 minutes to appear. You may need to allowlist academy@qualys.net.
-
-If you are unable to reset your password for any reason, please contact us at training@qualys.com.
-
-Where can I find my transcript?
-
-You can find your transcript by logging in to Qualys Academy at academy.qualys.com and then clicking on the View Transcript button on the Home page.
-
-How do I download my diplomas/certificates?
-
-To download your certificates:
-
-1. Log in to Qualys Academy.2. Select the View Transcript button.Once on the Training Transcript page, any course or exam for which you have obtained a certificate will have a small certificate icon to the left of its name.
-
-3. Click on that icon, and a new window will appear with Export to PDF and download options.
-
-How do I enroll in self-paced or upcoming instructor-led training?
-
-To register for training:
-
-Log in to Qualys Academy.
-
-If you don’t already have an account, create one with your work email address.
-
-Select the Qualys Catalog button.
-
-Click on the training you’d like to take.
-
-What if I was in the middle of a self-paced training before the upgrade?
-
-You will need to restart that training. All completed training will be in your transcript.
-
-If I’ve started training after the upgrade, where do I go to resume my training?
-
-1. Log in to Qualys Academy.2. Select the Resume Training button.Once on the My Training page, you will see several widgets that show Certifications (from passing exams), In-progress Training, Not Started Training, and Completed Training.
-
-Does this impact my data on the Qualys Platform?
-
-This upgrade to the learning system does not impact your Qualys Platform (vulnerability, compliance, risk, etc.) data. This is only an upgrade to the learning system and training data.
-
-Who do I contact if I have additional questions?
-
-If you have any remaining questions, please reach out to training@qualys.com.",first-party,1,full
 53570e236ed3,53570e236ed3,2026-11-18 09:00 UTC,Business & Industry News,Qualys,Qualys IR News,Cloud Risk Management,Article,Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era,https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk,"(NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an","Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping enterprises detect, prioritize and remediate cyber risk at AI speed FOSTER CITY, Calif., Nov. 18, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an",first-party,1,excerpt

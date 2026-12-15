@@ -1,4 +1,33 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+42cc723ec040,42cc723ec040,2026-12-15 12:54 UTC,"Attacks, Breaches & Threat Intel",Secureworks,SecurityWeek,Code Security; Endpoint Security; Identity Security Posture Management,Article,Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations,https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/,"Hundreds of organizations were targeted with credential-stealing malware in a software supply chain attack on Deutz AG, Microsoft reports","Hundreds of organizations were targeted with credential-stealing malware in a software supply chain attack on Deutz AG, Microsoft reports.
+
+Hackers targeted a hosting service the German industrial engine manufacturer uses for distributing updates for SerDia, its official engine-diagnostic software, and pushed malicious updates to harvest credentials from its customers.
+
+Microsoft observed the first infections on December 2, with widespread malware distribution seen on December 3, and estimates that over a thousand devices across hundreds of enterprises were affected.
+
+The hackers breached a domain serving updates for Deutz AG’s SerDia software and used it to host malicious content. The official deutz[.]com domain was not impacted.
+
+According to Microsoft, the supply chain attack was likely automated using AOF, an agentic offensive framework potentially derived from Artex, the open source framework that has been widely used in cyberattacks over the past several months.
+
+Artex was removed from GitHub in October 2026, but it continues to be distributed through archived copies, community forks, closed sources, and localized versions.
+
+Advertisement. Scroll to continue reading.
+
+As part of the campaign, flagged by Field Effect on December 4, the hackers compromised deutz-diagnose[.]de, the domain used to serve updates to the engine-diagnostic software, and directly placed scripts on it. They also used the compromised website as a destination for stolen data.
+
+Microsoft could not confirm that the specific SerDia update script on the domain was compromised, but believes “this is the likely compromised update path leveraged to get the updater tool to download and execute their malicious payloads.”
+
+The updater for SerDia was observed writing malicious scripts, a launcher, a shortcut, a PowerShell helper, and DLLs to customer devices. Persistence and malware execution were achieved through the all-users Startup folder and through a script.
+
+The hackers deployed multiple Visual Basic Script (VBScript) files designed to harvest data from browsers (session cookies, logins, and encryption-key material), Windows’s credential manager, DPAPI files, service-account credential stores, registry hives, VPNs, email clients, and remote access tools.
+
+The scripts also targeted SSH private keys and configuration, AWS and git credentials, Kubernetes, Docker, and NPM configuration, vault tokens, PowerShell history, unattended-installation files, and SerDia and Sontheim configuration and license files.
+
+“We observed the revision and re-delivery of the collection script seven times in under two hours, a pace consistent with agentic tooling. Each re-delivery occurred through the compromised updater, allowing the operator to change and re-run collection logic at scale without a new intrusion step,” Microsoft notes.
+
+Organizations are advised to isolate the potentially affected devices, remove the persistence mechanism, identify accounts that used the affected devices, rotate credentials, keys, sessions, and tokens, and rebuild the compromised endpoints.
+
+“Block or disable the affected updater until the vendor publishes verified recovery guidance, and suspend it in deployment shares, internal mirrors, and software-distribution workflows. Review devices that received the payloads even if no execution was recorded, because the scripts run at a later sign-in,” Microsoft notes.",press,1,full
 f53b7cbc6061,f53b7cbc6061,2026-12-15 09:17 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Security Affairs,Endpoint Security; Threat Intelligence,Article,New Zealand Police Seize Infrastructure in KAZU Ransomware Investigation,https://securityaffairs.com/205588/cyber-crime/new-zealand-police-seize-infrastructure-in-kazu-ransomware-investigation.html,They believe these actions have significantly disrupted KAZU’s ability to launch further attacks,"New Zealand police arrest a Moroccan national over the KAZU ransomware attack on health provider ManageMyHealth.
 
 Moroccan authorities have arrested a suspect accused of operating the ransomware group behind the 2025 ManageMyHealth cyberattack in New Zealand. The arrest was made under the supervision of the public prosecutor as part of an ongoing investigation.
@@ -71,7 +100,6 @@ David Linthicum is the founder of Linthicum Research and former Chief Cloud Stra
 Listen & Subscribe
 
 If you enjoyed this episode of Authorized Intelligence, subscribe wherever you listen to podcasts and leave us a rating or review. Have a question or a topic you’d like Cal to explore? Get in touch with us through ⁠authorizedintelligence.fm⁠.",press,1,full
-dd172a63f0bd,dd172a63f0bd,2026-12-14 18:17 UTC,"Policy, Legal & Compliance",Secureworks,Google News: SonicWall,N/A,Article,Operation Dystopia Disrupts Akira Infrastructure; Romanian Suspect Arrested · cyber.hendryadrian.com,https://news.google.com/rss/articles/CBMiO0FVX3lxTFA5UTA0Y0hJSmNqbVV5MGo5NldveWQzaVQ2WmIzWFdpbU5EZlJvdzhZb3dVZHB6WHZQQlhV?oc=5,,,aggregator,0,none
 32681c6f30a1,32681c6f30a1,2026-12-14 13:45 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Security Affairs,Other/General,Article,UK Accuses Russian FSB Unit of Targeting Energy Infrastructure,https://securityaffairs.com/205512/security/uk-accuses-russian-fsb-unit-of-targeting-energy-infrastructure.html,The UK accuses Russia’s FSB of targeting energy infrastructure and warns that Russian cyber threats against critical services are growing,"The UK accuses Russia’s FSB of targeting energy infrastructure and warns that Russian cyber threats against critical services are growing.
 
 The UK government has confirmed for the first time that Russian spies tried to hack the country’s energy infrastructure. Prime Minister Andy Burnham told reporters on his way to the G20 summit in Miami that the UK would respond strongly. He said he could not share further details for security reasons.
@@ -123,7 +151,6 @@ Follow me on Twitter: @securityaffairs and Facebook and Mastodon
 Pierluigi Paganini
 
 (SecurityAffairs – hacking, FSB)",press,1,full
-009fcfeeba91,428f9afb9b4d,2026-12-14 12:08 UTC,General Security News,Secureworks,Google News: Accenture,N/A,Article,Accenture (ACN) Sets Up Singapore Cybersecurity Center For Critical Infrastructure,https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZTFNejVQUkpFeXVfaUJPdDBuTGJvd1hWZHJrSzM5b09aYzRxYUlVU0lYT201cHJ6cmRUbGtPbUZxRDFjcTNnU2pLUnlzQTRoU0RfMHIxMlFhZlprektCRGlPcWlfa3JFUUhxbkFUTmlwN0huOVlGVW45YWc1eHliakZPRFdBVVhNTXFXdDBfYklXNXdKdWwzWXJyZUZiVWlrQUVkcnI0dlp2TGdLdDdhUFJNOVg4Ym9PZzRBcHBsV1FjT2PSAcgBQVVfeXFMTmJUaTRIUHZDY2Q5RzA0Mi1YNGZsenhwX1VWd2kta2VfVDNaNnR4dFJ4YklydUhJWnhSUEZXTTFUMUlPS2hnb3FScHcxXzF6eW0wTktSck9EZzh2dTc3bVNmN3FaY2lsdkVCdG9iY0FXWG0wcHE1elpEcDZDWmxnQi01V2JadzdaXzdnTkFIcEJKV3BFRE02YUFoM0V6cm9fdHZRU0F6N3RiRHR6d1kzN1k2WkZqSXo3cUU3R1FhQ0gtOTFLVFNIakw?oc=5,,,aggregator,0,none
 8781edf7585b,8781edf7585b,2026-12-14 00:00 UTC,General Security News,Secureworks,Claude Blog,AI Security,Article,Don't let infrastructure slow down your agent build,https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build,"On one engagement, the agent was getting cases wrong, and its summaries only said that some of the data wasn't available","In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments.
 
 An agent is production-ready when it reaches systems through one governed route, records a transcript of every run, and has quality eval results on realistic business data.
@@ -515,6 +542,7 @@ CISA joint guidance: Principles for the Secure Integration of Artificial Intelli
 
 NIST community profile: NIST IR 8596: Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile) (preliminary draft)",first-party,1,full
 fad1ea5c7c55,428f9afb9b4d,2026-12-11 08:36 UTC,General Security News,Secureworks,Google News: Accenture,N/A,Article,Accenture to open Singapore cybersecurity center for critical infrastructure in mid-2027,https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHJnTHVDWXBhdVNTeURLZk9Fdi1rRFRrZE1QZHIzZWV3dzE2eElCXzVpSWJXV2ZvbVhrOTNLQXpjWVRFcUdZblhLb2lfZm5MZWFVMGNSYmNkUUFVV1dUY0FDRWxxMjAxRzVKdTQxZFZUVkNXOGJFVVVhS3NtMEVDMmZSeUMzTERjSVhoOEJrMlV3cE9VZE5sVVVjdTVjNkNSNlhkWEhCT2NoZ0NDTkNWcFpUOVNGblhXWjVpZ3hObGtLdw?oc=5,,,aggregator,0,none
+c2365895ab8b,c2365895ab8b,2026-12-11 08:00 UTC,General Security News,Secureworks,Google News: PwC,N/A,Article,Resilient manufacturing: Seven no-regret investments for uncertainty,https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzc3bmJlWjdSYjRfOUhxSVc0NG05VGpFWjBUaEVTNmFoSzVQQjVqdWZ0RFZNWGUwRHZDQ1hkRERaakstZFFmVXltaEVxWTd3XzI3LVFpVmt5eW1jMHNDTEotV2dXUVlnUDJTNG1wOHNaajlCOTBGUHQwX2VSSkpnMFphMmdTVUlNY3RkNWtKVzhqeHBWbk1ERXhydUUzMEZfamo4UUpRNmxnSWp6R05ESjY3YlE?oc=5,,,aggregator,0,none
 178b6bd51dc2,178b6bd51dc2,2026-12-10 18:42 UTC,General Security News,Secureworks,Cato Networks Blog,Other/General,Article,What Post-Quantum Cryptography Reveals About Cato’s Architecture,https://www.catonetworks.com/blog/what-post-quantum-cryptography-reveals-about-catos-architecture/,"A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged","AI is compressing the time between a technological innovation and the moment enterprises have to respond. Security requirements can change faster than the hardware refresh and patch cycles that govern much of enterprise infrastructure. A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged.
 
 For Cato customers, modernization continues after deployment. As the Cato SASE Cloud evolves, the network they already rely on can gain new protections. The move to post-quantum cryptography (PQC) shows what that means when a security transition moves faster than the infrastructure lifecycle.
@@ -1259,21 +1287,6 @@ Features
 
 Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]",first-party,3,full
 f1d72bb18d27,f1d72bb18d27,2026-12-07 18:20 UTC,"Policy, Legal & Compliance",Secureworks,Dark Reading,Compliance Management,Article,Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk,https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk,,,press,1,none
-378e098eb565,378e098eb565,2026-12-02 12:00 UTC,Vulnerabilities & Patching,Secureworks,CISA Advisories,Other/General,Article,Defense Critical Infrastructure Community Coordination Guide,https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide,"Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated...","Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.
-
-This guide, developed by the U.S. Army, Cybersecurity and Infrastructure Security Agency (CISA) and federal partners, aims to improve coordination between installations, critical infrastructure owners and operators, local government, law enforcement, emergency responders, state officials and other partners. It is not a crisis-management or incident-response playbook. Instead, this guide focuses on steady-state preparedness before a crisis occurs. It outlines a practical, five-step framework that can help clarify shared dependencies and strengthen resilience:
-
-Identify key stakeholders across defense, federal, state, local and private sector organizations;
-
-Map mission dependencies and identify interdependencies and potential single points of failure;
-
-Establish durable relationships and information-sharing forums before a crisis occurs;
-
-Build resilience plans that document roles, escalation processes, fallback procedures and recovery priorities;
-
-Exercise and validate plans through tabletop, functional and full-scale exercises.
-
-The guide supports an all-hazards approach to preparedness and emphasizes the importance of communication, mutual-aid agreements, coordinated planning and recurring exercises to help prepare for and recover from disruptions.",first-party,1,full
 58e398fd3c20,58e398fd3c20,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Recorded Future,AI Security; Threat Intelligence; Attack Surface Discovery,Article,Tracking the Evolving Infrastructure Behind AI-Assisted Attacks,https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure,"While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks","Summary
 
 Insikt Group’s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover.

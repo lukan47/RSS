@@ -1,4 +1,179 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+2a0da92c99a6,2a0da92c99a6,2026-12-15 15:30 UTC,Vulnerabilities & Patching,Arctic Wolf,Arctic Wolf Blog,Vulnerability Management; Identity Security Posture Management; Endpoint Security,Article,Patch Me if You Can: How to Prioritize and Defend when a CVE becomes a Celebrity,https://arcticwolf.com/resources/blog/how-to-prioritize-and-defend-when-a-cve-becomes-a-celebrity/,"It affects a critical, remote code execution vulnerability affecting ASP","NemesIIS is the latest headline vulnerability. Here’s how to triage fast and future-proof your organization with best practices from Arctic Wolf.
+
+Every few weeks a vulnerability becomes famous. It gets a catchy name and then it takes over your timelines.
+
+This week it’s NemesIIS. Microsoft patched the flaw (CVE-2026-142748) on Tuesday, December 8. It affects a critical, remote code execution vulnerability affecting ASP.NET applications on the .Net framework and carries a critical CVSS score of 9.8. One crafted web request is enough to run code on an exposed server. No credentials needed.
+
+Attackers didn’t wait to hop on the opportunity. Arctic Wolf Labs saw the first code-injection attempt in our telemetry on December 8th about 30 minutes after Microsoft issued the patch. Within the first 24 hours, we completed over 1,200 investigations and 1,700 containment actions related to the NemesIIS exploit, and those numbers keep growing.
+
+CISA added the flaw to its Known Exploited Vulnerabilities (KEV) catalog the same day. Federal civilian agencies were given until Saturday, December 12 to patch and run forensic triage.
+
+We call these celebrity risk events. While some turn out to be hype with limited exploitation in the wild, many end up being the real deal. In either scenario, the attention can create a secondary problem. Your boss wants answers, the internet becomes rife with content, and your team still needs to sort signal from noise to identify affected assets and act on them.
+
+That’s why you need a plan before the next one hits. A plan lets you move at full speed when risks like NemesIIS arrive. A plan also helps keep the hype from pulling focus when a famous flaw turns out to be low risk or irrelevant to your unique environment.
+
+What to do about NemesIIS right now
+
+Guidance from the Arctic Wolf security bulletin recommends these interim steps to reduce exposure and limit post-exploitation impact.
+
+Harden IIS request handling. In Request Filtering, set a maximum URL length and disable double escaping. Set cookieless=”UseCookies” because cookieless session URLs are part of the exploit chain. Add WAF rules that drop requests containing /…/ or /(X( sequences.
+
+Enforce block mode on IIS hosts. Set the Defender attack surface reduction rule “Block Webshell creation for Servers” to Block after you validate it in audit mode. If Defender isn’t your primary antivirus, enable EDR in block mode.
+
+Deny child processes from w3wp.exe. Precompile production sites to remove the runtime compilation dependency. Then use AppLocker or Windows Defender Application Control (WDAC) to block w3wp.exe from spawning vbc.exe and csc.exe. Extend the rule to cmd.exe and powershell.exe along with whoami.exe.
+
+Scope the app pool identity. Run each site under its own low-privilege identity with no write access to the web root. Deny it outbound access at the host firewall. Injected code runs as this identity, so its permissions decide how far an attacker gets.
+
+Monitor new files in web roots, new local accounts and scheduled tasks, and unexpected outbound DNS from the server.
+
+Rotate exposed credentials. Treat cloud access keys and API keys on any exposed server as compromised. Do the same for service account and administrator credentials.
+
+Pre-authorize containment. Review Active Response settings with your Concierge Security® Team so our SOC can isolate a host before we call you.
+
+How to Prepare for the Next Celebrity CVE
+
+The steps above address NemesIIS specifically, but we already know NemesIIS won’t be the last vulnerability of this nature. Every celebrity risk event compresses the same decisions into a few hours. Your team must work out which systems are exposed and how fast to move. It also must decide how to reduce risk while patches roll out and whether an attacker got in first. Settling those questions before an event is what separates a measured response from a scramble. The five practices below cover how to prepare. Each draw on expert guidance from Arctic Wolf Labs and references NemesIIS as the working example.
+
+1. Build defense in depth and use virtual patches to buy time
+
+Patching is the solution, but it takes time. Security and operations teams need to manage downtime and operational disruption with security best practices.
+
+What “virtual patching” looks like in practice
+
+A virtual patch is a control that blocks an exploitation attempt before the real patch lands. It doesn’t fix the flaw. It cuts off known attack paths to slow attackers down. These steps apply to NemesIIS:
+
+Apply the web application firewall (WAF) rules Microsoft published for Azure Front Door and Azure Application Gateway. Or use the equivalent from your content delivery network (CDN) or WAF vendor. Microsoft says these rules complement patching and don’t replace it.
+
+Block the URL patterns tied to this attack chain. These include very long paths and three-dot segments such as /…/.
+
+Put exposed servers behind a pre-authentication proxy or VPN so anonymous internet traffic can’t reach them.
+
+Consider turning off legacy path handling for apps that tolerate it. Test first because older apps may depend on it.
+
+Rebuild custom Windows container images on a patched base image and redeploy them.
+
+Layers behind the firewall
+
+Move endpoint detection and response (EDR) from alert to block on IIS servers. Test in audit mode first.
+
+Stop the web server from launching tools it never needs. The IIS worker process (w3wp.exe) has no business starting command shells or compilers such as vbc.exe.
+
+Run each site with a low-privilege identity. The attacker’s code runs with whatever rights the site has.
+
+Restrict outbound connections from IIS servers. We saw attackers pull second-stage payloads from external servers after exploitation. Egress filtering won’t stop the first request but it limits what comes next.
+
+2. Prioritize with exploitation data, not just severity
+
+Not every critical CVE deserves an all-hands response depending on the nature of your unique environment. CVSS tells you how bad a flaw could be. It doesn’t tell you how likely attackers are to use it or if it’s relevant to your asset inventory and the network position of your vulnerable assets.
+
+KEV. CISA’s catalog lists flaws with confirmed exploitation. CISA urges every organization to use it as an input to patch priority. Federal agencies must meet its deadlines.
+
+EPSS. The Exploit Prediction Scoring System (EPSS) estimates the probability that a flaw will be exploited in the next 30 days. It’s most useful for ranking the flaws that aren’t logged on KEV yet.
+
+SSVC. CISA’s decision tree turns these signals into an action. It weighs exploitation status and whether the attack can be automated. It also weighs technical impact and what the affected system means to your mission.
+
+NemesIIS is an example that demands action. It’s logged on KEV. One unauthenticated request triggers it, which makes it automatable. It runs on high-priority internet-facing servers that often hold secrets, but internal servers matter, too. Arctic Wolf Labs calls them an urgent second priority because any attacker with a foothold can reach them.
+
+3. Catch the early signal with a partner and 24×7 monitoring
+
+Attackers don’t keep business hours. A flaw disclosed on a Tuesday can be exploited that night. Holiday weeks make the gap worse.
+
+Patching closes the door. Active monitoring flags if an attacker has already breached. CISA advised federal agencies to run forensic triage and not just patch. That’s the right instinct for everyone. If a server was exposed and unpatched on or after December 8, treat it as possibly compromised until you’ve confirmed.
+
+Here’s what we saw in compromised environments and what a monitoring team should watch for:
+
+Very long URL paths with three-dot segments or cookieless session tokens in IIS logs
+
+w3wp.exe compiling code with vbc.exe or starting cmd.exe and PowerShell
+
+New ASPX files in web roots, which may be web shells
+
+Searches for ASP.NET machineKey values in configuration files
+
+Payload downloads through PowerShell or certutil
+
+New local accounts or scheduled tasks
+
+Unexpected outbound DNS traffic from the server
+
+A security operations or MDR partner adds two things most internal teams struggle to staff. The first is early signal. Partners see attack patterns across many environments and spot new techniques before they reach you. The second is coverage. Someone is watching at 3 a.m. on a holiday weekend.
+
+4. Don’t forget your vendors and supply chain
+
+Your own patch status matters, but so do your vendors. Many commercial apps run on ASP.NET and .NET Framework. Microsoft advised customers to update third-party ASP.NET apps to versions that include the fix.
+
+Ask your key vendors four questions.
+
+Are any of your products affected?
+
+When will a fix be available?
+
+What should we do in the meantime?
+
+Have you seen signs of exploitation?
+
+Then look at access. Many vendors and service providers hold remote access to your environment. If their systems are exposed, that access becomes your risk. Review who has access. Remove overprivileged access. Ask vendors to reset the credentials they use with you if they may have been impacted.
+
+5. Build resilience for the one that gets through
+
+Resilience is about limiting the damage and getting back to business fast.
+
+Contain the blast radius
+
+Put web servers on their own network segment.
+
+Give apps and service accounts only the access they need.
+
+Keep secrets out of web folders and config files. Store them in a secrets manager.
+
+Get identity right
+
+Identity is where many attacks pay off. People and machines need different treatment.
+
+For people, we recommend phishing-resistant multi-factor authentication (MFA). Today that typically means passkeys. If you can’t get there yet, MFA with number matching offers a stopgap against push fatigue attacks.
+
+Machine credentials demand a different approach. API keys and cloud access keys can’t use passkeys. Neither can service accounts or application secrets. The rule for these is to rotate after exposure.
+
+For NemesIIS that means every secret the application pool identity can read. That includes connection strings and API keys. It also includes ASP.NET machine keys. A stolen machine key keeps working after a software upgrade, and attackers can use it to forge requests and get back in.
+
+Prepare to recover
+
+Test your backups. Keep offline encrypted backups and test restores on a schedule.
+
+Know who to call. Keep holiday contacts for your SOC partner and incident response (IR) provider handy. Add legal counsel and your cyber insurance carrier.
+
+Preserve evidence. Isolate affected systems but don’t wipe them. Export logs before they roll off.
+
+Your Celebrity Event Playbook
+
+When the next named vulnerability hits, run through this playbook.
+
+First 24 hours
+
+Inventory the attack surface to confirm exposure: Identify every affected system
+
+Check for exploitation: Check KEV and threat intelligence
+
+Buy time: Put a virtual patch on what you can’t fix today
+
+Patch: Start with internet-facing systems and then internal assets
+
+Hunt: Look for signs of compromise on anything that was exposed
+
+First week
+
+Rotate secrets on any server that may have been touched
+
+Retire temporary mitigations once patches are in place
+
+Write down what slowed you down and fix it before the next one
+
+The next celebrity is around the corner waiting for its 15 minutes of fame
+
+Celebrity CVEs will keep coming. Researchers found NemesIIS with help from AI models, and Arctic Wolf Labs saw exploitation attempts soon after.
+
+Arctic Wolf Labs published a full technical analysis of NemesIIS with indicators and hunting guidance. If you’re an Arctic Wolf customer, your Concierge Security Team will walk through your exposure with you, upon request. If you’re not, talk to us about how we help organizations end cyber risk.",first-party,1,full
 bcd1e0ac1b41,747ae08aa600,2026-12-14 19:05 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Vulnerability Management; File Security; Server & Workload Protection,Article,Matching Machine Speed: The Arctic Wolf Agentic SOC Response to NemesIIS,https://arcticwolf.com/resources/blog/matching-machine-speed-the-arctic-wolf-agentic-soc-response-to-nemesiis/,"On Tuesday, December 8, 2026, shortly after Microsoft released its patch, Arctic Wolf started to see the first wave of exploitation of NemesIIS (CVE-2026-142748) and our SOC...","On Tuesday, December 8, 2026, shortly after Microsoft released its patch, Arctic Wolf started to see the first wave of exploitation of NemesIIS (CVE-2026-142748) and our SOC began responding. NemesIIS is a critical, unauthenticated remote code execution (RCE) vulnerability affecting ASP.NET applications running on Microsoft .NET Framework. We’ve continued to monitor, respond to exploitation attempts, and update detections as the campaign evolved.
 
 For an overview on how this vulnerability works you can view the embedded video below, along with a detailed breakdown that can be found here.
@@ -1432,42 +1607,3 @@ Arctic Wolf Tech Den
 Arctic Wolf Blog
 
 Legal disclaimer: Attribution reflects Arctic Wolf Labs’ assessment as of the report period and may evolve with new evidence. References to threat actor identity, nexus, and intent are analytical judgments, not statements of legal fact. This alert is provided for informational purposes only and does not constitute a guarantee of detection or prevention. Defensive effectiveness varies by environment, configuration, and available telemetry.",first-party,1,full
-6d58b33ed68c,6d58b33ed68c,2026-12-02 18:36 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,Mobile Security,Article,Managing Security Operations from Anywhere with the Arctic Wolf Mobile App,https://arcticwolf.com/resources/blog/managing-security-operations-from-anywhere-with-the-arctic-wolf-mobile-app/,It surfaces summaries first and lets admins drill into details only when a detail matters,"Security operations do not stop when an admin leaves the office. An investigation can open during a board meeting, and a critical patch can need approval during a customer visit. Waiting for a laptop to review these items slows the response, and in security, time matters. The Arctic Wolf® Mobile app gives admins mobile access to key views from the Aurora® Superintelligence Platform, so they can stay informed and act from anywhere.
-
-Why Admins Need Security Visibility on the Move
-
-Admins often need time-sensitive answers. They want to know whether an investigation is still open, whether a support request needs a reply, and whether a risk score has changed. Getting those answers takes much longer when an admin must go to the office or log in to a workstation.
-
-Visibility gaps create real risk. If telemetry stops flowing from a source, an admin may not notice until a later review. If a high-priority vulnerability waits for approval, the patch window can close before anyone acts. A mobile view keeps these signals in front of admins when they are away from their desks.
-
-The Arctic Wolf Mobile app is built for these moments. It surfaces summaries first and lets admins drill into details only when a detail matters. Who is it for? It is designed for admins who oversee security operations and need timely access to investigations, tickets, risk exposure, and telemetry health.
-
-How the Mobile App Puts Investigations and Tickets in Reach
-
-The app opens to the activity page. By default, it lists current, open investigations, so admins see what needs attention first. Support tickets and tasks are available from the same area, and admins can switch between them to find the item they need.
-
-Icons in the top right corner let admins filter and sort each list. An admin can narrow a list to a specific status or reorder it to match their workflow. There is also an option to open a new support request. An issue can be logged the moment it appears, rather than after the admin returns to a desktop.
-
-Selecting an incident opens its summary. From that view, admins can reassign the ticket to another team member or close it when the work is complete. Those actions keep ownership clear, even when the team works across different schedules.
-
-Admins also need context to make good decisions. From the incident view, they can open the Aurora Security Assistant. The assistant provides further insight and background on the incident, so admins can decide on next steps without switching tools. The result is a direct path from notification to action, all within one app.
-
-Risk, Monitoring, and Reports on the Go
-
-Customers with Aurora Exposure Management will also have a risk tab that summarizes their exposure. The tab shows high-level risk information and an overview of the top risks. Selecting a risk reveals the detail, including what the risk is, which assets it affects, and the recommended remediation. Admins can review that context before they decide whether a change needs immediate attention.
-
-For customers with the Resolve add-on, patching is also a self-service capability of the app. Admins can apply a patch immediately, or schedule a deployment with customizable options. That flexibility lets them respond to urgent exposures right away and plan routine changes around maintenance windows.
-
-The monitoring view shows the status of Arctic Wolf telemetry sources. Admins can see the health of each category and open the supporting details to find where a source needs attention. Telemetry gaps can hide problems, so this view keeps source health visible between formal reviews.
-
-The reports tab gives mobile access to every delivered PDF report. Admins can download reports and share them with team members. That makes it easier to brief leadership or align a team after a review.
-
-For multi-tenant organizations, the app includes a customer switcher. Tapping the customer name at the top of the screen opens a list of related organizations. Admins can view the parent account and each child account from one place, which keeps oversight consistent across the business.
-
-Get Started and Watch the Demo
-
-The Arctic Wolf Mobile app is available in the Apple App Store and on Google Play. It supports English, French, and Japanese, so teams can work in the language they prefer. Download the app to access investigations, tickets, risk, monitoring, and reports from anywhere.
-
-Seeing the app in action is the fastest way to judge its value. Watch the demo to witness these workflows in action.
-
-This blog may include forward-looking statements. These reflect our current views and are subject to change. They are not guarantees, and actual results may vary.",first-party,1,full

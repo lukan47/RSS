@@ -1,4 +1,45 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+46c8868b6d8a,46c8868b6d8a,2026-12-15 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,AI Security; Identity Security Posture Management; Endpoint Security; Vulnerability Management,Article,Machine Speed: AI-Assisted Attacks in the Wild,https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed,"Patching cannot keep pace with an exploitation gap that is shrinking this quickly, so the emphasis must move to disrupting the path an attacker would take, not only fixing the...","What the investigations showed
+
+Ransomware preceded by AI-assisted scripting
+
+In September 2026, attackers compromised a U.S. web services provider through password-protected web shells on an IIS server and, 10 days later, deployed the WallStreet ransomware. For the first hour the activity looked hands-on. It then changed, and over about seven and a half hours the attackers submitted more than 100 distinct scripts of 500 characters or more, many organized into banner-labeled sections and reporting results as short status strings such as EGRESS-OK and DL_FAIL. We found no typos across hundreds of commands and assess with high confidence that the scripts were written with AI assistance. The ransomware stage itself took only a handful of commands.
+
+A stock exchange in an African country
+
+A toolkit of 41 PowerShell modules ran in just over three minutes under a web shell on a stock exchange's server. The modules searched for stored passwords and secrets, mapped infrastructure and tested credentials and API keys against the exchange's own investment API and the gateway of a securities depository, then sent their output out over DNS. The same exfiltration loop was copied byte for byte into all 41 modules instead of being written once as a function, which suggests that an LLM wrote them. Who was behind the AI-assisted activity is not known. We covered the attack in Major African Stock Exchange Targeted in AI-Assisted Attack.
+
+Payment card theft at a second U.S. retailer
+
+Symantec investigated two similar attacks on U.S. retailers in the second half of 2026. In the second, the attackers worked by hand initially until the pattern of activity suddenly changed. Average command length rose to about nine times what it had been in July, with no typos across several hundred commands. Comments in the commands read like instructions to an assistant. Instead of downloading a privilege escalation tool, the attackers wrote C# source on the machine and compiled it. The program ran about 30 seconds after it was compiled. The attackers also added a Magecart-style skimmer to one of the site's main JavaScript files, with a Cloudflare Workers domain receiving the stolen card details.
+
+A betting platform in Latin America
+
+In October 2026, attackers breached two IIS servers belonging to an online betting platform for at least four days. They ran scripts written for the platform itself. The scripts decrypted stored passwords by calling the application's own library, queried payout and cryptocurrency wallet tables and went after the two-factor authentication system, including a script named poc_2fa_bypass. Every database query seen was a read-only SELECT. Tool choice followed the result of the previous step: when the privilege escalation tool GodPotato was blocked, the attackers tried other variants from the same malware family. They also rebuilt the loader, and one set of new builds arrived about 25 minutes after the previous one was blocked.
+
+Frameworks put the AI in the operator's seat
+
+In most cases Symantec investigated, a person was still in the loop, but the model's role went beyond answering questions. Open-source frameworks wrap a model together with a catalog of security tools and let it choose the next step. CyberStrikeAI integrates more than 100 tools. ARTEX, released in July 2026, was used against several South Korean financial organizations, and on November 13 the FBI issued a Flash Alert saying that a variety of malicious actors had used it since at least August, with some intrusions progressing from initial targeting to privileged access in under three hours.
+
+Attackers who build their own tools favor inexpensive models. The harnesses and malware in these cases mostly ran on low-cost or open-weight models such as DeepSeek, GLM and Llama. Because the operator supplies a goal and the framework supplies the sequence, these frameworks lower the skill needed to run an intrusion and narrow the gap between state-sponsored and criminal attackers.
+
+Malware that asks a model what to do
+
+Some malware sends a prompt to a hosted model at run time and runs whatever comes back. A threat calling itself Spectral calls the Groq API using a Llama 3.1 70B model, tells it ""You are Spectral, an autonomous AI agent running on a Windows machine"" and runs each command the model returns, for up to 20 exchanges.
+
+AI tools and credentials are now targets
+
+Credentials and secrets for AI services have joined payment card numbers and cryptocurrency wallet data on the attacker's shopping list. A newer version of the Aoki infostealer collects credential and session files for Claude, OpenAI Codex, Cursor, Codeium and Gemini. The motive is plain. Google and Mandiant reported charges of more than $100,000 in a single day at organizations whose LLM access was hijacked, and KPMG described a three-person team whose stolen Google Cloud API key ran up more than $82,000 in 48 hours against a usual bill of $180 a month.
+
+The vulnerability window is collapsing
+
+AI is also speeding up the discovery of flaws. Microsoft's October 2026 Patch Tuesday fixed 1,413 vulnerabilities, more than eight times as many as a year earlier. Symantec's Eric Chien and Dominic Djannesari argued in August that the mean time to exploit a new vulnerability reached about a week in 2025 and would reach about a day in 2026. Zero-days now account for 82 percent of newly exploited vulnerabilities. When technical details of PHP2Shell, two critical flaws in the PHP runtime, leaked in October, attacks at scale followed within a day of the fix, and many deployments had no upstream patch to apply at all. Patching cannot keep pace with an exploitation gap that is shrinking this quickly, so the emphasis must move to disrupting the path an attacker would take, not only fixing the vulnerability.
+
+Protection
+
+Symantec's CBX platform combines behavioral blocking, application control, intrusion prevention, credential protection and data protection, which address the behaviors described in the paper. The whitepaper lists the relevant controls in detail.
+
+Learn more about this threat in our comprehensive whitepaper: Machine Speed: AI-Assisted Attacks in the Wild.",first-party,1,full
 7bcb3a75e77c,747ae08aa600,2026-12-09 17:36 UTC,Vulnerabilities & Patching,Broadcom / Symantec,Broadcom/Symantec Blog,Server & Workload Protection; Vulnerability Management,Article,NemesIIS and IIS2Bleed: Critical Microsoft IIS Flaws Put Web Servers at Risk,https://www.security.com/threat-intelligence/nemesiis-iis2bleed-iis-vulnerabilities,"The IIS2Bleed researchers said their exploit is not yet public and will be released later, but they published a detailed technical description of the flaw and a recording of...","Why these flaws are so serious
 
 Neither flaw requires credentials. NemesIIS sits in the platform rather than in a particular website, and the researchers who discovered it said it does not depend on a specific application, a non-default configuration or prior access to the server.

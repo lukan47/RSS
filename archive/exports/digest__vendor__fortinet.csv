@@ -1,4 +1,89 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+19a80b89d036,19a80b89d036,2026-12-15 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Other/General,Article,From Online Persona to Real Person: Inside a Live Cybercrime Atlas Investigation,https://feeds.fortinet.com/~/976880576/0/fortinet/blogs~From-Online-Persona-to-Real-Person-Inside-a-Live-Cybercrime-Atlas-Investigation,"Fortinet, a founding member of both the World Economic Forum Centre for Cybersecurity and the Cybercrime Atlas, continues to contribute to weekly investigations","At the Digital Forensics Conference in Belgrade on November 5, 2026, approximately 60 participants joined a workshop with real investigative stakes. Jethro Cornelissen, lead investigator of the World Economic Forum Cybercrime Atlas, and Brenton Bowen, case lead at the forum’s Cybercrime Atlas, put mixed teams to work on an active case. Their assignment: follow open-source leads, verify connections, and contribute findings that could advance the investigation.
+
+Hosted by the World Economic Forum, the Cybercrime Atlas brings together expertise across organizations and borders to map and disrupt cybercriminal activity. Fortinet, a founding member of both the World Economic Forum Centre for Cybersecurity and the Cybercrime Atlas, continues to contribute to weekly investigations. That sustained involvement reflects Fortinet’s commitment to public-private partnerships (P3) that connect cybersecurity expertise with law enforcement action.
+
+In this Q&A, Cornelissen reflects on the Belgrade workshop, explains how more than 75 volunteer investigators from over 40 organizations work together, and describes how AI is changing investigations on both sides.
+
+Your Belgrade workshop put practitioners on a live case instead of a capture-the-flag exercise. What happened in the room, and what surprised you about how the teams worked?
+
+Jethro Cornelissen: We had about 60 people in the room and split them into teams of four or five. The whole point was for people to share what they found and work together. That is how Cybercrime Atlas works.
+
+Nothing was staged. We began with a briefing on a live case involving human trafficking and exploitation, a crime increasingly moving into the digital world. We asked participants to bring a laptop, their research accounts, and plenty of curiosity. We also explained the rules: passive research only, no contact with anyone, and work only from a research persona, never from personal accounts.
+
+A few times, we paused to show on the big screen how we worked a lead. Those demonstrations showed how much our sponsors’ tools can speed up an investigation. But the basics still matter. Open-source intelligence [OSINT] work can be done by hand. It just takes considerable time in a large investigation. Understanding the tools and correctly interpreting their results start with basic OSINT skills.
+
+What surprised me most was the mix of people. We had students who follow our work, prosecutors and lawyers, and industry experts from different backgrounds and companies. Some used their own tools to enrich and analyze the data, returning with connections we had not spotted. Others were very good at reading the forums.
+
+People from different countries and cultures see different things on the same page. Age and gender also bring different perspectives. Younger participants are more familiar with newer platforms and their slang. That mix is what Cybercrime Atlas brings together. Companies that are not yet involved often hold a piece of the puzzle we are missing.
+
+It did not go flawlessly. Our hunting environment failed at exactly the wrong moment, so we switched to our usual environment and created accounts. That caused us some stress.
+
+In the end, every team presented its strongest finding. Anything that holds up after we check it goes into the case.
+
+The Cybercrime Atlas relies on volunteer investigators from dozens of organizations. What makes that model work, and what does the weekly rhythm look like?
+
+Cornelissen: It works because people want to be there. I am a volunteer myself. I am not anyone’s manager and cannot tell people what to do. We are professionals with different levels of experience, and we learn from and support each other.
+
+Most do this alongside their day jobs, in the evenings, on weekends, and sometimes during annual leave. They come because the work matters and because we work across companies, sectors, and borders.
+
+Every week, we run what we call “the Hunt.” We meet virtually because our investigators are all over the world. Some join during the workday, some in the evening, like me, and some get up in the middle of the night.
+
+We work live targets in three or four rooms simultaneously. Each room receives a briefing on the open leads, investigators divide the work, and everything is entered into a single shared collection tool. A Hunt is meant to take 90 minutes, but we often lose track of time and end up spending three hours. People continue working offline afterward. We started in November 2022 and have run more than 180 Hunt weeks since then.
+
+The other part is trust. Many participants compete with one another in their day jobs, but they leave their egos at the door. Each organization decides what to share, and no one is pressured to share more.
+
+Today, we have more than 75 investigators from more than 40 organizations. Since 2023, we have delivered more than 30 intelligence packages to law enforcement across 30 countries. Arrests have followed in six of those cases.
+
+How does an investigation move from an online alias to an identification package law enforcement can use? Where do cases most often stall?
+
+Cornelissen: It starts with mapping. We review everything an alias has left online, including forum posts, handles, domains, payment details, and old accounts. Then we dig deeper into breach data, infrastructure, and social media, connecting data points across sources and borders. Ultimately, we want a name police can act on.
+
+Criminals are people, and people make small mistakes. A reused password. An old email address from before they were careful. A photo, a review, or a bike ride they logged online. Any one of these is a lead. When several independent threads point to the same person, our confidence increases.
+
+Our members also review information in their own systems, and what they can share varies by company. Some can share information in the room. Others take an IP address, phone number, or email from the Hunt and check it against their own data offline. Either way, a finding is included in a package only when we can verify it again in open sources.
+
+We build every package so police can reconstruct it themselves, step by step. Where the open trail stops, we say so and identify which company holds the data point law enforcement would need to request.
+
+In my experience, finding the person is often not the hardest part. Neither is delivering the package. The hard part is what happens afterward.
+
+Often, there is no local victim because the harm occurs in another country. A case requires a prosecutor willing to take it on, and cybercrime competes with violent crime and other offenses for the same resources. Some actors live in countries that will not cooperate, and some states protect them as long as they leave their own citizens alone. Open-source attribution is intelligence, not yet evidence. Someone still has to turn it into a case.
+
+After delivery, it is up to the police, and that can take time. And they cannot always share updates. However, more law enforcement agencies are interested in our work. This year, we worked on the ground at two law enforcement operations alongside officers from several countries. When we are in the room, they have 75 investigators on speed dial, ready to share what they can.
+
+What should companies know if they want to contribute to the Cybercrime Atlas?
+
+Cornelissen: First, companies do not have to hand over data. Their people bring what they see in their day jobs, and how much they share is up to them and their company. Any information provided to the police is verified again through open sources or documented as a request the police make themselves.
+
+The most valuable thing a company can give is time. A few hours a week from an analyst with expertise in fraud, malware, cryptocurrency, or infrastructure make a real difference. Fortinet is one such company, and its analysts are part of the Hunt. Tooling helps, too. Several partners provide licenses that significantly speed up the work. We are doing something unique, and right now our limit is that everything runs on volunteers. To grow, we are considering spinning off into a not-for-profit.
+
+What we gain is a range of perspectives on one problem. TeamPCP is a good example: It was a software supply chain case in which developer and security tools were poisoned at the source. Two investigators approached it from different angles and arrived at the same name. We selected the case ourselves and brought it to the police in Australia.
+
+Participating companies can bring cases too; they do not need a police referral. The best cases are those where no one else is trying to identify the people behind the activity. Every case goes through triage. We assess whether we can pursue it and whether there are enough leads, and along the way we find an agency willing to take it on.
+
+There’s value for the company, too. Analysts work through live cases alongside peers from other companies and law enforcement. They learn quickly, build networks, and develop skills with the tools our sponsors provide. During the Hunt, competitors sit at the same table, and nobody talks about logos.
+
+How is AI changing this work, both for the criminals you track and for the investigators tracking them?
+
+Cornelissen: Criminals use AI the way any business does: to do more with fewer people. Scam messages can be written and translated in seconds, in any language, without the spelling mistakes that used to give them away. We also see AI tools sold to criminals as a service, often running on stolen API keys.
+
+Impersonation is becoming much easier. Recently, we saw a single frame from a short video turned into a moving, talking clip with the same voice but a different message, a process that no longer requires specialized skills.
+
+The same applies to attacks. ARTEX is an AI-driven penetration-testing tool that began as open source and is now used by cybercriminals. It automates tasks that previously required more technical expertise.
+
+We are at the start of something big. But criminals still need the basics: domains and hosting, accounts to send from, phone numbers, payment accounts, and a way to cash out, often through cryptocurrency. AI does not make those disappear. Each leaves a trace we can follow.
+
+On our side, AI helps with volume. In one case, we had a public Telegram group with about a million messages spanning three years, in Russian and Ukrainian. For one person, that would mean months of reading.
+
+AI wrote the parsing code, translated terms, and counted and sorted the messages. Our investigators checked every count, traced every quote back to its message, and determined its meaning. That gave us handles, links, and wallets to investigate. It also found that people swapped Cyrillic letters for Greek ones that look the same, to get past the messaging apps’ monitoring of crime-related words.
+
+We also use AI to help check data quality and build our packages. But this remains human-vetted intelligence. AI does the reading; people check it and decide. Human experience and context are essential, including for catching instances when AI makes things up. A finding only goes to police when an investigator can show where it came from.
+
+Turning Shared Intelligence into Accountability
+
+The Cybercrime Atlas demonstrates how public-private partnerships can move intelligence toward action. Investigators contribute time and expertise, verify findings, and build identification packages that law enforcement can use to pursue cases across borders. For Fortinet, supporting this work reflects a sustained commitment to disrupting cybercrime and holding the people behind it accountable. As AI accelerates both criminal activity and investigative research, trusted collaboration and human judgment remain essential to that effort.
+
+Learn more about the Cybercrime Atlas and Fortinet’s support for collaborative cybercrime disruption.",first-party,1,full
 cda4edf3eaa7,cda4edf3eaa7,2026-12-14 16:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Threat Intelligence; Identity Security Posture Management; File Security; Vulnerability Management,Article,Strengthening Threat-Informed Defense with MITRE ATT&CK and ATLAS,https://feeds.fortinet.com/~/976803398/0/fortinet/blogs~Strengthening-ThreatInformed-Defense-with-MITRE-ATTCK-and-ATLAS,"This behavioral approach helps defenders identify visibility gaps, evaluate detection coverage across the attack lifecycle, and prioritize mitigations based on observed...","Cybercriminals don’t wait for the next patch, and perimeter defenses alone can’t keep pace. As threats move at machine speed, reactive blocking and static controls provide limited protection. To get ahead, security teams must look beyond tracking vulnerabilities and understand adversary behavior. MITRE ATT&CK and MITRE ATLAS offer a shared framework for making that shift.
 
 The Core Mechanics: How MITRE ATT&CK Operates
@@ -620,77 +705,6 @@ The Fortinet Training Institute offers training and certification pathways desig
 Download the Fortinet 2026 Cybersecurity Skills Gap Report to explore the trends reshaping the cybersecurity workforce.
 
 Need more guidance on building cybersecurity skills? Explore Fortinet Training Institute programs and certification pathways to learn how Fortinet is helping organizations close the cyber skills gap through accessible training, upskilling, reskilling, and workforce development.",first-party,1,full
-46a1ad7983a2,46a1ad7983a2,2026-12-04 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Compliance Management; Vulnerability Management,Article,"Sovereignty You Control, at the Level You Need",https://feeds.fortinet.com/~/975958745/0/fortinet/blogs~Sovereignty-You-Control-at-the-Level-You-Need,"Since September 11, 2026, the Cyber Resilience Act has required manufacturers to report actively exploited vulnerabilities and severe security incidents involving products with...","For years, security sovereignty meant choosing an appropriate data center region. Today, that’s no longer enough. Organizations must also consider who can access their security systems, how those systems are operated, and what happens if a provider’s cloud, updates, or support become unavailable. AI raises another question: Could prompts and proprietary data end up somewhere the organization never intended?
-
-Sovereignty is a spectrum, and every organization sits at a different point along it. A retailer may require data residency, while a ministry or agency may need a system that operates with no external connection. The right approach is to give organizations control over sovereignty at the level they need.
-
-Why Sovereignty Matters Now
-
-Five forces have moved sovereignty from a compliance consideration to a strategic priority:
-
-Geopolitics: Trade disputes, sanctions, and export controls can disrupt access to technology and support. Organizations need to understand whether their security would keep running if a government restriction or supply chain dispute interrupted a provider’s services.
-
-Regulation: Existing rules already address supplier accountability and operational resilience. NIS2 includes supply chain security requirements, and the Digital Operational Resilience Act (DORA) sets requirements for managing third-party information and communications technology (ICT) risk in financial services. Since September 11, 2026, the Cyber Resilience Act has required manufacturers to report actively exploited vulnerabilities and severe security incidents involving products with digital elements. France’s SecNumCloud qualification sets requirements to protect against non-European laws and interference. Looking ahead, the proposed EU Cloud and AI Development Act (CADA) defines four levels of sovereignty assurance for public-sector cloud and AI services, based on risk assessments. Together, these frameworks define sovereignty through jurisdiction, ownership, operational control, and location.
-
-Procurement: Sovereignty requirements are increasingly appearing in tenders. Buyers are asking for in-country operations, local control of keys and logs, and a credible exit plan. Suppliers need to show how their architectures and operating models meet these requirements.
-
-Global requirements: Sovereignty concerns extend beyond Europe. For example, India’s CERT-In directions require covered organizations to securely retain ICT system logs within India for a rolling period of 180 days. Organizations operating internationally must account for each jurisdiction's requirements, sector, and data type.
-
-AI: AI adoption introduces additional questions about data handling. Depending on a service’s terms and configuration, information submitted to an external model may be retained or used for further training. Organizations need to understand these conditions and control how prompts, proprietary data, and related telemetry are processed, stored, and accessed.
-
-How Fortinet Helps: Three Pillars on One Foundation
-
-Fortinet Sovereign Solutions help organizations determine the level of sovereignty each part of their environment requires and adjust as those requirements evolve. This approach is built on three pillars:
-
-Deployment choice: Run security where it’s needed. Deploy on-premises, in a private or sovereign cloud, or through a trusted local operator. For environments that require strict isolation, supported products can also run in air-gapped configurations. A shared security foundation lets organizations adapt their deployment model while keeping policies and operations consistent.
-
-Data control: Keep data within defined boundaries. Inspect and decrypt traffic inside the organization’s environment. Retain logs, telemetry, and audit evidence on infrastructure it controls, with policies governing encryption keys, access, and retention.
-
-Operational control and assurance: Maintain control and demonstrate it. Define who can administer, update, or access security systems, and from where. Design essential security functions to continue operating if external connectivity is lost. Keep the records needed to demonstrate these controls to auditors and regulators.
-
-The Single Foundation Behind the Three Pillars
-
-These three pillars rely on a unified security architecture that gives organizations control over enforcement, management, and threat intelligence. Fortinet brings these capabilities together, enabling teams to apply consistent policies, operate security systems in their own environments, and sustain protection as sovereignty requirements evolve.
-
-A common operating system for enforcement: FortiOS provides a unified foundation across FortiGate firewalls, secure SD-WAN, and Fortinet SASE offerings, helping organizations maintain consistent security policies across environments.
-
-Customer-hosted management and security operations: FortiManager, FortiAnalyzer, FortiSIEM, and FortiSOAR can be deployed within an organization’s own environment, giving teams local control over management, security analytics, and response workflows.
-
-Threat intelligence delivered locally: FortiManager can serve as a local FortiGuard Distribution Server, distributing supported security updates to managed devices. In air-gapped environments, update packages, licensing information, and related files are transferred through a controlled manual process. This allows organizations to apply global threat intelligence across closed networks while controlling how updates enter the environment.
-
-What Sets Fortinet Apart
-
-Evaluating sovereignty requires looking beyond where a service stores data. Organizations also need to assess where its enforcement and management functions run, who administers them, and which external services it relies on. Fortinet supports these decisions across several areas:
-
-Customer-hosted security: Fortinet offers deployment options that keep enforcement, management, analytics, and response on infrastructure the organization controls. This extends local control beyond data storage to the systems that run security.
-
-Support for isolated environments: Supported configurations of FortiGate, FortiManager, FortiAnalyzer, FortiSIEM, FortiSOAR, FortiSandbox, FortiEDR, on-premises FortiNDR, and FortiSASE Sovereign can run in isolated networks. Planning should account for each product’s licensing, update process, integrations, and features that rely on external connectivity.
-
-Locally operated security analytics and response: FortiSIEM and FortiSOAR can run in an organization’s own data center, allowing security teams to control where they analyze events and execute response workflows. Air-gapped deployments rely on supported local components and offline processes designed for that environment.
-
-AI security with local inspection: FortiAIGate is a self-hosted AI security and governance gateway that inspects AI interactions locally on infrastructure the organization controls. It helps enforce policies governing prompts, responses, and sensitive data. The organization’s model and hosting environment determine where approved AI requests are processed.
-
-An integrated security platform: A shared FortiOS foundation and integration across the Fortinet AI-Native Security Fabric connect enforcement, management, and security operations. This helps organizations maintain a consistent approach as sovereignty requirements differ across branches, data centers, and remote access environments. FortiSASE Sovereign extends this approach to private SASE deployments, providing local control over infrastructure, policies, and data.
-
-Support for local provider models: When requirements call for an EU-controlled or locally operated provider, organizations must assess the full service arrangement, including ownership, jurisdiction, administration, and supply chain dependencies. Fortinet technologies can support the security architecture within this model, but qualification depends on the applicable framework and the service as a whole.
-
-Four Ways Organizations Use It
-
-Sovereignty requirements become concrete when applied to the systems, data, and operations an organization needs to protect. Whether the priority is keeping essential services running, controlling access to sensitive information, or governing AI use, the security architecture must support those needs. The following examples illustrate how the three pillars apply in different environments:
-
-Critical infrastructure and operational technology: Energy, water, and transportation operators need protection that remains operational when external connections are unavailable. FortiGate, FortiManager, and FortiAnalyzer support isolated deployments, with FortiGuard updates delivered locally through controlled processes. This helps operators maintain protection and visibility while reducing reliance on external dependencies.
-
-Government and defense: Agencies need control over who operates their security systems and where sensitive information and audit evidence are stored. Customer-hosted FortiGate, FortiManager, FortiSIEM, and FortiSOAR can support in-country or air-gapped architectures, with administration and access controls tailored to agency requirements.
-
-Regulated financial services: Banks and insurers must show how they manage ICT supplier risk, maintain operational resilience, and prepare for service transitions. Customer-hosted management and security operations allow them to retain control of security records and workflows. These capabilities provide a technical foundation for continuity and exit planning, complemented by the necessary contractual and operational arrangements.
-
-Sovereign AI: Organizations building AI on private or in-country infrastructure need to protect their models, prompts, and data. FortiAIGate inspects AI interactions locally and enforces policies, while FortiGate and FortiAnalyzer provide network protection and security visibility. Together with appropriately hosted models and controlled integrations, these capabilities help keep sensitive AI workflows within defined boundaries.
-
-Start with the Level You Need
-
-Sovereignty comes down to choices about where security operates, who controls it, and how that control is demonstrated. These choices evolve as regulations, business needs, and geopolitical conditions change. Fortinet combines flexible deployment, local data control, and integrated security operations to help organizations meet today’s requirements and adapt over time.
-
-Start by identifying which systems require data residency, local operational control, or complete isolation. You can then work with Fortinet experts to align your security architecture with each environment’s sovereignty requirements.",first-party,1,full
 8c51f5c42365,8c51f5c42365,2026-12-02 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Fortinet and Crime Stoppers International Expand Partnership to Help Keep Students Safe Online Worldwide,https://investor.fortinet.com/news-releases/news-release-details/fortinet-and-crime-stoppers-international-expand-partnership,Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and...,"Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and secondary schools worldwide SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a",first-party,1,excerpt
 2d5dde80d18e,2d5dde80d18e,2026-11-30 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Cloud Risk Management; AI Security,Article,Fortinet Advances AI and Cloud Security at AWS re:Invent 2026,https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-ai-and-cloud-security-aws-reinvent-2026,"New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif","New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking",first-party,1,excerpt
 bb99afc1453e,aaf123dbc47b,2026-11-24 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Vulnerability Management; Identity Security Posture Management; Data Security Posture Management,Article,"Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers,"Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores","A Missed Delivery May Lead to a Fake Payment Page

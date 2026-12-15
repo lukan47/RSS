@@ -1,8 +1,140 @@
-# CI Overwatch digest: 2026-12-15 19:21 PHT
-74 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-15 23:59 PHT
+76 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (74)
+## Product & Roadmap (76)
+### [Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZk84MzM4WnZIejdEU2hBM1hjRkc4SmdKQWh1WUhFYlp5N0lNenZSTlc0Q0Z4cmJldGdicjRDRHBaTGlPRnQ1cVE0d21lZTNnQlN2NTFjVGIweXJBR2JmeWljS0pneFVDTjZjb1otS2t0YmlZbGJBX013bzdzZnpBSGYwdDhSck9zQ3JSeGxTaUFhRzh3ay1rNFFhRlN6Nzk5R1Y0SGoxX28tZ0wtVTZDa2JHRmo3MjRERDBlTEQ5dzNEZkQ5emp2UWNEOTFYR0tDaXBJQUhhWmtRQUFoZ0FDa2V3?oc=5)
+2026-12-15 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
+### [Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands](https://thehackernews.com/2026/12/citizen-developer-security-why-every.html)
+2026-12-15 · The Hacker News
+Evidence: press · single source · full text
+
+> As software creation becomes a capability available to every department, credential security must become a standard part of every employee's development environment
+
+TL;DR:
+
+The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.
+
+Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from the controls built for engineers.
+
+Guardrails beat guidance when agents are unpredictable: AI hooks add deterministic checkpoints on prompts, tool calls, and output, and your existing mobile device management (MDM) tooling can push them to every laptop.
+
+Credentials power every organization. Humans, machines, workloads, and now AI agents all need to connect securely to data, services, and each other. Credentials, in the form of keys, tokens, and passwords, allow authentication and authorization for all those identities.
+
+Together they form the credential layer: the set of credentials that let code, machines, developers, and AI agents access systems, wherever those credentials live or move.
+
+GitGuardian helps secure that credential layer in three ways: detection, remediation, and prevention. This third and final article in our series covers prevention, including citizen developer security now that AI assistants bring coding to every department.
+
+As we explored in part two of this series, remediation is often the most expensive and complicated part of credential security. Safely rotating a compromised credential requires understanding which systems depend on it and often coordinating changes across multiple teams. Revoking the wrong secret, at the wrong time, can cause outages and, perhaps, system-wide failures. That complexity and fear of downtime help explain why 64% of confirmed valid secrets GitGuardian discovered in 2022 remained active in January 2026.
+
+Catching that same secret as someone attempts to hardcode it into an application, or stopping an AI from using it, can take seconds. That prevents ever needing to detect it elsewhere and makes the remediation path a lot shorter and simpler. It is the most cost-effective way to deal with secrets sprawl: never letting it start.
+
+Security teams need preventive controls to lower the rate of new secrets-related incidents while they address accumulated security debt, all in an auditable way.
+
+Traditional development has established secrets security practices
+
+Developers have been accidentally exposing credentials for as long as applications have needed to authenticate to other systems. This has shown up in many ways over the years. Hardcoded database passwords, API keys committed to Git, and credentials left in application logs are familiar problems for security teams.
+
+Organizations have invested years in secure coding training, secrets management practices, and enterprise vaults. Security teams have established preventive controls throughout the software development lifecycle, including IDE integrations, Git hooks, and CI/CD scanning.
+
+Even with these established practices, GitGuardian's State of Secrets Sprawl 2026 report identified 28.6 million new hardcoded secrets on public GitHub in 2025, a 34% annual increase. We know public figures are just the tip of the iceberg, as internal repositories have over six times as many leaked secrets in the same research.
+
+Professional developers know the fundamentals of secrets security, yet the problems persist. AI coding assistants are now rapidly expanding software development beyond the departments where those controls and educational programs exist.
+
+Citizen developer security: an entire generation learned to paste credentials
+
+For years, "citizen developers" have connected business systems using low-code and no-code platforms. Someone in marketing could connect a CRM to a reporting tool by copying an API key from one service and pasting it into a designated credential field. The platforms themselves generally handled secure credential storage. Users shared passwords, but password managers like LastPass and 1Password became standard enough that most people knew they shouldn't write down passwords in plaintext.
+
+AI coding assistants give these same employees much greater freedom to build software. Someone in finance can describe an application in natural language, supply the credentials needed to access financial data, and have a working prototype running locally within minutes.
+
+Pasting an API key into a conversation with an agent feels like a natural continuation of their previous experience. The agent may subsequently embed that value in generated code or configuration files. Debugging output and session transcripts can create further copies.
+
+One pasted API key spreading to generated code, configuration files, debugging output, and session transcripts. Place in the citizen developer section
+
+Security teams need to help developers of all backgrounds, across every department, adopt safe credential handling practices. This includes employees who have never opened a pull request.
+
+Preventing credentials from spreading across the four surfaces
+
+The GitGuardian credential layer security maturity framework describes the four main ways secrets exist across the enterprise. Each presents opportunities for preventive controls.
+
+Governed stores: The approved locations for credential storage. Secrets managers and enterprise vaults provide controlled access and support credential lifecycle management.
+
+Working surfaces: Where credentials are consumed during legitimate operations. Developer endpoints, CI/CD pipelines, and application runtimes should retrieve credentials from governed stores when needed.
+
+Spilled surfaces: Where unintended copies of credentials live within the organization. These include application logs, internal repositories, and collaboration platforms. AI agent session transcripts can also contain plaintext credentials. GitGuardian research found that approximately 28% of secrets incidents originated exclusively outside code repositories.
+
+Escaped surfaces: Locations beyond the organization's control, such as public repositories and paste sites. Credentials exposed on these surfaces should be treated as potentially compromised.
+
+A developer laptop can hold many secrets existing in multiple states simultaneously. An approved encrypted credential store can sit alongside a running application and its logs. Preventive controls should keep credentials within governed stores, allowing working surfaces to access secrets as needed. Controls need to intercept accidental spills before they spread further.
+
+Give every developer a safe way to consume credentials
+
+Employees building integrations need an approved way to store and retrieve credentials. Encrypted local credential databases such as KeePass can help eliminate plaintext password storage. Organizations using 1Password can leverage its CLI and secret references to supply credentials to applications at runtime.
+
+Cloud secrets managers can also support local development. The AWS Workload Credentials Provider, formerly the AWS Secrets Manager Agent, retrieves secrets from AWS Secrets Manager and makes them available through a local HTTP interface backed by an in-memory cache. Access to that interface requires appropriate protection.
+
+Centrally governed secrets managers should remain the preferred storage location for enterprise credentials. Developers can instruct an AI assistant to build an application using references to those secrets. Once a credential request in code goes to a vault, changing the vault path reference is straightforward as you move toward production.
+
+The bottom line is that every developer needs a practical alternative to pasting a plaintext secret anywhere, especially into an AI prompt.
+
+Put deterministic guardrails around AI workflows
+
+AI coding assistants are unpredictable, and that is the main feature. With simple prompts they can pull off very complex tasks without needing step-by-step instructions. However, this makes it highly likely they will do something unexpected with any credentials they can access. Sometimes that unexpected action is destructive or indecipherable from an attack.
+
+Agents today provide a way to put deterministic checkpoints in place. AI hooks let you enforce credential security policies consistently across every machine. Prompt submission hooks can intercept secrets before a prompt reaches the model. Pre-tool-use hooks can inspect the arguments of proposed commands and tool calls. Post-tool-use hooks can scan the resulting output and, where supported, block sensitive content from reaching the model.
+
+These checkpoints protect developers as they interact with AI assistants and can catch unintended credential exposure during autonomous operations. IDE scanning and Git hooks provide additional opportunities to prevent secrets from entering source control.
+
+Make endpoint protection standard across the enterprise
+
+Attackers know developer laptops are full of secrets, making them prime targets for supply chain attacks. Defenders need to know what is on that machine to understand the blast radius if a compromise occurs.
+
+Regularly scanning endpoints gives security teams visibility into any existing exposures. Findings also help identify where developers need better access to governed stores or additional preventive controls.
+
+Organizations can use their existing MDM infrastructure to deploy these protections consistently. GitGuardian Developer Endpoint Protection supports deployment through Jamf Pro, Iru (formerly Kandji), and Microsoft Intune. Teams can centrally install GitGuardian AI Hooks, schedule machine scanning, and inventory the AI agents and Model Context Protocol (MCP) servers in use.
+
+Security teams can start by deploying Developer Endpoint Protection across a selection of their user machines, prioritizing AI guardrails on machines where employees are actively building applications and automations. Once most teams see it in action, and the resulting discipline in leaked secrets incidents, they start rolling it out to their whole fleet.
+
+Prevention completes the credential security lifecycle
+
+Detection reveals the credential layer. Remediation addresses existing exposure. Prevention applies what organizations learn from both activities to reduce future incidents.
+
+As software creation becomes a capability available to every department, credential security must become a standard part of every employee's development environment. Consistent guardrails allow organizations to benefit from that expansion while reducing the operational cost of credential exposure.
+
+The cheapest credential incident is the one that never happens.
+
+Developers can start preventing credential exposure today by installing GitGuardian AI Hooks for free. Organizations looking to establish consistent credential security guardrails across their entire developer fleet can book a demo with GitGuardian to explore centrally managed deployment at scale using their existing MDM infrastructure.
+
+Discover your credential layer with GitGuardian
+
+FAQ
+
+Why is preventing secrets leaks cheaper than remediating them?
+
+Safely rotating a compromised credential means understanding which systems depend on it and often coordinating changes across multiple teams. Revoking the wrong secret at the wrong time can cause outages. That complexity helps explain why 64% of confirmed valid secrets GitGuardian discovered in 2022 were still active in January 2026. Stopping a secret as someone tries to hardcode it, or as an AI agent tries to use it, takes seconds.
+
+How do AI coding assistants put citizen developers at risk of leaking credentials?
+
+With an AI coding assistant, someone in finance or marketing can describe an app, paste in an API key, and have a prototype running in minutes. The agent may embed that value in generated code or configuration files, and debugging output and session transcripts can create further copies. These employees have never opened a pull request, so the training and controls built for professional developers often never reach them.
+
+What are the four surfaces where secrets exist?
+
+GitGuardian's credential layer security maturity framework describes four. Governed stores are approved locations such as secrets managers and enterprise vaults. Working surfaces are where credentials are consumed, such as developer endpoints, CI/CD pipelines, and application runtimes. Spilled surfaces hold unintended copies, such as logs, internal repositories, collaboration platforms, and AI agent session transcripts. Escaped surfaces are beyond the organization's control, such as public repositories and paste sites. GitGuardian research found that approximately 28% of secrets incidents originated exclusively outside code repositories.
+
+What are AI hooks, and how do they protect credentials?
+
+AI hooks are deterministic checkpoints in agent workflows that enforce credential security policies consistently across every machine. Prompt submission hooks can intercept secrets before a prompt reaches the model. Pre-tool-use hooks can inspect the arguments of proposed commands and tool calls. Post-tool-use hooks can scan the resulting output and, where supported, block sensitive content from reaching the model.
+
+How do you roll out credential guardrails across a developer fleet?
+
+GitGuardian Developer Endpoint Protection deploys through existing MDM infrastructure, including Jamf Pro, Iru (formerly Kandji), and Microsoft Intune. Teams can centrally install GitGuardian AI Hooks, schedule machine scanning, and inventory the AI agents and MCP servers in use. A practical start is a selection of machines where employees are actively building applications and automations. Individual developers can install GitGuardian AI Hooks for free today.
+
+### [Bitdefender Launches New Security Bundle for Managed Service Providers Combining Endpoint and Email Protection Plus... - IT Security / Anti-Spam / Cybersecurity - Bitdefender](https://news.google.com/rss/articles/CBMimAJBVV95cUxONXE3RU1TbTFuWnkteHVoY2g1ZERlQktmQ0p4Tm40c2FuSk5rUlhaV1VZMGU3VnR6VU9KbmVjeVlxVVRDR2tKVDdTTFpaOEptbmhtX0ozZGhmeFZtWDRaa2huTkJrdzNVOXBkOVBhQS1iYjViSzlFRGpWQ0RjcTR0TmhSQmx1TTBYWjk2a2lVclNicU5ZeEo5MkVqeEtMcGRka3hhU1hhemNlRjdmckFDcDZnSm13THhPNi05NDhJczVLRG56ODlNUmEwUWQwV2JvRU42eXNXM2diTzU1c2RkTHB1aVlPQV9HVWlRam4tT195ODlkcmxZQnpkYzJPNnNuclRtNWU1UUJkQndqdjJnUlpJUG5SeWZp?oc=5)
+2026-12-14 · Google News: Kudelski Security · Microsoft Security
+Evidence: aggregator · aggregator only · no text
+
 ### [Programmable Flow Protection is now generally available](https://blog.cloudflare.com/programmable-flow-protection-ga/)
 2026-12-14 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
@@ -241,6 +373,92 @@ Forward-Looking Statements
 
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties, including statements regarding the Notes offering, the Merger and the expected use of proceeds therefrom, which statements are based on current expectations, forecasts, and assumptions and involve risks and uncertainties that could cause actual results to differ materially from expectations discussed in such statements. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors including, but not limited to, Proofpoint’s ability to complete the offering on favorable terms, if at all, the ability to consummate the Merger, and general market, political, economic and business conditions which might affect the offering. All forward-looking statements contained herein are based on information available as of the date hereof and Proofpoint does not assume any obligation to update these statements as a result of new information or future events.
 
+### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
+
+Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
+
+Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
+
+Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
+
+In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
+
+“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
+
+“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
+
+What this means for partners and businesses
+
+The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
+
+Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
+
+Structured support: Partners provide technical support to their customers, backed by Anthropic.
+
+Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
+
+Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
+
+Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
+
+### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
+
+A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
+
+People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
+
+The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
+
+“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
+
+Matching the model to the task
+
+At launch, Auto picks a model based on the type of work in the first message:
+
+Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
+
+Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
+
+Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
+
+How Auto matches models to tasks may change over time, including as new models become available.
+
+Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
+
+Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
+
+Managing cost
+
+Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
+
+Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
+
+There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
+
+Measuring impact
+
+Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
+
+Managing Auto access
+
+Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
+
+Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
+
+Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
+
+Getting started
+
+Visit the Help Center to learn how to turn on Auto for your organization.
+
 ### [Introducing Kangal: Open source macOS forensics for incident response and threat hunting](https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/)
 2026-12-14 · Datadog Security Labs
 Evidence: first-party · single source · full text
@@ -362,92 +580,6 @@ Source code and issues: https://github.com/DataDog/kangal
 Documentation: https://datadoghq.dev/kangal/
 
 Contributing: https://datadoghq.dev/kangal/CONTRIBUTING/
-
-### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
-
-Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
-
-Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
-
-Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
-
-In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
-
-“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
-
-“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
-
-What this means for partners and businesses
-
-The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
-
-Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
-
-Structured support: Partners provide technical support to their customers, backed by Anthropic.
-
-Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
-
-Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
-
-Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
-
-### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
-
-A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
-
-People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
-
-The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
-
-“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
-
-Matching the model to the task
-
-At launch, Auto picks a model based on the type of work in the first message:
-
-Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
-
-Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
-
-Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
-
-How Auto matches models to tasks may change over time, including as new models become available.
-
-Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
-
-Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
-
-Managing cost
-
-Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
-
-Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
-
-There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
-
-Measuring impact
-
-Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
-
-Managing Auto access
-
-Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
-
-Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
-
-Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
-
-Getting started
-
-Visit the Help Center to learn how to turn on Auto for your organization.
 
 ### [Rubrik expands Project Hourglass with Code Guardian for AI security](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXhBYWt5MVBrbEhEMzUyc0dxeVg4WnY5VDdqbmd0TVJUYjR2RmFLTy1zV2J0aExKaHJJVENpU0dhNGpmd3Q3bzgtYnBsMHFUYkt3cl9BSVk5RzdsT2RVZlF3MktUT05wZzhORVAwS1VpcXU2OW5NcXRrSHhnYmdpcXdhX3ZVazJha0JTNG9RdVREUk1mXy1TZTNjWnA3TktHWjl0UnhEZnJvSkZyNGlfYUZYUHpPUQ?oc=5)
 2026-12-12 · Google News: WWT · Rubrik
@@ -2280,10 +2412,6 @@ Evidence: first-party · single source · full text
 > This free feature within Okta Identity Engine decreases exposure to phishing attacks
 
 Okta is on a mission to defeat phishing attacks. Starting December 7, 2026, Okta will evaluate inbound authentication traffic and automatically deny requests from adversary infrastructure. This free feature within Okta Identity Engine decreases exposure to phishing attacks. For more information, see this post on the Okta Threat Intelligence blog.
-
-### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
-2026-12-09 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
 
 ### [UK Government Unveils National Cyber Action Plan with Urgent Call to Action](https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/)
 2026-12-09 · Infosecurity Magazine
