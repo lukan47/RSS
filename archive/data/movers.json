@@ -1,10 +1,10 @@
 [
  {
   "group": "Deloitte",
-  "current": 50,
+  "current": 51,
   "expected": 13.29,
-  "delta": 2.7634408602150535,
-  "z": 5.84,
+  "delta": 2.8387096774193545,
+  "z": 6.0,
   "status": "Spike",
   "by": "vendor",
   "from": "2026-12-09",
@@ -15,9 +15,9 @@
  {
   "group": "NCC Group",
   "current": 36,
-  "expected": 7.57,
-  "delta": 3.754716981132075,
-  "z": 6.93,
+  "expected": 7.86,
+  "delta": 3.581818181818182,
+  "z": 6.71,
   "status": "Spike",
   "by": "vendor",
   "from": "2026-12-09",

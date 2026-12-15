@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-15 12:28 PHT
-65 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-15 12:37 PHT
+67 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (65)
+## Business & Industry News (67)
 ### [U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows](https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/)
 2026-12-14 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -170,6 +170,10 @@ Evidence: aggregator · aggregator only · no text
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (OTCMKTS:NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
+2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [NCC Group H2 2026 Earnings Call Is Live](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZjVLQ3h4YklORUFZZE9BRFZ2cTBtN0g0T3hMLVBuQ0p5dkNkY2Y5c19hUXpGQ0ZzS3NFYkxCdFJfalBsOUpfelpqc29fc3JReGxFbTZOTm5wczk5TnlzYUM2Nmx5cmNwMEpRd2VxVkh2Q2hIV1NhWEhqOFFiZ0dteVk1aFREOUtTWEpwTVRhcjl3WUw0VzkxbktqbkJWUk0yT2hpcDEyb1cxcDVL?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -3259,6 +3263,10 @@ Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S
 2026-12-03 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
+### [Shubham Awasthi takes charge as CISO and DPO at Axis Direct](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNTh1cTEtNV9rZmxfMmZaMkY4cXp6S0NjckJtakMxVklFaVRhaFBlNG9CaUtNUVA0QmVzcnVpN05UTl9tcVZTbjQwRURZMDBOaW5ZMHFJb19pNmdnbkhDZThDOGhZOENfZTJ0Ni00WUtMM0hiSUFtWUZzaGhVVGNYQ2RnODd1anc4Mld0aFJKbDQ4SEpZempfQlVQY253X2lnTzRyYQ?oc=5)
+2026-12-03 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
 ### [They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway](https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/)
 2026-12-02 · Wired Security
 Evidence: press · single source · full text
@@ -3809,6 +3817,10 @@ Evidence: first-party · single source · excerpt only
 
 Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping enterprises detect, prioritize and remediate cyber risk at AI speed FOSTER CITY, Calif., Nov. 18, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an
 
+### [Corma has raised $125 million in Series A funding.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmZodlEzR1IwVWx5V1k1ajBNdUNhVk9BUklGQWNseHQzRUJBdjd4Qm00cS1YR1BQaGdHQU1RbVBPbW1iYWpyeDI1WXp1dGlKdG9jTUNxSktLTGltb25HajRTSnIwN3hkMXhkcXQ1RnFYU0NSTlNuT0hGaGVZcU9xV1MzX3JiTHltUnc3R05n?oc=5)
+2026-11-18 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [Anthropic prices initial public offering](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
 2026-11-18 · Anthropic News · Anthropic
 Evidence: first-party · single source · full text
@@ -3822,10 +3834,6 @@ The shares are expected to begin trading on the Nasdaq Global Select Market on N
 A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.
 
 Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.
-
-### [What Research Solutions (RSSS) Said on Its Q1 Earnings Call](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcThGLUxhT2k5VEF5dlZ1NmxsenhtWHBPV2VUVjVoaHFQZ2J2YWtwWEd1UC0zRmZ6eFU1ZjBtTUxXOUJYTWxJT1RrRmlVbl9OVk9sVjZEcl80TFhhNGYtODFGNi1DVnFBSVZKVEtBaW9wYkxJZVk4eEhLdThOc2tnbjRjMTlfSjVvN2hLUHdaakZvRlJZOTQxTjBMcENXU0VxaWU1R0pCYThmaDZCd0VsTFUyelZrZHlXcEE?oc=5)
-2026-11-17 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
 
 ### [LVMH’s Media Division announces strategic partnership with OpenAI](https://openai.com/index/lvmh-media-division-partnership)
 2026-11-16 · OpenAI Blog
