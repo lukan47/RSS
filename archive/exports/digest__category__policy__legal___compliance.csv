@@ -1,4 +1,33 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+b7574eee1c05,b7574eee1c05,2026-12-16 16:11 UTC,"Policy, Legal & Compliance",,Risky Business News,Other/General,Podcast,Risky Bulletin: EU and UK issue fresh cyber sanctions,https://risky.biz/RBNEWS647/,"Risky Bulletin Podcast December 16, 2026 Risky Bulletin: EU and UK issue fresh cyber sanctions Presented by Catalin Cimpanu News Editor Claire Aird Newsreader The EU and UK...","Risky Bulletin Podcast
+
+December 16, 2026
+
+Risky Bulletin: EU and UK issue fresh cyber sanctions
+
+Presented by
+
+Catalin Cimpanu
+
+News Editor
+
+Claire Aird
+
+Newsreader
+
+The EU and UK issue a fresh batch of cyber sanctions, hackers breach the French Treasury, Trend Micro discloses security breach, and Finland approves new police surveillance powers.
+
+Your browser does not support the audio element.
+
+Risky Bulletin: EU and UK issue fresh cyber sanctions
+
+0:00 / 9:47
+
+Subscribe
+
+Show notes
+
+Risky Bulletin: EU and UK issue fresh cyber sanctions",press,1,full
 ef563dac4538,ef563dac4538,2026-12-15 21:28 UTC,"Policy, Legal & Compliance",Kudelski Security,Google News: Kudelski Security,Threat Intelligence; Email and Collaboration Security; Endpoint Security,Article,Group-IB Threat Intelligence Supports Europol and Eurojust Coordinated Action Against Akira Ransomware in 13 Countries - IT Security / Anti-Spam / Cybersecurity - Group-IB,https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRS0wYVJPaUowUGk4Nm9EQ2xyUTBYLUgyRGc1LXotNXM3MlQ0QWJMQjIxdDAwLTFOTXRZTUxLXzdqaFhpNjZKMlRaclNtaW5HcUg4Z0V0ajdhb0h6ejU4eHR2YVFFekl5LXhtUUtmNVlYZFNhMXR3RlZzNWpTV2J2bmtOY0w3djhmbWx5cXdMVU5qTGhwZXY1aXgzNy1FMm9XaHNvbEU3S2FWbjFNLUJXRWJHZUpSWUZDNm5WcFowQlZ2ek1MUGtBeFpLdGozWklKWkZWTnJtYlZfeE5GZVVZeGtzdnozMHVQd1lKNFJOckRjT2c?oc=5,,,aggregator,0,none
 72860bdfee41,6086d0201667,2026-12-15 20:56 UTC,"Policy, Legal & Compliance",Secureworks,CSO Online,Endpoint Security; Threat Intelligence,Article,Akira ransomware infrastructure crippled by global law enforcement,https://www.csoonline.com/article/4261275/akira-ransomware-infrastructure-crippled-by-global-law-enforcement.html,"22 million) in crypto and fiat currencies, authorities announced on Monday","A massive 3-year law enforcement crackdown on the Akira ransomware group that involved 12 countries has seized more than 300 servers, imaged 750 servers, and recouped about $3 million in US dollars plus more than €3 million (about $3.22 million) in crypto and fiat currencies, authorities announced on Monday.
 
@@ -2199,7 +2228,6 @@ A new case study showing how an AI agent was able to escape a sandboxed environm
 These updates reflect the growing capabilities of agentic AI and the need for strong oversight, monitoring and control mechanisms. Whether you are exploring Agentic AI or already deploying AI agents, the updated guidance offers practical advice to help reduce risk and strengthen security.
 
 Learn more through the Careful adoption of agentic AI services publication.",first-party,1,full
-afe90ece282c,afe90ece282c,2026-12-10 22:25 UTC,"Policy, Legal & Compliance",EY,Google News: EY,N/A,Article,Comment Letter - SEC proposal on adviser and regulated fund custody rules and crypto custody rules,https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV2tMaGhvZ3h1UGFLSzhIQTdKRzM3Mi0yRWJ6bVhLVWtMQzI5Q1hfTTdEMU01bkhMcnZ5V2FNbnptd3FES1JtOXBsM1daQ21iazRQcjVKLW1tWEQ2V0NtcGg5YzRtRkhqMEcwWXl4MERzSVlGbElBNGwxcmd1LURSOW9yOEVPdEwzWDVVS1VoNEhKNmlkZkNlYl9RWjNWNm9YOU4wbGZJMkYwbTZkeHhFWFlrT1RTYTlCN3FFOVJfTkwwYTNtT2ptc2xkMmk2LXFPTE1obVlaVVFfSnp0TzVpWQ?oc=5,,,aggregator,0,none
 2121db7a2cbd,2121db7a2cbd,2026-12-10 17:04 UTC,"Policy, Legal & Compliance",Anthropic,Malwarebytes Labs,AI Security,Article,Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday,https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday,The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that...,".kadence-column496732_2aff5e-54 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496732_2aff5e-54{position:relative;}@media all and (max-width: 1024px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -5083,5 +5111,5 @@ Confident that every member of staff knows what is expected of them what the con
 Investigating suspected unauthorized access promptly and taking appropriate action if wrongdoing is established
 
 “Senior leaders should confirm that they have reviewed their organization’s approach in these areas within the past six months,” the ICO said. “Those who have not are expected to complete a review within the next three months. The responses will help shape the regulator’s next steps to respond to this issue and help protect patient’s privacy.”",press,1,full
-28e8d7dd1d84,28e8d7dd1d84,2026-11-16 08:00 UTC,"Policy, Legal & Compliance",NCC Group,Google News: NCC Group,AI Security,Article,FIOR’s NCSC-Tested Gateway Gives AI Agents Quantum Passports,https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjVyVkkwWFpQY2ZFMlhhdDVaX0h5QnRYUnVGcVZBVTRicWVpd3ZmbGJ2NWxpem5pWWZRYVlFaDFPQkY3VmtiVlVuT0VscU1GbnBabFlidXpaYWI2TW9YWHdLeW9DZ1pxdC1sam1DaWVTWGw2WlI0QWtDQ2xfcWFvQy1FM2QyRmRtTl9yWjZQZ0U?oc=5,,,aggregator,0,none
 3cd75d07d512,3cd75d07d512,2026-11-16 08:00 UTC,"Policy, Legal & Compliance",EY,Google News: EY,N/A,Article,2026 midterm elections shift control of Congress to Democrats,https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkNlOVI3RVcwdnR4NXJlSjB5YVlsVFJCWjlXMFJFV0VoVVdxQWktWUZObFR6NFE4QWpZajhFSjkwSld6QnVJa3luellUNFloV011Ny1vTURSRGxleWNGQ0d2YmhfZWZWVHpaejdRbmlaN1o3TmdxTGlOMFk5VnBocEpTT0hOcTBpcmJiQXJsbU5CZw?oc=5,,,aggregator,1,none
+28e8d7dd1d84,28e8d7dd1d84,2026-11-16 08:00 UTC,"Policy, Legal & Compliance",NCC Group,Google News: NCC Group,AI Security,Article,FIOR’s NCSC-Tested Gateway Gives AI Agents Quantum Passports,https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjVyVkkwWFpQY2ZFMlhhdDVaX0h5QnRYUnVGcVZBVTRicWVpd3ZmbGJ2NWxpem5pWWZRYVlFaDFPQkY3VmtiVlVuT0VscU1GbnBabFlidXpaYWI2TW9YWHdLeW9DZ1pxdC1sam1DaWVTWGw2WlI0QWtDQ2xfcWFvQy1FM2QyRmRtTl9yWjZQZ0U?oc=5,,,aggregator,0,none

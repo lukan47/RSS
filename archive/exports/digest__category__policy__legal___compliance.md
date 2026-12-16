@@ -1,8 +1,44 @@
-# CI Overwatch digest: 2026-12-16 10:11 PHT
+# CI Overwatch digest: 2026-12-16 14:57 PHT
 78 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
 ## Policy, Legal & Compliance (78)
+### [Risky Bulletin: EU and UK issue fresh cyber sanctions](https://risky.biz/RBNEWS647/)
+2026-12-16 · Risky Business News
+Evidence: press · single source · full text
+
+> Risky Bulletin Podcast December 16, 2026 Risky Bulletin: EU and UK issue fresh cyber sanctions Presented by Catalin Cimpanu News Editor Claire Aird Newsreader The EU and UK...
+
+Risky Bulletin Podcast
+
+December 16, 2026
+
+Risky Bulletin: EU and UK issue fresh cyber sanctions
+
+Presented by
+
+Catalin Cimpanu
+
+News Editor
+
+Claire Aird
+
+Newsreader
+
+The EU and UK issue a fresh batch of cyber sanctions, hackers breach the French Treasury, Trend Micro discloses security breach, and Finland approves new police surveillance powers.
+
+Your browser does not support the audio element.
+
+Risky Bulletin: EU and UK issue fresh cyber sanctions
+
+0:00 / 9:47
+
+Subscribe
+
+Show notes
+
+Risky Bulletin: EU and UK issue fresh cyber sanctions
+
 ### [Group-IB Threat Intelligence Supports Europol and Eurojust Coordinated Action Against Akira Ransomware in 13 Countries - IT Security / Anti-Spam / Cybersecurity - Group-IB](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRS0wYVJPaUowUGk4Nm9EQ2xyUTBYLUgyRGc1LXotNXM3MlQ0QWJMQjIxdDAwLTFOTXRZTUxLXzdqaFhpNjZKMlRaclNtaW5HcUg4Z0V0ajdhb0h6ejU4eHR2YVFFekl5LXhtUUtmNVlYZFNhMXR3RlZzNWpTV2J2bmtOY0w3djhmbWx5cXdMVU5qTGhwZXY1aXgzNy1FMm9XaHNvbEU3S2FWbjFNLUJXRWJHZUpSWUZDNm5WcFowQlZ2ek1MUGtBeFpLdGozWklKWkZWTnJtYlZfeE5GZVVZeGtzdnozMHVQd1lKNFJOckRjT2c?oc=5)
 2026-12-15 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
@@ -2410,10 +2446,6 @@ A new case study showing how an AI agent was able to escape a sandboxed environm
 These updates reflect the growing capabilities of agentic AI and the need for strong oversight, monitoring and control mechanisms. Whether you are exploring Agentic AI or already deploying AI agents, the updated guidance offers practical advice to help reduce risk and strengthen security.
 
 Learn more through the Careful adoption of agentic AI services publication.
-
-### [Comment Letter - SEC proposal on adviser and regulated fund custody rules and crypto custody rules](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV2tMaGhvZ3h1UGFLSzhIQTdKRzM3Mi0yRWJ6bVhLVWtMQzI5Q1hfTTdEMU01bkhMcnZ5V2FNbnptd3FES1JtOXBsM1daQ21iazRQcjVKLW1tWEQ2V0NtcGg5YzRtRkhqMEcwWXl4MERzSVlGbElBNGwxcmd1LURSOW9yOEVPdEwzWDVVS1VoNEhKNmlkZkNlYl9RWjNWNm9YOU4wbGZJMkYwbTZkeHhFWFlrT1RTYTlCN3FFOVJfTkwwYTNtT2ptc2xkMmk2LXFPTE1obVlaVVFfSnp0TzVpWQ?oc=5)
-2026-12-10 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
 
 ### [Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday](https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday)
 2026-12-10 · Malwarebytes Labs · Anthropic
@@ -5571,11 +5603,11 @@ Investigating suspected unauthorized access promptly and taking appropriate acti
 
 “Senior leaders should confirm that they have reviewed their organization’s approach in these areas within the past six months,” the ICO said. “Those who have not are expected to complete a review within the next three months. The responses will help shape the regulator’s next steps to respond to this issue and help protect patient’s privacy.”
 
-### [FIOR’s NCSC-Tested Gateway Gives AI Agents Quantum Passports](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjVyVkkwWFpQY2ZFMlhhdDVaX0h5QnRYUnVGcVZBVTRicWVpd3ZmbGJ2NWxpem5pWWZRYVlFaDFPQkY3VmtiVlVuT0VscU1GbnBabFlidXpaYWI2TW9YWHdLeW9DZ1pxdC1sam1DaWVTWGw2WlI0QWtDQ2xfcWFvQy1FM2QyRmRtTl9yWjZQZ0U?oc=5)
-2026-11-16 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
 ### [2026 midterm elections shift control of Congress to Democrats](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkNlOVI3RVcwdnR4NXJlSjB5YVlsVFJCWjlXMFJFV0VoVVdxQWktWUZObFR6NFE4QWpZajhFSjkwSld6QnVJa3luellUNFloV011Ny1vTURSRGxleWNGQ0d2YmhfZWZWVHpaejdRbmlaN1o3TmdxTGlOMFk5VnBocEpTT0hOcTBpcmJiQXJsbU5CZw?oc=5)
 2026-11-16 · Google News: EY · EY
 Evidence: aggregator · single source · no text
+
+### [FIOR’s NCSC-Tested Gateway Gives AI Agents Quantum Passports](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjVyVkkwWFpQY2ZFMlhhdDVaX0h5QnRYUnVGcVZBVTRicWVpd3ZmbGJ2NWxpem5pWWZRYVlFaDFPQkY3VmtiVlVuT0VscU1GbnBabFlidXpaYWI2TW9YWHdLeW9DZ1pxdC1sam1DaWVTWGw2WlI0QWtDQ2xfcWFvQy1FM2QyRmRtTl9yWjZQZ0U?oc=5)
+2026-11-16 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 

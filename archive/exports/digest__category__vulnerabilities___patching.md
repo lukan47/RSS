@@ -1,8 +1,432 @@
-# CI Overwatch digest: 2026-12-16 10:11 PHT
-491 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-16 14:57 PHT
+492 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (491)
+## Vulnerabilities & Patching (492)
+### [December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For](https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations)
+2026-12-16 · Qualys Blog · Qualys
+Evidence: first-party · single source · full text
+
+> ETM attack paths connect an internet-facing, exploitable asset to the critical assets it can reach
+
+Key Takeaways
+
+Four December CVEs are in CISA KEV. Azure API Management, Exchange Outlook on the web, NemesIIS and a second IIS flaw. CISA marks NemesIIS as used in ransomware campaigns.
+
+Eight of the ten combinations start with NemesIIS. The damage depends on what surrounds the server: Exchange, an unsupported OS, shared machine keys, credentials in web.config, a nearby domain controller, or a cloud identity.
+
+In four of the ten, patching is not enough. Machine keys, database logins, the Exchange Auth Certificate, and API secrets taken before the patch continue to work until they are replaced.
+
+Windows Server 2012 and 2012 R2 have no NemesIIS update. Take any internet-facing instances offline.
+
+Patching closes the vulnerability. The toxic combinations around it determine whether December’s exploited flaws result in a routine patch or in ransomware, domain compromise, or cloud takeover.
+
+Our December 2026 Patch Tuesday Review covered what Microsoft fixed, and our NemesIIS Remediation Guide covered how to find and fix the exploited IIS flaws. This blog answers a different question: where do these CVEs get worse because of what sits next to them?
+
+Attackers don’t exploit a CVE in isolation. They exploit it on a specific server, running with specific privileges, holding specific secrets, and adjacent to specific systems. We call that a toxic combination: an exploited entry flaw plus an amplifier (a second CVE, a weak setting, a stolen secret, or excessive permission) that together reach a crown jewel. Fix either side, and the path breaks.
+
+The Exploited CVEs Behind the List
+
+Two CVEs were exploited at release. Two more were exploited within two days. Microsoft revised NemesIIS to “Exploitation Detected” on December 9 and fixed CVE-2026-105519 out of band on December 10.
+
+The exploitation flag at release is a snapshot, so keep rechecking for network-reachable flaws for the first week or two. Act immediately on a KEV addition, a public exploit, or a Microsoft revision to “Exploitation Detected”.
+
+Figure 1: December’s exploited CVEs, from publication to the CISA KEV catalog
+
+CVE
+
+Component
+
+CVSS
+
+Exploited
+
+CISA KEV
+
+CVE-2026-142748 (NemesIIS)
+
+.NET Framework / ASP.NET
+
+9.8
+
+Yes; ransomware use
+
+9 Dec 2026
+
+CVE-2026-105519
+
+IIS access-rule bypass
+
+8.1
+
+Yes
+
+10 Dec 2026
+
+CVE-2026-145693
+
+Exchange Server, Outlook on the web (XSS)
+
+9.3
+
+Yes
+
+7 Dec 2026
+
+CVE-2026-139934
+
+Azure API Management (Classic tiers)
+
+9.8
+
+Yes
+
+4 Dec 2026
+
+CVE-2025-24983
+
+Windows Win32k (Server 2008 to 2016)
+
+7.0
+
+Yes
+
+11 Mar 2025
+
+CVE-2026-145705 (iis2bleed)
+
+HTTP.sys information disclosure
+
+7.5
+
+Not confirmed
+
+No
+
+CVE-2026-132566
+
+Windows Kerberos RCE
+
+9.8
+
+Not known
+
+No
+
+CVE-2026-20961
+
+Entra Connect Sync (SyncJacking)
+
+7.2
+
+Publicly disclosed
+
+No
+
+Sources: Microsoft Security Update Guide and the CISA KEV catalog, checked 14 December 2026
+
+The Ten Combinations at a Glance
+
+The list is ordered by priority. In each attack-path figure, red step numbers indicate steps observed in attacks, and gray numbers indicate documented techniques not yet reported in this campaign. Asset names in the figures are examples.
+
+Figure 2: Anatomy of a toxic combination
+
+#
+
+Watch out for
+
+Entry flaw + amplifier
+
+Evidence
+
+Patch these first
+
+1
+
+Exchange runs injected code as SYSTEM
+
+NemesIIS + Exchange app pools run as LocalSystem
+
+Seen in December
+
+2
+
+Unsupported Windows Server
+
+NemesIIS on Server 2012/2012 R2 + no update + CVE-2025-24983
+
+Seen in December
+
+3
+
+Two IIS flaws, two updates
+
+NemesIIS + CVE-2026-105519
+
+Seen in December
+
+4
+
+Exchange certificate and mailboxes
+
+NemesIIS on Exchange, or CVE-2026-145693 in OWA
+
+Seen in December
+
+Patched, but still open
+
+5
+
+Stolen machine keys
+
+NemesIIS or iis2bleed + keys shared across apps
+
+Seen in December
+
+6
+
+Credentials in web.config
+
+NemesIIS + database login with linked servers
+
+Attacker playbook
+
+7
+
+API Management secrets
+
+CVE-2026-139934 + secrets not rotated
+
+Seen in November
+
+One hop to identity and cloud
+
+8
+
+Web server next to a domain controller
+
+NemesIIS + DC with CVE-2026-132566 open
+
+Attacker playbook
+
+9
+
+Azure VM identity
+
+NemesIIS on an Azure VM + managed identity with data access
+
+Attacker playbook
+
+10
+
+AD rights that become cloud admin
+
+SyncJacking + write and delete rights over AD users
+
+Attacker playbook
+
+Patch These First
+
+Start with these four scenarios. Each includes a vulnerability with documented exploitation.
+
+1. Exchange Runs Injected Code as SYSTEM
+
+On most IIS servers, NemesIIS code starts with a low-privilege application pool identity, so the attacker needs a second step. Exchange application pools run as LocalSystem by design, so a single request can execute as SYSTEM with no detectable escalation. Researchers reported that a single request led to encryption within seconds. Database services stopped, files were renamed with the Sorry ransomware’s .sorry extension, and the encryptor loaded in memory, so file-based detection alone would not have caught it.
+
+Check: Internet-facing assets with QID 92532 open and Exchange Server installed are your highest-priority NemesIIS servers.
+
+Break:
+
+Install the .NET Framework update, then restart the server. Restarting IIS alone is not enough.
+
+Replace the machine keys.
+
+Hunt for web shells, SYSTEM scheduled tasks, and stopped database services.
+
+Publish Exchange only through a pre-authenticating proxy.
+
+Leave the application pool unchanged. Exchange needs them.
+
+Figure 3: Combination 1 as an example attack path in the ETM view
+
+2. Unsupported Windows Server Has No Patch to Install
+
+Extended Security Updates for Windows Server 2012 and 2012 R2 ended in October 2026, so there is no NemesIIS update for them. Researchers reported ransomware shortly after exploitation on 2012 R2 hosts in a limited number of incidents, and some cleaned servers were compromised again. One of the toolkits created a hidden local administrator and enabled WinRM and RDP. CVE-2025-24983, a KEV-listed Win32k flaw, is a possible route to SYSTEM. Reports so far don’t show it in use, so it is marked as a modeled step.
+
+Check: Internet-facing 2012 and 2012 R2 assets with IIS and ASP.NET. On Server 2016, confirm that both the December .NET Framework update and the March 2025 Windows update are installed.
+
+Break:
+
+Take these servers offline now.
+
+Isolate any that were exposed and preserve evidence before rebuilding.
+
+Until you move to a supported release, place a WAF rule for NemesIIS in front of any server that must stay recheable.
+
+Watch for new local administrators and for RDP or WinRM being enabled.
+
+Figure 4: Combination 2 as an example attack path in the ETM view
+
+3. Two Exploited IIS Flaws Need Two Different Updates
+
+Both flaws are exploited and listed in the KEV, and either works on its own. NemesIIS is closed by the December 8 .NET Framework update. CVE-2026-105519 is addressed by the out-of-band cumulative Windows update on December 10. Microsoft says it applies to applications that use ASP.NET Forms authentication or IIS URL-based authorization. A team that installed one update can reasonably believe the server is fully patched.
+
+Check: The query vulnerabilities.vulnerability.qid:[92532,92535] lists servers missing either update. A server that shows both is open through two routes.
+
+Break: Install both updates, then restart. Revoke credentials for any route that may have been exposed, and retest each CVE separately. A clean result for one does not guarantee a clean result for the other.
+
+Figure 5: Combination 3 as an example attack path in the ETM view
+
+4. Two Routes Expose Exchange Certificates and Mailboxes
+
+Server route: Microsoft observed NemesIIS code searching for and exporting the Exchange Server Auth Certificate. What the certificate unlocks depends on where it is trusted. No public report shows it being used against Exchange Online in this campaign.
+
+Mailbox route: CVE-2026-145693 is an exploited XSS flaw in Exchange Server Subscription Edition (SE). A crafted email can run a script in Outlook on the web when the recipient opens it.
+
+Check: Identify Exchange servers with QID 92532 open and determine how long they were exposed before patching. On SE RTM and CU1, verify the OWA mitigation using the Exchange Health Checker.
+
+Break:
+
+Patch the .NET Framework and restart.
+
+On servers exposed before patching, rotate the Auth Certificate and publish the new one. For hybrid deployments, follow Microsoft’s Cleanup Guidance.
+
+Use a supported browser for OWA. Internet Explorer and Edge in IE mode bypass the protection the mitigation relies on.
+
+Figure 6: Combination 4 as an example attack path in the ETM view
+
+Patched, but Still Open
+
+Patching closes the entry flaw. It does not change a secret the attacker already copied. On any server that was exposed before it was patched, replace its contents.
+
+5. Stolen Machine Keys Outlive the Patch
+
+ASP.NET machine keys sign and encrypt ViewState and login cookies. Microsoft observed NemesIIS attackers searching configuration files for machineKey values and attempting to retrieve them. Any application that trusts the same key would accept a forged payload or login cookie, even after all servers are patched. Reuse against a second application hasn’t been reported in this campaign. In the 2025 SharePoint attacks, however, stolen keys allowed attackers to retain access after patching. iis2bleed is a second route. On Windows Server 2019, 2022, and 2025 with HTTP/2 or HTTP/3 enabled, it can leak web.config, including an explicitly set key, without executing code.
+
+Check: Internet-facing ASP.NET servers that were vulnerable to NemesIIS before patching, including those whose QID 92532 is now closed. If IIS2Bleed could have exposed web.config, check for an explicitly configured machine key and identify every application and farm node that uses it.
+
+Break:
+
+Replace explicit and auto-generated keys on every server that shares them, at the same time across a web farm.
+
+Give each application its own keys.
+
+Replace them again after any backup restore.
+
+Figure 7: Combination 5 as an example attack path in the ETM view
+
+6. Credentials in web.config Reach the Finance Database
+
+A configuration file can store a working SQL Server login, and linked servers carry that login to databases that are never exposed to the internet. Microsoft observed NemesIIS attackers searching configuration files for connection strings. No public report yet shows a database login created by them in this campaign. In a September 2026 intrusion via a different flaw, an attacker used an application’s own database identity to execute commands on linked SQL servers.
+
+Check: Connection strings in web.config on NemesIIS-affected servers, the database servers on each server, and what each login can do, including linked-server mappings.
+
+Break:
+
+Move secrets into a vault or managed identity.
+
+Give each application a least-privilege login.
+
+Rotate any login that sat on an exposed server.
+
+Remove linked servers the application doesn’t need.
+
+Figure 8: Combination 6 as an example attack path in the ETM view
+
+7. API Management is Fixed, but Stolen Secrets Still Work
+
+Microsoft fixed CVE-2026-139934 on 19 November, which does not invalidate credentials issued before then. In November, a national cybersecurity authority reported that an unknown actor targeted access tokens, secrets, and named values, and advised organizations to assume they are all exposed. Classic Developer, Basic, Standard, and Premium tiers are affected; v2 tiers and Consumption are not.
+
+Check: Azure Service Health notice MZK9-GH0 lists your affected instances. Microsoft’s advisory explains how to verify the gateway build.
+
+Break: Rotate every secret stored in API Management and in the Key Vault secrets it references at the issuer. Then retire the old values. Review activity on the services those secrets unlock.
+
+Figure 9: Combination 7 as an example attack path in the ETM view
+
+Paths to Identity and Cloud
+
+These scenarios show how exposure can extend to domain controllers, cloud workloads, or synchronized identities.
+
+8. A Web Server One Hop From a Domain Controller
+
+CVE-2026-132566 is an unauthenticated Kerberos RCE (CVSS 9.8). It is not known to be exploited, making it a watch item. The first exploitation report would make it the most urgent path on this list. Microsoft observed NemesIIS attackers attempting to access the IPC$, NETLOGON, and SYSVOL shares and to run domain discovery.
+
+Check: Domain controllers missing the December Windows update that share a segment with internet-facing IIS servers.
+
+Break: Patch every domain controller, restrict web-tier access to the ports the application requires, and run web applications under identities without Tier 0 rights.
+
+Figure 10: Combination 8 as an example attack path in the ETM view
+
+9. An Azure VM Whose Identity Can Read Sensitive Data
+
+Code on the VM can request a token from a local identity endpoint without a password. Whatever the VM’s identity can read, the attacker can read. Microsoft observed NemesIIS attackers probing a local Azure Arc identity endpoint, and Storm-0501 has pivoted from on-premises servers into the cloud.
+
+Check: Internet-facing Azure VMs with NemesIIS open, and the roles granted to each managed identity.
+
+Break: Patch and restart, limit the identity’s data access to what the application needs, and restrict storage accounts to private endpoints.
+
+Figure 11: Combination 9 as an example attack path in the ETM view
+
+10. On-Premises AD Rights That Become Cloud Admin
+
+With write rights over an unsynchronized AD user and delete rights over a synchronized one, an attacker can force Entra Connect to hard-match their account to the cloud identity, up to the Global Administrator. CVE-2026-20961 is publicly disclosed but not known to be exploited, and the manual steps are public. Microsoft’s fix runs in Entra ID, so there is nothing to install. It blocks hard matching to accounts that hold or are eligible for an Entra role, or that are already linked to an on-premises account.
+
+Check: InvalidHardMatch errors in Entra Connect or Cloud Sync have occurred since December 8, and the AD principals have write and delete rights over synced users.
+
+Break:
+
+Turn on BlockCloudObjectTakeoverThroughHardMatchEnabled once initial matching is complete.
+
+Remove broad rights over user objects.
+
+Keep administrator accounts cloud-only.
+
+Treat the sync server as Tier 0.
+
+Figure 12: Combination 10 as an example attack path in the ETM view
+
+Also on the Watch List
+
+These December CVEs are not known to be exploited. Each would make the path above worse on the day the changes take effect.
+
+SharePoint Server RCE (CVE-2026-130196, CVE-2026-136562): CVSS 9.8, no authentication, “Exploitation More Likely”. Same key risk as #5.
+
+Exchange Server RCE (CVE-2026-118158): CVSS 9.8. Same servers as #1 and #4.
+
+Windows DNS and OpenSSH for Windows RCE (CVE-2026-122851, CVE-2026-125570): CVSS 9.8. Same shape as #8.
+
+MsQuic RCE (CVE-2026-135352): CVSS 9.8, no authentication; carries HTTP/3 and SMB over QUIC.
+
+Microsoft Identity Manager (CVE-2026-44816, CVE-2026-96240, CVE-2026-45493): CVSS 9.9. Pairs with #10.
+
+Find and Break Toxic Combinations With Qualys ETM
+
+Qualys Enterprise TruRisk Management (ETM) brings the entry flaw, the amplifier, and the path together in one place.
+
+Identify the entry flaws. VMDR detects NemesIIS with QID 92532 and CVE-2026-105519 with QID 92535. TotalAppSec identifies affected ASP.NET applications with QID 533834. InstaScan flags affected .NET Framework, IIS, and ASP.NET in the inventory already reported by Cloud Agents, without a new scan.
+
+Prove which ones are real. TruConfirm validates the exploitability of the entry flaw on the live asset using a non-destructive test. It does not exercise the later steps of the path.
+
+Find the amplifiers. CyberSecurity Asset Management (CSAM) shows installed software, such as Exchange and IIS, and end-of-support operating systems. External Attack Surface Management (EASM) shows what is exposed to the internet. ETM ranks findings from Qualys and third-party sources using TruRisk.
+
+See the path. ETM attack paths connect an internet-facing, exploitable asset to the critical assets it can reach.
+
+Break it. TruRisk Eliminate deploys both updates in rings with the necessary restarts and can mitigate or isolate servers you cannot patch yet.
+
+Which of your servers is one request away from a crown jewel?
+
+Request an ETM Demo
+
+Frequently Asked Questions (FAQs)
+
+I have patched NemesIIS. Am I done?
+
+Not always. In combinations #4 through #7, the attacker may already have a machine key, a database login, the Exchange Auth Certificate, or API Management secrets. Replace them on any server that was exposed before it was patched, then restart after the update.
+
+Which combination should I check first?
+
+Start with #1 to #4: Exchange servers, internet-facing Windows Server 2012 and 2012 R2, and IIS servers that have only one of the two December updates. All are seen in attacks this month and are easy to find.
+
 ### [OpenAI floats a technique that makes exploits become more effective as they run](https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880)
 2026-12-16 · The Register Security
 Evidence: press · single source · full text
@@ -367,7 +791,47 @@ Learn more about Tenable One, the Exposure Management Platform for the modern at
 
 ### ['SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365](https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365)
 2026-12-15 · Dark Reading
-Evidence: press · 3 sources · no text
+Evidence: press · 3 sources · full text
+
+> How SoftSeal Works At a high level, the attacker exploits the blind trust that occurs in the handoff for certain features intended for on-premise/cloud hybrid setups, which...
+
+A recent phishing campaign leaned on verification blind spots in certain Microsoft 365 configurations in order to spoof authentic corporate email addresses.
+
+Guardio on Dec. 14 detailed a phishing campaign where attackers sent emails impersonating more than 100 different organizations, including GitHub, Cisco, Accenture, and Hilton. Emails were signed by Microsoft and appeared to come from legitimate addresses; Guardio's Shaked Biner wrote that "every message passed SPF, DMARC and ARC."
+
+Attackers accomplished this via chaining four standard Microsoft 365 features together from a free tenant. The campaign dates back to October, and Microsoft addressed the issue on Dec. 6. No user action is required.
+
+How SoftSeal Works
+
+At a high level, the attacker exploits the blind trust that occurs in the handoff for certain features intended for on-premise/cloud hybrid setups, which verify a message's origin without fully checking if a sender owns the domain they're sending an email from. Guardio referred to the technique as "SoftSeal," and it concerns a series of legitimate features chained together to facilitate the spoofing.
+
+Related:Webworm APT Slithers Into Networks With Customized SoftEther VPN
+
+Those features are Inbound Connectors, which enable on-premise mail to route through Microsoft 365; Enhanced Filtering for Connectors, a feature built for hybrid setups where mail passes through a security gateway before reaching 365; Authenticated Received Chain (ARC) Sealing, a cryptographic protocol that preserves email authentication results when messages pass through legitimate intermediaries; and Microsoft's shared outbound IP pools, which route emails for millions of tenants to their destination).
+
+First, the attacker created a free Microsoft 365 tenant and set up an inbound connector pointing to an external mail server. Before sending an email through the connector, the attacker injects a fake "Received" header containing a legitimate IP address copied from a target brand's public SPF record.
+
+Next, the attacker configures Enhanced Filtering for Connectors to instruct Exchange to "ignore the actual connecting IP and run SPF against an earlier IP pulled from the message's Received: headers," Biner wrote. In practice, this tricks Microsoft's back end into stamping the message "spf=pass" and signing it with a valid ARC seal. This allows the spoofed email to pass SPF and DMARC checks when it's relayed to the victim's inbox.
+
+If the aforementioned injected IP address was associated with a clean corporate identity, the email cleared Microsoft's reputation check. Moreover, the Sender Rewriting Scheme (SRS) that would normally catch something like this (and ultimately send the email from the attacker's tenant) failed to do so. As such, there's not much of a discernable paper trail, and emails reach the end user's mailbox. Guardio estimates tens of millions of emails were sent as part of this campaign, posing as 101 major brands in the process.
+
+Related:'TheMailer' Phishing Kit Puts AI in the Driver's Seat
+
+No User Action Needed, But Some Recommended
+
+According to a Microsoft security advisory dedicated to the discovery, the company responded by deploying a containment rule worldwide in Microsoft Defender that causes mail matching SoftSeal's pattern to fail authentication checks at the receiving mail system. Additionally, Microsoft took action against the attacker tenants identified in the phishing activity, and continued to monitor for variations of the technique so it can respond should new patterns appear.
+
+"Microsoft is also validating an additional, longer-term safeguard. It is being introduced in a monitoring mode first so that Microsoft can measure its effect on legitimate mail before changing how mail is delivered," Microsoft said. "If a future change could affect how an organization's mail flows, Microsoft will communicate it in advance through standard channels such as the Message center."
+
+Related:Anthropic Finds Ingredients for Future AI Worms
+
+The company advises organizations to sign outbound mail with DKIM and enforce DMARC for each domain it sends mail from.
+
+Yuval Barkan, vice president of research and innovation at Guardio, tells Dark Reading that attackers are targeting the seams between SaaS ecosystems.
+
+"SoftSeal is a clear example of this, and the incentive is obvious," he says. "The attackers never breached the brands they impersonated. They found a point where one major provider vouched for a message and the next took its word. One gap on a shared platform let them impersonate dozens of brands at once, including ones with the strictest anti-spoofing policies. That is far more efficient than attacking companies one by one."
+
+Dark Reading reached out to Microsoft for comment.
 
 ### [NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers](https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807)
 2026-12-15 · The Register Security
@@ -16725,84 +17189,6 @@ Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for fur
 
 Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.
 
-### [NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance)
-2026-12-11 · Sophos Blogs · Sophos
-Evidence: first-party · 36 sources · full text
-
-> Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths
-
-Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
-
-Geoblock. Block inbound traffic from countries with no business reason to reach your IIS servers: a Drop rule at the top of the rule list, source and destination zones set to Any, countries as the source. See Block countries using a firewall rule. It reduces noise but is not a silver bullet, so patching is still required.
-
-Check your web server protection (WAF) rules. Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths. Firewall rules aren't evaluated for traffic to a WAF interface, so use a blackhole DNAT rule or the WAF blocked countries setting instead.
-
-Turn on IPS, including on WAF rules. Apply an IPS policy to every rule that allows inbound traffic to IIS servers, set to Drop rather than alert only, with the latest signatures, including signature IDs 2313414, 67593, 67594, 67595 . Check the Sophos advisory and Counter measures for updates. Verify that firewalls have automatic signature pattern updates enabled and are running the latest signature packs containing coverage for CVE-2026-142748
-
-Contain a compromised web server. Block outbound traffic from web servers by default, including raw IP addresses and high ports such as 8000 to 8999, and investigate any traffic to port 8008, a sign of tunnelling out. Keep IIS servers in their own DMZ and block RDP, SMB, RPC and SSH from them to your internal network. In the cloud, also block 169.254.169.254.
-
-Turn on Active Threat Response (ATR) and Synchronized Security. Set ATR to log and drop, where your license includes it (Xstream Protection bundle). With Synchronized Security, the firewall can isolate a server when endpoint sees w3wp.exe launching suspicious processes. With the network protection bundle, you can start an ATR trial from Fusion if you haven't used a free trial in the last 90 days.
-
-Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.
-
-### [NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance)
-2026-12-11 · Sophos Blogs · Sophos
-Evidence: first-party · 36 sources · full text
-
-> Turn it on globally first: if the global setting is off, per-server settings have no effect
-
-Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
-
-Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
-
-Deploy agents to every unprotected device. Help customers find servers and computers that have no Sophos agent by comparing the Sophos Fusion device list with Active Directory and their asset inventory, then install one on each. Start with internet-facing servers. Use the Server installer for servers and the Endpoint installer for Windows and macOS computers. Devices must be able to reach Sophos Fusion, so customers may need to adjust routing or firewall rules. See Install software.
-
-Check your threat policy. Verify that any disabled setting has a valid reason, and enable it if not. Your account health check shows what is disabled and is recommended to be enabled: https://fusion.sophos.com/manage/account-health-check-report
-
-Additionally, make sure IPS is on for Servers and Endpoints where possible:
-
-Threat Protection Policy:
-
-Protect Network Traffic ->
-
-Prevent malicious network traffic with packet inspection (IPS).
-
-Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.
-
-### [NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance)
-2026-12-11 · Sophos Blogs · Sophos
-Evidence: first-party · 36 sources · full text
-
-> Open the latest external vulnerability and attack surface management reports in Report History
-
-Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
-
-Find exposed servers. Open the latest external vulnerability and attack surface management reports in Report History. Look for internet-facing IIS hosts, including servers nobody had on the asset list.
-
-Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
-
-Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.
-
-### [NemesIIS (CVE-2026-142748) – Sophos MDR Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance)
-2026-12-11 · Sophos Blogs · Sophos
-Evidence: first-party · 36 sources · full text
-
-> We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer
-
-Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
-
-Help us act faster. Set your response mode to Authorize and deploy agents everywhere you can, so we can see more and contain threats sooner.
-
-Act on every recommendation we send.
-
-If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.
-
 ### [NemesIIS (CVE-2026-142748): Remote code execution in IIS](https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/)
 2026-12-11 · Datadog Security Labs
 Evidence: first-party · 36 sources · full text
@@ -17018,6 +17404,56 @@ ssl[.]aaaaaaaa[.]cyou
 WinRAR SFX + NSSM miner (jer1.exe)
 
 DNS lookup observed during Audisrvv NSSM miner installation
+
+### [NemesIIS (CVE-2026-142748) – Sophos MDR Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance)
+2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
+
+> We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer
+
+Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
+
+Help us act faster. Set your response mode to Authorize and deploy agents everywhere you can, so we can see more and contain threats sooner.
+
+Act on every recommendation we send.
+
+If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.
+
+### [NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance)
+2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
+
+> Use the Threat Hunt Assistant
+
+Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+Use the Threat Hunt Assistant. It is your NemesIIS threat hunting expert, trained on the latest Sophos intelligence and improving continuously.
+
+Learn where to find it, which prompts to use, and next steps if a threat is detected: Threat Hunt Assistant
+
+### [NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance)
+2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
+
+> Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths
+
+Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
+
+Geoblock. Block inbound traffic from countries with no business reason to reach your IIS servers: a Drop rule at the top of the rule list, source and destination zones set to Any, countries as the source. See Block countries using a firewall rule. It reduces noise but is not a silver bullet, so patching is still required.
+
+Check your web server protection (WAF) rules. Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths. Firewall rules aren't evaluated for traffic to a WAF interface, so use a blackhole DNAT rule or the WAF blocked countries setting instead.
+
+Turn on IPS, including on WAF rules. Apply an IPS policy to every rule that allows inbound traffic to IIS servers, set to Drop rather than alert only, with the latest signatures, including signature IDs 2313414, 67593, 67594, 67595 . Check the Sophos advisory and Counter measures for updates. Verify that firewalls have automatic signature pattern updates enabled and are running the latest signature packs containing coverage for CVE-2026-142748
+
+Contain a compromised web server. Block outbound traffic from web servers by default, including raw IP addresses and high ports such as 8000 to 8999, and investigate any traffic to port 8008, a sign of tunnelling out. Keep IIS servers in their own DMZ and block RDP, SMB, RPC and SSH from them to your internal network. In the cloud, also block 169.254.169.254.
+
+Turn on Active Threat Response (ATR) and Synchronized Security. Set ATR to log and drop, where your license includes it (Xstream Protection bundle). With Synchronized Security, the firewall can isolate a server when endpoint sees w3wp.exe launching suspicious processes. With the network protection bundle, you can start an ATR trial from Fusion if you haven't used a free trial in the last 90 days.
+
+Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.
 
 ### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
 2026-12-11 · Okta Blog · Okta
@@ -23400,7 +23836,7 @@ Evidence: press · 36 sources · full text
 Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and .NET Framework, to compromise more than 1,400 organizations within 36 hours of its disclosure, according to Huntress. Redmond disclosed the code-injection vulnerability, tracked as CVE-2026-142748, during December’s massive Patch Tuesday CVE dump, initially labeling it as “exploitation more likely.” Searchlight Cyber and OpenAI jointly reported the vulnerability to Microsoft on December 2. IIS is Microsoft's web server software for Windows, hosting websites and applications, including ASP.NET apps. The vulnerability allows attackers to execute code on affected servers without authenticating. It’s also “trivial” to exploit, security analysts tell us. “A single web request containing a specially crafted path is all that is required for exploitation,” watchTowr threat-intel analysts said on Wednesday. Because the issue exists in the ASP.NET runtime compilation pipeline - not in a specific application - third-party apps and frameworks that use this pipeline may also be affected. “It’s hard to overstate just how large the attack surface is for a vulnerability like this,” Jake Knott, head of threat intelligence at exposure management firm watchTowr, told The Register. “ASP.NET on the .NET Framework is everywhere and has been for decades, powering everything from bespoke internal web applications and hobby deployments to some of the largest enterprise applications and software out there.” Soon after Microsoft published its Patch Tuesday fix, VulnCheck released a root-cause analysis with a basic proof-of-concept exploit, and Searchlight Cyber published a full technical write-up a day later. Also on Wednesday, both the US Cybersecurity and Infrastructure Security Agency (CISA) and the UK’s National Cyber Security Centre (NCSC) warned that the bug was under attack. The NCSC “strongly urges” defenders to follow Microsoft’s upgrade guidance, and where possible, isolate affected systems and replace them with fully patched versions. Organizations should also restart affected servers after patching and investigate for signs of compromise, as applying the updates alone will not remove attackers who have already gained access. CISA set a Saturday deadline for American federal agencies to update their systems to fixed versions. Within a day of the flaw's disclosure, private security firms began reporting widespread exploitation. As of 2100 UTC, Huntress analysts told The Register that they have observed 1,579 compromised IIS servers across 1,437 organizations. So far, no one has attributed these attacks to a specific criminal group or multiple named groups. Post-exploitation activity includes enumeration commands, cryptominers, privilege escalation tools, credential harvesting - specifically AWS credentials and secrets - webshells, and Cobalt Strike beacons. “The window where attackers were just running whoami and poking around closed fast,” Ben Bernstein, Huntress cybersecurity advisors manager, told The Register. “Our SOC is now seeing active post-exploitation across these incidents, including webshells, XMRig cryptominers, GodPotato for privilege escalation to SYSTEM, and targeted searches for AWS keys and ASP.NET machine keys inside web directories.” GodPotato is a Windows privilege escalation tool that allows attackers with existing service-level account privileges to elevate to SYSTEM control. “In several incidents, actors are also pulling down NukeRAT, an open-source C2 framework, to maintain access,” Bernstein added. “Given how trivial it is to fire off an exploit for NemesIIS, we are likely looking at a mix of automated scanners, AI-assisted tools, and human operators rushing to claim footholds before organizations patch, setting the stage for follow-on attacks like ransomware.” Mandiant CTO Charles Carmakal also weighed in on Wednesday, warning that the Google-owned incident response biz is aware of active exploitation, and urging organizations to apply Microsoft's .NET Framework patches “as soon as possible” and also restart affected servers. “Given the active exploitation, even if you patch your systems today, please examine your IIS systems for evidence of compromise and unexpected files on disk,” Carmakal said on LinkedIn. “Some incidents involve the theft of the ASP.NET machineKey. You may need to rotate the machine keys and any exposed application secrets after patching. Patching alone will not eradicate post-exploitation access or prevent attackers from using stolen machine keys to regain code execution via ViewState.” Microsoft declined to answer The Register’s inquiries, including how many organizations have been compromised. In an emailed statement, a spokesperson urged customers to “promptly install the applicable updates to help keep their systems secure.” We will update this story as we learn more.®
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
-2026-12-09 · Cloudflare Security · Cloudflare
+2026-12-09 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones
@@ -35549,6 +35985,230 @@ If you want help putting this playbook to work in your environment, reach out to
 2026-12-07 · Dark Reading
 Evidence: press · 36 sources · no text
 
+### [Vulnerabilities in P-256 elliptic curve encryption](https://www.kaspersky.com/blog/ai-cryptanalysis-p256-2026/58863/)
+2026-12-07 · Kaspersky Blog · Kaspersky
+Evidence: first-party · single source · full text
+
+> The more urgent threat is a classical attack on current algorithms — to which post-quantum algorithms are immune — while an attack on post-quantum algorithms is of only...
+
+Over the past week, even people who don’t follow IT news very closely have learned that conventional encryption is under threat. All major media outlets — including, for example, The New York Times — have reported on this. As a result, the price of Bitcoin plummeted below $45,000 (from nearly $60,000) in just a few days, and the NSA, an independent group of cryptographers, Google, Mozilla, Cloudflare, OpenAI, and Anthropic have all issued statements.
+
+The problem with these statements is that most of them are both vague and lack factual support. It’s not easy to understand from them what’s happened, how dangerous it might be, or (most importantly) what to do about it.
+
+Timeline of events and vague statements
+
+November 23–24. Various AI labs publish solutions to important mathematical problems. Anthropic and OpenAI almost simultaneously publish proofs of the VP≠VNP problem — an algebraic “cousin” of the P≠NP problem, which is of fundamental importance for asymmetric encryption algorithms. But no one has solved P≠NP itself, and the VP≠VNP solution has not yet been verified by humans.
+
+November 24–25. Scientist Scott Aaronson writes in his blog that he is “virtually certain” that labs are sitting on unpublished “bombshells” in the field of cryptography. Social media turns this into rumors that “RSA has been cracked” and “P=NP”.
+
+November 30. Anthropic publishes four papers on lattice-based cryptography, including a quantum algorithm that attacks the mathematics underlying post-quantum encryption algorithms — specifically, the ML-KEM and ML-DSA standards.
+
+On the same day, a group of 21 cryptographers from the CIRG (Cryptography Incident Review Group) concludes that the attack is “galactic” [theoretically real, but wildly impractical] in scale, and so poses no practical threat. (A more techy take on “galactic”: computer scientists describe an algorithm so when it beats the alternatives only on inputs too large to ever compute.)
+
+December 2. The NSA urges owners of critical systems to “immediately accelerate” the transition to post-quantum cryptography due to these discoveries made by AI companies. A joint statement from the NSA and CISA assures the public there’s no “immediate and widespread threat”. Eight companies issue a brief statement supporting this call: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.
+
+December 2. Cryptographer Filippo Valsorda, who previously worked at Cloudflare, calculates — based on the NSA’s wording — that algorithms based on 256-bit elliptic curves are “likely broken or significantly weaker than thought”.
+
+December 3. The New York Times publishes an article suggesting that the NSA asked both OpenAI and Anthropic to suspend their cryptographic research. and leave it to a small team working closely with the agency. Bitcoin loses about 15% in a single day, falling to $50,000.
+
+December 5. In a joint statement, OpenAI and Anthropic acknowledge that their discoveries were the reason behind the NSA’s warning. Meanwhile an anonymous “U.S. official”, told Axios that “the world isn’t coming to an end”. Still, Bitcoin continued to fall — reaching around $43,000.
+
+Further confusion arose because Anthropic contributed to two stories almost simultaneously. The first was a study on a “galactic” quantum attack against a certain class of post-quantum algorithms. The second involved unpublished and more urgent (though apparently not “fire-level”) findings concerning classical, pre-quantum algorithms, made in parallel with OpenAI. In a joint statement on December 5, both companies explicitly stated that these stories are unrelated.
+
+Statements from the NSA, cryptographers, Mozilla, OpenAI, and Anthropic
+
+NSA, December 2. The recommendation for Immediate Actions to Push Toward Post-Quantum requires owners of critical IT systems to “immediately accelerate” the transition to post-quantum algorithms. As part of the inventory process, the recommendation suggests noting all cryptosystems based on elliptic curves — except P-384 and P-521 — as well as EdDSA. However, the agency doesn’t name any vulnerable algorithms, so what’s most interesting are the omissions — the algorithms that are simply not listed.
+
+NSA, CISA, and ONCD, December 2. Joint statement: Discoveries by AI companies “impact the security of some of the cryptography in use today”, but “do not pose an immediate and widespread threat”.
+
+CIRG, November 30. A group of 21 cryptographers evaluated Anthropic’s paper on lattice cryptography: the attack is theoretical, but the transition to post-quantum algorithms must continue. The group also asks AI labs to share their findings with cryptographers.
+
+Mozilla, December 3. Mozilla didn’t provide details, but according to the company, there’s been a “significant breakthrough in classical cryptanalysis of at least one widely used public-key cryptosystem.” The company calls this an “immediate but narrow threat” to high-value targets of interest to states with significant resources.
+
+OpenAI and Anthropic, December 5. Researchers at both companies independently discovered vulnerabilities in cryptosystems while testing their unreleased models. The vulnerabilities lie in the mathematics itself and “have always existed”. NIST’s post-quantum standards are unaffected; there’s no immediate threat. The findings were immediately reported to the government, and the parties coordinated on what to disclose and when. The methods and timelines of the discoveries aren’t being published, access to the results is restricted, and the models have been equipped with additional protective filters to prevent anyone from quickly replicating this research.
+
+The statement from OpenAI and Anthropic suggests that slowing down legitimate research will not prevent malicious actors from replicating the discoveries. This reads like a polite refusal in response to the NSA’s request to suspend the research.
+
+An above-mentioned anonymous U.S. official made an interesting statement in their conversation with Axios: “Bank accounts aren’t being emptied. There’s no need to stockpile food. The world isn’t falling apart”.
+
+Two things are clear from all these statements: one or more important cryptographic algorithms have turned out to be less reliable than previously thought — but not weak enough to be a full-blown disaster.
+
+Everything else is unclear. Officially, no details have been disclosed regarding the vulnerable algorithms, their parameters, the cost of an attack, or whether a quantum computer is required for such an attack. Without this information, it’s impossible to assess the actual risk, and both information security professionals and mathematicians, are dissatisfied. Gizmodo called the statement from OpenAI and Anthropic “vagueposting” — nothing but vague hints.
+
+Is P-256 under attack?
+
+If we judge by actions rather than words, suspicions about 256-bit elliptic curves are gaining traction. Here’s what the relevant companies have already done:
+
+Cloudflare has brought forward its planned full transition to post-quantum algorithms from 2029 to the end of 2027. OpenAI and Anthropic are transitioning their systems by the first half of 2027, with critical systems migrating earlier.
+
+Starting March 15, 2027, Chrome will no longer trust certificate chains where the certificate authority (CA) key is ECDSA P-256. This specifically refers to CA keys, not the website’s certificate itself. Visitors to websites where certificates are signed with a weak CA key will see a full-screen warning. Google also recommends migrating server certificates away from P-256 and using the hybrid X25519MLKEM768 protocol (classical + post-quantum) for key exchange.
+
+Where hybrid key exchange isn’t available, Firefox will prefer P-384 over X25519 and P-256.
+
+Let’s Encrypt advises clients to request ECDSA P-384 or RSA-3072 certificates by default, and may migrate its intermediate RSA certificates to 3072 or 4096 bits.
+
+All this means that the “breakthrough in cryptanalysis” almost certainly concerns elliptic curves, but it has sparked broader concerns. In its list of “weaker” algorithms, Mozilla cites P-256, Curve25519, and RSA-2048. However, attacks on P-384 and RSA-4096, according to the company, “are not considered an immediate threat”. Filippo Valsorda draws attention to the NSA’s list: when conducting an inventory, special attention should be paid to all curves except P-384 and P-521, plus EdDSA. This leads to the conclusion that all 256-bit curves are under suspicion: P-256 and the Curve25519 family (X25519, Ed25519). P-256 was simply the first to come under fire because a significant portion of web certificates rely on it.
+
+The NSA makes no specific mention of RSA, but it does allow the use of RSA-3072 (and even RSA-2048, for compatibility) for the infrastructure’s root keys. However, Mozilla has still classified RSA-2048 as “weaker”, so extending RSA keys to 3072 bits isn’t just paranoia. That said, switching to RSA-3072 and P-384 buys more time rather than solves the problem (more on this below).
+
+Another important detail: both Mozilla and Valsorda consider this a classical attack. In other words, it doesn’t require a quantum computer, but rather conventional computing power — albeit plenty thereof.
+
+What does this have to do with post-quantum encryption?
+
+Calls to accelerate the transition to post-quantum algorithms were already being heard loudly even before this latest development: in 2026, Google, Microsoft, and Cloudflare each brought forward the deadlines for their own migrations to 2029. The “quantum threat” is drawing ever closer, and the end of the decade is increasingly being cited as the time when a cryptographically significant quantum computer will emerge (“Q-day”).
+
+But recent announcements have added to the confusion here as well. On November 30, Anthropic published four papers — including a quantum algorithm that solves certain variants of the Ring-LWE and Module-LWE problems in quasi-polynomial time rather than exponential time. In plain English, this means that mathematical problems in the field of “structured lattices” can be solved faster than previously thought, and this affects NIST post-quantum standards ML-KEM for key exchange and ML-DSA for digital signatures. However, this has no practical significance, and Anthropic itself has also called the algorithm “galactic”:
+
+an attack requires a quantum computer; no “classical” attacks have been found;
+
+according to CIRG’s assessment, known attacks on ML-KEM and ML-DSA are much cheaper;
+
+the other three Anthropic papers, on the contrary, reinforce confidence in “unstructured lattices“, on which, for example, the FrodoKEM algorithm is based.
+
+Anthropic acknowledges that its findings undermine long-term confidence in algorithms based on structured lattices. In general, post-quantum algorithms are much newer than RSA and elliptic curves, and have been tested significantly less. Therefore, CIRG advises choosing the highest available level of resilience, hybrid schemes based on different mathematical foundations, and advices embedding cryptographic agility — the ability to quickly change algorithms — into systems from the very beginning.
+
+This has nothing to do with the weaknesses of elliptic curves — it’s just that Anthropic, having embarked on cryptanalysis, made several discoveries. But vague statements have caused confusion for many: it seems like “something post-quantum has been broken”, yet everyone is being urged to switch to “something post-quantum”. In reality, everything adds up. The more urgent threat is a classical attack on current algorithms — to which post-quantum algorithms are immune — while an attack on post-quantum algorithms is of only theoretical significance.
+
+The best practical option today is using hybrid algorithms like X25519MLKEM768: to break them, one would need to break both the classical and the post-quantum parts.
+
+The actual scale of the threat
+
+Most likely, the P-256 curve has not been completely cracked, but rather the cost of computing the private key from the public key has been significantly reduced. However, since this has not been declared a world crisis, only governments with substantial computational resources can afford such an attack. This is also indicated by Mozilla’s description of a “narrowly targeted threat to high-value targets”. Cryptographers not involved in the research estimate that the cost of such an attack starts at $10 million. No one is going to break keys to steal a few thousand dollars in a bank account. However, long-lived keys that protect large-scale systems — such as certificate authority certificates, smartphone firmware signatures, DNSSEC, and large cryptocurrency wallets — are at risk.
+
+What’s at risk
+
+Algorithms in use
+
+Difficulty of replacement
+
+Web certificates (TLS)
+
+P-256, RSA-2048
+
+Low: certificates are replaced every few months
+
+Key exchange in TLS
+
+X25519, P-256, X25519MLKEM768 hybrid
+
+Low: major browsers already use the hybrid protocol
+
+Key exchange in SSH
+
+X25519MLKEM768 hybrid
+
+Low, if both parties are using an up-to-date version of OpenSSH
+
+Client certificates in SSH
+
+MLDSA44-ED25519, P-256 hybrid
+
+High: keys must be regenerated; many SSH implementations haven’t yet been updated
+
+WireGuard
+
+Curve25519
+
+Medium: the protocol itself in its first version is strictly based on P-256, but many commercial VPN services implement post-quantum key exchange on top of it
+
+Secure Enclave in the iPhone, passkeys
+
+P-256
+
+High: in many cases, new hardware is required rather than a firmware update
+
+DNSSEC
+
+P-256 (among others)
+
+Medium. Changing the zone algorithm with the registrar’s involvement
+
+Signal, iMessage
+
+Hybrid — Curve25519 / P-256 + post-quantum
+
+Messaging is already secure
+
+WhatsApp, RCS
+
+Curve25519
+
+Low, but depends on the specifics of how encryption is implemented on a particular smartphone
+
+Bitcoin, Ethereum
+
+P-256 (secp256k1)
+
+Very high: requires network consensus and fund transfers by account holders
+
+Solana
+
+Ed25519
+
+High, but asset protection is planned by March 31, 2027
+
+Of the 630 million new TLS certificates issued in November 2026, half use P-256 keys, and another 39% use RSA-2048. In other words, 90% are based on keys that Mozilla considers weaker. Chrome’s decision to revoke trust in March will affect 27% of certificates from 64 CAs using P-256 keys, with three-quarters of them issued by a single CA — Google Trust Services. The scale is large, but the replacement process is routine; certificates in this group are mostly reissued automatically. Let’s Encrypt uses P-384 and RSA keys for its CAs, so its clients won’t be affected by Chrome’s ban.
+
+The situation is better when it comes to key exchange. Hybrid post-quantum key exchange protects 52% of Firefox connections and about 73% of browser connections to Cloudflare. Such traffic cannot be decrypted — even if P-256 becomes insecure.
+
+Where the replacement is truly difficult is with hardware keys. The Secure Enclave in the iPhone works only with P-256 keys, and banking apps’ device binding and Apple app certification are built on them. Virtually all passkeys are signed using the ES256 algorithm, which is also P-256. The same applies to smart cards, TPM modules, and a wide range of IoT devices. Storing the key in a secure chip doesn’t help here: an attacker can derive the private key from the public key. It remains unclear what Apple, Google, and other manufacturers will do about this — or when. Both iOS and Android have long since begun implementing support for post-quantum algorithms, but this is a phased process that so far affects only certain parts of iOS 26 and Android 17.
+
+Messaging apps are also at risk. Their encryption is typically based on Curve25519. However, Signal and iMessage have long since supplemented their classic key exchange with post-quantum methods (PQXDH and PQ3), so this hybrid system protects communications from the compromise of a single component. WhatsApp and Rich Communication Services (RCS), however, have not yet received these updates. Meta informed the EFF that security measures for WhatsApp are “in the process of being implemented”, but did not specify a timeline.
+
+Bitcoin and other cryptocurrencies
+
+Bitcoin and Ethereum use the secp256k1 elliptic curve. It was not mentioned in the announcements by the NSA and AI labs, but it’s also 256-bit, so a universal attack on such curves would affect it as well. Solana uses Ed25519 from the Curve25519 family, and the address in this system is the public key itself. In Bitcoin, the public key is not always visible, but “public” addresses hold about 7.2 million BTC, or 36% of all coins.
+
+Decentralization means it’s impossible to quickly replace the signature algorithm across all software and hardware. Even when post-quantum signatures become available, owners will have to transfer their coins to new wallets themselves, and coins with lost keys will remain vulnerable. Bitcoin Core developers promise to formulate the first proposals by the end of January 2027. Ethereum has moved up its target for post-quantum protection from December 2029 to the end of 2027.
+
+Stablecoins like USDT inherit the risks of their underlying blockchains (Tron and Ethereum use secp256k1, Solana uses Ed25519), but the main target for attacks is the issuer’s administrative keys, which allow for issuing and freezing tokens, as well as updating smart contracts. Tether, on the other hand, can freeze stolen tokens and reissue them without network consensus. However, unlike Circle with USDC, the company hasn’t published a post-quantum plan for USDT.
+
+Specific recommendations
+
+For regular users (worth telling company employees)
+
+Don’t panic. But scammers will surely try to capitalize on the news by urging users to “transfer cryptocurrency to a quantum-secure wallet”, “install an encryption update via the link”, and so on. There’s only one piece of advice here: don’t install anything from questionable sources.
+
+Update software immediately. Operating systems, browsers, banking apps, and messaging apps should be updated without delay — but, again, only from official app stores. It’s through these updates that new algorithms will be introduced.
+
+For truly confidential messaging, it’s best to use Signal or iMessage right now.
+
+Don’t give up on access keys and hardware-based two-factor authentication. Cracking the encryption for each physical key would require a separate attack — and that’s expensive. Such a targeted attack on a key is far from the main threat to a typical account; it’s much rarer than phishing and password theft.
+
+For users of digital signatures: if you’ve a choice of algorithm and key length when obtaining a certificate from a bank or other institution, choose the strongest option: RSA-3072, P-384, or a post-quantum hybrid algorithm.
+
+It’s difficult to give cryptocurrency owners advice that balances cybersecurity with avoiding immediate financial losses. Converting Bitcoin or Ether into fiat currency or niche cryptocurrencies means locking in losses at current market levels.
+
+For organizations
+
+It’s time to update and prioritize plans for crypto agility. The situation isn’t yet critical, but once the “fire” starts (if it does), it will be too late to plan.
+
+When setting your timelines, rely on companies that aim to migrate critical systems to “post-quantum” solutions within the next 6–12 months.
+
+Conduct an inventory of cryptographic dependencies. The NSA recommends analyzing: TLS, VPN, SSH, PKI, code signatures, and firmware signatures. Note all instances where 256-bit curves and RSA-2048 are used.
+
+Identify bottlenecks where migration is impossible or requires external assistance. Pay particular attention to legacy hardware, IoT devices, network devices, and storage systems with built-in encryption — and, of course, HSMs. Contact vendors and obtain clarification on the timeline for supporting post-quantum and hybrid algorithms.
+
+Prepare compensatory measures. Remove certain systems from public access — not only from the internet but also from the organization’s internal office network. Move systems to an additional VPN tunnel protected by hybrid post-quantum encryption.
+
+Update supported software to versions that work with hybrid digital signature and key agreement algorithms. Prioritize server software and SSH, then proceed according to the inventory list.
+
+Review certificates. What certificates does the organization have, and which CA signed them? If the CA’s key is P-256, it may be subject to restrictions after March 15, 2027. A 90-day certificate from such a CA, issued after mid-December, won’t survive until the end of its validity period. Certificate lifespans are already shrinking, so now’s the time to automate issuance via ACME, while also switching the CA and key algorithm to P-384 or RSA-3072, if necessary.
+
+Enable the X25519MLKEM768 hybrid key exchange on web servers, load balancers, and VPNs. Where this isn’t possible, Mozilla recommends at least P-384. For SSH, you need to upgrade to OpenSSH 10.6, and switch to ssh-mldsa44-ed25519 hybrid keys.
+
+Evaluate DNSSEC migration. If zones are signed with algorithm 13 (P-256), plan the algorithm change in coordination with your DNS provider and registrar.
+
+For software and protocol developers
+
+Consult with experts in applied cryptography, and ensure crypto agility in your software. Avoid hard-coded algorithms and key sizes, and block algorithms known to be weak or vulnerable.
+
+Allocate resources for applications or devices to operate with post-quantum keys and signatures. An ML-DSA signature is dozens of times longer than an Ed25519 signature.
+
+Use hybrids of classical and post-quantum algorithms and choose security levels with a margin — no lower than ML-KEM-768, and preferably ML-KEM-1024.
+
+Where classical cryptography is still unavoidable, update the default parameters: P-384 instead of P-256, and RSA keys of 3,072 bits or longer.
+
 ### [Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence](https://www.infosecurity-magazine.com/news/microsoft-exchange-server/)
 2026-12-07 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -42819,6 +43479,34 @@ Image credits: Tomas Ragina / Nick Livyi / Shutterstock.com
 
 Read now: How AI Is Transforming China’s Nation-State Hacking Operations
 
+### [Familiar weaknesses, exploited faster: defending against agentic cyber attacks](https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks)
+2026-11-24 · NCSC UK
+Evidence: first-party · single source · full text
+
+> We recently blogged about unlocking the potential of agentic cyber defence across a range of areas including enhanced threat detection and automated incident response
+
+The NCSC believes the adoption of AI-enabled cyber can close the gap between attackers and defenders. We recently blogged about unlocking the potential of agentic cyber defence across a range of areas including enhanced threat detection and automated incident response. However, it will take time for defensive AI-driven programmes to mature, so organisations can’t sit back and wait for agentic defence to protect them. AI-enabled cyber defence is not the sole answer to agentic attacks; the foundations of cyber security and basic cyber hygiene remain the priority.
+
+As we stated in the NCSC’s 2026 ‘The State of the Cyber Nation’ Annual Review, AI does not make established cyber security controls obsolete. In fact building strong foundations has never mattered more. AI is making weaknesses easier to find and faster to exploit; a forgotten key or an unprotected API which might once have gone unnoticed for years can be found in minutes.
+
+Nearly everything the NCSC has seen can be prevented by implementing cyber security best practice, the application of modern cyber security approaches like zero trust, and by the diligent application of technical controls in line with your organisation's technologies and processes. For organisations seeking a structured approach:
+
+zero trust principles can help protect against agentic attacks; explicitly verify identity, ensure least privilege everywhere, and deploy controls as if attackers are already inside your network
+
+the Cyber Assessment Framework helps organisations responsible for essential services or critical functions assess and improve their cyber resilience
+
+the NCSC’s Cyber Essentials sets out the minimum technical controls for organisations, as recommended by the government
+
+Although they may not always be applied in the right place, the controls that mitigate the threat from agentic offensive frameworks will already be familiar to many organisations. Today's frameworks may be replaced by quieter, more capable ones, and tools will change. But the cyber security fundamentals won't.
+
+This is your chance to get ahead of the threat. Consider how your organisation would answer the questions above, and make sure your answers hold up against an attacker that never needs a break and never gets tired of asking.
+
+Kris B, Incident Handler, Incident Management
+
+Ellen T, Lead Data Scientist, Vulnerability Management Team
+
+David Chismon, CTO for Architecture
+
 ### [OpenAI and Cisco Release Open-Source Tool to Shield Unpatched Linux Systems](https://www.infosecurity-magazine.com/news/openai-cisco-shirudo-linux-shields/)
 2026-11-24 · Infosecurity Magazine
 Evidence: press · 2 sources · full text
@@ -42856,34 +43544,6 @@ Isovalent engineer John Fastabend said at a Linux kernel summit in 2026 that his
 Shirudo's GitHub repository described the project as pre-release, with production use requiring a Linux kernel carrying Shirudo's kernel patches and a TPM 2.0 chip.
 
 OpenAI said it hoped eventually to release shields that had already been tested at the same time flaws were disclosed. It added that the two companies were designing Shirudo so AI agents could investigate flaws, write shields and check that they worked and called automatically generated least-privilege policies a longer-term aim.
-
-### [Familiar weaknesses, exploited faster: defending against agentic cyber attacks](https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks)
-2026-11-24 · NCSC UK
-Evidence: first-party · single source · full text
-
-> We recently blogged about unlocking the potential of agentic cyber defence across a range of areas including enhanced threat detection and automated incident response
-
-The NCSC believes the adoption of AI-enabled cyber can close the gap between attackers and defenders. We recently blogged about unlocking the potential of agentic cyber defence across a range of areas including enhanced threat detection and automated incident response. However, it will take time for defensive AI-driven programmes to mature, so organisations can’t sit back and wait for agentic defence to protect them. AI-enabled cyber defence is not the sole answer to agentic attacks; the foundations of cyber security and basic cyber hygiene remain the priority.
-
-As we stated in the NCSC’s 2026 ‘The State of the Cyber Nation’ Annual Review, AI does not make established cyber security controls obsolete. In fact building strong foundations has never mattered more. AI is making weaknesses easier to find and faster to exploit; a forgotten key or an unprotected API which might once have gone unnoticed for years can be found in minutes.
-
-Nearly everything the NCSC has seen can be prevented by implementing cyber security best practice, the application of modern cyber security approaches like zero trust, and by the diligent application of technical controls in line with your organisation's technologies and processes. For organisations seeking a structured approach:
-
-zero trust principles can help protect against agentic attacks; explicitly verify identity, ensure least privilege everywhere, and deploy controls as if attackers are already inside your network
-
-the Cyber Assessment Framework helps organisations responsible for essential services or critical functions assess and improve their cyber resilience
-
-the NCSC’s Cyber Essentials sets out the minimum technical controls for organisations, as recommended by the government
-
-Although they may not always be applied in the right place, the controls that mitigate the threat from agentic offensive frameworks will already be familiar to many organisations. Today's frameworks may be replaced by quieter, more capable ones, and tools will change. But the cyber security fundamentals won't.
-
-This is your chance to get ahead of the threat. Consider how your organisation would answer the questions above, and make sure your answers hold up against an attacker that never needs a break and never gets tired of asking.
-
-Kris B, Incident Handler, Incident Management
-
-Ellen T, Lead Data Scientist, Vulnerability Management Team
-
-David Chismon, CTO for Architecture
 
 ### [ZDI-26-1159: X.Org Server PCF Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1159/)
 2026-11-24 · ZDI Published Advisories
@@ -46980,7 +47640,7 @@ Benny Czarny: Maria, thank you so much for your time and for the opportunity to 
 Maria Varmazis: And that’s T-Minus Space-Cyber Briefing, brought to you by N2K Cyberwire. If you like what you heard today, you will also enjoy our newsletter, “Signals and Space.” You’ll get research and notes pulled together by our producer, Ethan Cook, and me, along with this week’s top space cyber news stories. Subscribe by visiting the Cyberwire.com/Newsletters. We’d love to know what you think of our podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly-changing cybersecurity landscape. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes, or send an Email to Space@N2K.com. We are proud that N2K Cyberwire is part of the daily routine of the most influential leaders and operators in the public and private sector. From the Fortune 500 to many of the world’s preeminent intelligence and law enforcement agencies. N2K help’s cybersecurity professionals grow, learn and stay informed. As the nexus for discovery and connection, we bring you the people, the technology, and the ideas shaping the future of secure innovation. Learn how at N2k.com. Thank you for listening to T-Minus, I am your host, Maria Varmazis. This show is produced by Ethan Cook, and Liz Stokes. We’re mixed by Eliot Pelsman, and Trey Hester, with original music by Eliot Pelsman. Our Executive Producer is Jennifer Eiben, with content strategy by Ma’ayan Plaut. Peter Kilpe is our Publisher. See you next week.
 
 ### [How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)](https://blog.cloudflare.com/ruby2shell-waf-protection/)
-2026-11-20 · Cloudflare Security · Cloudflare
+2026-11-20 · Cloudflare Blog · Cloudflare
 Evidence: first-party · 3 sources · full text
 
 > Adding defense in depth with WAF attack score Memory corruption is usually only the first step
@@ -47114,7 +47774,7 @@ Inventory your runtimes. The Zero Wire briefing includes a prompt you can give a
 Our WAF analysts will keep updating protections as new techniques appear. Follow the WAF changelog for rule updates.
 
 ### [How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws](https://blog.cloudflare.com/phpaftershell-waf-protection/)
-2026-11-20 · Cloudflare Security · Cloudflare
+2026-11-20 · Cloudflare Blog · Cloudflare
 Evidence: first-party · 38 sources · full text
 
 > That rule already detected part of the phpAfterShell attack pattern before the vulnerability was disclosed, and on November 19 we updated its detection logic to cover phpAfterShell
@@ -47404,7 +48064,7 @@ Evidence: first-party · single source · no text
 Evidence: aggregator · single source · no text
 
 ### [nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them](https://blog.cloudflare.com/nginx2root/)
-2026-11-20 · Cloudflare Security · Cloudflare
+2026-11-20 · Cloudflare Blog · Cloudflare
 Evidence: first-party · 38 sources · full text
 
 > But if your nginx server is reachable only through Cloudflare's proxy, attackers cannot reach the vulnerable code paths for the most serious of these bugs, giving you protection...

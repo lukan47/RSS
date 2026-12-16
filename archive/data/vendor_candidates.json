@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-16T02:16:47.302868+00:00",
+ "generated": "2026-12-16T07:00:40.516997+00:00",
  "tracked": 86,
  "candidates": [
   {
    "name": "Indigo Consulting",
-   "score": 8,
+   "score": 10,
    "signals": [
     "acquired"
    ],
-   "count": 4,
+   "count": 5,
    "sources": [
     "Google News: Accenture"
    ],
@@ -29,13 +29,13 @@
     },
     {
      "title": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNSWRjdi1LV09FOWlkMXpqSWZOMDNpRHJud3ZtcmZYYXB1cXNQTWxHSmhwOF9wTzgyZVdWcVYtMmp4Q0pSYnAzUUx2aEdJaG9LbEVyUldTZmNuRldQM3hidkZ0MUU5cUJmelhaR0Y3ZW9aY216bVZsaU9mbm1zSnZGNVFIZElhamdGaWRjQzhBX1lQX1FpekRxRk9QeTJLUXRmcnBmNHJsSk5ublVESVlzTEN1S0s2cjhjcUU4TVFVc0JkZGJyYU16M3RrSU1LSHVXS1RKX2RsU1E0eGRNYU0tZEU0U0pIQkR4M21uM2xUUTV6M1RhYlVYY3BzangwVzNNelQtd2draDd1cG9jVXl4dEFid3pvRzlTMWpPMWJIVTlzTDl3S04tcjVOSUlmSm9ONi1IVEFDQlAyV2NiSG1pVzdGYzl0bDNXZU45RQ?oc=5",
      "source": "Google News: Accenture",
-     "date": "2026-12-15T16:15:00+00:00"
+     "date": "2026-12-15T16:16:04+00:00"
     },
     {
-     "title": "Accenture (ACN) Acquires Indigo Consulting to Expand Identity Security in Canada",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONnNjNHpoNVdEYjRJOFptVUcwbndsREFQbXJSRElXRklQdnozcS12RnNsNG9RQktjVFdaRkZlZEZ4WXJhZFBkWXY0LXRhM3MtMFh0QjZ3V0drM3FtWndrenJMUmtyTnRhQjQ4R3FTRnNSVXY1VFYyb0RXc1E3eDd5cDVKTXBnam1vTDYtTGRuTHItUUFRQnZ1RVBETXRNZVoyNlhDdUcyVmhrSzJvTmVZSUFzZnVDeUNqWHFFOXJKLUo2OWhsZERRTi1Sc3ZiLU5zd2NrOGZUbw?oc=5",
+     "title": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5",
      "source": "Google News: Accenture",
      "date": "2026-12-15T16:15:00+00:00"
     }
@@ -193,6 +193,33 @@
      "link": "https://www.securityweek.com/endpoint-security-firm-glow-launches-with-180m-in-funding-at-1-2b-valuation/",
      "source": "SecurityWeek",
      "date": "2026-07-22T10:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "GSX",
+   "score": 4,
+   "signals": [
+    "acquired"
+   ],
+   "count": 2,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-11-01",
+   "last": "2026-12-16",
+   "articles": [
+    {
+     "title": "Accenture plc (ACN) Completes ¥108.1B Acquisition of GSX",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFNNNlhKWXZITWdsZXhPQTBUTzJpaDR3cldOS3k5eWlHZHJ3OHI4b2UxMEhLR0FSdzFITC1McXJHQ21uaVZGblhRRVZfaVRXOHAxbjgxMjNqVzJzTk42OG81TklNbHlaWm5WOVFFNVVQRF9vRmx4U2NEQnMwV0lZZFR2TWV5V3ZWd0ZIYzV4YVlzZkhOUWphdUliNXV0OVFlMGVZNDdqTFZvQ09RX0ZCYnVLMmh6UQ?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-16T04:45:00+00:00"
+    },
+    {
+     "title": "[Japan M&A] Accenture Splashes Out To Buy GSX (4417 JP) At ¥8500/Share (42x EBITDA)",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3p4R2NIQTJ3MHh3bWxWSXhVU2tHdDNiYXRYOFh5WWtmQXliYngzbngxX3c3SmpUQ2ZSMXN0MTltUk5ZMlJsN0ZzaDAwNXBEcHZUWngzV1F3aWRyTE5IRjNDVmVyTDAwaG0tcjFNYkttNEp2SVBmaWFWVUdULTNmeXpWNVZiSmI4ZXVwaEtxZlhJSGdxYjBVNU8xc051LW9fSm1tQzBucGVIaXMwMG5Va2FB?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-11-01T10:03:17+00:00"
     }
    ]
   },
@@ -1621,6 +1648,48 @@
    ]
   },
   {
+   "name": "Japan-based",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "articles": [
+    {
+     "title": "Accenture to buy Japan-based cybersecurity firm Global Security Experts for $667M (ACN)",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObm1TZTBLbGt1YlJpSmJDTWVNd0c4bkVaV2NibkM2OXJTVWF6Y1NvbFgzOXB5aktoT3RrOEFsaHlZaFpxVk5Zb0ExQzNrV0I0NlZKVFk1NnBud09CZ0dpV0t4NXNtdERnSVE2Rk1FRFBJRDFJc1lpZmtkb1l5UVJFX295Q3V6N0RTd2c1SDRvR0VQb1A3ZmdaTV8wOXVUUVdWNHphZVgzNXljSWhiODdOX041cGFlWnoteXc?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-16T04:51:29+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Global Security Experts",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "articles": [
+    {
+     "title": "Accenture to Acquire Global Security Experts in Japan",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkM0cnJJTFFnZ1FBdlRzQ0kzQUgwOGNvZm92UFNOTktPWnFoZE1xWmFfY2kxVnpLbk9CZXpLZWpqUFkwajFOc2VNVWsteHRSbkJGRmxONW1jWXRCRTVCTWhBNVpaQWUwRF9BMXgwSFpfYlhlejZXeXg3LTl1MU1XX1ZMYVFCTllZOFdsVjYyUlJxSTBRVzdiVGItMmFvVDhCLTE0UjRCMFQ1amFOM25N?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-16T04:45:00+00:00"
+    }
+   ]
+  },
+  {
    "name": "Canada-based Indigo Consulting",
    "score": 2,
    "signals": [
@@ -1810,27 +1879,6 @@
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QZzB1NXRTVXNUQXNxQ1pTOTZFQXVsNnZrcnFEc0dNMWNlelhmb1k5XzBPRm1FU3BsSFdSbkhSaTJFXzFSOHF1NVdCdldSMjNtSWYzQl9JclE3QzdldGozMDhSdEZxMWNuM3Iw?oc=5",
      "source": "Google News: EY",
      "date": "2026-11-04T08:00:00+00:00"
-    }
-   ]
-  },
-  {
-   "name": "GSX",
-   "score": 2,
-   "signals": [
-    "acquired"
-   ],
-   "count": 1,
-   "sources": [
-    "Google News: Accenture"
-   ],
-   "first": "2026-11-01",
-   "last": "2026-11-01",
-   "articles": [
-    {
-     "title": "[Japan M&A] Accenture Splashes Out To Buy GSX (4417 JP) At ¥8500/Share (42x EBITDA)",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN3p4R2NIQTJ3MHh3bWxWSXhVU2tHdDNiYXRYOFh5WWtmQXliYngzbngxX3c3SmpUQ2ZSMXN0MTltUk5ZMlJsN0ZzaDAwNXBEcHZUWngzV1F3aWRyTE5IRjNDVmVyTDAwaG0tcjFNYkttNEp2SVBmaWFWVUdULTNmeXpWNVZiSmI4ZXVwaEtxZlhJSGdxYjBVNU8xc051LW9fSm1tQzBucGVIaXMwMG5Va2FB?oc=5",
-     "source": "Google News: Accenture",
-     "date": "2026-11-01T10:03:17+00:00"
     }
    ]
   },

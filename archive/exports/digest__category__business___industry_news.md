@@ -1,8 +1,12 @@
-# CI Overwatch digest: 2026-12-16 10:11 PHT
-64 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-16 14:57 PHT
+66 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (64)
+## Business & Industry News (66)
+### [Accenture plc (ACN) Completes ¥108.1B Acquisition of GSX](https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFNNNlhKWXZITWdsZXhPQTBUTzJpaDR3cldOS3k5eWlHZHJ3OHI4b2UxMEhLR0FSdzFITC1McXJHQ21uaVZGblhRRVZfaVRXOHAxbjgxMjNqVzJzTk42OG81TklNbHlaWm5WOVFFNVVQRF9vRmx4U2NEQnMwV0lZZFR2TWV5V3ZWd0ZIYzV4YVlzZkhOUWphdUliNXV0OVFlMGVZNDdqTFZvQ09RX0ZCYnVLMmh6UQ?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -66,6 +70,10 @@ Advertisement. Scroll to continue reading.
 The startup will use the fresh funding to expand its sales, channel, and customer success teams, and to enter new markets worldwide.
 
 “We built Aurascape’s architecture to give enterprises visibility and control over all the AI applications and agents they use and build. With the launch of our Zero Bypass AI Security Platform, we’re bringing network, endpoint and API security together so enterprises can see what happens inside AI interactions and stop risky actions before they happen,” said Aurascape co-founder and CEO Moinul Khan.
+
+### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMizAJBVV95cUxNSWRjdi1LV09FOWlkMXpqSWZOMDNpRHJud3ZtcmZYYXB1cXNQTWxHSmhwOF9wTzgyZVdWcVYtMmp4Q0pSYnAzUUx2aEdJaG9LbEVyUldTZmNuRldQM3hidkZ0MUU5cUJmelhaR0Y3ZW9aY216bVZsaU9mbm1zSnZGNVFIZElhamdGaWRjQzhBX1lQX1FpekRxRk9QeTJLUXRmcnBmNHJsSk5ublVESVlzTEN1S0s2cjhjcUU4TVFVc0JkZGJyYU16M3RrSU1LSHVXS1RKX2RsU1E0eGRNYU0tZEU0U0pIQkR4M21uM2xUUTV6M1RhYlVYY3BzangwVzNNelQtd2draDd1cG9jVXl4dEFid3pvRzlTMWpPMWJIVTlzTDl3S04tcjVOSUlmSm9ONi1IVEFDQlAyV2NiSG1pVzdGYzl0bDNXZU45RQ?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
@@ -259,6 +267,10 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
+### [UK's NCC Group FY26 revenue and adjusted EBITDA beat estimates on firm demand](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS2toeG1GYW5GMjdCZ0toZDBpUE0wZm1GUEtWRVlfVXJQTjR3X0otOUtnSzZkY3IwMlFFbWtrU0ZxMWdhMmdQSDQ5UmtNZUwzMTRxYXFCeTd4dnRYS1R6d0ZYNTNxRy1MdWVNOWptSUF3REplbUotZmFnZWs2U05Yal84V1dRQkVWLUhOdnUyWmtXUWh4LXRWNXFhSjBPVHRINzZzQ0N6UkR6eGtnVFJoZkNhQUtsenVWSDJFVFhPX1RvcTNCUkNsUl9ndDctUVlDRU5fRmpJQXdRcXpXbE9scA?oc=5)
+2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-market-shaper-inaugural-gartnerr-emerging)
 2026-12-09 · CrowdStrike IR News · CrowdStrike
 Evidence: first-party · 2 sources · excerpt only
@@ -274,10 +286,6 @@ Evidence: first-party · single source · excerpt only
 > 08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT), a global cybersecurity leader driving the convergence of networking and security, today announced that it will conduct a...
 
 SUNNYVALE, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (Nasdaq: FTNT), a global cybersecurity leader driving the convergence of networking and security, today announced that it will conduct a webcast on OT (Operational Technology) Security with customer ExxonMobil for investors on Monday,
-
-### [Accenture fires Americas CEO over undisclosed relationship, names replacement](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVkxaWs3aWZoVndtdzlmM0d3aTk1SGtMS3ktS1dkUTRUTVFoUUFNZnVZU0xXSnZYU1JpT1RaQmVYZ1paRnpmVlJFTUVBTXNfaE5wV21WLUN2QVdTM25aa2hTV3JGNlFZVzBtWFBCdnd4azVyZlJGQ0IxcnV0WS14T1pTUm56alBkRE5aUWV0cWtMVF9zb3ZNYTVWdnZUa1lBdG11OUlfbnBqVVR3QUJkRktyZ9IBuAFBVV95cUxNNkFqaFRVWkhxdmdRY0tnX3g0VklBYlBxdkVIUC1MS0Q5clBTMHAyb2JEQk9BRVZ4T3YxeHpOSGFBVjY0X0JtMTNDaXhTMEMzRWIzWll5bllZQmZIUFdIRmYzVkxRaDJDel9uajg4YVFhQlZocFRwLWozbGdfMnhaUUlxZmRDVkk4R3dkM1IzWGdyRmktbF9LSVp5WmxLbVo5WF93cnVSUEJ6dVFiS2pWVkFIaHRqeG04?oc=5)
-2026-12-08 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense](https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/)
 2026-12-08 · CrowdStrike Blog · CrowdStrike
@@ -691,10 +699,6 @@ New cloud-delivered AI security, application threat detection, and native AWS co
 2026-11-30 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
 
-### [Women in Tech Excellence Awards 2026: All the winners](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5)
-2026-11-27 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Google Cloud Requires AI Agents to Access Workspace Through Approved Methods](https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/)
 2026-11-26 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -783,6 +787,10 @@ Over the next 12 months, as Agentic Operations move from sandbox pilots into liv
 
 ### [Global Private Equity Operating Partner and Value Creation Study](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5)
 2026-11-25 · Google News: EY · Microsoft Security
+Evidence: aggregator · aggregator only · no text
+
+### [4 companies outside security bought cybersecurity firms in 2026, ranked by deal size](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5)
+2026-11-23 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?](https://projectzero.google/2026/11/virtualbox-process-hardening.html)

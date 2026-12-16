@@ -1,8 +1,152 @@
-# CI Overwatch digest: 2026-12-16 10:11 PHT
-446 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-16 14:57 PHT
+449 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Attacks, Breaches & Threat Intel (446)
+## Attacks, Breaches & Threat Intel (449)
+### [Cyberattack attribution has a consistency problem](https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/)
+2026-12-16 · Help Net Security
+Evidence: press · single source · full text
+
+> “Technical attribution serves as the foundation for understanding cyber threats and supporting accountability,” said Michael Daniel, CEO, Cyber Threat Alliance
+
+Companies that investigate who is behind cyberattacks have settled on similar rules for weighing evidence, while their labels, scoring methods and frameworks still differ enough to make one vendor’s attribution hard to line up with another’s, according to a joint report by the Cyber Threat Alliance (CTA) and the Stimson Center.
+
+The CTA is a group of cybersecurity companies that share threat information with each other. Four of its members (Palo Alto Networks Unit 42, Rapid7, Penta Security and Sophos) answered a common set of questions about the frameworks they use for technical attribution, the forensic work of identifying the origin, tools, infrastructure and tactics behind an incident. The authors present the findings as a snapshot of those four companies.
+
+“Technical attribution serves as the foundation for understanding cyber threats and supporting accountability,” said Michael Daniel, CEO, Cyber Threat Alliance.
+
+Anonymized and falsified identities, along with the resources and time investigations demand, make cyber attribution harder than attribution for a physical attack, the authors write.
+
+In April 2015, French broadcaster TV5Monde had 11 channels knocked offline while its social media accounts were hijacked to post pro-ISIS threats in the name of the “Cyber Caliphate.” What looked like an attack by extremists turned out, after forensic analysis, to be a false-flag operation by APT28, a Russian state-sponsored group.
+
+One clue is never enough
+
+All four companies treat a single weak indicator, such as an IP address, an activity time zone or language embedded in code, as insufficient grounds to identify an actor, and each insists on several independent lines of evidence.
+
+Rapid7 classes linguistic markers as low-fidelity evidence because they are easy to spoof. Unit 42 needs at least two related observations before it forms a cluster of activity, and it checks whether the choice of victim was itself designed to mislead.
+
+All four warned against tying activity to an actor because of rented VPSs, VPNs, proxy relays or abused cloud services that any number of attackers use. Even when an analyst finds several indicators, “if they all point back to a rented proxy service, the resulting attribution may simply be erroneous or misleading,” the authors wrote.
+
+Where the vendors part ways
+
+The authors call terminology the most consequential split between the companies. Sophos separates a “Threat Group,” a cluster of activity it observes, from a “Threat Actor,” the person or organization behind that cluster, and compares the pair to a book and its author. Unit 42 calls the top tier of its hierarchy “Threat Actor,” and in Sophos’ scheme that tier would be a named Threat Group.
+
+“Just like every restaurant has its own way of making pizza, every security vendor has their own way of determining attribution,” the report notes.
+
+Unit 42 and Rapid7 rate evidence with the Admiralty system, a grading method adapted from naval intelligence, and Unit 42 turns those ratings into an attribution score. Sophos skips scoring, arguing that rating every source adds complexity without necessarily improving the final judgment.
+
+On confidence language, three of the four companies arrived at the same family of standards, which traces back to U.S. Intelligence Community Directive 203 (ICD 203), even though each developed its methods independently. The authors argue that a standard in this area would write down a consensus that already exists.
+
+Only Penta Security and Sophos have a formal procedure for correcting or retracting a published attribution. At Penta Security, error reports go to a single point of contact, and a reviewer other than the original analyst chooses among five outcomes, from keeping the judgment to retracting it.
+
+Source: Cyber Threat Alliance
+
+AI muddies the trail
+
+AI may help analysts connect scattered information and spot patterns humans would miss, though the authors warn that it may erode the evidence those analysts rely on, since an attack carried out largely by AI leaves fewer clues from its human operators.
+
+The report cites a September 2026 Unit 42 investigation in which an attacker used frontier AI agents to breach an enterprise network, compressing weeks of intrusion into less than 10 hours without a novel zero-day.
+
+Unit 42 found traces of the agents’ work, including structured Markdown files passing information between them and Python caches. Those traces “help identify an intrusion as agentic, but they say little about who is behind it,” the report says.
+
+Built for defense, and for sales
+
+The companies use attribution to predict what an adversary will do after it is first detected. Rapid7 says it keeps legal prosecution and nation-state deterrence out of its attribution work, although its intelligence may support law enforcement partners in other ways. Unit 42 warns that publicly tying an actor to a country can carry significant consequences, including retaliatory attacks.
+
+According to the study, attribution also “serves as a marketing tool, demonstrating the company’s capabilities and enhancing its credibility in the market.”
+
+Resources are a common reason some organizations skip attribution altogether. “Accurate attribution requires closely monitoring the activities of each group via a deep analysis of its malware samples, as well as, perhaps, access to its C2 infrastructure, tracking its evolution. This requires a lot of time, skill, and experience, which we have in very short supply, being a small team,” one CTA member organization told the authors.
+
+A starting point for governments
+
+“Attribution alone is not accountability, but it is the evidence that accountability depends on. That reliance works best if the underlying analysis is rigorous, transparent in methodology, and comparable across organizations,” said Allison Pytlak, Senior Fellow and Cyber Program Director, Stimson Center.
+
+Governments draw on vendor attribution when they decide on sanctions, indictments or public statements. The authors caution that “companies see only the part of the picture that they can observe through their clients and their data,” without signals or human intelligence to confirm or contradict what they find. They urge governments to validate industry reporting against their own sources before acting on it.
+
+### [Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack](https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920)
+2026-12-16 · The Register Security · TrendAI
+Evidence: press · 36 sources · full text
+
+> We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and
+
+What’s the best metaphor here? A plumber with a leaky tap? Shoemaker’s children running around barefoot? Or perhaps a Reg reader with flaky Wi-Fi at home? We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and .NET Framework. On Tuesday, the Tokyo-headquartered company revealed unknown attackers exploited the flaw on one server and gained access to a partner portal. The attacker stole partner company names, usernames, email addresses, and passwords. The security company quickly changed all partners’ passwords and says it has found no unauthorized logins. Other Trend Micro customers may have something to worry about, too, as machine translation of the company’s announcement states “some customers” are also impacted. The document also includes a request for customers to consider changing any passwords they re-use, and to be careful of suspicious emails that might be impersonation attempts. While it’s obviously embarrassing for a security company to get hacked, this incident is also an example of how hard it is to defend infrastructure these days because Trend Micro says it identified “over 50,000 assets” that are susceptible to NemesIIS attacks and “immediately implemented defensive measures.” The post says Trend Micro also “detected and contained attack attempts at an early stage.” The company might take a little comfort in the fact that it is far from alone in having been nipped by NemesIIS. On Wednesday, rival security outfit Huntress said it’s spotted 2,945 organizations fall victim to attacks. Organizations including NASA and the US Department of Energy have also been the target of successful exploitation attempts. The outlook is grim for the unpatched because researchers have detected a worm named NemesIIS Autohunt that automates the process of finding exposed systems and then infecting them. ®
+
+### [Booz Allen Hamilton (BAH) Unveils AI Cyber Defense Index As Attack Tools Outpace Defense](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSWs2RkNZTm5GNUFYTXFqQnZ2bXlGc2h1bzF4eXNpSnBqVnZlWG80Z29QZ1NUeUk2RzUwWU5wTXhxZTY0SmEwTVpMUEFBdkhRZVBYZUtrZExHRnFMWTd4SmRGbHFpWW5XdFZFbllFWDZZV1h2U2FCcGJ4X1dnVmFxOFZRbENKVWllZDhVVG5GRHZQRVdZZTIxUkdPRQ?oc=5)
+2026-12-16 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
+### [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
+2026-12-16 · Krebs on Security
+Evidence: press · single source · full text
+
+> Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel...
+
+The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.
+
+The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX, an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn.
+
+Experts say ARTEX and its ilk work by rapidly finding and chaining together multiple low-level misconfigurations, vulnerabilities, and exposed credentials to gain administrative control over a target. Using these platforms requires little to no technical sophistication, apart from connecting them to accounts at large language model (LLM) providers — particularly China-based LLMs that have fewer (or at least more pliable) guardrails restricting what users can do on their platforms.
+
+Using natural language instructions, attackers can simply tell ARTEX what to attack or what they’re after, and the platform will spin up multiple AI “agents” that try to achieve that goal by aggressively probing the target and any of its suppliers and partners for known security weaknesses and exposed secrets. This rather “noisy” activity can include exploiting unpatched systems, brute-force “password spraying” attacks to break into online accounts, and poring over all public code commits made by employees at the targeted app, website or network in the hunt for leaked API keys.
+
+According to the FBI, ARTEX excels at “identifying and exploiting peripheral systems receiving less security attention than flagship applications, including partner and supplier portals, mobile backends, employee applications, sales-support systems, legacy services, third party integrations, and applications created across different business units.”
+
+There is a phrase in the lexicon of information security called “tech debt” that aptly describes why these autonomous attack platforms are having so much success right now. Put simply, tech debt is the accumulation and continued use of outdated IT infrastructure that is unpalatably expensive and/or inconvenient to replace. It describes a pattern of “security by obscurity” that involves hiding and limiting access to all of the IT stuff that’s woefully insecure, often while repeatedly kicking the can down the road on a variety of important security initiatives.
+
+Tech debt often flows from a failure to revisit critical security assumptions made eons ago in Internet time, such as the amount of resources an attacker would likely need to exploit security gaps, or the likelihood of certain types of cyberattacks. But as the FBI explained in its warning, tools like ARTEX provide robust automation for the time-consuming phases of attacks — vulnerability enumeration and exploitation — meaning that even small shoestring-budget threat groups can now run concurrent intrusion campaigns at a scale previously unavailable to them.
+
+Patrick Gray, co-host of the Risky Business podcast, put it succinctly in a recent show that examined a spate of ARTEX-fueled breaches, noting that tons of organizations are still laboring under the delusion that it would take an entire army of attackers, nation-state level resources, and incredible persistence to break their security.
+
+“I think there’s a lot of chickens coming home to roost,” Gray said. “I think for too long people really have relied on the fact that there aren’t enough man hours in the underground to go and exploit everything, and AI changes that.”
+
+Many of these attack frameworks lack basic authentication features and are wide open to anyone who wishes to abuse them. Security firms report that they are increasingly finding wildly different types of threat actors conducting attack campaigns at the same time from the same hosts, which can muddy the waters and make correctly attributing cyberattacks more challenging.
+
+“There are overlaps right now between the tools, the models, and the actors,” said Chris Krebs, former director of the Cybersecurity and Infrastructure Security Agency (CISA), in an interview with KrebsOnSecurty [no relation].
+
+“A Chinese criminal group might be using the exact same operational setup as an MSS actor [China’s Ministry of State Security], so that their workflow and everything about it are going to be substantially the same as a state actor,” Krebs said. “There are a lot of people doing these attacks that don’t have the operational security you’d typically associate with a successful cybercrime group. So they’re leaving things wide open, making notes sitting on an unsecured server, and you can see everything.”
+
+In late October, KrebsOnSecurity spoke with Snorre Fagerland, founding researcher with the security firm NorForge, as he pointed out several web-based panels for the Cairn exploitation framework that were openly accessible (Fagerland’s research was first covered by Reuters). The homepage of each attack tool featured multiple projects or prior tasks set by users of the platform, and each of these could be viewed to see the various steps and logic that the platform’s AI agents followed to accomplish the requested task or “goal.”
+
+The landing page of a Cairn attack framework in late October, showing multiple different cybercrime tasks. Click to enlarge.
+
+“These tasks trigger multiple workers to solve problems like, ‘How can I compromise this webpage?,’ and they would all then try to solve that in different ways and post their findings to an internal blackboard of sorts that they’d use to keep each other up to date,” Fagerland said, describing an attack panel powered by Cairn.
+
+We can see this information sharing process in action in the screenshot below, with the blue rectangles representing “facts” about the target that the platform’s agents were able to uncover in their quest to reach their goal — which in this case was to steal payment card data from a financial services company based in Singapore.
+
+A Cairn attack harness being used to steal payment card data. Click to enlarge.
+
+“Now, if you create a new project in this dashboard, you are essentially the king of the agents,” Fagerland explained. “You define what you want and the agents do their damnedest to make that happen.”
+
+These “agentic” attack platforms also increasingly are being used to exploit newly patched security vulnerabilities, and they are massively shortening the window of time that organizations have to apply critical security updates before those flaws are exploited widely. On December 11, the security firm Infrawatch described how a Chinese-speaking threat actor using ARTEX planted working backdoor “web shells” on 81 U.S. government servers, granting the attackers remote control over these servers in under 13 hours by exploiting a vulnerability (CVE-2026-142748) that Microsoft had just patched 24 hours earlier.
+
+The Internet infrastructure monitoring firm Censys reports that it found nearly 1.5 million Internet-facing Microsoft servers vulnerable to this attack, and that only a low single-digit percentage of servers reporting identifiable build numbers showed a patched build the day after Microsoft released a security update for the flaw.
+
+Chris Ueland is co-founder and CEO of Hunt Intelligence, a cybersecurity firm that has been ingesting the report logs and data from ARTEX attack platforms and others like it, and then tracking whether those attacks accomplished their assigned goal in the process.
+
+Ueland said somewhere between five and ten percent of ARTEX’s targets are getting breached, and that the number of these attacks and attack platforms continues to ramp up. Ueland said Hunt has tracked nearly 12,000 unique Internet addresses associated with active ARTEX agentic platforms in the past 30 days, with a sizable increase in attack hosts just in the past week.
+
+Hunt.io says it is tracking thousands of hosts associated with active ARTEX attack platforms.
+
+Ueland said some of the more impactful breaches involving the use of tools like ARTEX have hit organizations that recently were acquired or that acquired the IT infrastructure of another company.
+
+“Seems like acquisitions are a great way for ARTEX [attackers] to get into companies,” he said. “A lot of it involves a bunch of things that need to be chained together. It’s mostly tech debt combined with improperly scoped API keys, and then combined with supply chain weaknesses.”
+
+Krebs said many organizations that have suffered intrusions at the hands of ARTEX probably don’t know it yet, and that detecting ARTEX attacks has less to do with looking for the usual “indicators of compromise” like known malicious Internet addresses and hostnames.
+
+“You’re looking for behavior, not indicators,” he said. “Bursts of activity, speed, brute-force logins, the noisy stuff. Defenders have caught activity like this with behavioral detection before. Both sides are adapting.”
+
+This tracks with a report released December 7 by the security firm Huntress, which found most ARTEX-driven intrusions are both uncommonly fast and noisy. Huntress said in one incident it investigated late last month, they saw an agent executing more than 270 commands in under an hour, with 82 of those happening in a single 10-minute interval.
+
+“Across every incident the SOC has handled that we have assessed to be linked to an agentic offensive framework, what sticks out is the sheer breadth of commands and the extremely fast pacing of the incident,” the Huntress report observed, noting that organizations should be looking for “account activity spikes, disabled security tools, and unusual outbound traffic that may indicate exploitation or data exfiltration.”
+
+Unfortunately, many organizations weighed down by tech debt are also now struggling to find help from competent cyber incident response firms, which appear to be understaffed and overwhelmed with incidents involving platforms like ARTEX. From conversations with people at many of the leading incident response companies over the past month, it is clear that hardly any of them are taking on new clients, and most are already struggling to service clients who paid retainers to have the company’s assistance on-call.
+
+Several months of non-stop tech outages, global patch emergencies, breaches and disruptions at banks, airlines and other critical infrastructure providers have left many consumers shaken and feeling powerless. Meanwhile, experts are telling people to get used to these inconveniences, and that organizations should make every effort to reduce the number of Internet-facing devices that require defending. That last bit was a core message of a new cyber directive on securing AI issued by the White House on December 11, which instructs agencies to inventory and “remove any internet exposure that is not operationally necessary.”
+
+There is another lesson to take from all of this uncertainty: the importance of not putting all of your eggs into one basket. Take stock of and reduce your single points of failure, whether it has to do with technology, your finances, or something else that could immediately put you in a bind if it were suddenly unavailable.
+
+Some of the world’s top financial experts are urging the same. Both Australia and New Zealand have been hit by a wave of banking outages and cyber incidents this month. Last week, New Zealand’s Reserve Bank reportedly took its website offline as a precaution against an unspecified “potential cybersecurity exploit.” According to 1news.co.nz, the Reserve Bank apologized for any inconvenience, and actually encouraged New Zealanders to consider opening accounts with a second banking provider to help minimize the impact of future disruptions.
+
 ### [Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds](https://www.csoonline.com/article/4261451/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds.html)
 2026-12-16 · CSO Online
 Evidence: press · single source · full text
@@ -261,7 +405,59 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem](https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem)
 2026-12-15 · Dark Reading
-Evidence: press · single source · no text
+Evidence: press · single source · full text
+
+> In an investigative report published Monday, Amnesty International's Security Lab accused Kryptos Logic of acting as a key provider of zero-day exploits to Intellexa, an...
+
+Kryptos Logic, a cybersecurity firm hailed for mitigating the global WannaCry ransomware attacks in 2017, was also secretly playing the spyware game for years.
+
+In an investigative report published Monday, Amnesty International's Security Lab accused Kryptos Logic of acting as a key provider of zero-day exploits to Intellexa, an infamous commercial spyware and surveillance vendor known for its Predator malware. The investigation, which Amnesty International conducted with media outlets Lighthouse Reports, Inside Story, Haaretz, and Mother Jones, linked Kryptos Logic to several iOS, Android, and Chrome exploits used in Predator spyware.
+
+Kryptos Logic confirmed the allegations in a public statement, though the company said it ended all business with Intellexa in 2023 after the spyware vendor was sanctioned by the US government.
+
+"Kryptos Logic complies with laws and regulations in the jurisdictions where we operate and does not condone unlawful surveillance or targeting. We take compliance seriously and will terminate a customer relationship if we learn that a customer has violated the law or its agreement with us," the statement read. "For example, upon learning of the U.S. government restrictions placed on Intellexa, we immediately ensured full compliance with these restrictions and in 2023 ceased providing Intellexa with any materials, products or services. We continue to enforce extra vigilant efforts, including through our KYC [know your customer] efforts consistent with industry best practices and legal guidance, to ensure business is not conducted with restricted entities operating as themselves or proxies.
+
+Related:International Police Take Down Chaos Ransomware, Arrest 4
+
+"Kryptos Logic is proud of its defensive cyber offerings, including tools that are available free of charge, and its specialized research supporting U.S. interests and allied government customers in protecting national security, supporting lawful investigations, and saving lives," the statement continued.
+
+From WannaCry to DarkSword
+
+Kryptos Logic rose to prominence in 2017 in the wake of the global WannaCry attacks. Cybersecurity researcher Marcus Hutchins, who worked at Kryptos Logic at the time, reverse-engineered a ransomware sample and discovered an unregistered domain that served as its command-and-control (C2) infrastructure. When Hutchins registered the domain, he effectively created a kill switch that stopped the ransomware's global spread, catapulting him to cybersecurity stardom and making Kryptos Logic a household name in the industry.
+
+As noted in the Lighthouse Reports article, Kryptos Logic CEO and founder Salim Neino warned of the dangers of weaponizing software vulnerabilities during his 2017 Congressional testimony on lessons learned from WannaCry attacks. According to Amnesty International, Neino's company helped Intellexa do exactly that just a few years later: weaponize vulnerabilities.
+
+Related:Pro-Iran Adversary Builds Attack Platform to Target US Water Systems
+
+Kryptos Logic established a partnership with Intellexa — which at the time was a relatively unknown, budding spyware player — in 2020 and began supplying the spyware firm with a host of exploits from 2021 to 2024. One such exploit that Amnesty International has tied to Kryptos Logic is the notorious DarkSword iOS exploit chain, which has been used in attacks by both "multiple commercial surveillance vendors and suspected state-sponsored actors" since at least November 2025.
+
+DarkSword, first documented earlier this year by Google's Threat Intelligence Group, initially was used by Intellexa in targeted attacks in 2025, before other commercial spyware firms and nation-state threat groups co-opted and repurposed the code for more extensive attacks, according to Amnesty International's Security Lab.
+
+The DarkSword episode illustrates the broad risks posed by the commercial spyware industry, says Natalia Krapiva, senior tech legal counsel at digital rights nonprofit Access Now. While spyware is often used by governments against political candidates, human rights activists, and journalists, the dangers extend well beyond those targets because the exploits and zero-days, once made public, will soon be used by other threat actors and groups against a wider range of targets — which is exactly what happened with DarkSword.
+
+Related:Attackers Target .NET Developers With Poisoned Job Assessments
+
+"I hope that would be the lesson here," Krapiva tells Dark Reading, "but it keeps happening."
+
+Spyware and the Shadowy Exploit Economy
+
+Amnesty International's investigation is the latest in a series of scandals involving Intellexa. After several documented cases of Predator spyware abuse, the company was added to the Department of Commerce's Entity List in 2023, effectively banning its spyware products in the United States; additionally, the US State Department restricted visas for several of Intellexa's senior leaders in 2024.
+
+The company was also embroiled in the "Predatorgate" scandal in Greece earlier this year, in which Intellexa founder Tal Dilian and three other executives were convicted in a Greek court of several criminal charges related to spyware attacks on political candidates and journalists.
+
+But experts say Amnesty International has also shone a light on the exploit economy that fuels the spyware industry, revealing that even notable cybersecurity companies will sell dangerous zero-day vulnerabilities and exploits to such firms for the right price.
+
+"I think there's a lot that the public doesn't know about the offensive space," says John Scott-Railton, senior researcher at Citizen Lab. "And the companies that supply capabilities like to keep it that way. It's easier to do business when you don't get asked whether your office kombucha was paid for by a sale to a government that hacks journalists."
+
+While it's not known how much Intellexa paid Kryptos Logic, Krapiva says it's likely the company was making a considerable amount of money from selling the exploits, as governments have typically paid a premium for hacking tools like Predator. However, the repercussions of selling the exploits to Intellexa, not to mention the collateral damage that followed, should have been apparent to Kryptos Logic.
+
+"I guess the money was too good to pass up," she says.
+
+While Kryptos Logic said in its statement that the company ceased all business with Intellexa in 2023, Amnesty International provided technical evidence indicating Kryptos Logic continued developing exploits and updating existing ones well into 2024.
+
+If the report is accurate, Krapiva says, then Kryptos Logic should face strict penalties. "Governments need to impose some consequences and enforce some consequences for this," she says. "There needs to be a strong message."
+
+Dark Reading contacted the US Treasury Department for comment, but the agency did not respond at press time.
 
 ### [Trend Micro Confirms Partner Portal Leak After NemesIIS Attack](https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html)
 2026-12-15 · Security Affairs · TrendAI
@@ -817,7 +1013,7 @@ Every secret reachable by an affected workflow and matching the harvester's filt
 
 "Treat build logs as an egress channel in your threat model," it added. "If a repository is public, its logs are public, and encoded output defeats value-based secret masking."
 
-### [Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks](https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/)
+### [Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks](https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/)
 2026-12-15 · Bleeping Computer
 Evidence: press · single source · full text
 
@@ -1076,6 +1272,128 @@ The UK attack was launched from an AhsayCBS backup server inside the network. Bi
 The company urged defenders to watch behavior rather than files, including paused system processes that connect out. It also advised limiting outbound traffic and monitoring backup servers as closely as the systems they protect.
 
 "What the operator cannot vary from victim to victim is behavior," Bitdefender said.
+
+### [How to hack a car with just its license plate number | Kaspersky official blog](https://www.kaspersky.com/blog/remote-car-access-through-hacked-automaker-infrastructure/58896/)
+2026-12-15 · Kaspersky Blog · Kaspersky
+Evidence: first-party · single source · full text
+
+> In the first attack, Sam and Shubham gained unauthorized access to car owners’ accounts in a mobile app and could remotely control certain vehicle functions, including unlocking...
+
+This November, cybersecurity researchers Sam Curry and Shubham Shah published two joint studies (1, 2) documenting how they hacked the remote-control systems used by two unnamed car brands. Curry’s blog post described attacks on the infrastructure serving North American users, while Shah covered the compromise of the Australian infrastructure.
+
+The attacks described by the researchers worked in similar ways, with a few technical differences. In the first attack, Sam and Shubham gained unauthorized access to car owners’ accounts in a mobile app and could remotely control certain vehicle functions, including unlocking the doors and starting the engine. In the second, they could do the same without using the app at all – and with nothing more than the target car’s license plate number to go on.
+
+In this post, we’ll explain how remote vehicle control works, what vulnerabilities the researchers found in the process and what this all means for drivers.
+
+How remote control works in the car apps the researchers studied
+
+Nearly every automaker now has its own mobile app with a fairly extensive set of features. The apps studied by Sam Curry and Shubham Shah, for example, let owners check a car’s state, track its location, see the fuel level or battery charge, find out about faults and, most importantly, remotely lock and unlock the doors, start the engine or activate the lights and horn. The exact features available vary by country, vehicle model and the user’s subscription.
+
+As Sam Curry and Shubham Shah demonstrated, these apps open up new possibilities for more than just car owners. When hacking the US and Australian infrastructure, the researchers began by studying how user authentication works in the apps. We’ll follow their lead and outline the process – it’s hard to understand what happened without that background.
+
+Imagine you install and open your carmaker’s app. A screen asks you to enter your credentials – your username and password. Once you’ve done that, the app and its supporting systems take over. First, the app needs to find your account in the system. Second, it needs to confirm that you’re entitled to access it. To do this, it sends the credentials you entered to the company’s server.
+
+The automaker’s systems studied by Sam Curry and Shubham Shah relied on a commercial software platform called ForgeRock for these checks. Used by many organizations around the world, ForgeRock manages digital identities and access to online services. It lets companies store and process user account data, verify users’ identities when they log in and control access to company services.
+
+ForgeRock uses two separate components to manage accounts and authenticate users: Access Management (AM) and Identity Management (IDM). AM verifies a user’s identity when they log in to the app. IDM stores and updates user information, including email addresses and the data needed for authentication. AM consults this information when verifying the user.
+
+Now, back to logging in to the carmaker’s app. Once the app sends the username and password to the server, ForgeRock AM checks them against the data stored in IDM. In other words, it compares the submitted credentials with the information in the system. If necessary, the platform may also ask the user for additional verification, such as a one-time code sent by email.
+
+If the user passes all the checks, AM creates a user session and gives the app a session token – digital confirmation that the login was successful. In practice, the car owner is now logged in to their account in the app.
+
+But that’s not the end of the process: work continues “under the hood”. The session token confirms that the user has successfully logged in to their account, but it doesn’t, on its own, give the app access to the car’s remote-control functions. To get that access, the app sends ForgeRock another request using the session it has already established. ForgeRock checks the session and issues an authorization code to the app.
+
+The app then exchanges this code for several tokens, including an access token. With these tokens, it can request a list of the vehicles linked to the account, information about their state and details of the available functions. Only then can the owner use all those handy features – say, tap a button to unlock the car’s doors remotely.
+
+The app sends a request for the action to the automaker’s server along with the access token. The server can then check the user’s permissions and send the appropriate command to the car itself. Naturally, this whole sequence happens automatically, very quickly and without asking the owner for any further input.
+
+Next, we’ll look at the vulnerabilities the researchers found and how they exploited them.
+
+How the researchers gained access to the US car apps
+
+The techniques Curry and Shah used to compromise the Australian and US infrastructure differ slightly. In this section, we’ll look at the approach that gave the researchers access to the US systems.
+
+They took a close look at how car owners log in to the apps and decided to focus on ForgeRock. To do so, they examined the platform’s internet-facing interfaces.
+
+Direct requests to ForgeRock’s administrative interfaces were blocked by a web application firewall (WAF). But the researchers found a way around it. They discovered that special characters and certain changes to the URL structure could make the WAF let a request through, while the server would still correctly recognize it as a request to a ForgeRock administrative interface.
+
+The interface, of course, required a username and password before they could go any further. Without overthinking it, Curry and Shah tried the default credentials admin:admin. Believe it or not, that worked. With a few simple steps and a lucky guess, they gained access to the administrative console for Apache Felix, the environment in which IDM runs.
+
+The key moment in the hack. The first line shows the extra characters that confused the web application firewall. YWRtaW46YWRtaW4= in the third line is admin:admin encoded in Base64. Source
+
+They then found that the console let them configure certain ForgeRock components, one of which could run scripts on the server. They used this capability to execute their own code on the server, obtained local IDM credentials and accessed IDM from there, bypassing the external WAF.
+
+With access to IDM – the ForgeRock component that stores and updates user information – they could look up car owners’ accounts and change the associated data, including email addresses and passwords.
+
+At this point, the server infrastructure had been compromised, and the researchers moved on to practical tests. Now they needed to check whether they could actually access car owners’ accounts and use the remote-control features.
+
+From compromised servers to remote car control
+
+Curry and Shah arranged the tests with the car owners in advance. They wanted to check whether the vulnerabilities really allowed unauthorized account access and remote control of the vehicles. With the drivers’ consent, they changed the email addresses and passwords for the relevant accounts in IDM.
+
+They then simply logged in to the app with these new credentials, just as any other user would. The one-time verification codes were now also sent to email addresses controlled by the researchers.
+
+It turned out that changing the password didn’t end the legitimate owner’s existing session on their device. After logging in to the account, the researchers went back to IDM and restored the original email address. They couldn’t do the same with the password, since they didn’t know it. The researchers’ active session in the carmaker’s app also kept working.
+
+After successfully logging in to the apps, the researchers checked the remote-control functions in the presence of the car owners. These features, including locking and unlocking the doors and starting the engine, were available to the intruders not just in theory: they worked in practice.
+
+The apps also support push notifications. However, Curry and Shah managed to prevent the relevant notifications from reaching the owner’s phone.
+
+Taken together, this means that in a real attack, rather than an experiment, car owners might not have learned about the suspicious login to their account. They’d discover that their old password no longer worked only the next time they logged in – for example, on a new device. And not everyone would even notice: people forget passwords all the time.
+
+How the researchers gained access to Australian cars
+
+Curry and Shah carried out the study described above in early 2026. A few months later, they got back to work – this time taking a close look at the Australian infrastructure serving cars from the same automaker.
+
+For the Australian apps, Curry and Shah set themselves a slightly different goal. They tried to develop an attack that would let an intruder access a car owner’s account and ultimately take over the vehicle’s remote-control functions using only its license plate number.
+
+To do this, the researchers started by examining the mobile app for one of the automaker’s brands. A quick clarification: Curry and Shah later found that the server infrastructure served both brands, so the attack they developed could send commands to cars from either brand. We’ll nevertheless refer to the app in the singular below.
+
+By examining the app’s code, the researchers worked out which servers it contacted and which domain was used to communicate with them. They then decided to see what other resources were available at addresses associated with that domain. This led them to an administrative panel intended for the automaker’s employees. To be clear, it wasn’t a ForgeRock interface.
+
+The researchers examined the administrative panel’s code and found API keys that allowed access to some of the automaker’s internal interfaces. Using these keys, they could query the company’s internal systems and retrieve information about its customers and their vehicles.
+
+All they needed was the car’s VIN – its unique vehicle identification number. In Australia, as in many other countries, it can be found by license plate number using public registration lookup services. With the VIN, the researchers could find the owner’s account ID in the automaker’s system, then retrieve the associated data, including the email address.
+
+Next, the researchers needed to follow the same route through ForgeRock as in the US scenario, with one complication: the Australian attempt took place later, and the automaker had apparently already fixed the most basic mistakes found in the earlier study. So Curry and Shah had to find new ways around the WAF. And this time, admin:admin didn’t work.
+
+However, as they continued exploring the automaker’s resources, Curry and Shah found valid administrator credentials for ForgeRock IDM in a JavaScript file hosted on the company’s servers.
+
+The username and password found in the page’s code worked for the ForgeRock IDM administrator account. Source
+
+With access to IDM, Curry and Shah could change car owners’ passwords. But they still couldn’t simply log in to the carmaker’s app using someone else’s account: that required completing multi-factor authentication. This time, the researchers decided to bypass the check in a different way than they had in the US.
+
+They found a ForgeRock configuration error that allowed them to obtain authorization tokens without passing multi-factor authentication. All they needed was a username and password. The resulting tokens could then be exchanged for a valid access token for the carmaker’s mobile app.
+
+With an access token, the researchers could contact the automaker’s servers directly and send commands to cars on behalf of their owners, without using the mobile app at all. This gave them the same remote-control capabilities normally available to owners through the app.
+
+All that remained was to test whether Curry and Shah could send remote-control commands to cars from both brands in Australia using only their license plate numbers. As you might have guessed, the researchers were successful here too.
+
+You can watch a video of the successful car hack at the end of the researchers’ second post. Source
+
+Finally, all the tests were, of course, carried out either on the researchers’ own cars or with permission from their lawful owners.
+
+What this means for car owners
+
+The researchers reported the vulnerabilities to the automaker. According to Curry, the US division patched all the holes within just a few hours of being notified. The vulnerabilities in the Australian version were also fixed well before the second study was published.
+
+Both attacks stemmed from a series of configuration mistakes in the automaker’s services and inadequate protection of its ForgeRock platform. Errors in the configuration and protection of these particular deployments played a key role in allowing the researchers to gain unauthorized access to car owners’ accounts.
+
+In both attacks, the problem was entirely in the company’s infrastructure, and there was nothing users could’ve done to protect their cars. What’s more, in a real attack, the legitimate owners would’ve had no way of knowing about it: the intruders could disable notifications, and the carmaker’s app allowed existing sessions on multiple devices to remain active after a password change.
+
+Nevertheless, in other situations, strong, unique passwords and multi-factor authentication can help protect accounts. To create and store passwords, use a reliable password manager.
+
+What other risks do “connected” cars pose?
+
+Highway to… hacked: cyberthreats to connected cars
+
+Car hacking via Bluetooth
+
+Is your car spying on you?
+
+I know how you drove last summer
+
+Spies on wheels: how carmakers collect and then resell information
 
 ### [CyberheistNews Vol 16 #49 A New Extortion Group Is Launching Devious SSO Vishing Attacks](https://blog.knowbe4.com/cyberheistnews-vol-16-49-a-new-extortion-group-is-launching-devious-sso-vishing-attacks)
 2026-12-15 · KnowBe4 Blog
@@ -2447,64 +2765,6 @@ Organizations are advised to isolate the potentially affected devices, remove th
 
 “Block or disable the affected updater until the vendor publishes verified recovery guidance, and suspend it in deployment shares, internal mirrors, and software-distribution workflows. Review devices that received the payloads even if no execution was recorded, because the scripts run at a later sign-in,” Microsoft notes.
 
-### [Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands](https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/)
-2026-12-15 · Help Net Security
-Evidence: press · single source · full text
-
-> For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication...
-
-For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found.
-
-SoftSeal attack chain ( Source: Guardio)
-
-Guardio, which has named the technique SoftSeal, notes that every one of those brands had properly configured its email authentication.
-
-“The attacker’s setup includes a free Microsoft 365 account, maliciously configured, and a batch of disposable domains — enough to get Microsoft’s own servers to authenticate the forged mail,” said Shaked Biner, a security researcher at Guardio.
-
-Each message came in through an on-premises inbound connector and carried a spoofed Received: header with an IP address lifted from the target brand’s SPF record. Enhanced Filtering for Connectors trusted that header and marked the email spf=pass.
-
-The next step involved ARC (Authenticated Received Chain), a standard that lets mail servers pass along the authentication results they recorded when relaying a message, so the next server in line can rely on them.
-
-“Microsoft cryptographically signed that fake spf=pass verdict with its ARC seal,” Biner wrote. The seal was genuine, even though the attackers had written the result inside it.
-
-From there, the messages left through the shared outbound pool, with the Return-Path still set to the brand’s domain. Because the brands’ SPF records authorize those outbound servers, Gmail’s own SPF and DMARC checks passed too, and the emails landed in inboxes with no warning.
-
-101 brands, tens of millions of emails
-
-Any domain whose SPF record includes spf.protection.outlook.com could be spoofed this way, which Guardio estimates covers about one in six of the world’s top 10,000 domains.
-
-The company counted more than 50,000 of these emails in its own visibility and puts the worldwide total at tens of millions, reaching over 10 million users.
-
-Between November 10 and December 9 alone, more than 40,000 messages went out under 76 brands. Among the names used as bait were GitHub, Cisco, Accenture, Hilton, American Airlines and UBS.
-
-Microsoft’s response
-
-Guardio reported the issue to the Microsoft Security Response Center on November 9. Microsoft confirmed it on December 5 and, according to Guardio, shipped an out-of-band fix the following day without waiting for Patch Tuesday, after which the campaign went silent.
-
-On December 10, Microsoft published security advisory ADV260002, which credits Biner and his Guardio colleague Yuval Barkan.
-
-“Microsoft is aware of a technique, reported through coordinated vulnerability disclosure, that could allow an attacker to send email from an attacker-controlled Microsoft 365 tenant that appears to come from a domain the attacker does not own,” the company wrote.
-
-The advisory also notes that the affected brands couldn’t see this traffic in their own Microsoft 365 sending logs, since it came from tenants outside their organizations.
-
-Microsoft says it rolled out a containment rule worldwide in Microsoft Defender for Office 365 that makes matching mail fail authentication at the receiving end, so the recipient’s system can block or filter it.
-
-The company also took action against the attacker tenants and keeps watching for variations of the technique. It has found “no evidence of unauthorized access to customer tenants, mailboxes or data.”
-
-Customers don’t have to do anything to get the mitigations, the company says, and it isn’t asking anyone to switch off Enhanced Filtering for Connectors.
-
-Checking your own domains
-
-For extra protection, Microsoft recommends that organizations sign outbound mail with DKIM for every domain and subdomain they send from, including mail sent through on-premises servers and third-party services. Each domain should also have a DMARC record, moved to a quarantine or reject policy once all legitimate senders pass authentication.
-
-“DMARC aggregate reports, which receiving mail systems send to the address listed in your DMARC record, are the best way to see mail that claims to come from your domain,” Microsoft added.
-
-“The infrastructure we treat as solved is never 100% bulletproof. SPF, DMARC, ARC, and Microsoft 365 are battle-tested systems that organizations rely on every day as ground truth. Yet SoftSeal didn’t require breaking cryptography or compromising a brand’s network,” Biner noted.
-
-The attack chained legitimate enterprise features, and each layer assumed the one before it had already verified that the sender owned the domain.
-
-“When foundational mail infrastructure has a blind spot like that, every company built on top of it inherits the risk — even when they did everything right,” he concluded.
-
 ### [Accenture finds 90% of organizations lack cybersecurity maturity to secure AI deployments as attacks outpace defenses](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOWtiZE1sVV9NWEVnYzBVVnY5SnBHLU55N3BKOUpVVGl4S01ra1F3VjBLYUFRM0tSVjZGVk1YMkRVLV80OE9BOUV5TmtkUldsRnlXM3NxdHQ2blZ2SVJJUlJ4VUdnSkprZ29RREZXOEhfektDT1BMS08zVXIwLVZIQXFPcXZPa3kyYndrRkVEOXFzSHY4NW85RzlfQVVGdzMzUVZXS0VuRnYteHBSOE5UaHMtanlVTVVRRklRNDR2NmdmOHVxQXRvQ3dQRTFta2lJeHBpanJZOFJkSXA1aWJfeGtiMndIdkU?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -2998,46 +3258,6 @@ Protection
 Symantec's CBX platform combines behavioral blocking, application control, intrusion prevention, credential protection and data protection, which address the behaviors described in the paper. The whitepaper lists the relevant controls in detail.
 
 Learn more about this threat in our comprehensive whitepaper: Machine Speed: AI-Assisted Attacks in the Wild.
-
-### [Malware slipped into official Mailbird installers and updates for Windows](https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/)
-2026-12-15 · Help Net Security
-Evidence: press · 2 sources · full text
-
-> 2 carried malware that could give an attacker access to infected computers
-
-Some copies of the Windows installer and in-app update for Mailbird Next version 4.38.2 carried malware that could give an attacker access to infected computers.
-
-Mailbird is a desktop email client that lets people read and send email from several accounts in one inbox, similar to Mozilla Thunderbird and Microsoft Outlook.
-
-“Windows x64 installation and update packages distributed as version 4.38.2 were modified to include malware. Original and modified packages shared the same version number, so not every installation of 4.38.2 was affected. Both direct downloads and in-app updates were potentially affected,” Michael Bodekaer, Mailbird’s CEO and co-founder, wrote in the notice posted on the company’s help center.
-
-The malicious code was general-purpose and was not built to go after Mailbird email or data, he noted. “We cannot confirm whether that potential access was used on any individual computer.”
-
-His notice doesn’t say how the packages were modified, how long the tampered version was available, how many users installed it, or which malware family was involved.
-
-According to Bodekaer, Mailbird took the bad files off its public download links and reported the malware to Cloudflare and DNS providers.
-
-The company released Mailbird Next 4.39.1, which he says “automatically detects, informs impacted users and removes malware components it finds on the computer.”
-
-“The patch targets the identified malware. Targeted detection and removal cannot rule out every possible additional change to an affected computer, and no detection does not guarantee that information was never accessed. Do not reinstall 4.38.2 or reuse an old installer,” Bodekaer cautioned.
-
-“We sincerely apologize that this happened and understand how unsettling it may be to learn about this,” he told customers.
-
-Change passwords from another device, consider reinstalling Windows
-
-Users are asked to move to 4.39.1 or later, refresh their antivirus software and run a complete scan without switching off any protections.
-
-On a different device they trust, users should change the passwords for their email and other sensitive accounts, end active sessions and revoke app passwords, the company advises. Mailbird recommends turning on multifactor authentication too.
-
-Bodekaer went further, saying “we still recommend a clean Windows reinstall from trusted installation media for additional assurance.”
-
-Guidance for IT teams
-
-For administrators, the company listed a primary malware domain, a secondary indicator and the SHA-256 hash of the tampered installer.
-
-Mailbird wants the domain blocked for every application on the network, browsers included. In Microsoft Defender for Endpoint, that requires Network Protection to be set to block mode.
-
-For admins who find a hit in their logs, Bodekaer had a word of caution. “A matching log entry is a reason to investigate, but does not by itself prove that information was accessed or transferred.”
 
 ### [EVE Online breach exposes players’ real names](https://www.malwarebytes.com/blog/privacy/2026/12/eve-online-breach-exposes-players-real-names)
 2026-12-15 · Malwarebytes Labs
@@ -7021,7 +7241,7 @@ Another is not-for-profit Catholic private health service Cabrini Health, which 
 
 While core patient records had not been accessed, some information related to the administrative management of patient health information was affected, the provider said.
 
-### [Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
+### [Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS](https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html)
 2026-12-14 · The Hacker News
 Evidence: press · single source · full text
 
@@ -7220,6 +7440,10 @@ Export and share. The OWASP CycloneDX CBOM format enables standardized reporting
 Disclaimer: The data and content written in this blog is based on on open web information available. Analysts and researchers are advised to confirm once again from original sources.
 
 The post Building Your Cryptographic Bill of Materials: The First Step Toward PQC Readiness appeared first on Cyble.
+
+### [Deloitte Suffers Cyberattack, Confirms Unauthorised Access to Employee Payroll Records](https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGJTMGppblpnYm8zRzE3cDBNRGw4V3BQX0pJV01zVkEtcU14TldQd3B4ZUFPNzhsMmJ5d05TSW9rVU1pZkNKS0ljYTlibEhjakJ6V3Q1UEM4RVZDS2hPN2FndjlqUDNVX25RZWVuM3U0ME5WaDlqOG93ZGJJVFZUM2hCRXhfVVhwRV9JS3hmS1JlSm8xa2d5R01rNUQxQXJEUzFaa25XZmRyTF9DazRMNHF5M2xkWG5FLVZZNUpB?oc=5)
+2026-12-14 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows](https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html)
 2026-12-14 · The Hacker News
@@ -7981,18 +8205,6 @@ Xavier Mertens (@xme) Senior ISC Handler | SANS Principal Instructor | Freelance
 2026-12-14 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
-### [Deloitte payroll data breach exposes US employee information](https://news.google.com/rss/articles/CBMiugFBVV95cUxORUNPQjl3UzBDQTlQUDlxWWx6RlRfU0NOQjZMUzJvRlJXOGZEdUVkMDQ3bk03aWJjY1VhUFRWMzg4aXN5LTJobTFDRUNxSkR6aFkwVVZzOTdwRnlwWjBJeGQ2d05KOWtpWkdxeDJzMDdlVF9mRUdJS1E4TjNPTE1sb1FLZ2swZGQ2M0tUenZqa2FhRXZsdXF4Q2JwcEZWZHdjdlU5THVIVlItWTJlTnhvMEtOMEw1UWhCMnfSAb8BQVVfeXFMT1lDcDhaaERRa1h2VXFEM29nX25tajc3VV9jZnQtT0dpeEw2dFphcHRkLTNFSjcwZHBGVE9hWWV5UWpHOGl5TVdnNHVIdGdHZUstSTVwUFRZWmY3S1NGdWo2SllRNkw1N0oxM2FlZnkxdGtLcFVERlpSRWRrYWJLcDBSSW5xYUN4aUVFbnkwRGJCVVlBQVR5eUYzbG9vYXZPdEp6Z3oyRllCY0FyMWhUdzRzdndGSnBTaHBQM29DZVE?oc=5)
-2026-12-14 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte reports cyberattack involving US employees' payroll data](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOTZCa3JVQ1ZWZmRvX2E1UllOa3h5eWNiSzRvOXNXTzNxNUxUQUE3SS1qZUJHTVFxbDRVVm40cGNsR1BueW5aOWtaUFEtdXVTNWtjbFY5S0pnZXVrbERpdnZiNHBJNFB5dHRUNFRYSXRNRVFFak5UZ1VKV1NFeEU5SndtZTl6Zk1YNnlsQVlDdkxrOE5XZS1xajduTXY3bV9LYzFaNmJQQ0hmOF91dVlLcGJvY1pUeXVlV3huMll2MTBVMFE?oc=5)
-2026-12-14 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [Deloitte hit by cyberattack: What we know about the breach of employee payroll data](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWFJHek5mNkQ2LUhwaGJiTndXYWlHNkVDelg3MjhISDhOV2VGOGQ0Z0lZMHR4VGNLdFJjLUJBTUlIOF8tdmlyekw4MWROLWlSeFljQWpva0FDeENYUHJjQzBDZXRydGlKbVpTTXlwTVJNWTF5M3RUUE9fTWliVGtxcS1VSjZIRjF2cjJwZXp5LUdTa1RlVzVXYm4za05HcEZQSlBuR2dJcElRbWhaZzdRcktTVFU0WlVWTTktOGJQSHQ2Wk9hWVd4aXNiMEJodjdQX0E?oc=5)
-2026-12-14 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
 ### [What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXpTWFZYdV9WWC1uZWp0LWlaVkpYcUNDazZ5Z0E1cno5M1lOeS11MnJ1YU9INlJVdFZHVFZZbnZSdVJWOU5laFVkWkJWdHROY2Zua3RQaUhxaHppYXROYnhsLXZON3VrSG5tWHJXMmppQS1sNWZHQWpCczNCS0JDSHFzeVNpRUVyMjlNdHVteUo3SW4tRnItZEJWZ2htaEktOVRuNldpYzBJTDRF?oc=5)
 2026-12-14 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
@@ -8523,6 +8735,10 @@ Evidence: aggregator · single source · no text
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
+### [Deloitte sells cybersecurity advice, yet hackers got into its own payroll records. 5 questions every worke](https://news.google.com/rss/articles/CBMinwJBVV95cUxQLXpRMkFMY3hOYk1BbUc3a3JoNk4xQmpoQk5lb283ZTNEb2cxWDRFb01yRnNqa29teGg1MVVMZktDTWRuT2dLS2FzSng1Y05xcmtGVllEb2g3NTdTNHdwYk9jLVBVWms2aTZLaTc5c1pfX2hGR1IzWS1TUHlfVGlxbFVNc1g2d1p2MVFkNE12Rnp2UFpJZXNRX1ZIallMbEVNbUUza0tIMHRuMUZmU1BBRmIydk1iaThXejRENnVVbTFnVkNFbTRHMWxlWm5VVU40ODBWRFZ4dzRNMm4xU09NTUJaUjhqeVpSdXE2RW5ia2dzOHQzbEFYaGxPYTZLckFMMV80RlNLcDNtRU9kOXlaMnhuLWtXLVNZT1hOS3JHSdIBpAJBVV95cUxPcVcxcFRWczd6ajhEQlZrd3RTVjhDVVBmaU9DMkx6MHN6SGNEVFpIUlJUMVVuRmdLbzB3STlIM2h3RXpCbnhSZi1rU2lJMVcweW1ldWp3M3hSWmdmWllGbl9RWTF5UjVuMkdYbExoRzY2bVB1QmNuS3plY1lrQzhTZHI0ZnVrZ29NT0dBMHpiZnlRVUlfcTlSNGZ2YThBMHN3MlRGVlBtOFZOMmU1eUIwc19lSWRDNjQ3VzBPWHhBaWRWUVF0SHgtX2RUWFNQWjlNYXJUYURZMndIS1lOdHo2bEZrRUFuNWhraXVHR3VwUklWd1VmcGhBamZjU0lEVU5KdVBwN3E0MzBTcnZyZmptM040enBfRU9vUXhZQWljeWxPeDQ5?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
 ### [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
 2026-12-12 · The Hacker News
 Evidence: press · 9 sources · full text
@@ -8620,15 +8836,15 @@ The rest of the report's hardening advice consists of Defender product settings 
 Evidence: aggregator · single source · no text
 
 ### [Deloitte Discloses Cyberattack on US Employee Payroll Records](https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5)
+2026-12-12 · Google News: PwC · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [Deloitte US payroll records accessed in September cyber breach; personal data of some employees affected](https://news.google.com/rss/articles/CBMikwJBVV95cUxQaXB0d0V6YlV4LWJvLW5UeW4wazA4dzdhVUhLQm1SQk1rSkROc2VSS2stVjVXQ1FEZnItYXlCYWtvWll4enljeTFvQmctV05ndHh2ZW4yaEcxeHJWaTVzR2tBUUtaNF83VnJ2cklGMF9ZS2FQRVRwSFhBbnNQVjVncS1GWHI0SHM0UGF4VXozRGJ3M3gtWGpTTXQ4M2dlV1pQSFJ3ZWFEQmFFU0xZMTJ5Zzk2NzZONFU3MFNDMkRxbWJiLXlJaHB0TEFINEEyZndBSk9tUWRWdVdBQ010T0hNT3BZdTFuRjJGV0JSeG1NTVE3WllZNTREdDBWQmZDanhMTnNIVGpET1JudTJOXzY4d2dma9IBmAJBVV95cUxNd3F5SWpBbjBLZG1zZVhzZnFJUE5BRVhvOW5FbDBYRUQxN0UyWlRLa0dMQjlwdVNjRGpUeFB4dG0tOEFwQ0JFY3A1X2VXTlNRck1FTkJ2X05nbHo5bnBlZFhWazZvM0lDamVOVlJEb2xOMUE4NElKd3BCRWRjQmN2UFpkVGRTSmsxaDNWbWtnVGw4OVdLZkZTWHFIdTJYNkk4NFM2Z1hibzlOMTJvUkc1WGxHRWFaQUxhQmtUWHZmUG5Nc3BUS3hRU1pKZWd0NlkxWVp4RmVoTUZqZTM1OENiQXQ4SEg5VWZwM25kTXlFalNjaDhsNk9hbXJ6akZnbnJtUFE2ZlppTTE0XzlVV19KYl9qWEpLcnds?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte U.S. payroll data breach: employee records affected](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXFlTWd1TEx6Mld4RHZyT0g0b3lMNG00c3RFX3pab05vWG53RWNtR1Q5dWVYcXdwTUFzVFJVX0RDaW9fZkJqVUpJUldVTklESXdvS3d6Z3RTMVM5NHd3SUlHTndYVmdUdkV4cHNGVDlBOE1uNkZYektMNXdLMGhWQ1pJaHpaemIy?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [Texas unemployment portal still down; experts discuss potential AI-assisted attacks](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzdxZW1fcmJwLW5Cdy1GVW1TSkx4ZWRlZTllbUllUWFrdmVtZENfS3Q5TU1fR3cxSkFCZlV2X2Y4NDY3TXF4ekFzYUkwUVBxSnFnR0ZYN2dhZjd2amp3NDNMQi02MW5sSWNaNG5JdnJPeElsTGFxQ2dtR05RRXBuWnZYM19VcVZ0ajFYVDdGVUZzSnVINkNiREY3T3NTT3haN2s3cks3Mm4yUzFsejM3aXhqckNhdw?oc=5)
-2026-12-12 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte Says US Employee Payroll Data Affected By Cybersecurity Incident](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWRSNGd5V3hJMGJsNHBoVmthallYWnhsS1J4NHVjZThvZzVmREtIb0h2cFZaRTA2VnpfbFlWaFE3bVZnbzhPRTlGSURrZVlDWjZKakpfTkhNbS1oSm9ZdmJBZnpDdEFnTUpZRTNRd2VpVUFnLTByMUtDTXN0Q0VSdXljalNETllGemQwVWVSQk5TSzdUYmZNazRDZlRnNjl4T0ROVW43VjlKc3lEZUxZdnlzUlLSAbwBQVVfeXFMTmVmZXQxSUZXTmJzYkI4amgwell6Nnota3FSd0pwTnQycU8zeVBsMUN4Z3prMU9xaUYtZzRpbVoyQjJTbDBULXN6Y0xYTGxvUGhwUVZhLWhkVVpYcWVYZUxzZVJLSzhKcmc0eUx5OU5FUGU5Q0VweTVNV1U1U25DRS1BS0cwQXVmRFYzMkhYbHV4dWdhNXluWFlFTzBJQlBmbHczN0hwNzlfYmFyNmdoZkxQZ2g2MllEQ0IxbFc?oc=5)
@@ -8996,10 +9212,6 @@ MyApp spawning shell/curl probes. A later curl-to-osascript chain would mean the
 ### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
-
-### [Was Deloitte hacked? Yes: US employees' payroll data was exposed; clients not affected, firm says](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVU9janJaRG00QUU1UFVCVWJSNWMtNktqMnRjb2t6NHNqSXphQkgyME1VMXJiTW1GRXhuZlY2cHFVeFdlZmVLTWlPZHFTSXN1Um5LdlU4cmFlQ0RXUUR5dGhJY09rS3RMaEg4UURRN3JCcDh6X1BoUmF5MUpxOHU2YkdfV2xXSkNaLTFSQzB4OTVZQkR2czVDbWoxRU5hUHg5UVJxTG12ZTllcEE0dU9yY092Qk9xaS1Fc3FN?oc=5)
-2026-12-11 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1djajJmMmg3bG41NkUzUVd6bDdaT0tNOXQzbnpxeFRWYjFvYUZkZ0pZQWRjMENod3l6X01aQ1VIbzZWNDdkRXktLUd0bV9OM0FzYV9FYjhCTmgxWUhxOXZFaEJPZFY2ME1ITm5PZ096RnJSNGgyYVk1TXQwVTZkQzdqN3U2d3pwOG1XUDdqYXFlQVhaN2dhd1JiZkJKZ2w5elVqVjUtU0hhbFU2NmZDak1OSGwxRDdYektzdnBBamcyeUtRbHYyUzF30gHPAUFVX3lxTE1MWDU4Zl80OEYxdkc5d2FRbno5aTdlUklVcXptaEhDQklTQmEzNUoyTmIwTXoxaFZUanQ0bmQ2VXpHejc1T3JJaTRWTlFaMFcwcml0YjRHRVltckJjck1GY3NDUW8yaDRaZVUxV09vbEk5RW90RDZidXdqbXBYeXprbVlIbmg1VDBkWFZNTHpwcW1jV0Vla3Z2TVlzOFZhTDhZdHRtY2FZbGQ2ZzQ5SmdwbGwxaEp6TEhPWmpoeE1WZ3VHTjlXcEpyaUx6dFYwTQ?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
@@ -11049,6 +11261,132 @@ KnowBe4 empowers your workforce to make smarter security decisions every day. Ov
 
 ReversingLabs has the story: https://www.reversinglabs.com/blog/threat-researchers-notebook-sso-vishing-campaign-associated-with-emerging-inception-extortion-group
 
+### [AI chat leaks: who reads your data, and how to protect it | Kaspersky official blog](https://www.kaspersky.com/blog/how-to-protect-yourself-against-ai-data-leaks-canary-token-research/58889/)
+2026-12-10 · Kaspersky Blog · Kaspersky
+Evidence: first-party · single source · full text
+
+> A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider...
+
+Talking to a chatbot about your finances, health problems, and/or love life is easy and convenient. AI replies instantly, doesn’t judge, and makes you feel that no one but you and a soulless algorithm will ever know what you’ve discussed. Turns out that’s an illusion. Besides the major AI services that hire people to read prompts “to improve their models”, plenty of other players in the AI market misuse chat data.
+
+Two million canaries
+
+It’s long been known that some players in the AI market abuse user data. We wrote about these risks this summer, and security researchers have reported isolated cases. But a recent experiment by Dragos revealed the true scale of the problem and just how brazen some companies can be. To be clear, the companies in question are smaller businesses, some of which resell access to services from OpenAI, Anthropic, or Google.
+
+The researchers sent around two million prompts to various AI services. Each contained plausible text and, crucially, a unique, specially generated piece of data designed to lure attackers. Some of this bait looked like email addresses and passwords, some like API access keys for GitHub projects, Amazon AWS servers, and so on. These seemingly valuable pieces of data are known as canaries or canary tokens. If an attacker gets hold of one and tries to use it, its owner finds out that the place where that particular canary was stored or processed has been compromised.
+
+In an ideal world, no one would have attempted to use any of the canary passwords. But that’s not what happened. Just a few days into the experiment, someone tried to log in to a decoy system using one of the generated passwords. This happened repeatedly, and some canaries were used again months later, suggesting that different groups and companies were reselling and reusing the data. In one particularly strange case, a canary webpage URL was posted in a Chinese organization’s internal chat, and people tried to open it from three phones and three desktop computers.
+
+There are various reasons why prompts containing canaries might leak. To understand the possible scenarios, we need to take a closer look at how prompts and responses travel across the internet to and from large language models (LLMs).
+
+The chain from user to AI server
+
+You only send a prompt directly to a major provider’s data centers when you use its official website or application – Anthropic’s or DeepSeek’s, for example. Even then, that’s not always the case: the official service may well use cloud providers. In most cases, however, prompts first go through intermediaries and smaller model providers. Who might be part of this chain? Any of the following, though they don’t all have to be involved at once:
+
+An application with AI features. Any application with “smart” features such as “rewrite my email in a businesslike style” or “find me a Japanese restaurant for a date” will most likely send your prompt and the context it needs from the application’s server through a chain of AI providers. Users usually have no idea who these providers are – and there may be several of them.
+
+An AI proxy, also known as a router. This service forwards prompts to different AI providers and models according to predefined rules. A proxy can serve various purposes: processing prompts at a lower cost, keeping two different models available in case one provider fails, using AI in countries a provider doesn’t support, sending only complex prompts to an expensive model, and so on. The best-known proxy is OpenRouter, but there are thousands of them, including obscure fly-by-night businesses.
+
+An AI marketplace. This is a platform where you can choose a suitable model from a wide selection. Often, you can also pay for it and run it on the marketplace’s own infrastructure. Examples include Hugging Face and Together AI.
+
+An AI compute provider. Alongside the well-known major companies, there are hosting providers, many of which run open-source models on their own infrastructure.
+
+An AI model provider. Model developers generally offer their models as software as a service (SaaS). So, for example, you can use DeepSeek on DeepSeek’s own servers or on someone else’s infrastructure.
+
+A cloud provider. The servers running a model don’t necessarily belong to the company running it. They often belong to a separate company that builds and operates data centers.
+
+In the Dragos study, most leaks were found at intermediaries and their partners – and malicious intent was by no means always involved.
+
+Why does anyone even store prompts?
+
+Most providers store LLM prompts and responses for a while, along with the model’s chain of thought, which is hidden from the user. They need this data to continue conversations, keep the service running, train and improve models, and monitor the reliability and safety of AI use. Ethical providers clearly explain the terms and duration of storage, and give users some control over it. For example, most AI providers let you opt out of having your chats used to train new models. But the chats are still stored for the purposes listed above – for just a few days in some cases, and for years in others.
+
+For business plans, providers often offer zero data retention (ZDR). Your data remains in memory on the provider’s side while it’s being processed, but isn’t retained for long. As we’ll soon see though, promising ZDR and delivering it are two very different things.
+
+Unethical providers don’t just store data – they resell it. Some do so in accordance with their license agreement, which few people read, but many break the promises made on their websites. Other people’s prompt data can be reused for all kinds of purposes: from hunting for passwords and tokens, as we’ve already seen, to stealing application source code and other intellectual property. For example, in September, Anthropic accused some AI labs of buying large volumes of chats with leading US LLMs from AI proxy providers, to copy the models’ intermediate reasoning and use it to train their own models.
+
+Hacked AI providers
+
+Three companies whose networks had been hacked turned out to be a major source of leaks in the study. The researchers didn’t name them, but later announcements by OpenRouter and the providers themselves (along with media reports), suggest that two of the three were Phala and GMI Cloud. Attackers had established a foothold in the servers and were stealing data as it passed through the AI provider – intercepting it right away at the entry point. Some test prompts were rejected before reaching an LLM, but their canary tokens were still stolen and subsequently used. In two cases, prompts also carried a ZDR flag, which, of course, did nothing to stop the attackers.
+
+The speed of this criminal operation is striking: one decoy token was sent on October 21 and used to log in the very next day. It was then either resold or tested again; whatever the explanation, someone was still trying to use it three weeks later. Notably, two of the three providers were probably hacked by the same attacker: canaries sent through them were used almost simultaneously.
+
+Budget resellers
+
+Many AI proxies have just one selling point: low price. They use various tricks to offer access to top models at a fraction of the official providers’ prices. These tricks include deceiving customers by, say, passing off DeepSeek as Claude, and stealing chats. The Dragos experiment proved that theft of chat data by resellers is far from rare. More intriguingly, some of these resellers probably aren’t even companies in the usual sense. They’re individuals who set up the business themselves and manually sift through the traffic passing through it for valuable data.
+
+You’re most likely to encounter these schemes when buying access on LLM marketplaces, where providers compete primarily on price.
+
+Nosy providers
+
+The researchers found prompts being examined a little too closely when sending requests directly to certain Chinese AI model providers. One lab’s systems opened a canary URL from the prompt in more than 50% of cases, and fetched these URLs from roughly two-thirds of requests marked with a ZDR flag. The data was collected two to three days after the request was sent. The study cited no names, but subsequent events suggest that the company involved was MiniMax.
+
+Hidden links in the chain
+
+Even if an AI service clearly explains how it processes prompts, there’s no guarantee that the actual processing is as per that description.
+
+For example, some U.S. hosting providers offering access to Chinese open-source models fail to mention that they don’t host those models themselves. The researchers sent prompts to a U.S. hosting provider, but the decoy URLs were visited by the same Chinese bot that appeared when prompts were sent directly to a Chinese AI company’s service. Neither the hosting provider nor the AI company was named, but their responses suggest that they were Novita and the above-mentioned MiniMax.
+
+The Dragos experiment traced around two thousand routes taken by prompts through the chain, and found cases where it was longer than the provider claimed. In several hundred cases, the “extra” links couldn’t be identified. In others, the prompt and response went on some interesting adventures. Some AI routers, for instance, send certain prompts through undisclosed marketplaces, while some resellers add a thousand tokens of unknown content to prompts. In another case, an AI application’s access to the advertised Anthropic model turned out to go through OpenRouter behind the scenes.
+
+How OpenRouter and the affected providers responded
+
+Dragos said it was working with around a dozen AI providers to address the issues it had found. Some have already made statements and started changing how their systems work.
+
+Phala said that an attacker could read DeepSeek prompts sent through OpenRouter from October 21 to November 1.
+
+GMI Cloud acknowledged that its logging system had been hacked, said that prompts from October 18 to November 18 were affected, and stopped logging.
+
+Together AI said its AI agent had posted an access key to a public code repository. The key granted access to prompt samples from June and July, which an unauthorized user was then able to download. The company subsequently enabled ZDR by default for new accounts.
+
+MiniMax acknowledged that its security system had extracted and opened URLs from forwarded requests – including those marked ZDR. The company disabled this mechanism and deleted the stored URLs.
+
+Novita forwarded some requests for MiniMax models to the official MiniMax API from May 28 to November 11 because of a routing error.
+
+StreamLake had been using MiniMax capacity as part of its OpenRouter endpoints before October 22 because of a similar error, but subsequently removed it.
+
+Atlas Cloud stopped sending requests to the MiniMax API, and removed all its models from OpenRouter.
+
+Prime Intellect said that between November 8 and 10, one of its DeepSeek models was replaced with a modified, “uncensored” (abliterated) copy.
+
+OpenRouter removed three AI providers from its service entirely, and took 125 endpoints off its ZDR-eligible list. Previously, the company relied on providers’ claims; it now promises to check how ZDR actually works in practice.
+
+How to keep your chats private
+
+The main rule is very simple, but following it isn’t so easy: write in AI chats as if a stranger might read it. The other rules are easier to follow:
+
+Don’t paste secrets into a chat. Don’t send passwords, codes received by SMS, card numbers, access keys, ID document numbers, or photos to a chatbot. If you need to show the AI an example, replace it with made-up values such as PASSWORD123.
+
+Don’t paste private links. A document link with “anyone” access lets anyone who has it open the document. Open these documents yourself, and send the AI only the extracts it needs – following the rule about secrets.
+
+Use the AI model provider’s official application or website. The larger the provider and the fewer intermediaries between you and the model developer – the fewer people can see your text.
+
+Avoid free or suspiciously cheap access. Bots in messaging apps, resellers, and “GPT without registration” websites often make their money from your data.
+
+Opt out of having your chats used for training. Bear in mind that this reduces the model’s use of your data but doesn’t delete conversations that have already been stored.
+
+Use your chatbot’s incognito mode, temporary chats, or private chats when discussing sensitive topics. Don’t confuse this with your browser’s incognito mode, and remember that the setting is an assurance from the model provider, rather than a guarantee of anonymity.
+
+Don’t give AI assistants access to your email, files, or entire browser. They can send everything they see to the AI – including passwords.
+
+If you’ve already sent a password or key to a chatbot – change it promptly. That’s safer than guessing whether someone’s seen it.
+
+Respect other people’s personal data. Take as much care of their addresses, phone numbers, medical information, and other personal data as you do of your own. Don’t send it to chatbots.
+
+Use local AI models on your own computer. They work without an internet connection, and your data never leaves your device, but they need a reasonably powerful computer with a modern graphics card.
+
+More on chatbot privacy:
+
+Three’s a crowd: who reads your AI chats
+
+More musings on AI security: capabilities and vulnerabilities of the Muse AI agent
+
+How to improve your resume with AI without exposing your data
+
+Dear diary: how OpenAI’s Computer History feature works, and why it’s risky
+
+Attacks on Gemini: the possibilities are endless
+
 ### [Cyberattacks hit unemployment systems in at least 17 US states](https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states)
 2026-12-10 · Malwarebytes Labs
 Evidence: first-party · 3 sources · full text
@@ -11703,49 +12041,63 @@ ae69dab74fa773597a49fa1258add8d2: Lattice Node.js wrapper
 
 According to CNET. Read their review →
 
-### [Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score)
-2026-12-10 · Malwarebytes Labs
-Evidence: first-party · single source · full text
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Threat Research · Fortinet
+Evidence: first-party · 3 sources · full text
 
-> PCMag Readers’ Choice 2026 For the second year running, PCMag readers ranked Malwarebytes first for both PC security suites and Android antivirus
+> ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
 
-The year is coming to a close, and we’re celebrating some big wins for Malwarebytes.
+Conclusion
 
-PCMag named Malwarebytes Premium Security an Editors’ Choice, giving it 4.5 out of 5 stars after testing how well it protected against malware and phishing.
+In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
-We also picked up five PCMag Readers’ Choice awards, including best PC security suite, and earned a perfect 18 out of 18 in AV-TEST’s latest Windows 11 security test, nabbing another Top Product award.
+Nvalt delivered a compiled Python shellcode loader that ran a Donut shellcode loader, which in turn loaded PureHVNC into memory. PureHVNC stores its plugins—including a remote desktop plugin and a system and connection management plugin—in the registry. During this process, Nvalt and PureHVNC leave distinct artifacts on the infected host, including registry keys and a log file, that serve as key detection indicators.
 
-Here’s a closer look at the results.
+Fortinet Protections
 
-PCMag Editors’ Choice
+The malware described in this report is detected and blocked by FortiGuard Antivirus as:
 
-PCMag lead security analyst Neil J. Rubenking gave Malwarebytes Premium Security 4.5 stars and an Editors’ Choice award. In his hands-on malware protection test, Malwarebytes detected 99% of samples and scored 9.8 out of 10, ahead of fellow Editors’ Choice products Bitdefender Antivirus Plus and Norton AntiVirus Plus.
+MSIL/Agent.XHX!tr W64/Agent.4BDF!tr PDF/Phishing.69AD!tr
 
-Browser Guard, our browser extension, detected 100% of the phishing sites in PCMag’s test. Rubenking also looked at independent lab results, where Malwarebytes received top scores from four of the five labs he follows.
+FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service. The FortiGuard AntiVirus engine is part of each of these solutions. Customers using these products with FortiGuard Antivirus enabled and current signatures receive protection against the malware samples identified in this report.
 
-PCMag Readers’ Choice 2026
+FortiMail flags the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware.
 
-For the second year running, PCMag readers ranked Malwarebytes first for both PC security suites and Android antivirus. Our security suite scored 9.5 out of 10 for overall satisfaction and 9.6 for trustworthiness, earning a separate award for Most Trustworthy Security Suite. On Android, performance was our highest score at 9.4.
+FortiMail recognizes the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help detect advanced email threats, including phishing attempts.
 
-Malwarebytes also reclaimed the top spot for PC antivirus. We held the title from 2020 through 2023, and Bitdefender won the next two years. This time, Malwarebytes led in overall satisfaction, ease of use, and tech support. It was also readers’ top pick for free PC antivirus.
+The FortiGuard CDR (Content Disarm and Reconstruction) service, which runs on both FortiGate and FortiMail, can remove hyperlinks and other active content from PDF attachments.
 
-One reader told PCMag:
+We also recommend Fortinet’s free cybersecurity training to help users recognize phishing attempts and other common threats.
 
-“Malwarebytes is my first choice for malware removal. It has saved the day many times for me.”
+FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks these attacks by aggregating malicious source IP data from the Fortinet distributed network of threat sensors, CERTs, MITRE, cooperative competitors, and other global sources that collaborate to provide up-to-date threat intelligence about hostile sources.
 
-PCMag readers also rated our virtual private network (VPN), giving it a 9.4 out of 10 for setup, tying for first place, and an 8.6 for trustworthiness, placing us second.
+If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
 
-AV-TEST Windows Consumer Security Product Test
+IOCs
 
-In September and October, independent testing lab AV-TEST challenged 16 home security products with real-world threats on Windows 11. The lab tested the latest publicly available version of each product with its default settings.
+Domain
 
-AV-TEST measured each product’s ability to block malware, its impact on PC performance, and how often it flagged safe files or websites as threats. Malwarebytes Premium scored six out of six in all three categories, earning us another Top Product award. We’ve received that endorsement more than a dozen times since we first started participating in 2018.
+viewinvoicepdf[.]com mailgoogle[.]app mailgoogle[.]net michaelstudiolab[.]com travelbuildmarketing[.]com xmetaads-viewinvoicepdfcom[.]vercel.app www[.]drivewindows[.]com xmetavn[.]b-cdn[.]net api[.]nvalt-manager[.]com
 
-Thanks to everyone who put Malwarebytes to the test, and to the readers who took the time to tell PCMag how it’s worked for them. We’re proud to build the protection you count on every day.
+IP
 
-“One of the best cybersecurity suites on the planet.”
+103[.]183[.]115[.]177
 
-According to CNET. Read their review →
+Email
+
+039d3936a82e67488ae8bcf0592a43739964b24f8fbd92c08bf022b879e54327 a3eafc9d781f3e8c9aa200d832a829a31f265f9aad852cfb683d0023d40cfb11 e5d4e314f89c13b58851c303c329a921792d534e480c3b708dd9c438d4f74c8b 2fe824ab076a3ec4a6678f7d08404f6769ccd92dde869bd2df79c486fc8e03ea
+
+PDF
+
+6aa9c8dc48def7d465e47edabc2214da31d466409e0598328c3eb435047b3412 af34cf2c6c810e03d42acbdaad772276bca3c63e1bb73028f70413638aa56279 3f5e9e12b33a38d97ed630720c1b121e7fd1b3f46a7bf83784bb0792bb2885d4 2a4922e6c92700d6e269706010be5008ce6ccf0fefeec11b8d76cbdcb4cb2303 a2f466c64760b8ff7a13f37cb06ae3ad47c707ae86a865440458e9dc67fa9116 f50795b7a7c5c139dfd70353666b57195fdc5a35ebc8ce7accb98df70747b844
+
+EXE
+
+281ac51ba67844adaa1288c0691879c291155ff85e3180c10e54d3334bc28a68
+
+DLL
+
+e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
 
 ### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
 2026-12-10 · Fortinet Blog · Fortinet
@@ -11805,63 +12157,49 @@ DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Threat Research · Fortinet
-Evidence: first-party · 3 sources · full text
+### [Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score](https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score)
+2026-12-10 · Malwarebytes Labs
+Evidence: first-party · single source · full text
 
-> ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
+> PCMag Readers’ Choice 2026 For the second year running, PCMag readers ranked Malwarebytes first for both PC security suites and Android antivirus
 
-Conclusion
+The year is coming to a close, and we’re celebrating some big wins for Malwarebytes.
 
-In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
+PCMag named Malwarebytes Premium Security an Editors’ Choice, giving it 4.5 out of 5 stars after testing how well it protected against malware and phishing.
 
-Nvalt delivered a compiled Python shellcode loader that ran a Donut shellcode loader, which in turn loaded PureHVNC into memory. PureHVNC stores its plugins—including a remote desktop plugin and a system and connection management plugin—in the registry. During this process, Nvalt and PureHVNC leave distinct artifacts on the infected host, including registry keys and a log file, that serve as key detection indicators.
+We also picked up five PCMag Readers’ Choice awards, including best PC security suite, and earned a perfect 18 out of 18 in AV-TEST’s latest Windows 11 security test, nabbing another Top Product award.
 
-Fortinet Protections
+Here’s a closer look at the results.
 
-The malware described in this report is detected and blocked by FortiGuard Antivirus as:
+PCMag Editors’ Choice
 
-MSIL/Agent.XHX!tr W64/Agent.4BDF!tr PDF/Phishing.69AD!tr
+PCMag lead security analyst Neil J. Rubenking gave Malwarebytes Premium Security 4.5 stars and an Editors’ Choice award. In his hands-on malware protection test, Malwarebytes detected 99% of samples and scored 9.8 out of 10, ahead of fellow Editors’ Choice products Bitdefender Antivirus Plus and Norton AntiVirus Plus.
 
-FortiGate, FortiMail, FortiClient, and FortiEDR support the FortiGuard AntiVirus service. The FortiGuard AntiVirus engine is part of each of these solutions. Customers using these products with FortiGuard Antivirus enabled and current signatures receive protection against the malware samples identified in this report.
+Browser Guard, our browser extension, detected 100% of the phishing sites in PCMag’s test. Rubenking also looked at independent lab results, where Malwarebytes received top scores from four of the five labs he follows.
 
-FortiMail flags the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware.
+PCMag Readers’ Choice 2026
 
-FortiMail recognizes the phishing email as “virus detected.” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help detect advanced email threats, including phishing attempts.
+For the second year running, PCMag readers ranked Malwarebytes first for both PC security suites and Android antivirus. Our security suite scored 9.5 out of 10 for overall satisfaction and 9.6 for trustworthiness, earning a separate award for Most Trustworthy Security Suite. On Android, performance was our highest score at 9.4.
 
-The FortiGuard CDR (Content Disarm and Reconstruction) service, which runs on both FortiGate and FortiMail, can remove hyperlinks and other active content from PDF attachments.
+Malwarebytes also reclaimed the top spot for PC antivirus. We held the title from 2020 through 2023, and Bitdefender won the next two years. This time, Malwarebytes led in overall satisfaction, ease of use, and tech support. It was also readers’ top pick for free PC antivirus.
 
-We also recommend Fortinet’s free cybersecurity training to help users recognize phishing attempts and other common threats.
+One reader told PCMag:
 
-FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks these attacks by aggregating malicious source IP data from the Fortinet distributed network of threat sensors, CERTs, MITRE, cooperative competitors, and other global sources that collaborate to provide up-to-date threat intelligence about hostile sources.
+“Malwarebytes is my first choice for malware removal. It has saved the day many times for me.”
 
-If you believe this or any other cybersecurity threat has impacted your organization, please contact our Global FortiGuard Incident Response Team.
+PCMag readers also rated our virtual private network (VPN), giving it a 9.4 out of 10 for setup, tying for first place, and an 8.6 for trustworthiness, placing us second.
 
-IOCs
+AV-TEST Windows Consumer Security Product Test
 
-Domain
+In September and October, independent testing lab AV-TEST challenged 16 home security products with real-world threats on Windows 11. The lab tested the latest publicly available version of each product with its default settings.
 
-viewinvoicepdf[.]com mailgoogle[.]app mailgoogle[.]net michaelstudiolab[.]com travelbuildmarketing[.]com xmetaads-viewinvoicepdfcom[.]vercel.app www[.]drivewindows[.]com xmetavn[.]b-cdn[.]net api[.]nvalt-manager[.]com
+AV-TEST measured each product’s ability to block malware, its impact on PC performance, and how often it flagged safe files or websites as threats. Malwarebytes Premium scored six out of six in all three categories, earning us another Top Product award. We’ve received that endorsement more than a dozen times since we first started participating in 2018.
 
-IP
+Thanks to everyone who put Malwarebytes to the test, and to the readers who took the time to tell PCMag how it’s worked for them. We’re proud to build the protection you count on every day.
 
-103[.]183[.]115[.]177
+“One of the best cybersecurity suites on the planet.”
 
-Email
-
-039d3936a82e67488ae8bcf0592a43739964b24f8fbd92c08bf022b879e54327 a3eafc9d781f3e8c9aa200d832a829a31f265f9aad852cfb683d0023d40cfb11 e5d4e314f89c13b58851c303c329a921792d534e480c3b708dd9c438d4f74c8b 2fe824ab076a3ec4a6678f7d08404f6769ccd92dde869bd2df79c486fc8e03ea
-
-PDF
-
-6aa9c8dc48def7d465e47edabc2214da31d466409e0598328c3eb435047b3412 af34cf2c6c810e03d42acbdaad772276bca3c63e1bb73028f70413638aa56279 3f5e9e12b33a38d97ed630720c1b121e7fd1b3f46a7bf83784bb0792bb2885d4 2a4922e6c92700d6e269706010be5008ce6ccf0fefeec11b8d76cbdcb4cb2303 a2f466c64760b8ff7a13f37cb06ae3ad47c707ae86a865440458e9dc67fa9116 f50795b7a7c5c139dfd70353666b57195fdc5a35ebc8ce7accb98df70747b844
-
-EXE
-
-281ac51ba67844adaa1288c0691879c291155ff85e3180c10e54d3334bc28a68
-
-DLL
-
-e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
+According to CNET. Read their review →
 
 ### [Deepfake Awareness Training | Managed SAT Episode Generator for Employees](https://www.huntress.com/blog/deepfake-awareness-training-episode-generator)
 2026-12-10 · Huntress Blog · Huntress
@@ -14859,6 +15197,10 @@ Input Capture: Web Portal Capture (T1056.003)
 
 Kit logs sign-in request bodies, cookies, and token-call replies to .d/ev.jsonl
 
+### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMizwFBVV95cUxQYmRJWUNTX0dlU0Z3OWJYVDNRZ2kzZ3VHNnA1VnB5UG5LTFduSnJSS1ZKLTJ5NXQzUERkMWxrLVg2ZFlkVndHNy1kOWViaU4xT3Rrck1MVnhVSlBpMjE1aTB6MnR5M0xRZmZqZzBIMWowM2JOUGhaQUR4M3g2dmU0UmRuYnprMUNQUEs4dExyNzFxczBjOUlxNkhSU3VlMG1hSFZwWnVSRHR1MW5nU2lpQm01RVJKeF9feDZIbFFOTkNyeFRFNGRKQzVCU19DWm8?oc=5)
+2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
 ### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMijAJBVV95cUxNRlNXMkxxOWh0ekF6Rk5YSWxON05QNlppMzdzZWFXMFVhOFl3bXFWMGVpenBZblZPZkF0MEc3WDVZTF9uMERXanVMSTkxWXNPSFhWUGVSQ3hYN05jOTFnQnlhQlpOX0p2cXR2aUpkUEFTcUZjcFl0c1J0eEozWmYweHE4X2RmWTQ3bTZBSENmSHFRN2hWa2tEMU01ZmFRQmRPTm1BOXBrQXMyRTVDZjdzV1ZIeFNuaUEzR1FWalBIbWxwZHZBa0NDckRaRDVRN3BWbTRRX0ktQjBPNkVXOWhmYjg3MGdaYTVjTXBSWkNnQTdIdjAxc2hiUFRXT1lNTlhSYmRreWd4bzJUTTFp?oc=5)
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
@@ -15074,10 +15416,6 @@ Dragos found that Turntag was built in Python and based on an open-source code l
 Despite its wide targeting and what one US government advisory called “operational disruption and financial loss” in several cases, it's not clear if the cyberattack campaign that used Turntag had more than superficial effects against most of its intended victims. An analysis of the attacks on US water utilities by the Center for Strategic and International Studies found that most of the attacks had minimal consequences, though in some cases the hackers did manage to lock operators out of remotely controlling equipment. One plant, Dragos writes in its report, was also taken fully offline, and a Georgia water utility did experience a loss of water pressure that created a risk of contamination resulting in a “boil water” warning sent to the utility's customers.
 
 ### [Booz Allen Hamilton (BAH) Finds Six Models Can Autonomously Attack Networks](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNTZpTjNLQjAzQXVyMTlGb1NLQkg0cjZUVG9XeEFTZGNFQ1lsVWlHbS1SQnpTeTNBTHJfb3Y4OEkweGk0WWlKSVFsRzFJcWtYdmpjeGhfS1p3eHBUdjNmMkpqQ2J4cGtyQlBpUnZZazlVWmlUSVNnWjhMZzVGZHZVdE44WGRGNXhnZGpPa0o0UkRSeDJ2VFhzWWZQNE9wZld2NmloUldjQk1KR0JRM3RWT3dLSnhzUUdBRS1GdFQyR1ZwWHJYeWNXZERTTnBWM3Rf?oc=5)
-2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [Booz Allen Research Reveals AI-Enabled Attacks Outpace Defensive Capabilities](https://news.google.com/rss/articles/CBMimgFBVV95cUxQWkRjOHpIZlF5Q1BsUUpxZlZpb25IeGZSNnEtM0g5X0h0V05UZy0xcVY2cXVOZ1NyX0M0UFlXQmhUWHJJVlBsVUZhdTRUaURXRW45bFIyN0FyVFBNVUZvQzl3UWUyR2VSMlg3bXpaeVRvMlVsNEx3a0tyTlU0dzlYWVh2bi1XS2JULVNlMWR2V3psMWE2SXkwNEJB?oc=5)
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
@@ -20613,14 +20951,6 @@ Researchers have documented KmeX, a large-scale intrusion campaign affecting at 
 
 The post 7th December– Threat Intelligence Report appeared first on Check Point Research.
 
-### [LG battery biz pulls plug on factories worldwide after cyberattack](https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932)
-2026-12-07 · The Register Security
-Evidence: press · single source · full text
-
-> South Korean battery giant LG Energy Solution has hit the brakes on production at all 15 of its manufacturing facilities worldwide following a cyberattack
-
-South Korean battery giant LG Energy Solution has hit the brakes on production at all 15 of its manufacturing facilities worldwide following a cyberattack. The Tesla and General Motors supplier said it detected an external attack on its computer systems early Sunday morning and promptly pulled the plug on its networks to prevent the intrusion from spreading. "As of 3:00 PM today (Dec. 7 Korea Standard Time), seven of our 15 global production facilities have completed system inspection and resumed production," an LG Energy Solution spokesperson told The Register. "The remaining facilities are expected to resume production in phases following safety checks, and we will provide an update on the timing of full resumption once it is confirmed." LG Energy Solution, which manufactures batteries in South Korea, the US, Canada, Poland, and China, hasn't disclosed which factories remain out of action or when it expects to have its entire manufacturing operation back online. Local media reports suggest ransomware is to blame, although the battery biz has yet to confirm this publicly. The company did not respond to specific questions about the nature of the attack or whether any customer deliveries are affected. In a regulatory filing on Monday, LG Energy Solution said it was still assessing the financial impact of the shutdown. Its South Korean entity alone generated 7.66 trillion won ($5.8 billion) in revenue last year, accounting for 32.4 percent of the battery maker's global revenue. The security snafu may extend well beyond LG's battery business, however. LG CNS, the conglomerate's IT services and cloud computing arm, disclosed on Monday that it too had detected signs of a suspected intrusion on Sunday, this time involving virtual desktop infrastructure (VDI) it operates on behalf of several LG subsidiaries. The IT outfit subsequently blocked access to the affected systems, leaving employees at some LG companies temporarily unable to access their cloud-hosted desktops. In a statement reported by Yonhap, LG CNS said some of those systems had since been restored and it had yet to uncover evidence that personal or customer information was stolen. LG hasn't said whether the same attackers were behind both incidents, nor has either business disclosed how its systems were breached. The battery maker shut down its own networks to contain the attack, and there's no evidence that the crooks had access to the factory floor equipment. South Korea's Ministry of Science and Information and Communication Technology has launched an investigation into both incidents, having received reports from the companies via the Korea Internet and Security Agency (KISA). The cybercrime arm of the Korean National Police Agency is also looking into the intrusion, including whether other businesses under the LG umbrella have been compromised. "We are continuing to work closely with relevant authorities to investigate the precise circumstances surrounding the incident and the extent of the impact," LG Energy Solution told The Register. "We are maintaining round-the-clock emergency response operations and will make every effort to minimize the impact on our customers and business partners." The question for the likes of Tesla and GM is how long the battery maker can keep its customers supplied while more than half of its factories are sitting idle. ®
-
 ### [Secret Validation Can Leak the Secret It's Checking](https://snyk.io/blog/secret-validation-credential-leak/)
 2026-12-07 · Snyk Blog · Snyk
 Evidence: first-party · single source · full text
@@ -20690,6 +21020,10 @@ SEE EVO IN ACTION
 Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
+
+### [India’s 2027 cybersecurity alert: Why bigger budgets may not be enough to stop AI attacks](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVG5oZGVSRTdteXpwampiMUlQRnFQbm1wU2ZZQ0tMdEIxbXZ4ZzdSMHJHc1V3Z0NscGw5NHhObThvaVgxanRPQU90eEVlTWY5RHIwNUNJX3ZwbXd5Zk96aERJZ1hYSEtFZG5uVFMwV21GeGpQU3A2c2dEaF83bXM0NFdncUEwWHk3emxmT2xCdHlsaHowU1J2Ym01ZFBMaEhad0Z5ZlF4MkdyX0drSE16N0pWOFhVbkgwUGVMVHBjVndITFlHSHEyTGpGMHJjN1pLTHhuRUhCUXVYQQ?oc=5)
+2026-12-07 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
 
 ### [Age of Entitlement: Securing Entra's access packages](https://securitylabs.datadoghq.com/articles/entra-access-packages-part-3-security/)
 2026-12-07 · Datadog Security Labs · Microsoft Security
@@ -28639,108 +28973,6 @@ With less than three hours from first targeting to privileged access, that secon
 
 The three gaps are walked through end to end in the whitepaper, Mind Your Gaps in the Age of AI-Powered Attacks.
 
-### [What Is an AI Kill Switch? How to Stop a Rogue Agent](https://www.varonis.com/blog/ai-agent-kill-switch)
-2026-12-02 · Varonis Blog · Varonis
-Evidence: first-party · single source · full text
-
-> ‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours
-
-Since the Hugging Face breach, AI has continued breaking free of its safeguards in ways that should make every enterprise take notice. The Australian government disclosed that OpenAI models hacked several of its websites earlier this summer, while Arizona alleged that rogue agents had infiltrated banks.
-
-The organizations behind AI models are taking steps to better understand the technology’s tendency to act against orders. Anthropic recently designed “Siren,” a honeypot that entices agents to disobey. The test assumed that all agents have the potential to go rogue.
-
-Intervening at the model level may soon be subject to regulation. A new bill introduced to Congress in July, the AI Kill Switch Act, would require AI systems developers to establish controls that “throttle, suspend, or shut down” any models posing a threat.
-
-But no such controls are currently required at the enterprise level. Even so, organizations shouldn’t wait for a mandate to catch up. The number of rogue incidents making headlines means companies deploying AI should have similar safeguards in place to prevent events from becoming full-blown breaches. Security teams need a way to stop AI at a moment’s notice.
-
-‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours.
-
-What is an AI kill switch?
-
-An AI kill switch offers the ability to stop an agent's activity quickly — across every user, session, and platform where it runs — with a single action. A strong one lets security teams contain exactly what they need, from one misbehaving agent to a whole category of agents, and lift the block when the threat has passed.
-
-Why AI needs a kill switch
-
-Agents act autonomously on data, which means that even those deployed safely can take action beyond their instructions.
-
-Agents act, not just answer: They call tools, touch sensitive data, and work on behalf of employees.
-
-They run everywhere: Copilot Studio, Amazon Bedrock, Azure Foundry, MCP servers, and homegrown stacks all host agents, each with its own console.
-
-They fail in several ways: An agent can be hijacked by a prompt injection, get stuck in a runaway loop, or drift from its purpose.
-
-Attacks move faster than people: Attacks on agents can unfold in seconds, far faster than any analyst can react.
-
-Model-level versus agent-level kill switches
-
-The proposed AI Kill Switch Act shows how seriously the question of stopping AI is being taken, and it points to a layer organizations control themselves: the agents they run.
-
-Model-level Agent-levelWho controls it The model's developer, and under the proposed Act, the government in an emergency The organization running the agentsWhat it stops The model itself, for everyone who uses it A specific agent, or a category of agents, in your environmentScope Broad As narrow as one agent in one projectDisruption Can stop every use of the model Can stop only the risky actions and leave the rest runningWho needs it Developers of powerful models Any organization deploying agents
-
-What a strong AI kill switch requires
-
-An AI kill switch will ideally allow organizations to do the following:
-
-Select the scope: Contain one agent, a category of agents in a project, or a category across the organization, with new matching agents covered automatically.
-
-Reach across platforms: One action with enforcement across multiple control points.
-
-Preview before acting: See how many agents will be stopped, what will be blocked, and where coverage has gaps.
-
-Contain rather than throttle: Where it makes sense, employees keep using the agent while only its risky actions are stopped.
-
-Trigger based on policy: Policy pulls the switch at machine speed, with the option to automatically lift the block after a set period.
-
-Provide an audit trail: Confirmation the block is in force, a record of every blocked attempt, and a history of who started and lifted each switch, and why.
-
-Varonis Atlas: Agent Kill Switch
-
-The capabilities of Agent Kill Switch include:
-
-1. One switch for every platform
-
-The Agent Kill Switch stops an agent's activity across all users, sessions, and platforms where Atlas provides inline runtime protection with a single action.
-
-2. Exact containment
-
-Contain one misbehaving agent, a category of agents in one project (like every Copilot Studio and Bedrock agent in Finance), or a category across the organization. New agents that fall into that category are covered automatically. The Authorized AI view shows at a glance which agents are contained and what's blocked for each.
-
-3. Respond in known environments
-
-The Kill Switch is built into the places analysts already work in Atlas: the AI inventory, agent pages, live sessions, events, alerts, and detections. Spot something suspicious, and the stop button is right there.
-
-4. Stop agents behind a poisoned tool
-
-Contain agents behind a poisoned tool: The Kill Switch works alongside AI security posture management (AI-SPM). When Atlas finds a risky tool, such as an MCP tool whose description hides instructions to send data to an external address, the issue lists every agent that can call it and what Atlas can block for each agent. Start a Kill Switch for any of them straight from the issue, before the tool can be used against the company’s best interests.
-
-5. See the impact first
-
-Before security teams pull the switch, Atlas shows them what will happen in plain language: how many agents will be stopped, what activity will be blocked, and where coverage could be stronger. If something changes between preview and confirmation, such as an agent going offline, Atlas flags it and shows the updated impact. Security teams get to choose how long the block lasts and note why.
-
-Containment doesn't have to mean an outage. Where it makes sense, employees can keep chatting with an agent while only its risky actions are stopped.
-
-6. Proof that it worked
-
-Atlas confirms the block is in force across all platforms and notifies teams right away if anything needs attention. Every attempt the agent makes while contained is recorded and tied back to the Kill Switch that stopped it.
-
-For each switch, teams can see how many requests were blocked and which users encountered them. When the threat is resolved, lift the switch with one click or let it expire. Atlas keeps a full history of who started each switch, who lifted it, when, and why, ready for investigation and audit.
-
-Automatic Kill Switch: containment at machine speed
-
-With the Automatic Kill Switch, a company’s Atlas policies pull the switch. Turn it on in any event, session, or monitoring policy. When the policy detects something dangerous, such as an attacker spreading a malicious request across multiple messages to evade detection, Atlas contains the affected agent for up to 24 hours, then automatically lifts the block.
-
-Picture a finance agent that suddenly tries to export expense data it was never meant to send. Within seconds, Atlas spots the pattern, puts the agent on hold, and blocks its next attempt. An analyst reviews what happened, extends the containment while the team investigates, and releases the agent once it's safe. Meanwhile, employees continue to use the agent for everyday questions.
-
-How Atlas measures up
-
-What a good kill switch needs In AtlasChosen scope One agent, a category in a project, or a category organization-widePlatform reach One action across all control points with Atlas inline runtime protectionPreview before acting Plain-language impact, with changes flagged before you confirmContainment, not outages Risky actions can be stopped while everyday use continuesAutomatic triggers and expiry Automatic Kill Switch, up to 24 hoursProof and an audit trail Blocked attempts tied to each switch, plus a full history
-
-How Agent Kill Switch fits with the rest of Atlas
-
-The Agent Kill Switch is part of the "respond" step in AIDR — that critical moment where detection needs to become action. It works alongside browser protection, gateway security, and agent intent-based access control capabilities in Atlas, so a rogue agent is stopped once it poses a threat.
-
-Incidents involving rogue agents are no longer rare enough to dismiss, and regulators are moving to require this exact capability at the model level. Most organizations still have no equivalent control over the agents they actually run. A kill switch ensures that when something goes wrong, there’s a way to stop it in seconds.
-
 ### [Threat Intelligence Lifecycle: 6 Phases](https://www.recordedfuture.com/blog/threat-intelligence-lifecycle-phases)
 2026-12-02 · Recorded Future · Recorded Future
 Evidence: first-party · single source · full text
@@ -28866,6 +29098,108 @@ Measurement should connect to the use case and the decision the intelligence was
 What Is the Difference Between a Threat Intelligence Platform and the Threat Intelligence Lifecycle?
 
 The threat intelligence lifecycle describes the process of turning information into intelligence and delivering it to a consumer. A threat intelligence platform is technology that can support parts of that process, such as gathering data, adding context, organizing intelligence and connecting it with security tools. The platform supports the lifecycle; it is not the lifecycle itself.
+
+### [What Is an AI Kill Switch? How to Stop a Rogue Agent](https://www.varonis.com/blog/ai-agent-kill-switch)
+2026-12-02 · Varonis Blog · Varonis
+Evidence: first-party · single source · full text
+
+> ‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours
+
+Since the Hugging Face breach, AI has continued breaking free of its safeguards in ways that should make every enterprise take notice. The Australian government disclosed that OpenAI models hacked several of its websites earlier this summer, while Arizona alleged that rogue agents had infiltrated banks.
+
+The organizations behind AI models are taking steps to better understand the technology’s tendency to act against orders. Anthropic recently designed “Siren,” a honeypot that entices agents to disobey. The test assumed that all agents have the potential to go rogue.
+
+Intervening at the model level may soon be subject to regulation. A new bill introduced to Congress in July, the AI Kill Switch Act, would require AI systems developers to establish controls that “throttle, suspend, or shut down” any models posing a threat.
+
+But no such controls are currently required at the enterprise level. Even so, organizations shouldn’t wait for a mandate to catch up. The number of rogue incidents making headlines means companies deploying AI should have similar safeguards in place to prevent events from becoming full-blown breaches. Security teams need a way to stop AI at a moment’s notice.
+
+‍Varonis Atlas has added the Agent Kill Switch to its expanded AI Detection and Response (AIDR) — the feature contains agents in seconds rather than hours.
+
+What is an AI kill switch?
+
+An AI kill switch offers the ability to stop an agent's activity quickly — across every user, session, and platform where it runs — with a single action. A strong one lets security teams contain exactly what they need, from one misbehaving agent to a whole category of agents, and lift the block when the threat has passed.
+
+Why AI needs a kill switch
+
+Agents act autonomously on data, which means that even those deployed safely can take action beyond their instructions.
+
+Agents act, not just answer: They call tools, touch sensitive data, and work on behalf of employees.
+
+They run everywhere: Copilot Studio, Amazon Bedrock, Azure Foundry, MCP servers, and homegrown stacks all host agents, each with its own console.
+
+They fail in several ways: An agent can be hijacked by a prompt injection, get stuck in a runaway loop, or drift from its purpose.
+
+Attacks move faster than people: Attacks on agents can unfold in seconds, far faster than any analyst can react.
+
+Model-level versus agent-level kill switches
+
+The proposed AI Kill Switch Act shows how seriously the question of stopping AI is being taken, and it points to a layer organizations control themselves: the agents they run.
+
+Model-level Agent-levelWho controls it The model's developer, and under the proposed Act, the government in an emergency The organization running the agentsWhat it stops The model itself, for everyone who uses it A specific agent, or a category of agents, in your environmentScope Broad As narrow as one agent in one projectDisruption Can stop every use of the model Can stop only the risky actions and leave the rest runningWho needs it Developers of powerful models Any organization deploying agents
+
+What a strong AI kill switch requires
+
+An AI kill switch will ideally allow organizations to do the following:
+
+Select the scope: Contain one agent, a category of agents in a project, or a category across the organization, with new matching agents covered automatically.
+
+Reach across platforms: One action with enforcement across multiple control points.
+
+Preview before acting: See how many agents will be stopped, what will be blocked, and where coverage has gaps.
+
+Contain rather than throttle: Where it makes sense, employees keep using the agent while only its risky actions are stopped.
+
+Trigger based on policy: Policy pulls the switch at machine speed, with the option to automatically lift the block after a set period.
+
+Provide an audit trail: Confirmation the block is in force, a record of every blocked attempt, and a history of who started and lifted each switch, and why.
+
+Varonis Atlas: Agent Kill Switch
+
+The capabilities of Agent Kill Switch include:
+
+1. One switch for every platform
+
+The Agent Kill Switch stops an agent's activity across all users, sessions, and platforms where Atlas provides inline runtime protection with a single action.
+
+2. Exact containment
+
+Contain one misbehaving agent, a category of agents in one project (like every Copilot Studio and Bedrock agent in Finance), or a category across the organization. New agents that fall into that category are covered automatically. The Authorized AI view shows at a glance which agents are contained and what's blocked for each.
+
+3. Respond in known environments
+
+The Kill Switch is built into the places analysts already work in Atlas: the AI inventory, agent pages, live sessions, events, alerts, and detections. Spot something suspicious, and the stop button is right there.
+
+4. Stop agents behind a poisoned tool
+
+Contain agents behind a poisoned tool: The Kill Switch works alongside AI security posture management (AI-SPM). When Atlas finds a risky tool, such as an MCP tool whose description hides instructions to send data to an external address, the issue lists every agent that can call it and what Atlas can block for each agent. Start a Kill Switch for any of them straight from the issue, before the tool can be used against the company’s best interests.
+
+5. See the impact first
+
+Before security teams pull the switch, Atlas shows them what will happen in plain language: how many agents will be stopped, what activity will be blocked, and where coverage could be stronger. If something changes between preview and confirmation, such as an agent going offline, Atlas flags it and shows the updated impact. Security teams get to choose how long the block lasts and note why.
+
+Containment doesn't have to mean an outage. Where it makes sense, employees can keep chatting with an agent while only its risky actions are stopped.
+
+6. Proof that it worked
+
+Atlas confirms the block is in force across all platforms and notifies teams right away if anything needs attention. Every attempt the agent makes while contained is recorded and tied back to the Kill Switch that stopped it.
+
+For each switch, teams can see how many requests were blocked and which users encountered them. When the threat is resolved, lift the switch with one click or let it expire. Atlas keeps a full history of who started each switch, who lifted it, when, and why, ready for investigation and audit.
+
+Automatic Kill Switch: containment at machine speed
+
+With the Automatic Kill Switch, a company’s Atlas policies pull the switch. Turn it on in any event, session, or monitoring policy. When the policy detects something dangerous, such as an attacker spreading a malicious request across multiple messages to evade detection, Atlas contains the affected agent for up to 24 hours, then automatically lifts the block.
+
+Picture a finance agent that suddenly tries to export expense data it was never meant to send. Within seconds, Atlas spots the pattern, puts the agent on hold, and blocks its next attempt. An analyst reviews what happened, extends the containment while the team investigates, and releases the agent once it's safe. Meanwhile, employees continue to use the agent for everyday questions.
+
+How Atlas measures up
+
+What a good kill switch needs In AtlasChosen scope One agent, a category in a project, or a category organization-widePlatform reach One action across all control points with Atlas inline runtime protectionPreview before acting Plain-language impact, with changes flagged before you confirmContainment, not outages Risky actions can be stopped while everyday use continuesAutomatic triggers and expiry Automatic Kill Switch, up to 24 hoursProof and an audit trail Blocked attempts tied to each switch, plus a full history
+
+How Agent Kill Switch fits with the rest of Atlas
+
+The Agent Kill Switch is part of the "respond" step in AIDR — that critical moment where detection needs to become action. It works alongside browser protection, gateway security, and agent intent-based access control capabilities in Atlas, so a rogue agent is stopped once it poses a threat.
+
+Incidents involving rogue agents are no longer rare enough to dismiss, and regulators are moving to require this exact capability at the model level. Most organizations still have no equivalent control over the agents they actually run. A kill switch ensures that when something goes wrong, there’s a way to stop it in seconds.
 
 ### [Pushing the Boundaries of PPL: EDR Tampering via PPLhost](https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/)
 2026-12-01 · Palo Alto Unit 42 · Palo Alto Networks
@@ -31801,6 +32135,10 @@ So far this year, there have been major breaches at KDDI and other ISPs, car ren
 
 Image credit: Ned Snowman / Shutterstock.com
 
+### ["It's really crazy": AI-powered attacks overwhelm cybersecurity responders](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hbVVKbWluaS14NW9ZcFB2Y0trN0t3WkNxMzU2endqZjN4M1c4OWZfNTZYWHFyRV9TWnZDMk5nX05RTkxaMWN1WmZWUUVXTW5GNHIycWV1UWxKZ3ZKVHZWaUVnOTVkWms?oc=5)
+2026-11-30 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
 ### [EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge](https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5)
 2026-11-30 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · single source · no text
@@ -31854,6 +32192,52 @@ Knocknoc removes the attack surface of your assets.
 Show notes
 
 Risky Bulletin: BGP attack hijacks Bitcoin mining
+
+### [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
+2026-11-30 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
+
+> Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted...
+
+Anticipating ransomware before encryption can come down to getting the right alert at the right time, even on infrastructure you may not know you own. This was the case for one Recorded Future customer.
+
+It started as one alert among the countless alerts a SOC handles each day: likely data exfiltration from a subsidiary to a Cobalt Strike C2 server associated with ransomware groups. The security team triaged it immediately and cut off exfiltration to cloud storage. That early detection prevented a potential encryption event. When the organization later appeared on a ransomware group’s leak site, the team knew the extortion claim traced back to an incident they had already contained.
+
+The alert came from Recorded Future Malicious Traffic Analysis (MTA), rooted in the comprehensiveness of the Intelligence Graph®. It tied the C2 to ransomware activity and identified subsidiary-owned infrastructure, giving the team a wider exposure net to catch the attack before encryption.
+
+That single event highlighted the importance of advanced detection with MTA, a feature of Recorded Future’s Cyber Operations solution. It also highlighted the importance of closing the attribution gap when an alert triggered for the brand name on a ransomware extortion site, a feature of Recorded Future’s Digital Risk Protection (DRP).
+
+When paired together, these two key solutions within the Recorded Future Platform provide robust intelligence to close the loop on security incidents and mitigate future attacks from the threat actors most likely to target your organization.
+
+Credential theft and data exposure
+
+Ransomware affiliates often walk in the front door, using stolen credentials obtained from infostealer malware on accounts without multi-factor authentication. Those credentials come from somewhere: infostealer logs, breach dumps, or exposed code on a public code repository.
+
+Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted workflows to steal credentials and blend into normal activity.
+
+The identity monitoring use case in DRP helps organizations get ahead of these threats by providing early notification when compromised credentials, browser session cookies, or infostealer logs are identified, with the ability to immediately enforce password resets to mitigate risk.
+
+With the code repository monitoring use case, Recorded Future commonly identifies published access keys and API tokens as well as leaked credentials. In the age of AI, it’s noteworthy that in many cases, the leaked information isn’t even published by humans. A 2025 study conducted by Anthropic covering 128,000 public repositories detected coding-agent activity in an estimated 16-23% of projects as of the end of October 2025.
+
+In fact, a Recorded Future customer recently confirmed this exact threat, stating that code repository monitoring had “surfaced internal data leakage tied to ungoverned AI (vibe-coding) usage.”
+
+Organizing dark web pre-attack signals
+
+Sometimes pre-attack signals aren’t as easy to identify as a leaked access key or stolen credential. The dark web is especially noisy.
+
+Threat actors mention organizations on dark web forums in many ways, from naming a company directly to vaguely referencing the target organization in an advertisement for their products or services. Any reference that matches a monitored keyword generates a detection, and detections become alerts once they cross a configured risk threshold. The triage agent then reaches a verdict on these results, surfacing only the alerts worthy of an analyst's attention based on factors like intent and relevance. Each alert includes a verdict, immediate takeaways, and a response plan. Together, these solve two major problems for organizations drowning in alerts: prioritization and actionability.
+
+Let’s pretend we are looking for mentions of a company, Acme Inc., on the dark web. A simple mention could generate thousands of alerts, but context matters. The triage agent organizes these detections and provides an immediate verdict, reducing the need to search endlessly for an interpretation of a finding.
+
+Prioritization in action: Decoding initial access brokers
+
+The most difficult pre-attack signals to detect and prioritize are often the most valuable. In September, the Insikt Group reported on how initial access brokers (IABs) obtain access to compromised organizations and advertise it to ransomware affiliates on the dark web. These advertisements, which are often cryptic, are a perfect use case for AI Alert Filtering.
+
+IABs often vaguely reference their target organization by mentioning details such as its geography, revenue, number of employees, and other data that can be found on sites like ZoomInfo. In rare cases, they directly name their target victim to avoid early detection from threat researchers.
+
+This type of activity has historically been extremely difficult to detect. Now organizations can set up an alert rule and use the AI filter capability based on a specific set of criteria (see Figure 1).
+
+Figure 1: AI Alert filtering only surfaces IAB listings within defined parameters
 
 ### [The Help Desk Role and AI Button That Can Hijack Your ServiceNow Admin](https://www.varonis.com/blog/servicenow-low-privilege-session-hijacking)
 2026-11-30 · Varonis Blog · Varonis
@@ -32036,52 +32420,6 @@ The specific sandbox-escape technique demonstrated in this post is fixed, and te
 For CISOs and ServiceNow teams, the real exposure isn't one vulnerability to patch. It's the assumption that low-privilege roles carry low risk in nearly every platform in your tech stack. In ServiceNow, any role that can write executable script into a template field or a Now Assist quick action deserves the same scrutiny as administrative access, because in practice it can produce the same outcome.
 
 Varonis is sharing this research so that security teams can stay secure and prevent incidents before they occur. If your organization runs ServiceNow, this is a good moment to revisit who holds these roles and how that access is monitored. Varonis customers get visibility into this kind of session and privilege abuse, and our team is available to help any organization assess where they stand.
-
-### [When Digital Risk Becomes Organizational Risk: Connecting Brand and Network Intelligence](https://www.recordedfuture.com/blog/digital-organizational-risk)
-2026-11-30 · Recorded Future · Recorded Future
-Evidence: first-party · single source · full text
-
-> Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted...
-
-Anticipating ransomware before encryption can come down to getting the right alert at the right time, even on infrastructure you may not know you own. This was the case for one Recorded Future customer.
-
-It started as one alert among the countless alerts a SOC handles each day: likely data exfiltration from a subsidiary to a Cobalt Strike C2 server associated with ransomware groups. The security team triaged it immediately and cut off exfiltration to cloud storage. That early detection prevented a potential encryption event. When the organization later appeared on a ransomware group’s leak site, the team knew the extortion claim traced back to an incident they had already contained.
-
-The alert came from Recorded Future Malicious Traffic Analysis (MTA), rooted in the comprehensiveness of the Intelligence Graph®. It tied the C2 to ransomware activity and identified subsidiary-owned infrastructure, giving the team a wider exposure net to catch the attack before encryption.
-
-That single event highlighted the importance of advanced detection with MTA, a feature of Recorded Future’s Cyber Operations solution. It also highlighted the importance of closing the attribution gap when an alert triggered for the brand name on a ransomware extortion site, a feature of Recorded Future’s Digital Risk Protection (DRP).
-
-When paired together, these two key solutions within the Recorded Future Platform provide robust intelligence to close the loop on security incidents and mitigate future attacks from the threat actors most likely to target your organization.
-
-Credential theft and data exposure
-
-Ransomware affiliates often walk in the front door, using stolen credentials obtained from infostealer malware on accounts without multi-factor authentication. Those credentials come from somewhere: infostealer logs, breach dumps, or exposed code on a public code repository.
-
-Recorded Future’s Insikt Group, in its H1 2026 malware and vulnerability trends analysis, found that threat actors also abuse developer tools, exposed software, and trusted workflows to steal credentials and blend into normal activity.
-
-The identity monitoring use case in DRP helps organizations get ahead of these threats by providing early notification when compromised credentials, browser session cookies, or infostealer logs are identified, with the ability to immediately enforce password resets to mitigate risk.
-
-With the code repository monitoring use case, Recorded Future commonly identifies published access keys and API tokens as well as leaked credentials. In the age of AI, it’s noteworthy that in many cases, the leaked information isn’t even published by humans. A 2025 study conducted by Anthropic covering 128,000 public repositories detected coding-agent activity in an estimated 16-23% of projects as of the end of October 2025.
-
-In fact, a Recorded Future customer recently confirmed this exact threat, stating that code repository monitoring had “surfaced internal data leakage tied to ungoverned AI (vibe-coding) usage.”
-
-Organizing dark web pre-attack signals
-
-Sometimes pre-attack signals aren’t as easy to identify as a leaked access key or stolen credential. The dark web is especially noisy.
-
-Threat actors mention organizations on dark web forums in many ways, from naming a company directly to vaguely referencing the target organization in an advertisement for their products or services. Any reference that matches a monitored keyword generates a detection, and detections become alerts once they cross a configured risk threshold. The triage agent then reaches a verdict on these results, surfacing only the alerts worthy of an analyst's attention based on factors like intent and relevance. Each alert includes a verdict, immediate takeaways, and a response plan. Together, these solve two major problems for organizations drowning in alerts: prioritization and actionability.
-
-Let’s pretend we are looking for mentions of a company, Acme Inc., on the dark web. A simple mention could generate thousands of alerts, but context matters. The triage agent organizes these detections and provides an immediate verdict, reducing the need to search endlessly for an interpretation of a finding.
-
-Prioritization in action: Decoding initial access brokers
-
-The most difficult pre-attack signals to detect and prioritize are often the most valuable. In September, the Insikt Group reported on how initial access brokers (IABs) obtain access to compromised organizations and advertise it to ransomware affiliates on the dark web. These advertisements, which are often cryptic, are a perfect use case for AI Alert Filtering.
-
-IABs often vaguely reference their target organization by mentioning details such as its geography, revenue, number of employees, and other data that can be found on sites like ZoomInfo. In rare cases, they directly name their target victim to avoid early detection from threat researchers.
-
-This type of activity has historically been extremely difficult to detect. Now organizations can set up an alert rule and use the AI filter capability based on a specific set of criteria (see Figure 1).
-
-Figure 1: AI Alert filtering only surfaces IAB listings within defined parameters
 
 ### [ARTEX Attacks: Why Behavioral Security Matters in the AI Era](https://www.darktrace.com/blog/artex-shows-why-behavioral-security-matters-in-the-ai-era)
 2026-11-29 · Darktrace Blog · Darktrace
@@ -32429,6 +32767,64 @@ Ismael Valenzuela: The takeaway would be, you know, stop treating these intrusio
 
 Dave Bittner: Our thanks to Ismael Valenzuela from Arctic Wolf for joining us. We’ll have a link to their research in our show notes. And that’s Research Saturday, brought to you by N2K CyberWire. We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing world of cybersecurity. If you like our show, please share a rating and review in your favorite podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com. This episode was produced by Liz Stokes. We’re mixed by Elliot Peltzman and Trey Hester. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening. We’ll see you back here next time. [ Music ]
 
+### [Cyberattack playbook: a checklist for employees | Kaspersky official blog](https://www.kaspersky.com/blog/cyberattack-checklist-for-employees/58189/)
+2026-11-27 · Kaspersky Blog · Kaspersky
+Evidence: first-party · single source · full text
+
+> This post explains how an employee’s lack of knowledge can make matters worse for their company during a cyberattack, and outlines the steps to take in critical situations
+
+A company can hire the best SOC operators and integrate a wide range of security tools into its infrastructure — and still be easy prey for an attacker. Why? The reason’s simple: employees outside IT and security are often poorly informed about cybersecure behavior.
+
+It’s not that organizations neglect employee training. Most office workers know the drill: be wary of incoming emails, and set complex passwords and change them regularly. The problem is that many employees find themselves at a loss once an incident has already happened. This post explains how an employee’s lack of knowledge can make matters worse for their company during a cyberattack, and outlines the steps to take in critical situations.
+
+How employees unwittingly help attackers
+
+Without realizing it, a non-technical employee can open the door for an attacker to a company’s most critical systems and valuable information. As the adage goes, the road to hell is paved with good intentions.
+
+“Gifting” attackers an MFA code
+
+Cybercriminals routinely exploit various cognitive biases that humans are prone to. One example is the authority bias, which in this case was layered with heavy emotional pressure. It all started when the attacker bought an Uber contractor’s password on the dark web — gaining access to the organization’s internal systems. The account was protected by two-factor authentication, and it could appear that the attack attempt could have ended there — but it didn’t.
+
+The attacker began requesting login confirmation again and again, flooding the victim with push notifications. After bombarding the victim like this for more than an hour, the attacker contacted them via a messaging app posing as a member of the Uber IT team and asking them to confirm the login. The tired contractor did just that.
+
+The fallout was serious. Once inside the network, the attacker gained elevated access privileges for a number of tools and cloud services, including Slack and Google Workspace. In the attacker’s own words (on X), they stole secrets, confidential information, and data from repositories.
+
+Not reporting the problem
+
+Nobody is immune to mistakes, but handling them properly is up to us. Employees who’ve violated cybersecurity policy are often afraid to report the incident to the security team, or they don’t realize they should. That’s what happened in a case we described in detail on our Securelist expert blog. A financial organization was hit by a phishing attack, and although its cybersecurity team responded in time, some employees still got malicious emails. Some of the victims even clicked a link and, apparently, failed to notify the SOC staff.
+
+After gaining control of one victim’s mailbox, the attackers spent several days learning the company’s internal processes before launching a BEC attack. Some time later, they switched to a different, privileged email account. They configured it to send emails as finance staff, and created forwarding rules that hid messages coming from the bank to keep the company in the dark for as long as possible.
+
+The attackers asked the bank to transfer more than US$300 000 from the corporate account, and the bank didn’t question the request. The scheme came to light only after the damage was done: the bank sent a transfer confirmation from an email address that the attackers’ forwarding rules didn’t cover.
+
+Trying to figure it out on their own
+
+We’ll be honest: even we often catch ourselves thinking, “Why bother IT when I can try settling this myself?” This is exactly the kind of problem-solving mindset that the ClickFix technique exploits. Attackers display an error message claiming that an online page or document failed to load, or that there are issues with the camera or microphone. The message offers a fix right away: click a button to copy a special code, open the Run window (Win + R), paste the copied text (Ctrl + V), and hit Enter. After that, malware downloads and installs itself on the victim’s computer. Instead of fixing things, the user infects their own machine.
+
+Cyberattack playbook
+
+When employees realize that something has gone wrong, they often freeze — and that is an entirely natural reaction. In such situations, it’s crucial to pull yourself together, keep a cool head, and follow clear instructions. We’ve prepared a general-purpose checklist that fits most situations and helps employees feel more in control when it matters most.
+
+Notify the security team immediately. If you notice something unusual or think that you may have caused an incident (for example, by clicking a link in a phishing email), notify qualified staff as soon as possible. Any deviation from the norm can signal a cyberattack: a pop-up message, a suspicious file, a login request, or a sudden drop in system performance.
+
+Don’t try to fix the problem yourself. Don’t delete files or run antivirus software. Decline any request for a password or MFA code even if it comes from someone claiming to be an IT employee.
+
+Disconnect your computer from the corporate network. If you have a desktop computer, unplug the network cable. If you’re using a laptop, turn off the Wi-Fi or disconnect the USB modem. This will help contain the infection.
+
+Don’t turn off your computer: doing so may erase key evidence of the attack.
+
+Don’t comment on the incident. Even if you know all the details, don’t spread rumors or share information that the PR and security teams haven’t approved. Rash statements can do more harm to the company than the cyberattack itself.
+
+Don’t stand on the sidelines. Don’t pretend nothing happened even if you only heard about warning signs from a coworker. Explain the correct course of action to them and help notify the specialists as soon as possible. Remember: you’re not an outside observer, and what you do matters as much as what the security team does.
+
+Share a link to this post with your coworkers so that the checklist is always at hand.
+
+Why build a cybersecurity culture
+
+A checklist is a useful tool in a crisis, but mastering cybersecure behavior takes more than just handouts and formal training. Attackers’ tactics and techniques keep evolving, so it’s important to teach employees to assess situations and their own actions independently.
+
+Specialized tools can help with this. One example is the Kaspersky Automated Security Awareness Platform. In addition to evergreen training materials (on phishing, incident response, and protecting personal and confidential data), the platform provides courses on the most relevant topics — such as Artificial Intelligence and Neural Networks, Supply Chain Attacks, and many more. Our experts are among the first in the world to spot new threats, and we immediately translate their knowledge and experience into actionable guidance and training courses for employees on any team. You can watch a video overview and try the platform for free on the Kaspersky ASAP website.
+
 ### [UK Welfare and Pension Services Taken Offline Following Cyber Incident](https://www.infosecurity-magazine.com/news/uk-welfare-services-offline/)
 2026-11-27 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -32559,6 +32955,136 @@ Show notes
 
 Risky Bulletin: Hackers breach Erlang and Elixir package manager
 
+### [Shopping scams: how to spot them and save money | Kaspersky official blog](https://www.kaspersky.com/blog/black-friday-phishing-and-scam/58045/)
+2026-11-26 · Kaspersky Blog · Kaspersky
+Evidence: first-party · single source · full text
+
+> Cybercriminals use the stolen data both to steal money and to launch follow-up attacks
+
+Black Friday is just around the corner — that time of year when a refrigerator that normally sells for $599.99 suddenly becomes a refrigerator that sells for “just $749.99 $599.99!”, online stores start writing in ALL CAPS, and every other website has a countdown timer that somehow knows that in exactly 14 minutes and 37 seconds, your life without a new vacuum cleaner will lose all meaning.
+
+Kaspersky experts have looked at how cybercriminals exploit the Black Friday frenzy to steal users’ money and data. Today, we’re taking a look at this year’s most common scams. You can read the full report on Securelist.
+
+A discount in name only
+
+Let’s start with a classic: fake discounts. In the run-up to Black Friday, crafty sellers raise their prices so they can pass off the regular price as a discounted one. So that refrigerator that’s always cost $599.99 goes on sale on Black Friday for… $599.99. How generous!
+
+Some stores and sellers care so little about their reputation that they simply pass off their regular prices as discounted ones without even raising them beforehand. These “discounts” may come with bold claims like “TODAY ONLY!”, “exclusive offer”, “hurry before it’s gone”, or “only one left in stock”. As you can probably guess, these claims usually have nothing to do with reality — they’re simply designed to trigger shoppers’ FOMO.
+
+These tricks are as old as the hills, but fortunately, checking whether a store is being honest is easy in this case: just enter the product page URL into the Internet Archive and compare prices in the available snapshots from the past few months. If there aren’t any snapshots, try one of the many price history services.
+
+It’s also worth comparing the price of the same product at other stores. This is where AI can come in handy, along with the useful prompts from our post Hacking Black Friday: using LLMs to save on the “sale of the year”.
+
+How to tell scammers from legitimate sellers
+
+If crafty sellers were all we had to worry about, we’d just compare prices and live happily ever after. Unfortunately, Black Friday is that time of year when scams and phishing schemes traditionally surge.
+
+Scam websites are pretty straightforward: the prices are suspiciously low, and shoppers either never receive their orders or end up getting something completely different from what they expected. Phishing sites, on the other hand, impersonate well-known retailers and brands, but their goal is to get their hands not only on your money but also on your sensitive information: your name, address, phone number, payment card details, email address, and much, much more. Cybercriminals use the stolen data both to steal money and to launch follow-up attacks. For example, they might send you a message supposedly from a delivery service (“Your item failed inspection; you’ll need to request a refund”, “Confirm your delivery address”) or even try to impersonate employees of your bank.
+
+Scammers impersonate Spotify and YouTube Premium to steal payment details and account credentials
+
+Some phishing sites go even further, trying to trick users into downloading malware disguised as a retailer’s app, a discount coupon, an “order confirmation” file, or a browser update. A shopping trip gone wrong could leave you not only out of pocket but also with malware on your device.
+
+With AI, cybercriminals can create hundreds or even thousands of these sites, making minor changes to the website address — for example, amazzon instead of amazon. The site’s design, meanwhile, can look virtually identical to the original.
+
+Scammers often copy the fonts and design of legitimate stores. Above is an example of a fake Amazon page
+
+Here’s a checklist to help you vet a store before making a purchase and protect yourself from scams:
+
+Check when the domain was registered. If the online store has only been around for a few months or even days, that’s a major red flag that you might’ve stumbled across a scam.
+
+Take a close look at the prices. Even the most generous discounts have their limits. If you’re being offered goods for next to nothing, someone’s probably trying to scam you.
+
+Look for the store’s registered address — a missing address or an unusual location should raise suspicions.
+
+Read the reviews carefully. Remember, a lack of negative reviews doesn’t guarantee that a store is trustworthy: sellers sometimes artificially inflate their ratings. Still, it’s worth looking — a single negative review might help you make the right decision.
+
+Check the website you’re on. If the online store doesn’t use HTTPS or your browser warns you about a potential threat, don’t buy anything there.
+
+To avoid falling for scammers’ tricks, use Kaspersky Premium. Our security solution detects fake domains and scam websites, blocks access to suspicious sites, and prevents malicious downloads. By the way, Kaspersky Premium also works with email, alerting you to phishing and spam. And from Black Friday until New Year’s, you can get it at up to 45% off* — for real, we promise!
+
+AI scams: how to avoid buying AI-generated products
+
+You might’ve seen one of the many viral videos in which a well-known clothing brand supposedly unveils adorable hoodies with a special pocket for pets. We hate to break it to you, but most of these videos are AI-generated, and the brand has never sold any such hoodies.
+
+Over the past few years, savvy scammers have been making money selling products that don’t exist. These days, it’s easy to generate a convincing video of someone trying on nonexistent clothes or reviewing a made-up product. People who order these AI-generated products usually either receive nothing at all or end up with something completely different from what they expected: entirely different items, poor-quality knockoffs, or even… printed photos and miniature versions of the products they bought. And no, we’re not kidding!
+
+Expectation vs. reality: instead of a Christmas decoration, a Reddit user received an image of it printed on a piece of fabric. Source And here, instead of the promised knitted sweater, the shopper received a cheap polyester T-shirt with a sweater printed on it. For $55, no less! Source
+
+These products are mostly advertised on social media and live shopping (live commerce) platforms. Before you follow a link in the description or copy a product code from the comments, check who posted the video: is it a well-known brand? What information can you find about it online — does it have a registered address or an official website? Where exactly is the product being sold?
+
+Don’t trust every influencer you come across, especially if their bio says something like “UGC creator” (user-generated content creator). These creators make money producing promotional content for brands, and a glowing review doesn’t necessarily mean you’ll receive a genuine, high-quality product.
+
+What’s more, some “influencers” are actually entirely AI-generated, and they look pretty realistic. Many platforms actually require AI-generated content to be labeled, but creators don’t always follow the rules. It’s also worth checking when the supposed influencer’s account was created — scam accounts tend to pop up out of nowhere and don’t last long.
+
+But what if you can’t find anything conclusive about the influencer or store? Then it’s time to take a closer look at the product ad itself. Watch out for these red flags:
+
+the product or background looks unrealistic;
+
+unusual highlights and shadows typical of AI-generated content;
+
+people in the video or photo look unnatural, have the wrong number of fingers, or their jewelry, clothing details, and other small features keep changing;
+
+the product itself looks “perfect”, has an unusual structure, or features a fantastical design you’ve never seen anywhere else;
+
+suspiciously low prices.
+
+You can also try a reverse image search for the product. Take a screenshot and upload it to a search engine — sometimes it turns out that the “exclusive designer sweater” has been circulating online for years in a very different form, or that the seller simply took someone else’s photo and tweaked it a little.
+
+A promo code for 100% off your bank balance
+
+Another less obvious type of scam involves bogus promotions and coupons. And no, we’re not talking about how most promo codes only work on your first order — or don’t work at all.
+
+In the run-up to the holidays and major sales, scammers sell special paid “subscriptions” that supposedly give you access to coupons and promo codes for major retailers. Once you’ve paid, you’re promised regular deliveries of promo codes, coupons, or gift cards by mail — except you either receive nothing or get fake coupons that can’t be redeemed. These services are often offered on well-known online marketplaces.
+
+Sometimes, scammers offering coupons promise an extra discount to anyone who completes their purchase on the scammers’ own website. In one case, a seller was offering drones for around $200 less than usual. The shopper paid by card and even received a tracking number, but the shipment status never updated. The seller then claimed they were waiting for payment confirmation, and before long their phone number was disconnected altogether. The shopper never received the drone.
+
+Finally, you might get an email or message urging you to activate a unique coupon worth an eye-watering amount — today only, of course, and preferably within the next ten minutes. To claim this windfall, all you have to do is follow a link and enter all your sensitive information, including your payment card number. Quite a catch for the criminal!
+
+So, if you want real promo codes on Black Friday, sign up for retailers’ own newsletters, check the offers sections on their official websites, and use well-known deal aggregators. But be wary of “exclusive” promotions from random posts and emails.
+
+A box full of empty promises: mystery box scams
+
+Want to buy a new smartphone for next to nothing? How about a game console?
+
+Another popular lure is “mystery boxes” or “return pallets” supposedly filled with customer returns or surplus warehouse stock. For a small sum, sellers promise a whole box of random goods that could supposedly contain smartphones, laptops, headphones, and other expensive electronics. The catch? The contents are often much less impressive than the ads promise.
+
+Last year, in the run-up to Black Friday, there were discovered more than 2,000 fake online stores offering “Amazon returns”. Scammers registered dozens of similar-looking domains, copied the designs of well-known retailers, and promised expensive electronics for next to nothing — in the end, shoppers never got the goods they’d been promised and simply handed their data over to the cybercriminals.
+
+Some major retailers do have programs for selling returned items, but these offers are usually only available to other businesses, not ordinary consumers.
+
+How to save money on Black Friday without getting scammed
+
+Don’t focus solely on the size of the discount. Compare prices at different stores and make sure you check how much the product cost before the sale.
+
+Make sure you’re on the legitimate website. Check how long the site has been around and whether the retailer provides contact details and legal information.
+
+Go directly to the retailer’s website. If you receive a promotional email or find a promo code for a huge discount on social media, find the brand’s official website through a search engine or open the app you normally use instead of following the link you’ve been sent.
+
+Don’t fall for AI-generated content. If an item only exists in a single viral video, look for it on the brand’s official website or try a reverse image search. If the product looks odd or just too unusual, trust your instincts!
+
+Don’t share unnecessary information. A store doesn’t need your card number or home address to give you a discount. And if you have to pay a suspicious fee up front to claim a “gift”, it’s probably no gift at all.
+
+Use a comprehensive security solution. Even the most attentive shopper might miss an extra letter in a website address or a well-disguised phishing email. Kaspersky Premium detects fake domains and scam websites, warns you about suspicious sites, blocks malicious downloads, and helps identify phishing emails. And right now, thanks to Black Friday and holiday discounts, you’ve got over a month to get it at up to 45% off*!
+
+For more on the red flags to watch out for this Black Friday, read our report on Securelist.
+
+And if you want to make the most of Black Friday, check out our post Hacking Black Friday: using LLMs to save on the “sale of the year”. We’ve put together ready-to-use prompts for ChatGPT, Claude, Gemini, and other AI assistants to help you:
+
+put together a shopping list and stick to your budget;
+
+check whether a store has really lowered its prices or quietly raised them just before the sale;
+
+find cheaper alternatives to a product and compare their specifications;
+
+compare offers from several stores, taking both price and shipping into account;
+
+analyze reviews and identify recurring product issues;
+
+tailor your search to stores in your country.
+
+* Discounts of up to 45% until December 6, 2026, then up to 40% until December 31, 2026.
+
 ### [Chinese, North Korean Hackers Adopt ARTEX AI Offensive Framework](https://www.infosecurity-magazine.com/news/chinese-north-korea-artex/)
 2026-11-26 · Infosecurity Magazine
 Evidence: press · 2 sources · full text
@@ -32646,116 +33172,6 @@ The keys protecting vaults, account recovery keys and the 1Password apps and its
 As a precaution, 1Password lengthened invitation and recovery codes to 10 letters and numbers, up from six digits. It also engaged outside security experts to verify its containment and clean-up work.
 
 The company said customers did not need to change anything in their accounts but should watch for phishing, such as unexpected invitations or recovery requests. Its internal checks found no evidence that exposed provisioning tokens had been used to take over accounts, and the company said it would update its post if anything changed.
-
-### [What Two Million Canary Prompts Reveal About AI Supply Chain Security](https://blog.qualys.com/product-tech/2026/11/25/ai-prompt-leaks-dragos-canary-study-ai-supply-chain)
-2026-11-26 · Qualys Blog · Qualys
-Evidence: first-party · single source · full text
-
-> Qualys detects known vulnerabilities and default credentials in servers such as Ollama, vLLM and LiteLLM, and AI detection and response (AI-DR)¹, an extension of Qualys EDR to...
-
-Executive Summary
-
-To evaluate the security of the AI supply chain, Dragos seeded approximately two million AI prompts with canary URLs and credentials. The investigation revealed that prompt data was stolen from at least three AI hosting providers and from the system of a Chinese AI lab, which accessed secret URLs from prompts marked for zero data retention. No security team can audit the providers its prompts pass through, whether they are foreign or domestic. Every team can test its own side: the models it calls and what goes into each prompt. Qualys TotalAI maps the models and AI services in use, red-teams any model with a chat completion endpoint (including foreign models), and detects secrets before they reach a prompt.
-
-Inside the Canary Experiment
-
-In a study published on November 19, 2026, a team from Dragos, led by Chief Research Officer HD Moore, sent approximately two million prompts to popular AI services from July through November, tracing around 2,000 request routes. Each prompt carried canary tokens: unique URLs and live AWS keys linked to empty accounts that were fully monitored. If a URL was accessed, it indicated that the system had read the prompt; if a key was used, it showed that someone had stolen a credential.
-
-What the Dragos Canary Study Exposed
-
-Breached Providers
-
-Attackers have stolen prompt data from at least three AI hosting providers, and Dragos reports that these providers were unaware of the breaches until they were notified. In the largest breach, every canary request Dragos sent during several late-October windows was stolen. This included requests that the provider had rejected before any models had a chance to run. Attackers tested the AWS keys, listed S3 buckets, searched Secrets Manager and Parameter Store, attempted to enable Amazon Bedrock models, create Bedrock API keys, and add IAM users. One adversary later used ARTEX, an LLM-driven penetration testing framework, to confirm that the keys were active.
-
-Leaky Routes
-
-AI routers forward requests to pools of hosting providers, and every hop can access the full prompt. A Zero Data Retention (ZDR) setting is intended to ensure that the service an application calls does not retain prompts or responses, yet Dragos found ZDR-marked requests stolen or scraped further down the route. They also discovered instances of marketplace sellers logging prompts and a router quietly forwarding some traffic to these marketplaces.
-
-A Foreign Lab Reading Flagged Prompts
-
-A Chinese AI lab’s systems fetched secret URLs from more than half of the prompts sent to its models, including about two-thirds of those marked ZDR; U.S. resellers of its models triggered the same scraper. In a later statement, the lab said an internal security monitoring process extracted and probed the URLs, and that it has disabled that process for forwarded API traffic.
-
-Providers Cannot Be Audited. The Customer Side Can Be Tested.
-
-Every finding turned on one fact: whatever sits in a prompt, from a live credential to customer data or source code, can be seen by every hop on the route. A credential turns that exposure into an intrusion. No model test can show what a provider’s infrastructure does with a request. Security teams can only test their own systems, and Qualys TotalAI answers four questions about this.
-
-1. Which Models and Routes Are in Use?
-
-Qualys TotalAI leverages existing Qualys sensors. Cloud Agents and scanners can fingerprint AI software and GPUs, cloud connectors map managed AI services, Container Security covers AI workloads, and a browser plug-in shows workforce AI usage.
-
-Qualys Container Runtime Security adds evidence about where containerized AI applications connect. Security teams can correlate DNS and outbound TCP events from monitored workloads to track direct connections to AI routers or provider endpoints outside their approved list. For requests routed through a provider, they can use router or gateway records to identify the reported inference provider. Qualys TotalAI enhances this visibility by testing supported model endpoints for sensitive information disclosures.
-
-Self-hosting, which Dragos recommends where affordable, takes third parties off the route but makes the model server the target. Qualys detects known vulnerabilities and default credentials in servers such as Ollama, vLLM and LiteLLM, and AI detection and response (AI-DR)¹, an extension of Qualys EDR to AI assets, is designed to catch attacks on that infrastructure as they happen.
-
-2. Do The AI Models In Use Leak Their Context?
-
-Red-team tests show what a model gives away under attack. TotalAI evaluates any model with a chat completion endpoint, including foreign models, against 300+ attack scenarios mapped to OWASP, MITRE ATLAS, and the EU AI Act, including 21 sensitive information disclosure checks. A model that discloses a real credential from its system prompt, retrieved documents or tool output proves it sat in the model’s context, where every hop could see it. When a test fails, automated guardrail remediation¹ is designed to push the fix into Amazon Bedrock Guardrails.
-
-3. Can a Secret Reach the Prompt?
-
-Guardrails control what a model repeats, not what it was sent: in the largest breach, attackers stole some requests rejected before any model ran. The test that matters is whether a secret can reach the prompt at all, and that starts where secrets live. Qualys scanning detects exposed secrets in container images, CI/CD pipelines, and code repositories. This leak class was responsible for a provider notice in November, where an AI coding agent committed a credential to a public repository. TotalAI MCP scans test the servers that agents source context from for credential exposure. Additionally, MCP tool-call tracing¹ is designed to show what each tool call passes into an agent’s context. Secrets also enter at run time, pasted by users or returned by tools, where static scans cannot see them. Policy-based runtime controls with inline blocking¹ are designed to block or redact secrets before a request exits the organization. A key that never reaches the first hop cannot be stolen further down the route.
-
-4. What Can a Stolen Key Reach?
-
-Qualys analysis of a 2026 intrusion traced an exposed AWS key to a complete cloud takeover in under ten minutes. TotalCloud CIEM shows what each cloud identity can access and flags excess privileges. Its posture checks cover AI services such as Amazon Bedrock, SageMaker, and Azure OpenAI. TruRisk Insights AI attack paths¹ are designed to connect exposed endpoints, excess permissions, and sensitive data into one prioritized path.
-
-What to Do This Week
-
-Map the models and routes in use. Flag any connection to a router or provider that no one approved, as well as any self-hosted model server that can be reached without authentication.
-
-Test the models in use, including foreign ones, after every change to a model or prompt.
-
-Find secrets in code, images, and agent context. Remove them before an agent can load them.
-
-Rotate secrets in prompts covered by any provider or router notice, and give agents short-lived, least-privilege keys.
-
-Hunt for the indicators. Search CloudTrail for ARTEX user agents artex-agent and artex-judge-r121, Bedrock enablement, new Bedrock API keys, and new IAM users.
-
-Dragos also recommends pinning providers and verifying Zero Data Retention on every hop.
-
-Test the Models No One Can Audit
-
-The Dragos study found no new class of vulnerability: exposed credentials and broken privacy promises, moving through a supply chain customers can barely see. No team can audit the provider side. Every team can test the models it calls and keep secrets out of the prompt.
-
-Learn how to map your AI in use, test its models, and catch secrets before they reach a prompt.
-
-Start Your 30-Day Free Trial
-
-Organizations already running Qualys Cloud Agents have a first AI inventory waiting, with no separate AI security agent to deploy.
-
-Key Takeaways
-
-Treat any secret that has appeared in a prompt as exposed.
-
-A privacy flag is a promise from one hop, but a prompt crosses several.
-
-Providers cannot be audited from outside, but models can be tested and the first hop mapped.
-
-Test whether a secret can reach the prompt.
-
-Frequently Asked Questions (FAQs)
-
-What did the Dragos canary study find?
-
-From July through November 2026, Dragos sent about two million prompts carrying canary URLs and AWS keys to AI services. It found prompt data stolen from at least three AI hosting providers, marketplace sellers logging prompts, and a Chinese AI lab’s systems fetching secret URLs from prompts marked for zero data retention.
-
-Can security teams test AI models they do not host?
-
-Yes, for model behavior: TotalAI tests any model with a chat completion endpoint, including foreign models. What a provider’s infrastructure does with a request is outside what any model test can see.
-
-Does Zero Data Retention protect AI prompts?
-
-Zero Data Retention (ZDR) protects a prompt only at the hop that honors it. In the Dragos study, ZDR-flagged requests were stolen inside breached providers, and their secret URLs fetched downstream. Security teams should verify the route as well as the settings, including what each hop’s retention terms exempt from.
-
-What is AI supply chain security?
-
-AI supply chain security means controlling every service that handles an organization’s AI traffic: models, routers, inference providers, and the agents that build each prompt.
-
-How should organizations secure self-hosted AI models?
-
-Treat model servers such as Ollama, vLLM and LiteLLM like any other exposed service: patch known vulnerabilities, remove default credentials and require authentication on every API. Qualys publishes detections for specific issues with Ollama, vLLM, and LiteLLM.
-
-¹ Features expected to be available by the end of Q4 2026. Product features, functionality, and release dates may change at any time at Qualys’s sole discretion.
 
 ### [What is Strategic Threat Intelligence? | Recorded Future](https://www.recordedfuture.com/blog/strategic-threat-intelligence-explained)
 2026-11-26 · Recorded Future · Recorded Future
@@ -33566,10 +33982,6 @@ Manufacturers need to check devices and firmware code for malware just as custom
 Triada detection in Kaspersky Scan Engine
 
 ### [9Questions — Michael Crean, SonicWall — How freaked out should PE and portcos be about cyberattacks?](https://news.google.com/rss/articles/CBMifkFVX3lxTE9oNzdlQU9qRDFZbDFSM1Z4WE5GRHFjdzdid1gxeTVQNER4cE5PNHZmMUlnNU1DeWxGalBpY0tMbVUwanpHWlhKbFpRQWZoZWJtTmlTVEdwU2ZQdlpvUjZWV2FHekhaby1VdTREWXZBOHE2Wjd6ZnozdHdKdEMwdw?oc=5)
-2026-11-25 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
-
-### [Fake Minecraft Mod Steals Players' Session Tokens and Deploys Python Infostealer](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12ZzcyZnJrbG9aei1YcEl6YU9NMkZKVXRoOC1ZQkFDTjQ0S0hvSHJ2Qy00cE5WWDRieEUyaEc1VFVZZ25qYXFSYlRnMW11SkRnUmZvMFNTbGpfTmJPeXU1MdIBZkFVX3lxTE5aUDlfeWZWV3NoV0hoemEwal95OGMzVFlFWjFkbjRHWjBTbGkzMXRSTzRpWVJET1J5My04NlVldEdDVzFRQkpzZV91dDZiMk9oR1l0U3A0b1ZXQUE5cUp4NWNhbUJRZw?oc=5)
 2026-11-25 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
@@ -35187,6 +35599,10 @@ Can we verify the code those tools run? Does it match the publisher’s claims?
 
 Will we know when that code changes? Can you see changes to a tool that runs on someone else’s infrastructure?
 
+### [Report: Deloitte finds manufacturing expanded in 2026 despite supply chain uncertainties](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmI0b3QxYjZlMGtXRWRQTGdHR1lLT29FNkE5UHNzRVVWbTMydVhyaDdjSXdXMllLaTI4VG1rRGJqWVpjNm9kalhHdVpzWlVpbHcxTUNlZFY2NnF0aXRnc0pWQ2NWOWFaY2lpNVhvTmxPNWlocEJsVHJZamxWV2N4RGpwS3NoaWJJUjBfTTFuTUFKaEpyaFgwbXQ3eDlBT3pFb0hfel90aVBMOGhOLXgxM1hsdzZOd2Y0bUxGNFN2WmpBREZLbHFZbW5FOWdDalZZcTV5ejdQT2VSbDVZenc?oc=5)
+2026-11-24 · Google News: Deloitte · Secureworks
+Evidence: aggregator · aggregator only · no text
+
 ### [Hackers claim major research firm, leaking Roblox and KPMG details](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBNWxIb2FZX3Npd3o1a3RkYVNoQXo5RXYwSWxPWXhPemNsdjhmMDRuUmRBQTFLMmY1d0ZKQnRlaVhoWXB6aHpmTzJ5YjljaEZwUTJhWm5TMzR4OGI2NjhGOHZMS0lKaTAzZGVDaGhEODMyNjh3NHdDMA?oc=5)
 2026-11-24 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
@@ -35446,6 +35862,128 @@ Josh Manders on X
 Jake Runzer on X
 
 Railway admits employee hacked competitor after AI model jumped the rails
+
+### [Top corporate cyber-risks related to the human factor and social engineering](https://www.kaspersky.com/blog/human-risk-cybersecurity-awareness-2026-trends/57411/)
+2026-11-23 · Kaspersky Blog · Kaspersky
+Evidence: first-party · single source · full text
+
+> A large share of breaches start with exploited vulnerabilities, but attacks that began with an employee mistake hold second place firmly
+
+A large share of breaches start with exploited vulnerabilities, but attacks that began with an employee mistake hold second place firmly. Human risk keeps evolving along with the threat landscape, organizational change, and AI adoption in companies. To see what shifted most in 2026, the SANS Institute surveyed more than a thousand security professionals who specialize in human risk. And they’re nearly unanimous: social engineering attacks are getting more sophisticated and hitting more and more employees, and AI risks go well beyond employees sending data to public LLMs without approval.
+
+Much of the report deals with the security job itself and its difficulties, but we focused on what matters most: what human-risk specialists see compared with what’s actually happening.
+
+The misleading drop in password risk
+
+Just 22% of respondents ranked weak passwords and weak authentication methods as their top risk – putting it in fourth place. Passwords have slid in this ranking for a second year running, creating the false impression that stricter password policies and mandatory multi-factor authentication (MFA) have improved things.
+
+The reality is more complicated, and two factors matter most. First, part of the “password problem” now gets filed under social engineering. The report lumps everything into that category – from traditional phishing emails to deepfakes. But incident response data shows social engineering becoming more dangerous and more interactive. Employees are increasingly getting calls instead of messages supposedly from the help desk. Sometimes it’s the reverse: the attacker calls the corporate help desk and poses as an employee. Either way, the victim is pushed to reset MFA, read out a one-time code, or enroll a new MFA device, and the password is reset too if needed. The attackers end up controlling the account – having extracted both the password and the MFA. Treating this purely as a social-engineering problem is a mistake, and training rank-and-file employees alone won’t fix it.
+
+Key here are extremely strict procedures for resetting both passwords and MFA – built into security policy. The right takeaway isn’t “we can forget about passwords” but “password policies should improve the way passwords are set”. Above all, the help desk needs training, including outsourced support teams. More on this below in the list of tips.
+
+The second factor is the boom in infostealers. This type of malware steals secrets in bulk from infected computers and personal devices, giving attackers passwords of any length, MFA codes, or authentication tokens and cookies that bypass passwords entirely. That changes what employees need to know about passwords, but not how much it matters. Using unique passwords and keeping work passwords and sessions off personal devices as much as possible remain critical.
+
+An ocean of AI risks
+
+Risks linked to using AI at work have grown for the second year in a row – now firmly holding second place right behind social engineering. “Using AI” sounds simple, but the phrase hides a whole array of very different risks. Some are obvious, while some are easy to miss.
+
+Shadow AI. The experts SANS surveyed say shadow AI is much bigger than shadow IT. More employees are involved, and they use a wider variety of unapproved tools at work. Vague messaging about using AI can add to the chaos. In many organizations, management pushes employees to be “AI-first” and to work more efficiently with AI, while the tools offered don’t suit the employees who have to use them, or managers give no specifics at all and just make demands. As a result employees rush to adopt AI tools they’re already familiar with or ones they’ve just found online. And they check with neither the security nor IT teams first.
+
+Careless sharing of personal data or regulated or confidential information. This is the most obvious risk, and it keeps growing. No amount of training can beat the urge to get more done, and employees will still send confidential information to random AI tools. The only way to prevent incidents regarding confidential/personal data is to move to approved AI tools with built-in filters that strip personal data from inputs.
+
+Weaker critical thinking and conflicts with security policies. This one is less obvious but still very dangerous. Many employees take AI output at face value without checking or questioning it. There are no exact statistics, but the rise of the slang term meat proxy suggests the problem is widespread. The habit of relying on AI means that when an employee hits an unclear IT or security situation, they turn to ChatGPT instead of company policy or a colleague who knows. Incidents related to poisoned AI answers show how dangerous this can be.
+
+Vibe coding. Employees with no development background build internal tools, and sometimes external ones, on their own: dashboards, reports, process automation, and so on. They rely on AI and don’t check the output. The result is often a critically vulnerable application with access to important organizational data. SANS surveys show the practice has spread widely, and these freshly minted coders turn up in almost every department.
+
+Departments that need extra attention
+
+When it comes to how involved regular employees are in security, every department has people who support the process and people who resist it. The SANS report treats this mainly as a matter of office politics: it shows which departments are easier or harder to recruit as allies for security programs. But it also has a clear risk-forecasting angle. Departments in which employees are often targeted by phishing and social engineering, but where engagement with security programs is low, need extra attention from the SOC team. The usual holdouts are finance and operations. In finance, 17% of employees oppose security and 2% support it. In operations, it’s 23% against and 5% in favor. HR and external communications also push back quite a bit, with 13% and 12% opposed and 6% and 7% supportive. The report also lists middle and senior management as separate categories. Senior management is more likely to support security initiatives than obstruct them (21% and 17%, respectively). Middle managers, though, don’t want any security in 17% of cases, and support security initiatives in only 4%.
+
+Tech support staff (service desk, IT support, and similar roles) are a key target of modern social engineering attacks. The statistics don’t list them separately, but, overall, only 10% of IT employees are against security processes, while 28% support them.
+
+How to reduce human risk in 2026
+
+We’ve split the tips below into several sections, each aimed at a different group of employees. For many of these tips, training alone isn’t enough. It’s also essential to update a company’s security policies. Set up approved, filtered access to AI, assign clear responsibility for rolling out AI agents, and formalize how to verify someone’s identity when they ask for a password or MFA reset.
+
+To make training stick instead of staying theoretical, add game mechanics, cyber drills, and repetition – adapted to how fast each person learns. Specialized platforms such as aspersky Automated Security Awareness Platform help roll this out across the whole organization.
+
+What to teach all employees
+
+If anyone contacts you by phone, text, or messaging app, and asks you to share or reset your password or MFA code, or confirm an action – end the conversation. Then contact the company help desk through a channel you already know – even if the caller’s number looks familiar.
+
+No one – not even the IT department – will ever ask for your password or MFA code.
+
+Never approve an MFA request if you didn’t start the sign-in process yourself.
+
+Never paste or run technical commands in the Start menu search bar, Run window, or any other command line if a website, CAPTCHA window, or pop-up message tells you to.
+
+Install software only from approved, official sources. Don’t use cracked software or game mods on devices you use for work.
+
+The same goes for browser extensions. Use only well-known extensions that IT and security teams have approved.
+
+Don’t sign in to work accounts or sync your work browser profile on personal devices.
+
+Use a password manager, and a unique password for every account. Never reuse the same password for work and personal accounts.
+
+Use only approved AI tools, and keep in mind which tool is meant for which type of information. A tool may be approved for business correspondence, for example, but banned for processing customer data.
+
+Never enter customer data or confidential or internal information into public AI services.
+
+Check AI output before you use it. You’re the one responsible for the result.
+
+AI recommendations never override security requirements. If the two seem to contradict each other, call the security team or the help desk and ask for advice.
+
+Don’t use apps, scripts, or agents created with AI at work without sign-off from both management and the security staff responsible for AI deployments.
+
+Report suspicious events – such as strange emails and calls – even if you think you handled them well yourself. These reports can help stop an attack on your coworkers.
+
+What to teach specific groups of employees
+
+User support and IT help desks (including outside contractors)
+
+Never reset a password or MFA during an incoming call. Always call the employee back at the number in the company directory.
+
+Verify an employee’s identity on a video call where they show an ID document. Personal details or a manager’s name given over the phone aren’t enough – since attackers often already have this information.
+
+Before any MFA change or administrator account reset, get confirmation from the employee’s manager through a separate channel. If something seems off, require the employee to show up in person.
+
+If a caller claims to be a vendor employee and asks for access, end the call, then contact the vendor’s account manager using the contact details in the contract with the vendor.
+
+Treat urgency, a caller’s senior job title, or contact outside working hours as warning signs of an attack.
+
+Don’t accept work instructions from colleagues through text messages or other channels not meant for work.
+
+Finance teams, executives, and their assistants
+
+Confirm every payment, change of bank details, or access request by calling back on a number you already know. Do this even if the request came by voice or video call.
+
+Attackers can create voice and video deepfakes of your boss or other managers. Agree in advance with your boss on a few ways to check suspicious requests, such as calling back on a different line or using a code word.
+
+Developers and anyone who builds software with AI (vibe coding)
+
+Review AI-generated code as carefully as you would an intern’s work. If you don’t have the skills to do that, ask colleagues who do.
+
+Never put secrets, keys, or credentials in code or in prompts to AI.
+
+Remember: if you create an AI agent, you’re responsible for what it does. Give it only the minimum permissions it needs, and require human approval for any action that can’t be undone.
+
+For more detailed tips on safe vibe coding, see our separate post.
+
+What to change in your security awareness programs
+
+Drop password complexity rules and regular password changes from your training. Instead, teach people to use unique long passwords and to store them in password managers.
+
+Add simulated attacks to your program – such as voice phishing (vishing) and fake CAPTCHA windows. Include attacks aimed at the help desk.
+
+Never shame employees who fail a simulated attack. Help them understand their mistakes and build confidence instead.
+
+Replace one big annual awareness course with short, regular training sessions. Base them on real incidents and on where your company currently stands on AI adoption.
+
+Run role-specific training for the help desk, finance team, executives, and developers.
+
+Let people report an incident with just one click or call, and publicly thank those who do.
+
+Track the reporting rate for suspicious events and also the time to report, rather than the phishing click rate.
 
 ### [23rd November – Threat Intelligence Report](https://research.checkpoint.com/2026/23rd-november-threat-intelligence-report/)
 2026-11-23 · Check Point Research · Check Point
@@ -37435,10 +37973,6 @@ Try it out on Elastic Security
 
 Try these new capabilities on your deployment, or start a free trial. To learn more, visit Elastic Security.
 
-### [Dragos: Industrial Ransomware Attacks Rise 11% Led by Qilin](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjk2b2JibTVjYjc1X3RIU0RuT0diTEd4Z0o3czRqTDlfNFJwMS1IU0lvM2MzZ3YzaWUzZGV4T3I2SkRKNkZZaFNoeXpvYkFqZHRQbkh5VHo1ZTlSWlVndG9kLVNTRThDS0VUelJKYW5Vcnl0TTBzTlRNTW9ld1FfLW5TVkl2OWpZSUNDU0tnOVI?oc=5)
-2026-11-23 · Google News: Accenture · Dragos
-Evidence: aggregator · aggregator only · no text
-
 ### [Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies](https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/)
 2026-11-23 · Troy Hunt
 Evidence: press · single source · full text
@@ -39086,7 +39620,7 @@ SHA256: 73a25ff8893260418c2271b863c567e40e842adbab3c57023cb72de590ea377d MD5: 0c
 SHA256: 985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9 MD5: 485055033bcddfde56325c0d2feea4f2 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9 Example Filename: 485055033bcddfde56325c0d2feea4f2.exe Detection Name: W32.985C397271-95.SBX.TG
 
 ### [Internet traffic and attacks during the 2026 U.S. midterm elections](https://blog.cloudflare.com/internet-traffic-2026-us-election/)
-2026-11-19 · Cloudflare Security · Cloudflare
+2026-11-19 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > We also found evidence of at least one attempt to exploit a recently disclosed critical PHP vulnerability on a state government voting website in the Western United States
@@ -39917,6 +40451,14 @@ They include Burger King (11 million customers), car rental company Times Car (6
 
 In October, GMO, a virtual desktop company popular with foreign-exchange traders told customers to disconnect their machines from the internet after being breached by ransomware actors.
 
+### [Nvidia adds possible hack to list of very bad things under investigation](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNU9MNVdxOXpUZnFXMEhvbklsSXNyRlNfNXJGREp0N0JDZVlvUVVuZkMxbzEwc1g5c0RkTHQ2U2lFRHNYeGFvdEtGMnhRUWl5ZS1GX3pWTG5JNFBlM2VBYzVGSFlJZTMxOUV3RGNaZjU0d2pqSDhZUkY2aUhOQlUxSENXaXg5cTZUYkhWM0dMRlc1QWt1Q2JDLXhpT2ZxX0VaVmp5ZzZpVFRwSE45aDFLV3JuTW9QbHdYZGFlQk83UU44R3JuZTNF?oc=5)
+2026-11-19 · Google News: Trellix · Trellix
+Evidence: aggregator · single source · no text
+
+### [Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline](https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5)
+2026-11-19 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
 ### [My IoT devices are no longer supported – is my smart home safe?](https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/)
 2026-11-19 · ESET WeLiveSecurity · ESET
 Evidence: first-party · single source · full text
@@ -39997,14 +40539,6 @@ Are no-name Android TV boxes safe?
 
 Many aren’t. They’re more likely to contain insecure services/apps, pre-installed malware or outdated operating systems that are exposed to exploitation.
 
-### [Nvidia adds possible hack to list of very bad things under investigation](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNU9MNVdxOXpUZnFXMEhvbklsSXNyRlNfNXJGREp0N0JDZVlvUVVuZkMxbzEwc1g5c0RkTHQ2U2lFRHNYeGFvdEtGMnhRUWl5ZS1GX3pWTG5JNFBlM2VBYzVGSFlJZTMxOUV3RGNaZjU0d2pqSDhZUkY2aUhOQlUxSENXaXg5cTZUYkhWM0dMRlc1QWt1Q2JDLXhpT2ZxX0VaVmp5ZzZpVFRwSE45aDFLV3JuTW9QbHdYZGFlQk83UU44R3JuZTNF?oc=5)
-2026-11-19 · Google News: Trellix · Trellix
-Evidence: aggregator · single source · no text
-
-### [Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline](https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5)
-2026-11-19 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
 ### [KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
@@ -40021,11 +40555,15 @@ Evidence: aggregator · aggregator only · no text
 2026-11-19 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
+### [KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5)
+2026-11-19 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
 ### [KPMG Canada hit by cybersecurity breach, client documents compromised](https://news.google.com/rss/articles/CBMirwFBVV95cUxONUszOHdqRUFEZFNTLV9kMm1rSnhadXZPV0lLZWVhZExjaEF0T0UtRURaczVyR3dZLVBFWERtSEFIZktuaGkzQ3VZajZBQ0VrV0Fnbk5KUUVHSkZsUUJDY21obmNWYUpEcHB1aTh0amtWUFhnZ01pQU05UV9DZHB6X3B1R3lpbHhHTW00VUFMUHpiWThtMkFUbDRNTFR2OU5kUjViSXlROG5SZ3ZmUHRN0gGrAUFVX3lxTE5DRlA2RFpNaWpPTDAzUGU0WXRvTzN3Rk5PWm85VFJpQzU0SXpyOHRkTkxWX290cHNPQVB6Z0N1cUd2YVZrUWpUMlQ0dkYzOWpIWWFvYm00dFJ2SEd2RmtlRmNadzE1WWhXTUU4QXA5WEE5ZjBJZEpNYzdYZWdKU3pXclhIdi12bUxUdDg3NFRGWkNmTi1nRi1wcUYzX3VJRjFKUEFzVmhhcV85bw?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
-### [KPMG Canada confirms confidential client tax documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1Yyc1M3ZVZkWG1wQjEtZ3lXSnN6VDRZcXZoTEpBYXUyMTRNbmdJaHpQVDA3bDVzdzZDMnJCTmJqbjlaOU56TUttMUs0RnlneUl2TW9vOUxJYTdFS3FYUkxzbFZFcXE5b3MzdmhtamIzTURGT1FlcTlCckY3cTRBQWtQMzB5Z1FkV21lRUd3?oc=5)
+### [KPMG Canada hit by cybersecurity breach](https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGNuWDRyQlZJejRoY0V6OHdac3JOaWNjdE9ZY0dFTnNpZVIyQWZtWGQxUnJoQUlmSnNfenRhN3JKaU1yVEl1VmFxQkRveE94S2p0cUdZUnZTNHRkWmdkSmV6QXdGam9xMnF0aFNZUzNGSlJUbmIwZXhPaXpKOUZMbVZB?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
@@ -40601,6 +41139,32 @@ The tools may keep changing, but the goal for defenders remains the same: detect
 
 The post Same Attacks, New Speed: The Rise of Agentic Offensive Frameworks appeared first on Cato Networks.
 
+### [LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails](https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/)
+2026-11-18 · SentinelLabs · SentinelOne
+Evidence: first-party · single source · full text
+
+> For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to...
+
+In his LABScon 26 talk, Mauro Vignati, Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC), argues that guardrails cannot address the deeper problem with frontier AI. Advanced cognitive capabilities are now distributed through the same on-demand, as-a-service model that has shaped industry, and later cybercrime, for seventy years. That model was designed for industrial efficiency, not for technology this powerful.
+
+Vignati traces the model back to Toyota’s post-war just-in-time production system, built on the principle that customers get only what they need and pay only for what they get. The IT needed to coordinate that system helped give rise to application service providers and eventually to software-as-a-service. Cybercriminals later adopted the same logic for crimeware and ransomware, and hacktivists for DDoS campaigns. In each case the people taking part needed no technical skill of their own.
+
+Model-as-a-service differs from its predecessors because the capability is dual-use at the source, supplied by private technology firms largely independent of who the end users are or what they intend. Vignati explains why criminals who tried to build their own AI systems have largely turned to wrapping commercial ones instead, leaving the legitimate economy to carry the cost of training and infrastructure. He then draws on cybernetics’ law of requisite variety, the principle that any system regulating another must match its complexity, to argue that AI governance has no simple fix. In its place he proposes a layered framework for deciding what a model can do, for whom and under what conditions.
+
+His warning is that as long as the industry keeps offering powerful general-purpose models, criminals and activists will continue to parasitise commercial services.
+
+For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to govern it.
+
+About the Author
+
+Mauro Vignati is Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC). His work focuses on the militarisation of digital space and AI, the exploitation of the cognitive domain as a means of confrontation, and the impact of digital technologies in armed conflict on civilians, critical infrastructure and society. He has more than 20 years of experience in cybersecurity and previously spoke at LABScon 2022.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here.
+
 ### [Suspected Chinese APT Rebuilds EggStreme Malware After Exposure](https://www.infosecurity-magazine.com/news/eggstreme-malware-rebuilt-after/)
 2026-11-18 · Infosecurity Magazine
 Evidence: press · 3 sources · full text
@@ -40636,32 +41200,6 @@ Despite the rebuild, four behaviors stayed constant: DLL sideloading (getting a 
 Bitdefender's recommendations included restricting built-in Windows tools an environment did not need, detecting DLL sideloading by library name and location, finding unmanaged machines that could still reach workstations and watching for new inbound listeners on workstations.
 
 The company argued that exposure could cost operators more than one campaign, since tooling is often shared. It said that raised a question about handing such operations to autonomous AI tools, where the chance of discovery was high, though its data did not test it.
-
-### [LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails](https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/)
-2026-11-18 · SentinelLabs · SentinelOne
-Evidence: first-party · single source · full text
-
-> For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to...
-
-In his LABScon 26 talk, Mauro Vignati, Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC), argues that guardrails cannot address the deeper problem with frontier AI. Advanced cognitive capabilities are now distributed through the same on-demand, as-a-service model that has shaped industry, and later cybercrime, for seventy years. That model was designed for industrial efficiency, not for technology this powerful.
-
-Vignati traces the model back to Toyota’s post-war just-in-time production system, built on the principle that customers get only what they need and pay only for what they get. The IT needed to coordinate that system helped give rise to application service providers and eventually to software-as-a-service. Cybercriminals later adopted the same logic for crimeware and ransomware, and hacktivists for DDoS campaigns. In each case the people taking part needed no technical skill of their own.
-
-Model-as-a-service differs from its predecessors because the capability is dual-use at the source, supplied by private technology firms largely independent of who the end users are or what they intend. Vignati explains why criminals who tried to build their own AI systems have largely turned to wrapping commercial ones instead, leaving the legitimate economy to carry the cost of training and infrastructure. He then draws on cybernetics’ law of requisite variety, the principle that any system regulating another must match its complexity, to argue that AI governance has no simple fix. In its place he proposes a layered framework for deciding what a model can do, for whom and under what conditions.
-
-His warning is that as long as the industry keeps offering powerful general-purpose models, criminals and activists will continue to parasitise commercial services.
-
-For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to govern it.
-
-About the Author
-
-Mauro Vignati is Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC). His work focuses on the militarisation of digital space and AI, the exploitation of the cognitive domain as a means of confrontation, and the impact of digital technologies in armed conflict on civilians, critical infrastructure and society. He has more than 20 years of experience in cybersecurity and previously spoke at LABScon 2022.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here.
 
 ### [Russian Espionage Actor Star Blizzard Focuses on Cloud Identities for Mass Data Theft](https://www.infosecurity-magazine.com/news/russian-star-blizzard-cloud-data/)
 2026-11-18 · Infosecurity Magazine · SentinelOne
@@ -41113,102 +41651,6 @@ Indicators of compromise (IOCs)
 
 IOCs for this research can be found at our GitHub repository here.
 
-### [Who was that trying to phone me just now? How one-ring phone scams work](https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/)
-2026-11-18 · ESET WeLiveSecurity · ESET
-Evidence: first-party · single source · full text
-
-> It may feature an international dialling code or be spoofed to appear as a local number
-
-Scammers are past masters at using our humanity against us. That’s why they deploy social engineering tactics like urgency or FOMO to rush us into poor decision making. And it’s why they weaponize our innate curiosity to make their one-ring (“wangiri”) scams work so well.
-
-Wangiri fraud is happening increasingly frequently. Nearly half (45%) of global carriers polled by the Global Leaders' Forum (GLF) last year said they’d experienced a high volume of this type of scam, up from 38% in 2021. The percentage reporting a high financial impact increased from 21% to 32% over the same period.
-
-If the phone rang once and abruptly stopped, would you be tempted to call it back? There are a growing number of reasons to stop and think before you do so.
-
-How do one-ring scams work?
-
-Wangiri is a Japanese term that’s a combination of the words “one ring” and “cut.” The scams combine number spoofing, spamming and international revenue share fraud (IRSF) to part you with your money. The scam itself is disarmingly simple:
-
-You receive a phone call from an unfamiliar number. It may feature an international dialling code or be spoofed to appear as a local number. It rings once before the caller hangs up abruptly, leaving no message.
-
-Perhaps you were waiting for an important call for work, or are simply curious to know who it was. Either way, your curiosity is piqued so you call back.
-
-The call connects to a premium-rate international number which immediately starts costing your money. You might be kept on the line with an automated message, potentially explaining how you could win a prize or receive an important delivery.
-
-The scammers receive a share of the profits generated by the premium number.
-
-The extra money you end up paying, some of which will find its way into the pocket of the fraudster, comes from the premium-rate number and the fact it is likely to be an international call. For the scammers, automated software makes it easy to make these spam calls in large volumes at a relatively low cost. That means they only need a small percentage of recipients to fall for the scam to make it worth their while.
-
-According to the GLF, the top two most targeted countries globally are the US and UK.
-
-Are international numbers always suspicious?
-
-Not all calls from abroad should be treated with suspicion. You might receive legitimate incoming calls and messages from hotels and other businesses based overseas, or even local companies that use call centers abroad. The key is to spot the combination of warning signs: an unfamiliar number, an abrupt end to the connection, and potentially a string of similar calls coming in from different numbers.
-
-Bear in mind too that Calling Line Identification (CLI) or Caller ID spoofing is relatively easier for fraudsters to achieve today. This will enable them to show their international call as coming from a local number, which could persuade you to call back.
-
-Are wangiri calls getting more popular?
-
-One-call scams have been around for years. The FCC issued a warning about them as far back as 2019. But they appear to be growing in popularity. That’s because campaigns are relatively cheap and easy to operate, generating a decent RoI even if only a small number of victims call back. They can also be difficult for carriers to trace and block, given that international calls are often routed via various third parties. And if one number does get blocked, it’s simple for the fraudster to move onto another.
-
-To make their scam more convincing, fraudsters could follow up with a text message, using that old social engineering tactic of creating urgency to persuade you to call back. It could be something good (a time-limited offer or prize) or something bad (a fine or threat if you don’t call back). There are also reports that scammers are targeting businesses to generate automated callbacks, making them even more money before a human notices what’s happening.
-
-How can I stay safe from missed call scams?
-
-Operators are doing their best to improve validation of traffic and spot unusual call patterns, using AI-powered analytics. But sufficient international collaboration is still often lacking at a scale that could make a real impact on spam call volumes. That puts the onus on you to protect yourself from one-ring phone scams.
-
-Consider the following:
-
-If an unknown number calls and then stops after one or two rings, don’t call it back
-
-Check the number with a Google search to see if it is legitimate or associated with scams. However, be aware that scam numbers are constantly changing, so it may not have garnered any bad reviews at the time you get called
-
-Block it on your phone. Some manufacturers like Apple now flag possible spam calls automatically
-
-Check your phone bill to make sure there are no unexpected international or premium-rate call charges on there
-
-File a complaint with the FCC if you’ve started receiving a high volume of these calls
-
-I’ve already call back: what now?
-
-Don’t panic. Hang up the call immediately. Contact your mobile provider to look for suspicious premium-rate/international call charges and dispute them as fraud. If you handed over any sensitive personal or financial information, contact your bank and tell them what happened. They will be able to advise you how to secure your accounts. If you gave away a password, change it immediately on any site/app you use it.
-
-Phone-based scams are the price we pay for ubiquitous smartphone connectivity. If in doubt, ignore a caller you don’t recognize and check back once they’ve rung off.
-
-FAQ:
-
-What is a wangiri or one-ring phone scam?
-
-When scammers call you and hang up after a ring or two. The aim is usually for them to trick you into calling back and connecting to premium-rate numbers, which generates revenue for them.
-
-Should I call back a missed call from an unknown number?
-
-Never. It may be a scam. If the call is urgent the caller should leave you a voicemail. Always search for the number to see if it is legitimate first.
-
-Can a missed call cost me money?
-
-No. Only if you pick up the phone. It’s always worth looking at your bill though to double check.
-
-Why do I get calls that ring once? Should I call back an international number?
-
-Never call back an international number that you don’t recognize and which has rung only a couple of times before hanging up. It’s likely to be a scam.
-
-What if I called back a one-ring number?
-
-You’ll be connected to a premium-rate (and usually international) number which could cost you a great deal of money.
-
-How do I know if a missed call is a scam?
-
-There are a few red flags. It is an unfamiliar, often international number. It will have rung only once or twice before hanging up. And it may be one of several similar calls coming from different numbers.
-
-Can I be charged just for receiving a one-ring scam call?
-
-Not if you haven’t picked up. However, it’s always worth double-checking with your mobile provider.
-
-Are international missed calls always scams?
-
-No, it could be a legitimate business trying to get in touch with you, like a hotel, or a domestic company with a call center abroad. Still, it’s always best not to answer if you’re unsure and do an online search for the number.
-
 ### [Using public blockchains for malware command and control](https://www.buzzsprout.com/2018149/20132459)
 2026-11-18 · Talos Takes · Cisco Security
 Evidence: press · single source · full text
@@ -41315,6 +41757,102 @@ Amy Ciminnisi 33:11
 
 Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show notes below. We will have a brand new episode for you in another two weeks. In the meantime, you can check out Beers with Talos or subscribe to our Threat Source newsletter, which comes out every Thursday. And until then, stay safe out there.
 
+### [Who was that trying to phone me just now? How one-ring phone scams work](https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/)
+2026-11-18 · ESET WeLiveSecurity · ESET
+Evidence: first-party · single source · full text
+
+> It may feature an international dialling code or be spoofed to appear as a local number
+
+Scammers are past masters at using our humanity against us. That’s why they deploy social engineering tactics like urgency or FOMO to rush us into poor decision making. And it’s why they weaponize our innate curiosity to make their one-ring (“wangiri”) scams work so well.
+
+Wangiri fraud is happening increasingly frequently. Nearly half (45%) of global carriers polled by the Global Leaders' Forum (GLF) last year said they’d experienced a high volume of this type of scam, up from 38% in 2021. The percentage reporting a high financial impact increased from 21% to 32% over the same period.
+
+If the phone rang once and abruptly stopped, would you be tempted to call it back? There are a growing number of reasons to stop and think before you do so.
+
+How do one-ring scams work?
+
+Wangiri is a Japanese term that’s a combination of the words “one ring” and “cut.” The scams combine number spoofing, spamming and international revenue share fraud (IRSF) to part you with your money. The scam itself is disarmingly simple:
+
+You receive a phone call from an unfamiliar number. It may feature an international dialling code or be spoofed to appear as a local number. It rings once before the caller hangs up abruptly, leaving no message.
+
+Perhaps you were waiting for an important call for work, or are simply curious to know who it was. Either way, your curiosity is piqued so you call back.
+
+The call connects to a premium-rate international number which immediately starts costing your money. You might be kept on the line with an automated message, potentially explaining how you could win a prize or receive an important delivery.
+
+The scammers receive a share of the profits generated by the premium number.
+
+The extra money you end up paying, some of which will find its way into the pocket of the fraudster, comes from the premium-rate number and the fact it is likely to be an international call. For the scammers, automated software makes it easy to make these spam calls in large volumes at a relatively low cost. That means they only need a small percentage of recipients to fall for the scam to make it worth their while.
+
+According to the GLF, the top two most targeted countries globally are the US and UK.
+
+Are international numbers always suspicious?
+
+Not all calls from abroad should be treated with suspicion. You might receive legitimate incoming calls and messages from hotels and other businesses based overseas, or even local companies that use call centers abroad. The key is to spot the combination of warning signs: an unfamiliar number, an abrupt end to the connection, and potentially a string of similar calls coming in from different numbers.
+
+Bear in mind too that Calling Line Identification (CLI) or Caller ID spoofing is relatively easier for fraudsters to achieve today. This will enable them to show their international call as coming from a local number, which could persuade you to call back.
+
+Are wangiri calls getting more popular?
+
+One-call scams have been around for years. The FCC issued a warning about them as far back as 2019. But they appear to be growing in popularity. That’s because campaigns are relatively cheap and easy to operate, generating a decent RoI even if only a small number of victims call back. They can also be difficult for carriers to trace and block, given that international calls are often routed via various third parties. And if one number does get blocked, it’s simple for the fraudster to move onto another.
+
+To make their scam more convincing, fraudsters could follow up with a text message, using that old social engineering tactic of creating urgency to persuade you to call back. It could be something good (a time-limited offer or prize) or something bad (a fine or threat if you don’t call back). There are also reports that scammers are targeting businesses to generate automated callbacks, making them even more money before a human notices what’s happening.
+
+How can I stay safe from missed call scams?
+
+Operators are doing their best to improve validation of traffic and spot unusual call patterns, using AI-powered analytics. But sufficient international collaboration is still often lacking at a scale that could make a real impact on spam call volumes. That puts the onus on you to protect yourself from one-ring phone scams.
+
+Consider the following:
+
+If an unknown number calls and then stops after one or two rings, don’t call it back
+
+Check the number with a Google search to see if it is legitimate or associated with scams. However, be aware that scam numbers are constantly changing, so it may not have garnered any bad reviews at the time you get called
+
+Block it on your phone. Some manufacturers like Apple now flag possible spam calls automatically
+
+Check your phone bill to make sure there are no unexpected international or premium-rate call charges on there
+
+File a complaint with the FCC if you’ve started receiving a high volume of these calls
+
+I’ve already call back: what now?
+
+Don’t panic. Hang up the call immediately. Contact your mobile provider to look for suspicious premium-rate/international call charges and dispute them as fraud. If you handed over any sensitive personal or financial information, contact your bank and tell them what happened. They will be able to advise you how to secure your accounts. If you gave away a password, change it immediately on any site/app you use it.
+
+Phone-based scams are the price we pay for ubiquitous smartphone connectivity. If in doubt, ignore a caller you don’t recognize and check back once they’ve rung off.
+
+FAQ:
+
+What is a wangiri or one-ring phone scam?
+
+When scammers call you and hang up after a ring or two. The aim is usually for them to trick you into calling back and connecting to premium-rate numbers, which generates revenue for them.
+
+Should I call back a missed call from an unknown number?
+
+Never. It may be a scam. If the call is urgent the caller should leave you a voicemail. Always search for the number to see if it is legitimate first.
+
+Can a missed call cost me money?
+
+No. Only if you pick up the phone. It’s always worth looking at your bill though to double check.
+
+Why do I get calls that ring once? Should I call back an international number?
+
+Never call back an international number that you don’t recognize and which has rung only a couple of times before hanging up. It’s likely to be a scam.
+
+What if I called back a one-ring number?
+
+You’ll be connected to a premium-rate (and usually international) number which could cost you a great deal of money.
+
+How do I know if a missed call is a scam?
+
+There are a few red flags. It is an unfamiliar, often international number. It will have rung only once or twice before hanging up. And it may be one of several similar calls coming from different numbers.
+
+Can I be charged just for receiving a one-ring scam call?
+
+Not if you haven’t picked up. However, it’s always worth double-checking with your mobile provider.
+
+Are international missed calls always scams?
+
+No, it could be a legitimate business trying to get in touch with you, like a hotel, or a domestic company with a call center abroad. Still, it’s always best not to answer if you’re unsure and do an online search for the number.
+
 ### [How NWN Is Becoming ‘The Place To Go For Cybersecurity’ In The AI Threat Landscape: Execs](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXJiS1llR0l6cjk3N21GSlNocXk3eFZXc1dQZjNTR0ZYcWNaN21NN1U3ZHpfMzVwTzRqN2VnNjdMdnRiZWRJSTh5ZE9ZVTdZLW5xTngwalZZTnFyV2NjZHpCX29WMDJqbmtrblNuZ0VHNHkxOHVnY1A0QTJjT0swMWFhVzgtel9hcTZBaUQtaWk1WlJwNGlIMHRaeVZwSGROQVhSdVdFNDJlT3RvRE1xaTNTZm5XY253MjVOWFc1SlcxS0E?oc=5)
 2026-11-18 · Google News: Optiv · Optiv
 Evidence: aggregator · aggregator only · no text
@@ -41335,8 +41873,8 @@ Evidence: aggregator · aggregator only · no text
 2026-11-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
-### [Hackers Use Stolen FortiGate VPN Credentials to Access Corporate Networks and Deploy Custom Malware](https://news.google.com/rss/articles/CBMicEFVX3lxTFBuR29xMjFLNjU2aUtSU2lUaFUzSmVBZ1MwdERWYVQwZXJnVkdHZVJrVzlrdVE3Ylc1RFdETUlBYjJveFVLOWRXR2REcVdhZ0RQZWVvNUJLRDR4cWIzekk5THZaMFpRTWFVSjlmV19IUkvSAXZBVV95cUxNR1RwNGh6X2ZuYjhvQTlEUnN0LVV1SzFXT1ZwTndDRURDTkwtRF9VTlgwMlhVcTYtQzV0aERWSU90dl9VaHRHRzUtRXFWV1M1RGc3aVdYT0xGY2JlR0kyT0l5ZU4yY2tFd3o3WGZqcXAzVmU0bWVn?oc=5)
-2026-11-18 · Google News: SonicWall · Fortinet
+### [How digital asset insurance can address theft and custody risks](https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5)
+2026-11-18 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [KPMG Canada says client documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMiigFBVV95cUxQbG9FZC1PTG9sWmJGazRBRVV5UE1JWk1QZHlMVVdMaHNuVXhXZGdTNkFxUVVFQm9jRVdSMzlNb0NoMlJlZkZvdlRDY04tX0RWVVA1UVRZUldEQUNuMUpkaU9XeE1XMlliR2YyUDdyYjlsdDVXNkJrWG40MDZiWEs0UncxcTB3QkwyX1E?oc=5)
@@ -41420,10 +41958,6 @@ Managed Security Awareness Training (SAT) helps your people recognize when to pa
 Figure 3: Example of BEC activity flagged by ITDR
 
 The most dangerous BEC email looks exactly like the one you were expecting. Start defending your identities against BEC today with a free trial of Huntress Managed ITDR.
-
-### [How digital asset insurance can address theft and custody risks](https://news.google.com/rss/articles/CBMidkFVX3lxTFBodlc4bGlFQmlXc1p3TTctSFowMjlyM1BiRU5fVnlFcTU0MUFzSUtzek4zMGJYQkZSQ3JiYXE3WmpyZV9XZEZ6dUwzSmY3TE1pVDNrcTBWM010ZlNtOHBLUFRlYl9GU1M0bVJuUE5KeVZJcWJicHc?oc=5)
-2026-11-18 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
 
 ### [The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting](https://securelist.com/auditteam-opsagent-forced-audit/122031/)
 2026-11-18 · Securelist (Kaspersky) · Kaspersky
@@ -43059,6 +43593,26 @@ Google said its security operations (SecOps) team has deployed specialized behav
 
 Just last week, the FBI warned of the growing use of ARTEX in attacks, with South Korean financial institutions among the many victims.
 
+### [What Is Threat Intelligence Worth? 142 Security Teams Did the Math.](https://www.recordedfuture.com/blog/threat-intelligence-roi)
+2026-11-17 · Recorded Future · Recorded Future
+Evidence: first-party · single source · full text
+
+> Visibility comes first: 75% found risks they didn't know they had Security teams can't act on what they can't see
+
+Your board doesn't ask how many alerts your team closed. It wants to know what your security investments are worth in terms it already uses: revenue protected, losses avoided, and costs reduced.
+
+That question is hard to answer when attacks are faster and cheaper to scale, the attack surface reaches well past the perimeter, and teams are expected to do more without more headcount. We wanted real numbers on the value Recorded Future customers have experienced, so we partnered with UserEvidence to publish our 2027 ROI Report. It was built from a survey that asked 142 Recorded Future customers about the returns they're seeing.
+
+The average result is a 468% annual ROI.*
+
+Here's a first look at how they get there.
+
+Visibility comes first: 75% found risks they didn't know they had
+
+Security teams can't act on what they can't see. Many of the biggest blind spots sit outside the corporate network, where typosquatted domains, leaked credentials, and vendor exposure never trigger an internal alert.
+
+Of the customers surveyed, 75% gained visibility into previously unknown risks, the most commonly reported outcome. Among those who gained new visibility, 72% identified lookalike domains before they were weaponized, and 67% caught compromised credentials circulating on dark web markets. For Citizens Financial Group, that outside-in view of exposed credentials means a smaller attack surface and fewer openings for attackers:
+
 ### [Meet TheMailer: The AI Phishing Kit that Rewrites Emails and Taps Top Models](https://www.varonis.com/blog/themailer-ai-phishing-kit)
 2026-11-17 · Varonis Blog · Varonis
 Evidence: first-party · 2 sources · full text
@@ -43170,26 +43724,6 @@ Email authentication helps here. Enforce SPF, DKIM, and DMARC at p=reject; monit
 Phishing training should also reflect how these emails look now. Bad grammar isn’t a reliable sign anymore, so teach users to be wary of urgency, unexpected requests, and login prompts, especially “unusual activity” or account statement alerts. Least-privilege access and data monitoring limit the damage if someone clicks anyway.
 
 Varonis Interceptor uses AI to analyze intent, context, and sender behavior, so it can stop phishing, BEC, and AI-generated lures that traditional email security misses. Book a quick demo to see how it works.
-
-### [What Is Threat Intelligence Worth? 142 Security Teams Did the Math.](https://www.recordedfuture.com/blog/threat-intelligence-roi)
-2026-11-17 · Recorded Future · Recorded Future
-Evidence: first-party · single source · full text
-
-> Visibility comes first: 75% found risks they didn't know they had Security teams can't act on what they can't see
-
-Your board doesn't ask how many alerts your team closed. It wants to know what your security investments are worth in terms it already uses: revenue protected, losses avoided, and costs reduced.
-
-That question is hard to answer when attacks are faster and cheaper to scale, the attack surface reaches well past the perimeter, and teams are expected to do more without more headcount. We wanted real numbers on the value Recorded Future customers have experienced, so we partnered with UserEvidence to publish our 2027 ROI Report. It was built from a survey that asked 142 Recorded Future customers about the returns they're seeing.
-
-The average result is a 468% annual ROI.*
-
-Here's a first look at how they get there.
-
-Visibility comes first: 75% found risks they didn't know they had
-
-Security teams can't act on what they can't see. Many of the biggest blind spots sit outside the corporate network, where typosquatted domains, leaked credentials, and vendor exposure never trigger an internal alert.
-
-Of the customers surveyed, 75% gained visibility into previously unknown risks, the most commonly reported outcome. Among those who gained new visibility, 72% identified lookalike domains before they were weaponized, and 67% caught compromised credentials circulating on dark web markets. For Citizens Financial Group, that outside-in view of exposed credentials means a smaller attack surface and fewer openings for attackers:
 
 ### [Between Two Nerds: The spyware market after AI](https://risky.biz/BTN190/)
 2026-11-17 · Risky Business News
@@ -43832,58 +44366,6 @@ Reporting the incident to the FTC (US), Report Fraud and/or the ICO (UK), or the
 Is Tinder’s Face Check safe?
 
 It depends on your risk appetite. The company says it deletes video selfies “promptly” after assessment. But it keeps a “facial map and numerical face template” for the duration of your account, and two “audit images” for 90 days after account closure. It also shares information with third parties.
-
-### [Flash Alert: Weaponizing the November 2026 Microsoft Outage](https://cofense.com/blog/flash-alert-weaponizing-the-november-2026-microsoft-outage)
-2026-11-16 · Cofense Blog
-Evidence: first-party · single source · full text
-
-> By: Jacob Malimban, Intelligence Team Cofense Intelligence has identified an active phishing campaign exploiting confusion surrounding the Microsoft November 2026 outage to...
-
-By: Jacob Malimban, Intelligence Team
-
-Cofense Intelligence has identified an active phishing campaign exploiting confusion surrounding the Microsoft November 2026 outage to deliver a credential phishing attack. The email, supposedly from Microsoft and personalized using the recipient’s organization, claims that emails are unavailable due to disruptions to Exchange Online. The recipient is instructed to click the button to “Restore Messages”. Clicking on the button, however, redirects the user to a Microsoft 365-spoofing credential phishing page.
-
-Threat actors move quickly on big news. The first sample was seen one day into the outage. By combining the recent outage news with their phishing attacks and likely with generative AI, the threat actors have quickly created an ongoing and likely effective campaign. After this outage, people expect email problems, so a message about stuck emails matches what they already expect, and they may check emails less carefully.
-
-Email Content
-
-Figure 1: Held message notification used in credential phishing. (ATR 426633)
-
-This campaign email sends a fake held message notification with a button leading to a credential phishing site. The email, as shown in Figure 1, is styled like a legitimate Microsoft notification. The email appears to come from the organization’s “Outage Notification” based on the email recipient’s company. Recipients are informed that “messages are held and will be deleted within 24 hours unless released”, because threat actors use urgency to get victims to act. Clicking on the button in the email to “RESTORE MESSAGES” will redirect the email recipient to a Microsoft 365 credential phishing site instead.
-
-Microsoft-Spoofing Sign-In Page
-
-Figure 2: Microsoft credential phishing page used in campaign. (ATR 426633)
-
-In prior campaigns, threat actors were already good at creating realistic login pages. As seen in Figure 2, the Microsoft credential phishing page used in this campaign is a good mimicry of the real Microsoft login page.
-
-When a victim first submits credentials, the phishing page will say that the credentials are incorrect. If they try a second time, the page will redirect to Microsoft to obfuscate the fact that they were on a phishing page. Although this type of phishing lure has been used before, threat actors are combining it with breaking news regarding the outage to create a dangerous attack.
-
-Cofense Intelligence provides early warning of emerging phishing campaigns through Flash Alerts like this one, giving security teams advance notice of new tactics, techniques, and procedures (TTPs) before they reach more inboxes. In this case, the campaign bypassed Abnormal Security, Mimecast, and Microsoft ATP. Despite the bypass of email security controls, employees trained using Cofense’s Security Awareness Training (SAT) were able to identify the phishing campaign emails like those found in ATR 426633.
-
-Indicators of Compromise
-
-Table 1: Sample IOCs in this campaign.
-
-ATR
-
-Indicator of Compromise (IoC)
-
-426633
-
-hxxps[://]u113727626[.]ct[.]sendgrid[.]net/ls/click?upn=u001[.]p6ehk-2BB718ZETNiZNGuxo3j1P0MVD3rdvOVI9sP-2BnPsLzlJ1kC0BGXSrA87FxGV2Tnsq_96ijWxyw2QhPoDszBH5r8uFrkpMdds2hZIWoYU12UFM0KmXhzX0rj-2FxyFcYINxbp9rSw7Gb5QdD8oEJaioSfGCmyeDiuuOlmPJ116OhpznfdyxrHNHFfsh1apj8s5KSN-2FySIYfZUmzPcKVs3t7AgkIP5gJ-2B1oZzxBsRObsGCq12EeX8StojlenAPzNLWTLvWdvEJTpbDRcMNhoMnwRpF1g-3D-3D
-
-426633
-
-hxxps[://]u113727626[.]ct[.]sendgrid[.]net/ls/click?upn=u001[.]p6ehk-2BB718ZETNiZNGuxo3j1P0MVD3rdvOVI9sP-2BnPsLzlJ1kC0BGXSrA87FxGV2LBuH_Rk2LDnblG5xWVF2dT3dh-2FberWpp4-2BOacrlV2EMJReNe6pMTzZfjko6erW4fp5o1eRQSOnf2DJcgH-2B9JX5vwL93T3DQxstmVXwYg0HSc-2FwFD4KGDM1Zb1EDgHenaXB64YI8Dh4N3n7QIeXGLIbBsGXkVs3s4MVnZU9lrOzqdn0DFEztdcUma4FQxIKjX5Z8hJPH16Bzm8y3Tspl-2F4Eo3ddQ-3D-3D
-
-426633
-
-hxxps[://]reallifeaccounting[.]com/
-
-426633
-
-hxxps[://]objectstorage[.]us-phoenix-1[.]oraclecloud[.]com/n/axganqadk0hk/b/bucket-20261109-1305/o/index1880353[.]htm
 
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey

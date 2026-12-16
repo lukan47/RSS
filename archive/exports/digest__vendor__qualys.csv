@@ -1,4 +1,421 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+e9e7e51ba7c3,e9e7e51ba7c3,2026-12-16 06:25 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Attack Path Prediction; Endpoint Security; Server & Workload Protection,Article,December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For,https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations,"ETM attack paths connect an internet-facing, exploitable asset to the critical assets it can reach","Key Takeaways
+
+Four December CVEs are in CISA KEV. Azure API Management, Exchange Outlook on the web, NemesIIS and a second IIS flaw. CISA marks NemesIIS as used in ransomware campaigns.
+
+Eight of the ten combinations start with NemesIIS. The damage depends on what surrounds the server: Exchange, an unsupported OS, shared machine keys, credentials in web.config, a nearby domain controller, or a cloud identity.
+
+In four of the ten, patching is not enough. Machine keys, database logins, the Exchange Auth Certificate, and API secrets taken before the patch continue to work until they are replaced.
+
+Windows Server 2012 and 2012 R2 have no NemesIIS update. Take any internet-facing instances offline.
+
+Patching closes the vulnerability. The toxic combinations around it determine whether December’s exploited flaws result in a routine patch or in ransomware, domain compromise, or cloud takeover.
+
+Our December 2026 Patch Tuesday Review covered what Microsoft fixed, and our NemesIIS Remediation Guide covered how to find and fix the exploited IIS flaws. This blog answers a different question: where do these CVEs get worse because of what sits next to them?
+
+Attackers don’t exploit a CVE in isolation. They exploit it on a specific server, running with specific privileges, holding specific secrets, and adjacent to specific systems. We call that a toxic combination: an exploited entry flaw plus an amplifier (a second CVE, a weak setting, a stolen secret, or excessive permission) that together reach a crown jewel. Fix either side, and the path breaks.
+
+The Exploited CVEs Behind the List
+
+Two CVEs were exploited at release. Two more were exploited within two days. Microsoft revised NemesIIS to “Exploitation Detected” on December 9 and fixed CVE-2026-105519 out of band on December 10.
+
+The exploitation flag at release is a snapshot, so keep rechecking for network-reachable flaws for the first week or two. Act immediately on a KEV addition, a public exploit, or a Microsoft revision to “Exploitation Detected”.
+
+Figure 1: December’s exploited CVEs, from publication to the CISA KEV catalog
+
+CVE
+
+Component
+
+CVSS
+
+Exploited
+
+CISA KEV
+
+CVE-2026-142748 (NemesIIS)
+
+.NET Framework / ASP.NET
+
+9.8
+
+Yes; ransomware use
+
+9 Dec 2026
+
+CVE-2026-105519
+
+IIS access-rule bypass
+
+8.1
+
+Yes
+
+10 Dec 2026
+
+CVE-2026-145693
+
+Exchange Server, Outlook on the web (XSS)
+
+9.3
+
+Yes
+
+7 Dec 2026
+
+CVE-2026-139934
+
+Azure API Management (Classic tiers)
+
+9.8
+
+Yes
+
+4 Dec 2026
+
+CVE-2025-24983
+
+Windows Win32k (Server 2008 to 2016)
+
+7.0
+
+Yes
+
+11 Mar 2025
+
+CVE-2026-145705 (iis2bleed)
+
+HTTP.sys information disclosure
+
+7.5
+
+Not confirmed
+
+No
+
+CVE-2026-132566
+
+Windows Kerberos RCE
+
+9.8
+
+Not known
+
+No
+
+CVE-2026-20961
+
+Entra Connect Sync (SyncJacking)
+
+7.2
+
+Publicly disclosed
+
+No
+
+Sources: Microsoft Security Update Guide and the CISA KEV catalog, checked 14 December 2026
+
+The Ten Combinations at a Glance
+
+The list is ordered by priority. In each attack-path figure, red step numbers indicate steps observed in attacks, and gray numbers indicate documented techniques not yet reported in this campaign. Asset names in the figures are examples.
+
+Figure 2: Anatomy of a toxic combination
+
+#
+
+Watch out for
+
+Entry flaw + amplifier
+
+Evidence
+
+Patch these first
+
+1
+
+Exchange runs injected code as SYSTEM
+
+NemesIIS + Exchange app pools run as LocalSystem
+
+Seen in December
+
+2
+
+Unsupported Windows Server
+
+NemesIIS on Server 2012/2012 R2 + no update + CVE-2025-24983
+
+Seen in December
+
+3
+
+Two IIS flaws, two updates
+
+NemesIIS + CVE-2026-105519
+
+Seen in December
+
+4
+
+Exchange certificate and mailboxes
+
+NemesIIS on Exchange, or CVE-2026-145693 in OWA
+
+Seen in December
+
+Patched, but still open
+
+5
+
+Stolen machine keys
+
+NemesIIS or iis2bleed + keys shared across apps
+
+Seen in December
+
+6
+
+Credentials in web.config
+
+NemesIIS + database login with linked servers
+
+Attacker playbook
+
+7
+
+API Management secrets
+
+CVE-2026-139934 + secrets not rotated
+
+Seen in November
+
+One hop to identity and cloud
+
+8
+
+Web server next to a domain controller
+
+NemesIIS + DC with CVE-2026-132566 open
+
+Attacker playbook
+
+9
+
+Azure VM identity
+
+NemesIIS on an Azure VM + managed identity with data access
+
+Attacker playbook
+
+10
+
+AD rights that become cloud admin
+
+SyncJacking + write and delete rights over AD users
+
+Attacker playbook
+
+Patch These First
+
+Start with these four scenarios. Each includes a vulnerability with documented exploitation.
+
+1. Exchange Runs Injected Code as SYSTEM
+
+On most IIS servers, NemesIIS code starts with a low-privilege application pool identity, so the attacker needs a second step. Exchange application pools run as LocalSystem by design, so a single request can execute as SYSTEM with no detectable escalation. Researchers reported that a single request led to encryption within seconds. Database services stopped, files were renamed with the Sorry ransomware’s .sorry extension, and the encryptor loaded in memory, so file-based detection alone would not have caught it.
+
+Check: Internet-facing assets with QID 92532 open and Exchange Server installed are your highest-priority NemesIIS servers.
+
+Break:
+
+Install the .NET Framework update, then restart the server. Restarting IIS alone is not enough.
+
+Replace the machine keys.
+
+Hunt for web shells, SYSTEM scheduled tasks, and stopped database services.
+
+Publish Exchange only through a pre-authenticating proxy.
+
+Leave the application pool unchanged. Exchange needs them.
+
+Figure 3: Combination 1 as an example attack path in the ETM view
+
+2. Unsupported Windows Server Has No Patch to Install
+
+Extended Security Updates for Windows Server 2012 and 2012 R2 ended in October 2026, so there is no NemesIIS update for them. Researchers reported ransomware shortly after exploitation on 2012 R2 hosts in a limited number of incidents, and some cleaned servers were compromised again. One of the toolkits created a hidden local administrator and enabled WinRM and RDP. CVE-2025-24983, a KEV-listed Win32k flaw, is a possible route to SYSTEM. Reports so far don’t show it in use, so it is marked as a modeled step.
+
+Check: Internet-facing 2012 and 2012 R2 assets with IIS and ASP.NET. On Server 2016, confirm that both the December .NET Framework update and the March 2025 Windows update are installed.
+
+Break:
+
+Take these servers offline now.
+
+Isolate any that were exposed and preserve evidence before rebuilding.
+
+Until you move to a supported release, place a WAF rule for NemesIIS in front of any server that must stay recheable.
+
+Watch for new local administrators and for RDP or WinRM being enabled.
+
+Figure 4: Combination 2 as an example attack path in the ETM view
+
+3. Two Exploited IIS Flaws Need Two Different Updates
+
+Both flaws are exploited and listed in the KEV, and either works on its own. NemesIIS is closed by the December 8 .NET Framework update. CVE-2026-105519 is addressed by the out-of-band cumulative Windows update on December 10. Microsoft says it applies to applications that use ASP.NET Forms authentication or IIS URL-based authorization. A team that installed one update can reasonably believe the server is fully patched.
+
+Check: The query vulnerabilities.vulnerability.qid:[92532,92535] lists servers missing either update. A server that shows both is open through two routes.
+
+Break: Install both updates, then restart. Revoke credentials for any route that may have been exposed, and retest each CVE separately. A clean result for one does not guarantee a clean result for the other.
+
+Figure 5: Combination 3 as an example attack path in the ETM view
+
+4. Two Routes Expose Exchange Certificates and Mailboxes
+
+Server route: Microsoft observed NemesIIS code searching for and exporting the Exchange Server Auth Certificate. What the certificate unlocks depends on where it is trusted. No public report shows it being used against Exchange Online in this campaign.
+
+Mailbox route: CVE-2026-145693 is an exploited XSS flaw in Exchange Server Subscription Edition (SE). A crafted email can run a script in Outlook on the web when the recipient opens it.
+
+Check: Identify Exchange servers with QID 92532 open and determine how long they were exposed before patching. On SE RTM and CU1, verify the OWA mitigation using the Exchange Health Checker.
+
+Break:
+
+Patch the .NET Framework and restart.
+
+On servers exposed before patching, rotate the Auth Certificate and publish the new one. For hybrid deployments, follow Microsoft’s Cleanup Guidance.
+
+Use a supported browser for OWA. Internet Explorer and Edge in IE mode bypass the protection the mitigation relies on.
+
+Figure 6: Combination 4 as an example attack path in the ETM view
+
+Patched, but Still Open
+
+Patching closes the entry flaw. It does not change a secret the attacker already copied. On any server that was exposed before it was patched, replace its contents.
+
+5. Stolen Machine Keys Outlive the Patch
+
+ASP.NET machine keys sign and encrypt ViewState and login cookies. Microsoft observed NemesIIS attackers searching configuration files for machineKey values and attempting to retrieve them. Any application that trusts the same key would accept a forged payload or login cookie, even after all servers are patched. Reuse against a second application hasn’t been reported in this campaign. In the 2025 SharePoint attacks, however, stolen keys allowed attackers to retain access after patching. iis2bleed is a second route. On Windows Server 2019, 2022, and 2025 with HTTP/2 or HTTP/3 enabled, it can leak web.config, including an explicitly set key, without executing code.
+
+Check: Internet-facing ASP.NET servers that were vulnerable to NemesIIS before patching, including those whose QID 92532 is now closed. If IIS2Bleed could have exposed web.config, check for an explicitly configured machine key and identify every application and farm node that uses it.
+
+Break:
+
+Replace explicit and auto-generated keys on every server that shares them, at the same time across a web farm.
+
+Give each application its own keys.
+
+Replace them again after any backup restore.
+
+Figure 7: Combination 5 as an example attack path in the ETM view
+
+6. Credentials in web.config Reach the Finance Database
+
+A configuration file can store a working SQL Server login, and linked servers carry that login to databases that are never exposed to the internet. Microsoft observed NemesIIS attackers searching configuration files for connection strings. No public report yet shows a database login created by them in this campaign. In a September 2026 intrusion via a different flaw, an attacker used an application’s own database identity to execute commands on linked SQL servers.
+
+Check: Connection strings in web.config on NemesIIS-affected servers, the database servers on each server, and what each login can do, including linked-server mappings.
+
+Break:
+
+Move secrets into a vault or managed identity.
+
+Give each application a least-privilege login.
+
+Rotate any login that sat on an exposed server.
+
+Remove linked servers the application doesn’t need.
+
+Figure 8: Combination 6 as an example attack path in the ETM view
+
+7. API Management is Fixed, but Stolen Secrets Still Work
+
+Microsoft fixed CVE-2026-139934 on 19 November, which does not invalidate credentials issued before then. In November, a national cybersecurity authority reported that an unknown actor targeted access tokens, secrets, and named values, and advised organizations to assume they are all exposed. Classic Developer, Basic, Standard, and Premium tiers are affected; v2 tiers and Consumption are not.
+
+Check: Azure Service Health notice MZK9-GH0 lists your affected instances. Microsoft’s advisory explains how to verify the gateway build.
+
+Break: Rotate every secret stored in API Management and in the Key Vault secrets it references at the issuer. Then retire the old values. Review activity on the services those secrets unlock.
+
+Figure 9: Combination 7 as an example attack path in the ETM view
+
+Paths to Identity and Cloud
+
+These scenarios show how exposure can extend to domain controllers, cloud workloads, or synchronized identities.
+
+8. A Web Server One Hop From a Domain Controller
+
+CVE-2026-132566 is an unauthenticated Kerberos RCE (CVSS 9.8). It is not known to be exploited, making it a watch item. The first exploitation report would make it the most urgent path on this list. Microsoft observed NemesIIS attackers attempting to access the IPC$, NETLOGON, and SYSVOL shares and to run domain discovery.
+
+Check: Domain controllers missing the December Windows update that share a segment with internet-facing IIS servers.
+
+Break: Patch every domain controller, restrict web-tier access to the ports the application requires, and run web applications under identities without Tier 0 rights.
+
+Figure 10: Combination 8 as an example attack path in the ETM view
+
+9. An Azure VM Whose Identity Can Read Sensitive Data
+
+Code on the VM can request a token from a local identity endpoint without a password. Whatever the VM’s identity can read, the attacker can read. Microsoft observed NemesIIS attackers probing a local Azure Arc identity endpoint, and Storm-0501 has pivoted from on-premises servers into the cloud.
+
+Check: Internet-facing Azure VMs with NemesIIS open, and the roles granted to each managed identity.
+
+Break: Patch and restart, limit the identity’s data access to what the application needs, and restrict storage accounts to private endpoints.
+
+Figure 11: Combination 9 as an example attack path in the ETM view
+
+10. On-Premises AD Rights That Become Cloud Admin
+
+With write rights over an unsynchronized AD user and delete rights over a synchronized one, an attacker can force Entra Connect to hard-match their account to the cloud identity, up to the Global Administrator. CVE-2026-20961 is publicly disclosed but not known to be exploited, and the manual steps are public. Microsoft’s fix runs in Entra ID, so there is nothing to install. It blocks hard matching to accounts that hold or are eligible for an Entra role, or that are already linked to an on-premises account.
+
+Check: InvalidHardMatch errors in Entra Connect or Cloud Sync have occurred since December 8, and the AD principals have write and delete rights over synced users.
+
+Break:
+
+Turn on BlockCloudObjectTakeoverThroughHardMatchEnabled once initial matching is complete.
+
+Remove broad rights over user objects.
+
+Keep administrator accounts cloud-only.
+
+Treat the sync server as Tier 0.
+
+Figure 12: Combination 10 as an example attack path in the ETM view
+
+Also on the Watch List
+
+These December CVEs are not known to be exploited. Each would make the path above worse on the day the changes take effect.
+
+SharePoint Server RCE (CVE-2026-130196, CVE-2026-136562): CVSS 9.8, no authentication, “Exploitation More Likely”. Same key risk as #5.
+
+Exchange Server RCE (CVE-2026-118158): CVSS 9.8. Same servers as #1 and #4.
+
+Windows DNS and OpenSSH for Windows RCE (CVE-2026-122851, CVE-2026-125570): CVSS 9.8. Same shape as #8.
+
+MsQuic RCE (CVE-2026-135352): CVSS 9.8, no authentication; carries HTTP/3 and SMB over QUIC.
+
+Microsoft Identity Manager (CVE-2026-44816, CVE-2026-96240, CVE-2026-45493): CVSS 9.9. Pairs with #10.
+
+Find and Break Toxic Combinations With Qualys ETM
+
+Qualys Enterprise TruRisk Management (ETM) brings the entry flaw, the amplifier, and the path together in one place.
+
+Identify the entry flaws. VMDR detects NemesIIS with QID 92532 and CVE-2026-105519 with QID 92535. TotalAppSec identifies affected ASP.NET applications with QID 533834. InstaScan flags affected .NET Framework, IIS, and ASP.NET in the inventory already reported by Cloud Agents, without a new scan.
+
+Prove which ones are real. TruConfirm validates the exploitability of the entry flaw on the live asset using a non-destructive test. It does not exercise the later steps of the path.
+
+Find the amplifiers. CyberSecurity Asset Management (CSAM) shows installed software, such as Exchange and IIS, and end-of-support operating systems. External Attack Surface Management (EASM) shows what is exposed to the internet. ETM ranks findings from Qualys and third-party sources using TruRisk.
+
+See the path. ETM attack paths connect an internet-facing, exploitable asset to the critical assets it can reach.
+
+Break it. TruRisk Eliminate deploys both updates in rings with the necessary restarts and can mitigate or isolate servers you cannot patch yet.
+
+Which of your servers is one request away from a crown jewel?
+
+Request an ETM Demo
+
+Frequently Asked Questions (FAQs)
+
+I have patched NemesIIS. Am I done?
+
+Not always. In combinations #4 through #7, the attacker may already have a machine key, a database login, the Exchange Auth Certificate, or API Management secrets. Replace them on any server that was exposed before it was patched, then restart after the update.
+
+Which combination should I check first?
+
+Start with #1 to #4: Exchange servers, internet-facing Windows Server 2012 and 2012 R2, and IIS servers that have only one of the two December updates. All are seen in attacks this month and are easy to find.",first-party,1,full
 b88eeff7341d,b88eeff7341d,2026-12-15 23:19 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management,Article,Why Qualys Scored Highest in All Categories in the 2026 GigaOm Radar for Patch Management,https://blog.qualys.com/qualys-insights/2026/12/15/gigaom-named-qualys-patch-management-leader-again,"0 GigaOm found that only about a quarter of the market folds exploit signals, asset criticality, internet exposure, and business importance into one risk rating","GigaOm scored 27 vendors on what buyers now ask of patching: which fix goes first, how safely it rolls out, where the product can reach, and what proof it leaves. Qualys TruRisk Eliminate earned the highest average in all four scoring categories.
 
 Nearly every security leader I speak with is wrestling with two questions at once. How do we close the exposures that matter most before attackers can exploit them? And how do we do that without breaking the systems the business runs on? In the frontier AI era, AI models are shrinking the time it takes to find and weaponize a vulnerability. Zero-days now move from disclosure to active exploitation in days, sometimes hours. Yet most remediation programs still run on monthly patch cycles, manual testing, and change-board approvals, because a bad patch can feel as costly as the breach it was meant to prevent.
@@ -2225,107 +2642,4 @@ The calm team measures exposure in time and money rather than vulnerability coun
 In 2027, speed and proof will no longer be signs of an advanced security program. They will be the baseline.
 
 Ready to see where your organization stands? Measure your risk the way this year’s predictions describe it: in time, in money, and with proof that each fix held.",first-party,1,full
-bcb3bf1bd462,bcb3bf1bd462,2026-11-26 05:33 UTC,"Attacks, Breaches & Threat Intel",Qualys,Qualys Blog,AI Security; Network Security; Code Security; Endpoint Security,Article,What Two Million Canary Prompts Reveal About AI Supply Chain Security,https://blog.qualys.com/product-tech/2026/11/25/ai-prompt-leaks-dragos-canary-study-ai-supply-chain,"Qualys detects known vulnerabilities and default credentials in servers such as Ollama, vLLM and LiteLLM, and AI detection and response (AI-DR)¹, an extension of Qualys EDR to...","Executive Summary
-
-To evaluate the security of the AI supply chain, Dragos seeded approximately two million AI prompts with canary URLs and credentials. The investigation revealed that prompt data was stolen from at least three AI hosting providers and from the system of a Chinese AI lab, which accessed secret URLs from prompts marked for zero data retention. No security team can audit the providers its prompts pass through, whether they are foreign or domestic. Every team can test its own side: the models it calls and what goes into each prompt. Qualys TotalAI maps the models and AI services in use, red-teams any model with a chat completion endpoint (including foreign models), and detects secrets before they reach a prompt.
-
-Inside the Canary Experiment
-
-In a study published on November 19, 2026, a team from Dragos, led by Chief Research Officer HD Moore, sent approximately two million prompts to popular AI services from July through November, tracing around 2,000 request routes. Each prompt carried canary tokens: unique URLs and live AWS keys linked to empty accounts that were fully monitored. If a URL was accessed, it indicated that the system had read the prompt; if a key was used, it showed that someone had stolen a credential.
-
-What the Dragos Canary Study Exposed
-
-Breached Providers
-
-Attackers have stolen prompt data from at least three AI hosting providers, and Dragos reports that these providers were unaware of the breaches until they were notified. In the largest breach, every canary request Dragos sent during several late-October windows was stolen. This included requests that the provider had rejected before any models had a chance to run. Attackers tested the AWS keys, listed S3 buckets, searched Secrets Manager and Parameter Store, attempted to enable Amazon Bedrock models, create Bedrock API keys, and add IAM users. One adversary later used ARTEX, an LLM-driven penetration testing framework, to confirm that the keys were active.
-
-Leaky Routes
-
-AI routers forward requests to pools of hosting providers, and every hop can access the full prompt. A Zero Data Retention (ZDR) setting is intended to ensure that the service an application calls does not retain prompts or responses, yet Dragos found ZDR-marked requests stolen or scraped further down the route. They also discovered instances of marketplace sellers logging prompts and a router quietly forwarding some traffic to these marketplaces.
-
-A Foreign Lab Reading Flagged Prompts
-
-A Chinese AI lab’s systems fetched secret URLs from more than half of the prompts sent to its models, including about two-thirds of those marked ZDR; U.S. resellers of its models triggered the same scraper. In a later statement, the lab said an internal security monitoring process extracted and probed the URLs, and that it has disabled that process for forwarded API traffic.
-
-Providers Cannot Be Audited. The Customer Side Can Be Tested.
-
-Every finding turned on one fact: whatever sits in a prompt, from a live credential to customer data or source code, can be seen by every hop on the route. A credential turns that exposure into an intrusion. No model test can show what a provider’s infrastructure does with a request. Security teams can only test their own systems, and Qualys TotalAI answers four questions about this.
-
-1. Which Models and Routes Are in Use?
-
-Qualys TotalAI leverages existing Qualys sensors. Cloud Agents and scanners can fingerprint AI software and GPUs, cloud connectors map managed AI services, Container Security covers AI workloads, and a browser plug-in shows workforce AI usage.
-
-Qualys Container Runtime Security adds evidence about where containerized AI applications connect. Security teams can correlate DNS and outbound TCP events from monitored workloads to track direct connections to AI routers or provider endpoints outside their approved list. For requests routed through a provider, they can use router or gateway records to identify the reported inference provider. Qualys TotalAI enhances this visibility by testing supported model endpoints for sensitive information disclosures.
-
-Self-hosting, which Dragos recommends where affordable, takes third parties off the route but makes the model server the target. Qualys detects known vulnerabilities and default credentials in servers such as Ollama, vLLM and LiteLLM, and AI detection and response (AI-DR)¹, an extension of Qualys EDR to AI assets, is designed to catch attacks on that infrastructure as they happen.
-
-2. Do The AI Models In Use Leak Their Context?
-
-Red-team tests show what a model gives away under attack. TotalAI evaluates any model with a chat completion endpoint, including foreign models, against 300+ attack scenarios mapped to OWASP, MITRE ATLAS, and the EU AI Act, including 21 sensitive information disclosure checks. A model that discloses a real credential from its system prompt, retrieved documents or tool output proves it sat in the model’s context, where every hop could see it. When a test fails, automated guardrail remediation¹ is designed to push the fix into Amazon Bedrock Guardrails.
-
-3. Can a Secret Reach the Prompt?
-
-Guardrails control what a model repeats, not what it was sent: in the largest breach, attackers stole some requests rejected before any model ran. The test that matters is whether a secret can reach the prompt at all, and that starts where secrets live. Qualys scanning detects exposed secrets in container images, CI/CD pipelines, and code repositories. This leak class was responsible for a provider notice in November, where an AI coding agent committed a credential to a public repository. TotalAI MCP scans test the servers that agents source context from for credential exposure. Additionally, MCP tool-call tracing¹ is designed to show what each tool call passes into an agent’s context. Secrets also enter at run time, pasted by users or returned by tools, where static scans cannot see them. Policy-based runtime controls with inline blocking¹ are designed to block or redact secrets before a request exits the organization. A key that never reaches the first hop cannot be stolen further down the route.
-
-4. What Can a Stolen Key Reach?
-
-Qualys analysis of a 2026 intrusion traced an exposed AWS key to a complete cloud takeover in under ten minutes. TotalCloud CIEM shows what each cloud identity can access and flags excess privileges. Its posture checks cover AI services such as Amazon Bedrock, SageMaker, and Azure OpenAI. TruRisk Insights AI attack paths¹ are designed to connect exposed endpoints, excess permissions, and sensitive data into one prioritized path.
-
-What to Do This Week
-
-Map the models and routes in use. Flag any connection to a router or provider that no one approved, as well as any self-hosted model server that can be reached without authentication.
-
-Test the models in use, including foreign ones, after every change to a model or prompt.
-
-Find secrets in code, images, and agent context. Remove them before an agent can load them.
-
-Rotate secrets in prompts covered by any provider or router notice, and give agents short-lived, least-privilege keys.
-
-Hunt for the indicators. Search CloudTrail for ARTEX user agents artex-agent and artex-judge-r121, Bedrock enablement, new Bedrock API keys, and new IAM users.
-
-Dragos also recommends pinning providers and verifying Zero Data Retention on every hop.
-
-Test the Models No One Can Audit
-
-The Dragos study found no new class of vulnerability: exposed credentials and broken privacy promises, moving through a supply chain customers can barely see. No team can audit the provider side. Every team can test the models it calls and keep secrets out of the prompt.
-
-Learn how to map your AI in use, test its models, and catch secrets before they reach a prompt.
-
-Start Your 30-Day Free Trial
-
-Organizations already running Qualys Cloud Agents have a first AI inventory waiting, with no separate AI security agent to deploy.
-
-Key Takeaways
-
-Treat any secret that has appeared in a prompt as exposed.
-
-A privacy flag is a promise from one hop, but a prompt crosses several.
-
-Providers cannot be audited from outside, but models can be tested and the first hop mapped.
-
-Test whether a secret can reach the prompt.
-
-Frequently Asked Questions (FAQs)
-
-What did the Dragos canary study find?
-
-From July through November 2026, Dragos sent about two million prompts carrying canary URLs and AWS keys to AI services. It found prompt data stolen from at least three AI hosting providers, marketplace sellers logging prompts, and a Chinese AI lab’s systems fetching secret URLs from prompts marked for zero data retention.
-
-Can security teams test AI models they do not host?
-
-Yes, for model behavior: TotalAI tests any model with a chat completion endpoint, including foreign models. What a provider’s infrastructure does with a request is outside what any model test can see.
-
-Does Zero Data Retention protect AI prompts?
-
-Zero Data Retention (ZDR) protects a prompt only at the hop that honors it. In the Dragos study, ZDR-flagged requests were stolen inside breached providers, and their secret URLs fetched downstream. Security teams should verify the route as well as the settings, including what each hop’s retention terms exempt from.
-
-What is AI supply chain security?
-
-AI supply chain security means controlling every service that handles an organization’s AI traffic: models, routers, inference providers, and the agents that build each prompt.
-
-How should organizations secure self-hosted AI models?
-
-Treat model servers such as Ollama, vLLM and LiteLLM like any other exposed service: patch known vulnerabilities, remove default credentials and require authentication on every API. Qualys publishes detections for specific issues with Ollama, vLLM, and LiteLLM.
-
-¹ Features expected to be available by the end of Q4 2026. Product features, functionality, and release dates may change at any time at Qualys’s sole discretion.",first-party,1,full
 53570e236ed3,53570e236ed3,2026-11-18 09:00 UTC,Business & Industry News,Qualys,Qualys IR News,Cloud Risk Management,Article,Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era,https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk,"(NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an","Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping enterprises detect, prioritize and remediate cyber risk at AI speed FOSTER CITY, Calif., Nov. 18, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an",first-party,1,excerpt
