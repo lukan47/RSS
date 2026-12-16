@@ -1,8 +1,354 @@
-# CI Overwatch digest: 2026-12-15 23:59 PHT
-70 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-16 10:11 PHT
+78 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (70)
+## Policy, Legal & Compliance (78)
+### [Group-IB Threat Intelligence Supports Europol and Eurojust Coordinated Action Against Akira Ransomware in 13 Countries - IT Security / Anti-Spam / Cybersecurity - Group-IB](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRS0wYVJPaUowUGk4Nm9EQ2xyUTBYLUgyRGc1LXotNXM3MlQ0QWJMQjIxdDAwLTFOTXRZTUxLXzdqaFhpNjZKMlRaclNtaW5HcUg4Z0V0ajdhb0h6ejU4eHR2YVFFekl5LXhtUUtmNVlYZFNhMXR3RlZzNWpTV2J2bmtOY0w3djhmbWx5cXdMVU5qTGhwZXY1aXgzNy1FMm9XaHNvbEU3S2FWbjFNLUJXRWJHZUpSWUZDNm5WcFowQlZ2ek1MUGtBeFpLdGozWklKWkZWTnJtYlZfeE5GZVVZeGtzdnozMHVQd1lKNFJOckRjT2c?oc=5)
+2026-12-15 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · aggregator only · no text
+
+### [Akira ransomware infrastructure crippled by global law enforcement](https://www.csoonline.com/article/4261275/akira-ransomware-infrastructure-crippled-by-global-law-enforcement.html)
+2026-12-15 · CSO Online · Secureworks
+Evidence: press · 2 sources · full text
+
+> 22 million) in crypto and fiat currencies, authorities announced on Monday
+
+A massive 3-year law enforcement crackdown on the Akira ransomware group that involved 12 countries has seized more than 300 servers, imaged 750 servers, and recouped about $3 million in US dollars plus more than €3 million (about $3.22 million) in crypto and fiat currencies, authorities announced on Monday.
+
+Europol said that this crackdown was the first broadly coordinated action against Akira, and involved law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the United Kingdom, and the United States of America. The action was coordinated by Europol and Eurojust, with operational support from private industry partners Bitdefender, Intel 471, Group-IB, and Qintel.
+
+But consultants said this crackdown will likely at best deliver a very brief pause in ransomware activity, especially given that no members of Akira itself were arrested, only an employee of a service provider. However, there is a historical pattern that these large crackdowns do slowly reduce the monetary value of ransoms over time.
+
+Akira is one of the planet’s largest ransomware groups, and has been around since April 2023, but that origin date is misleading because it has also existed as Conti, Karakurt, Royal, TommyLeaks, and SchoolBoys Ransomware.
+
+A statement from Europol said that law enforcement has identified more than 12,000 businesses worldwide who have fallen victim to this group, and an American legal filing said that the FBI had confirmed approximately 1,830 Akira attacks in the United States and estimated ransom payments of approximately $400 million.
+
+‘The money tells the story’
+
+That dollar figure also plays into the significance of this latest law enforcement crackdown.
+
+“The money tells the story,” said Frank Dickson, principal analyst at Dickson Research. “Police seized about $3 million, against roughly $400 million paid by US victims. That is less than a penny on the dollar. When a takedown takes the servers but leaves the people, the people pick a new name and rent new servers. Sad but true.”
+
+One encouraging perspective came from Aman Mahapatra, chief strategy officer for New York City-based technology consulting firm Tribeca Softech. He argued that this crackdown may ultimately hurt global ransomware gangs by slowly reducing the amount of money they can extort.
+
+He cited reports showing that although there was a 50% increase in attacks last year, “total payments fell for a second straight year. That puts the 2025 payment rate at 28%, against 79% in 2022. The moles keep coming back, but each one gets paid less.”
+
+However, Europol noted that fewer than 20% of victims reported attacks to police, and they often omitted ransom details. That large number of victims who have kept silent helps the criminal groups and makes it more likely that more businesses will be attacked.
+
+Pay attention to warnings
+
+US authorities also reported that the FBI has provided more than a thousand notifications resulting in dozens of victims avoiding ransomware attacks. That stat suggests that law enforcement has been closely watching Akira for quite some time, giving it the opportunity to give a heads-up to so many businesses.
+
+These FBI notifications should be taken seriously by enterprise CISOs, say analysts. It is often difficult and time-consuming for a law enforcement message to get to the right people in an enterprise. And once that law enforcement message gets through to the right person, the question arises whether they even have the authority to immediately shut down whatever needs to be shut down.
+
+This ought not to be an issue, said Justin Greis, CEO of consulting firm Acceligence. “The security team, legal counsel, and business leaders should already understand who can authorize action when containment could interrupt an important service.”
+
+Added Brian Levine, a partner with consulting firm Control Risks: “When the FBI calls to say it sees an attacker in your network, pick up the phone.”
+
+Don’t dismiss impact
+
+Greis encouraged CISOs to not dismiss the impact of this crackdown on the cybercriminals. “Replacing a server may be straightforward, but rebuilding an operation while investigators are examining its infrastructure, transactions, and relationships can introduce cost and uncertainty,” he said.
+
+Levine agreed.
+
+“Knocking out more than 300 servers and domains at that scale isn’t a speed bump. Rebuilding a trusted, global criminal operation means new hosting, new communication channels, and new partners who aren’t talking to the FBI, and that takes time and money,” Levine said. “Meanwhile, every Akira affiliate now has to wonder what investigators pulled from more than 750 imaged servers.”
+
+He pointed out that while criminals encrypt their data, “in my experience as a cyber prosecutor, there is almost always useful information to be gathered in these servers that will help establish the identity and location of these threat actors. That fear is the deterrent. Every other ransomware crew watching this was just reminded that the infrastructure they rely on can become evidence against them.”
+
+That said, Levine also believes that the impact of this crackdown may be nuanced and possibly even short-lived.
+
+“CISOs shouldn’t celebrate or relax,” he said. “Akira’s affiliates will be working for someone else by Friday, using the same playbook against the same unpatched VPNs and the same accounts without MFA. A takedown in Romania doesn’t fix your remote access.”
+
+### [Border Patrol Agent Charged With Murder in Alex Pretti’s Killing](https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/)
+2026-12-15 · Wired Security
+Evidence: press · single source · full text
+
+> In an interview with federal investigators on June 29, Ochoa confirmed he was the officer who fired on Pretti first
+
+In an interview with federal investigators on June 29, Ochoa confirmed he was the officer who fired on Pretti first. Court records indicate that, according to body camera footage from the scene, Pretti’s gun was removed at 9:01:12 am local time. Ochoa fired the first shot at 9:01:13. The indictment says Pretti’s firearm did not have a round in the chamber when he was shot.
+
+Pretti’s firearm was legally purchased.
+
+Ochoa “consistently referred to the civilians on the scene of the shooting as ‘agitators,’” per the court records, at one point stating. “I would call them ‘agitators’ at the very least, if not insurrectionists.” Citing the gas masks and protective equipment many Twin Cities residents donned while confronting the feds last winter, Ochoa told investigators he was under the impression the civil disobedience was “not only an organized criminal conspiracy but maybe a well-funded criminal conspiracy because this equipment costs money.”
+
+Ochoa told investigators that he didn’t believe that the protesters' actions were covered “under the protection of the First Amendment.”
+
+Since Operation Metro Surge concluded, the Hennepin County Attorney’s Office has aggressively pursued criminal investigations into the conduct of federal agents during the lethal immigration blitz. In May, the prosecutor filed felony charges against Texas-based ICE agent Christian Castro for the nonlethal shooting of Julio Cesar Sosa-Celis after chasing the man into a Minneapolis home and allegedly firing at him through a closed door. The US Attorney's Office in Minnesota is also charging Castro with several counts of making false statements to the FBI; during an interview with agents following the shooting, Castro alleged that Sosa-Celis assaulted him with a shovel.
+
+The Hennepin County prosecutor is also investigating a number of high-profile incidents involving ICE agents, including several clashes involving retired Border Patrol commander-at-large Gregory Bovino, who led the Trump administration’s immigration surges in early 2026.
+
+According to filings in Minnesota state court made in mid October, the Hennepin County Attorney’s Office claims that federal officials have ceased cooperating with Minnesota law enforcement—in a declaration, Moriarty said she was told that evidence sharing would be paused indefinitely “in light of challenges with DC”—and are refusing to allow the Minnesota Bureau of Criminal Apprehension access to specific key evidence, such as Ross’ phone and the firearm allegedly used by Ochoa, which were collected at the scenes of Good’s and Pretti’s killing.
+
+UPDATE: 12/15/2026, 3:20 pm EST: WIRED has updated the article with additional details from the criminal complaint, including the alleged presence of a CBP supervisor.
+
+UPDATE 12/15/2026, 3:55 pm EST: WIRED has updated the article with additional details from the criminal complaint, including statements Ochoa made during an interview with investigators.
+
+### [Introducing the Landing Zone Accelerator on AWS Universal Configuration and LZA Compliance Workbook](https://aws.amazon.com/blogs/security/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/)
+2026-12-15 · AWS Security Blog
+Evidence: first-party · single source · full text
+
+> The Universal Configuration is the first sample configuration accompanied by the LZA Compliance Workbook available on AWS Artifact
+
+November 20, 2025: Original publication date of this post. This post has been updated to reference the most recent version of the LZA Compliance Workbook (v1.4.0) published to AWS Artifact and to introduce the Controls Acceptance Testing Suite (CATS).
+
+We’re pleased to announce the availability of the latest sample security baseline from Landing Zone Accelerator on AWS (LZA)—the Universal Configuration. This security baseline was crafted following years of field experience with highly regulated customers, including government agencies across the world, and in consultation with the AWS Partner Network and industry experts. It was purpose-built to help you implement security at-scale and meet technical compliance requirements from frameworks across geographic regions and industry verticals. The Universal Configuration’s security baseline, documented in the LZA Compliance Workbook, can now be tested with our new Controls Acceptance Testing Suite (CATS) tool. The suite of tests for the Universal Configuration incorporate granular mappings to technical controls for all 27 frameworks included in the workbook today. Together, these solutions can replace months of effort by reducing the complexity of system design for compliance. With the release of CATS, you now can prove your security baseline is implemented on-demand and generate reports in various formats, including OSCAL, mapped to the framework of your choosing.
+
+As organizations grow, they typically pursue or must adhere to new security compliance certifications. LZA and the Universal Configuration help organizations of all sizes and phases in their security and compliance journey. The speed of deployment, step-by-step documentation, and compliance resources can reduce traditional assessment and authorization timelines by months and result in more predictable and successful audit outcomes. This enables more freedom to invest resources to grow your business instead of choosing between security or compliance tradeoffs.
+
+The LZA Universal Configuration security baseline helps organizations:
+
+Automate deployment of a security baseline for your multi-account AWS environment
+
+Foundational security controls based on AWS Well-Architected best practices
+
+Apply consistent and predictable security controls post-deployment
+
+Enable and integrate with native AWS security, identity, and compliance services
+
+Implement controls across system layers
+
+Organization-wide security architecture
+
+Perimeter and resource-specific preventative, proactive, and detective controls
+
+Support for multi-AWS Region resilience, disaster recovery, and active failover
+
+Establish a foundation for security and compliance readiness
+
+Built-in AWS security best practices and technical implementation statements
+
+Map LZA capabilities across global and industry-specific compliance frameworks
+
+Deploy hundreds of controls hours instead of months
+
+The LZA Compliance Workbook
+
+The LZA engine has been a trusted tool for quickly deploying secure multi-account AWS environments for over 4 years. It is also cost effective because you pay only for the AWS services used to operate your environment. The Universal Configuration is the first sample configuration accompanied by the LZA Compliance Workbook available on AWS Artifact. It is a first-of-its-kind resource with detailed control mappings showing how the Universal Configuration can support different industries and regions, helping you address requirements from frameworks listed below.
+
+NAMER
+
+NIST 800-53 Rev5 | NIST 800-171 Rev2 | CMMC Level 2 | DoD Control Correlation Identifier (CCI) | HIPAA | NERC-CIP | CCCS Medium + High (Canada)
+
+EMEA
+
+C5:2020 (Germany) | ENS - Medium (Spain) | BIO v2 (Netherlands) | ACN - Level 2 (Italy) | NATO D-32 | NCA Cloud Cybersecurity Controls (KSA) | NCA Essential Cybersecurity Controls (KSA) | SAMA Cyber Security Framework
+
+APJ
+
+ISM (Australia) | ISM (New Zealand)
+
+Global
+
+SOC2 | ISO-27001 Annex A (2022) | ISO-27002 | ISO-27017 | PCI-DSS v4 | CIS Critical Controls | CCM (v4.1.0) | CSA Star (CAIQ) | NIST CSF 2.0
+
+The LZA Compliance Workbook is regularly maintained to reflect the latest Universal Configuration baseline and will include additional compliance mappings in future releases. The workbook contains detailed security configuration descriptions based on the Universal Configuration deployment files, along with control requirement mappings and implementation statements that translate its security capabilities into a compliance-friendly format. By combining AWS security best practices with global compliance expertise, the Universal Configuration delivers predictable security outcomes while also helping you meet regional and industry requirements.
+
+Getting started
+
+To get started with the Landing Zone Accelerator on AWS Universal Configuration, the LZA Implementation Guide walks you through the steps, use cases, and considerations when deploying LZA. You can download the LZA Compliance Workbook from AWS Artifact today and configure notifications to receive emails when future versions are released. Also on Artifact, search for ‘Landing Zone Accelerator’ to find our latest third-party opinion reports that evaluate LZA security compliance coverage for regulatory frameworks in Germany, Canada, Australia, and New Zealand.
+
+You can view the deployment files and additional technical implementation guidance on the GitHub Universal Configuration sample and documentation page. The new CATS testing tool is also available with a customized suite of tests built specifically for the Universal Configuration security baseline. You can visit the AWS Partner Finder tool and search by solution for Landing Zone Accelerator for the latest LZA Partner offerings.
+
+Have a question about LZA or CATS? Respond to this brief survey to get in touch with the team.
+
+If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
+
+Kevin Donohue
+
+Kevin is a Senior Security Compliance Engineer on the AWS Professional Services team, where he builds solutions and resources to help AWS customers achieve their security and compliance goals. Prior to joining the Landing Zone Accelerator team in 2024, Kevin specialized in FedRAMP compliance, beginning with AWS Security in 2019, followed by two years with the AWS Partner Network team.
+
+Christine Screnci
+
+Christine is a Principal Technical Product Manager at AWS, where she specializes in developing and scaling enterprise-level solutions. Christine began her tenure with AWS in 2016 working with Worldwide Public Sector customers to improve the migration and modernization journey through globally scaled solutions. She is passionate about hypothesis-driven development and experimentation to improve customer experiences with AWS technologies.
+
+Bhavish Khatri
+
+Bhavish is a Senior Delivery Engineer at AWS, where he builds enterprise-scale solutions to help large organizations achieve their compliance goals. Bhavish started at AWS in 2018, specializing in multi-account AWS deployments and focusing on LZA and the Universal Configuration solution. He helps organizations build secure, scalable cloud environments that align with global compliance frameworks and regulatory requirements across diverse sectors.
+
+### [What CISA’s Agentic Attack Alert Means for Cloud Defenders](https://orca.security/resources/blog/cisa-agentic-offensive-frameworks-cloud-defenders/)
+2026-12-15 · Orca Security Blog · Microsoft Security
+Evidence: first-party · single source · full text
+
+> Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints
+
+On November 30, CISA confirmed what researchers have been tracking for months: AI attack tools are now part of real intrusions against US networks. The agency said it has “observed and responded to numerous incidents” involving agentic offensive frameworks, AI-driven tools that plan and run intrusions with little human help, across federal, state and critical infrastructure organizations. These attacks are no longer research demos or vendor predictions.
+
+The speed is what should worry cloud teams. Canada’s Cyber Centre and the FBI have both described ARTEX-driven attacks that went from picking a target to holding privileged access to cloud systems in less than three hours.
+
+That leaves one question for every cloud security team, and it’s one we ask customers all the time: if an attacker can obtain privileged access, how long does it take you to know what they could reach?
+
+What CISA said
+
+CISA’s alert describes agentic offensive frameworks as tools that use AI to “increase the speed and scale of intrusions relative to traditional offensive cyber campaigns.” It names five: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. It says there are others.
+
+The incidents span federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure. Other reporting in recent weeks fills in the picture:
+
+The FBI says ARTEX “enables threat actors with minimal technical expertise to conduct complex, multi-target operations.”
+
+Amazon reported that attackers used Cairn to discover an apparent zero-day while breaching universities in Asia.
+
+The most important line: no new tactics
+
+The most instructive sentence in CISA’s assessment is also the least dramatic, “AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target.” While the tactics are the same, they let attackers operate at greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths.
+
+That should reshape how security teams respond. An AI attack agent mostly walks the same paths human attackers have always walked:
+
+an internet-exposed workload nobody remembers deploying
+
+a long-lived access key sitting in an environment variable or a forgotten repository
+
+an identity with far more permission than its job needs
+
+a known, unpatched vulnerability on a machine that can reach sensitive data
+
+Even when agents running on the Cairn framework found a new lock, a zero-day in a medical imaging application, they found it on a system the attacker could already reach.
+
+The difference is that the agent tries all of them, everywhere, at once, and does not get tired. Gaps that were tolerable when exploiting them took a skilled operator days of work become fatal when a tool can chain them in an afternoon.
+
+So the answer is to combine AI and Cloud security, ideally on the same platform. It’s about closing the gaps, faster than an agent can find them.
+
+Posture management is the precondition
+
+You cannot defend an asset you do not know exists, and an attack agent will find it before your next quarterly review does. Strong posture management starts with complete coverage: every account, workload, data store, identity and AI service across every cloud, including the ones nobody owns anymore.
+
+Coverage alone is not enough. Attack agents do not care about individual findings; they care about paths. A medium-severity misconfiguration on an isolated test box is noise. The same misconfiguration on an internet-facing VM that holds a key to a production database is a breach that turns into a major problem. Posture management has to connect those dots:
+
+Exposure: what can an attacker reach from the internet?
+
+Identity: what can each human and non-human identity actually do?
+
+Secrets: where are credentials stored, and what do they unlock?
+
+Vulnerabilities: which flaws sit on assets that are both reachable and close to sensitive data?
+
+Data: where does sensitive data live, and what can reach it?
+
+When those signals are read together, a long list of findings becomes a short list of attack paths. That short list is what an AI attacker is looking for, so it is what defenders need to see first.
+
+That’s the picture we want every security team to have before an attacker’s agent builds it for them.
+
+Machine speed is the requirement
+
+Good posture that is only checked weekly is a snapshot of a cloud that has already changed. New workloads spin up, permissions drift, a developer pastes a key into a config file. If an attacker needs under three hours, a defender who sees that change tomorrow morning has already lost the race.
+
+Moving at machine speed means three things:
+
+See changes as they happen. New assets and new exposures should appear in your inventory continuously.
+
+Prioritize automatically. No human team can triage thousands of findings against a three-hour clock. Risk has to be ranked by context (reachability, privilege, data sensitivity) before a person ever looks at it.
+
+Shorten the path to a fix. Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints.
+
+AI belongs on your side of the race too. The same speed that helps attackers can help your team investigate, explain and fix risk faster. But a defender’s AI is only as good as the complete, contextual picture underneath it.
+
+Runtime is the backstop
+
+Runtime security watches what is actually happening in your environment as it happens: processes running on workloads, network connections, and API calls against your cloud accounts. Posture work cuts down the paths an agent can find, but it never gets them to zero, and a zero-day like the one found with Cairn won’t show up in any scan. When prevention misses, runtime is how you catch the agent at work.
+
+Agents are easy to spot if you’re watching. They pack days of human work into minutes, and it shows up in three places:
+
+Workloads: unexpected processes, shells spawned by web services, connections to unfamiliar hosts.
+
+Cloud control plane: bursts of API calls, rapid permission enumeration, keys used from new locations.
+
+AI workloads: agents calling tools, endpoints or data they have never touched before.
+
+Runtime alerts are best when they come with posture context. Runtime tells you a suspicious process is running on a VM. Posture tells you that VM is internet-facing and two steps from customer data. Together, they tell you to start containment right away.
+
+What to do this week
+
+None of these steps require new tools. They require knowing your estate as well as an attack agent will.
+
+Inventory what is exposed. List every internet-reachable asset across all cloud accounts, and confirm each one has an owner.
+
+Hunt long-lived credentials. Find access keys in code, CI/CD variables, environment variables and third-party integrations. Rotate anything old or unused.
+
+Require MFA wherever a person signs in. Attack agents guess passwords at machine speed, and MFA makes a correct guess worthless on its own. Start with cloud consoles, SSO, VPN and admin access, and use phishing-resistant methods where you can.
+
+Cut standing privilege including third party apps. Look for identities, especially service accounts and AI agents, with admin or wildcard permissions they do not use. Review which third-party apps and integrations have access to your cloud and SaaS accounts and what they can do. Remove any that nobody owns.
+
+Map paths to your crown jewels. For your most sensitive data stores, ask what can reach them and through how many steps.
+
+Patch by reachability, not by score. Fix exploitable vulnerabilities on exposed assets near sensitive data first, whatever their CVSS number.
+
+Alert on runtime and noise. For now, attack agents are loud. Make sure the detections you already have flag bursts of failed logins, rapid permission enumeration and scanner-like traffic. Decide in advance which alerts start containment, because there won’t be time to decide during an incident.
+
+Time your response. Measure how long it takes from a risky change appearing in your cloud to someone knowing about it. Compare that number to three hours.
+
+Where Orca fits into all of this
+
+That checklist is hard to run by hand across hundreds of accounts, and harder to keep current. It’s the work we built the Orca Cloud Security Platform to do continuously.
+
+Coverage that starts working in hours. Orca’s SideScanning technology reads workloads from the cloud provider’s side, so we see every asset, including the forgotten ones, without deploying anything to them. The Orca Sensor and Cloud Detection and Response (CDR) add runtime detection across workloads and cloud logs, and every alert shows the asset’s exposure and its path to sensitive data. Together, they give you both what could happen and what is happening, in one view.
+
+Attack paths, not alert lists. Orca combines exposure, identity, secrets, vulnerability and data context to show which findings chain into a real path to your crown jewels.
+
+Code, cloud and AI in one place. One platform covers the code that builds your cloud, the cloud itself, and the AI services and agents running in it, including the permissions they hold.
+
+AI working for defenders. Orca’s AI Agent Red Pod attacks and validates your infrastructure continuously to identify weak spots. The Blue and Green Pods help your team investigate and remediate risk at the pace these attacks demand.
+
+The time to act is now
+
+For years, cloud security teams have been told attackers are getting faster. CISA’s advisory and the reports on Agentic Offensive Frameworks show the pace has changed. Attack agents are not inventing new ways in. They are finding the ways in that were always there, faster than any manual process can match.
+
+The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
+
+Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.
+
+### [Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying](https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/)
+2026-12-15 · Wired Security
+Evidence: press · single source · full text
+
+> The House last voted to keep the program running for three more years in April only because 42 Democrats voted for it, making up for 22 Republicans who voted against it
+
+The US House of Representatives is set to vote Tuesday on a bill that would renew Section 702 of the Foreign Intelligence Surveillance Act (FISA) through September 2027. The program lets federal agents read Americans’ communications without a warrant. The renewal would leave that power with FBI director Kash Patel.
+
+Under Patel, the bureau took away the independence and the leader of the office it had created to audit its surveillance compliance. This year his agents also searched federal databases for material on a New York Times reporter after she wrote about his girlfriend.
+
+On Monday the House Rules Committee, which sets the terms of floor debate, voted 6-5 against allowing a floor vote on an amendment requiring a warrant to access Americans’ communications. Most of the bill’s new checks on the FBI’s searches would instead be carried out by executive branch officials. Patel is one of them: He would keep the records of the bureau’s most sensitive searches, such as those that identify US elected officials.
+
+Republicans have not been able to renew the program without Democratic votes. The House last voted to keep the program running for three more years in April only because 42 Democrats voted for it, making up for 22 Republicans who voted against it. The Senate never took up that bill. One of those Democrats was Representative Jim Himes of Connecticut, the top Democrat on the House Intelligence Committee, who is expected to chair it when Democrats take control of the House in January. Last Thursday, 14 Republicans joined 210 Democrats to block a vote needed before the House could debate a three-year extension of Section 702 to the National Defense Authorization Act, the annual bill that sets Pentagon policy.
+
+On Tuesday, leaders are trying again with the surveillance bill on its own. The House is expected to vote twice, according to a House Republican aide. First, in the afternoon, members will vote on whether to bring the bill up at all. If that passes, they will vote on the bill’s final passage this evening.
+
+Section 702, which Congress created in 2008, allows US intelligence agencies to target foreigners abroad and collect their communications without asking a judge for a warrant. The government gets the communications from US companies that carry or store that information. A court does not sign off on each target. Each year, the Foreign Intelligence Surveillance Court approves the government’s general rules for picking targets and handling the data. When those targets talk to Americans, the Americans’ side of the calls, emails, and texts is collected too.
+
+That material goes into government databases, where the FBI and other agencies can later search it by an American’s name, phone number, email address, or other identifier without a warrant. The fight over a warrant requirement is about those searches.
+
+### [EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants](https://securityaffairs.com/205629/cyber-warfare-2/eu-targets-irgc-cyber-unit-over-attacks-on-supermarkets-and-hydro-plants.html)
+2026-12-15 · Security Affairs
+Evidence: press · single source · full text
+
+> In May 2019, the Council added a sanctions framework that allows targeted restrictive measures against cyber-attacks that pose an external threat to the EU or its member states
+
+EU sanctions three Iranians and IRGC cyber unit Shahid Kaveh over attacks on French supermarkets and hydroelectric plants.
+
+The Council of the EU adopted restrictive measures on 14 December against three Iranian individuals and one entity. It says they’re responsible for significant cyber-attacks carried out on EU territory. It describes the move as part of sustained, tailored and coordinated EU action against cyber threat actors.
+
+The entity is Shahid Kaveh, an offensive cyber unit run by the Electronic and Cyber Centre of Iran’s Islamic Revolutionary Guard Corps (IRGC-CEC).
+
+“The Council is listing Shahid Kaveh, an offensive cyber unit run by the Electronic and Cyber Centre of the Islamic Revolutionary Guard Corps (IRGC-CEC) of Iran.” reads the press release published by Council of the EU. “Shahid Kaveh has conducted large-scale campaigns against industrial control systems for sabotage purposes against France and other countries.”
+
+Industrial control systems are computers that manage physical equipment and industrial processes. A cyber attack against them can therefore have real-world consequences. Disrupting refrigeration systems in 700 supermarkets shows how an attack on industrial systems can damage goods and cause major financial losses. The Council does not link the reported fires to a specific attack, so I won’t make that connection either.
+
+The EU also sanctioned three individuals. Hamid Reza Lashgarian heads the IRGC-CEC, while Reza Salarvand and Mahdi Lashgarian are senior officers of the Shahid Kaveh cyber unit.
+
+“Those listed today are subject to an asset freeze, and EU citizens and companies are forbidden from making funds, financial assets or economic resources available to them.” continues the press release. “Natural persons also face a travel ban that prohibits them from entering or transiting through EU territories.”
+
+With these listings, the EU’s horizontal cyber sanctions regime now covers 30 individuals and 13 entities. The Council has published the legal acts in the Official Journal of the European Union.
+
+The tools behind this go back several years. The EU set up its Framework for a Joint Diplomatic Response to Malicious Cyber Activities, the “cyber diplomacy toolbox”, in June 2017. It lets the EU and its member states use all CFSP measures, including restrictive measures if necessary, to prevent, discourage, deter and respond to malicious cyber activities that target their integrity and security.
+
+In May 2019, the Council added a sanctions framework that allows targeted restrictive measures against cyber-attacks that pose an external threat to the EU or its member states. That framework is the one the Council used on Monday.
+
+“Today’s decision confirms EU’s and its member states’ willingness to provide a strong and sustained response to persistent malicious cyber activities targeting the EU, its member states and partners.” concludes the press release. “The EU and its member states will continue to cooperate with our international partners to promote an open, free, stable and secure cyberspace.”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, IRGC )
+
 ### [U.S. v. Amazon.com, Inc.: Stipulated Order For Permanent Injunction, Civil Penalty Judgment, and Other Relief](https://databreaches.net/2026/12/15/u-s-v-amazon-com-inc-stipulated-order-for-permanent-injunction-civil-penalty-judgment-and-other-relief/)
 2026-12-15 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -1023,6 +1369,288 @@ Law enforcement agencies in Finland, France, Germany, Italy, Japan, the Netherla
 
 “Akira extorted hundreds of millions of dollars from organizations worldwide, including critical infrastructure. This operation shows what public and private sector collaboration can achieve against even the most prolific ransomware groups. The message to threat actors is clear: no operation is beyond the reach of a coordinated, international effort,” he added.
 
+### [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
+2026-12-15 · CrowdStrike Blog · CrowdStrike
+Evidence: first-party · single source · full text
+
+> Why This Is Essential for Federal Agencies The CrowdStrike 2026 Global Threat Report found the average eCrime breakout time fell to 29 minutes in 2025, and 82% of detections...
+
+Federal agencies need timely access to security data, visibility across critical systems, and the ability to investigate and respond before threats disrupt mission operations.
+
+CISA's Logging Reference Architecture (LRA), developed in support of OMB Memorandum M-26-14, provides a framework for strengthening federal logging capabilities. It emphasizes risk-based collection, continuous event monitoring, threat hunting, investigation, response, and forensics. Agencies must document their implementation decisions through an Agency Logging Plan.
+
+The CrowdStrike Falcon® platform provides capabilities that can help agencies implement key elements of this architecture. By combining endpoint, identity, cloud, SaaS, and third-party security telemetry with threat intelligence, analytics, and response workflows, CrowdStrike helps federal security teams turn security data into actionable intelligence.
+
+Capabilities That Support Federal Mission Requirements
+
+Expand visibility across critical systems: CrowdStrike Falcon® Insight XDR, CrowdStrike Falcon® Cloud Security, CrowdStrike Falcon® Next-Gen Identity Security, and CrowdStrike Falcon® Shield provide security visibility across multiple attack surfaces. CrowdStrike Falcon® Next-Gen SIEM extends this visibility through third-party log ingestion and analysis.
+
+Strengthen log collection and analysis: CrowdStrike Falcon® Onum supports telemetry collection, enrichment, and routing. Falcon Next-Gen SIEM brings security data together for centralized search, correlation, detection, and investigation.
+
+Accelerate threat detection and response: CrowdStrike® Charlotte Agentic SOAR automates security workflows. CrowdStrike Falcon® Adversary OverWatch™ extends expert-led threat hunting across Falcon and supported third-party SIEM data.
+
+Support investigative readiness: Falcon Next-Gen SIEM and CrowdStrike Falcon® Forensics help analysts search security events, investigate adversary activity, and collect forensic evidence. Agency-specific retention, export, integrity, and access-control requirements must be validated during implementation.
+
+Why This Is Essential for Federal Agencies
+
+The CrowdStrike 2026 Global Threat Report found the average eCrime breakout time fell to 29 minutes in 2025, and 82% of detections were malware-free as adversaries seek new more subtle and effective ways to infiltrate and navigate across environments. These findings reinforce the need to connect activity across endpoints, identities, cloud environments, and network infrastructure.
+
+CrowdStrike helps agencies address this challenge through the unified CrowdStrike Falcon® platform, which supports continuous monitoring and investigation across multiple domains. Agencies can use these capabilities to strengthen their logging programs while retaining responsibility for their own architecture, governance, and compliance decisions.
+
+CISA Logging Reference Architecture Capability Mapping
+
+The following mapping identifies CrowdStrike capabilities relevant to major LRA functions. It is a preliminary capability alignment, not a certification of compliance.
+
+LRA Capability Area
+
+CrowdStrike Capabilities
+
+Alignment and Validation
+
+Asset inventory and logging coverage
+
+CrowdStrike Falcon® Exposure Management, Falcon Insight XDR, CrowdStrike Falcon® for XIoT
+
+Documented: Asset discovery, endpoint visibility, and exposure context Validate: Agency-wide source inventory and required log coverage
+
+Log collection and ingestion
+
+Falcon Next-Gen SIEM
+
+Documented: First- and third-party security data ingestion and telemetry pipeline management Validate: Required connectors, source formats, and ingestion fidelity
+
+Data processing and normalization
+
+Falcon Next-Gen SIEM, Falcon Onum
+
+Documented: Telemetry enrichment, routing, and centralized analysis Validate: Required schemas, timestamps, field preservation, and normalization rules
+
+Continuous event monitoring
+
+Falcon Adversary OverWatch, Falcon Next-Gen SIEM, Falcon Insight XDR, Falcon Next-Gen Identity Security, Falcon Cloud Security, Charlotte Agentic SOAR, CrowdStrike® Charlotte AI™
+
+Documented: Security search, detection, correlation, and automated response workflows Validate: Monitoring coverage, latency, and operational readiness
+
+Threat hunting, investigation, response, and forensics (THIRF)
+
+Falcon Insight XDR, Falcon Adversary OverWatch, Falcon Forensics, Falcon Next-Gen SIEM, CrowdStrike Falcon® Search Retention, CrowdStrike Falcon® Data Replicator, Charlotte AI, CrowdStrike Falcon® Adversary Intelligence
+
+Documented: Managed threat hunting, forensic collection, investigation, adversary intelligence, and response support Validate: Evidence preservation and agency investigative procedures
+
+Cross-domain visibility
+
+Falcon Cloud Security, Falcon Next-Gen Identity Security, Falcon Next-Gen SIEM, Falcon Adversary OverWatch
+
+Documented: Cloud, identity, SaaS, and third-party security visibility Validate: Source-specific integrations and coverage gaps
+
+Retention, integrity, and controlled access
+
+Falcon Next-Gen SIEM, Falcon Search Retention, Falcon Data Replicator, CrowdStrike Falcon® Flight Control
+
+Documented: Configurable long-term retention, searchable historical telemetry, granular role-based access controls, and policy-driven data routing Validate: Searchable and retrievable retention periods, integrity controls, role-based access, auditability, and secure export
+
+Logging governance and maturity
+
+Falcon Exposure Management, Falcon Next-Gen SIEM
+
+Supporting capabilities: Asset context, monitoring, and implementation expertise Validate: Agency Logging Plan, maturity assessment, metrics, and reporting evidence
+
+A Path to Stronger Federal Cyber Defense
+
+To establish defensible alignment with CISA's LRA and OMB M-26-14, agencies should validate four areas before making compliance claims:
+
+Coverage: Confirm that required systems, applications, network devices, and cloud services generate and deliver the necessary logs.
+
+Retention and protection: Demonstrate at least six months of active searchability and one year of retrievability, subject to applicable agency requirements. Validate integrity, access, and export controls.
+
+Operational effectiveness: Test collection fidelity, monitoring latency, detection workflows, threat hunting, investigation, and evidence retrieval.
+
+Governance: Document ownership, implementation decisions, gaps, remediation priorities, and maturity progress in the Agency Logging Plan.
+
+The objective is clear: Give federal defenders the visibility and intelligence they need to protect critical systems and sustain mission operations.
+
+Compliance qualification: Product capabilities do not independently establish compliance with the CISA LRA or OMB M-26-14. Final alignment depends on agency architecture, licensing, configuration, source coverage, retention policies, and documented validation.
+
+### [From NSA Guidance to Action: Planning Your Post-Quantum Migration with Snyk](https://snyk.io/blog/planning-your-post-quantum-migration-snyk/)
+2026-12-15 · Snyk Blog · Snyk
+Evidence: first-party · single source · full text
+
+> The scan reads only this repository's own code, so list what it cannot see here: configuration files, runtime settings, certificates, TLS settings and code in unsupported languages
+
+So… PQC, should you panic?
+
+On 2 December, the NSA published guidance titled Immediate Actions Push Toward PQC and a press release urging organizations to accelerate their move to post-quantum cryptography (PQC), meaning algorithms designed to resist quantum attacks, and to migrate away from vulnerable ones such as RSA and elliptic curves. At the same time, a joint statement from ONCD, NSA, and CISA says there is no "immediate and widespread threat." So, should you panic, or panic even though you're told not to?
+
+A lot is still unknown, but some is, including what sets this announcement apart from earlier quantum-computing warnings: AI. The NSA said frontier AI companies had privately shared findings about cryptography research, which were reinforced by a joint statement from major technology companies. The findings are not public, and no one has said which algorithm is affected.
+
+That leaves a practical question for every team: Whatever the risk turns out to be, and whatever mandates follow, what should you do now? Start with an inventory, since you can’t understand the scope of a migration until you know where all your cryptography lives and these migrations can take years. Even if you don’t need to act today from a risk perspective, knowing the scope now will give you the baseline if findings eventually make the migration more urgent. This post walks through how we got here, where Snyk fits, what you can do today, and what may come next.
+
+How we got here
+
+The 2 December guidance did not come out of thin air. In June, Executive Order 14412 set post-quantum deadlines for federal systems and asked CISA to define the minimum elements of a cryptographic bill of materials (CBOM). Later, in November, the NSA joined CISA and Australia's ASD in publishing a document containing post-quantum questions to ask your vendors.
+
+The December guidance differs from the November questions in who it addresses:
+
+The November document told you what to ask your vendors.
+
+The 2 December guidance tells you what to look for in your own systems.
+
+Step one is an inventory: find where your organization uses cryptography. Teams are then asked to move to hybrid post-quantum key exchange where needed and to update certificates and signed software, following NIST's post-quantum standards.
+
+The new guidance also specifies what to look for during that inventory: DSA, EdDSA, ECDH, and ECDSA on any curve other than P-384 or P-521, deprecated Diffie-Hellman groups, and pairing-based cryptography. In practice, that includes common choices such as P-256, X25519, and Ed25519.
+
+What the guidance does not say matters as much:
+
+It does not say the flagged algorithms are weak.
+
+It sets no new deadline.
+
+It does not say what the AI companies found.
+
+It does not specify what a vulnerability (if any) means
+
+Public commentary about any of those is currently speculation, and it is not known which of it is right. So the guidance leaves you with a clear first task and many open questions. Where does that leave a security team? That is what we aim to answer.
+
+Knowing where your cryptography is
+
+Within hours, security teams started asking their vendors the same things: Are we impacted? Where are we using cryptography? How can we find it? Those questions can be asked from perspectives:
+
+As a consumer, you may depend on libraries, base images, and third-party services, and you need to know what cryptography they bring with them.
+
+As a provider, you write code, expose endpoints, and store keys, which define the algorithms in use.
+
+At Snyk, we provide you with the visibility you need to understand the cryptography you write, expose, store, and inherit. With this information, you can take decisive action on what you discover, proving to customers and auditors assurance that you are making progress, and reacting quickly if the findings are disclosed
+
+Find the cryptography you write with Snyk Code
+
+Your team could be writing code that generates RSA keys, sets up Diffie-Hellman exchanges, or picks an elliptic curve. After the guidance, the question is simple: which of those choices does the NSA name, and where are they in the code? That is the job of a new Snyk Code rule.
+
+On 4 December, Snyk Code announced support for the Use of non-post-quantum cryptography, a rule that reports on public-key cryptography listed in the NSA guidance as migration targets. It is available to every Snyk Code customer in 21 languages, in SCM imports, pull request checks, the Snyk CLI, and IDEs. Each occurrence appears as a low-severity finding that names the algorithm.
+
+The rule reports:
+
+RSA and Diffie-Hellman keys below 3072 bits
+
+Deprecated Diffie-Hellman groups
+
+Elliptic curves other than P-384 and P-521
+
+DSA, EdDSA, and pairing-based cryptography
+
+The finding is classified under CWE-327 and flags cryptography that may not withstand quantum computing, recommending migration to a quantum-resistant option. In the Snyk UI and your IDE, it also links to the NSA guidance with a short summary of the rule.
+
+Why low severity
+
+Low severity is deliberate. A finding indicates that your code uses an algorithm that requires a migration plan. It does not say your code is vulnerable today, and it is meant to inform your planning, not block your pipeline.
+
+If your pipelines fail due to low-severity findings, we recommend raising the severity threshold or ignoring the finding and providing a reason.
+
+How it works, and where it stops
+
+To find an algorithm, Snyk Code looks for a call that creates cryptography with a supported library, such as generating an RSA key, and checks the key size in that call. A key size on its own is not a finding. If a library is documented to default to a weak size, the rule can report it even when the size is not written in the code.
+
+The rule reads your own code and flags non-post-quantum use of supported third-party libraries in it. It reports only the algorithms the NSA guidance names. It does not report RSA and Diffie-Hellman keys of 3072 bits or more, or P-384, because the guidance allows them in the interim, though they remain quantum-vulnerable until you migrate them. It does not scan the libraries themselves, and it cannot see key sizes set in configuration files or at runtime, certificate policy, TLS settings, or code in unsupported languages. A clean scan is therefore not proof your code is quantum-safe, so the inventory needs more than one source.
+
+A finding going away does not mean the code is quantum-safe. Raising an RSA key to 3072 bits or switching to P-384 clears the finding, but both remain quantum-vulnerable until you migrate to a post-quantum algorithm. If you let an AI assistant fix these findings, review what it changed and check that the replacement is a real migration, not a parameter change or a deleted key.
+
+Build an inventory beyond your code
+
+Until more information becomes available, the primary goal is creating an inventory, formally known as a cryptographic bill of materials (CBOM). While Snyk focuses on developer security and development in the agentic era, it can still help you identify components beyond your own code; our earlier Snyk blog post details some of the options, including:
+
+The cryptography you expose: Snyk API & Web
+
+Some cryptography is only visible from the outside. Snyk API & Web flags web and API targets whose TLS does not prefer post-quantum key exchange, without requiring access to your code repository. See the "Quantum-vulnerable cryptography hides in two places" section of the earlier blog post.
+
+The cryptography you inherit: the Agentic CBOM toolkit
+
+Container images carry cryptography through their base images and distro packages. Snyk Labs' Agentic CBOM toolkit looks inside an image. It is an open-source experiment that analyzes the image and builds a cryptography bill of materials from the cryptography the application can reach at runtime. It works best with strong models, so treat its output as input for review. Try it on GitHub, and see "The CBOM Agentic Toolkit and the cryptography you inherit" section of the earlier blog post for a walkthrough.
+
+How to use Snyk to build your CBOM
+
+Use Case 1: You’re building a CBOM and already leveraging Snyk in your repos
+
+You're building a cryptographic inventory to answer one question: are we impacted? You may already pull cloud assets from your CSPM and use an AI assistant to review code. What you still need is a view of the cryptography in your code, on your public endpoints, and inside your most critical images.
+
+If Snyk Code already scans your repositories, the new findings appear on your next scan. In the Issues report, set Snyk Product to Snyk Code and CWE to CWE-327, then look for “Use of non-post-quantum cryptography” in the Issue column. Each finding names the algorithm and the file. For the endpoints customers and partners connect to, Snyk API & Web shows which ones don't yet prefer post-quantum key exchange, without needing your code. For a high-value service, such as payments, run the Agentic CBOM toolkit on its container image to see the cryptography it can reach.
+
+Getting these results into your CBOM is straightforward. Export them through the REST Issues API (GET /rest/orgs/{org_id}/issues with type=code), where each Snyk Code issue carries its CWE in the classes field, so you can filter on CWE-327 and the rule name “Use of non-post-quantum cryptography”, or let your AI assistant query them directly through the Snyk MCP server.
+
+Use Case 2: Catch new non-post-quantum cryptography in pull requests
+
+Once you have an inventory, check only what each change adds. Snyk Code pull request checks report only the issues a pull request introduces. In pipelines, snyk-delta compares a CLI scan with your default branch. Pull request checks fail at High by default, so these low-severity findings do not block a merge. To block on them, lower the fail condition to Low. That also blocks every other low-severity finding, because a rule cannot have its own severity yet. For snyk-delta, set --severity-threshold on snyk code test.
+
+The takeaway: Whatever the findings turn out to be, you can start now. Inventory what you have, and stop adding to it.
+
+What may come next?
+
+What happens next depends on what the AI companies find, but in either case, Snyk will be there! We expect three likely scenarios:
+
+A new weakness in the math of elliptic curves or RSA: There would likely be few to no CVEs, and they wouldn't be tied to a specific library. The remediation could vary.
+
+The weakness is tied to a specific library: There could be a burst of fixes, advisories, and CVEs for open-source libraries with flawed implementations, and the fix would be to update to a newer version.
+
+The weakness is in parameters or settings: There may be non-vulnerability reports about insecure defaults that aren't tied to a package version. The fix will be a configuration change, not a version update.
+
+Snyk will cover those in the dependencies and images you consume.
+
+Snyk Open Source: your dependencies
+
+If your application depends on crypto libraries, expect one of two shapes, and the first is already visible:
+
+Real vulnerabilities in crypto libraries. The Snyk Security Database already lists cryptography-related vulnerabilities that were published for node-forge, pion/dtls, and curve25519-dalek. Each affects specific versions of a library, and fixed versions exist for node-forge, curve25519-dalek, and the current pion/dtls v3 line, so teams on older versions need to upgrade to get them. If the AI companies' findings turn out to be implementation flaws, more reports like these could arrive.
+
+Vulnerability reports about algorithm choice or defaults. If the findings are about parameters or settings, reports may say a library "supports" or "defaults to" a particular curve or size. These are hard to map to a package version, often have no fixed version, and have been disputed or withdrawn before. A report like this does not always mean your code is vulnerable, so read it before you act on it.
+
+Important: Whether a library supports or defaults to an algorithm isn't disclosed consistently, so visibility will be based on gradual disclosure, where the algorithm may depend on how your application calls the library and how it is configured.
+
+It may take time for such information to become public, so we recommend moving your crypto dependencies to their latest versions now, and being ready to patch them quickly once new reports are disclosed.
+
+If the weakness is in an algorithm itself, such as a particular elliptic curve, there is no library bug to fix, and Open Source would not publish advisories. That is where the Snyk Code rule and the Agentic CBOM toolkit could help.
+
+Snyk Container: your images
+
+In container images, the same kinds of vulnerability reports can reach you through distro and base-image packages such as OpenSSL. Snyk Container will report affected versions once those are announced by the distro maintainer. Snyk will not publish advisories independently, as the cipher an application uses depends on its runtime, its version, and how it is configured by the distro and can differ between runtimes, and a setting can override them.
+
+For image-level analysis today, we provide the Agentic CBOM toolkit, an open-source experiment from Snyk Labs that analyzes an image and shows the cryptography it can reach.
+
+Don’t wait for advisories - here’s what you can do this week
+
+Run a scan: The Snyk Code rule runs wherever Snyk Code runs: SCM imports, pull request checks, the CLI, and IDEs. For imported projects, the finding appears on your next scan. From the CLI, run snyk code test.
+
+Check your pipelines: A job that fails on any Snyk Code finding can also fail on a low-severity finding. Set a severity threshold of medium or higher, or ignore the finding with a reason while you plan.
+
+Sort by algorithm: Each finding names the algorithm, so you can group your migration list by RSA, elliptic curves, DSA, and EdDSA. The new rule shares CWE-327 with existing rules such as “Use of Cipher Without Integrity Protection”, so a CWE filter returns both. To list only the new findings, run snyk code test --sarif and keep the results whose rule ID ends in /NonPqcEncryption. The rule ID carries a language prefix, such as javascript/NonPqcEncryption. To see the rule on sample code, scan the demo repository snyk-code-pqc-cwe327-demo.
+
+Start with what is hardest to change: The NSA guidance singles out long-lived data, firmware signing, hardware roots of trust, and keys in HSMs, because they may not be updatable later.
+
+Look inside your images: Point the Agentic CBOM toolkit at a container image to see the cryptography it can reach. It is an open-source experiment from Snyk Labs, so treat its output as input for review.
+
+Check what you expose: Snyk API & Web flags web and API targets whose TLS does not prefer post-quantum key exchange, without needing access to your code.
+
+Fill in what's left: Steps 1–6 cover your code, your images, and the endpoints you expose. To complete your inventory, add keys and certificates from your HSMs, key stores, and certificate management tools. Review server configuration files and binaries that ship without source. RSA and Diffie-Hellman at 3072 bits or more, and P-384, aren't flagged because the NSA allows them for now, but they're still quantum-vulnerable, so keep them on your migration plan.
+
+What we’ll do
+
+Snyk takes post-quantum readiness seriously and is exploring additional ways to help you identify and plan for post-quantum migration across your code, dependencies, and containers.
+
+This post describes what is available today and what is under evaluation. It is not a complete list of what Snyk is exploring, and it does not commit to specific capabilities or dates. The picture will change as the AI companies' findings become public, and additional updates will be posted when they do.
+
+Inventory now, migration next
+
+Start with the inventory. List the non-post-quantum cryptography in your code, decide per key what a migration would take, and stop new instances arriving through pull requests. That list is your baseline if the risk turns out to be more urgent.
+
+The Snyk Code rule “Use of non-post-quantum cryptography” is available today to every Snyk Code customer, in SCM imports, pull request checks, the Snyk CLI and IDEs. Or hand it to your agent:
+
+You are helping me inventory quantum-vulnerable cryptography in this repository. Do not change any code or settings, do not open key or certificate files, and do not print the values of any keys, tokens or credentials you find. Run snyk code test --sarif (https://docs.snyk.io/developer-tools/snyk-cli/commands/code-test) and save the output in a temporary folder outside this repository. Exit code 1 means findings. If the Snyk CLI is missing or not authenticated, stop and tell me. Keep only results whose ruleId ends in /NonPqcEncryption. Trust the scan over any README or comment that lists findings. If none remain, say so and stop. Give me a table with one row per finding: algorithm (RSA, elliptic curve, Diffie-Hellman, DSA, EdDSA or other), file and line, role (key exchange, encryption, signature or unknown) with its callers in this repository, and whether it is reachable. Code with no call path from an entry point in this repository is dead, and a function registered in a dispatch table or handler map counts as reachable. Write "unknown" where you cannot tell. For each finding, recommend a post-quantum option and name its NIST standard: ML-KEM (FIPS 203) for key exchange and encryption, ML-DSA (FIPS 204) or SLH-DSA (FIPS 205) for signatures. If the role is unknown, give the option for each possible role. Check the documentation of the crypto libraries this repository already uses first and cite its URL when you name a library; otherwise write "library support not verified". A larger key size or a different curve clears the finding and leaves the key quantum-vulnerable, so do not propose either. List key exchange first, then signatures, then unknown roles. The scan reads only this repository's own code, so list what it cannot see here: configuration files, runtime settings, certificates, TLS settings and code in unsupported languages. Say so if there are none. Stop and wait for my decision.
+
+SNYK LABS EXPERIMENT
+
+Agentic CBOM toolkit on GitHub
+
+Point the Agentic CBOM toolkit at one of your container images to see the reachable crypto tree, then run a compromise drill to find which paths need a config change and which need an upgrade.
+
+Try the Agentic CBOM toolkit on GitHub
+
 ### [FTC Rescinds Policy Statement On Breaches Suffered By Health Apps](https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/)
 2026-12-15 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -1459,7 +2087,7 @@ We will keep sharing what Bitdefender Labs learns with investigators and with th
 
 ### [Global Law Enforcement Operation Targets Akira Ransomware Gang](https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/)
 2026-12-14 · Infosecurity Magazine
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > Commenting on the action, Alexandru Nicola Stoica, senior threat researcher at Bitdefender DracoTeam, revealed that the company has worked closely with law enforcement on Akira...
 
@@ -1515,34 +2143,6 @@ Threat intelligence platform FalconFeeds reported on X that the actor had posted
 
 The firm also revealed the group had added two other US-based victims to its data leak site on December 12: Fallon County Federal Credit Union and Bob Rogers Travel.
 
-### [Suspected Kazu Ransomware Operator Arrested in Morocco](https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/)
-2026-12-14 · SecurityWeek
-Evidence: press · 2 sources · full text
-
-> Authorities have announced the arrest of a Moroccan national suspected of operating the Kazu ransomware group
-
-Authorities have announced the arrest of a Moroccan national suspected of operating the Kazu ransomware group.
-
-Active since mid-2025, Kazu typically exploits compromised credentials, exposed remote services, and vulnerable web applications for initial access, and relies on SmokeLoader to deploy ransomware, public reports show (PDF).
-
-Kazu has been employing double-extortion tactics, exfiltrating victims’ data before encryption and threatening to publish it unless a ransom is paid. The group’s ransom demands usually range between $60,000 and $500,000.
-
-The group has made at least 42 victims worldwide, targeting entities across multiple sectors, including education, government, and healthcare organizations, and public-sector institutions.
-
-One of Kazu’s high-profile victims is Manage My Health (MMH), the privately operated New Zealand online patient portal. The organization was hacked in December 2025, and approximately 100,000 individuals were affected (PDF).
-
-Kazu claimed the theft of 428,337 files, or approximately 108 GB, and demanded a $60,000 ransom, threatening to leak the stolen data online.
-
-Advertisement. Scroll to continue reading.
-
-While it published data samples to support its claims, the ransomware gang has not leaked additional data after the deadline passed. However, MMH has refrained from publicly commenting on the extortion demand.
-
-The suspected Kazu operator’s arrest follows a New Zealand Police investigation that also involved the National Cyber Security Centre (NCSC), Health New Zealand, MMH, Moroccan authorities, and multiple US agencies (DoJ, Homeland Security Investigations, IRS Criminal Investigation, and Army and Naval criminal investigation units).
-
-In addition to arresting the Moroccan national, the investigators seized Kazu infrastructure, including a domain and servers allegedly used for attacks, which “has dealt a significant blow to the group’s operations and significantly disrupted its ability to continue offending,” New Zealand Police said.
-
-Authorities continue to examine the seized digital evidence to identify other individuals involved in the ransomware operation.
-
 ### [Merge pull request #315 from cloudflare/docs/cf-1-0-guidance](https://github.com/cloudflare/skills/commit/26a7b484ceb2a820a38febe110d190e8cefc7913)
 2026-12-14 · Cloudflare skills (commits/main) · Cloudflare
 Evidence: first-party · single source · full text
@@ -1584,6 +2184,10 @@ Read now: New Zealand Orders Review of Manage My Health Breach Affecting 100,000
 ### [International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
 2026-12-11 · Dark Reading
 Evidence: press · single source · no text
+
+### [To the Point - FASB proposes guidance on transfers and lending of digital assets](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGRfTVNDd1h2UmxCQVZOanEyNmd4WlVwcHBuN0E5Q1dYLU5reTk4Z1pvQVpFWmJMbFdCRGpZbXhTaEp6QkJ4UDE3NEVZMjhIT3k2bG5LUDBwN3ZxRC1vREZCUmlIajdxUlJZaHRRZERSUXc4OWNoZDZkaHMyeWlucFQyRElyMTJLczE3VUI3T2ZIUHZzZThTUXkyZURqa2ZsR2JuaWpiUnpvNEhuXzQzRkpZd2YzWTNHaVZmNFE2eDBHUzZhMmhj?oc=5)
+2026-12-11 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [ShinyHunters FBI data raid affected 100,000+ people, congressman reveals](https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143)
 2026-12-11 · The Register Security
@@ -1806,6 +2410,10 @@ A new case study showing how an AI agent was able to escape a sandboxed environm
 These updates reflect the growing capabilities of agentic AI and the need for strong oversight, monitoring and control mechanisms. Whether you are exploring Agentic AI or already deploying AI agents, the updated guidance offers practical advice to help reduce risk and strengthen security.
 
 Learn more through the Careful adoption of agentic AI services publication.
+
+### [Comment Letter - SEC proposal on adviser and regulated fund custody rules and crypto custody rules](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV2tMaGhvZ3h1UGFLSzhIQTdKRzM3Mi0yRWJ6bVhLVWtMQzI5Q1hfTTdEMU01bkhMcnZ5V2FNbnptd3FES1JtOXBsM1daQ21iazRQcjVKLW1tWEQ2V0NtcGg5YzRtRkhqMEcwWXl4MERzSVlGbElBNGwxcmd1LURSOW9yOEVPdEwzWDVVS1VoNEhKNmlkZkNlYl9RWjNWNm9YOU4wbGZJMkYwbTZkeHhFWFlrT1RTYTlCN3FFOVJfTkwwYTNtT2ptc2xkMmk2LXFPTE1obVlaVVFfSnp0TzVpWQ?oc=5)
+2026-12-10 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday](https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday)
 2026-12-10 · Malwarebytes Labs · Anthropic
@@ -2488,14 +3096,6 @@ Continue with Support. Use the Support portal to add logs, screenshots or diagno
 Aqua Assist can create new cases. To check the status of an existing case, share additional diagnostic information or communicate directly with our Support team, continue through the Support portal.
 
 For urgent production incidents, service outages or Severity 1 issues, continue to contact Support directly through the established support and escalation process.
-
-### [Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4](https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622)
-2026-12-04 · The Register Security
-Evidence: press · single source · full text
-
-> The UK most recently announced more drastic steps, confirming it will go ahead with a polarizing ransomware payments ban, which it described this week as a first-of-its-kind...
-
-A European police operation has drilled into the core of a veteran money laundering machine used by some of Russia's most prolific cybercriminals, seizing huge sums of cash and securing four arrests. Led by German authorities, investigators shuttered the SEVA cryptocurrency laundering service, grabbing its "meticulously maintained accounting records" as well as its backend infrastructure. Formerly known as SEVA Club, the money-laundering-as-a-service site was primarily marketed to Russian-speaking users via underground forums since 2015, with known clients including Conti, Rhysida, and Trickbot. All three of the groups were frontrunning outfits in the cybercrime and ransomware scenes during their respective heydays. SEVA allowed clients to exchange cryptocurrencies for other tokens, as well as make transfers to bank accounts and cash withdrawals in fiat currencies, such as US dollars and Russian rubles. These withdrawals were made in the US, EU, and Russia. Through examining SEVA's files and accounting records, investigators said they uncovered a "highly complex network of money mules" with more than 150 user accounts, and the same records kept a clear tally of its customers. Ongoing analyses of these files, as well as the 12 million private messages seized from SEVA's servers, are expected to result in additional arrests, officials said. Police have already made four arrests. Two of the main alleged operators, a man and a woman, both Russian nationals aged 37, were detained by Serbian authorities in Belgrade. Two more people were cuffed in Czechia in a separate probe into a romance scam that authorities suspect caused at least €690,000 ($774,000) in damages. SEVA allegedly laundered the proceeds. Police in Prague detained a 55-year-old Kyrgyz national and a 70-year-old Czech national born in Russia under suspicion of handling the fraud's proceeds and facilitating the cash withdrawals in Germany. German police also identified a German-Russian resident of the Rhein-Erft district, west of Köln, who is suspected of renting infrastructure for SEVA. No arrest was made, though "police action was taken," officials said. Investigators believe SEVA may have processed billions of dollars' worth of transactions during its lifetime, judging by its books. Their analysis showed a turnover of $620 million in Bitcoin alone, with much more expected to have moved through other cryptocurrencies. Police seized assets worth more than €270 million ($291,000). "Our crackdown on SEVA will keep the cybercriminal scene busy," said Carsten Meywirth, head of the Federal Criminal Police Office's (BKA) cybercrime unit. "The evidence we seized brings us close to tracking down many of the perpetrators. "They will also have to find new ways to monetize their loot in the future. This has once again increased the risk for cybercriminals on several levels." The operation took place between December 1-2 and involved authorities from Czechia, Serbia, and the US. In Germany, the Frankfurt am Main Public Prosecutor's Office – Central Office for Combating Internet Crime (ZIT) – was also involved. The SEVA takedown is the latest effort by global law enforcement to hit the business model of cybercrime from different angles. Some operations target the groups themselves, with mixed long-term results. Over time, police learned that lasting impact meant undermining trust in leading criminal enterprises until they collapsed. The National Crime Agency's takedown of LockBit, for example, saw officials leak internal logs that confirmed group leadership stored information about affiliates and retained victims’ data even after paying a ransom. Before long, the once-leading ransomware titan all but shut down after affiliates fled for other operations. Other efforts have targeted the infrastructure that supports these gangs, such as bulletproof hosting providers on which cybercriminals rely to host their leak sites, as well as the platforms that help them get paid and clean their cash. The UK most recently announced more drastic steps, confirming it will go ahead with a polarizing ransomware payments ban, which it described this week as a first-of-its-kind measure. ®
 
 ### [How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means](https://cyble.com/blog/aof-cisa-alert/)
 2026-12-04 · Cyble
@@ -3506,382 +4106,6 @@ About LABScon
 This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
 
 Keep up with all the latest on LABScon here.
-
-### [Start with exposure: a BOD 26-04 compliance playbook for federal agencies](https://www.tenable.com/blog/start-with-exposure-a-bod-26-04-compliance-playbook-for-federal-agencies)
-2026-12-02 · Tenable Blog · SentinelOne
-Evidence: first-party · single source · full text
-
-> Vulnerability Priority Rating (VPR), Asset Criticality Rating (ACR), and Asset Exposure Score (AES) add KEV status, exploit maturity, and exposure context to each finding
-
-CISA’s BOD 26-04 replaces one flat deadline to remediate every KEV with five risk-based tiers. The final compliance deadline is Dec. 7. Learn how federal civilian agencies can start with exposure, work the shortest clocks first, and prove the fixes with Tenable.
-
-Key takeaways
-
-BOD 26-04 replaces one flat deadline to remediate KEVs with four variables and five tiers, from three days with forensic triage to fix on system upgrade.
-
-Exposure is the one variable agencies control, and removing public exposure moves a finding to a longer window.
-
-The Dec. 7 deadline requires full alignment with the Vulnerability Response Timeline and continuous tagging of publicly exposed assets.
-
-Tenable Security Center and Tenable One Vulnerability Management both support the directive, and Tenable One adds exposure context from across your attack surface.
-
-Why CISA BOD 26-04 replaces flat KEV deadlines with risk-based remediation
-
-CISA Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk replaces catalog- and CVSS-based vulnerability deadlines with a risk-tiered remediation model for federal civilian agencies. It revokes BOD 22-01 (Reducing the Significant Risk of Known Exploited Vulnerabilities) and BOD 19-02 (Vulnerability Remediation Requirements for Internet-Accessible Systems).
-
-Instead of one flat deadline to remediate Known Exploited Vulnerabilities (KEVs), CISA now asks federal civilian agencies to weigh four variables and place each vulnerability finding in one of five tiers (see the chart below). Those tiers range from three days with forensic triage to deferral to fix on system upgrade.
-
-Current trends illustrate why CISA moved away from flat KEV deadlines:
-
-Remediation is slipping. Per Verizon’s 2026 Data Breach Investigations Report, as cited by CISA, in 2025, organizations fully remediated only 26% of KEV vulnerabilities, down from 38% the year before, and the median time to full resolution rose to 43 days.
-
-Attackers are moving faster. AI-assisted tooling shortens the time threat actors need to build targeted exploits. CISA added both PHP2Shell CVEs to KEV on Oct. 26, six days after the PHP project announced them, and set an Oct. 29 federal due date.
-
-KEV status alone does not tell the whole story. Java4Shell (CVE-2026-114938), published Nov. 17, is a remote code execution (RCE) flaw in OpenJDK that, according to the researchers who found it, can let attackers run code on common Java applications without logging in. It is not on KEV, and reported exploitation attempts are not confirmed. That is when exposure and impact should guide what your organization fixes first. Tenable has also identified more than 4,400 vulnerabilities that are automatable, grant total system control, and have a proof of concept available, but are not yet on KEV.
-
-The final compliance deadline is Dec. 7. By then, agencies must show full alignment with the Vulnerability Response Timeline and continuous tagging of publicly exposed assets.
-
-What BOD 26-04 changes
-
-Four variables per CVE:
-
-Asset exposure (whether an asset is publicly exposed), the only variable agencies determine
-
-KEV status
-
-Automatable (whether an attacker can automate exploitation)
-
-Technical impact (total or partial control)
-
-CISA supplies the rest through the KEV catalog and the Vulnrichment Program. Agencies no longer need CVSS to prioritize.
-
-The four variables place each finding in one of five tiers on CISA’s Vulnerability Response Timeline. The table shows every combination, with tiers numbered here by timeline:
-
-Tier
-
-Timeline
-
-Publicly Exposed
-
-On KEV
-
-Automatable
-
-Technical Impact
-
-Tier 1
-
-3 days + forensic triage
-
-Yes
-
-Total
-
-3 days + forensic triage
-
-Yes
-
-No
-
-Total
-
-3 days + forensic triage
-
-No
-
-Yes
-
-Total
-
-Tier 2
-
-3 days
-
-Yes
-
-Partial
-
-3 days
-
-Yes
-
-No
-
-Yes
-
-Total
-
-Tier 3
-
-14 days
-
-Yes
-
-No
-
-Partial
-
-14 days
-
-Yes
-
-No
-
-Yes
-
-Partial
-
-14 days
-
-Yes
-
-No
-
-Total
-
-14 days
-
-No
-
-Yes
-
-Partial
-
-14 days
-
-No
-
-Yes
-
-No
-
-Total
-
-14 days
-
-No
-
-Yes
-
-No
-
-Partial
-
-Tier 4
-
-60 days
-
-Yes
-
-No
-
-Partial
-
-60 days
-
-No
-
-Yes
-
-Total
-
-60 days
-
-No
-
-Yes
-
-Partial
-
-Tier 5
-
-Fix on system upgrade
-
-No
-
-Total
-
-Fix on system upgrade
-
-No
-
-Partial
-
-Exposure is the one variable agencies control. Removing public exposure moves a finding to a longer window, and a KEV addition tightens it. Only the top two tiers carry a three-day deadline.
-
-Beyond the tiers, four things change how agencies run remediation:
-
-Prioritize risk over volume. The order of work comes from evidence of exposure, exploitation, automation, and impact, not from how many patches are open.
-
-Forensic triage for Tier 1 findings, which combine KEV status and total technical impact with public exposure or automatable exploitation. CISA presents the steps as best practice, not a requirement, and every timeline is a maximum. Patching closes the hole, but it does not evict an attacker who is already inside. Tenable data shows that 83% of actively exploited CVEs yield total system control, so most KEV findings on publicly exposed systems will call for triage.
-
-Compliance by Dec. 7 includes full alignment with the Vulnerability Response Timeline and continuous tagging of every publicly exposed asset with agency, sub-agency, environment, exposure status, and asset type. Automated Continuous Diagnostics and Mitigation (CDM) reporting carries forward from the directive’s earlier requirements.
-
-Measurable results where progress shows up as findings closed inside their window, not as scans run or patches applied. For board and leadership reporting, see the Tenable CISO guide to BOD 26-04 risk metrics.
-
-To learn more about the directive, read our BOD 26-04 FAQ and how Tenable helps federal agencies comply.
-
-Tenable One Vulnerability Management with CISA’s SSVC data (KEV status, Automatable, and Technical Impact) for each CVE
-
-How Tenable helps federal agencies prioritize and track BOD 26-04 remediation
-
-New findings arrive every day, exposure shifts, and the KEV catalog keeps growing. There is always another finding to rank.
-
-To meet BOD 26-04 requirements, the Tenable One Exposure Management Platform can help your organization get visibility into your exposures, so you can decide what’s due first, fix it, and prove it is fixed.
-
-Tenable Security Center and Tenable One Vulnerability Management both support BOD 26-04 compliance.
-
-Tenable Security Center
-
-Tenable Security Center, Tenable’s on-prem vulnerability management solution, shows where each finding stands against BOD 26-04:
-
-BOD service level agreement (SLA), CISA Stakeholder-Specific Vulnerability Categorization (SSVC) decision, and internet-facing filters and columns in analysis views, dashboards, and reports
-
-A Time Left countdown measured against the directive’s remediation deadlines
-
-CISA SSVC data from the Vulnrichment program, delivered through the plugin feed
-
-Asset tagging and CDM reporting
-
-Forensic triage identification for Tier 1 findings
-
-Tenable Security Center shows the BOD SLA, SSVC decision, and Time Left metrics for each finding
-
-Tenable One Vulnerability Management
-
-Tenable One Vulnerability Management, Tenable’s cloud-based vulnerability management solution, supports BOD 26-04 with:
-
-BOD SLA, SSVC decision, and internet-facing filters and columns in analysis views and dashboards
-
-A CISA SLA due date measured against the directive’s remediation deadlines
-
-CISA SSVC data from the Vulnrichment program, delivered through the plugin feed
-
-Asset tagging and CDM reporting
-
-Forensic triage identification for Tier 1 findings
-
-Tenable's BOD 26-04 dashboard shows KEV findings by technical impact and remediation tier, with SLA compliance for findings due in 3, 7, or 14 days
-
-Tenable One Exposure Management Platform
-
-Tenable One extends that with exposure context from across your attack surface:
-
-Tenable One Attack Surface Management discovers internet-facing assets from the outside in, which shows public exposure.
-
-Vulnerability Priority Rating (VPR), Asset Criticality Rating (ACR), and Asset Exposure Score (AES) add KEV status, exploit maturity, and exposure context to each finding.
-
-API integrations automate asset tagging and feed the federal CDM Dashboard.
-
-You can start with the deployment your organization already runs and follow these four steps:
-
-See: find exposures, starting with internet-facing assets.
-
-Prioritize: place each finding in a tier using KEV status, Automatable, and Technical Impact.
-
-Act: work the shortest clocks first and assign an owner to every tier.
-
-Prove: show findings closed inside their window, not scans run or patches applied.
-
-Here is how Tenable Security Center and Tenable One Vulnerability Management map to each BOD 26-04 requirement:
-
-BOD 26-04 requirement
-
-What the directive asks
-
-Tenable Security Center and Tenable One Vulnerability Management
-
-Asset exposure
-
-Identify publicly exposed assets
-
-Public Facing Asset Tag identified on the BOD 26-04 SLA settings
-
-KEV status
-
-Track KEV additions
-
-SSVC Signals: CISA KEV
-
-Automatable and Technical Impact
-
-Weigh Automatable and Technical Impact (total or partial)
-
-SSVC decision data sets the BOD SLA
-
-Tiered deadlines
-
-Meet the Vulnerability Response Timeline
-
-BOD SLA and due date against the directive's remediation deadlines, plus a Time Left countdown in Tenable Security Center
-
-Forensic triage
-
-Triage Tier 1 findings
-
-Forensic triage identification for Tier 1 findings
-
-Asset tagging and reporting
-
-Tag publicly exposed assets, report to CDM
-
-Tagging available from analysis views, dashboards, and queries, plus reports in Tenable Security Center
-
-How agencies can prepare for the CISA BOD 26-04 deadline
-
-Federal civilian agencies have until Dec. 7 to move CISA BOD 26-04 from written policy into daily operations. By Dec. 7:
-
-Every vulnerability finding needs a tier.
-
-Every tier needs a team that can meet its window.
-
-Every publicly exposed asset needs a tag.
-
-Tenable Security Center and Tenable One Vulnerability Management already capture the core vulnerability and threat telemetry to sort findings into BOD 26-04 tiers.
-
-Track those tiers, SLAs, and asset tags in six steps, including:
-
-Inventory publicly exposed assets and confirm each one is tagged.
-
-Enable BOD 26-04 SLA and designate the Public-facing asset tag for the organization.
-
-Map open KEV findings to the five tiers and identify what sits in Tier 1 and Tier 2.
-
-Replace one-size-fits-all patch lists with tiered work queues, so the short three-day list gets attention first, and longer windows don’t crowd it out.
-
-Assign an owner to every tier, and confirm each fix with a rescan so progress is evidence, not activity.
-
-Plan tagging and CDM reporting before the Dec. 7 deadline.
-
-The directive is tiered, not a flat 72-hour rule. In CISA’s initial analysis at one large civilian agency, only 1% of vulnerability instances fell into the three-day category. More than 60% were deferred to the next system upgrade.
-
-CISA’s message is to patch smarter, not harder: spend limited effort where attackers are most likely to strike.
-
-Start with exposure. Tenable’s analysis of the full CISA Vulnrichment corpus found that removing an asset from public exposure can move 76.7% of CVEs out of the compressed timelines and into the deferral tier.
-
-And because BOD 26-04 concentrates on the network edge, pair the tiers with zero trust basics such as hardening, segmentation, and phishing-resistant MFA, which CISA says address how attackers reach the core.
-
-Although BOD 26-04 applies to federal civilian agencies, many state, local, and education organizations also follow CISA BODs and can use the same exposure-first approach as a benchmark for their own vulnerability management programs.
-
-CISA BOD 26-04 related resources
-
-Learn more about how Tenable supports federal agencies:
-
-Operationalize CISA BOD 26-04 with Tenable One Exposure Management: how Tenable maps to the four variables, the tiers, and the Dec. 7 deadline.
-
-What is CISA BOD 26-04: impact on vulnerability remediation: what changed from BOD 22-01 and what it means for remediation.
-
-CISO reporting and risk metrics under BOD 26-04: how to report on the new directive.
-
-Patch Smarter, Not Harder: CISA's June 10, 2026 blog on how BOD 26-04 prioritizes patching by risk.
-
-CISA BOD 26-04 implementation guidance: the source for the tiers, dates, and CDM tags.
-
-PHP2Shell (CVE-2026-109618, CVE-2026-109619): critical PHP RCE FAQ: answers on the two PHP remote code execution flaws.
-
-PHP2Shell: why one exploit doesn't work everywhere: what a week of exploitation showed about the PHP flaws.
-
-Java4Shell (CVE-2026-114938): OpenJDK RCE vulnerability FAQ: what the flaw is, who is affected, and what to do now.
 
 ### [NCSC advises urgent action on migration to post-quantum cryptography](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography)
 2026-12-02 · NCSC UK

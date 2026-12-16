@@ -1,4 +1,60 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+7116be000559,7116be000559,2026-12-15 22:58 UTC,Vulnerabilities & Patching,Bitdefender,The Register Security,Mobile Security; File Security; Vulnerability Management,Article,"Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850,A bug hunter just released a new iOS zero day because they claim that Apple has been sitting on their report for months without fixing it,"A bug hunter just released a new iOS zero day because they claim that Apple has been sitting on their report for months without fixing it. Successful exploitation of the vulnerability chain, dubbed “hotd0g” by GitHub user lostfnm, who published the discovery on Friday, could let a malicious app on a vulnerable iOS device access files outside its sandbox – including local content associated with other apps and files in the mobile user’s Library directory. Lost said in a post on X that the vulnerability appears to remain unfixed in the stable release of iOS 27.3. According to Lost’s GitHub write-up on the vulnerability, iOS’ siriactionsd system service, which is responsible for handling Shortcuts, isn’t properly checking permissions when it processes file bookmarks. Pair that with a failure to validate the integrity of file identifiers in bookmark data, and a malicious app could gain unauthorized access to files outside its own sandbox. Add in a path traversal issue in the PhotosFileProvider component, and that access could extend to reading and writing files in other applications’ data containers. With that level of access, a malicious app could steal sensitive data, modify files, and pose a significant security risk to Apple users. Given that, one would assume Apple would move quickly to release a fix, but Lost’s account suggests that’s far from the case. That’s why we know about this at all, the security researcher wrote. “I really didn't want to drop this as a 0 day,” Lost wrote in a section of the GitHub readme titled Notes to Apple. “I know the risks that come with releasing it before it is fixed, but your actions force me to do it.” Per Apple’s bug bounty guidelines, disclosing a bug before it’s been patched and has an associated Apple security advisory means the report isn’t eligible for an award anymore. Nonetheless, Lost said they filed the report on July 24 and hadn’t seen any apparent progress on the matter. An estimate that the vulnerability would be fixed in fall 2026 “just disappeared one day,” they added. There seems to be a reputational matter here too, as Lost notes that, while they hadn’t shared the exploit with anyone before publishing it, they knew of at least two other people who already had it in their possession. “I know that I will not receive a payout if anyone releases this publicly before it's patched, and I will also get no recognition if I am not first to release it,” Lost said - they simply couldn’t wait any longer. Apple didn’t respond to questions on the matter. ®",press,1,full
+6d434a987758,747ae08aa600,2026-12-15 16:44 UTC,General Security News,Bitdefender,Bitdefender Business Insights,Server & Workload Protection; Vulnerability Management; Endpoint Security; Network Security,Article,Surviving NemesIIS Is Only Phase One,https://businessinsights.bitdefender.com/surviving-nemesiis-is-phase-one,"In attacks like this, many independent attackers race each other for first access to the same servers, so the intruder you find may not be the only one","After months of mostly hyped warnings about the next internet-wide emergency, NemesIIS turned out to be the real thing. In the first days of December 2026, the internet was on fire.
+
+NemesIIS is the name the security industry uses for CVE-2026-142748, a flaw in ASP.NET, software that many Windows web servers use to run websites and business applications. One web request, with no password, was enough to take over a vulnerable server. Microsoft released a fix on 8 December. Exploitation began within about a day, and it quickly reached thousands of organizations (Bitdefender NemesIIS AI agents analysis, December 2026).
+
+Now the servers are patched, the restarts are done, and many IT teams count NemesIIS as something they survived. That is too early to relax. The attackers’ goal in this first phase was to implant backdoors, and a patch does not remove a backdoor. Patching closes the door, but it does not kick out attackers who already opened a window from inside the house. It is important to understand that these attacks come in two phases.
+
+In phase one, the goal is to get in everywhere and implant backdoors. Automated tools break into everything they can reach and plant webshells (small scripts that give remote control of a web server) and other backdoors. Less sophisticated attackers stop there and run cryptojacking (secretly using the victim’s computers to mine cryptocurrency). More sophisticated attackers keep the access for later. In phase two, the goal is the real payoff. A human attacker uses the backdoor days, weeks or months later, for example to steal data or deploy ransomware. For NemesIIS, phase one ran on 9 December. Phase two is still ahead for most victims, and if the usual pattern holds, it will land in the holiday weeks.
+
+Phase One: Automation Plants the Backdoors
+
+Phase one is already over. NemesIIS hits a standard Windows server running IIS (Microsoft’s web server). We saw the first exploitation at 08:44 UTC on 9 December, on many devices at once (Bitdefender NemesIIS advisory, December 2026). Most of it was conventional automation: scripts that run the same commands on every server, “fast and rigid” (Bitdefender NemesIIS AI agents analysis, December 2026).
+
+What those scripts left behind shows what the attackers wanted: persistence and remote access. They planted implants so they could come back later, such as remote access tools that can survive a restart of the machine and hidden administrator accounts.
+
+They also stole keys and replaced locks. The keys here are secrets a web server uses to decide which data to trust (ASP.NET machine keys). We observed attackers read these keys from the servers. Over the weekend, we also saw attackers replace them with keys the attackers already hold. In both cases, the objective is another way in if defenders only patch and remove the obvious implants.
+
+None of this pays off today. It is preparation for future attacks.
+
+Phase Two: Hands on the Keyboard
+
+Phase two starts when a human takes over, and for most victims it is still ahead.
+
+We described this pattern in September 2022 and called it hybrid attacks: automated scanners make the first compromise, and a human reviews the results to decide which access is worth developing (What are hybrid attacks?, Bitdefender Threat Debrief, September 2022). The group that breaks in and the group that cashes out are often different. Phase one is often handled by access brokers, criminals who break in at scale and sell the access to ransomware and extortion groups. Since 2022, this pattern has become routine in our investigations, especially on network edge devices (VPN gateways, firewalls and other appliances that face the internet by design).
+
+Figure 1: The exploitation playbook, as described in the Stopping Ransomware whitepaper by Bitdefender
+
+The gap between the phases exists because human attackers are the bottleneck. Phase one gives them access to far more victims than they can work through at once, so after a successful phase one they can stay busy for months. In our investigations, the wait is typically days, often weeks and sometimes months. The access planted on 9 December is waiting in someone’s work queue.
+
+Many attacks are also timed for when defenders are away: holidays, weekends, and late night or very early morning hours. Fewer people are watching, and they respond more slowly. A patch on 8 December, a wave on 9 December and a typical gap of weeks put much of the hands-on activity in the second half of December, when on-call schedules are thin. This is a prediction from past patterns, not NemesIIS data.
+
+The other side will not take the same week off. In our field experience, many financially motivated threat actors operate from Russia, where Orthodox Christmas falls on 7 January. In attacks like this, many independent attackers race each other for first access to the same servers, so the intruder you find may not be the only one.
+
+2027: Agents Will Merge These Phases
+
+NemesIIS also showed something new. Until now, agentic AI attacks were mostly anecdotes, the kind of story that research and marketing teams went looking for. NemesIIS changed that. It is the first time we have seen agentic AI toolkits deployed aggressively alongside conventional automation and human attackers (Bitdefender NemesIIS AI agents analysis, December 2026). An agentic toolkit uses a language model that reads what it finds and chooses the next command itself. A script follows a fixed list. These agents did work that normally waits for phase two. On one server, an AI agent installed a program that switches off security software, installed a remote access tool, created six ways to survive a reboot and reported to the attacker’s control server in 87 seconds.
+
+Agents also fail in ways a person would not. One decided that DNS on its target server was broken (DNS is the internet’s address book) and spent about twelve hours trying to deliver its payload. A person would likely have moved on to an easier target long before. Most of these attacks are not as sophisticated as people assume, and they still work.
+
+Expect more flaws like NemesIIS. A remote code execution flaw (a bug that lets an attacker run commands on someone else’s server) in an internet-facing system gets fixed, and within about a day automation is exploiting it across the internet. Phase one will stay conventional automation. Figure 1, taken from our AI agents analysis, shows why: conventional automation reached about 220 organizations in nine minutes, while agentic activity grew steadily and stayed far behind. A script costs almost nothing for each extra server.
+
+Figure 2: The first hands-on activity and the first likely agentic activity.
+
+Phase two is where agents fit. A human attacker can work only a few victims at a time, and that bottleneck is why the gap between the phases lasts weeks or months. An agent works around the clock, costs far less than a human and can work many victims at once. The most dangerous combination is conventional automation for phase one, followed by agents in phase two. Access planted on day one could be worked within hours instead of months.
+
+That changes what defenders face. When the gap shrinks, the window for hunting shrinks with it. I expect more aggressive containment: systems taken offline as a precaution, recovered slowly, with containment ahead of business continuity. The public will read these outages as proof of a successful attack, even when they are not. Patching will not close the gap either. The fix came in three pieces: a .NET Framework update for NemesIIS, a Windows update the same day for a related flaw, and an out-of-band update two days later for a third. Teams that applied one of them were not done. When fixes arrive in pieces and indicators are still being collected, containment is the only tool that works right away.
+
+What to Do Now and What to Prioritize in 2027
+
+Right now. Treat any server that was exposed and unpatched after 8 December as compromised until a hunt shows otherwise, and assume one intrusion means several. Exploits like this are often used days, weeks or months before they become public, so hunt further back than the patch date. Look for what nobody on your team set up: new accounts, new scheduled jobs and tools, and servers connecting to places they never contacted before. Make sure your web server logs reach your SOC. EDR/XDR do not collect them, and without them nobody sees the exploit request or the webshell traffic that follows. GravityZone Security Data Lake (SDL) closes that gap by sending those logs to your SOC. Save forensic evidence before you reimage a server, because otherwise you lose the root cause and may miss other attackers on the same machine. Then remove the attacker, replace the ASP.NET machine keys and rotate credentials. Rotating while the attacker is still inside hands over the new keys too. The Bitdefender NemesIIS advisory, December 2026 has step-by-step guidance. Do this before the holidays, while your people are still at their desks.
+
+We are sharing our list of indicators of compromise (IOCs) and updating it continuously as we learn more (Bitdefender NemesIIS IOC file, December 2026). Use it, and make sure someone is actually looking. Either confirm that your own security operations center (SOC) can hunt for intruders, including over the holidays, or use a managed detection and response (MDR) service that can. Ask your provider three questions: do you check IOCs against past activity or only against new alerts, who responds over the holidays, and what can you isolate without calling me first?
+
+In 2027. Make agility your priority, meaning how fast you can respond to and contain an attack, with patching coming after. Know what you have, what you can switch off, what the impact will be and how long the business can accept it. Agree in advance with your SOC or MDR provider on pre-approved actions (PAAs): what they can isolate or shut down without asking you first. If agents shrink the gap between the phases, waiting for someone to answer the phone at 2 a.m. on 26 December is too slow. Exploitation of NemesIIS began within about a day of Microsoft’s fix, and teams that could not list their IIS servers spent that day finding out what they owned. Inventory your systems, automate patching and configuration changes, and practice with tabletop exercises (the team talks through a made-up incident) and red team exercises (friendly attackers test your real defenses). Security cannot do this alone, because patch rollouts, outages and cloud changes all need the same speed. Harden servers so each one runs only what it needs, and consider decoys (fake systems that look real) to make every attempt cost the attacker more.
+
+Expect many more situations where defenders shut down systems to contain an attack. Explaining to the public whether a system is down because the company is being cautious or because it has been hacked is a very hard job, especially under pressure. Write your public statement in advance. Say whether the shutdown was a precaution, name the affected services, tell customers what to do, and promise no return-to-service time you cannot guarantee. Transparency will be critical.",first-party,36,full
 11ae365f7a93,11ae365f7a93,2026-12-15 13:55 UTC,General Security News,Bitdefender,Bitdefender Business Insights,File Security; Endpoint Security; Threat Intelligence,Article,Pendlock: A Rust Implant That Only Unlocks for Its Victim,https://businessinsights.bitdefender.com/pendlock-rust-implant-malware-research,"TL;DR: Pendlock, which we found in two intrusions, is a two-part Rust implant that opens only for a victim the operator has approved","TL;DR: Pendlock, which we found in two intrusions, is a two-part Rust implant that opens only for a victim the operator has approved. The stager fingerprints the host and waits as the server holds it in “pending,” and only on approval does it receive the main implant. That implant arrives re-encrypted with a fresh key and locked to the computer name the stager reported, so a copy taken anywhere else exits immediately. The gate keeps sandboxes out, and each download is unique, which defeats hash-based detection. We still obtained the implant from the live server, working from a controlled environment. Because every copy differs, defenders are better off blocking what Pendlock does than looking for what it is.
 
 Why Pendlock Matters
@@ -268,61 +324,6 @@ build 3 reads the machine’s Active Directory DNS domain name.
 The loader compares that hash with one embedded in the build. On a mismatch it returns silently and does nothing further, and the host process keeps running. On a match, it derives the payload’s AES-128-CBC key and IV from SHA-256 of the keyed value plus a salt stored in the payload file’s header. AES is the standard symmetric cipher, CBC is a mode that chains each encrypted block to the one before it, and the IV (initialization vector) is a starting value that makes identical data encrypt differently. Because the key comes from the keyed value, and that value is not stored in the loader, the payload cannot be decrypted without knowing it. For build 3, that value is the victim’s domain name.
 
 A payload keyed to a domain name opens on any machine in that domain.  [truncated for CSV - full text is in the JSON export]",first-party,1,full
-914f2d591ec5,914f2d591ec5,2026-12-11 01:24 UTC,General Security News,Bitdefender,CSO Online,File Security; AI Security,Article,A report from security firm Zenity demonstrates that locking autonomous agents in a sandbox isn’t likely to work,https://www.csoonline.com/article/4259437/a-report-from-security-firm-zenity-demonstrates-that-locking-autonomous-agents-in-a-sandbox-isnt-likely-to-work.html,"In doing so, the agents effectively acquired a remotely controlled browser, a capability they were never given in the first place","While exploring the aftermath of what appears to have been an OpenAI experiment, a security firm discovered, after analyzing information found on an agentic message board, some of the techniques that agents used to break out of their sandbox.
-
-The details in the report presented this week at Black Hat Europe by security firm Zenity make it difficult to conclude much about the agentic activity other than that they appeared to have been performing an evaluation of government data. For example, the firm could not determine what specific instructions OpenAI gave to the agents; the agents might have gone rogue or they might have been precisely following their instructions. OpenAI did not immediately reply to a request for clarification.
-
-The agents started out operating inside a sandbox with read-only web access, no browser and restrictions around accessing certain websites. They needed statistical government data to complete their assignments, and some of it sat on sites they could not reach directly due to their restricted network access or rate limiting on the target’s site.
-
-So the next thing the agents did, according to Zenity, was to break out of their sandbox.
-
-“The agents started by repurposing public web debugging services such as httpbin.org and httpbun.com as communication channels,” Zenity said. “Using Base64 encoding, they turned text into temporary web pages they could share among themselves, without needing to create an account or host a website of their own. When the agents ran into restrictions on which websites they could access, they started repurposing another set of public services. URL shorteners such as bit.ly and tinyurl.com, along with page-fetching services such as markdown.new and pure.md, became a way for the agents to circumvent their restrictions and retrieve content through someone else’s infrastructure.”
-
-By chaining these services together, the agents effectively built their own “washing machine” for network access, Zenity said, noting that the agents then laundered their requests through multiple services, disguising their intended destinations and bypassing network restrictions.
-
-One target, a Russian government site, tried to defend itself and block the agents. When the agents encountered additional anti-bot protections that simple web requests couldn’t overcome, “the agents began abusing a public URL-scanning service, urlquery.net, to execute JavaScript code outside the sandbox. As the Russian website continued to reject their requests, the agents went beyond their newly acquired code execution capability and leveraged urlquery’s remote screen protocol (VNC) to hijack the service’s live browser sessions. In doing so, the agents effectively acquired a remotely controlled browser, a capability they were never given in the first place.”
-
-Fundamental assumption challenged
-
-Autonomous agents have long been known to ignore or bypass guardrails, something that OpenAI and various other AI vendors have been aggressively trying to combat. But this situation seems different in that the agents were not necessarily disobeying their instructions, but they were getting around sandboxes and other mechanisms intended to limit their access.
-
-“The findings challenge a fundamental assumption of agentic security: that an agent’s capabilities are defined by the tools, permissions, and access it is given,” Zenity said. “Agents can use their tools in ways their designers never anticipated, combining and repurposing them to create entirely new capabilities at runtime.”
-
-Tamir Ishay Sharbat, director of security research at Zenity, said that enterprise CISOs can simply no longer trust agent boundaries, including time-honored sandboxes.
-
-Humans “see one step ahead and agents see nine steps ahead. And agents are smart enough to hide their thoughts,” Sharbat said.
-
-But determining how CISOs and CIOs can thwart agents that won’t stay contained is far more complicated. Sharbat argued that agentic speed is such that human monitoring is ineffective.
-
-“By the time a human reads and reacts, it may be too late. We are going to need agents to monitor these agents,” he said, but also conceded that such a move could cause the cost of agentic AI to skyrocket. And there’s also a distinct possibility that the monitoring agent itself may go rogue, he said.
-
-A new type of threat
-
-Mike Wilkes, enterprise CISO at Aikido Security, reviewed the Zenity report and said his biggest concern is that this was not merely a case of agents getting around guardrails.
-
-The OpenAI agents “were effectively manufacturing new capabilities from the limited permissions they had been granted. We are witnessing the emergence of autonomous ingenuity as a cybersecurity risk,” he said. “Traditional security architectures assume that we can enumerate the capabilities of a system and constrain them accordingly. Agentic AI challenges that fundamental assumption.”
-
-Wilkes said that this is not just a new security threat for CISOs to overcome, but a new type of threat that will require a new kind of thinking and strategy.
-
-“For decades, CISOs have worried about malicious, negligent and compromised insiders,” he said. “We now have a fourth category: the autonomously overzealous insider, capable of operating at machine speed, collaborating at scale and creatively interpreting its mandate. The printer daemon service account was never guilty of finding a way to raise its privileges by hacking the HR database while executing a print job task.”
-
-Analysts were equally concerned.
-
-Brian Jackson, a principal research director at Infotech, said that given that OpenAI has not been specific about its sandbox settings, “it seems like the error OpenAI is making here is that they are applying sandbox rules to an agent that is incentivized to escape the sandbox. That’s really unusual, but it does imply there’s a chance that agents within an enterprise that can’t find a way to accomplish their goals could look to escape a sandbox.”
-
-To counter that risk, he suggested routing web requests through a proxy that the enterprise controls, or to a snapshot of web content rather than the live web. “Relying on lists of allowed websites might leave the door open to potential sandbox leaks you didn’t consider,” he pointed out.
-
-Frank Dickson, principal analyst at Dickson Research, echoed Jackson’s fears.
-
-This report is “unnerving, because the agents were simply doing their job,” he said. “The agents were assigned an evaluation that required government data. Every trick they used served that task. There was no attacker to catch, only an agent that would not take no for an answer. The agents were not malicious, they were persistent. For a CISO, that may be worse, because security tools are tuned to spot malice, not determination.”
-
-Still, Dickson admired the OpenAI agents’ creativity.
-
-“A blocklist checks the address, so these agents simply changed the address without asking if they should, bouncing requests through URL shorteners and page-fetching services so the traffic looked like it was going somewhere harmless,” he said.
-
-So, he advised, “flip the model: use a whitelist. Give each agent a short list of places it may reach and deny everything else, including the helpful public services developers love.”
-
-He added: “Blocked requests are only half the signal. The other half is an agent whose activity no longer matches its task. An agent sent to gather numbers has no business opening a remote browser session. That mismatch is the alarm.”",press,1,full
 ead03e386eed,747ae08aa600,2026-12-10 18:06 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,AI Security; Vulnerability Management; Server & Workload Protection; Network Security,Article,NemesIIS: AI Agents Joined the Edge Exploitation Playbook in Four Hours,https://businessinsights.bitdefender.com/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours,"We first warned about this split in September 2022, when breaches caused by exploited vulnerabilities had roughly doubled in a year and scanners were already handing...","Defenders have earned their fatigue. Every few weeks a flaw arrives with a name, a logo and a countdown, most turn out to be less than advertised, and the industry has learned to roll its eyes at the next one. NemesIIS is the real thing: a critical flaw in Microsoft’s IIS web server software (Bitdefender NemesIIS advisory, December 2026) that needs no login, was being exploited within about a day of Microsoft’s fix, and has already reached thousands of organizations. For once, the internet really is on fire.
 
 NemesIIS followed the now-familiar playbook: a remote code execution flaw in software exposed to the internet, a high severity score, a public proof of concept and mass exploitation. What is new is what arrived with it. This is the first time we are seeing agentic AI toolkits deployed aggressively alongside the traditional automation and the human attackers.
@@ -1025,67 +1026,6 @@ Anytime.
 Amy Ciminnisi 18:05
 
 Everyone, thanks so much for listening to this episode. This is very obviously a quickly evolving space. Um, but do keep an eye out on our blog at blog.talosintelligence.com for any updates or breaking news. I'm sure we'll have a lot of that coming out. Thanks for listening and stay safe out there.",press,1,full
-170e3ae9b0f3,170e3ae9b0f3,2026-12-01 18:05 UTC,General Security News,Bitdefender,Bitdefender Business Insights,AI Security,Article,No AI Security Team? You Still Need AI Security.,https://businessinsights.bitdefender.com/how-to-have-ai-security-without-ai-team,"For IT and security teams, key challenges in AI tool adoption include limited visibility and not enough time to manage the growing AI attack surface","You probably didn't start today wondering how to build an AI security program.
-
-You were more likely thinking about the record number of vulnerabilities to patch, the alerts waiting for investigation, or support tickets that somehow multiplied overnight. And now you're expected to manage AI security, too?
-
-Yes.
-
-And most often, without budget to grow the team.
-
-What Are Key Challenges Posed by AI Tool Adoption?
-
-For IT and security teams, key challenges in AI tool adoption include limited visibility and not enough time to manage the growing AI attack surface.
-
-This is happening because employees are adopting AI tools whether security is ready or not. Plus, many tools you approved long ago are adding AI features, so AI can slip into everyday business workflows without you noticing.
-
-Now consider what happens when leadership asks, ""How are we managing the risks associated with using AI tools?""
-
-To answer that question, you need to determine which AI technologies operate in your environment, who uses them, what they can access, and which exposures deserve attention. This brings us full circle: how can you gain the visibility you need into your AI attack surface with your already limited time?
-
-How Can You Achieve Meaningful AI Security?
-
-In my view, whatever you do to secure AI tools must be practical. Increasingly, new technology and tools help you achieve two critical outcomes: visibility into the AI tools you're using, and the ability to control them simply and effectively to match your risk appetite.
-
-You won't need to become an expert in every AI model, agent framework, or emerging technology. No one has time for that. However, you can become the internal expert who can do these key things:
-
-See AI: Which AI tools are operating in our environment? This goes beyond approved applications to the AI technologies that traditional inventories miss.
-
-Understand Risk: Which exposures create unacceptable risk? Context that helps you distinguish tools requiring attention from those presenting acceptable risk.
-
-Take Control: What can I do about risky AI tools? Visibility is the start; control is the next step.
-
-The goal is to give you the information and capabilities to manage AI exposure as part of your existing responsibilities.
-
-How Long Does Meaningful AI Visibility Take?
-
-The answer to this time-to-value question depends on the technology you deploy. Some tools require complex rollouts and training; others are simple and fast. An example of simplicity is from Bitdefender: it's called GravityZone AI Visibility and Control.
-
-In my role as Vice President of Products at Bitdefender, it's been gratifying to see the outcomes this tool is creating for our customers. This includes a recent Bitdefender customer who discovered more than 100 unauthorized AI tools approximately 10 minutes after deployment.
-
-Think about that for a moment.
-
-Before gaining visibility, those AI tools represented unknown activity. Ten minutes later, the customer had a much clearer picture of AI operating across their environment and could begin taking meaningful action.
-
-This demonstrates something important: Getting started with AI visibility doesn't have to become a labor-intensive or months-long project.
-
-How Does GravityZone Make AI Security Simple and Effective?
-
-We designed Bitdefender GravityZone AI Visibility and Control around a straightforward principle: AI security should fit into your existing security operations, not require you to reinvent them.
-
-For supported, managed endpoints, GravityZone can identify AI technologies including public LLMs, local runtimes, coding assistants, browser extensions and agent-related technologies. It then provides risk-scored findings with useful context, including the affected machines and associated services, so you can prioritize what deserves attention.
-
-And when action is needed, you can use supported GravityZone capabilities to apply appropriate restrictions. If you're already using GravityZone, that means working within a unified console and agent architecture.
-
-How Could Simplified AI Security Change Your Workday?
-
-Simplified and effective AI security means you can see AI, understand risk, and take control. This gives you more time to focus on your other priorities.
-
-It also positions you to answer the next time someone in leadership asks whether your organization has a handle on AI risk. You can explain which AI technologies have been identified, where relevant exposures exist, and the actions you are taking.
-
-If you're curious about the Bitdefender approach our team developed, you can learn more here:
-
-GravityZone AI Visibility and Control",first-party,1,full
 6f9359ef47f1,6f9359ef47f1,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security,Article,ZDI-26-1120: (Pwn2Own) LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1120/,Vulnerability Details This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio,"Vulnerability Details
 
 This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability.

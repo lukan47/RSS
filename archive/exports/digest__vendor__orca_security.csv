@@ -1,4 +1,121 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+982a8b5a3847,982a8b5a3847,2026-12-15 17:04 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Cloud Risk Management; Attack Surface Discovery; Vulnerability Management,Article,NSPM-19: What the 30-Day Inventory Deadline Means for Federal Cloud Security,https://orca.security/resources/blog/nspm-19-what-the-30-day-inventory-deadline-means-for-federal-cloud-security/,"Section 4 launches an interagency process to update incident response playbooks for SI-enabled threats, and Section 5 directs agencies to protect good-faith vulnerability...","Key takeaways
+
+On December 11, 2026, the President signed NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence,” directing federal civilian agencies to use AI (which the memo calls “Super Intelligence,” or SI) to find and close cyber gaps.
+
+Agencies have 30 days to build a dynamically maintained inventory of internet-facing IT and OT systems, and 90 days to assess the risk of every system on it.
+
+Internet exposure that is not operationally necessary has to go, and end-of-life systems need a replacement roadmap within 12 months.
+
+The memo also reaches critical infrastructure, including a review of whether federal grants should require minimum, risk-based cybersecurity practices.
+
+What NSPM-19 requires
+
+NSPM-19 builds on Executive Order 14409 and NSPM-12, which already covers national security systems. Its premise is that AI is accelerating productivity for defenders and attackers alike, while much of the federal footprint runs on aging, internet-reachable systems that were never built for that pace. The memo tells agencies to use SI models and SI-enabled tools to inventory, assess, and fix those systems where doing so is authorized, appropriate, and effective.
+
+The core of the memo is Section 2, a sequence of tasks for every federal civilian agency:
+
+Deadline
+
+Date
+
+Requirement
+
+15 days
+
+Dec 26, 2026
+
+Name a senior Action Officer to own implementation
+
+30 days
+
+Jan 10, 2027
+
+Build a dynamically maintained inventory of internet-facing IT and OT systems
+
+60 days
+
+Feb 9, 2027
+
+Identify high-impact systems under FIPS 200 and set parameters for deeper vulnerability scanning with risk-based validation
+
+90 days
+
+Mar 11, 2027
+
+Assess risk for every inventoried system: remediate where feasible, document controls where not, and remove unnecessary internet exposure
+
+180 days
+
+Jun 9, 2027
+
+Extend the vulnerability analysis to non-high-impact systems
+
+12 months
+
+Dec 11, 2027
+
+Deliver a roadmap to remove or replace end-of-life systems
+
+The rest of the memo widens the lens. Section 3 asks for outreach on secure test environments where SI can probe for vulnerabilities before deployment, a review of whether preparedness and cyber grants should carry minimum security conditions, and a prioritized plan to replace or secure, through Zero Trust architecture, IT and OT systems that conventional patching cannot protect. Section 4 launches an interagency process to update incident response playbooks for SI-enabled threats, and Section 5 directs agencies to protect good-faith vulnerability reporting and offer short remediation windows with conditional relief from civil penalties.
+
+What NSPM-19 means for security teams
+
+The message behind the deadlines is that AI has shrunk the time between a weakness existing and someone exploiting it. Attackers already use automation to enumerate internet-facing assets and test them at scale. NSPM-19 asks defenders to do the same thing first, and faster.
+
+Two phrases in the memo deserve attention. “Dynamically maintained” rules out the annual static spreadsheet update approach. In cloud environments, internet-facing assets appear and disappear by the hour, so an inventory that is a week old is already wrong. And “operationally necessary” puts the burden on teams to justify every exposed service, not just patch it.
+
+The memo is directed at federal civilian agencies, but its effects will not stop there. Contractors and SaaS providers that serve agencies should expect questions about their own exposure and inventories. Critical infrastructure operators may see grant conditions tied to baseline practices. And as with past federal directives, the private sector tends to adopt these timelines as a benchmark for what “reasonable” security looks like.
+
+For any team, the practical playbook looks like this:
+
+Inventory continuously. Discover every internet-facing asset across every account, region, and environment, including the ones nobody remembers deploying.
+
+Prioritize by real risk. Combine exposure, exploitability, and business impact so the systems most likely to be attacked get fixed first.
+
+Cut what is not needed. Close exposure that has no business justification instead of defending it.
+
+Flag end-of-life systems. Unsupported operating systems and software cannot be patched, so they need a replacement or compensating-control plan.
+
+Document and report. Keep evidence of findings, fixes, and controls mapped to the frameworks your auditors use.
+
+How Orca can help
+
+For the cloud portion of an NSPM-19 inventory, Orca gives security teams the continuous, complete visibility the memo calls for. Orca’s agentless SideScanning™ technology builds a full inventory of assets across AWS, Azure, Google Cloud, Oracle Cloud, and Kubernetes in minutes without deploying agents, and keeps it current as environments change. The External Exposure Dashboard shows exactly which assets make up your external attack surface, while Orca’s External Scanner and AI-driven Attack Surface red agent test internet-reachable domains and IPs from the outside in, surfacing endpoints that fall outside your known inventory. Orca covers cloud environments, so on-premises OT systems in the inventory will need to be covered separately.
+
+From there, Orca’s attack path analysis and risk scoring show which exposed assets actually lead to sensitive data or crown jewels, so teams can prioritize the 90-day risk assessments around real exploitability. Neglected Assets detection flags systems running unsupported, end-of-life operating systems or missing critical patches, giving teams a head start on the 12-month replacement roadmap. Built-in compliance frameworks including NIST 800-53 and NIST CSF map findings to the controls agencies already report against, making it easier to document remediation and compensating controls.
+
+NSPM-19 requirement
+
+How Orca helps
+
+30-day internet-facing inventory
+
+Agentless SideScanning and external exposure mapping
+
+60-day high-impact systems and deeper scanning
+
+Crown jewel tagging plus disk-level vulnerability, malware, and secrets scanning
+
+90-day risk assessment and exposure removal
+
+Attack path analysis, exploitability-based risk scoring, and remediation tracking
+
+12-month end-of-life roadmap
+
+End-of-life operating system and runtime detection
+
+Reporting and documentation
+
+NIST 800-53 and NIST CSF compliance mapping
+
+NSPM-19 also directs agencies to use SI models and SI-enabled tools where authorized, appropriate, and effective. Orca’s Discovery AI lets teams ask plain-language questions across their entire cloud inventory, such as which internet-facing assets have exploitable vulnerabilities, and Orca’s AI agents and MCP server help security teams investigate and act on findings faster.
+
+Orca is FedRAMP Moderate authorized, so agencies can run NSPM-19 inventories and assessments, which the memo requires be protected as controlled unclassified information where appropriate, in an environment built for federal data.
+
+About the Orca Cloud Security Platform
+
+Orca offers comprehensive cloud security coverage in a single platform, covering workloads, configurations, identities, data, AI, and applications across AWS, Azure, Google Cloud, Oracle Cloud, Alibaba Cloud, and Kubernetes. Orca’s agentless-first approach delivers full visibility within minutes and prioritizes risk based on context, so teams can focus on what matters most. Request an NSPM-19 exposure assessment to see your internet-facing cloud inventory, exploitable risks, and end-of-life systems mapped to the memo’s deadlines.",first-party,1,full
 9d426b8de241,2c68ade194f5,2026-12-14 19:16 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Server & Workload Protection,Article,Critical Vite dev server flaw CVE-2026-140097 exploited to deploy Havoc C2 implant,https://orca.security/resources/blog/critical-vite-dev-server-flaw-cve-2026-140097-exploited-to-deploy-havoc-c2-implant/,"How attackers are exploiting the Vite vulnerability Security researchers observed active exploitation on December 10, 2026","A critical vulnerability (CVE-2026-140097, CVSS 9.1) was disclosed affecting the Vite JavaScript build tool’s development server, allowing attackers to read arbitrary files and achieve remote code execution via crafted HTTP requests to network-exposed dev servers. Attackers began exploiting it on December 10, 2026, and it is now in CISA’s Known Exploited Vulnerabilities catalog. Due to the potential for full system compromise, immediate patching is required.
 
 CVE-2026-140097 at a glance
@@ -653,181 +770,3 @@ Federal agencies must remediate by December 7, 2026 under BOD 22-01.
 How Orca helps you find and prioritize vulnerable PingIDM assets
 
 Orca enables customers to quickly identify assets running vulnerable versions of PingIDM, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first.",first-party,6,full
-0b58fac8af9d,be14729efc1b,2026-12-07 19:48 UTC,"Attacks, Breaches & Threat Intel",Orca Security,Orca Security Blog,Code Security; Data Security Posture Management; Identity Security Posture Management; Endpoint Security,Article,"HashiCorp GitHub Breach Reportedly Exposes Production Signing Keys, Threatening Terraform and Vault Supply Chain",https://orca.security/resources/blog/hashicorp-github-breach-reportedly-exposes-production-signing-keys-threatening-terraform-and-vault-supply-chain/,"Orca’s platform highlights affected assets directly, helping security teams focus on the most critical remediation paths first","On December 5, 2026, attackers compromised two HashiCorp bot accounts and used them to push malicious branches into at least 12 repositories within HashiCorp’s GitHub organization. The rogue branches contained malicious GitHub Actions workflows and Go test files designed to exfiltrate CI/CD secrets from automated build and test jobs. Security researchers disclosed the findings on December 7, 2026.
-
-HashiCorp GitHub breach at a glance
-
-What happened: Two compromised HashiCorp bot accounts pushed malicious branches into at least 12 repositories on December 5, 2026
-
-Affected repositories: Vault, Packer, the HashiCorp Developer Portal, and the official Terraform providers for AWS, Google Cloud, and Microsoft Azure (HCP Terraform provider also suspected)
-
-Reportedly exposed: Production and staging release signing keys, Signore credentials, and multiple CI/CD tokens
-
-CVE: None assigned at the time of writing
-
-Status: No evidence so far that stolen credentials were used to publish malicious software; HashiCorp had not publicly commented at the time of writing
-
-Immediate action: Freeze upgrades to affected HashiCorp products and pin exact, known-good versions
-
-What happened in the HashiCorp GitHub breach?
-
-The attackers encoded stolen credential values before printing them to publicly accessible GitHub Actions job logs, bypassing GitHub’s automatic secret masking. According to the researchers, GitHub Actions run logs show credentials leaving the CI/CD environment of repositories for Vault, Packer, the HashiCorp Developer Portal, and the official Terraform providers for AWS, Google Cloud, and Microsoft Azure. The HCP Terraform provider is also suspected to be affected.
-
-Which credentials were exposed?
-
-The stolen credentials reportedly include:
-
-Production and staging release signing keys
-
-Credentials for Signore, HashiCorp’s software-signing service
-
-An Artifactory token for build artifact storage
-
-A Terraform Registry sync token
-
-Multiple GitHub tokens
-
-A Vercel API token tied to the HashiCorp developer portal
-
-Why is the HashiCorp breach a supply-chain risk?
-
-The exposure of production release signing keys represents a critical supply-chain risk. An attacker with valid signing keys could build, sign, and distribute trojanized Terraform providers or HashiCorp binaries that pass cryptographic signature verification. The Vercel API token exposure adds the risk of compromised installation instructions on HashiCorp’s developer website, potentially redirecting users to malicious downloads.
-
-While researchers found no evidence that stolen credentials were used to publish malicious software or tamper with default or release branches, the potential for downstream compromise remains high. GitHub’s security mechanisms blocked some suspicious workflow runs, and the attackers’ attempts to reach HashiCorp’s internal CI Vault instance failed. However, the window of exposure means organizations relying on automated upgrades or floating version tags are particularly at risk. HashiCorp had not publicly commented on the reports at the time of writing.
-
-Indicators of compromise
-
-The following indicators of compromise have been identified:
-
-32.197.127[.]15:8443 – credential exfiltration destination
-
-32.197.127[.]15:18739 – credential exfiltration destination
-
-82.47.0[.]124 – source IP for webhook test
-
-How to protect your environment after the HashiCorp breach
-
-Organizations using affected HashiCorp products should take the following steps:
-
-Freeze upgrades: Suspend all upgrades to affected HashiCorp products, including the AWS, Google Cloud, Azure, and HCP Terraform providers, Vault, Consul, and Packer, until HashiCorp confirms full credential rotation and remediation.
-
-Pin exact versions: Replace floating version constraints and “latest” tags with exact, known-good versions or image digests.
-
-Commit lock files: Ensure .terraform.lock.hcl is committed with checksums recorded before December 5, 2026. Terraform validates downloads against these checksums.
-
-Disable auto-updates: Pause Dependabot, Renovate, and terraform init -upgrade for affected providers.
-
-Cross-verify installations: Check installation commands from HashiCorp’s developer site against an independent, known-good source.
-
-Verify new releases: Before adopting any HashiCorp release published after December 5, 2026, check that it appears in HashiCorp’s normal release channels with a matching tag, changelog, and announcement. A valid signature alone is not enough.
-
-Monitor for official guidance: Watch for a HashiCorp security advisory (HCSEC bulletin) confirming scope, credential rotation status, and whether new releases are safe.
-
-How Orca helps you find and prioritize affected HashiCorp assets
-
-Orca enables customers to quickly identify cloud assets running affected HashiCorp products, including Vault, Consul, Terraform, and Packer installed from OS packages or running in container images, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk.
-
-For this incident, there is no CVE to scan for yet; the primary risk is supply-chain compromise of future releases. Orca customers using Terraform, Vault, Consul, or Packer in their cloud environments should ensure they are running pinned, known-good versions. Orca’s vulnerability scanning will detect known CVEs in deployed HashiCorp products once advisories are issued. Orca’s platform highlights affected assets directly, helping security teams focus on the most critical remediation paths first.",first-party,9,full
-4dc2986dc7f0,ec478d019259,2026-12-07 19:46 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; File Security; Identity Security Posture Management,Article,10 Veeam and OpenEMR Vulnerabilities Under Active Exploitation in Multi-Stage Attacks,https://orca.security/resources/blog/10-veeam-and-openemr-vulnerabilities-under-active-exploitation-in-multi-stage-attacks/,"A series of critical vulnerabilities affecting Veeam Service Provider Console and OpenEMR are being actively exploited in the wild, with attackers chaining multiple flaws to...","A series of critical vulnerabilities affecting Veeam Service Provider Console and OpenEMR are being actively exploited in the wild, with attackers chaining multiple flaws to achieve full system compromise within minutes. Due to the severity and confirmed exploitation, immediate patching is required.
-
-Veeam and OpenEMR vulnerabilities at a glance
-
-Affected products: Veeam Service Provider Console (VSPC) and OpenEMR
-
-Severity: Critical, up to CVSS 9.9 (10 CVEs ranging from CVSS 6.5 to 9.9)
-
-Exploitation status: Actively exploited in the wild in parallel campaigns targeting internet-exposed systems
-
-EU KEV: CVE-2026-58072 and CVE-2026-58073 added to the EU Known Exploited Vulnerabilities catalogue on November 23, 2026
-
-Impact: Credential theft, persistent backdoors, and full remote code execution
-
-Fix: Upgrade Veeam VSPC to 9.3.0.35057 or later and OpenEMR to 8.5.0 or later
-
-What is happening with Veeam VSPC and OpenEMR?
-
-Two widely deployed enterprise products are under active attack in parallel campaigns targeting internet-exposed systems.
-
-Veeam Service Provider Console (VSPC)
-
-The Canadian Centre for Cyber Security updated advisory AV26-777 on December 2, 2026, warning that CVE-2026-58072 (arbitrary file write leading to RCE, CVSS 9.0) and CVE-2026-58073 (unauthenticated agent impersonation to steal credentials, CVSS 9.5) are being exploited in the wild. Both vulnerabilities were added to the EU Known Exploited Vulnerabilities catalogue on November 23, 2026. Veeam patched these in version 9.3.0.35057, released August 4, 2026, meaning attackers have had four months since the patch to reverse-engineer and weaponize the vulnerabilities. VSPC is used by managed service providers to administer backup infrastructure for multiple tenants, making a compromise especially impactful.
-
-OpenEMR
-
-Security researchers documented over 1,000 attacks from 12 IP addresses starting November 9, 2026. Eight OpenEMR vulnerabilities are being chained in multi-stage attacks that progress from initial access to full persistence in under four minutes.
-
-How do attackers chain the OpenEMR vulnerabilities?
-
-Credential theft: Attackers read sqlconf.php to steal database credentials, then use SQL injection (CVE-2026-124469, CVSS 9.4) to extract usernames and password hashes from the users_secure table.
-
-Web shell deployment: Using arbitrary file read/write flaws (CVE-2026-124450, CVE-2026-124490, CVE-2026-124446), attackers write PHP web shells disguised as Smarty template cache files.
-
-Multi-architecture implant: Via command injection (CVE-2026-32238, CVSS 9.1), attackers download and deploy a multi-architecture implant supporting amd64, arm64, i386, arm, mips, and mipsle. The implant establishes five layers of persistence (systemd service, crontab, profile.d, bashrc/profile injection, XDG autostart) and installs an SSH backdoor.
-
-Which Veeam and OpenEMR versions are affected?
-
-The following components are affected:
-
-Veeam Service Provider Console versions 9, 9.1, and 9.2 (builds up to 9.2.1.33875). VSPC is used primarily by managed service providers and enterprises managing Veeam backup infrastructure. These systems are commonly deployed in cloud-connected and hybrid environments.
-
-OpenEMR versions prior to 8.5.0. OpenEMR is the most widely deployed open-source electronic health record system, used by healthcare organizations worldwide. Many instances are self-hosted and internet-exposed.
-
-Which CVEs are being exploited?
-
-CVE-2026-58073 – Veeam VSPC, CVSS 9.5: Unauthenticated agent impersonation leading to credential theft.
-
-CVE-2026-58072 – Veeam VSPC, CVSS 9.0: Arbitrary file write leading to remote code execution.
-
-CVE-2026-24849 – OpenEMR, CVSS 9.9: Arbitrary file read.
-
-CVE-2026-124469 – OpenEMR, CVSS 9.4: SQL injection enabling credential extraction.
-
-CVE-2026-124490 – OpenEMR, CVSS 9.4: Arbitrary file read/write.
-
-CVE-2026-124450 – OpenEMR, CVSS 9.3: Arbitrary file read/write enabling web shell deployment.
-
-CVE-2026-32238 – OpenEMR, CVSS 9.1: OS command injection enabling implant deployment.
-
-CVE-2026-124446 – OpenEMR, CVSS 8.7: Arbitrary file read/write.
-
-CVE-2026-124488 – OpenEMR, CVSS 8.6: Encounter form bypass.
-
-CVE-2026-126443 – OpenEMR, CVSS 6.5: Authentication bypass.
-
-Why are these vulnerabilities high risk?
-
-The OpenEMR campaign demonstrates full kill-chain exploitation: initial access, credential theft, persistence, and backdoor access, all within minutes. The speed and automation of these attacks indicate that adversaries are using scripted toolchains, leaving minimal time for defenders to respond manually.
-
-Successful exploitation allows attackers to steal credentials, deploy persistent backdoors, and achieve full remote code execution, leading to service disruption, data exposure, or complete infrastructure compromise.
-
-How to patch and mitigate the Veeam and OpenEMR vulnerabilities
-
-Veeam Service Provider Console
-
-Upgrade immediately to version 9.3.0.35057 or later (KB4893). Audit for unauthorized access to managed agent credentials and review backup infrastructure for signs of compromise.
-
-OpenEMR
-
-Update to version 8.5.0 or later (released October 26, 2026). In addition to patching:
-
-Restrict direct internet exposure of OpenEMR instances.
-
-Audit for web shells in web-accessible directories.
-
-Check for unauthorized SSH keys with the “crawler-fleet” comment in authorized_keys files.
-
-Inspect for persistence mechanisms including systemd-cache.service, /etc/profile.d/sysd-cache.sh, and XDG autostart entries.
-
-Rotate database credentials and reset user passwords, as attackers are known to read sqlconf.php and extract bcrypt hashes.
-
-Indicators of compromise
-
-Primary C2 IP: 179.43.189.122
-
-C2 domains: clarity-ms-analytics.com, wpengine-myloenergy.com, wpengine-parlaclinic.com, and wpengine-gastro.org
-
-How Orca helps you find and prioritize vulnerable Veeam and OpenEMR assets
-
-Orca enables customers to quickly identify assets running vulnerable versions of Veeam Service Provider Console and OpenEMR, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s agentless scanning detects unpatched versions deployed in cloud environments, while file integrity and malware scanning capabilities can identify web shells and unauthorized SSH keys planted by attackers.
-
-Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first.",first-party,4,full

@@ -1,8 +1,80 @@
-# CI Overwatch digest: 2026-12-15 23:59 PHT
-63 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-16 10:11 PHT
+64 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (63)
+## Business & Industry News (64)
+### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round](https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/)
+2026-12-15 · SecurityWeek
+Evidence: press · single source · full text
+
+> The platform detects and disrupts impersonation attacks, autonomously investigates and remediates threats, takes down infrastructure, simulates attacks to identify and address...
+
+AI-native social engineering defense company Doppel today announced raising $150 million in Series D funding at a $1.25 billion valuation.
+
+Doppel offers a Social Engineering Defense (SED) platform that unifies Digital Risk Protection, Email Security, and Human Risk Management in a single solution.
+
+The platform detects and disrupts impersonation attacks, autonomously investigates and remediates threats, takes down infrastructure, simulates attacks to identify and address weaknesses, and trains employees to strengthen their posture.
+
+Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. It maps attacker infrastructure to dismantle it before launch, and protects mail inboxes by judging each message based on the infrastructure it originated from.
+
+The company uses Claude for cyber defenses, relying on self-healing agents that analyze each identified attack to update their detection logic in real time, evolving at the same pace as the attackers. On December 9, Doppel became available on the Claude Marketplace.
+
+The new oversubscribed round was led by 9Yards Capital, with support from new investors Sony Innovation Fund, 1789 Capital, Demeter Group, Sequel, and angel investors, and previous backers Bessemer Venture Partners, Andreessen Horowitz, South Park Commons, Sozo Ventures, Strategic Cyber Ventures, NTT Docomo Ventures, MUFG Innovation Partners, Amex Ventures, and Aurum Partners.
+
+Advertisement. Scroll to continue reading.
+
+Doppel will use the fresh funding to extend its protections across more channels and to advance its agentic cyber-defense system. The company also plans to expand its teams in the US, Europe, and Asia Pacific.
+
+“Our vision is to create a world free from digital deception, where every interaction can be trusted. This investment allows us to move faster toward that goal by expanding globally, growing our team, and extending our platform,” said Doppel co-founder and CEO Kevin Tian.
+
+Founded in 2022, the company has over 300 employees spread across San Francisco, New York, Austin, Toronto, London, and Tokyo. It serves more than 300 companies, including BlackRock, Cursor, Duke Energy, NinjaOne, Plaid, and T-Mobile.
+
+Doppel has raised $274 million to date, including $70 million in a Series C round in November 2025, at a valuation above $600 million. In November 2026, the company acquired PropRise to scale its SED platform.
+
+### [Accenture Acquires Indigo Consulting To Expand Identity Cybersecurity Capabilities In Canada](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQX190TUtBR3I3X0J3RWt4NWJaWENpcVNZOVo4cU5xNldBNFh1elF6TnltVGVBaHFJZ1JYXzZ6clN0QUhnS3Zpb0wwSTZPQnAybmJrN0Y1NGpBOTJhWUJLUE9FSUNzSXRFdDR6WjBSSHVCQ0F6aTEwYm5LbkU4TEVUbTh0aDZoUzVYVTFnVUpKZ2tXclJJRk9ZSm5aTE1Lbk1xMUpfRG1zbHFBN2Y1V1ZWZzhjZDdsb1FRNE5mblJkUW5EcUY0blNWZXU0UjZIMjlOMzlrbFk5Tm5TUlMyS1YtRXhOTlBHZzlnWVo1WjJaSHNDbzBG?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture acquires Canada-based Indigo Consulting](https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkxDczBDaXJZODBDbUowSzJ2eFlOd1AwX0hCdkF5cmV5WGZKNlltXzBvT0FfUXhwaXota1dCXzM0SzhwdHRKdEtKdUNSYlN1WmJEV3V1dG5fSTFxeUwzQVlOaHNnbGhvcEh5cU1LNzdJWGtpdndSM2FXNE82cXpfYk9Icy1fN0g2bkhVZkNIdFZSX0lHMTJiVWdkRDFZLUVpSEotanNLT1pEYWlYNUxwVzh3?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Aurascape Raises $55 Million in Series B Funding](https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/)
+2026-12-15 · SecurityWeek
+Evidence: press · single source · full text
+
+> With the launch of our Zero Bypass AI Security Platform, we’re bringing network, endpoint and API security together so enterprises can see what happens inside AI interactions...
+
+Cybersecurity startup Aurascape today announced raising $55 million in a Series B funding round that brings the total raised by the company to over $100 million.
+
+The new investment round was co-led by Seligman Ventures and Mayfield, with additional support from Menlo Ventures, Celesta, and CrossPoint Capital.
+
+Founded in 2024, Santa Clara, California-based Aurascape has built a platform that enforces enterprise AI security policies for both users and AI agents.
+
+Launched today, the Zero Bypass AI Security Platform covers AI across both sanctioned and unsanctioned applications employees use, including shadow AI. The platform monitors sessions, reads prompts and responses, and stops misuse in its tracks.
+
+Aurascape steers AI traffic through its platform for inspection and sees local AI activity that doesn’t cross the network. It also decodes AI prompts, responses, and tool calls, and enforces policies through a network proxy.
+
+Through API integrations, it also secures cloud-hosted agents and AI applications that its customers build and deploy, applying a single enterprise policy to all approved and non-approved AI across every environment.
+
+Advertisement. Scroll to continue reading.
+
+The startup will use the fresh funding to expand its sales, channel, and customer success teams, and to enter new markets worldwide.
+
+“We built Aurascape’s architecture to give enterprises visibility and control over all the AI applications and agents they use and build. With the launch of our Zero Bypass AI Security Platform, we’re bringing network, endpoint and API security together so enterprises can see what happens inside AI interactions and stop risky actions before they happen,” said Aurascape co-founder and CEO Moinul Khan.
+
+### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture (ACN) Acquires Indigo Consulting to Expand Identity Security in Canada](https://news.google.com/rss/articles/CBMi1wFBVV95cUxONnNjNHpoNVdEYjRJOFptVUcwbndsREFQbXJSRElXRklQdnozcS12RnNsNG9RQktjVFdaRkZlZEZ4WXJhZFBkWXY0LXRhM3MtMFh0QjZ3V0drM3FtWndrenJMUmtyTnRhQjQ4R3FTRnNSVXY1VFYyb0RXc1E3eDd5cDVKTXBnam1vTDYtTGRuTHItUUFRQnZ1RVBETXRNZVoyNlhDdUcyVmhrSzJvTmVZSUFzZnVDeUNqWHFFOXJKLUo2OWhsZERRTi1Sc3ZiLU5zd2NrOGZUbw?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
 2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
@@ -86,6 +158,20 @@ For that reason, it didn't matter whether an AI agent was really good at Pong, o
 The means by which a canary key is acquired is less important than knowing that someone (or increasingly something) has managed to find a way to gain access to it.
 
 As AI-powered cyber attacks continue to evolve, we are likely to see more and more inventive techniques used to try to detect and distract them.
+
+### [Cisco acquires startup Crimson Ray](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-acquires-startup-crimson-ray.html?source=rss)
+2026-12-14 · Cisco Newsroom · SentinelOne
+Evidence: first-party · single source · full text
+
+> Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk...
+
+Cisco Systems has acquired Crimson Ray, a startup focused on artificial intelligence security, to bolster its agentic security operations within the Splunk platform, according to insights from CRN.
+
+The acquisition, announced by Kamal Hathi, senior vice president and general manager of the Splunk business unit, marks Cisco's fourth deal of 2026. Crimson Ray, founded six months ago by engineering veterans from companies including Google and Microsoft, developed an AI harness designed to unify disconnected security systems. This technology creates a reasoning layer that helps security teams reduce decision-making time.
+
+By integrating Crimson Ray with Cisco’s extensive network, cloud and identity telemetry, the company aims to improve human-governed agentic operations. Financial terms were not disclosed. This move follows a series of strategic acquisitions by Cisco this year, including Galileo Technologies, Astrix Security and WideField Security, all intended to strengthen its AI, security and observability portfolios. These investments reflect a broader industry push to address security risks associated with AI agents and complex enterprise environments.
+
+Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk platform to provide comprehensive threat detection and identity governance.
 
 ### [AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds](https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/)
 2026-12-11 · Infosecurity Magazine
@@ -180,10 +266,6 @@ Evidence: first-party · 2 sources · excerpt only
 > We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver...
 
 We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver stronger AI security and safety outcomes AUSTIN, Texas --(BUSINESS WIRE)--Dec.
-
-### [WWT opens new Singapore office, expands Singapore Technology Centre and ramps up digital hires](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGw1QU0yT3JfSXc3bEQ1T1E0c1ZQWnVlaVdRWG9Ddk9oc2JjYkxWYTlDekY0SU43SlJJRGhGNmxzc2I4RmFJRUtiZTlwellrYS1pM3RRUUlyRmpVbnJnX2pUR0J5cDR3YXBhbk9zLW8zc3lsR01xa0ZYY3lWNmZKNkxqb2lWZ05fcUQ4YkQ3UGZvdTdtdjhIYjA1QjlNcnBwZE8tRHdBTkNrY0tsbWc5NmVPZThzQXJBeGpQeEZ1NndiX0xQZ2paNU5tMlBtczQ?oc=5)
-2026-12-09 · Google News: WWT · WWT
-Evidence: aggregator · aggregator only · no text
 
 ### [Fortinet to Host OT Security Deep Dive Webcast for Investors](https://investor.fortinet.com/news-releases/news-release-details/fortinet-host-ot-security-deep-dive-webcast-investors)
 2026-12-08 · Fortinet IR News · Fortinet
@@ -487,66 +569,6 @@ Evidence: first-party · single source · full text
 
 With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information by voice in ChatGPT and delegate ongoing work to dots, OpenAI’s proactive agents. The enhanced Salesforce plugin adds workflows from Marketing Cloud and Revenue Cloud alongside new Sales Cloud skills. Teams that already use Salesforce can spend less time pulling together customer information and more time responding to customer needs, improving campaigns and moving deals forward, without having to move their data or replace the processes they already use.
 
-### [Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems](https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/)
-2026-12-01 · Microsoft Security Blog · Microsoft Security
-Evidence: first-party · 10 sources · full text
-
-> Integrated for defense On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender, with the goal of making a strong security...
-
-We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. We believe this new report reflects an important shift in the market: security operations can no longer be treated as a collection of separate tools and workflows. To defend at AI speed, security operations and protection must work as one system.
-
-When attackers are using agents to automate execution at unprecedented speed and scale, thereby compressing the time between intrusion and impact, defenders need more than faster versions of traditional, linear security operations center (SOC) workflows. They need an integrated foundation where signals, context, and actions come together so people and AI agents can see, understand, and act across the environment.
-
-Integrated for defense
-
-On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender, with the goal of making a strong security foundation more accessible to security teams and simplifying the path to an agentic SOC.
-
-Explore integrated security operations in Microsoft Defender
-
-ISOC brings together comprehensive security information and event management (SIEM) capabilities and native threat protection across endpoints, identities, email and collaboration, software as a service (SaaS) applications, and cloud workloads. Exposure management, threat intelligence, security data, AI, and response operate from a shared foundation rather than across separate systems.
-
-This changes the starting point for security teams. Instead of stitching together tools, rebuilding context, and moving between consoles, practitioners can investigate, hunt, automate, manage cases, understand threats, and take action in one experience. Signals from Microsoft and third-party environments are enriched with threat intelligence and organizational context, helping teams understand not only what happened, but what it means for their environment and what to do next.
-
-Turning connected intelligence into continuous protection
-
-Integration matters most when it improves protection. ISOC connects detection, investigation, disruption, containment, remediation, and exposure insights in an integrated protection loop. What defenders learn during an investigation can strengthen protection before the next attack, while threat intelligence focuses the system on the threats that matter most.
-
-Attack disruption puts this integrated defense into action. By combining signals across Microsoft and third-party environments with threat intelligence, Microsoft identifies high-confidence attacks in progress and automatically contains threats before they spread. From ransomware to business email compromise and adversary-in-the-middle attacks, this helps stop attackers in their tracks, limiting lateral movement and damage. This has delivered significant impact for our customers, with ransomware attacks disrupted in just 30 seconds on average.
-
-A shared foundation for people and agents
-
-Agentic security requires more than adding AI agents to existing security tools. It requires a connected foundation that brings together signals, intelligence, context, and action. The ISOC in Microsoft Defender provides that foundation, enabling people and AI agents to operate from the same data, context, and controls.
-
-Microsoft Perception builds on this foundation to bring agentic security to life. By connecting signals and sensors that provide awareness, intelligence, and context that turn signals into understanding, and actuators that enable protective action, Perception helps security teams move from reactive workflows toward continuous, AI-powered protection.
-
-With Perception, AI agents can reason across security signals, investigate threats, recommend actions, and coordinate protection at machine speed. Security professionals remain in control, setting priorities, applying judgment, and approving consequential actions. Together, people and agents can move beyond isolated tasks to anticipate risks, accelerate investigations, and stop threats before they spread.
-
-The goal isn’t simply to automate more security tasks. It’s to multiply the expertise of security teams, enabling them to focus on the decisions that matter most while AI agents handle more of the complexity and execution.
-
-Security operations built around outcomes
-
-We believe the first Gartner Magic Quadrant for Integrated Security Operations Center Systems signals that the market is moving beyond standalone categories and toward platforms that bring the SOC workflow together. We believe the next SOC will not be defined by how many AI features it has, but by whether people and agents can perceive, reason, and act across the environment as one system.
-
-ISOC in Microsoft Defender is built for that shift. By unifying security operations and protection, it helps teams move from fragmented tools to integrated operations, from alert-centric workflows to threat-led defense, and from manual response to continuous protection.
-
-We’ll continue investing in the capabilities customers rely on today while advancing the integrated foundation needed for the agentic SOC. We’re grateful for the Gartner recognition and for the customers, partners, and security community whose feedback continues to shape Microsoft Defender.
-
-Learn more
-
-Explore ISOC in Microsoft Defender.
-
-Read: Reimagining the SOC for the agentic era in Microsoft Defender.
-
-To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
-
-Gartner, Magic Quadrant for Integrated Security Operations Center Systems, By Angel Berrios, Kevin Schmidt, Eric Ahlm, 24 November 2026
-
-Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
-
-Gartner and Magic Quadrant are trademarks of Gartner, Inc., and/or its affiliates.
-
-The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems appeared first on Microsoft Security Blog.
-
 ### [GuidePoint Security Appoints David French as Chief Commercial Officer](https://www.guidepointsecurity.com/newsroom/guidepoint-security-appoints-david-french-as-chief-commercial-officer/)
 2026-12-01 · GuidePoint Security Newsroom · GuidePoint Security
 Evidence: first-party · single source · full text
@@ -609,10 +631,6 @@ Evidence: first-party · single source · excerpt only
 
 Expanded integration brings Falcon Guardian's AI Kill Switch to OpenShell, giving defenders the power to stop rogue agents where they execute AUSTIN, Texas & WASHINGTON --(BUSINESS WIRE)--Dec. 1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with
 
-### [Softchoice CEO To Exit WWT To ‘Begin A New Chapter’ After Successful Mega-Merger](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUERSTUJzZzFkS1RqczZpT3JsNnFxN0libWZlOVdmejh5c1pEY3hQZGRveUkyTFVtX3VnNk1yQUxoTTJySXhVRkZjN2xMTkJVZnJMbW5tSjFBNEJ6aURBZmVkd0JvcGw2NzJQc05tRV92U1FWVHRjZVNBNWJ1dEoxOGpQZWNJb3VJSDhSeGJxdjNPblRnaW9jLTJVTHM5Z0ZmNTFHU0dMZndNLUc4RzdTREFDSHdremhmUlpWc2J3?oc=5)
-2026-12-01 · Google News: WWT · WWT
-Evidence: aggregator · aggregator only · no text
-
 ### [Snyk Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing (AST)](https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/)
 2026-12-01 · Snyk Blog · Snyk
 Evidence: first-party · 10 sources · full text
@@ -661,10 +679,6 @@ Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
 
-### [Trellix Deepens Cyber Intelligence Partnership with Europol's European Cybercrime Centre](https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWxibHFnamxtNDk2RndDVHBxNmpZQ0tMWjg0OVdEWWZRRzBsLVg1NzJzTll5M2tPMTlJS1VqdGRCMDNiU1JYdlNDMmxoMTdoX3VYQzBQR2Vqdjd6T0pvRmRneXAtc1RSdFpabktMNzdPanFJeWpmTDQ5c210MTNrelZFbEdCbEpPT09TalFrNENmRFE3LUlxSjYyd1ZneWJTbHBxbHJLUEhqekpvVWhFLUx2aGRKRGFfOXpCU25hWlRwbzhYZk5GMXVsN1k?oc=5)
-2026-11-30 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
 ### [Fortinet Advances AI and Cloud Security at AWS re:Invent 2026](https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-ai-and-cloud-security-aws-reinvent-2026)
 2026-11-30 · Fortinet IR News · Fortinet
 Evidence: first-party · single source · excerpt only
@@ -673,8 +687,12 @@ Evidence: first-party · single source · excerpt only
 
 New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking
 
-### [World Wide Technology expands Mizzou partnership](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5)
-2026-11-28 · Google News: WWT · WWT
+### [Trellix Deepens Cyber Intelligence Partnership with Europol's European Cybercrime Centre](https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWxibHFnamxtNDk2RndDVHBxNmpZQ0tMWjg0OVdEWWZRRzBsLVg1NzJzTll5M2tPMTlJS1VqdGRCMDNiU1JYdlNDMmxoMTdoX3VYQzBQR2Vqdjd6T0pvRmRneXAtc1RSdFpabktMNzdPanFJeWpmTDQ5c210MTNrelZFbEdCbEpPT09TalFrNENmRFE3LUlxSjYyd1ZneWJTbHBxbHJLUEhqekpvVWhFLUx2aGRKRGFfOXpCU25hWlRwbzhYZk5GMXVsN1k?oc=5)
+2026-11-30 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
+### [Women in Tech Excellence Awards 2026: All the winners](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5)
+2026-11-27 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Google Cloud Requires AI Agents to Access Workspace Through Approved Methods](https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/)
@@ -765,14 +783,6 @@ Over the next 12 months, as Agentic Operations move from sandbox pilots into liv
 
 ### [Global Private Equity Operating Partner and Value Creation Study](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5)
 2026-11-25 · Google News: EY · Microsoft Security
-Evidence: aggregator · aggregator only · no text
-
-### [SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed](https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5)
-2026-11-23 · Google News: WWT · WWT
-Evidence: aggregator · aggregator only · no text
-
-### [4 companies outside security bought cybersecurity firms in 2026, ranked by deal size](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5)
-2026-11-23 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?](https://projectzero.google/2026/11/virtualbox-process-hardening.html)
@@ -935,14 +945,6 @@ Evidence: first-party · single source · excerpt only
 
 Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT
 
-### [Palo Alto Networks to Acquire Applied Compute, Bringing Secure Open-Weight AI to the Enterprise](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open)
-2026-11-18 · Palo Alto IR News · Palo Alto Networks
-Evidence: first-party · 4 sources · excerpt only
-
-> 18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a
-
-Combination will help enterprises train, adapt, and deploy open-source and open-weight AI securely, across public and sovereign clouds SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a
-
 ### [Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial)
 2026-11-18 · Palo Alto IR News · Palo Alto Networks
 Evidence: first-party · 2 sources · excerpt only
@@ -950,6 +952,14 @@ Evidence: first-party · 2 sources · excerpt only
 > 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October...
 
 SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October 31, 2026. "We had a strong start to the year with a record Q1 and delivered one of our highest
+
+### [Palo Alto Networks to Acquire Applied Compute, Bringing Secure Open-Weight AI to the Enterprise](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open)
+2026-11-18 · Palo Alto IR News · Palo Alto Networks
+Evidence: first-party · 4 sources · excerpt only
+
+> 18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a
+
+Combination will help enterprises train, adapt, and deploy open-source and open-weight AI securely, across public and sovereign clouds SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a
 
 ### [Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era](https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk)
 2026-11-18 · Qualys IR News · Qualys
@@ -980,50 +990,4 @@ Today’s announcement does not constitute an offer to sell or the solicitation 
 ### [LVMH’s Media Division announces strategic partnership with OpenAI](https://openai.com/index/lvmh-media-division-partnership)
 2026-11-16 · OpenAI Blog
 Evidence: first-party · single source · no text
-
-### [The King’s Trust and OpenAI launch £1m partnership](https://openai.com/index/the-kings-trust-and-openai)
-2026-11-16 · OpenAI Blog
-Evidence: first-party · single source · no text
-
-### [Thinkst on the defensive AI cyber space](https://risky.biz/RBNEWSSI151/)
-2026-11-16 · Risky Business News
-Evidence: press · single source · full text
-
-> Risky Bulletin Podcast November 16, 2026 Thinkst on the defensive AI cyber space Presented by Catalin Cimpanu News Editor In this Risky Business sponsored interview, Catalin...
-
-Risky Bulletin Podcast
-
-November 16, 2026
-
-Thinkst on the defensive AI cyber space
-
-Presented by
-
-Catalin Cimpanu
-
-News Editor
-
-In this Risky Business sponsored interview, Catalin Cimpanu talks with Thinkst CTO Marco Slaviero about the state of the defensive AI cyber space and the company’s current agentic canaries, as well as the need for more experimentation.
-
-Your browser does not support the audio element.
-
-Thinkst on the defensive AI cyber space
-
-0:00 / 17:30
-
-Subscribe
-
-Brought to you by Thinkst
-
-Know. When it Matters!
-
-Show notes
-
-Marco Slaviero on LinkedIN
-
-Blue Hat Asia 2026 Keynote: An Age of Experimentation
-
-BMC vulnerabilities, runZero Research
-
-[un]prompted.au 2026: Security Through Obscurity is Dead and LLMs Killed It, Brendan Dolan Gavitt
 

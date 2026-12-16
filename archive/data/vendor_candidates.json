@@ -1,7 +1,46 @@
 {
- "generated": "2026-12-15T16:03:51.785520+00:00",
+ "generated": "2026-12-16T02:16:47.302868+00:00",
  "tracked": 86,
  "candidates": [
+  {
+   "name": "Indigo Consulting",
+   "score": 8,
+   "signals": [
+    "acquired"
+   ],
+   "count": 4,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "articles": [
+    {
+     "title": "Accenture acquires Indigo Consulting to expand identity cybersecurity services",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-15T19:32:25+00:00"
+    },
+    {
+     "title": "Accenture Acquires Indigo Consulting To Expand Identity Cybersecurity Capabilities In Canada",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQX190TUtBR3I3X0J3RWt4NWJaWENpcVNZOVo4cU5xNldBNFh1elF6TnltVGVBaHFJZ1JYXzZ6clN0QUhnS3Zpb0wwSTZPQnAybmJrN0Y1NGpBOTJhWUJLUE9FSUNzSXRFdDR6WjBSSHVCQ0F6aTEwYm5LbkU4TEVUbTh0aDZoUzVYVTFnVUpKZ2tXclJJRk9ZSm5aTE1Lbk1xMUpfRG1zbHFBN2Y1V1ZWZzhjZDdsb1FRNE5mblJkUW5EcUY0blNWZXU0UjZIMjlOMzlrbFk5Tm5TUlMyS1YtRXhOTlBHZzlnWVo1WjJaSHNDbzBG?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-15T16:45:31+00:00"
+    },
+    {
+     "title": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-15T16:15:00+00:00"
+    },
+    {
+     "title": "Accenture (ACN) Acquires Indigo Consulting to Expand Identity Security in Canada",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONnNjNHpoNVdEYjRJOFptVUcwbndsREFQbXJSRElXRklQdnozcS12RnNsNG9RQktjVFdaRkZlZEZ4WXJhZFBkWXY0LXRhM3MtMFh0QjZ3V0drM3FtWndrenJMUmtyTnRhQjQ4R3FTRnNSVXY1VFYyb0RXc1E3eDd5cDVKTXBnam1vTDYtTGRuTHItUUFRQnZ1RVBETXRNZVoyNlhDdUcyVmhrSzJvTmVZSUFzZnVDeUNqWHFFOXJKLUo2OWhsZERRTi1Sc3ZiLU5zd2NrOGZUbw?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-15T16:15:00+00:00"
+    }
+   ]
+  },
   {
    "name": "Applied Compute",
    "score": 6,
@@ -381,6 +420,27 @@
      "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-announces-intent-acquire-koi-secure-agentic",
      "source": "Palo Alto IR News",
      "date": "2026-02-17T13:14:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Aurascape",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "articles": [
+    {
+     "title": "Aurascape Raises $55 Million in Series B Funding",
+     "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-12-15T16:32:56+00:00"
     }
    ]
   },
@@ -1557,6 +1617,27 @@
      "link": "https://www.securityweek.com/exaforce-raises-125-million-for-agentic-soc-platform/",
      "source": "SecurityWeek",
      "date": "2026-05-12T17:23:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Canada-based Indigo Consulting",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "articles": [
+    {
+     "title": "Accenture acquires Canada-based Indigo Consulting",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMkxDczBDaXJZODBDbUowSzJ2eFlOd1AwX0hCdkF5cmV5WGZKNlltXzBvT0FfUXhwaXota1dCXzM0SzhwdHRKdEtKdUNSYlN1WmJEV3V1dG5fSTFxeUwzQVlOaHNnbGhvcEh5cU1LNzdJWGtpdndSM2FXNE82cXpfYk9Icy1fN0g2bkhVZkNIdFZSX0lHMTJiVWdkRDFZLUVpSEotanNLT1pEYWlYNUxwVzh3?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-15T16:39:45+00:00"
     }
    ]
   },

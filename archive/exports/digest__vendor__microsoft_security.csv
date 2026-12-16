@@ -1,4 +1,289 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+e9d2fcf7fad8,e9d2fcf7fad8,2026-12-15 19:15 UTC,General Security News,Microsoft Security,Microsoft Security Blog,AI Security; Data Security Posture Management; Endpoint Security; Identity Security Posture Management,Article,Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026,https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/,"Microsoft links AI findings with surrounding context such as identity privileges, access to sensitive data, vulnerabilities, internet exposure, runtime alerts, threat...","AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents, and run business processes with growing autonomy. Every one of those actions draws on an identity, a permission, a data source, and a runtime path. Understanding the risks agents can introduce to an organization is an important step to preventing security threats.
+
+That is the challenge KuppingerCole Analysts examines in its new report, KuppingerCole Analysts Leadership Compass AI-SPM 2026.
+
+Read the KuppingerCole AI-SPM report
+
+Within this market, KuppingerCole Analysts names Microsoft a Leader across all four of its Leadership categories: Overall, Product, Innovation, and Market. In the report, the author Mike Small writes:
+
+Microsoft earns Overall Leadership through broad AI-SPM functionality combined with distinctive use of its security, identity, data, endpoint, development, and cloud intelligence to discover AI environments and correlate AI-specific risks across technology domains.
+
+We believe this reflects where the category is heading: AI posture management that understands AI in the full context of the enterprise it runs in.
+
+Why AI security posture management (AI-SPM) is being redefined
+
+Early AI security focused on a narrow question: which models and AI services are running, and are they configured correctly? That question still matters, but it no longer describes the risk. When an agent can act on behalf of a user, the real exposure sits in the connections between the agent, the identities it uses, the data it can reach, and the tools it can call.
+
+Modern environments introduce complexity across:
+
+Models, AI applications, copilots, and agents built on multiple clouds and platforms.
+
+Human and non-human identities, including agents acting on behalf of users.
+
+Sensitive data in knowledge sources, prompts, responses, and retrieval-augmented generation (RAG) pipelines.
+
+Tools, APIs, connectors, and Model Context Protocol (MCP) servers that extend what agents can do.
+
+Shadow AI adopted outside of approved processes, from software as a service (SaaS) apps to desktop tools.
+
+Organizations now need platforms that can:
+
+Discover AI assets and map how they relate to identities, data, and infrastructure.
+
+Assess permissions and access paths for agents as carefully as for people.
+
+Identify where sensitive data is exposed to AI systems and through AI responses.
+
+Use runtime evidence to separate exploitable risk from theoretical findings.
+
+Track AI risk against emerging regulations and frameworks.[
+
+What distinguishes leading platforms
+
+KuppingerCole Analysts evaluated vendors across a set of AI-specific capability areas, including:
+
+AI asset discovery and inventory, including shadow AI.
+
+AI identity and access security.
+
+AI data security and privacy.
+
+AI model security.
+
+AI application, agent, and integration security.
+
+AI runtime risk assessment.
+
+AI governance and compliance.
+
+AI security risk assessment and prioritization.
+
+Taken together, these themes point to one outcome for customers: the ability to find the AI risks that matter most and act on them with the context needed to reduce exposure.
+
+How Microsoft helps organizations manage real AI risk
+
+1. See the full AI estate in context
+
+You cannot secure what you cannot see. Microsoft helps organizations discover models, AI applications, agents, MCP servers, and related components. This visibility is not limited to Azure: AI workloads running in Amazon Bedrock and Google Vertex AI are covered as well. Discovery also takes in AI used through SaaS applications and AI apps installed on endpoint devices. To uncover shadow AI, security teams can draw on signals from across cloud, SaaS, network, source code, endpoint, and identity. For example, a security team can see an agent built in Microsoft Foundry alongside the identities and data sources it depends on.
+
+What this means: Security teams get a connected view of their AI estate across environments, instead of a list of disconnected assets.
+
+Get started with Cloud Security in Microsoft Defender
+
+2. Secure agents and the data they can reach
+
+Agents need an identity, clear ownership, and access that fits the task. Microsoft Entra Agent ID and Microsoft Agent 365 give each agent an accountable owner and make its access and lifecycle visible. Organizations can also limit an agent’s permissions separately from those of the person it acts for. Microsoft Purview helps uncover sensitive data that AI systems can reach, whether it sits in RAG knowledge sources or shows up in prompts and responses, so teams can find oversharing before it becomes a disclosure. For example, a team can see that an agent connected to a broadly shared file library can reach payroll data, and narrow that access.
+
+What this means: Organizations can give agents the access they need to deliver value, while helping reduce exposure of sensitive data.
+
+3. Prioritize and govern the risks that matter
+
+Not every finding deserves the same urgency. Microsoft links AI findings with surrounding context such as identity privileges, access to sensitive data, vulnerabilities, internet exposure, runtime alerts, threat intelligence, and attack paths. Context from Microsoft Defender then helps teams focus first on the risks that can actually be exploited. Agent risk can also inform access controls, so permissions can be restricted as risk changes. To keep up with regulatory and industry frameworks, Microsoft Purview Compliance Manager includes built-in assessments for the EU AI Act, NIST AI Risk Management Framework, ISO/IEC 42001, and ISO/IEC 23894. For example, a publicly exposed inference endpoint with access to sensitive data can be flagged ahead of lower-impact findings, with evidence ready for compliance review.
+
+What this means: Security and compliance teams can focus remediation where it reduces the most risk and show progress to leadership and regulators.
+
+What this signals for security leaders
+
+As agents take on real work inside the business, the criteria for evaluating AI security are changing. Security leaders should now ask:
+
+Can we discover AI agents and models across every cloud and SaaS environment we use, including shadow AI?
+
+Do we understand which identities our agents use, and can we limit their permissions independently of the people they act for?
+
+Can we see which sensitive data our AI systems can reach, and where it may be exposed through prompts and responses?
+
+Do our AI findings connect to the identity, data, and threat context our security operations team already uses?
+
+Can we show progress against frameworks such as the EU AI Act and NIST AI RMF?
+
+Strengthen AI security posture management with Microsoft
+
+AI security posture management is no longer just about counting agents. It is about understanding what AI can reach and do across the enterprise and acting on the risks that matter. We believe Microsoft’s recognition as an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 reflects our approach: bringing AI security together with identity, data, cloud, and security operations context.
+
+Explore the KuppingerCole Leadership Compass for AI-SPM
+
+Explore AI security resources
+
+Read the KuppingerCole Analysts Leadership Compass AI-SPM 2026 to see how leading vendors are evaluated and how the category is shifting toward governing AI agents.
+
+Explore how Microsoft Security helps secure and govern AI.
+
+To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
+
+The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog.",first-party,1,full
+0196b99f5734,0196b99f5734,2026-12-15 17:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Orca Security Blog,AI Security; Cloud Risk Management; Data Security Posture Management; Threat Intelligence,Article,What CISA’s Agentic Attack Alert Means for Cloud Defenders,https://orca.security/resources/blog/cisa-agentic-offensive-frameworks-cloud-defenders/,"Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints","On November 30, CISA confirmed what researchers have been tracking for months: AI attack tools are now part of real intrusions against US networks. The agency said it has “observed and responded to numerous incidents” involving agentic offensive frameworks, AI-driven tools that plan and run intrusions with little human help, across federal, state and critical infrastructure organizations. These attacks are no longer research demos or vendor predictions.
+
+The speed is what should worry cloud teams. Canada’s Cyber Centre and the FBI have both described ARTEX-driven attacks that went from picking a target to holding privileged access to cloud systems in less than three hours.
+
+That leaves one question for every cloud security team, and it’s one we ask customers all the time: if an attacker can obtain privileged access, how long does it take you to know what they could reach?
+
+What CISA said
+
+CISA’s alert describes agentic offensive frameworks as tools that use AI to “increase the speed and scale of intrusions relative to traditional offensive cyber campaigns.” It names five: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. It says there are others.
+
+The incidents span federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure. Other reporting in recent weeks fills in the picture:
+
+The FBI says ARTEX “enables threat actors with minimal technical expertise to conduct complex, multi-target operations.”
+
+Amazon reported that attackers used Cairn to discover an apparent zero-day while breaching universities in Asia.
+
+The most important line: no new tactics
+
+The most instructive sentence in CISA’s assessment is also the least dramatic, “AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target.” While the tactics are the same, they let attackers operate at greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths.
+
+That should reshape how security teams respond. An AI attack agent mostly walks the same paths human attackers have always walked:
+
+an internet-exposed workload nobody remembers deploying
+
+a long-lived access key sitting in an environment variable or a forgotten repository
+
+an identity with far more permission than its job needs
+
+a known, unpatched vulnerability on a machine that can reach sensitive data
+
+Even when agents running on the Cairn framework found a new lock, a zero-day in a medical imaging application, they found it on a system the attacker could already reach.
+
+The difference is that the agent tries all of them, everywhere, at once, and does not get tired. Gaps that were tolerable when exploiting them took a skilled operator days of work become fatal when a tool can chain them in an afternoon.
+
+So the answer is to combine AI and Cloud security, ideally on the same platform. It’s about closing the gaps, faster than an agent can find them.
+
+Posture management is the precondition
+
+You cannot defend an asset you do not know exists, and an attack agent will find it before your next quarterly review does. Strong posture management starts with complete coverage: every account, workload, data store, identity and AI service across every cloud, including the ones nobody owns anymore.
+
+Coverage alone is not enough. Attack agents do not care about individual findings; they care about paths. A medium-severity misconfiguration on an isolated test box is noise. The same misconfiguration on an internet-facing VM that holds a key to a production database is a breach that turns into a major problem. Posture management has to connect those dots:
+
+Exposure: what can an attacker reach from the internet?
+
+Identity: what can each human and non-human identity actually do?
+
+Secrets: where are credentials stored, and what do they unlock?
+
+Vulnerabilities: which flaws sit on assets that are both reachable and close to sensitive data?
+
+Data: where does sensitive data live, and what can reach it?
+
+When those signals are read together, a long list of findings becomes a short list of attack paths. That short list is what an AI attacker is looking for, so it is what defenders need to see first.
+
+That’s the picture we want every security team to have before an attacker’s agent builds it for them.
+
+Machine speed is the requirement
+
+Good posture that is only checked weekly is a snapshot of a cloud that has already changed. New workloads spin up, permissions drift, a developer pastes a key into a config file. If an attacker needs under three hours, a defender who sees that change tomorrow morning has already lost the race.
+
+Moving at machine speed means three things:
+
+See changes as they happen. New assets and new exposures should appear in your inventory continuously.
+
+Prioritize automatically. No human team can triage thousands of findings against a three-hour clock. Risk has to be ranked by context (reachability, privilege, data sensitivity) before a person ever looks at it.
+
+Shorten the path to a fix. Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints.
+
+AI belongs on your side of the race too. The same speed that helps attackers can help your team investigate, explain and fix risk faster. But a defender’s AI is only as good as the complete, contextual picture underneath it.
+
+Runtime is the backstop
+
+Runtime security watches what is actually happening in your environment as it happens: processes running on workloads, network connections, and API calls against your cloud accounts. Posture work cuts down the paths an agent can find, but it never gets them to zero, and a zero-day like the one found with Cairn won’t show up in any scan. When prevention misses, runtime is how you catch the agent at work.
+
+Agents are easy to spot if you’re watching. They pack days of human work into minutes, and it shows up in three places:
+
+Workloads: unexpected processes, shells spawned by web services, connections to unfamiliar hosts.
+
+Cloud control plane: bursts of API calls, rapid permission enumeration, keys used from new locations.
+
+AI workloads: agents calling tools, endpoints or data they have never touched before.
+
+Runtime alerts are best when they come with posture context. Runtime tells you a suspicious process is running on a VM. Posture tells you that VM is internet-facing and two steps from customer data. Together, they tell you to start containment right away.
+
+What to do this week
+
+None of these steps require new tools. They require knowing your estate as well as an attack agent will.
+
+Inventory what is exposed. List every internet-reachable asset across all cloud accounts, and confirm each one has an owner.
+
+Hunt long-lived credentials. Find access keys in code, CI/CD variables, environment variables and third-party integrations. Rotate anything old or unused.
+
+Require MFA wherever a person signs in. Attack agents guess passwords at machine speed, and MFA makes a correct guess worthless on its own. Start with cloud consoles, SSO, VPN and admin access, and use phishing-resistant methods where you can.
+
+Cut standing privilege including third party apps. Look for identities, especially service accounts and AI agents, with admin or wildcard permissions they do not use. Review which third-party apps and integrations have access to your cloud and SaaS accounts and what they can do. Remove any that nobody owns.
+
+Map paths to your crown jewels. For your most sensitive data stores, ask what can reach them and through how many steps.
+
+Patch by reachability, not by score. Fix exploitable vulnerabilities on exposed assets near sensitive data first, whatever their CVSS number.
+
+Alert on runtime and noise. For now, attack agents are loud. Make sure the detections you already have flag bursts of failed logins, rapid permission enumeration and scanner-like traffic. Decide in advance which alerts start containment, because there won’t be time to decide during an incident.
+
+Time your response. Measure how long it takes from a risky change appearing in your cloud to someone knowing about it. Compare that number to three hours.
+
+Where Orca fits into all of this
+
+That checklist is hard to run by hand across hundreds of accounts, and harder to keep current. It’s the work we built the Orca Cloud Security Platform to do continuously.
+
+Coverage that starts working in hours. Orca’s SideScanning technology reads workloads from the cloud provider’s side, so we see every asset, including the forgotten ones, without deploying anything to them. The Orca Sensor and Cloud Detection and Response (CDR) add runtime detection across workloads and cloud logs, and every alert shows the asset’s exposure and its path to sensitive data. Together, they give you both what could happen and what is happening, in one view.
+
+Attack paths, not alert lists. Orca combines exposure, identity, secrets, vulnerability and data context to show which findings chain into a real path to your crown jewels.
+
+Code, cloud and AI in one place. One platform covers the code that builds your cloud, the cloud itself, and the AI services and agents running in it, including the permissions they hold.
+
+AI working for defenders. Orca’s AI Agent Red Pod attacks and validates your infrastructure continuously to identify weak spots. The Blue and Green Pods help your team investigate and remediate risk at the pace these attacks demand.
+
+The time to act is now
+
+For years, cloud security teams have been told attackers are getting faster. CISA’s advisory and the reports on Agentic Offensive Frameworks show the pace has changed. Attack agents are not inventing new ways in. They are finding the ways in that were always there, faster than any manual process can match.
+
+The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
+
+Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.",first-party,1,full
+29101c609f0a,29101c609f0a,2026-12-15 21:40 UTC,Vulnerabilities & Patching,Microsoft Security,The Hacker News,Cloud IPS,Article,Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC,https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html,Hardware wallet maker Ledger released fixes late last week for a flaw that could allow an attacker to derive Taproot private keys from public signatures,"Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.
+
+Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they belong to.
+
+Hardware wallet maker Ledger released fixes late last week for a flaw that could allow an attacker to derive Taproot private keys from public signatures.
+
+Neither the study nor the technical report the company published today mentions the other, and neither says whether any of the 678 keys came from the company's devices.
+
+Bitcoin signatures use a one-time secret number, called a nonce, that must stay unpredictable. If part of the nonce follows a fixed pattern, enough signatures from a single key can reveal that key.
+
+Taproot's signing standard, BIP340, describes a way of making nonces that should prevent such a pattern, the researchers say. The cause appears to be software that did not follow the standard correctly.
+
+The six researchers work at Fraunhofer SIT, Ruhr University Bochum and other German institutions. For their research paper, they examined nearly 310 million Taproot signatures. No earlier study had measured Taproot signatures at this scale, they say.
+
+In 202,103 signatures made by the 678 keys since 2022, the lowest 6 bits of the nonce were all zero. About 52 such signatures were enough to recover a key, and the researchers checked each recovered key against its public key to rule out mistakes.
+
+Across the whole study, which covered nearly 10.7 billion signatures from seven sources, the researchers recovered 410,566 private keys. Most were empty, single-use keys on the Cardano blockchain. The 678 Taproot keys held 98% of the funds controlled by all recovered keys at the end of each data set.
+
+The paper is on the arXiv preprint site, and the researchers say it has been accepted at NDSS 2027, a security conference. They have not published the signatures or keys they worked from.
+
+Many owners cannot be warned, the researchers say, because crypto wallets do not reveal who owns them.
+
+They traced three addresses from the wider study to crypto exchanges. One large exchange closed two of their reports as duplicates, and the funds were still in those wallets when the paper was written. They reached the third owner through a business partner.
+
+Funds worth millions of dollars were still at risk in wallets in use at that time, according to the researchers. The paper does not say how much of that sat with the 678 Taproot keys, and it reports no theft from them.
+
+On the Solana blockchain, a different flaw made pairs of keys share a nonce. Funds behind the keys that this flaw made recoverable were emptied in June, ""plausibly by an attacker,"" the researchers say. Similar keys that could not yet be recovered were left alone.
+
+What Is Known About a Link to Ledger
+
+Ledger's earlier warning covered Taproot accounts that sent bitcoin using versions of its Bitcoin app older than 2.6.0, as well as seven other apps on its devices.
+
+In a technical report today, the company traced the flaw to a function in Ledger OS, the operating system on its devices, that generates random numbers for apps. The cx_bn_rng() function returned values whose ""6 lowest bits were always 000001,"" and some apps used them directly as nonces, according to the report.
+
+The researchers call the pattern they found a ""6-bit zero suffix"".
+
+Juliano Rizzo, whom the company's report thanks for his investigation, wrote in an X thread this week: ""The nonce bias described is consistent with the Ledger Schnorr issue"".
+
+Whether the two patterns are the same has not been shown.
+
+The company's Bitcoin app changed how it makes nonces on November 12, in version 2.6.0. The researchers' Bitcoin data end in August, so the study cannot show whether the pattern stopped after that change.
+
+The company tells anyone who sent bitcoin from a Taproot account using a version of its Bitcoin app older than 2.6.0 to update the app first and then move their funds right away. Taproot addresses start with bc1p. The company's Taproot guidance lists the steps, and accounts that have only received bitcoin are not affected.
+
+Updating does not protect funds on an address that signed before the update, because its key is still exposed.
+
+The funds should go to a new recovery phrase or, at a minimum, to a different Bitcoin account or a bc1q address, according to the guidance. A new address in the same Taproot account is not enough. Anyone holding Ordinals, Inscriptions, or Runes should first move them to a new recovery phrase using a wallet that supports them, so they are not permanently lost.
+
+Other Taproot holders cannot yet tell whether their keys are among the 678. The researchers have not named the software or published the list. They also say ""the signature alone does not indicate whether the nonce was generated as specified.""",press,1,full
 d32bcbaf2d1f,d32bcbaf2d1f,2026-12-15 19:57 UTC,Vulnerabilities & Patching,Microsoft Security,The Hacker News,Mobile Security; Vulnerability Management; Data Security Posture Management,Article,Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses,https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html,"3, WebTransport now respects the proxy configuration and will only establish a connection if a compatible HTTP/3 proxy server is available","Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.
 
 The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or share their personal information.
@@ -705,7 +990,7 @@ C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\
 Observed payload placement; check contents and policy registration
 
 zz_$COMPUTERNAME_ [truncated for CSV - full text is in the JSON export]",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 
@@ -5114,59 +5399,6 @@ Domain associated with the console IP by Microsoft.
 IP address
 
 Executable-download requests, connectivity tests, and configured relay [truncated for CSV - full text is in the JSON export]",first-party,1,full
-2b7ecd205335,2da76c031fe3,2026-12-01 17:00 UTC,Business & Industry News,Microsoft Security,Microsoft Security Blog,AI Security; Endpoint Security; Threat Intelligence,Article,Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems,https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/,"Integrated for defense On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender, with the goal of making a strong security...","We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. We believe this new report reflects an important shift in the market: security operations can no longer be treated as a collection of separate tools and workflows. To defend at AI speed, security operations and protection must work as one system.
-
-When attackers are using agents to automate execution at unprecedented speed and scale, thereby compressing the time between intrusion and impact, defenders need more than faster versions of traditional, linear security operations center (SOC) workflows. They need an integrated foundation where signals, context, and actions come together so people and AI agents can see, understand, and act across the environment.
-
-Integrated for defense
-
-On September 23, 2026, we announced the Integrated Security Operations Center (ISOC) in Microsoft Defender, with the goal of making a strong security foundation more accessible to security teams and simplifying the path to an agentic SOC.
-
-Explore integrated security operations in Microsoft Defender
-
-ISOC brings together comprehensive security information and event management (SIEM) capabilities and native threat protection across endpoints, identities, email and collaboration, software as a service (SaaS) applications, and cloud workloads. Exposure management, threat intelligence, security data, AI, and response operate from a shared foundation rather than across separate systems.
-
-This changes the starting point for security teams. Instead of stitching together tools, rebuilding context, and moving between consoles, practitioners can investigate, hunt, automate, manage cases, understand threats, and take action in one experience. Signals from Microsoft and third-party environments are enriched with threat intelligence and organizational context, helping teams understand not only what happened, but what it means for their environment and what to do next.
-
-Turning connected intelligence into continuous protection
-
-Integration matters most when it improves protection. ISOC connects detection, investigation, disruption, containment, remediation, and exposure insights in an integrated protection loop. What defenders learn during an investigation can strengthen protection before the next attack, while threat intelligence focuses the system on the threats that matter most.
-
-Attack disruption puts this integrated defense into action. By combining signals across Microsoft and third-party environments with threat intelligence, Microsoft identifies high-confidence attacks in progress and automatically contains threats before they spread. From ransomware to business email compromise and adversary-in-the-middle attacks, this helps stop attackers in their tracks, limiting lateral movement and damage. This has delivered significant impact for our customers, with ransomware attacks disrupted in just 30 seconds on average.
-
-A shared foundation for people and agents
-
-Agentic security requires more than adding AI agents to existing security tools. It requires a connected foundation that brings together signals, intelligence, context, and action. The ISOC in Microsoft Defender provides that foundation, enabling people and AI agents to operate from the same data, context, and controls.
-
-Microsoft Perception builds on this foundation to bring agentic security to life. By connecting signals and sensors that provide awareness, intelligence, and context that turn signals into understanding, and actuators that enable protective action, Perception helps security teams move from reactive workflows toward continuous, AI-powered protection.
-
-With Perception, AI agents can reason across security signals, investigate threats, recommend actions, and coordinate protection at machine speed. Security professionals remain in control, setting priorities, applying judgment, and approving consequential actions. Together, people and agents can move beyond isolated tasks to anticipate risks, accelerate investigations, and stop threats before they spread.
-
-The goal isn’t simply to automate more security tasks. It’s to multiply the expertise of security teams, enabling them to focus on the decisions that matter most while AI agents handle more of the complexity and execution.
-
-Security operations built around outcomes
-
-We believe the first Gartner Magic Quadrant for Integrated Security Operations Center Systems signals that the market is moving beyond standalone categories and toward platforms that bring the SOC workflow together. We believe the next SOC will not be defined by how many AI features it has, but by whether people and agents can perceive, reason, and act across the environment as one system.
-
-ISOC in Microsoft Defender is built for that shift. By unifying security operations and protection, it helps teams move from fragmented tools to integrated operations, from alert-centric workflows to threat-led defense, and from manual response to continuous protection.
-
-We’ll continue investing in the capabilities customers rely on today while advancing the integrated foundation needed for the agentic SOC. We’re grateful for the Gartner recognition and for the customers, partners, and security community whose feedback continues to shape Microsoft Defender.
-
-Learn more
-
-Explore ISOC in Microsoft Defender.
-
-Read: Reimagining the SOC for the agentic era in Microsoft Defender.
-
-To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
-
-Gartner, Magic Quadrant for Integrated Security Operations Center Systems, By Angel Berrios, Kevin Schmidt, Eric Ahlm, 24 November 2026
-
-Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
-
-Gartner and Magic Quadrant are trademarks of Gartner, Inc., and/or its affiliates.
-
-The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems appeared first on Microsoft Security Blog.",first-party,10,full
 0d5341a68a8d,0d5341a68a8d,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Datadog Security Labs,Identity Security Posture Management; Code Security,Article,Age of Entitlement: Attacking Entra's access packages,https://securitylabs.datadoghq.com/articles/entra-access-packages-part-2-escalations/,This post demonstrates how an attacker with access to certain access packages or ID Governance management roles can escalate their access to privileged roles,"Key points
 
 In the previous post in this series, we covered how Entra's entitlement management and access packages function. We also reviewed how access packages may be configured to assign privileged access, even though direct access of privileged Entra roles is prevented.
@@ -5908,6 +6140,7 @@ November 10, 2026: N-able publishes an advisory and CVE record for CVE-2026-1259
 November 25, 2026: Rapid7 requests clarity on whether CVE-2026-129271 (Published Nov 17) is a duplicate of CVE-2026-125958 (Published Nov 10).
 
 November 30, 2026: This disclosure.",first-party,1,full
+7ade1a05dc78,7ade1a05dc78,2026-11-30 08:00 UTC,General Security News,Microsoft Security,Google News: PwC,N/A,Article,69% of US directors rank cybersecurity and data privacy as top AI risks,https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3JsRHNUb0lBb1dVSGdCWmo3S0JOc25aMnh1Y1hKcEJfV3hPY2dTRDlVNUtMeU5nbHZDanBQajV3RDNqMjh6Y2gtMF9SWUl3MHVWRW9BVERIMTFYSzVjYTVLTEF0MFdYVFBydlEta19rcUh0Y1E0X2RmdDdIdFpHVF8ySQ?oc=5,,,aggregator,0,none
 79476c79f593,79476c79f593,2026-11-30 00:00 UTC,Vulnerabilities & Patching,Microsoft Security,Claude Blog,AI Security; Vulnerability Management; Cloud Risk Management,Article,Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud,https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud,"This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)","Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
 
 This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
@@ -6238,4 +6471,3 @@ Managed ITDR stops identity attacks in Microsoft 365 as they unfold, to deliver 
 Get full‑fidelity Microsoft security, operationalized for lean teams
 
 If your Microsoft tenant and Defender for Endpoint is already connected to Huntress, Huntress is now automatically leveraging the extended set of your Defender ecosystem data. If you're new to Huntress, book a demo and we'll walk you through how we help you maximize the value you receive from your Microsoft licensing.",first-party,1,full
-fb6466c4f900,fb6466c4f900,2026-11-16 08:00 UTC,General Security News,Microsoft Security,Google News: WWT,N/A,Article,C Spire Wins Cisco’s 2026 Service Provider Partner of the Year Award for the USA Central Area,https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3dzX3dRT2poZ2JZS29mRmlpNVI1Tm1kcHQ5V2pFM2JoY21WV3pPaDE3OUo4V2hsMklfUkk1akdBTW5keFRpRFk4Wk5OVHJ0d01OQWRnWVNaUkx2NEkxOG5VbkhWNVY0eUdvbmxodWlkVTFqbEN4bGw2NWtrdFRncG1XM24wX3RCM2h5Sg?oc=5,,,aggregator,0,none

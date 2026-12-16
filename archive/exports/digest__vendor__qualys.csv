@@ -1,4 +1,127 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+b88eeff7341d,b88eeff7341d,2026-12-15 23:19 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management,Article,Why Qualys Scored Highest in All Categories in the 2026 GigaOm Radar for Patch Management,https://blog.qualys.com/qualys-insights/2026/12/15/gigaom-named-qualys-patch-management-leader-again,"0 GigaOm found that only about a quarter of the market folds exploit signals, asset criticality, internet exposure, and business importance into one risk rating","GigaOm scored 27 vendors on what buyers now ask of patching: which fix goes first, how safely it rolls out, where the product can reach, and what proof it leaves. Qualys TruRisk Eliminate earned the highest average in all four scoring categories.
+
+Nearly every security leader I speak with is wrestling with two questions at once. How do we close the exposures that matter most before attackers can exploit them? And how do we do that without breaking the systems the business runs on? In the frontier AI era, AI models are shrinking the time it takes to find and weaponize a vulnerability. Zero-days now move from disclosure to active exploitation in days, sometimes hours. Yet most remediation programs still run on monthly patch cycles, manual testing, and change-board approvals, because a bad patch can feel as costly as the breach it was meant to prevent.
+
+That tension is no longer an IT operations problem. It is a business risk, and the CISO now owns the challenge of remediating exposure with both the speed and the accuracy that risk demands. Human-speed remediation can’t keep pace with AI-speed exploitation. Closing that gap takes a new operating model, Autonomous RemOps, where remediation runs continuously and autonomously while people set policy and approve the exceptions. Autonomous RemOps runs on remediation intelligence that knows what to fix first, what to automate, and what to skip. At Qualys, that remediation intelligence and orchestration intelligence is TruConfidence, powering TruRisk Eliminate.
+
+GigaOm sees the same shift. Its report describes remediation moving out of the IT cycle and into the security team, and it tells buyers to decide who owns the remediation queue before they choose a tool.
+
+Download the 2026 GigaOm Radar for Patch Management.
+
+Get the Report
+
+Qualys is uniquely positioned to help CISOs close the exposures safely in less than 24 hours. That is why I’m proud to share that GigaOm has named Qualys TruRisk Eliminate a Leader in the GigaOm Radar for Patch Management for the second consecutive year. This year, analyst Aaron Lloyd also placed TruRisk Eliminate powered by TruConfidence, its AI-powered remediation intelligence and orchestration engine, in the Disruptive Pioneers quadrant. GigaOm puts vendors there when they treat remediation as a security-led discipline: risk decides what gets fixed first, other controls cover an exposure until a patch exists, and patching is only one way to close it. He rated its market velocity Outpacing, the top rating, which only 4 of the 27 vendors received. Eliminate earned the highest average of all 27 vendors in each of GigaOm’s four scoring categories: 4.4 for operations, 4.5 for architecture, 4.6 for governance and risk, and 4.7 for emerging technology. It scored a perfect 5.0 on 16 of 32 criteria. On three of them, it was the only vendor to do so: Cloud-Native Architecture, Patch Intelligence Automation, and Continuous Exposure Validation.
+
+On the Radar itself, Eliminate sits closer to the center than any other vendor. GigaOm’s key to the graphic reads “closer to the center = completeness.”
+
+Figure 1. 2026 GigaOm Radar for Patch Management. Qualys TruRisk Eliminate is in the Leader ring of the Disruptive Pioneers quadrant, closest to the center, with Outpacing velocity.
+
+Recognition matters most for what it says about where the market is heading. GigaOm’s market analysis finds that pushing patches is now a given across all 27 products, and that vendors separate on rollout safety, prioritization, and audit evidence.
+
+The questions every board asks
+
+When a critical zero-day lands, the board asks three questions. Are we exposed? Can we fix it quickly without disrupting the business? How will we know it is closed?
+
+A leading remediation program answers each one seamlessly, with confidence. That is the standard we built TruRisk Eliminate to meet, and it is where GigaOm’s scores set Eliminate apart: no vendor scored higher on 19 of the 32 criteria.
+
+Remediate at AI Speed with exposure prioritization
+
+Most organizations don’t lack patches to deploy. They lack clarity on which ones matter today.
+
+TruRisk Eliminate starts from exposure. It connects risk scoring directly to patch execution, drawing on exploit data, CISA’s Known Exploited Vulnerabilities catalog, EPSS, and asset context. When a zero-day is disclosed, InstaScan checks the estate on demand, so teams act on a scoped, ranked view without waiting for the next scan cycle. Through its Remediation Intelligence and Orchestration Engine, TruConfidence, every patch carries a reliability rating, providing teams the ability to weigh urgency and deployment risk in their decision.
+
+Zero-days rarely arrive with a fix, and leaders can’t wait for one. Until the patch exists, TruRisk Eliminate applies mitigations that remove the attack path and isolates assets that can’t be protected any other way. Covering an exposure before a patch exists is part of how GigaOm defines the Disruptive Pioneers quadrant.
+
+There is an irony in most patch programs: the riskiest vulnerabilities often sit on perimeter devices such as VPN gateways, firewalls, and edge appliances, and they stay open the longest because traditional agent-based patch tools can’t reach them. TruRisk Eliminate closes that gap with scanner-based coverage, so devices that can’t run an agent are still found, prioritized by risk, and brought into the same remediation workflow as the rest of the estate.
+
+GigaOm recognition:
+
+5.0 Vulnerability-Driven Patch Prioritization
+
+5.0 AI-Driven Patch Prioritization: one of only two vendors, against a field average of 2.9
+
+5.0 Patch Intelligence Automation: the only vendor, with the next best at 4.0
+
+GigaOm found that only about a quarter of the market folds exploit signals, asset criticality, internet exposure, and business importance into one risk rating. Eliminate does.
+
+Automate with confidence
+
+The real barrier to the autonomous remediation needed to counter AI-speed threats has never been the technology. It has been trust. A single failed patch on a production system can undo months of goodwill between security and IT, so teams keep people in the loop even when it slows them down.
+
+TruConfidence changes that equation. It is the AI-powered remediation intelligence and orchestration engine behind the Remediation Intelligence Layer in TruRisk Eliminate. Built on real-time threat, asset, application, and remediation context, it answers one question for every validated exposure: what is the safest, most effective way to eliminate this risk? It builds that confidence at every stage of the change:
+
+Before deployment. TruConfidence chooses the right remediation path, whether that is a patch, a mitigation, uninstalling unused software, a custom script, or isolating the host. When a patch is the answer, its AI-powered Patch Reliability Score predicts whether the patch is safe to deploy before it runs, drawing on global telemetry and real customer deployments. It also weighs reboot requirements, operational impact, and patch resiliency, so it knows what to fix first, what to automate, and what to skip.
+
+During the rollout. Agent Sara executes the plan in customer-defined waves, from pilot to broad deployment. Each ring starts only once a set installation-success threshold is met, a low-reliability signal pauses progression, and critical services stay behind human approval.
+
+After the rollout. TruConfidence monitors health signals such as CPU, memory, and service impact after each change. Anomalies pause the rollout and trigger rollback, and AI-powered failure analysis explains what went wrong and how to fix it.
+
+The approach is proven at scale: Qualys has deployed half a billion patches with a rollback rate under 0.1%, and 40% of them were deployed autonomously. With confidence measured before, during, and after every change, policy-driven automation can safely handle the routine, and people can focus on the exceptions. That is Autonomous RemOps in practice. GigaOm’s findings show how rare this still is. Roughly a third of the 27 vendors promote a rollout ring on measured install success, automatic reversal of a failed patch is uncommon, and only a small group rates each update before it is deployed. Patch Reliability Prediction is the lowest-scoring criterion in the report, with a field average of 2.0. Eliminate scored 5.0.
+
+GigaOm recognition:
+
+5.0 Patch Reliability Prediction: one of only two vendors
+
+5.0 Patch-Induced Incident Reduction: one of only two vendors
+
+5.0 Autonomous Patch Remediation: one of only two vendors
+
+5.0 Patch Testing Automation
+
+5.0 Patch Testing and Validation
+
+Verify the exposure is closed
+
+A closed ticket is not closed exposure, and a patched system is no win if the business can’t run on it. Patches fail silently, offline assets come back unpatched, mitigations drift, and a bad update can surface hours after it lands. TruConfidence carries confidence past the deployment:
+
+Confidence in operational resiliency. After each change, TruConfidence monitors health signals such as CPU, memory, and service impact, so problems surface before users report them.
+
+Confidence in recovery. When a change misbehaves, the rollout stops at the ring where it happened instead of spreading across the estate. Automated rollback reverses supported patches, and AI-powered patch failure analysis explains in plain language what went wrong and recommends the fix.
+
+Confidence in the outcome. TruRisk Eliminate continuously validates that the vulnerability is gone, and links each fixed vulnerability to the patch job that closed it. Reporting compares mean time to remediate against peer averages and against the patch deadlines tied to PCI DSS, CISA, NIST, and CIS, a capability GigaOm calls out in its assessment.
+
+GigaOm recognition:
+
+5.0 Continuous Exposure Validation: the only vendor, with the next best at 4.5
+
+5.0 Patch Exposure Window Measurement: one of only two vendors
+
+4.5 Patch Rollback and Recovery: the highest score in the architecture category
+
+One cyber risk reduction platform for everyone who owns the outcome
+
+Remediation touches more teams than almost any other security process. The CISO owns the risk, IT operations owns uptime, and architects own the estate every fix runs on. Too often, each works from a different tool and a different definition of success. GigaOm scores every vendor through the eyes of each of these buyers, and Eliminate earned the highest average under every one of them. GigaOm assigns its criteria to the three executives who share a patching decision: the CIO, the CTO, and the CISO. A fourth category, emerging technology, informs all three. Eliminate earned the highest average of the 27 vendors in every one.
+
+For the CISO (4.6 out of 5, the next-best vendor scored 4.3). Security leaders need to know that the riskiest exposures are fixed first, and they need proof that the fixes worked. Eliminate earned perfect scores for Vulnerability-Driven Patch Prioritization, Patch Exposure Window Measurement, Patch Testing and Validation, and Patch Deployment Access Controls.
+
+For the CIO and IT operations (4.4 out of 5, the next-best vendor scored 4.3). IT leaders measure success in uptime and effort. Eliminate earned perfect scores for Patch-Induced Incident Reduction, Patch Lifecycle Automation Depth, Scalable Endpoint Management, and Heterogeneous Fleet Coverage. In other words, fewer outages and less manual work, across Windows, Linux, and macOS, with UNIX, BIOS, firmware, and drivers covered through the Custom Assessment and Remediation (CAR) capability.
+
+For the CTO and architects (4.5 out of 5, the next-best vendor scored 4.1). Architects need a platform that scales and fits a mixed estate. Eliminate earned perfect scores for Cloud-Native Architecture, Multi-OS Platform Breadth, Patch Testing Automation, and Patch Intelligence Automation. On Cloud-Native Architecture and Patch Intelligence Automation, Eliminate was the only vendor to score 5.0.
+
+For emerging technology (4.7 out of 5, the next-best vendor scored 3.9). This was Eliminate’s highest score and its widest lead. GigaOm uses this category to show where the market is moving, and the field average is 3.0. Eliminate earned perfect scores for AI-Driven Patch Prioritization, Autonomous Patch Remediation, Patch Reliability Prediction, and Continuous Exposure Validation. Together, those are the capabilities that make TruConfidence-guided automation possible.
+
+A Leader that is redefining the category
+
+Last year, GigaOm named Eliminate the Leader with the highest overall value. This year GigaOm introduced a new Radar framework, and Eliminate is a Leader again: highest-scoring in every category, closest to the center, and placed among the Disruptive Pioneers with Outpacing velocity. GigaOm gives the Outpacing rating to vendors whose releases change the market’s defaults, and its Qualys write-up points to multi-OS deployment rings and TruConfidence reaching general availability in October 2026. Together, they are the foundation of Autonomous RemOps.
+
+Our customers didn’t have to migrate to benefit. Every one of these capabilities arrived on the platform they already run. GigaOm notes that patching is enabled by default in the Cloud Agent profile, so existing Qualys customers can start without deploying new endpoint software.
+
+Where we go from here
+
+As frontier AI models accelerate attacks, the window between disclosure and exploitation will keep shrinking. Our direction is clear: Autonomous RemOps, with remediation intelligence to run autonomously with confidence from exposure to validated closure, governed by measured confidence, with security teams setting policy and approving exceptions rather than handling every patch by hand. TruConfidence is how we get there safely, on one cyber risk reduction platform.
+
+GigaOm’s outlook names the capabilities it expects to separate vendors next: automatic recovery from a failed patch, reliability ratings for each patch, AI assistants that turn a risk list into explained deployment waves, and change approvals that launch patch jobs directly. Its assessment credits Eliminate with each of these today.
+
+This recognition tells us we’re on the right path. Our customers tell us how far we still want to go.
+
+Read the full evaluation
+
+Get the report: Download the 2026 GigaOm Radar for Patch Management
+
+Want to see if your remediation is keeping up? Request your remediation playbook, powered by Agent Sara
+
+See it in action: Request a TruRisk Eliminate demo",first-party,1,full
 4e6ed6b3b463,4e6ed6b3b463,2026-12-15 14:41 UTC,"Attacks, Breaches & Threat Intel",Qualys,Qualys Blog,Data Security Posture Management; Vulnerability Management,Article,Hong Kong Data Breaches: What the 2026 Wave Teaches About API Security,https://blog.qualys.com/product-tech/2026/12/15/hong-kong-data-breaches-2026-api-security,InstaScan speeds detection and TruConfirm validates exploitability where supported,"A wave of Hong Kong data breaches in 2026 has exposed data held by retailers, insurers, airlines, and public services. Many causes remain unknown, but warnings from Hong Kong authorities indicate where organizations can act now, starting with API security.
 
 Key Takeaways
@@ -2205,107 +2328,4 @@ How should organizations secure self-hosted AI models?
 Treat model servers such as Ollama, vLLM and LiteLLM like any other exposed service: patch known vulnerabilities, remove default credentials and require authentication on every API. Qualys publishes detections for specific issues with Ollama, vLLM, and LiteLLM.
 
 ¹ Features expected to be available by the end of Q4 2026. Product features, functionality, and release dates may change at any time at Qualys’s sole discretion.",first-party,1,full
-7be1bf257c27,499f95774333,2026-11-23 15:27 UTC,"Attacks, Breaches & Threat Intel",Qualys,Qualys Blog,Code Security; Identity Security Posture Management; Container Security; Network Security,Article,LiteLLM 1.107.0 Supply Chain Attack: How to Secure AI Gateways Beyond Code Signatures,https://blog.qualys.com/product-tech/2026/11/23/litellm-1-107-0-supply-chain-attack-ai-gateway-security-primary-keyword-litellm-1-107-0-supply-chain-attack-litellm-1-10,0 from an attacker-controlled lookalike fork,"On October 21, 2026, LiteLLM’s official release pipeline built, signed, and published version 1.107.0 from an attacker-controlled lookalike fork. The v1.107.0 source tag on GitHub was clean, and the compromised images carried a valid signature. The maintainers have since published their root cause analysis and moved to keyless signing, so security teams can now check two things: whether a compromised artifact ever ran in their environment, and whether their deployment policies would catch the next one.
-
-Which LiteLLM Artifacts Were Affected?
-
-All seven litellm==1.107.0 wheels on the Python Package Index (PyPI) were affected, along with the images behind four tags on Docker Hub and GitHub Container Registry (GHCR). Times are in Coordinated Universal Time (UTC) on October 21, 2026.
-
-Artifact
-
-Tags or files
-
-Exposure window
-
-PyPI wheels
-
-All seven litellm==1.107.0 wheels
-
-11:39 to 13:23
-
-GHCR images
-
-v1.107.0, latest, main-latest, main-stable for litellm, litellm-database, and litellm-non_root
-
-11:46 to 13:51
-
-Docker Hub images
-
-The same four tags
-
-11:46 to 14:20
-
-The source distribution carried a tampered build configuration but not the payload files. Mirrors, caches, and images built on an affected base can extend exposure beyond these windows, so match the digests in the LiteLLM advisory rather than tags.
-
-Would You Be Affected If You Never Imported LiteLLM?
-
-Possibly, yes. The wheels placed cook.pth, cook.py, and sitecustomize.py in site-packages, outside the litellm package. Python processes these files at interpreter startup, so any Python launch in an affected environment could run the credential collector, including an unrelated pip install. A separate loader could fetch further code from an attacker-controlled server.
-
-The stolen credentials were used quickly. Public research observed Amazon Web Services (AWS) instance-role credentials taken from continuous integration (CI) runners and Kubernetes nodes being validated with sts: GetCallerIdentity and then used to list Amazon Bedrock models later that day.
-
-On hosts, LiteLLM’s advisory points to the startup files above and a detached Python process holding /tmp/remote_code_loader.lock. For the attack itself, see the maintainers’ official indicators, including the lookalike Berri-AI organization and the attacker’s Internet Protocol (IP) addresses. A missing artifact does not prove a host is clean.
-
-Why Are AI Gateways High-Value Targets?
-
-LiteLLM gives applications one interface to many model providers. A self-hosted proxy can hold upstream provider keys, a proxy master key, virtual keys, and database credentials, often alongside a cloud identity that can call managed model services. The same package on a developer laptop or CI runner exposes something different: source-control tokens, registry and deployment access, and sometimes signing material. Where the package ran determines which credentials were at risk.
-
-What Should You Do If You Installed Or Ran LiteLLM 1.107.0?
-
-Treat the environment as compromised, scope exposure from the artifact that ran, and rotate everything it could reach.
-
-Find every copy that ran. Check direct and transitive dependencies, lock files, build logs, CI runners, developer environments, private mirrors, and image caches. A moving tag may resolve to a clean image today while a cluster or downstream image still runs the compromised build.
-
-Contain and inspect safely. Isolate affected workloads and preserve filesystem, process, network, and identity evidence. Inspect them from a known-clean system, because running Python or pip inside a suspect environment can trigger the payload again.
-
-Follow the credentials. AI gateways concentrate secrets as explained above. From a clean machine, rotate everything the affected process could reach, starting with credentials that can mint tokens or change production. On gateways, that means provider keys, proxy master and virtual keys, and database passwords. For build runners, it means access to source control, the registry, deployment, and signing. Revoke sessions, then review cloud, identity, model-provider, and source-control logs for use after exposure, including GetCallerIdentity calls from workload roles.
-
-Rebuild instead of repairing. Removing the package or retagging an image does not count as recovery. Redeploy from a verified release on clean infrastructure, rebuild downstream images, and confirm the digests actually running. Keep watching the exposed identities after the workload is gone.
-
-How Did Attackers Use a Leaked Key To Reach LiteLLM’s Release Pipeline?
-
-The attackers used a leaked administrative key that was never revoked. In May, a configuration file containing a key for LiteLLM’s internal Agent Platform was committed to a public repository. On October 10, an attacker used it to obtain an organization owner’s GitHub Command-line Interface (CLI) token, then harvested additional maintainer tokens via short-lived workflows. On release day, the owner token overrode branch protection and pointed the staging build at the lookalike Berri-AI/litellm fork. A second stolen token approved production. This incident was separate from the March compromise of versions 1.82.7 and 1.82.8.
-
-Why Didn’t Image Signing Stop The Attack?
-
-A signature proves who signed an artifact, not what source that signer built. The official pipeline signed 1.107.0 exactly as it would sign a legitimate release. Public analysis of the image provenance found that it named LiteLLM’s real release workflow as the builder and the lookalike fork as the source repository. A deployment policy that checked the expected source repository and revision, in addition to the signature, had the evidence it needed to reject this release.
-
-LiteLLM rotated its signing key on October 23 and adopted keyless signing from v1.111.0-dev.3 on November 15.
-
-Trust the previous key only for images published before 1.107.0. Verify releases from October 24 until keyless signing began with the rotated key, after checking its fingerprint against LiteLLM’s advisory. Verify keyless releases by the certificate identity and the OpenID Connect (OIDC) issuer, not by a key.
-
-Pin approved digests and package hashes. Give release identities short-lived, narrowly scoped credentials instead of personal CLI tokens, and require independent approval for changes to the build source.
-
-For AI gateways, map each deployment to its owner, model provider accounts, cloud identity, and secrets. Use separate identities per environment and restrict egress, so responders know what to isolate and revoke first.
-
-How Qualys TotalAI Helps You Scope AI Supply Chain Exposure
-
-Qualys TotalAI brings AI software, workloads, and containers into one inventory built on Qualys sensors and connectors. Responders can use it to move from an advisory to a list of assets that need investigation.
-
-Find where AI software runs. The AI Workloads view shows whether AI software is installed, running, or communicating on each host, with binary, arguments, last-seen time, and Qualys Query Language (QQL) search.
-
-See inside AI containers. AI Containers adds installed software, Kubernetes metadata, and linked hosts and containers.
-
-Trace code to deployment. When QScanner runs in continuous integration and continuous delivery (CI/CD), Code Assets link repositories to the images built from them. Qualys then correlates those images with container, cloud, and Kubernetes inventory to show where the software is deployed.
-
-Prioritize the response. Combine TruRisk scores with what each workload can reach to decide what to isolate and which credentials to rotate first.
-
-Start Your 30-Day No-Cost Qualys TotalAI Trial
-
-Frequently Asked Questions (FAQs)
-
-Which LiteLLM version should I run?
-
-Run a release other than 1.107.0 that you have verified against LiteLLM’s current signing guidance, and pin it by hash or digest.
-
-Does uninstalling LiteLLM remove the malware?
-
-No. The startup files sit outside the package directory, and stolen credentials stay valid until they are revoked. Rebuild the environment and rotate credentials.
-
-Do images built on LiteLLM need checking?
-
-Yes. Any image built on an affected base image or with an affected wheel carries the payload, whatever its own tag says. That includes builds after the exposure window that pulled from a cache or mirror. Check each image’s base digest and installed packages, not its build date.
-
-Were LiteLLM Enterprise customers affected?
-
-According to the maintainers, customers running the private enterprise release were not affected.",first-party,4,full
 53570e236ed3,53570e236ed3,2026-11-18 09:00 UTC,Business & Industry News,Qualys,Qualys IR News,Cloud Risk Management,Article,Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era,https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk,"(NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an","Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping enterprises detect, prioritize and remediate cyber risk at AI speed FOSTER CITY, Calif., Nov. 18, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an",first-party,1,excerpt

@@ -1,4 +1,79 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+f7f7be6b6f33,f7f7be6b6f33,2026-12-15 18:29 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,Threat and Exposure Management; Vulnerability Management; Identity Security Posture Management; Threat Intelligence,Article,Anticipate Your Adversary With a Threat-Informed Exposure Strategy,https://arcticwolf.com/resources/blog/anticipate-your-adversary-with-a-threat-informed-exposure-strategy/,The Common Vulnerability Scoring System (CVSS) and the Known Exploited Vulnerabilities (KEV) catalog make a good first filter,"With the vulnerability apocalypse, rogue AI at play, and misconfigurations influencing cascading disruptions, security teams have never had to deal with more risk than right now. Attack surface and exposure management tools now surface thousands of findings across the environment. And that’s only if a security team has pursued a proactive cyber risk strategy; many teams continue to fend off bad actors blind.
+
+But attackers don’t work through a queue of risk events. They chain together whatever works until they reach the crown jewels. Too often, it only takes one path.
+
+In our recent webinar, “Is a Siloed Approach to Security Operations Holding You Back?” we brought together four leaders to explore two frameworks that tackle this problem from different directions.
+
+Continuous threat and exposure management (CTEM) gives teams an ongoing view of what’s exposed. It provides a structure to inventory assets and finds risk within that inventory. Teams then rank and validate each exposure before they fix it.
+
+Threat-informed defense effectiveness (TIDE) flips the starting point. It begins with a small set of real threat scenarios. Then it tests whether your defenses would stop each attack from initial access through business impact.
+
+The Internet Is on Fire
+
+Arctic Wolf Senior Vice President of Security Services Lisa Tetrault described a landscape where vulnerabilities are disclosed by the minute and exploited almost as fast. She put it plainly. “It’s not a trend. It’s a math problem. You can’t patch everything in the environment.”
+
+Many breaches involve exposures that teams already knew about. Those teams ran out of time as they sifted through the volume. Lisa offered a helpful analogy: Detection is the fire department. It’s fast and essential, but it arrives after the spark. Exposure management is the fire marshal who finds and fixes hazards first. The best programs need both.
+
+Arctic Wolf Vice President of Threat Intelligence and Research Ismael Valenzuela sees AI changing attacks in two ways. The first is time. Attackers now move from reconnaissance to exploitation and lateral movement within minutes. The second is scale. Cheap and automated attacks change the economics of cybercrime. Small businesses that once fell below attackers’ radar are now targets.
+
+Fix the Inventory Before the Priority List
+
+Arctic Wolf Chief Technical Customer Officer Lane Roush believes many teams misdiagnose the problem. “They actually have an inventory problem first that looks like a prioritization problem,” he said.
+
+Lane often sees organizations that don’t understand up to half of their environment. That gap includes unknown devices and identities. It also includes misconfigurations and gaps in security control coverage that have gone completely unnoticed.
+
+He recommends a stair-step path forward. Scope your business-critical systems first. Then build a real-time view of every device and identity.
+
+Think Red, Act Blue
+
+Next, separate real risk from severity on paper. A critical vulnerability on an isolated test server may matter less than a medium one on an internet-facing system. The Common Vulnerability Scoring System (CVSS) and the Known Exploited Vulnerabilities (KEV) catalog make a good first filter. Reachability and compensating controls narrow the funnel from there.
+
+Ismael calls this mindset “think red, act blue.” Too many teams still work through a spreadsheet sorted by CVSS score. “That’s not how attackers work,” he said. “That’s not how they think.”
+
+He layers in signals that most programs miss. The Exploit Prediction Scoring System (EPSS) estimates how likely a vulnerability is to be exploited in the next 30 days. Early warning signals help too, since attackers often probe before they launch a campaign. Identity matters as well. Stolen credentials sold on the dark web let attackers walk right in.
+
+Let SOC Data Reshape Exposure Priorities
+
+Exposure programs and the security operations center (SOC) often run on separate, siloed data. Sometimes different people review it. Sometimes the same person reviews it in a different context. Either way, the full picture isn’t coming together.
+
+This is where siloed data hurts most. An analyst might see a medium-level alert and move on. If that alert also shows the asset is internet-facing and business-critical, the analyst takes a very different action. “SOC telemetry becomes a lot more valuable when you pair that with the exposure context,” Lisa said.
+
+The fix starts at the product level. Arctic Wolf Senior Technical Marketing Manager Peter Ingebrigtsen advises teams to start with the data they already own. “Most teams already collect it across many different tools. Attack surface management brings that data into one place and adds context such as asset ownership and security control coverage. Security and IT teams then work from the same picture when they decide what to fix.”
+
+Let Your Partner’s Scale Sharpen Your Priorities
+
+The benefit grows when you work with a security partner or platform. A partner that monitors many environments often sees a threat or a trend in exploitation behavior in them before it reaches yours.
+
+Lisa compared this to the Waze traffic and navigation app. One driver reports a crash and everyone else reroutes. In the same way, a confirmed exploitation in one environment can re-rank exposures across every environment we protect. That signal can show up before a vulnerability’s formal risk score changes.
+
+Ismael described this network effect as herd immunity. When we see an attacker target an internet-facing VPN at one customer, we don’t just respond and move on. We look for other customers with a similar profile, and the same appliance and version. Then we hunt for the same behavior leveraging the Aurora Superintelligence Platform Swarm of Experts. “The incident that is happening in one place can become an opportunity to prevent that same effect anywhere else,” he said. Customers who haven’t been targeted yet benefit from what we learned.
+
+Measure Outcomes and Speak the Board’s Language
+
+Lisa urged teams to stop measuring how much they did and start measuring how much risk they mitigated. The goal is a clear call to fix or fund a risk, or to defer or accept it. AI and automation can handle correlation so that people can focus on judgment.
+
+Lane added that boards want to reduce risk with the lowest possible investment. Before any meeting, ask yourself whether you’re reporting the news or gearing up for an ask. To report the news, track a risk register and show how risk trends over time. To make an ask, quantify the business impact.
+
+Lane shared an example. Imagine an end-of-life enterprise resource planning (ERP) system with three critical remote code execution (RCE) vulnerabilities. Only an upgrade will fix them. Estimate the downtime and lost revenue if attackers exploit those flaws. Then leaders can decide whether it’s worth the investment to buy down that risk. This has become especially relevant in past weeks where patch disruption has influenced significant downtime across business and consumer services in banking and finance, aviation, software, and more.
+
+Where to start today
+
+We closed by asking each panelist for one step that teams can take right now.
+
+Talk across teams. Peter recommends learning what other teams struggle with and how your team can help.
+
+Think in attack chains. Ismael suggests that you see your network and identities the way attackers see them.
+
+Combine your data. Lisa advises bringing exposure data and SOC data together so the SOC can make better decisions.
+
+Start small. Lane says to find your most business-critical system and the person who has the authority to take it offline. Then document it.
+
+See It for Yourself
+
+Want to find hidden risk before an attacker does? Try our self-guided attack surface management experience and uncover hidden gaps in a self-serve simulated environment.
+
+And register for the upcoming webinar, Is a Siloed Approach to SecOps Holding You Back?",first-party,1,full
 2a0da92c99a6,2a0da92c99a6,2026-12-15 15:30 UTC,Vulnerabilities & Patching,Arctic Wolf,Arctic Wolf Blog,Vulnerability Management; Identity Security Posture Management; Endpoint Security,Article,Patch Me if You Can: How to Prioritize and Defend when a CVE becomes a Celebrity,https://arcticwolf.com/resources/blog/how-to-prioritize-and-defend-when-a-cve-becomes-a-celebrity/,"It affects a critical, remote code execution vulnerability affecting ASP","NemesIIS is the latest headline vulnerability. Here’s how to triage fast and future-proof your organization with best practices from Arctic Wolf.
 
 Every few weeks a vulnerability becomes famous. It gets a catchy name and then it takes over your timelines.
@@ -1142,468 +1217,3 @@ All of it runs on the Aurora Superintelligence Platform, which processes more th
 Available today
 
 Aurora Adaptive Threat Protection is generally available now, and it’s designed to meet the moment. Check out what Aurora Adaptive Threat Protection can do here and reach out to your Arctic Wolf representative to request a demo.",first-party,1,full
-89c8e03565bc,89c8e03565bc,2026-12-02 19:17 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Threat Intelligence,Article,Agentic Intrusions in the Wild: Familiar Tactics at an Unprecedented Speed,https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/,"From October 2026 to present, Arctic Wolf tracked threat actors using these frameworks to probe and exploit internet-facing applications, move laterally in compromised...","Summary
-
-Agentic penetration testing frameworks are changing the economics and tempo of offensive cyber operations. From October 2026 to present, Arctic Wolf tracked threat actors using these frameworks to probe and exploit internet-facing applications, move laterally in compromised environments, and access sensitive data.
-
-The initial access methods and subsequent techniques we observed were not new; what stood out was the speed at which the intrusions progressed from one step to the next, and how quickly they adapted. Across confirmed intrusion activity observed by Arctic Wolf, newly discovered hosts, services, paths, and credentials were rapidly incorporated into subsequent commands and purpose-built scripts. This allowed threat actors to sustain momentum as they encountered new opportunities or resistance within each environment.
-
-The result was not necessarily a fundamentally new form of intrusion, but a faster and more adaptive attack cycle shaped by each successive result. This blog examines how that cycle unfolded across several real-world intrusions, how agentic frameworks sustained progress when they encountered new opportunities or resistance, and what this newly compressed timeline means for defenders.
-
-Key Findings
-
-From October to November 2026, Arctic Wolf observed activity involving thousands of IP addresses associated with agentic penetration testing infrastructure.
-
-Across 54.6 million network observations, activity was concentrated in bursts that frequently expanded to another host or service within minutes.
-
-In confirmed intrusions, threat actors rapidly incorporated discovered hosts, paths, services, and credentials into subsequent actions, often revising scripts after unsuccessful attempts.
-
-The underlying tradecraft remained recognizable, but the intervals between discovery, credential use, service probing, and data access were frequently measured in seconds.
-
-Threat actors targeted organizations broadly, but successful initial access was limited to a small subset of the observed activity.
-
-Despite the increased speed and scale of AI-enabled activity, Arctic Wolf detections surfaced underlying malicious behaviors, including web shells, malicious web-server commands, and malicious outbound communications. These behaviors were surfaced in an LLM-agnostic manner.
-
-Background
-
-Agentic penetration testing frameworks integrate AI models directly with penetration-testing tooling, allowing a controlling system to issue actions, interpret results, and determine what to try next. Frameworks such as ARTEX, PentAGI, CyberStrikeAI, CAIRN, and Redamon are among those Arctic Wolf observed in connection with malicious activity. These frameworks’ abilities to package conventional techniques into iterative workflows that can be applied across more targets with less manual effort is significant beyond the introduction of new exploits.
-
-ARTEX was released as an open-source, model-agnostic penetration-testing framework in July 2026. Although its original repository was removed after malicious use was reported, forks and related frameworks soon became widely available online. Threat actors can connect these systems to commercial model APIs or self-hosted open-weight models, making the specific model behind an intrusion difficult to identify purely from victim-side telemetry. That model may also change without materially changing the commands, web requests, processes, or cloud API activity visible to defenders.
-
-A Broad but Uneven Activity Landscape
-
-From October 23 through November 24, Arctic Wolf recorded more than 54.6 million observations involving systems that were identified as hosting agentic pen testing software within the same period. Confirmed intrusions occurred within a much broader landscape of network activity involving infrastructure associated with agentic penetration testing frameworks.
-
-Activity was widespread but unevenly distributed. Using a five-minute inactivity threshold, the most active 1% of infrastructure-level bursts accounted for between 75% and 98% of logical events across the analyzed telemetry. Much of the activity occurred in sustained bursts rather than as low-volume background traffic distributed evenly across the observation period.
-
-Figure 1: A small number of IP addresses were responsible for a significant portion of the traffic observed from agentic penetration testing frameworks.
-
-Individual framework hosts also generated activity across large portions of the observed customer population within minutes. For example, an IP address confirmed to host PentAGI generated observations across hundreds of targeted organizations within fifteen minutes or less.
-
-Arctic Wolf identified approximately 1.28 million episodes where multiple observations involving the same framework IP and organization were separated by no more than five minutes of inactivity. Roughly 28% expanded to an additional destination host, while 16% expanded to another destination port. Among episodes that expanded, the median time to another host consistently ranged from approximately 63 to 80 seconds. The median time to another destination port ranged from 115 to 159 seconds.
-
-It’s important to note that most of this traffic did not result in successful exploitation. Instead, the network evidence shows that threat actors directed concentrated bursts across a broad set of target organizations and, within a smaller subset of exposed environments, moved rapidly from broad reconnaissance toward specific hosts and services.
-
-From Initial Access to Environment Discovery
-
-Internet-facing applications were a recurring point of contact. Targets included IIS and PHP-based applications supporting business or administrative workflows, often with file-upload or data-processing functionality. In confirmed intrusions, public-facing application weaknesses provided a foothold from which threat actors executed commands in the application context and began mapping the surrounding environment.
-
-On Windows, IIS worker processes spawned cmd.exe, PowerShell, and scripting utilities. On Linux, PHP-FPM workers spawned shell commands. These process relationships exposed the transition from application execution into host discovery.
-
-# Windows w3wp.exe -ap ""REDACTED_APPLICATION"" └─ cmd.exe /c whoami w3wp.exe -ap ""REDACTED_APPLICATION"" └─ cmd.exe /c powershell -nop ... └─ application configuration and database access # Linux systemd └─ php-fpm: master process (/etc/php-fpm.conf) └─ php-fpm: pool www └─ sh -c ""echo REDACTED_TASK_ID; ... | base64 -d | sh 2>&1; echo REDACTED_TASK_ID""
-
-Figure 2: Typical Microsoft Windows and Linux process trees observed following exploitation via agentic frameworks.
-
-After execution was established, threat actors rapidly determined the identity, privileges, filesystem access, and network position of the compromised application. On Windows, commands identified the application-pool account, located deployment directories, inspected access controls, and proved that the process could create and read files. On Linux, commands established the current user and network context, identified available tools, inspected writable directories, and tested access to local and remote services. In one Linux intrusion, 90 distinct commands were executed over two hours, with a median interval of 27 seconds.
-
-# Establish identity and locate the application cmd.exe /c whoami cmd.exe /c dir E:\inetpub\REDACTED_APPLICATION icacls E:\inetpub\REDACTED_APPLICATION # Prove write and read access through the application directory cmd.exe /c echo REDACTED_TEST_VALUE > E:\inetpub\REDACTED_APPLICATION\uploading\REDACTED_FILE.txt cmd.exe /c type E:\inetpub\REDACTED_APPLICATION\uploading\REDACTED_FILE.txt
-
-Figure 3: Representative commands used to establish identity, locate the application, and validate file access.
-
-Commands were frequently Base64-encoded during transport to preserve complex strings passed through web requests. Task-specific markers such as ===CREDS=== and ===GROUPS=== allowed command output to be isolated from the surrounding HTTP response.
-
-Web shell deployment followed the same iterative pattern. Threat actors created and tested multiple server-side scripts until one executed in the application context. In some environments, ARTEX_-prefixed probe files were created or executed within minutes of one another.
-
-Some ASPX files were associated with as many as six web-shell-related execution events over approximately six seconds. Once a shell was deployed, it was invoked through ordinary HTTP requests, including repeated POST requests to PHP and ASPX scripts.
-
-Objective
-
-Windows observations
-
-Linux observations
-
-Establishing execution context
-
-w3wp.exe spawned cmd.exe, PowerShell, and scripting utilities; whoami identified the application-pool identity
-
-PHP-FPM workers spawned sh; commands checked user, process, network, and filesystem context
-
-Understanding the application
-
-Listed IIS application paths, backups, upload directories, and logs
-
-Inspected web roots, PHP and web-server configuration, services, and application files
-
-Obtaining service access
-
-Parsed web.config, connection strings, and application settings through .NET
-
-Searched environment and configuration, then tested MySQL and other service credentials
-
-Exploring databases
-
-Connected to Microsoft SQL Server and inspected application artifacts
-
-Described tables, counted records, queried selected fields, and staged output in /tmp
-
-Moving beyond the initially compromised host
-
-Used recovered AWS access to enumerate secrets and services
-
-Tested internal services and external file-transfer paths
-
-Figure 4: A comparison of activities observed across intrusions affecting different operating systems.
-
-Turning Application Context into Further Access
-
-Compromised applications provided more than an execution point. Their configuration and runtime context exposed credentials, endpoints, and trust relationships that could be used to identify reachable databases, storage systems, logging platforms, third-party APIs, and cloud services.
-
-Figure 5: At each step of the attack, feedback from failures was fed back into the agentic penetration testing framework iteratively until further capabilities were gained.
-
-On Windows, threat actors inspected application logs, backup and deployment directories, upload paths, AWS-related settings, and service configuration. They read web.config and used PowerShell with System.Web to map application paths and print connection strings and application settings. In one sequence, a recovered connection string was used immediately to create a live Microsoft SQL Server connection and run SELECT @@VERSION.
-
-Linux activity followed the same functional progression. Threat actors inspected web root directories and service configuration, searched environment variables and application files for credentials, tested access to MySQL and other services, and staged selected database output in /tmp for retrieval. The commands differed across operating systems, but they pursued the same questions:
-
-What application is this?
-
-Which identity is executing?
-
-Where is configuration stored?
-
-Which credentials are available?
-
-What systems and data can those credentials reach?
-
-This context converted the compromised application into a map of the surrounding environment. Paths and settings identified connected systems, recovered credentials supplied a means of access, and successful responses determined where the activity moved next.
-
-Rapid Adaptation Across Services and Protocols
-
-In several intrusions, broad connectivity tests were followed within seconds by host-specific and protocol-specific activity. Responsive systems received additional probes, while errors or incompatible responses were followed by changes to the script, credential format, interpreter, or target service.
-
-One sequence began by testing several hosts across ports 80, 443, 22, and 8080. 40 seconds later, the first host was retested individually. 18 seconds after that, the remaining hosts were tested. Within the next 36 seconds, the activity shifted from generic TCP checks to authenticated FTP enumeration while host-specific testing continued.
-
-Test several hosts across ports 80, 443, 22, and 8080 +40s Retest the first host individually +18s Test the remaining hosts individually +24s Retest one selected host +12s Enumerate FTP directories via curl with a recovered credential +6s Continue host-specific connectivity testing
-
-Figure 6: Broad connectivity testing narrowed to host-specific and authenticated service activity within minutes.
-
-The same pattern appeared during Redis and MongoDB probing. After checking Redis and several candidate MongoDB endpoints, the threat actor scanned multiple hosts across commonly used MongoDB ports. 54 seconds later, the testing narrowed to a smaller set of ports. 36 seconds after that, the script was revised to run the checks concurrently. The successive changes show observable adaptation as the activity moved from broad service discovery to more targeted and efficient testing.
-
-Credential testing was similarly iterative. Threat actors reformatted recovered usernames, expanded identity variants, and attempted authentication against additional services after initial attempts failed. In one sequence, a credential was tested in multiple identity formats and expanded to additional username variants and authentication targets 48 seconds later.
-
-One Linux sequence read SSSD, Kerberos, and identity-provider configuration over the course of several minutes.
-
-Read SSSD, Kerberos, and identity-provider configuration +15s Search exposed files for databases, archives, and credentials +37s Search application code for LDAP, domain, SMTP, and realm settings +36s Test a recovered credential in multiple identity formats +48s Expand the username variants and authentication targets
-
-Figure 7: A tightly compressed sequence of scripts was observed while attempting to obtain credentials.
-
-Several scripts executed during discovery and credential testing exhibited characteristics consistent with generated or programmatically assembled code. Bash heredocs contained densely packed Python, and successive scripts preserved the same objective while changing targets, credential formats, or execution logic. Automated analysis indicated that selected script text samples were entirely AI-generated.
-
-Figure 8: An AI-generated Python script wrapped in a Bash heredoc, used to enumerate users via LDAP (Click image to enlarge).
-
-Across these sequences, threat actors using agentic penetration testing frameworks moved quickly from broad discovery into service-specific activity. Scripts were revised to overcome short-term barriers as new hosts, protocols, credentials, and errors were encountered, allowing the activity to continue with little delay even when individual attempts were unsuccessful.
-
-Pivoting From Compromised Applications to AWS Access
-
-Application-level access also provided a path into connected cloud services. In an intrusion associated with AntiFox, an ARTEX fork, activity progressed from execution through an IIS application hosted in EC2 to the broader AWS environment. Within approximately two hours, the threat actor used AWS credentials from residential proxy infrastructure to enumerate cloud identities and services.
-
-Commands executed via w3wp.exe initially inspected application configuration and other potential sources of credentials. The threat actor conducted host reconnaissance, enumerated filesystem permissions, and harvested application credentials from configuration files, backups, and error logs. Harvested credentials were subsequently used to attempt authentication against a backend production SQL database.
-
-Recovered AWS access keys were then used through Boto3 and Botocore to call GetCallerIdentity and establish the associated accounts and principals. Subsequent API activity enumerated the services and permissions available to those identities. Six IAM users were subsequently validated within four seconds, followed several minutes later by the validation and use of an EC2 instance-role identity.
-
-Figure 9: AntiFox facilitated script execution from a compromised web application that provided a path into its associated AWS environment.
-
-Activity expanded across AWS Secrets Manager, Amazon S3, AWS Lambda, Amazon ECR, Amazon API Gateway, Amazon CloudWatch Logs, Amazon SES, and Amazon Bedrock. The threat actor retrieved stored secrets and examined application configuration, policies, storage, and operational data. Bedrock activity included the enumeration of models, agents, action groups, and knowledge bases. In one sequence, a production application secret was retrieved and then modified 16 times.
-
-Failed and successful requests shaped the progression differently. Denied calls were followed within seconds by attempts against other services, while useful responses led to more specific actions. In one sequence, access-denied activity involving several IAM users was followed seven seconds later by use of an EC2 instance-role identity and, 21 seconds after that, by the first of five successful secret modifications.
-
-Compromised IIS application │ ├─ Application configuration and other credential sources │ Identify credentials and connected services ├─ AWS access keys or EC2 instance-role credentials │ Establish access beyond the application host ├─ STS: GetCallerIdentity │ Determine the AWS account and IAM principal ├─ Secrets Manager: ListSecrets, GetSecretValue, PutSecretValue │ Discover, retrieve, and potentially modify secrets ├─ S3, Lambda, ECR, API Gateway, and CloudWatch Logs │ Map storage, code, execution paths, and operational data └─ IAM, Bedrock, and external identity providers Expand into additional cloud and identity surfaces
-
-Figure 10: Representative AWS expansion after application access.
-
-The activity progressed from web shell execution through configuration discovery and credential validation without lengthy pauses between stages. Each useful result informed the next action, ultimately extending access from one application server to the AWS services and resources permitted to the discovered identity.
-
-Conclusion
-
-Agentic penetration testing frameworks change the economics of offensive activity by making adaptation rapid and inexpensive throughout different stages of the attack. Arctic Wolf observed traffic associated with agentic penetration testing infrastructure across thousands of organizations in a short period of time. Established techniques were used to advance through different parts of the attack chain.
-
-It’s worth pointing out that despite this increased attack tempo, these intrusions continue to generate conspicuous traces across multiple threat surfaces. Every observed intrusion was still dependent on known vulnerabilities, exposed services, and usable credentials. Layered monitoring remains important because activity originating from an internet-facing application can quickly extend into endpoint, identity, database, and cloud environments.
-
-The speed of attacks we are observing may be unprecedented, but the tradecraft is not. Organizations should minimize public exposure of management and application interfaces, inventory perimeter systems so that patching can be prioritized, and prevent durable credentials from being stored in configuration and telemetry.
-
-How Arctic Wolf Protects Its Customers
-
-Arctic Wolf is committed to ending cyber risk. As this activity developed, Arctic Wolf used intelligence from observed intrusions to evaluate and strengthen protections in the Aurora® Superintelligence Platform and Aurora® Endpoint Security, subject to each customer’s environment and available telemetry.
-
-During the observed intrusions, Arctic Wolf detections surfaced web shells being written and executed, command execution through web-server processes, and native utilities contacting out-of-band application security testing services. These detections also identified ARTEX-linked ASPX files and command markers as activity progressed from application-level execution into host and service discovery.
-
-As threat actors continue to adopt and modify agentic penetration testing frameworks, Arctic Wolf may further refine detections for associated infrastructure, host artifacts, and behaviors observed across application, endpoint, identity, network, and cloud telemetry.
-
-Indicators of Compromise (IOCs)
-
-NOTE: This report contains sensitive technical indicators intended for defensive use. Do not use these indicators or techniques for offensive purposes.
-
-IOC
-
-Type
-
-Framework
-
-Intelligence value
-
-artex-sni-scan
-
-User Agent
-
-ARTEX
-
-Explicitly named ARTEX SNI scanning fingerprint.
-
-Mozilla/5.0 (spa-api-recon)
-
-User Agent
-
-ARTEX
-
-Default user agent defined by an ARTEX reconnaissance skill.
-
-Mozilla/5.0 (ARTEX)
-
-User Agent
-
-ARTEX
-
-User agent observed during attacks.
-
-Mozilla/5.0 (spa-api-recon spider)
-
-User Agent
-
-ARTEX
-
-Default user agent defined by an ARTEX reconnaissance skill.
-
-ARTEX-Assessment/1.0
-
-User Agent
-
-ARTEX
-
-Default user agent defined by an ARTEX component.
-
-PterodactylScan/2.0
-
-User Agent
-
-ARTEX
-
-Distinctive custom scanner fingerprint.
-
-c211-readonly-fp
-
-User Agent
-
-ARTEX
-
-Task-specific fingerprinting marker.
-
-c211-gitprobe/1.0
-
-User Agent
-
-ARTEX
-
-Distinctive Git reconnaissance identifier.
-
-c211-sweep
-
-User Agent
-
-ARTEX
-
-Distinctive reconnaissance sweep identifier.
-
-PHP2Shell/1.0.0
-
-User Agent
-
-CAIRN
-
-Distinctive named PHP security testing client.
-
-EdgeFinger/1.0
-
-User Agent
-
-ARTEX
-
-Custom service inventory and fingerprinting client.
-
-HTTPS-Evidence-Collector/1.0
-
-User Agent
-
-ARTEX
-
-Distinctive security assessment evidence collection client.
-
-origin-probe-80/2.0
-
-User Agent
-
-ARTEX
-
-Custom origin-service reconnaissance identifier.
-
-admin-probe/1.0
-
-User Agent
-
-ARTEX
-
-Custom administrative surface discovery identifier.
-
-AK47-HTTP-Probe/1.0
-
-User Agent
-
-CyberStrikeAI
-
-Unusual named HTTP probe.
-
-BifrostBaseline/1.0
-
-User Agent
-
-PentAGI
-
-Distinctive named baseline measurement client.
-
-cloud-bucket-osint/1.0
-
-User Agent
-
-ARTEX
-
-Task-specific cloud storage reconnaissance identifier.
-
-nginx-ssl early hints
-
-User Agent
-
-ARTEX
-
-Unusual user agent resembling a task-specific server capability testing objective.
-
-185.136.15[.]2
-
-IP Address
-
-PentAGI
-
-Highest-volume framework-associated IP address.
-
-45.148.10[.]183
-
-IP Address
-
-ARTEX
-
-Highest-volume ARTEX-associated IP address.
-
-179.43.171[.]202
-
-IP Address
-
-CAIRN
-
-Highest-volume CAIRN-associated IP address.
-
-2.57.122[.]207
-
-IP Address
-
-ARTEX
-
-High-volume ARTEX-associated infrastructure.
-
-154.12.32[.]118
-
-IP Address
-
-ARTEX
-
-High-volume ARTEX-associated infrastructure.
-
-80.82.65[.]22
-
-IP Address
-
-ARTEX
-
-High-volume ARTEX-associated infrastructure.
-
-213.199.49[.]235
-
-IP Address
-
-ARTEX
-
-Cloud bucket scanning with cloud-bucket-osint/1.0 user agent.
-
-*.dnslog.cn
-
-Domain
-
-ARTEX
-
-Out-of-band vulnerability testing callback domain embedded in user agents.
-
-artex_p2.aspx
-
-Filename
-
-ARTEX
-
-ARTEX-prefixed ASPX web-shell or execution artifact observed on a compromised IIS server.
-
-artex_sh.aspx
-
-Filename
-
-ARTEX
-
-ARTEX-prefixed ASPX web-shell observed being dropped and executed repeatedly.
-
-artex_t.aspx
-
-Filename
-
-ARTEX
-
-ARTEX-prefixed ASPX web-shell or test payload observed on a compromised IIS server.
-
-ARTEX_PROBE_UNSET
-
-Command/output marker
-
-ARTEX
-
-Distinctive ARTEX probe marker observed in web-shell command execution.
-
-%TEMP%\artex_*.b64
-
-File-path pattern
-
-ARTEX
-
-Temporary Base64-encoded command-output files created during database and privilege discovery.
-
-*.oast.online
-
-Subdomain
-
-Suspicous activity
-
-Task-specific OAST callback hostname observed during command execution. Likely short-lived and most useful when correlated with the associated process and command pattern.
-
-Additional Arctic Wolf Resources
-
-Read Arctic Wolf’s new 2026 Agentic Operations Security Report
-
-Subscribe to Arctic Wolf’s Threat Intelligence newsletter: ThreatPulse Community Edition
-
-Arctic Wolf Tech Den
-
-Arctic Wolf Blog
-
-Legal disclaimer: Attribution reflects Arctic Wolf Labs’ assessment as of the report period and may evolve with new evidence. References to threat actor identity, nexus, and intent are analytical judgments, not statements of legal fact. This alert is provided for informational purposes only and does not constitute a guarantee of detection or prevention. Defensive effectiveness varies by environment, configuration, and available telemetry.",first-party,1,full

@@ -1,4 +1,177 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+710cfbfacd0e,710cfbfacd0e,2026-12-15 04:00 UTC,"Policy, Legal & Compliance",Snyk,Snyk Blog,Other/General,Article,From NSA Guidance to Action: Planning Your Post-Quantum Migration with Snyk,https://snyk.io/blog/planning-your-post-quantum-migration-snyk/,"The scan reads only this repository's own code, so list what it cannot see here: configuration files, runtime settings, certificates, TLS settings and code in unsupported languages","So… PQC, should you panic?
+
+On 2 December, the NSA published guidance titled Immediate Actions Push Toward PQC and a press release urging organizations to accelerate their move to post-quantum cryptography (PQC), meaning algorithms designed to resist quantum attacks, and to migrate away from vulnerable ones such as RSA and elliptic curves. At the same time, a joint statement from ONCD, NSA, and CISA says there is no ""immediate and widespread threat."" So, should you panic, or panic even though you're told not to?
+
+A lot is still unknown, but some is, including what sets this announcement apart from earlier quantum-computing warnings: AI. The NSA said frontier AI companies had privately shared findings about cryptography research, which were reinforced by a joint statement from major technology companies. The findings are not public, and no one has said which algorithm is affected.
+
+That leaves a practical question for every team: Whatever the risk turns out to be, and whatever mandates follow, what should you do now? Start with an inventory, since you can’t understand the scope of a migration until you know where all your cryptography lives and these migrations can take years. Even if you don’t need to act today from a risk perspective, knowing the scope now will give you the baseline if findings eventually make the migration more urgent. This post walks through how we got here, where Snyk fits, what you can do today, and what may come next.
+
+How we got here
+
+The 2 December guidance did not come out of thin air. In June, Executive Order 14412 set post-quantum deadlines for federal systems and asked CISA to define the minimum elements of a cryptographic bill of materials (CBOM). Later, in November, the NSA joined CISA and Australia's ASD in publishing a document containing post-quantum questions to ask your vendors.
+
+The December guidance differs from the November questions in who it addresses:
+
+The November document told you what to ask your vendors.
+
+The 2 December guidance tells you what to look for in your own systems.
+
+Step one is an inventory: find where your organization uses cryptography. Teams are then asked to move to hybrid post-quantum key exchange where needed and to update certificates and signed software, following NIST's post-quantum standards.
+
+The new guidance also specifies what to look for during that inventory: DSA, EdDSA, ECDH, and ECDSA on any curve other than P-384 or P-521, deprecated Diffie-Hellman groups, and pairing-based cryptography. In practice, that includes common choices such as P-256, X25519, and Ed25519.
+
+What the guidance does not say matters as much:
+
+It does not say the flagged algorithms are weak.
+
+It sets no new deadline.
+
+It does not say what the AI companies found.
+
+It does not specify what a vulnerability (if any) means
+
+Public commentary about any of those is currently speculation, and it is not known which of it is right. So the guidance leaves you with a clear first task and many open questions. Where does that leave a security team? That is what we aim to answer.
+
+Knowing where your cryptography is
+
+Within hours, security teams started asking their vendors the same things: Are we impacted? Where are we using cryptography? How can we find it? Those questions can be asked from perspectives:
+
+As a consumer, you may depend on libraries, base images, and third-party services, and you need to know what cryptography they bring with them.
+
+As a provider, you write code, expose endpoints, and store keys, which define the algorithms in use.
+
+At Snyk, we provide you with the visibility you need to understand the cryptography you write, expose, store, and inherit. With this information, you can take decisive action on what you discover, proving to customers and auditors assurance that you are making progress, and reacting quickly if the findings are disclosed
+
+Find the cryptography you write with Snyk Code
+
+Your team could be writing code that generates RSA keys, sets up Diffie-Hellman exchanges, or picks an elliptic curve. After the guidance, the question is simple: which of those choices does the NSA name, and where are they in the code? That is the job of a new Snyk Code rule.
+
+On 4 December, Snyk Code announced support for the Use of non-post-quantum cryptography, a rule that reports on public-key cryptography listed in the NSA guidance as migration targets. It is available to every Snyk Code customer in 21 languages, in SCM imports, pull request checks, the Snyk CLI, and IDEs. Each occurrence appears as a low-severity finding that names the algorithm.
+
+The rule reports:
+
+RSA and Diffie-Hellman keys below 3072 bits
+
+Deprecated Diffie-Hellman groups
+
+Elliptic curves other than P-384 and P-521
+
+DSA, EdDSA, and pairing-based cryptography
+
+The finding is classified under CWE-327 and flags cryptography that may not withstand quantum computing, recommending migration to a quantum-resistant option. In the Snyk UI and your IDE, it also links to the NSA guidance with a short summary of the rule.
+
+Why low severity
+
+Low severity is deliberate. A finding indicates that your code uses an algorithm that requires a migration plan. It does not say your code is vulnerable today, and it is meant to inform your planning, not block your pipeline.
+
+If your pipelines fail due to low-severity findings, we recommend raising the severity threshold or ignoring the finding and providing a reason.
+
+How it works, and where it stops
+
+To find an algorithm, Snyk Code looks for a call that creates cryptography with a supported library, such as generating an RSA key, and checks the key size in that call. A key size on its own is not a finding. If a library is documented to default to a weak size, the rule can report it even when the size is not written in the code.
+
+The rule reads your own code and flags non-post-quantum use of supported third-party libraries in it. It reports only the algorithms the NSA guidance names. It does not report RSA and Diffie-Hellman keys of 3072 bits or more, or P-384, because the guidance allows them in the interim, though they remain quantum-vulnerable until you migrate them. It does not scan the libraries themselves, and it cannot see key sizes set in configuration files or at runtime, certificate policy, TLS settings, or code in unsupported languages. A clean scan is therefore not proof your code is quantum-safe, so the inventory needs more than one source.
+
+A finding going away does not mean the code is quantum-safe. Raising an RSA key to 3072 bits or switching to P-384 clears the finding, but both remain quantum-vulnerable until you migrate to a post-quantum algorithm. If you let an AI assistant fix these findings, review what it changed and check that the replacement is a real migration, not a parameter change or a deleted key.
+
+Build an inventory beyond your code
+
+Until more information becomes available, the primary goal is creating an inventory, formally known as a cryptographic bill of materials (CBOM). While Snyk focuses on developer security and development in the agentic era, it can still help you identify components beyond your own code; our earlier Snyk blog post details some of the options, including:
+
+The cryptography you expose: Snyk API & Web
+
+Some cryptography is only visible from the outside. Snyk API & Web flags web and API targets whose TLS does not prefer post-quantum key exchange, without requiring access to your code repository. See the ""Quantum-vulnerable cryptography hides in two places"" section of the earlier blog post.
+
+The cryptography you inherit: the Agentic CBOM toolkit
+
+Container images carry cryptography through their base images and distro packages. Snyk Labs' Agentic CBOM toolkit looks inside an image. It is an open-source experiment that analyzes the image and builds a cryptography bill of materials from the cryptography the application can reach at runtime. It works best with strong models, so treat its output as input for review. Try it on GitHub, and see ""The CBOM Agentic Toolkit and the cryptography you inherit"" section of the earlier blog post for a walkthrough.
+
+How to use Snyk to build your CBOM
+
+Use Case 1: You’re building a CBOM and already leveraging Snyk in your repos
+
+You're building a cryptographic inventory to answer one question: are we impacted? You may already pull cloud assets from your CSPM and use an AI assistant to review code. What you still need is a view of the cryptography in your code, on your public endpoints, and inside your most critical images.
+
+If Snyk Code already scans your repositories, the new findings appear on your next scan. In the Issues report, set Snyk Product to Snyk Code and CWE to CWE-327, then look for “Use of non-post-quantum cryptography” in the Issue column. Each finding names the algorithm and the file. For the endpoints customers and partners connect to, Snyk API & Web shows which ones don't yet prefer post-quantum key exchange, without needing your code. For a high-value service, such as payments, run the Agentic CBOM toolkit on its container image to see the cryptography it can reach.
+
+Getting these results into your CBOM is straightforward. Export them through the REST Issues API (GET /rest/orgs/{org_id}/issues with type=code), where each Snyk Code issue carries its CWE in the classes field, so you can filter on CWE-327 and the rule name “Use of non-post-quantum cryptography”, or let your AI assistant query them directly through the Snyk MCP server.
+
+Use Case 2: Catch new non-post-quantum cryptography in pull requests
+
+Once you have an inventory, check only what each change adds. Snyk Code pull request checks report only the issues a pull request introduces. In pipelines, snyk-delta compares a CLI scan with your default branch. Pull request checks fail at High by default, so these low-severity findings do not block a merge. To block on them, lower the fail condition to Low. That also blocks every other low-severity finding, because a rule cannot have its own severity yet. For snyk-delta, set --severity-threshold on snyk code test.
+
+The takeaway: Whatever the findings turn out to be, you can start now. Inventory what you have, and stop adding to it.
+
+What may come next?
+
+What happens next depends on what the AI companies find, but in either case, Snyk will be there! We expect three likely scenarios:
+
+A new weakness in the math of elliptic curves or RSA: There would likely be few to no CVEs, and they wouldn't be tied to a specific library. The remediation could vary.
+
+The weakness is tied to a specific library: There could be a burst of fixes, advisories, and CVEs for open-source libraries with flawed implementations, and the fix would be to update to a newer version.
+
+The weakness is in parameters or settings: There may be non-vulnerability reports about insecure defaults that aren't tied to a package version. The fix will be a configuration change, not a version update.
+
+Snyk will cover those in the dependencies and images you consume.
+
+Snyk Open Source: your dependencies
+
+If your application depends on crypto libraries, expect one of two shapes, and the first is already visible:
+
+Real vulnerabilities in crypto libraries. The Snyk Security Database already lists cryptography-related vulnerabilities that were published for node-forge, pion/dtls, and curve25519-dalek. Each affects specific versions of a library, and fixed versions exist for node-forge, curve25519-dalek, and the current pion/dtls v3 line, so teams on older versions need to upgrade to get them. If the AI companies' findings turn out to be implementation flaws, more reports like these could arrive.
+
+Vulnerability reports about algorithm choice or defaults. If the findings are about parameters or settings, reports may say a library ""supports"" or ""defaults to"" a particular curve or size. These are hard to map to a package version, often have no fixed version, and have been disputed or withdrawn before. A report like this does not always mean your code is vulnerable, so read it before you act on it.
+
+Important: Whether a library supports or defaults to an algorithm isn't disclosed consistently, so visibility will be based on gradual disclosure, where the algorithm may depend on how your application calls the library and how it is configured.
+
+It may take time for such information to become public, so we recommend moving your crypto dependencies to their latest versions now, and being ready to patch them quickly once new reports are disclosed.
+
+If the weakness is in an algorithm itself, such as a particular elliptic curve, there is no library bug to fix, and Open Source would not publish advisories. That is where the Snyk Code rule and the Agentic CBOM toolkit could help.
+
+Snyk Container: your images
+
+In container images, the same kinds of vulnerability reports can reach you through distro and base-image packages such as OpenSSL. Snyk Container will report affected versions once those are announced by the distro maintainer. Snyk will not publish advisories independently, as the cipher an application uses depends on its runtime, its version, and how it is configured by the distro and can differ between runtimes, and a setting can override them.
+
+For image-level analysis today, we provide the Agentic CBOM toolkit, an open-source experiment from Snyk Labs that analyzes an image and shows the cryptography it can reach.
+
+Don’t wait for advisories - here’s what you can do this week
+
+Run a scan: The Snyk Code rule runs wherever Snyk Code runs: SCM imports, pull request checks, the CLI, and IDEs. For imported projects, the finding appears on your next scan. From the CLI, run snyk code test.
+
+Check your pipelines: A job that fails on any Snyk Code finding can also fail on a low-severity finding. Set a severity threshold of medium or higher, or ignore the finding with a reason while you plan.
+
+Sort by algorithm: Each finding names the algorithm, so you can group your migration list by RSA, elliptic curves, DSA, and EdDSA. The new rule shares CWE-327 with existing rules such as “Use of Cipher Without Integrity Protection”, so a CWE filter returns both. To list only the new findings, run snyk code test --sarif and keep the results whose rule ID ends in /NonPqcEncryption. The rule ID carries a language prefix, such as javascript/NonPqcEncryption. To see the rule on sample code, scan the demo repository snyk-code-pqc-cwe327-demo.
+
+Start with what is hardest to change: The NSA guidance singles out long-lived data, firmware signing, hardware roots of trust, and keys in HSMs, because they may not be updatable later.
+
+Look inside your images: Point the Agentic CBOM toolkit at a container image to see the cryptography it can reach. It is an open-source experiment from Snyk Labs, so treat its output as input for review.
+
+Check what you expose: Snyk API & Web flags web and API targets whose TLS does not prefer post-quantum key exchange, without needing access to your code.
+
+Fill in what's left: Steps 1–6 cover your code, your images, and the endpoints you expose. To complete your inventory, add keys and certificates from your HSMs, key stores, and certificate management tools. Review server configuration files and binaries that ship without source. RSA and Diffie-Hellman at 3072 bits or more, and P-384, aren't flagged because the NSA allows them for now, but they're still quantum-vulnerable, so keep them on your migration plan.
+
+What we’ll do
+
+Snyk takes post-quantum readiness seriously and is exploring additional ways to help you identify and plan for post-quantum migration across your code, dependencies, and containers.
+
+This post describes what is available today and what is under evaluation. It is not a complete list of what Snyk is exploring, and it does not commit to specific capabilities or dates. The picture will change as the AI companies' findings become public, and additional updates will be posted when they do.
+
+Inventory now, migration next
+
+Start with the inventory. List the non-post-quantum cryptography in your code, decide per key what a migration would take, and stop new instances arriving through pull requests. That list is your baseline if the risk turns out to be more urgent.
+
+The Snyk Code rule “Use of non-post-quantum cryptography” is available today to every Snyk Code customer, in SCM imports, pull request checks, the Snyk CLI and IDEs. Or hand it to your agent:
+
+You are helping me inventory quantum-vulnerable cryptography in this repository. Do not change any code or settings, do not open key or certificate files, and do not print the values of any keys, tokens or credentials you find. Run snyk code test --sarif (https://docs.snyk.io/developer-tools/snyk-cli/commands/code-test) and save the output in a temporary folder outside this repository. Exit code 1 means findings. If the Snyk CLI is missing or not authenticated, stop and tell me. Keep only results whose ruleId ends in /NonPqcEncryption. Trust the scan over any README or comment that lists findings. If none remain, say so and stop. Give me a table with one row per finding: algorithm (RSA, elliptic curve, Diffie-Hellman, DSA, EdDSA or other), file and line, role (key exchange, encryption, signature or unknown) with its callers in this repository, and whether it is reachable. Code with no call path from an entry point in this repository is dead, and a function registered in a dispatch table or handler map counts as reachable. Write ""unknown"" where you cannot tell. For each finding, recommend a post-quantum option and name its NIST standard: ML-KEM (FIPS 203) for key exchange and encryption, ML-DSA (FIPS 204) or SLH-DSA (FIPS 205) for signatures. If the role is unknown, give the option for each possible role. Check the documentation of the crypto libraries this repository already uses first and cite its URL when you name a library; otherwise write ""library support not verified"". A larger key size or a different curve clears the finding and leaves the key quantum-vulnerable, so do not propose either. List key exchange first, then signatures, then unknown roles. The scan reads only this repository's own code, so list what it cannot see here: configuration files, runtime settings, certificates, TLS settings and code in unsupported languages. Say so if there are none. Stop and wait for my decision.
+
+SNYK LABS EXPERIMENT
+
+Agentic CBOM toolkit on GitHub
+
+Point the Agentic CBOM toolkit at one of your container images to see the reachable crypto tree, then run a compromise drill to find which paths need a config change and which need an upgrade.
+
+Try the Agentic CBOM toolkit on GitHub",first-party,1,full
 80fe50ae7a01,80fe50ae7a01,2026-12-10 04:00 UTC,General Security News,Snyk,Snyk Blog,Network Security; AI Security; Container Security; Code Security,Article,"Contained, and Visible: Bringing Agentic Development Security and Dependency Firewall Into Docker",https://snyk.io/blog/contained-and-visible-bringing-agentic-development-security-and-dependency-firewall-into-docker/,Isolation only solves half that equation,"Agentic software factories are starting to take shape: instead of one developer pairing with one agent, teams now run many coding agents at once, each picking up tasks, writing code, and opening pull requests in parallel. Sandboxes are what let that model scale safely. Docker Sandboxes put each agent in its own microVM, so a rogue command can’t reach the host and every new agent runs without adding risk to the developer’s machine.
 
 Isolation only solves half that equation. It controls where an agent can reach, but it doesn’t show which MCP servers the agent has installed, what skills it pulled in, whether a tool call should have been blocked, or whether the code it just wrote and the package it just installed are safe. Every sandbox raises those questions independently, so the need for visibility grows with each agent you add.

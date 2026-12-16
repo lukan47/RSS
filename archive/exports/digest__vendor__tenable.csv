@@ -1,4 +1,205 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+c9f1ed9d0ef8,c9f1ed9d0ef8,2026-12-15 16:48 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management,Article,Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs,https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves,"1% of all patches Background On December 15, Oracle released its Critical Security Patch Update (CSPU) for December 2026","Oracle addresses 281 CVEs in its December 2026 Critical Security Patch Update with 305 patches, including 40 critical updates.
+
+Key Takeaways
+
+The December 2026 Critical Security Patch Update (CSPU) contains fixes for 281 unique CVEs in 305 security updates
+
+40 issues (13.1% of all patches) were assigned a critical severity rating
+
+Oracle Communications received the highest number of patches at 110, accounting for 36.1% of all patches
+
+Background
+
+On December 15, Oracle released its Critical Security Patch Update (CSPU) for December 2026. Beginning in May 2026, Oracle introduced CSPUs as a monthly release cycle that sits between the larger quarterly Critical Patch Updates (CPUs), addressing a focused set of high-severity issues on a faster cadence. This CSPU contains fixes for 281 unique CVEs in 305 security updates across 21 Oracle product families. Out of the 305 security updates published, 13.1% of patches were assigned a critical severity. High severity patches accounted for the bulk of security patches at 50.8%, followed by medium severity patches at 30.8%.
+
+This month's update includes 40 critical patches across 36 CVEs.
+
+Severity
+
+Issues Patched
+
+CVEs
+
+Critical
+
+40
+
+36
+
+High
+
+155
+
+140
+
+Medium
+
+94
+
+89
+
+Low
+
+16
+
+Total
+
+305
+
+281
+
+Analysis
+
+This month's update saw the Oracle Communications product family contain the highest number of patches at 110, accounting for 36.1% of the total patches, followed by Oracle Fusion Middleware at 62 patches, which accounted for 20.3% of the total patches.
+
+A full breakdown of the patches for this CSPU can be seen in the following table, which also includes a count of vulnerabilities that can be exploited over a network without authentication.
+
+Oracle Product Family
+
+Number of Patches
+
+Remote Exploit without Auth
+
+Oracle Communications
+
+110
+
+90
+
+Oracle Fusion Middleware
+
+62
+
+36
+
+Oracle E-Business Suite
+
+27
+
+5
+
+Oracle Siebel CRM
+
+21
+
+12
+
+Oracle Analytics
+
+15
+
+6
+
+Oracle Virtualization
+
+15
+
+4
+
+Oracle PeopleSoft
+
+13
+
+5
+
+Oracle Hospitality Applications
+
+7
+
+2
+
+Oracle Application Testing Suite
+
+5
+
+2
+
+Oracle Enterprise Manager
+
+5
+
+0
+
+Oracle Supply Chain
+
+5
+
+1
+
+Oracle Database Server
+
+3
+
+1
+
+Oracle Autonomous Health Framework
+
+3
+
+2
+
+Oracle Commerce
+
+3
+
+2
+
+Oracle Utilities Applications
+
+3
+
+Oracle Essbase
+
+2
+
+0
+
+Oracle Hyperion
+
+2
+
+0
+
+Oracle Autonomous Database Serverless
+
+1
+
+0
+
+Oracle Financial Services Applications
+
+1
+
+Oracle JD Edwards
+
+1
+
+Oracle Systems
+
+1
+
+0
+
+Solution
+
+Customers are advised to apply all relevant patches in this CSPU. Please refer to the December 2026 advisory for full details.
+
+Identifying affected systems
+
+A list of Tenable plugins to identify these vulnerabilities will appear here as they're released. This link uses a search filter to ensure that all matching plugin coverage will appear as it is released.
+
+Get more information
+
+Oracle Critical Security Patch Update Advisory - December 2026
+
+Oracle December 2026 Critical Security Patch Update Risk Matrices
+
+Oracle Advisory to CVE Map
+
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
+
+Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,1,full
 b23a47159a05,b23a47159a05,2026-12-14 18:40 UTC,"Policy, Legal & Compliance",Tenable,Tenable Blog,Threat and Exposure Management; Attack Surface Discovery; Vulnerability Management,Article,"White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help",https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management,"Go deeper with credentialed scanning, use Vulnerability Priority Rating (VPR) to forecast which vulnerabilities are most likely to be exploited, and use CISA’s Known Exploited...","The White House has given federal civilian agencies until Jan. 10 to inventory internet-facing IT and OT systems. Find out how Tenable One can help federal civilian agencies comply with NSPM-19’s deadlines.
 
 Key takeaways

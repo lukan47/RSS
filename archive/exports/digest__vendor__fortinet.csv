@@ -153,21 +153,6 @@ Operationalizing MITRE ATT&CK and MITRE ATLAS requires more than a one-time asse
 For executive leaders, a shared behavioral vocabulary can also help bridge operational silos. When network, security operations, and AI teams share a common understanding of adversary behavior, they can coordinate investigations and remediation more effectively. Pairing these frameworks with actionable intelligence strengthens protection across traditional infrastructure and emerging AI environments.
 
 To learn more, download Mastering Modern Threats with MITRE ATT&CK, ATLAS, and Fortinet. For additional context, explore the 2026 Fortinet Global Threat Landscape Report and the FortiGuard Labs Cybersecurity Predictions for 2027 report.",first-party,1,full
-4920206bc69b,ef3fd1ed27a9,2026-12-10 21:05 UTC,Vulnerabilities & Patching,Fortinet,CSO Online,Vulnerability Management,Article,Critical flaw in Fortinet FortiManager and FortiAnalyzer under attack,https://www.csoonline.com/article/4259383/critical-flaw-in-fortinet-fortimanager-and-fortianalyzer-under-attack.html,"Fortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or...","Fortinet is warning customers that a critical flaw in its FortiManager and FortiAnalyzer is being exploited by unauthenticated attackers, allowing them to execute code or commands via a crafted HTTP or HTTPS request.
-
-Tracked as CVE-2026-147577, the improper authentication vulnerability is rated 9.6 in severity. It affects FortiManager and FortiManager Cloud versions 7.6.8 and 8.0.1 through 8.0.2, and FortiAnalyzer and FortiAnalyzer Cloud versions 7.6.8 and 8.0.1 through 8.0.2.
-
-There are no virtual patches, but Fortinet has released updates to the products; users of the version 8.0 branch should upgrade to version 8.0.3 or above, and users of the version 7.6 branch should move to version 7.6.9 or above. The 7.2 and 7.4 branches are unaffected by the flaw.
-
-The company says it has seen exploits of the flaw in the wild only on FortiManager. Its advisory provides detected indicators of compromise, including a list of IP addresses used in attacks and the presence of a file added by the threat actor: /tmp/a_auth_keys.bak. Customers can check the appliance for that addition using the command diagnose system filesystem list tmp. However, its absence doesn’t mean the device hasn’t been compromised.
-
-Admins should note that, while upgrading fixes the bug, it does not determine whether the appliance had been successfully compromised.
-
-Fortinet suggests a few workarounds in FortiManager for customers who can’t immediately update to the fixed versions. They can add local-in policies to allowlist the IP addresses of authorized administrators. Alternatively, they can configure the trusted hosts setting for all administrator accounts to restrict access to only those IPs. However, it warned, if just one administrator account is left unrestricted, “the unit accepts administrative access attempts on any interface that has administrative access enabled, potentially exposing the unit to attempts to gain unauthorized access.”
-
-A third alternative is to disable administrative access on the HTTP or HTTPS interface.
-
-The US Cybersecurity and Infrastructure Security Agency (CISA) has added the CVE to its Known Exploited Vulnerabilities (KEV) catalog, giving US federal agencies until Dec. 13 to upgrade.",press,4,full
 564e6d7d0031,564e6d7d0031,2026-12-11 00:14 UTC,Vulnerabilities & Patching,Fortinet,The Hacker News,Vulnerability Management; Identity Security Posture Management,Article,Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation,https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html,"A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed","A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.
 
 Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.

@@ -1,4 +1,99 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+9443e857b52f,9443e857b52f,2026-12-15 00:00 UTC,"Policy, Legal & Compliance",CrowdStrike,CrowdStrike Blog,Attack Surface Discovery; Endpoint Security; Threat Intelligence,Article,CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture,https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/,"Why This Is Essential for Federal Agencies The CrowdStrike 2026 Global Threat Report found the average eCrime breakout time fell to 29 minutes in 2025, and 82% of detections...","Federal agencies need timely access to security data, visibility across critical systems, and the ability to investigate and respond before threats disrupt mission operations.
+
+CISA's Logging Reference Architecture (LRA), developed in support of OMB Memorandum M-26-14, provides a framework for strengthening federal logging capabilities. It emphasizes risk-based collection, continuous event monitoring, threat hunting, investigation, response, and forensics. Agencies must document their implementation decisions through an Agency Logging Plan.
+
+The CrowdStrike Falcon® platform provides capabilities that can help agencies implement key elements of this architecture. By combining endpoint, identity, cloud, SaaS, and third-party security telemetry with threat intelligence, analytics, and response workflows, CrowdStrike helps federal security teams turn security data into actionable intelligence.
+
+Capabilities That Support Federal Mission Requirements
+
+Expand visibility across critical systems: CrowdStrike Falcon® Insight XDR, CrowdStrike Falcon® Cloud Security, CrowdStrike Falcon® Next-Gen Identity Security, and CrowdStrike Falcon® Shield provide security visibility across multiple attack surfaces. CrowdStrike Falcon® Next-Gen SIEM extends this visibility through third-party log ingestion and analysis.
+
+Strengthen log collection and analysis: CrowdStrike Falcon® Onum supports telemetry collection, enrichment, and routing. Falcon Next-Gen SIEM brings security data together for centralized search, correlation, detection, and investigation.
+
+Accelerate threat detection and response: CrowdStrike® Charlotte Agentic SOAR automates security workflows. CrowdStrike Falcon® Adversary OverWatch™ extends expert-led threat hunting across Falcon and supported third-party SIEM data.
+
+Support investigative readiness: Falcon Next-Gen SIEM and CrowdStrike Falcon® Forensics help analysts search security events, investigate adversary activity, and collect forensic evidence. Agency-specific retention, export, integrity, and access-control requirements must be validated during implementation.
+
+Why This Is Essential for Federal Agencies
+
+The CrowdStrike 2026 Global Threat Report found the average eCrime breakout time fell to 29 minutes in 2025, and 82% of detections were malware-free as adversaries seek new more subtle and effective ways to infiltrate and navigate across environments. These findings reinforce the need to connect activity across endpoints, identities, cloud environments, and network infrastructure.
+
+CrowdStrike helps agencies address this challenge through the unified CrowdStrike Falcon® platform, which supports continuous monitoring and investigation across multiple domains. Agencies can use these capabilities to strengthen their logging programs while retaining responsibility for their own architecture, governance, and compliance decisions.
+
+CISA Logging Reference Architecture Capability Mapping
+
+The following mapping identifies CrowdStrike capabilities relevant to major LRA functions. It is a preliminary capability alignment, not a certification of compliance.
+
+LRA Capability Area
+
+CrowdStrike Capabilities
+
+Alignment and Validation
+
+Asset inventory and logging coverage
+
+CrowdStrike Falcon® Exposure Management, Falcon Insight XDR, CrowdStrike Falcon® for XIoT
+
+Documented: Asset discovery, endpoint visibility, and exposure context Validate: Agency-wide source inventory and required log coverage
+
+Log collection and ingestion
+
+Falcon Next-Gen SIEM
+
+Documented: First- and third-party security data ingestion and telemetry pipeline management Validate: Required connectors, source formats, and ingestion fidelity
+
+Data processing and normalization
+
+Falcon Next-Gen SIEM, Falcon Onum
+
+Documented: Telemetry enrichment, routing, and centralized analysis Validate: Required schemas, timestamps, field preservation, and normalization rules
+
+Continuous event monitoring
+
+Falcon Adversary OverWatch, Falcon Next-Gen SIEM, Falcon Insight XDR, Falcon Next-Gen Identity Security, Falcon Cloud Security, Charlotte Agentic SOAR, CrowdStrike® Charlotte AI™
+
+Documented: Security search, detection, correlation, and automated response workflows Validate: Monitoring coverage, latency, and operational readiness
+
+Threat hunting, investigation, response, and forensics (THIRF)
+
+Falcon Insight XDR, Falcon Adversary OverWatch, Falcon Forensics, Falcon Next-Gen SIEM, CrowdStrike Falcon® Search Retention, CrowdStrike Falcon® Data Replicator, Charlotte AI, CrowdStrike Falcon® Adversary Intelligence
+
+Documented: Managed threat hunting, forensic collection, investigation, adversary intelligence, and response support Validate: Evidence preservation and agency investigative procedures
+
+Cross-domain visibility
+
+Falcon Cloud Security, Falcon Next-Gen Identity Security, Falcon Next-Gen SIEM, Falcon Adversary OverWatch
+
+Documented: Cloud, identity, SaaS, and third-party security visibility Validate: Source-specific integrations and coverage gaps
+
+Retention, integrity, and controlled access
+
+Falcon Next-Gen SIEM, Falcon Search Retention, Falcon Data Replicator, CrowdStrike Falcon® Flight Control
+
+Documented: Configurable long-term retention, searchable historical telemetry, granular role-based access controls, and policy-driven data routing Validate: Searchable and retrievable retention periods, integrity controls, role-based access, auditability, and secure export
+
+Logging governance and maturity
+
+Falcon Exposure Management, Falcon Next-Gen SIEM
+
+Supporting capabilities: Asset context, monitoring, and implementation expertise Validate: Agency Logging Plan, maturity assessment, metrics, and reporting evidence
+
+A Path to Stronger Federal Cyber Defense
+
+To establish defensible alignment with CISA's LRA and OMB M-26-14, agencies should validate four areas before making compliance claims:
+
+Coverage: Confirm that required systems, applications, network devices, and cloud services generate and deliver the necessary logs.
+
+Retention and protection: Demonstrate at least six months of active searchability and one year of retrievability, subject to applicable agency requirements. Validate integrity, access, and export controls.
+
+Operational effectiveness: Test collection fidelity, monitoring latency, detection workflows, threat hunting, investigation, and evidence retrieval.
+
+Governance: Document ownership, implementation decisions, gaps, remediation priorities, and maturity progress in the Agency Logging Plan.
+
+The objective is clear: Give federal defenders the visibility and intelligence they need to protect critical systems and sustain mission operations.
+
+Compliance qualification: Product capabilities do not independently establish compliance with the CISA LRA or OMB M-26-14. Final alignment depends on agency architecture, licensing, configuration, source coverage, retention policies, and documented validation.",first-party,1,full
 3a02cfe22975,3a02cfe22975,2026-12-14 15:24 UTC,General Security News,CrowdStrike,Google News: Kudelski Security,N/A,Article,Kudelski joins CrowdStrike’s Project QuiltWorks to reduce AI risks,https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMUVrZ1lGME5YOTJKQkdyMEtOOWlRdl9nMTc1MXZVb0k0OHZ3VExHVk55cFo2X0RqdThZaVdUdUp2WEJXRE4zM01MYmttRWd5bkw1b1pzMXZJZDUwX1EzQ2tHX29TU2J4TW9TN2YwTFp1aVdzVmJEUG9mVEJFUHo3OVNzcWowT3d6R1ZUSmVSNF8wNXFaV2hqRndsZjc0WVNMak55dlJJQ0tQWXI3V05IZU9FaHZQTVJqWkdEZ3VEQkxwRVl4VFVMOG1iZmJabWVheHYxdA?oc=5,,,aggregator,0,none
 0a7815403485,747ae08aa600,2026-12-14 00:00 UTC,Vulnerabilities & Patching,CrowdStrike,CrowdStrike Blog,Vulnerability Management; Endpoint Security; File Security; Server & Workload Protection,Article,How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS),https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/,Indicator of Attack Detections We continue to release behavior-based indicator of attack (IOA) coverage that looks at what the web server processes do during and after...,"How the CrowdStrike Falcon Platform Helps
 
@@ -485,7 +580,6 @@ Rotate any ASP.NET machine keys if CVE-2026-142748 exploitation occurs or is sus
 2 https[:]//www[.]slcyber[.]io/research/nemesiis
 
 3 https[:]//www[.]slcyber[.]io/research/nemesiis-writeup",first-party,36,full
-2b1fb587602a,2b1fb587602a,2026-12-08 06:52 UTC,General Security News,CrowdStrike,Google News: Trellix,Endpoint Security,Article,Top 10 CrowdStrike Alternatives (Antivirus Software) in 2027,https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZWlYMTJiVHQ0R0xnaF9fYTVpa2dQbk4xcEd3eDB5bFh5S2ZvSUVEMGdHTGNseGhOMVdLQU8zMThtNEhyQmszVmJXNEpRS3NtMk4zMGlXVXBoMUVfcUFNdGNfSHpaNG8yakJZWVZHeEt0Mm9iS2fSAXZBVV95cUxPaWVpWDEyYlR0NEdMZ2hfX2E1aWtnUG5OMXBHd3gweWxYeUtmb0lFRDBnR0xjbHhoTjFXS0FPMzE4bTRIckJrM1ZiVzRKUUtzbTJOMzBpV1VwaDFFX3FBTXRjX0h6WjRvMmpCWVlWR3hLdDJvYktn?oc=5,,,aggregator,0,none
 3293b7383f6d,3293b7383f6d,2026-12-08 00:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike Blog,AI Security,Article,CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense,https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/,"AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted","Attackers are not waiting for defenders to catch up. AI-powered threats are identifying vulnerabilities, automating attacks, and executing at a speed no human team can match unassisted. Closing the gap requires answering fundamental scientific questions about how autonomous defense systems should work. This requires academic and industry partners to build together.
 
 CrowdStrike is becoming a founding sponsor of Carnegie Mellon University's Cyber Autonomy Initiative, housed within the CyLab Security and Privacy Institute, one of the world's leading university security and privacy research institutes. By combining shared knowledge, research direction, and strategy, CMU and CrowdStrike aim to accelerate progress on problems neither could solve independently.
@@ -1521,57 +1615,6 @@ Critical RCE Vulnerability in Windows Local Security Authority
 CVE-2026-122202 is a Critical RCE vulnerability in Windows LSA with a CVSS score of 7.5. The flaw is a use-after-free that an authenticated network attacker can trigger to execute code, though successful exploitation requires winning a race condition.
 
 The LSA is the Windows subsystem responsi [truncated for CSV - full text is in the JSON export]",first-party,1,full
-e29ccef6a8d5,e29ccef6a8d5,2026-12-07 00:00 UTC,"Attacks, Breaches & Threat Intel",CrowdStrike,CrowdStrike Blog,AI Security; Threat Intelligence; Identity Security Posture Management; Data Security Posture Management,Article,LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities,https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/,"Because each intrusion appeared bespoke, the three attacks could only be linked to a single threat actor through the consistency of the exploited software, overlapping C2...","Three intrusions. Five days. Each faster and more technically complex than the last. All supported by LLM-assisted workflows.
-
-Between October 4 and October 9, 2026, CrowdStrike Counter Adversary Operations observed an unknown threat actor operating with LLM assistance across three successive compromises of Apereo Central Authentication Service (CAS),1 an open-source single sign-on (SSO) solution widely deployed across enterprise environments. The threat actor adapted to each environment in real time and executed at machine speed.
-
-The likely initial vector was an unauthenticated Spring Expression Language (SpEL) injection vulnerability in Apereo CAS with no assigned CVE, which made it harder for vulnerability scanners and patch management programs to detect or prioritize.
-
-By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools already present on the host. This is largely due to the attacker leveraging a human-guided LLM agent to rapidly execute commands and improve across each successive intrusion.
-
-Targeting SSO solutions creates clear downstream potential for both state-nexus and financially motivated threat actors. Follow-on activity in these cases included credential harvesting and attempted lateral movement, consistent with initial access broker operations that pre-position access for later ransomware attacks.
-
-While a few language artifacts suggest a Turkish-speaking operator, analysis of the activity’s time frame indicates the threat actor operated in a time zone between UTC+7 and UTC+10 (or even UTC-8 to UTC-6) and worked on Monday, Friday, and Sunday outside of standard Turkish business hours. CrowdStrike Counter Adversary Operations does not currently attribute this activity to a named adversary.
-
-A Human-Guided Agentic Attack
-
-This campaign illustrates an attack almost certainly conducted via a human-assisted automated agent or LLM-assisted framework. In all three intrusions, the threat actor quickly oriented themselves to the environment and responded unusually fast, often within seconds. They also adaptively reacted to the environment with appropriate commands. This progressive, goal-directed fallback with systematic exhaustion in rapid succession suggests an LLM agent executing against a set of directives rather than a human improvising from a playbook.
-
-CrowdStrike Counter Adversary Operations detected no refusal or safety leakage in issued commands. Such a refusal or safety leakage would have indicated the use of a readily available frontier AI model, but the absence of refusal/safety leakage doesn’t necessarily imply that no frontier model was used.
-
-CrowdStrike Counter Adversary Operations observed several pauses between bursts of activity followed by complete changes in attack objective; the longest pauses ranged from 8 to 21 minutes. This pattern suggests a human-guided attack cycle with manual intervention at key lifecycle points based on the following factors:
-
-Exfiltrated data was parsed to inform and plan subsequent attack steps
-
-Strategic pivots and transitions occurred between attack phases (i.e., tasking the agent with wrapping the current phase and moving to the next)
-
-The threat actor engaged in tool engineering activities (i.e., building and debugging scripts and tools after failures)
-
-Additionally, the activity in the first case, targeting a U.S. logistics company, included the Linux command clear before major phase transitions, indicating an operator was following a live terminal during the attack.
-
-Although the operations were likely conducted by the same threat actor, the operational tooling is almost entirely distinct in the three cases. Status tokens, command-and-control (C2) ports, shell tooling, and exfiltration methods all differ.
-
-The threat actor adapted each attack to the specific target environment, taking full advantage of the entire Linux operating system (OS) where possible. This distinction is consistent with an operator using an automated agent that generates and executes environment-specific playbooks from a shared capability set, or with an operator evaluating different agents within a short period.
-
-What’s more, each successive intrusion appeared more refined than the last. The attacks became more precise and exhibited increasingly complex capabilities each time, suggesting the threat actor used a skill harness or setup designed to continuously learn from one attack to the next to streamline the agent.
-
-The cumulative effect of these human-guided agentic attacks presents a meaningful challenge to defenders. By living off the land and relying on tools already present on compromised hosts, the threat actor rendered signature- and IOC-centric detection largely ineffective. Combined with short dwell times, machine-speed agentic execution leaves defenders with a significantly narrowed response window.
-
-Attribution is similarly complicated. Because each intrusion appeared bespoke, the three attacks could only be linked to a single threat actor through the consistency of the exploited software, overlapping C2 infrastructure where present, and a small number of language artifacts. Classic pattern-based attribution methods offer little traction against an operator whose agent generates environment-specific tooling in real time.
-
-Likely Initial Exploit Vector: Spring Expression Language Injection
-
-While the initial exploit vector was not directly observed, all threat actor-issued commands spawned as children of the Java Apereo CAS process, clearly indicating the threat actor exploited a vulnerable CAS instance as an initial entry point. In one case, the threat actor re-exploited the same CAS instance using a SpEL injection in the CAS theme-resolution mechanism — an unauthenticated remote code execution (RCE) vulnerability whose characteristics closely match the CAS vulnerability disclosure on September 8, 2026.2 This strongly suggests this was the initial exploit vector across all three incidents. CrowdStrike reached out to Apereo recommending that a CVE be requested for this vulnerability if one has not already been assigned.
-
-Case 1: U.S. Logistics Company
-
-On October 4, 2026, at 02:26 UTC, the attacker began targeting a containerized CAS deployment at a U.S.-based logistics company, running a minimal Alpine container with BusyBox and Java. During the activity, the threat actor dumped the Lightweight Directory Access Protocol (LDAP) directory, overwrote four account passwords, and generated SSO tickets for six downstream applications, all activity that would grant access beyond the CAS server itself.
-
-Post-Exploitation Activity
-
-After establishing a reverse shell via BusyBox ssl_client (see the Command-Line Reverse Shell section and Figure 2 below), the attacker downloaded a custom Java toolkit from the C2 and systematically worked through the CAS deployment. During the deployment, they dumped the LDAP directory with stolen admin credentials, overwrote passwords for four accounts, generated SSO tickets against six downstream applications, scraped an internal management portal, and attempted to move laterally via SSH to the Docker host. They also probed for multiple container escape vectors: They downloaded and executed a custom ELF binary that contained a known Linux kernel local privilege escalation (LPE) and container escape, probed kernel capabilities and eBPF settings, checked for Kubernetes secrets, and queried cloud IMDS endpoints. The operation ran for approximately three hours within a single Docker container.
-
-Figure 1 shows the attack’s timeline, clustered by intent of the respective activity. It shows this operation ran as a discovery loop rather than a linear playbook: The operator circled through objectives repeatedly (multiple iterations of LDAP, SSO, container escape attempts), each with progressively refined parameters. A background nc sweep probed the internal network in recurring bursts. Several pauses between 5 and 19 minutes punctuate the session at objective boundaries, followed by either a strategic pivot or tool redeployment. Issued commands at machine speed in tight sub-second clusters separated by longer human-review gaps produced a distinctive staccato rhythm.",first-party,1,full
 4f45f7548bd2,4f45f7548bd2,2026-12-03 14:00 UTC,General Security News,CrowdStrike,OpenAI Blog,AI Security,Article,Intuit and OpenAI build NightFalcon to secure complex workflows,https://openai.com/business/customer-stories/intuit,"Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue","Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue. It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them. The result is a review that connects issues across services to their business impact, giving engineers the context, evidence, and reproduction steps they need to understand the problem and work on a fix.",first-party,1,full
 c822d36a21bd,9d7153cd2620,2026-12-03 08:05 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Endpoint Security,Article,CrowdStrike Named the Frost Radar™ Visionary Leader for Endpoint Security,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-frost-radartm-visionary-leader-endpoint,"3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost","CrowdStrike ranked highest in Growth and Innovation among all vendors, defining the new era of endpoint security: securing AI agents where they execute AUSTIN, Texas --(BUSINESS WIRE)--Dec. 3, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it has been named the Visionary Leader in the Frost",first-party,2,excerpt
 31ba492b9b79,2da76c031fe3,2026-12-02 12:19 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Other/General,Article,CrowdStrike Named a Leader in the Inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems (ISOC) and a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-leader-inaugural-2026-gartnerr-magic-0,"Positioned furthest right for Completeness of Vision and highest for Ability to Execute among all vendors evaluated in the 2026 Gartner® Magic Quadrant™ for ISOC, we believe...","Positioned furthest right for Completeness of Vision and highest for Ability to Execute among all vendors evaluated in the 2026 Gartner® Magic Quadrant™ for ISOC, we believe CrowdStrike drives the shift to the agentic SOC AUSTIN, Texas --(BUSINESS WIRE)--Dec.",first-party,10,excerpt
@@ -1582,8 +1625,6 @@ a925706da506,a925706da506,2026-12-01 08:02 UTC,Business & Industry News,CrowdStr
 7c0c97b1923e,7c0c97b1923e,2026-12-01 05:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Network Security,Article,CrowdStrike Brings the AI Kill Switch to OpenShell with NVIDIA,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-brings-ai-kill-switch-openshell-nvidia,"1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with","Expanded integration brings Falcon Guardian's AI Kill Switch to OpenShell, giving defenders the power to stop rogue agents where they execute AUSTIN, Texas & WASHINGTON --(BUSINESS WIRE)--Dec. 1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with",first-party,1,excerpt
 482383e98b07,482383e98b07,2026-11-30 08:04 UTC,Product & Roadmap,CrowdStrike,CrowdStrike IR News,Cloud Risk Management,Article,"CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR, Introduces New Innovations to Secure AI Across the Cloud",https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-cloud-security-surpasses-1-billion-ending-arr,"30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud","As runtime becomes the standard for cloud security, CrowdStrike extends unified proactive and runtime protection across hybrid and multicloud environments AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Nov. 30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud",first-party,1,excerpt
 30d73f89c3a5,561a62239072,2026-11-25 08:00 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Other/General,Article,CrowdStrike to Participate in Upcoming Investor Conferences,https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8,"(NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date:...","AUSTIN, Texas --(BUSINESS WIRE)--Nov. 25, 2026-- CrowdStrike Holdings, Inc. (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date: Wednesday, December 2, 2026 Presentation Time:",first-party,2,excerpt
-bffc61b6d930,bffc61b6d930,2026-11-25 08:00 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,Can CrowdStrike integrate Zscaler into a truly unified platform?,https://news.google.com/rss/articles/CBMirwFBVV95cUxPZldRenJ3QmFoV2lYX3RSQ0JFbzhMSzZQd1BiU1BpaDFrOHFqSV9BTmRFTDVNVWtJRmRPZkU2RGJEU0w3VXVNNDIzMUQydXpwZmRkcmlRaTMwelFxWUdPSE9VSTVnVmFVWFlXeUV1MElqbjRmSHpxT2RtX0NQVHJ3LUpWOXJrTGpxZ21uTFhNNjNIWV9VaDUzX0dnLUI1WmRaOVF5MklfTDkxTjRZZU9R?oc=5,,,aggregator,0,none
-68c5216ca0b2,68c5216ca0b2,2026-11-24 08:00 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,Zscaler CEO: CrowdStrike Deal Will ‘Change The Way Cyber Is Done’,https://news.google.com/rss/articles/CBMiowFBVV95cUxPRkppOHMxLVdvdWd0MXQwTGFZU3FQTzdDWHhQVEFXcjhzQ1luaTZ0b2l6ZGUwclNVclo4U1Z5alh1RmtCSUV3VUt3Rld2bE1wR3RudXo0VHRDMFZDSy1IX0puN1ZKVzVublVVc3Z6YnZVOHJ3QnEwRmlfc3d3WWhKRFpuMC1iakJXMnNfWU5QSkdmMkNkQkFoOWs5eW5xUnFVazFj?oc=5,,,aggregator,0,none
 888c49c85b76,01a166578d5b,2026-11-23 15:15 UTC,General Security News,CrowdStrike,Infosecurity Magazine,AI Security; Network Security; Zero Trust Secure Access,Article,CrowdStrike to Acquire Zscaler in Record $44 Billion Deal,https://www.infosecurity-magazine.com/news/crowdstrike-to-acquire-zscaler/,"The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-...","Cybersecurity giant CrowdStrike has announced its intention to acquire cloud-based security firm Zscaler for approximately $43.9bn. If concluded, the transaction will represent the biggest ever acquisition in the cybersecurity market.
 
 The deal expected to expand CrowdStrike's total addressable market by more than $185bn, while creating opportunities for the company to cross-sell its Falcon platform to approximately 8000 Zscaler customers.
@@ -1613,4 +1654,3 @@ Additionally, the data from CrowdStrike’s Falcon and Zscaler’s Zero Trust Ex
 The news follows an announcement in September 2026 where the two firms expanded their partnership with Zscaler to be included in CrowdStrike’s Project QuiltWorks, an industry-wide initiative which aims to improve information sharing and coordinated defense against AI-powered cyber threats.
 
 In 2026, CrowdStrike has expanded its portfolio through several acquisitions, including identity management startup SGNL, acquired early in the year for approximately $740m, and AI security specialist Pangea, which it acquired on September 16 for a reported $260m.",press,3,full
-5ff2b294cd84,5ff2b294cd84,2026-11-23 08:00 UTC,General Security News,CrowdStrike,Google News: WWT,N/A,Article,CrowdStrike-Zscaler Deal Is A ‘Defining Moment’ For Cybersecurity Market: Partners,https://news.google.com/rss/articles/CBMiugFBVV95cUxNUV90Y2hZMFVyMG9nLXcxSWRWY0xtMV9tTlFzd2NNSl9EQnk0TTgtQ3BvOG5zUDNTQ1NsNWgyUmdsRnRBUFI1VjlMMG9HZUVudHFNMmU1SFJ1SFN6R2xLQ2JTZW1rQmd5UHhkay1aREhENGdObXUxMGVOTFc5UEc1SEdodlZpdUJ5M2Rsc1FXTXJDUGtyT1F2anR3WHhmeDJGb0NYb29ad0hJQUNhUjdQTkpvVTF0WklwVEE?oc=5,,,aggregator,0,none

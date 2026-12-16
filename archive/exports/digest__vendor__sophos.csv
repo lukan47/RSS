@@ -1,4 +1,167 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+bf24598c4aa7,bf24598c4aa7,2026-12-15 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management; AI Security; Data Security Posture Management; Threat Intelligence,Article,Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response,https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response,"First, patch-only strategies lose when exploitation precedes the patch, so exposure reduction and compensating controls matter as much as speed","This article is part of an ongoing series from Sophos frontline security operations specialists, sharing the expertise they use to strengthen our industry-leading Managed Detection and Response (MDR) service and defend customers against evolving AI-era threats.
+
+The speed gap in numbers
+
+Attacker timelines have collapsed while defender timelines have lengthened. Figures below are from 2025 incident and telemetry data published in 2026; vendor datasets differ in scope, so read them as direction rather than exact measurement.
+
+Clock
+
+Attacker side
+
+Defender side
+
+Exploit vs patch
+
+28.96% of newly exploited vulnerabilities in 2025 were exploited on or before the day their CVE was published, up from 23.6% in 2024; 23.43% in the first half of 2026 (VulnCheck)
+
+Median time to fully patch a known-exploited vulnerability: 43 days, up from 32; only 26% fully remediated, down from 38% (Verizon DBIR 2026)
+
+Initial access to next step
+
+Average breakout from initial access to lateral movement of 34 minutes in 2025, down 29% from 48 minutes; fastest 4 minutes (ReliaQuest 2026)
+
+Mean time to identify and contain a breach: 247 days, reversing five straight years of decline (IBM Cost of a Data Breach 2026)
+
+Intrusion and tooling speed
+
+Fastest exfiltration took 6 minutes, down from 4 hours 29 minutes in 2024 (ReliaQuest 2026); AI is compressing attacker timelines from weeks to days (Sophos AI Security 2026 Report, July 2026)
+
+Organizations running AI and automation across security close breaches roughly two months faster and pay close to $2 million less than those running none (IBM 2026)
+
+Entry point
+
+Vulnerability exploitation is now the top initial access vector at 31% of breaches, ahead of credential abuse at 13% (Verizon)
+
+Vulnerabilities in the KEV catalog per organization rose from a median of 11 to 16 (Verizon)
+
+Two points follow. First, patch-only strategies lose when exploitation precedes the patch, so exposure reduction and compensating controls matter as much as speed. Second, defenders are not necessarily working slower per ticket; Qualys’s DBIR analysis found median closure time for the vulnerabilities teams did close held at 9 days, while the backlog grew faster than capacity.
+
+What AI-enabled attacks have actually done
+
+Documented cases show AI adding speed, scale and polish to familiar techniques. Evidence quality varies, so each case notes what is established.
+
+Deepfake CFO, Arup (2024). A Hong Kong finance employee joined a video call where every other participant, including the apparent CFO, was AI-generated from public footage. He sent HK$200 million (about $25.6 million) in 15 transfers to five accounts and learned of the fraud only after checking with headquarters (Fortune, CFO Dive).
+
+AI-orchestrated espionage, GTG-1002 (September 2025). Anthropic reported that a Chinese state-sponsored group drove Claude Code through MCP-connected, off-the-shelf tools against about 30 targets, succeeding in a small number of cases. Anthropic estimated AI did 80-90% of the work, with humans at roughly 4-6 decision points per campaign, issuing thousands of requests, sometimes several per second (Anthropic, MITRE C0062). Some researchers were skeptical because no indicators of compromise were published (BleepingComputer).
+
+Self-modifying malware (2025). Google’s threat intelligence group found PROMPTFLUX, an experimental dropper that queries Gemini to rewrite its own code hourly, and PROMPTSTEAL, which Google said APT28 used against Ukraine to generate reconnaissance commands through an LLM (GTIG, Infosecurity).
+
+AI and automation across the intrusion lifecycle (2025-26). ReliaQuest’s 2026 Annual Threat Report, based on thousands of 2025 incidents, found average breakout time fell to 34 minutes, the fastest breakout took 4 minutes and the fastest exfiltration 6 minutes, and 80% of the ransomware groups it analyzed used AI, automation or both (ReliaQuest, Infosecurity Magazine). IBM’s 2026 Cost of a Data Breach report found more than one in four organizations hit by a malicious attack said AI drove it, with deepfake impersonation making up close to half of those AI-driven attacks (Help Net Security). Sophos’s AI Security 2026 Report (July 2026) describes campaign STAC6994, in which attackers ran about 12 AI agents in parallel to produce nearly 80 malicious modules and more than 70 evasion techniques in days, work Sophos says would normally take weeks (Voice&Data, TechRevolt).
+
+A caution from the Verizon DBIR: AI-assisted tooling it examined mostly reproduced well-known techniques, with a median of 55 existing malware samples doing the same job (SecurityWeek). The threat is tempo and volume, not exotic capability, so existing detections still work if they fire fast enough.
+
+Frameworks that structure the response
+
+Framework
+
+Role against AI-enabled threats
+
+NIST CSF 2.0
+
+Program spine: Govern, Identify, Protect, Detect, Respond, Recover; basis for board reporting
+
+NIST Cyber AI Profile (IR 8596)
+
+Preliminary draft overlay on CSF 2.0 covering securing AI systems, AI-enabled defense, and thwarting AI-enabled attacks
+
+NIST AI RMF
+
+Governance for AI systems your own teams deploy
+
+NIST SP 800-61 Rev. 3
+
+Incident response practices aligned to CSF 2.0
+
+MITRE ATT&CK
+
+Detection engineering and coverage mapping; MITRE has catalogued GTG-1002 as a campaign
+
+MITRE ATLAS
+
+Threats to AI systems, including prompt injection and model abuse
+
+In practice, CSF 2.0 sets governance and metrics, ATT&CK drives detections, and SP 800-61 shapes response playbooks. The Cyber AI Profile is still a draft, so check its status before citing it in policy.
+
+Closing the patching gap
+
+When exploitation can precede the patch, the goal shifts from patching everything quickly to making exploitation fail or be noticed within hours.
+
+Prioritize by exploitation and exposure, not severity score. Rank by CISA KEV listing, exploit likelihood and internet exposure. IBM X-Force found exploitation of public-facing applications was the leading initial access vector in 2025, at 40% of incidents and up 44% year over year (IBM).
+
+Set tiered SLAs with an emergency lane. For exposed assets with a known exploit, target hours to days, with pre-approved emergency change authority so approval boards do not become the bottleneck. Reserve normal cycles for internal, unexploited issues.
+
+Pair patching with compensating controls. Virtual patching or WAF rules, disabling vulnerable features, restricting management interfaces and isolating the device can take effect before a vendor fix exists.
+
+Assume pre-patch compromise on edge devices. VulnCheck found network edge devices such as firewalls, VPNs and proxies were the most frequently targeted technologies in 2025 (VulnCheck). After patching a VPN, firewall or gateway, hunt for prior access and rotate credentials that passed through it.
+
+Automate deployment. Use auto-update, ring-based rollout with automated health checks, and rollback. The aim is to move routine patching from weeks to days so humans handle only exceptions.
+
+Shrink the backlog upstream. Verizon’s analysis flags GenAI platforms finding vulnerabilities in codebases at scale (Veracode). Fix earlier in development, retire unmanaged assets, and use AI defensively to deduplicate and triage findings.
+
+Continuously map your external attack surface. Attackers using scanning services and AI tooling find forgotten assets before periodic scans do.
+
+Closing the response gap
+
+With a 34-minute average breakout and the fastest data theft in 6 minutes, a response process measured in hours or days is a recovery process, not a defense. Design for containment in minutes.
+
+Pre-authorize automated containment. Let EDR and SOAR isolate hosts, disable accounts, revoke sessions and tokens, and block indicators without waiting for an analyst, with human approval reserved for high-blast-radius actions such as taking down production systems.
+
+Detect on identity and behavior. With 47% of ReliaQuest’s incidents beginning with high-privilege access (ReliaQuest) and valid credentials behind 32% of IBM X-Force’s 2025 cases (IBM X-Force), prioritize identity threat detection, impossible-travel and privilege-escalation alerts, and abnormal access patterns over file signatures.
+
+Alert on machine tempo. GTG-1002 sent thousands of requests, sometimes several per second. Flag authentication, enumeration and command rates that no human operator could produce, and rate-limit exposed services.
+
+Watch LLM API egress. PROMPTFLUX relied on an embedded Gemini API key. Allowlist outbound connections to AI services and alert on servers or workstations calling them without a business reason.
+
+Harden the human channels. The FBI’s 2025 Internet Crime Report recorded over $3 billion in business email compromise losses and 22,364 AI-related complaints with nearly $893 million in losses (Infosecurity Magazine). Require callback verification for help desk resets, phishing-resistant MFA for privileged users, and dual approval through a second channel for payments, since Arup shows a video call is not proof of identity.
+
+Rehearse at attacker speed. Run tabletop and purple-team exercises assuming a 4-minute breakout and data theft within 6 minutes, including a deepfake payment fraud and a compromised AI agent. Keep a 24/7 follow-the-sun rota and an incident response retainer.
+
+Use AI on the defensive side. Apply it to alert triage, case summarization, and detection engineering, with analyst review. IBM found organizations running AI and automation across prevention, detection, investigation and response close breaches roughly two months faster and pay close to $2 million less (Help Net Security). Stopping an intrusion at the single-system stage is far cheaper than recovering from follow-on activity.
+
+Protect recovery. Keep immutable, offline backups and test restores, since fast intrusions end in ransomware often enough that recovery speed is part of the response clock.
+
+Governance, metrics and next steps
+
+Your own AI use is part of the attack surface, and attackers are targeting it. Sophos’s July 2026 AI Security Report found attackers going after AI identities, OAuth tokens, API keys, AI agents and MCP servers (Voice&Data). Forcepoint found ten verified prompt-injection payloads on live web pages in April 2026, including hidden commands aimed at coding agents and payment-capable agents, and Google measured a 32% relative rise in malicious injections on crawled pages between November 2025 and February 2026; both are open-web findings, not enterprise-specific (Cloud Security Alliance summary). Keep an inventory of approved AI tools, apply data-loss prevention to prompts and uploads, and give AI agents least-privilege credentials, treating their tool access like a privileged account.
+
+Report to the board against the attacker’s clocks, using the CSF 2.0 Govern function:
+
+Time to remediate known-exploited vulnerabilities, by exposure tier (compare with the 43-day industry median)
+
+Percentage of exposed assets patched or mitigated within SLA
+
+Mean time to detect and mean time to contain (compare with a 34-minute average breakout)
+
+Share of containment actions that run automatically
+
+Coverage of phishing-resistant MFA for privileged users and help desk verification
+
+A workable sequence: in the first 90 days, fix help desk verification, privileged MFA, external attack surface visibility and the emergency patch lane. Over the next two quarters, automate containment and rehearse attacker-speed scenarios. The goal is not to detect AI. It is to make the fast, cheap steps AI performs, such as scanning, exploiting and impersonating, fail against controls that assume them.
+
+Sources
+
+All opened or retrieved between 2026-11-30 and 2026-12-09.
+
+Fortune, Arup deepfake CFO scam (2024); CFO Dive, Arup transfers
+
+Anthropic, Disrupting the first reported AI-orchestrated cyber espionage campaign (November 2025); MITRE, Campaign C0062; BleepingComputer, skepticism of the report
+
+Google Threat Intelligence Group, Adversarial misuse of AI (November 2025); Infosecurity Magazine, AI-enabled malware
+
+VulnCheck, State of Exploitation 2026 (January 2026) and State of Exploitation 1H 2026 (July 2026); IBM, X-Force Threat Intelligence Index 2026 release and attack vectors (February 2026)
+
+ReliaQuest, 2026 Annual Cyber-Threat Report (February 2026); Infosecurity Magazine, AI accelerates attacker breakout time
+
+Help Net Security, IBM Cost of a Data Breach 2026 coverage (July 2026); Infosecurity Magazine, FBI 2025 Internet Crime Report coverage (April 2026)
+
+Sophos AI Security 2026 Report: Voice&Data, coverage (July 2026); TechRevolt, analysis (July 2026); Cloud Security Alliance, Indirect prompt injection in the wild (2026)
+
+Verizon 2026 DBIR coverage: SecurityWeek, TechTarget, Qualys, Veracode
+
+NIST, Cyber AI Profile, IR 8596 preliminary draft (December 2025)
+
+Search snippets and secondary coverage, not the full Verizon, Sophos, IBM, ReliaQuest or VulnCheck reports, were the basis for several of those figures. CSF 2.0, the AI RMF, ATLAS and SP 800-61 Rev. 3 are described from general knowledge of the standards, not from pages opened for this article.",first-party,1,full
 ed82b16303b3,ed82b16303b3,2026-12-15 00:00 UTC,"Attacks, Breaches & Threat Intel",Sophos,Sophos Blogs,Threat Intelligence; Endpoint Security; Identity Security Posture Management; Vulnerability Management,Article,Additional details on Cisco FMC attacks delivering Cyclops Blink,https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink,"Campaign and malware details Several weeks after the March 3 disclosure of a critical vulnerability (CVE-2026-20079) that impacts Cisco FMC devices, Sophos detected malicious...","In a 2026 campaign, threat actors compromised internet-facing Cisco Firewall Management Center (FMC) devices and deployed open-source tunneling software and a sophisticated implant to the devices. Counter Threat Unit™ (CTU) analysis of the implant samples revealed significant code overlap with the Cyclops Blink malware that is likely associated with the Russia-based IRON VIKING threat group (also known as Sandworm and Seashell Blizzard). CTU™ researchers assess with high confidence that the implants are a Cyclops Blink variant that is compiled for x86-64 Linux systems and enhanced with additional intelligence-gathering capabilities.
 
 Campaign and malware details
@@ -500,122 +663,6 @@ Troj/XML-DG
 .sorry DeviceHealth scheduled task task.xml (Incident 2)
 
 CryptoGuard intervened against the .sorry encryption on both Incident 2 servers.",first-party,36,full
-6adf051e3d8d,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos MDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance,"We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer","Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
-
-Help us act faster. Set your response mode to Authorize and deploy agents everywhere you can, so we can see more and contain threats sooner.
-
-Act on every recommendation we send.
-
-If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.",first-party,36,full
-ea23a0fce28d,ea23a0fce28d,2026-12-11 00:00 UTC,General Security News,Sophos,Sophos Blogs,AI Security; Identity Security Posture Management; Threat Intelligence,Article,"ARTEX: what Sophos MDR is seeing, and what we're doing about it",https://www.sophos.com/en-us/blog/artex-what-sophos-mdr-is-seeing-and-what-we-re-doing-about-it,” What Sophos is doing about it First: Hunting Our threat hunters began profiling how everyday AI tools behave on customer systems when Sophos AI Defense launched,"In July, ARTEX was an open-source project on GitHub. By November, the FBI was warning about it. Since then, a lot of our MDR customers have asked us the same thing: am I covered?
-
-Short answer: yes. ARTEX doesn't bring new attacks. It takes the ones we deal with every day, runs them faster, and doesn't give up easily. Here's what we've seen, what we're doing, and a few things worth checking on your side.
-
-If you want the technical detail, our colleagues in Sophos X-Ops and the Counter Threat Unit have written it up: ARTEX: attackers apply agentic AI and Backstage at an ARTEX financial campaign.
-
-What's different about ARTEX
-
-ARTEX uses a group of AI agents to work through an intrusion: find an exposed server, get in, grab credentials and push further into the network. According to the FBI, some ARTEX-driven intrusions reached privileged access in under three hours.
-
-Working these cases, two things stand out.
-
-Speed: The agents fire off a rapid, noisy stream of commands, often repeating the same test over and over, and several of them can be working on different tasks at once.
-
-Persistence: It doesn’t give up when it hits a wall.
-
-As Tom Gorup, Vice President of SOC Operations, puts it:“ARTEX doesn’t get tired or bored. Block it and it tries again. Contain it and it looks for another way in. It works in hours, not weeks, so if your patch cycle is 30+ days, you’re running on a clock that no longer exists.”
-
-What Sophos is doing about it
-
-First: Hunting
-
-Our threat hunters began profiling how everyday AI tools behave on customer systems when Sophos AI Defense launched. Agentic offensive frameworks (AOFs) such as ARTEX, Cairn and HexStrike AI have widened that work. We're now mapping how these tools interact with systems and what traces they leave behind.
-
-File names and strings are easy for an attacker to change, so we also hunt for behaviour: unusual chains of processes launching other processes, and how quickly the techniques change. That second one is a giveaway. When an approach fails, an AOF works through the alternatives far faster than a human, or a script with a fixed set of options, ever could. In our hunts it shows up as bursts of dozens of near-identical commands within seconds, each one tweaked depending on whether the last one worked.
-
-Second: Detection
-
-Sophos has shipped ARTEX-specific file detections and Sophos Firewall and Endpoint IPS signatures, plus detections for the cloud identity abuse seen in ARTEX campaigns. Our analysts work these alongside the behavioural detections already in place.
-
-Third: Response
-
-When we see this pattern, we don't wait to prove it's ARTEX. A fast, hands-on intrusion gets treated as one. We contain the affected host and the server process the threat actor came in through, then check every way they could get back in: web shells, new accounts, scheduled tasks, app credentials. Any secret that server could read, we assume is gone. If credentials or data are at risk, we bring in Incident Response early.
-
-What happens next depends on your service.
-
-MDR: We contain the threat and give you remediation guidance. If the investigation needs to go further, Sophos DFIR is available at an additional cost.
-
-MDR Plus: Incident response starts as soon as we confirm the compromise. A named Incident Advisor keeps you informed while the SOC keeps containing.
-
-In the ARTEX intrusions our incident responders have worked, containment was only the start. In one, the threat actor set up six separate ways to restart its tools in under two minutes. It also downloaded and re-downloaded one of its tools 97 times. In another, it tried to create its own accounts inside the customer’s business application, where a Windows password reset wouldn’t touch them. Both went after secrets. One searched config files for cloud, AI-service and payment-platform keys. The other used exposed database credentials to reach internal SQL servers.
-
-Before we consider an ARTEX incident closed, we answer two questions: how did they get in, and what did they leave behind?
-
-Why it takes people and automation
-
-Blocking slows an AI agent down. It doesn't stop it trying. That's why the FBI is now telling organisations to automate containment. We do both: detections that fire automatically, and analysts on shift around the clock who investigate and act within the permissions you've given us.
-
-NemesIIS: the same front door
-
-In December, NemesIIS gave us a live example. NemesIIS (CVE-2026-142748) is a critical flaw in classic ASP.NET on Microsoft IIS web servers. Microsoft patched it on 8 December, and threat actors were exploiting it widely by the next day. Internet-facing web apps are where ARTEX usually starts, too. Microsoft calls ARTEX primarily a web application penetration testing tool.
-
-If you run IIS with ASP.NET, patch now. Then rotate your ASP.NET machine keys and look for .aspx files you don't recognise. Threat actors who took the keys before you patched can use them to get back in afterwards.
-
-Five things to check this week
-
-Your MDR response mode. If you're on Notify Only or Collaborate, think about switching to Authorize, so we can contain a threat straight away and tell you what we did. If you'd rather stay on Collaborate, there's an option that lets us act when we can't reach any of your contacts. When an attack moves in hours, waiting for a reply is where the time goes.
-
-Blind spots. Every server should have Sophos protection on it, Linux included. Connect Microsoft 365, Entra ID and your cloud platforms to Sophos MDR so we can see what's happening there too.
-
-Internet-facing web and database servers. Patch IIS and SQL Server, switch off xp_cmdshell if you don't need it, get rid of weak passwords, and keep admin pages off the internet.
-
-Your protection settings. Adaptive Attack Protection, which steps up defences when it spots a hands-on attack, is on by default. Check nobody has turned it off or weakened it with exclusions.
-
-Your own red team. If your testers use AI tools like ARTEX, tell us what they're running and from where, so we can tell their work from the real thing.
-
-Where this leaves you
-
-ARTEX is fast and stubborn, but it's working from a familiar playbook. Good basics shut a lot of doors. For whatever still gets through, you want someone watching around the clock who can act the moment it happens. That's the job we do every day.
-
-Want to learn more about Sophos MDR? Speak to an expert or explore Sophos MDR.
-
-Already a Sophos MDR customer? Contact the MDR team or your Sophos account representative if you have questions about your coverage.
-
-Sources
-
-Sophos X-Ops: ARTEX, attackers apply agentic AI
-
-Sophos CTU: Backstage at an ARTEX financial campaign
-
-FBI FLASH on ARTEX, via BleepingComputer
-
-FBI December PSA on automated defences, via BleepingComputer
-
-Sophos advisory: CVE-2026-142748
-
-BleepingComputer: NemesIIS widely exploited",first-party,1,full
-5bf8185f808f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos EDR and XDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-edr-and-xdr-guidance,Use the Threat Hunt Assistant,"Please refer to the guidance below for Sophos EDR and XDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Use the Threat Hunt Assistant. It is your NemesIIS threat hunting expert, trained on the latest Sophos intelligence and improving continuously.
-
-Learn where to find it, which prompts to use, and next steps if a threat is detected: Threat Hunt Assistant",first-party,36,full
-4b2e37a5d36a,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Network Security; Vulnerability Management; Server & Workload Protection; Cloud IPS,Article,NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance,"Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths","Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
-
-Geoblock. Block inbound traffic from countries with no business reason to reach your IIS servers: a Drop rule at the top of the rule list, source and destination zones set to Any, countries as the source. See Block countries using a firewall rule. It reduces noise but is not a silver bullet, so patching is still required.
-
-Check your web server protection (WAF) rules. Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths. Firewall rules aren't evaluated for traffic to a WAF interface, so use a blackhole DNAT rule or the WAF blocked countries setting instead.
-
-Turn on IPS, including on WAF rules. Apply an IPS policy to every rule that allows inbound traffic to IIS servers, set to Drop rather than alert only, with the latest signatures, including signature IDs 2313414, 67593, 67594, 67595 . Check the Sophos advisory and Counter measures for updates. Verify that firewalls have automatic signature pattern updates enabled and are running the latest signature packs containing coverage for CVE-2026-142748
-
-Contain a compromised web server. Block outbound traffic from web servers by default, including raw IP addresses and high ports such as 8000 to 8999, and investigate any traffic to port 8008, a sign of tunnelling out. Keep IIS servers in their own DMZ and block RDP, SMB, RPC and SSH from them to your internal network. In the cloud, also block 169.254.169.254.
-
-Turn on Active Threat Response (ATR) and Synchronized Security. Set ATR to log and drop, where your license includes it (Xstream Protection bundle). With Synchronized Security, the firewall can isolate a server when endpoint sees w3wp.exe launching suspicious processes. With the network protection bundle, you can start an ATR trial from Fusion if you haven't used a free trial in the last 90 days.
-
-Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.",first-party,36,full
 48b4adde542c,747ae08aa600,2026-12-11 00:00 UTC,General Security News,Sophos,Sophos Blogs,Server & Workload Protection; Vulnerability Management; Endpoint Security; File Security,Article,NemesIIS - Check your servers with Sophos AI Threat Hunter,https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter,"Distinguish confirmed IIS application-pool code execution, attempted exploitation, ordinary compilation, and unavailable evidence","Before you start Whatever the check finds, do these first to protect your servers:
 
 Install the three December Microsoft updates on every IIS server, then restart:
@@ -727,6 +774,21 @@ Block: block any download or command-and-control IP addresses the check found, a
 Rotate everything: machine keys, all the secrets listed above, and any credentials the attacker may have seen.
 
 Tell us: reply on your MDR case with what you found and what you've done.",first-party,36,full
+4b2e37a5d36a,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Network Security; Vulnerability Management; Server & Workload Protection; Cloud IPS,Article,NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance,"Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths","Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
+
+Geoblock. Block inbound traffic from countries with no business reason to reach your IIS servers: a Drop rule at the top of the rule list, source and destination zones set to Any, countries as the source. See Block countries using a firewall rule. It reduces noise but is not a silver bullet, so patching is still required.
+
+Check your web server protection (WAF) rules. Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths. Firewall rules aren't evaluated for traffic to a WAF interface, so use a blackhole DNAT rule or the WAF blocked countries setting instead.
+
+Turn on IPS, including on WAF rules. Apply an IPS policy to every rule that allows inbound traffic to IIS servers, set to Drop rather than alert only, with the latest signatures, including signature IDs 2313414, 67593, 67594, 67595 . Check the Sophos advisory and Counter measures for updates. Verify that firewalls have automatic signature pattern updates enabled and are running the latest signature packs containing coverage for CVE-2026-142748
+
+Contain a compromised web server. Block outbound traffic from web servers by default, including raw IP addresses and high ports such as 8000 to 8999, and investigate any traffic to port 8008, a sign of tunnelling out. Keep IIS servers in their own DMZ and block RDP, SMB, RPC and SSH from them to your internal network. In the cloud, also block 169.254.169.254.
+
+Turn on Active Threat Response (ATR) and Synchronized Security. Set ATR to log and drop, where your license includes it (Xstream Protection bundle). With Synchronized Security, the firewall can isolate a server when endpoint sees w3wp.exe launching suspicious processes. With the network protection bundle, you can start an ATR trial from Fusion if you haven't used a free trial in the last 90 days.
+
+Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.",first-party,36,full
 0d30b90de93f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Network Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance,"Turn it on globally first: if the global setting is off, per-server settings have no effect","Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
 
 Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
@@ -744,3 +806,21 @@ Protect Network Traffic ->
 Prevent malicious network traffic with packet inspection (IPS).
 
 Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.",first-party,36,full
+34dfc0bee2b8,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management; Attack Surface Discovery,Article,NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance,Open the latest external vulnerability and attack surface management reports in Report History,"Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
+
+Find exposed servers. Open the latest external vulnerability and attack surface management reports in Report History. Look for internet-facing IIS hosts, including servers nobody had on the asset list.
+
+Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
+
+Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.",first-party,36,full
+6adf051e3d8d,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos MDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance,"We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer","Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
+
+Help us act faster. Set your response mode to Authorize and deploy agents everywhere you can, so we can see more and contain threats sooner.
+
+Act on every recommendation we send.
+
+If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.",first-party,36,full
