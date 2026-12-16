@@ -1,4 +1,127 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d887511770e0,d887511770e0,2026-12-16 17:31 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Vulnerability Management; Network Security; Server & Workload Protection,Article,"CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd,"Overview On December 16, 2026, Cisco confirmed active exploitation of CVE-2026-131524, a critical remote code execution (RCE) vulnerability in the VPN web server shared by Cisco...","Overview
+
+On December 16, 2026, Cisco confirmed active exploitation of CVE-2026-131524, a critical remote code execution (RCE) vulnerability in the VPN web server shared by Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software. Cisco’s Product Security Incident Response Team (PSIRT) learned of the exploitation in November 2026.
+
+CVE-2026-131524 is a heap-based buffer overflow (CWE-122) with a CVSS v3.1 base score of 10.0. By sending crafted HTTP requests to the VPN web server, an unauthenticated remote attacker could execute arbitrary code as root or crash the device, causing a denial of service (DoS).
+
+Cisco has released patches for CVE-2026-131524 and states that no workarounds are available. Rapid7 strongly recommends that organizations upgrade affected devices on an emergency basis and investigate them for signs of prior compromise.
+
+Mitigation guidance
+
+Affected configurations
+
+ASA and FTD devices are vulnerable if they run an affected software release and have at least one of the following VPN features enabled. Administrators can use show running-config to check for either configuration.
+
+VPN feature
+
+What to look for in the running configuration
+
+SSL VPN
+
+An enable <interface_name> line under webvpn
+
+IKEv2 Remote Access VPN with client services
+
+crypto ikev2 enable <interface name> client-services port <port_numbers>
+
+Cisco confirmed that Secure Firewall Management Center (FMC) Software is unaffected.
+
+Affected and fixed versions
+
+Administrators can enter their platform and installed release in the Cisco Software Checker to determine whether CVE-2026-131524 affects their devices.
+
+Cisco’s September 2026 hardening releases fixed CVE-2026-131524. Those releases do not address four additional SSL VPN vulnerabilities Cisco disclosed on December 16, tracked as CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, and CVE-2026-131529. To address all five vulnerabilities, Cisco recommends following the fixed software guidance in its December SSL VPN advisory.
+
+Software branch
+
+September fix for CVE-2026-131524
+
+Upgrade guidance for all five vulnerabilities
+
+ASA 9.16
+
+9.16.4.103
+
+Migrate to a fixed release
+
+ASA 9.18
+
+9.18.4.94
+
+Migrate to a fixed release
+
+ASA 9.20
+
+9.20.4.49
+
+9.20.4.54
+
+ASA 9.22
+
+9.22.3.26
+
+9.22.3.50
+
+ASA 9.23
+
+9.23.1.47
+
+Migrate to a fixed release
+
+ASA 9.24
+
+9.24.1.26
+
+9.24.10.3
+
+FTD 7.0
+
+7.0.10
+
+Migrate to a fixed release
+
+FTD 7.2
+
+7.2.12
+
+Migrate to a fixed release
+
+FTD 7.4
+
+7.4.8
+
+Apply hot fix 7.4.12-HZ-3
+
+FTD 7.6
+
+7.6.6
+
+Apply hot fix 7.6.10-ES-1
+
+FTD 7.7
+
+7.7.13
+
+Migrate to a fixed release
+
+FTD 10.0
+
+10.0.2
+
+Migrate to a fixed release
+
+Cisco also identifies vulnerable builds of ASA 9.19 and FTD 7.3 but does not list a fixed release for either branch in the September or December tables. Organizations running those versions should consult Cisco Software Checker for upgrade guidance.
+
+Rapid7 customers
+
+Exposure Command, Vulnerability Management, and Nexpose customers
+
+Exposure Command, Vulnerability Management, and Nexpose customers can assess exposure to CVE-2026-131524 using an authenticated vulnerability check available in a future content release.
+
+Updates
+
+December 16, 2026: Initial publication.",first-party,3,full
 943606f8d973,943606f8d973,2026-12-16 14:00 UTC,General Security News,Rapid7,Rapid7 Blog,AI Security; Endpoint Security; Vulnerability Management,Article,Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak,https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak,"garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models","If you already test networks with Metasploit, you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak, the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings.
 
 Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit.
@@ -2174,172 +2297,3 @@ Mitigation
 Broadcom identifies vCenter 8.0 U3m as the fixed release for the 8.0 branch in VMSA-2026-0009 and its accompanying FAQ. Other release branches have their own guidance. Apply the vendor's supported update for the deployed product and keep the directory-service management interfaces reachable only by the systems that need them.
 
 The failed boundary spans both the SRP helper and the RPC runtime: a pending authentication key is exposed, and a connection can resolve a context that it does not own. Replacing predictable UUIDs alone leaves that ownership problem in place. We did not compare the vendor's fixed binaries, so this analysis does not attribute a particular code change to the patch.",first-party,12,full
-01ffc03ec7da,01ffc03ec7da,2026-11-20 10:30 UTC,General Security News,Rapid7,Rapid7 Blog,Identity Security Posture Management; Email and Collaboration Security; Vulnerability Management; File Security,Article,Metasploit Wrap Up: Breaking Zimbra's Identity Boundaries,https://www.rapid7.com/blog/post/pt-metasploit-wrap-up-breaking-zimbra-s-identity-boundaries,The vulnerability is a file write in the Advanced Malware Protection (AMP) File Reputation feature,"This release we have three pull requests from jburgess-r7 building out coverage for the identity-boundary issues detailed in Rapid7's Breaking Zimbra Identity Boundaries, Part One research.
-
-First up is a new shared mixin, Msf::Exploit::Remote::HTTP::Zimbra, which gives every current and future Zimbra module a common foundation for account/admin SOAP authentication, canonical identity resolution, mailbox-server lookup, and version parsing, allowing future modules to stay focused on the vulnerability instead of re-implementing Zimbra's SOAP plumbing.
-
-Built on top of that mixin are two new modules targeting CVEs from the same research track:
-
-CVE-2026-73571 (#22080) It's an authorization bypass in Zimbra's SaveDraftRequest handling that lets an ordinary authenticated user send mail as another local mailbox without a delegation grant, landing a message in the victim's own Sent folder in the process.
-
-CVE-2026-93637 (#22070) Is a rate-limit bypass in Zimbra's Network Edition GraphQL authentication endpoint, which lets credential-stuffing attempts skip the source-IP lockout counter that normally protects the SOAP login path.
-
-Both modules were validated against live Zimbra 10.1.16 Network Edition instances. Super cool contributions from our very own jburgess-r7.
-
-New module content (6)
-
-Zimbra SaveDraftRequest Email Impersonation
-
-Authors: Ayoub Nabil Boubagrat and Crypto-Cat
-
-Type: Auxiliary
-
-Pull request: #22080 contributed by jburgess-r7
-
-Path: admin/http/zimbra_email_impersonation
-
-CVE reference: CVE-2026-73571
-
-Description: Adds an auxiliary module for CVE-2026-73571, allowing an authenticated user to send email as another local mailbox on Zimbra 10.1.16. The module supports optional Inbox delivery verification.
-
-Zimbra GraphQL Authentication Rate Limit Bypass
-
-Author: Crypto-Cat
-
-Type: Auxiliary
-
-Pull request: #22070 contributed by jburgess-r7
-
-Path: scanner/http/zimbra_graphql_brute
-
-CVE reference: CVE-2026-93637
-
-Description: This adds an auxiliary scanner for CVE-2026-93637 that tests Zimbra Network Edition authentication through GraphQL batches. The module supports configurable batches, safe stopping controls, and storage of verified credentials.
-
-BeyondTrust Remote Support MRS Origin Validation File Upload
-
-Author: jheysel
-
-Type: Exploit
-
-Pull request: #22083 contributed by jheysel-r7
-
-Path: linux/http/beyondtrust_rs_mrs_file_upload
-
-CVE reference: CVE-2026-102764
-
-Description: Adds an exploit module for an origin validation vulnerability in Beyond Trust Remote Support which allows for unauthenticated file upload resulting in RCE. The vulnerability is tracked as CVE-2026-102764.
-
-Openfire Deleted Administrator Account Authentication Bypass RCE
-
-Authors: Admin9961, Jatin Mannepalli, h00die-gr3y h00die.gr3y@gmail.com, and xRogue
-
-Type: Exploit
-
-Pull request: #22043 contributed by mjatin2007
-
-Path: multi/http/openfire_deleted_admin_rce_cve_2024_25420
-
-CVE reference: CVE-2024-25420
-
-Description: Adds exploit module for CVE-2024-25420, an vulnerability in Ignite Realtime Openfire before 4.8.1 that allows a remote attacker to escalate privileges via the admin.authorizedJIDs system property component.
-
-Cisco Secure Email Gateway AMP Arbitrary File Write RCE
-
-Author: sfewer-r7
-
-Type: Exploit
-
-Pull request: #22028 contributed by sfewer-r7
-
-Path: unix/smtp/cisco_secure_email_gateway_amp_file_write_rce
-
-CVE reference: CVE-2026-76519
-
-Description: Adds a new exploit module for CVE-2026-76519 an unauth RCE in Cisco Secure Email Gateway which was disclosed last month by the vendor and reported as being exploited in-the-wild. The vulnerability is a file write in the Advanced Malware Protection (AMP) File Reputation feature. When processing a TAR file which contains a PAX archive, we can force an existing file to be overwritten. The module overwrites an existing script /data/bin/core_watch.sh with a Metasploit payload. This script file is executed every 5 minutes by a cron job, giving us RCE with root privs.
-
-Cisco Secure Email Gateway ECS Message-ID SQL Injection RCE
-
-Author: sfewer-r7
-
-Type: Exploit
-
-Pull request: #22024 contributed by sfewer-r7
-
-Path: unix/smtp/cisco_secure_email_gateway_ecs_sqli_rce
-
-CVE reference: CVE-2026-76461
-
-Description: This adds an exploit module for an unauthenticated SQL injection in the Cisco Secure Email Gateway (SEG) Email Cloud Scanner (ECS) URL-retrospective message database. We believe this is CVE-2026-76461 being tracked as, which was reported as being exploited in-the-wild last month as a zero-day.
-
-Enhancements and features (2)
-
-#22055 from kx7m2qd - Improve ADSelfService Plus check result clarity.
-
-#22091 from jburgess-r7 - This adds a shared Zimbra SOAP support for account and administrator authentication, account discovery, and version retrieval. Zimbra modules can now reuse consistent token routing, response validation, and error handling.
-
-Bugs fixed (24)
-
-#21879 from JothamB - Fixes a crash in the exploits/windows/local/unquoted_service_path module.
-
-#21931 from Pushpenderrathore - Improves the performance of Malleable profiles in versions of Ruby older than or equal to version 3.1.
-
-#21948 from s-r-e-e-r-a-j - Fixes a crash when running Metasploit with Apktool 3.x.
-
-#21968 from pauljccode - Fixes a crash when running Android payload generation.
-
-#21986 from Aaditya1273 - Fixed OptArray normalization so accepted values that differ only by capitalization are canonicalized and deduplicated correctly.
-
-#21991 from pauljccode - Fixes intermittent UDP receive failures when routing traffic through a Quectel modem session.
-
-#22026 from kx7m2qd - Fixes a warning message when running the SNMP login scanner module.
-
-#22062 from Yeagerist0 - Fix dlink_dir_645_password_extractor crashing after it extracts credentials.
-
-#22063 from Yeagerist0 - Fixes NoMethodError in auxiliary/scanner/misc/oki_scanner.
-
-#22074 from bc-idpotat - Skip invalid SPNs during LDAP enumeration.
-
-#22075 from Yeagerist0 - Removes duplicate target prefix from vnc_login module output.
-
-#22076 from Yeagerist0 - Removes duplicate target prefix from rsh_login and rlogin_login module output.
-
-#22078 from Yeagerist0 - Fixes auxiliary/scanner/http/coldfusion_locale_traversal ignoring FINGERPRINT when FILE is set.
-
-#22079 from Yeagerist0 - Fixes a crash when running the xorcom_completepbx_diagnostics_file_read module.
-
-#22087 from Yeagerist0 - Reject invalid bytes in the binary encoding checker.
-
-#22105 from dwelch-r7 - Updates the msfdb bootstrap capabilities when creating and securing a created PostgreSQL database.
-
-#22107 from jankesec - Removes duplicate peer:port prefixes from several scanners.
-
-#22108 from jankesec - Removes duplicate peer:port prefixes from several scanners.
-
-#22111 from cgranleese-r7 - Adds additional validation to Metasploit's hardware bridge support.
-
-#22116 from Army-R - Updates the post/windows/manage/enable_rdp module's error handling.
-
-#22128 from sjanusz-r7 - Fixes false positives reported by the check method for auxiliary/gather/solarwinds_webhelpdesk_backdoor.
-
-#22142 from Yeagerist0 - Fixes Msf::RPC::JSON::Request rejecting valid JSON-RPC responses as InvalidResponse when symbolize_names: false is used.
-
-#22143 from urvalkheni - Fixes a crash when running the pihole_domains_api_exec module when a token is not found.
-
-#22151 from sjanusz-r7 - Fixes a false positive result in the auxiliary/scanner/http/litellm_proxy_sqli vulnerability detection check.
-
-Documentation added (1)
-
-#21937 from satanonsteroids2024-zzz - Updates the msfvenom help menu documentation.
-
-You can always find more documentation on our docsite at docs.metasploit.com.
-
-Get it
-
-As always, you can update to the latest Metasploit Framework with msfupdate and you can get more details on the changes since the last blog post from GitHub:
-
-Pull Requests 6.5.9…6.5.11
-
-Full diff 6.5.9…6.5.11
-
-If you are a git user, you can clone the Metasploit Framework repo (master branch) for the latest. To install fresh without using git, you can use the open-source-only Nightly Installers or the commercial edition Metasploit Pro",first-party,1,full

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:05:07.093512+00:00",
+ "generated": "2026-12-16T22:13:06.493602+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -2430,6 +2430,27 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Rhys Arkins",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Socket"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "articles": [
+    {
+     "title": "Rhys Arkins Joins Socket as Head of Product, Autonomous Remediation",
+     "link": "https://socket.dev/blog/rhys-arkins-joins-socket?utm_medium=feed",
+     "source": "Socket",
+     "date": "2026-12-16T18:18:14.970000+00:00"
     }
    ]
   },

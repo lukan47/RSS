@@ -1,4 +1,51 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+f3d6f48dffb8,747ae08aa600,2026-12-16 20:17 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Vulnerability Management; Email and Collaboration Security; Identity Security Posture Management,Article,2026 Wrapped: Security Lessons for MSPs,https://arcticwolf.com/resources/blog/2026-wrapped-security-lessons-for-msps/,NemesIIS (CVE-2026-142748) is a critical-severity vulnerability enabling unauthenticated remote code execution on vulnerable IIS servers and was exploited within hours of public...,"2026 was a year where there was more of everything: more AI-driven attacks, more vulnerabilities to patch, and more attention on the tools technicians rely on every day. Managed service providers (MSPs) sit at the center of dozens of networks, which makes them some of the busiest defenders around and some of the most efficient targets an attacker can find.
+
+As we head into 2027, let’s look back at a few shifts that shaped the year for MSPs, what each one means for your business, and the priorities worth carrying into the new year.
+
+AI-driven Attacks Became Mainstream
+
+In November, the FBI released an advisory on ARTEX, an open-source penetration testing framework that uses AI agents to automate cyber attacks. An attacker can describe a goal in plain language and AI agents will scout for openings, test stolen credentials, exploit weaknesses, and move deeper into the network. Arctic Wolf Labs has been tracking the growing use of agentic penetration testing frameworks and what these faster timelines mean for defenders. For years, the time and skill these techniques required spared many organizations, but now AI is lowering the barrier to entry. The technical debt organizations have built up over the years is now far easier for threat actors to find and use. The backlog of known issues has become a list of open doors.
+
+Attackers are using AI on the human side too. Social engineering is one of the oldest cons there is, but now every con artist has been handed a writers’ room and a voice actor. Hyperrealistic emails, vishing attacks, and tailored communications now take minutes to produce. For MSPs, the trust customers place in you has become part of the attack surface.
+
+Record-high Vulnerabilities Crushed the Queue
+
+Published CVEs passed 100,000 in mid-November, more than double the total for all of 2025. For MSPs, every new disclosure kicks off the same round of questions that cascade across every customer, along with a flurry of emails asking whether they’re affected.
+
+Autonomous vulnerability discovery and frontier AI models dominated the headlines all year. PHP2Shell (CVE-2026-109618 and CVE-2026-109619) is a pair of critical flaws in PHP, the programming language behind a large share of the world’s websites. NemesIIS (CVE-2026-142748) is a critical-severity vulnerability enabling unauthenticated remote code execution on vulnerable IIS servers and was exploited within hours of public disclosure. When every day brings a new emergency, the real work is deciding what goes first.
+
+The Tools You Trust Became the Target
+
+In the 2026 Arctic Wolf® Threat Report, 65% of non-BEC incident response cases traced back to abuse of external remote access tools, including RDP, VPN, and RMM tools. It put a number to what many MSPs already felt, and the trend continued this year with RMM attacks making the headlines multiple times.
+
+There’s more than one way attackers can abuse RMM tools, whether that’s hijacking an MSP’s console through missing MFA or misconfigurations, installing a rogue RMM next to the real one once they’re inside, or tricking users into granting them remote access through tactics like vishing. Attackers know one console can open the door to dozens or hundreds of customers, which makes your own tooling one of the most valuable targets in your customers’ supply chain.
+
+More Swivel-Chair Work Meant More Places to Miss an Attack
+
+Tool sprawl long predates 2026, but MSPs raised it with us again this year. With record vulnerability disclosures and AI-driven attacks already stretching their teams, it only compounded the workload they already carry. Most MSPs run customer environments on a patchwork of software and licenses, driving up operational costs while slowing down technicians. Analysts lose hours switching between portals and hunting for data, causing a swivel-chair effect that can lead to burnout.
+
+The bigger problem is what falls between the tools. Each point product sees its own slice of the environment and tools that don’t talk to each other create a backdoor for attackers to slip through.
+
+What MSPs should prioritize in 2027
+
+Match the speed of the attacks. Your security capabilities must keep pace with a more automated adversary, which takes two things working together. The first is getting the fundamentals in place, including strong identity controls, least-privilege access, and a full inventory of every system, app, and server your customers expose to the internet. The second is detection and response built for the machine speed of modern attacks, with AI handling triage and investigation around the clock. That approach should connect signals across endpoint, network, identity, cloud, and email using the tools you already have so an attack that moves between systems shows up as one story.
+
+Secure your own access. Require multi-factor authentication (MFA), limit technician access to the accounts they support, keep a list of approved remote access tools and treat any other tool as suspicious. Having a strong security awareness and training solution is also important to reduce human risk at each organization, so employees can recognize fake IT support calls and messages before they grant anyone remote access.
+
+Prioritize by your customers’ real exposure. For someone managing dozens of environments, a vulnerability that needs fixing tonight for one client may barely matter to the next. It’s critical to go beyond generic CVSS scores and consider a customer’s business context, asset criticality, threat intelligence, and exploit likelihood when prioritizing. Fewer fire drills mean fewer technician hours spent on flaws that never affected the customer.
+
+How Arctic Wolf helps MSPs keep up
+
+As AI shrinks the time between an attacker’s first move and real damage, keeping up across every customer takes around-the-clock detection and response. Most MSPs can’t justify building their own security operations center (SOC) to get it, so many end up with a stack of siloed tools or self-monitoring that doesn’t cover nights and weekends. With Arctic Wolf, you don’t have to build it yourself.
+
+Aurora® Managed Detection and Response (MDR) runs on the Aurora Agentic SOC to provide 24×7 detection, investigation, and response. Hundreds of agents investigate threats in parallel and human experts stay in the loop. Our open platform works with the tools organizations already own, with no rip-and-replace required.
+
+Speed only helps if you can trust the result. Many AI security tools hand you an outcome without showing how they got there, which leaves you choosing between taking it on faith or rebuilding the investigation by hand. We give admins a clear record to review before they act on AI-driven decisions. They can see how AI contributes to each investigation, validate the reasoning, and know when human experts stepped in.
+
+Start 2027 with a plan
+
+Register here for our live webinar on January 13, where you can learn how to actually scale MDR across your customer base and keep up with today’s AI-driven threat landscape.",first-party,36,full
 f7f7be6b6f33,f7f7be6b6f33,2026-12-15 18:29 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,Threat and Exposure Management; Vulnerability Management; Identity Security Posture Management; Threat Intelligence,Article,Anticipate Your Adversary With a Threat-Informed Exposure Strategy,https://arcticwolf.com/resources/blog/anticipate-your-adversary-with-a-threat-informed-exposure-strategy/,The Common Vulnerability Scoring System (CVSS) and the Known Exploited Vulnerabilities (KEV) catalog make a good first filter,"With the vulnerability apocalypse, rogue AI at play, and misconfigurations influencing cascading disruptions, security teams have never had to deal with more risk than right now. Attack surface and exposure management tools now surface thousands of findings across the environment. And that’s only if a security team has pursued a proactive cyber risk strategy; many teams continue to fend off bad actors blind.
 
 But attackers don’t work through a queue of risk events. They chain together whatever works until they reach the crown jewels. Too often, it only takes one path.
@@ -1148,72 +1195,3 @@ Summary
 Data Explorer gives your team visibility into security activity without the overhead of running a SIEM platform. It turns enriched data and raw logs into answers for threat investigation, operational troubleshooting, and audit questions. It also gives you a shared investigation surface for working with our security teams, who continue to manage detection and response.
 
 To see Data Explorer in action, watch the demo video:",first-party,1,full
-3c0c9b80708f,3c0c9b80708f,2026-12-02 20:26 UTC,Product & Roadmap,Arctic Wolf,Arctic Wolf Blog,Threat Intelligence; Vulnerability Management; AI Security; Endpoint Security,Article,Aurora® Adaptive Threat Protection is Now Generally Available,https://arcticwolf.com/resources/blog/aurora-adaptive-threat-protection-is-now-generally-available/,"Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability...","Built to meet the moment, with AI-powered intent detection that is designed to disrupt attacks mid-flight and reverse them
-
-Ask a security practitioner how the work feels right now. You won’t hear fear. You’ll hear that they’re overwhelmed. Alerts are arriving faster than anyone can read them, new exploits are being published every day, and patching is getting even harder because the velocity at which vulnerabilities are discovered is accelerating. So too is the rate of innovation in the threat landscape. Simply put, exploits land before the patches ship. On top of all that, the budget to do something about it hasn’t moved.
-
-That overwhelming feeling that security practitioners are experiencing isn’t imagined, and the data bears it out.
-
-Today we’re introducing Aurora® Adaptive Threat Protection to help practitioners face the growing threats in the AI-powered landscape. It’s a new endpoint security solution designed to identify malicious intent from how activity unfolds on the endpoint, disrupt attacks mid-flight, and reverse the attack chain. Before getting into how it works, though, let’s dig into the landscape challenges that we built it to solve.
-
-Ransomware is Still Pervasive
-
-In the Arctic Wolf 2026 Threat Report, ransomware accounted for 44% of Arctic Wolf® Incident Response (IR) cases, the fourth consecutive report where it has topped the list. That tracks with what the rest of the industry is seeing, where 48% of all breaches now involve ransomware and public disclosures rose 24.9% year over year.Credential theft feeds all of it, with 1.7 billion credentials harvested from 7.4 million infected devices.
-
-Response Capacity Isn’t Keeping Pace
-
-October gave us a clear look at the strain, where incident response case referrals from our insurance partners rose 78% against an average month. The mix also shifted toward the more damaging end, with network intrusions up 96% while business email compromise (BEC) rose by just 9%. Threat actors are going after more than direct payouts and data exfiltration, and ransomware activity is on the rise again.
-
-While the pace and severity of threats are increasing, the resources to meet that demand haven’t. According to the World Economic Forum’s Centre for Cybersecurity, security budget growth has slowed by 75% since 2022 and the talent gap hasn’t gotten any smaller, meaning that teams are covering more ground with the same people.
-
-Exploitation Has Gone Autonomous
-
-November brought the development defenders have been bracing for. Google Threat Intelligence Group reported that it observed, for the first time, threat actors using large language model (LLM) frameworks to fully automate vulnerability discovery and exploitation with no human in the loop. Consistent with the other data points, the same report noted that disclosures and exploits nearly doubled between January and August 2026. Zero-day exploits climbed from an average of eight per month in 2025 to 11 per month in 2026, before spiking to 22 in August.
-
-What’s changing in the threat landscape? Machine speed. Researchers built working exploits for two PaperCut zero-days within a day of disclosure, and one attacker expanded an initial foothold to domain administrator within minutes. The FBI reported that intrusions using one autonomous framework reached privileged access in under three hours from first targeting.
-
-Attackers are trading stealth for velocity, so these attacks are catchable by a defense that moves at the same speed and identifies signals earlier in the attack chain.
-
-Ransomware Brings it Back to the Endpoint
-
-We have heard from many security professionals that the endpoint problem is solved and that their best-of-breed solution has them covered. The data suggests otherwise. Ransomware executes on the endpoint, and when encryption happens that means security didn’t meet the moment.
-
-That’s rarely one product failing on its own. More often it’s a security operations problem. An asset was never covered. A policy was never tuned. A signal fired at 2 a.m. and nobody was watching. A security tool was blinded before the payload ran. Simply put, having best-of-breed solutions doesn’t mean secure by default.
-
-There’s also a real detection gap, and it’s specific. Endpoint detection and response (EDR) is good at catching what’s obviously bad. The harder problem is the deliberately ambiguous gray zone, where attackers use valid credentials, native admin tools, and single-use payloads that don’t look wrong until it’s too late.
-
-“Attackers no longer need malware to cause damage. They can use legitimate tools, trusted credentials, and AI-driven automation to hide in plain sight, all at machine speed. That’s why endpoint security needs to evolve. Endpoint detection and response does rich detection well, but that work needs to happen earlier. Aurora Adaptive Threat Protection shifts the mindset from detection and response to a pre-emptive approach, identifying malicious intent and disrupting threats earlier in the attack chain.”
-
--Dan Schiappa, President of Technology and Services, Arctic Wolf
-
-At Arctic Wolf, we’re experts in security operations and in working with customers to operationalize their security program. But we also recognize that, to meet the machine-speed moment, we needed to provide another layer of defense to stave off the growing wave of AI-powered threats.
-
-Introducing Aurora Adaptive Threat Protection
-
-Aurora Adaptive Threat Protection is a new endpoint security solution that unlocks intent-based detection to provide a new layer of defense designed to meet the moment and mitigate the risks of modern AI-powered attacks.
-
-At the heart of it is the Aurora Intent Engine, which is designed to predict how endpoint activity should unfold so malicious intent surfaces when activity diverges from the path it should have taken. Underneath that sits a causal graph, continuously mapping process, file, registry, and API call activity, as well as how those relate over time.
-
-Here is what makes the technology tick. An indicator of compromise tells you something already happened, so the Aurora Intent Engine looks for Indicators of Intent instead. Each one is a proprietary tactic, technique, or procedure (TTP) that we define and maintain. When the engine sees a behavior worth noting, it tags that behavior and places it in the graph, which builds causally ordered chains of TTPs. Those chains read like sentences, and a small language model reads them to judge where the story is heading.
-
-The design matters because it judges the accumulated sequence instead of the newest event. It’s designed to evaluate the story as it forms, so there are multiple points to identify malicious intent. And when the story turns malicious, Aurora Adaptive Threat Protection disrupts the attack mid-flight.
-
-Smart Rollback then undoes it. The proprietary journaling is designed to reverse the attack chain to the state before persistence was established, restore complete file metadata, and disable persistence across the system. Your team can restore a device instead of rebuilding it.
-
-And finally, the Attack Map is designed to lay out what happened before and after the alert, so analysts can see the shape of an attack without reconstructing it by hand or spending hours on a forensic deep dive just to find the root cause.
-
-Aurora Adaptive Threat Protection Enhances What You Already Own
-
-Aurora Adaptive Threat Protection is designed to deploy alongside your existing endpoint protection platform (EPP) and EDR tools, whether that’s a third-party platform or Aurora Endpoint Security. There’s nothing to rip out and no migration to schedule. It is designed to run with minimal impact on endpoint performance, memory, and CPU use.
-
-Beta participants told us this is exactly what they were after. Of those who answered our survey, 86% joined because they wanted stronger protection against emerging or unknown threats, and emerging or previously unknown malware was the concern they named most often.
-
-A New Element of Defense in Depth
-
-Catching attacks earlier on the endpoint addresses part of the problem, but the gaps around it need attention, too. Aurora Attack Surface Management finds the assets that have no coverage, Aurora Vulnerability Management prioritizes what to fix first, and Aurora Managed Detection and Response (MDR) puts eyes on the environment 24×7. Aurora Adaptive Threat Protection adds a preemptive layer where attacks land.
-
-All of it runs on the Aurora Superintelligence Platform, which processes more than one trillion security events every day for more than 11,000 customers.
-
-Available today
-
-Aurora Adaptive Threat Protection is generally available now, and it’s designed to meet the moment. Check out what Aurora Adaptive Threat Protection can do here and reach out to your Arctic Wolf representative to request a demo.",first-party,1,full

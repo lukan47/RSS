@@ -1,4 +1,99 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+26a7188650d0,a1e249615693,2026-12-16 17:35 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Data Security Posture Management,Article,CVE-2026-127507 (Oracle24Shell): 24-year-old Oracle Database flaw enables pre-auth remote code execution,https://orca.security/resources/blog/cve-2026-127507-oracle24shell-24-year-old-oracle-database-flaw-enables-pre-auth-remote-code-execution/,"A critical vulnerability in Oracle Database’s XML DB component, CVE-2026-127507 (CVSS 9","A critical vulnerability in Oracle Database’s XML DB component, CVE-2026-127507 (CVSS 9.8), lets attackers execute operating system commands as the oracle service account by sending malformed HTTP authorization headers. No authentication is required. Because exploitation can lead to full database compromise, data exfiltration, and lateral movement, immediate patching is required.
+
+CVE-2026-127507 at a glance
+
+CVE: CVE-2026-127507 (“Oracle24Shell”)
+
+Severity: Critical, CVSS 9.8
+
+Affected component: Oracle Database XML DB (HTTP Authorization header parser, qmhParseAuth)
+
+Authentication required: None
+
+Attack vector: The TNS listener on TCP 1521 (via PRESENTATION=HTTP) and the XDB HTTP/WebDAV interface (historically TCP 8080)
+
+Impact: OS-level command execution as the oracle user
+
+Vulnerable since: Oracle Database 9.2.0.1 (2002)
+
+Exploitation status: Technical write-up and demonstration published; no weaponized exploit code, no confirmed in-the-wild exploitation, not on CISA’s KEV catalog
+
+Fix: Oracle Database 19.33 or later, 23.26.4 or later, or the December 2026 Critical Security Patch Update (CPU465) for 21c
+
+How does the Oracle24Shell vulnerability work?
+
+The issue originates in the HTTP Authorization header parser (qmhParseAuth) in Oracle Database’s XML DB. A specially crafted credential string triggers an integer underflow, which leads to a one-byte out-of-bounds write.
+
+By sending a malformed authorization header in a specific format through the TNS listener (TCP 1521) or the XDB HTTP/WebDAV interface, attackers can achieve full OS-level command execution as the oracle user. That can compromise the entire database server and any data it holds.
+
+The vulnerable code has existed since Oracle Database 9.2.0.1, released in 2002, making this a 24-year latent vulnerability. Security researchers who discovered the flaw dubbed it “Oracle24Shell” and published a technical write-up and demonstration of the exploitation chain.
+
+Which Oracle Database versions are affected by CVE-2026-127507?
+
+The following Oracle Database XML DB versions are affected:
+
+19.3 through 19.32
+
+21.3 through 21.24
+
+23.4.0 through 23.26.3
+
+These versions are widely deployed across on-premises data centers and cloud-hosted IaaS environments. The vulnerability is reachable through the standard TNS listener on TCP 1521 (via PRESENTATION=HTTP) and through the XDB HTTP/WebDAV interface (historically on TCP 8080).
+
+Exploitation requires only network access and knowledge of a database service name. Service names follow a predictable format and default to FREEXDB on Oracle Database Free.
+
+Is CVE-2026-127507 being exploited in the wild?
+
+At the time of writing, security researchers have published a technical write-up and demonstration but no weaponized exploit code, and no in-the-wild exploitation has been confirmed. The vulnerability is not currently listed on CISA’s Known Exploited Vulnerabilities (KEV) catalog.
+
+Regardless, the severity and ease of exploitation make this vulnerability high risk, especially for internet-facing Oracle Database deployments. For vulnerability management teams, that means treating exposed instances as a priority rather than waiting for a KEV listing.
+
+What can attackers do with Oracle24Shell?
+
+Successful exploitation could allow attackers to:
+
+Execute arbitrary commands on the database server
+
+Exfiltrate sensitive data from the database
+
+Move laterally within the network
+
+The result can be service disruption, data exposure, or full infrastructure compromise.
+
+How to fix CVE-2026-127507
+
+Upgrade to a patched Oracle Database version
+
+19c: Upgrade to 19.33 or later
+
+23: Upgrade to 23.26.4 or later
+
+21c: Apply the December 2026 Critical Security Patch Update (CPU465)
+
+Versions prior to 19c are unsupported and do not receive fixes. Upgrading to a supported release is essential.
+
+Apply the fix for CVE-2026-127506 too
+
+A separate critical flaw in Oracle Text (CVE-2026-127506, CVSS 9.9) is addressed in the same patch update. It requires authentication and is not resolved by patching CVE-2026-127507 alone, so organizations should make sure both fixes are applied.
+
+Interim mitigations until you can patch
+
+Restrict TCP 1521 listener access to trusted clients only, using network segmentation or firewall rules
+
+Disable or block XML DB HTTP/WebDAV endpoints if no application depends on them
+
+Don’t rely on a WAF: WAFs may not inspect TNS listener traffic and are not a substitute for patching
+
+How to detect Oracle24Shell exploitation attempts
+
+Because the vulnerable code executes before authentication, database audit logs will not record exploitation attempts. Organizations should monitor listener connection logs and host-level process creation logs to detect potential exploitation activity. On cloud-hosted database servers, runtime detection for critical workloads can surface unexpected processes spawned by the oracle user.
+
+How can Orca help?
+
+Orca enables customers to quickly identify assets running vulnerable Oracle Database versions and understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality. That lets teams prioritize remediation based on real risk rather than CVSS alone.
+
+Orca’s platform highlights affected assets directly in the news view, helping security teams focus on the most critical remediation paths first.",first-party,4,full
 982a8b5a3847,982a8b5a3847,2026-12-15 17:04 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Cloud Risk Management; Attack Surface Discovery; Vulnerability Management,Article,NSPM-19: What the 30-Day Inventory Deadline Means for Federal Cloud Security,https://orca.security/resources/blog/nspm-19-what-the-30-day-inventory-deadline-means-for-federal-cloud-security/,"Section 4 launches an interagency process to update incident response playbooks for SI-enabled threats, and Section 5 directs agencies to protect good-faith vulnerability...","Key takeaways
 
 On December 11, 2026, the President signed NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence,” directing federal civilian agencies to use AI (which the memo calls “Super Intelligence,” or SI) to find and close cyber gaps.
@@ -242,7 +337,7 @@ How can Orca help?
 
 Orca enables customers to quickly identify assets running vulnerable Vite versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize the vulnerabilities that pose real risk rather than relying on CVSS alone. Orca’s platform highlights affected assets directly in the news view, helping security teams focus on the most critical remediation paths first.
 
-With agentless scanning, coverage extends to the developer and CI/CD workloads where exposed dev servers tend to run. Attack path analysis shows whether a vulnerable Vite instance is reachable from the internet and what it can reach, while cloud detection and response helps teams spot post-exploitation activity such as unexpected outbound C2 traffic. To find vulnerabilities earlier in development, Orca also connects code-level findings to the workloads they run on.",first-party,4,full
+With agentless scanning, coverage extends to the developer and CI/CD workloads where exposed dev servers tend to run. Attack path analysis shows whether a vulnerable Vite instance is reachable from the internet and what it can reach, while cloud detection and response helps teams spot post-exploitation activity such as unexpected outbound C2 traffic. To find vulnerabilities earlier in development, Orca also connects code-level findings to the workloads they run on.",first-party,5,full
 9e92940b5d9d,747ae08aa600,2026-12-11 17:15 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management; Endpoint Security; Server & Workload Protection,Article,CVE-2026-105519: Critical Microsoft IIS authentication bypass actively exploited,https://orca.security/resources/blog/cve-2026-105519-critical-microsoft-iis-authentication-bypass-actively-exploited/,"A critical vulnerability (CVE-2026-105519, CVSS 8","A critical vulnerability (CVE-2026-105519, CVSS 8.1) was disclosed affecting Microsoft Internet Information Services (IIS), allowing attackers to bypass application access restrictions via path equivalence manipulation. Due to the potential for unauthorized access, data exposure, and remote code execution on internet-facing servers, immediate patching is required.
 
 CVE-2026-105519 at a glance
@@ -705,68 +800,3 @@ Organizations still running Exchange 2016 or 2019 should plan migration to Excha
 How Orca helps you find and prioritize vulnerable Exchange Server assets
 
 Orca enables customers to quickly identify assets running vulnerable versions of Exchange Server, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first.",first-party,36,full
-100c7eb3896d,146bd2d7dcd6,2026-12-07 19:50 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Identity Security Posture Management,Article,Critical PingIDM Vulnerabilities Actively Exploited in the Wild,https://orca.security/resources/blog/critical-pingidm-vulnerabilities-actively-exploited-in-the-wild/,CVE-2026-80325 (CWE-732: Incorrect Permission Assignment for Critical Resource) allows an authenticated attacker with low privileges to execute arbitrary scripts on the IDM...,"Two critical vulnerabilities (CVE-2026-80325, CVSS 9.9 and CVE-2026-80326, CVSS 8.8) were disclosed affecting Ping Identity’s PingIDM (formerly ForgeRock Identity Management), allowing attackers to execute arbitrary scripts and escalate privileges via policy object validation and managed object copying flaws. Due to the confirmed active exploitation and CISA KEV listing, immediate patching is required.
-
-CVE-2026-80325 and CVE-2026-80326 at a glance
-
-Affected product: Ping Identity PingIDM (formerly ForgeRock Identity Management)
-
-Severity: Critical, CVSS 9.9 (CVE-2026-80325) and CVSS 8.8 (CVE-2026-80326)
-
-Authentication required: Low-privileged account only; no administrator access or user interaction needed
-
-Impact: Arbitrary script execution and privilege escalation to full application takeover
-
-Exploitation status: Actively exploited in the wild
-
-CISA KEV: Both CVEs added December 4, 2026, with a federal remediation deadline of December 7, 2026
-
-Fix: Upgrade to PingIDM 8.1.2, 8.0.3, or 7.5.4 and apply the configuration update in PingIDM-SECADV202607
-
-What are CVE-2026-80325 and CVE-2026-80326?
-
-The issues originate from PingIDM’s permission handling mechanisms.
-
-CVE-2026-80325 (CWE-732: Incorrect Permission Assignment for Critical Resource) allows an authenticated attacker with low privileges to execute arbitrary scripts on the IDM server by abusing policy object validation, leading to complete application compromise.
-
-CVE-2026-80326 (CWE-281: Improper Preservation of Permissions) enables a lower-privileged authenticated user to bypass field-level access controls through managed object copying, resulting in privilege escalation and potential takeover of the application.
-
-How do attackers exploit the PingIDM vulnerabilities?
-
-Both vulnerabilities are network-accessible, require only low-level authentication (not administrator access), need no user interaction, and carry total technical impact per CISA’s SSVC assessment. CISA added both CVEs to its Known Exploited Vulnerabilities (KEV) catalog on December 4, 2026, with a federal remediation deadline of December 7, 2026.
-
-Which PingIDM versions are affected?
-
-The following components are affected:
-
-CVE-2026-80325: PingIDM versions 7.3.0 through 7.3.3, 7.4.0 through 7.4.3, 7.5.0 through 7.5.3, 8.0.0 through 8.0.2, and 8.1.0 through 8.1.1.
-
-CVE-2026-80326: PingIDM versions 7.0.0 through 7.0.4, 7.1.0 through 7.1.6, 7.2.0 through 7.2.2, 7.3.0 through 7.3.3, 7.4.0 through 7.4.3, 7.5.0 through 7.5.3, 8.0.0 through 8.0.2, and 8.1.0 through 8.1.1.
-
-Which PingIDM deployments are most at risk?
-
-PingIDM is widely used in enterprise environments for cloud and hybrid identity governance, provisioning, and lifecycle management. Organizations relying on PingIDM for identity management across their infrastructure are at risk.
-
-Why are the PingIDM vulnerabilities high risk?
-
-At the time of writing, no public proof-of-concept exploit has been released, but CISA has confirmed active exploitation in the wild. The severity of these flaws, combined with the low barrier to exploitation, makes them high risk, especially for internet-facing PingIDM deployments.
-
-Successful exploitation could allow attackers to execute arbitrary scripts on the server, escalate privileges from a low-level account to full application control, and potentially access sensitive identity data, leading to service disruption, data exposure, or full infrastructure compromise.
-
-How to patch and mitigate CVE-2026-80325 and CVE-2026-80326
-
-Users should upgrade immediately to PingIDM 8.1.2, 8.0.3, or 7.5.4 and apply the required configuration update described in vendor advisory PingIDM-SECADV202607. Organizations on older branches (7.4 and below) should consult the vendor advisory for specific remediation steps. Additionally, organizations should:
-
-Restrict network access to PingIDM management interfaces.
-
-Audit policy objects and managed objects for unexpected modifications.
-
-Rotate credentials if tampering is suspected.
-
-Perform forensic triage to detect prior compromise.
-
-Federal agencies must remediate by December 7, 2026 under BOD 22-01.
-
-How Orca helps you find and prioritize vulnerable PingIDM assets
-
-Orca enables customers to quickly identify assets running vulnerable versions of PingIDM, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first.",first-party,6,full

@@ -1,4 +1,97 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+12db40fb3a6e,9e7054753582,2026-12-16 15:42 UTC,Vulnerabilities & Patching,Fortinet,Bleeping Computer,Vulnerability Management; Identity Security Posture Management; Threat Intelligence; AI Security,Article,Hackers exploit critical FortiWeb flaw to create rogue admin accounts,https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/,"In the observed attacks, threat actors exploited the vulnerability to create rogue admin accounts, allowing them to maintain persistent access even after security updates were...","Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications.
+
+The vulnerability, tracked as CVE-2026-142383, has a CVSS severity score of 9.8 and was discovered internally by Fortinet Product Security researcher Gwendal Guegniaud using the Claude Mythos AI model.
+
+Fortinet disclosed and patched the vulnerability on December 9, describing it as a path confusion vulnerability in the FortiWeb management GUI.
+
+""An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator,"" reads Fortinet's security advisory.
+
+The vulnerability impacts the following FortiWeb versions:
+
+Version
+
+Affected versions
+
+Fixed version
+
+FortiWeb 8.0
+
+8.0.2 through 8.0.5
+
+8.0.6 or later
+
+FortiWeb 7.6
+
+7.6.5 through 7.6.9
+
+7.6.10 or later
+
+FortiWeb 7.4
+
+7.4.10 through 7.4.13
+
+7.4.14 or later
+
+FortiWeb 7.2
+
+7.2.12
+
+7.2.13 or later
+
+While Fortinet's advisory does not indicate that the vulnerability is being actively exploited, security researchers at Lava Security now report observing attacks beginning on December 15.
+
+Exploited to access internal networks
+
+In a report published today, Lava Security researchers Michael Katchinskiy and Shaul Rachmani say they observed exploitation attempts from eight sources against a FortiWeb honeypot deployed yesterday.
+
+Lava says this follows the public release of a proof-of-concept exploit around December 13.
+
+The first exploit attempt was recorded within two hours after the researchers brought a honeypot online.
+
+The vulnerability lets attackers bypass authentication and access an internal FortiWeb endpoint to perform administrative operations by sending specially crafted HTTP requests.
+
+In the observed attacks, threat actors exploited the vulnerability to create rogue admin accounts, allowing them to maintain persistent access even after security updates were installed.
+
+On December 16, a threat actor used one of these accounts to log in to the honeypot over SSH and conduct an intrusion lasting more than two and a half hours.
+
+During the attack, the threat actor obtained a complete configuration backup containing administrator password hashes, credentials for other services, and TLS private keys for websites protected by the appliance.
+
+The attacker then modified the FortiWeb WAF configuration to expose previously inaccessible internal web applications and successfully authenticated to one of them using credentials recovered from the stolen configuration within two hours of logging in.
+
+The attacker then attempted to compromise an internal application server but was unsuccessful.
+
+Lava Security warns that installing security updates does not remove administrator accounts previously created by attackers, allowing them to retain access to patched appliances.
+
+Therefore, after installing the updates, administrators should restrict access to FortiWeb management interfaces and review their devices for unauthorized administrator accounts.
+
+If administrators discover evidence of a compromise, they should assume the device's configuration was stolen, rotate stored credentials, and reissue certificates whose private keys were stored on the appliance.
+
+Lava Security has shared a list of indicators of compromise, including IP addresses and administrator account names associated with the observed attacks, in its report.
+
+Fortinet devices have been targeted in similar attacks this year, with hackers breaching FortiGate firewalls in January to create rogue accounts and steal device configurations.
+
+In June, a massive data leak dubbed ""FortiBleed"" exposed VPN credentials linked to nearly 74,000 Fortinet firewall URLs worldwide, and researchers believe the credentials came from stolen device configurations.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Fortinet warns of critical FortiManager flaw exploited in attacks
+
+InfraTrust report warns of exploited flaws in critical network infrastructure
+
+CISA warns of critical VMware vCenter Server flaw exploited in attacks
+
+New Palo Alto Networks PAN-OS flaw actively targeted in attacks
+
+SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks",press,3,full
 0108ed94cf86,9e7054753582,2026-12-16 16:36 UTC,Vulnerabilities & Patching,Fortinet,Help Net Security,Vulnerability Management; Identity Security Posture Management,Article,"Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/,How the attack unfolded “We first noticed exploitation on December 15,"Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned today.
 
 The company detected the attacks on a FortiWeb honeypot they put online on December 15, and documented what they’ve seen from this vantage point.
@@ -49,7 +142,7 @@ The researchers advised FortiWeb admins to update their instances to one of vers
 
 But they should also check whether they have been compromised. Unknown admin accounts may point to compromise, and should be removed.
 
-“If you find one, assume the configuration was taken. Rotate the admin, directory, RADIUS, SNMP and backup credentials stored on the device, and reissue the certificates whose private keys it holds,” they added.",press,2,full
+“If you find one, assume the configuration was taken. Rotate the admin, directory, RADIUS, SNMP and backup credentials stored on the device, and reissue the certificates whose private keys it holds,” they added.",press,3,full
 907948746eec,907948746eec,2026-12-16 16:00 UTC,General Security News,Fortinet,Fortinet Blog,Cloud Risk Management,Article,FortiHSM: Building the Hardware Root of Trust for the Post-Quantum Era,https://feeds.fortinet.com/~/977244665/0/fortinet/blogs~FortiHSM-Building-the-Hardware-Root-of-Trust-for-the-PostQuantum-Era,"Available as a physical device, FortiHSM enables organizations to protect and manage their most critical cryptographic keys at scale across enterprise, cloud, and hybrid...","Digital transformation is built on trust. Every cloud workload, software update, encrypted connection, API transaction, machine identity, and digital certificate relies on cryptographic keys to verify integrity, secure operations, and support business continuity. Yet even as organizations invest in AI, zero trust, and cloud security, the cryptographic infrastructure underpinning those investments often remains among the least visible yet most important elements of the security architecture.
 
 Protecting this infrastructure requires organizations to understand both how their cryptographic keys are secured and how the systems that use them can adapt to evolving threats. Quantum computing adds a new dimension to this responsibility because sufficiently powerful quantum computers could break widely used public-key algorithms. Preparing for that risk requires a planned transition to post-quantum cryptography (PQC), supported by systems that can accommodate changing cryptographic requirements.
@@ -119,7 +212,7 @@ Lava warned that patching previously compromised FortiWeb devices is insufficien
 
 Organizations should check for rogue administrator accounts and, if any are discovered, rotate credentials stored on the appliance and reissue certificates.
 
-A similar FortiWeb authentication bypass vulnerability, CVE-2025-64446, was exploited roughly one year ago.",press,2,full
+A similar FortiWeb authentication bypass vulnerability, CVE-2025-64446, was exploited roughly one year ago.",press,3,full
 20d8d7a30d0e,20d8d7a30d0e,2026-12-16 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,AI Security,Article,Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness,https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are,"With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE,...","With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a global cybersecurity leader driving the",first-party,1,excerpt
 19a80b89d036,19a80b89d036,2026-12-15 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Other/General,Article,From Online Persona to Real Person: Inside a Live Cybercrime Atlas Investigation,https://feeds.fortinet.com/~/976880576/0/fortinet/blogs~From-Online-Persona-to-Real-Person-Inside-a-Live-Cybercrime-Atlas-Investigation,"Fortinet, a founding member of both the World Economic Forum Centre for Cybersecurity and the Cybercrime Atlas, continues to contribute to weekly investigations","At the Digital Forensics Conference in Belgrade on November 5, 2026, approximately 60 participants joined a workshop with real investigative stakes. Jethro Cornelissen, lead investigator of the World Economic Forum Cybercrime Atlas, and Brenton Bowen, case lead at the forum’s Cybercrime Atlas, put mixed teams to work on an active case. Their assignment: follow open-source leads, verify connections, and contribute findings that could advance the investigation.
 
@@ -357,7 +450,7 @@ A phishing attempt illustrates how these services work together. DNS filtering c
 The NGFW Service Bundle also provides post-transfer sandboxing, analyzing suspicious files after they’re transferred to help identify previously unknown malware. Antispam, video filtering, and malicious certificate detection help address other risks in email and web traffic. The bundle also includes 24x7 FortiCare Premium support.
 
 Bundling these services lets teams manage multiple protections through their existing firewall policies. For example, they can filter employee traffic with web and DNS controls while using intrusion prevention to help protect the applications employees depend on.",first-party,1,full
-d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
@@ -408,7 +501,7 @@ EXE
 DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b",first-party,3,full
-55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 

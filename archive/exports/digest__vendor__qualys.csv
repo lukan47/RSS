@@ -197,7 +197,7 @@ Oracle Analytics
 
 This Critical Security Patch Update for Oracle Analytics received 15 security patches. Out of these, six vulnerabilities can be exploited over a network without user credentials.
 
-CVE-2026-127566 in the Oracle Business Intelligence Enterprise Edition has critical severity ratings.",first-party,2,full
+CVE-2026-127566 in the Oracle Business Intelligence Enterprise Edition has critical severity ratings.",first-party,3,full
 e9e7e51ba7c3,e9e7e51ba7c3,2026-12-16 06:25 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Attack Path Prediction; Endpoint Security; Server & Workload Protection,Article,December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For,https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations,"ETM attack paths connect an internet-facing, exploitable asset to the critical assets it can reach","Key Takeaways
 
 Four December CVEs are in CISA KEV. Azure API Management, Exchange Outlook on the web, NemesIIS and a second IIS flaw. CISA marks NemesIIS as used in ransomware campaigns.

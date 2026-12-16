@@ -1,4 +1,75 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+6126e065eeb1,2c68ade194f5,2026-12-16 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Vite JavaScript Development Server RCE (CVE-2026-140097),https://sec.okta.com/articles/2026/12/vite-javascript-development-server-rce-cve-2026-140097/,"The vulnerability occurs because the resolver plugin embeds module IDs into virtual modules without proper escaping, allowing an attacker to execute arbitrary server-side code","What happened?
+
+On November 30, 2026, the Vite team disclosed CVE-2026-140097, an unauthenticated Remote Code Execution (RCE) vulnerability in the Vite JavaScript development server. The vulnerability occurs because the resolver plugin embeds module IDs into virtual modules without proper escaping, allowing an attacker to execute arbitrary server-side code.
+
+Exploitation requires the Vite development server to be actively running and accessible over the network. Production builds are not affected. The Vite project has addressed this vulnerability in versions 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7.
+
+Okta's response
+
+Our Security team has reviewed CVE-2026-140097 and confirmed that Okta and Auth0 platforms are unaffected, with no evidence of exploitation.
+
+Do I need to do anything?
+
+Production applications do not require updates to any Okta or Auth0 SDKs, as production builds are not impacted by this vulnerability.
+
+Customers using Vite in local or CI/CD development environments, or those who have cloned or deployed any of the following Okta or Auth0 sample repositories, templates, or quickstarts, are recommended to update the Vite dependency in the package.json file to a fixed version, 6.4.6, 7.3.8, 8.1.7, 8.2.5, or 8.3.7 or greater.
+
+Okta and Auth0 repositories to update
+
+Okta (okta/):
+
+samples-js-react
+
+samples-js-vue
+
+okta-vue
+
+okta-client-javascript
+
+Auth0 (auth0/):
+
+auth0-dotnet-templates
+
+auth0-react
+
+auth0-tanstack-start-react
+
+Auth0 Samples (auth0-samples/):
+
+auth0-react-samples
+
+auth0-vue-samples
+
+auth0-acul-samples
+
+universal-login-samples
+
+laravel
+
+auth0-ionic-samples
+
+auth0-ai-samples
+
+agent0
+
+auth0-cross-app-access-inspector
+
+Auth0 Developer Hub (auth0-developer-hub/):
+
+api_laravel_php_hello-world_laravel-sdk
+
+web-app_laravel_php_hello-world_laravel-sdk
+
+web-app_laravel_php_hello-world
+
+api_laravel_php_hello-world_php-sdk
+
+Auth0 Lab (auth0-lab/):
+
+cloudflare-agents-starter
+
+As an additional defense-in-depth measure, ensure that Vite development servers are not exposed to untrusted networks (for example, avoid binding to 0.0.0.0 or using --host and public tunneling services unless strictly necessary and properly secured).",first-party,5,full
 83399f9dca68,779babb6b94e,2026-12-15 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Server & Workload Protection; Identity Security Posture Management,Article,Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory),https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/,"Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child...","What happened?
 
 On December 9, 2026, the Apache Software Foundation published a security advisory regarding 14 vulnerabilities fixed in Apache HTTP Server 2.4.72. Among these, a critical use-after-free (UAF) vulnerability in mod_ssl (tracked as CVE-2026-130807) allows an unauthenticated remote attacker to crash the server’s child processes or potentially execute arbitrary code by sending a TLS protocol error over an active HTTP/2 connection. The advisory also addresses eight sibling vulnerabilities affecting version 2.4.71 which span critical HTTP/2 memory corruption, certificate-validation bypasses, and authentication-caching race conditions — prompting recommendations to upgrade to version 2.4.72 to mitigate risk.

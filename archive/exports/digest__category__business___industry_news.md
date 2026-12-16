@@ -1,8 +1,12 @@
-# CI Overwatch digest: 2026-12-17 01:00 PHT
-69 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-17 06:09 PHT
+68 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (69)
+## Business & Industry News (68)
+### [Accenture’s Big Bet on Cybersecurity Faces an Earnings Test](https://news.google.com/rss/articles/CBMifEFVX3lxTE80RHNPUUlxcTNhb09PUXlhTWRiRTJNYWZWeWFIb3VFTmJpVTJabUt1cDAxX09BeDVMUHcyM3ZhR1ZFQThQQjZRWFhHOEhVRWFELUVLaW9Wbmwwc0YxUmFvRW1teFJxMWMyUDdQd296TUp4Nkg1OTVHSUtkSVM?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbm1YcEd5dWtXWXg3NDlfbUlwNDE4TU12aTZlRERXQnNQQThoaEp3UEExcGlWLXlhZFNSbFJseDJxX0x4NW5zTW5MZVo2MHpNSndPZDhySFBGYVNBZTRkWWVZcFloUTdOdU5mRDNWUWFxR3BYNFdnV1dIUjl5RVY3Tl9VVG90RHRzNTcyblVjQ0kwSVJDc1QxYVVnTEN2OFJON0FDWjFLUjZ3T2VzR0J6cFZ3bjc5RUc5NS02bkh1d0M4LWM1RlJEU21R?oc=5)
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -63,10 +67,6 @@ Falcon extends industry-leading protection to autonomous AI agents directly with
 
 ### [Hexnode appoints Chaitanya Kabra and Raghvendra Pande as regional sales directors in India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbmtvM0ZjM1BpQXZ0LW9oMndWdkQ4RHkwSGV5SmgtaDRENjVGbFNfUkdvOVMwemJHSnB1RW5sSUdiRkZDb2lxWkQ5QXk4LWNkMm5nX1B3ZUZaLVpDLVR0a0czTzFRRVA5R3BDZzB4QVZ5dFR0Y2pNLUd1VWdCUkJKM0VrU2FJNkdESWxmQkxYNnhoNE9tcklnRzQzTVlmUDVBcWk3OXl3c050OUhZb2F6SUdoOW1aWEZxZ0lPX2RVUjA?oc=5)
 2026-12-16 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture plc (ACN) Completes ¥108.1B Acquisition of GSX](https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFNNNlhKWXZITWdsZXhPQTBUTzJpaDR3cldOS3k5eWlHZHJ3OHI4b2UxMEhLR0FSdzFITC1McXJHQ21uaVZGblhRRVZfaVRXOHAxbjgxMjNqVzJzTk42OG81TklNbHlaWm5WOVFFNVVQRF9vRmx4U2NEQnMwV0lZZFR2TWV5V3ZWd0ZIYzV4YVlzZkhOUWphdUliNXV0OVFlMGVZNDdqTFZvQ09RX0ZCYnVLMmh6UQ?oc=5)
-2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
@@ -338,14 +338,6 @@ Recent research: How CrowdStrike SafeMind Decision Models Catch Malicious Prompt
 Recent research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA Models
 
 Additional research: When AI Guardrails Expose Vulnerabilities
-
-### [OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix](https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073)
-2026-12-07 · The Register Security · Microsoft Security
-Evidence: press · single source · full text
-
-> Securonix is only stumping up half of the $800 million in cash
-
-Users of Carbonite's backup software and Webroot's antivirus tools are set to trade Canadian corporate ownership for US private equity-backed management after OpenText agreed to flog its small biz and consumer security arm for $800 million. The Waterloo, Ontario-based software giant confirmed on Monday that it had struck a deal with Securonix, a cybersecurity vendor backed by Texas-based private equity outfit Vista Equity Partners, to offload the business, which also includes email security provider Zix. Securonix is only stumping up half of the $800 million in cash. OpenText will receive the other half in the form of a promissory note issued by either Securonix or one of its affiliates. The Canadian biz plans to put most of the proceeds toward paying down its debts. According to OpenText's accompanying 8-K filing, the note carries an annual interest rate of 11.5 percent, compounded quarterly, rising by half a percentage point each year from the third anniversary of the deal closing. With interest, the buyer could owe OpenText around $740 million by the time the note comes due in just over five years. The debt is unsecured, and certain other creditors will be first in line for repayment. OpenText has spent much of the past decade gobbling up software companies. It acquired Carbonite for $1.42 billion in 2019, just months after the backup specialist had itself snapped up Webroot for $618 million. OpenText subsequently bought Zix in a deal valued at $860 million in 2021. The three businesses are now deemed non-core to OpenText, which these days is positioning itself as a provider of data management technology for enterprise AI. CEO Ayman Antoun said the sale reflects the company's "ongoing commitment to portfolio discipline and strategic focus." Securonix, whose bread and butter is security information and event management (SIEM) software, is a rather different beast from the sprawling Canadian software conglomerate. Vista led an investment of more than $1 billion in the security vendor in 2022. The acquisition will give Securonix a foothold in the consumer security market as well as a business selling backup and recovery software to smaller organizations. For those customers, particularly businesses that have entrusted Carbonite with the data they need to get back up and running after a ransomware attack or hardware failure, Monday's announcement offers little detail on what the change of ownership will mean in practice. Existing customer contracts, software, services, and employees are all included in the transaction, although OpenText hasn't said whether customers can expect any changes to subscription prices, licensing arrangements, or the products themselves under their new owners. Nor has the company disclosed whether there will be any changes to the infrastructure underpinning Carbonite's cloud backup services or where customers' data is stored. OpenText won't be washing its hands of the business immediately. The SEC filing reveals that the Canadian company has agreed to provide support for certain services for up to 18 months after the deal closes, though it doesn't specify which services. The buy is expected to close before the end of OpenText's 2027 fiscal year in June, assuming it gets the requisite regulatory nods. OpenText also acknowledges in its SEC filing that there's a risk the buyer won't pay up when the promissory note comes due. Having agreed to sell its backup business, the Canadian firm will presumably be hoping it doesn't need a backup plan of its own. ®
 
 ### [Data centers in space. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/735/notes)
 2026-12-06 · CyberWire Daily
