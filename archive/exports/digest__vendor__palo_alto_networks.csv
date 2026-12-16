@@ -2929,7 +2929,7 @@ proxy_pass and request-time resolution
 
 NGINX command line switches
 
-F5 advisory for CVE-2026-123633",first-party,38,full
+F5 advisory for CVE-2026-123633",first-party,37,full
 a59539d3a2e7,a59539d3a2e7,2026-11-24 15:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security; Threat Intelligence,Article,Recent Trends and Tactics of Agentic AI Attacks,https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/,"In a subset of analyzed attacks, the first phase featured manual reconnaissance and connectivity checks by human operators, with a median inter-command gap of 23","Executive Summary
 
 Attackers are weaponizing autonomous AI agents in real-world campaigns, creating a risk that until recently has only been theoretical. Between July and September 2026, we identified and tracked more than 10 global campaigns in which different attackers deployed autonomous AI agents to enhance their attacks. These agentic AI attackers operated at machine speed, compressing the attack lifecycle from weeks or days into mere hours.

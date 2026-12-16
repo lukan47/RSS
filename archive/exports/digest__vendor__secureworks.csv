@@ -1,4 +1,186 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+1d796e49ab7d,1d796e49ab7d,2026-12-16 15:51 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Kaspersky Blog,AI Security; Vulnerability Management; Identity Security Posture Management; Network Security,Article,Preparing corporate infrastructure for holiday security incidents,https://www.kaspersky.com/blog/business-festive-season-cyber-resilience-2027/58905/,"The first: news breaks on, let’s say, December 23 or 30, about a critical (AI-related) PHP2Shell-level vulnerability that’s widespread and hard to fix","It’s been a packed year in cybersecurity, to put it mildly, and security teams are already counting down the days to the Christmas and New Year break. To keep cyber-incidents from crashing that well-earned rest, company infrastructure, IT, and security processes should be prepared ahead of time. We already shared tips on what a company can do before Christmas to get IT-infrastructure ready for a holiday incident, but a lot has changed since then so that advice needs updating.
+
+Given how 2026 has gone, two crisis scenarios are very plausible. The first: news breaks on, let’s say, December 23 or 30, about a critical (AI-related) PHP2Shell-level vulnerability that’s widespread and hard to fix. The second: in the middle of a holiday night, an organization is attacked by an autonomous AI agent built on a framework like ARTEX or CyberStrikeAI, which are already behind thousands of incidents.
+
+As the FBI explains in a recent warning, such AI attacks are dangerous not because they’re sophisticated (since they rely on well-known, widespread techniques). They’re dangerous because the AI agents involved have stamina. They tirelessly hammer corporate networks – probing login points, guessing passwords, and exploiting any credentials and vulnerabilities they find. AI agents run through these tricks one after another at breakneck speed. If something on the network is unpatched or misconfigured, an agent will probably find it within hours.
+
+Gone are the days when a security officer could read a suspicious activity alert over morning coffee and then spend half the day asking teammates who’s looking into it. By morning, company’s network may already be compromised and confidential data siphoned off. So this year, a holiday contingency plan should put speed and cyber-resilience front and center. Cybersecurity teams need response playbooks that kick in automatically, and someone who’s actually on duty around the clock. Plus, there’s a whole array of measures that can be taken before everyone heads home for the holidays.
+
+Update now and get ready for a holiday patch
+
+Before the break, install the latest updates for all key applications. Start with anything that’s accessible from the internet: VPN gateways, firewalls, email servers, remote access tools, and admin panels. This year, unpatched vulnerabilities became the most common way in. According to the 2026 Data Breach Investigations Report from Verizon, software vulnerabilities were exploited in 31% of incidents. This is the first time in the report’s 19-year history that vulnerability exploitation overtook stolen credentials.
+
+But updating once before the holidays is no longer enough: AI has sharply cut the time between a patch release and a working exploit built by analyzing that patch. Meanwhile, Windows updates still take about a week to reach 90% of devices. So a patch released over the holidays starts the countdown to exploitation, and NemesIIS recently showed that attackers may need just hours – not days.
+
+What to decide and to do:
+
+Appoint someone who can approve an emergency update or setting change over the holidays. Make sure on-call admins know that they don’t need a meeting for this.
+
+Prepare a plan B in case there’s no patch. For every critical internet-facing system, decide in advance what should be done if a critical vulnerability is found. For example, the vulnerable feature can be turned off, access to the admin interface can be restricted, or the devices can be taken off the network.
+
+Turn off any internet-facing services that won’t be needed over the holidays: test environments, legacy portals, admin panels.
+
+Put someone in charge of monitoring vendor security advisories and threat updates. That way, news of a vulnerability as serious as Log4Shell won’t sit unread until January.
+
+Limit access: people, sessions, and machines
+
+Revoking unneeded access and accounts has always been basic security hygiene. Now it’s trickier and more critical: an AI agent could operate through a person’s account that still has access to internal systems.
+
+Check who can connect remotely through VPNs, RDP, or other channels. Remove accounts for former employees and contractors whose projects have ended, along with any technical accounts no one needs.
+
+Turn on multifactor authentication (MFA) wherever it isn’t already enabled.
+
+Consider disabling select admin accounts and generating new passwords for on-call admins. Require admins to use phishing-resistant MFA such as passkeys or hardware security keys.
+
+End sessions that are no longer needed on devices, and in company messaging apps, web apps, and other services. Close unused VPN connections.
+
+Those measures cover people, but covering AI takes some extra steps:
+
+Check which AI tools and third-party apps are connected to employee accounts. One of the most effective ways to check this is to review OAuth permissions.
+
+If certain agents won’t be needed over the holidays, suspend or revoke their access, or significantly restrict the permissions of the accounts they use.
+
+Rotate API keys and service account passwords that haven’t been changed in a long time.
+
+Scan corporate infrastructure thoroughly for secrets stored in places they shouldn’t be. Find and remove forgotten passwords and keys from chats, SharePoint, wikis, Confluence, code repositories, and Jira tickets. Otherwise, an attacker’s AI agent will sniff them out in no time.
+
+Prevent social engineering: password resets and payments
+
+In many attacks today, attackers don’t break MFA at all. They just talk someone into resetting it. Groups like Scattered Spider call the help desk or message employees on Teams pretending to be IT staff. They secure an MFA reset and register their own devices. The holidays make their job easier. The help desk is short-staffed, employees really do get locked out while traveling, and managers who could verify a request are out of reach.
+
+A familiar voice doesn’t prove anything anymore. In a September Gartner survey, 41% of security leaders said their companies had encountered a deepfake on a voice call in the previous year. In one reported case, an employee transferred the equivalent of US$25 million after a video call. The CFO and other colleagues on the call turned out to be deepfakes.
+
+So put a few simple rules in place for the holidays:
+
+No resets without a callback. Only reset MFA or register a new device after verifying the caller’s identity through a separate channel. At a minimum, call back using the number from the company directory (not the one the caller gave), or get approval from the employee’s manager. Require admin-password resets in person. Put the rule in writing so support staff can point to it if someone pressures them.
+
+The same rule applies to payments. Don’t change payment details or make urgent transfers based on a single phone call, video meeting, or chat message – no matter how convincing the voice or face. Year-end payments are a favorite pretext for scammers.
+
+Monitor password resets as high-priority security events. Set up alerts for the on-call team on new MFA devices, new app permissions, or after-hours password resets.
+
+Assign roles and automate initial response
+
+Assign an incident response team in writing and make sure everyone knows their role. Key team members need to be reachable around the clock – both by phone and online. They need a laptop and access to the relevant systems. A phone number on a list isn’t enough. Set up backup channels in case email and company messaging apps go down during an incident.
+
+What’s new here is the speed. An AI agent won’t wait for the on-call engineer to wake up, find their laptop, and join the call. That’s why the FBI now strongly recommends automatically revoking compromised credentials and isolating affected systems. Do the following before the holidays:
+
+Decide which actions should happen automatically. Decide which suspicious events should trigger computer isolation, account lockouts, or session termination.
+
+Decide what the on-call analyst can do without getting approval. The same logic applies as with the urgent patches mentioned above.
+
+Be ready for false alarms. An automated response might isolate a system even when there’s no attack. Isolating a laptop by mistake on December 25 usually costs far less than discovering on December 27 that attackers have taken over the entire network. But it’s worth configuring and testing separate rules for critical systems. There’s generally less activity over the holidays, so a slight rise in false positives shouldn’t overwhelm the SOC or on-call support.
+
+Test all automated workflows. Make sure on-call phone numbers actually work.
+
+Make sure the company can recover
+
+Even if everything that can be done to reduce the risk of a successful attack were indeed done, incidents can still occur. Therefore, it’s necessary to conduct an unscheduled recovery drill:
+
+Check backups. Keep at least one backup offline or immutable so even an attacker with admin rights can’t delete or encrypt it.
+
+Test the recovery process. A test restore confirms that the backup is intact and usable.
+
+Check the employee directory and authentication system separately. If the Active Directory or single sign-on (SSO) system is lost, recovering everything else will be much harder. Plan and test how to restore the AD in advance.
+
+Keep emergency plans offline. Keep the incident response plan, recovery credentials, and contact list somewhere accessible outside the corporate network. Even a sealed envelope in a safe will do.
+
+Run a holiday phishing simulation
+
+If your company has access to a cybersecurity awareness training platform, a holiday-themed phishing simulation can remind employees to watch out for a favored scammer trick.
+
+Even more important, share a reminder that phishing attacks have moved past email. According to Verizon, fake texts, Teams messages, and fake voice and video calls succeed 40% more often than traditional email phishing.
+
+Send a separate pre-holiday email with these reminders:
+
+Remind employees that IT will never ask them to approve an MFA request they didn’t initiate, or ask for a verification code.
+
+Stress that employees should verify any request involving money, passwords, or access by calling back using a number from the company directory. A real manager won’t mind the call.
+
+Give employees a single email address and a single phone number to report suspicious activity. Make sure someone monitors both over the holidays.
+
+Bring in MDR
+
+If holiday prep shows that the corporate security team lacks the staff or capacity for around-the-clock coverage, a Managed Detection and Response (MDR) service can help. To keep up with fast-moving attacks, let the MDR team contain threats rather than just alert employees by email. It’s hard to get this up and running with just two weeks to go before the holidays, so why not make it a New Year’s resolution?
+
+We hope that the advised preparations given above will help security teams have peaceful holidays.",first-party,1,full
+3d4a7474bc28,3d4a7474bc28,2026-12-16 13:00 UTC,General Security News,Secureworks,Wiz Blog,Vulnerability Management,Article,What NSPM-19 Means for Securing Federal and Critical Infrastructure,https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz,""" Building on Executive Order 14409 from June 2026 and arriving alongside the FBI's newly launched Countershift campaign, the memorandum comes in response to the elevated and...","On December 11, 2026, the White House issued National Security Presidential Memorandum 19 (NSPM-19), ""Strengthening American Cybersecurity in the Era of Super Intelligence."" Building on Executive Order 14409 from June 2026 and arriving alongside the FBI's newly launched Countershift campaign, the memorandum comes in response to the elevated and accelerated agentic threat landscape. It directs the deployment of Super Intelligence (SI) models and enabled tools to secure federal systems, harden critical infrastructure, update incident response, and reduce regulatory barriers to encourage good-faith disclosure of vulnerabilities and defensive activities.
+
+For security and IT leaders across the federal government, NSPM-19 sets many near-term requirements. The good news is many of these can be operationalized quickly, and drive initial vulnerability detection, remediation prioritization, and automated reporting. To support compliance with the IT-related requirements identified within the memorandum, agencies can leverage a Cloud-Native Application Protection Platform (CNAPP) to discover and unify system context, so teams can surface exposed risk within high-impact systems rapidly through automated scanning. Wiz already partners with federal agencies to deploy this capability in minutes, with initial results typically arriving within hours and updating continuously through automated daily scans and runtime analysis. Here is what the memorandum requires and how agencies can meet the operational requirements.
+
+Strengthening Security through Agentic Acceleration
+
+NSPM-19 focuses on specific implementations for civilian agencies to harden their operational security for information technology (IT) and operational technology (OT) by taking a risk-informed approach for critical systems. Specifically, the memorandum requires:
+
+15 days: Designate a senior official as the agency’s Action Officer
+
+30 days: Build a dynamically maintained inventory of internet-facing IT and OT systems using automated discovery
+
+60 days: Identify FIPS 200 high-impact systems and establish parameters for deeper vulnerability scans and artifact analysis, validating and ranking findings by context-specific risk (with high-impact risk assessments due 60 days later, and a 180-day requirement across non-high-impact systems).
+
+90 days: Conduct comprehensive risk assessments of internet-facing systems, remediate feasible vulnerabilities, document compensating controls where immediate patching is not feasible, and eliminate unnecessary internet exposure.
+
+12 months: Establish a prioritized roadmap to retire or replace outdated, end-of-life systems.
+
+These requirements continue the federal shift already established by EO 14409 and CISA Binding Operational Directive (BOD) 26-04, and require prioritizing based on actual reachability, environment context, and business or mission impact.
+
+The memorandum also seeks to accelerate the security of the United States’ critical infrastructure, as defined in 42 U.S.C. 5195c(e), by laying out requirements for increasing collaboration and funding for modernizing:
+
+60 days: Federal leaders must report on voluntary technical partnerships with leading U.S. SI and cybersecurity companies (building on the clearinghouse established under EO 14409), while CISA launches outreach to promote public-private secure SI test environments for critical infrastructure operators. To address funding challenges, federal resilience and cybersecurity funding programs are to be reviewed to condition funds to support adoption of minimum, risk-based security practices.
+
+90 days: Agencies will deliver a prioritized plan to replace or secure unpatchable IT and OT systems using Zero Trust architectures.
+
+In addition to technical risk assessment and remediation, NSPM-19 aims to improve cyber incident preparedness, response, and information sharing by addressing traditional barriers that have hindered cybersecurity incident reporting.
+
+Immediate review: The Attorney General and relevant agency heads must review policies and, where appropriate, use enforcement discretion to limit regulatory consequences for good-faith voluntary reporting of vulnerabilities and incidents, lawful security research, good-faith vulnerability disclosure and defensive activities.
+
+30 days: Federal leaders to lead an interagency effort to propose presidential actions improving Federal cyber incident reporting, expand risk exchanges with critical infrastructure operators, launch a comprehensive review of Presidential Policy Directive 41 (PPD-41), update Federal Cybersecurity Incident and Vulnerability Response Playbooks for SI-enabled and simultaneous cross-agency threats, and accelerate sharing of actionable threat intelligence.
+
+60 days: Review and update current policies offering short, defined remediation windows and conditional relief from civil penalties for entities that promptly disclose and correct eligible deficiencies.
+
+Accelerating NSPM-19 IT requirements through CNAPP
+
+Recent high-profile advisories, including NemesIIS and PHP2Shell (both critical unauthenticated remote code execution flaws added to CISA's Known Exploited Vulnerabilities catalog in late 2026), reflect the new reality the risk-driven remediation requirements within NSPM-19 seek to address. A modern CNAPP aligns with the memorandum’s IT requirements*, and can accelerate reducing the most critical areas of risk within federal environments. Wiz for U.S. Government (Wiz for Gov) is a FedRAMP Class D certified offering that takes the traditional CNAPP and extends these capabilities across code and runtime to accelerate insights within development and incident response teams, while enhancing discovery, analysis, and remediation of risk through Wiz’s agents. Agencies can gain these insights within hours after deploying Wiz, with daily scans and runtime analysis providing continuous updates.
+
+*Note: CNAPP capabilities do not extend to OT systems.
+
+Automated, Dynamic Inventory of Resources:
+
+Wiz for Gov continuously discovers and inventories cloud resources (VMs, containers, serverless functions, and managed services) via agentless API scanning, and can extend inventory and risk visibility to connected hybrid environments through connectors, the Wiz Sensor, and Unified Vulnerability Management (UVM). This visibility and context is mapped within the Wiz Security Graph, and updated through daily scans and continuous runtime context from the Wiz Sensor.
+
+Identification and Analysis of Internet-Exposed Resources:
+
+Wiz for Gov identifies which resources are externally exposed through a combination of network configuration and runtime analysis, and outside-in validation via the Attack Surface Scanner, and creates a dynamically maintained inventory of internet-facing resources. This inventory can aid agencies in determining which resources can be closed or removed from unnecessary public exposure, while surfacing validated attack pathways for internet-reachable vulnerabilities (IRVs) and simulating outside attacker behavior against web applications and APIs through the Wiz Red Agent.
+
+True Risk Prioritization:
+
+Rather than scoring vulnerabilities solely on isolated CVSS severity, Wiz for Gov is aligned with OMB A-130’s risk definition, evaluating toxic combinations across the Security Graph (correlating vulnerabilities, external exposure, identity permissions, misconfigurations, secrets, and data sensitivity) to weigh potential impact against likelihood of occurrence and prioritize active risk issues. This prioritization can be customized through Project risk profiles, Posture Policies, and documented compensating controls or time-bound risk acceptances.
+
+Accelerated Vulnerability and Risk Mitigation and Remediation:
+
+Wiz for Gov prioritizes Vulnerability Findings by their contribution to active Issues and blast radius to reduce alert fatigue and focus teams on exploitable paths. Additionally, Wiz for Gov helps accelerate mitigation through step-by-step remediation guidance, Posture Policies paired with Wiz Automation Workflows (automatically routing tickets to Jira, ServiceNow, GitHub Issues, or SOAR platforms), and agentic-assisted investigation and remediation via the Green Agent.
+
+Automated Identification of End-of-Life (EOL) Software and SBOM Components:
+
+Wiz for Gov maintains a daily updated EOL knowledge base and uses End-of-Life detection to automatically generate EOL Findings across operating systems, hosted technologies, cloud services, and SBOM components (including deprecated npm libraries across the SBOM Inventory), complete with estimated EOL dates and recommended upgrade versions. These can be surfaced on the Security Graph and End-of-Life Findings page.
+
+Automated and Scheduled Reporting:
+
+Teams can automatically schedule or manually generate and export reports covering Issues, Vulnerabilities, Inventory, Network Exposure, Compliance Posture, and Component or Resource SBOMs (CSV, JSON, Parquet, PDF, SPDX, or CycloneDX depending on report type).
+
+Project-Level Resource Scoping for High-Impact (FIPS 200) and Non-High-Impact Systems:
+
+Projects and Project Folders allow agencies to group cloud subscriptions, Kubernetes clusters, container registries, code repositories, and tagged connected on-premises assets by system boundary or FIPS 200 impact level, enforcing least-privilege access through RBAC. Because Graph Controls, Cloud Configuration Rules, Automation Rules/Workflows, Ignore Rules, and Saved Reports all support project scoping, agencies can isolate dedicated reporting, risk assessments, and automated remediation workflows for high-impact and non-high-impact systems.
+
+Accelerated Threat Triage and Incident Investigation:
+
+Wiz for Gov correlates detections, cloud events, resource metadata, risk findings, and runtime information to surface indicators of compromise within an environment to detect true threats within connected systems. Wiz's Blue Agent can accelerate threat analysis and operate as an automated triage step, and deliver a structured verdict (Malicious, Security Test, Planned Action, Not Malicious, or Inconclusive), conclusion, confidence level, severity, and a full Investigation process summary to help incident response teams rapidly separate true malicious activity from benign events, handle simultaneous or fast-moving threats at scale, and accelerate the validated incident details needed for federal incident reporting and updated response playbooks.
+
+Looking Ahead
+
+With agency Action Officers required within 15 days and initial inventory milestones arriving in January 2027, NSPM-19 moves federal cybersecurity towards continuous, risk-prioritized operations. By investing in unified exposure visibility, contextual risk ranking, and automated remediation, agencies can quickly meet the near-term directives within the memorandum, while building a resilient foundation required to defend at machine speed.
+
+Learn more about how Wiz helps government agencies accelerate mission security at machine speed at Wiz.io/gov, and schedule a demo today.",first-party,1,full
 72860bdfee41,6086d0201667,2026-12-15 20:56 UTC,"Policy, Legal & Compliance",Secureworks,CSO Online,Endpoint Security; Threat Intelligence,Article,Akira ransomware infrastructure crippled by global law enforcement,https://www.csoonline.com/article/4261275/akira-ransomware-infrastructure-crippled-by-global-law-enforcement.html,"22 million) in crypto and fiat currencies, authorities announced on Monday","A massive 3-year law enforcement crackdown on the Akira ransomware group that involved 12 countries has seized more than 300 servers, imaged 750 servers, and recouped about $3 million in US dollars plus more than €3 million (about $3.22 million) in crypto and fiat currencies, authorities announced on Monday.
 
 Europol said that this crackdown was the first broadly coordinated action against Akira, and involved law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the United Kingdom, and the United States of America. The action was coordinated by Europol and Eurojust, with operational support from private industry partners Bitdefender, Intel 471, Group-IB, and Qintel.
@@ -44,35 +226,6 @@ He pointed out that while criminals encrypt their data, “in my experience as a
 That said, Levine also believes that the impact of this crackdown may be nuanced and possibly even short-lived.
 
 “CISOs shouldn’t celebrate or relax,” he said. “Akira’s affiliates will be working for someone else by Friday, using the same playbook against the same unpatched VPNs and the same accounts without MFA. A takedown in Romania doesn’t fix your remote access.”",press,2,full
-42cc723ec040,42cc723ec040,2026-12-15 12:54 UTC,"Attacks, Breaches & Threat Intel",Secureworks,SecurityWeek,Code Security; Endpoint Security; Identity Security Posture Management,Article,Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations,https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/,"Hundreds of organizations were targeted with credential-stealing malware in a software supply chain attack on Deutz AG, Microsoft reports","Hundreds of organizations were targeted with credential-stealing malware in a software supply chain attack on Deutz AG, Microsoft reports.
-
-Hackers targeted a hosting service the German industrial engine manufacturer uses for distributing updates for SerDia, its official engine-diagnostic software, and pushed malicious updates to harvest credentials from its customers.
-
-Microsoft observed the first infections on December 2, with widespread malware distribution seen on December 3, and estimates that over a thousand devices across hundreds of enterprises were affected.
-
-The hackers breached a domain serving updates for Deutz AG’s SerDia software and used it to host malicious content. The official deutz[.]com domain was not impacted.
-
-According to Microsoft, the supply chain attack was likely automated using AOF, an agentic offensive framework potentially derived from Artex, the open source framework that has been widely used in cyberattacks over the past several months.
-
-Artex was removed from GitHub in October 2026, but it continues to be distributed through archived copies, community forks, closed sources, and localized versions.
-
-Advertisement. Scroll to continue reading.
-
-As part of the campaign, flagged by Field Effect on December 4, the hackers compromised deutz-diagnose[.]de, the domain used to serve updates to the engine-diagnostic software, and directly placed scripts on it. They also used the compromised website as a destination for stolen data.
-
-Microsoft could not confirm that the specific SerDia update script on the domain was compromised, but believes “this is the likely compromised update path leveraged to get the updater tool to download and execute their malicious payloads.”
-
-The updater for SerDia was observed writing malicious scripts, a launcher, a shortcut, a PowerShell helper, and DLLs to customer devices. Persistence and malware execution were achieved through the all-users Startup folder and through a script.
-
-The hackers deployed multiple Visual Basic Script (VBScript) files designed to harvest data from browsers (session cookies, logins, and encryption-key material), Windows’s credential manager, DPAPI files, service-account credential stores, registry hives, VPNs, email clients, and remote access tools.
-
-The scripts also targeted SSH private keys and configuration, AWS and git credentials, Kubernetes, Docker, and NPM configuration, vault tokens, PowerShell history, unattended-installation files, and SerDia and Sontheim configuration and license files.
-
-“We observed the revision and re-delivery of the collection script seven times in under two hours, a pace consistent with agentic tooling. Each re-delivery occurred through the compromised updater, allowing the operator to change and re-run collection logic at scale without a new intrusion step,” Microsoft notes.
-
-Organizations are advised to isolate the potentially affected devices, remove the persistence mechanism, identify accounts that used the affected devices, rotate credentials, keys, sessions, and tokens, and rebuild the compromised endpoints.
-
-“Block or disable the affected updater until the vendor publishes verified recovery guidance, and suspend it in deployment shares, internal mirrors, and software-distribution workflows. Review devices that received the payloads even if no execution was recorded, because the scripts run at a later sign-in,” Microsoft notes.",press,1,full
 f53b7cbc6061,f53b7cbc6061,2026-12-15 09:17 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Security Affairs,Endpoint Security; Threat Intelligence,Article,New Zealand Police Seize Infrastructure in KAZU Ransomware Investigation,https://securityaffairs.com/205588/cyber-crime/new-zealand-police-seize-infrastructure-in-kazu-ransomware-investigation.html,They believe these actions have significantly disrupted KAZU’s ability to launch further attacks,"New Zealand police arrest a Moroccan national over the KAZU ransomware attack on health provider ManageMyHealth.
 
 Moroccan authorities have arrested a suspect accused of operating the ransomware group behind the 2025 ManageMyHealth cyberattack in New Zealand. The arrest was made under the supervision of the public prosecutor as part of an ongoing investigation.
@@ -856,57 +1009,6 @@ Detection Flow Widget: The Tenant and Tenant ID columns in the expanded view of 
 Features
 
 Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]",first-party,3,full
-32681c6f30a1,32681c6f30a1,2026-12-14 13:45 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Security Affairs,Other/General,Article,UK Accuses Russian FSB Unit of Targeting Energy Infrastructure,https://securityaffairs.com/205512/security/uk-accuses-russian-fsb-unit-of-targeting-energy-infrastructure.html,The UK accuses Russia’s FSB of targeting energy infrastructure and warns that Russian cyber threats against critical services are growing,"The UK accuses Russia’s FSB of targeting energy infrastructure and warns that Russian cyber threats against critical services are growing.
-
-The UK government has confirmed for the first time that Russian spies tried to hack the country’s energy infrastructure. Prime Minister Andy Burnham told reporters on his way to the G20 summit in Miami that the UK would respond strongly. He said he could not share further details for security reasons.
-
-The attack took place in June and was carried out by a unit of Russia’s Federal Security Service (FSB). In response, Burnham imposed new sanctions on Moscow to make clear that such attacks are unacceptable. He said the UK is “almost certain” that Centre 16, an FSB unit accused of targeting energy infrastructure in several Western countries, was behind the attack.
-
-“Russia’s FSB Centre 16 almost certainly behind an offensive cyber-attack targeting Britain’s energy sector in June, the first known of its kind by the Russian state against the UK.” reads the press release published by UK governement.
-
-“The same unit is believed to be responsible for an attack on Poland’s energy grid“
-
-Downing Street announced that it had imposed sanctions on Centre 16. It said the incident was part of a “wider pattern of hostile activity against the UK, Poland and our allies”.
-
-“In June this year, FSB Centre 16 – part of Russia’s domestic intelligence service -almost certainly carried out an offensive cyber-attack against a target in Britain’s energy sector. The impact was limited, and at no point threatened Britain’s energy supply, but the hostile intent was clear. It fits a wider pattern of Russian hostile activity against the UK, Poland and our allies.” continues the press release. “The same FSB unit was behind an offensive cyber operation against Poland’s energy grid in December 2025, formally attributed by the UK and EU in July 2026.”
-
-Burnham described it as the first Russian state-backed attack on UK energy infrastructure.
-
-He promised to announce the UK’s response soon. He will also tell the summit that the UK does not want to escalate tensions with Russia but will firmly defend its interests.
-
-Moscow denies the accusations. The Kremlin called them “completely groundless accusations that have no basis whatsoever”. Kremlin spokesman Dmitry Peskov said that Britain has a long history of blaming the FSB and other Russian intelligence services for such incidents.
-
-“The Kremlin described the claims as “completely groundless accusations that have no basis whatsoever”.” reported The Telegraph.
-
-“Attempting to pin everything on the FSB and other Russian intelligence services is a long-standing tendency on the part of the British.” said the spokesman, Dmitry Peskov.
-
-Centre 16 has been linked to similar attacks before. In July, shortly after the incident, the UK’s National Cyber Security Centre joined intelligence agencies from 12 countries, including the FBI and NSA, to warn that the FSB was targeting poorly secured network devices in the energy sector. The group was also blamed for a cyber attack on Poland’s electricity grid last December. The attack could reportedly have left 500,000 people without power during the winter.
-
-The UK government said Russia has been targeting Western countries that support Ukraine, including NATO members. The June attack did not reduce the UK’s power supply and did not target a nuclear power facility. This is good news.
-
-The announcement comes after a series of cyber attacks in recent weeks against the Department for Work and Pensions, the UK Atomic Energy Authority and major financial companies, including investment platform Hargreaves Lansdown.
-
-Burnham said the UK suffered more cyber attacks last month than in all the previous months since January combined. He also warned that advances in AI are making sensitive systems easier for attackers to target.
-
-“Russian aggression doesn’t stop at Ukraine’s borders. This cyber-attack on our energy sector shows the lengths the Kremlin is willing to go to. We will not tolerate state-backed attacks on our critical infrastructure or on our allies.” Prime Minister Andy Burnham said. “Today I’m making it clear that we can see exactly what Russia is doing, and we are working with our allies here in Miami and beyond to ensure it pays a price.”
-
-The UK security minister warned that the country must prepare for more Russian attacks on critical infrastructure. He highlighted cooperation with private companies, infrastructure operators and international allies.
-
-Russia is not the only threat. An Iranian cyber attack reportedly shut down a UK power generator for four days, while experts warn that advanced AI models could soon bypass security measures designed to protect sensitive customer data.
-
-Banks have also been urged to adopt post-quantum encryption, at an estimated cost of £20 billion. Ministers have advised people to keep cash available in case of cyber attacks on banks and consider holding accounts with different providers.
-
-“The Government is taking action to strengthen the UK’s resilience against hostile state activity through the Home Defence Programme and other measures, improving the protection of Critical National Infrastructure (CNI), enhancing cyber resilience and ensuring the nation is better prepared for the full spectrum of state threats.” concludes the report. “These incidents show that hostile actors are targeting our energy infrastructure, and energy companies must act now to strengthen their cyber security. DESNZ, NCSC, Ofgem and NESO are working with the industry through the Energy Sector Cyber Security Strategy to protect the energy sector against cyber risks. Following this attack, DESNZ, the NCSC and Ofgem briefed energy sector CEOs on the action needed to protect their systems.”
-
-Burnham heads into the G20 ready to confront Vladimir Putin, who will appear by video link at Donald Trump’s invitation. Asked whether he’d walk out in protest, he said the right thing is to stay in the room, call out the illegal invasion of Ukraine and call for an immediate ceasefire. He’d point to Russia’s casualties, which run into the hundreds of thousands, so that the world and the Russian population know.
-
-Germany and France are also expected to stay seated during Putin’s address to “stare him down”, according to European diplomatic sources. Burnham added that he’s looking at how seized Russian assets could be handed to Ukraine to fund the war effort, after demands from several former defence secretaries.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, FSB)",press,1,full
 8781edf7585b,8781edf7585b,2026-12-14 00:00 UTC,General Security News,Secureworks,Claude Blog,AI Security,Article,Don't let infrastructure slow down your agent build,https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build,"On one engagement, the agent was getting cases wrong, and its summaries only said that some of the data wasn't available","In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments.
 
 An agent is production-ready when it reaches systems through one governed route, records a transcript of every run, and has quality eval results on realistic business data.
@@ -1297,39 +1399,10 @@ CISA guidance: Secure Connectivity Principles for Operational Technology (OT) (J
 CISA joint guidance: Principles for the Secure Integration of Artificial Intelligence in Operational Technology (December 2025)
 
 NIST community profile: NIST IR 8596: Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile) (preliminary draft)",first-party,1,full
-178b6bd51dc2,178b6bd51dc2,2026-12-10 18:42 UTC,General Security News,Secureworks,Cato Networks Blog,Other/General,Article,What Post-Quantum Cryptography Reveals About Cato’s Architecture,https://www.catonetworks.com/blog/what-post-quantum-cryptography-reveals-about-catos-architecture/,"A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged","AI is compressing the time between a technological innovation and the moment enterprises have to respond. Security requirements can change faster than the hardware refresh and patch cycles that govern much of enterprise infrastructure. A change to a foundational security standard can require new capabilities across an entire network, including on equipment that was purchased years before the requirement emerged.
-
-For Cato customers, modernization continues after deployment. As the Cato SASE Cloud evolves, the network they already rely on can gain new protections. The move to post-quantum cryptography (PQC) shows what that means when a security transition moves faster than the infrastructure lifecycle.
-
-The value of Cato’s architecture in the AI era
-
-Infrastructure decisions used to be easier to tie to a hardware lifecycle. Enterprises could assess what they needed, commit capital to equipment, and revisit the decision at the next refresh, often five to seven years later. That planning model becomes harder to rely on as AI accelerates research and changes what attackers may be capable of. A device can still have years of useful life when the way it secures a connection needs to change. That’s why moving network and security capabilities into the cloud matters. It gives enterprises a way to adopt new protections between capital investment cycles.
-
-The value of Cato’s architecture is that enterprises can evolve their infrastructure without having to transform it all over again. The Cato SASE Cloud brings networking and security together across a global cloud that serves branches and remote users. A capability introduced in the cloud can extend through the service customers already use. When a change also requires new software at the branch, Cato can coordinate updates at both ends of the connection so supported sites can adopt it on the infrastructure they already have. Cato’s platform architecture · Cato’s post-quantum readiness update
-
-For an enterprise deciding what infrastructure to depend on for the next several years, that changes the value of the investment. The network can meet the business’s needs today and take on protections that didn’t exist when the enterprise made the decision. With AI making the timing and impact of the next change harder to predict, that ability to evolve is a concrete reason for confidence.
-
-Cryptographic agility for what comes next
-
-When cryptographic standards change again, Cato can coordinate the cloud and branch updates through the same architecture. IT can focus on which connections need the new protection first and verify where it’s in use, without having to plan upgrades site by site.
-
-The NSA’s call to act brings that value into focus
-
-On December 2, the NSA urged operators of U.S. National Security Systems to immediately accelerate their transition to PQC following disclosures from frontier AI companies. A separate joint federal statement assessed that the advances posed no immediate, widespread threat to current cryptography. Enterprises have a reason to start now: attackers can capture encrypted traffic today and hold it for future decryption. IT can identify connections carrying data that must remain confidential for years and check whether both ends can support stronger protection.
-
-PQC shows what customers can do today
-
-Customers can already use hybrid post-quantum key exchange on supported Windows remote access tunnels and a post-quantum preshared key on compatible site-to-site IPsec tunnels. For supported inspected web traffic, IT can see which algorithms each side negotiated and set key exchange requirements for each side independently. Cato began building post-quantum protection into its cloud more than a year ago and is expanding coverage in phases across its global backbone and to more branch and user connections. Cato’s post-quantum readiness update
-
-Enterprises evaluating Cato can start with one connection that carries information the business will still need to protect years from now. Cato can help IT determine what protection is available today and how to verify it. That gives the enterprise a practical way to protect priority traffic and see how a new security capability reaches infrastructure already in service.
-
-Ready for today and what comes next
-
-Enterprises have to make infrastructure decisions before they know what the next change will demand. Choosing Cato gives them a network and security foundation that meets today’s needs and continues to modernize in service. As AI accelerates change, that’s what gives customers confidence in the architecture. They can build on the infrastructure they already depend on when a new requirement arrives.
-
-The post What Post-Quantum Cryptography Reveals About Cato’s Architecture appeared first on Cato Networks.",first-party,1,full
+c2365895ab8b,c2365895ab8b,2026-12-11 08:00 UTC,General Security News,Secureworks,Google News: PwC,N/A,Article,Resilient manufacturing: Seven no-regret investments for uncertainty,https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzc3bmJlWjdSYjRfOUhxSVc0NG05VGpFWjBUaEVTNmFoSzVQQjVqdWZ0RFZNWGUwRHZDQ1hkRERaakstZFFmVXltaEVxWTd3XzI3LVFpVmt5eW1jMHNDTEotV2dXUVlnUDJTNG1wOHNaajlCOTBGUHQwX2VSSkpnMFphMmdTVUlNY3RkNWtKVzhqeHBWbk1ERXhydUUzMEZfamo4UUpRNmxnSWp6R05ESjY3YlE?oc=5,,,aggregator,0,none
 4c71efc60249,4c71efc60249,2026-12-10 08:00 UTC,General Security News,Secureworks,OpenAI Blog,Other/General,Article,Reconstructing molecular structures with AI,https://openai.com/index/reconstructing-molecular-structures-with-ai,Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice,"Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.",first-party,1,full
 f1d72bb18d27,f1d72bb18d27,2026-12-07 18:20 UTC,"Policy, Legal & Compliance",Secureworks,Dark Reading,Compliance Management,Article,Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk,https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk,,,press,1,none
+02a1d407ac92,02a1d407ac92,2026-12-01 08:00 UTC,General Security News,Secureworks,Google News: NCC Group,N/A,Article,Opinion: How prepared is EV charging infrastructure for rising cyber threats?,https://news.google.com/rss/articles/CBMirAFBVV95cUxNdmpVbk1qbkpiUWpuUzhNbllxaFh0VkVreXNXb05vQS00Mk1IRVpWWWwzUUhnR0lrNmVKM05zaDIyV0FSSDlPUGJURlBQVXV6cW5mS0dqNGNfSm9uSGFlNVZxSkNObHVHTE9wUnFKeDJrTXhUcXZTenQwN0ktNDhWRHlOOTFQUUVYSVY1M1lzZ002ekhQQ2g3a2ZGMS10QWFuaTRscUJmNV9vaWxH?oc=5,,,aggregator,0,none
 58e398fd3c20,58e398fd3c20,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Recorded Future,AI Security; Threat Intelligence; Attack Surface Discovery,Article,Tracking the Evolving Infrastructure Behind AI-Assisted Attacks,https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure,"While these tools are intended to help defenders better understand their own attack surface, threat actors have adopted them to find and exploit weaknesses in target networks","Summary
 
 Insikt Group’s tracking shows that AI-assisted offensive tools remain widely deployed, even after their developers restricted access to some of them. ARTEX AI, linked to attacks against South Korean financial institutions, remained the most commonly observed framework in late November 2026. The total number of hosts running ARTEX AI or similar tools changed little over the month, but this does not mean hosting infrastructure was consistent: around 40% of hosts observed in the last week of November were not seen in the first week, suggesting frequent host turnover.

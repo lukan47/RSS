@@ -245,11 +245,11 @@ Our Cryptography Taskforce is accelerating work already underway, building on ou
 
 NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634)
 
-We are aware of the NGINX advisories (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634). Okta is actively investigating and will provide updates as more information becomes available.",first-party,38,full
+We are aware of the NGINX advisories (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634). Okta is actively investigating and will provide updates as more information becomes available.",first-party,37,full
 e2b146fba2a7,a3d815e35bcf,2026-11-17 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management,Article,Java4Shell: Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938),https://sec.okta.com/articles/2026/11/oracle-java-security-updates-openjdk-advisory-cve-2026-114938/,Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) | Okta Security Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) We are aware of the OpenJDK...,"Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) | Okta Security
 
 Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938)
 
 We are aware of the OpenJDK advisory (CVE-2026-114938) and Oracle’s newly released Java security updates.
 
-Our teams are actively investigating and will provide updates as more information becomes available.",first-party,38,full
+Our teams are actively investigating and will provide updates as more information becomes available.",first-party,37,full

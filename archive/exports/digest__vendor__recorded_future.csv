@@ -148,6 +148,71 @@ Through continuous threat actor tracking. Teams watch each actor's infrastructur
 What tools are used in threat actor profiling?
 
 Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.",first-party,1,full
+0bfeb07a29a3,0bfeb07a29a3,2026-12-16 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Endpoint Security; Threat Intelligence,Article,HashWhisker: A New Windows RAT with 22 Commands,https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis,"The implant was found in an open directory of mostly public tooling, including modified Ligolo-mp agents, which suggests an operator pairing public tools with custom malware","Executive Summary
+
+Insikt Group identified a new Windows remote-access implant in an open directory that also held agents for the “Ligolo-mp” tunneling framework. The implant, which Insikt Group has named HashWhisker, enables threat actors to remotely control compromised systems, monitor user activity, and exfiltrate files.
+
+The command-and-control (C2) server was offline at the time of analysis, so the response format and command traffic were reconstructed from the implant’s code and have not been observed. At the time of analysis, the implant has not been attributed to any threat activity group.
+
+Customers can hunt for HashWhisker with the YARA rule provided in this report. The rule is derived from a single sample, so it should be used for hunting, not blocking.
+
+Insikt Group followed responsible disclosure procedures in advance of this publication per Recorded Future's notification policy.
+
+Key Findings
+
+HashWhisker is a new, previously undocumented Windows remote access trojan (RAT) with 22 commands for file management, process execution, screenshots, keylogging, and file theft.
+
+The implant was found in an open directory of mostly public tooling, including modified Ligolo-mp agents, which suggests an operator pairing public tools with custom malware.
+
+A code-level YARA rule published by Insikt Group lets defenders hunt for HashWhisker without relying on its command-and-control (C2) address. Because the C2 server was offline during analysis, the command set is reconstructed from the code, and the implant is not yet attributed to a threat group.
+
+Threat Analysis
+
+HashWhisker Open Directory
+
+Insikt Group identified HashWhisker in an open directory on IP address 207[.]148[.]122[.]97, which also contained customized versions of the Ligolo-mp tunneling framework. Among the open-source network tunneling and scanning tools in the directory, one executable was identified as a custom remote access tool that Insikt Group has named HashWhisker.
+
+Implant Design: Hashed API Resolution and RC4 Configuration
+
+HashWhisker hides its capabilities from basic static inspection by carrying no import table. The sample is a 27,136-byte, unsigned PE32+ console executable for 64-bit Windows, compiled with MinGW-w64 GCC 9.3, and its 20-byte .idata section confirms that the import directory is empty. Instead, HashWhisker conceals its capabilities by resolving every API at run time with every application programming interface (API) call going through a slot in a table of function pointers that the implant fills at start-up by looking up each export by the hash of its name. The hash is computed as shown in Figure 1.
+
+v = 0 for each byte c of the export name (NUL-terminated): v = ((v * 0x10001) | 0x3600000) + c (32-bit arithmetic)
+
+Figure 1: Hash computation algorithm for API lookup of HashWhisker (Source: Recorded Future)
+
+Insikt Group reproduced this formula in Python and recomputed the hashes of three API names. Each matched a constant stored in the implant, as shown in Table 1. The remaining resolved names were matched the same way.
+
+API name
+
+Hash
+
+Role in the sample
+
+SystemFunction032
+
+0x577c0660
+
+RC4 encryption and decryption
+
+FreeConsole
+
+0x27610455
+
+Called after initialization (name match only)
+
+GetSystemTime
+
+0x376b0534
+
+Timestamp in file uploads
+
+Table 1: API name hashes recomputed by Insikt Group and found in the sample (Source: Recorded Future)
+
+The resolved names cover WinHTTP networking, RC4 and Base64 conversion, file and process management, process enumeration, keystroke and screen capture, clipboard access, and internet control message protocol (ICMP) echo. The hash table maps to 22 commands, described later in this report, providing an inventory of capabilities otherwise hidden in the implant file.
+
+The fixed instruction sequence of the hash loop is also the basis of the YARA rule under the Detection section.
+
+Figure 2: API-name hash routine in Ghidra (Source: Recorded Future)",first-party,1,full
 90ecbf6907af,90ecbf6907af,2026-12-15 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,AI Security; Threat Intelligence,Article,How AI Complicates Pattern-Based Detection,https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection,"How Defenders Track AI Attack Tools Today Traditional detections written for conventional hacking tools describe how that tool behaves: which steps it took, the order of...","How Defenders Track AI Attack Tools Today
 
 Traditional detections written for conventional hacking tools describe how that tool behaves: which steps it took, the order of operations, and the means by which it did so. Defenders call these tactics, techniques, and procedures (TTPs), and they are the standard way of describing how an attacker or malicious tool operates.

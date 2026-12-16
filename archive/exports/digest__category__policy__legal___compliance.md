@@ -1,8 +1,100 @@
-# CI Overwatch digest: 2026-12-16 17:48 PHT
-73 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-17 01:00 PHT
+70 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (73)
+## Policy, Legal & Compliance (70)
+### [EU and UK issue fresh cyber sanctions](https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/)
+2026-12-16 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> Catalin Cimpanu reports: The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty...
+
+Catalin Cimpanu reports: The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty serious consequences this year. The UK sanctioned FSB Center 16, a notorious cyberintelligence arm of the Russian Federal Security Service. UK officials said FSB cyber units hacked “a target...
+
+### [Hong Kong Proposes 48-Hour Mandatory Data Breach Reporting, Fines up to $8M](https://databreaches.net/2026/12/16/hong-kong-proposes-48-hour-mandatory-data-breach-reporting-fines-up-to-8m/)
+2026-12-16 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> TVB News reports: The government is amending the Privacy Ordinance to require organisations to report data breaches within 48 hours
+
+TVB News reports: The government is amending the Privacy Ordinance to require organisations to report data breaches within 48 hours. Data leaks is becoming a serious problem, with organisations in Hong Kong being hacked almost daily. Currently, the Personal Data (Privacy) Ordinance does not specify when or whether organisations must report breaches. […] The proposal...
+
+### [Privacy Is Hard. NIST Updates Framework to Make It Easier](https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help)
+2026-12-16 · Dark Reading · Microsoft Security
+Evidence: press · single source · no text
+
+### [Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half](https://www.tenable.com/blog/tenable-one-fedramp-high-in-process)
+2026-12-16 · Tenable Blog · Tenable
+Evidence: first-party · single source · full text
+
+> Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027
+
+Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly.
+
+Key takeaways
+
+Tenable One is now “In Process” for FedRAMP High, with authorization expected in the first half of 2027.
+
+FedRAMP High is the most stringent FedRAMP baseline, required for cloud services that protect the most sensitive unclassified federal data.
+
+You can start planning your move now. Tenable One already holds FedRAMP Moderate authorization, and our public sector team can help you map next steps.
+
+If you run cloud workloads, Tenable One Cloud Exposure is already authorized at FedRAMP High and Impact Level 5 (IL5).
+
+Federal agencies expect their security teams to detect more security issues, fix them faster, and demonstrate that progress to oversight bodies. However, doing so is increasingly difficult as agency attack surfaces expand across cloud workloads, on-prem infrastructure, and operational technology (OT) systems.
+
+Today, agencies’ visibility into their environments is often fragmented across disconnected, siloed security tools, many of which store their data in cloud services that lack the FedRAMP authorization levels that agencies require. To close those gaps, agencies should adopt a unified exposure management platform that gives them a unified view of all of their assets and their security flaws, and helps them quickly prioritize and take remediation action.
+
+That’s why I’m pleased to share that the Tenable One Exposure Management Platform is officially “In Process” for FedRAMP High authorization. Reaching this milestone brings us a major step closer to giving federal agencies the option of using our platform to secure the cloud systems that handle their most sensitive unclassified data.
+
+As we actively work toward full authorization, which we expect to achieve in the first half of 2027, your agency now has the opportunity to plan your move to a FedRAMP High authorized platform like Tenable One, rather than scrambling after a mandate or audit.
+
+Below we unpack what this means for your agency’s mission, where Tenable One stands in the authorization process, and what you can do next.
+
+Why FedRAMP High matters to your mission
+
+FedRAMP, the Federal Risk and Authorization Management Program, sets security requirements for cloud services that federal agencies use. It has three baselines – Low, Moderate and High – based on how severe the impact would be if the data a service handles were lost, stolen or disrupted. FedRAMP High, the most stringent, has the most security controls and applies to systems where a compromise could have a severe or catastrophic effect.
+
+Agencies that handle high-impact data should not have to choose between seeing all of their assets and staying within FedRAMP requirements. FedRAMP High is required for cloud services protecting the most sensitive unclassified federal data, such as law enforcement, emergency services, financial, and health information. A unified exposure management platform like Tenable One that is built to meet those requirements lets you do three things that are hard to accomplish with fragmented, siloed security tools:
+
+See your whole attack surface in one place, across IT, cloud, and OT, instead of reconciling siloed tools’ fragmented dashboards and separate reports.
+
+Focus on the most critical security issues affecting your agency’s mission. Tenable One unifies your risk data so you can quickly pinpoint and remediate the exposures most likely to affect your most important systems.
+
+Show progress to oversight bodies with unified, contextually-rich evidence of remediation.
+
+For teams already working to meet current federal directives, including Executive Order 14412, BOD 26-04 and OMB M-26-14, consolidating exposure data into one governed exposure management platform also means having to assess fewer security tools and maintaining fewer tool integrations, while shortening the path from finding to fixing security issues.
+
+As agencies increasingly adopt AI within sensitive environments, we’re working to bring new capabilities into the FedRAMP High version of Tenable One, including Tenable One AI Exposure, Tenable Hexa AI and third-party data ingestion.
+
+Where Tenable One stands in the FedRAMP High authorization process
+
+Tenable One already has FedRAMP Moderate authorization. What does it mean that it is now “In Process” for FedRAMP High? Federal agencies have relied on Tenable for more than 20 years, and we understand the importance of secure cloud computing in environments as sensitive and critical as the federal government. You can now start your own risk and procurement planning for adopting Tenable One.
+
+Having reached “In Process” status, Tenable One will next be independently assessed. If the independent assessment is successful, Tenable One will be positioned for full FedRAMP High authorization.
+
+In the meantime, you can start your risk and procurement planning now:
+
+Scope your move to FedRAMP High. Work with our public sector team to map your transition, so you’re ready when Tenable One gets authorized.
+
+Follow our status. Check the Tenable One listing on the FedRAMP Marketplace for the latest updates.
+
+If your agency runs cloud workloads, Tenable One Cloud Exposure is already authorized at FedRAMP High and Impact Level 5 (IL5). Read that announcement here.
+
+If your agency is evaluating adopting an exposure management platform to secure cloud environments requiring FedRAMP High-authorized security products, we’d welcome the conversation.
+
+Reach out to the Tenable public sector team today.
+
+Learn more
+
+Tenable One Exposure Management Platform
+
+Exposure management for federal agencies
+
+Tenable FedRAMP portfolio
+
+Tenable One on the FedRAMP Marketplace
+
 ### [Risky Bulletin: EU and UK issue fresh cyber sanctions](https://risky.biz/RBNEWS647/)
 2026-12-16 · Risky Business News
 Evidence: press · single source · full text
@@ -385,14 +477,6 @@ Pierluigi Paganini
 
 (SecurityAffairs – hacking, IRGC )
 
-### [U.S. v. Amazon.com, Inc.: Stipulated Order For Permanent Injunction, Civil Penalty Judgment, and Other Relief](https://databreaches.net/2026/12/15/u-s-v-amazon-com-inc-stipulated-order-for-permanent-injunction-civil-penalty-judgment-and-other-relief/)
-2026-12-15 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> The Federal Trade Commission took enforcement action against Amazon regarding its response to requests from identity theft victims
-
-The Federal Trade Commission took enforcement action against Amazon regarding its response to requests from identity theft victims. The stipulated order provides the background, what Amazon must do going forward, and imposes a monetary penalty on Amazon. From the stipulated order: The Complaint charges that Defendant participated in acts or practices in violation of Section...
-
 ### [EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe](https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/)
 2026-12-15 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -420,38 +504,6 @@ These three individuals are banned from entering or transiting through EU countr
 “Today’s decision confirms EU’s and its member states’ willingness to provide a strong and sustained response to persistent malicious cyber activities targeting the EU, its member states and partners,” said the EU Council statement.
 
 These new listings bring the total of EU-wide cyber sanctions regime to 30 individuals and 13 entities.
-
-### [EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks](https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/)
-2026-12-15 · SecurityWeek
-Evidence: press · single source · full text
-
-> The Council for the European Union on Monday announced sanctions against three Iranians believed to have been involved in the recent cyberattacks on supermarket refrigerators
-
-The Council for the European Union on Monday announced sanctions against three Iranians believed to have been involved in the recent cyberattacks on supermarket refrigerators.
-
-On October 11-12, refrigerators and freezers across more than 700 supermarkets in Europe were affected after hackers exploited vulnerabilities in their controllers and raised temperatures to 50 degrees Celsius (122 degrees Fahrenheit).
-
-In early November, a second wave of attacks hit over 100 stores and several blood banks in France. These attacks have not been attributed to a known threat actor, although they were claimed by pro-Russian hacktivist groups.
-
-Shortly after, France blamed the October attacks on the Shahid Kaveh group, a cyber unit within Iran’s Electronic and Cyber Centre of the Islamic Revolutionary Guard Corps (IRGC-CEC).
-
-Shahid Kaveh also uses hacktivist personas such as CyberAv3ngers, CyberbanNews, Cyber Isnaad Front, Mr Soul, and Soldiers of Solomon and is known for sabotage campaigns targeting Israel and the US.
-
-On Monday, the EU echoed France’s accusations, placing Shahid Kaveh on its list of designated entities for conducting “large-scale campaigns against industrial control systems for sabotage purposes against France and other countries”.
-
-Advertisement. Scroll to continue reading.
-
-The October refrigeration system disruption and attacks against small hydroelectric installations, the Council says, led to financial damage, substantial stock losses, and at least 15 fires.
-
-Shahid Kaveh, the EU says, is involved in espionage, pre-positioning, and sabotage operations on behalf of IRGC-CEC.
-
-Additionally, the Council announced restrictive measures against IRGC-CEC leader Hamid Reza Lashgarian and Shahid Kaveh’s leading officers Reza Salarvand and Mahdi Lashgarian.
-
-The sanctions involve an asset freeze for the three individuals and the entity, and a travel ban for the individuals. European Union citizens are forbidden from providing the designated individuals and entities with funds, financial assets, or economic resources.
-
-“Today’s decision confirms the EU’s and its member states’ willingness to provide a strong and sustained response to persistent malicious cyber activities targeting the EU, its member states and partners. The EU and its member states will continue to cooperate with our international partners to promote an open, free, stable and secure cyberspace,” the Council said.
-
-In August, the US announced charges against 17 alleged members of the Iran-based Mabna Institute, which has conducted cyberattacks against hundreds of universities, private companies, and government agencies in the US and abroad.
 
 ### [CISA Malcolm](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01)
 2026-12-15 · CISA Advisories
@@ -1639,14 +1691,6 @@ Point the Agentic CBOM toolkit at one of your container images to see the reacha
 
 Try the Agentic CBOM toolkit on GitHub
 
-### [FTC Rescinds Policy Statement On Breaches Suffered By Health Apps](https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/)
-2026-12-15 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> Metnick, Megan Miller, and Michael D
-
-Carolyn V. Metnick, Megan Miller, and Michael D. Sutton or Sheppard, Mullin, Richter & Hampton LLP write: The Federal Trade Commission (“FTC”) recently reiterated that the Health Breach Notification Rule (the “Rule”) governs health information derived from apps and tools such as fitness trackers, virtual health assistants, and mental health and wellness apps.[1] This move...
-
 ### [White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help](https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management)
 2026-12-14 · Tenable Blog · Tenable
 Evidence: first-party · single source · full text
@@ -2067,10 +2111,6 @@ Read now: New Zealand Orders Review of Manage My Health Breach Affecting 100,000
 2026-12-11 · Dark Reading
 Evidence: press · single source · no text
 
-### [To the Point - FASB proposes guidance on transfers and lending of digital assets](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGRfTVNDd1h2UmxCQVZOanEyNmd4WlVwcHBuN0E5Q1dYLU5reTk4Z1pvQVpFWmJMbFdCRGpZbXhTaEp6QkJ4UDE3NEVZMjhIT3k2bG5LUDBwN3ZxRC1vREZCUmlIajdxUlJZaHRRZERSUXc4OWNoZDZkaHMyeWlucFQyRElyMTJLczE3VUI3T2ZIUHZzZThTUXkyZURqa2ZsR2JuaWpiUnpvNEhuXzQzRkpZd2YzWTNHaVZmNFE2eDBHUzZhMmhj?oc=5)
-2026-12-11 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [ShinyHunters FBI data raid affected 100,000+ people, congressman reveals](https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143)
 2026-12-11 · The Register Security
 Evidence: press · single source · full text
@@ -2078,84 +2118,6 @@ Evidence: press · single source · full text
 > Describing the breach as "the result of extreme negligence," Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months,...
 
 ShinyHunters’ September cyberattack on the FBI compromised the data of "at least 100,000 people," and the number is expected to be "significantly higher," according to information provided to congress and revealed by a congressman. The revelation came via a letter [PDF] sent by House Judiciary Committee ranking member Jamie Raskin to Kash Patel on Thursday, which admonished the FBI director for a series of recent cybersecurity disasters. Raskin called the ShinyHunters attack "a massive, embarrassing, and entirely avoidable security failure." The breach is believed to have exposed personnel records of current and former FBI, as well as other law enforcement officers nationwide. In case you missed the story in September, or have been buried under the deluge of cybersecurity news that has emerged since then: Prolific cybercrime group ShinyHunters breached FBI records via its recruitment portal, FBIJobs.gov. At the time, the crooks claimed to have stolen between 2-3 TB of data, and in a break from their usual playbook, said the attack was not financially motivated. In an interview with The Register, the group said the attack was part of a PR drive to refute claims the FBI made about it in a May Flash Alert following its attack on Instructure’s Canvas platform. The September attack also compromised security clearance investigation files on US judges and White House staffers, which Raskin warned foreign adversaries could use to identify each person's pressure points. "It is hard to overstate the damage this hack has wrought to national security and public safety," Raskin wrote. "Part of the purpose of security clearance investigations is for the FBI to identify any secrets, vulnerabilities, or compromising information that adversaries or bad actors could use to coerce or pressure someone into disclosing classified information or violating security rules. "In this case, the FBI collected this information on some of our country’s highest-level government officials, then allowed those records to be stolen by professional blackmailers." The democrat politician also tore into Patel for the FBI’s failure to patch the vulnerability that opened the door to ShinyHunters’ intrusion. Describing the breach as "the result of extreme negligence," Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months, despite CISA saying in June that federal agencies must patch it within three days. The vulnerability in question is thought to be CVE-2026-35273, a remote code execution flaw in Oracle PeopleSoft that ShinyHunters claimed to have used in attacks on more than 100 organizations. The FBI and its contractor took down its recruitment portal, Raskin said, but restored it a month later on a different version of PeopleSoft that "inexplicably" still lacked Oracle's fix for CVE-2026-35273. "As a result, this security gap stayed open for more than two months and was closed only after the FBI discovered it had been hacked," Raskin wrote. "In short, the FBI left some of its most sensitive personnel files on a system with a well-known, easily exploited vulnerability for months, where they sat unprotected until a group of cyber extortionists walked in and collected them." He went on to criticize Patel’s FBI for failing to notify affected individuals, noting many agents first learned of the breach after reading news reports it, and at the time the FBI briefed congress on the attack, weeks after the incident, tens of thousands of staff had still not received notifications. Alleged cover-up The breach of FBIJobs.gov was the first of two major cybersecurity failures Raskin raised, with the more recent case relating to an attack on the National Crime Information Center (NCIC), the US’ main criminal justice database. The ranking member said that while the breach was playing out in November, potentially compromising the circa 18 million records held on the system, Patel was "partying at Mar-a-Lago," the location of president Trump’s Florida vacation home and club. Raskin also highlighted that Patel, while in Mar-a-Lago, skipped a Committee on Homeland Security hearing related to the 25-year anniversary of the 9/11 disaster, where he was expected to brief congress after receiving the invite in August. "The Judiciary Committee’s information also indicates that you have been trying to cover up this gross cybersecurity failure," Raskin claimed, referring to the NCIC attack. "The Committee has learned that, instead of ensuring a thorough investigation, you instructed FBI personnel not to put anything in writing about the investigation. "You have similarly limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and US attorneys’ offices. "Your instruction not to document the hack, if followed, would only serve to undermine the FBI’s incident response - which should require reconstructing how the attackers accessed vulnerable systems and sharing detailed written analyses, logs, and findings across response teams." The FBI has since issued a public statement following the allegations of a cover-up, questioning Raskin’s information. "Mr. Raskin may be misinformed but the FBI is statutorily required to inform congress of incidents like this - and we did so before the mandated timeline," it stated via X. "This FBI did not hide anything." While Raskin’s scathing criticisms were largely directed at Patel, he also took aim at the current Trump administration for gutting workforces, including those devoted to defending the US from cyber threats. He cited figures showing that the FBI lost hundreds of agents since Trump's second term began, and that many of those remaining have been being reassigned from previous roles to immigration enforcement duties. CISA, the US’ cybersecurity agency, has likewise seen swathes of staff leave or succumb to rounds of layoffs as the administration slashes its budget - an approach it looks set to continue. Raskin has demanded Patel appear before the Judiciary Committee by the end of the year to brief members, and by extension the public, about the two major cyberattacks and its plans to prevent repeated failures. ®
-
-### [Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies](https://www.catonetworks.com/blog/turning-early-signals-into-operational-resilience-and-regulatory-readiness-microsoft-and-aws-outage-case-studies/)
-2026-12-11 · Cato Networks Blog · Cato Networks
-Evidence: first-party · single source · full text
-
-> Australia’s APRA CPS 230 similarly requires APRA-regulated entities to maintain critical operations within tolerance levels through severe disruptions and manage service-...
-
-In November 2026, Microsoft and AWS confirmed separate service disruptions. Microsoft’s post-incident report records Exchange Online mailbox access and dependent Microsoft 365 issues from November 12 at 16:20 UTC to November 13 at 16:10 UTC. AWS’s incident record describes authentication, signup, and connectivity problems in the AWS US East (N. Virginia) Region (us-east-1) on November 15 from 11:05 to 14:10 UTC, with some Network Load Balancers affected until 14:21 UTC.
-
-For CIOs and CISOs, these disruptions connect service availability to operational resilience and regulatory responsibilities. DORA, NIS2, the FCA’s rules, and APRA CPS 230 address continuity and supplier risk for organizations in scope. The selected examples, taken from one site in Cato’s own monitoring environment, illustrate how disruption can appear in application measurements and how earlier degradation may become visible before broader public reporting. Such signals can help teams investigate, assess affected workflows, and prepare a response. Customer observations depend on active usage, available traffic, monitoring coverage, and configuration.
-
-Microsoft timeline and monitoring observations
-
-Microsoft’s recorded incident began at 16:20 UTC on November 12. Its public acknowledgement on X described Exchange Online access problems in the Americas. KTTC reported the disruption at 18:36 UTC, followed by The Guardian at 20:46 UTC.
-
-Figure 1 shows how the disruption could be observed while it was happening. In this Exchange Online view from the monitored site, HTTP/S latency rises sharply on November 13 alongside an increase in HTTP/S errors. The highlighted reading shows a 99% HTTP/S error rate at 10:00 console time, during the reported incident. For teams managing the response, these measurements can help assess the severity of the observed application experience and decide which email-dependent workflows need attention.
-
-Figure 1. Exchange Online latency and HTTP/S errors during the incident, with a highlighted error rate of 99% on November 13 at 10:00 console time.
-
-Looking back at the preceding days, Figure 2 shows an example of degradation in the monitored SharePoint and OneDrive Business experience, with a first signal on November 11 at 09:30:54 console time, before the cited public reporting. Such observations can prompt earlier investigation through Root Cause Analysis and Ask AI, helping teams assess affected workflows and prepare a response. Further investigation alongside Microsoft’s service health information can help determine whether the observed degradation relates to the reported incident.
-
-Figure 2. SharePoint and OneDrive experience on November 11 at 09:30:54 console time.
-
-Figure 3 adds the HTTP/S latency view for the SharePoint and OneDrive example on November 11. A brief latency spike is followed by lower readings, with further fluctuations. Examining this measurement alongside the experience view can help teams understand the pattern and focus further investigation through Root Cause Analysis and Ask AI.
-
-Figure 3. SharePoint and OneDrive HTTP/S latency on November 11, with the highlighted reading at 09:00 console time.
-
-Figure 4 shows an Office 365 experience signal at 00:05:34 on November 12 in console time, before the cited public coverage. Teams can investigate such observations to understand the likely source and decide whether dependent work needs attention.
-
-Figure 4. Office 365 experience on November 12 at 00:05:34 console time.
-
-Figure 5 shows the HTTP/S latency view for the Office 365 example. A sharp spike around midnight on November 12 is followed by further fluctuations. This provides measurement detail to investigate alongside the experience signal in Figure 4, helping teams assess the observed degradation before deciding whether to defer dependent work.
-
-Figure 5. Office 365 HTTP/S latency, with the highlighted reading at 00:00 on November 12 in console time.
-
-Microsoft’s report separately describes a Teams traffic failover at 01:07 UTC on November 12 and increasing load with isolated server failures before 16:00 UTC. These details provide context for investigation. Root Cause Analysis and Ask AI can help examine likely causes across the application and access path. Timing alone does not establish a connection between the monitoring examples and Microsoft’s incident. Confirming that connection may require validation with Microsoft.
-
-AWS timeline and a separate monitoring example
-
-AWS’s incident record places the main impact window from 11:05 UTC on November 15. Its first published update at 12:38 UTC identified connectivity problems, IAM Identity Center sign-in failures, and account signup issues. The AWS Support public acknowledgement also directed customers to the dashboard. TechRepublic covered the event in its November 18 review. The retrospective impact window and the publication time are distinct milestones.
-
-Figure 6 provides another example of how customers may observe early signs of degraded application experience and investigate them before deciding how to respond. It highlights degraded experience when accessing Amazon S3 from the monitored environment. Similar signals can help teams identify affected users or sites and use Ask AI to investigate likely causes and assess whether action is needed.
-
-Figure 6. Amazon S3 access degradation on November 12 at 12:36:17 console time.
-
-The Amazon S3 example shows an HTTP latency anomaly on November 12 at 12:36:17 console time, with a Poor average experience. AWS’s November 15 incident record does not list S3 as affected. Investigation should consider application, access-path, and local factors alongside AWS Health information. Establishing the exact cause may require validation with the relevant provider.
-
-Investigating causes and affected locations
-
-Cato’s DEM investigation workflow brings together device, network path, Cato connection, and application indicators. Root Cause Analysis and Ask AI help teams examine likely causes and supporting evidence. Operators can ask, “What best explains this degradation, and which components remained healthy?” The findings help teams decide which components to investigate next.
-
-Comparing affected users and offices with healthy locations helps teams focus communications and investigation. If Office 365 slows down for monitored users in Japan while European offices remain healthy, IT can defer dependent work where needed while unaffected sites continue operating. As performance improves, teams can check that users at each affected office can again sign in, send email, or complete other essential tasks before restarting paused work.
-
-Responding to application degradation
-
-An organization cannot control a provider’s repair, but it can manage its own response. When investigation indicates sustained degradation in a critical dependency, you can notify affected users and business owners, prepare an alternative communication channel, and review time-sensitive work. Developers might defer a release or pipeline stage that needs that dependency. Operations teams could postpone a nonurgent migration or data import. Where running work supports safe checkpoints, pausing it can preserve progress and a controlled recovery path.
-
-Priorities may include keeping customer support reachable, preserving order processing, or finding another route for an urgent approval. If investigation confirms a regional problem, a tested continuity plan may allow eligible work to move to healthy capacity, subject to data residency and shared identity dependencies. Unaffected sites can continue operating. As service returns, teams can check that key tasks work at affected locations and gradually resume queued activity, potentially shortening their own recovery.
-
-Operational resilience and regulatory requirements
-
-Operational resilience covers cyberattacks, technical failures, and supplier outages. Under DORA’s standard ICT risk management framework, Articles 10 and 17 address anomaly detection, incident recording, and early warning indicators. Article 11 covers ICT continuity and recovery. Articles 28 and 29 address third-party risk and concentration assessment of proposed contracts supporting critical or important functions, including reliance on providers that are difficult to replace or shared across multiple contracts. DEM observations can support investigation and continuity decisions when linked to business impact and response records.
-
-For entities covered by national laws implementing NIS2, Article 21(2) takes an all-hazards approach, including incident handling, business continuity, disaster recovery, crisis management, and supply-chain security. Article 23 addresses significant incident notification. Monitoring can inform significance assessments alongside business impact. For relevant financial entities, EU guidance explains how DORA replaces equivalent NIS2 requirements.
-
-For UK financial services firms in scope, the FCA’s rules require important business services to operate within impact tolerances, the maximum tolerable disruption. Its practical observations emphasize mapping supplier dependencies and testing their failure. Australia’s APRA CPS 230 similarly requires APRA-regulated entities to maintain critical operations within tolerance levels through severe disruptions and manage service-provider risks. Linking DEM observations to business-service dependencies can help teams identify affected locations and assess whether workarounds and recovery improve application experience, while business owners evaluate the consequences for customers and service delivery.
-
-Shared supplier dependencies and recovery
-
-Several applications may share a cloud or identity provider. A supplier inventory identifies those dependencies, while Cato’s application and user monitoring shows which monitored experiences are degrading and where. Comparing affected and healthy locations helps teams assess the observed scope, coordinate provider investigations, and avoid unnecessary changes at unaffected sites.
-
-Synthetic probes can complement observed traffic during disruption and recovery. Teams considering a tested alternative can confirm its dependencies, check connectivity, and verify that important business tasks work. Retaining the timeline, affected locations, investigation findings, response decisions, and recovery checks alongside business impact provides evidence for continuity and resilience reviews within the organization’s wider compliance program.
-
-Lessons from the monitoring examples
-
-For CIOs and CISOs, earlier visibility can create time to protect critical work. Combined with provider updates, Cato DEM observations help teams investigate likely causes, identify affected users and sites, and check recovery. These insights inform continuity decisions and resilience reviews within a wider risk and compliance program.
-
-The post Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies appeared first on Cato Networks.
 
 ### [Hackers reportedly breached two Pentagon networks](https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks)
 2026-12-11 · Malwarebytes Labs
@@ -5350,102 +5312,4 @@ In June this year, it was revealed that scammers had registered a number of fake
 ### [Strengthening NATO and allied cyber defenses with AI](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai)
 2026-11-17 · OpenAI Blog
 Evidence: first-party · single source · no text
-
-### [FBI Highlights Growing Abuse of AI-Driven Pentesting Framework ARTEX](https://www.infosecurity-magazine.com/news/fbi-growing-abuse-ai-pentesting/)
-2026-11-16 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> Read more about ARTEX: India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses ARTEX Origins and LLM Integration ARTEX is an open-source, AI model-...
-
-The FBI has warned of a growing number of malicious cyber intrusion campaigns leveraging the open-source, AI-powered penetration testing tool ARTEX.
-
-In a FBI Flash notice, published on November 13, the Bureau said a variety of malicious cyber actors have used ARTEX to conduct campaigns targeting organizations globally since at least August 2026.
-
-Targets range across multiple sectors, including financial services, government, technology, defense, semiconductor, energy, healthcare, manufacturing, telecommunications and legal industries.
-
-Recent incidents have included financially motivated attacks against South Korean financial institutions which resulted in the exfiltration of personal information from approximately 67,000 individuals and a supply chain compromise affecting ConnectWise Cloud Backup customers that enabled access to more than 2250 downstream tenants.
-
-The FBI noted that ARTEX significantly reduces the time required to chain attack techniques and some intrusions have progressed from initial targeting to privileged access in under three hours.
-
-Read more about ARTEX: India Warns of New AI-Driven Cyber-Attacks Targeting Financial and Crypto Businesses
-
-ARTEX Origins and LLM Integration
-
-ARTEX is an open-source, AI model-driven, autonomous penetration testing framework released on GitHub by a user known as ‘Autumn-27’ in July 2026.
-
-Written in Go with an embedded Next.js web console, ARTEX offers an offensive command-and-control (C2) platform that communicates with several AI agents and can be plugged in to large language models (LLMs).
-
-The FBI highlighted that ARTEX does not include its own AI model, rather it integrates with external LLM providers, including frontier models (Anthropic Claude, OpenAI GPT) and open-source or Chinese-origin models (DeepSeek, GLM, Grok, Kimi).
-
-“Analysis of attacker-controlled ARTEX instances shows Chinese models are most prevalent, with DeepSeek Flash family models dominating usage due to their balance of capabilities, relatively low cost and lack of observable guardrails when framed for penetration testing,” the FBI notice read.
-
-The original GitHub repository for ARTEX was taken down by its creator in October 2026 due to widespread threat actor abuse. The author claimed they were not involved in the ARTEX-linked attacks and that the tool was only meant for authorized penetration testing.
-
-Nevertheless, the framework continues to proliferate globally via community forks, including localized variations such as ScopeWeaver and a commercial version dubbed ARTEX PRO.
-
-Key Risks: Automation, Overlooked Systems and Supply Chain Attacks
-
-The FBI assessed that ARTEX poses several risks as threat actors adopt it.
-
-It automates the time-consuming enumeration and exploitation phases of intrusions, allowing even small groups to run multiple campaigns at once.
-
-It also lowers the technical barrier to entry, enabling actors with minimal expertise to carry out sophisticated attacks.
-
-ARTEX is particularly effective at finding and exploiting overlooked systems that receive less security attention than flagship applications, such as partner and supplier portals, mobile backends, employee and sales-support tools, legacy services and third-party integrations.
-
-It has also demonstrated supply chain capabilities, including modifying iOS application distribution infrastructure through exposed cloud credentials. By mapping trust relationships between organizations, it can compromise weaker vendors or CI/CD pipelines and pivot into high-value enterprise networks.
-
-Although ARTEX generates noisy traffic that may trigger alerts, its speed leaves defenders little time to coordinate a response before attackers achieve their objectives.
-
-The FBI provided a list of recommended security controls and operational measures organizations can take to prevent and mitigate ARTEX.
-
-The Bureau is also seeking any helpful information on ARTEX and malicious campaigns using the tool, including infrastructure artifacts, authentication and access logs, application and API activity, LLM and AI infrastructure indicators, cloud and container activity and exploitation and persistence artifacts.
-
-Read now: ARTEX Offensive AI Tool Activity Far Exceeds Reported Campaigns, Censys Finds
-
-### [Information Commissioner’s Office Receives 300+ Reports of Medical Snooping](https://www.infosecurity-magazine.com/news/ico-300-reports-of-medical-snooping/)
-2026-11-16 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> In May, 11 staff were sacked and 14 given written warnings after unlawfully accessing the records of victims of the 2023 Nottingham knife attacks
-
-The UK’s data protection watchdog has written to health service leaders after receiving hundreds of reports of staff illegally accessing patient records.
-
-The Information Commissioner’s Office (ICO) said it has asked over 200 NHS bosses across the UK to provide personal assurances that measures are in place to prevent and detect unauthorized insider access.
-
-The letter itself details four areas that healthcare organizations must focus on: effective access controls, effective auditing and monitoring for unauthorized access, regular training for staff and consistent action when things go wrong.
-
-“You should investigate suspected unauthorized access promptly and consistently. You should consider the impact on the person affected, including your obligations to notify the individual,” it said. “You should also consider your obligations to notify the ICO. Where you establish wrongdoing, you should take appropriate disciplinary, professional, regulatory or other action.”
-
-The ICO said it has already received over 300 reports of unauthorized access by NHS staff, including workers looking at records with no legitimate need, and viewing or sharing the records of people they know.
-
-Read more on NHS data leaks: ICO Cautions Healthcare Worker After Princess of Wales Incident
-
-The letter comes on the back of several high-profile incidents impacting the health service.
-
-In May, 11 staff were sacked and 14 given written warnings after unlawfully accessing the records of victims of the 2023 Nottingham knife attacks. A month later a Cambridgeshire hospital launched an investigation after around 40 staff accessed the records of a seriously injured child without good reason.
-
-In June the ICO issued a former healthcare worker a formal caution after they tried to access and sell the medical records of the Princess of Wales at a private hospital.
-
-What the ICO Wants to Know
-
-ICO chief executive, Paul Arnold, sent out practical advice and recommendations to healthcare organizations back in June.
-
-In his new letter, he said that NHS chief executives need the right processes, culture and behaviors in place to safeguard patient data.
-
-“Accessing someone's health records without a legitimate reason isn't harmless curiosity. It can cause enormous distress to patients and jeopardise the vital trust people place in our health service,” Arnold added.
-
-“This message goes beyond the health sector: any organization entrusted with people's most sensitive information has a duty to protect it and we will take action if they fall short. I strongly encourage leaders in every sector to ask themselves whether their safeguards would stand up to the same scrutiny.”
-
-The ICO is now asking NHS CEOs to confirm that their organization is:
-
-Actively and continuously managing access to patient records
-
-Spotting suspicious access using effective monitoring and audit systems
-
-Confident that every member of staff knows what is expected of them what the consequences are of illegally accessing medical records
-
-Investigating suspected unauthorized access promptly and taking appropriate action if wrongdoing is established
-
-“Senior leaders should confirm that they have reviewed their organization’s approach in these areas within the past six months,” the ICO said. “Those who have not are expected to complete a review within the next three months. The responses will help shape the regulator’s next steps to respond to this issue and help protect patient’s privacy.”
 

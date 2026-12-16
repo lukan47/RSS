@@ -351,7 +351,7 @@ Aquasec customers should update Java to the fixed version recommended by their d
 
 Does a missing Java4Shell finding mean an image is unaffected?
 
-No. A missing finding does not confirm that an image is unaffected. Vulnerability content may not yet be available, and detection coverage can vary by Java distribution or package format. Organizations should verify installed Java versions against their distributor’s advisory.",first-party,38,full
+No. A missing finding does not confirm that an image is unaffected. Vulnerability content may not yet be available, and detection coverage can vary by Java distribution or package format. Organizations should verify installed Java versions against their distributor’s advisory.",first-party,37,full
 9ded5313adb2,9ded5313adb2,2026-11-17 13:40 UTC,"Attacks, Breaches & Threat Intel",Aqua Security,Aqua Security Blog,Endpoint Security; Code Security,Article,Uncovering GhostMap: The Rootkit Behind Shai-Hulud’s Rusty Cousin,https://www.aquasec.com/blog/ironworm-ebpf-rootkit-ghostmap-linux/,Watching only the installer’s child processes would therefore have missed the actual loader,"How does IronWorm install and load GhostMap?
 
 GhostMap runs as part of a larger implant. IronWorm handles installation, service persistence and collection; the rootkit provides concealment and anti-debugging. The sequence below follows the tested npm specimen from installation into those kernel mechanisms. It does not represent a complete infection followed through external command and control.

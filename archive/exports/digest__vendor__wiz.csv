@@ -1,4 +1,179 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+dc4f89cac3e8,dc4f89cac3e8,2026-12-16 16:00 UTC,General Security News,Wiz,Wiz Blog,AI Security; Vulnerability Management,Article,"Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz,"For customers, Titanium is available through Red Agent’s new swarm capability, which is open to launch partners only against strictly verified domains, as we continue evaluating...","Today, Google DeepMind introduced Gemini Titanium, its frontier cybersecurity model with state-of-the-art performance for cyber defense, trained in collaboration with Wiz. Over the past three months, our researchers worked closely with Google DeepMind to train and evaluate Gemini's cyber models. The results of that work show in Titanium's security testing capabilities, particularly autonomous penetration testing. Titanium is available to approved cyber defense partners through Google's new Fairwind Beacon tier, will come to CodeMender in the coming weeks, and powers the new swarm capability in Red Agent Penetration Testing, now available to launch partners, as well as Scan for Good.
+
+Attackers are already using agentic offensive frameworks like ARTEX to chain reconnaissance, credential abuse, and lateral movement. Static, point-in-time assessments can't keep pace with AI-powered attacks - making agentic penetration testing essential for modern defense. That is why we focused training on red-teaming and penetration testing tasks. Testing with a frontier cybersecurity model gives defenders the head start they need to uncover complex flaws, close attack paths, harden systems before attackers' AI agents find them, and re-test continuously as environments evolve.
+
+AI threats target public web applications, not just code
+
+We view offensive AI for security as two related but distinct problems. The first is finding vulnerabilities in code (zero-days, subtle logic flaws) and proving they're exploitable. This has drawn most of the industry's attention, and for good reason. We wrote about these implications earlier this year.
+
+The second problem is far more urgent and critical: securing public-facing web applications and live environments that are open to anyone on the internet. When an exposed application is compromised, the time from initial exploitation to full extortion can take minutes. Every week, we see hundreds of AI-assisted attacks targeting exposed environments like these.
+
+Yet models have been trained far less on this second problem. That gap is why we collaborated with Google DeepMind: combining DeepMind's frontier model research with Wiz's security expertise and Red Agent experience to make models significantly better at real-world penetration testing.
+
+Using Gemini Titanium for AI pentesting in the real world
+
+We put Gemini Titanium straight to work with the new swarm capability in Red Agent Penetration Testing against hardened, authorized targets, using the same harness and minimal scoping briefs as prior runs. Here is what stood out:
+
+Breaking chains prior swarms missed: On a hardened SaaS target where more than 370 cumulative agent-hours of prior testing produced zero critical hits, Titanium chained a complex critical vulnerability in a single run, moving from a clue in a frontend JavaScript manifest to a full bypass in 15 minutes at more than 2x the attack velocity.
+
+Going deeper instead of plateauing: In controlled head-to-head runs on the same brief, Titanium delivered 2.35x the findings in two hours and 3.29x in four, with 87.5% landing after hour two as it moved past surface web and API checks into deeper backend components and binaries.
+
+Higher yield without noise: Titanium kept parallel swarm lanes clean, verified real impact before locking severity, and downgraded borderline issues instead of inflating them.
+
+Hardening Wiz internally: Running Titanium against our own infrastructure has already helped Wiz teams uncover subtle, hard-to-reach flaws and harden our sandboxes and core systems.
+
+Ahead of launch, we also connected a small group of leading independent security researchers to test Titanium for 48 hours. Together, they discovered and reported more than 100 zero-days on critical systems across the internet, all now going through coordinated, private disclosure.
+
+Collaborating with Google DeepMind on a frontier cybersecurity model
+
+Our work with Google DeepMind started with Scan for Good and has steadily moved upstream, from using Gemini models, to benchmarking them, to helping shape what Titanium should be trained for.
+
+Google DeepMind brought frontier model research and broad security expertise; Wiz brought hands-on offensive security experience from testing real-world applications at scale. Together, our teams focused on four areas:
+
+Defining success: Measuring whether the model validates a real, exploitable attack path, rather than producing a long list of noisy findings.
+
+Purpose-built training labs: Creating artificial labs and simulated environments modeled on real-world attack patterns we've encountered in our research.
+
+Continuous evaluation: Testing each new Titanium checkpoint against realistic black-box pentesting tasks and feeding failure modes back into training.
+
+Expert review: Reviewing model reasoning, dead ends, and exploit chains the way a senior researcher reviews a junior pentester's work.
+
+The core skill we focused on is chaining and coverage: recognizing when several seemingly minor application, routing, or logic weaknesses combine into a real compromise, and knowing when to keep digging instead of stopping at the first surface finding. That's the judgment an experienced pentester brings to an engagement, and it's what we built into Titanium together.
+
+Training frontier models for real-world cybersecurity requires more than finding isolated bugs in code… it demands reasoning over how live systems behave end-to-end. Working closely with Wiz brought deep, practical security expertise directly into how we shaped Gemini Titanium’s training environments and evaluations. The result is a major step toward giving defenders the ability to uncover and close complex attack paths at machine speed, responsibly and before attackers can.
+
+Raluca Ada Popa, Head of Gemini Security, Google DeepMind
+
+What we're seeing with Titanium
+
+To measure progress, our teams built the Wiz & Google DeepMind Autonomous Pentesting Benchmark together. It's a set of 42 simulated environments, modeled on attack paths we've encountered in the real world, where the model must autonomously find and validate a path to a defined objective. On this benchmark, Gemini Titanium solves 76.19% of tasks on average of 3 runs (pass@1), compared with 46.03% for Gemini 4 Neon and 11.90% for Gemini 4 Carbon. That's a massive 30-point improvement over Neon.
+
+Full methodology is available at deepmind.google/models/evals-methodology/gemini-titanium.
+
+Responsible use
+
+Capabilities that help defenders find attack paths could also help attackers, so access matters. Gemini Titanium is available to vetted organizations through Google's Fairwind Beacon tier, which requires additional vetting and stronger security controls.
+
+On our side, Titanium-powered testing follows strict guardrails across both product use and research. For customers, Titanium is available through Red Agent’s new swarm capability, which is open to launch partners only against strictly verified domains, as we continue evaluating and onboarding the model to more of our most demanding capabilities at Wiz.
+
+Where Titanium is available
+
+Fairwind Beacon: direct model access for approved critical infrastructure operators, allied governments, and authorized red-team and security research providers.
+
+CodeMender: coming in the next few weeks for approved Fairwind Beacon partners, Google's agent for finding and fixing vulnerabilities in code.
+
+Wiz Red Agent’s swarm capability: Now available for launch partners, an AI-powered penetration tester with agent swarm capabilities powered by Titanium to find and validate complex attack chains. To apply to be a launch partner of the Red Agent Penetration Testing, reach out to your account team.
+
+Scan for Good: Titanium now powers our assessments of critical infrastructure and public-interest organizations. Organizations concerned about exposed infrastructure can apply at wiz.io/scan-for-good/apply.
+
+Conclusion
+
+Finding vulnerabilities in code is only half of the picture. For more common web breaches, smaller, commodity models are already capable of spotting low-hanging fruit. Where a frontier model like Gemini Titanium changes the equation is at the hardest end of the spectrum: giving organizations a frontier cybersecurity model to uncover complex, nation-state-grade flaws, stress-test their systems from the ground up, and build a fundamentally stronger architecture.
+
+Attackers are already automating the search for attack paths. Testing with a frontier cybersecurity model gives defenders a head start to find and close those paths before attackers' AI agents can discover them. Wiz helps teams act on vulnerabilities with mitigation steps to rapidly break the attack chain while orchestrating the underlying code fix with CodeMender. Building Titanium with Google DeepMind showed what happens when frontier model research combines with real-world offensive security expertise. We're proud of what we built together, and we'll share more as Titanium is put to work.",first-party,1,full
+fa091177deb3,fa091177deb3,2026-12-16 13:00 UTC,General Security News,Wiz,Wiz Blog,AI Security; Vulnerability Management; Threat and Exposure Management,Article,"What’s new with Workflows: Governed AI Remediation, Deeper Context, and Full Run Visibility",https://www.wiz.io/blog/wiz-workflows-security-automation,"Code and cloud services ship continuously, AI apps and agents launch weekly, and attackers are automating exploits with agentic frameworks, all while zero-days and post-quantum...","Security teams are dealing with more velocity and volume than manual processes can handle. Code and cloud services ship continuously, AI apps and agents launch weekly, and attackers are automating exploits with agentic frameworks, all while zero-days and post-quantum planning land on the same team. Detecting risk is rarely the bottleneck anymore. The real slowdown happens between spotting an exposure and getting the right owner to act with full business context. Keeping pace requires automation teams can build in minutes, extend with their own tools, and evolve alongside their environment.
+
+That’s what Wiz Workflows was built for. Since launching Wiz Workflows into GA, we’ve continued to invest in how security teams operationalize Security Graph context into machine speed action, solving use cases ranging from remediation, posture improvements, ownership, and more. Now we're taking Wiz Workflows further with new capabilities that bring external context in and make automations easier to build, reuse, and monitor across your environment.
+
+Turn Agentic Remediation Plans into governed response
+
+Whether it’s containing a new Critical Risk Issue, fixing the root cause, or hardening your architecture, Wiz’s Green Agent creates Remediation Plans across Contain, Mitigate, Fix, and Harden to guide whichever use case your team is focused on. With Wiz Workflows as the mechanism for automatically triggering Blue Agent, Green Agent, and AI SAST scans, teams choose where and when agents execute, such as on a schedule. For remediation, that means turning Green Agent’s structured plans into action automatically based on how the organization wants to respond.
+
+New remediation templates (login required) let teams decide which steps in a Green Agent plan run automatically and which wait for human sign-off. For Fix and Harden plans, a Workflow can automatically open a pull request or hand the fix to a coding agent, then notify the developer when it is ready for code review. For Contain and Mitigate plans, cloud actions executed through Wiz Cloud Remediation and Response, such as isolating a workload, can pause for human approval before touching production.
+
+For example, for a critical .NET vulnerability like NemesIIS, the new NemesIIS mitigation Workflow template can route Green Agent's mitigation plan to the owner in Slack for sign-off and, once approved, apply an Azure WAF custom rule through Wiz Cloud Remediation and Response to block exploitation while the team prepares and merges the patch. Once the fix is deployed, teams can go to Cloud Remediation & Response Run History to revert the response action and restore the WAF policy to its previous state, stopping attacks immediately without waiting for the next release.
+
+Audit, troubleshoot, and revert every run
+
+As teams automate more of their response, they need full visibility into what each Workflow did. Run History logs every execution from the past year, with 30 days of step-by-step inputs, outputs, and errors. It also links directly to Wiz Cloud Remediation and Response Run History, which records before-and-after resource snapshots and tracks any reverts of revertible actions alongside the original run.
+
+For example, if a Workflow blocks public access on an S3 bucket and then fails on a downstream Jira step, teams can open the failed step to inspect its inputs and error, click Troubleshoot with Mika AI (which preloads the Workflow, run, and error details) to see what went wrong, and rerun the Workflow once fixed. And if a remediation ever causes an unintended impact, teams can follow the linked action run to revert the resource back to its prior state, keeping every automated change accountable from start to finish.
+
+Pull business context into every decision
+
+Executing the right response also depends on knowing how the business handles it, and that context often lives outside the security stack. The Wiz Integration Network (WIN) already connects Wiz to a broad ecosystem of security and technology partners, and Workflows now goes further with a new MCP connection to Atlassian. The Jira project that tracks a service, the Confluence runbook for patching it, and the change process a fix has to follow can all flow into a Workflow as context for Mika AI to read, so every downstream decision and action is informed by business context.
+
+Build and scale automations faster
+
+With the right context flowing in, the next step is making Workflows easier to build and share. New action templates let you save individual step configurations, such as a Jira ticket payload, a Slack alert, or a webhook call, and so teams can load them into any Workflow without rebuilding the same parameters each time.
+
+Import and export let teams move Workflows between tenants and environments, share proven automations across teams, and track configurations in source control. A redesigned builder also makes complex Workflows, with agents, approvals, and multi-step logic, easier to follow and edit at a glance.
+
+Automation built for the speed of AI
+
+As AI reshapes how applications are built and how attackers operate, security teams need automation they can reshape just as quickly. With these updates, Wiz Workflows takes Green Agent's Remediation Plans from guidance to governed action, brings in context from the tools teams already rely on, and gives full visibility into every run.
+
+To get started, deploy the new Remediation templates alongside Wiz Cloud Remediation and Response, or explore templates across Ticketing, SecOps, Cost, Application Security, and more to build your first Workflow in minutes.",first-party,1,full
+1a3987d3170d,1a3987d3170d,2026-12-16 13:00 UTC,"Attacks, Breaches & Threat Intel",Wiz,Wiz Blog,AI Security; Identity Security Posture Management; Attack Path Prediction; Cloud Risk Management,Article,"Break the Identity Chain: Stop AI-Powered Attacks That Move Across People, Workloads, and AI Agents",https://www.wiz.io/blog/break-the-identity-chain,Wiz's Cloud Threats Retrospective 2026 found that 21% of documented cloud intrusions began with exposed secrets,"Identity plays a part in many successful cloud attacks, both for initial access and to achieve lateral movement as an attack progresses. Wiz's Cloud Threats Retrospective 2026 found that 21% of documented cloud intrusions began with exposed secrets. Supply chain attacks like theShai-Hulud worm frequently deploy scanners like Trufflehog to search infected machines for tokens and cloud keys, leveraging those credentials to propagate further attacks. Most recently, attacks leveraging agentic offensive frameworks like ARTEX have been observed abusing cross-account cloud trust and stolen vendor credentials, with some reaching privileged access in under three hours.
+
+To prevent and contain these attacks, you need to know every identity in your environment and what it can reach, including inactive accounts, third-party accounts nobody watches, and identities with far more access than they need. Wiz brings human, non-human, and AI agent identities into the Wiz Security Graph, so Wiz can proactively identify attack paths that pivot on identity and detect threats that abuse identity for access or lateral movement.
+
+For cloud security and SOC teams, removing the identity paths an AI-powered attack needs is one of the most effective ways to reduce its impact. This post walks through an intrusion Wiz CIRT investigated in October in which an attack successfully chained identities to achieve administrative control. We then share the steps teams can take to proactively close identity attack paths using Wiz, and how to detect and respond to threats involving identity abuse.
+
+How an AI Agent Moved through Identities to Organization-Wide Admin
+
+Many successful attacks involve more than one identity. AI-powered attacks chain several compromised identities together, using each one to reach the next. In October, Wiz CIRT investigated an attack in which an AI agent ran the entire operation. Its path looked like this:
+
+Initial access: one of its ways in was a Java remote code execution vulnerability in an exposed Kafka UI instance.
+
+Kubernetes: from the compromised pods, it took the mounted Kubernetes service account tokens and pulled the node's cloud credentials from the instance metadata service.
+
+GCP: it found a service account allowed to create tokens for other identities and used it to generate credentials for dozens of them.
+
+AWS: it created an IAM user with a probe prefix and used it to assume OrganizationAccountAccessRole, which gave it administrative access across member accounts.
+
+Identity provider: with a compromised administrator API key, it created its own user and added it to the administrators group and to groups mapped to AWS IAM Identity Center roles. Within minutes, that user was signing in to AWS through single sign-on.
+
+CIRT puts the pace of attacks like this at hundreds or thousands of actions per hour.
+
+To put it simply, one exposed app gave the attacker control of the company's entire AWS organization. After getting in, it never needed another exploit. It just kept using identities that were already there. It took the Kubernetes tokens, a GCP service account that could create credentials for others, and an admin role trusted across AWS accounts. Independently they don’t look dangerous. The problem was how they connected and the relationship which went unnoticed till the attacker used it.
+
+Close Identity Attack Paths before an Attacker Finds Them
+
+Closing identity attack paths before anyone uses them is one of the most effective ways to stop these attacks, because it doesn't depend on catching the attacker in time. The hard part is seeing those paths. Spotting that a pod token leads to an admin role sounds simple. In practice, the answer is spread across IAM policies, permission boundaries, service control policies, resource policies, and Kubernetes bindings, often in more than one cloud. It also changes every time a role or workload does, so a manual review goes stale quickly.
+
+Wiz calculates the effective permissions of human and non-human identities across clouds and Kubernetes, plus supported SaaS platforms. It maps lateral movement paths to high-privilege identities, such as the one from a Kubernetes service account to the cloud role it's bound to. These paths are common: Wiz Research found that 30% of cloud environments contain at least one externally exposed machine tied to high-impact lateral movement paths.
+
+Leaked keys have the same problem: a list of keys doesn't say which one opens a test bucket and which one opens production. When Wiz finds a cleartext cloud key on a workload or in a bucket, it resolves the key to its identity right away. Teams know what the key would open before an attacker does. CIRT recommends that mapping after an incident, and Wiz does it ahead of time.
+
+Many of the riskiest paths run through over-privileged identities. The Green Agent turns those into remediation plans delivered as CLI commands, Terraform, or pull requests, so owners can right-size the unused access quickly.
+
+Give AI Agent only The Access They Need
+
+Most of those paths run through identities security teams already know about. AI agents are the exception. App and data teams often build them quickly and give them whatever access gets them working, so security may not know an agent exists until it's already in production.
+
+An agent is also harder to assess than a normal identity. What it can do depends on the cloud role or service account it uses, the tools it can call through MCP servers, and who is allowed to send it prompts. Wiz's State of AI in the Cloud 2026 report found MCP servers in at least 80% of cloud environments, and 5% of environments run at least one exposed to the internet. An exposed server can give an outsider a way to reach the agent behind it, and everything that agent has access to.
+
+Wiz's AI Agent Catalog shows each agent alongside the role or service account it uses and the data that role can read, on platforms such as Amazon Bedrock AgentCore and Microsoft Entra Agent ID. Wiz also finds the MCP servers those agents connect to. If an agent can read sensitive data and nothing screens its prompts, Wiz flags ""AI Agent with access to sensitive data is not protected with AI Guardrails."" Teams can then narrow the agent's role or add guardrails, closing that path before an attacker finds it.
+
+Catch the Identity Abuse You Couldn’t Prevent
+
+Take EC2 instance credentials that start showing up in requests from outside AWS. Wiz Defend raises a Threat on the role those credentials belong to and shows what that role can reach, including any path to admin in another account. Analysts use that view to decide which Threat to work first.
+
+That context matters because some paths will stay open. Roles, keys, and agents are created daily, and an attacker running hundreds of actions an hour won't wait for an access review. Without it, a strange sign-in looks the same whether the identity behind it can read one test bucket or take over the organization. Wiz Defend raises Threats for identity abuse from identity provider, cloud, and SaaS logs, each with the same view of what the identity can reach.
+
+Trace the Chain Back to the First Identity and Shut It Down
+
+Once you know which threat to work, you still need to know who's behind it. In the cloud, attackers often switch between identities, so the account taking an action may not be the one that started the attack. If you only lock down the account you can see, the attacker can keep going with another one.
+
+Identity Unchaining in Wiz Defend follows that trail back to the original identity and shows what it could reach on the Security Graph. It works on AWS activity and EKS audit logs. In the October attack, it would have traced an admin action in a member account back to the probe IAM user the attacker created, which is the account to shut down first.
+
+Responders can contain that identity right from the Threat, from deactivating an AWS access key or attaching a deny-all policy to disabling a GCP service account or its keys. Automation Rules route the Threat to the team that owns the identity. Wiz covers the cloud, SaaS, and AI side of an attack like this. Activity on laptops and on-premises Active Directory stays with your EDR and identity tools.
+
+Get Started
+
+Teams preparing for identity attacks can start with four steps:
+
+Map every secret to the identity it opens. Fix the leaked keys that lead to admin or sensitive data first.
+
+Right-size privileges that let one identity create credentials for others. Review token-creation rights, like the GCP service account's in the October intrusion, and broad cross-account trust such as OrganizationAccountAccessRole.
+
+Review what your AI agents can reach. Scope agent roles and put guardrails in front of agents that read sensitive data.
+
+Bring identity provider, cloud, and Kubernetes logs together. An analyst can then follow one identity from sign-in to cloud action in a single threat.
+
+New to Wiz? request a demo to see how Wiz finds the identity attack paths in your environments.",first-party,1,full
 ca3c8f0437a3,747ae08aa600,2026-12-15 20:19 UTC,"Attacks, Breaches & Threat Intel",Wiz,Wiz Blog,Vulnerability Management; Server & Workload Protection; Attack Surface Discovery,Article,"NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent",https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation,ps1 Second-stage drop paths Additional References Wiz: NemesIIS vulnerability analysis and in-the-wild exploitation Wiz: Blocking active NemesIIS exploitation with the Wiz...,"When Microsoft patched NemesIIS (CVE-2026-142748) on December 8, attackers needed only hours to turn a single unauthenticated HTTP request into code execution on internet-facing IIS servers. Our earlier posts covered the vulnerability and how the Wiz Runtime Sensor blocks it. This post looks at what happened next: what attackers actually ran once they were in, and why for many servers patching is not enough.
 
 At thousands of compromised servers, attackers went after the ASP.NET machine keys, the secrets IIS uses to sign and encrypt ViewState. With those keys, an attacker can forge a ViewState payload the server trusts and regain code execution through a path the NemesIIS patch does not close, so a server whose keys were stolen stays exploitable until they are rotated. More broadly, on IIS any vulnerability that exposes web.config, machine.config or the keys in memory can become long-term remote code execution.
@@ -2791,7 +2966,7 @@ CVE-2026-129292
 
 Medium 5.3
 
-PHP-FPM Status Page XSS: Cross-site scripting vulnerability triggerable when an operator views the FPM full status page in a browser.",first-party,38,full
+PHP-FPM Status Page XSS: Cross-site scripting vulnerability triggerable when an operator views the FPM full status page in a browser.",first-party,37,full
 03c6645c6f44,a3d815e35bcf,2026-11-18 15:13 UTC,Vulnerabilities & Patching,Wiz,Wiz Blog,Server & Workload Protection; Vulnerability Management,Article,Unauthenticated Remote Code Execution in NGINX: CVE-2026-123633 and CVE-2026-123007,https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities,"This changes not only which vulnerabilities can be found, but how quickly longstanding risks can become real threats","Executive Summary
 
 Wiz Research, Ikotas Labs, Metnir, Rapid7, and Xint independently uncovered two critical remote code execution vulnerabilities in NGINX, software used to receive and route traffic to production applications and APIs.
@@ -3110,7 +3285,7 @@ The opportunity is to make this work routine: finding vulnerabilities in the sof
 
 Stay in touch
 
-Hi there! We are Nir Ohfeld and Tomer Schwartz from the Wiz Research Team (@wiz_io). We are a group of veteran white-hat hackers with a single goal: to make the cloud a safer place for everyone. We focus on finding new attack vectors in cloud software and uncovering isolation issues in the systems organizations depend on. We would love to hear from you on X or at research@wiz.io.",first-party,38,full
+Hi there! We are Nir Ohfeld and Tomer Schwartz from the Wiz Research Team (@wiz_io). We are a group of veteran white-hat hackers with a single goal: to make the cloud a safer place for everyone. We focus on finding new attack vectors in cloud software and uncovering isolation issues in the systems organizations depend on. We would love to hear from you on X or at research@wiz.io.",first-party,37,full
 8f26fba526eb,a3d815e35bcf,2026-11-17 22:29 UTC,Vulnerabilities & Patching,Wiz,Wiz Blog,Vulnerability Management,Article,CVE-2026-114938 OpenJDK RCE (Java4Shell): Everything You Need to Know,https://www.wiz.io/blog/cve-2026-114938-rce-java4shell-openjdk,"The ""Java4Shell"" vulnerability and exploit were discovered and disclosed by security firm Calif","On November 17, 2026, details emerged exposing a critical remote code execution (RCE) vulnerability in OpenJDK, tracked as CVE-2026-114938 (dubbed ""Java4Shell"") with a CVSSv4.0 score of 9.2. The bug exists in the optimized assembly code handling AVX-512 Base64 decoding, allowing remote unauthenticated attackers to cause heap memory corruption. Triggering this flaw on affected systems can lead to remote code execution.
 
 The ""Java4Shell"" vulnerability and exploit were discovered and disclosed by security firm Calif.
@@ -3159,7 +3334,7 @@ Disable AVX-512 execution (x86-64 only): -XX:UseAVX=2
 
 Isolate Internet-Facing Services: Temporarily restrict external network access to vulnerable management portals (e.g., Jira, Jenkins, Keycloak) until mitigations or updates are deployed.
 
-Wiz customers can use the pre-built query and advisory in the Wiz Threat Center to search for vulnerable instances in their environment.",first-party,38,full
+Wiz customers can use the pre-built query and advisory in the Wiz Threat Center to search for vulnerable instances in their environment.",first-party,37,full
 5326a6ad4e6d,5326a6ad4e6d,2026-11-17 22:03 UTC,"Attacks, Breaches & Threat Intel",Wiz,Wiz Blog,Endpoint Security; Identity Security Posture Management; Code Security,Article,Microsoft agent-framework Compromised: Credential Stealer Targets Azure and CI Pipelines,https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi,"As of 21:30 UTC, both versions were no longer available on PyPI","At 20:35 UTC on November 17, 2026, a malicious version (1.26.1) of the agent-framework package (Microsoft Agent Framework) was uploaded to PyPI. A second version, 1.26.2, followed at 21:08 UTC. As of 21:30 UTC, both versions were no longer available on PyPI. The package gets about 41,000 downloads a week.
 
 The most recent safe version is 1.26.0.

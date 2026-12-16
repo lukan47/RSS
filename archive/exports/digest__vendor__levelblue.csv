@@ -1,4 +1,365 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+61b6c6ddb474,61b6c6ddb474,2026-12-16 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,Attack Surface Discovery,Article,"15 Days, 90 Days, 12 Months: The NSPM-19 Sprint Most Agencies Aren’t Staffed For",https://www.levelblue.com/blogs/levelblue-blog/15-days-90-days-12-months-the-nspm-19-sprint-most-agencies-arent-staffed-for,This still doesn't tell an agency how much of its environment an attacker could actually exploit,"NSPM-19 asks federal agencies to do more, faster, with the teams they already have. Here is how to close the gap between mandate and mission without losing ground on today’s threats.
+
+On December 11, 2026, the White House started a clock. National Security Presidential Memorandum 19 (NSPM-19), Strengthening American Cybersecurity in the Era of Super Intelligence, gives federal civilian agencies 15 days to name an accountable Action Officer, 90 days to assess the risk of their internet-facing systems and 12 months to remove or replace outdated and end-of-life technology.
+
+The reason for the urgency is stated plainly: emerging artificial intelligence capabilities are accelerating both offensive and defensive security operations, while organizations continue to rely on complex and, in many cases, aging technology. Adversaries are getting faster. The memorandum asks defenders to get faster, too.
+
+On paper, the to-do list is clear: improve visibility, identify mission-critical risks, conduct deeper technical analysis and modernize vulnerable infrastructure. Most federal security leaders already know what needs to be done.
+
+The harder question is not what needs to be done. It is who will do it.
+
+Picture a security team that just opened this memorandum. They are already tasked with defending some of the nation's most important systems, responding to incidents, maintaining regulatory compliance, managing technical debt, and keeping government services running.
+
+The Government Accountability Office has repeatedly identified persistent shortages in the federal cybersecurity and IT workforce.
+
+Now, that same team is being asked to launch multiple specialized workstreams at once, on a federal timeline, each requiring specialized expertise, coordinated execution and sustained technical resources.
+
+That is the real story of NSPM-19. It’s both an end-to-end knowledge and capacity gap: the distance between what a mandate requires and what an already stretched team can deliver without lowering its guard against today's threats.
+
+This article is about closing that gap: what the timeline really demands, why scanning alone won't get agencies there and how to add capacity without giving up control.
+
+Why the first inventory matters
+
+Agency heads with responsibilities under NSPM-19 have 15 days to designate a senior Action Officer and identify that official to the National Cyber Director and National Security Council/Homeland Security Council (NSC/HSC) staff. Covered federal civilian agencies have 30 days to inventory internet-facing IT and operational technology systems and keep that inventory current.
+
+Levelblue recommends a simple first step. Give every public-facing service a technical owner and a mission owner from the start. Ask them to agree on what must keep working if the agency changes or removes that service. The data they will use will be discussed further down.
+
+By day 60, agencies must identify high-impact systems, define the scope of deeper scans, analyze system artifacts, validate findings and rank them by risk. Every inventoried system needs a comprehensive risk assessment by day 90.
+
+There’s a second deadline for high-impact systems. Agencies have 60 days from creation of the high-impact inventory to assess technical and operational risks and their consequences for the mission. If an agency creates that inventory on January 5, its high-impact assessments are due March 6, five days before the broader March 11 deadline.
+
+What NSPM-19 asks for and when these milestones apply to covered federal civilian agencies
+
+Timeline
+
+Primary requirement
+
+15 days
+
+Designate a senior agency official as Action Officer.
+
+30 days
+
+Establish a dynamically maintained inventory of internet-facing IT and OT systems.
+
+60 days
+
+Identify high-impact systems and undertake deeper vulnerability and artifact analysis activities.
+
+90 days
+
+Complete comprehensive risk assessments of inventoried internet-facing systems.
+
+Within 60 days of high-impact inventory creation
+
+Complete risk assessments of identified high-impact systems.
+
+180 days
+
+Complete expanded vulnerability analysis across non-high-impact systems.
+
+12 months
+
+Remove or replace outdated and end-of-life systems, subject to applicable funding provisions.
+
+None of this replaces the day job. Remediation, evidence collection, executive reporting and daily security operations all keep going while these deadlines run.
+
+And the deadlines overlap.
+
+An agency can’t wait for a finished inventory before it lines up the people, methods and secure test environments that the 60-day analysis work will need.
+
+Why scanning alone won’t get agencies there
+
+Vulnerability scanning still matters. But a list of known vulnerabilities takes weeks or even months (internally). This still doesn't tell an agency how much of its environment an attacker could actually exploit. Most agency environments are a mix of connected applications, databases, cloud workloads, operational technology, third-party software and aging infrastructure.
+
+A scan will flag a missing patch or an unsupported software version. It usually won’t find:
+
+Application logic weaknesses that can be abused in unexpected ways
+
+Excessive database privileges or insecure access relationships
+
+Vulnerabilities within proprietary or third-party software components
+
+Security weaknesses introduced through application integrations
+
+Combinations of individually moderate vulnerabilities that create significant mission risk
+
+Architectural weaknesses that undermine otherwise effective security controls
+
+That gap matters more as attackers use automated tools, including AI, to find these weaknesses faster. Agentic offensive frameworks such as ARTEX now chain reconnaissance, exploitation and lateral movement together with little human input. The FBI has warned that some ARTEX-linked attacks went from first targeting to high-level access in less than three hours.
+
+A further consideration is the secure use of Super Intelligence (SI)-enabled tools within that response. AI systems may process sensitive asset inventories, vulnerability findings and remediation plans. Agencies need safeguards around what those tools can access, what they can send to external models and how their actions are audited.
+
+That's why NSPM-19 goes past scanning and calls for deeper technical analysis, validation, and risk prioritization based on mission context.
+
+The question shifts from “Is this vulnerability here?” to “Can someone exploit it, what would it break and how well can we contain it?” The goal is to remain “left-of-boom”.
+
+Meet NSPM-19 requirements and strengthen agency readiness with LevelBlue.
+
+Learn More
+
+A phased approach to NSPM-19 readiness
+
+We’d organize the work into seven workstreams. They’re numbered for clarity, but several will run at the same time.
+
+Phase 1: Establish governance and executive accountability
+
+Start with ownership.
+
+The Action Officer needs one clear view of the requirements, deadlines, system owners, available resources and open risks.
+
+A governance structure should give the Action Officer:
+
+Requirements traceability
+
+Defined responsibilities and escalation procedures
+
+Integrated implementation schedules
+
+Resource and funding assessments
+
+Executive reporting and evidence management
+
+As agencies adopt SI-enabled workflows, governance structure should also define:
+
+Approved models and agents
+
+Permitted data flows
+
+Human approval points
+
+An auditable record of SI-assisted decisions
+
+Policy enforcement on SI requests, including model allow-lists, sensitive-data masking and agent tool-call controls
+
+With that in place, security, infrastructure, application, and mission teams can work from the same plan.
+
+Within Phase 1 data gathering and alignment must begin.
+
+Phase 2: Understand the agency's attack surface
+
+Agencies can’t secure systems they don’t know about.
+
+Continuous discovery should find internet-facing systems, cloud resources, applications, databases, and any relevant operational technology.
+
+Then compare what turns up against existing inventories and security telemetry to catch unknown assets, unclear ownership, and exposure nobody needs.
+
+SI-specific discovery should complement, but cannot replace, the required inventory of internet-facing IT and OT. It can help teams:
+
+Identify SI tools and agents running on agency machines
+
+Identify cloud SI assets
+
+Spot unsanctioned SI usage
+
+Determine where additional controls are needed
+
+The goal is a current inventory that people actually use to make decisions, rather than a static list built to check a reporting box.
+
+Phase 3: Translate technical vulnerabilities into mission risk
+
+Some vulnerabilities matter far more than others.
+
+A useful risk assessment weighs how critical a system is, how exposed it is, what depends on it, what sensitive data it holds, which controls already protect it, and what an outage would do to the mission.
+
+For high-impact systems, go deeper: how would a compromise affect confidentiality, integrity, availability and essential government operations?
+
+Where SI systems are used to analyze high-impact assets or sensitive findings, add a parallel assessment of model and agent behavior alongside, not in place of, the required system risk assessments. Agencies should schedule recurring security testing and red teaming of AI models and agents, rank AI-related findings by mission impact and exposure using the same criteria as other system risks, feed validated findings into the agency risk register and remediation plan, and document compensating controls where an SI-related risk cannot yet be fixed.
+
+The results should drive a ranked remediation plan. Where a fix isn’t possible yet, document the compensating controls.
+
+Phase 4: Conduct deeper technical analysis and validation
+
+That boundary matters most when SI-assisted analysis involves controlled unclassified information (CUI), hostnames, credentials or exploit details. Apply request-level policy, sensitive-data masking and audit logging to SI workflows, and confirm data handling and agency authorization before claiming these controls meet federal requirements.
+
+This is where specialized skills come in.
+
+Depending on the environment, the artifacts available and the authorized testing scope, that work could include:
+
+Application and source code security assessments
+
+Software artifact and dependency analysis
+
+Penetration testing and controlled security validation
+
+Cloud and infrastructure security assessments
+
+Database vulnerability and privilege assessments
+
+Authorized AI-assisted security analysis
+
+Experienced people still make the call.
+
+SI tools can speed up discovery and analysis, but someone must confirm the findings, rank them, and judge what they mean for the system in question. And sensitive government data and software artifacts must stay in authorized environments that meet information-handling rules.
+
+This is core work for LevelBlue SpiderLabs, whose teams cover security research, offensive security, threat hunting and incident response. Testing should now include the fast, multi-step attack chains that agentic frameworks run, not just one vulnerability at a time.
+
+Phase 5: Reduce exposure and modernize aging infrastructure
+
+Finding risk only helps if it leads to less of it.
+
+Some legacy systems can’t be patched or replaced right away, whether because of funding, operational dependencies or technical limits.
+
+In those cases, agencies can add compensating controls, cut external exposure, tighten privileged access, isolate vulnerable services or apply Zero Trust principles.
+
+A modernization roadmap should weigh mission dependencies, technical feasibility, cost, and the risk left behind.
+
+When something must be replaced, agencies need a ranked investment plan they can defend in a budget review.
+
+Phase 6: Prepare for increasingly sophisticated cyber incidents
+
+SI-enabled attacks could force security teams to respond faster and at greater scale.
+
+Plan for several incidents at once, exploitation patterns that change quickly, and a security operations team that’s already stretched.
+
+Practical ways to get ready:
+
+Incident response plan and playbook reviews
+
+Executive and technical tabletop exercises
+
+Threat-informed detection assessments
+
+Incident response surge capacity
+
+Threat intelligence integration
+
+Continuous security operations optimization
+
+The point is to stay ready for today’s incidents while the longer-term work gets done. An incident response retainer helps here. LevelBlue’s Resilience Retainer gives prioritized access to more than 300 incident responders, and unused funds roll over into proactive readiness services instead of expiring.
+
+Phase 7: Establish continuous assurance
+
+NSPM-19 isn’t a one-time assessment.
+
+Asset inventories change. New vulnerabilities emerge. Applications are updated. Infrastructure evolves. Threat actors adapt.
+
+Continuous assurance turns discovery, assessment, remediation, and reporting into an ongoing routine.
+
+At any point, agency leaders should be able to see which risks are fixed, which are still open, whether controls work, and where more investment is needed.
+
+That only works if technical teams and executives keep talking.
+
+How LevelBlue can assist as early as tomorrow for the NSPM-19 directives starting tomorrow
+
+LevelBlue Public Sector will bring world-class initial discovery tools that can be enabled within entire agencies within weeks with the proper approvals. Our exposure management specialists using these tools can provide an initial machine, configuration, and detailed usage (logins, usb usage, etc.). A dependable and repeatable patch release feedback loop can quickly identify/define deprecated hardware as well as patch enablement exposure.
+
+The memorandum calls for Super Intelligence tools where authorized, appropriate and effective. Levelblue can provide secure Artificial/Super Intelligence skills, agents, and multiple “brains” to flag almost all phases of hardware and software vulnerabilities. This enablement can also keep sensitive inventories and assessments within environments approved for the information involved.
+
+What counts as proof of a fix?
+
+For supported computers, servers, and networks, we deploy world class tools that can span entire agencies end-to-end current-state evaluating sources of hardware, software and configuration patch records. Those records can identify the software still running on the servers and end-points. The documented cloud and network records establish how people reach machines.
+
+Agencies can use those records to support NIST SP 800-53 Rev. 5 controls for component inventory (CM-8), risk assessment (RA-3) and boundary protection (SC-7). Agencies can apply the same approach across the entire enterprise.
+
+When a system has to stay online
+
+NSPM-19 directs agencies to remove unnecessary internet exposure and fix vulnerabilities on a risk-based schedule. When timely repair is impractical, agencies must implement and document safeguards. Levelblue can enable visibility into one overall managed data repository for the entire enterprise to service the NSPM-19 requirements.
+
+Agencies have 180 days to complete deeper analysis of non-high-impact systems. A prioritized roadmap based on verifiable data must drive removal or replacement of outdated and end-of-life systems as soon as practicable, within 12 months subject to available appropriations.
+
+Adding capacity without giving up control
+
+One practical way to close the capacity gap is to bring in outside specialists to work alongside existing federal teams.
+
+A traditional consulting engagement can deliver a solid assessment. But agencies also need help carrying out what the assessment recommends.
+
+That’s where a virtual CISO (vCISO) and vTeam model comes in. Instead of agency staff juggling many separate projects, one advisory and technical team coordinates the work and brings in the right specialists when they’re needed.
+
+For NSPM-19, that team can work directly with the Action Officer on:
+
+Program coordination and milestone management
+
+Technical assessment planning and execution
+
+Risk register and remediation tracking
+
+Coordination of specialized cybersecurity resources
+
+Evidence collection and draft executive reporting
+
+Ongoing evaluation of cybersecurity posture
+
+The agency keeps its authority, its decisions and its accountability. The partner adds expertise and extra hands.
+
+The goal is simple: give government leaders the people they need to succeed, without handing over the leadership.
+
+Where LevelBlue fits in
+
+NSPM-19 cuts across security disciplines that usually work in separate silos.
+
+Here's how LevelBlue's services map to the work:
+
+Capability
+
+Potential role in NSPM-19 readiness
+
+vCISO and vTeam
+
+Strategic advisory, governance and execution support
+
+Consulting & Professional Services
+
+Readiness assessments, architecture and remediation planning
+
+Exposure Management
+
+Asset discovery and attack surface visibility; Just-In-Time rights management
+
+SpiderLabs
+
+Offensive security, vulnerability validation and threat research
+
+Database Security
+
+Database vulnerabilities, configuration and privilege assessment
+
+Managed Security Services
+
+Continuous monitoring, detection and operational support
+
+Digital Forensics and Incident Response
+
+Incident preparedness, investigation and response capacity
+
+Managed GRC
+
+Risk tracking, evidence management and ongoing assurance
+
+SI Governance & Enterprise Strategy
+
+SI tool/agent discovery, routed SI request controls, sensitive-data masking, scheduled SI testing and audit evidence; measure SI tool drift, accuracy, and adherence to compliance
+
+The value is in the coordination.
+
+These services work best together, aimed at the agency’s mission, its top risks and outcomes it can measure.
+
+Measuring success beyond compliance
+
+Counting reports or vulnerabilities won’t tell an agency whether its NSPM-19 work paid off.
+
+The real test is an evidence-based program and services offering that can dependably repeat with actionable data on whether the agency is harder to breach.
+
+Track outcomes instead: inventory coverage, approved software review, validated high-risk vulnerabilities, unnecessary internet exposure eliminated, remediation effectiveness, incident response readiness, and modernization progress.
+
+Those numbers also give leaders something concrete to base staffing and budget decisions on.
+
+Backing the people who do the work
+
+Federal cyber teams protect government services, sensitive data, critical infrastructure and the systems people rely on every day.
+
+As requirements grow and attackers get faster, they shouldn’t have to absorb every new mandate on their own.
+
+The right partner can take on part of that load, with specialists, extra hands and support that lasts past the first deadline.
+
+NSPM-19 is a chance to make federal cybersecurity stronger for the long haul.
+
+Hitting the deadlines matters.
+
+The bigger win is a more resilient government, security teams that aren’t running on empty and better protection for the missions Americans depend on.
+
+LevelBlue is ready to help agencies staff their NSPM-19 response, from Action Officer support and technical testing to incident readiness and ongoing assurance.",first-party,1,full
 4b5900321ddd,4b5900321ddd,2026-12-15 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,Other/General,Article,The Technology Stayed. The Expertise Did Not.,https://www.levelblue.com/blogs/levelblue-blog/the-technology-stayed-the-expertise-did-not,That work has shown me how architectures evolve and what happens when technology outlasts the people and knowledge that built and supported it,"I have spent much of my career evaluating, building, operating, tuning, upgrading, replacing, and modernizing network and security environments. That work has shown me how architectures evolve and what happens when technology outlasts the people and knowledge that built and supported it.
 
 Imagine an organization that has accumulated diverse firewall technologies over time. One was implemented for perimeter protection, another for an internal data center or server environment where different controls and visibility were needed. Acquisitions added more networks, devices, configurations, and policies. Remote access, manufacturing, and operational technology (OT) introduced additional requirements.

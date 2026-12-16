@@ -1038,7 +1038,7 @@ If you can’t patch or restart right away, set -XX:-UseBASE64Intrinsics as a st
 
 If you want to rule things out quickly: ARM64 machines (Apple Silicon and AWS Graviton, for example), x86 machines without AVX-512 VBMI, Java 11, and standard OpenJDK 8 are not affected. The bug needs both the affected JDK and the matching CPU feature.
 
-Pay particular attention if you run Keycloak, Jira, Confluence, Artifactory, Jenkins, or PingFederate, since those are the products called out as exposed pre-authentication. Post-auth exposure has also been flagged for Kafka, Solr, Elasticsearch, Gerrit, and Spinnaker.",first-party,38,full
+Pay particular attention if you run Keycloak, Jira, Confluence, Artifactory, Jenkins, or PingFederate, since those are the products called out as exposed pre-authentication. Post-auth exposure has also been flagged for Kafka, Solr, Elasticsearch, Gerrit, and Spinnaker.",first-party,37,full
 fa61a2ef283b,fa61a2ef283b,2026-11-17 00:00 UTC,"Attacks, Breaches & Threat Intel",Varonis,Varonis Blog,Email and Collaboration Security; AI Security,Article,Meet TheMailer: The AI Phishing Kit that Rewrites Emails and Taps Top Models,https://www.varonis.com/blog/themailer-ai-phishing-kit,"” AI at every step of the attack Taken together, these features show how far AI has moved beyond writing better phishing emails","When generative AI went mainstream in late 2022, some of the biggest concerns focused on how cybercriminals would use it. People pictured attackers using AI to sharpen their phishing game by fixing grammar, translating emails into any language, and creating pixel-perfect branded lures.
 
 While attackers use AI to create better phishing lures, today's cybercrime tools do much more.

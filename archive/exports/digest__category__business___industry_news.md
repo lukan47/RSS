@@ -1,8 +1,70 @@
-# CI Overwatch digest: 2026-12-16 17:48 PHT
-66 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-17 01:00 PHT
+69 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (66)
+## Business & Industry News (69)
+### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbm1YcEd5dWtXWXg3NDlfbUlwNDE4TU12aTZlRERXQnNQQThoaEp3UEExcGlWLXlhZFNSbFJseDJxX0x4NW5zTW5MZVo2MHpNSndPZDhySFBGYVNBZTRkWWVZcFloUTdOdU5mRDNWUWFxR3BYNFdnV1dIUjl5RVY3Tl9VVG90RHRzNTcyblVjQ0kwSVJDc1QxYVVnTEN2OFJON0FDWjFLUjZ3T2VzR0J6cFZ3bjc5RUc5NS02bkh1d0M4LWM1RlJEU21R?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWjI2ZFlaQ0pFOHNMN3lGMDg1NDItS2ZlVkdPN0dJU2tON3I2TEVNYlphYlc5NXFiNWdjQ1lHaEdzYl9pYmdVbTU2YUc3THZwTXhMTUxFT19PYXpSZXkwZC1LaGF0anJaM0J6YnpVOHpxN3dFUTdJbEN5Z001aHlZSmZxNE9NOXhiMmt6XzZfdDlMbUllTWIwTkEtMGgyQ2JBSDZOalFHSmo3Sm1OY2tVNnBmTWF1bmtGdmhFNVIxb3V2cjRWMUVPay1JRXhILURURmZWLU1xSldCb0RKRkE?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture acquires Japanese cybersecurity player](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUlEY2hfMTAzRHZTSDdVRFM1Mlh5akljay1wM0xpaVMyQnNodGlQWU5zRGFWbUwzdjRMQVhvYTZzLVVZZHhDU0xReEVEalB5dTZMeTd1Wm55SHlNRE1zbUgyOUxkRE92dWV5SDdya21mbk9fQWRjb0hhWTlOR3E5UUFBcHE3WVpWWFNHZ055VDVxUVphb29YeVkwcG1UYmY5bEJuUkxpM3gtUWpRbk5NLXBHRUR6bDhhQ2N4d3g1Y0lZSUFP?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness](https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are)
+2026-12-16 · Fortinet IR News · Fortinet
+Evidence: first-party · single source · excerpt only
+
+> With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE,...
+
+With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a global cybersecurity leader driving the
+
+### [Accenture completes $667 million GSX acquisition offer](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZVNLdzQtTnJ0Mm8wNHZYWnBlZm90SmpZckdxVFZYYi1Pa2Vfa1N0X19YZEhBNGNqYXR3UzhRXzhVTHBFazY4S3pOdEV2RjhaM2ROR0JBM0E2UFZJYS1IZlZQc3hJSGVNeW4tMktTZGp6NTdjMkk3eGdvdWVpVHZWVVVyX09LQXp6bF9pVGRLd3ZsaG1hQWpXQVhmRnV0ZnV2RW90WU45Q09wVWFG?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion](https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/)
+2026-12-16 · SecurityWeek
+Evidence: press · single source · full text
+
+> Cyera also announced on Wednesday that Tom Schmit has joined the company as president, being tasked with leading sales, customer success, revenue operations, and partnerships
+
+Data security company Cyera announced Wednesday that it raised $1 billion in a Series H funding round, bringing the company’s valuation to $20 billion.
+
+The latest funding comes just months after Cyera raised $400 million with a valuation of more than $12 billion. The company has now raised more than $3.7 billion, including $2.4 billion this year.
+
+The new investment round was led by Cyberstarts. Accel, Blackstone, Coatue, Goldman Sachs Alternatives, Morgan Stanley Investment Management, Sequoia and Temasek also took part, alongside Cyera’s existing backers.
+
+Cyera plans to use the funding for product development, international expansion, and acquisitions. According to Calcalist, $100-150 million of the investment will go toward purchasing shares from existing shareholders, including employees.
+
+Cyera’s Omni platform combines data security, identity security and AI agent security. Its agentless data security posture management (DSPM) product scans cloud, SaaS, database-as-a-service and on-premises environments, using AI to classify both structured and unstructured data. Security teams can check who has access to sensitive information and fix exposures.
+
+The company’s data loss prevention (DLP) offering centralizes decisions and alert prioritization, while an endpoint sensor monitors how employees and AI agents handle sensitive data on corporate laptops and workstations and can block risky actions.
+
+Advertisement. Scroll to continue reading.
+
+Cyera Identity, which stems from the $1 billion acquisition of Oasis Security, maps human, machine and AI agent identities to the sensitive data within their reach.
+
+For AI security, Agent Guardian inventories AI agents, applies policies, blocks risky activity in real time, and uses red teaming to test whether the protections work. Cyera also provides its own AI agents, named Cy Agents, which help security teams prioritize risks, triage alerts and investigate incidents.
+
+Cyera also announced on Wednesday that Tom Schmit has joined the company as president, being tasked with leading sales, customer success, revenue operations, and partnerships. Schmit previously served as president of worldwide field operations at Armada, and chief revenue officer at AuditBoard and AppDynamics.
+
+### [CrowdStrike Brings the Falcon Platform to Perplexity Computer](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-brings-falcon-platform-perplexity-computer)
+2026-12-16 · CrowdStrike IR News · CrowdStrike
+Evidence: first-party · single source · excerpt only
+
+> Falcon extends industry-leading protection to autonomous AI agents directly within Perplexity Computer’s execution environments; Perplexity Computer is now available through the...
+
+Falcon extends industry-leading protection to autonomous AI agents directly within Perplexity Computer’s execution environments; Perplexity Computer is now available through the CrowdStrike Marketplace AUSTIN, Texas --(BUSINESS WIRE)--Dec. 16, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it is
+
+### [Hexnode appoints Chaitanya Kabra and Raghvendra Pande as regional sales directors in India](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbmtvM0ZjM1BpQXZ0LW9oMndWdkQ4RHkwSGV5SmgtaDRENjVGbFNfUkdvOVMwemJHSnB1RW5sSUdiRkZDb2lxWkQ5QXk4LWNkMm5nX1B3ZUZaLVpDLVR0a0czTzFRRVA5R3BDZzB4QVZ5dFR0Y2pNLUd1VWdCUkJKM0VrU2FJNkdESWxmQkxYNnhoNE9tcklnRzQzTVlmUDVBcWk3OXl3c050OUhZb2F6SUdoOW1aWEZxZ0lPX2RVUjA?oc=5)
+2026-12-16 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
 ### [Accenture plc (ACN) Completes ¥108.1B Acquisition of GSX](https://news.google.com/rss/articles/CBMitgFBVV95cUxOcFNNNlhKWXZITWdsZXhPQTBUTzJpaDR3cldOS3k5eWlHZHJ3OHI4b2UxMEhLR0FSdzFITC1McXJHQ21uaVZGblhRRVZfaVRXOHAxbjgxMjNqVzJzTk42OG81TklNbHlaWm5WOVFFNVVQRF9vRmx4U2NEQnMwV0lZZFR2TWV5V3ZWd0ZIYzV4YVlzZkhOUWphdUliNXV0OVFlMGVZNDdqTFZvQ09RX0ZCYnVLMmh6UQ?oc=5)
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -47,31 +109,7 @@ Evidence: aggregator · aggregator only · no text
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Aurascape Raises $55 Million in Series B Funding](https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/)
-2026-12-15 · SecurityWeek
-Evidence: press · single source · full text
-
-> With the launch of our Zero Bypass AI Security Platform, we’re bringing network, endpoint and API security together so enterprises can see what happens inside AI interactions...
-
-Cybersecurity startup Aurascape today announced raising $55 million in a Series B funding round that brings the total raised by the company to over $100 million.
-
-The new investment round was co-led by Seligman Ventures and Mayfield, with additional support from Menlo Ventures, Celesta, and CrossPoint Capital.
-
-Founded in 2024, Santa Clara, California-based Aurascape has built a platform that enforces enterprise AI security policies for both users and AI agents.
-
-Launched today, the Zero Bypass AI Security Platform covers AI across both sanctioned and unsanctioned applications employees use, including shadow AI. The platform monitors sessions, reads prompts and responses, and stops misuse in its tracks.
-
-Aurascape steers AI traffic through its platform for inspection and sees local AI activity that doesn’t cross the network. It also decodes AI prompts, responses, and tool calls, and enforces policies through a network proxy.
-
-Through API integrations, it also secures cloud-hosted agents and AI applications that its customers build and deploy, applying a single enterprise policy to all approved and non-approved AI across every environment.
-
-Advertisement. Scroll to continue reading.
-
-The startup will use the fresh funding to expand its sales, channel, and customer success teams, and to enter new markets worldwide.
-
-“We built Aurascape’s architecture to give enterprises visibility and control over all the AI applications and agents they use and build. With the launch of our Zero Bypass AI Security Platform, we’re bringing network, endpoint and API security together so enterprises can see what happens inside AI interactions and stop risky actions before they happen,” said Aurascape co-founder and CEO Moinul Khan.
-
-### [Press Release: Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMizAFBVV95cUxOSG55VEpsYmg5LUZtSmFRSy16Sk9FWE04VUtBQkpNY1FRWHQtZ0tNS3NCbWZiZld1NVh4RHBmY0EwSWRfUGlnSmtTdUNNZ3BYR2pERS1ENkNyYS1yT2swbnE4SjhvemJHeElmX1JKcDhiMFpJUThtTHBwSXB0Rk9PNUw1M3pTcFRNWXdLZjdVUDBXYjBxMWEyVHltVmZIU3Uxcm9MVFQxUGgxNnJSZnk2YnpSZFdOQWdOSFVxOG4xdnFTcmdYWG5JaVNmX2g?oc=5)
+### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
@@ -81,6 +119,10 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
 2026-12-15 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [EY-Parthenon advised Simple Agency Group on its acquisition of BDL](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEZrQnVBVlZYV2ZRd2FoUGRhSTItcXJlSy1HZUFKX0hJdFN1c1JfR0t4MnR5aU5FVXRsMFFkcVA0eXNDaWw0dUZOTGRBdG1hY0JmeFhock1VNzE3NTlkYktWYWpoVFR4ZnFXc01UTDNJLWd0Ty02akEydWR5TXBTb0xMMFF4aHhadFBIQlZ4QnhReUZUOEp5SGpBcmM5STdnWWlKcHk4a1ZtQQ?oc=5)
+2026-12-15 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbnR5U0xTSW0tYUZuUnB5dHkzaERqQTVVSGJzbzBxQUlOZTBBUHNHTkFTSlVEOFYya2tCcXBsX3BFVUo2cGJVSUVNMnVkSHpyeDg5M2FSdWpYakZsdlBSdFY2aGotd2xpVlBaYWRFS21PSEgtQ25oeld1N3JrOUdKT1N3UzRnNFItM1RBbUpYSW1hN1VoMVk0TEw1TTZNa1dobU13bDBWbXpWb1VNdUxrTW02X2lMaTlIUEpSTEpMel9JaV9QV0ZfNkF1UnBEdDliM1ZHZ1Rod3RvbHVCaHhxNzBCTm4tQQ?oc=5)
@@ -217,10 +259,6 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture Survey: 73% Travel leaders see AI as more beneficial to revenue growth than cost reduction](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjFRTVdldFJDYkJ6dXRZT3JSLTB3NUFudzh1NUNkczBVRXJ1bEdycXpPeTF0cXVXU3VZbXMtam9ONEJlNGs2OVF5TWhRWkNnX05oN0NYbXNDQTBKNmJUXzZtSGdyZjJOV1lFc0tELVNXRVVhQng0Z250T01TMVNadTV3ZHBxUEVIVlBMUWhMSGh5TFBKNHQ0VWNmRXdnTnlNMHlydHRPdXhwQVNZV2tocHltR0tvcXp4TXdHcmpUVEU2OXNjTzY3bjZqdEVmZ1hjSlZvZ19QSFJMQQ?oc=5)
-2026-12-10 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -230,10 +268,6 @@ Evidence: aggregator · aggregator only · no text
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [UK's NCC Group FY26 revenue and adjusted EBITDA beat estimates on firm demand](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNS2toeG1GYW5GMjdCZ0toZDBpUE0wZm1GUEtWRVlfVXJQTjR3X0otOUtnSzZkY3IwMlFFbWtrU0ZxMWdhMmdQSDQ5UmtNZUwzMTRxYXFCeTd4dnRYS1R6d0ZYNTNxRy1MdWVNOWptSUF3REplbUotZmFnZWs2U05Yal84V1dRQkVWLUhOdnUyWmtXUWh4LXRWNXFhSjBPVHRINzZzQ0N6UkR6eGtnVFJoZkNhQUtsenVWSDJFVFhPX1RvcTNCUkNsUl9ndDctUVlDRU5fRmpJQXdRcXpXbE9scA?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -333,10 +367,6 @@ T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠�
 2026-12-05 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
-### [PwC partners with agentic cybersecurity provider Armadin](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5)
-2026-12-05 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [PwC appoints Zia Paton as Workforce Transformation leader for South East Asia](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjd1SW54YmNXSTY5NXN5TTNKXzZkaHJpWmxXbGItdkdDMmlzNmRNdGNRRU83V1IxU0dYQ3RKakRROTg5QjJqYnl3MEppY25SLTZxUTZadmVoRmUyemdPSGMxVkRTaks4amFxZmFFa3pDWkVrX1J5aW1Dc3N5UFhZR3gxelNuLVZQa1BRN1VPLWNJQ1BFTUFLLTczSHF4NHJhZHZld3NpU2hpQ1c0aUV1RVBiYUdESVHSAbwBQVVfeXFMUGFSYzZ6MU9kU080cnV4bkE5TEdkcVBGcUpjY3lVNXY0MGplbDhuaGJkbXZlTElkdzhLU00tTFBtWkxkMThrWmJEWHpuU2w4LXU5TG0yazcyM1J0TlVrcVMydzRfWllSVzdoLW1Sek12eThhc3VaVU1ad3VlemItYl80dkQ3OURfbGJRekxyTWE3MkUyalBCNlY5UVVaNnBPWEhpTHVIN2RqX08zUjE0WjJGR2V6anZwekpUUDk?oc=5)
 2026-12-04 · Google News: PwC · Zscaler
 Evidence: aggregator · aggregator only · no text
@@ -360,6 +390,10 @@ Consider the current way encryption algorithms work: Encryption algorithms are d
 But with artificial intelligence now able to work relentlessly discover weaknesses and eventually pick the locks apart, “the game is changing,” Keener said, and encryption algorithms need to evolve.
 
 Read More HERE.
+
+### [PwC partners with agentic cybersecurity provider Armadin](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5)
+2026-12-04 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
 
 ### [IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today](https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today)
 2026-12-03 · IBM Newsroom · IBM Security
@@ -464,10 +498,6 @@ Proofpoint, Inc. is a global leader in human and agent cybersecurity, securing h
 Connect with Proofpoint on LinkedIn
 
 Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners.
-
-### [Shubham Awasthi takes charge as CISO and DPO at Axis Direct](https://news.google.com/rss/articles/CBMipAFBVV95cUxPNTh1cTEtNV9rZmxfMmZaMkY4cXp6S0NjckJtakMxVklFaVRhaFBlNG9CaUtNUVA0QmVzcnVpN05UTl9tcVZTbjQwRURZMDBOaW5ZMHFJb19pNmdnbkhDZThDOGhZOENfZTJ0Ni00WUtMM0hiSUFtWUZzaGhVVGNYQ2RnODd1anc4Mld0aFJKbDQ4SEpZempfQlVQY253X2lnTzRyYQ?oc=5)
-2026-12-03 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
 
 ### [They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway](https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/)
 2026-12-02 · Wired Security
@@ -677,10 +707,6 @@ Evidence: aggregator · aggregator only · no text
 2026-11-28 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
-### [Women in Tech Excellence Awards 2026: All the winners](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5)
-2026-11-27 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Google Cloud Requires AI Agents to Access Workspace Through Approved Methods](https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/)
 2026-11-26 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -708,14 +734,6 @@ Besides these two new mandated entry points for AI agents, Google Cloud has also
 This extra layer of protection verifies agent identities against Google’s Agent Registry, enforces identity and access management (IAM) policies and default-deny outbound rules and screens requests with Model Armor, Google Cloud’s own guardrail layer against adversarial attacks, including prompt injection, sensitive data leaks and harmful content.
 
 Image credits: Julia Perova / Vladimka production / Shutterstock.com
-
-### [CrowdStrike to Participate in Upcoming Investor Conferences](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-participate-upcoming-investor-conferences-8)
-2026-11-25 · CrowdStrike IR News · CrowdStrike
-Evidence: first-party · 2 sources · excerpt only
-
-> (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date:...
-
-AUSTIN, Texas --(BUSINESS WIRE)--Nov. 25, 2026-- CrowdStrike Holdings, Inc. (NASDAQ: CRWD) today announced that it is scheduled to present at the following investor conferences: UBS Global Technology and AI Conference Location: Scottsdale, AZ Date: Wednesday, December 2, 2026 Presentation Time:
 
 ### [From vision to reality: agentic AI at Cisco Live Melbourne](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/from-vision-to-reality-agentic-ai-at-cisco-live-melbourne.html?source=rss)
 2026-11-25 · Cisco Newsroom · Cisco Security

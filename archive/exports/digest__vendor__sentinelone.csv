@@ -1,4 +1,135 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+cded4333ea3a,cded4333ea3a,2026-12-16 14:10 UTC,General Security News,SentinelOne,GuidePoint Security Blog,Other/General,Article,Better Cybersecurity Technology Starts Before Launch,https://www.guidepointsecurity.com/blog/cybersecurity-venture-capital-ecosystem/,"Helping Founders Build for Buyers When we work with a founder before launch, the conversations are practical","Better Cybersecurity Technology Starts Before Launch
+
+December 16, 2026
+
+Mark Thornberry, CBO
+
+BLOG
+
+5 min.
+
+Most channel partners enter the picture after a cybersecurity product launches. By that point, the product roadmap is set, the go-to-market strategy is in motion and the first customers are already forming opinions.
+
+We think there’s a better starting point.At GuidePoint Security, we talk to customers every day about what’s working in their security programs and what isn’t — where tools leave gaps, where integrations take too much effort and where a business shift demands a different approach. Those conversations shape the technologies we recommend. They should also shape the technologies being built.That’s the idea behind our venture capital ecosystem. Through relationships with cyber-focused investors and founders, we bring what we learn from customers into a company’s earliest decisions.
+
+Where This Started
+
+Our commitment to finding the best-fit technology means looking across the full market, from established providers to new and emerging companies. Our dedicated New & Emerging Alliances Program puts structure around how we evaluate and partner with companies already in market.
+
+That work has also brought us further upstream. Founders wanted to understand how enterprise security teams buy. Investors wanted a partner who could give their portfolio companies honest market feedback. Our relationships organically grew by helping early startups work through those questions, often before they were ready to launch.
+
+Today, GuidePoint Security works with numerous cybersecurity-focused venture capital organizations and has engaged with more than 60 portfolio companies.
+
+Helping Founders Build for Buyers
+
+When we work with a founder before launch, the conversations are practical. How do enterprise security teams evaluate a product like this? What’s the first objection a CISO will raise? Where does this fit in a buyer’s existing stack and what would it need to replace or complement?We work with founders on channel foundations and go-to-market strategy grounded in how security teams buy. It’s not based on theory, but the patterns we see across hundreds of customer conversations every quarter.For investors, the value is a pressure test. You’ve bet on the technology and the team. We test whether the go-to-market makes sense, whether the product resonates with enterprise buyers and whether the channel strategy is ready to scale. That kind of honest signal early in the journey builds stronger companies.
+
+What This Means for Security Leaders
+
+Security teams spend a lot of time sorting through new vendors, new categories and competing claims. Figuring out which emerging solutions are worth evaluating — and which ones aren’t ready for enterprise — is a job in itself.
+
+Early engagement with founders gives GuidePoint a closer view of the problem a solution is designed to solve, the decisions shaping its development and the enterprise requirements it needs to address.
+
+When we bring an emerging solution to a customer, there’s already context behind it. We know how it fits alongside existing investments, where it’s been tested and what still needs to be proven. Customers evaluate emerging technology with a partner who understands their priorities and already has a relationship with the company behind the solution.
+
+Security leaders shouldn’t have to wait for a product to become mainstream to understand whether it could be relevant to their organization. And our customers should be able to evaluate the technology that best fits their needs, regardless of which company builds it. These relationships give us — and our customers — a head start.
+
+A Broader Role for The Channel
+
+Our venture partner ecosystem has been part of how we operate for a while. We’re making it more visible now because it represents something we think matters for the industry: the channel showing up earlier, with more to offer than distribution.When buyer insight reaches founders before launch, the technology that reaches the market is better for it. That’s the work. And we’re just getting started.Building something in cybersecurity? Let’s talk. Whether you’re an investor looking for buyer insight, a founder navigating go-to-market or a security leader looking for what’s next, GuidePoint can help. Explore GuidePoint Security’s venture capital ecosystem to learn more and connect with our team.
+
+Categories:
+
+Blog
+
+News
+
+Mark Thornberry
+
+Chief Business Officer
+
+Mark Thornberry is Chief Business Officer at GuidePoint Security. He leads the VRM team to collaborate with vendors and accelerate their overall GTM partnerships across GuidePoint Security. Prior to GuidePoint, Mark spent over a decade on the vendor side building and leading channel organizations. Mark’s diverse experience at cutting-edge cybersecurity companies enables him to bring a unique approach to working with vendors of all shapes and sizes. Prior companies include Cisco, Lacework, OpenDNS, WatchGuard Technologies and CDW, where he held numerous positions as both a high-performing individual contributor then accelerating his career into leadership roles within the channel organizations. Mark currently sits on several prominent Partner Advisory Boards where he works with senior level executives to implement best-in-class strategies drawing on his extensive experience jump starting channel programs and operations. Drawing on his strong sports background and upbringing in metro-Detroit, Mark’s major passion is around coaching and development and seeing others around him grow in their careers. He is an active and well-known member of the channel community always looking for opportunities to identify new partnerships and accelerate existing ones.
+
+Search
+
+Categories
+
+Category
+
+Cybersecurity
+
+News
+
+Incident Response & Threat Intelligence
+
+Blog
+
+Governance, Risk & Compliance
+
+Vulnerability Management & Penetration Testing
+
+Cloud Security
+
+Threat Advisory
+
+GRIT® Blog
+
+Identity & Access Management
+
+X
+
+Recent Posts
+
+Better Cybersecurity Technology Starts Before Launch
+
+December 16, 2026
+
+AI, Post-Quantum Cryptography and Crypto Agility: Why Organizations Must Prepare Now
+
+December 4, 2026
+
+CISA 2030: From Cyber Compliance to Mission Resilience",first-party,1,full
+9c85c13c0c07,9c85c13c0c07,2026-12-16 14:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelLabs,Threat Intelligence; AI Security,Article,LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI,https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/,"Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...","In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
+
+A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
+
+Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
+
+Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
+
+The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
+
+This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
+
+About the Author
+
+Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here.",first-party,1,full
+98dba2ef1600,98dba2ef1600,2026-12-16 13:00 UTC,General Security News,SentinelOne,Cisco Newsroom,Other/General,Article,A rising young golf star's journey to the pros,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/a-rising-young-golf-star-journey-to-the-pros.html?source=rss,"At Capital One Arena, a winning goal for the network Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a dazzling fan experience","A rising young golf star's journey to the pros
+
+A rising young golf star's journey to the pros
+
+""If I hit a bad shot, it's on me,” said 18-year-old golfer Evan Pena. “An amazing shot? That's on me, too."" It’s the kind of impassioned but level-headed thinking that has taken Evan from imitating his father’s swing on the links in Puerto Rico to the brink of a professional career.
+
+Lately, his unrelenting drive and focus have made him a rising star on Stephen Curry's UNDERRATED Golf Tour and the Cisco APGA Invitational, both of which help young golfers realize their dreams.
+
+To learn more about Evan’s inspiring journey, watch the video.
+
+A behind-the-scenes look at how Cisco helps McLaren’s Formula 1 team win races with real-time data, mobile data centers and remote engineers.
+
+At Capital One Arena, a winning goal for the network
+
+Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a dazzling fan experience.
+
+From first serve to match point: Inside the technology powering the Cincinnati Open
+
+How a massive digital transformation is turning the Lindner Family Tennis Center into a year-round, hyper-connected destination.",first-party,1,full
 e45a6fcb5bbd,e45a6fcb5bbd,2026-12-16 09:08 UTC,General Security News,SentinelOne,Help Net Security,AI Security,Article,Askeal Starter brings AI and curated OSINT to security teams,https://www.helpnetsecurity.com/2026/12/16/askeal-starter/,"They know firsthand the exceptional wealth of knowledge available, but also how difficult it can be to find, understand and apply","As artificial intelligence becomes increasingly integrated into the daily workflows of IT and cybersecurity professionals, the relevance, technical accuracy and traceability of its outputs remain critical. In cybersecurity, understanding the origin of information is essential to making informed operational decisions.
 
 To address this challenge, Askeal has developed a platform that combines artificial intelligence with the expertise of its community of cybersecurity researchers, practitioners and solution providers, as well as curated open-source intelligence (OSINT). Following nine months of beta testing and more than a thousand pieces of user feedback, Askeal officially exits beta with a platform shaped by validated professional needs, offering extended access through its new Starter plan.
@@ -24,51 +155,6 @@ By drawing on up-to-date expertise shared by the cybersecurity community and cro
 Recognizing the sensitive nature of cybersecurity operations, Askeal is hosted in Europe and guarantees that neither contributor nor user data is used for AI model training. Professionals can thus benefit from the capabilities of AI without compromising the confidentiality of their work.
 
 The launch of Starter marks a new step in Askeal’s broader vision. Looking ahead, the company aims to go even further in facilitating access to the knowledge, tools and services of the cybersecurity ecosystem, enabling professionals to benefit from an increasingly broad range of expertise and operational capabilities within a single platform.",press,1,full
-cce577a8bb6f,cce577a8bb6f,2026-12-15 03:47 UTC,General Security News,SentinelOne,Bleeping Computer,Endpoint Security; Server & Workload Protection; Vulnerability Management,Article,Microsoft pushes emergency hotpatch for Windows startup issues,https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/,"Hotpatching has been available for Windows Server 2022 Datacenter: Azure Edition since February 2022, when Microsoft announced general availability for Windows Server Azure...","​Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed.
-
-The known issue affects only enterprise systems enrolled in hotpatching and running Windows Server 2025 or Windows 11 24H2 and later.
-
-""After installing the December 2026 Windows hotpatch update, a limited number of enterprise devices failed to start and displayed error 0xC0000428. This issue occurs when a device restarts and Windows can't verify the signatures of certain hotpatched drivers that load during startup,"" Microsoft said in a Monday message center update.
-
-""The issue has been observed only on a limited number of enterprise devices within Microsoft's own environment, with no reports of the issue outside this environment.""
-
-Microsoft is now installing the following out-of-band hotpatches automatically on hotpatch-enrolled enterprise devices to address these startup problems:
-
-Windows 11, versions 26H2, 25H2, and 24H2: Hotpatch KB5144098
-
-Windows Server 2025: Hotpatch KB5143994
-
-In early December, Microsoft resolved another known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026.
-
-Last month, it pushed another set of emergency hotpatches to fix Windows Server 2025 crashes triggered by the November 2026 security hotpatch update (KB5131077) one week after confirming that the same update was behind installation and launch issues affecting Office and third-party applications.
-
-Hotpatching has been available for Windows Server 2022 Datacenter: Azure Edition since February 2022, when Microsoft announced general availability for Windows Server Azure Edition core virtual machines.
-
-When hotpatching is enabled, Windows deploys security updates by patching the in-memory code of running processes without restarting them or rebooting the systems.
-
-Microsoft began testing hotpatches in public preview for Windows Server 2025 in September 2024, and for Windows 11 24H2 and Windows 365 in November 2024.
-
-Hotpatch updates have been available for business customers for Windows 11 Enterprise 24H2 on x64 (AMD/Intel) systems since April 2025.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Microsoft confirms Windows printing issues affecting Forcepoint users
-
-Microsoft confirms app installation, launch issues after hotpatch
-
-Microsoft fixes printing issues triggered by security updates
-
-Microsoft resolves SQL Server issues caused by Windows updates
-
-Microsoft fixes boot issues caused by recent Windows updates",press,1,full
 67c62d5f5145,67c62d5f5145,2026-12-14 14:07 UTC,General Security News,SentinelOne,Google News: Optiv,N/A,Article,Optiv Wins Top Workplaces 2026 Award from the Kansas City Star,https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ19pbDJ6eXpxSVdHSy03R29VUEg5YUFwNkN5MVZVZk1kc1dmV1NmY1JYU1FVN0pZeUhWMXpyb0t4NTBDaUZhaWE5Z2JiZXdiUndUWlVoYVFYWUpGU0VVQ21oWk5DZG9OTkhWRXdLN2xaaDBGSXhRR3UzYU43ZmgycU9uX095T2REb05sbmg4NEtWYnZldExVZ1Y5cEtUTUI4MXlYaFp2bnNnZzJ6d0ctRHFIRzljNl9zS1E?oc=5,,,aggregator,0,none
 42a950172d5a,42a950172d5a,2026-12-14 14:00 UTC,Business & Industry News,SentinelOne,Cisco Newsroom,AI Security,Article,Cisco acquires startup Crimson Ray,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-acquires-startup-crimson-ray.html?source=rss,"Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk...","Cisco Systems has acquired Crimson Ray, a startup focused on artificial intelligence security, to bolster its agentic security operations within the Splunk platform, according to insights from CRN.
 
@@ -177,7 +263,6 @@ Start with the cryptography you can already see
 The current post-quantum conversation gives security leaders a clear reason to begin inventory and prioritization work now, while the transition itself will take place over years. Rapid7 already provides practitioners with evidence across TLS and SSH services, certificates, cryptographic configurations, weak keys, and hybrid post-quantum key exchange, allowing teams to move from a broad question about quantum readiness to a clearer view of the systems that need attention.
 
 For a security director being asked where the organization stands today, useful answers can already come from the scans teams are running: which services still rely on quantum-vulnerable key exchange or public-key cryptography, where post-quantum capability exists, which systems should be assessed first, and whether that picture is improving as migration work progresses.",first-party,1,full
-1f9042110842,8e517314db9f,2026-12-11 07:35 UTC,General Security News,SentinelOne,Google News: Trellix,Endpoint Security,Article,Top 10 Best XDR Platforms for Startups in 2027,https://news.google.com/rss/articles/CBMidkFVX3lxTE52UTJLVUVlcnE0Z3ZzM28yN0c3WHdoN2FIVGVrQzliRUtwUFJZZ1NndzVOSWFKSXk5dW52TElnUzA0a1l5YjByNmp6U0Q5OWJ1QWFMc3VSbXFzejRaNnVxdXBHdmE1aG9xVXdwSEprcVhIc2owTWfSAXZBVV95cUxOdlEyS1VFZXJxNGd2czNvMjdHN1h3aDdhSFRla0M5YkVLcFBSWWdTZ3c1TklhSkl5OXVudkxJZ1MwNGtZeWIwcjZqelNEOTlidUFhTHN1Um1xc3o0WjZ1cXVwR3ZhNWhvcVV3cEhKa3FYSHNqME1n?oc=5,,,aggregator,0,none
 4779645e5621,4779645e5621,2026-12-10 15:37 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Threat Intelligence; Vulnerability Management,Article,"Cybersecurity 2027 | The Year Ahead in Agents, Trust and Resilience",https://www.sentinelone.com/blog/cybersecurity-2027-the-year-ahead-in-agents-trust-and-resilience/,"By November, Google Threat Intelligence Group reported multiple threat actors using open-source agentic attack frameworks to automate parts of live intrusions, plus one...","AI agents are everywhere in cybersecurity. Attackers run intrusions with them, organizations give them keys to sensitive systems, and defenders increasingly let them decide what to trust. That raises the stakes on two old questions. What can be trusted? And how well does an organization hold up when that trust breaks?
 
 Last year, we predicted that AI would call in the debt the industry had built up over years of unpatched systems and deferred fixes. In 2026, agentic frameworks went from early case studies to tooling that both criminal and state actors run off the shelf. Taking into account that landscape and the trends we see emerging, our predictions for 2027 fall into three groups.

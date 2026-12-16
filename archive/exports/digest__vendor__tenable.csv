@@ -1,4 +1,176 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d868285e6557,d868285e6557,2026-12-16 09:00 UTC,"Policy, Legal & Compliance",Tenable,Tenable Blog,Threat and Exposure Management; Cloud Risk Management,Article,"Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",https://www.tenable.com/blog/tenable-one-fedramp-high-in-process,"Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027","Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly.
+
+Key takeaways
+
+Tenable One is now “In Process” for FedRAMP High, with authorization expected in the first half of 2027.
+
+FedRAMP High is the most stringent FedRAMP baseline, required for cloud services that protect the most sensitive unclassified federal data.
+
+You can start planning your move now. Tenable One already holds FedRAMP Moderate authorization, and our public sector team can help you map next steps.
+
+If you run cloud workloads, Tenable One Cloud Exposure is already authorized at FedRAMP High and Impact Level 5 (IL5).
+
+Federal agencies expect their security teams to detect more security issues, fix them faster, and demonstrate that progress to oversight bodies. However, doing so is increasingly difficult as agency attack surfaces expand across cloud workloads, on-prem infrastructure, and operational technology (OT) systems.
+
+Today, agencies’ visibility into their environments is often fragmented across disconnected, siloed security tools, many of which store their data in cloud services that lack the FedRAMP authorization levels that agencies require. To close those gaps, agencies should adopt a unified exposure management platform that gives them a unified view of all of their assets and their security flaws, and helps them quickly prioritize and take remediation action.
+
+That’s why I’m pleased to share that the Tenable One Exposure Management Platform is officially “In Process” for FedRAMP High authorization. Reaching this milestone brings us a major step closer to giving federal agencies the option of using our platform to secure the cloud systems that handle their most sensitive unclassified data.
+
+As we actively work toward full authorization, which we expect to achieve in the first half of 2027, your agency now has the opportunity to plan your move to a FedRAMP High authorized platform like Tenable One, rather than scrambling after a mandate or audit.
+
+Below we unpack what this means for your agency’s mission, where Tenable One stands in the authorization process, and what you can do next.
+
+Why FedRAMP High matters to your mission
+
+FedRAMP, the Federal Risk and Authorization Management Program, sets security requirements for cloud services that federal agencies use. It has three baselines – Low, Moderate and High – based on how severe the impact would be if the data a service handles were lost, stolen or disrupted. FedRAMP High, the most stringent, has the most security controls and applies to systems where a compromise could have a severe or catastrophic effect.
+
+Agencies that handle high-impact data should not have to choose between seeing all of their assets and staying within FedRAMP requirements. FedRAMP High is required for cloud services protecting the most sensitive unclassified federal data, such as law enforcement, emergency services, financial, and health information. A unified exposure management platform like Tenable One that is built to meet those requirements lets you do three things that are hard to accomplish with fragmented, siloed security tools:
+
+See your whole attack surface in one place, across IT, cloud, and OT, instead of reconciling siloed tools’ fragmented dashboards and separate reports.
+
+Focus on the most critical security issues affecting your agency’s mission. Tenable One unifies your risk data so you can quickly pinpoint and remediate the exposures most likely to affect your most important systems.
+
+Show progress to oversight bodies with unified, contextually-rich evidence of remediation.
+
+For teams already working to meet current federal directives, including Executive Order 14412, BOD 26-04 and OMB M-26-14, consolidating exposure data into one governed exposure management platform also means having to assess fewer security tools and maintaining fewer tool integrations, while shortening the path from finding to fixing security issues.
+
+As agencies increasingly adopt AI within sensitive environments, we’re working to bring new capabilities into the FedRAMP High version of Tenable One, including Tenable One AI Exposure, Tenable Hexa AI and third-party data ingestion.
+
+Where Tenable One stands in the FedRAMP High authorization process
+
+Tenable One already has FedRAMP Moderate authorization. What does it mean that it is now “In Process” for FedRAMP High? Federal agencies have relied on Tenable for more than 20 years, and we understand the importance of secure cloud computing in environments as sensitive and critical as the federal government. You can now start your own risk and procurement planning for adopting Tenable One.
+
+Having reached “In Process” status, Tenable One will next be independently assessed. If the independent assessment is successful, Tenable One will be positioned for full FedRAMP High authorization.
+
+In the meantime, you can start your risk and procurement planning now:
+
+Scope your move to FedRAMP High. Work with our public sector team to map your transition, so you’re ready when Tenable One gets authorized.
+
+Follow our status. Check the Tenable One listing on the FedRAMP Marketplace for the latest updates.
+
+If your agency runs cloud workloads, Tenable One Cloud Exposure is already authorized at FedRAMP High and Impact Level 5 (IL5). Read that announcement here.
+
+If your agency is evaluating adopting an exposure management platform to secure cloud environments requiring FedRAMP High-authorized security products, we’d welcome the conversation.
+
+Reach out to the Tenable public sector team today.
+
+Learn more
+
+Tenable One Exposure Management Platform
+
+Exposure management for federal agencies
+
+Tenable FedRAMP portfolio
+
+Tenable One on the FedRAMP Marketplace",first-party,1,full
+31669d263a0a,a1e249615693,2026-12-16 05:10 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Server & Workload Protection,Article,Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database,https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution,Identifying affected systems A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-127507 as they’re released,"Researchers at Xint demonstrated that a remote attacker could run operating system commands on a default installation of Oracle Database Free without signing in to the database. Oracle says supported releases of Oracle Database Server are affected and fixed the flaw in its December 2026 Critical Security Patch Update.
+
+Key Takeaways
+
+Oracle assigned CVE-2026-127507 a CVSSv3.1 score of 9.8. The flaw is in Oracle XML DB (XDB), a component of Oracle Database Server, and an attacker needs no credentials to reach it.
+
+Xint traced the flaw to Oracle Database 9.2.0.1, released in 2002, about 24 years ago.
+
+A review limited to public web servers could miss affected databases. Database administrators should check which networks can reach XDB through the Oracle Net listener.
+
+Background
+
+Tenable’s Research Special Operations (RSO) team compiled this FAQ to answer questions about Oracle24Shell, the name Xint gave CVE-2026-127507.
+
+Current status
+
+Question
+
+Answer
+
+As of
+
+Has Oracle24Shell been exploited in the wild?
+
+Xint says it does not know whether the flaw has been used in real-world attacks. Its public demonstration used a test server. It is not in CISA’s Known Exploited Vulnerabilities catalog.
+
+December 16, 2026
+
+Is exploit code available?
+
+A third-party GitHub repository that claims to provide exploit code appeared after Oracle released its patch. Tenable has not verified it. Xint has published a technical writeup and a demo, and says the addresses used in its demonstration are specific to the build it tested.
+
+December 16, 2026
+
+Is a patch available?
+
+Yes. Oracle’s December Critical Security Patch Update addresses CVE-2026-127507.
+
+December 16, 2026
+
+Which systems should I prioritize?
+
+Start with affected databases that untrusted clients can reach through the Oracle Net listener, including those on internal networks.
+
+December 16, 2026
+
+How has Tenable Research classified Oracle24Shell in Vulnerability Watch?
+
+Vulnerability of Interest (VOI).
+
+December 16, 2026
+
+FAQ
+
+What is Oracle24Shell?
+
+Oracle24Shell is a memory corruption flaw in how XDB reads the authentication details of an incoming request, before any login check. Oracle says an unauthenticated attacker with network access can achieve a “takeover of XML Database.” Xint used the flaw to run commands as the operating system user that owns the database process, on Oracle Database Free 23.26.3.0.0 for Linux x86-64.
+
+Which releases are affected?
+
+Oracle lists the following supported releases in its risk matrix.
+
+Oracle Database Server
+
+Affected releases
+
+19c
+
+19.3 through 19.32
+
+21c
+
+21.3 through 21.24
+
+23.x
+
+23.4.0 through 23.26.3
+
+Xint found the same flaw in older releases, including 9.2.0.1. Oracle’s list covers supported releases only. If you run older software, ask your vendor whether it is affected.
+
+Why should I check the database listener if Oracle lists HTTPS?
+
+Oracle lists HTTPS as the affected protocol. Xint’s research shows that the Oracle Net listener, on TCP port 1521 by default, can route requests to XDB. According to Xint, an attacker needs XDB to be reachable through the listener and a database name on that server. Ask your database administrator whether XDB is reachable through the listener, and from which clients. A scan of public web servers may not show this.
+
+How do I address Oracle24Shell?
+
+Apply the update for your release using Oracle’s December advisory. Xint lists the fixed releases as 19.33 or later and 23.26.4 or later. For 21.x, Xint points to the December 2026 Critical Security Patch Update. Those fixed releases address CVE-2026-127507. Oracle’s December advisory also lists other Oracle Database Server vulnerabilities, including CVE-2026-127506, which affects 19.3 through 19.33, 21.3 through 21.24 and 23.4.0 through 23.26.4, and CVE-2026-127508, which affects 23.4.0 through 23.26.4. Apply the full December update for your release. Check the installed patch ID in each Oracle home against Oracle’s patch notes. For products that bundle Oracle Database, check with the supplier for an updated package or image.
+
+If patching must wait, Xint recommends temporarily limiting listener access to trusted clients and disabling or blocking the XDB HTTP path on the listener if you don’t use it. Check which applications use XDB before blocking it.
+
+Are Tenable products affected?
+
+At this time, no Tenable products or services are affected by Oracle24Shell (CVE-2026-127507). We will update customers and this blog if more information comes to light. As always, please subscribe to tenable.com/security for the latest security advisories on Tenable products.
+
+Identifying affected systems
+
+A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-127507 as they’re released. This link will display all available plugins for this vulnerability, including upcoming plugins in our Plugins Pipeline.
+
+Get more information
+
+Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs
+
+Oracle Critical Security Patch Update Advisory, December 2026
+
+Xint’s Oracle24Shell disclosure
+
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,2,full
 c9f1ed9d0ef8,c9f1ed9d0ef8,2026-12-15 16:48 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management,Article,Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs,https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves,"1% of all patches Background On December 15, Oracle released its Critical Security Patch Update (CSPU) for December 2026","Oracle addresses 281 CVEs in its December 2026 Critical Security Patch Update with 305 patches, including 40 critical updates.
 
 Key Takeaways
@@ -2043,450 +2215,6 @@ Medium
 5.9 / 5.5
 
 CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N/E:F/RL:O/RC:C",first-party,1,full
-e77960e67fc3,e77960e67fc3,2026-12-03 18:27 UTC,General Security News,Tenable,Tenable Blog,Vulnerability Management,Article,Assess your post-quantum readiness with Tenable One,https://www.tenable.com/blog/assess-your-post-quantum-readiness-with-tenable-one,"Step 1: Inventory services across your IT environment Tenable's PQC support, available within Tenable One Vulnerability Management and Tenable Security Center, uses remote scans...","To migrate your systems to quantum-resistant cryptography, you first need to know where your quantum-vulnerable systems and data live. This blog walks you through how to use Tenable One to inventory your cryptography footprint across your IT and cloud environments, see which system services already offer post-quantum protection, prioritize what to fix first, and continuously track towards comprehensive post-quantum security.
-
-Key takeaways
-
-Recent announcements have brought renewed attention to PQC-readiness. While there has not been any verified breaking of current cryptographic standards, advances in AI and quantum computing capabilities reinforce the need for quantum-resistant cryptography .
-
-Tenable One brings cryptography visibility into the same exposure management workflow you already use for vulnerabilities, misconfigurations, and identity risk, so our platform treats quantum readiness as one more metric rather than as a separate audit project.
-
-Scans of your cryptography assets tell you what your system services offer. That is the right starting point for quantum readiness.
-
-Cryptographic agility matters as much as the algorithms themselves. Know where each algorithm runs so you can change it quickly when guidance changes.
-
-Count on Tenable for help with your PQC transition
-
-Recent advisories, alerts, and reports have created fear that modern cryptographic standards might be close to being broken via AI-boosted attacks and have driven renewed attention to the push to move to post-quantum cryptographic (PQC) algorithms. Just this week, the National Security Agency issued a statement urging organizations “to immediately accelerate the transition to post-quantum cryptography” and published an advisory titled “Immediate Actions to Push Toward Post-Quantum” listing concrete steps for transitioning to PQC.
-
-Also this week, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) released its own statement about this issue, titled “Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities.” CISA made a point of stating that the danger isn’t imminent, saying in its statement: “Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.”
-
-This is a push that has been going on for over two years, as the U.S. government has been warning that at some point in the future, quantum computers currently in development will be able to break today’s cryptographic algorithms.
-
-Having long recognized this threat, Tenable has put a core focus on ensuring that customers have visibility into their cryptographic inventory and an understanding of their overall risk posture. Those two elements are key components to a well managed, large-scale migration of cryptographic algorithms, and a lack of a comprehensive inventory is often one of the biggest barriers to success.
-
-Here’s how you can leverage Tenable products to take the key steps towards establishing a comprehensive cryptographic inventory and gain visibility on your current PQC-posture.
-
-Step 1: Inventory services across your IT environment
-
-Tenable's PQC support, available within Tenable One Vulnerability Management and Tenable Security Center, uses remote scans to inventory the TLS and SSH cryptography your system services offer. Three plugins do most of the work:
-
-Plugin
-
-What it tells you
-
-277653 Remote Services Using Post-Quantum Ciphers
-
-Services that offer at least one post-quantum cipher, and which ciphers they offer, by port and protocol
-
-277650 Remote Services Not Using Post-Quantum Ciphers
-
-Services that offer no post-quantum ciphers. These are the ones exposed to harvest-now, decrypt-later collection by attackers.
-
-277652 Target Cipher Inventory
-
-A JSON inventory of the ciphers and algorithms found on each target, by service
-
-The two reporting plugins are informational and run by default in your existing scans, so you get a first read on readiness without changing your scan program. The full inventory plugin produces much more output, so it is off by default. You can turn it on with an Advanced Scan preference, or by running the Cryptographic Inventory scan template to produce the inventory on its own schedule without adding to your everyday scan results.
-
-Two practical notes:
-
-Because the inventory output is large, many teams run the Cryptographic Inventory template as a separate, targeted scan rather than in every routine scan.
-
-The inventory is stored as JSON in the plugin output. You can export it with the Tenable API and feed it into your own migration-planning spreadsheets or GRC tooling.
-
-You can leverage the Post-Quantum Cipher Analysis dashboard to gain a better understanding of your current posture.
-
-Step 2: Extend visibility to your cloud
-
-Most of the exposed endpoints that matter for harvest-now, decrypt-later risk live in cloud environments. Tenable One Cloud Exposure adds four properties to the network endpoint profile for HTTPS-supported endpoints: SSL/TLS versions, SSL/TLS cipher suites, SSL/TLS PQC support, and SSL/TLS key exchange groups. The profile also lists every cipher a server supports, not only the one in active use.
-
-That lets you answer a simple question in one query: Which of my cloud endpoints are not post-quantum ready? In Tenable One Cloud Exposure, open the Network Endpoint page or Explorer and filter or query for non-ready PQC resources. The same view surfaces outdated TLS versions and weak cipher suites, which are worth fixing regardless of the quantum timeline.
-
-Step 3: See your cryptographic risk posture in one place and prioritize
-
-If you manage your environment with Tenable One Vulnerability Management or Tenable Security Center, the data is available through the Post-Quantum Cipher Analysis dashboard and report and the Security Center dashboard.
-
-Widgets summarize:
-
-Services using PQC and services not using PQC, by port and protocol
-
-Cipher inventory per asset, with drill-down into the JSON inventory
-
-TLS and SSH weaknesses detected by existing plugins
-
-Certificate expiry and configuration concerns, such as expired or self-signed certificates
-
-Not every server needs to be upgraded right away to PQC. Use the Asset Criticality Rating (ACR) to put the systems that matter most to your business at the top of the list, and combine that with the data you know is most sensitive and longest-lived. Those are the systems most worth protecting against “harvest-now, decrypt-later” attacks, in which attackers collect data protected with today’s cryptography in order to decrypt it once quantum computers become available.
-
-Step 4: Check the things that make you agile
-
-Readiness is not only about which cryptographic algorithms are in use. It is also about how quickly you could change them. A few more Tenable checks help here, as described in our recently published FAQ blog about Anthropic's lattice cryptography papers:
-
-Can a service negotiate more than one option? Plugin 277654 (TLS Supported Groups) shows the key exchange groups a server supports. A service that offers a hybrid group alongside classical ones is set up for change. A service locked to one option, which is common on appliances and embedded devices, is a warning sign.
-
-Can your cryptographic libraries take an update? Plugin 168007 reports each OpenSSL installation on Linux hosts with its version and whether it is OS-managed or bundled inside an application.
-
-Where will change be hard? Plugins 121007 and 121008 find known hard-coded private keys, which often point to firmware you can't reconfigure.
-
-Step 5: Find cryptographic security tools in Tenable’s CyberAgents Exchange
-
-Tenable’s CyberAgents Exchange is an open-source, vendor-neutral community directory of AI agents, skills, MCP servers and playbooks for security teams, and it already has post-quantum content. One example is the Tenable Cloud Exposure PQC Posture Portal, a self-hosted, MIT-licensed web dashboard that reads Tenable One Cloud Exposure's SSL/TLS PQC data through the Tenable Hexa AI MCP server. It rates each exposed cloud resource as Enforced, Ready, Review or Not Quantum-safe, shows a readiness ratio across your cloud estate, offers a per-endpoint view of the key exchange groups offered, and tracks the Executive Order 14412 migration deadlines.
-
-Exchange listings are contributed by the community and receive a baseline review, not a full security audit, so evaluate them as you would any third-party code before running them in your environment. You can also browse the Exchange for other post-quantum and TLS-related skills and playbooks that you can adapt.
-
-In addition, through our Tenable OPEN program, we have partnerships with a variety of providers that specialize on issues such as issuance and management of digital certificates, including Digicert and KeyFactor. This partnership strategy seeks to offer our customers options to choose the technology that best suits their environments and their needs for cryptographic security.
-
-Step 6: Keep verifying
-
-A system that is quantum-ready today can drift next week when a configuration push reverts it to RSA-only cryptography. Schedule your cryptographic inventory scans on a regular cadence, and watch the trend lines on the dashboard. Then treat improvement as a metric: How many services moved from ""not using PQC"" to ""using PQC"" this quarter, and how fast did your numbers move the last time guidance changed?
-
-What to keep in mind
-
-An inventory is not a risk assessment . The plugins report which post-quantum ciphers a service offers. They don't determine whether the service is hardened against a post-quantum attack or whether a non-PQC service is actually exposed in your context.
-
-Tenable One’s coverage today is for TLS and SSH. These are the most common protocols for data in transit. Other protocols and data at rest are not yet part of Tenable One's inventory capabilities..
-
-Tenable provides data, not your migration plan. Use the inventory with your regulatory requirements, data sensitivity, and vendor roadmaps to decide what moves and when.
-
-Learn more
-
-Why a cryptographic inventory is key for addressing the quantum computing threat
-
-Anthropic's lattice cryptography papers: Frequently asked questions
-
-Tenable Post-Quantum Cryptography Inventory Support (Tenable Connect)
-
-New release: Detect non-compliant post-quantum cryptography cloud resources (Tenable Connect)
-
-Tenable Cloud Exposure PQC Posture Portal (CyberAgents Exchange)",first-party,1,full
-c164d05f679d,c164d05f679d,2026-12-03 09:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management,Article,A costly disconnect between marketed vulnerability disclosures and practical reality,https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality,The disclosures typically follow a pattern of explaining the criticality of the vulnerability (such as an unauthenticated remote code execution (RCE) vulnerability) that...,"AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions.
-
-Key takeaways
-
-Headline attention isn’t a measure of exploitability. The recent 2Shell disclosures (PHP, Brotli, nginx, Ruby) were marketed as the next Log4Shell, but they’re largely standard memory corruption bugs that are far harder to reliably exploit than the announcements suggest.
-
-Hype carries real costs. Constant patch-yesterday cycles burn out security, IT, and development teams, forcing rushed triage and fix-or-accept-risk decisions. Meanwhile, less-publicized CVEs with real exploitation get lost in the noise.
-
-Disclosers should show their work. Vendors and researchers should explain how they demonstrated exploitation (a controlled lab or a realistic environment?), how reusable the exploit is, and what complexities affect memory safety bugs.
-
-Triage on exploitation signals. Beyond CVSS, look at CISA KEV status, whether a reliable public exploit exists, how exposed the deployment is, and what the vulnerable component does.
-
-Over the past month, there has been a seemingly endless wave of new 2Shell vulnerability disclosures: PHP, Brotli, nginx, Ruby, and more.
-
-The disclosures typically follow a pattern of explaining the criticality of the vulnerability (such as an unauthenticated remote code execution (RCE) vulnerability) that extensive agentic research discovered, and a tease of “and our models were able to demonstrate exploitation.”
-
-This message then drives exceptional efforts across organizations seeking to remediate every discoverable instance before the inevitable attack occurs.
-
-The reality is that, while the severity and ability to generate a proof of concept (PoC) were genuine, these were, by and large, fairly standard memory corruption vulnerabilities that had great marketing behind them. In practice, they were far more complex to exploit than any of the disclosures indicated.
-
-The reality behind the vulnerability disclosure headlines
-
-Vulnerability disclosure headlines frequently exaggerate immediate organizational risk by focusing on worst-case theoretical severity rather than real-world exploitability. These are legitimately bad vulnerabilities, and organizations should always take the potential for unauthenticated RCE seriously, particularly when it exists in core components of the services that make up our modern tech stack. However, most of these disclosures ignore the practical realities.
-
-First, these are not the first unauthenticated RCE vulnerabilities disclosed in any of these products, and they likely won’t be the last.
-
-Based on my research, there have been several hundred unauthenticated RCE vulnerabilities disclosed across PHP, Ruby, Node.JS, Java, and nginx. I intentionally focused on this set of products because they were the ones subject to the recent 2Shell disclosures, with some of the framing focused on the fact that these were unauthenticated RCE vulnerabilities.
-
-Of those, only a small number are listed in the CISA Known Exploited Vulnerabilities (KEV) catalog:
-
-Historical unauthenticated RCE vulnerabilities in target set
-
-Product
-
-Historical unauthenticated RCEs
-
-PHP
-
-95
-
-Java
-
-27
-
-nginx
-
-19
-
-Ruby
-
-2
-
-Node.JS
-
-1
-
-Brotli
-
-1
-
-KEVs in target set
-
-CVE
-
-Product
-
-CVSS3
-
-KEV added
-
-CVE-2012-1823
-
-PHP
-
-9.8
-
-2022-03-26
-
-CVE-2019-11043
-
-PHP
-
-9.8
-
-2022-03-26
-
-CVE-2024-4577
-
-PHP
-
-9.8
-
-2024-06-13
-
-CVE-2026-109618
-
-PHP
-
-9.8
-
-2026-10-26
-
-CVE-2026-109619
-
-PHP
-
-8.1
-
-2026-10-26
-
-CVE-2026-111497
-
-Brotli
-
-9.8
-
-2026-10-28
-
-CVE-2026-97229
-
-Ruby (GitLab)
-
-10.0
-
-2026-10-29
-
-Three of the seven above are the 2Shell CVEs themselves, added within days to weeks of disclosure. KEV listing confirms that exploitation has occurred, not how reliable or widespread it is. Of note, the heaviest evidence of exploitation for the PHP2shell CVEs was focused on Palo Alto devices where there was an elevated risk created by a chaining of these CVEs and a local privilege escalation. By contrast, the earlier entries were largely disclosed and patched without all of the fanfare around them.
-
-In practice, there are a number of factors that significantly complicate exploitation and reduce the value of these CVEs for an attacker. All of these are memory safety bugs, which are typically complex and unpredictable to exploit. Payloads need to be tailored to specific versions of the affected applications and environmental considerations, which can lead to crashes of the target systems and triggering of monitoring systems.
-
-Public reporting indicates that working PHP2Shell exploits often had to be adapted to the specific PHP version, and the first confirmed RCE came from a deliberately favorable single-worker mod_php honeypot.
-
-The more significant pivot came when attackers found a reliable chain on Palo Alto devices that allowed them to gain initial access followed by a secondary local privilege escalation that gave them root on these devices.
-
-Compounding that is the fact that most of these are programming languages or libraries that are used to build applications. Not only is the runtime version a factor, but how it is used by the application that was built will have implications on the success of the exploit.
-
-Finally, and thankfully, it is generally best practice that web services running these components run as a low or no privileged user and many organizations deploy this way. That means that even if an attacker does identify a payload that will work, they will typically land as a low-privilege service account. That limits direct host takeover, but the process can still reach application secrets, database credentials, and source code.
-
-Bottom line: these are important CVEs to discover and remediate, but the announcements tend to sensationalize the agentic vulnerability discovery and the potential for exploitation by AI, all while failing to mention the real-world likelihood of these CVEs being used in an attack.
-
-Why vulnerability disclosure hype overwhelms security and patching teams
-
-Although we are truly seeing a massive acceleration of vulnerability discovery, including in codebases that have likely had thousands of eyes on them, the danger is that the massive hype around CVEs only leads to burnout for the security, IT, and development teams responsible for patching.
-
-Every time the news cycle ramps up about a novel CVE, security teams are forced to both rapidly understand and triage the environment they are responsible for, all while fielding endless questions about the organization’s exposure and their plan to address it.
-
-At the same time, the patching teams, those who have to do the actual work of remediation, have to make fast decisions about fix, mitigate, accept risk, or decommission. Some of these decisions are complex business decisions. Often, applying a patch could have negative consequences, but not applying the patch could lead to a breach.
-
-These teams might not understand things like CVSS, exploitability of a CVE, and other context that could make for smarter decisions. They end up operating simply on what they are hearing, which is that the world is burning and they need to patch yesterday.
-
-Agentic tools can help, but that assumes a tool with a prompt and harness designed to ground answers in practical, risk-driven realities, versus one that just tells you the world is burning because that’s what everyone else is saying.
-
-Behind this noise is all of the other CVEs disclosed in the same time period, some of which are seeing real-world exploitation and have a much higher likelihood of ongoing attacks. In the month after the PHP2Shell disclosure, 16 newly disclosed CVEs were added to the CISA KEV, many of which drew far less attention than the 2Shell CVEs.
-
-CVE
-
-CVSS3
-
-VPR
-
-Product
-
-CVE-2026-114625
-
-9.9
-
-9.0
-
-Arista VeloCloud Orchestrator
-
-CVE-2026-76418
-
-8.6
-
-7.3
-
-Cisco Secure Firewall (FTD)
-
-CVE-2026-119977
-
-8.1
-
-9.2
-
-WordPress
-
-CVE-2026-116606
-
-9.8
-
-9.4
-
-Barracuda ESG (no CPE binding)
-
-CVE-2026-111560
-
-7.2
-
-9.2
-
-Barracuda WAF
-
-CVE-2026-118527
-
-4.3
-
-5.5
-
-Ivanti Connect Secure
-
-CVE-2026-115731
-
-9.9
-
-9.3
-
-Puppet / Puppet Server
-
-CVE-2026-102895
-
-9.8
-
-8.9
-
-GPUStack
-
-CVE-2026-123158
-
-8.1
-
-9.4
-
-OpenSSH (musl, no PAM)
-
-CVE-2026-116779
-
-9.8
-
-7.9
-
-FreeSWITCH
-
-CVE-2026-19868
-
-7.5
-
-7.9
-
-SonicWall SonicOS
-
-CVE-2026-123218
-
-9.8
-
-8.9
-
-IBM Aspera Faspex
-
-CVE-2026-114713
-
-7.7
-
-7.3
-
-UnrealIRCd
-
-CVE-2026-125350
-
-8.8
-
-9.2
-
-Google Chrome
-
-CVE-2026-124194
-
-6.5
-
-7.5
-
-Microsoft Outlook / 365
-
-CVE-2026-123039
-
-7.8
-
-9.4
-
-Check Point Gaia OS
-
-These were critical emerging vulnerabilities with active exploitation, many of which merited a similar degree of attention and rapid response. Tenable’s Vulnerability Priority Rating (VPR), which factors in exploitation, scored 15 of these 16 at 7.3 or higher, while CVSS alone would have rated two of them below 7.0 (Ivanti Connect Secure at 4.3 and Microsoft Outlook at 6.5). For a security and patching team, it would be easy to lose these CVEs amidst the noise of the well-marketed 2shell CVEs.
-
-What vulnerability disclosures should include to reflect real-world risk
-
-To better arm defenders, vulnerability disclosures should not only talk about the potential for exploitation; they should clearly document the practical realities and scenarios that may mitigate exploitation. This is not a new problem. After Heartbleed, we saw the first real wave of named vulnerabilities: CVEs that were disclosed, then given a cool (and often far more original) sounding name and an extensive writeup documenting how dangerous they were and the importance of patching. Some of these were complete nonsense and significantly less dangerous than these 2Shell CVEs.
-
-Vulnerability research and disclosure is a vital part of this industry. We do vulnerability research at Tenable and have disclosed hundreds of CVEs over the years, many of which were code execution vulnerabilities in major applications.
-
-But vendors and researchers are now in a race to find the next great vulnerability. AI is forcing faster disclosures and more aggressive decisions because a single CVE is often found by four or five different researchers at once. This leads to more fanfare around potentially high-profile CVEs, partly to justify the significant spend in discovery.
-
-As an industry, we should not stop doing this research, but let’s make sure that our disclosures don’t hide the practical realities of a vulnerability and give practitioners all of the data they need to quickly make smart choices.
-
-Disclose the complexities of memory safety bugs and the scenarios that will make exploitation more or less likely. If your agentic harness was able to prove exploitation, provide at least some context on how that was set up: Was it a lab system that was highly controlled, or a system that reflects real-world environmental complexities? Could threat actors easily exploit it or re-use it for other targets?
-
-How defenders can cut through the noise and develop repeatable patterns
-
-Even if we don’t see a shift in tone in vulnerability disclosures, defenders have powerful tools to help them cut through that noise and create repeatable responses that ensure an efficient, well-managed response. None of this will stop patching teams from needing to patch, but it can help us all act efficiently without an endless panic cycle. Beyond CVSS, triage can lean on four practical signals:
-
-Whether the CVE is in the CISA KEV
-
-Whether a reliable public exploit exists
-
-How exposed the affected deployment is
-
-What the vulnerable component does
-
-Those signals may shift as AI lowers the cost of building exploits, which is one more reason disclosures should say how they demonstrated exploitation. Further, defenders can take a number of pre-emptive actions as soon as they are aware of an emerging threat, actions that will often buy them even more time by increasing the complexity of exploitation.
-
-For vulnerabilities in web applications, a first immediate step would be implementing WAF rules; exploits tend to follow similar patterns for a given CVE, even if the payload itself has to be adjusted, which means that a strong WAF rule significantly reduces the likelihood of successful exploitation.
-
-Next, software inventories, such as what we have in Tenable Vulnerability Management and Tenable ASM, can help rapidly identify the affected assets and which ones have direct network exposure, which is a critical step in prioritizing remediation.
-
-Finally, network segmentation techniques and leveraging EDR tools provide further guardrails so that even if an attacker does achieve a successful initial exploit, they will have a difficult time pivoting off of that asset further into the environment.
-
-By leveraging these tools, we can turn the constant stream of novel vulnerabilities into a predictable process focused on minimizing the risk of successful exploitation as opposed to trying to immediately patch everything.
-
-Get more insights from the Tenable Research team based on their work exploiting php2shell.",first-party,1,full
 3148b2f79556,3148b2f79556,2026-11-24 18:11 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,[R2] Tenable Enclave Security 1.10.0 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-42,"org/x/crypto, klauspost/compress, Traefik, jackson-core, jackson-databind) were found to contain vulnerabilities, and updated versions have been made available by the providers","[R1] Tenable Enclave Security 1.10.0 Fixes Multiple Vulnerabilities Aaron Roy Tue, 11/24/2026 - 13:11
 
 Tenable Enclave Security leverages third-party software to help provide underlying functionality. Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2, Go, golang.org/x/crypto, klauspost/compress, Traefik, jackson-core, jackson-databind) were found to contain vulnerabilities, and updated versions have been made available by the providers.
@@ -10603,7 +10331,7 @@ PoC: sfewer-r7/CVE-2026-123007
 
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
-Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,38,full
+Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,37,full
 ba10c920c1ad,3b78ed20d862,2026-11-18 02:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable OT Version 4.8.66 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-38,"Advanced Support Plan Features Phone Support Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts","With Advanced Support for Nessus Pro, your teams will have access to phone, Community, and chat support 24 hours a day, 365 days a year. This advanced level of technical support helps to ensure faster response times and resolution to your questions and issues.
 
 Advanced Support Plan Features
@@ -10913,7 +10641,7 @@ OpenJDK Vulnerability Advisory: November 17, 2026
 
 Tenable Blog: Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938)
 
-Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.",first-party,38,full
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.",first-party,37,full
 4b1b04fbd62d,a3d815e35bcf,2026-11-17 16:45 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management,Article,Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938),https://www.tenable.com/blog/oracle-november-2026-critical-security-patch-update-addresses-640-cves-cve-2026-114938,"8% of all patches Background On November 17, Oracle released its Critical Security Patch Update (CSPU) for November 2026","Oracle addresses 640 CVEs in its November 2026 Critical Security Patch Update with 655 patches, including 62 critical updates.
 
 Key Takeaways
@@ -11112,7 +10840,7 @@ Oracle November 2026 Critical Security Patch Update Risk Matrices
 
 Oracle Advisory to CVE Map
 
-Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.",first-party,38,full
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.",first-party,37,full
 ac30c2593eab,3b78ed20d862,2026-11-17 06:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable Agent Version 11.2.4 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-37,"Advanced Support Plan Features Phone Support Phone support 24 hours a day, 365 days a year, available for up to ten (10) named support contacts","With Advanced Support for Nessus Pro, your teams will have access to phone, Community, and chat support 24 hours a day, 365 days a year. This advanced level of technical support helps to ensure faster response times and resolution to your questions and issues.
 
 Advanced Support Plan Features
@@ -11159,538 +10887,3 @@ P1-Critical: < 2 hr P2-High: < 4 hr P3-Medium: < 12 hr P4-Informational: < 24 hr
 Support Contacts
 
 Support contacts must be reasonably proficient in the use of information technology, the software they have purchased from Tenable, and familiar with the customer resources that are monitored by means of the software. Support contacts must speak English and conduct support requests in English. Support contacts must provide information reasonably requested by Tenable for the purpose of reproducing any Error or otherwise resolving a support request.",first-party,1,full
-fc1605a4aa7c,fc1605a4aa7c,2026-11-16 14:10 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Identity Security Posture Management; Vulnerability Management,Article,[R1] Tenable Identity Exposure Versions 3.93.7 and 3.77.19 Fix Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-35,"Several of the third-party components (OpenSSL, curl, 7-Zip, Microsoft SQL Server 2019, node-forge) were found to contain vulnerabilities, and updated versions have been made...","[R1] Tenable Identity Exposure Versions 3.93.7 and 3.77.19 Fix Multiple Vulnerabilities Arnie Cabral Mon, 11/16/2026 - 09:10
-
-Tenable Identity Exposure leverages third-party software to help provide underlying functionality. Several of the third-party components (OpenSSL, curl, 7-Zip, Microsoft SQL Server 2019, node-forge) were found to contain vulnerabilities, and updated versions have been made available by the providers.
-
-Out of caution and in line with best practice, Tenable has opted to upgrade these components to address the potential impact of the issues. Tenable Identity Exposure 3.93.7 and 3.77.19 update OpenSSL to version 4.0.3, curl to version 8.23.0, 7-Zip to version 26.05, Microsoft SQL Server 2019 to security update KB5128494 and node-forge to version 1.4.3 to address the identified vulnerabilities.
-
-Component
-
-CVE ID
-
-Severity
-
-CVSSv3 Base/Temporal
-
-CVSSv3 Vector
-
-curl
-
-CVE-2026-19931
-
-Critical
-
-9.8 / 9.1
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-11856
-
-Critical
-
-9.8 / 9.1
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-9079
-
-Critical
-
-9.8 / 9.1
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-8925
-
-Critical
-
-9.8 / 9.1
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-8927
-
-Critical
-
-9.1 / 8.4
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-92392
-
-High
-
-8.1 / 7.5
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-5545
-
-Medium
-
-6.5 / 6.0
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:N/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-6253
-
-Medium
-
-5.9 / 5.5
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-6429
-
-Medium
-
-5.3 / 4.9
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-7168
-
-Medium
-
-5.3 / 4.9
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-7009
-
-Medium
-
-5.3 / 4.9
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N/E:F/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-84782
-
-High
-
-8.2 / 7.6
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H/E:F/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-84783
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-18798
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-63072
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-63075
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48095
-
-High
-
-8.8 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48092
-
-High
-
-8.1 / 7.5
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-14266
-
-High
-
-7.8 / 7.2
-
-CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2025-11001
-
-High
-
-7.8 / 7.2
-
-CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2025-11002
-
-High
-
-7.8 / 7.2
-
-CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2022-29072
-
-High
-
-7.8 / 7.2
-
-CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2023-31102
-
-High
-
-7.8 / 7.2
-
-CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2025-53816
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2025-53817
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48103
-
-High
-
-7.1 / 6.6
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48111
-
-High
-
-7.1 / 6.6
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48101
-
-Medium
-
-6.5 / 6.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48112
-
-Medium
-
-6.5 / 6.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48102
-
-Medium
-
-4.3 / 4.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48104
-
-Medium
-
-4.2 / 3.9
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:L/E:F/RL:O/RC:C
-
-node-forge
-
-CVE-2026-118779
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-65674
-
-High
-
-8.8 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-94512
-
-High
-
-8.8 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-67625
-
-High
-
-8.5 / 7.9
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-68883
-
-High
-
-8.5 / 7.9
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-85886
-
-High
-
-8.5 / 7.9
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-96956
-
-High
-
-8.0 / 7.4
-
-CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-85888
-
-High
-
-7.7 / 7.1
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88081
-
-High
-
-7.7 / 7.1
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-85876
-
-High
-
-7.0 / 6.5
-
-CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-85919
-
-High
-
-7.0 / 6.5
-
-CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88082
-
-High
-
-7.0 / 6.5
-
-CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88088
-
-High
-
-7.0 / 6.5
-
-CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-32176
-
-Medium
-
-6.7 / 6.2
-
-CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-70189
-
-Medium
-
-6.7 / 6.2
-
-CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88089
-
-Medium
-
-6.7 / 6.2
-
-CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88085
-
-Medium
-
-6.4 / 5.9
-
-CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88084
-
-Medium
-
-5.3 / 4.9
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88086
-
-Medium
-
-5.3 / 4.9
-
-CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-67628
-
-Medium
-
-4.9 / 4.6
-
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-94520
-
-Medium
-
-4.9 / 4.6
-
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C",first-party,1,full

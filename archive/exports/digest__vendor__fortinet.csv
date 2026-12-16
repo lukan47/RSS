@@ -1,4 +1,126 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+0108ed94cf86,9e7054753582,2026-12-16 16:36 UTC,Vulnerabilities & Patching,Fortinet,Help Net Security,Vulnerability Management; Identity Security Posture Management,Article,"Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)",https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/,How the attack unfolded “We first noticed exploitation on December 15,"Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned today.
+
+The company detected the attacks on a FortiWeb honeypot they put online on December 15, and documented what they’ve seen from this vantage point.
+
+A bypass of a previous fix
+
+FortiWeb is Fortinet’s web application firewall (WAF), used for shielding internet-facing web apps and APIs from attacks. Organizations can deploy it as a hardware appliance, a virtual machine, or a cloud/SaaS service.
+
+CVE-2026-142383 is a path traversal vulnerability affecting the graphical user interface in FortiWeb versions 8.0.2 through 8.0.5, 7.6.5 through 7.6.9, 7.4.10 through 7.4.13, and FortiWeb 7.2.12. It allows unauthenticated attackers to bypass the authentication and execute requests as an administrator.
+
+The vulnerability was discovered by a Fortinet researcher with the help of Claude Mythos, fixed in newer FortiWeb versions, and disclosed on December 9, 2026.
+
+It didn’t take long for PoC exploits to surface, along with a technical deep-dive by security researcher Peter Gabaldon.
+
+CVE-2026-142383, it seems, is a bypass of the fix for CVE-2025-64446, which was exploited as a zero-day in October 2025.
+
+How the attack unfolded
+
+“We first noticed exploitation on December 15. A day later, an intruder logged in with a backdoor account planted through the vulnerability, and less than two hours later it had stolen the device’s configuration, recovered the passwords stored in it, and signed in to an internal application behind the WAF,” Michael Katchinskiy, Lava’s Head of Security Research, and security researcher Shaul Rachmani shared.
+
+Lava researchers’ write-up tells the story of the most extensive attack, which started with a successful exploitation of the flaw, which allowed the attacker to access the WAF and create a new admin account.
+
+Next, the attacker printed the device’s configuration, then tried to reach internal servers behind the WAF.
+
+“An hour after logging in, it downloaded the full configuration backup. That single file holds the administrator password hashes, the passwords of the directory and backup accounts, and the TLS private keys of the protected websites,” the researchers noted.
+
+Next, they made the WAF open the internal websites to it, then signed in to an internal web application with two accounts and the respective passwords that were stored (the latter in encrypted form) in the configuration backup.
+
+Finally, they tried to upload a file to and access an internal application server’s admin console.
+
+Who’s behind the attacks?
+
+The exploit attempts on Lava’s FortiWeb honeypot seem to be coming from different threat actors, Katchinskiy told Help Net Security.
+
+“They come from unrelated source addresses, use different tooling and user agents, and plant backdoor admins with their own naming and password patterns. The post-exploitation differs too: some only plant an account, some log in and look around, and one went on to steal the device configuration and sign in to internal systems. That one also worked at machine speed, with commands about 1.5 seconds apart and each burst adapting to the previous output, which is consistent with an automated, possibly AI-driven, operator,” he noted.
+
+It’s difficult to say how widespread these attacks are, he says.
+
+But their honeypot was set up on a freshly provisioned IP address and was not yet catalogued by scanner indexes such as Shodan. Still, they were found and exploited within hours.
+
+“Attackers are not working from old lists of known FortiWeb devices. They are actively scanning the internet for this vulnerability,” he added.
+
+Mitigation, investigation, remediation
+
+Lava has listed the IP addresses from which the attacks were coming and the usernames of the backdoor admin accounts the attackers created.
+
+The researchers advised FortiWeb admins to update their instances to one of versions with the fix (8.0.6, 7.6.10, 7.4.14, or 7.2.13), take the management interface off the internet, and set trusted hosts on every administrator.
+
+But they should also check whether they have been compromised. Unknown admin accounts may point to compromise, and should be removed.
+
+“If you find one, assume the configuration was taken. Rotate the admin, directory, RADIUS, SNMP and backup credentials stored on the device, and reissue the certificates whose private keys it holds,” they added.",press,2,full
+907948746eec,907948746eec,2026-12-16 16:00 UTC,General Security News,Fortinet,Fortinet Blog,Cloud Risk Management,Article,FortiHSM: Building the Hardware Root of Trust for the Post-Quantum Era,https://feeds.fortinet.com/~/977244665/0/fortinet/blogs~FortiHSM-Building-the-Hardware-Root-of-Trust-for-the-PostQuantum-Era,"Available as a physical device, FortiHSM enables organizations to protect and manage their most critical cryptographic keys at scale across enterprise, cloud, and hybrid...","Digital transformation is built on trust. Every cloud workload, software update, encrypted connection, API transaction, machine identity, and digital certificate relies on cryptographic keys to verify integrity, secure operations, and support business continuity. Yet even as organizations invest in AI, zero trust, and cloud security, the cryptographic infrastructure underpinning those investments often remains among the least visible yet most important elements of the security architecture.
+
+Protecting this infrastructure requires organizations to understand both how their cryptographic keys are secured and how the systems that use them can adapt to evolving threats. Quantum computing adds a new dimension to this responsibility because sufficiently powerful quantum computers could break widely used public-key algorithms. Preparing for that risk requires a planned transition to post-quantum cryptography (PQC), supported by systems that can accommodate changing cryptographic requirements.
+
+Cryptographic Agility: Preparing for the Post-Quantum Era
+
+Preparing for post-quantum cryptography is complex. Early steps include inventorying cryptographic assets, identifying which algorithms are in use and where they are used, estimating the cost of upgrading relevant systems to support quantum-resistant algorithms, and establishing a migration plan.
+
+That plan must account for a transition that will unfold over years, as applications, infrastructure, and vendors adopt new standards at different rates. Organizations need the flexibility to make these changes while continuing to operate and to adapt again as cryptographic requirements evolve. This ongoing ability to adapt is known as cryptographic agility.
+
+Cryptographic agility is more than the ability to switch from one algorithm to another. Preparing for it involves maintaining a comprehensive inventory of cryptographic assets, often captured in a cryptographic bill of materials; identifying high-risk data and data that must remain confidential for many years; decoupling systems and applications from hard-coded cryptographic methods; documenting a PQC migration plan; and ensuring coverage across internal systems and cryptographic relationships with external vendors.
+
+For a practical starting point, read Wei Ling Neo’s guide to Fortinet’s 90-day PQC readiness plan
+
+The Foundation of Cybersecurity Is Cryptographic Trust
+
+Throughout this transition, organizations must continue to protect the cryptographic keys on which their operations depend. If those keys are compromised, the integrity of the entire chain of trust can be compromised. As organizations increasingly automate operations, embrace AI, and connect more systems, protecting cryptographic keys has become a strategic business requirement rather than merely an IT function.
+
+Attackers can compromise cryptographic keys by stealing privileged credentials, scraping memory, or compromising software. A separate, longer-term risk is the “harvest-now, decrypt-later” attack. In this scenario, attackers collect encrypted data today and store it until quantum computers are powerful enough to break the public-key cryptography protecting it. Addressing these risks requires both strong key protection and the planned transition to quantum-resistant algorithms described above.
+
+To provide a secure foundation for cryptographic keys within this broader migration effort, Fortinet is introducing FortiHSM, a new high-performance hardware security module (HSM). Available as a physical device, FortiHSM enables organizations to protect and manage their most critical cryptographic keys at scale across enterprise, cloud, and hybrid environments.
+
+Decisions about this underlying infrastructure must account for both current key protection needs and future cryptographic requirements. NIST and NSA guidance provides important context for evaluating those requirements, particularly when selecting hardware that may remain in service for many years.
+
+NIST and NSA Guidance Reinforces the Need to Prepare
+
+With NIST’s publication of FIPS 203 and FIPS 204 and the NSA’s Commercial National Security Algorithm (CNSA) 2.0 roadmap, the transition to PQC is already underway.
+
+That urgency intensified on December 2, 2026, when the NSA urged owners, operators, and vendors of National Security Systems to accelerate their transition to PQC. The agency warned that adversaries are already collecting encrypted information for future decryption. It also highlighted firmware signatures and hardware roots of trust that may rely on cryptographic algorithms that are difficult or impossible to update after acquisition. Delaying quantum-resistant protections could leave persistent vulnerabilities and necessitate costly hardware replacement.
+
+This latest guidance further underscores the importance of embedding cryptographic agility into infrastructure decisions. Organizations are modernizing public key infrastructure (PKI) and developing migration strategies that account for both existing equipment and future acquisitions.
+
+Supporting Cyber Resilience and Regulatory Readiness
+
+These preparations also support broader cyber-resilience objectives. Organizations are placing greater emphasis on cryptographic governance, secure key lifecycle management, and hardware-backed protection of sensitive cryptographic assets. Regulations, standards, and government guidance, including NIS2, DORA, PCI DSS v4.0.1, Executive Order 14028, and guidance supporting zero-trust architectures, reinforce the need for strong cybersecurity controls and risk management. Organizations in critical infrastructure, financial services, healthcare, government, and the defense industrial base are likewise strengthening their approach to PKI, code-signing infrastructure, machine identities, and enterprise key management as part of broader cyber resilience initiatives.
+
+Within this broader effort, FortiHSM addresses the need for hardware-backed key protection and secure cryptographic processing. Tamper-resistant hardware protects sensitive cryptographic material, while comprehensive audit capabilities, phishing-resistant authentication, and standards-based interoperability support governance and integration requirements. Its architecture supports globally recognized assurance requirements, with Common Criteria certification and FIPS 140-3 Level 3 validation pending. These assurance efforts are intended to help organizations address evolving security and procurement requirements.
+
+Trust Begins with the Key
+
+Protecting cryptographic keys is essential to securing identities, sensitive data, and digital services. As organizations adopt post-quantum algorithms, they also need infrastructure that can adapt as standards and requirements evolve.
+
+FortiHSM provides hardware-based key protection and cryptographic processing to support that transition, helping organizations strengthen their existing infrastructure and prepare for evolving cryptographic needs.
+
+Learn how FortiHSM can strengthen cryptographic key protection and support your post-quantum migration strategy.",first-party,1,full
+9e7054753582,9e7054753582,2026-12-16 14:22 UTC,Vulnerabilities & Patching,Fortinet,SecurityWeek,Vulnerability Management; Identity Security Posture Management; Network Security,Article,Recently Patched FortiWeb Vulnerability Comes Under Attack,https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/,Threat actors are exploiting a recently patched vulnerability in Fortinet’s FortiWeb web application firewall (WAF),"Threat actors are exploiting a recently patched vulnerability in Fortinet’s FortiWeb web application firewall (WAF).
+
+Cybersecurity firm Lava observed the exploitation, which aims to enable attackers to establish persistent administrator access on targeted devices, and shared its findings with SecurityWeek.
+
+Tracked as CVE-2026-142383 (CVSS score of 9.8), the vulnerability is a path traversal issue that enables an unauthenticated attacker to perform administrative actions.
+
+Fortinet announced patches on December 9 and proof-of-concept (PoC) exploit code emerged roughly four days later. However, exploitation in the wild does not appear to have been previously reported.
+
+Lava deployed a FortiWeb honeypot on December 15 and saw the first exploitation attempt within two hours. The researchers recorded attacks originating from seven sources on December 15 and 16.
+
+In one case, an intruder logged in using a previously planted administrator account and obtained the appliance’s configuration file, which contained credentials for other systems and the private TLS keys of protected websites.
+
+Advertisement. Scroll to continue reading.
+
+The hacker reconfigured FortiWeb to redirect public website traffic to internal servers and used stolen credentials to access an internal application. Less than two and a half hours after logging in to the appliance, the attacker was attempting to compromise an internal server.
+
+“One unauthenticated web request was enough to start a chain that ended with sign-ins to internal applications,” Lava noted.
+
+Lava warned that patching previously compromised FortiWeb devices is insufficient to evict attackers.
+
+“Upgrading closes the vulnerability but does not remove accounts that were already planted,” the company explained.
+
+Organizations should check for rogue administrator accounts and, if any are discovered, rotate credentials stored on the appliance and reissue certificates.
+
+A similar FortiWeb authentication bypass vulnerability, CVE-2025-64446, was exploited roughly one year ago.",press,2,full
+20d8d7a30d0e,20d8d7a30d0e,2026-12-16 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,AI Security,Article,Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness,https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are,"With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE,...","With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a global cybersecurity leader driving the",first-party,1,excerpt
 19a80b89d036,19a80b89d036,2026-12-15 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Other/General,Article,From Online Persona to Real Person: Inside a Live Cybercrime Atlas Investigation,https://feeds.fortinet.com/~/976880576/0/fortinet/blogs~From-Online-Persona-to-Real-Person-Inside-a-Live-Cybercrime-Atlas-Investigation,"Fortinet, a founding member of both the World Economic Forum Centre for Cybersecurity and the Cybercrime Atlas, continues to contribute to weekly investigations","At the Digital Forensics Conference in Belgrade on November 5, 2026, approximately 60 participants joined a workshop with real investigative stakes. Jethro Cornelissen, lead investigator of the World Economic Forum Cybercrime Atlas, and Brenton Bowen, case lead at the forum’s Cybercrime Atlas, put mixed teams to work on an active case. Their assignment: follow open-source leads, verify connections, and contribute findings that could advance the investigation.
 
 Hosted by the World Economic Forum, the Cybercrime Atlas brings together expertise across organizations and borders to map and disrupt cybercriminal activity. Fortinet, a founding member of both the World Economic Forum Centre for Cybersecurity and the Cybercrime Atlas, continues to contribute to weekly investigations. That sustained involvement reflects Fortinet’s commitment to public-private partnerships (P3) that connect cybersecurity expertise with law enforcement action.
@@ -647,49 +769,6 @@ The efforts discussed in Hong Kong rely on continued contributions from member c
 Fortinet remains committed to advancing that work through threat intelligence, collaborative research, and operational partnerships that turn shared understanding into action.
 
 Learn more about Fortinet’s collaboration with INTERPOL and the Cybercrime Atlas.",first-party,1,full
-0b9cb4ef2d29,0b9cb4ef2d29,2026-12-04 16:00 UTC,General Security News,Fortinet,Fortinet Blog,AI Security,Article,AI Is Transforming the Cybersecurity Skills Gap,https://feeds.fortinet.com/~/975968114/0/fortinet/blogs~AI-Is-Transforming-the-Cybersecurity-Skills-Gap,"Organizations now need cybersecurity professionals who understand not only how to defend against threats, but also how to securely use, manage, and govern AI","Artificial intelligence is transforming how organizations defend themselves, and this includes what they need from their IT and security teams, as well as all employees.
-
-Across industries, organizations are rapidly adopting AI-powered cybersecurity solutions. In fact, 91% of respondents to the Fortinet 2026 Cybersecurity Skills Gap Report say their organizations are using or experimenting with AI-powered cybersecurity solutions. And 84% say AI-enhanced security tools are helping their IT and security teams become more effective and efficient.
-
-But AI isn't eliminating the cybersecurity skills gap. It's transforming it.
-
-As organizations introduce AI into their security operations, they're gaining new capabilities while also creating demand for new expertise. The result is a workforce challenge that is becoming more complex. Organizations now need cybersecurity professionals who understand not only how to defend against threats, but also how to securely use, manage, and govern AI.
-
-AI Is Both Reducing and Expanding the Skills Gap
-
-AI helps cybersecurity teams work more efficiently by automating repetitive tasks and accelerating processes that once required significant manual effort. Security professionals can spend less time on routine activities and more time on higher-value work such as threat hunting, strategic defense planning, and incident response. This enables organizations to make better use of their cybersecurity talent and improve their cyber defense.
-
-At the same time, AI is creating new demands for specialized skills. The more organizations adopt AI, the more they need professionals who understand how these technologies work, how to secure them, and how to manage the risks they introduce.
-
-The skills gap report found that 60% of organizations struggle to find cybersecurity candidates with specific AI experience. That's up from 57% from last year. And the challenge isn't limited to finding people who know how to use AI tools. Organizations are also anticipating new responsibilities around AI oversight and governance.
-
-An Important Shift
-
-Savvy organizations are now planning for a workforce that looks different from the one they needed a few years ago. According to the report, 63% of respondents expect a greater need for AI oversight and governance roles on their cybersecurity teams over the next three years. Another 49% believe they may need to create new AI-driven roles, while 57% expect to reskill or upskill existing employees to work with AI tools.
-
-This points to an important shift. The cybersecurity workforce of the future won't simply need more people. It will need people with cyber-defense expertise and a broad combination of skills, including AI knowledge, security automation, data governance, and the ability to evaluate and manage emerging technologies.
-
-The skills gap report also shows that organizations are identifying specific AI-related skills they need, including AI model development (55%), AI tool oversight (54%), and security automation (52%). For organizations already struggling to recruit experienced cybersecurity professionals, this creates another layer of complexity.
-
-Workforce Readiness Can't Rely on Hiring Alone
-
-The demand for AI skills comes at a time when cybersecurity talent is already difficult to find. More than half of respondents (56%) say their organizations struggle to recruit and hire cybersecurity talent, while 52% say they struggle to retain the talent they already have. But organizations don't need to wait for the perfect candidate with every desired skill. They can build those capabilities within their current team members via continuous learning, cross-training, upskilling, and professional development.
-
-This work-with-what- you-have approach can also help employees adapt as their roles evolve. A security professional who understands an organization's environment and threat landscape may be able to quickly take on new AI-related responsibilities with the right training and opportunities to develop new skills.
-
-Building Your Workforce for the AI Era
-
-Preparing for AI isn't simply a technology initiative, it's a workforce strategy. Your organization should assess the skills you have today, identify the capabilities you will need as AI adoption expands, and create pathways for your employees to develop those skills. That may include AI-focused cybersecurity training, professional certifications, cross-training, and opportunities to move into emerging areas of responsibility.
-
-AI is changing the work cybersecurity professionals do. The organizations best positioned to take advantage of that change will be those that invest not only in the technology, but in the people who know how to secure, manage, and govern it.
-
-As cybersecurity roles evolve, so does the need for ways to build and validate those skills. For many organizations, professional development and certification are becoming an increasingly important part of workforce readiness.
-
-The Fortinet Training Institute offers training and certification pathways designed to help cybersecurity professionals acquire the skills needed to keep pace with the ever-evolving threat landscape and the growing role of AI in cybersecurity.
-
-Download the Fortinet 2026 Cybersecurity Skills Gap Report to explore the trends reshaping the cybersecurity workforce.
-
-Need more guidance on building cybersecurity skills? Explore Fortinet Training Institute programs and certification pathways to learn how Fortinet is helping organizations close the cyber skills gap through accessible training, upskilling, reskilling, and workforce development.",first-party,1,full
 8c51f5c42365,8c51f5c42365,2026-12-02 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Fortinet and Crime Stoppers International Expand Partnership to Help Keep Students Safe Online Worldwide,https://investor.fortinet.com/news-releases/news-release-details/fortinet-and-crime-stoppers-international-expand-partnership,Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and...,"Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and secondary schools worldwide SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a",first-party,1,excerpt
 2d5dde80d18e,2d5dde80d18e,2026-11-30 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Cloud Risk Management; AI Security,Article,Fortinet Advances AI and Cloud Security at AWS re:Invent 2026,https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-ai-and-cloud-security-aws-reinvent-2026,"New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif","New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking",first-party,1,excerpt
 bb99afc1453e,aaf123dbc47b,2026-11-24 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Vulnerability Management; Identity Security Posture Management; Data Security Posture Management,Article,"Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers,"Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores","A Missed Delivery May Lead to a Fake Payment Page
@@ -730,4 +809,3 @@ Download the FortiGuard Labs Holiday Season Cyber Threats Report 2026 for the fu
 762252b7c6c4,762252b7c6c4,2026-11-19 11:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Westlands Advisory Names Fortinet a Leader in OT Cybersecurity Platforms,https://investor.fortinet.com/news-releases/news-release-details/westlands-advisory-names-fortinet-leader-ot-cybersecurity,"Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif","Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT",first-party,1,excerpt
 4bcc7c2342b7,4bcc7c2342b7,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Network Security,Article,Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5,,,aggregator,0,none
 2ab776f48c20,2ab776f48c20,2026-11-18 08:00 UTC,Vulnerabilities & Patching,Fortinet,Google News: SonicWall,Network Security; Vulnerability Management,Article,Hackers Target Cisco & Fortinet VPN Vulnerabilities in New Wave of Cyberattacks,https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTlUSFBTcjNJVGlUX0Q5cEZIV1B3ekJmQ2tpUWdDbUdLOFlIcUhLWkI0VEZxbnNwR0pOMmJ5Wm91VVRZVm45ckxoRDJUWEd6dTA2UWhITElwWlQxTEw3OVRBU2ZGamozbW1EUWNHbmZReEFyeGxTNnRrTVNDT2c1aS11TF9ycndyTVVubTlZMVRITUZLNGl2LVV1Q1cwWFZIQW53SA?oc=5,,,aggregator,0,none
-9feeb9d21c8e,9feeb9d21c8e,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Endpoint Security; Network Security,Article,Hackers Use Stolen FortiGate VPN Credentials to Access Corporate Networks and Deploy Custom Malware,https://news.google.com/rss/articles/CBMicEFVX3lxTFBuR29xMjFLNjU2aUtSU2lUaFUzSmVBZ1MwdERWYVQwZXJnVkdHZVJrVzlrdVE3Ylc1RFdETUlBYjJveFVLOWRXR2REcVdhZ0RQZWVvNUJLRDR4cWIzekk5THZaMFpRTWFVSjlmV19IUkvSAXZBVV95cUxNR1RwNGh6X2ZuYjhvQTlEUnN0LVV1SzFXT1ZwTndDRURDTkwtRF9VTlgwMlhVcTYtQzV0aERWSU90dl9VaHRHRzUtRXFWV1M1RGc3aVdYT0xGY2JlR0kyT0l5ZU4yY2tFd3o3WGZqcXAzVmU0bWVn?oc=5,,,aggregator,0,none

@@ -1,8 +1,1110 @@
-# CI Overwatch digest: 2026-12-16 17:48 PHT
-494 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-17 01:00 PHT
+500 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (494)
+## Vulnerabilities & Patching (500)
+### [Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383)](https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/)
+2026-12-16 · Help Net Security · Fortinet
+Evidence: press · 2 sources · full text
+
+> How the attack unfolded “We first noticed exploitation on December 15
+
+Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned today.
+
+The company detected the attacks on a FortiWeb honeypot they put online on December 15, and documented what they’ve seen from this vantage point.
+
+A bypass of a previous fix
+
+FortiWeb is Fortinet’s web application firewall (WAF), used for shielding internet-facing web apps and APIs from attacks. Organizations can deploy it as a hardware appliance, a virtual machine, or a cloud/SaaS service.
+
+CVE-2026-142383 is a path traversal vulnerability affecting the graphical user interface in FortiWeb versions 8.0.2 through 8.0.5, 7.6.5 through 7.6.9, 7.4.10 through 7.4.13, and FortiWeb 7.2.12. It allows unauthenticated attackers to bypass the authentication and execute requests as an administrator.
+
+The vulnerability was discovered by a Fortinet researcher with the help of Claude Mythos, fixed in newer FortiWeb versions, and disclosed on December 9, 2026.
+
+It didn’t take long for PoC exploits to surface, along with a technical deep-dive by security researcher Peter Gabaldon.
+
+CVE-2026-142383, it seems, is a bypass of the fix for CVE-2025-64446, which was exploited as a zero-day in October 2025.
+
+How the attack unfolded
+
+“We first noticed exploitation on December 15. A day later, an intruder logged in with a backdoor account planted through the vulnerability, and less than two hours later it had stolen the device’s configuration, recovered the passwords stored in it, and signed in to an internal application behind the WAF,” Michael Katchinskiy, Lava’s Head of Security Research, and security researcher Shaul Rachmani shared.
+
+Lava researchers’ write-up tells the story of the most extensive attack, which started with a successful exploitation of the flaw, which allowed the attacker to access the WAF and create a new admin account.
+
+Next, the attacker printed the device’s configuration, then tried to reach internal servers behind the WAF.
+
+“An hour after logging in, it downloaded the full configuration backup. That single file holds the administrator password hashes, the passwords of the directory and backup accounts, and the TLS private keys of the protected websites,” the researchers noted.
+
+Next, they made the WAF open the internal websites to it, then signed in to an internal web application with two accounts and the respective passwords that were stored (the latter in encrypted form) in the configuration backup.
+
+Finally, they tried to upload a file to and access an internal application server’s admin console.
+
+Who’s behind the attacks?
+
+The exploit attempts on Lava’s FortiWeb honeypot seem to be coming from different threat actors, Katchinskiy told Help Net Security.
+
+“They come from unrelated source addresses, use different tooling and user agents, and plant backdoor admins with their own naming and password patterns. The post-exploitation differs too: some only plant an account, some log in and look around, and one went on to steal the device configuration and sign in to internal systems. That one also worked at machine speed, with commands about 1.5 seconds apart and each burst adapting to the previous output, which is consistent with an automated, possibly AI-driven, operator,” he noted.
+
+It’s difficult to say how widespread these attacks are, he says.
+
+But their honeypot was set up on a freshly provisioned IP address and was not yet catalogued by scanner indexes such as Shodan. Still, they were found and exploited within hours.
+
+“Attackers are not working from old lists of known FortiWeb devices. They are actively scanning the internet for this vulnerability,” he added.
+
+Mitigation, investigation, remediation
+
+Lava has listed the IP addresses from which the attacks were coming and the usernames of the backdoor admin accounts the attackers created.
+
+The researchers advised FortiWeb admins to update their instances to one of versions with the fix (8.0.6, 7.6.10, 7.4.14, or 7.2.13), take the management interface off the internet, and set trusted hosts on every administrator.
+
+But they should also check whether they have been compromised. Unknown admin accounts may point to compromise, and should be removed.
+
+“If you find one, assume the configuration was taken. Rotate the admin, directory, RADIUS, SNMP and backup credentials stored on the device, and reissue the certificates whose private keys it holds,” they added.
+
+### [Oracle Patches Database Bug That Went Unnoticed Since 2002](https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/)
+2026-12-16 · Infosecurity Magazine
+Evidence: press · single source · full text
+
+> Read more on AI vulnerability hunting: Three AI Models Agree on Just One of 121 Potential Code Flaws Patches, Workarounds and What Comes Next Oracle lists the affected supported...
+
+A bug in Oracle Database dating back to 2002 has left unpatched servers open to remote attackers who need no account to run commands on them.
+
+Oracle fixed the flaw, tracked as CVE-2026-127507 and rated 9.8 out of 10, in its December security update, released December 15. Xint published its research on December 16, calling the bug "Oracle24Shell."
+
+Taisic Yun of Theori, working with Xint, found it and reported it through Trend Micro's Zero Day Initiative, which passed it to Oracle on October 28.
+
+How a Side Feature Opened the Server
+
+The flaw sat in the authentication code for Oracle XML DB, a component shipped with Oracle Database. Xint said malformed login data from a remote user triggered an integer underflow, causing a write outside the intended memory area.
+
+An attacker needed network access to the database and knowledge of its name, but no credentials. On Oracle Database Free 23.26.3 running on 64-bit Linux, the researchers showed the bug could be exploited to execute commands under the database's operating-system account.
+
+Xint traced the vulnerable code to Oracle Database 9.2.0.1, released in 2002. It also found that the free edition's default setup exposes XML DB through the regular network listener with no extra configuration, leaving the flaw reachable.
+
+Xint suggested the bug escaped notice because it lived in XML DB's web login handling rather than the database's main sign-in route, while most research had focused on Oracle's core functions.
+
+Read more on AI vulnerability hunting: Three AI Models Agree on Just One of 121 Potential Code Flaws
+
+Patches, Workarounds and What Comes Next
+
+Oracle lists the affected supported versions as 19.3 to 19.32, 21.3 to 21.24 and 23.4.0 to 23.26.3. Fixed versions are 19.33 or later and 23.26.4 or later, while the December update covers the 21 line.
+
+Xint said applying Oracle's fix was the main response. If that could not happen immediately, it advised allowing only trusted machines to reach the database listener and switching off or blocking unused XML DB web access.
+
+Oracle urged customers to install the patches without delay. The update contains 305 fixes, including nine for Oracle's database products.
+
+Xint did not report any attacks exploiting the flaw. It published a detailed technical analysis and a demonstration video, but no ready-made exploit code.
+
+The researchers said their work also exposed blind spots in vulnerability detection that relies on large language models. They warned that as AI models, particularly open-weight ones, grow more capable, "attacks targeting vulnerabilities in overlooked auxiliary features are expected to increase over the next three to six months."
+
+### [CISA warns of critical VMware vCenter Server flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/)
+2026-12-16 · Bleeping Computer
+Evidence: press · 6 sources · full text
+
+> Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace...
+
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands.
+
+The security issue in Broadcom VMware vCenter Server is tracked as CVE-2026-123903 and received a severity score of 9.8. It is an authentication bypass in the vmdir service that underpins vCenter Server's Single Sign-On (SSO) functionality.
+
+Broadcom published a security advisory on November 24, warning that an attacker with network access to vCenter can exploit the flaw without authentication and that no workaround is available.
+
+The vendor urged system administrators to upgrade to a fixed version for their release branch, including vCenter 8.0 U3m, 9.0.2.0300, 9.1.2, and 5.2.5.
+
+Since publishing the security advisory, Broadcom has not updated it to warn that attackers are exploiting the vulnerability. The company's FAQ page also does not mention this activity.
+
+According to cybersecurity firm Hive Pro, an AI-assisted threat actor exploited the flaw on November 29, five days after its disclosure, in an attack that targeted an internet-facing VMware vCenter Server 8.0.0 appliance in Japan.
+
+The attacker used a modified public proof-of-concept (PoC) exploit to obtain administrator privileges and proceeded to create a rogue SSO administrator account named ‘svcmon’ for persistent access.
+
+Next, they dumped the entire SSO directory, extracted the SAML token-signing private key and Kerberos master key, and stole password verifiers associated with 28 accounts.
+
+CISA has added CVE-2026-123903 to its catalog of Known Exploited Vulnerabilities (KEV) and has given federal agencies under Binding Operational Directive (BOD) 26-04 until December 18 to apply the available security updates or discontinue use of the product.
+
+ONLYOFFICE also targeted
+
+CISA also added the CVE-2026-142119 vulnerability to KEV, an insufficient verification of data authenticity issue that affects ONLYOFFICE Workspace.
+
+ONLYOFFICE published a bulletin about the flaw on November 18, describing it as Bug 84735, and addressed it in version 12.9.0 of the software.
+
+A report from Barricadecyber last week says that active exploitation has been occurring since at least early October, indicating that the flaw was exploited as a zero-day for at least a month.
+
+According to the researchers, the vulnerability, which affects ONLYOFFICE versions 12.8.0 and earlier, stems from disabling integrity verification of APS.NET ViewState data.
+
+This allows attackers to submit specially crafted serialized data and execute arbitrary OS commands under ONLYOFFICE’s privileges, without authentication.
+
+Barricadecyber recovered 20 payloads from compromised servers, including web shells and a reverse SSH tool. Data theft and command execution were also confirmed post-exploitation actions.
+
+While CISA's order applies to U.S. federal agencies, organizations worldwide should take note of its warning and apply the available security updates or mitigations as soon as possible.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+CISA: Hackers chain Plex flaws in Plex2Shell attacks to breach servers
+
+VMware patches vCenter zero-day exploited in attacks since September
+
+Fortinet warns of critical FortiManager flaw exploited in attacks
+
+SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks
+
+CISA warns of Microsoft Azure vulnerability exploited in attacks
+
+### [Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps](https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps)
+2026-12-16 · Malwarebytes Labs
+Evidence: first-party · single source · full text
+
+> Attackers commonly exploit this kind of news with fake detectors
+
+.kadence-column498917_4d2316-5b > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column498917_4d2316-5b > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column498917_4d2316-5b > .kt-inside-inner-col{flex-direction:column;}.kadence-column498917_4d2316-5b > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column498917_4d2316-5b > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column498917_4d2316-5b > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column498917_4d2316-5b{position:relative;}@media all and (max-width: 1024px){.kadence-column498917_4d2316-5b > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column498917_4d2316-5b > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
+
+In this article
+
+A researcher has published a way for malicious iPhone and iPad apps to access other apps’ private data
+
+The flaws affect multiple versions of iOS, and Apple has not confirmed a fix
+
+Be particularly careful about which apps you install while we wait for a security update
+
+A security researcher has revealed how a malicious app installed on your iPhone or iPad could read and change data held by other apps. Apple has not confirmed a fix, and the code demonstrating how to exploit the flaws is now publicly available.
+
+iOS keeps apps apart by using sandboxing. This means that each app lives in its own restricted space and needs permission to access anything outside it.
+
+Researcher Simon Munch says he found a way to bypass these restrictions using a chain of zero-day vulnerabilities, dubbed Hotd0g.
+
+The Hotd0g bug chain has two parts:
+
+A missing permission check. A background process that coordinates Shortcuts exposes a service with about 70 methods, one of which resolves file “bookmarks” supplied by whichever app sends the request. A near-identical method checks whether the app is allowed to do this. The vulnerable one doesn’t, so any app can ask.
+
+A path traversal vulnerability in the photo file provider. Munch uses this vulnerability to reach the containers of other apps, and a related trick reaches the user’s Library folder.
+
+The missing check lets an app reach the provider, and the path traversal vulnerability lets it access files outside its own restricted space. To exploit these flaws, an attacker would need to get a malicious app onto your device, for example by tricking you into installing one.
+
+Developer Christoph Kolbicz independently demonstrated the flaw in a file manager app called WQ Files. He tested iPadOS 15.8.8, iOS 16, 17, and 18, and iPadOS 27.0.1. He has not tested iOS 27.3, but Munch posted on X that it appears to remain unfixed in the stable release of iOS 27.3.
+
+Munch says he reported the vulnerability to Apple on July 24 and went public 140 days later without a confirmed fix. He said he didn’t want to “drop this as a 0 day,” but the report to Apple showed little progress, and two other people had obtained the exploit despite him not sharing it with anyone. He was concerned about losing both credit for his discovery and a potential bug bounty payment if someone else published the vulnerabilities first.
+
+How to stay safe
+
+There are no confirmed reports of attackers exploiting Hotd0g. But the code demonstrating how to exploit the flaws is publicly available, meaning others could copy and adapt it for malicious purposes.
+
+Until Apple releases a fix, the best thing you can do is reduce the chances of a malicious app ending up on your device:
+
+Install apps only from the official App Store and avoid apps from developers you don’t know.
+
+Keep your device updated. Check Settings > General > Software Update regularly and install updates as soon as Apple releases them.
+
+Don’t download “Hotd0g checker” or similar tools. Attackers commonly exploit this kind of news with fake detectors.
+
+Review your installed apps. Delete any suspicious apps and those you no longer use.
+
+Be wary of unsolicited download links. Avoid installing apps recommended in unexpected texts, emails, or social media messages.
+
+Scammers know more about you than you think.
+
+Malwarebytes Mobile Security protects you from phishing, scam texts, malicious sites, and more. With real-time AI-powered Scam Guard built right in.
+
+.wp-block-kadence-advancedbtn.kb-btns97520_6de029-2f{gap:var(--global-kb-gap-xs, 0.5rem );justify-content:flex-start;align-items:center;}.kt-btns97520_6de029-2f .kt-button{font-weight:normal;font-style:normal;}.kt-btns97520_6de029-2f .kt-btn-wrap-0{margin-right:5px;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button{color:#555555;border-color:#555555;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:hover, .wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:focus{color:#ffffff;border-color:#444444;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button::before{display:none;}.wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:hover, .wp-block-kadence-advancedbtn.kt-btns97520_6de029-2f .kt-btn-wrap-0 .kt-button:focus{background:#444444;}
+
+ul.menu .wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button{width:initial;}.wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button{color:var(--color-neutral-10);background:var(--color-brand-blue-60);border-top-left-radius:40px;border-top-right-radius:40px;border-bottom-right-radius:40px;border-bottom-left-radius:40px;padding:var(--kb-btn-padding);margin:var(--kb-btn-margin);box-shadow:1px 1px 2px 0px rgba(0, 0, 0, 0.2);}.wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button:hover, .wp-block-kadence-advancedbtn .kb-btn97520_074a67-a8.kb-button:focus{box-shadow:0px 4px 0px 0px var(--color-brand-blue-90);}Try it now
+
+### [Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)](https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/)
+2026-12-16 · Help Net Security
+Evidence: press · 4 sources · full text
+
+> Thus, to exploit the vulnerability, attackers only need: Access to the Assertion Consumer Service (ACS) of the SAP NetWeaver AS ABAP system, or to any ICF service enabled for...
+
+Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned.
+
+Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications.
+
+The attackers are using the vulnerability to log in as SAP*, the SAP system super user, and DDIC, the ABAP Dictionary and software logistics super user, according to Onapsis.
+
+SAP released a patch for the flaw on November 10, 2026.
+
+About CVE-2026-120017
+
+When SAML 2.0 single sign-on is enabled, the SAP NetWeaver AS ABAP system relies on an external identity provider (IdP) to verify users’ identity.
+
+A user who wants to access an SAP application is sent to the IdP to log in. The IdP then issues a digitally signed SAML response confirming who the user is, and the user’s browser passes it to the SAP system’s Assertion Consumer Service (ACS), the endpoint that receives these responses.
+
+The SAP system is supposed to check that the response really came from the trusted IdP and hasn’t been tampered with, then log the user in as the matching SAP user.
+
+But CVE-2026-120017 breaks that last step: the system doesn’t sufficiently verify incoming authentication assertions, so it accepts a response that attackers have forged themselves, without the IdP ever being involved.
+
+Thus, to exploit the vulnerability, attackers only need:
+
+Access to the Assertion Consumer Service (ACS) of the SAP NetWeaver AS ABAP system, or to any ICF service enabled for SAML authentication
+
+The name of an existing user. SAP* and DDIC are documented standard privileged users, so attackers don’t have to guess.
+
+“Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system,” SAP says.
+
+Exploitation in the wild
+
+Onapsis spotted the attacks through its Global Threat Intelligence Network. Exploitation started in the second week of December, roughly a month after SAP released the fix.
+
+The requests its researchers observed were automated and used custom user agents, “which points to tooling written for this vulnerability rather than a generic scanner.”
+
+Onapsis did not say how many organizations were targeted, whether any of the attacks succeeded, or who is behind them.
+
+What to do?
+
+“Organizations running SAP NetWeaver AS ABAP with SAML 2.0 single sign-on should apply SAP Security Note #3849308 now, keep SAML endpoints off the Internet where they are not needed, and check exposed systems for signs of compromise,” the company advised.
+
+Indicators of compromise can be found in the HTTP access logs of the Internet Communication Manager (ICM), Web Dispatcher or reverse proxy, and in the logon records of the ABAP system. Look for:
+
+A metadata fetch followed by a SAML POST (i.e., the attacker first pulls the system’s SAML configuration, then sends a forged response)
+
+SAML POSTs without a round trip to the identity provider (IdP)
+
+Bursts of SAML POSTs in quick succession
+
+SAML logons by SAP standard users such as SAP* and DDIC
+
+Post-logon activity made with the impersonated account, such as new users being created, changes to roles and authorizations, and unexpected RFC or web service calls
+
+“Legitimate SAML logons have a recognizable shape, so deviations from it stand out,” Onapsis threat researchers commented.
+
+They also stressed that patching an already compromised system won’t remove the attackers’ access or undo the changes they may have made, so a thorough investigation and clean-up are a must.
+
+### [Japanese cybersecurity giant Trend Micro breached through NemesIIS vulnerability](https://databreaches.net/2026/12/16/japanese-cybersecurity-giant-trend-micro-breached-through-nemesiis-vulnerability/)
+2026-12-16 · Databreaches.net · TrendAI
+Evidence: press · 36 sources · excerpt only
+
+> Alexander Martin reports: Hackers exploited a critical Microsoft vulnerability to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese...
+
+Alexander Martin reports: Hackers exploited a critical Microsoft vulnerability to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday. The vulnerability, known as NemesIIS and tracked as CVE-2026-142748, has driven a surge in cyberattacks since Microsoft released a fix earlier this month. It carries a severity rating...
+
+### [Attackers exploit max-severity SAP NetWeaver flaw to forge administrator logins](https://securityaffairs.com/205717/uncategorized/attackers-exploit-max-severity-sap-netweaver-flaw-to-forge-administrator-logins.html)
+2026-12-16 · Security Affairs
+Evidence: press · 4 sources · full text
+
+> Attackers exploit a critical SAP NetWeaver flaw to forge SAML logins and impersonate privileged users, Onapsis warns
+
+Attackers exploit a critical SAP NetWeaver flaw to forge SAML logins and impersonate privileged users, Onapsis warns.
+
+Attackers are exploiting a patched, maximum-severity flaw, tracked as CVE-2026-120017 (CVSS score: 10.0), in SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The software giant fixed it last month, and the attacks started a few weeks later. Onapsis, a company that specializes in SAP security, saw the first exploitation in the second week of December.
+
+“On the November 2026 SAP Patch Day, SAP released SAP Security Note #3849308, tagged with a CVSS score of 10.0. It patches CVE-2026-120017, an improper signature verification vulnerability in the SAML 2.0 Service Provider of SAP NetWeaver AS ABAP and ABAP Platform. According to SAP, under certain configurations the system does not sufficiently verify incoming authentication assertions. An unauthenticated attacker can therefore impersonate arbitrary users including privileged accounts.” reads the advisory published by Onapsis. “One month after the patch, the vulnerability is already being targeted. In December 2026, the Onapsis Global Threat Intelligence Network detected exploitation activity against the affected SAML endpoints.”
+
+The CVE.org description says the platform doesn’t check incoming authentication assertions well enough under certain configurations.
+
+“An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system.” the description states.”This results in a high impact on confidentiality, integrity, and availability of the application.”
+
+Onapsis says the problem lies in the SAML 2.0 Service Provider. The system does not check the digital signatures of incoming authentication messages. This allows attackers to create fake SAML responses and log in as any ABAP user, including administrators. They don’t need a password because the system does not check who signed the login request.
+
+Exploiting the flaw requires little effort. Attackers only need access to the Assertion Consumer Service (ACS), or to an Internet Communication Framework (ICF) service that uses SAML 2.0 for authentication. They also need the name of an existing user account.
+
+Onapsis observed the same attack pattern in real-world cases. First, attackers check whether the target is a working SAP system. They then download the SAML 2.0 Service Provider metadata from /sap/saml2/sp/metadata. Next, they send a request to the SAP Fiori launchpad at /sap/bc/ui2/flp for the same client.
+
+Attackers then send several forged SAML responses to the ACS (POST /sap/saml2/sp/acs/<client>) in quick succession. These messages have no digital signature and do not respond to any previous authentication request. They use the names of standard privileged accounts, such as DDIC and SAP*.
+
+Onapsis researchers Fabian Hagg and Pablo Artuso found that the requests were automated and used specially designed user agents. This suggests that attackers developed tools specifically to exploit this vulnerability rather than relying on generic scanning tools.
+
+Onapsis urges organizations to look for bursts of SAML POST requests that carry a SAMLResponse to the ACS or to any ICF service. It also recommends reviewing successful logons of DDIC, SAP* and other privileged accounts in the audit logs. Check for new users and for changes to roles and authorizations, and look for unexpected RFC or web service calls made with the impersonated account.
+
+The timing matters. Juan Pablo (JP) Perez-Etchegoyen, Onapsis’s CTO, noted that attackers weaponized the flaw within a month with no public exploit available. That shows how the gap between SAP Patch Day and exploitation keeps shrinking.
+
+It’s the second SAP warning from Onapsis in a short time. Less than a month earlier, the company confirmed in-the-wild exploitation of CVE-2025-42884 (CVSS score of 6.5), another vulnerability in SAP NetWeaver Enterprise Portal.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, SAP NetWeaver)
+
+### [Oracle Critical Security Patch Update, December 2026 Review](https://blog.qualys.com/vulnerabilities-threat-research/2026/12/16/oracle-critical-security-patch-update-december-2026-review)
+2026-12-16 · Qualys Blog · Qualys
+Evidence: first-party · 2 sources · full text
+
+> Oracle released its December edition of the Critical Security Patch Update
+
+Oracle released its December edition of the Critical Security Patch Update. The update received patches for 305 security vulnerabilities. Some of the vulnerabilities addressed in this update impact more than one product. These patches address vulnerabilities in various product families, including third-party components in Oracle products.
+
+Out of the 305 security updates published, a total of 40 (13.1%) vulnerabilities are rated critical, 155 are rated important (50.8%), and 94 are rated medium.
+
+In this Oracle Critical Security Patch Update, Oracle Communications received the highest number of patches, 110, constituting about 36.1% of the total patches released.
+
+This batch of security patches includes nine updates for Oracle Database products. The following is the product-wise distribution:
+
+3 new security patches for Oracle Database Products
+
+3 new security patches for Oracle Autonomous Health Framework
+
+2 new security patches for Oracle Essbase
+
+1 new security patch for Oracle Autonomous Database Serverless
+
+No new security patches for Oracle AI Database Private Agent Factory, but third-party patches are provided
+
+The complete list of Oracle product families and the number of patches issued are listed below:
+
+Product family
+
+New patches
+
+Remotely exploitable
+
+Oracle Communications
+
+110
+
+90
+
+Oracle Fusion Middleware
+
+62
+
+36
+
+Oracle E-Business Suite
+
+27
+
+5
+
+Oracle Siebel CRM
+
+21
+
+12
+
+Oracle Analytics
+
+15
+
+6
+
+Oracle Virtualization
+
+15
+
+4
+
+Oracle PeopleSoft
+
+13
+
+5
+
+Oracle Hospitality Applications
+
+7
+
+2
+
+Oracle Application Testing Suite
+
+5
+
+2
+
+Oracle Enterprise Manager
+
+5
+
+0
+
+Oracle Supply Chain
+
+5
+
+1
+
+Oracle Database Server
+
+3
+
+1
+
+Oracle Autonomous Health Framework
+
+3
+
+2
+
+Oracle Commerce
+
+3
+
+2
+
+Oracle Utilities Applications
+
+3
+
+Oracle Essbase
+
+2
+
+0
+
+Oracle Hyperion
+
+2
+
+0
+
+Oracle Autonomous Database Serverless
+
+1
+
+0
+
+Oracle Financial Services Applications
+
+1
+
+Oracle JD Edwards
+
+1
+
+Oracle Systems
+
+1
+
+0
+
+Qualys QID Coverage
+
+Qualys has released the following QIDs mentioned in the table:
+
+QID
+
+Title
+
+296141
+
+Oracle Solaris 11.4 Support Repository Update (SRU) 97.233.1 Missing (CPUDEC2026)
+
+6060280
+
+Oracle Hypertext Transfer Protocol (HTTP) Server Dec 2026 Critical Patch Update (CPUDEC2026)
+
+6060281
+
+Oracle Business Intelligence Enterprise Edition December 2026 Update (cpudec2026)
+
+Note: The table will be updated with additional QIDs once released.
+
+Notable Oracle Vulnerabilities Patched
+
+Oracle Communications
+
+This Critical Security Patch Update for Oracle Communications received 110 security patches. Out of these, 90 vulnerabilities can be exploited over a network without user credentials.
+
+A total of 16 vulnerabilities have critical severity ratings.
+
+Oracle Fusion Middleware
+
+This Critical Security Patch Update for Oracle Fusion Middleware received 62 security patches. Out of these, 36 vulnerabilities can be exploited over a network without user credentials.
+
+A total of 11 vulnerabilities have critical severity ratings.
+
+Oracle E-Business Suite
+
+This Critical Security Patch Update for Oracle E-Business Suite received 27 security patches. Out of these, 5 vulnerabilities can be exploited over a network without user credentials.
+
+None of the vulnerabilities in the Oracle E-Business Suite have a critical severity rating.
+
+Oracle Siebel CRM
+
+This Critical Security Patch Update for Oracle Siebel CRM received 21 security patches. Out of these, 12 vulnerabilities can be exploited over a network without user credentials.
+
+CVE-2026-65905 and CVE-2026-47890 in the Siebel CRM Deployment have critical severity ratings.
+
+Oracle Analytics
+
+This Critical Security Patch Update for Oracle Analytics received 15 security patches. Out of these, six vulnerabilities can be exploited over a network without user credentials.
+
+CVE-2026-127566 in the Oracle Business Intelligence Enterprise Edition has critical severity ratings.
+
+### [Broadcom expands TrueSource Data Services with risk-based vulnerability management](https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/)
+2026-12-16 · Help Net Security
+Evidence: press · single source · full text
+
+> It identifies which database fleets, images in production, and application libraries are affected, delivers the patched versions, helps teams roll out the most critical fixes...
+
+Broadcom has announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, backed by 24×7 engine support from Broadcom engineers.
+
+TrueSource Data Services is part of the TrueSource portfolio, offerings from Broadcom designed to increase the security of the open source ecosystem that enterprise applications are built with and run on. The new capabilities help IT and security teams better secure the open source data engines they run, enabling those engines to be hardened and patched across hybrid environments.
+
+Over 95% of enterprises rely on open source data engines. At the same time frontier AI is uncovering software flaws faster than ever. Year to date for 2026, security advisories for tools like Postgres, MySQL, Valkey, and RabbitMQ have surged by 550%, including a 1,371% spike for Postgres. Additional time needed to fix AI-discovered vulnerabilities is believed to be a key factor contributing to the delay of the Postgres 19 release to November 2026 from its usual late September/early October timeframe.
+
+Because data engines are network-accessible servers that store sensitive data and execute client-supplied queries and code, they are high-value targets for attackers. Yet unlike stateless applications, they are significantly harder to keep patched, due to operational hurdles including:
+
+Blind spots: Standard security tools often miss the exact database engine and extension versions running inside an environment, creating a false sense of security.
+
+Dependency sprawl: A single Postgres setup can pull from over 70 separate open source projects, each with its own update schedule.
+
+Downtime limits: Because databases hold live data, teams must wait for scheduled maintenance windows to apply fixes, leaving systems exposed in the meantime.
+
+“Frontier AI has changed the pace of open source security, and the database is where the stakes are highest,” said Purnima Padmanabhan, vice president and general manager, Tanzu Division, Broadcom.
+
+“As the team that maintains open source RabbitMQ, we know what it takes to keep a data engine secure and patched in production. TrueSource brings that experience as maintainers and stewards of open source to our vulnerability research for Postgres, DocumentDB, MySQL, and Valkey and our work with their maintainers. We go past the container images to provide automation to patch databases in production.”
+
+Continuous security for the data fleet
+
+Patching a database once does not keep it secure. As advisories arrive faster, the work has to run as a loop: start from a trusted engine, find what is exposed, fix the highest risks first, and roll each fix into production, then do it again when the next fix lands.
+
+Start from secure ingredients: Broadcom delivers curated, enterprise-grade distributions and extensions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ. Broadcom continuously scans each distribution for known CVEs, tests the open source code with frontier AI models to find novel vulnerabilities, and delivers fixes and workarounds where needed. Broadcom builds and tests each distribution with its supported extensions and tools across supported versions in a SLSA Level 3 clean-room environment, provides containers that are FIPS 140-3 compliant and ensures that all data services are post-quantum cryptography (PQC) enabled.
+
+Analyze and prioritize: Through the connected Kubernetes cluster or via script or an AI skill, users can collect an estate report for Postgres that uncovers CVE vulnerabilities and the specific extensions and engines that require fixes, upgrades, and patching. CVEs are displayed in order of risk level to help teams quickly take action to remediate.
+
+Harden without rewrites: Postgres in TrueSource Data Services now includes a new extension for enhanced encryption (Transparent Data encryption), SQL injection protection, and masking of personal data for testing. DBAs can turn these capabilities on without application rewrites.
+
+Deploy and patch in production: Fleet views show every instance and image by cluster, namespace, and version, including data engine instances originally deployed without the use of TrueSource. For the data engines deployed via the TrueSource hub, administrators can patch in bulk, and if a patch fails, it will roll back automatically.
+
+Close the loop: TrueSource carries each fix from finding to production. It identifies which database fleets, images in production, and application libraries are affected, delivers the patched versions, helps teams roll out the most critical fixes first, and tracks progress until every instance is updated, so security leaders can prove every instance is patched.
+
+Developer self-service with guardrails
+
+TrueSource Data Services management gives development teams and agents self-service access to databases, with guardrails set up front. Each service is approved once, and only on the clusters chosen to run it. Plans then publish pre-approved settings, extensions and topologies, and databases can only be created from those plans, through the TrueSource Hub or with kubectl. Each application gets its own credentials, so teams can rotate or revoke one application’s credentials without affecting the others. Teams start by connecting their existing Kubernetes clusters as read-only and grant write access only when they choose.
+
+More for VMware Cloud Foundation customers
+
+TrueSource Data Services includes VMware Data Services Manager. For VMware Cloud Foundation customers, that adds advanced lifecycle management for databases on vSphere Kubernetes Service (VKS), managed by the infrastructure teams who already operate their private cloud. They get control over provisioning, backup, and upgrades where their most critical databases live, with no new infrastructure to stand up.
+
+Storage policies they already define in VMware Cloud Foundation apply to databases too, so each database lands on the right storage tier for its performance and availability needs. With the TrueSource hub extending management to the Kubernetes clusters running in other environments, one team can now better secure and manage the lifecycle of an organization’s open source data engines across VKS, Amazon Elastic Kubernetes Service, Azure Kubernetes Service, Google Kubernetes Engine, and Red Hat OpenShift.
+
+One trusted source, from libraries to containers to databases
+
+TrueSource includes TrueSource Spring Enterprise, TrueSource Trusted Artifacts, and TrueSource Data Services, all from one secure asset catalog in TrueSource Hub. TrueSource Trusted Artifacts provides Java, Python, and JavaScript libraries and hundreds of secure container images.
+
+Broadcom has been home to the core teams that maintain Spring and RabbitMQ for more than 15 years, and runs dedicated vulnerability research across Spring, RabbitMQ, Postgres, DocumentDB, MySQL, and Valkey. For the engines it doesn’t maintain, Broadcom works directly with their upstream maintainers to address root causes rather than simply clearing a CVE scan alert with a forked patch.
+
+“According to IDC’s latest research, security is the top priority for enterprises in choosing data engine services, with 48% ranking it among their top three criteria,” said Devin Pratt, Research Director, Database Systems for Enterprise Intelligence at IDC. “Enterprises want to reduce the complexity of their environments. The average enterprise has nearly 17 databases, and 97% of enterprises seek to consolidate and reduce that number.”
+
+### [Recently Patched FortiWeb Vulnerability Comes Under Attack](https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/)
+2026-12-16 · SecurityWeek · Fortinet
+Evidence: press · 2 sources · full text
+
+> Threat actors are exploiting a recently patched vulnerability in Fortinet’s FortiWeb web application firewall (WAF)
+
+Threat actors are exploiting a recently patched vulnerability in Fortinet’s FortiWeb web application firewall (WAF).
+
+Cybersecurity firm Lava observed the exploitation, which aims to enable attackers to establish persistent administrator access on targeted devices, and shared its findings with SecurityWeek.
+
+Tracked as CVE-2026-142383 (CVSS score of 9.8), the vulnerability is a path traversal issue that enables an unauthenticated attacker to perform administrative actions.
+
+Fortinet announced patches on December 9 and proof-of-concept (PoC) exploit code emerged roughly four days later. However, exploitation in the wild does not appear to have been previously reported.
+
+Lava deployed a FortiWeb honeypot on December 15 and saw the first exploitation attempt within two hours. The researchers recorded attacks originating from seven sources on December 15 and 16.
+
+In one case, an intruder logged in using a previously planted administrator account and obtained the appliance’s configuration file, which contained credentials for other systems and the private TLS keys of protected websites.
+
+Advertisement. Scroll to continue reading.
+
+The hacker reconfigured FortiWeb to redirect public website traffic to internal servers and used stolen credentials to access an internal application. Less than two and a half hours after logging in to the appliance, the attacker was attempting to compromise an internal server.
+
+“One unauthenticated web request was enough to start a chain that ended with sign-ins to internal applications,” Lava noted.
+
+Lava warned that patching previously compromised FortiWeb devices is insufficient to evict attackers.
+
+“Upgrading closes the vulnerability but does not remove accounts that were already planted,” the company explained.
+
+Organizations should check for rogue administrator accounts and, if any are discovered, rotate credentials stored on the appliance and reissue certificates.
+
+A similar FortiWeb authentication bypass vulnerability, CVE-2025-64446, was exploited roughly one year ago.
+
+### [Oracle Patches 797 Vulnerabilities With December 2026 CSPU](https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/)
+2026-12-16 · SecurityWeek
+Evidence: press · 2 sources · full text
+
+> Oracle on Tuesday announced the release of 305 new security patches as part of its December 2026 Critical Security Patch Update (CSPU)
+
+Oracle on Tuesday announced the release of 305 new security patches as part of its December 2026 Critical Security Patch Update (CSPU).
+
+SecurityWeek has counted 797 unique CVEs listed throughout Oracle’s advisory. Of these, approximately 280 appear in the products’ risk matrices. The remainder include additional vulnerabilities addressed by the patches and third-party CVEs that Oracle considers non-exploitable in its products.
+
+More than 160 patches resolve vulnerabilities that can be exploited remotely without authentication. Oracle’s advisory also lists 40 patches that fix 36 critical-severity vulnerabilities, including CVE-2026-98432, a use-after-free issue in the Linux kernel’s IPv4 networking code.
+
+Oracle Communications received 110 security patches, including 90 for security bugs that can be exploited remotely without authentication.
+
+Fusion Middleware received 62 patches (36 for remote, unauthenticated flaws), E-Business Suite 27 (5), Siebel CRM 21 (12), Analytics 15 (6), Virtualization 15 (4), and PeopleSoft 13 (5).
+
+Database Server, Autonomous Health Framework, Essbase, Autonomous Database Serverless, Application Testing Suite, Commerce, Enterprise Manager, Financial Services Applications, Hospitality Applications, Hyperion, JD Edwards, Supply Chain, Systems, and Utilities Applications received fewer than 10 patches each.
+
+Advertisement. Scroll to continue reading.
+
+One of the vulnerabilities that stands out is CVE-2026-127507 (CVSS score of 9.8), a critical integer underflow within the parsing of XML DB (XDB) Authorization headers in Oracle Database.
+
+Exploitable without authentication, the security defect could lead to remote code execution (RCE) in the context of the service account. The flaw was discovered by Xint’s Taisic Yun, working with Trend Micro ZDI.
+
+Xint dubbed the issue Oracle24Shell because it remained hidden for 24 years in XDB’s HTTP Authorization parser (not in the Database’s usual login path). It was introduced in Database version 9.2.0.1 and persisted through Database Free version 23.26.3.
+
+“An unauthenticated remote user who sends a malformed Authorization header triggers an out-of-bounds write, and on 23.26.3 this can be used to run commands as the oracle operating-system account without any database account or password,” Xint explains.
+
+Xint published technical details and a demo on Oracle24Shell, but says it does not know if the bug has been exploited in the wild. Tenable says an unverified third-party exploit has been published on GitHub after Oracle released patches.
+
+### [Webinar: How browser-based attacks bypass traditional security defenses](https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/)
+2026-12-16 · Bleeping Computer
+Evidence: press · single source · full text
+
+> Threat actors can exploit this activity through ClickFix attacks that trick users into executing malicious commands or infostealers that harvest credentials and session cookies
+
+Web browsers have become a target for threat actors looking to gain access to corporate environments, exposing security blind spots that traditional endpoint and network security controls may miss.
+
+On January 14, 2027, at 12 PM ET, BleepingComputer will host a live webinar titled "The browser security blind spot: What EDR and SSE are missing" with Nord Security.
+
+The webinar will feature Artūras Bubokas, Senior Product Manager at Nord Security B2B, and Karolis Arbačiauskas, Head of Products at Nord Security, examining how browser-based attacks unfold and where existing security defenses fall short.
+
+From accessing corporate email and cloud applications to authenticating with business services, employees rely on web browsers to perform many of their daily tasks.
+
+Threat actors can exploit this activity through ClickFix attacks that trick users into executing malicious commands or infostealers that harvest credentials and session cookies.
+
+Other techniques, such as session hijacking, OAuth abuse, and device-code phishing, allow attackers to exploit legitimate authentication workflows and trusted applications, sometimes gaining access to corporate resources without ever stealing a password.
+
+The webinar will examine how these attacks progress and why traditional endpoint detection and response (EDR) and Security Service Edge (SSE) solutions may miss critical activity.
+
+Attendees will also learn where browser-level security and stronger identity protections can help close these gaps and reduce an organization's exposure to attacks.
+
+When the browser becomes a security blind spot
+
+While traditional security controls remain important, protecting corporate environments also requires organizations to consider how employees interact with applications, authenticate to services, and maintain browser sessions.
+
+Attackers who hijack authenticated sessions or abuse legitimate authentication workflows can gain unauthorized access to corporate resources without relying on conventional malware delivery.
+
+These techniques highlight the importance of protecting not only users' credentials but also their authenticated sessions and access to trusted applications.
+
+This webinar will explore real-world attack techniques and how managed enterprise browsers, credential protection, and phishing-resistant authentication can work together to address weaknesses in existing defenses.
+
+The upcoming webinar will cover:
+
+How attackers use ClickFix and infostealers to compromise corporate environments
+
+How session hijacking, OAuth abuse, and device-code phishing enable unauthorized access
+
+Why traditional EDR and SSE solutions may miss critical activity during browser-based attacks
+
+How browser-level security and stronger identity protections can help close security gaps
+
+Practical measures organizations can take to better protect their users, sessions, and credentials
+
+Join us to learn where today's browser-based attacks succeed, which security controls provide the greatest value, and how organizations can better protect their corporate environments.
+
+➡ Register now to secure your spot!
+
+### [Trend Micro Hacked via NemesIIS Vulnerability](https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/)
+2026-12-16 · SecurityWeek · TrendAI
+Evidence: press · 36 sources · full text
+
+> Exploitation of the critical vulnerability started within hours of Microsoft releasing patches
+
+Trend Micro on Tuesday disclosed a data breach resulting from the exploitation of the recently patched vulnerability known as NemesIIS.
+
+The cybersecurity giant revealed in an announcement published on its Japanese website that hackers obtained information associated with its partner portal, a website supporting companies that sell Trend Micro products.
+
+The attackers obtained usernames and passwords, as well as users’ names, email addresses, and company names.
+
+Trend Micro is notifying affected customers individually and is reporting the incident to relevant authorities. The company has reset all affected passwords and has not detected any unauthorized logins involving the exposed information.
+
+Following the disclosure of NemesIIS on December 8, Trend Micro identified more than 50,000 IT assets across the group that could be vulnerable to attacks. The company implemented defenses and quickly contained attack attempts, but hackers managed to steal information from one IIS server.
+
+Speaking at a supply chain security conference on Tuesday, Trend Micro Executive Vice President Akihiko Omikawa said the company had checked for additional compromises, Japanese publication ITmedia reported.
+
+Advertisement. Scroll to continue reading.
+
+Trend Micro says the breach has not impacted its products, services or customer contracts. A separate advisory indicates that the company is continuing to investigate customer-facing systems but has identified no impact on its SaaS protection infrastructure.
+
+Trend Micro’s announcement does not specify how many individuals were affected, whether the breach impacted partners outside Japan, or how it stored the exposed passwords.
+
+Trend Micro did not immediately respond to SecurityWeek’s request for additional information.
+
+NemesIIS (CVE-2026-142748) is an unauthenticated remote code execution vulnerability affecting ASP.NET on .NET Framework running under IIS.
+
+Exploitation of the critical vulnerability started within hours of Microsoft releasing patches. Attackers have deployed web shells and cryptocurrency miners, and ransomware attacks have also been observed.
+
+Cybersecurity firm Huntress reported Tuesday that NemesIIS exploitation affected at least 3,722 servers across roughly 3,354 organizations.
+
+### [Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked](https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/)
+2026-12-16 · Infosecurity Magazine · TrendAI
+Evidence: press · 36 sources · full text
+
+> Japanese cybersecurity company Trend Micro has confirmed being hit by a cyber-attack which saw an actor exploit the infamous NemesIIS vulnerability
+
+Japanese cybersecurity company Trend Micro has confirmed being hit by a cyber-attack which saw an actor exploit the infamous NemesIIS vulnerability.
+
+Tracked as CVE-2026-142748, NemesIIS is a pre-authentication, remote code execution (RCE) vulnerability affecting Microsoft IIS and the ASP.NET Framework with a critical severity rating (CVSS: 9.8). It requires no user interaction or privileges to exploit, and Microsoft rated it as “low complexity” for attackers.
+
+The tech giant released a patch fixing the vulnerability in its final Patch Tuesday of 2026, on December 8. However, the flaw is being actively exploited around the world by attackers targeting unpatched systems.
+
+In a December 15 statement confirming it was among the numerous victims, Trend Micro said it identified over 50,000 assets owned by the company that could potentially be affected by NemesIIS exploitation attempts, including one server where the attempt was successful.
+
+Speaking to Infosecurity, a Trend Micro spokesperson clarified that the affected server was “a specific resource server for Japan.” The company's confirmation of the incident was published in Japanese on its local website.
+
+The security firm said the attacker accessed customer information stored on its Partner Portal, including individuals’ real names and usernames, company names, email addresses and passwords used to log in to the platform.
+
+The company has since reset all affected passwords and said it had not detected any unauthorized logins using the leaked information.
+
+It also said it had immediately implemented additional security measures to protect other potentially vulnerable assets and had contained further attempted attacks at an early stage.
+
+The company confirmed that the incident had not affected its products, services or customer contracts and added that it was contacting affected customers individually and taking all legally required measures, including reporting the incident to the relevant authorities.
+
+Trend Micro customers are advised to change the passwords they use to log in to the Partner Portal if they use them elsewhere and to expect suspicious emails impersonating the company.
+
+Image credits: photo_gonzo / JHVEPhoto / Shutterstock.com
+
+Read now: NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers
+
+### [Chrome update fixes 236 security flaws, 22 of them critical](https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical)
+2026-12-16 · Malwarebytes Labs
+Evidence: first-party · single source · full text
+
+> It includes 236 security fixes, 22 of which are rated critical, the highest severity level
+
+On December 15, Google issued a security update to Chrome’s Stable channel for Windows, macOS, and Linux. The update is rolling out over the coming days and weeks.
+
+Most users are on Chrome’s Stable channel. The desktop update brings Chrome to versions 159.0.8154.107/.108 for Windows and macOS and 159.0.8154.107 for Linux. It includes 236 security fixes, 22 of which are rated critical, the highest severity level.
+
+Some of these flaws could allow attackers to run malicious code on your computer simply by getting you to visit a malicious website.
+
+Google also released Chrome 159.0.8154.107 for Android on December 15, with the same security fixes. It’s rolling out through Google Play.
+
+How to update Chrome
+
+The easiest option is to allow Chrome to update automatically. But you can fall behind on updates if you never close your browser or if something goes wrong during the update.
+
+You can also check for updates manually.
+
+On Windows and macOS, open the three-dot menu in the top-right corner of Chrome and select Help > About Google Chrome. Chrome will check for updates and download any available update. If prompted, click Relaunch to apply it.
+
+Chrome 159.0.8154.108 is up to date
+
+On Linux, update Chrome through your system’s software updater or package manager.
+
+On Android, open the Google Play Store, search for Google Chrome, and tap Update if available.
+
+Our guide explains Chrome’s version numbering and gives step-by-step instructions. How to update Chrome on every operating system.
+
+Technical details
+
+Six of the critical vulnerabilities affect Tint, so let’s have a closer look at it.
+
+Tint is the compiler for the WebGPU Shading Language (WGSL). It lives in the Dawn project, which is the open-source, cross-platform implementation of WebGPU that Chromium uses. Websites send shader programs written in WGSL through the WebGPU API. Tint parses and validates them, then translates them into whatever the platform’s graphics stack needs.
+
+Tint is therefore a compiler that takes potentially attacker-controllable input from any web page. Memory-safety bugs in compilers are well known: a crafted program can trigger a use-after-free, a buffer overflow, or a type confusion in the parser, the intermediate representation, or the code generator.
+
+Shader compilation generally happens in Chrome’s GPU process, not in the renderer that runs the web page. A malicious page could use a Tint bug to corrupt memory and possibly run code inside the GPU process.
+
+The GPU process is sandboxed, but it has more privileges than a renderer and it talks to graphics drivers. For an attacker, a GPU-process bug is a stepping stone. Code execution there could be chained with a sandbox escape or driver bug to reach the operating system.
+
+Stop threats before they can do any harm.
+
+Malwarebytes Browser Guard blocks phishing pages and malicious sites automatically. Free, one click to install. Add it to your browser →
+
+### [Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks](https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/)
+2026-12-16 · Help Net Security
+Evidence: press · single source · full text
+
+> Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software
+
+Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software.
+
+Web hosts and server administrators use cPanel & WHM, a control panel, to manage Linux servers and websites. Acronis’ plugin connects it to the company’s cloud platform so that admins can back up their servers and restore individual sites, databases and mailboxes.
+
+“Exploitation of SEC-12765 and SEC-12778 has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory.
+
+The advisory identifies the two bugs only by Acronis’ internal IDs and gives no CVE numbers, CVSS scores or technical details.
+
+Acronis says hotfix build 1.9.3.1036 (HF5), released on Tuesday, addresses six vulnerabilities, one rated high and five medium severity.
+
+The advisory leaves open whether either exploited bug is the high-severity one, in line with the company’s policy of withholding details of security issues until patches or releases are generally available.
+
+“If you are running version 1.9.3, update the Acronis Backup plugin to build 1.9.3.1036 as soon as possible,” the company advised.
+
+For customers on version 1.9.4, Acronis says “a fixed build is being prepared,” and until it ships, it tells them to downgrade to 1.9.3 by running an rpm command with root privileges.
+
+After updating, admins should look for unexpected changes to protection plans and for unknown pre- or post-commands in Backup Options. If they suspect a compromise, the advisory tells them to replace the API client credentials by deleting the existing local API client and registering a new hosting panel API client with a new client ID and secret.
+
+Previous flaws
+
+Earlier this month, attackers exploited CVE-2026-87887, an incorrect authorization bug in the same plugin. The flaw has a CVSS score of 7.5 and allows unauthenticated remote attackers to access sensitive information. It affected the Acronis Backup add-ons for both cPanel & WHM and Plesk, and CISA added it to its Known Exploited Vulnerabilities catalog.
+
+In September, Acronis warned about CVE-2026-87886, a privilege escalation flaw in the same plugins.
+
+### [GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images](https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html)
+2026-12-16 · The Hacker News
+Evidence: press · 3 sources · full text
+
+> GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to...
+
+GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.
+
+The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.
+
+"This release addresses the security issue CVE-2026-151084, a vulnerability in ExifTool versions from 13.20 before 13.68 that evaluates Perl code from a specially crafted JSON object in image metadata when copying tags," GitLab said in an advisory.
+
+"The fix updates the version of ExifTool bundled with GitLab. This issue has been remediated on GitLab.com, and in GitLab CE/EE versions 19.6.4, 19.5.11, and 19.4.13. In GitLab, under certain conditions, this could have resulted in code execution."
+
+The shortcoming affects the following versions of GitLab CE/EE -
+
+From 18.7.0 before 19.4.13
+
+From 19.5 before 19.5.11
+
+From 19.6 before 19.6.4
+
+GitLab is urging users of all installations running a version affected by the issue to update to the latest version as soon as possible.
+
+For those on self-compiled GitLab installations, GitLab noted that the fix for CVE-2026-151084 updates ExifTool and hardens the ExifTool arguments that GitLab uses. The official GitLab Linux packages and container images already include the patched ExifTool.
+
+Customers on self-compiled installations are advised to upgrade GitLab and ensure their systems use ExifTool 13.68 or later, which fixes CVE-2026-151084.
+
+GitLab has also published a threat detection to support customers with self-managed instances that monitors the "Workhorse log for an ExifTool run that failed with a Perl runtime error while Workhorse was removing metadata from an uploaded JPEG or TIFF image."
+
+### [Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks](https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/)
+2026-12-16 · SecurityWeek
+Evidence: press · 4 sources · full text
+
+> Threat actors have started exploiting a max-severity vulnerability in SAP NetWeaver that could lead to full system compromise, application security firm Onapsis reports
+
+Threat actors have started exploiting a max-severity vulnerability in SAP NetWeaver that could lead to full system compromise, application security firm Onapsis reports.
+
+Patched on SAP’s November 2026 patch day and tracked as CVE-2026-120017, the security defect is a missing authentication flaw that could be exploited in certain configurations to impersonate arbitrary users, including privileged ones, without authentication.
+
+The issue, Onapsis says, is rooted in SAP’s implementation of SAML 2.0 for single sign-on (SSO) authentication.
+
+NetWeaver AS ABAP acts as a Service Provider (SP), and users authenticate at a corporate Identity Provider (IdP). The IdP relays a signed SAML response to the SP’s Assertion Consumer Service (ACS), and the SP validates the response and logs the user on.
+
+In this setup, the ACS accepts requests from unauthenticated users to log them on. However, other standard ICF services with SAML 2.0 enabled can receive SAML responses, and information on each SAP client that acts as an SP, which is published in a metadata file, can be accessed without authentication.
+
+“Many of these systems are reachable from the Internet, because Fiori apps and web front ends are often exposed to employees, partners or suppliers. The whole trust model depends on the SP accepting only responses that a trusted IdP actually issued,” Onapsis explains.
+
+Advertisement. Scroll to continue reading.
+
+CVE-2026-120017 is a missing verification of the incoming assertions’ signature and allows attackers to forge authentication responses and impersonate ABAP users.
+
+“A successful attack needs no credentials and no account at the organization’s Identity Provider. The attacker only needs network access to the ACS, or to an ICF service enabled for SAML authentication, and the name of an existing user,” Onapsis says.
+
+Onapsis observed automated in-the-wild exploitation of the vulnerability last week, a month after patches arrived. The attackers queried SAML metadata, requested the Fiori launchpad, and submitted forged SAML responses in quick succession. However, the company does not mention successful logons.
+
+The forged responses were unsigned and named privileged standard accounts such as SAP* and DDIC. The requests used purpose-built user agents, suggesting that the attackers’ tools were tailored for this flaw. Onapsis says it has seen no public PoC exploits targeting the bug.
+
+SAP advises customers to apply the latest NetWeaver patches as soon as possible and ensure that, if SAML 2.0 SSO is not used, SAML endpoints are not exposed to the internet and that standard users are properly secured.
+
+To identify exploitation attempts, organizations should check logs for suspicious activity, including metadata downloads followed by SAML requests, SAML requests without an IdP round trip, bursts of SAML POST requests, and logons that originated from unexpected administrators or networks.
+
+They should also check unpatched, internet-accessible systems for unknown user accounts, changes to roles and authorizations, and unexpected calls made with the impersonated account.
+
+### [NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers](https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/)
+2026-12-16 · Help Net Security · TrendAI
+Evidence: press · 36 sources · full text
+
+> Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s IIS servers and steal partner portal login data, the security company has confirmed
+
+Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s IIS servers and steal partner portal login data, the security company has confirmed.
+
+The compromised data includes partners’ first and last names, company names, email addresses, usernames, and partner portal login passwords.
+
+The disclosure was published on Tuesday on Trend Micro’s Japanese website.
+
+The notice doesn’t say how the passwords were stored or whether they were hashed or encrypted. Trend Micro says it has reset all affected passwords and reported the incident to the relevant authorities.
+
+“At this time, no unauthorized logins using leaked information have been confirmed,” the company added.
+
+Help Net Security has reached out to Trend Micro to ask whether partners (i.e., resellers, distributors and managed service providers), end customers or both were affected, and will update this article when we hear back.
+
+According to the company, its products, services, and contracts were not affected, but partners and/or customers should be on the lookout for spoofed Trend Micro emails and should change the compromised password on any other service where they (re)used it.
+
+“The [NemesIIS] vulnerability was announced on December 8, and attacks began on a global scale immediately after that,” the company explained.
+
+“We identified more than 50,000 assets across the group that could be affected by the announced attack methods and immediately took defensive measures. In addition, we detected an attack attempt at an early stage and immediately contained it,” it added.
+
+Obviously, some vulnerable assets escaped the company’s sweep.
+
+A self-spreading NemesIIS worm
+
+Ransomware gangs and other attackers are exploiting this critical ASP.NET flaw and the number of affected organizations is rising worldwide.
+
+In related news, ESET researchers reported on Monday that they’ve identified NemesIIS Autohunt, a self-spreading worm that scans for, finds, exploits and reports vulnerable internet-facing Microsoft IIS / ASP.NET web servers.
+
+“It supports both attacker-specified targets and automatic victim selection,” the researchers shared.
+
+“The worm appears to have been written by a Chinese-speaking author, as all progress and status messages are in Simplified Chinese. The payload is a downloader that fetches the next-stage malware,” they added, but did not say which malware that is.
+
+How the worm spreads
+
+Microsoft says that the Autohunt campaign uses two components: the loader and the worm.
+
+“The loader installs itself, creates a recurring scheduled task running as SYSTEM, and downloads and launches the worm component. It also attempts to add its installation paths and processes to Microsoft Defender Antivirus exclusions,” the company says.
+
+“Observed loader filenames include iis.exe, iisadmin.exe.exe, iisadmin.exe, dllhost.exe, and dll.exe; this list is not exhaustive,” it added.
+
+According to Microsoft, once the worm compromises a server, it uses remote commands to download and run a malicious iis.exe on the next one. It uses PowerShell and falls back to certutil if that fails. It also tries to create two scheduled tasks that run as SYSTEM.
+
+The loader then deploys the worm on the newly compromised server, and the cycle starts again.
+
+UPDATE (December 16, 2026, 07:55 a.m. ET):
+
+“Following Microsoft’s security update, Trend Micro performed due diligence to patch and mitigate potentially affected servers. Through this process, we found that a specific resource server for Japan was impacted,” a spokesperson told Help Net Security.
+
+“In line with our responsibilities, Trend Micro addressed the issue on the affected server and directly notified the affected parties,” they added, but did not clarify who the affected parties were.
+
+They did say that the incident affected only Trend Micro’s Japanese partner portal, and that the company is “actively ensuring that its SaaS products and services have been properly mitigated and protected.”
+
+### [Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html)
+2026-12-16 · The Hacker News
+Evidence: press · 4 sources · full text
+
+> Successful exploitation of the flaw requires the attacker to only have access to the Assertion Consumer Service (ACS), or an Internet Communication Framework (ICF) service that...
+
+Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.
+
+The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.
+
+"SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations," according to a description of the vulnerability on CVE.org.
+
+"An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system."
+
+In the second week of December 2026, SAP security company Onapsis said it detected exploitation activity, roughly a month after the availability of the fix.
+
+It described the shortcoming as an authentication bypass in the SAML 2.0 Service Provider of SAP NetWeaver AS ABAP and ABAP Platform that an unauthenticated attacker can exploit to forge a SAML authentication response and log on as any ABAP user, including privileged accounts.
+
+The root cause of the vulnerability has been characterized as a missing verification of the signature on incoming assertions, which allows an attacker to forge a valid authentication response and impersonate any ABAP user.
+
+Successful exploitation of the flaw requires the attacker to only have access to the Assertion Consumer Service (ACS), or an Internet Communication Framework (ICF) service that has SAML 2.0 enabled as a logon method, and the name of an existing user.
+
+Attacks exploiting the flaw have followed a consistent sequence -
+
+Confirm the target was a live SAP system and then download the SAML 2.0 Service Provider metadata from /sap/saml2/sp/metadata.
+
+Request the Fiori launchpad (/sap/bc/ui2/flp) for the same client.
+
+Send forged SAML Responses to the ACS (POST /sap/saml2/sp/acs/<client>) in quick succession. The responses are not signed, do not answer a prior authentication request, and name standard privileged users such as DDIC and SAP*.
+
+"The observed requests were automated and carried purpose-built user agents, which points to tooling written for this vulnerability rather than a generic scanner," Onapsis researchers Fabian Hagg and Pablo Artuso said.
+
+Onapsis is urging organizations to check for bursts of SAML POST requests carrying a SAMLResponse to the ACS or to any ICF service, review successful logons of DDIC, SAP* and other privileged accounts in audit logs, and check for new users, changes to roles and authorizations, and unexpected RFC or web service calls made with the impersonated account.
+
+"This is a CVSS 10 vulnerability," Juan Pablo (JP) Perez-Etchegoyen, CTO of Onapsis, said in a statement shared with The Hacker News. "SAP patched it in November, and there's no public exploit, but attackers built their own tooling and were going after it within weeks. A single forged login request gives them full control of the system."
+
+The fact that attackers managed to weaponize the flaw within a month despite the lack of a public exploit indicates how the gap between SAP Patch Day and exploitation keeps shrinking, Perez-Etchegoyen added.
+
+The development came less than a month after Onapsis confirmed in-the-wild exploitation of CVE-2025-42884 (CVSS score: 6.5), another vulnerability in SAP NetWeaver Enterprise Portal.
+
+### [Oracle24Shell (CVE-2026-127507): Frequently asked questions about remote code execution vulnerability in Oracle Database](https://www.tenable.com/blog/oracle24shell-cve-2026-127507-frequently-asked-questions-about-remote-code-execution)
+2026-12-16 · Tenable Blog · Tenable
+Evidence: first-party · 2 sources · full text
+
+> Identifying affected systems A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-127507 as they’re released
+
+Researchers at Xint demonstrated that a remote attacker could run operating system commands on a default installation of Oracle Database Free without signing in to the database. Oracle says supported releases of Oracle Database Server are affected and fixed the flaw in its December 2026 Critical Security Patch Update.
+
+Key Takeaways
+
+Oracle assigned CVE-2026-127507 a CVSSv3.1 score of 9.8. The flaw is in Oracle XML DB (XDB), a component of Oracle Database Server, and an attacker needs no credentials to reach it.
+
+Xint traced the flaw to Oracle Database 9.2.0.1, released in 2002, about 24 years ago.
+
+A review limited to public web servers could miss affected databases. Database administrators should check which networks can reach XDB through the Oracle Net listener.
+
+Background
+
+Tenable’s Research Special Operations (RSO) team compiled this FAQ to answer questions about Oracle24Shell, the name Xint gave CVE-2026-127507.
+
+Current status
+
+Question
+
+Answer
+
+As of
+
+Has Oracle24Shell been exploited in the wild?
+
+Xint says it does not know whether the flaw has been used in real-world attacks. Its public demonstration used a test server. It is not in CISA’s Known Exploited Vulnerabilities catalog.
+
+December 16, 2026
+
+Is exploit code available?
+
+A third-party GitHub repository that claims to provide exploit code appeared after Oracle released its patch. Tenable has not verified it. Xint has published a technical writeup and a demo, and says the addresses used in its demonstration are specific to the build it tested.
+
+December 16, 2026
+
+Is a patch available?
+
+Yes. Oracle’s December Critical Security Patch Update addresses CVE-2026-127507.
+
+December 16, 2026
+
+Which systems should I prioritize?
+
+Start with affected databases that untrusted clients can reach through the Oracle Net listener, including those on internal networks.
+
+December 16, 2026
+
+How has Tenable Research classified Oracle24Shell in Vulnerability Watch?
+
+Vulnerability of Interest (VOI).
+
+December 16, 2026
+
+FAQ
+
+What is Oracle24Shell?
+
+Oracle24Shell is a memory corruption flaw in how XDB reads the authentication details of an incoming request, before any login check. Oracle says an unauthenticated attacker with network access can achieve a “takeover of XML Database.” Xint used the flaw to run commands as the operating system user that owns the database process, on Oracle Database Free 23.26.3.0.0 for Linux x86-64.
+
+Which releases are affected?
+
+Oracle lists the following supported releases in its risk matrix.
+
+Oracle Database Server
+
+Affected releases
+
+19c
+
+19.3 through 19.32
+
+21c
+
+21.3 through 21.24
+
+23.x
+
+23.4.0 through 23.26.3
+
+Xint found the same flaw in older releases, including 9.2.0.1. Oracle’s list covers supported releases only. If you run older software, ask your vendor whether it is affected.
+
+Why should I check the database listener if Oracle lists HTTPS?
+
+Oracle lists HTTPS as the affected protocol. Xint’s research shows that the Oracle Net listener, on TCP port 1521 by default, can route requests to XDB. According to Xint, an attacker needs XDB to be reachable through the listener and a database name on that server. Ask your database administrator whether XDB is reachable through the listener, and from which clients. A scan of public web servers may not show this.
+
+How do I address Oracle24Shell?
+
+Apply the update for your release using Oracle’s December advisory. Xint lists the fixed releases as 19.33 or later and 23.26.4 or later. For 21.x, Xint points to the December 2026 Critical Security Patch Update. Those fixed releases address CVE-2026-127507. Oracle’s December advisory also lists other Oracle Database Server vulnerabilities, including CVE-2026-127506, which affects 19.3 through 19.33, 21.3 through 21.24 and 23.4.0 through 23.26.4, and CVE-2026-127508, which affects 23.4.0 through 23.26.4. Apply the full December update for your release. Check the installed patch ID in each Oracle home against Oracle’s patch notes. For products that bundle Oracle Database, check with the supplier for an updated package or image.
+
+If patching must wait, Xint recommends temporarily limiting listener access to trusted clients and disabling or blocking the XDB HTTP path on the listener if you don’t use it. Check which applications use XDB before blocking it.
+
+Are Tenable products affected?
+
+At this time, no Tenable products or services are affected by Oracle24Shell (CVE-2026-127507). We will update customers and this blog if more information comes to light. As always, please subscribe to tenable.com/security for the latest security advisories on Tenable products.
+
+Identifying affected systems
+
+A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-127507 as they’re released. This link will display all available plugins for this vulnerability, including upcoming plugins in our Plugins Pipeline.
+
+Get more information
+
+Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs
+
+Oracle Critical Security Patch Update Advisory, December 2026
+
+Xint’s Oracle24Shell disclosure
+
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.
+
 ### [Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive](https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379)
 2026-12-16 · The Register Security
 Evidence: press · single source · full text
@@ -107,7 +1209,7 @@ Synology warns of C3RB3R ransomware attacks targeting NAS devices
 
 ### [Critical VMware vCenter Flaw Exploited in AI-Assisted Attack](https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/)
 2026-12-16 · SecurityWeek
-Evidence: press · 5 sources · full text
+Evidence: press · 6 sources · full text
 
 > A threat actor exploited a critical-severity VMware vCenter vulnerability in an AI-assisted attack five days after public disclosure
 
@@ -143,7 +1245,7 @@ CVE-2026-123903 is the second critical authentication bypass in the VMware Direc
 
 ### [U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
 2026-12-16 · Security Affairs
-Evidence: press · 5 sources · full text
+Evidence: press · 6 sources · full text
 
 > However, publicly available information does not identify the threat actors responsible for these attacks or link the vulnerability to a specific ransomware campaign
 
@@ -181,7 +1283,7 @@ Pierluigi Paganini
 
 ### [24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login](https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html)
 2026-12-16 · The Hacker News
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > 8 out of 10, critical, and says an attacker needs no login and no user interaction
 
@@ -675,7 +1777,7 @@ Start with #1 to #4: Exchange servers, internet-facing Windows Server 2012 and 2
 
 ### [CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html)
 2026-12-16 · The Hacker News
-Evidence: press · 5 sources · full text
+Evidence: press · 6 sources · full text
 
 > Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited...
 
@@ -740,6 +1842,14 @@ Evidence: press · single source · full text
 > But the security impact of AI-aided bug hunting is partially mitigated by the effort usually required to turn a vulnerability into a functioning exploit
 
 Exploiting vulnerabilities just got easier, thanks to AI models, but not for the obvious reason. It's already well-established that AI models can accelerate the discovery of software vulnerabilities, some of which may be exploitable. But the security impact of AI-aided bug hunting is partially mitigated by the effort usually required to turn a vulnerability into a functioning exploit. Now OpenAI has found a way to reduce that effort so defenders have even less time to respond. Take cold comfort in the fact that the biz makes bank selling AI to extinguish the blaze stoked by AI. The ChatGPT maker has proposed an exploitation enhancement technique called "dynamic weird machine programming," in which an AI model "can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents." The term represents an expansion of "weird machine programming," described in a 2011 research paper by Dartmouth computer science professor Sergey Bratus and coauthors Michael E. Locasto, Meredith L. Patterson, Len Sassaman, and Anna Shubina. "Weird machines" here refer to computational structures assembled from code fragments, CPU operations, and program state that perform operations the software maker did not intend. Return-oriented programming, the process of chaining code structures in memory for a specific purpose like data exfiltration, can be seen as an implementation of weird machine programming. OpenAI's accelerant for the current security conflagration consists of dynamic weird machines, which refers to using AI agents to revise exploit code on the fly so it affects a live target. "With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration," the company said in a blog post. "A model-in-the-loop exploit can customize the payload as it assesses the runtime state of the target." As an example, OpenAI describes how company researchers tested this with an NGINX HTTP/2 vulnerability, which allowed exploit code to read live heap memory. Access to memory allowed the exploit to identify its own objects in the server's heap and to collect information from the active binary. But the exploit script halted when it encountered an unexpected byte in the object it intended to modify. Normally, that would require human intervention to further refine the exploit code in an effort to make it work. But OpenAI added GPT-6 Cyber to the exploitation loop, enabling it to read memory leaking via the vulnerability, to map memory to the NGINX source code, to find other manipulable objects, and to select a different approach for exploitation. After GPT-6 intervened, the model-assisted exploit achieved code execution every time, while the unassisted exploit failed under testing. "In other words, skilled exploit writers used to work out the exploit and then run it," OpenAI explains. "Now with modern cyber models, the exploit can keep working itself out while it runs." Feross Aboukhadijeh, CEO of security biz Socket, told The Register in an email that this is a pretty remarkable leap in the ability to automate exploitation. “Techniques like return-oriented programming have been around for decades, but putting a reasoning model in the loop during execution opens up a whole new set of possibilities,” he said. “Instead of an exploit developer having to anticipate variations in the target environment, the model can reason about the state of the running application and adapt in real time. This could turn a much larger class of memory safety bugs into vulnerabilities that are reliably exploitable for remote code execution.” Aboukhadijeh said that this could upend the way security teams decide which vulnerabilities need to be fixed first, because prioritization decisions often depend upon exploitation difficulty. “The absence of a reliable public exploit usually gives security teams some breathing room to patch,” he said. “AI is eroding that advantage. “We’re already seeing AI dramatically accelerate vulnerability discovery. If it also makes exploitation more reliable across different software versions and deployment environments, defenders will be under even more pressure to patch quickly. Security teams should revisit vulnerabilities previously deprioritized because of exploitation complexity, particularly in internet-facing software, and invest in making remediation faster and less disruptive.” Insisting that it wants defenders to have enough time to patch vulnerabilities before AI models help find and exploit them, OpenAI says it aims to share exploitability assessments, to improve its models' ability to fix flaws, and to share guidance related to dynamic weird machine programming. And it advises using its Daybreak plugin for Codex to scan repositories or to apply for admittance to its Daybreak Trusted Access program. We're here to help. ®
+
+### [(ENISA) CVE-2026-107105 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-107105)
+2026-12-16 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
+
+> { "containers": { "adp": ( { "metrics": ( { "other": { "content": { "id": "CVE-2026-107105", "options": ( { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical...
+
+{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-107105", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-15T15:17:44.713586Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-15T15:31:35.734Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unaffected", "product": "Trellix HX Console", "vendor": "Trellix", "versions": [ { "status": "affected", "version": "10.0.5 and all prior versions" } ] } ], "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "\u003cp\u003e\u003cspan\u003e\u0026nbsp;\u003c/span\u003e\u003cspan\u003eAn unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application.\u0026nbsp;\u003c/span\u003e\u003cspan\u003eThis bypass enables uploading arbitrary files to the security content update directory with no restrictions.\u003c/span\u003e\u003c/p\u003e\u003cp\u003e\u003cb\u003e\u003c/b\u003e\u003cbr\u003e\u003c/p\u003e" } ], "value": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application.\u00a0This bypass enables uploading arbitrary files to the security content update directory with no restrictions." } ], "impacts": [ { "capecId": "CAPEC-115", "descriptions": [ { "lang": "en", "value": "CAPEC-115 Authentication Bypass" } ] } ], "metrics": [ { "cvssV4_0": { "Automatable": "NOT_DEFINED", "Recovery": "NOT_DEFINED", "Safety": "NOT_DEFINED", "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "baseScore": 9.2, "baseSeverity": "CRITICAL", "exploitMaturity": "NOT_DEFINED", "privilegesRequired": "NONE", "providerUrgency": "NOT_DEFINED", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "HIGH", "userInteraction": "NONE", "valueDensity": "NOT_DEFINED", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N", "version": "4.0", "vulnAvailabilityImpact": "NONE", "vulnConfidentialityImpact": "LOW", "vulnIntegrityImpact": "HIGH", "vulnerabilityResponseEffort": "NOT_DEFINED" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-288", "description": "CWE-288 Authentication bypass using an alternate path or channel", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-14T19:31:07.098Z", "orgId": "01626437-bf8f-4d1c-912a-893b5eb04808", "shortName": "trellix" }, "references": [ { "url": "https://support.trellix.com/s/article/000015975" } ], "source": { "discovery": "UNKNOWN" }, "x_generator": { "engine": "Vulnogram 1.0.5" } } }, "cveMetadata": { "assignerOrgId": "01626437-bf8f-4d1c-912a-893b5eb04808", "assignerShortName": "trellix", "cveId": "CVE-2026-107105", "datePublished": "2026-12-14T19:31:07.098Z", "dateReserved": "2026-10-07T06:17:27.411Z", "dateUpdated": "2026-12-15T15:31:35.734Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-107105", "date": "2026-12-16", "epss": "0.00702", "percentile": "0.54952" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "defaultStatus": "unaffected", "product": "Trellix HX Console", "vendor": "Trellix", "versions": [ { "status": "affected", "version": "10.0.5 and all prior versions" } ] } ], "source": "trellixpsirt@trellix.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application.\u00a0This bypass enables uploading arbitrary files to the security content update directory with no restrictions." } ], "id": "CVE-2026-107105", "lastModified": "2026-12-15T16:17:58.623", "metrics": { "cvssMetricV40": [ { "cvssData": { "Automatable": "NOT_DEFINED", "Recovery": "NOT_DEFINED", "Safety": "NOT_DEFINED", "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "availabilityRequirement": "NOT_DEFINED", "baseScore": 9.2, "baseSeverity": "CRITICAL", "confidentialityRequirement": "NOT_DEFINED", "exploitMaturity": "NOT_DEFINED", "integrityRequirement": "NOT_DEFINED", "modifiedAttackComplexity": "NOT_DEFINED", "modifiedAttackRequirements": "NOT_DEFINED", "modifiedAttackVector": "NOT_DEFINED", "modifiedPrivilegesRequired": "NOT_DEFINED", "modifiedSubAvailabilityImpact": "NOT_DEFINED", "modifiedSubConfidentialityImpact": "NOT_DEFINED", "modifiedSubIntegrityImpact": "NOT_DEFINED", "modifiedUserInteraction": "NOT_DEFINED", "modifiedVulnAvailabilityImpact": "NOT_DEFINED", "modifiedVulnConfidentialityImpact": "NOT_DEFINED", "modifiedVulnIntegrityImpact": "NOT_DEFINED", "privilegesRequired": "NONE", "providerUrgency": "NOT_DEFINED", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "HIGH", "userInteraction": "NONE", "valueDensity": "NOT_DEFINED", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X", "version": "4.0", "vulnAvailabilityImpact": "NONE", "vulnConfidentialityImpact": "LOW", "vulnIntegrityImpact": "HIGH", "vulnerabilityResponseEffort": "NOT_DEFINED" }, "source": "trellixpsirt@trellix.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-107105", "options": [ { "exploitation": "none" }, { "automatable": "yes" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-15T15:17:44.713586Z", "version": "2.0.3" } } ] }, "published": "2026-12-14T20:18:33.527", "references": [ { "source": "trellixpsirt@trellix.com", "url": "https://support.trellix.com/s/article/000015975" } ], "sourceIdentifier": "trellixpsirt@trellix.com", "vulnStatus": "Received", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-288" } ], "source": "trellixpsirt@trellix.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-107105", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-15T15:17:44.713586Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-15T15:25:50.713Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unaffected", "product": "Trellix HX Console", "vendor": "Trellix", "versions": [ { "status": "affected", "version": "10.0.5 and all prior versions" } ] } ], "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "\u003cp\u003e\u003cspan\u003e\u0026nbsp;\u003c/span\u003e\u003cspan\u003eAn unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application.\u0026nbsp;\u003c/span\u003e\u003cspan\u003eThis bypass enables uploading arbitrary files to the security content update directory with no restrictions.\u003c/span\u003e\u003c/p\u003e\u003cp\u003e\u003cb\u003e\u003c/b\u003e\u003cbr\u003e\u003c/p\u003e" } ], "value": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application.\u00a0This bypass enables uploading arbitrary files to the security content update directory with no restrictions." } ], "impacts": [ { "capecId": "CAPEC-115", "descriptions": [ { "lang": "en", "value": "CAPEC-115 Authentication Bypass" } ] } ], "metrics": [ { "cvssV4_0": { "Automatable": "NOT_DEFINED", "Recovery": "NOT_DEFINED", "Safety": "NOT_DEFINED", "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "baseScore": 9.2, "baseSeverity": "CRITICAL", "exploitMaturity": "NOT_DEFINED", "privilegesRequired": "NONE", "providerUrgency": "NOT_DEFINED", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "HIGH", "userInteraction": "NONE", "valueDensity": "NOT_DEFINED", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N", "version": "4.0", "vulnAvailabilityImpact": "NONE", "vulnConfidentialityImpact": "LOW", "vulnIntegrityImpact": "HIGH", "vulnerabilityResponseEffort": "NOT_DEFINED" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-288", "description": "CWE-288 Authentication bypass using an alternate path or channel", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-14T19:31:07.098Z", "orgId": "01626437-bf8f-4d1c-912a-893b5eb04808", "shortName": "trellix" }, "references": [ { "url": "https://support.trellix.com/s/article/000015975" } ], "source": { "discovery": "UNKNOWN" }, "x_generator": { "engine": "Vulnogram 1.0.5" } } }, "cveMetadata": { "assignerOrgId": "01626437-bf8f-4d1c-912a-893b5eb04808", "assignerShortName": "trellix", "cveId": "CVE-2026-107105", "datePublished": "2026-12-14T19:31:07.098Z", "dateReserved": "2026-10-07T06:17:27.411Z", "dateUpdated": "2026-12-15T15:31:35.734Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
 ### [Why Qualys Scored Highest in All Categories in the 2026 GigaOm Radar for Patch Management](https://blog.qualys.com/qualys-insights/2026/12/15/gigaom-named-qualys-patch-management-leader-again)
 2026-12-15 · Qualys Blog · Qualys
@@ -873,7 +1983,7 @@ See it in action: Request a TruRisk Eliminate demo
 
 ### [Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets](https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858)
 2026-12-15 · The Register Security
-Evidence: press · 5 sources · full text
+Evidence: press · 6 sources · full text
 
 > An unknown, AI-assisted criminal - and possibly others - exploited a critical VMware vCenter authentication-bypass bug (CVE-2026-123903) to hijack its Single Sign-On (SSO)...
 
@@ -3292,36 +4402,6 @@ In an X post shared today, Defused Cyber said it detected an artificial intellig
 "A single AI pentest agent, rotating across three IPs ran the public CVE-2026-141110 PoC, then spent six hours on recon, config theft, egress tests, bind shells, and tampering," Defused Cyber added.
 
 In light of the exploitation activity, organizations are recommended to apply the fixes as soon as possible, restrict access to the SVM management interface, and ensure it's not exposed to untrusted networks.
-
-### [Vulnerability Exploited in Chrome Among 347 Fixed by Apple](https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/)
-2026-12-15 · SecurityWeek
-Evidence: press · single source · full text
-
-> The exploited flaw is CVE-2026-125350, found in libxslt, a GNOME project library for transforming XML
-
-Apple on Monday published 10 new security advisories covering 347 unique vulnerabilities, including one known to have been exploited against Chrome users.
-
-The exploited flaw is CVE-2026-125350, found in libxslt, a GNOME project library for transforming XML. Google patched Chrome on November 9, warning at the time that it was aware of in-the-wild exploitation.
-
-However, there appears to be no evidence of exploitation against Apple users, and the tech giant’s advisories do not flag any of the vulnerabilities as exploited.
-
-Apple has patched CVE-2026-125350 in iOS, iPadOS, macOS Golden Gate, visionOS and Safari 27.3.
-
-The company fixed 323 CVEs across macOS Golden Gate, Sequoia, and Tahoe, including flaws specific to each platform.
-
-Two of the more serious Mac bugs could lead to remote code execution. One is in OpenSSH and was patched only in macOS Golden Gate, while the other is in the CUPS printing system and was fixed in all three operating system versions.
-
-Advertisement. Scroll to continue reading.
-
-Many of the vulnerabilities require malicious applications for exploitation, with 20 flaws that could grant an app root privileges and nine that could let malicious content bypass Gatekeeper.
-
-Apple fixed 159 CVEs in iOS and iPadOS, but only 16 of them are unique to its mobile platforms. The rest also affect other Apple products.
-
-The overlap is even greater elsewhere: just one of the 117 flaws patched in visionOS is exclusive to the headset, while every bug fixed in tvOS, watchOS and Safari was also addressed in at least one other product.
-
-Apple also patched three Xcode vulnerabilities, including one that could let attackers remotely execute code if a developer clones a malicious repository.
-
-Additional details are available on the Apple security releases page.
 
 ### [Apple fixes flaw that could expose passwords as you type](https://www.malwarebytes.com/blog/bugs/2026/12/apple-fixes-flaw-that-could-expose-passwords-as-you-type)
 2026-12-15 · Malwarebytes Labs
@@ -12627,52 +13707,6 @@ Initial Publication
 
 Initial CISA Republication of Mitsubishi Electric 2026-008 advisory
 
-### [US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days](https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/)
-2026-12-15 · SecurityWeek
-Evidence: press · single source · full text
-
-> Amnesty International and Lighthouse Reports have accused a US cybersecurity company of providing zero-day exploits to Intellexa, the surveillance vendor behind the Predator...
-
-Amnesty International and Lighthouse Reports have accused a US cybersecurity company of providing zero-day exploits to Intellexa, the surveillance vendor behind the Predator spyware.
-
-The cybersecurity firm, Kryptos Logic, drew attention in 2017 for its role in halting the WannaCry ransomware outbreak. Amnesty says Intellexa, which sells its Predator spyware to governments, relied on Kryptos’s iOS and Android exploits from at least 2021 to 2024.
-
-Amnesty has tied the exploits to confirmed Predator attacks in Greece, Egypt and Angola, with victims including Greek journalist Thanasis Koukakis and Egyptian opposition politician Ahmed Eltantawy.
-
-The investigation, named Hidden Exploits, drew on a 2020 lawsuit in Israel brought by an early Intellexa investor. According to the complaint, a February 2020 meeting in Los Angeles resulted in a long-term deal covering iOS and Android exploits. The lawsuit ended in a settlement.
-
-Several iOS exploit chains used by Intellexa carried slang drug names, and industry sources told investigators this was how Kryptos labeled its iOS exploits.
-
-Amnesty is highly confident that Kryptos supplied the iOS chain used in Egypt in 2023, which targeted the vulnerabilities tracked as CVE-2023-41991, CVE-2023-41992, and CVE-2023-41993. It says the company is also highly likely to have developed an Intellexa exploit for the Chrome vulnerability identified as CVE-2023-4762.
-
-Advertisement. Scroll to continue reading.
-
-The US Commerce Department placed Intellexa on its Entity List in July 2023, and the Treasury Department followed with sanctions in March 2024. According to Amnesty, the Commerce Department’s move did not stop Kryptos from supplying exploits.
-
-The organization believes an Android chain used by Intellexa in mid-2024 likely came from Kryptos too, with the timing suggesting it was obtained after the sanctions. It cautioned, however, that the code does not reveal who kept the exploit up to date.
-
-Kryptos acknowledged past dealings with Intellexa, but told the investigators it cut ties “after learning about the designation by Treasury.”
-
-The company also objected to the terminology used by the investigators, saying that “Kryptos Logic did not sell ‘hacking tools’ or malware.” Amnesty says its claims are related to exploits, and it is not accusing the firm of making or selling spyware.
-
-Kryptos also argued that some of the investigators’ information seemed wrong or lacked context. In addition, the company questioned whether investigators had evidence that it knew about or could control the subsequent use of the exploits.
-
-Russian state-sponsored hackers also ended up with exploits that Amnesty traced to Kryptos, using them against flaws that had already been fixed. How they got them remains unclear. “There is no suggestion that Kryptos Logic knowingly or willingly supplied Russian state-backed attackers,” Amnesty noted.
-
-Remnants of Kryptos source code were also found in DarkSword, an iOS exploit chain that Intellexa used in 2025, before Google exposed it in March 2026. Amnesty says the evidence could point to Kryptos or to another party that had its code, and it has not settled on either explanation.
-
-Amnesty also believes Kryptos was able to obtain iOS exploits created by Trenchant, the exploit development arm of defense contractor L3Harris. The nature of any arrangement between them is unclear, and L3Harris did not reply to the investigators.
-
-A UK company was named as well in Amnesty’s report. Claritas Insight Services allegedly acted as a broker, pitching a Snapchat zero-day exploit to people working for Intellexa in early 2024.
-
-Claritas said it had no dealings with Intellexa and had not knowingly supplied it. Snapchat, which fixed one of the exploited flaws in May 2024, said none of its users had been targeted.
-
-Intellexa founder Tal Dilian, who is appealing an eight-year prison sentence in Greece, sent a general statement instead of addressing the findings. He accused the investigators of biased reporting and argued that companies like his only supply technology, with government customers bearing responsibility for target selection and surveillance operations.
-
-SecurityWeek has reached out to Kryptos Logic for comment and will update this article if the company responds.
-
-Additional details are available in the reports from Amnesty and Lighthouse Reports.
-
 ### [Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities](https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/)
 2026-12-15 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -12853,74 +13887,6 @@ Organizations operating internet-facing IIS infrastructure are advised to apply 
 
 "Threat actors exploiting this vulnerability have rapidly moved from reconnaissance to delivering backdoors, EDR killers, credential stealers, web shells, and cryptocurrency miners," Sophos said last week. "Several campaigns carry artifacts of the ARTEX agentic offensive framework, and attempts to steal ASP.NET machine keys and cloud credentials continue at scale."
 
-### [Hackers automate NemesIIS exploitation with self-spreading malware](https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/)
-2026-12-15 · Bleeping Computer
-Evidence: press · 36 sources · full text
-
-> New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP
-
-New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.
-
-The observed malware, named NemesIIS Autohunt, can automate victim discovery and appears to prioritize targets in 34 countries, including the United States, China, Russia, the UK, France, and Germany. However, the full target set includes 74 countries.
-
-NemesIIS is a critical (CVSS 9.8) vulnerability in Microsoft's .NET Framework that allows unauthenticated remote code execution on IIS servers running ASP.NET, which Microsoft patched on December 8.
-
-Within hours of disclosure, hackers exploited it to deploy web shells, cryptominers, and ransomware; steal ASP.NET machine keys; and establish persistent access.
-
-According to ESET researchers, NemesIIS Autohunt uses the legitimate Ipdeny service to retrieve country-specific IP address ranges and randomly select a /16 network block to scan on ports 80 and 443 using 512 concurrent threads.
-
-Next, it fingerprints the discovered host and attempts to exploit vulnerable servers to deliver a malware loader.
-
-After retrieving the next-stage malware, it reports the infection to a command-and-control (C2) server, the researchers say in a post today.
-
-However, ESET does not name the next-stage malware payload or describe its capabilities.
-
-BleepingComputer has contacted the company with questions about the final payload, and we will update the story when we get a reply.
-
-Based on the use of Simplified Chinese in progress and status messages, the researchers suspect that the worm's operators are of Chinese origin.
-
-AhnLab security researcher Minseok Cha said that he discovered another variant in South Korea on December 14, which used a slightly different payload URL.
-
-Blackfish Security also reported NemesIIS exploitation to deploy fileless malware, including an implant that installs a cryptocurrency miner, though there’s no established connection to ESET’s Autohunt worm.
-
-NemesIIS is considered one of the most severe vulnerabilities in the past years, due to the low complexity to exploit, broad impact, and potential damage.
-
-Marcus Hutchins, former principal threat researcher at Expleo, explained how serious the vulnerability is, saying that while NemesIIS can be exploited to deploy a shell, the benefit to an attacker is greater than this "because running arbitrary code inside a trusted process is far less detectable by security products."
-
-The researcher warned against a false sense of security among those who do not use IIS directly, noting that the web server underpins many applications and services, including Exchange, SharePoint, Remote Desktop Web Client, and Windows Server Update Services.
-
-"It’s extremely rare to see vulnerabilities this critical (in terms of real-world impact, not CVSS score)," Hutchins said.
-
-Multiple security companies documented NemesIIS attacks at scale that impacted thousands of organizations. Managed detection and response (MDR) company Huntress reported on December 12 that incidents affected at least 3,395 servers across 3,066 organizations.
-
-Infrawatch reported, based on retrieved logs, that a threat actor likely using the ARTEX agentic AI penetration testing framework compromised 81 U.S. government servers in less than 13 hours.
-
-Administrators are advised to install the December 8 .NET Framework security updates as well as the December 10 emergency IIS updates and reboot affected servers.
-
-It is also recommended to examine previously exposed servers for signs of compromise and rotate any ASP.NET machine keys. Patching after compromise does not eliminate existing attacker access.
-
-If immediate application of the security updates isn't possible, administrators should restrict external access and implement web application firewall (WAF) mitigations to temporarily reduce exposure.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks
-
-Critical NemesIIS Microsoft flaw now widely exploited in attacks
-
-New worm-like 'SCKit' malware targets MSPs in ScreenConnect attacks
-
-Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
-
-Microsoft releases Windows 10 KB5134642 extended security update
-
 ### [ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1268/)
 2026-12-15 · ZDI Published Advisories
 Evidence: first-party · single source · full text
@@ -12949,14 +13915,6 @@ Credit
 
 Taisic Yun (@taisic_) of Theori, with Xint
 
-### [(SiberKapan) CVE-2017-9841 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2017-9841)
-2026-12-15 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · single source · full text
-
-> 1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2017-9841", "cwes": ( "CWE-94" ), "dateAdded": "2022-02-15", "dueDate": "2022-08-15",...
-
-{ "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-05T17:18:02.203Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "name": "101798", "tags": [ "vdb-entry", "x_refsource_BID", "x_transferred" ], "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "tags": [ "vdb-entry", "x_refsource_SECTRACK", "x_transferred" ], "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "tags": [ "vendor-advisory", "x_refsource_GENTOO", "x_transferred" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2017-9841", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-02-07T14:09:44.475817Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2022-02-15", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2017-9841" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-94", "description": "CWE-94 Improper Control of Generation of Code (\u0027Code Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-10-21T23:55:39.301Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2017-9841" } ], "timeline": [ { "lang": "en", "time": "2022-02-15T00:00:00.000Z", "value": "CVE-2017-9841 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "datePublic": "2017-06-27T00:00:00.000Z", "descriptions": [ { "lang": "en", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2021-10-20T10:37:54.000Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "name": "101798", "tags": [ "vdb-entry", "x_refsource_BID" ], "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "tags": [ "vdb-entry", "x_refsource_SECTRACK" ], "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "tags": [ "vendor-advisory", "x_refsource_GENTOO" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "tags": [ "x_refsource_MISC" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "tags": [ "x_refsource_MISC" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "tags": [ "x_refsource_MISC" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "tags": [ "x_refsource_MISC" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "cve@mitre.org", "ID": "CVE-2017-9841", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "n/a", "version": { "version_data": [ { "version_value": "n/a" } ] } } ] }, "vendor_name": "n/a" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "n/a" } ] } ] }, "references": { "reference_data": [ { "name": "101798", "refsource": "BID", "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "refsource": "SECTRACK", "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "refsource": "GENTOO", "url": "https://security.gentoo.org/glsa/201711-15" }, { "name": "https://www.oracle.com/security-alerts/cpuoct2021.html", "refsource": "MISC", "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "name": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5", "refsource": "MISC", "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "name": "https://github.com/sebastianbergmann/phpunit/pull/1956", "refsource": "MISC", "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "name": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/", "refsource": "MISC", "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ] } } } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2017-9841", "datePublished": "2017-06-27T17:00:00.000Z", "dateReserved": "2017-06-24T00:00:00.000Z", "dateUpdated": "2025-10-21T23:55:39.301Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2017-9841", "cwes": [ "CWE-94" ], "dateAdded": "2022-02-15", "dueDate": "2022-08-15", "forensicTriage": "No", "knownRansomwareCampaignUse": "Unknown", "notes": "https://nvd.nist.gov/vuln/detail/CVE-2017-9841", "product": "PHPUnit", "requiredAction": "Apply updates per vendor instructions.", "shortDescription": "PHPUnit allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI.", "vendorProject": "PHPUnit", "vulnerabilityName": "PHPUnit Command Injection Vulnerability" }, "epss": { "cve": "CVE-2017-9841", "date": "2026-11-07", "epss": "0.99999", "percentile": "0.99994" }, "fkie_nvd": { "cisaActionDue": "2022-08-15", "cisaExploitAdd": "2022-02-15", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "PHPUnit Command Injection Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:phpunit_project:phpunit:*:*:*:*:*:*:*:*", "matchCriteriaId": "041F2C78-1910-4BAF-A01E-995CF0AC6C65", "versionEndIncluding": "4.8.27", "vulnerable": true }, { "criteria": "cpe:2.3:a:phpunit_project:phpunit:*:*:*:*:*:*:*:*", "matchCriteriaId": "8DD2DD59-8DEF-4713-A8EA-1EFE10282C6E", "versionEndExcluding": "5.6.3", "versionStartIncluding": "5.0.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:oracle:communications_diameter_signaling_router:*:*:*:*:*:*:*:*", "matchCriteriaId": "C88D46AF-459D-4917-9403-0F63FEC83512", "versionEndIncluding": "8.5.0", "versionStartIncluding": "8.0.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "descriptions": [ { "lang": "en", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." }, { "lang": "es", "value": "Util/PHP/eval-stdin.php en PHPUnit, en versiones anteriores a la 4.8.28 y en versiones 5.x anteriores a la 5.6.3, permite que atacantes remotos ejecuten c\u00f3digo PHP arbitrario mediante datos HTTP POST que comienzan por una subcadena \"" } ], "id": "CVE-2017-9841", "lastModified": "2024-11-21T03:36:57.930", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2017-06-27T17:29:00.177", "references": [ { "source": "cve@mitre.org", "tags": [ "Third Party Advisory" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" }, { "source": "cve@mitre.org", "tags": [ "Broken Link" ], "url": "http://www.securityfocus.com/bid/101798" }, { "source": "cve@mitre.org", "tags": [ "Broken Link" ], "url": "http://www.securitytracker.com/id/1039812" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "source": "cve@mitre.org", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Broken Link" ], "url": "http://www.securityfocus.com/bid/101798" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Broken Link" ], "url": "http://www.securitytracker.com/id/1039812" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-94" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "nvd": { "cve": { "cisaActionDue": "2022-08-15", "cisaExploitAdd": "2022-02-15", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "PHPUnit Command Injection Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:phpunit_project:phpunit:*:*:*:*:*:*:*:*", "matchCriteriaId": "041F2C78-1910-4BAF-A01E-995CF0AC6C65", "versionEndIncluding": "4.8.27", "vulnerable": true }, { "criteria": "cpe:2.3:a:phpunit_project:phpunit:*:*:*:*:*:*:*:*", "matchCriteriaId": "8DD2DD59-8DEF-4713-A8EA-1EFE10282C6E", "versionEndExcluding": "5.6.3", "versionStartIncluding": "5.0.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:oracle:communications_diameter_signaling_router:*:*:*:*:*:*:*:*", "matchCriteriaId": "C88D46AF-459D-4917-9403-0F63FEC83512", "versionEndIncluding": "8.5.0", "versionStartIncluding": "8.0.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." }, { "lang": "es", "value": "Util/PHP/eval-stdin.php en PHPUnit, en versiones anteriores a la 4.8.28 y en versiones 5.x anteriores a la 5.6.3, permite que atacantes remotos ejecuten c\u00f3digo PHP arbitrario mediante datos HTTP POST que comienzan por una subcadena \"" } ], "id": "CVE-2017-9841", "lastModified": "2026-04-21T18:00:56.903", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] }, "published": "2017-06-27T17:29:00.177", "references": [ { "source": "cve@mitre.org", "tags": [ "Third Party Advisory" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" }, { "source": "cve@mitre.org", "tags": [ "Broken Link" ], "url": "http://www.securityfocus.com/bid/101798" }, { "source": "cve@mitre.org", "tags": [ "Broken Link" ], "url": "http://www.securitytracker.com/id/1039812" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "source": "cve@mitre.org", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Broken Link" ], "url": "http://www.securityfocus.com/bid/101798" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Broken Link" ], "url": "http://www.securitytracker.com/id/1039812" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2017-9841" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-94" } ], "source": "nvd@nist.gov", "type": "Primary" }, { "description": [ { "lang": "en", "value": "CWE-94" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2025-11-21T13:57:13+00:00", "cve": "CVE-2017-9841", "id": "CVE-2017-9841", "initial_release_date": "2017-06-27T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "php-phpunit-PHPUnit: allows attackers to execute arbitrary PHP code via HTTP POST data", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2017/cve-2017-9841.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-05T17:18:02.203Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "name": "101798", "tags": [ "vdb-entry", "x_refsource_BID", "x_transferred" ], "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "tags": [ "vdb-entry", "x_refsource_SECTRACK", "x_transferred" ], "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "tags": [ "vendor-advisory", "x_refsource_GENTOO", "x_transferred" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2017-9841", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-02-07T14:09:44.475817Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2022-02-15", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2017-9841" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-94", "description": "CWE-94 Improper Control of Generation of Code (\u0027Code Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-02-07T14:09:47.136Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2017-9841" } ], "timeline": [ { "lang": "en", "time": "2022-02-15T00:00:00.000Z", "value": "CVE-2017-9841 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "datePublic": "2017-06-27T00:00:00.000Z", "descriptions": [ { "lang": "en", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2021-10-20T10:37:54.000Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "name": "101798", "tags": [ "vdb-entry", "x_refsource_BID" ], "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "tags": [ "vdb-entry", "x_refsource_SECTRACK" ], "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "tags": [ "vendor-advisory", "x_refsource_GENTOO" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "tags": [ "x_refsource_MISC" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "tags": [ "x_refsource_MISC" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "tags": [ "x_refsource_MISC" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "tags": [ "x_refsource_MISC" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "cve@mitre.org", "ID": "CVE-2017-9841", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "n/a", "version": { "version_data": [ { "version_value": "n/a" } ] } } ] }, "vendor_name": "n/a" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "n/a" } ] } ] }, "references": { "reference_data": [ { "name": "101798", "refsource": "BID", "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "refsource": "SECTRACK", "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "refsource": "GENTOO", "url": "https://security.gentoo.org/glsa/201711-15" }, { "name": "https://www.oracle.com/security-alerts/cpuoct2021.html", "refsource": "MISC", "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "name": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5", "refsource": "MISC", "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "name": "https://github.com/sebastianbergmann/phpunit/pull/1956", "refsource": "MISC", "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "name": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/", "refsource": "MISC", "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ] } } } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2017-9841", "datePublished": "2017-06-27T17:00:00.000Z", "dateReserved": "2017-06-24T00:00:00.000Z", "dateUpdated": "2025-10-21T23:55:39.301Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
-
 ### [(SiberKapan) CVE-2022-41040 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2022-41040)
 2026-12-15 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
@@ -12965,13 +13923,13 @@ Evidence: first-party · single source · full text
 
 { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-03T12:35:49.189Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_transferred" ], "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2022-41040" }, { "name": "VU#915563", "tags": [ "third-party-advisory", "x_transferred" ], "url": "https://www.kb.cert.org/vuls/id/915563" }, { "tags": [ "x_transferred" ], "url": "http://packetstormsecurity.com/files/170066/Microsoft-Exchange-ProxyNotShell-Remote-Code-Execution.html" }, { "tags": [ "x_transferred" ], "url": "https://www.secpod.com/blog/microsoft-november-2022-patch-tuesday-patches-65-vulnerabilities-including-6-zero-days/" } ], "title": "CVE Program Container" }, { "metrics": [ { "other": { "content": { "id": "CVE-2022-41040", "options": [ { "Exploitation": "active" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2024-02-23T21:11:09.910371Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2022-09-30", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-41040" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-918", "description": "CWE-918 Server-Side Request Forgery (SSRF)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-10-21T23:15:33.946Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-41040" } ], "timeline": [ { "lang": "en", "time": "2022-09-30T00:00:00.000Z", "value": "CVE-2022-41040 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2013 Cumulative Update 23", "vendor": "Microsoft", "versions": [ { "lessThan": "15.00.1497.044", "status": "affected", "version": "15.00.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2016 Cumulative Update 22", "vendor": "Microsoft", "versions": [ { "lessThan": "15.01.2375.037", "status": "affected", "version": "15.0.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2019 Cumulative Update 11", "vendor": "Microsoft", "versions": [ { "lessThan": "15.02.0986.036", "status": "affected", "version": "15.02.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2019 Cumulative Update 12", "vendor": "Microsoft", "versions": [ { "lessThan": "15.02.1118.020", "status": "affected", "version": "15.02.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2016 Cumulative Update 23", "vendor": "Microsoft", "versions": [ { "lessThan": "15.01.2507.016", "status": "affected", "version": "15.01.0", "versionType": "custom" } ] } ], "cpeApplicability": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:microsoft:exchange_server:*:cumulative_update_23:*:*:*:*:*:*", "versionEndExcluding": "15.00.1497.044", "versionStartIncluding": "15.00.0", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:*:cumulative_update_22:*:*:*:*:*:*", "versionEndExcluding": "15.01.2375.037", "versionStartIncluding": "15.0.0", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:*:cumulative_update_11:*:*:*:*:*:*", "versionEndExcluding": "15.02.0986.036", "versionStartIncluding": "15.02.0", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:*:cumulative_update_12:*:*:*:*:*:*", "versionEndExcluding": "15.02.1118.020", "versionStartIncluding": "15.02.0", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:*:cumulative_update_23:*:*:*:*:*:*", "versionEndExcluding": "15.01.2507.016", "versionStartIncluding": "15.01.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "datePublic": "2022-09-30T07:00:00.000Z", "descriptions": [ { "lang": "en-US", "value": "Microsoft Exchange Server Elevation of Privilege Vulnerability" } ], "metrics": [ { "cvssV3_1": { "baseScore": 8.8, "baseSeverity": "HIGH", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en-US", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "description": "Elevation of Privilege", "lang": "en-US", "type": "Impact" } ] } ], "providerMetadata": { "dateUpdated": "2025-03-11T16:10:48.981Z", "orgId": "f38d906d-7342-40ea-92c1-6c4a2c6478c8", "shortName": "microsoft" }, "references": [ { "name": "Microsoft Exchange Server Elevation of Privilege Vulnerability", "tags": [ "vendor-advisory" ], "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41040" } ], "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability" } }, "cveMetadata": { "assignerOrgId": "f38d906d-7342-40ea-92c1-6c4a2c6478c8", "assignerShortName": "microsoft", "cveId": "CVE-2022-41040", "datePublished": "2022-10-03T00:00:00.000Z", "dateReserved": "2022-09-19T00:00:00.000Z", "dateUpdated": "2025-10-21T23:15:33.946Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2022-41040", "cwes": [ "CWE-918" ], "dateAdded": "2022-09-30", "dueDate": "2022-10-21", "forensicTriage": "No", "knownRansomwareCampaignUse": "Known", "notes": "https://msrc-blog.microsoft.com/2022/09/29/customer-guidance-for-reported-zero-day-vulnerabilities-in-microsoft-exchange-server/; https://nvd.nist.gov/vuln/detail/CVE-2022-41040", "product": "Exchange Server", "requiredAction": "Apply updates per vendor instructions.", "shortDescription": "Microsoft Exchange Server allows for server-side request forgery. Dubbed \"ProxyNotShell,\" this vulnerability is chainable with CVE-2022-41082 which allows for remote code execution.", "vendorProject": "Microsoft", "vulnerabilityName": "Microsoft Exchange Server Server-Side Request Forgery Vulnerability" }, "epss": { "cve": "CVE-2022-41040", "date": "2026-11-26", "epss": "0.62273", "percentile": "0.99395" }, "fkie_nvd": { "cisaActionDue": "2022-10-21", "cisaExploitAdd": "2022-09-30", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Microsoft Exchange Server Server-Side Request Forgery Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:microsoft:exchange_server:2013:cumulative_update_23:*:*:*:*:*:*", "matchCriteriaId": "DA166F2A-D83B-4D50-AD0B-668D813E0585", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_22:*:*:*:*:*:*", "matchCriteriaId": "449CE85B-E599-44D3-A7C1-5133F6A55E86", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_23:*:*:*:*:*:*", "matchCriteriaId": "FF76AEDA-E574-40ED-B64F-8FDEF8CAC802", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_11:*:*:*:*:*:*", "matchCriteriaId": "435343A4-BF10-461A-ABF2-D511A5FBDA75", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_12:*:*:*:*:*:*", "matchCriteriaId": "B23C8E3E-5243-4DA6-B9AA-F6053084B55E", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "descriptions": [ { "lang": "en", "value": "Microsoft Exchange Server Elevation of Privilege Vulnerability" }, { "lang": "es", "value": "Una Vulnerabilidad de Elevaci\u00f3n de Privilegios en Microsoft Exchange Server" } ], "id": "CVE-2022-41040", "lastModified": "2025-01-02T20:16:00.183", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "LOW", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 2.8, "impactScore": 5.9, "source": "secure@microsoft.com", "type": "Primary" } ] }, "published": "2022-10-03T01:15:08.753", "references": [ { "source": "secure@microsoft.com", "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41040" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/170066/Microsoft-Exchange-ProxyNotShell-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mitigation", "Patch", "Vendor Advisory" ], "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2022-41040" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory", "US Government Resource" ], "url": "https://www.kb.cert.org/vuls/id/915563" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://www.secpod.com/blog/microsoft-november-2022-patch-tuesday-patches-65-vulnerabilities-including-6-zero-days/" } ], "sourceIdentifier": "secure@microsoft.com", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-918" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2013 Cumulative Update 23", "vendor": "Microsoft", "versions": [ { "lessThan": "15.00.1497.044", "status": "affected", "version": "15.00.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2016 Cumulative Update 22", "vendor": "Microsoft", "versions": [ { "lessThan": "15.01.2375.037", "status": "affected", "version": "15.0.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2019 Cumulative Update 11", "vendor": "Microsoft", "versions": [ { "lessThan": "15.02.0986.036", "status": "affected", "version": "15.02.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2019 Cumulative Update 12", "vendor": "Microsoft", "versions": [ { "lessThan": "15.02.1118.020", "status": "affected", "version": "15.02.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2016 Cumulative Update 23", "vendor": "Microsoft", "versions": [ { "lessThan": "15.01.2507.016", "status": "affected", "version": "15.01.0", "versionType": "custom" } ] } ], "source": "secure@microsoft.com" } ], "cisaActionDue": "2022-10-21", "cisaExploitAdd": "2022-09-30", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Microsoft Exchange Server Server-Side Request Forgery Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:microsoft:exchange_server:2013:cumulative_update_23:*:*:*:*:*:*", "matchCriteriaId": "DA166F2A-D83B-4D50-AD0B-668D813E0585", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_22:*:*:*:*:*:*", "matchCriteriaId": "449CE85B-E599-44D3-A7C1-5133F6A55E86", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:2016:cumulative_update_23:*:*:*:*:*:*", "matchCriteriaId": "FF76AEDA-E574-40ED-B64F-8FDEF8CAC802", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_11:*:*:*:*:*:*", "matchCriteriaId": "435343A4-BF10-461A-ABF2-D511A5FBDA75", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:2019:cumulative_update_12:*:*:*:*:*:*", "matchCriteriaId": "B23C8E3E-5243-4DA6-B9AA-F6053084B55E", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Microsoft Exchange Server Elevation of Privilege Vulnerability" }, { "lang": "es", "value": "Una Vulnerabilidad de Elevaci\u00f3n de Privilegios en Microsoft Exchange Server" } ], "id": "CVE-2022-41040", "lastModified": "2026-06-17T05:02:28.500", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "LOW", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 2.8, "impactScore": 5.9, "source": "secure@microsoft.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2022-41040", "options": [ { "exploitation": "active" }, { "automatable": "no" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2024-02-23T21:11:09.910371Z", "version": "2.0.3" } } ] }, "published": "2022-10-03T01:15:08.753", "references": [ { "source": "secure@microsoft.com", "tags": [ "Patch", "Vendor Advisory" ], "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41040" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/170066/Microsoft-Exchange-ProxyNotShell-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mitigation", "Patch", "Vendor Advisory" ], "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2022-41040" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory", "US Government Resource" ], "url": "https://www.kb.cert.org/vuls/id/915563" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://www.secpod.com/blog/microsoft-november-2022-patch-tuesday-patches-65-vulnerabilities-including-6-zero-days/" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-41040" } ], "sourceIdentifier": "secure@microsoft.com", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-918" } ], "source": "nvd@nist.gov", "type": "Primary" }, { "description": [ { "lang": "en", "value": "CWE-918" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2026-03-27T11:58:45+00:00", "cve": "CVE-2022-41040", "id": "CVE-2022-41040", "initial_release_date": "2022-09-30T07:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2022/cve-2022-41040.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-03T12:35:49.189Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_transferred" ], "url": "https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2022-41040" }, { "name": "VU#915563", "tags": [ "third-party-advisory", "x_transferred" ], "url": "https://www.kb.cert.org/vuls/id/915563" }, { "tags": [ "x_transferred" ], "url": "http://packetstormsecurity.com/files/170066/Microsoft-Exchange-ProxyNotShell-Remote-Code-Execution.html" }, { "tags": [ "x_transferred" ], "url": "https://www.secpod.com/blog/microsoft-november-2022-patch-tuesday-patches-65-vulnerabilities-including-6-zero-days/" } ], "title": "CVE Program Container" }, { "metrics": [ { "other": { "content": { "id": "CVE-2022-41040", "options": [ { "Exploitation": "active" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2024-02-23T21:11:09.910371Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2022-09-30", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-41040" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-918", "description": "CWE-918 Server-Side Request Forgery (SSRF)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-02-04T18:34:35.585Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-41040" } ], "timeline": [ { "lang": "en", "time": "2022-09-30T00:00:00.000Z", "value": "CVE-2022-41040 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2013 Cumulative Update 23", "vendor": "Microsoft", "versions": [ { "lessThan": "15.00.1497.044", "status": "affected", "version": "15.00.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2016 Cumulative Update 22", "vendor": "Microsoft", "versions": [ { "lessThan": "15.01.2375.037", "status": "affected", "version": "15.0.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2019 Cumulative Update 11", "vendor": "Microsoft", "versions": [ { "lessThan": "15.02.0986.036", "status": "affected", "version": "15.02.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2019 Cumulative Update 12", "vendor": "Microsoft", "versions": [ { "lessThan": "15.02.1118.020", "status": "affected", "version": "15.02.0", "versionType": "custom" } ] }, { "platforms": [ "x64-based Systems" ], "product": "Microsoft Exchange Server 2016 Cumulative Update 23", "vendor": "Microsoft", "versions": [ { "lessThan": "15.01.2507.016", "status": "affected", "version": "15.01.0", "versionType": "custom" } ] } ], "cpeApplicability": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:microsoft:exchange_server:*:cumulative_update_23:*:*:*:*:*:*", "versionEndExcluding": "15.00.1497.044", "versionStartIncluding": "15.00.0", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:*:cumulative_update_22:*:*:*:*:*:*", "versionEndExcluding": "15.01.2375.037", "versionStartIncluding": "15.0.0", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:*:cumulative_update_11:*:*:*:*:*:*", "versionEndExcluding": "15.02.0986.036", "versionStartIncluding": "15.02.0", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:*:cumulative_update_12:*:*:*:*:*:*", "versionEndExcluding": "15.02.1118.020", "versionStartIncluding": "15.02.0", "vulnerable": true }, { "criteria": "cpe:2.3:a:microsoft:exchange_server:*:cumulative_update_23:*:*:*:*:*:*", "versionEndExcluding": "15.01.2507.016", "versionStartIncluding": "15.01.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "datePublic": "2022-09-30T07:00:00.000Z", "descriptions": [ { "lang": "en-US", "value": "Microsoft Exchange Server Elevation of Privilege Vulnerability" } ], "metrics": [ { "cvssV3_1": { "baseScore": 8.8, "baseSeverity": "HIGH", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en-US", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "description": "Elevation of Privilege", "lang": "en-US", "type": "Impact" } ] } ], "providerMetadata": { "dateUpdated": "2025-03-11T16:10:48.981Z", "orgId": "f38d906d-7342-40ea-92c1-6c4a2c6478c8", "shortName": "microsoft" }, "references": [ { "name": "Microsoft Exchange Server Elevation of Privilege Vulnerability", "tags": [ "vendor-advisory" ], "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41040" } ], "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability" } }, "cveMetadata": { "assignerOrgId": "f38d906d-7342-40ea-92c1-6c4a2c6478c8", "assignerShortName": "microsoft", "cveId": "CVE-2022-41040", "datePublished": "2022-10-03T00:00:00.000Z", "dateReserved": "2022-09-19T00:00:00.000Z", "dateUpdated": "2025-10-21T23:15:33.946Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
 
-### [(SiberKapan) CVE-2023-1389 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2023-1389)
+### [(SiberKapan) CVE-2017-9841 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2017-9841)
 2026-12-15 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
 
-> This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of TP-Link Archer AX21 routers
+> 1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2017-9841", "cwes": ( "CWE-94" ), "dateAdded": "2022-02-15", "dueDate": "2022-08-15",...
 
-{ "@context": { "@vocab": "https://www.variotdbs.pl/ref/VARIoTentry#", "affected_products": { "@id": "https://www.variotdbs.pl/ref/affected_products" }, "configurations": { "@id": "https://www.variotdbs.pl/ref/configurations" }, "credits": { "@id": "https://www.variotdbs.pl/ref/credits" }, "cvss": { "@id": "https://www.variotdbs.pl/ref/cvss/" }, "description": { "@id": "https://www.variotdbs.pl/ref/description/" }, "external_ids": { "@id": "https://www.variotdbs.pl/ref/external_ids/" }, "iot": { "@id": "https://www.variotdbs.pl/ref/iot/" }, "iot_taxonomy": { "@id": "https://www.variotdbs.pl/ref/iot_taxonomy/" }, "patch": { "@id": "https://www.variotdbs.pl/ref/patch/" }, "problemtype_data": { "@id": "https://www.variotdbs.pl/ref/problemtype_data/" }, "references": { "@id": "https://www.variotdbs.pl/ref/references/" }, "sources": { "@id": "https://www.variotdbs.pl/ref/sources/" }, "sources_release_date": { "@id": "https://www.variotdbs.pl/ref/sources_release_date/" }, "sources_update_date": { "@id": "https://www.variotdbs.pl/ref/sources_update_date/" }, "threat_type": { "@id": "https://www.variotdbs.pl/ref/threat_type/" }, "title": { "@id": "https://www.variotdbs.pl/ref/title/" }, "type": { "@id": "https://www.variotdbs.pl/ref/type/" } }, "@id": "https://www.variotdbs.pl/vuln/VAR-202303-1268", "affected_products": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/affected_products#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "model": "archer ax21", "scope": null, "trust": 1.5, "vendor": "tp link", "version": null }, { "model": "archer ax21", "scope": "lt", "trust": 1.0, "vendor": "tp link", "version": "1.1.4" }, { "model": "archer ax21", "scope": "eq", "trust": 0.8, "vendor": "tp link", "version": null }, { "model": "archer ax21", "scope": "eq", "trust": 0.8, "vendor": "tp link", "version": "archer ax21 firmware 1.1.4" }, { "model": "archer ax21 ax1800 build", "scope": "lt", "trust": 0.6, "vendor": "tp link", "version": "1.1.420230219" } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" } ] }, "configurations": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/configurations#", "children": { "@container": "@list" }, "cpe_match": { "@container": "@list" }, "data": { "@container": "@list" }, "nodes": { "@container": "@list" } }, "data": [ { "CVE_data_version": "4.0", "nodes": [ { "children": [ { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:o:tp-link:archer_ax21_firmware:*:*:*:*:*:*:*:*", "cpe_name": [], "versionEndExcluding": "1.1.4", "vulnerable": true } ], "operator": "OR" }, { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:h:tp-link:archer_ax21:-:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": false } ], "operator": "OR" } ], "cpe_match": [], "operator": "AND" } ] } ], "sources": [ { "db": "NVD", "id": "CVE-2023-1389" } ] }, "credits": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/credits#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "rskvp93, Q5Ca, and hoangnx99 from VcsLab of Viettel Cyber Security and Pham Nguyen Ngoc Bien \u0026 Dang Minh Tri from Qrious Secure", "sources": [ { "db": "ZDI", "id": "ZDI-23-451" } ], "trust": 0.7 }, "cve": "CVE-2023-1389", "cvss": { "@context": { "cvssV2": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV2#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV2" }, "cvssV3": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV3#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV3/" }, "severity": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/cvss/severity#" }, "@id": "https://www.variotdbs.pl/ref/cvss/severity" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "cvssV2": [ { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "CNVD", "availabilityImpact": "COMPLETE", "baseScore": 10.0, "confidentialityImpact": "COMPLETE", "exploitabilityScore": 10.0, "id": "CNVD-2023-17902", "impactScore": 10.0, "integrityImpact": "COMPLETE", "severity": "HIGH", "trust": 0.6, "vectorString": "AV:N/AC:L/Au:N/C:C/I:C/A:C", "version": "2.0" } ], "cvssV3": [ { "attackComplexity": "LOW", "attackVector": "ADJACENT_NETWORK", "author": "NVD", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "exploitabilityScore": 2.8, "impactScore": 5.9, "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "trust": 1.0, "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, { "attackComplexity": "Low", "attackVector": "Adjacent Network", "author": "NVD", "availabilityImpact": "High", "baseScore": 8.8, "baseSeverity": "High", "confidentialityImpact": "High", "exploitabilityScore": null, "id": "CVE-2023-1389", "impactScore": null, "integrityImpact": "High", "privilegesRequired": "None", "scope": "Unchanged", "trust": 0.8, "userInteraction": "None", "vectorString": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.0" }, { "attackComplexity": "LOW", "attackVector": "ADJACENT", "author": "ZDI", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "exploitabilityScore": 2.8, "id": "CVE-2023-1389", "impactScore": 5.9, "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "trust": 0.7, "userInteraction": "NONE", "vectorString": "AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.0" } ], "severity": [ { "author": "NVD", "id": "CVE-2023-1389", "trust": 1.8, "value": "HIGH" }, { "author": "ZDI", "id": "CVE-2023-1389", "trust": 0.7, "value": "HIGH" }, { "author": "CNVD", "id": "CNVD-2023-17902", "trust": 0.6, "value": "HIGH" }, { "author": "CNNVD", "id": "CNNVD-202303-1280", "trust": 0.6, "value": "HIGH" } ] } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "description": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/description#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "TP-Link Archer AX21 (AX1800) firmware versions before 1.1.4 Build 20230219 contained a command injection vulnerability in the country form of the /cgi-bin/luci;stok=/locale endpoint on the web management interface. Specifically, the country parameter of the write operation was not sanitized before being used in a call to popen(), allowing an unauthenticated attacker to inject commands, which would be run as root, with a simple POST request. (DoS) It may be in a state. This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of TP-Link Archer AX21 routers. Authentication is not required to exploit this vulnerability.The specific flaw exists within the merge_country_config function. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute arbitrary code in the context of root. TP-Link Archer AX21 AX1800 is a TP-Link WIFI6 router. \n\r\n\r\nThere is a command injection vulnerability in TP-Link Archer AX21 AX1800. The vulnerability comes from not filtering user input", "sources": [ { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" } ], "trust": 2.88 }, "external_ids": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/external_ids#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "db": "NVD", "id": "CVE-2023-1389", "trust": 4.6 }, { "db": "TENABLE", "id": "TRA-2023-11", "trust": 2.5 }, { "db": "PACKETSTORM", "id": "174131", "trust": 1.8 }, { "db": "JVNDB", "id": "JVNDB-2023-005522", "trust": 0.8 }, { "db": "ZDI_CAN", "id": "ZDI-CAN-19557", "trust": 0.7 }, { "db": "ZDI", "id": "ZDI-23-451", "trust": 0.7 }, { "db": "SEEBUG", "id": "SSVID-99657", "trust": 0.6 }, { "db": "CNVD", "id": "CNVD-2023-17902", "trust": 0.6 }, { "db": "CNNVD", "id": "CNNVD-202303-1280", "trust": 0.6 }, { "db": "VULMON", "id": "CVE-2023-1389", "trust": 0.1 } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "id": "VAR-202303-1268", "iot": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": true, "sources": [ { "db": "CNVD", "id": "CNVD-2023-17902" } ], "trust": 0.06 }, "iot_taxonomy": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot_taxonomy#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "category": [ "Network device" ], "sub_category": null, "trust": 0.6 } ], "sources": [ { "db": "CNVD", "id": "CNVD-2023-17902" } ] }, "last_update_date": "2023-12-18T14:03:24.829000Z", "patch": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/patch#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "title": "TP-Link has issued an update to correct this vulnerability.#Firmware", "trust": 0.7, "url": "https://www.tp-link.com/us/support/download/archer-ax21/v3/" }, { "title": "Patch for TP-Link Archer AX21 AX1800 Command Injection Vulnerability", "trust": 0.6, "url": "https://www.cnvd.org.cn/patchinfo/show/415346" }, { "title": "TP-LINK Archer AX21 Fixes for command injection vulnerabilities", "trust": 0.6, "url": "http://123.124.177.30/web/xxk/bdxqbyid.tag?id=229752" } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "problemtype_data": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/problemtype_data#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "problemtype": "CWE-77", "trust": 1.0 }, { "problemtype": "Command injection (CWE-77) [NVD evaluation ]", "trust": 0.8 } ], "sources": [ { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" } ] }, "references": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/references#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "trust": 2.5, "url": "https://www.tenable.com/security/research/tra-2023-11" }, { "trust": 1.8, "url": "http://packetstormsecurity.com/files/174131/tp-link-archer-ax21-command-injection.html" }, { "trust": 0.8, "url": "https://nvd.nist.gov/vuln/detail/cve-2023-1389" }, { "trust": 0.8, "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog" }, { "trust": 0.7, "url": "https://www.tp-link.com/us/support/download/archer-ax21/v3/" }, { "trust": 0.6, "url": "https://www.seebug.org/vuldb/ssvid-99657" }, { "trust": 0.6, "url": "https://cxsecurity.com/cveshow/cve-2023-1389/" }, { "trust": 0.1, "url": "https://nvd.nist.gov" } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "sources": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#", "data": { "@container": "@list" } }, "data": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "sources_release_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_release_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2023-04-24T00:00:00", "db": "ZDI", "id": "ZDI-23-451" }, { "date": "2023-03-17T00:00:00", "db": "CNVD", "id": "CNVD-2023-17902" }, { "date": "2023-03-15T00:00:00", "db": "VULMON", "id": "CVE-2023-1389" }, { "date": "2023-11-08T00:00:00", "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "date": "2023-03-15T23:15:09.403000", "db": "NVD", "id": "CVE-2023-1389" }, { "date": "2023-03-15T00:00:00", "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "sources_update_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_update_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2023-04-24T00:00:00", "db": "ZDI", "id": "ZDI-23-451" }, { "date": "2023-03-17T00:00:00", "db": "CNVD", "id": "CNVD-2023-17902" }, { "date": "2023-03-16T00:00:00", "db": "VULMON", "id": "CVE-2023-1389" }, { "date": "2023-11-08T07:24:00", "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "date": "2023-08-11T15:15:09.760000", "db": "NVD", "id": "CVE-2023-1389" }, { "date": "2023-03-22T00:00:00", "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "threat_type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/threat_type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "remote or local", "sources": [ { "db": "CNNVD", "id": "CNNVD-202303-1280" } ], "trust": 0.6 }, "title": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/title#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "TP-LINK\u00a0Technologies\u00a0 of \u00a0archer\u00a0ax21\u00a0 Command injection vulnerability in firmware", "sources": [ { "db": "JVNDB", "id": "JVNDB-2023-005522" } ], "trust": 0.8 }, "type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "command injection", "sources": [ { "db": "CNNVD", "id": "CNNVD-202303-1280" } ], "trust": 0.6 } }
+{ "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-05T17:18:02.203Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "name": "101798", "tags": [ "vdb-entry", "x_refsource_BID", "x_transferred" ], "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "tags": [ "vdb-entry", "x_refsource_SECTRACK", "x_transferred" ], "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "tags": [ "vendor-advisory", "x_refsource_GENTOO", "x_transferred" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2017-9841", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-02-07T14:09:44.475817Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2022-02-15", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2017-9841" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-94", "description": "CWE-94 Improper Control of Generation of Code (\u0027Code Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-10-21T23:55:39.301Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2017-9841" } ], "timeline": [ { "lang": "en", "time": "2022-02-15T00:00:00.000Z", "value": "CVE-2017-9841 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "datePublic": "2017-06-27T00:00:00.000Z", "descriptions": [ { "lang": "en", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2021-10-20T10:37:54.000Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "name": "101798", "tags": [ "vdb-entry", "x_refsource_BID" ], "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "tags": [ "vdb-entry", "x_refsource_SECTRACK" ], "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "tags": [ "vendor-advisory", "x_refsource_GENTOO" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "tags": [ "x_refsource_MISC" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "tags": [ "x_refsource_MISC" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "tags": [ "x_refsource_MISC" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "tags": [ "x_refsource_MISC" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "cve@mitre.org", "ID": "CVE-2017-9841", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "n/a", "version": { "version_data": [ { "version_value": "n/a" } ] } } ] }, "vendor_name": "n/a" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "n/a" } ] } ] }, "references": { "reference_data": [ { "name": "101798", "refsource": "BID", "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "refsource": "SECTRACK", "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "refsource": "GENTOO", "url": "https://security.gentoo.org/glsa/201711-15" }, { "name": "https://www.oracle.com/security-alerts/cpuoct2021.html", "refsource": "MISC", "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "name": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5", "refsource": "MISC", "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "name": "https://github.com/sebastianbergmann/phpunit/pull/1956", "refsource": "MISC", "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "name": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/", "refsource": "MISC", "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ] } } } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2017-9841", "datePublished": "2017-06-27T17:00:00.000Z", "dateReserved": "2017-06-24T00:00:00.000Z", "dateUpdated": "2025-10-21T23:55:39.301Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2017-9841", "cwes": [ "CWE-94" ], "dateAdded": "2022-02-15", "dueDate": "2022-08-15", "forensicTriage": "No", "knownRansomwareCampaignUse": "Unknown", "notes": "https://nvd.nist.gov/vuln/detail/CVE-2017-9841", "product": "PHPUnit", "requiredAction": "Apply updates per vendor instructions.", "shortDescription": "PHPUnit allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI.", "vendorProject": "PHPUnit", "vulnerabilityName": "PHPUnit Command Injection Vulnerability" }, "epss": { "cve": "CVE-2017-9841", "date": "2026-11-07", "epss": "0.99999", "percentile": "0.99994" }, "fkie_nvd": { "cisaActionDue": "2022-08-15", "cisaExploitAdd": "2022-02-15", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "PHPUnit Command Injection Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:phpunit_project:phpunit:*:*:*:*:*:*:*:*", "matchCriteriaId": "041F2C78-1910-4BAF-A01E-995CF0AC6C65", "versionEndIncluding": "4.8.27", "vulnerable": true }, { "criteria": "cpe:2.3:a:phpunit_project:phpunit:*:*:*:*:*:*:*:*", "matchCriteriaId": "8DD2DD59-8DEF-4713-A8EA-1EFE10282C6E", "versionEndExcluding": "5.6.3", "versionStartIncluding": "5.0.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:oracle:communications_diameter_signaling_router:*:*:*:*:*:*:*:*", "matchCriteriaId": "C88D46AF-459D-4917-9403-0F63FEC83512", "versionEndIncluding": "8.5.0", "versionStartIncluding": "8.0.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "descriptions": [ { "lang": "en", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." }, { "lang": "es", "value": "Util/PHP/eval-stdin.php en PHPUnit, en versiones anteriores a la 4.8.28 y en versiones 5.x anteriores a la 5.6.3, permite que atacantes remotos ejecuten c\u00f3digo PHP arbitrario mediante datos HTTP POST que comienzan por una subcadena \"" } ], "id": "CVE-2017-9841", "lastModified": "2024-11-21T03:36:57.930", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2017-06-27T17:29:00.177", "references": [ { "source": "cve@mitre.org", "tags": [ "Third Party Advisory" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" }, { "source": "cve@mitre.org", "tags": [ "Broken Link" ], "url": "http://www.securityfocus.com/bid/101798" }, { "source": "cve@mitre.org", "tags": [ "Broken Link" ], "url": "http://www.securitytracker.com/id/1039812" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "source": "cve@mitre.org", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Broken Link" ], "url": "http://www.securityfocus.com/bid/101798" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Broken Link" ], "url": "http://www.securitytracker.com/id/1039812" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-94" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "nvd": { "cve": { "cisaActionDue": "2022-08-15", "cisaExploitAdd": "2022-02-15", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "PHPUnit Command Injection Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:phpunit_project:phpunit:*:*:*:*:*:*:*:*", "matchCriteriaId": "041F2C78-1910-4BAF-A01E-995CF0AC6C65", "versionEndIncluding": "4.8.27", "vulnerable": true }, { "criteria": "cpe:2.3:a:phpunit_project:phpunit:*:*:*:*:*:*:*:*", "matchCriteriaId": "8DD2DD59-8DEF-4713-A8EA-1EFE10282C6E", "versionEndExcluding": "5.6.3", "versionStartIncluding": "5.0.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:oracle:communications_diameter_signaling_router:*:*:*:*:*:*:*:*", "matchCriteriaId": "C88D46AF-459D-4917-9403-0F63FEC83512", "versionEndIncluding": "8.5.0", "versionStartIncluding": "8.0.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." }, { "lang": "es", "value": "Util/PHP/eval-stdin.php en PHPUnit, en versiones anteriores a la 4.8.28 y en versiones 5.x anteriores a la 5.6.3, permite que atacantes remotos ejecuten c\u00f3digo PHP arbitrario mediante datos HTTP POST que comienzan por una subcadena \"" } ], "id": "CVE-2017-9841", "lastModified": "2026-04-21T18:00:56.903", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] }, "published": "2017-06-27T17:29:00.177", "references": [ { "source": "cve@mitre.org", "tags": [ "Third Party Advisory" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" }, { "source": "cve@mitre.org", "tags": [ "Broken Link" ], "url": "http://www.securityfocus.com/bid/101798" }, { "source": "cve@mitre.org", "tags": [ "Broken Link" ], "url": "http://www.securitytracker.com/id/1039812" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "source": "cve@mitre.org", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Broken Link" ], "url": "http://www.securityfocus.com/bid/101798" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Broken Link" ], "url": "http://www.securitytracker.com/id/1039812" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2017-9841" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-94" } ], "source": "nvd@nist.gov", "type": "Primary" }, { "description": [ { "lang": "en", "value": "CWE-94" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2025-11-21T13:57:13+00:00", "cve": "CVE-2017-9841", "id": "CVE-2017-9841", "initial_release_date": "2017-06-27T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "php-phpunit-PHPUnit: allows attackers to execute arbitrary PHP code via HTTP POST data", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2017/cve-2017-9841.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-05T17:18:02.203Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "name": "101798", "tags": [ "vdb-entry", "x_refsource_BID", "x_transferred" ], "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "tags": [ "vdb-entry", "x_refsource_SECTRACK", "x_transferred" ], "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "tags": [ "vendor-advisory", "x_refsource_GENTOO", "x_transferred" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2017-9841", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-02-07T14:09:44.475817Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2022-02-15", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2017-9841" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-94", "description": "CWE-94 Improper Control of Generation of Code (\u0027Code Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-02-07T14:09:47.136Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2017-9841" } ], "timeline": [ { "lang": "en", "time": "2022-02-15T00:00:00.000Z", "value": "CVE-2017-9841 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "datePublic": "2017-06-27T00:00:00.000Z", "descriptions": [ { "lang": "en", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2021-10-20T10:37:54.000Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "name": "101798", "tags": [ "vdb-entry", "x_refsource_BID" ], "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "tags": [ "vdb-entry", "x_refsource_SECTRACK" ], "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "tags": [ "vendor-advisory", "x_refsource_GENTOO" ], "url": "https://security.gentoo.org/glsa/201711-15" }, { "tags": [ "x_refsource_MISC" ], "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "tags": [ "x_refsource_MISC" ], "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "tags": [ "x_refsource_MISC" ], "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "tags": [ "x_refsource_MISC" ], "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "cve@mitre.org", "ID": "CVE-2017-9841", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "n/a", "version": { "version_data": [ { "version_value": "n/a" } ] } } ] }, "vendor_name": "n/a" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI." } ] }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "n/a" } ] } ] }, "references": { "reference_data": [ { "name": "101798", "refsource": "BID", "url": "http://www.securityfocus.com/bid/101798" }, { "name": "1039812", "refsource": "SECTRACK", "url": "http://www.securitytracker.com/id/1039812" }, { "name": "GLSA-201711-15", "refsource": "GENTOO", "url": "https://security.gentoo.org/glsa/201711-15" }, { "name": "https://www.oracle.com/security-alerts/cpuoct2021.html", "refsource": "MISC", "url": "https://www.oracle.com/security-alerts/cpuoct2021.html" }, { "name": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5", "refsource": "MISC", "url": "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5" }, { "name": "https://github.com/sebastianbergmann/phpunit/pull/1956", "refsource": "MISC", "url": "https://github.com/sebastianbergmann/phpunit/pull/1956" }, { "name": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/", "refsource": "MISC", "url": "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/" } ] } } } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2017-9841", "datePublished": "2017-06-27T17:00:00.000Z", "dateReserved": "2017-06-24T00:00:00.000Z", "dateUpdated": "2025-10-21T23:55:39.301Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
 
 ### [(SiberKapan) CVE-2018-13379 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2018-13379)
 2026-12-15 · CIRCL KEV (exploited CVEs)
@@ -12981,6 +13939,14 @@ Evidence: first-party · single source · full text
 
 { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-05T09:00:35.028Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_CONFIRM", "x_transferred" ], "url": "https://fortiguard.com/advisory/FG-IR-18-384" }, { "tags": [ "x_refsource_CONFIRM", "x_transferred" ], "url": "https://www.fortiguard.com/psirt/FG-IR-20-233" } ], "title": "CVE Program Container" }, { "metrics": [ { "other": { "content": { "id": "CVE-2018-13379", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2024-10-23T13:32:05.098252Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2021-11-03", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-13379" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-10-21T23:45:35.558Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-13379" } ], "timeline": [ { "lang": "en", "time": "2021-11-03T00:00:00.000Z", "value": "CVE-2018-13379 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "Fortinet FortiOS, FortiProxy", "vendor": "Fortinet", "versions": [ { "status": "affected", "version": "FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12, FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7" } ] } ], "datePublic": "2019-05-24T00:00:00.000Z", "descriptions": [ { "lang": "en", "value": "An Improper Limitation of a Pathname to a Restricted Directory (\"Path Traversal\") in Fortinet FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12 and FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7 under SSL VPN web portal allows an unauthenticated attacker to download system files via special crafted HTTP resource requests." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.1, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H", "version": "3.1" } } ], "problemTypes": [ { "descriptions": [ { "description": "Information disclosure", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2021-06-03T10:29:56.000Z", "orgId": "6abe59d8-c742-4dff-8ce8-9b0ca1073da8", "shortName": "fortinet" }, "references": [ { "tags": [ "x_refsource_CONFIRM" ], "url": "https://fortiguard.com/advisory/FG-IR-18-384" }, { "tags": [ "x_refsource_CONFIRM" ], "url": "https://www.fortiguard.com/psirt/FG-IR-20-233" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "psirt@fortinet.com", "ID": "CVE-2018-13379", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "Fortinet FortiOS, FortiProxy", "version": { "version_data": [ { "version_value": "FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12, FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7" } ] } } ] }, "vendor_name": "Fortinet" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "An Improper Limitation of a Pathname to a Restricted Directory (\"Path Traversal\") in Fortinet FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12 and FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7 under SSL VPN web portal allows an unauthenticated attacker to download system files via special crafted HTTP resource requests." } ] }, "impact": { "cvss": { "attackComplexity": "Low", "attackVector": "Network", "availabilityImpact": "High", "baseScore": 8.9, "baseSeverity": "High", "confidentialityImpact": "High", "integrityImpact": "None", "privilegesRequired": "None", "scope": "Unchanged", "userInteraction": "None", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H", "version": "3.1" } }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "Information disclosure" } ] } ] }, "references": { "reference_data": [ { "name": "https://fortiguard.com/advisory/FG-IR-18-384", "refsource": "CONFIRM", "url": "https://fortiguard.com/advisory/FG-IR-18-384" }, { "name": "https://www.fortiguard.com/psirt/FG-IR-20-233", "refsource": "CONFIRM", "url": "https://www.fortiguard.com/psirt/FG-IR-20-233" } ] } } } }, "cveMetadata": { "assignerOrgId": "6abe59d8-c742-4dff-8ce8-9b0ca1073da8", "assignerShortName": "fortinet", "cveId": "CVE-2018-13379", "datePublished": "2019-06-04T20:18:08.000Z", "dateReserved": "2018-07-06T00:00:00.000Z", "dateUpdated": "2025-10-21T23:45:35.558Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2018-13379", "cwes": [ "CWE-22" ], "dateAdded": "2021-11-03", "dueDate": "2022-05-03", "forensicTriage": "No", "knownRansomwareCampaignUse": "Known", "notes": "https://nvd.nist.gov/vuln/detail/CVE-2018-13379", "product": "FortiOS", "requiredAction": "Apply updates per vendor instructions.", "shortDescription": "Fortinet FortiOS SSL VPN web portal contains a path traversal vulnerability that may allow an unauthenticated attacker to download FortiOS system files through specially crafted HTTP resource requests.", "vendorProject": "Fortinet", "vulnerabilityName": "Fortinet FortiOS SSL VPN Path Traversal Vulnerability" }, "epss": { "cve": "CVE-2018-13379", "date": "2026-11-07", "epss": "0.99999", "percentile": "0.99994" }, "fkie_nvd": { "cisaActionDue": "2022-05-03", "cisaExploitAdd": "2021-11-03", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Fortinet FortiOS SSL VPN Path Traversal Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:fortinet:fortiproxy:*:*:*:*:*:*:*:*", "matchCriteriaId": "4B47708E-8A92-4767-8685-49C3143D0920", "versionEndExcluding": "1.2.9", "vulnerable": true }, { "criteria": "cpe:2.3:a:fortinet:fortiproxy:2.0.0:*:*:*:*:*:*:*", "matchCriteriaId": "F3DD97EA-92AD-4EB1-B731-261F40BFC4BB", "vulnerable": true }, { "criteria": "cpe:2.3:o:fortinet:fortios:*:*:*:*:*:*:*:*", "matchCriteriaId": "B7016D5F-23EE-4922-B6ED-312522776B25", "versionEndExcluding": "5.4.13", "versionStartIncluding": "5.4.6", "vulnerable": true }, { "criteria": "cpe:2.3:o:fortinet:fortios:*:*:*:*:*:*:*:*", "matchCriteriaId": "44120B30-029A-4283-9441-A815A96ADD9D", "versionEndExcluding": "5.6.8", "versionStartIncluding": "5.6.3", "vulnerable": true }, { "criteria": "cpe:2.3:o:fortinet:fortios:*:*:*:*:*:*:*:*", "matchCriteriaId": "D37F1481-E7A7-4428-89C9-5DF9D206D056", "versionEndExcluding": "6.0.5", "versionStartIncluding": "6.0.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "descriptions": [ { "lang": "en", "value": "An Improper Limitation of a Pathname to a Restricted Directory (\"Path Traversal\") in Fortinet FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12 and FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7 under SSL VPN web portal allows an unauthenticated attacker to download system files via special crafted HTTP resource requests." }, { "lang": "es", "value": "Una limitaci\u00f3n inadecuada de un nombre de ruta a un directorio restringido (\"Path Traversal\") en Fortinet FortiOS versiones 6.0.0 a 6.0.4, 5.6.3 a 5.6.7 y 5.4.6 a 5.4.12 y FortiProxy versiones 2.0.0, 1. 2.0 a 1.2.8, 1.1.0 a 1.1.6, 1.0.0 a 1.0.7 bajo el portal web SSL VPN permite a un atacante no autenticado descargar archivos del sistema a trav\u00e9s de solicitudes de recursos HTTP especialmente dise\u00f1adas" } ], "id": "CVE-2018-13379", "lastModified": "2024-11-21T03:46:59.250", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "integrityImpact": "NONE", "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 2.9, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.1, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.2, "source": "psirt@fortinet.com", "type": "Secondary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2019-06-04T21:29:00.233", "references": [ { "source": "psirt@fortinet.com", "tags": [ "Mitigation", "Vendor Advisory" ], "url": "https://fortiguard.com/advisory/FG-IR-18-384" }, { "source": "psirt@fortinet.com", "tags": [ "Vendor Advisory" ], "url": "https://www.fortiguard.com/psirt/FG-IR-20-233" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mitigation", "Vendor Advisory" ], "url": "https://fortiguard.com/advisory/FG-IR-18-384" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Vendor Advisory" ], "url": "https://www.fortiguard.com/psirt/FG-IR-20-233" } ], "sourceIdentifier": "psirt@fortinet.com", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "nvd@nist.gov", "type": "Primary" }, { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] }, "nvd": { "cve": { "cisaActionDue": "2022-05-03", "cisaExploitAdd": "2021-11-03", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Fortinet FortiOS SSL VPN Path Traversal Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:fortinet:fortiproxy:*:*:*:*:*:*:*:*", "matchCriteriaId": "4B47708E-8A92-4767-8685-49C3143D0920", "versionEndExcluding": "1.2.9", "vulnerable": true }, { "criteria": "cpe:2.3:a:fortinet:fortiproxy:2.0.0:*:*:*:*:*:*:*", "matchCriteriaId": "F3DD97EA-92AD-4EB1-B731-261F40BFC4BB", "vulnerable": true }, { "criteria": "cpe:2.3:o:fortinet:fortios:*:*:*:*:*:*:*:*", "matchCriteriaId": "B7016D5F-23EE-4922-B6ED-312522776B25", "versionEndExcluding": "5.4.13", "versionStartIncluding": "5.4.6", "vulnerable": true }, { "criteria": "cpe:2.3:o:fortinet:fortios:*:*:*:*:*:*:*:*", "matchCriteriaId": "44120B30-029A-4283-9441-A815A96ADD9D", "versionEndExcluding": "5.6.8", "versionStartIncluding": "5.6.3", "vulnerable": true }, { "criteria": "cpe:2.3:o:fortinet:fortios:*:*:*:*:*:*:*:*", "matchCriteriaId": "D37F1481-E7A7-4428-89C9-5DF9D206D056", "versionEndExcluding": "6.0.5", "versionStartIncluding": "6.0.0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "An Improper Limitation of a Pathname to a Restricted Directory (\"Path Traversal\") in Fortinet FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12 and FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7 under SSL VPN web portal allows an unauthenticated attacker to download system files via special crafted HTTP resource requests." }, { "lang": "es", "value": "Una limitaci\u00f3n inadecuada de un nombre de ruta a un directorio restringido (\"Path Traversal\") en Fortinet FortiOS versiones 6.0.0 a 6.0.4, 5.6.3 a 5.6.7 y 5.4.6 a 5.4.12 y FortiProxy versiones 2.0.0, 1. 2.0 a 1.2.8, 1.1.0 a 1.1.6, 1.0.0 a 1.0.7 bajo el portal web SSL VPN permite a un atacante no autenticado descargar archivos del sistema a trav\u00e9s de solicitudes de recursos HTTP especialmente dise\u00f1adas" } ], "id": "CVE-2018-13379", "lastModified": "2025-10-24T12:53:03.100", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "NONE", "baseScore": 5.0, "confidentialityImpact": "PARTIAL", "integrityImpact": "NONE", "vectorString": "AV:N/AC:L/Au:N/C:P/I:N/A:N", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 2.9, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.1, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.2, "source": "psirt@fortinet.com", "type": "Secondary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2019-06-04T21:29:00.233", "references": [ { "source": "psirt@fortinet.com", "tags": [ "Mitigation", "Vendor Advisory" ], "url": "https://fortiguard.com/advisory/FG-IR-18-384" }, { "source": "psirt@fortinet.com", "tags": [ "Vendor Advisory" ], "url": "https://www.fortiguard.com/psirt/FG-IR-20-233" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mitigation", "Vendor Advisory" ], "url": "https://fortiguard.com/advisory/FG-IR-18-384" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Vendor Advisory" ], "url": "https://www.fortiguard.com/psirt/FG-IR-20-233" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-13379" } ], "sourceIdentifier": "psirt@fortinet.com", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "nvd@nist.gov", "type": "Primary" }, { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-05T09:00:35.028Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_CONFIRM", "x_transferred" ], "url": "https://fortiguard.com/advisory/FG-IR-18-384" }, { "tags": [ "x_refsource_CONFIRM", "x_transferred" ], "url": "https://www.fortiguard.com/psirt/FG-IR-20-233" } ], "title": "CVE Program Container" }, { "metrics": [ { "other": { "content": { "id": "CVE-2018-13379", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2024-10-23T13:32:05.098252Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2021-11-03", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-13379" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2024-10-23T13:32:26.844Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2018-13379" } ], "timeline": [ { "lang": "en", "time": "2021-11-03T00:00:00.000Z", "value": "CVE-2018-13379 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "Fortinet FortiOS, FortiProxy", "vendor": "Fortinet", "versions": [ { "status": "affected", "version": "FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12, FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7" } ] } ], "datePublic": "2019-05-24T00:00:00.000Z", "descriptions": [ { "lang": "en", "value": "An Improper Limitation of a Pathname to a Restricted Directory (\"Path Traversal\") in Fortinet FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12 and FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7 under SSL VPN web portal allows an unauthenticated attacker to download system files via special crafted HTTP resource requests." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.1, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H", "version": "3.1" } } ], "problemTypes": [ { "descriptions": [ { "description": "Information disclosure", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2021-06-03T10:29:56.000Z", "orgId": "6abe59d8-c742-4dff-8ce8-9b0ca1073da8", "shortName": "fortinet" }, "references": [ { "tags": [ "x_refsource_CONFIRM" ], "url": "https://fortiguard.com/advisory/FG-IR-18-384" }, { "tags": [ "x_refsource_CONFIRM" ], "url": "https://www.fortiguard.com/psirt/FG-IR-20-233" } ], "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "psirt@fortinet.com", "ID": "CVE-2018-13379", "STATE": "PUBLIC" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "Fortinet FortiOS, FortiProxy", "version": { "version_data": [ { "version_value": "FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12, FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7" } ] } } ] }, "vendor_name": "Fortinet" } ] } }, "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "An Improper Limitation of a Pathname to a Restricted Directory (\"Path Traversal\") in Fortinet FortiOS 6.0.0 to 6.0.4, 5.6.3 to 5.6.7 and 5.4.6 to 5.4.12 and FortiProxy 2.0.0, 1.2.0 to 1.2.8, 1.1.0 to 1.1.6, 1.0.0 to 1.0.7 under SSL VPN web portal allows an unauthenticated attacker to download system files via special crafted HTTP resource requests." } ] }, "impact": { "cvss": { "attackComplexity": "Low", "attackVector": "Network", "availabilityImpact": "High", "baseScore": 8.9, "baseSeverity": "High", "confidentialityImpact": "High", "integrityImpact": "None", "privilegesRequired": "None", "scope": "Unchanged", "userInteraction": "None", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H", "version": "3.1" } }, "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "Information disclosure" } ] } ] }, "references": { "reference_data": [ { "name": "https://fortiguard.com/advisory/FG-IR-18-384", "refsource": "CONFIRM", "url": "https://fortiguard.com/advisory/FG-IR-18-384" }, { "name": "https://www.fortiguard.com/psirt/FG-IR-20-233", "refsource": "CONFIRM", "url": "https://www.fortiguard.com/psirt/FG-IR-20-233" } ] } } } }, "cveMetadata": { "assignerOrgId": "6abe59d8-c742-4dff-8ce8-9b0ca1073da8", "assignerShortName": "fortinet", "cveId": "CVE-2018-13379", "datePublished": "2019-06-04T20:18:08.000Z", "dateReserved": "2018-07-06T00:00:00.000Z", "dateUpdated": "2025-10-21T23:45:35.558Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
 
+### [(SiberKapan) CVE-2025-31324 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2025-31324)
+2026-12-15 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
+
+> com/news/security/sap-fixes-suspected-netweaver-zero-day-exploited-in-attacks/" }, { "url": "https://onapsis
+
+{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2025-31324", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-04-24T00:00:00+00:00", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2025-04-29", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-31324" }, "type": "kev" } } ], "providerMetadata": { "dateUpdated": "2026-08-04T03:55:48.709Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "technical-description" ], "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" }, { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-31324" } ], "timeline": [ { "lang": "en", "time": "2025-04-29T00:00:00.000Z", "value": "CVE-2025-31324 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" }, { "providerMetadata": { "dateUpdated": "2025-05-02T17:13:30.650Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "url": "https://www.theregister.com/2025/04/25/sap_netweaver_patch/" }, { "url": "https://www.bleepingcomputer.com/news/security/sap-fixes-suspected-netweaver-zero-day-exploited-in-attacks/" }, { "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" } ], "title": "CVE Program Container", "x_generator": { "engine": "ADPogram 0.0.1" } } ], "cna": { "affected": [ { "defaultStatus": "unaffected", "product": "SAP NetWeaver (Visual Composer development server)", "vendor": "SAP_SE", "versions": [ { "status": "affected", "version": "VCFRAMEWORK 7.50" } ] } ], "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "\u003cp\u003eSAP NetWeaver Visual Composer Metadata Uploader is not protected with a proper authorization, allowing unauthenticated agent to upload potentially malicious executable binaries that could severely harm the host system. This could significantly affect the confidentiality, integrity, and availability of the targeted system.\u003c/p\u003e" } ], "value": "SAP NetWeaver Visual Composer Metadata Uploader is not protected with a proper authorization, allowing unauthenticated agent to upload potentially malicious executable binaries that could severely harm the host system. This could significantly affect the confidentiality, integrity, and availability of the targeted system." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 10, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-434", "description": "CWE-434: Unrestricted Upload of File with Dangerous Type", "lang": "eng", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-04-24T16:50:27.706Z", "orgId": "e4686d1a-f260-4930-ac4c-2f5c992778dd", "shortName": "sap" }, "references": [ { "url": "https://me.sap.com/notes/3594142" }, { "url": "https://url.sap/sapsecuritypatchday" } ], "source": { "discovery": "UNKNOWN" }, "title": "Missing Authorization check in SAP NetWeaver (Visual Composer development server)", "x_generator": { "engine": "Vulnogram 0.2.0" } } }, "cveMetadata": { "assignerOrgId": "e4686d1a-f260-4930-ac4c-2f5c992778dd", "assignerShortName": "sap", "cveId": "CVE-2025-31324", "datePublished": "2025-04-24T16:50:27.706Z", "dateReserved": "2025-03-27T23:02:06.906Z", "dateUpdated": "2026-08-04T03:55:48.709Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2025-31324", "cwes": [ "CWE-434" ], "dateAdded": "2025-04-29", "dueDate": "2025-05-20", "forensicTriage": "No", "knownRansomwareCampaignUse": "Known", "notes": "https://me.sap.com/notes/3594142 ; https://nvd.nist.gov/vuln/detail/CVE-2025-31324", "product": "NetWeaver", "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.", "shortDescription": "SAP NetWeaver Visual Composer Metadata Uploader contains an unrestricted file upload vulnerability that allows an unauthenticated agent to upload potentially malicious executable binaries.", "vendorProject": "SAP", "vulnerabilityName": "SAP NetWeaver Unrestricted File Upload Vulnerability" }, "epss": { "cve": "CVE-2025-31324", "date": "2026-11-26", "epss": "0.22853", "percentile": "0.98241" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "defaultStatus": "unaffected", "product": "SAP NetWeaver (Visual Composer development server)", "vendor": "SAP_SE", "versions": [ { "status": "affected", "version": "VCFRAMEWORK 7.50" } ] } ], "source": "cna@sap.com" } ], "cisaActionDue": "2025-05-20", "cisaExploitAdd": "2025-04-29", "cisaRequiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.", "cisaVulnerabilityName": "SAP NetWeaver Unrestricted File Upload Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:sap:netweaver:7.50:*:*:*:*:*:*:*", "matchCriteriaId": "F2B37045-2FB7-49BB-AE38-B84FAA6ADFB0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "SAP NetWeaver Visual Composer Metadata Uploader is not protected with a proper authorization, allowing unauthenticated agent to upload potentially malicious executable binaries that could severely harm the host system. This could significantly affect the confidentiality, integrity, and availability of the targeted system." }, { "lang": "es", "value": "SAP NetWeaver Visual Composer Metadata Uploader no cuenta con la protecci\u00f3n adecuada, lo que permite que agentes no autenticados carguen archivos binarios ejecutables potencialmente maliciosos que podr\u00edan da\u00f1ar gravemente el sistema host. Esto podr\u00eda afectar significativamente la confidencialidad, la integridad y la disponibilidad del sistema objetivo." } ], "id": "CVE-2025-31324", "lastModified": "2026-08-04T05:16:34.557", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 10.0, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 6.0, "source": "cna@sap.com", "type": "Secondary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2025-31324", "options": [ { "exploitation": "active" }, { "automatable": "yes" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-04-24T00:00:00+00:00", "version": "2.0.3" } } ] }, "published": "2025-04-24T17:15:35.913", "references": [ { "source": "cna@sap.com", "tags": [ "Permissions Required" ], "url": "https://me.sap.com/notes/3594142" }, { "source": "cna@sap.com", "tags": [ "Vendor Advisory" ], "url": "https://url.sap/sapsecuritypatchday" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Press/Media Coverage" ], "url": "https://www.bleepingcomputer.com/news/security/sap-fixes-suspected-netweaver-zero-day-exploited-in-attacks/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Press/Media Coverage" ], "url": "https://www.theregister.com/2025/04/25/sap_netweaver_patch/" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "Third Party Advisory" ], "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-31324" } ], "sourceIdentifier": "cna@sap.com", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-434" } ], "source": "cna@sap.com", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2026-03-27T08:45:35+00:00", "cve": "CVE-2025-31324", "id": "CVE-2025-31324", "initial_release_date": "2025-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "Missing Authorization check in SAP NetWeaver (Visual Composer development server)", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-31324.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2025-05-02T17:13:30.650Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "url": "https://www.theregister.com/2025/04/25/sap_netweaver_patch/" }, { "url": "https://www.bleepingcomputer.com/news/security/sap-fixes-suspected-netweaver-zero-day-exploited-in-attacks/" }, { "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" } ], "title": "CVE Program Container", "x_generator": { "engine": "ADPogram 0.0.1" } }, { "metrics": [ { "other": { "content": { "id": "CVE-2025-31324", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-04-30T03:56:21.966706Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2025-04-29", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-31324" }, "type": "kev" } } ], "providerMetadata": { "dateUpdated": "2025-04-24T17:44:44.252Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "technical-description" ], "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" }, { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-31324" } ], "timeline": [ { "lang": "en", "time": "2025-04-29T00:00:00.000Z", "value": "CVE-2025-31324 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unaffected", "product": "SAP NetWeaver (Visual Composer development server)", "vendor": "SAP_SE", "versions": [ { "status": "affected", "version": "VCFRAMEWORK 7.50" } ] } ], "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "\u003cp\u003eSAP NetWeaver Visual Composer Metadata Uploader is not protected with a proper authorization, allowing unauthenticated agent to upload potentially malicious executable binaries that could severely harm the host system. This could significantly affect the confidentiality, integrity, and availability of the targeted system.\u003c/p\u003e" } ], "value": "SAP NetWeaver Visual Composer Metadata Uploader is not protected with a proper authorization, allowing unauthenticated agent to upload potentially malicious executable binaries that could severely harm the host system. This could significantly affect the confidentiality, integrity, and availability of the targeted system." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 10, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-434", "description": "CWE-434: Unrestricted Upload of File with Dangerous Type", "lang": "eng", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-04-24T16:50:27.706Z", "orgId": "e4686d1a-f260-4930-ac4c-2f5c992778dd", "shortName": "sap" }, "references": [ { "url": "https://me.sap.com/notes/3594142" }, { "url": "https://url.sap/sapsecuritypatchday" } ], "source": { "discovery": "UNKNOWN" }, "title": "Missing Authorization check in SAP NetWeaver (Visual Composer development server)", "x_generator": { "engine": "Vulnogram 0.2.0" } } }, "cveMetadata": { "assignerOrgId": "e4686d1a-f260-4930-ac4c-2f5c992778dd", "assignerShortName": "sap", "cveId": "CVE-2025-31324", "datePublished": "2025-04-24T16:50:27.706Z", "dateReserved": "2025-03-27T23:02:06.906Z", "dateUpdated": "2026-08-04T03:55:48.709Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
+
 ### [(SiberKapan) CVE-2021-41773 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2021-41773)
 2026-12-15 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
@@ -12989,13 +13955,13 @@ Evidence: first-party · single source · full text
 
 { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-04T03:15:29.280Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "name": "[httpd-users] 20211005 [users@httpd] CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "name": "[announce] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "name": "[oss-security] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "name": "[oss-security] 20211007 RE: CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "name": "[announce] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "name": "[httpd-users] 20211007 [users@httpd] CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "name": "[oss-security] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "name": "20211007 Apache HTTP Server Vulnerabilties: October 2021", "tags": [ "vendor-advisory", "x_refsource_CISCO", "x_transferred" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "name": "[httpd-cvs] 20211008 [httpd-site] branch main updated: * Align with CVE-2021-42013 based on the latest findings", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "name": "[oss-security] 20211009 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "name": "[oss-security] 20211011 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "name": "FEDORA-2021-2a10bc68a4", "tags": [ "vendor-advisory", "x_refsource_FEDORA", "x_transferred" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "name": "FEDORA-2021-aaf90ef84a", "tags": [ "vendor-advisory", "x_refsource_FEDORA", "x_transferred" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "name": "[oss-security] 20211015 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "name": "[oss-security] 20211016 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://www.oracle.com/security-alerts/cpujan2022.html" }, { "tags": [ "x_refsource_CONFIRM", "x_transferred" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "name": "GLSA-202208-20", "tags": [ "vendor-advisory", "x_refsource_GENTOO", "x_transferred" ], "url": "https://security.gentoo.org/glsa/202208-20" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2021-41773", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-02-04T14:41:10.766482Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2021-11-03", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-41773" }, "type": "kev" } } ], "providerMetadata": { "dateUpdated": "2025-10-21T23:25:30.864Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-41773" } ], "timeline": [ { "lang": "en", "time": "2021-11-03T00:00:00.000Z", "value": "CVE-2021-41773 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "Apache HTTP Server", "vendor": "Apache Software Foundation", "versions": [ { "status": "affected", "version": "Apache HTTP Server 2.4 2.4.49" } ] } ], "credits": [ { "lang": "en", "value": "This issue was reported by Ash Daulton along with the cPanel Security Team" } ], "descriptions": [ { "lang": "en", "value": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013." } ], "metrics": [ { "other": { "content": { "other": "critical" }, "type": "unknown" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2022-08-14T01:06:21.000Z", "orgId": "f0158376-9dc2-43b6-827c-5f631a4d8d09", "shortName": "apache" }, "references": [ { "tags": [ "x_refsource_MISC" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "name": "[httpd-users] 20211005 [users@httpd] CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "name": "[announce] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "name": "[oss-security] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "name": "[oss-security] 20211007 RE: CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "name": "[announce] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "name": "[httpd-users] 20211007 [users@httpd] CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "name": "[oss-security] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "name": "20211007 Apache HTTP Server Vulnerabilties: October 2021", "tags": [ "vendor-advisory", "x_refsource_CISCO" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "name": "[httpd-cvs] 20211008 [httpd-site] branch main updated: * Align with CVE-2021-42013 based on the latest findings", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "name": "[oss-security] 20211009 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "tags": [ "x_refsource_MISC" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "tags": [ "x_refsource_MISC" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "name": "[oss-security] 20211011 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "name": "FEDORA-2021-2a10bc68a4", "tags": [ "vendor-advisory", "x_refsource_FEDORA" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "name": "FEDORA-2021-aaf90ef84a", "tags": [ "vendor-advisory", "x_refsource_FEDORA" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "name": "[oss-security] 20211015 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "name": "[oss-security] 20211016 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "tags": [ "x_refsource_MISC" ], "url": "https://www.oracle.com/security-alerts/cpujan2022.html" }, { "tags": [ "x_refsource_CONFIRM" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "tags": [ "x_refsource_MISC" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "tags": [ "x_refsource_MISC" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "name": "GLSA-202208-20", "tags": [ "vendor-advisory", "x_refsource_GENTOO" ], "url": "https://security.gentoo.org/glsa/202208-20" } ], "source": { "discovery": "UNKNOWN" }, "timeline": [ { "lang": "en", "time": "2021-09-29T00:00:00.000Z", "value": "reported" }, { "lang": "en", "time": "2021-10-01T00:00:00.000Z", "value": "fixed by r1893775 in 2.4.50" } ], "title": "Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "x_generator": { "engine": "Vulnogram 0.0.9" }, "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "security@apache.org", "ID": "CVE-2021-41773", "STATE": "PUBLIC", "TITLE": "Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "Apache HTTP Server", "version": { "version_data": [ { "version_affected": "=", "version_name": "Apache HTTP Server 2.4", "version_value": "2.4.49" } ] } } ] }, "vendor_name": "Apache Software Foundation" } ] } }, "credit": [ { "lang": "eng", "value": "This issue was reported by Ash Daulton along with the cPanel Security Team" } ], "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013." } ] }, "generator": { "engine": "Vulnogram 0.0.9" }, "impact": [ { "other": "critical" } ], "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)" } ] } ] }, "references": { "reference_data": [ { "name": "https://httpd.apache.org/security/vulnerabilities_24.html", "refsource": "MISC", "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "name": "[httpd-users] 20211005 [users@httpd] CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "refsource": "MLIST", "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f@%3Cusers.httpd.apache.org%3E" }, { "name": "[announce] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "refsource": "MLIST", "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45@%3Cannounce.apache.org%3E" }, { "name": "[oss-security] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "name": "[oss-security] 20211007 RE: CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "name": "[announce] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837@%3Cannounce.apache.org%3E" }, { "name": "[httpd-users] 20211007 [users@httpd] CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb@%3Cusers.httpd.apache.org%3E" }, { "name": "[oss-security] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "name": "20211007 Apache HTTP Server Vulnerabilties: October 2021", "refsource": "CISCO", "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "name": "[httpd-cvs] 20211008 [httpd-site] branch main updated: * Align with CVE-2021-42013 based on the latest findings", "refsource": "MLIST", "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3@%3Ccvs.httpd.apache.org%3E" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "name": "[oss-security] 20211009 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "name": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html", "refsource": "MISC", "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "name": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html", "refsource": "MISC", "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "name": "[oss-security] 20211011 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "name": "FEDORA-2021-2a10bc68a4", "refsource": "FEDORA", "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "name": "FEDORA-2021-aaf90ef84a", "refsource": "FEDORA", "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "name": "[oss-security] 20211015 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "name": "[oss-security] 20211016 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "name": "https://www.oracle.com/security-alerts/cpujan2022.html", "refsource": "MISC", "url": "https://www.oracle.com/security-alerts/cpujan2022.html" }, { "name": "https://security.netapp.com/advisory/ntap-20211029-0009/", "refsource": "CONFIRM", "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "name": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html", "refsource": "MISC", "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "name": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html", "refsource": "MISC", "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "name": "GLSA-202208-20", "refsource": "GENTOO", "url": "https://security.gentoo.org/glsa/202208-20" } ] }, "source": { "discovery": "UNKNOWN" }, "timeline": [ { "lang": "en", "time": "2021-09-29T00:00:00.000Z", "value": "reported" }, { "lang": "en", "time": "2021-10-01T00:00:00.000Z", "value": "fixed by r1893775 in 2.4.50" } ] } } }, "cveMetadata": { "assignerOrgId": "f0158376-9dc2-43b6-827c-5f631a4d8d09", "assignerShortName": "apache", "cveId": "CVE-2021-41773", "datePublished": "2021-10-05T08:40:12.000Z", "dateReserved": "2021-09-29T00:00:00.000Z", "dateUpdated": "2025-10-21T23:25:30.864Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2021-41773", "cwes": [ "CWE-22" ], "dateAdded": "2021-11-03", "dueDate": "2021-11-17", "forensicTriage": "No", "knownRansomwareCampaignUse": "Known", "notes": "https://nvd.nist.gov/vuln/detail/CVE-2021-41773", "product": "HTTP Server", "requiredAction": "Apply updates per vendor instructions.", "shortDescription": "Apache HTTP Server contains a path traversal vulnerability that allows an attacker to perform remote code execution if files outside directories configured by Alias-like directives are not under default \ufffdrequire all denied\ufffd or if CGI scripts are enabled. The original patch issued under this CVE ID is insufficient, please review remediation information under CVE-2021-42013.", "vendorProject": "Apache", "vulnerabilityName": "Apache HTTP Server Path Traversal Vulnerability" }, "epss": { "cve": "CVE-2021-41773", "date": "2026-11-09", "epss": "0.99992", "percentile": "0.99986" }, "fkie_nvd": { "cisaActionDue": "2021-11-17", "cisaExploitAdd": "2021-11-03", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Apache HTTP Server Path Traversal Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*", "matchCriteriaId": "B201CFB2-F626-4DD0-9F6A-DFE8F64203E2", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:fedoraproject:fedora:34:*:*:*:*:*:*:*", "matchCriteriaId": "A930E247-0B43-43CB-98FF-6CE7B8189835", "vulnerable": true }, { "criteria": "cpe:2.3:o:fedoraproject:fedora:35:*:*:*:*:*:*:*", "matchCriteriaId": "80E516C0-98A4-4ADE-B69F-66A772E2BAAA", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.1:*:*:*:*:*:*:*", "matchCriteriaId": "82EA4BA7-C38B-4AF3-8914-9E3D089EBDD4", "vulnerable": true }, { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.2:*:*:*:*:*:*:*", "matchCriteriaId": "B9C9BC66-FA5F-4774-9BDA-7AB88E2839C4", "vulnerable": true }, { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.3:*:*:*:*:*:*:*", "matchCriteriaId": "7F69B9A5-F21B-4904-9F27-95C0F7A628E3", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:netapp:cloud_backup:-:*:*:*:*:*:*:*", "matchCriteriaId": "5C2089EE-5D7F-47EC-8EA5-0F69790564C4", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "descriptions": [ { "lang": "en", "value": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013." }, { "lang": "es", "value": "Se ha encontrado un fallo en un cambio realizado en la normalizaci\u00f3n de rutas en Apache HTTP Server 2.4.49. Un atacante podr\u00eda utilizar un ataque de recorrido para asignar URLs a archivos fuera de los directorios configurados por las directivas tipo Alias. Si los archivos fuera de estos directorios no est\u00e1n protegidos por la configuraci\u00f3n habitual por defecto \"require all denied\", estas peticiones pueden tener \u00e9xito. Si los scripts CGI tambi\u00e9n est\u00e1n habilitados para estas rutas alias, esto podr\u00eda permitir la ejecuci\u00f3n remota de c\u00f3digo. Se sabe que este problema ha sido explotado en la naturaleza. Este problema s\u00f3lo afecta a Apache 2.4.49 y no a versiones anteriores. La correcci\u00f3n en Apache HTTP Server 2.4.50 es incompleta, v\u00e9ase CVE-2021-42013" } ], "id": "CVE-2021-41773", "lastModified": "2024-11-21T06:26:44.420", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "MEDIUM", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "NONE", "baseScore": 4.3, "confidentialityImpact": "PARTIAL", "integrityImpact": "NONE", "vectorString": "AV:N/AC:M/Au:N/C:P/I:N/A:N", "version": "2.0" }, "exploitabilityScore": 8.6, "impactScore": 2.9, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2021-10-05T09:15:07.593", "references": [ { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "source": "security@apache.org", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "source": "security@apache.org", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "source": "security@apache.org", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "source": "security@apache.org", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/202208-20" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "source": "security@apache.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpujan2022.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/202208-20" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpujan2022.html" } ], "sourceIdentifier": "security@apache.org", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "security@apache.org", "type": "Secondary" }, { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "microsoft_vex": { "current_release_date": "2021-10-13T00:00:00.000Z", "cve": "CVE-2021-41773", "id": "msrc_CVE-2021-41773", "initial_release_date": "2021-10-02T00:00:00.000Z", "product_status:fixed": "1", "product_status:known_affected": "1", "source": "Microsoft CSAF VEX", "status": "final", "title": "Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "url": "https://msrc.microsoft.com/csaf/vex/2021/msrc_cve-2021-41773.json", "version": "1" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "Apache HTTP Server", "vendor": "Apache Software Foundation", "versions": [ { "status": "affected", "version": "Apache HTTP Server 2.4 2.4.49" } ] } ], "source": "security@apache.org" } ], "cisaActionDue": "2021-11-17", "cisaExploitAdd": "2021-11-03", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Apache HTTP Server Path Traversal Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*", "matchCriteriaId": "B201CFB2-F626-4DD0-9F6A-DFE8F64203E2", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:fedoraproject:fedora:34:*:*:*:*:*:*:*", "matchCriteriaId": "A930E247-0B43-43CB-98FF-6CE7B8189835", "vulnerable": true }, { "criteria": "cpe:2.3:o:fedoraproject:fedora:35:*:*:*:*:*:*:*", "matchCriteriaId": "80E516C0-98A4-4ADE-B69F-66A772E2BAAA", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.1:*:*:*:*:*:*:*", "matchCriteriaId": "82EA4BA7-C38B-4AF3-8914-9E3D089EBDD4", "vulnerable": true }, { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.2:*:*:*:*:*:*:*", "matchCriteriaId": "B9C9BC66-FA5F-4774-9BDA-7AB88E2839C4", "vulnerable": true }, { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.3:*:*:*:*:*:*:*", "matchCriteriaId": "7F69B9A5-F21B-4904-9F27-95C0F7A628E3", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:netapp:cloud_backup:-:*:*:*:*:*:*:*", "matchCriteriaId": "5C2089EE-5D7F-47EC-8EA5-0F69790564C4", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013." }, { "lang": "es", "value": "Se ha encontrado un fallo en un cambio realizado en la normalizaci\u00f3n de rutas en Apache HTTP Server 2.4.49. Un atacante podr\u00eda utilizar un ataque de recorrido para asignar URLs a archivos fuera de los directorios configurados por las directivas tipo Alias. Si los archivos fuera de estos directorios no est\u00e1n protegidos por la configuraci\u00f3n habitual por defecto \"require all denied\", estas peticiones pueden tener \u00e9xito. Si los scripts CGI tambi\u00e9n est\u00e1n habilitados para estas rutas alias, esto podr\u00eda permitir la ejecuci\u00f3n remota de c\u00f3digo. Se sabe que este problema ha sido explotado en la naturaleza. Este problema s\u00f3lo afecta a Apache 2.4.49 y no a versiones anteriores. La correcci\u00f3n en Apache HTTP Server 2.4.50 es incompleta, v\u00e9ase CVE-2021-42013" } ], "id": "CVE-2021-41773", "lastModified": "2026-06-17T04:08:53.933", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "MEDIUM", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "NONE", "baseScore": 4.3, "confidentialityImpact": "PARTIAL", "integrityImpact": "NONE", "vectorString": "AV:N/AC:M/Au:N/C:P/I:N/A:N", "version": "2.0" }, "exploitabilityScore": 8.6, "impactScore": 2.9, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2021-41773", "options": [ { "exploitation": "active" }, { "automatable": "yes" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-02-04T14:41:10.766482Z", "version": "2.0.3" } } ] }, "published": "2021-10-05T09:15:07.593", "references": [ { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "source": "security@apache.org", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "source": "security@apache.org", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "source": "security@apache.org", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "source": "security@apache.org", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/202208-20" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "source": "security@apache.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpujan2022.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/202208-20" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third
 
-### [(SiberKapan) CVE-2025-31324 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2025-31324)
+### [(SiberKapan) CVE-2023-1389 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2023-1389)
 2026-12-15 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
 
-> com/news/security/sap-fixes-suspected-netweaver-zero-day-exploited-in-attacks/" }, { "url": "https://onapsis
+> This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of TP-Link Archer AX21 routers
 
-{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2025-31324", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-04-24T00:00:00+00:00", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2025-04-29", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-31324" }, "type": "kev" } } ], "providerMetadata": { "dateUpdated": "2026-08-04T03:55:48.709Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "technical-description" ], "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" }, { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-31324" } ], "timeline": [ { "lang": "en", "time": "2025-04-29T00:00:00.000Z", "value": "CVE-2025-31324 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" }, { "providerMetadata": { "dateUpdated": "2025-05-02T17:13:30.650Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "url": "https://www.theregister.com/2025/04/25/sap_netweaver_patch/" }, { "url": "https://www.bleepingcomputer.com/news/security/sap-fixes-suspected-netweaver-zero-day-exploited-in-attacks/" }, { "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" } ], "title": "CVE Program Container", "x_generator": { "engine": "ADPogram 0.0.1" } } ], "cna": { "affected": [ { "defaultStatus": "unaffected", "product": "SAP NetWeaver (Visual Composer development server)", "vendor": "SAP_SE", "versions": [ { "status": "affected", "version": "VCFRAMEWORK 7.50" } ] } ], "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "\u003cp\u003eSAP NetWeaver Visual Composer Metadata Uploader is not protected with a proper authorization, allowing unauthenticated agent to upload potentially malicious executable binaries that could severely harm the host system. This could significantly affect the confidentiality, integrity, and availability of the targeted system.\u003c/p\u003e" } ], "value": "SAP NetWeaver Visual Composer Metadata Uploader is not protected with a proper authorization, allowing unauthenticated agent to upload potentially malicious executable binaries that could severely harm the host system. This could significantly affect the confidentiality, integrity, and availability of the targeted system." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 10, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-434", "description": "CWE-434: Unrestricted Upload of File with Dangerous Type", "lang": "eng", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-04-24T16:50:27.706Z", "orgId": "e4686d1a-f260-4930-ac4c-2f5c992778dd", "shortName": "sap" }, "references": [ { "url": "https://me.sap.com/notes/3594142" }, { "url": "https://url.sap/sapsecuritypatchday" } ], "source": { "discovery": "UNKNOWN" }, "title": "Missing Authorization check in SAP NetWeaver (Visual Composer development server)", "x_generator": { "engine": "Vulnogram 0.2.0" } } }, "cveMetadata": { "assignerOrgId": "e4686d1a-f260-4930-ac4c-2f5c992778dd", "assignerShortName": "sap", "cveId": "CVE-2025-31324", "datePublished": "2025-04-24T16:50:27.706Z", "dateReserved": "2025-03-27T23:02:06.906Z", "dateUpdated": "2026-08-04T03:55:48.709Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2025-31324", "cwes": [ "CWE-434" ], "dateAdded": "2025-04-29", "dueDate": "2025-05-20", "forensicTriage": "No", "knownRansomwareCampaignUse": "Known", "notes": "https://me.sap.com/notes/3594142 ; https://nvd.nist.gov/vuln/detail/CVE-2025-31324", "product": "NetWeaver", "requiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.", "shortDescription": "SAP NetWeaver Visual Composer Metadata Uploader contains an unrestricted file upload vulnerability that allows an unauthenticated agent to upload potentially malicious executable binaries.", "vendorProject": "SAP", "vulnerabilityName": "SAP NetWeaver Unrestricted File Upload Vulnerability" }, "epss": { "cve": "CVE-2025-31324", "date": "2026-11-26", "epss": "0.22853", "percentile": "0.98241" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "defaultStatus": "unaffected", "product": "SAP NetWeaver (Visual Composer development server)", "vendor": "SAP_SE", "versions": [ { "status": "affected", "version": "VCFRAMEWORK 7.50" } ] } ], "source": "cna@sap.com" } ], "cisaActionDue": "2025-05-20", "cisaExploitAdd": "2025-04-29", "cisaRequiredAction": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable.", "cisaVulnerabilityName": "SAP NetWeaver Unrestricted File Upload Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:sap:netweaver:7.50:*:*:*:*:*:*:*", "matchCriteriaId": "F2B37045-2FB7-49BB-AE38-B84FAA6ADFB0", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "SAP NetWeaver Visual Composer Metadata Uploader is not protected with a proper authorization, allowing unauthenticated agent to upload potentially malicious executable binaries that could severely harm the host system. This could significantly affect the confidentiality, integrity, and availability of the targeted system." }, { "lang": "es", "value": "SAP NetWeaver Visual Composer Metadata Uploader no cuenta con la protecci\u00f3n adecuada, lo que permite que agentes no autenticados carguen archivos binarios ejecutables potencialmente maliciosos que podr\u00edan da\u00f1ar gravemente el sistema host. Esto podr\u00eda afectar significativamente la confidencialidad, la integridad y la disponibilidad del sistema objetivo." } ], "id": "CVE-2025-31324", "lastModified": "2026-08-04T05:16:34.557", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 10.0, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 6.0, "source": "cna@sap.com", "type": "Secondary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2025-31324", "options": [ { "exploitation": "active" }, { "automatable": "yes" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-04-24T00:00:00+00:00", "version": "2.0.3" } } ] }, "published": "2025-04-24T17:15:35.913", "references": [ { "source": "cna@sap.com", "tags": [ "Permissions Required" ], "url": "https://me.sap.com/notes/3594142" }, { "source": "cna@sap.com", "tags": [ "Vendor Advisory" ], "url": "https://url.sap/sapsecuritypatchday" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Press/Media Coverage" ], "url": "https://www.bleepingcomputer.com/news/security/sap-fixes-suspected-netweaver-zero-day-exploited-in-attacks/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Press/Media Coverage" ], "url": "https://www.theregister.com/2025/04/25/sap_netweaver_patch/" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "Third Party Advisory" ], "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-31324" } ], "sourceIdentifier": "cna@sap.com", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-434" } ], "source": "cna@sap.com", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2026-03-27T08:45:35+00:00", "cve": "CVE-2025-31324", "id": "CVE-2025-31324", "initial_release_date": "2025-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "Missing Authorization check in SAP NetWeaver (Visual Composer development server)", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2025/cve-2025-31324.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2025-05-02T17:13:30.650Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "url": "https://www.theregister.com/2025/04/25/sap_netweaver_patch/" }, { "url": "https://www.bleepingcomputer.com/news/security/sap-fixes-suspected-netweaver-zero-day-exploited-in-attacks/" }, { "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" } ], "title": "CVE Program Container", "x_generator": { "engine": "ADPogram 0.0.1" } }, { "metrics": [ { "other": { "content": { "id": "CVE-2025-31324", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-04-30T03:56:21.966706Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2025-04-29", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-31324" }, "type": "kev" } } ], "providerMetadata": { "dateUpdated": "2025-04-24T17:44:44.252Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "technical-description" ], "url": "https://onapsis.com/blog/active-exploitation-of-sap-vulnerability-cve-2025-31324/" }, { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-31324" } ], "timeline": [ { "lang": "en", "time": "2025-04-29T00:00:00.000Z", "value": "CVE-2025-31324 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unaffected", "product": "SAP NetWeaver (Visual Composer development server)", "vendor": "SAP_SE", "versions": [ { "status": "affected", "version": "VCFRAMEWORK 7.50" } ] } ], "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "\u003cp\u003eSAP NetWeaver Visual Composer Metadata Uploader is not protected with a proper authorization, allowing unauthenticated agent to upload potentially malicious executable binaries that could severely harm the host system. This could significantly affect the confidentiality, integrity, and availability of the targeted system.\u003c/p\u003e" } ], "value": "SAP NetWeaver Visual Composer Metadata Uploader is not protected with a proper authorization, allowing unauthenticated agent to upload potentially malicious executable binaries that could severely harm the host system. This could significantly affect the confidentiality, integrity, and availability of the targeted system." } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 10, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-434", "description": "CWE-434: Unrestricted Upload of File with Dangerous Type", "lang": "eng", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-04-24T16:50:27.706Z", "orgId": "e4686d1a-f260-4930-ac4c-2f5c992778dd", "shortName": "sap" }, "references": [ { "url": "https://me.sap.com/notes/3594142" }, { "url": "https://url.sap/sapsecuritypatchday" } ], "source": { "discovery": "UNKNOWN" }, "title": "Missing Authorization check in SAP NetWeaver (Visual Composer development server)", "x_generator": { "engine": "Vulnogram 0.2.0" } } }, "cveMetadata": { "assignerOrgId": "e4686d1a-f260-4930-ac4c-2f5c992778dd", "assignerShortName": "sap", "cveId": "CVE-2025-31324", "datePublished": "2025-04-24T16:50:27.706Z", "dateReserved": "2025-03-27T23:02:06.906Z", "dateUpdated": "2026-08-04T03:55:48.709Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
+{ "@context": { "@vocab": "https://www.variotdbs.pl/ref/VARIoTentry#", "affected_products": { "@id": "https://www.variotdbs.pl/ref/affected_products" }, "configurations": { "@id": "https://www.variotdbs.pl/ref/configurations" }, "credits": { "@id": "https://www.variotdbs.pl/ref/credits" }, "cvss": { "@id": "https://www.variotdbs.pl/ref/cvss/" }, "description": { "@id": "https://www.variotdbs.pl/ref/description/" }, "external_ids": { "@id": "https://www.variotdbs.pl/ref/external_ids/" }, "iot": { "@id": "https://www.variotdbs.pl/ref/iot/" }, "iot_taxonomy": { "@id": "https://www.variotdbs.pl/ref/iot_taxonomy/" }, "patch": { "@id": "https://www.variotdbs.pl/ref/patch/" }, "problemtype_data": { "@id": "https://www.variotdbs.pl/ref/problemtype_data/" }, "references": { "@id": "https://www.variotdbs.pl/ref/references/" }, "sources": { "@id": "https://www.variotdbs.pl/ref/sources/" }, "sources_release_date": { "@id": "https://www.variotdbs.pl/ref/sources_release_date/" }, "sources_update_date": { "@id": "https://www.variotdbs.pl/ref/sources_update_date/" }, "threat_type": { "@id": "https://www.variotdbs.pl/ref/threat_type/" }, "title": { "@id": "https://www.variotdbs.pl/ref/title/" }, "type": { "@id": "https://www.variotdbs.pl/ref/type/" } }, "@id": "https://www.variotdbs.pl/vuln/VAR-202303-1268", "affected_products": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/affected_products#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "model": "archer ax21", "scope": null, "trust": 1.5, "vendor": "tp link", "version": null }, { "model": "archer ax21", "scope": "lt", "trust": 1.0, "vendor": "tp link", "version": "1.1.4" }, { "model": "archer ax21", "scope": "eq", "trust": 0.8, "vendor": "tp link", "version": null }, { "model": "archer ax21", "scope": "eq", "trust": 0.8, "vendor": "tp link", "version": "archer ax21 firmware 1.1.4" }, { "model": "archer ax21 ax1800 build", "scope": "lt", "trust": 0.6, "vendor": "tp link", "version": "1.1.420230219" } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" } ] }, "configurations": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/configurations#", "children": { "@container": "@list" }, "cpe_match": { "@container": "@list" }, "data": { "@container": "@list" }, "nodes": { "@container": "@list" } }, "data": [ { "CVE_data_version": "4.0", "nodes": [ { "children": [ { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:o:tp-link:archer_ax21_firmware:*:*:*:*:*:*:*:*", "cpe_name": [], "versionEndExcluding": "1.1.4", "vulnerable": true } ], "operator": "OR" }, { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:h:tp-link:archer_ax21:-:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": false } ], "operator": "OR" } ], "cpe_match": [], "operator": "AND" } ] } ], "sources": [ { "db": "NVD", "id": "CVE-2023-1389" } ] }, "credits": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/credits#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "rskvp93, Q5Ca, and hoangnx99 from VcsLab of Viettel Cyber Security and Pham Nguyen Ngoc Bien \u0026 Dang Minh Tri from Qrious Secure", "sources": [ { "db": "ZDI", "id": "ZDI-23-451" } ], "trust": 0.7 }, "cve": "CVE-2023-1389", "cvss": { "@context": { "cvssV2": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV2#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV2" }, "cvssV3": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV3#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV3/" }, "severity": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/cvss/severity#" }, "@id": "https://www.variotdbs.pl/ref/cvss/severity" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "cvssV2": [ { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "CNVD", "availabilityImpact": "COMPLETE", "baseScore": 10.0, "confidentialityImpact": "COMPLETE", "exploitabilityScore": 10.0, "id": "CNVD-2023-17902", "impactScore": 10.0, "integrityImpact": "COMPLETE", "severity": "HIGH", "trust": 0.6, "vectorString": "AV:N/AC:L/Au:N/C:C/I:C/A:C", "version": "2.0" } ], "cvssV3": [ { "attackComplexity": "LOW", "attackVector": "ADJACENT_NETWORK", "author": "NVD", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "exploitabilityScore": 2.8, "impactScore": 5.9, "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "trust": 1.0, "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, { "attackComplexity": "Low", "attackVector": "Adjacent Network", "author": "NVD", "availabilityImpact": "High", "baseScore": 8.8, "baseSeverity": "High", "confidentialityImpact": "High", "exploitabilityScore": null, "id": "CVE-2023-1389", "impactScore": null, "integrityImpact": "High", "privilegesRequired": "None", "scope": "Unchanged", "trust": 0.8, "userInteraction": "None", "vectorString": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.0" }, { "attackComplexity": "LOW", "attackVector": "ADJACENT", "author": "ZDI", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "exploitabilityScore": 2.8, "id": "CVE-2023-1389", "impactScore": 5.9, "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "trust": 0.7, "userInteraction": "NONE", "vectorString": "AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.0" } ], "severity": [ { "author": "NVD", "id": "CVE-2023-1389", "trust": 1.8, "value": "HIGH" }, { "author": "ZDI", "id": "CVE-2023-1389", "trust": 0.7, "value": "HIGH" }, { "author": "CNVD", "id": "CNVD-2023-17902", "trust": 0.6, "value": "HIGH" }, { "author": "CNNVD", "id": "CNNVD-202303-1280", "trust": 0.6, "value": "HIGH" } ] } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "description": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/description#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "TP-Link Archer AX21 (AX1800) firmware versions before 1.1.4 Build 20230219 contained a command injection vulnerability in the country form of the /cgi-bin/luci;stok=/locale endpoint on the web management interface. Specifically, the country parameter of the write operation was not sanitized before being used in a call to popen(), allowing an unauthenticated attacker to inject commands, which would be run as root, with a simple POST request. (DoS) It may be in a state. This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of TP-Link Archer AX21 routers. Authentication is not required to exploit this vulnerability.The specific flaw exists within the merge_country_config function. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute arbitrary code in the context of root. TP-Link Archer AX21 AX1800 is a TP-Link WIFI6 router. \n\r\n\r\nThere is a command injection vulnerability in TP-Link Archer AX21 AX1800. The vulnerability comes from not filtering user input", "sources": [ { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" } ], "trust": 2.88 }, "external_ids": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/external_ids#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "db": "NVD", "id": "CVE-2023-1389", "trust": 4.6 }, { "db": "TENABLE", "id": "TRA-2023-11", "trust": 2.5 }, { "db": "PACKETSTORM", "id": "174131", "trust": 1.8 }, { "db": "JVNDB", "id": "JVNDB-2023-005522", "trust": 0.8 }, { "db": "ZDI_CAN", "id": "ZDI-CAN-19557", "trust": 0.7 }, { "db": "ZDI", "id": "ZDI-23-451", "trust": 0.7 }, { "db": "SEEBUG", "id": "SSVID-99657", "trust": 0.6 }, { "db": "CNVD", "id": "CNVD-2023-17902", "trust": 0.6 }, { "db": "CNNVD", "id": "CNNVD-202303-1280", "trust": 0.6 }, { "db": "VULMON", "id": "CVE-2023-1389", "trust": 0.1 } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "id": "VAR-202303-1268", "iot": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": true, "sources": [ { "db": "CNVD", "id": "CNVD-2023-17902" } ], "trust": 0.06 }, "iot_taxonomy": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot_taxonomy#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "category": [ "Network device" ], "sub_category": null, "trust": 0.6 } ], "sources": [ { "db": "CNVD", "id": "CNVD-2023-17902" } ] }, "last_update_date": "2023-12-18T14:03:24.829000Z", "patch": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/patch#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "title": "TP-Link has issued an update to correct this vulnerability.#Firmware", "trust": 0.7, "url": "https://www.tp-link.com/us/support/download/archer-ax21/v3/" }, { "title": "Patch for TP-Link Archer AX21 AX1800 Command Injection Vulnerability", "trust": 0.6, "url": "https://www.cnvd.org.cn/patchinfo/show/415346" }, { "title": "TP-LINK Archer AX21 Fixes for command injection vulnerabilities", "trust": 0.6, "url": "http://123.124.177.30/web/xxk/bdxqbyid.tag?id=229752" } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "problemtype_data": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/problemtype_data#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "problemtype": "CWE-77", "trust": 1.0 }, { "problemtype": "Command injection (CWE-77) [NVD evaluation ]", "trust": 0.8 } ], "sources": [ { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" } ] }, "references": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/references#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "trust": 2.5, "url": "https://www.tenable.com/security/research/tra-2023-11" }, { "trust": 1.8, "url": "http://packetstormsecurity.com/files/174131/tp-link-archer-ax21-command-injection.html" }, { "trust": 0.8, "url": "https://nvd.nist.gov/vuln/detail/cve-2023-1389" }, { "trust": 0.8, "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog" }, { "trust": 0.7, "url": "https://www.tp-link.com/us/support/download/archer-ax21/v3/" }, { "trust": 0.6, "url": "https://www.seebug.org/vuldb/ssvid-99657" }, { "trust": 0.6, "url": "https://cxsecurity.com/cveshow/cve-2023-1389/" }, { "trust": 0.1, "url": "https://nvd.nist.gov" } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "sources": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#", "data": { "@container": "@list" } }, "data": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "sources_release_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_release_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2023-04-24T00:00:00", "db": "ZDI", "id": "ZDI-23-451" }, { "date": "2023-03-17T00:00:00", "db": "CNVD", "id": "CNVD-2023-17902" }, { "date": "2023-03-15T00:00:00", "db": "VULMON", "id": "CVE-2023-1389" }, { "date": "2023-11-08T00:00:00", "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "date": "2023-03-15T23:15:09.403000", "db": "NVD", "id": "CVE-2023-1389" }, { "date": "2023-03-15T00:00:00", "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "sources_update_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_update_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2023-04-24T00:00:00", "db": "ZDI", "id": "ZDI-23-451" }, { "date": "2023-03-17T00:00:00", "db": "CNVD", "id": "CNVD-2023-17902" }, { "date": "2023-03-16T00:00:00", "db": "VULMON", "id": "CVE-2023-1389" }, { "date": "2023-11-08T07:24:00", "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "date": "2023-08-11T15:15:09.760000", "db": "NVD", "id": "CVE-2023-1389" }, { "date": "2023-03-22T00:00:00", "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "threat_type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/threat_type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "remote or local", "sources": [ { "db": "CNNVD", "id": "CNNVD-202303-1280" } ], "trust": 0.6 }, "title": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/title#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "TP-LINK\u00a0Technologies\u00a0 of \u00a0archer\u00a0ax21\u00a0 Command injection vulnerability in firmware", "sources": [ { "db": "JVNDB", "id": "JVNDB-2023-005522" } ], "trust": 0.8 }, "type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "command injection", "sources": [ { "db": "CNNVD", "id": "CNNVD-202303-1280" } ], "trust": 0.6 } }
 
 ### [Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response](https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response)
 2026-12-15 · Sophos Blogs · Sophos
@@ -13181,30 +14147,6 @@ Okta’s response
 
 The necessary patches have been deployed across Okta’s production environments. Auth0 environments were not affected and did not require patching.
 
-### [(CISA) CVE-2026-123903 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-123903)
-2026-12-15 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · 5 sources · full text
-
-> An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially...
-
-CVE-2026-123903
-
-Catalog: CISA
-
-Status: Confirmed
-
-Exploited: Yes
-
-Status Updated: 2026-12-15 00:00 UTC
-
-Evidence Sources: 1
-
-First Seen: 2026-12-15
-
-Asserted: 2026-12-15
-
-Scope Notes: Broadcom VMware vCenter Server Improper Authentication Vulnerability | Affected: Broadcom / VMware vCenter Server | Description: Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information. | Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. | Due date: 2026-12-18 | Known ransomware campaign use (KEV): Unknown | Notes (KEV): https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123903
-
 ### [(CISA) CVE-2026-142119 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-142119)
 2026-12-15 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
@@ -13228,6 +14170,30 @@ First Seen: 2026-12-15
 Asserted: 2026-12-15
 
 Scope Notes: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability | Affected: ONLYOFFICE / Workspace | Description: ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account. | Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. | Due date: 2026-12-18 | Known ransomware campaign use (KEV): Unknown | Notes (KEV): https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142119
+
+### [(CISA) CVE-2026-123903 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-123903)
+2026-12-15 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · 6 sources · full text
+
+> An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially...
+
+CVE-2026-123903
+
+Catalog: CISA
+
+Status: Confirmed
+
+Exploited: Yes
+
+Status Updated: 2026-12-15 00:00 UTC
+
+Evidence Sources: 1
+
+First Seen: 2026-12-15
+
+Asserted: 2026-12-15
+
+Scope Notes: Broadcom VMware vCenter Server Improper Authentication Vulnerability | Affected: Broadcom / VMware vCenter Server | Description: Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information. | Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. | Due date: 2026-12-18 | Known ransomware campaign use (KEV): Unknown | Notes (KEV): https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-123903
 
 ### [Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw](https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528)
 2026-12-14 · The Register Security
@@ -14740,14 +15706,6 @@ Evidence: first-party · single source · full text
 > com/vulnerability/53f493e9-273b-4349-8a59-f2207e8f8f30" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": ( "Exploit", "Third Party Advisory" ), "url": "https://wpscan
 
 { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-02T23:40:03.723Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://wpscan.com/vulnerability/53f493e9-273b-4349-8a59-f2207e8f8f30" } ], "title": "CVE Program Container" } ], "cna": { "affected": [ { "product": "KiviCare \u2013 Clinic \u0026 Patient Management System (EHR)", "vendor": "Unknown", "versions": [ { "lessThan": "2.3.9", "status": "affected", "version": "2.3.9", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "value": "cydave" } ], "descriptions": [ { "lang": "en", "value": "The KiviCare WordPress plugin before 2.3.9 does not sanitise and escape some parameters before using them in SQL statements via the ajax_post AJAX action with the get_doctor_details route, leading to SQL Injections exploitable by unauthenticated users" } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-89", "description": "CWE-89 SQL Injection", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2022-06-13T12:41:32.000Z", "orgId": "1bfdd5d7-9bf6-4a53-96ea-42e2716d7a81", "shortName": "WPScan" }, "references": [ { "tags": [ "x_refsource_MISC" ], "url": "https://wpscan.com/vulnerability/53f493e9-273b-4349-8a59-f2207e8f8f30" } ], "source": { "discovery": "EXTERNAL" }, "title": "KiviCare \u003c 2.3.9 - Unauthenticated SQLi", "x_generator": "WPScan CVE Generator", "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "contact@wpscan.com", "ID": "CVE-2022-0786", "STATE": "PUBLIC", "TITLE": "KiviCare \u003c 2.3.9 - Unauthenticated SQLi" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "KiviCare \u2013 Clinic \u0026 Patient Management System (EHR)", "version": { "version_data": [ { "version_affected": "\u003c", "version_name": "2.3.9", "version_value": "2.3.9" } ] } } ] }, "vendor_name": "Unknown" } ] } }, "credit": [ { "lang": "eng", "value": "cydave" } ], "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "The KiviCare WordPress plugin before 2.3.9 does not sanitise and escape some parameters before using them in SQL statements via the ajax_post AJAX action with the get_doctor_details route, leading to SQL Injections exploitable by unauthenticated users" } ] }, "generator": "WPScan CVE Generator", "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "CWE-89 SQL Injection" } ] } ] }, "references": { "reference_data": [ { "name": "https://wpscan.com/vulnerability/53f493e9-273b-4349-8a59-f2207e8f8f30", "refsource": "MISC", "url": "https://wpscan.com/vulnerability/53f493e9-273b-4349-8a59-f2207e8f8f30" } ] }, "source": { "discovery": "EXTERNAL" } } } }, "cveMetadata": { "assignerOrgId": "1bfdd5d7-9bf6-4a53-96ea-42e2716d7a81", "assignerShortName": "WPScan", "cveId": "CVE-2022-0786", "datePublished": "2022-06-13T12:41:32.000Z", "dateReserved": "2022-02-28T00:00:00.000Z", "dateUpdated": "2024-08-02T23:40:03.723Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2022-0786", "date": "2026-12-14", "epss": "0.13271", "percentile": "0.96618" }, "fkie_nvd": { "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:iqonic:kivicare:*:*:*:*:*:wordpress:*:*", "matchCriteriaId": "36169CFF-E4A2-482C-9E02-B8B1DE7BEAB6", "versionEndExcluding": "2.3.9", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "descriptions": [ { "lang": "en", "value": "The KiviCare WordPress plugin before 2.3.9 does not sanitise and escape some parameters before using them in SQL statements via the ajax_post AJAX action with the get_doctor_details route, leading to SQL Injections exploitable by unauthenticated users" }, { "lang": "es", "value": "El plugin KiviCare de WordPress versiones anteriores a 2.3.9, no sanea ni escapa de algunos par\u00e1metros antes de usarlos en sentencias SQL por medio de la acci\u00f3n AJAX ajax_post con la ruta get_doctor_details, conllevando a inyecciones SQL explotables por usuarios no autenticados" } ], "id": "CVE-2022-0786", "lastModified": "2024-11-21T06:39:23.690", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2022-06-13T13:15:10.390", "references": [ { "source": "contact@wpscan.com", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://wpscan.com/vulnerability/53f493e9-273b-4349-8a59-f2207e8f8f30" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://wpscan.com/vulnerability/53f493e9-273b-4349-8a59-f2207e8f8f30" } ], "sourceIdentifier": "contact@wpscan.com", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-89" } ], "source": "contact@wpscan.com", "type": "Primary" } ] }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "KiviCare \u2013 Clinic \u0026 Patient Management System (EHR)", "vendor": "Unknown", "versions": [ { "lessThan": "2.3.9", "status": "affected", "version": "2.3.9", "versionType": "custom" } ] } ], "source": "contact@wpscan.com" } ], "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:iqonic:kivicare:*:*:*:*:*:wordpress:*:*", "matchCriteriaId": "36169CFF-E4A2-482C-9E02-B8B1DE7BEAB6", "versionEndExcluding": "2.3.9", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "The KiviCare WordPress plugin before 2.3.9 does not sanitise and escape some parameters before using them in SQL statements via the ajax_post AJAX action with the get_doctor_details route, leading to SQL Injections exploitable by unauthenticated users" }, { "lang": "es", "value": "El plugin KiviCare de WordPress versiones anteriores a 2.3.9, no sanea ni escapa de algunos par\u00e1metros antes de usarlos en sentencias SQL por medio de la acci\u00f3n AJAX ajax_post con la ruta get_doctor_details, conllevando a inyecciones SQL explotables por usuarios no autenticados" } ], "id": "CVE-2022-0786", "lastModified": "2026-06-17T04:21:15.570", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2022-06-13T13:15:10.390", "references": [ { "source": "contact@wpscan.com", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://wpscan.com/vulnerability/53f493e9-273b-4349-8a59-f2207e8f8f30" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://wpscan.com/vulnerability/53f493e9-273b-4349-8a59-f2207e8f8f30" } ], "sourceIdentifier": "contact@wpscan.com", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-89" } ], "source": "contact@wpscan.com", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2026-03-27T13:06:18+00:00", "cve": "CVE-2022-0786", "id": "CVE-2022-0786", "initial_release_date": "2022-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "KiviCare \u003c 2.3.9 - Unauthenticated SQLi", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2022/cve-2022-0786.json", "version": "3" } } }
-
-### [(Shadowserver) CVE-2024-3721 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2024-3721)
-2026-12-14 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · single source · full text
-
-> 99823" }, "fkie_nvd": { "descriptions": ( { "lang": "en", "value": "A vulnerability was found in TBK DVR-4104 and DVR-4216 up to 20240412 and classified as critical
-
-{ "containers": { "adp": [ { "affected": [ { "cpes": [ "cpe:2.3:h:tbkvision:tbk-dvr4104:-:*:*:*:*:*:*:*" ], "defaultStatus": "unknown", "product": "tbk-dvr4104", "vendor": "tbkvision", "versions": [ { "status": "affected", "version": "0" } ] }, { "cpes": [ "cpe:2.3:h:tbkvision:tbk-dvr4216:-:*:*:*:*:*:*:*" ], "defaultStatus": "unknown", "product": "tbk-dvr4216", "vendor": "tbkvision", "versions": [ { "status": "affected", "version": "0" } ] } ], "metrics": [ { "other": { "content": { "id": "CVE-2024-3721", "options": [ { "Exploitation": "poc" }, { "Automatable": "no" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2024-07-02T18:02:17.126892Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2024-07-02T20:26:58.762Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" }, { "providerMetadata": { "dateUpdated": "2024-08-01T20:20:00.692Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "name": "VDB-260573 | TBK DVR-4104/DVR-4216 os command injection", "tags": [ "vdb-entry", "technical-description", "x_transferred" ], "url": "https://vuldb.com/?id.260573" }, { "name": "VDB-260573 | CTI Indicators (IOB, IOC, TTP, IOA)", "tags": [ "signature", "permissions-required", "x_transferred" ], "url": "https://vuldb.com/?ctiid.260573" }, { "name": "Submit #314969 | TBK TBK DVR-4104, TBK DVR-4216 N/A Command Injection", "tags": [ "third-party-advisory", "x_transferred" ], "url": "https://vuldb.com/?submit.314969" }, { "tags": [ "exploit", "x_transferred" ], "url": "https://github.com/netsecfish/tbk_dvr_command_injection" } ], "title": "CVE Program Container" } ], "cna": { "affected": [ { "product": "DVR-4104", "vendor": "TBK", "versions": [ { "status": "affected", "version": "20240412" } ] }, { "product": "DVR-4216", "vendor": "TBK", "versions": [ { "status": "affected", "version": "20240412" } ] } ], "credits": [ { "lang": "en", "type": "reporter", "value": "netsecfish (VulDB User)" } ], "descriptions": [ { "lang": "en", "value": "A vulnerability was found in TBK DVR-4104 and DVR-4216 up to 20240412 and classified as critical. This issue affects some unknown processing of the file /device.rsp?opt=sys\u0026cmd=___S_O_S_T_R_E_A_MAX___. The manipulation of the argument mdb/mdc leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The identifier VDB-260573 was assigned to this vulnerability." }, { "lang": "de", "value": "Eine kritische Schwachstelle wurde in TBK DVR-4104 and DVR-4216 bis 20240412 gefunden. Betroffen davon ist ein unbekannter Prozess der Datei /device.rsp?opt=sys\u0026cmd=___S_O_S_T_R_E_A_MAX___. Mittels dem Manipulieren des Arguments mdb/mdc mit unbekannten Daten kann eine os command injection-Schwachstelle ausgenutzt werden. Die Umsetzung des Angriffs kann dabei \u00fcber das Netzwerk erfolgen. Der Exploit steht zur \u00f6ffentlichen Verf\u00fcgung." } ], "metrics": [ { "cvssV3_1": { "baseScore": 6.3, "baseSeverity": "MEDIUM", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L", "version": "3.1" } }, { "cvssV3_0": { "baseScore": 6.3, "baseSeverity": "MEDIUM", "vectorString": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L", "version": "3.0" } }, { "cvssV2_0": { "baseScore": 6.5, "vectorString": "AV:N/AC:L/Au:S/C:P/I:P/A:P", "version": "2.0" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-78", "description": "CWE-78 OS Command Injection", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2024-04-13T12:00:04.795Z", "orgId": "1af790b2-7ee1-4545-860a-a788eba489b5", "shortName": "VulDB" }, "references": [ { "name": "VDB-260573 | TBK DVR-4104/DVR-4216 os command injection", "tags": [ "vdb-entry", "technical-description" ], "url": "https://vuldb.com/?id.260573" }, { "name": "VDB-260573 | CTI Indicators (IOB, IOC, TTP, IOA)", "tags": [ "signature", "permissions-required" ], "url": "https://vuldb.com/?ctiid.260573" }, { "name": "Submit #314969 | TBK TBK DVR-4104, TBK DVR-4216 N/A Command Injection", "tags": [ "third-party-advisory" ], "url": "https://vuldb.com/?submit.314969" }, { "tags": [ "exploit" ], "url": "https://github.com/netsecfish/tbk_dvr_command_injection" } ], "timeline": [ { "lang": "en", "time": "2024-04-12T00:00:00.000Z", "value": "Advisory disclosed" }, { "lang": "en", "time": "2024-04-12T02:00:00.000Z", "value": "VulDB entry created" }, { "lang": "en", "time": "2024-04-12T19:25:37.000Z", "value": "VulDB entry last update" } ], "title": "TBK DVR-4104/DVR-4216 os command injection" } }, "cveMetadata": { "assignerOrgId": "1af790b2-7ee1-4545-860a-a788eba489b5", "assignerShortName": "VulDB", "cveId": "CVE-2024-3721", "datePublished": "2024-04-13T12:00:04.795Z", "dateReserved": "2024-04-12T17:19:17.559Z", "dateUpdated": "2024-08-01T20:20:00.692Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2024-3721", "date": "2026-11-26", "epss": "0.86489", "percentile": "0.99823" }, "fkie_nvd": { "descriptions": [ { "lang": "en", "value": "A vulnerability was found in TBK DVR-4104 and DVR-4216 up to 20240412 and classified as critical. This issue affects some unknown processing of the file /device.rsp?opt=sys\u0026cmd=___S_O_S_T_R_E_A_MAX___. The manipulation of the argument mdb/mdc leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The identifier VDB-260573 was assigned to this vulnerability." }, { "lang": "es", "value": "Se encontr\u00f3 una vulnerabilidad en TBK DVR-4104 y DVR-4216 hasta 20240412 y se clasific\u00f3 como cr\u00edtica. Este problema afecta un procesamiento desconocido del archivo /device.rsp?opt=sys\u0026amp;cmd=___S_O_S_T_R_E_A_MAX___. La manipulaci\u00f3n del argumento mdb/mdc conduce a la inyecci\u00f3n de comandos del sistema operativo. El ataque puede iniciarse de forma remota. El exploit ha sido divulgado al p\u00fablico y puede utilizarse. A esta vulnerabilidad se le asign\u00f3 el identificador VDB-260573." } ], "id": "CVE-2024-3721", "lastModified": "2024-11-21T09:30:14.630", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "SINGLE", "availabilityImpact": "PARTIAL", "baseScore": 6.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:S/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 8.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "cna@vuldb.com", "type": "Secondary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "LOW", "baseScore": 6.3, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "LOW", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L", "version": "3.1" }, "exploitabilityScore": 2.8, "impactScore": 3.4, "source": "cna@vuldb.com", "type": "Secondary" } ] }, "published": "2024-04-13T12:15:12.087", "references": [ { "source": "cna@vuldb.com", "url": "https://github.com/netsecfish/tbk_dvr_command_injection" }, { "source": "cna@vuldb.com", "url": "https://vuldb.com/?ctiid.260573" }, { "source": "cna@vuldb.com", "url": "https://vuldb.com/?id.260573" }, { "source": "cna@vuldb.com", "url": "https://vuldb.com/?submit.314969" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "https://github.com/netsecfish/tbk_dvr_command_injection" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "https://vuldb.com/?ctiid.260573" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "https://vuldb.com/?id.260573" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "https://vuldb.com/?submit.314969" } ], "sourceIdentifier": "cna@vuldb.com", "vulnStatus": "Awaiting Analysis", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-78" } ], "source": "cna@vuldb.com", "type": "Secondary" } ] }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "DVR-4104", "vendor": "TBK", "versions": [ { "status": "affected", "version": "20240412" } ] }, { "product": "DVR-4216", "vendor": "TBK", "versions": [ { "status": "affected", "version": "20240412" } ] } ], "source": "cna@vuldb.com" }, { "affectedData": [ { "cpes": [ "cpe:2.3:h:tbkvision:tbk-dvr4104:-:*:*:*:*:*:*:*" ], "defaultStatus": "unknown", "product": "tbk-dvr4104", "vendor": "tbkvision", "versions": [ { "status": "affected", "version": "0" } ] }, { "cpes": [ "cpe:2.3:h:tbkvision:tbk-dvr4216:-:*:*:*:*:*:*:*" ], "defaultStatus": "unknown", "product": "tbk-dvr4216", "vendor": "tbkvision", "versions": [ { "status": "affected", "version": "0" } ] } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "A vulnerability was found in TBK DVR-4104 and DVR-4216 up to 20240412 and classified as critical. This issue affects some unknown processing of the file /device.rsp?opt=sys\u0026cmd=___S_O_S_T_R_E_A_MAX___. The manipulation of the argument mdb/mdc leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The identifier VDB-260573 was assigned to this vulnerability." }, { "lang": "es", "value": "Se encontr\u00f3 una vulnerabilidad en TBK DVR-4104 y DVR-4216 hasta 20240412 y se clasific\u00f3 como cr\u00edtica. Este problema afecta un procesamiento desconocido del archivo /device.rsp?opt=sys\u0026amp;cmd=___S_O_S_T_R_E_A_MAX___. La manipulaci\u00f3n del argumento mdb/mdc conduce a la inyecci\u00f3n de comandos del sistema operativo. El ataque puede iniciarse de forma remota. El exploit ha sido divulgado al p\u00fablico y puede utilizarse. A esta vulnerabilidad se le asign\u00f3 el identificador VDB-260573." } ], "id": "CVE-2024-3721", "lastModified": "2026-06-17T07:44:52.320", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "SINGLE", "availabilityImpact": "PARTIAL", "baseScore": 6.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:S/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 8.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "cna@vuldb.com", "type": "Secondary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "LOW", "baseScore": 6.3, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "LOW", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L", "version": "3.1" }, "exploitabilityScore": 2.8, "impactScore": 3.4, "source": "cna@vuldb.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2024-3721", "options": [ { "exploitation": "poc" }, { "automatable": "no" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2024-07-02T18:02:17.126892Z", "version": "2.0.3" } } ] }, "published": "2024-04-13T12:15:12.087", "references": [ { "source": "cna@vuldb.com", "url": "https://github.com/netsecfish/tbk_dvr_command_injection" }, { "source": "cna@vuldb.com", "url": "https://vuldb.com/?ctiid.260573" }, { "source": "cna@vuldb.com", "url": "https://vuldb.com/?id.260573" }, { "source": "cna@vuldb.com", "url": "https://vuldb.com/?submit.314969" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "https://github.com/netsecfish/tbk_dvr_command_injection" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "https://vuldb.com/?ctiid.260573" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "https://vuldb.com/?id.260573" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "url": "https://vuldb.com/?submit.314969" } ], "sourceIdentifier": "cna@vuldb.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-78" } ], "source": "cna@vuldb.com", "type": "Secondary" } ] } }, "redhat_vex": { "current_release_date": "2025-05-28T21:38:48+00:00", "cve": "CVE-2024-3721", "id": "CVE-2024-3721", "initial_release_date": "2024-01-01T00:00:00+00:00", "product_status:known_not_affected": "1", "source": "Red Hat CSAF VEX", "status": "final", "title": "TBK DVR-4104/DVR-4216 os command injection", "url": "https://security.access.redhat.com/data/csaf/v2/vex/2024/cve-2024-3721.json", "version": "3" }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-01T20:20:00.692Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "name": "VDB-260573 | TBK DVR-4104/DVR-4216 os command injection", "tags": [ "vdb-entry", "technical-description", "x_transferred" ], "url": "https://vuldb.com/?id.260573" }, { "name": "VDB-260573 | CTI Indicators (IOB, IOC, TTP, IOA)", "tags": [ "signature", "permissions-required", "x_transferred" ], "url": "https://vuldb.com/?ctiid.260573" }, { "name": "Submit #314969 | TBK TBK DVR-4104, TBK DVR-4216 N/A Command Injection", "tags": [ "third-party-advisory", "x_transferred" ], "url": "https://vuldb.com/?submit.314969" }, { "tags": [ "exploit", "x_transferred" ], "url": "https://github.com/netsecfish/tbk_dvr_command_injection" } ], "title": "CVE Program Container" }, { "affected": [ { "cpes": [ "cpe:2.3:h:tbkvision:tbk-dvr4104:-:*:*:*:*:*:*:*" ], "defaultStatus": "unknown", "product": "tbk-dvr4104", "vendor": "tbkvision", "versions": [ { "status": "affected", "version": "0" } ] }, { "cpes": [ "cpe:2.3:h:tbkvision:tbk-dvr4216:-:*:*:*:*:*:*:*" ], "defaultStatus": "unknown", "product": "tbk-dvr4216", "vendor": "tbkvision", "versions": [ { "status": "affected", "version": "0" } ] } ], "metrics": [ { "other": { "content": { "id": "CVE-2024-3721", "options": [ { "Exploitation": "poc" }, { "Automatable": "no" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2024-07-02T18:02:17.126892Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2024-07-02T18:18:33.476Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "DVR-4104", "vendor": "TBK", "versions": [ { "status": "affected", "version": "20240412" } ] }, { "product": "DVR-4216", "vendor": "TBK", "versions": [ { "status": "affected", "version": "20240412" } ] } ], "credits": [ { "lang": "en", "type": "reporter", "value": "netsecfish (VulDB User)" } ], "descriptions": [ { "lang": "en", "value": "A vulnerability was found in TBK DVR-4104 and DVR-4216 up to 20240412 and classified as critical. This issue affects some unknown processing of the file /device.rsp?opt=sys\u0026cmd=___S_O_S_T_R_E_A_MAX___. The manipulation of the argument mdb/mdc leads to os command injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. The identifier VDB-260573 was assigned to this vulnerability." }, { "lang": "de", "value": "Eine kritische Schwachstelle wurde in TBK DVR-4104 and DVR-4216 bis 20240412 gefunden. Betroffen davon ist ein unbekannter Prozess der Datei /device.rsp?opt=sys\u0026cmd=___S_O_S_T_R_E_A_MAX___. Mittels dem Manipulieren des Arguments mdb/mdc mit unbekannten Daten kann eine os command injection-Schwachstelle ausgenutzt werden. Die Umsetzung des Angriffs kann dabei \u00fcber das Netzwerk erfolgen. Der Exploit steht zur \u00f6ffentlichen Verf\u00fcgung." } ], "metrics": [ { "cvssV3_1": { "baseScore": 6.3, "baseSeverity": "MEDIUM", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L", "version": "3.1" } }, { "cvssV3_0": { "baseScore": 6.3, "baseSeverity": "MEDIUM", "vectorString": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L", "version": "3.0" } }, { "cvssV2_0": { "baseScore": 6.5, "vectorString": "AV:N/AC:L/Au:S/C:P/I:P/A:P", "version": "2.0" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-78", "description": "CWE-78 OS Command Injection", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2024-04-13T12:00:04.795Z", "orgId": "1af790b2-7ee1-4545-860a-a788eba489b5", "shortName": "VulDB" }, "references": [ { "name": "VDB-260573 | TBK DVR-4104/DVR-4216 os command injection", "tags": [ "vdb-entry", "technical-description" ], "url": "https://vuldb.com/?id.260573" }, { "name": "VDB-260573 | CTI Indicators (IOB, IOC, TTP, IOA)", "tags": [ "signature", "permissions-required" ], "url": "https://vuldb.com/?ctiid.260573" }, { "name": "Submit #314969 | TBK TBK DVR-4104, TBK DVR-4216 N/A Command Injection", "tags": [ "third-party-advisory" ], "url": "https://vuldb.com/?submit.314969" }, { "tags": [ "exploit" ], "url": "https://github.com/netsecfish/tbk_dvr_command_injection" } ], "timeline": [ { "lang": "en", "time": "2024-04-12T00:00:00.000Z", "value": "Advisory disclosed" }, { "lang": "en", "time": "2024-04-12T02:00:00.000Z", "value": "VulDB entry created" }, { "lang": "en", "time": "2024-04-12T19:25:37.000Z", "value": "VulDB entry last update" } ], "title": "TBK DVR-4104/DVR-4216 os command injection" } }, "cveMetadata": { "assignerOrgId": "1af790b2-7ee1-4545-860a-a788eba489b5", "assignerShortName": "VulDB", "cveId": "CVE-2024-3721", "datePublished": "2024-04-13T12:00:04.795Z", "dateReserved": "2024-04-12T17:19:17.559Z", "dateUpdated": "2024-08-01T20:20:00.692Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
 
 ### [Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
 2026-12-12 · The Hacker News · Microsoft Security
@@ -16805,68 +17763,6 @@ Martin Riley, CTO at Bridewell, said that given the speed at which attackers can
 
 “Patching takes time, particularly in complex enterprise environments. In the interim, organizations should contact their firewall and web application firewall (WAF) providers to establish whether protective policies are available. Where adequate protection cannot be put in place, businesses should seriously consider temporarily taking exposed services offline,” he advised.
 
-### [Unpatched orjson flaws expose Python apps to code execution and forged tokens](https://www.csoonline.com/article/4259694/unpatched-orjson-flaws-expose-python-apps-to-code-execution-and-forged-tokens.html)
-2026-12-11 · CSO Online
-Evidence: press · 3 sources · full text
-
-> Unpatched vulnerabilities in orjson, a Python JSON library, could let attackers execute arbitrary code and forge administrator-level JSON Web Tokens, researchers at Trail of...
-
-Unpatched vulnerabilities in orjson, a Python JSON library, could let attackers execute arbitrary code and forge administrator-level JSON Web Tokens, researchers at Trail of Bits and OpenAI warned in a joint disclosure on Thursday.
-
-“We consider these vulnerabilities to be a severe risk, as about 3,000 packages depend on orjson directly and 17,000 depend on it indirectly; the library is downloaded around eight million times per day,” Alexis Challande and William Tan of Trail of Bits and Predrag Gruevski of OpenAI wrote in a blog post.
-
-The researchers went public after more than four months of failed attempts to get the library’s maintainer to fix the flaws.
-
-“There is no patched upstream release of orjson,” the researchers wrote.
-
-Every release from at least version 3.10.6, issued in July 2024, through the current 3.13.0 is affected, and the post warned against downgrading as a workaround.
-
-The findings affect both serialization and deserialization, the processes of converting application data into JSON and parsing JSON into application objects, the post added.
-
-Memory corruption in serialization
-
-CERT/CC detailed two of the flaws in a separate vulnerability note published on December 8.
-
-The first, CVE-2026-120505, affects serialization of deeply nested JSON arrays. The second, CVE-2026-120506, affects serialization of NumPy float64 arrays. CERT said both flaws could allow an attacker who influences data passed to orjson.dumps() to write beyond allocated heap memory.
-
-CERT said successful exploitation could cause an application crash or denial of service through memory corruption. It added that the reporter had demonstrated the potential for remote code execution.
-
-Poisoned cache, forged tokens
-
-OpenAI researchers found a separate weakness in orjson’s deserialization path, according to the blog post. The library caches keys using a weak hash function, which an attacker can abuse to force collisions and overwrite cached entries.
-
-In a demonstration using the PyJWT library, an attacker-controlled key caused orjson to read a token’s admin claim as true, even though the payload set it to false. Because the cache persists across operations, a poisoned entry from one request could also alter data in a later request handled by the same worker, the post said.
-
-Yash Kadakia, founder and CTO of penetration-testing firm Security Brigade, said the token scenario is “very realistic.”
-
-“Even when the signature check succeeds, the break happens right after, when orjson parses the signed claims and the application ends up granting admin rights to a regular user,” he said.
-
-Because code execution is also possible during serialization, Kadakia added, teams need to “audit where user-controlled data gets written out as JSON, not just where it gets parsed.”
-
-OpenAI’s CVE Numbering Authority assigned CVE-2026-111182, CVE-2026-111186 and CVE-2026-111189 to the findings. The researchers wrote that they used OpenAI’s GPT-5.6, GPT-6, and GPT-6 Cyber models in the work.
-
-Months without a reply
-
-Trail of Bits emailed the maintainer on Aug. 6, according to the disclosure timeline in the post. The maintainer replied once, on Aug. 26, without confirming the vulnerabilities or providing a threat model. Seth Larson of the Python Software Foundation followed up repeatedly and set a Nov. 17 deadline for an advisory, which passed without a reply.
-
-In the meantime, the maintainer released orjson 3.12.0 and 3.13.0, and neither fixed the reported flaws, the researchers wrote.
-
-“The vendor has not responded to multiple contact attempts or released patches to address these vulnerabilities,” CERT/CC said in its note.
-
-Kadakia said those releases carry a lesson for security leaders. “Two upstream releases shipped after the initial report while the flaws stayed open, which shows how little ‘date of last release’ tells a CISO about how a project handles a serious vulnerability,” he said.
-
-For dependencies in the path of customer data or access control, enterprises should know who can ship a fix if the maintainer is unavailable and how quickly a replacement can be deployed, Kadakia said. “Ultimately, the enterprise adopting the software owns those answers.”
-
-The maintainer did not respond to a request for comment.
-
-A fork with an end date
-
-The researchers recommended in the post that organizations migrate to Python’s standard json module or to pydantic_core where requirements allow, though orjson runs about ten times faster than the standard module.
-
-For organizations that cannot switch quickly, Trail of Bits has released meteorjson, a fork of orjson 3.13 that keeps the same API. The firm committed to fixing confirmed vulnerabilities in it until May 31, 2027, with no guarantee of support after that.
-
-Kadakia advised starting with what is running in production, tracing which package pulled in orjson, and prioritizing authorization services and multi-tenant workers. “Start migrating now,” he said, recommending meteorjson only “as a temporary bridge” with “a migration date well before its support ends.”
-
 ### [Post-quantum Readiness Starts With Visibility: What Rapid7 Vulnerability Management Can Already Show You](https://www.rapid7.com/blog/post/post-quantum-readiness-starts-with-visibility-what-rapid7-vulnerability-management-can-already-show-you)
 2026-12-11 · Rapid7 Blog · SentinelOne
 Evidence: first-party · single source · full text
@@ -17325,104 +18221,6 @@ Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for fur
 
 Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.
 
-### [NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance)
-2026-12-11 · Sophos Blogs · Sophos
-Evidence: first-party · 36 sources · full text
-
-> Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths
-
-Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
-
-Geoblock. Block inbound traffic from countries with no business reason to reach your IIS servers: a Drop rule at the top of the rule list, source and destination zones set to Any, countries as the source. See Block countries using a firewall rule. It reduces noise but is not a silver bullet, so patching is still required.
-
-Check your web server protection (WAF) rules. Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths. Firewall rules aren't evaluated for traffic to a WAF interface, so use a blackhole DNAT rule or the WAF blocked countries setting instead.
-
-Turn on IPS, including on WAF rules. Apply an IPS policy to every rule that allows inbound traffic to IIS servers, set to Drop rather than alert only, with the latest signatures, including signature IDs 2313414, 67593, 67594, 67595 . Check the Sophos advisory and Counter measures for updates. Verify that firewalls have automatic signature pattern updates enabled and are running the latest signature packs containing coverage for CVE-2026-142748
-
-Contain a compromised web server. Block outbound traffic from web servers by default, including raw IP addresses and high ports such as 8000 to 8999, and investigate any traffic to port 8008, a sign of tunnelling out. Keep IIS servers in their own DMZ and block RDP, SMB, RPC and SSH from them to your internal network. In the cloud, also block 169.254.169.254.
-
-Turn on Active Threat Response (ATR) and Synchronized Security. Set ATR to log and drop, where your license includes it (Xstream Protection bundle). With Synchronized Security, the firewall can isolate a server when endpoint sees w3wp.exe launching suspicious processes. With the network protection bundle, you can start an ATR trial from Fusion if you haven't used a free trial in the last 90 days.
-
-Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.
-
-### [NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance)
-2026-12-11 · Sophos Blogs · Sophos
-Evidence: first-party · 36 sources · full text
-
-> Turn it on globally first: if the global setting is off, per-server settings have no effect
-
-Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
-
-Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
-
-Deploy agents to every unprotected device. Help customers find servers and computers that have no Sophos agent by comparing the Sophos Fusion device list with Active Directory and their asset inventory, then install one on each. Start with internet-facing servers. Use the Server installer for servers and the Endpoint installer for Windows and macOS computers. Devices must be able to reach Sophos Fusion, so customers may need to adjust routing or firewall rules. See Install software.
-
-Check your threat policy. Verify that any disabled setting has a valid reason, and enable it if not. Your account health check shows what is disabled and is recommended to be enabled: https://fusion.sophos.com/manage/account-health-check-report
-
-Additionally, make sure IPS is on for Servers and Endpoints where possible:
-
-Threat Protection Policy:
-
-Protect Network Traffic ->
-
-Prevent malicious network traffic with packet inspection (IPS).
-
-Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.
-
-### [NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance)
-2026-12-11 · Sophos Blogs · Sophos
-Evidence: first-party · 36 sources · full text
-
-> Open the latest external vulnerability and attack surface management reports in Report History
-
-Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
-
-Find exposed servers. Open the latest external vulnerability and attack surface management reports in Report History. Look for internet-facing IIS hosts, including servers nobody had on the asset list.
-
-Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
-
-Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.
-
-### [NemesIIS (CVE-2026-142748) – Sophos MDR Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance)
-2026-12-11 · Sophos Blogs · Sophos
-Evidence: first-party · 36 sources · full text
-
-> We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer
-
-Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
-
-Help us act faster. Set your response mode to Authorize and deploy agents everywhere you can, so we can see more and contain threats sooner.
-
-Act on every recommendation we send.
-
-If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.
-
-### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
-2026-12-11 · Okta Blog · Okta
-Evidence: first-party · 36 sources · full text
-
-> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
-
-What happened?
-
-Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
-
-Okta’s response
-
-Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
-
-Action for Okta IWA Web Agent Customers
-
-Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
-
-Last Update: December 11, 2026, at 3:49 PM PST
-
 ### [NemesIIS (CVE-2026-142748): Remote code execution in IIS](https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/)
 2026-12-11 · Datadog Security Labs
 Evidence: first-party · 36 sources · full text
@@ -17638,6 +18436,88 @@ ssl[.]aaaaaaaa[.]cyou
 WinRAR SFX + NSSM miner (jer1.exe)
 
 DNS lookup observed during Audisrvv NSSM miner installation
+
+### [NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance)
+2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
+
+> Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths
+
+Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
+
+Geoblock. Block inbound traffic from countries with no business reason to reach your IIS servers: a Drop rule at the top of the rule list, source and destination zones set to Any, countries as the source. See Block countries using a firewall rule. It reduces noise but is not a silver bullet, so patching is still required.
+
+Check your web server protection (WAF) rules. Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths. Firewall rules aren't evaluated for traffic to a WAF interface, so use a blackhole DNAT rule or the WAF blocked countries setting instead.
+
+Turn on IPS, including on WAF rules. Apply an IPS policy to every rule that allows inbound traffic to IIS servers, set to Drop rather than alert only, with the latest signatures, including signature IDs 2313414, 67593, 67594, 67595 . Check the Sophos advisory and Counter measures for updates. Verify that firewalls have automatic signature pattern updates enabled and are running the latest signature packs containing coverage for CVE-2026-142748
+
+Contain a compromised web server. Block outbound traffic from web servers by default, including raw IP addresses and high ports such as 8000 to 8999, and investigate any traffic to port 8008, a sign of tunnelling out. Keep IIS servers in their own DMZ and block RDP, SMB, RPC and SSH from them to your internal network. In the cloud, also block 169.254.169.254.
+
+Turn on Active Threat Response (ATR) and Synchronized Security. Set ATR to log and drop, where your license includes it (Xstream Protection bundle). With Synchronized Security, the firewall can isolate a server when endpoint sees w3wp.exe launching suspicious processes. With the network protection bundle, you can start an ATR trial from Fusion if you haven't used a free trial in the last 90 days.
+
+Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.
+
+### [NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance)
+2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
+
+> Turn it on globally first: if the global setting is off, per-server settings have no effect
+
+Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
+
+Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
+
+Deploy agents to every unprotected device. Help customers find servers and computers that have no Sophos agent by comparing the Sophos Fusion device list with Active Directory and their asset inventory, then install one on each. Start with internet-facing servers. Use the Server installer for servers and the Endpoint installer for Windows and macOS computers. Devices must be able to reach Sophos Fusion, so customers may need to adjust routing or firewall rules. See Install software.
+
+Check your threat policy. Verify that any disabled setting has a valid reason, and enable it if not. Your account health check shows what is disabled and is recommended to be enabled: https://fusion.sophos.com/manage/account-health-check-report
+
+Additionally, make sure IPS is on for Servers and Endpoints where possible:
+
+Threat Protection Policy:
+
+Protect Network Traffic ->
+
+Prevent malicious network traffic with packet inspection (IPS).
+
+Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.
+
+### [NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance)
+2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 36 sources · full text
+
+> Open the latest external vulnerability and attack surface management reports in Report History
+
+Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
+
+Find exposed servers. Open the latest external vulnerability and attack surface management reports in Report History. Look for internet-facing IIS hosts, including servers nobody had on the asset list.
+
+Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
+
+Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.
+
+### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
+2026-12-11 · Okta Blog · Okta
+Evidence: first-party · 36 sources · full text
+
+> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
+
+What happened?
+
+Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
+
+Okta’s response
+
+Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
+
+Action for Okta IWA Web Agent Customers
+
+Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
+
+Last Update: December 11, 2026, at 3:49 PM PST
 
 ### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
 2026-12-11 · OpenAI Blog
@@ -22074,238 +22954,6 @@ In a recent Project Zero blog post comparing fuzzing to LLM-powered code review 
 Generating validator-free synthesizers turned out to be not only useful for generating proofs of concept while doing both manual and LLM-assisted security research, but also for quickly understanding vulnerabilities. We are open-sourcing ZForge and our DeflateIL fuzzer (along with synthesizers and fuzzers targeting other codebases later) as a reference and for others to use, though we also recommend applying the build loop described in this post to generate similar tools for testing other formats.
 
 While zlib is small enough that the right harness and sanitizer already go a long way, the same synthesizer and IL fuzzing loop pays off much more sharply on formats like HEVC and AV1. In future posts, I’ll walk through the bugs we found in more complex binary formats.
-
-### [Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html)
-2026-12-10 · The Hacker News
-Evidence: press · single source · full text
-
-> A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote...
-
-A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.
-
-Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw.
-
-The Apache Software Foundation disclosed the flaw, tracked as CVE-2026-137827, yesterday, as part of a release that fixes 14 security flaws in all. It is the second critical flaw disclosed in the server's HTTP/2 code in four weeks.
-
-The bug affects versions 2.4.17 through 2.4.71, a range that spans more than a decade, and it sits in mod_http2, the module that handles HTTP/2 traffic.
-
-HTTP/2 allows a client to send multiple requests in parallel over a single connection, and the module fails to coordinate that parallel work when requests reach a resource that causes the server to look up the hostname associated with the client's IP address. That failure can corrupt the heap, the memory the server uses while it runs.
-
-"Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as "Require host" or "HostnameLookups On") are affected," the project's advisory says.
-
-Neither behavior is on in the server's default configuration. The server offers only HTTP/1.1 until a Protocols line adds HTTP/2, as the module documentation explains. The HostnameLookups directive, which turns a client's IP address back into a host name for logging, ships set to Off.
-
-A server can still make the lookups with that directive off. An access rule such as Require host triggers a reverse DNS lookup on the client's IP address regardless of the HostnameLookups setting, according to the authorization documentation, so the global setting alone does not put a server in the clear.
-
-Upgrading to 2.4.72 is the fix the project recommends in its security advisory. Every release of the standalone mod_http2 module published on GitHub is affected as well. The advisory names no fixed standalone release, and the module's separate GitHub repository was archived by its owner in June.
-
-Administrators who get the server from a Linux distribution should watch for their vendor's own advisory on CVE-2026-137827. At the time of writing, Debian's security tracker showed a fixed package for Debian 12, 2.4.72-1~deb12u1, while its Debian 13 package was still listed as vulnerable.
-
-The advisory lists no interim workaround. By its own conditions, a server with HTTP/2 turned off is outside the path to this flaw. Several of the 13 other bugs fixed in the release sit outside HTTP/2, so turning the protocol off is not a substitute for the upgrade.
-
-Removing a Require host rule to stop the lookups also removes an access control, so it needs an equivalent rule in its place first.
-
-The flaw was reported to the project on November 24 by Bartlomiej Dmitruk of striga.ai. No public exploit code and no report of attacks using the flaw had surfaced in the sources reviewed at the time of writing.
-
-A second fix in the release also carries a potential risk of code execution.
-
-CVE-2026-130807, rated important, is a use-after-free bug in mod_ssl. An unauthenticated client can use it to crash a child process, and possibly to run arbitrary code, by sending a TLS protocol error on an HTTP/2 connection that still has requests underway.
-
-That flaw does not depend on reverse DNS lookups. It was found separately by Simon Scannell and Anthony Weems of Google Cloud Vulnerability Research and by Adam Kues of Assetnote.
-
-Other fixes in the release close weaknesses in authentication and access checks, among them a per-location authentication bypass involving HTTP/2 and TLS, race conditions in cached authentication, and an LDAP authorization error.
-
-CVE-2026-119618, the critical flaw fixed on November 11, was also present in mod_http2 and could allow an attacker to run code without logging in on servers with HTTP/2 enabled. The project credited Anthropic's OSS Scanner and Google Cloud Vulnerability Research with finding the November flaw.
-
-Dmitruk was also one of the finders of an earlier flaw in the server's HTTP/2 handling, fixed in May.
-
-Netcraft's November survey of the web server market counted Apache on about 2.66 million web-facing computers, 16.77 percent of those measured. How many of them run an affected version in a configuration that meets both conditions is not known.
-
-### [Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers](https://www.catonetworks.com/blog/nemesiis-exploitation-attempts-in-the-wild-target-iis-web-servers/)
-2026-12-10 · Cato Networks Blog · Cato Networks
-Evidence: first-party · 36 sources · full text
-
-> The critical vulnerability (CVSS 9
-
-Executive summary
-
-Microsoft disclosed and patched NemesIIS on December 8, 2026. The critical vulnerability (CVSS 9.8) lets a remote attacker execute code on an unpatched, vulnerable server with a single HTTP request and no login. The crafted request path can inject code into what classic ASP.NET compiles at runtime, giving the injected code the web application’s privileges. Default IIS installations can be exposed when classic ASP.NET is enabled on an affected .NET Framework version. See Microsoft’s technical guidance.
-
-Public exploit code appeared around disclosure, and exploitation was reported in the wild. Cato CTRL observed requests that tested for code execution, attempted to launch commands, and sought to download additional payloads. We found no evidence of successful exploitation in the Cato customer traffic we reviewed. Cato IPS is blocking matching attempts on inspected traffic where the applicable policy is set to Block.
-
-Business risk
-
-A vulnerable IIS server can give an attacker a foothold into public websites, customer portals or internal business applications. Depending on the application’s privileges, an attacker could disrupt service, alter web content, or access email, documents and back-end data. Exposure varies by product, configuration and patch level. OpenAI’s lab testing found that the Exchange Server configuration it tested allowed unauthenticated execution, while the SharePoint Server configuration required an account with permission to add or edit site content. Check the affected .NET Framework versions and updates for each deployment.
-
-Cato CTRL insights
-
-Request patterns matched public proofs of concept associated with Searchlight, dinosn, um3b0shi and SwiftSecur, alongside custom variants. Observed User-Agent examples included NemesIIS-Killworld-Go/1.0, research.hadrian.io and chariot, as well as NemesIIS variants ending in -poc and -weaponized.
-
-Observed payload behavior
-
-What the request attempted
-
-Execution validation and host identification
-
-Set a response marker, return a nonce, or report the server’s machine name.
-
-Command execution
-
-Pass commands in headers such as X-C or X-Cmd, invoke Windows shell or .NET process APIs, and in some cases return command output.
-
-File and runtime probing
-
-Read files from the ASP.NET worker context or inspect application cache and runtime state.
-
-Second-stage delivery
-
-Use PowerShell downloaders, including encoded commands, to fetch and run additional scripts. Other requests attempted to download suspected backdoors and offensive tools.
-
-Follow-on discovery and file writes
-
-Look for proof files, databases or backups, or write files to the IIS webroot.
-
-Many source IPs, numerous URI variants and repeated payload changes point to automated adaptation of public proofs of concept and exploitation attempts at scale. Some customer accounts received requests from dozens or hundreds of distinct source IPs.
-
-Cato CTRL insights on request geography
-
-Source IPs geolocated to the United States accounted for 30.3% of all reviewed requests, followed by Ireland (10.4%) and Switzerland (3.8%). Attackers can route requests through proxies, VPN endpoints or compromised hosts, which can mask their location. Figure 1 shows the distribution by source country.
-
-Figure 1. Source-country distribution of observed exploitation attempts.
-
-AI and exploitation activity
-
-The coordinated disclosure account describes AI assistance in discovering the flaw, assessing exposure and testing temporary protections. Some flows Cato CTRL reviewed carried a ClaudeBot/1.0-style User-Agent, which could reflect crawler traffic or spoofing.
-
-Additional Public Reporting
-
-CISA added NemesIIS to its Known Exploited Vulnerabilities catalog on December 9 and set December 12 as the remediation deadline for covered U.S. federal agencies. The California Cybersecurity Integration Center said in its December 9 advisory that it had received reports of active exploitation affecting government and education organizations.
-
-The Canadian Centre for Cyber Security published affected-version and remediated-build details. CERT-EU recommends prioritizing internet-facing IIS servers for patching and rotating ASP.NET machine keys and other secrets where exposure cannot be ruled out.
-
-Cato protection
-
-Cato has deployed the NemesIIS signature through its cloud-delivered IPS. It is blocking matching attempts on inspected traffic where IPS policy is set to Block. Apply Microsoft’s update promptly, starting with internet-facing IIS systems, and restart as directed. See the Cato security update. Figure 2 shows where Cato IPS intercepts matching requests in the Cato SASE Cloud.
-
-Figure 2. Cato IPS blocks matching requests at the PoP when policy is set to Block.
-
-The post Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers appeared first on Cato Networks.
-
-### [Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html)
-2026-12-10 · The Hacker News
-Evidence: press · single source · full text
-
-> The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network
-
-Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.
-
-The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET deserialization payload targeting an Ivanti ITSM decoy honeypot.
-
-"The activity involves an insecure deserialization payload designed to achieve remote code execution," Ryan Dewhurst, Previdian founder and CEO, said.
-
-"The payload was designed to execute Windows operating system commands using PowerShell and initiate an outbound HTTP request to an external server. The captured command's purpose is to verify whether remote code execution is possible."
-
-The development comes a day after Ivanti shipped patches for CVE-2026-126124 (CVSS score: 10.0), a critical deserialization of untrusted data flaw that allows a remote unauthenticated attacker to achieve remote code execution.
-
-In an advisory released this week, the company said the issue, along with three other SQL injection flaws (CVE-2026-126125, CVE-2026-126126, and CVE-2026-126127, CVSS scores: 8.8), has been patched in the following versions -
-
-Ivanti ITSM 2026.3 - 2026.3.1.3
-
-Ivanti ITSM 2025.3 (On-Prem) - 2025.3 Nov 2026 Security Patch
-
-Ivanti ITSM 2025.4 (On-Prem) - 2025.4 Nov 2026 Security Patch
-
-Ivanti ITSM 2026.1 (On-Prem) - 2026.1 Nov 2026 Security Patch
-
-Ivanti ITSM 2026.2 (On-Prem) - 2026.2 Nov 2026 Security Patch
-
-Security researcher Mohamed Elawadly has been credited with discovering and reporting all four vulnerabilities.
-
-Previdian said it's unclear if the attackers targeted CVE-2026-126124, or one of two previously disclosed Ivanti ITSM vulnerabilities (CVE-2026-12744 and CVE-2026-12745, CVSS scores: 9.8) that share similar traits and were patched in September 2026.
-
-It's worth noting that both CVE-2026-12744 and CVE-2026-12745 are insecure deserialization flaws affecting Ivanti Neurons for ITSM before 2026.2 that could allow an unauthenticated remote attacker to execute arbitrary code on the server.
-
-"All three concern the deserialization of untrusted data and allow unauthenticated remote attackers to execute code on vulnerable installations," Dewhurst said. "The available public technical information is not yet insufficient to confidently distinguish between them based on our observation."
-
-The exact specifics of the deserialization payload have been withheld due to ongoing investigation and CVE attribution.
-
-In light of the observed exploitation attempt, it's essential that organizations prioritize applying the latest available security updates, review for signs of unusual outbound network connections, and monitor for unexpected process execution originating from ITSM application servers.
-
-### [F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
-2026-12-10 · The Hacker News · F5
-Evidence: press · single source · full text
-
-> "This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the...
-
-Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.
-
-The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.
-
-"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network," F5 said in a Wednesday advisory.
-
-"This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network."
-
-The issue, which impacts versions from 10.102.0 through 10.160.5, has been patched in version 10.160.5.1.
-
-The second vulnerability relates to an arbitrary code execution bug in BIG-IP APM (CVE-2026-145717, CVSS v3 score: 9.8/CVSS v4 score: 9.3) that could allow an unauthenticated remote attacker to make the Traffic Management Microkernel (TMM) run attacker-supplied code when the appliance is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured.
-
-The shortcoming affects the following versions of BIG-IP APM -
-
-21.1.0 - Fixed in Hotfix-BIGIP-21.1.0.4.0.48.3-ENG.iso
-
-17.5.0 - 17.5.1 - Fixed in Hotfix-BIGIP-17.5.1.11.0.177.12-ENG.iso and Hotfix-BIGIP-17.5.1.10.0.104.35-ENG.iso
-
-17.1.0 - 17.1.3 - Fixed in Hotfix-BIGIP-17.1.3.7.0.57.4-ENG.iso and Hotfix-BIGIP-17.1.3.6.0.17.20-ENG.iso
-
-In both cases, F5 said "we have learned that this vulnerability has been exploited" but did not share any further details of the activity, who may be behind it, and the scale of those efforts.
-
-On December 9, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added both flaws to its Known Exploited Vulnerabilities (KEV) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes for CVE-2026-145717 by December 12, 2026, and for CVE-2026-144435 by December 23, 2026.
-
-### [Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html)
-2026-12-10 · The Hacker News · Cisco Security
-Evidence: press · 3 sources · full text
-
-> Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild
-
-Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.
-
-The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.
-
-"This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device," Cisco said in an advisory.
-
-"A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system."
-
-Despite the lower CVSS score, Cisco said it has assigned a Security Impact Rating (SIR) of Critical rather than Medium due to the fact that it is a chain of weaknesses that are individually rated at most as Medium severity, but, if combined together, could permit an attacker to escalate their privileges to root.
-
-The vulnerability affects Cisco Secure Email Gateway, both physical and virtual, regardless of device configuration. Secure Email and Web Manager and Secure Web Appliance are not impacted by the flaw.
-
-The software updates released by the networking equipment company block the whole attack chains. It has been addressed in all licensed and supported Cisco AsyncOS Software releases through Anti-Spam engine versions 3.13.3-118 and later.
-
-No action is required for customers who use Cisco Secure Email Cloud Gateway, as Cisco has already applied the fixes as part of the standard upgrade processes for the environment.
-
-Cisco also noted that updating the Anti-Spam engine does not require a software upgrade or a product restart, but emphasized that those who have disabled automatic updates should apply the update manually. Customers who have enabled automatic updates are not required to take any action to complete the update.
-
-The company did not disclose the nature of the attacks weaponizing the flaw, but acknowledged it became aware of "active exploitation" in December 2026. It said the issue was discovered during internal security scanning.
-
-To check for signs of attempted exploitation of this vulnerability, Cisco is urging customers to review the system_logs using the command: esa-appliance> grep "System Security" system_logs, and check for the one of the below log messages in the output -
-
-System Security: Suspected compromise indicator was found. Contact TAC for further recommendations. - Compromise detected
-
-System Security: Security scan did not complete. Contact TAC for further recommendations. - Contact the Cisco Technical Assistance Center (TAC) for further support.
-
-System Security: No compromise indicator was found. - No compromise detected. Update the Anti-Spam engine to a fixed version.
-
-"Upon successful exploitation of this vulnerability, attackers may be able to execute commands with root privileges," Cisco said. "With this level of access, attackers may remove or hide evidence of exploitation and indicators of compromise."
-
-The company is also recommending that customers perform the following steps -
-
-Cross-check the network logs and the firewall logs outside of the impacted device to identify any potential suspicious activity
-
-Unexpected uploads that were initiated from the affected device to external IP addresses
-
-Downloads from malicious IP addresses
-
-The development has prompted the U.S. Cybersecurity and Infrastructure Security Agency (CISA) to add the flaw to its Known Exploited Vulnerabilities (KEV) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes by December 12, 2026.
 
 ### [ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1266/)
 2026-12-10 · ZDI Published Advisories
@@ -34017,54 +34665,6 @@ Bitdefender managed detection and response (MDR) uses software inventory data to
 
 Detection and prevention: We do not claim that any GravityZone layer blocks exploitation of this flaw, because the mechanism is not public and we have not tested against it. What we can say is how the relevant layer works. Advanced Threat Control (ATC), part of Process Protection, judges what a process does, not whether the program is trusted. Remote code execution through TeamViewer typically means TeamViewer would launch another process on the machine. TeamViewer itself is a trusted program and not the malicious one, so a signature scan has nothing to flag; however, ATC evaluates the process it launches and what that process does. In cases like this, where a trusted process could be used for remote code execution, ATC is typically what we monitor most closely, and it gives us early warning signs, even for true zero-days.
 
-### [Update TeamViewer now to fix a 10-out-of-10 security flaw](https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw)
-2026-12-08 · Malwarebytes Labs
-Evidence: first-party · 9 sources · full text
-
-> On December 7, TeamViewer warned about a critical flaw in its remote access software
-
-.kadence-column495880_df0369-1f > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column495880_df0369-1f > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column495880_df0369-1f > .kt-inside-inner-col{flex-direction:column;}.kadence-column495880_df0369-1f > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column495880_df0369-1f > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column495880_df0369-1f > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column495880_df0369-1f{position:relative;}@media all and (max-width: 1024px){.kadence-column495880_df0369-1f > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column495880_df0369-1f > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-A critical TeamViewer flaw could let attackers run code on affected devices without a password or any action from you
-
-The flaw affects desktop and mobile apps, including QuickSupport
-
-Update TeamViewer now or remove it if you no longer use it
-
-If someone has helped you fix a device remotely, you may still have an old copy of TeamViewer on it.
-
-On December 7, TeamViewer warned about a critical flaw in its remote access software. It received the highest possible score of 10.0 on the CVSS severity scale. TeamViewer said it had seen no indication that anyone had exploited the flaw when it published the warning.
-
-The flaw is tracked as CVE-2026-125690. It involves a chain of vulnerabilities that could let an attacker run code on your device over a network. They wouldn’t need a password or any action from you.
-
-TeamViewer is popular for tech support, whether that’s a help desk or a relative fixing your laptop. It’s easy to forget you downloaded it. A one-off support session may have left a copy of QuickSupport in your Downloads folder, since it can run without being installed.
-
-The flaw affects TeamViewer Remote, Tensor, and ONE clients on Windows, macOS, Linux, Android, and iOS. It also affects the lightweight QuickSupport and Host apps. TeamViewer DEX, Frontline, and Engage are not affected.
-
-As a basic measure against abuse, TeamViewer is blocking first-time connections to affected devices until they’re updated. Devices running an affected version can still accept connections from people or devices that have connected to them before. So, if someone can’t connect to help you for the first time, an out-of-date version may be the reason. TeamViewer stresses this doesn’t replace the update.
-
-How to stay safe
-
-TeamViewer is holding back technical details until people have had time to update, so now is a good time to patch.
-
-Check for TeamViewer on your computer, phone, and tablet. Look for TeamViewer, QuickSupport, or Host.
-
-Update the desktop app. The current desktop release was fixed in version 15.84.7 for Windows, macOS, and Linux. Older supported versions have separate fixes. To update TeamViewer Remote manually, open the app, sign in, and go to Help in the bottom-left corner. Select Check for new version, then click Update if prompted.
-
-Update the mobile app through Google Play or the App Store. QuickSupport was fixed in version 15.84.325 on Android and 15.84.419 on iOS. TeamViewer Host for Android was fixed in version 15.84.326.
-
-Remove it if you no longer use it.
-
-Use official sources. Get updates through TeamViewer’s official download page or the app store. Fake “urgent update” emails and calls are a classic scam, and news like this gives scammers a convenient hook.
-
-Malwarebytes for Windows can alert you when it finds remote access software on your PC. If you dismissed an alert because you used the app for legitimate tech support, check whether you still need the app and update it if you do.
-
-“One of the best cybersecurity suites on the planet.”
-
-According to CNET. Read their review →
-
 ### [What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability](https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways)
 2026-12-08 · Wiz Blog · Wiz
 Evidence: first-party · single source · full text
@@ -35831,14 +36431,6 @@ How Orca helps you find and prioritize vulnerable PingIDM assets
 
 Orca enables customers to quickly identify assets running vulnerable versions of PingIDM, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first.
 
-### [Max-severity TeamViewer bug chain gives attackers RCE: patch now](https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077)
-2026-12-07 · The Register Security
-Evidence: press · 9 sources · full text
-
-> We know that it affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, that attackers can exploit it to execute code on vulnerable devices, and that a fix is...
-
-If you're running TeamViewer, the vendor urges you to "update immediately," thanks to a maximum-severity vulnerability chain that could allow unauthenticated attackers to remotely execute code. The vulnerability chain, tracked as CVE-2026-125690, received a perfect 10 out of 10 CVSS critical severity rating. We know that it affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, that attackers can exploit it to execute code on vulnerable devices, and that a fix is available - but we don’t have too many details other than those. The remote-access software provider said it will withhold technical details about the security hole “for now” in an effort to reduce the risk of attack. TeamViewer will publish these details once its users have had an opportunity to install the update. “At the time of publication, there is no indication that the vulnerability chain has been exploited,” the vendor said in its Monday disclosure. “To the best of our knowledge, it was not publicly known or disclosed before this bulletin.” The company also implemented a server-side protection measure: Devices running vulnerable versions will accept connections only from previously established partners until the devices are patched. The measure is no substitute for installing the security update, the vendor warned. “Across the industry, the time between the release of a security update and the first attacks on systems that have not been updated keeps getting shorter,” TeamViewer warned. “Deploying security updates without delay is therefore critical to protecting your organization. We recommend enabling automatic updates so that they reach all your devices as quickly as possible.” Other software vendors, security researchers, and federal agencies have also sounded the alarm about attackers increasingly using AI to reverse engineer security patches and develop exploits, leaving defenders less time to patch, with miscreants in some cases battering vulnerable systems within 24 hours of bug disclosures. Plus, free, agentic attack frameworks like ARTEX also make it easier for criminals to automate entire attacks, rapidly scale exploitations, and carry out intrusions at machine speed. In other words: don’t delay. If you use TeamViewer, heed the software provider’s advice and update now.®
-
 ### [NuGet Adds Staged Publishing After Years of Patch Tuesday Release Delays](https://socket.dev/blog/nuget-staged-publishing?utm_medium=feed)
 2026-12-07 · Socket
 Evidence: first-party · single source · full text
@@ -37546,340 +38138,6 @@ We're trying to reduce the number of vulnerabilities in the world as much as pos
 We've now demonstrated that this can work across an entire ecosystem.
 
 RubyGems is the first. We have a lot more CVEs to delete.
-
-### [A costly disconnect between marketed vulnerability disclosures and practical reality](https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality)
-2026-12-03 · Tenable Blog · Tenable
-Evidence: first-party · single source · full text
-
-> The disclosures typically follow a pattern of explaining the criticality of the vulnerability (such as an unauthenticated remote code execution (RCE) vulnerability) that...
-
-AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions.
-
-Key takeaways
-
-Headline attention isn’t a measure of exploitability. The recent 2Shell disclosures (PHP, Brotli, nginx, Ruby) were marketed as the next Log4Shell, but they’re largely standard memory corruption bugs that are far harder to reliably exploit than the announcements suggest.
-
-Hype carries real costs. Constant patch-yesterday cycles burn out security, IT, and development teams, forcing rushed triage and fix-or-accept-risk decisions. Meanwhile, less-publicized CVEs with real exploitation get lost in the noise.
-
-Disclosers should show their work. Vendors and researchers should explain how they demonstrated exploitation (a controlled lab or a realistic environment?), how reusable the exploit is, and what complexities affect memory safety bugs.
-
-Triage on exploitation signals. Beyond CVSS, look at CISA KEV status, whether a reliable public exploit exists, how exposed the deployment is, and what the vulnerable component does.
-
-Over the past month, there has been a seemingly endless wave of new 2Shell vulnerability disclosures: PHP, Brotli, nginx, Ruby, and more.
-
-The disclosures typically follow a pattern of explaining the criticality of the vulnerability (such as an unauthenticated remote code execution (RCE) vulnerability) that extensive agentic research discovered, and a tease of “and our models were able to demonstrate exploitation.”
-
-This message then drives exceptional efforts across organizations seeking to remediate every discoverable instance before the inevitable attack occurs.
-
-The reality is that, while the severity and ability to generate a proof of concept (PoC) were genuine, these were, by and large, fairly standard memory corruption vulnerabilities that had great marketing behind them. In practice, they were far more complex to exploit than any of the disclosures indicated.
-
-The reality behind the vulnerability disclosure headlines
-
-Vulnerability disclosure headlines frequently exaggerate immediate organizational risk by focusing on worst-case theoretical severity rather than real-world exploitability. These are legitimately bad vulnerabilities, and organizations should always take the potential for unauthenticated RCE seriously, particularly when it exists in core components of the services that make up our modern tech stack. However, most of these disclosures ignore the practical realities.
-
-First, these are not the first unauthenticated RCE vulnerabilities disclosed in any of these products, and they likely won’t be the last.
-
-Based on my research, there have been several hundred unauthenticated RCE vulnerabilities disclosed across PHP, Ruby, Node.JS, Java, and nginx. I intentionally focused on this set of products because they were the ones subject to the recent 2Shell disclosures, with some of the framing focused on the fact that these were unauthenticated RCE vulnerabilities.
-
-Of those, only a small number are listed in the CISA Known Exploited Vulnerabilities (KEV) catalog:
-
-Historical unauthenticated RCE vulnerabilities in target set
-
-Product
-
-Historical unauthenticated RCEs
-
-PHP
-
-95
-
-Java
-
-27
-
-nginx
-
-19
-
-Ruby
-
-2
-
-Node.JS
-
-1
-
-Brotli
-
-1
-
-KEVs in target set
-
-CVE
-
-Product
-
-CVSS3
-
-KEV added
-
-CVE-2012-1823
-
-PHP
-
-9.8
-
-2022-03-26
-
-CVE-2019-11043
-
-PHP
-
-9.8
-
-2022-03-26
-
-CVE-2024-4577
-
-PHP
-
-9.8
-
-2024-06-13
-
-CVE-2026-109618
-
-PHP
-
-9.8
-
-2026-10-26
-
-CVE-2026-109619
-
-PHP
-
-8.1
-
-2026-10-26
-
-CVE-2026-111497
-
-Brotli
-
-9.8
-
-2026-10-28
-
-CVE-2026-97229
-
-Ruby (GitLab)
-
-10.0
-
-2026-10-29
-
-Three of the seven above are the 2Shell CVEs themselves, added within days to weeks of disclosure. KEV listing confirms that exploitation has occurred, not how reliable or widespread it is. Of note, the heaviest evidence of exploitation for the PHP2shell CVEs was focused on Palo Alto devices where there was an elevated risk created by a chaining of these CVEs and a local privilege escalation. By contrast, the earlier entries were largely disclosed and patched without all of the fanfare around them.
-
-In practice, there are a number of factors that significantly complicate exploitation and reduce the value of these CVEs for an attacker. All of these are memory safety bugs, which are typically complex and unpredictable to exploit. Payloads need to be tailored to specific versions of the affected applications and environmental considerations, which can lead to crashes of the target systems and triggering of monitoring systems.
-
-Public reporting indicates that working PHP2Shell exploits often had to be adapted to the specific PHP version, and the first confirmed RCE came from a deliberately favorable single-worker mod_php honeypot.
-
-The more significant pivot came when attackers found a reliable chain on Palo Alto devices that allowed them to gain initial access followed by a secondary local privilege escalation that gave them root on these devices.
-
-Compounding that is the fact that most of these are programming languages or libraries that are used to build applications. Not only is the runtime version a factor, but how it is used by the application that was built will have implications on the success of the exploit.
-
-Finally, and thankfully, it is generally best practice that web services running these components run as a low or no privileged user and many organizations deploy this way. That means that even if an attacker does identify a payload that will work, they will typically land as a low-privilege service account. That limits direct host takeover, but the process can still reach application secrets, database credentials, and source code.
-
-Bottom line: these are important CVEs to discover and remediate, but the announcements tend to sensationalize the agentic vulnerability discovery and the potential for exploitation by AI, all while failing to mention the real-world likelihood of these CVEs being used in an attack.
-
-Why vulnerability disclosure hype overwhelms security and patching teams
-
-Although we are truly seeing a massive acceleration of vulnerability discovery, including in codebases that have likely had thousands of eyes on them, the danger is that the massive hype around CVEs only leads to burnout for the security, IT, and development teams responsible for patching.
-
-Every time the news cycle ramps up about a novel CVE, security teams are forced to both rapidly understand and triage the environment they are responsible for, all while fielding endless questions about the organization’s exposure and their plan to address it.
-
-At the same time, the patching teams, those who have to do the actual work of remediation, have to make fast decisions about fix, mitigate, accept risk, or decommission. Some of these decisions are complex business decisions. Often, applying a patch could have negative consequences, but not applying the patch could lead to a breach.
-
-These teams might not understand things like CVSS, exploitability of a CVE, and other context that could make for smarter decisions. They end up operating simply on what they are hearing, which is that the world is burning and they need to patch yesterday.
-
-Agentic tools can help, but that assumes a tool with a prompt and harness designed to ground answers in practical, risk-driven realities, versus one that just tells you the world is burning because that’s what everyone else is saying.
-
-Behind this noise is all of the other CVEs disclosed in the same time period, some of which are seeing real-world exploitation and have a much higher likelihood of ongoing attacks. In the month after the PHP2Shell disclosure, 16 newly disclosed CVEs were added to the CISA KEV, many of which drew far less attention than the 2Shell CVEs.
-
-CVE
-
-CVSS3
-
-VPR
-
-Product
-
-CVE-2026-114625
-
-9.9
-
-9.0
-
-Arista VeloCloud Orchestrator
-
-CVE-2026-76418
-
-8.6
-
-7.3
-
-Cisco Secure Firewall (FTD)
-
-CVE-2026-119977
-
-8.1
-
-9.2
-
-WordPress
-
-CVE-2026-116606
-
-9.8
-
-9.4
-
-Barracuda ESG (no CPE binding)
-
-CVE-2026-111560
-
-7.2
-
-9.2
-
-Barracuda WAF
-
-CVE-2026-118527
-
-4.3
-
-5.5
-
-Ivanti Connect Secure
-
-CVE-2026-115731
-
-9.9
-
-9.3
-
-Puppet / Puppet Server
-
-CVE-2026-102895
-
-9.8
-
-8.9
-
-GPUStack
-
-CVE-2026-123158
-
-8.1
-
-9.4
-
-OpenSSH (musl, no PAM)
-
-CVE-2026-116779
-
-9.8
-
-7.9
-
-FreeSWITCH
-
-CVE-2026-19868
-
-7.5
-
-7.9
-
-SonicWall SonicOS
-
-CVE-2026-123218
-
-9.8
-
-8.9
-
-IBM Aspera Faspex
-
-CVE-2026-114713
-
-7.7
-
-7.3
-
-UnrealIRCd
-
-CVE-2026-125350
-
-8.8
-
-9.2
-
-Google Chrome
-
-CVE-2026-124194
-
-6.5
-
-7.5
-
-Microsoft Outlook / 365
-
-CVE-2026-123039
-
-7.8
-
-9.4
-
-Check Point Gaia OS
-
-These were critical emerging vulnerabilities with active exploitation, many of which merited a similar degree of attention and rapid response. Tenable’s Vulnerability Priority Rating (VPR), which factors in exploitation, scored 15 of these 16 at 7.3 or higher, while CVSS alone would have rated two of them below 7.0 (Ivanti Connect Secure at 4.3 and Microsoft Outlook at 6.5). For a security and patching team, it would be easy to lose these CVEs amidst the noise of the well-marketed 2shell CVEs.
-
-What vulnerability disclosures should include to reflect real-world risk
-
-To better arm defenders, vulnerability disclosures should not only talk about the potential for exploitation; they should clearly document the practical realities and scenarios that may mitigate exploitation. This is not a new problem. After Heartbleed, we saw the first real wave of named vulnerabilities: CVEs that were disclosed, then given a cool (and often far more original) sounding name and an extensive writeup documenting how dangerous they were and the importance of patching. Some of these were complete nonsense and significantly less dangerous than these 2Shell CVEs.
-
-Vulnerability research and disclosure is a vital part of this industry. We do vulnerability research at Tenable and have disclosed hundreds of CVEs over the years, many of which were code execution vulnerabilities in major applications.
-
-But vendors and researchers are now in a race to find the next great vulnerability. AI is forcing faster disclosures and more aggressive decisions because a single CVE is often found by four or five different researchers at once. This leads to more fanfare around potentially high-profile CVEs, partly to justify the significant spend in discovery.
-
-As an industry, we should not stop doing this research, but let’s make sure that our disclosures don’t hide the practical realities of a vulnerability and give practitioners all of the data they need to quickly make smart choices.
-
-Disclose the complexities of memory safety bugs and the scenarios that will make exploitation more or less likely. If your agentic harness was able to prove exploitation, provide at least some context on how that was set up: Was it a lab system that was highly controlled, or a system that reflects real-world environmental complexities? Could threat actors easily exploit it or re-use it for other targets?
-
-How defenders can cut through the noise and develop repeatable patterns
-
-Even if we don’t see a shift in tone in vulnerability disclosures, defenders have powerful tools to help them cut through that noise and create repeatable responses that ensure an efficient, well-managed response. None of this will stop patching teams from needing to patch, but it can help us all act efficiently without an endless panic cycle. Beyond CVSS, triage can lean on four practical signals:
-
-Whether the CVE is in the CISA KEV
-
-Whether a reliable public exploit exists
-
-How exposed the affected deployment is
-
-What the vulnerable component does
-
-Those signals may shift as AI lowers the cost of building exploits, which is one more reason disclosures should say how they demonstrated exploitation. Further, defenders can take a number of pre-emptive actions as soon as they are aware of an emerging threat, actions that will often buy them even more time by increasing the complexity of exploitation.
-
-For vulnerabilities in web applications, a first immediate step would be implementing WAF rules; exploits tend to follow similar patterns for a given CVE, even if the payload itself has to be adjusted, which means that a strong WAF rule significantly reduces the likelihood of successful exploitation.
-
-Next, software inventories, such as what we have in Tenable Vulnerability Management and Tenable ASM, can help rapidly identify the affected assets and which ones have direct network exposure, which is a critical step in prioritizing remediation.
-
-Finally, network segmentation techniques and leveraging EDR tools provide further guardrails so that even if an attacker does achieve a successful initial exploit, they will have a difficult time pivoting off of that asset further into the environment.
-
-By leveraging these tools, we can turn the constant stream of novel vulnerabilities into a predictable process focused on minimizing the risk of successful exploitation as opposed to trying to immediately patch everything.
-
-Get more insights from the Tenable Research team based on their work exploiting php2shell.
 
 ### [ZDI-26-1181: FreeBSD Kernel AF_UNIX Use-After-Free Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1181/)
 2026-12-03 · ZDI Published Advisories
@@ -40493,6 +40751,40 @@ In both campaigns, affected controllers included older Danfoss models that no lo
 
 Retailers in the UK were largely unaffected as Danfoss is a less popular brand in the country. A major industry effort was launched to ensure that legacy flaws from a manufacturer called RDM were patched to improve cyber resilience in the sector, according to Pen Test Partners.
 
+### [Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks](https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/)
+2026-11-25 · Infosecurity Magazine
+Evidence: press · 37 sources · full text
+
+> Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October
+
+Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
+
+The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
+
+Palo Alto rated the advisory informational and did not assign a CVSS score.
+
+Exploited Through PHP2Shell
+
+Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
+
+That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
+
+Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
+
+Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
+
+Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
+
+Who Needs to Patch Now
+
+Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
+
+Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
+
+The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
+
+That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service.
+
 ### [Microsoft Perception (formerly Project Perception): When Exploits Move at Machine Speed](https://www.levelblue.com/blogs/levelblue-blog/microsoft-project-perception-when-exploits-move-at-machine-speed)
 2026-11-25 · LevelBlue Blog · LevelBlue
 Evidence: first-party · single source · full text
@@ -40683,40 +40975,6 @@ References
 
 12. Microsoft Security Blog, "Security for the agentic era, powered by Microsoft Perception", 17 November 2026. 13. Microsoft, "Microsoft Ignite 2026 Book of News", 17 November 2026.
 
-### [Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks](https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/)
-2026-11-25 · Infosecurity Magazine
-Evidence: press · 38 sources · full text
-
-> Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October
-
-Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
-
-The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
-
-Palo Alto rated the advisory informational and did not assign a CVSS score.
-
-Exploited Through PHP2Shell
-
-Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
-
-That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
-
-Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
-
-Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
-
-Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
-
-Who Needs to Patch Now
-
-Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
-
-Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
-
-The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
-
-That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service.
-
 ### [CVE-2026-123903: Critical VMware Directory Service Authentication Bypass affects vCenter](https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter)
 2026-11-25 · Rapid7 Blog · Rapid7
 Evidence: first-party · 12 sources · full text
@@ -40867,7 +41125,7 @@ If you only have time for one thing this week, pick one of those controls and ch
 
 ### [NGINX HTTP/2 Use-After-Free: CVE-2026-123633](https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/)
 2026-11-24 · Palo Alto Unit 42 · Palo Alto Networks
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > Related Unit 42 Topics HTTP, DNS, Threat Detection Background While researching NGINX, I independently found the HTTP/2 connection-state defect now tracked as CVE-2026-123633
 
@@ -47834,8 +48092,8 @@ Inventory your runtimes. The Zero Wire briefing includes a prompt you can give a
 Our WAF analysts will keep updating protections as new techniques appear. Follow the WAF changelog for rule updates.
 
 ### [How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws](https://blog.cloudflare.com/phpaftershell-waf-protection/)
-2026-11-20 · Cloudflare Blog · Cloudflare
-Evidence: first-party · 38 sources · full text
+2026-11-20 · Cloudflare Security · Cloudflare
+Evidence: first-party · 37 sources · full text
 
 > That rule already detected part of the phpAfterShell attack pattern before the vulnerability was disclosed, and on November 19 we updated its detection logic to cover phpAfterShell
 
@@ -48124,8 +48382,8 @@ Evidence: first-party · single source · no text
 Evidence: aggregator · single source · no text
 
 ### [nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them](https://blog.cloudflare.com/nginx2root/)
-2026-11-20 · Cloudflare Blog · Cloudflare
-Evidence: first-party · 38 sources · full text
+2026-11-20 · Cloudflare Security · Cloudflare
+Evidence: first-party · 37 sources · full text
 
 > But if your nginx server is reachable only through Cloudflare's proxy, attackers cannot reach the vulnerable code paths for the most serious of these bugs, giving you protection...
 
@@ -48523,7 +48781,7 @@ Censys: nginx2root exposure tracker
 
 ### [phpAfterShell and Critical PHP RCE Vulnerabilities: Everything You Need To Know](https://www.wiz.io/blog/phpaftershell-critical-php-rce-vulnerabilities-cve-2026-126714)
 2026-11-19 · Wiz Blog · Wiz
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > phpAfterShell: File-Based Session Handling (CVE-2026-126714) Reported by depthfirst, this vulnerability exists in PHP’s default file-based session handler (session
 
@@ -48774,86 +49032,6 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 Learn more about your ad choices. Visit megaphone.fm/adchoices
-
-### [CVE-2026-123890: Critical Authentication Bypass in VMware vCenter](https://www.rapid7.com/blog/post/etr-cve-2026-123890-critical-authentication-bypass-vmware-vcenter)
-2026-11-19 · Rapid7 Blog · Rapid7
-Evidence: first-party · 12 sources · full text
-
-> Broadcom assigned the vulnerability a critical CVSSv3 score of 9
-
-Overview
-
-On November 19, 2026, Broadcom published VMware Security Advisory VMSA-2026-0009, addressing five vulnerabilities in VMware products. The most severe of these, CVE-2026-123890, is an authentication bypass using an alternate path or channel (CWE-288) in the VMware Directory Service component of vCenter. Broadcom assigned the vulnerability a critical CVSSv3 score of 9.8.
-
-A malicious actor with network access to an affected vCenter deployment may exploit CVE-2026-123890 without credentials to bypass authentication and gain unauthorized access to the system as the Administrator user. Mandiant privately reported the issue to Broadcom. Also, Mandiant/Google Threat Intelligence confirmed in-the-wild exploitation of CVE-2026-123890 by Chinese state-linked threat actor ARMORY CASTLE as early as September 2026.
-
-CVE-2026-123890 is distinct from the vCenter authentication bypass vulnerability CVE-2026-59309 that Broadcom addressed earlier in 2026. The vendor FAQ states that all vCenter systems below the versions fixed by VMSA-2026-0009 require the new update, including systems that already received the earlier fix. Broadcom characterizes the vCenter update as an emergency change requiring prompt action.
-
-Mitigation guidance
-
-Vendor-provided updates are available for CVE-2026-123890. Broadcom lists no workaround, and the patches cannot be applied using vCenter Quick Patch. Organizations should prioritize upgrading vCenter on an emergency basis, outside of normal patch cycles, using the standard update mechanism for their deployment.
-
-VMware Product
-
-Affected Version
-
-Fixed Version / Patch
-
-VMware Cloud Foundation / vSphere Foundation
-
-9.1.x.x
-
-9.1.1.0200
-
-VMware Cloud Foundation / vSphere Foundation
-
-9.0.x.x
-
-9.0.2.0200
-
-VMware vCenter Server
-
-8.0
-
-8.0 U3m
-
-VMware vCenter Server
-
-7.0
-
-Contact Broadcom Support (extended-support customers)
-
-VMware Cloud Foundation
-
-5.x
-
-5.2.5
-
-VMware Telco Cloud Platform
-
-3.0, 4.x, 5.0.x, 5.1.x, 5.2
-
-8.0 U3m — KB463116
-
-VMware Telco Cloud Infrastructure
-
-3.0
-
-8.0 U3m — KB463116
-
-The fixes are cumulative. The vCenter 8.0 U3m and 9.0.2.0200 updates introduce a “Back-in-Time” restriction that blocks upgrades to VMware Cloud Foundation 9.1.1; Broadcom advises customers in an active upgrade to review the vendor FAQ and interoperability matrix. Updating vCenter temporarily makes its management interfaces unavailable, but Broadcom states that running virtual machine and container workloads continue to operate.
-
-For the latest affected-version and mitigation guidance, please refer to Broadcom's security advisory and supplemental FAQ.
-
-Rapid7 customers
-
-Exposure Command, Vulnerability Management, and Nexpose
-
-Exposure Command, InsightVM, and Nexpose customers can assess exposure to CVE-2026-123890 on VMware vCenter Server with an unauthenticated vulnerability check expected to be available in the Nov 20, 2026 content release.
-
-Updates
-
-November 19, 2026: Initial publication.
 
 ### [(R2) Stand-alone Security Patch Available for Tenable Security Center Versions 6.6.0, 6.7.2, 6.8.0, 6.9.1: SC-202611.1](https://www.tenable.com/security/tns-2026-40)
 2026-11-19 · Tenable Product Security Advisories · Tenable
@@ -53843,7 +54021,7 @@ The post 30 Years of Gatekeeper Asymmetry Doom: The Paradox that Makes Powerful 
 
 ### [CVE-2026-114938: OpenJDK Base64 Decoder Vulnerable To Pre-Authentication RCE (Java4Shell)](https://www.zscaler.com/blogs/security-research/cve-2026-114938-openjdk-base64-decoder-vulnerable-pre-authentication-rce)
 2026-11-19 · Zscaler ThreatLabz · Zscaler
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > 2 Critical), a severe heap memory-corruption vulnerability in OpenJDK’s hardware-accelerated (intrinsic) Base64 decoder on certain CPUs
 
@@ -53859,7 +54037,7 @@ IntroductionOn November 16, 2026, an attacker exploited a vulnerability in Optim
 
 ### [NGINX2Root: Five RCE bugs in NGINX, a Linux kernel path to root, and how to detect exploitation](https://webflow.sysdig.com/blog/nginx2root)
 2026-11-19 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > The Sysdig Threat Research Team (TRT) reviewed the disclosures and tested post-exploitation activity in a lab to help defenders understand who is exposed, what they can do...
 
@@ -54233,7 +54411,7 @@ Not necessarily. Detection coverage depends on available vulnerability informati
 
 ### [NGINX2Root (CVE-2026-123007): Frequently asked questions about five critical NGINX vulnerabilities](https://www.tenable.com/blog/nginx2root-cve-2026-123007-frequently-asked-questions-about-five-critical-nginx)
 2026-11-18 · Tenable Cyber Exposure Alerts · Tenable
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > A bug is only exploitable if the relevant feature is in use
 
@@ -54695,7 +54873,7 @@ You can find me on Twitter at @_niteshsurana, and follow the team on Twitter, Ma
 
 ### [Five Critical Vulnerabilities Found in World's Most Widely Used Open-Source Web Server](https://www.infosecurity-magazine.com/news/five-critical-vulnerabilities/)
 2026-11-18 · Infosecurity Magazine
-Evidence: press · 38 sources · full text
+Evidence: press · 37 sources · full text
 
 > It can allow attackers to exploit memory-handling flaws in the request-processing path CVE-2026-121810: a vulnerability affecting NGINX servers using HTTP/3 (QUIC) with upstream...
 
@@ -54741,7 +54919,7 @@ The CVEs are listed on a number of CVE databases including OpenCVE and CVE.org.
 
 ### [Unauthenticated Remote Code Execution in NGINX: CVE-2026-123633 and CVE-2026-123007](https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities)
 2026-11-18 · Wiz Blog · Wiz
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > This changes not only which vulnerabilities can be found, but how quickly longstanding risks can become real threats
 
@@ -55067,7 +55245,7 @@ Hi there! We are Nir Ohfeld and Tomer Schwartz from the Wiz Research Team (@wiz_
 
 ### [How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)](https://blog.cloudflare.com/java4shell-waf-protection/)
 2026-11-18 · Cloudflare Security · Cloudflare
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > Calif reported developing its first working local exploit in about three hours with the help of AI agents, so we expect other attackers to build exploit chains quickly
 
@@ -55213,7 +55391,7 @@ Our WAF analysts will continue to update protections as new techniques emerge. F
 
 ### [Java4Shell Vulnerability Allows Remote Attacks on Major Java Apps](https://www.infosecurity-magazine.com/news/java4shell-vulnerability-remote/)
 2026-11-18 · Infosecurity Magazine
-Evidence: press · 38 sources · full text
+Evidence: press · 37 sources · full text
 
 > Java4Shell: A Hardware-Bound Exploit Despite the criticality and widespread impact of Java4Shell, several security firms noted that the vulnerability is difficult to exploit
 
@@ -55287,7 +55465,7 @@ Monitor for suspicious activity: watch for indicators of potential exploitation,
 
 ### [Java4Shell: Critical OpenJDK Flaw Allows Unauthenticated Remote Code Execution](https://www.security.com/threat-intelligence/java4shell-cve2026114938-patch-now)
 2026-11-18 · Broadcom/Symantec Blog · Broadcom / Symantec
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > 2 (Critical), according to Calif, which discovered the flaw, and 8
 
@@ -55433,7 +55611,7 @@ Support contacts must be reasonably proficient in the use of information technol
 
 ### [CVE-2026-114938: Critical vulnerability in OpenJDK Java](https://blog.talosintelligence.com/java4shell/)
 2026-11-18 · Talos Intelligence · Cisco Security
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > This vulnerability does require a specific subset of processors that support AVX-512 VBMI; these include commonly deployed processors from both Intel and AMD, resulting in a...
 
@@ -55471,21 +55649,9 @@ These rules detect malformed base64 data in specific HTTP request fields associa
 
 Splunk customers can refer to Splunk’s ES Content Updates (ESCU) pre-packaged security content for detections against high-profile vulnerabilities. Existing detections from Splunk cover suspicious indicators such as heavily encoded content, and post-exploitation scenarios such as arbitrary command execution or processes and web or application servers spawning shells.
 
-### [NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634)](https://sec.okta.com/articles/2026/11/nginx2root-nginx-rce-security-updates/)
-2026-11-18 · Okta Blog · Okta
-Evidence: first-party · 38 sources · full text
-
-> Okta is actively investigating and will provide updates as more information becomes available
-
-NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634) | Okta Security
-
-NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634)
-
-We are aware of the NGINX advisories (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634). Okta is actively investigating and will provide updates as more information becomes available.
-
 ### [Java4Shell (CVE-2026-114938): Pre-auth RCE in OpenJDK, and the challenge of image and feature bloat](https://webflow.sysdig.com/blog/java4shell-cve-2026-114938-pre-auth-rce-in-openjdk)
 2026-11-18 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > Calif, the firm that discovered the vulnerability, says that with 64 A characters and one =, a remote attacker with no credentials can overwrite heap memory, leak it Heartbleed-...
 
@@ -55699,9 +55865,21 @@ Memory safety comes with an asterisk that is often written in assembly. Teams ha
 
 Check out the latest in threat research from the Sysdig TRT
 
+### [NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634)](https://sec.okta.com/articles/2026/11/nginx2root-nginx-rce-security-updates/)
+2026-11-18 · Okta Blog · Okta
+Evidence: first-party · 37 sources · full text
+
+> Okta is actively investigating and will provide updates as more information becomes available
+
+NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634) | Okta Security
+
+NGINX2Root: NGINX RCE Security Updates (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634)
+
+We are aware of the NGINX advisories (CVE-2026-123633, CVE-2026-123007, CVE-2026-113425, CVE-2026-121810, CVE-2026-123634). Okta is actively investigating and will provide updates as more information becomes available.
+
 ### [Java4Shell Vulnerability: How Should Security Teams Identify and Reduce Exposure?](https://www.aquasec.com/blog/java4shell-vulnerability-how-should-security-teams-identify-and-reduce-exposure/)
 2026-11-17 · Aqua Security Blog · Aqua Security
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > Even after CVE-2026-114938 becomes available in Aquasec vulnerability feeds, detection coverage may vary depending on the Java distribution and package format
 
@@ -55833,7 +56011,7 @@ No. A missing finding does not confirm that an image is unaffected. Vulnerabilit
 
 ### [CVE-2026-114938 OpenJDK RCE (Java4Shell): Everything You Need to Know](https://www.wiz.io/blog/cve-2026-114938-rce-java4shell-openjdk)
 2026-11-17 · Wiz Blog · Wiz
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > The "Java4Shell" vulnerability and exploit were discovered and disclosed by security firm Calif
 
@@ -55889,7 +56067,7 @@ Wiz customers can use the pre-built query and advisory in the Wiz Threat Center 
 
 ### [Java4Shell (CVE-2026-114938): Frequently asked questions about OpenJDK remote code execution vulnerability](https://www.tenable.com/blog/java4shell-cve-2026-114938-frequently-asked-questions-about-openjdk-rce-vulnerability)
 2026-11-17 · Tenable Cyber Exposure Alerts · Tenable
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > Later that day, Oracle released its November 2026 Critical Security Patch Update (CSPU), and the OpenJDK Vulnerability Group published its own advisory
 
@@ -56183,7 +56361,7 @@ Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for fur
 
 ### [Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938)](https://www.tenable.com/blog/oracle-november-2026-critical-security-patch-update-addresses-640-cves-cve-2026-114938)
 2026-11-17 · Tenable Cyber Exposure Alerts · Tenable
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > 8% of all patches Background On November 17, Oracle released its Critical Security Patch Update (CSPU) for November 2026
 
@@ -56733,23 +56911,9 @@ Support Contacts
 
 Support contacts must be reasonably proficient in the use of information technology, the software they have purchased from Tenable, and familiar with the customer resources that are monitored by means of the software. Support contacts must speak English and conduct support requests in English. Support contacts must provide information reasonably requested by Tenable for the purpose of reproducing any Error or otherwise resolving a support request.
 
-### [Java4Shell: Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938)](https://sec.okta.com/articles/2026/11/oracle-java-security-updates-openjdk-advisory-cve-2026-114938/)
-2026-11-17 · Okta Blog · Okta
-Evidence: first-party · 38 sources · full text
-
-> Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) | Okta Security Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) We are aware of the OpenJDK...
-
-Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) | Okta Security
-
-Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938)
-
-We are aware of the OpenJDK advisory (CVE-2026-114938) and Oracle’s newly released Java security updates.
-
-Our teams are actively investigating and will provide updates as more information becomes available.
-
 ### [Java4Shell: Remote Code Execution in OpenJDK (CVE-2026-114938)](https://securitylabs.datadoghq.com/articles/java4shell-remote-code-execution-in-openjdk-cve-2026-114938/)
 2026-11-17 · Datadog Security Labs
-Evidence: first-party · 38 sources · full text
+Evidence: first-party · 37 sources · full text
 
 > Exploiting this vulnerability requires the affected Java runtime to execute its AVX-512 Vector Byte Manipulation Instructions (VBMI) decoding path
 
@@ -56900,6 +57064,20 @@ While this vulnerability can lead to remote code execution, its practical impact
 Applications running on processors without AVX-512 VBMI support are not affected by this vulnerability. On affected systems, denial of service is more readily achievable than reliable code execution. Attackers seeking to execute arbitrary code would need to tailor their exploits to the Java runtime and application behavior, which complicates the development of a broadly reusable exploit.
 
 These constraints give security teams a way to prioritize their response, but affected services still need prompt attention. Follow your runtime vendor’s guidance for a fixed build, including Java runtimes bundled with applications or container images. Where an update cannot be deployed immediately, disable the vulnerable decoding path as a temporary workaround.
+
+### [Java4Shell: Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938)](https://sec.okta.com/articles/2026/11/oracle-java-security-updates-openjdk-advisory-cve-2026-114938/)
+2026-11-17 · Okta Blog · Okta
+Evidence: first-party · 37 sources · full text
+
+> Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) | Okta Security Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) We are aware of the OpenJDK...
+
+Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938) | Okta Security
+
+Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938)
+
+We are aware of the OpenJDK advisory (CVE-2026-114938) and Oracle’s newly released Java security updates.
+
+Our teams are actively investigating and will provide updates as more information becomes available.
 
 ### [CVE-2026-84869 in ScreenConnect Exploited to Run Malicious Files on MSP Technician Accounts](https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation)
 2026-11-16 · Huntress Blog · Huntress
@@ -57406,546 +57584,4 @@ Command and Control
 Remote Access Tools: Remote Desktop Software (T1219.002)
 
 Rebranded ScreenConnect client connected to the attacker's relay (h=masterdarky[.]com&p=8041)
-
-### [(R1) Tenable Identity Exposure Versions 3.93.7 and 3.77.19 Fix Multiple Vulnerabilities](https://www.tenable.com/security/tns-2026-35)
-2026-11-16 · Tenable Product Security Advisories · Tenable
-Evidence: first-party · single source · full text
-
-> Several of the third-party components (OpenSSL, curl, 7-Zip, Microsoft SQL Server 2019, node-forge) were found to contain vulnerabilities, and updated versions have been made...
-
-[R1] Tenable Identity Exposure Versions 3.93.7 and 3.77.19 Fix Multiple Vulnerabilities Arnie Cabral Mon, 11/16/2026 - 09:10
-
-Tenable Identity Exposure leverages third-party software to help provide underlying functionality. Several of the third-party components (OpenSSL, curl, 7-Zip, Microsoft SQL Server 2019, node-forge) were found to contain vulnerabilities, and updated versions have been made available by the providers.
-
-Out of caution and in line with best practice, Tenable has opted to upgrade these components to address the potential impact of the issues. Tenable Identity Exposure 3.93.7 and 3.77.19 update OpenSSL to version 4.0.3, curl to version 8.23.0, 7-Zip to version 26.05, Microsoft SQL Server 2019 to security update KB5128494 and node-forge to version 1.4.3 to address the identified vulnerabilities.
-
-Component
-
-CVE ID
-
-Severity
-
-CVSSv3 Base/Temporal
-
-CVSSv3 Vector
-
-curl
-
-CVE-2026-19931
-
-Critical
-
-9.8 / 9.1
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-11856
-
-Critical
-
-9.8 / 9.1
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-9079
-
-Critical
-
-9.8 / 9.1
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-8925
-
-Critical
-
-9.8 / 9.1
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-8927
-
-Critical
-
-9.1 / 8.4
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-92392
-
-High
-
-8.1 / 7.5
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-5545
-
-Medium
-
-6.5 / 6.0
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:N/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-6253
-
-Medium
-
-5.9 / 5.5
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-6429
-
-Medium
-
-5.3 / 4.9
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-7168
-
-Medium
-
-5.3 / 4.9
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N/E:F/RL:O/RC:C
-
-curl
-
-CVE-2026-7009
-
-Medium
-
-5.3 / 4.9
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N/E:F/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-84782
-
-High
-
-8.2 / 7.6
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H/E:F/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-84783
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-18798
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-63072
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-63075
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48095
-
-High
-
-8.8 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48092
-
-High
-
-8.1 / 7.5
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-14266
-
-High
-
-7.8 / 7.2
-
-CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2025-11001
-
-High
-
-7.8 / 7.2
-
-CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2025-11002
-
-High
-
-7.8 / 7.2
-
-CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2022-29072
-
-High
-
-7.8 / 7.2
-
-CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2023-31102
-
-High
-
-7.8 / 7.2
-
-CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2025-53816
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2025-53817
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48103
-
-High
-
-7.1 / 6.6
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48111
-
-High
-
-7.1 / 6.6
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48101
-
-Medium
-
-6.5 / 6.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48112
-
-Medium
-
-6.5 / 6.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48102
-
-Medium
-
-4.3 / 4.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N/E:F/RL:O/RC:C
-
-7-Zip
-
-CVE-2026-48104
-
-Medium
-
-4.2 / 3.9
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:L/E:F/RL:O/RC:C
-
-node-forge
-
-CVE-2026-118779
-
-High
-
-7.5 / 7.0
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-65674
-
-High
-
-8.8 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-94512
-
-High
-
-8.8 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-67625
-
-High
-
-8.5 / 7.9
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-68883
-
-High
-
-8.5 / 7.9
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-85886
-
-High
-
-8.5 / 7.9
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-96956
-
-High
-
-8.0 / 7.4
-
-CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-85888
-
-High
-
-7.7 / 7.1
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88081
-
-High
-
-7.7 / 7.1
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-85876
-
-High
-
-7.0 / 6.5
-
-CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-85919
-
-High
-
-7.0 / 6.5
-
-CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88082
-
-High
-
-7.0 / 6.5
-
-CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88088
-
-High
-
-7.0 / 6.5
-
-CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-32176
-
-Medium
-
-6.7 / 6.2
-
-CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-70189
-
-Medium
-
-6.7 / 6.2
-
-CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88089
-
-Medium
-
-6.7 / 6.2
-
-CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88085
-
-Medium
-
-6.4 / 5.9
-
-CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88084
-
-Medium
-
-5.3 / 4.9
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-88086
-
-Medium
-
-5.3 / 4.9
-
-CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-67628
-
-Medium
-
-4.9 / 4.6
-
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C
-
-Microsoft SQL Server 2019
-
-CVE-2026-94520
-
-Medium
-
-4.9 / 4.6
-
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C
 

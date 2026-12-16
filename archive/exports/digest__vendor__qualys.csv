@@ -1,4 +1,203 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+94764cc38dde,c441bb35aa17,2026-12-16 14:36 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Server & Workload Protection,Article,"Oracle Critical Security Patch Update, December 2026 Review",https://blog.qualys.com/vulnerabilities-threat-research/2026/12/16/oracle-critical-security-patch-update-december-2026-review,Oracle released its December edition of the Critical Security Patch Update,"Oracle released its December edition of the Critical Security Patch Update. The update received patches for 305 security vulnerabilities. Some of the vulnerabilities addressed in this update impact more than one product. These patches address vulnerabilities in various product families, including third-party components in Oracle products.
+
+Out of the 305 security updates published, a total of 40 (13.1%) vulnerabilities are rated critical, 155 are rated important (50.8%), and 94 are rated medium.
+
+In this Oracle Critical Security Patch Update, Oracle Communications received the highest number of patches, 110, constituting about 36.1% of the total patches released.
+
+This batch of security patches includes nine updates for Oracle Database products. The following is the product-wise distribution:
+
+3 new security patches for Oracle Database Products
+
+3 new security patches for Oracle Autonomous Health Framework
+
+2 new security patches for Oracle Essbase
+
+1 new security patch for Oracle Autonomous Database Serverless
+
+No new security patches for Oracle AI Database Private Agent Factory, but third-party patches are provided
+
+The complete list of Oracle product families and the number of patches issued are listed below:
+
+Product family
+
+New patches
+
+Remotely exploitable
+
+Oracle Communications
+
+110
+
+90
+
+Oracle Fusion Middleware
+
+62
+
+36
+
+Oracle E-Business Suite
+
+27
+
+5
+
+Oracle Siebel CRM
+
+21
+
+12
+
+Oracle Analytics
+
+15
+
+6
+
+Oracle Virtualization
+
+15
+
+4
+
+Oracle PeopleSoft
+
+13
+
+5
+
+Oracle Hospitality Applications
+
+7
+
+2
+
+Oracle Application Testing Suite
+
+5
+
+2
+
+Oracle Enterprise Manager
+
+5
+
+0
+
+Oracle Supply Chain
+
+5
+
+1
+
+Oracle Database Server
+
+3
+
+1
+
+Oracle Autonomous Health Framework
+
+3
+
+2
+
+Oracle Commerce
+
+3
+
+2
+
+Oracle Utilities Applications
+
+3
+
+Oracle Essbase
+
+2
+
+0
+
+Oracle Hyperion
+
+2
+
+0
+
+Oracle Autonomous Database Serverless
+
+1
+
+0
+
+Oracle Financial Services Applications
+
+1
+
+Oracle JD Edwards
+
+1
+
+Oracle Systems
+
+1
+
+0
+
+Qualys QID Coverage
+
+Qualys has released the following QIDs mentioned in the table:
+
+QID
+
+Title
+
+296141
+
+Oracle Solaris 11.4 Support Repository Update (SRU) 97.233.1 Missing (CPUDEC2026)
+
+6060280
+
+Oracle Hypertext Transfer Protocol (HTTP) Server Dec 2026 Critical Patch Update (CPUDEC2026)
+
+6060281
+
+Oracle Business Intelligence Enterprise Edition December 2026 Update (cpudec2026)
+
+Note: The table will be updated with additional QIDs once released.
+
+Notable Oracle Vulnerabilities Patched
+
+Oracle Communications
+
+This Critical Security Patch Update for Oracle Communications received 110 security patches. Out of these, 90 vulnerabilities can be exploited over a network without user credentials.
+
+A total of 16 vulnerabilities have critical severity ratings.
+
+Oracle Fusion Middleware
+
+This Critical Security Patch Update for Oracle Fusion Middleware received 62 security patches. Out of these, 36 vulnerabilities can be exploited over a network without user credentials.
+
+A total of 11 vulnerabilities have critical severity ratings.
+
+Oracle E-Business Suite
+
+This Critical Security Patch Update for Oracle E-Business Suite received 27 security patches. Out of these, 5 vulnerabilities can be exploited over a network without user credentials.
+
+None of the vulnerabilities in the Oracle E-Business Suite have a critical severity rating.
+
+Oracle Siebel CRM
+
+This Critical Security Patch Update for Oracle Siebel CRM received 21 security patches. Out of these, 12 vulnerabilities can be exploited over a network without user credentials.
+
+CVE-2026-65905 and CVE-2026-47890 in the Siebel CRM Deployment have critical severity ratings.
+
+Oracle Analytics
+
+This Critical Security Patch Update for Oracle Analytics received 15 security patches. Out of these, six vulnerabilities can be exploited over a network without user credentials.
+
+CVE-2026-127566 in the Oracle Business Intelligence Enterprise Edition has critical severity ratings.",first-party,2,full
 e9e7e51ba7c3,e9e7e51ba7c3,2026-12-16 06:25 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Attack Path Prediction; Endpoint Security; Server & Workload Protection,Article,December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For,https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations,"ETM attack paths connect an internet-facing, exploitable asset to the critical assets it can reach","Key Takeaways
 
 Four December CVEs are in CISA KEV. Azure API Management, Exchange Outlook on the web, NemesIIS and a second IIS flaw. CISA marks NemesIIS as used in ransomware campaigns.

@@ -1270,7 +1270,7 @@ The NGINX half is a patch-management problem: The upstream fix is out, but distr
 
 Although no public exploit has been released as of this blog’s publication, researchers already claim to have working POCs. The time for teams to patch is now.
 
-Check out the latest in threat research from the Sysdig TRT",first-party,38,full
+Check out the latest in threat research from the Sysdig TRT",first-party,37,full
 63516f16fefc,63516f16fefc,2026-11-19 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,Container Security; Server & Workload Protection; Vulnerability Management,Article,Runtime security for Amazon EKS Auto Mode with Sysdig,https://webflow.sysdig.com/blog/runtime-security-for-amazon-eks-auto-mode,"Runtime security adds an extra layer of defense against exploits that static analysis or vulnerability scanners may miss, such as zero-days","If you use Amazon Elastic Kubernetes Service (Amazon EKS) Auto Mode, you benefit from AWS-managed infrastructure, but you still need runtime security for your workloads. Amazon EKS Auto Mode lets AWS run your Kubernetes cluster infrastructure: compute, networking, storage, load balancing, and node patching. That removes a lot of toil. Because AWS operates the nodes for you in a managed model, nodes are identical, predictable, and immutable, with read-only root filesystems and strict security controls. This post covers what that means for runtime security, and how to deploy and use Sysdig Secure with EKS Auto Mode using Universal eBPF.
 
 What changes with Amazon EKS Auto Mode
@@ -1559,4 +1559,4 @@ The next iteration may look like a library or runtime a team forgot was in its s
 
 Memory safety comes with an asterisk that is often written in assembly. Teams have cleaned up the packages, and now it’s time to pare down the features.
 
-Check out the latest in threat research from the Sysdig TRT",first-party,38,full
+Check out the latest in threat research from the Sysdig TRT",first-party,37,full

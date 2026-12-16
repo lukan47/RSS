@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T09:51:15.254117+00:00",
+ "generated": "2026-12-16T17:05:07.093512+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -236,6 +236,35 @@
    ]
   },
   {
+   "name": "Aurascape",
+   "score": 4,
+   "signals": [
+    "funding",
+    "product news"
+   ],
+   "count": 2,
+   "sources": [
+    "Help Net Security",
+    "SecurityWeek"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-16",
+   "articles": [
+    {
+     "title": "Aurascape extends security policies to shadow AI and autonomous agents",
+     "link": "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/",
+     "source": "Help Net Security",
+     "date": "2026-12-16T11:46:15+00:00"
+    },
+    {
+     "title": "Aurascape Raises $55 Million in Series B Funding",
+     "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+     "source": "SecurityWeek",
+     "date": "2026-12-15T16:32:56+00:00"
+    }
+   ]
+  },
+  {
    "name": "GSX",
    "score": 4,
    "signals": [
@@ -451,23 +480,35 @@
    ]
   },
   {
-   "name": "Aurascape",
+   "name": "Crogl",
    "score": 3,
    "signals": [
-    "funding"
+    "product news"
    ],
-   "count": 1,
+   "count": 3,
    "sources": [
-    "SecurityWeek"
+    "Google News: WWT"
    ],
    "first": "2026-12-15",
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "articles": [
     {
-     "title": "Aurascape Raises $55 Million in Series B Funding",
-     "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-     "source": "SecurityWeek",
-     "date": "2026-12-15T16:32:56+00:00"
+     "title": "Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYjNMZ1VhQWxMY2xMNWF5SXo4MnpGNjl3WmhDN0lXTVdSUGhNVUFjUFpFSVAzOHp2MTNsZjlhM2R6UDFvWkt5VzlvU2JNc3pZaUVRTWprZVdMWWVZZzZlT3hvTkFHX0J1X3ZfWF9vU1ZxT3hNXzFQZC05WnhzZDlxek1QYjhUQTlmM2lfSHJmQncyYzNGUllyaGlSMXdHaWp6b2pYd2p4aGk5ZjBtQXAw?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-16T07:00:47+00:00"
+    },
+    {
+     "title": "Crogl Expands U.S. Military Cyber Defense Work Through Army's Project Griffin",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVlNsZlR4XzlPWF9FR1NOTExER1A1bmRLQlhSb0gwLUVleWNTZG55M000N2pydW9PZFN1bGYzeVF2WVZudVB6RnFjRTF1QXFjTjFMUzdqT29DajJPQ0tjd0pLbFJzQ3A1ZjdmMl9mTjVJdmNhOV96bkVlaW45MUZXc1pxZGNpaWFrc1d0bnNtUzd2QXR6cldpMy1SQlBIQVRsY2F0bG9paUp4Q0ZCWVE?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-15T15:30:03+00:00"
+    },
+    {
+     "title": "Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZk84MzM4WnZIejdEU2hBM1hjRkc4SmdKQWh1WUhFYlp5N0lNenZSTlc0Q0Z4cmJldGdicjRDRHBaTGlPRnQ1cVE0d21lZTNnQlN2NTFjVGIweXJBR2JmeWljS0pneFVDTjZjb1otS2t0YmlZbGJBX013bzdzZnpBSGYwdDhSck9zQ3JSeGxTaUFhRzh3ay1rNFFhRlN6Nzk5R1Y0SGoxX28tZ0wtVTZDa2JHRmo3MjRERDBlTEQ5dzNEZkQ5emp2UWNEOTFYR0tDaXBJQUhhWmtRQUFoZ0FDa2V3?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-15T14:00:00+00:00"
     }
    ]
   },
@@ -1648,6 +1689,27 @@
    ]
   },
   {
+   "name": "Japanese",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "articles": [
+    {
+     "title": "Accenture acquires Japanese cybersecurity player",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUlEY2hfMTAzRHZTSDdVRFM1Mlh5akljay1wM0xpaVMyQnNodGlQWU5zRGFWbUwzdjRMQVhvYTZzLVVZZHhDU0xReEVEalB5dTZMeTd1Wm55SHlNRE1zbUgyOUxkRE92dWV5SDdya21mbk9fQWRjb0hhWTlOR3E5UUFBcHE3WVpWWFNHZ055VDVxUVphb29YeVkwcG1UYmY5bEJuUkxpM3gtUWpRbk5NLXBHRUR6bDhhQ2N4d3g1Y0lZSUFP?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-16T14:26:24+00:00"
+    }
+   ]
+  },
+  {
    "name": "Japan-based",
    "score": 2,
    "signals": [
@@ -1711,29 +1773,23 @@
    ]
   },
   {
-   "name": "Crogl",
+   "name": "BDL",
    "score": 2,
    "signals": [
-    "product news"
+    "acquired"
    ],
-   "count": 2,
+   "count": 1,
    "sources": [
-    "Google News: WWT"
+    "Google News: EY"
    ],
    "first": "2026-12-15",
    "last": "2026-12-15",
    "articles": [
     {
-     "title": "Crogl Expands U.S. Military Cyber Defense Work Through Army's Project Griffin",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVlNsZlR4XzlPWF9FR1NOTExER1A1bmRLQlhSb0gwLUVleWNTZG55M000N2pydW9PZFN1bGYzeVF2WVZudVB6RnFjRTF1QXFjTjFMUzdqT29DajJPQ0tjd0pLbFJzQ3A1ZjdmMl9mTjVJdmNhOV96bkVlaW45MUZXc1pxZGNpaWFrc1d0bnNtUzd2QXR6cldpMy1SQlBIQVRsY2F0bG9paUp4Q0ZCWVE?oc=5",
-     "source": "Google News: WWT",
-     "date": "2026-12-15T15:30:03+00:00"
-    },
-    {
-     "title": "Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZk84MzM4WnZIejdEU2hBM1hjRkc4SmdKQWh1WUhFYlp5N0lNenZSTlc0Q0Z4cmJldGdicjRDRHBaTGlPRnQ1cVE0d21lZTNnQlN2NTFjVGIweXJBR2JmeWljS0pneFVDTjZjb1otS2t0YmlZbGJBX013bzdzZnpBSGYwdDhSck9zQ3JSeGxTaUFhRzh3ay1rNFFhRlN6Nzk5R1Y0SGoxX28tZ0wtVTZDa2JHRmo3MjRERDBlTEQ5dzNEZkQ5emp2UWNEOTFYR0tDaXBJQUhhWmtRQUFoZ0FDa2V3?oc=5",
-     "source": "Google News: WWT",
-     "date": "2026-12-15T14:00:00+00:00"
+     "title": "EY-Parthenon advised Simple Agency Group on its acquisition of BDL",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEZrQnVBVlZYV2ZRd2FoUGRhSTItcXJlSy1HZUFKX0hJdFN1c1JfR0t4MnR5aU5FVXRsMFFkcVA0eXNDaWw0dUZOTGRBdG1hY0JmeFhock1VNzE3NTlkYktWYWpoVFR4ZnFXc01UTDNJLWd0Ty02akEydWR5TXBTb0xMMFF4aHhadFBIQlZ4QnhReUZUOEp5SGpBcmM5STdnWWlKcHk4a1ZtQQ?oc=5",
+     "source": "Google News: EY",
+     "date": "2026-12-15T01:42:36+00:00"
     }
    ]
   },
@@ -2374,6 +2430,69 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Broadcom",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "articles": [
+    {
+     "title": "Broadcom expands TrueSource Data Services with risk-based vulnerability management",
+     "link": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
+     "source": "Help Net Security",
+     "date": "2026-12-16T14:33:20+00:00"
+    }
+   ]
+  },
+  {
+   "name": "HarborMind",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "articles": [
+    {
+     "title": "HarborMind launches self-hosted platform to trace attack paths to sensitive data",
+     "link": "https://www.helpnetsecurity.com/2026/12/16/harbormind-private-console/",
+     "source": "Help Net Security",
+     "date": "2026-12-16T11:36:03+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Hexnode",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: SonicWall"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "articles": [
+    {
+     "title": "Hexnode appoints Chaitanya Kabra and Raghvendra Pande as regional sales directors in India",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbmtvM0ZjM1BpQXZ0LW9oMndWdkQ4RHkwSGV5SmgtaDRENjVGbFNfUkdvOVMwemJHSnB1RW5sSUdiRkZDb2lxWkQ5QXk4LWNkMm5nX1B3ZUZaLVpDLVR0a0czTzFRRVA5R3BDZzB4QVZ5dFR0Y2pNLUd1VWdCUkJKM0VrU2FJNkdESWxmQkxYNnhoNE9tcklnRzQzTVlmUDVBcWk3OXl3c050OUhZb2F6SUdoOW1aWEZxZ0lPX2RVUjA?oc=5",
+     "source": "Google News: SonicWall",
+     "date": "2026-12-16T09:40:13+00:00"
     }
    ]
   },

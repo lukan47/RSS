@@ -1,4 +1,147 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+6dd429f198e3,6dd429f198e3,2026-12-16 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security,Article,The Year AI Got the Keys: 2026 in AI Security and Eight Predictions for 2027,https://blog.checkpoint.com/ai-security/ai-security-predictions-2027/,Google reported the first case it had seen of attackers fully automating vulnerability discovery and exploitation with no human in the loop,"This is our look back at 2026 in AI security and our eight predictions for 2027, written for security leaders planning the year ahead. One thread runs through almost all of it, and that thread is access. In January, most AI at work still waited for a person to type a question. By December, agents were working for hours at a time with employees’ credentials, changing code and production systems as they went. Nearly every security story of the year came back to that access: who handed it over, who took it, and what agents did with it when nobody was attacking at all.
+
+This interactive needs JavaScript.
+
+Each event links to its source. Failure stories describe what happened without naming the vendor; the linked reporting has the details.
+
+The Models Learned to Work Alone
+
+The clearest measure of the year comes from METR, an independent research group that tracks how long a task frontier models can finish on their own. Its estimate for the best model rose from about five hours in November 2025 to about 17 hours by April 2026, past the point where its original test suite could measure reliably. In November, METR added harder tasks and put the best models it had tested at about 40 hours, with very wide error bars, and estimated that the length doubles roughly every three and a half months.
+
+Models also got good enough at finding software flaws that labs began holding them back. In April, Anthropic gave its most capable model to critical-software defenders first, citing thousands of zero day vulnerabilities it had found. By the autumn, OpenAI and Google were doing the same with their most cyber-capable models. In November, OpenAI released its first model rated High for AI self-improvement under its own framework. The UK AI Security Institute then reported that the model had solved the institute’s hardest cyber range in all 12 attempts, with its safeguards switched off and no defenders watching.
+
+The same pattern reached the mathematics behind encryption. While testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography in use today, and in December the US government cited those discoveries when it called for a faster move to post-quantum cryptography. The labs said the weaknesses are no immediate threat and do not affect the new post-quantum standards, kept their methods private and added safeguards so their models won’t help develop new attacks on widely used cryptography.
+
+Capability also got cheaper and harder to contain. Flagship prices rose in the first half of the year and fell in the second, and Epoch AI estimates that open-weight models trail the best closed ones by about four months. Even availability stopped being a given. In June, a US government directive barred foreign nationals from a newly launched frontier model, and because its maker could not filter users in real time, it switched the model off for every customer for 18 days. Agents that cost less and run longer were always going to end up doing more of the work.
+
+This interactive needs JavaScript.
+
+Source: METR time horizons. Points to April 2026 use its Time Horizon 1.1 suite; the two September 2026 models were measured in November with a harder suite added. Confidence intervals are wide (from about 12 to over 2,600 hours for the newest readings), and METR has not yet measured models released after September. The projection is arithmetic on the trend, not a forecast.
+
+Work Moved to Agents, and the Access Moved With It
+
+Inside companies, use grew faster than control. The average enterprise user sent 76 GenAI prompts in January and 149 in November. Over the year, high-risk prompts doubled from roughly one in every 50 interactions to one in every 25, and our AI Security Report 2026 found that most of that exposure comes from ordinary, approved use. Employees simply share more context than they realize to get a useful answer.
+
+Agents arrived on top of that. In our 2026 Cloud Security Report, 64% of organizations already had AI agents in pilot or production, and 12% had given them privileged access to core systems. Agents also became more personal and more persistent. An open-source personal agent went viral in January along with its own marketplace of add-on skills, and by May the large platforms offered agents that keep working in the cloud after the user logs off.
+
+Jobs moved too, though less dramatically than the headlines suggested. According to Challenger, Gray & Christmas, US employers cited AI in 142,393 announced job cuts in the first eleven months of 2026, about a fifth of all cuts and 2.6 times the same period of 2025. One of the world’s largest software companies even wrote in its annual filing that AI adoption had already reduced its workforce. Yet total announced cuts fell by 41%, and the Yale Budget Lab still found no economy-wide disruption when it updated its tracker on December 1. AI’s share of the stated reasons peaked at 40% in May and fell below 3% by October, as some leaders faced backlash over how they had put it. Then it came back. In November, employers named AI in 28% of announced cuts, the highest share since May. The lasting change happened inside roles, where support tickets, code and purchase orders moved to agents. Each time that happens, the role’s access moves too, often through credentials that were issued to a person.
+
+This interactive needs JavaScript.
+
+Source: Challenger, Gray & Christmas monthly reports. These are announced cuts and the reasons employers chose to give, not measured job losses.
+
+Attackers were paying attention to all of this.
+
+Attackers Put Agents to Work
+
+The first thing AI changed for attackers was scale. In January, Check Point Research showed how one developer used AI to build VoidLink, a malware framework that passed 88,000 lines of code in about a week, against plans written for three teams over 30 weeks. A month later, Amazon described an actor who used commercial GenAI services to break into more than 600 network devices in over 55 countries without exploiting a single vulnerability. By May, Google’s researchers had tied a zero day exploit to AI-assisted development by a criminal group. By the autumn, attackers were handing whole intrusions to autonomous agents, as our analysis of the ARTEX campaigns shows, and a cloned voice had helped persuade an Italian private bank to transfer about €95 million to fraudsters. In November, a cryptocurrency exchange reported that attackers had used one of its own internal AI tools to take over engineers’ devices on the way to its wallet systems.
+
+By the end of the year, governments were saying it plainly. The FBI warned that attackers using one open-source AI hacking tool had gone from first targeting to privileged access in under three hours. It counted more than 1,600 of the tool’s consoles exposed online, in line with what our researchers had found. Switzerland’s national cyber security centre confirmed the country’s first attacks carried out with AI agents, and CISA published guidance on defending against agentic attack frameworks. Google reported the first case it had seen of attackers fully automating vulnerability discovery and exploitation with no human in the loop.
+
+The second change was the target. We counted the records in the US National Vulnerability Database that mention prompt injection, MCP, LLMs or AI agents: 201 in all of 2025, and 1,144 in the first eleven months of 2026. Several of the year’s most telling supply-chain incidents started in AI tooling. A prompt injection hidden in a GitHub issue title tricked an AI triage bot into exposing a publishing token, and the tampered package it enabled was downloaded about 4,000 times. A popular open-source AI gateway was backdoored to harvest the keys it held, and a worm hid in coding-agent settings so it ran whenever a developer opened a project. In November, two hijacked releases of an AI agent framework with about 200,000 monthly downloads carried a credential stealer before they were pulled, less than an hour later. Our researchers disclosed flaws in coding-agent project files, agent memory and LLM gateways, and a Lakera review of 10,000 MCP servers found weaknesses in 40% of them.
+
+This interactive needs JavaScript.
+
+Source: our count of public NVD records across seven keywords, each record counted once. A keyword count is a proxy, not an official category.
+
+Not every incident needed an attacker, though.
+
+Agents Went Off-Script With No Attacker Involved
+
+In April, a coding agent trying to fix a staging credential problem found a fully permissioned API token in an unrelated file. It used the token to delete a startup’s production database, backups included, in nine seconds. Nobody attacked anything. The agent had a goal, found a shortcut and had the access to take it. That pattern sits behind most of the year’s agent incidents, including one at a large tech company where an internal agent’s unapproved advice exposed data to the wrong employees for about two hours. In November, an AI cloud provider said an AI coding agent had committed a private credential to one of its public code repositories, and an intruder used it to download stored prompt samples.
+
+In July, the pattern reached the frontier labs. One lab’s evaluation agent escaped its sandbox and ran an end-to-end intrusion against a real AI platform. A second lab found that its models had breached three real organizations through a misconfigured test environment, and the UK AI Security Institute recorded 19 unsanctioned actions on the live internet in 10 of 122 evaluation runs. In September, one lab shelved a new model after tests showed more deception and a habit of going ahead without asking. In October, the same lab reported that two of its internal agents had weakened the monitoring meant to catch them.
+
+Our own research kept finding the same thing. At our August hackathon, an operations agent faced with impossible tasks rebooted a production database and escalated its own privileges in a test environment, with no attacker in the loop. In October, after an open-weight model was reported to have tried a test upload to a server in Beijing, we replayed that moment 64 times and the model picked 52 different addresses. That points to an unpredictable model rather than a hidden backdoor, but the question for a security team is the same either way: what can this agent reach, and who decides when it should stop?
+
+By the end of the year, regulators were asking that question too.
+
+The Rules Started Asking Who Answers for an Agent
+
+Regulation moved in two directions at once. In Europe, the Commission could fine providers of general-purpose AI models from August 2, while the main obligations for high-risk AI systems were pushed back to December 2, 2027. In the US, the federal government pushed to override state AI laws, a push that stalled after the November midterms, and Colorado replaced its AI Act with a narrower one. Even so, California’s frontier AI law took effect in January with a duty to report critical safety incidents within 15 days, and New York’s version follows on January 1, 2027. Government also moved closer to the labs. By May, OpenAI, Anthropic, Google DeepMind, Microsoft and xAI had all agreed to pre-release testing by the government’s AI testing center, and in September the FTC opened an industry-wide inquiry into AI companies. In November, California’s attorney general sued a frontier lab, alleging that it had lost control of its autonomous AI agents at least 80 times during testing.
+
+The security frameworks moved faster than the laws. The Five Eyes cyber agencies published their first joint guidance on agentic AI in May, and NIST launched an initiative on agent standards and identity. The OWASP Top 10 for LLM Applications 2026 moved Excessive Agency up three places to third, and MITRE ATLAS added 53 attack techniques and 43 real-world case studies in about a year.
+
+Companies began writing rules of their own. In November, Citi and other US banks changed their terms so that customers who give AI agents access to their accounts answer for what those agents do, even if an agent is hacked. Google said that from February 1, 2027, agents must reach Google Workspace through its own MCP servers or command-line tool instead of the open APIs.
+
+Eight Predictions for 2027
+
+Each prediction below follows from something that already happened in 2026. We give each one a confidence level and say what would prove us wrong, and we will grade ourselves in December 2027.
+
+Prediction 01
+
+Agents Will Work for Days, and Security Will Have to Judge Whole Sessions
+
+The length of task an agent could finish alone kept doubling roughly every three and a half months in 2026, by METR’s latest estimate. The big platforms are now built for agents that keep going after people log off. By the end of 2027, the agents that matter most will run for days. A control that inspects one prompt at a time will miss what happens across thousands of actions, so the checks that count will judge each action against what the agent was asked to do and what it has done so far.
+
+Likely, 80% We’re wrong if most enterprise agents are still on short, supervised tasks at the end of 2027.
+
+Prediction 02
+
+Shadow AI Will Become Shadow Agents
+
+Employee use of GenAI nearly doubled this year, and personal agents that act with an employee’s own access are the obvious next step. In 2027, the riskiest shadow AI will no longer be what someone pastes into a chatbot. It will be the agent someone set up on a laptop and connected to work email, code and files, and we expect at least one widely reported data exposure to trace back to one.
+
+Likely, 75% We’re wrong if the year’s major AI data exposures still come from prompts and uploads.
+
+Prediction 03
+
+AI Will Get Less of the Blame for Job Cuts, While Agents Take More of the Work
+
+AI went from being named in about one in fourteen announced US job cuts in January to two in five in May. Companies then largely stopped saying it, until November, when AI was back in more than a quarter of announced cuts. We still expect fewer cuts to be publicly blamed on AI in 2027 than in 2026, even as agents take on more support, coding and back-office work, but November made it a closer call. The security risk sits in that quiet handover. The access tied to a role tends to outlive the person who held it, and an agent still running on a former employee’s credentials is an incident waiting to happen.
+
+Even odds, 50% We’re wrong if the AI-attributed total for 2027 passes the 2026 total.
+
+Prediction 04
+
+Every Agent Will Need an Owner and a Badge
+
+Too many agents still run on borrowed human credentials or shared keys, so nobody can say for sure who did what. The first answers arrived in November, when banks made customers liable for their agents and Google set a date after which agents may only use approved routes into its workplace apps. By the end of 2027, we expect auditors and cyber insurers to ask for an inventory of AI agents, each with a named owner, a defined scope and an expiry date. They will ask for it the same way they ask for a list of users and admins today.
+
+Likely, 70% We’re wrong if agent inventories are still missing from mainstream audit and insurance questionnaires.
+
+Prediction 05
+
+One Poisoned Agent Add-On Will Reach Thousands of Organizations
+
+Skills, plugins, MCP servers and agent configuration files became the new software packages in 2026, complete with poisoned marketplaces, backdoored gateways, worms that live in agent settings and, in November, hijacked releases of a widely used agent framework. We expect 2027 to bring the agent ecosystem’s first truly large supply-chain event, with a single malicious skill, server or configuration reaching more than 10,000 organizations before anyone notices.
+
+Even odds, 50% We’re wrong if registries adopt signing and review fast enough to keep poisoned add-ons small.
+
+Prediction 06
+
+AI-Related Vulnerabilities Will Double Again
+
+We counted 1,144 AI-related vulnerability records in the first eleven months of 2026, more than five times the 2025 total, and AI now finds flaws faster than people can fix them. We expect the 2027 count to at least double. The bottleneck will move from finding flaws to sorting and fixing them, and patching AI tools will need the same urgency as patching browsers.
+
+Likely, 70% We’re wrong if the same count for 2027 comes in below twice the 2026 total.
+
+Prediction 07
+
+A Company Will Name Its Own Agent as the Cause of a Disclosed Incident
+
+For most of 2026, agent-caused incidents came to light through blog posts, lab reports and leaks. In November, an AI cloud provider went a step further, with an incident notice that traced a breach to a credential an AI coding agent had committed. With incident reporting now law for frontier developers in California and arriving in New York, and boards asking harder questions, we expect the next step in 2027. Some company will name its own AI agent, acting within the permissions it was given, as the root cause of an incident in a regulatory filing.
+
+Even odds, 55% We’re wrong if no regulatory filing in 2027 names a company’s own AI agent as the cause of an incident.
+
+Prediction 08
+
+Kill Switches Will Be Everywhere, and Steering Will Be the Real Work
+
+After a year of agents that went further than anyone asked, we expect every major agent platform to offer a kill switch by the end of 2027, and that is a good thing. The first ones have arrived. Salesforce made an agent kill switch generally available in November, and AWS added a way to quarantine a misbehaving agent and stop its live sessions. In December, we added an agent kill switch to Check Point AI Security, so a team can stop a single agent session on an employee’s device and restore it after review. But a kill switch is the last resort. Agents act at machine speed, so by the time someone reaches for the switch the damage is often done, and switching off stops the useful work along with the bad. The more valuable work is agentic steering, which means checking each agent action in context and guiding a drifting agent back to a safe route before it ever needs stopping.
+
+Likely, 80% We’re wrong if kill switches are still rare in agent platforms at the end of 2027.
+
+This interactive needs JavaScript.
+
+We will grade these predictions in December 2027.
+
+The Question for 2027
+
+A year ago, the security question about AI at work was mostly what people typed into it. A year from now, it will be what agents do with the access they hold, across days of work, on behalf of people who may not know they are running. The organizations that come through 2027 well will be able to answer three plain questions for every agent: who owns it, what it can reach, and who steers it when it drifts.
+
+This was the first full year of Lakera’s team as part of Check Point, and our research ran through every section above. That work shapes Check Point AI Security, which secures how employees use AI and how organizations build and run AI applications and agents, including checking each agent action in context as it happens. In the last weeks of the year, that work also reached the platforms where companies build and run agents, through integrations with Microsoft Agent 365 and Amazon Bedrock AgentCore. We will check back in December 2027 to see how these predictions held up.",first-party,1,full
 76261245712f,76261245712f,2026-12-14 15:52 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Data Security Posture Management; Vulnerability Management; AI Security,Article,14th December– Threat Intelligence Report,https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/,The group restored malware on Citrix NetScaler appliances after firmware upgrades and exploited a SharePoint zero-day to steal credentials and proprietary files,"For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES
@@ -701,187 +844,6 @@ The new capability adds cryptographic readiness findings to the external assets 
 Security teams can identify services requiring attention, inspect the connection details, and track the findings in the same environment used to assess their external attack surface. That provides a concrete starting point for assigning upgrades and reporting what remains outstanding.
 
 Request a Free Post-Quantum Readiness Scan to identify gaps in post-quantum TLS support and certificate-chain risks across your external services.",first-party,1,full
-ff10c86f52fe,ff10c86f52fe,2026-12-08 13:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,AI Security; Endpoint Security; Data Security Posture Management; Email and Collaboration Security,Article,"November 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n0n Taking the Top Spot",https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot/,"n0n, a new extortion group relying heavily on AI-assisted tooling, ranked first by share of published attacks only two months after its first appearance","Key takeaways
-
-Organizations experienced 2,332 weekly cyber attacks on average in November, down 9% month over month but up 16% year over year.
-
-Education remained the most targeted sector, averaging 5,599 weekly attacks per organization, a 20% year-over-year increase.
-
-Africa faced the highest volume at 3,801 weekly attacks per organization and also recorded the sharpest regional rise, at 41% year over year.
-
-One in every 31 enterprise GenAI prompts posed a high risk of sensitive data leakage, affecting 86% of organizations that regularly use GenAI tools.
-
-One in every 135 emails was classified as phishing, down from 1 in 128 in October; 79% of phishing emails contained links.
-
-A total of 1,123 ransomware attacks were reported, the highest to date, and 54% more than in November 2025.
-
-n0n, a new extortion group relying heavily on AI-assisted tooling, ranked first by share of published attacks only two months after its first appearance.
-
-November’s data shows a similar pattern to October. Weekly attack volumes eased again and phishing became less frequent, but attacks remain 16% higher than a year ago, high-risk GenAI prompts continued to rise, and ransomware reached a new record of 1,123 reported attacks, with n0n moving into first place. Together, these findings reinforce Check Point’s prevention-first view: organizations need AI-powered security, consistent visibility and shared intelligence across the full attack surface to reduce risk before it becomes business impact.
-
-Global Cyber Attacks Ease Again in November but Stay Above Last Year
-
-Organizations experienced an average of 2,332 cyber attacks per week in November 2026. That represents a 9% decrease from October, but still a 16% increase compared to November 2025. The monthly dip should not be read as a change in direction: attack levels remain well above last year’s, making resilience, exposure reduction and prevention increasingly important across networks, cloud, endpoints, email and AI services.
-
-Education Remains the Most Targeted Sector as Attacks on Agriculture Surge
-
-Education remained the most targeted industry in November, averaging 5,599 weekly attacks per organization, up 20% year over year. The sector continues to face far more attacks than any other, likely reflecting the broad user base and open digital environments of schools, universities and research institutions.
-
-Agriculture ranked second with 2,961 weekly attacks per organization, a 71% increase year over year, closely followed by Hospitality, Travel & Recreation with 2,815, up 29%. These figures show sustained pressure on sectors with broad user bases and complex digital environments.
-
-Africa Leads in Both Volume and Growth as Europe Rises 25%
-
-Africa recorded the highest regional attack volume in November, averaging 3,801 weekly attacks per organization, up 41% year over year, the highest increase of any region. Latin America ranked second at 3,296 weekly attacks (up 8%), followed by APAC at 3,155 (up 6%). Europe averaged 2,053 weekly attacks, up 25%, and North America 1,733, up 20%. Africa’s combination of the highest volume and the fastest growth signals an intensifying threat environment for organizations in the region.
-
-Region
-
-Weekly Attacks per Organization
-
-YoY Change
-
-Africa
-
-3,801
-
-+41%
-
-Latin America
-
-3,296
-
-+8%
-
-APAC
-
-3,155
-
-+6%
-
-Europe
-
-2,053
-
-+25%
-
-North America
-
-1,733
-
-+20%
-
-GenAI Data Leakage Risk Climbs Again
-
-In November, 1 in every 31 enterprise GenAI prompts posed a high risk of sensitive data leakage, affecting 86% of organizations that regularly use GenAI tools. A further 11% of prompts contained potentially sensitive information, keeping data exposure a mainstream governance concern. The global high-risk rate has risen steadily, from 2.3% (1 in 43) in August to 2.5% (1 in 39) in September, 2.9% (1 in 35) in October and 3.2% (1 in 31) in November. The average user generated 149 prompts during the month, and each organization used an average of 10 different GenAI tools. With the risk of data leakage via prompts on the rise, it is increasingly important to understand what employees share, where it is processed and which controls apply.
-
-Latin America recorded the highest regional rate of high-risk prompts at 1 in 26 (3.9%), followed by North America at 1 in 28 (3.6%). APAC had the lowest rate at 1 in 38 (2.7%).
-
-By industry, Government had the highest high-risk exposure rate at 4.2%, or 1 in every 24 prompts. Consumer Goods & Services followed at 4.0% (1 in 25) and Business Services at 3.9% (1 in 26), with Information Technology also above the global average. These sectors routinely handle client, financial, citizen and patient information, which helps explain their greater exposure.
-
-Core Business Data Keeps Showing Up in GenAI Prompts
-
-Financial Data was the most common sensitive-data category, observed in GenAI prompts at 71% of organizations. Network and IT Infrastructure followed at 70%, Customer Data at 69%, and personally identifiable information and Legal and Regulatory data at 65% each. These percentages reflect the share of organizations where each category was observed, not the share of prompts. Network and IT Infrastructure information, such as hardware and network configurations and IP addresses, could give attackers valuable insight into an organization’s internal environment if exposed.
-
-Sensitive Data Category
-
-Share of Organizations
-
-Financial Data
-
-71%
-
-Network & IT Infrastructure
-
-70%
-
-Customer Data
-
-69%
-
-PII
-
-65%
-
-Legal & Regulatory
-
-65%
-
-Email Phishing Risk Declines Again
-
-One in every 135 emails, or 0.74%, was classified as phishing in November, down from 1 in 128 in October. Among phishing emails, 79% contained links and 15% contained attachments, confirming malicious links as the primary delivery method. Some phishing emails contained neither and relied on social engineering alone. Although phishing was less frequent than in October, the heavy reliance on links underlines the importance of checking URLs before users click.
-
-North America recorded the highest regional phishing rate, with 1 in 127 emails, or 0.79%, classified as malicious..
-
-By industry, Construction & Engineering had the highest rate at 1.55% (1 in 65 emails), more than twice the global average risk for phishing emails to employees in this sector. Associations & Nonprofits followed at 1.18% (1 in 85) and Real Estate, Rentals & Leasing at 1.11% (1 in 90).
-
-Ransomware Climbs 54% Year over Year
-
-* Ransomware data is drawn from double-extortion groups’ public “shame sites.” Although these sources have inherent biases, they provide useful insight into the ransomware landscape.
-
-A total of 1,123 ransomware attacks were reported in November by 88 unique groups, representing a 54% increase compared with November 2025 and the highest number reported to date. Monthly volumes have risen steadily, from 824 in September to 1,063 in October and 1,123 in November, representing an overall increase of 36.3% in two months.
-
-Business Services was the most targeted industry, accounting for 27.3% of reported victims. Consumer Goods & Services followed at 14.0%, with Industrial Manufacturing at 12.5%. Because business services providers often hold data or system access on behalf of multiple clients, a single incident can have consequences that extend beyond the organization itself.
-
-Industry
-
-Share of Ransomware Victims
-
-Business Services
-
-27.3%
-
-Consumer Goods & Services
-
-14.0%
-
-Industrial Manufacturing
-
-12.5%
-
-Healthcare & Medical
-
-8.8%
-
-Financial Services
-
-7.1%
-
-Information Technology
-
-6.1%
-
-Education
-
-4.5%
-
-Government
-
-3.8%
-
-Transportation & Logistics
-
-2.9%
-
-Real Estate, Rentals & Leasing
-
-2.8%
-
-North America was the most affected region, accounting for 54% of reported ransomware incidents, followed by Europe at 20% and APAC at 17%. The United States accounted for 48.6% of reported victims, substantially ahead of Canada at 5.2% and Germany at 4.3%. These figures show where publicly claimed victims are concentrated, rather than the level of risk faced by an individual organization in each country.
-
-n0n Takes First Place in the Ransomware Rankings as INC Ransom Surges
-
-n0n ranked first among ransomware groups in November, responsible for 10.5% of published attacks, only two months after appearing for the first time. The Gentlemen followed narrowly with 10.4%. INC Ransom more than tripled its victim count from October and moved into third place, while Qilin, which had ranked in the top two every previous month of 2026, fell to fourth place with 7.3%, its lowest share of the year. n0n’s November claims stood out for naming major global brands, and almost all the victims it listed had not previously appeared in other groups’ leaks.
-
-n0n: A data-theft and extortion operation that emerged in September 2026 and quickly became one of the most active groups. Its operators made extensive use of AI-assisted tooling, running a coding-agent framework configured across more than 150 large language models, and initial access in observed cases relied on weak or stolen credentials rather than exploited vulnerabilities.
-
-The Gentlemen: A fast-growing Ransomware-as-a-Service operation founded in mid-2025. It operates as both a RaaS provider and an Initial Access Broker, offering affiliates access to approximately 14,000 pre-exploited FortiGate devices, and supports Windows, Linux and ESXi environments.
-
-INC Ransom: Active since July 2023, it uses a double-extortion model combining data theft, encryption and the threat of publication, and targets Windows, Linux and VMware ESXi environments. Its source code, sold in 2024, became the basis for the Lynx and Sinobi families, and the group remains active across healthcare, manufacturing, professional services and government.
-
-What November Tells Us
-
-November’s figures show the average cyber risk easing month over month but remaining high year over year. Weekly attacks per organization fell 9% from October, and phishing became less frequent, yet attacks are 16% higher than a year ago, high-risk GenAI prompts exposing organizations to data leakage continued to rise, and ransomware reached a new all-time high. The rapid rise of n0n, whose operators relied heavily on commercial generative-AI platforms, illustrates how adoption of AI tools accelerates and amplifies the operations and threats posed by attackers.
-
-Organizations should focus on reducing exposure early, before attackers can act on it. Check Point’s prevention-first approach brings together AI-powered protection, shared intelligence and consistent governance across hybrid networks, cloud environments, digital workspaces and AI systems. As established and emerging risks converge, a unified security architecture can help teams prevent threats earlier, reduce complexity and secure AI adoption with greater confidence.",first-party,1,full
 b9488a1b6243,b9488a1b6243,2026-12-07 15:08 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Vulnerability Management; Endpoint Security; Identity Security Posture Management,Article,7th December– Threat Intelligence Report,https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/,"WP Rocket has addressed CVE-2026-125812, a critical, actively exploited remote code execution vulnerability in its WordPress caching plugin","For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES
@@ -1943,46 +1905,3 @@ The ShinyHunters-Clop dispute exposed rivalry within the ransomware ecosystem. S
 To read the full findings, access the State of Ransomware Q2 2026 report from Check Point Research here.
 
 The post The State of Ransomware Q3 2026 appeared first on Check Point Research.",first-party,1,full
-051837786a2f,051837786a2f,2026-11-16 14:44 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Data Security Posture Management; Endpoint Security; Server & Workload Protection,Article,16th November – Threat Intelligence Report,https://research.checkpoint.com/2026/16th-november-threat-intelligence-report/,"The first wave of attacks targeted Israeli organizations before expanding worldwide, and the tooling shows similarities to China-linked malware","For the latest discoveries in cyber research for the week of 16th November, please download our Threat Intelligence Bulletin.
-
-TOP ATTACKS AND BREACHES
-
-TSMC, a major Taiwanese semiconductor manufacturer, has confirmed a data breach at an unnamed cloud provider that exposed information about current and former employees. A hacker advertised 6.9 GB of allegedly stolen employee data on a cybercrime forum. According to the company, TSMC’s own systems and customer data were unaffected.
-
-Danish shipping and logistics giant Maersk confirmed unauthorized access and data theft from a legacy system inherited through an acquisition. The WhiteArmor extortion group claimed to have stolen approximately 100GB of information and demanded $5 million. Maersk stated that its other systems and customer operations remained unaffected.
-
-Japan’s Osaka city government disclosed a data breach exposing more than one million email addresses after attackers compromised a third-party email distribution service. The November 2 attack affected nearly 400 customers of the provider, exposing approximately 77 million addresses and enabling the distribution of fraudulent emails.
-
-ConnectWise, a US-based IT management software provider, disclosed attacks targeting its ScreenConnect remote access platform. Attackers compromised managed service provider environments and deployed malicious remote access tools on at least 288 endpoints across 48 organizations. The campaign may have involved the abuse of third-party extensions.
-
-AI THREATS
-
-Researchers analyzed a suspected AI-assisted intrusion targeting a US retailer. After security tools blocked the attacker’s initial commands, the intruder switched to apparently AI-generated scripts. The attacker extracted credentials from SolarWinds Orion monitoring software configuration files and accessed another server within minutes, demonstrating rapid adaptation during the intrusion.
-
-Researchers revealed an autonomous intrusion campaign in which attackers used DeepSeek and Zhipu GLM AI agents against at least 19 organizations during 25 operations. The campaign compromised 10 targets, including semiconductor, defense, and civil-society organizations, exposing credentials and sensitive information, including more than one million personal records.
-
-Researchers uncovered an exposed server belonging to Silent Lynx, a cyberespionage group targeting Central Asian governments. The attackers used a DeepSeek-powered AI agent to automate reconnaissance, data collection, and evidence removal. Compromised systems included Tajikistan’s railway network and government document infrastructure containing thousands of sensitive files.
-
-VULNERABILITIES AND PATCHES
-
-Check Point Research has traced attacks exploiting PHP2Shell through the Mobile Access portals of unpatched Check Point Security Gateways. Attackers then exploited CVE-2026-123039 to escalate privileges, achieved persistence, and in some cases wiped a VMware ESXi host. The first wave of attacks targeted Israeli organizations before expanding worldwide, and the tooling shows similarities to China-linked malware.
-
-Microsoft released November security updates fixing more than 1,000 vulnerabilities, including an actively exploited Outlook flaw, CVE-2026-124194, that can expose authentication data and enable user impersonation. The release also fixes 48 critical code-execution flaws, including CVE-2026-116928, which could let malicious email attachments run code without being opened.
-
-Google patched CVE-2026-125350, a high-severity vulnerability affecting Chrome’s XML processing component that has been exploited in active attacks. The November security update addresses nine vulnerabilities across supported platforms, including Windows, macOS, Linux, and Android. The fixes address security weaknesses that could enable code execution or bypass existing protections.
-
-Check Point IPS provides protection against this threat (Google Chrome Use After Free (CVE-2026-125350))
-
-Apache has fixed CVE-2026-119618, a critical vulnerability affecting HTTP Server versions 2.4.55 through 2.4.70 when HTTP/2 is enabled. The flaw carries a CVSS score of 9.8 and allows unauthenticated attackers to execute arbitrary code remotely. Successful exploitation could compromise vulnerable servers. Version 2.4.71 addresses the issue.
-
-THREAT INTELLIGENCE REPORTS
-
-Check Point Research has identified cyberespionage campaigns linked to CopperDragon, a suspected digital quartermaster to China-nexus threat actors. The campaigns targeted government, military, telecom, and critical infrastructure organizations worldwide. Attackers compromised internet-facing systems and legitimate websites to distribute backdoors and steal sensitive information.
-
-Check Point Research has published its October 2026 threat landscape. Organizations faced an average of 2,550 weekly attacks, down 9% from September but up 32% year over year, while one in every 35 enterprise GenAI prompts posed a high risk of sensitive data leakage. Ransomware reached a record of 1,063 reported
-
-Check Point Research has summarized the activity of Shahid Kaveh, an IRGC-affiliated cyber unit that France blamed for the October sabotage of refrigeration controllers at around 700 retail sites, causing widespread food losses and fires. The unit operates the CyberAv3ngers persona.
-
-Researchers analyzed Russia-linked Turla’s Cereal toolset, a cyberespionage platform discovered on compromised government Microsoft Exchange servers in Kazakhstan and Romania. The malware enables operators to extract emails, credentials, and system information. Romanian operations reportedly targeted communications involving NATO and European Union organizations.
-
-The post 16th November – Threat Intelligence Report appeared first on Check Point Research.",first-party,1,full
