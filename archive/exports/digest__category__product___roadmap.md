@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-16 14:57 PHT
-73 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-16 17:48 PHT
+76 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (73)
+## Product & Roadmap (76)
 ### [Booz Allen Hamilton Holding (BAH) Unveils Cyber Defense Index, Is The Stock Already Pricey?](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm55eU9pUmdtLUNld0hMUmpDMG1ub1FmbkotMElRZGszVmNRNnZSQjFLajV4cS1sd0RrNk9ndlZLTUdQN3ZBVXQxYkdYeDBCNzJVR0lDQ3dReDBJSF9aTDBPdWE0MDE0TmRXdlNiN1RoZzVtc3VPcWx0Y0VIX2cyVFk3ZFhrNWNhQml6dnk2QUdQY0Z5THNGTm5oM20?oc=5)
 2026-12-16 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
@@ -156,6 +156,10 @@ Merkle Tree Certificates
 A new certificate format that makes post-quantum certificates practical on the web; browsers and certificate authorities plan support from early 2027
 
 The post Silverfort’s post-quantum readiness plan and roadmap: A letter from our CISO appeared first on Silverfort.
+
+### [Crogl Expands U.S. Military Cyber Defense Work Through Army's Project Griffin](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVlNsZlR4XzlPWF9FR1NOTExER1A1bmRLQlhSb0gwLUVleWNTZG55M000N2pydW9PZFN1bGYzeVF2WVZudVB6RnFjRTF1QXFjTjFMUzdqT29DajJPQ0tjd0pLbFJzQ3A1ZjdmMl9mTjVJdmNhOV96bkVlaW45MUZXc1pxZGNpaWFrc1d0bnNtUzd2QXR6cldpMy1SQlBIQVRsY2F0bG9paUp4Q0ZCWVE?oc=5)
+2026-12-15 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
 
 ### [Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands](https://thehackernews.com/2026/12/citizen-developer-security-why-every.html)
 2026-12-15 · The Hacker News
@@ -1805,6 +1809,92 @@ Forward-Looking Statements
 
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties, including statements regarding the Notes offering, the Merger and the expected use of proceeds therefrom, which statements are based on current expectations, forecasts, and assumptions and involve risks and uncertainties that could cause actual results to differ materially from expectations discussed in such statements. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors including, but not limited to, Proofpoint’s ability to complete the offering on favorable terms, if at all, the ability to consummate the Merger, and general market, political, economic and business conditions which might affect the offering. All forward-looking statements contained herein are based on information available as of the date hereof and Proofpoint does not assume any obligation to update these statements as a result of new information or future events.
 
+### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
+
+Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
+
+Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
+
+Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
+
+In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
+
+“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
+
+“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
+
+What this means for partners and businesses
+
+The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
+
+Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
+
+Structured support: Partners provide technical support to their customers, backed by Anthropic.
+
+Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
+
+Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
+
+Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
+
+### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
+
+A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
+
+People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
+
+The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
+
+“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
+
+Matching the model to the task
+
+At launch, Auto picks a model based on the type of work in the first message:
+
+Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
+
+Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
+
+Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
+
+How Auto matches models to tasks may change over time, including as new models become available.
+
+Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
+
+Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
+
+Managing cost
+
+Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
+
+Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
+
+There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
+
+Measuring impact
+
+Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
+
+Managing Auto access
+
+Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
+
+Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
+
+Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
+
+Getting started
+
+Visit the Help Center to learn how to turn on Auto for your organization.
+
 ### [Introducing Kangal: Open source macOS forensics for incident response and threat hunting](https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/)
 2026-12-14 · Datadog Security Labs
 Evidence: first-party · single source · full text
@@ -1927,91 +2017,9 @@ Documentation: https://datadoghq.dev/kangal/
 
 Contributing: https://datadoghq.dev/kangal/CONTRIBUTING/
 
-### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
-
-Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
-
-Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
-
-Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
-
-In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
-
-“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
-
-“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
-
-What this means for partners and businesses
-
-The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
-
-Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
-
-Structured support: Partners provide technical support to their customers, backed by Anthropic.
-
-Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
-
-Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
-
-Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
-
-### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
-
-A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
-
-People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
-
-The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
-
-“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
-
-Matching the model to the task
-
-At launch, Auto picks a model based on the type of work in the first message:
-
-Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
-
-Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
-
-Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
-
-How Auto matches models to tasks may change over time, including as new models become available.
-
-Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
-
-Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
-
-Managing cost
-
-Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
-
-Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
-
-There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
-
-Measuring impact
-
-Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
-
-Managing Auto access
-
-Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
-
-Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
-
-Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
-
-Getting started
-
-Visit the Help Center to learn how to turn on Auto for your organization.
+### [Rubrik expands Project Hourglass with Code Guardian for AI security](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXhBYWt5MVBrbEhEMzUyc0dxeVg4WnY5VDdqbmd0TVJUYjR2RmFLTy1zV2J0aExKaHJJVENpU0dhNGpmd3Q3bzgtYnBsMHFUYkt3cl9BSVk5RzdsT2RVZlF3MktUT05wZzhORVAwS1VpcXU2OW5NcXRrSHhnYmdpcXdhX3ZVazJha0JTNG9RdVREUk1mXy1TZTNjWnA3TktHWjl0UnhEZnJvSkZyNGlfYUZYUHpPUQ?oc=5)
+2026-12-12 · Google News: WWT · Rubrik
+Evidence: aggregator · aggregator only · no text
 
 ### [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
 2026-12-11 · OpenAI Blog
@@ -3887,6 +3895,18 @@ Offensive AI frameworks like ARTEX have shown what intrusions at machine speed l
 
 Green Agent is now generally available to Wiz customers. To see it in action, request a demo or explore our guided tour.
 
+### [Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5)
+2026-12-01 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
+### [Nebius expands enterprise access to its AI Cloud through global partner ecosystem](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMWFRSVMzaTRmUm5pbjB1V0p1ZThmWld1MF84LUJHUTVtSlN2WVVUcWNWZFJRa1lWbTdKcF9FLXFVeFk0SklnOVpVZXBiNTNFNXd6M2N5SWVKQjBsMG5aMF9LeTRxUU0yaXF5S2JjRk4wMEdkS0thcUtPQWYyeG4wTU9zcjEzZUpCZTA1cXZxYXQ2RklSZWVCRlNERjBXdk9INlVUc3ExemF5Qm02eUJ6WERNcnZCX21DSTdlU19LODV4MmxYRFBlNDJVX2RqR3FlN3dyVg?oc=5)
+2026-12-01 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
+### [EY announces the development and demonstration of an implementation of AI agent controls and execution evidence using NVIDIA technologies](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcTcxY3BtbUFZTjNLaWtHNFBWQUt2cUdTRkpIcW00WDA4Z0RuRS1xT21jV1Z6UkN2ZHhoSlZYeHlpX2pDazczNVY4OXphUUZ1ak5qandLcnl1NjRRMjh5VTJObWdIc0RQa01yM2FVclRFY0xYZmU5UXV2b3VJTk4xcnRTQ1ExQnhhRXkyRF9hTE8wX0NXWUU5QkdTQjd6NHdFV3FncVV0azZoT0FQNmJEZXh6TElPZDdydGdLQVA1YTh4Vjg2QUo2S1IwY0FBX0xLOW9KRjItUHdHRkc1WUVPVXBlRHBkNkI0U3gtZFVVSEJYQk5QWkNqTWJXbzJ0NWg3UkE3aW9xRVYwN2s?oc=5)
+2026-12-01 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview](https://www.wiz.io/blog/wiz-workstation-sensor-public-preview)
 2026-11-30 · Wiz Blog · Wiz
 Evidence: first-party · single source · full text
@@ -4855,20 +4875,20 @@ Does it cover service accounts and other non-human identities?
 
 Yes. Database Identities discovers service accounts, service principals, and sharing recipients alongside human users, and tags non-human identities so you can review them separately.
 
-### [SonicWall urges retirement of generation 6 firewalls due to security risks](https://news.google.com/rss/articles/CBMipwFBVV95cUxPYU1xNXdLYjRRTEdwRjgzbWtpMEhFazFPM0VBckR2Y2NVb21EMWp4VUJjN25BRXFKS3lDWk5hYWt2YXBDQWRKYkt0ZGtySWxEd3psM19BOTZld2c2R1J4LXpUTXFQeUdNZGJWb1B0WHZPcE1JNlF4V0dKR2lyRWdxak9sTGJsc2hlNmNMSl93T0tZaFd4eTlxWEJqM3J2N0JFTHVxN0pFUQ?oc=5)
-2026-11-20 · Google News: SonicWall · SonicWall
+### [Agentic SOC Alliance launches nine CISO-led groups](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTl9HcDBQSGx2eVhjTW55YUlYM0pSQzA0QVZ1MTNDRXBPQWtBY09hSURzR3dKYkc1UklHSW1fMU9wWlJNei1YZ0FkcUJuNURvY1p4aXU2dUpxcjF6eGp4MmNvcXNSZXFxYWhuT2N3bXU0NTA1Sng3Q3lzLU82Y1EzOG9SOUdUbFlIV0s5Yg?oc=5)
+2026-11-19 · Google News: WWT · ExtraHop
 Evidence: aggregator · aggregator only · no text
 
 ### [EY US introduces Assurance Forward Deployed Engineers](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjFCZHZtVGhMRU5PYXFUQ0RwRUJsYk5Lb1ZCVDR3YnhCSzlyTVFpWUg5T2FlbkhJamJOUS1PMHFTRkVUTlByY2U0S3l6RE5hU1RtdE8tUzJ3ay1OWG82MGM4TVZiZlBhRmJHdFVDZ3lnNkFiV2NjZE1JMlE2UEg0WS1UUXU2WUFzaGZSMGwzNXQwWktGbEszeW5COA?oc=5)
 2026-11-19 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
-### [EY announces EY Agentic Cyber Defense Center to help AI-powered enterprises scale secure operations](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWxtX3Z6Slp5N3YwV0oyWmhqNmRtOGtBVmpCaTJWQldxS3lDQmprNnNNa1FLcUxad3pHRzBsVWp6WlBkLUNNRnFXZUJMSllaSHlfRjQ2MTRObWlScDlXaC1udzlMQWh6U2NFUWRpaHc5RXJmLTlEM1A2NjliS2IyLXFCUjJjYzc3a1dKZnhxdHAzd195amRuWGJSQ0doZmNRNlRBd05vM1h1TXhwRXU5a0JmSmttQ2E4ZldocGRtV1ZqYjliLTRCUVFVWV9zWjhSOHlzdUw1LTI?oc=5)
-2026-11-18 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense](https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5)
 2026-11-18 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [EY announces EY Agentic Cyber Defense Center to help AI-powered enterprises scale secure operations](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWxtX3Z6Slp5N3YwV0oyWmhqNmRtOGtBVmpCaTJWQldxS3lDQmprNnNNa1FLcUxad3pHRzBsVWp6WlBkLUNNRnFXZUJMSllaSHlfRjQ2MTRObWlScDlXaC1udzlMQWh6U2NFUWRpaHc5RXJmLTlEM1A2NjliS2IyLXFCUjJjYzc3a1dKZnhxdHAzd195amRuWGJSQ0doZmNRNlRBd05vM1h1TXhwRXU5a0JmSmttQ2E4ZldocGRtV1ZqYjliLTRCUVFVWV9zWjhSOHlzdUw1LTI?oc=5)
+2026-11-18 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [Recorded Future Launches New Automation Capabilities for Tech Stack Watch List](https://www.recordedfuture.com/blog/tech-stack-automation)
@@ -5136,12 +5156,4 @@ AI has changed what security teams need to understand. Alongside cloud context, 
 The Wiz AI Security Agent brings deep, multi-layer risk analysis to the Wiz platform to extend security beyond deterministic analysis, discover AI applications, understand their purpose and capabilities, and uncover AI-native risks across code and cloud.
 
 Wiz AI Security Agent, is now available in Public Preview through the Wiz Preview Hub. Enable it today to gain deeper visibility into your AI applications and uncover risks you couldn't fully see before.
-
-### [SonicWall Launches AI-Powered Firewall Security Check](https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2NyQkFZMUZ0QzhPQktHVUtMUW90ai02cmZVUGlQTHFsWUQ0UG5aZVAtQUJUdkM5QzM5eHpUaVJTX21rMndiRHB5ZDJQYkQ5NTZiaWVmLUxianNGZl9OeHVuTnlCeFFMcVZURUFScHZ1azh1ZEtFRndEeHBZcUxfMA?oc=5)
-2026-11-16 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
-
-### [EY announces alliance with Stuut to help organizations modernize order-to-cash processes | EY - Global](https://news.google.com/rss/articles/CBMiygFBVV95cUxQZTdIejA0Z1RxdEJGbVdMZGpBbnFQQ1lSSl8tV3hIbHZlQWw3ODB2alZ3ZzZjRTdzSGVRQUxHNmpvbmdXRm4td0o1eDcyRUtjWVJzemVBVnZYMzJ3NFZpbW9CVndJOXBoWXJoYnBhZ1JWeU1xUHo0ZnlDQTNkcmotRDFwc1FYY0RWMF96bHFHZ19BUUhuVjRydmxodlQ5NmhxY20wY1p2RlMyMG1HWXA5a1hLLUx1dmREVlRZbDdpT0xJRkR4N2F2ZDZR?oc=5)
-2026-11-16 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
 

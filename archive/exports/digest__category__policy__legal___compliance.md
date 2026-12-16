@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-16 14:57 PHT
-78 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-16 17:48 PHT
+73 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (78)
+## Policy, Legal & Compliance (73)
 ### [Risky Bulletin: EU and UK issue fresh cyber sanctions](https://risky.biz/RBNEWS647/)
 2026-12-16 · Risky Business News
 Evidence: press · single source · full text
@@ -452,10 +452,6 @@ The sanctions involve an asset freeze for the three individuals and the entity, 
 “Today’s decision confirms the EU’s and its member states’ willingness to provide a strong and sustained response to persistent malicious cyber activities targeting the EU, its member states and partners. The EU and its member states will continue to cooperate with our international partners to promote an open, free, stable and secure cyberspace,” the Council said.
 
 In August, the US announced charges against 17 alleged members of the Iran-based Mabna Institute, which has conducted cyberattacks against hundreds of universities, private companies, and government agencies in the US and abroad.
-
-### [Operation Dystopia Disrupts 300+ Akira Servers and Domains, Leads to One Arrest · cyber.hendryadrian.com](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9NVjYtcmNTWC1sU0NfMEgzc3ExT2VWd0FuMDRhU1B1MTdKV0otcVhOcUJJbDlBTVpubmhR?oc=5)
-2026-12-15 · Google News: SonicWall · SonicWall
-Evidence: aggregator · 4 sources · no text
 
 ### [CISA Malcolm](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01)
 2026-12-15 · CISA Advisories
@@ -1361,50 +1357,6 @@ Revision History
 
 Initial Release Date: 2026-12-15
 
-### [Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested](https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/)
-2026-12-15 · SecurityWeek
-Evidence: press · 2 sources · full text
-
-> Once inside, the hackers disabled security tools, stole sensitive data, encrypted critical systems, and threatened to publish the stolen information unless a ransom was paid
-
-The Akira ransomware’s operations were disrupted in an international effort involving law enforcement agencies in 13 countries and private industry partners.
-
-Active since March 2023, Akira operated as a closed, structured ransomware group, vetting potential members before assigning them various roles within the operation. Its file-encrypting malware shares code similarities with the Conti ransomware.
-
-Akira targeted victims via VPN accounts and unpatched edge devices, including Cisco and SonicWall firewalls. Once inside, the hackers disabled security tools, stole sensitive data, encrypted critical systems, and threatened to publish the stolen information unless a ransom was paid.
-
-Likely based in Russia, Akira operated as a layered cybercriminal enterprise: a few core individuals managed the criminal activities; a group of technicians maintained the malware, exploits, and phishing campaigns and purchased access; and another group specialized in negotiations and extortion.
-
-Unsealed court documents link Akira’s members to Conti, Karakurt, Royal, TommyLeaks, and SchoolBoys Ransomware, the US Department of Justice says.
-
-Documents presented during the trial of Deniss Zolotarjovs, a Karakurt negotiator sentenced to 102 months in prison, describe a group of former Conti ransomware leaders as using a network of companies to hide their nefarious operations.
-
-Advertisement. Scroll to continue reading.
-
-Security firms track the ransomware gang as Storm-1567, Howling Scorpius, Punk Spider, and Gold Sahara.
-
-In November 2025, the US estimated the group had made over $244 million. Now, authorities estimate the gang received over $400 million in ransom payments from US victims.
-
-Authorities have notified more than 1,650 victims in at least 50 countries, including over 1,000 victims in the US, that Akira targeted them.
-
-Akira is responsible for 1,830 confirmed attacks in the US, including attacks on school districts, financial institutions, hospitals, and critical infrastructure organizations. Worldwide, the group’s attacks impacted over 12,000 businesses, Europol says.
-
-On December 9, a 25-year-old Ukrainian national suspected of providing bulletproof hosting services to Akira and to other cybercrime groups was arrested in Romania, under an arrest warrant issued by Swiss authorities.
-
-The suspect joined Akira in August 2025, built and maintained infrastructure spanning hundreds of servers across 25 countries, and received roughly $15,000 per month in cryptocurrency for his services, Romanian authorities say.
-
-Dubbed Operation Dystopia, the international law enforcement effort targeting Akira’s operations seized or disrupted more than 300 servers and domains, and imaged more than 750 servers. Despite the disruption, the group’s leak site remained operational.
-
-The investigators also sent more than 600 notifications to internet service providers to flag additional servers potentially associated with the ransomware group.
-
-They also seized more than €3 million (~$3.2 million) in crypto and fiat currencies. They also seized laptops, storage devices, and crypto hardware wallets, and recovered logs and communications linked to the operation.
-
-Law enforcement agencies in Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Singapore, Sweden, Switzerland, the UK, and the US, coordinated by Europol and Eurojust, were involved in Akira’s disruption, with support from Bitdefender, Intel 471, Group-IB, and Qintel.
-
-“The takedown of Akira’s ransomware operation is a major win for defenders, and we commend law enforcement and everyone involved. We have worked closely with law enforcement on Akira since 2023, providing malware analysis, infrastructure mapping, monitoring, and forensics,” Bitdefender senior threat researcher Alexandru Nicola Stoica said.
-
-“Akira extorted hundreds of millions of dollars from organizations worldwide, including critical infrastructure. This operation shows what public and private sector collaboration can achieve against even the most prolific ransomware groups. The message to threat actors is clear: no operation is beyond the reach of a coordinated, international effort,” he added.
-
 ### [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
 2026-12-15 · CrowdStrike Blog · CrowdStrike
 Evidence: first-party · single source · full text
@@ -1978,112 +1930,6 @@ Bitdefender's cybercrime unit, the DracoTeam, which provided cybersecurity consu
 "We have worked closely with law enforcement on Akira since 2023, providing malware analysis, infrastructure mapping, monitoring, and forensics," Alexandru Nicola Stoica, senior threat researcher at Bitdefender DracoTeam, said in a statement shared with The Hacker News.
 
 "Akira extorted hundreds of millions of dollars from organizations worldwide, including critical infrastructure. This operation shows what public and private sector collaboration can achieve against even the most prolific ransomware groups. The message to threat actors is clear: no operation is beyond the reach of a coordinated, international effort."
-
-### [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
-2026-12-14 · Bleeping Computer
-Evidence: press · 4 sources · full text
-
-> Cisco later disclosed that a zero-day vulnerability tracked as CVE-2023-20269 in its ASA and FTD software was being exploited in ransomware attacks
-
-An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.
-
-Dubbed "Operation Dystopia," the coordinated action took place on December 9 and involved law enforcement authorities from 13 countries, with Europol and Eurojust coordinating the operation.
-
-Since launching in March 2023, the ransomware gang has claimed thousands of victims worldwide, with law enforcement identifying over 12,000 victim organizations and estimating that the group has extorted €355 million ($387 million) in ransom payments.
-
-Of that amount, approximately €224 million was paid since September 2025.
-
-Europol announced today that the international operation targeting Akira's infrastructure spanned hundreds of servers across 25 countries.
-
-The law enforcement operation resulted in:
-
-The arrest of one suspect in Romania.
-
-Over 300 servers and domains seized or disrupted.
-
-Over 750 servers imaged by law enforcement.
-
-Over €3 million in cryptocurrency and fiat currency seized.
-
-Over 1,650 victim notifications sent by German authorities.
-
-Over 600 abuse notifications sent.
-
-The recovery of logs, cryptocurrency wallets, and communications associated with the ransomware operation.
-
-The arrested suspect is a 25-year-old Ukrainian national who Europol describes as a bulletproof hosting provider for Akira and other cybercrime groups.
-
-However, Romanian prosecutors revealed that the suspect allegedly joined the ransomware gang in August 2025 and was responsible for building and maintaining its technical infrastructure.
-
-This included configuring and provisioning servers used in ransomware attacks and creating fictitious identities and email addresses to register the servers.
-
-The suspect allegedly received a monthly salary of approximately $15,000 in cryptocurrency for his services.
-
-During searches in Chiajna, Romania, authorities seized cash in multiple currencies, computers, laptops, storage devices, cryptocurrency hardware wallets, and other evidence.
-
-Swiss authorities issued an arrest warrant for the suspect, with the Bucharest Court of Appeal ordering his provisional arrest on December 10.
-
-Europol says the three-year investigation revealed that Akira, believed to be based out of Russia, operates differently from many ransomware-as-a-service (RaaS) operations. Instead of providing encryptors to affiliates in exchange for a share of ransom payments, the ransomware gang operates as a company, recruiting and vetting employees for specific roles.
-
-The ransomware gang is believed to operate as an organization with dedicated divisions responsible for developing ransomware, breaching corporate networks, and negotiating ransom payments with victims.
-
-The operation also pools its criminal proceeds to fund infrastructure, recruit new members, and compensate those involved in attacks.
-
-Europol says Akira shares members with other cybercrime groups, including Conti, Karakurt, and Schoolboys, all linked to the Russian-speaking Wizard Spider hacking group. It has also operated under other brands, such as Royal.
-
-The Conti ransomware operation shut down in 2022 after a massive data breach exposed its inner workings. Leadership and members of the group splintered into smaller units, taking over existing operations or launching new ones, such as Akira.
-
-As part of the operation, law enforcement launched an Operation Dystopia website warning Akira's members and affiliates that authorities continue to monitor the ransomware gang's activities.
-
-"The intercepted data of the criminal group Akira, its employees and affiliates is being tracked. The group's architecture is designed to protect the organization, not its members," reads the website.
-
-Law enforcement is also warning victims not to pay ransom demands, stating that Akira does not delete stolen data after receiving payments and may still sell it to other threat actors.
-
-While the operation has disrupted a significant portion of Akira's infrastructure, the ransomware gang continues to operate, and its data-leak extortion site remains online.
-
-As part of Operation Dystopia, authorities also released the satirical video below, mocking Akira's corporate structure and business practices in an apparent effort to undermine trust among its members.
-
-Who is Akira ransomware?
-
-The Akira ransomware operation launched in March 2023 and quickly became one of the largest ransomware gangs targeting organizations worldwide in double-extortion attacks.
-
-In these attacks, the threat actors breach corporate networks, steal sensitive data, and encrypt files, demanding ransom payments in exchange for a decryptor and a promise not to publish the stolen data.
-
-The ransomware gang initially used Windows encryptors before launching a Linux encryptor targeting VMware ESXi servers, allowing the threat actors to encrypt multiple virtual machines in a single attack.
-
-The gang later expanded to target Nutanix virtual machines with its Linux encryptor.
-
-Akira quickly became known for breaching enterprise VPN devices to gain initial access to corporate networks, including attacks targeting Cisco VPNs in 2023.
-
-Cisco later disclosed that a zero-day vulnerability tracked as CVE-2023-20269 in its ASA and FTD software was being exploited in ransomware attacks.
-
-Over the years, Akira has continued to incorporate newly disclosed vulnerabilities into its attacks, including the CVE-2024-37085 VMware ESXi authentication bypass, the CVE-2024-40766 SonicWall SSLVPN vulnerability, and the CVE-2024-40711 Veeam Backup & Replication RCE flaw.
-
-Threat actors were also observed breaching MFA-protected SonicWall VPN accounts to access corporate networks.
-
-In one standout attack, the ransomware gang hacked a webcam to encrypt devices on a corporate network after endpoint detection and response (EDR) software blocked attempts to deploy a Windows encryptor.
-
-Over the past three years, the ransomware gang has been linked to numerous high-profile attacks, including those against BHI Energy, Nissan Oceania, Tietoevry, Stanford University, the Toronto Zoo, and Hitachi Vantara.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-UNM Health ransomware attack disrupts patient care, surgeries
-
-Police seize Chaos ransomware sites, confirm link to BlackSuit
-
-Exposed ransomware server reveals 238 compromised FortiGate firewalls
-
-Emperador ransomware uses new SystemKiller tool to disable security
-
-DoorDash hack allegedly exposed 274 million email addresses
 
 ### [Bitdefender Supports Europol Takedown of Akira Ransomware Infrastructure](https://businessinsights.bitdefender.com/bitdefender-supports-europol-takedown-of-akira-ransomware-infrastructure)
 2026-12-14 · Bitdefender Business Insights · Microsoft Security
@@ -5602,12 +5448,4 @@ Confident that every member of staff knows what is expected of them what the con
 Investigating suspected unauthorized access promptly and taking appropriate action if wrongdoing is established
 
 “Senior leaders should confirm that they have reviewed their organization’s approach in these areas within the past six months,” the ICO said. “Those who have not are expected to complete a review within the next three months. The responses will help shape the regulator’s next steps to respond to this issue and help protect patient’s privacy.”
-
-### [2026 midterm elections shift control of Congress to Democrats](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQkNlOVI3RVcwdnR4NXJlSjB5YVlsVFJCWjlXMFJFV0VoVVdxQWktWUZObFR6NFE4QWpZajhFSjkwSld6QnVJa3luellUNFloV011Ny1vTURSRGxleWNGQ0d2YmhfZWZWVHpaejdRbmlaN1o3TmdxTGlOMFk5VnBocEpTT0hOcTBpcmJiQXJsbU5CZw?oc=5)
-2026-11-16 · Google News: EY · EY
-Evidence: aggregator · single source · no text
-
-### [FIOR’s NCSC-Tested Gateway Gives AI Agents Quantum Passports](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjVyVkkwWFpQY2ZFMlhhdDVaX0h5QnRYUnVGcVZBVTRicWVpd3ZmbGJ2NWxpem5pWWZRYVlFaDFPQkY3VmtiVlVuT0VscU1GbnBabFlidXpaYWI2TW9YWHdLeW9DZ1pxdC1sam1DaWVTWGw2WlI0QWtDQ2xfcWFvQy1FM2QyRmRtTl9yWjZQZ0U?oc=5)
-2026-11-16 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
 

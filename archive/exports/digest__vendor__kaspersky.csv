@@ -1,4 +1,203 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+57d1a867930a,57d1a867930a,2026-12-16 08:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),AI Security; Endpoint Security; Threat Intelligence; Code Security,Article,Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution,https://securelist.com/python-pickle-exploitation/122317/,"First, pickle is part of Python’s standard library, so developers don’t need to add third-party dependencies, and integrating it into any project is straightforward","The pickle serialization format is popular with Python developers for good reason. First, pickle is part of Python’s standard library, so developers don’t need to add third-party dependencies, and integrating it into any project is straightforward. It can also serialize virtually any object in a Python application: from simple numbers and strings to complex custom classes, abstract syntax trees, and graphs. That versatility makes pickle useful for quickly saving intermediate results, caching data, and sharing state across processes and machines.
+
+Under the hood, pickle uses a stack machine. It writes a sequence of instructions, or operations, to a file. During deserialization, those instructions are executed to reconstruct the original objects in memory. Each instruction specifies an action, such as creating an object, setting a reference, or calling a method. This lets pickle rebuild even Python’s most exotic dynamic constructs without an explicit data schema.
+
+But that flexibility and power come with a serious security risk. The instructions in a pickle file can include calls to arbitrary code, which makes loading the file a potential attack vector. An attacker who can plant a malicious pickle file can make the program run an arbitrary Python script and gain access to the file system, the network, or other sensitive resources. That’s why the official Python documentation strongly advises using pickle only in fully trusted environments.
+
+In this article, we look at several malicious pickle files we found in the wild.
+
+Reverse shells in AI models
+
+On Hugging Face, which hosts both large enterprise solutions and models built by individual users, you can find models that look legitimate, but when one is loaded into memory, the pickle module runs a malicious script. The script connects to the attacker’s remote server and turns the victim’s computer into part of a botnet or a tool for harvesting sensitive data and spying.
+
+One example is an infected model we found (MD5: 24299F5060A6236FF88AB2057F37CCAE, archive name: star23-baller13.tar.gz). A brief investigation led us to the model’s author, star23, on Hugging Face.
+
+The model is tiny: it has fewer than 10,000 parameters, most likely filled with random data to mimic a legitimate structure. Like most PyTorch models, it comes as an archive – in this case, a gzip-compressed TAR file. When we unpacked it, one file stood out: data.pkl.
+
+Model structure
+
+Python’s built-in pickletools module shows what happens when data.pkl is deserialized: the malicious string is pushed onto the stack first and immediately executed by builtins.exec.
+
+Instructions containing the malicious script in data.pkl
+
+After extracting and decoding the malicious string, we found that the script connects to 136.243.156.120[:]53252 and passes any commands it receives from that address to a shell, which runs them on the victim’s device.
+
+Malicious script found in data.pkl
+
+In Unix-like systems, the script opens a socket connection and then uses os.dup2 to redirect all commands from the server directly to the sh shell it starts by calling pty.spawn. In Windows, the script does much the same using the subprocess library and two helper functions, s2p and p2s, which pipe data into the powershell.exe process it launches.
+
+A review of the author’s other uploads showed they were similarly infected. Our products detect all of these samples, including the one analyzed above, as Trojan.Python.Agent.gen.
+
+Shellcode in PyInstaller files
+
+PyInstaller is a practical, widely used tool that turns a standard Python script into a standalone executable. It lets the developer bundle everything the application needs into a single package: not just the source code but also the Python interpreter, all dependencies, and third-party libraries. Companies typically use this tool to package their Python applications for distribution in a more familiar format.
+
+As with pickle, though, attackers can use PyInstaller to build malicious executables, where the same method works just as well. A packaged script may hide malicious code, including code in pickle format, that runs automatically at launch and infects the victim’s device.
+
+For example, a useful utility or game from an unverified source may turn out to be infected, like the sample (MD5: 78AED7B0705EE345F927D96F0E2C6F81) which we’ll examine next. Unpacking reveals the file cs.pyc, which contains the malicious payload.
+
+Sample structure after unpacking
+
+The file contains Python bytecode that loads a Base64-encoded pickle object.
+
+Decoding and loading a pickle object in bytecode
+
+The pickle object itself is decoded with base64.b64decode and loaded with pickle.loads. Once we decode the original pickle string from Base64, we can analyze its instructions with the pickletools module mentioned earlier.
+
+Instructions in the loaded pickle object
+
+We can see the builtins.exec function and a string containing the malicious payload pushed onto the stack.
+
+Decoding the string reveals a script that loads shellcode into the current process’s memory and creates a thread to execute it. The shellcode itself is Base64-encoded.
+
+Final loader script
+
+The shellcode downloads the payload from http[:]//125.34.198.147/XYFf and executes it.
+
+In addition to samples that store the shellcode directly in the script itself, we found versions that download it from external servers (for example, MD5: AE1B5A9A2AB8EE6CDD4C6F24F1F4105F).
+
+Code from the sample that downloads shellcode from external servers
+
+The script downloads AES-encrypted, Base64-encoded shellcode from http[:]//114.116.227.194:10000/1.txt and injects it into the current process’s memory.
+
+Pickle-based droppers
+
+This group contains pickle files designed primarily to inject and run a malicious payload in process memory, and ultimately infect the system. The payload may be written to disk in advance in encrypted form. In that case, the loader decrypts it at startup and places it in memory. Alternatively, the loader connects to a remote server, retrieves the code, unpacks it, and runs it. Both methods let attackers slip malicious code past traditional file integrity checks.
+
+First group: shell scripts in pickle files
+
+Samples in this group use os.system to run a shell script that downloads and executes the next stage. These scripts target Linux and don’t pose a threat to Windows systems.
+
+One example is a pickle file (MD5: ED16139DACE781005041578AE0D760EF) that can download a shell script in two ways.
+
+Pickle file bytecode
+
+The script first tries to download the next stage with curl; if that fails, it tries again with Python. The file is downloaded from http[:]//5.78.73.122:81/private/bins.sh, saved as /tmp/.9qi7xr, and executed immediately. Ultimately, the victim’s computer ends up running a crypto miner from the PoeLLM family.
+
+Second group: downloading a Python-based second stage
+
+This group covers pickle files that use the exec and eval functions to run malicious Python payloads.
+
+The sample with MD5 hash F874AA1036DFE0CF6D9968E11943B012 downloads a malicious Python payload from https[:]//eozlys11waso3oz.m.pipedream.net and runs it with eval.
+
+Sample bytecode
+
+Human-readable version of the payload download code
+
+Another sample, with MD5 hash 07B9E2B8BE3BD690683EF0647C3B2034, runs Python code downloaded from https[:]//tog.re/shuuush.
+
+Bytecode for this sample
+
+The sample with MD5 hash 024165B73797E5231A8802BB3CB96175 downloads an executable (.exe) file from http[:]//xj39k2update.pythonanywhere.com/a08d2hd8a2ha8dha22h8a0dda0dja02nmdai and launches it with subprocess.Popen.
+
+Code for this sample
+
+Finally, the sample with MD5 hash 46D511A60A1877E1A26684338CF6A3D1 runs Python code downloaded from https[:]//pastebin.com/raw/sVvZph7V. This one is a proof of concept created to demonstrate the execution of potentially malicious code. The payload itself is not malicious.
+
+Malicious pickle file statistics for January through November 2026
+
+Month
+
+Number of detections triggered on user devices
+
+Number of unique malicious pickle files
+
+January
+
+198
+
+29
+
+February
+
+1361
+
+154
+
+March
+
+322
+
+50
+
+April
+
+249
+
+66
+
+May
+
+301
+
+36
+
+June
+
+319
+
+81
+
+July
+
+1059
+
+513
+
+August
+
+1747
+
+599
+
+September
+
+469
+
+133
+
+October
+
+536
+
+128
+
+November
+
+1026
+
+288
+
+Our products detect every sample discussed in this article, including those in the statistics, as Trojan.Python.Agent.gen.
+
+Conclusion
+
+Major language model providers are gradually moving away from pickle in favor of safer formats such as JSON and safetensors. Yet our research shows that pickle is still very much part of attackers’ toolkit for building complex code execution chains. That’s why you need to carefully inspect every pickle file you download from a third-party source. The latest versions of Kaspersky home and business products, such as Kaspersky Premium and Kaspersky Endpoint Security, effectively detect threats in both standalone pickle files and programs packaged with PyInstaller.
+
+Indicators of compromise
+
+Reverse shells in AI models
+
+24299F5060A6236FF88AB2057F37CCAE 136.243.156.120[:]53252 991B5A9910DD0897672F677135A9EE6E 136.243.156.104[:]24829 129D8504B6C2DCACC2D58AD24183F28E 136.243.156.104[:]27303 F984E24930ED6FB4F94BE93C60C84A48 128.204.218.63[:]61844 D9D8F097970610F8C1CB654F2FA2CDA4 91.185.189.19[:]61844 3F6A7475CCE2DC7D19BC393F4EB86207 192.248.1.167[:]4242 F27B50DE271E886B0AB2EB426144BE4D 192.248.1.167[:]80 EA5927F1D03A5E9CF1F4D140E9987FA1 192.248.1.167[:]4242
+
+Shellcode in PyInstaller files
+
+Stored in the executable script
+
+78AED7B0705EE345F927D96F0E2C6F81 http[:]//125.34.198.147/XYFf 1D5A933BD2E5C0FFBAA1BBA5A8085F3A http[:]//10.96.137.135/NVXa A4BE55834E30D708806F414431C8D2A6 http[:]//192.168.230.158/XZt7 CDC3D3710199EAC37EC8711A0B22498D http[:]//192.168.10.141/QrFT
+
+Downloaded from external servers
+
+AE1B5A9A2AB8EE6CDD4C6F24F1F4105F http[:]//114.116.227.194:10000/1.txt ACB196B12DA39568E5260B54AA98440E http[:]//114.116.227.194:10000/1.txt AFAA2A54406B645E140A72CC6EDE8FD2 http[:]//47.105.186.146:8080/shell.txt 7A430925EC0A659F10951AB1AFD77267 http[:]//20.239.69.211:8001/test.html 44B8D4C1EC0C96876EB2C88A0E2B746F http[:]//47.112.242.70/code.txt 2B5748D1EE64A2AE2197E6E512EBA7AA http[:]//42.193.97.228/shellcode.txt 8F7F73004A1B6831AC40A18DD8394A7D http[:]//8.140.31.4/a.html 10C50C794103CACDF73E9197DCD21CB3 http[:]//49.234.67.167/d41d8cd98f00b204e9800998ecf8427e.html F11E538C403C773B86B774E06542F846 http[:]//10.26.140.216:80/2.txt 49F1336D3E739947E825DF8DB0031376 http[:]//10.10.10.137:8000/shellcode.bin C498087E04E8D188F659E3AFD4A3B94E http[:]//192.168.206.150/payload.txt
+
+Shell scripts in pickle files
+
+ED16139DACE781005041578AE0D760EF http[:]//5.78.73.122:81/private/bins.sh 0577DC67598587CB042F3F2E3F4B611D http[:]//43.156.213.200:8899/u6rs/mr3045/cb?m=MARK&calc=42×101 00D3E394A6772D1CE995CF144B253773 http[:]//217.76.63.67:81/private/manager 68F8BF43CF72CDB0EF78EC6B21607B9F http[:]//217.76.63.67:81/private/manager D0171AD9A0A2C3DA0EAA361BE90A53C4 http[:]//217.76.63.67:81/private/manager D227F21791EED8E6C65D206C61897F01 http[:]//217.76.63.67:81/private/manager 23304394A31721B54DB7265C5C53E75F http[:]//155.94.155.111:81/private/manager C2B8A998030188C68CBD3DA27D83BDE4 http[:]//155.94.155.111:81/private/manager
+
+Downloading a Python-based second stage
+
+F874AA1036DFE0CF6D9968E11943B012 https[:]//eozlys11waso3oz.m.pipedream.net 07B9E2B8BE3BD690683EF0647C3B2034 https[:]//tog.re/shuuush 024165B73797E5231A8802BB3CB96175 http[:]//xj39k2update.pythonanywhere.com/a08d2hd8a2ha8dha22h8a0dda0dja02nmdai 46D511A60A1877E1A26684338CF6A3D1 https[:]//pastebin.com/raw/sVvZph7V",first-party,1,full
 0707cb3c4200,0707cb3c4200,2026-12-15 15:46 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,Identity Security Posture Management; Mobile Security,Article,How to hack a car with just its license plate number | Kaspersky official blog,https://www.kaspersky.com/blog/remote-car-access-through-hacked-automaker-infrastructure/58896/,"In the first attack, Sam and Shubham gained unauthorized access to car owners’ accounts in a mobile app and could remotely control certain vehicle functions, including unlocking...","This November, cybersecurity researchers Sam Curry and Shubham Shah published two joint studies (1, 2) documenting how they hacked the remote-control systems used by two unnamed car brands. Curry’s blog post described attacks on the infrastructure serving North American users, while Shah covered the compromise of the Australian infrastructure.
 
 The attacks described by the researchers worked in similar ways, with a few technical differences. In the first attack, Sam and Shubham gained unauthorized access to car owners’ accounts in a mobile app and could remotely control certain vehicle functions, including unlocking the doors and starting the engine. In the second, they could do the same without using the app at all – and with nothing more than the target car’s license plate number to go on.
@@ -2928,546 +3127,3 @@ Kaspersky’s phishing data points to a rise in shopping-related threats: from J
 Black Friday-themed spam also intensified, rising by 50.2% compared with 2025. These campaigns blended into the broader flow of seasonal promotions and redirected users to fraudulent websites. Beyond traditional retail, attackers used lures tied to subscriptions, gaming, and health and wellness, showing how scams are adjusted to current consumer interests. Banking Trojans remained active, although PC banker detections declined year over year, as attackers continued shifting from traditional desktop banking malware toward mobile-first scenarios.
 
 Overall, the findings show that major shopping periods remain associated with a higher concentration of recurring cyberthreats. During seasonal sales events, users should be especially cautious with unsolicited offers, verify websites before entering data, and treat unusually generous discounts or urgent requests with skepticism. To make sure that they don’t end up on a fraudulent website amid the shopping rush, we recommend that users protect their devices with a comprehensive security solution, such as Kaspersky Premium, which uses an advanced AI-powered detection technology that analyzes website characteristics and URLs to identify suspicious patterns. In 2026, Kaspersky Premium was awarded an “Approved” certificate by AV-Comparatives for the second year in a row for its ability to detect fake online stores.",first-party,1,full
-a4f51c7b6f6a,a4f51c7b6f6a,2026-11-18 07:00 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Endpoint Security; Compliance Management; Threat Intelligence; Vulnerability Management,Article,The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting,https://securelist.com/auditteam-opsagent-forced-audit/122031/,"However, this does not mean the campaign is over, as the latest Rust implants found contained a configuration with the GitHub feature disabled","AuditTeam is an active threat group that uses the OpsAgent framework to compromise organizations across at least seven countries and territories. The campaign began in January 2026 and remained active through October 2026, at a minimum. In its ransom note, AuditTeam demands an “Audit & Consulting fee” in exchange for vulnerability reports. During this period, the group has infected dozens of organizations in Russia, Italy, the Philippines, Hong Kong, Senegal, Finland and China. The group’s leak site also claims victims in seven additional countries.
-
-OpsAgent provides file system management, process injection, privilege escalation, keylogging, screenshot capture, and network pivoting. During the campaign OpsAgent was transitioned from C++ to Rust while adding new capabilities including interactive shells and WebSocket upgrades. Its command-and-control domains use Amazon CloudFront subdomains, which OpsAgent discovers via a public GitHub repository. Two specialized modules extend its functionality. An antivirus/endpoint detection and response (AV/EDR) killer module installs a digitally signed Beijing Jiangmin Antivirus driver to terminate security products. A cryptor module encrypts files using AES-CBC or ChaCha20 with X25519 key exchange and targets database processes for termination prior to doing so.
-
-Background
-
-On March 10, 2026, we discovered suspicious activity targeting an organization in Hong Kong. The tool used was OpsAgent, a framework designed to resemble a penetration testing utility. Further investigation revealed attacks in additional countries, prompting an active research phase. This implant offers extensive operator capabilities, including host reconnaissance, shellcode injection via named pipes, and lateral movement through agent networks based on compromised hosts.
-
-Analysis indicates OpsAgent was used by AuditTeam. The group was first mentioned publicly by dbdigest.com in March 2026. On June 25, 2026, DeXpose reported that AuditTeam had claimed responsibility for an attack on a Russian organization and listed it on its leak site. AuditTeam leaves a ransom note threatening to release stolen data unless a fee is paid. They call this fee the “Audit & Consulting fee.” According to the note, payment results in a vulnerability report being delivered to the victim instead of leaking the stolen data archive to the public internet. While the note does not mention file encryption, it is left by the cryptor module. Therefore, if a victim sees the note, their files are already encrypted.
-
-The ransom note
-
-GitHub commit history shows the campaign started on January 5, 2026. The leak site lists its first victim on February 21, 2026. Dozens of machines across at least seven countries were infected. On August 19, 2026, a C2 domain for the new OpsAgent version was added to the public repository and subsequently used in attacks.
-
-AuditTeam activity timeline
-
-Technical details
-
-Loaders
-
-OpsAgent uses multiple loader variants during its campaign. All discovered loaders unpack OpsAgent by parsing the MZ header and transferring execution to the entry point of the unpacked payload.
-
-The C loader was discovered in April 2026. It injects shellcode into msiexec.exe using standard API calls: CreateProcessA, VirtualAllocEx, WriteProcessMemory, and CreateRemoteThread.
-
-The .NET loader was found in June 2026. It uses NtQueueApcThread instead of direct process creation for injection. It contains strings such as DApc, DProtect, DResume, and msiexec.exe. Both the C and .NET loaders inject shellcode into a separate target process. They are also protected by OLLVM obfuscation with control-flow flattening enabled.
-
-In September 2026, we discovered the Rust loader. It retrieves an encrypted payload from the C2 server, decrypts it, parses the PE header, and runs the Execute export function within its own process rather than injecting into another process. This in-process execution model eliminates the need for remote process manipulation.
-
-OpsAgent main implant
-
-The implant (version 5.2.8) rivals Cobalt Strike in functionality. It uses a worker-thread architecture: the main thread monitors connection health, while a worker thread processes commands from a queue. Three concepts structure its behavior:
-
-the worker thread (handles nearly all C2 commands)
-
-jobs (background tasks run in separate processes)
-
-links (connections to child agents used for lateral movement)
-
-Exceptions include info, jobs, jobkill, worker_status, worker_restart, and exit, which execute immediately in the main thread.
-
-OpsAgent can optionally obtain its C2 address by reading a public GitHub repository: hxxps://github[.]com/RonaldCMalcolm1983/staticPage. The address is stored in an encrypted form using AES‑CBC with the SHA‑256 hash of f4bb8c7e15d8b98d535eb20b09176b3d as the key and a zero initialization vector. The encrypted payload is wrapped with the markers GetConfig and EndConfig and then base64‑encoded.
-
-Several commands — mimikatz_spawn, execute_assembly, pth_spawn, runpe, monitor start, and screenshot_service start — run background jobs in a separate process. To run a job, each creates a process and a named pipe, and receives shellcode from the C2 server. No command contains embedded mimikatz or PTH binaries. All payloads arrive remotely through the pipe, encrypted with XOR using key 604902af7b70b271. By default these commands use msiexec.exe as a host process, but the path can be changed. The exception is the monitor command, which uses notepad.exe for shellcode injection. This design keeps the implant small and lets operators deliver custom payloads remotely.
-
-Injection commands support two modes: Legacy and DbgInjector. Legacy mode uses CreateProcessA and NtCreateThreadEx. DbgInjector creates a process in DEBUG state, allocates shared memory, sets a hardware breakpoint on FileTimeToSystemTime, then redirects RIP to the shellcode without creating a new thread.
-
-Several code patterns suggest LLM-assisted development. For example, OpsAgent resolves WinAPI functions dynamically by hash: it calculates the hash of a function name, then searches for the matching address. Sometimes the plaintext name remains in memory before hashing. Additionally, all injection commands share near‑identical code structures, differing only in argument count and target process selection. This uniform approach matches LLM‑generated scaffolding.
-
-Commands description
-
-The OpsAgent command set covers file system operations, process management, privilege escalation, shellcode injection, monitoring, and network pivoting. The C2 protocol runs over WebSocket with TLS and exchanges data in units called frames. Protocol frame types function as an extra command set enabling SOCKS proxy establishment, chunked file uploads, and inter-agent data forwarding. These frames are handled by a dedicated frame-handler function rather than the standard command decoder. The following combined table lists all text-based commands and protocol frame types together.
-
-Several commands deserve closer attention. The monitor command manages keylogging through subcommands that start, stop, and configure logging threads. Screenshot features follow a similar design with session management subcommands. In contrast, the pivot subsystem uses a flatter command structure where each pivot command (pivot_list, pivot_start, pivot_stop, pivot_add, pivot_remove, pivot_auto) operates independently without nested subcommand hierarchies.
-
-Some frame type numbers such as 0x20 appear unused in the current implementation. These may be traces of previous versions.
-
-Type
-
-Identifier
-
-Description
-
-Command
-
-rm
-
-Removes a directory or a file
-
-Command
-
-ps
-
-Gets a process list
-
-Command
-
-drives
-
-Retrieves a list of drives
-
-Command
-
-ls
-
-Lists files in current or specified directory
-
-Command
-
-cat
-
-Returns the content of a file
-
-Command
-
-cd
-
-Sets current directory
-
-Command
-
-pwd
-
-Gets current directory
-
-Command
-
-run
-
-Runs an executable file
-
-Command
-
-shell
-
-Runs command in cmd.exe
-
-Command
-
-kill
-
-Terminates a specified process
-
-Command
-
-info
-
-Gets system information
-
-Command
-
-ps_icons
-
-Gets icons from a specified executable
-
-Command
-
-download
-
-Fetches a file from an infected machine
-
-Command
-
-exec
-
-Runs open in a shell with the specified path
-
-Command
-
-exit
-
-Stops OpsAgent running
-
-Command
-
-shinject
-
-Injects shellcode into a target process
-
-Command
-
-shspawn
-
-Creates a process and injects shellcode
-
-Command
-
-mimikatz_spawn
-
-Launches mimikatz via named pipe
-
-Command
-
-execute_assembly
-
-Runs .NET shellcode via injected loader
-
-Command
-
-pth_spawn
-
-Runs shellcode with pass-the-hash technique
-
-Command
-
-runpe
-
-Runs PE file inside another process
-
-Command
-
-make_token
-
-Creates token using username and password
-
-Command
-
-steal_token
-
-Steals token from another process
-
-Command
-
-rev2self
-
-Restores initial privilege of the process
-
-Command
-
-getuid
-
-Gets current user
-
-Command
-
-getsystem
-
-Attempts to obtain System-level privileges
-
-Command
-
-screenshot_sessions
-
-Lists screenshot sessions
-
-Command
-
-screenshot_service
-
-Manages screenshot sessions
-
-Command
-
-session_helper_status
-
-Shows status of all launched sessions
-
-Command
-
-monitor
-
-Manages keylogging threads
-
-Command
-
-link
-
-Connects agents via SMB
-
-Command
-
-unlink
-
-Disconnects from a child agent
-
-Command
-
-links
-
-Lists linked agents
-
-Command
-
-connect
-
-Connects agents via HTTP
-
-Command
-
-http_connect
-
-Connects agents via TCP
-
-Command
-
-pivot_list
-
-Lists pivot sessions
-
-Command
-
-pivot_start
-
-Starts pivot session
-
-Command
-
-pivot_stop
-
-Stops pivot session
-
-Command
-
-pivot_add
-
-Adds task to configuration file
-
-Command
-
-pivot_remove
-
-Removes task from configuration file
-
-Command
-
-pivot_auto
-
-Sets auto parameter for configuration items
-
-Command
-
-re_register
-
-Re-registers with C2
-
-Command
-
-jobs
-
-Lists background jobs
-
-Command
-
-jobkill
-
-Terminates a specified job
-
-Command
-
-worker_restart
-
-Restarts stuck worker thread
-
-Command
-
-worker_status
-
-Returns worker thread status
-
-Frame type
-
-0x00
-
-Heartbeat
-
-Frame type
-
-0x02
-
-Acknowledge data
-
-Frame type
-
-0x10
-
-Process command
-
-Frame type
-
-0x14
-
-Cancel command
-
-Frame type
-
-0x30
-
-Start file upload
-
-Frame type
-
-0x31
-
-Upload file chunk
-
-Frame type
-
-0x32
-
-End upload
-
-Frame type
-
-0x33
-
-Cancel upload
-
-Frame type
-
-0x40
-
-Establish SOCKS connection
-
-Frame type
-
-0x42
-
-Send data via SOCKS
-
-Frame type
-
-0x43
-
-Close SOCKS connection
-
-Frame type
-
-0x44
-
-Control SOCKS connections
-
-Frame type
-
-0x52
-
-Forward frame to child agent
-
-Frame type
-
-0x54
-
-Close link connection
-
-Additional modules
-
-AV/EDR killer module
-
-This module installs a driver disguised as Beijing Jiangmin Antivirus (KV series), utilizing the \KvCorePortX0 filter port for communication. Upon receiving the 0x1D command followed by a target filename, the driver terminates the corresponding process. Its target list covers nearly every major security product on the market.
-
-Additionally, the driver carries a valid digital signature, which facilitates its initial execution.
-
-The process kill list contains approximately 220 entries, including:
-
-Security products: MsMpEng, SecurityHealthService, avp, ekrn, ccSvcHst, fcag, eadrline
-
-Remote access tools: TeamViewer_Desktop, TeamViewer_Service, tv_w32, tv_x64
-
-Monitoring/logging: Sysmon, Sysmon64, splunkd, wazuh-agent
-
-Backup services: VeeamNFSSvc, AcronisAgent, MBAMService
-
-Database processes: sqlservr, mysqld, mongod, redis-server
-
-Cryptor module
-
-This module encrypts files using either AES-CBC or ChaCha20 based on a command-line flag. Each file receives a unique encryption key produced by RtlGenRandom. A 12-byte array serves as the ChaCha20 nonce or expands to a 16-byte AES initialization vector. Key exchange relies on X25519 Diffie-Hellman with a static public key embedded in the binary. The module generates an ephemeral key pair per session and encrypts the file key with ChaCha20 using the shared secret.
-
-Beyond file encryption, the module actively disrupts infrastructure by terminating database processes including SQL Server, Oracle, MySQL, PostgreSQL, MongoDB, and Redis. It also stops backup services such as Veeam. The module removes shadow copies, empties the recycle bin, and wipes temporary folders. Furthermore, any file deletion overwrites content with random data before removing the entry, preventing forensic recovery.
-
-After encryption, the module drops a ransom note. It formats the message as an audit log demanding payment through a Tor onion address. The note offers two options: pay the “Audit & Consulting fee” for a vulnerability report or face public data disclosure.
-
-Finally, the module’s configuration parameters include file extensions to encrypt, directories and files to whitelist, processes and services to terminate, and shadow copy deletion flags.
-
-OpsAgent-rs (Rust version)
-
-The Rust rewrite maintains functional parity with the C++ version while introducing new capabilities. OpsAgent-rs initially communicates with the C2 via HTTP POST requests to retrieve commands. There are special commands that change this behavior. After receiving an upgrade command, the implant establishes a persistent WebSocket connection over TLS for ongoing C2 communication instead of continuing to send POST requests. Additionally, command identifiers shifted from text names to numeric constants. New commands include interactive shells, directory creation, and sleep-interval changes.
-
-Command mapping between versions shows most legacy commands have Rust equivalents. However, screenshot and monitor commands now consolidate into a unified identifier rather than relying on an extensive set of subcommands. The Rust version removes the entire pivot command set, eliminating pivoting task management functionality.
-
-C2 acquisition in the Rust version changed significantly. The configuration contains a flag controlling whether the implant checks GitHub for new C2 addresses. It also stores markers indicating the beginning and end of the encrypted C2 string. The GitHub README page holds both the legacy C2 format and an additional base64-encoded blob specifically for OpsAgent-rs. The encryption scheme was reworked to use AES-GCM instead of AES-CBC. To derive the GCM key, the decryption flow computes HMAC-SHA256 of the secret key c2-framework-psk-salt-v1 against the configuration data blob, then applies a second HMAC with the salt c2-encryption-key\x01. The nonce is the first 12 bytes of the decrypted payload and the tag occupies the last 16 bytes.
-
-Infrastructure
-
-The implant uses AWS-generated CloudFront CDN subdomains as C2 endpoints. Because these domains operate on shared infrastructure, their underlying IP addresses cannot serve as reliable standalone IOCs.
-
-Domain
-
-IP
-
-Added on GitHub
-
-First seen
-
-ASN
-
-d19v1tntmz2i98.cloudfront.net
-
-–
-
-Jan 29, 2026
-
-Feb 21, 2026
-
-–
-
-d35htktbyt7nxc.cloudfront.net
-
-–
-
-Aug 20, 2026
-
-Sep 6, 2026
-
-–
-
-157.20.104.111
-
-Aug 19, 2026
-
-Aug 24, 2026
-
-AS 136557
-
-The GitHub repository stayed active throughout the campaign until November 2026. Commit history shows ongoing updates until September 29, 2026, when the actor deleted the legacy C2 domain from the repository. This suggests the actor maintains the infrastructure actively and rotates domains as needed.
-
-In November 2026, the GitHub repository was removed. However, this does not mean the campaign is over, as the latest Rust implants found contained a configuration with the GitHub feature disabled.
-
-Victims
-
-AuditTeam targets organizations from different countries. We observed victims in China, the Philippines, Senegal, Italy, Finland, Hong Kong and Russia. And according to the group’s leak site, there are victims in Turkey, Thailand, Ukraine, Argentina, South Korea, Japan, and Spain. All identified victims belong to different industries.
-
-Attribution
-
-We attribute the OpsAgent campaign to AuditTeam with high confidence. The following evidence supports this assessment:
-
-Ransom note format and “Audit & Consulting fee” terminology unique to this group
-
-Tor-based leak site listing targeted organizations
-
-Operational philosophy distinguishing them from conventional ransomware groups through remediation reports
-
-Open sources first identified AuditTeam in March 2026 via dbdigest.com. In June, DeXpose reported that AuditTeam claimed responsibility for attacking a Russian organization and listed it on its leak site. The group claims a mission to educate organizations about cybersecurity through exploitation and remediation reports. This tactical approach separates them from traditional ransomware operators.
-
-Conclusions
-
-AuditTeam frames extortion as a paid security audit — a distinctive model among ransomware groups. The C++ to Rust transition signals continued toolchain investment. New Rust commands cover interactive shells, WebSocket upgrades, and directory management.
-
-The specialized modules reveal thorough operational preparation: the AV/EDR killer uses a signed Jiangmin driver to disable security products, and the cryptor module terminates database processes, encrypts files, and removes shadow copies. These tools let the group neutralize defenses and optionally destroy data.
-
-CloudFront CDN subdomains complicate takedown and make IP-based blocking impractical because the IP space is shared with legitimate traffic. While the actor rotates infrastructure, the public GitHub repository enables C2 discovery and its removal disrupts the attack chain.
-
-Custom malware frameworks are typically developed and maintained by APT groups with dedicated engineering resources. AuditTeam shows that a ransomware crew can build comparable tooling. This shift may be enabled by AI-assisted development tools lowering the barrier to creating functional, multi-module implant architectures.
-
-Indicators of compromise
-
-File hashes
-
-Stagers d3e49dceb89a25f5da4ff0c42e996857 bd4c327ad208cb722ad25e43ea3f35fc 5d1425ab3dad1d2de053f69529d227e1 f0d5752054f6b7af1325ea340c4326d0 83768e994c6bb72d0b430b98a71ec8d6
-
-Driver 109cdc24ccd4872a3e4bf6f2d4f3c3d4 # driver of a legitimate antivirus product
-
-File paths
-
-C:\ProgramData\Microsoft\Windows\Caches\syscache.dat C:\Users\{username}\AppData\Local\Microsoft\Windows\Caches\syscache.dat C:\Users\{username}\AppData\Local\Microsoft\CLR_v4.0\syscache.dat {modulepath}\syscache.dat {TempPath}\syscache.dat C:\Users\Public\kv_dbg.log C:\Windows\Sysnative\drivers\kvcore.sys C:\Windows\System32\drivers\kvcore.sys Domains and IPs d19v1tntmz2i98[.]cloudfront[.]net d35htktbyt7nxc[.]cloudfront[.]net 157.20.104[.]111 GitHub page with C2 hxxps://github[.]com/RonaldCMalcolm1983/staticPage",first-party,1,full

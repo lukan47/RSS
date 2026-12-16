@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-16 14:57 PHT
+# CI Overwatch digest: 2026-12-16 17:48 PHT
 66 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -71,11 +71,7 @@ The startup will use the fresh funding to expand its sales, channel, and custome
 
 “We built Aurascape’s architecture to give enterprises visibility and control over all the AI applications and agents they use and build. With the launch of our Zero Bypass AI Security Platform, we’re bringing network, endpoint and API security together so enterprises can see what happens inside AI interactions and stop risky actions before they happen,” said Aurascape co-founder and CEO Moinul Khan.
 
-### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMizAJBVV95cUxNSWRjdi1LV09FOWlkMXpqSWZOMDNpRHJud3ZtcmZYYXB1cXNQTWxHSmhwOF9wTzgyZVdWcVYtMmp4Q0pSYnAzUUx2aEdJaG9LbEVyUldTZmNuRldQM3hidkZ0MUU5cUJmelhaR0Y3ZW9aY216bVZsaU9mbm1zSnZGNVFIZElhamdGaWRjQzhBX1lQX1FpekRxRk9QeTJLUXRmcnBmNHJsSk5ublVESVlzTEN1S0s2cjhjcUU4TVFVc0JkZGJyYU16M3RrSU1LSHVXS1RKX2RsU1E0eGRNYU0tZEU0U0pIQkR4M21uM2xUUTV6M1RhYlVYY3BzangwVzNNelQtd2draDd1cG9jVXl4dEFid3pvRzlTMWpPMWJIVTlzTDl3S04tcjVOSUlmSm9ONi1IVEFDQlAyV2NiSG1pVzdGYzl0bDNXZU45RQ?oc=5)
-2026-12-15 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
+### [Press Release: Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMizAFBVV95cUxOSG55VEpsYmg5LUZtSmFRSy16Sk9FWE04VUtBQkpNY1FRWHQtZ0tNS3NCbWZiZld1NVh4RHBmY0EwSWRfUGlnSmtTdUNNZ3BYR2pERS1ENkNyYS1yT2swbnE4SjhvemJHeElmX1JKcDhiMFpJUThtTHBwSXB0Rk9PNUw1M3pTcFRNWXdLZjdVUDBXYjBxMWEyVHltVmZIU3Uxcm9MVFQxUGgxNnJSZnk2YnpSZFdOQWdOSFVxOG4xdnFTcmdYWG5JaVNmX2g?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
@@ -86,36 +82,6 @@ Evidence: aggregator · aggregator only · no text
 ### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
 2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
-
-### [Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand](https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/)
-2026-12-15 · Help Net Security · Cloudflare
-Evidence: press · single source · full text
-
-> Cloudflare has announced it is entering a seven-year agreement for more than $8
-
-Cloudflare has announced it is entering a seven-year agreement for more than $8.6 billion with a leading U.S.-based AI company. The deal consists of a $7.9 billion contract for CPU compute infrastructure and an expansion of the customer’s commitment with a pool-of-funds agreement for more than $750 million in cloud services.
-
-CPUs are the general-purpose processors found in most servers, and they handle the constant, high-volume work of executing AI-powered workflows at scale. Cloudflare estimates agents will outnumber humans online within the next five years by 1,000 to 1, and as the industry scales to billions of AI agents acting on behalf of humans, there is a massive need for CPUs to power agentic workflows.
-
-Cloudflare has specialized in CPU efficiency across its global network since 2010. This partnership reflects the unique value of Cloudflare: the operational scale of its global infrastructure and the strategic necessity of its security, performance, and developer platform services.
-
-“Cloudflare has built one of the largest, most sophisticated global networks. We’ve become experts at the operational excellence needed to deploy hardware at scale,” said Matthew Prince, CEO of Cloudflare.
-
-“Our Cloudflare Workers Developer Platform that allowed us to build our widespread network turns out to be perfect to also deliver some of the densest, high performance compute in the world. We’re excited to partner with the companies building the future to deliver secure and performant infrastructure and software they need to continue to scale.”
-
-Cloudflare designs and operates its own servers across a network that spans more than 340 cities in more than 130 countries. That proven track record with hardware design, security, and networking at global scale, combined with the unique isolate-based architecture of Cloudflare’s Workers developer platform and efficiency across compute primitives from Workers to Durable Objects and Containers, makes the company well-positioned to deliver the most efficient and secure implementation of infrastructure in the industry.
-
-Financial outlook
-
-Today’s agreement equates to more than $1.2 billion in average annual contract value over a seven-year period. Cloudflare expects to deliver the initial capacity of approximately 45% of the total CPU compute infrastructure at the end of the second quarter of fiscal 2027, ramping to full deployment by year-end fiscal 2027.
-
-Total incremental capital expenditures are estimated to be approximately $2.3 billion — with approximately half expected to be deployed in the fourth quarter of fiscal 2026, approximately 40% in the first half of fiscal 2027, and the remainder in the third quarter of fiscal 2027. Cloudflare has the flexibility to fully fund these capital expenditures with cash, cash equivalents, and available-for-sale securities on its balance sheet, which totaled $5.1 billion as of the end of the third quarter of fiscal 2026.
-
-“As a management team, we have always operated Cloudflare with a focus on creating significant long-term shareholder value by delivering durable revenue growth while maintaining our commitment to the strong unit economics of our business to drive operating leverage,” said Thomas Seifert, CFO of Cloudflare.
-
-“With our highly-efficient server architecture, our disciplined supply chain execution, and the unmatched deployment velocity and operational excellence of Cloudflare’s world-class infrastructure and engineering teams, we are able to support this customer’s massive scale with best-in-class unit economics and a profitability profile that is significantly accretive to our long-term operating model targets.”
-
-The company is updating its revenue and non-GAAP income from operations outlook for the fourth quarter and the full year fiscal 2026.
 
 ### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbnR5U0xTSW0tYUZuUnB5dHkzaERqQTVVSGJzbzBxQUlOZTBBUHNHTkFTSlVEOFYya2tCcXBsX3BFVUo2cGJVSUVNMnVkSHpyeDg5M2FSdWpYakZsdlBSdFY2aGotd2xpVlBaYWRFS21PSEgtQ25oeld1N3JrOUdKT1N3UzRnNFItM1RBbUpYSW1hN1VoMVk0TEw1TTZNa1dobU13bDBWbXpWb1VNdUxrTW02X2lMaTlIUEpSTEpMel9JaV9QV0ZfNkF1UnBEdDliM1ZHZ1Rod3RvbHVCaHhxNzBCTm4tQQ?oc=5)
 2026-12-14 · Google News: NCC Group · NCC Group
@@ -278,6 +244,10 @@ Evidence: first-party · 2 sources · excerpt only
 > We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver...
 
 We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver stronger AI security and safety outcomes AUSTIN, Texas --(BUSINESS WIRE)--Dec.
+
+### [WWT opens new Singapore office, expands Singapore Technology Centre and ramps up digital hires](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGw1QU0yT3JfSXc3bEQ1T1E0c1ZQWnVlaVdRWG9Ddk9oc2JjYkxWYTlDekY0SU43SlJJRGhGNmxzc2I4RmFJRUtiZTlwellrYS1pM3RRUUlyRmpVbnJnX2pUR0J5cDR3YXBhbk9zLW8zc3lsR01xa0ZYY3lWNmZKNkxqb2lWZ05fcUQ4YkQ3UGZvdTdtdjhIYjA1QjlNcnBwZE8tRHdBTkNrY0tsbWc5NmVPZThzQXJBeGpQeEZ1NndiX0xQZ2paNU5tMlBtczQ?oc=5)
+2026-12-09 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
 
 ### [Fortinet to Host OT Security Deep Dive Webcast for Investors](https://investor.fortinet.com/news-releases/news-release-details/fortinet-host-ot-security-deep-dive-webcast-investors)
 2026-12-08 · Fortinet IR News · Fortinet
@@ -639,6 +609,10 @@ Evidence: first-party · single source · excerpt only
 
 Expanded integration brings Falcon Guardian's AI Kill Switch to OpenShell, giving defenders the power to stop rogue agents where they execute AUSTIN, Texas & WASHINGTON --(BUSINESS WIRE)--Dec. 1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with
 
+### [Softchoice CEO To Exit WWT To ‘Begin A New Chapter’ After Successful Mega-Merger](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUERSTUJzZzFkS1RqczZpT3JsNnFxN0libWZlOVdmejh5c1pEY3hQZGRveUkyTFVtX3VnNk1yQUxoTTJySXhVRkZjN2xMTkJVZnJMbW5tSjFBNEJ6aURBZmVkd0JvcGw2NzJQc05tRV92U1FWVHRjZVNBNWJ1dEoxOGpQZWNJb3VJSDhSeGJxdjNPblRnaW9jLTJVTHM5Z0ZmNTFHU0dMZndNLUc4RzdTREFDSHdremhmUlpWc2J3?oc=5)
+2026-12-01 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
 ### [Snyk Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing (AST)](https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/)
 2026-12-01 · Snyk Blog · Snyk
 Evidence: first-party · 10 sources · full text
@@ -697,6 +671,14 @@ New cloud-delivered AI security, application threat detection, and native AWS co
 
 ### [Trellix Deepens Cyber Intelligence Partnership with Europol's European Cybercrime Centre](https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWxibHFnamxtNDk2RndDVHBxNmpZQ0tMWjg0OVdEWWZRRzBsLVg1NzJzTll5M2tPMTlJS1VqdGRCMDNiU1JYdlNDMmxoMTdoX3VYQzBQR2Vqdjd6T0pvRmRneXAtc1RSdFpabktMNzdPanFJeWpmTDQ5c210MTNrelZFbEdCbEpPT09TalFrNENmRFE3LUlxSjYyd1ZneWJTbHBxbHJLUEhqekpvVWhFLUx2aGRKRGFfOXpCU25hWlRwbzhYZk5GMXVsN1k?oc=5)
 2026-11-30 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
+### [World Wide Technology expands Mizzou partnership](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5)
+2026-11-28 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
+### [Women in Tech Excellence Awards 2026: All the winners](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5)
+2026-11-27 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Google Cloud Requires AI Agents to Access Workspace Through Approved Methods](https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/)
@@ -789,8 +771,8 @@ Over the next 12 months, as Agentic Operations move from sandbox pilots into liv
 2026-11-25 · Google News: EY · Microsoft Security
 Evidence: aggregator · aggregator only · no text
 
-### [4 companies outside security bought cybersecurity firms in 2026, ranked by deal size](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5)
-2026-11-23 · Google News: Accenture · Accenture
+### [SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed](https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5)
+2026-11-23 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
 ### [VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?](https://projectzero.google/2026/11/virtualbox-process-hardening.html)
@@ -915,10 +897,6 @@ As with my previous research into VirtualBox’s process hardening on Windows I 
 
 Unfortunately the behavior made me assume that it wouldn’t meet MSRC’s security servicing criteria and so the vulnerability wasn’t initially reported. While the criteria are useful, in cases like this where the expected behavior is unclear it can mean a real issue might not get reported. I’d like to thank the .NET team for getting a fix out so quickly.
 
-### [The promises and challenges of space-based data centers.](https://news.google.com/rss/articles/CBMibEFVX3lxTE1sUzJoUVlzN042WUJwRW5IYmFscGhjeENpUl9sN2NJX1gtdmNQOFlfYUtZaUVFVVlORlVaLWZ3SFVtOGM4Zjhhc21RV3FpeXFLWmYyRmMzVEVINmg5U01JRk55S21HNTRwTTRuVw?oc=5)
-2026-11-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
 ### [Palo Alto Networks to Present at Upcoming Investor Event](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-present-upcoming-investor-event-14)
 2026-11-20 · Palo Alto IR News · Palo Alto Networks
 Evidence: first-party · 2 sources · excerpt only
@@ -994,8 +972,4 @@ The shares are expected to begin trading on the Nasdaq Global Select Market on N
 A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.
 
 Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.
-
-### [LVMH’s Media Division announces strategic partnership with OpenAI](https://openai.com/index/lvmh-media-division-partnership)
-2026-11-16 · OpenAI Blog
-Evidence: first-party · single source · no text
 

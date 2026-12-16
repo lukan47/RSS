@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-16T07:00:40.516997+00:00",
+ "generated": "2026-12-16T09:51:15.254117+00:00",
  "tracked": 86,
  "candidates": [
   {
    "name": "Indigo Consulting",
-   "score": 10,
+   "score": 12,
    "signals": [
     "acquired"
    ],
-   "count": 5,
+   "count": 6,
    "sources": [
     "Google News: Accenture"
    ],
@@ -28,16 +28,16 @@
      "date": "2026-12-15T16:45:31+00:00"
     },
     {
+     "title": "Press Release: Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSG55VEpsYmg5LUZtSmFRSy16Sk9FWE04VUtBQkpNY1FRWHQtZ0tNS3NCbWZiZld1NVh4RHBmY0EwSWRfUGlnSmtTdUNNZ3BYR2pERS1ENkNyYS1yT2swbnE4SjhvemJHeElmX1JKcDhiMFpJUThtTHBwSXB0Rk9PNUw1M3pTcFRNWXdLZjdVUDBXYjBxMWEyVHltVmZIU3Uxcm9MVFQxUGgxNnJSZnk2YnpSZFdOQWdOSFVxOG4xdnFTcmdYWG5JaVNmX2g?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-15T16:17:00+00:00"
+    },
+    {
      "title": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNSWRjdi1LV09FOWlkMXpqSWZOMDNpRHJud3ZtcmZYYXB1cXNQTWxHSmhwOF9wTzgyZVdWcVYtMmp4Q0pSYnAzUUx2aEdJaG9LbEVyUldTZmNuRldQM3hidkZ0MUU5cUJmelhaR0Y3ZW9aY216bVZsaU9mbm1zSnZGNVFIZElhamdGaWRjQzhBX1lQX1FpekRxRk9QeTJLUXRmcnBmNHJsSk5ublVESVlzTEN1S0s2cjhjcUU4TVFVc0JkZGJyYU16M3RrSU1LSHVXS1RKX2RsU1E0eGRNYU0tZEU0U0pIQkR4M21uM2xUUTV6M1RhYlVYY3BzangwVzNNelQtd2draDd1cG9jVXl4dEFid3pvRzlTMWpPMWJIVTlzTDl3S04tcjVOSUlmSm9ONi1IVEFDQlAyV2NiSG1pVzdGYzl0bDNXZU45RQ?oc=5",
      "source": "Google News: Accenture",
      "date": "2026-12-15T16:16:04+00:00"
-    },
-    {
-     "title": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5",
-     "source": "Google News: Accenture",
-     "date": "2026-12-15T16:15:00+00:00"
     }
    ]
   },
@@ -197,6 +197,45 @@
    ]
   },
   {
+   "name": "Nebius",
+   "score": 5,
+   "signals": [
+    "product news"
+   ],
+   "count": 5,
+   "sources": [
+    "Google News: WWT"
+   ],
+   "first": "2026-12-01",
+   "last": "2026-12-02",
+   "articles": [
+    {
+     "title": "Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTEsyY2FvMGlYRGx1WXg0cjFiM212Uk00V2FxNkJWWnZOX0RGTjc1Znc4RENUNjBSY2V4ZzdOVHJEZFNiUmFQOXJ1RVZqeU5YRWFGN2pWazBCWEhmS2ZLU3ZSMlUyWHA0eU9YN2JFSEJBb3dqdFhHeElyaGtjajNxZGpRbTNnbDVzZFlINncyMUdMMWJHX1Y2RWxiRkRJWnJQekZPWkFpaFpta19uVkZfUFppS3o3UGhITHRDVUxxTQ?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-02T13:35:00+00:00"
+    },
+    {
+     "title": "Nebius expands enterprise access to its AI Cloud through global partner ecosystem",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXc4U3pjTHBCVXozVWljZG9tWnJQSTB6WXB1bFEzaEtDbVpKYll0ME81NW5HdU9McVBLWEhRQXVLQVM1UlViTUVXN0ZRN21Vb2RISE44Q08tMTc0cmx3VHBQRXVoTHpXempNLWFham9kUl9lTE9wc0JFZmZjbURtNWtkaVpUNy16UnZyazFUYVI1S082bjRhd2NWNlRQMm1BeEwwRmJ1Z2FEajdTa0E?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-01T13:27:12+00:00"
+    },
+    {
+     "title": "Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-01T12:20:13+00:00"
+    },
+    {
+     "title": "Nebius Expands AI Cloud Access Through Global Technology Partners",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GZTlOZTB1ZVN2MkNxOGdpV1JaZldyRmc1d1M1elNRdVppR0pPdHYySEVjTzJNY2tsVGNSSWU1VTdKb092RTlsQTdYX2RVOWZ3YmVRMGo2UTU?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-01T10:37:42+00:00"
+    }
+   ]
+  },
+  {
    "name": "GSX",
    "score": 4,
    "signals": [
@@ -259,45 +298,6 @@
      "link": "https://isc.sans.edu/diary/rss/33146",
      "source": "SANS ISC",
      "date": "2026-07-11T09:07:00+00:00"
-    }
-   ]
-  },
-  {
-   "name": "Nebius",
-   "score": 4,
-   "signals": [
-    "product news"
-   ],
-   "count": 4,
-   "sources": [
-    "Google News: WWT"
-   ],
-   "first": "2026-12-01",
-   "last": "2026-12-02",
-   "articles": [
-    {
-     "title": "Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTEsyY2FvMGlYRGx1WXg0cjFiM212Uk00V2FxNkJWWnZOX0RGTjc1Znc4RENUNjBSY2V4ZzdOVHJEZFNiUmFQOXJ1RVZqeU5YRWFGN2pWazBCWEhmS2ZLU3ZSMlUyWHA0eU9YN2JFSEJBb3dqdFhHeElyaGtjajNxZGpRbTNnbDVzZFlINncyMUdMMWJHX1Y2RWxiRkRJWnJQekZPWkFpaFpta19uVkZfUFppS3o3UGhITHRDVUxxTQ?oc=5",
-     "source": "Google News: WWT",
-     "date": "2026-12-02T13:35:00+00:00"
-    },
-    {
-     "title": "Nebius expands enterprise access to its AI Cloud through global partner ecosystem",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVXc4U3pjTHBCVXozVWljZG9tWnJQSTB6WXB1bFEzaEtDbVpKYll0ME81NW5HdU9McVBLWEhRQXVLQVM1UlViTUVXN0ZRN21Vb2RISE44Q08tMTc0cmx3VHBQRXVoTHpXempNLWFham9kUl9lTE9wc0JFZmZjbURtNWtkaVpUNy16UnZyazFUYVI1S082bjRhd2NWNlRQMm1BeEwwRmJ1Z2FEajdTa0E?oc=5",
-     "source": "Google News: WWT",
-     "date": "2026-12-01T13:27:12+00:00"
-    },
-    {
-     "title": "Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5",
-     "source": "Google News: WWT",
-     "date": "2026-12-01T12:20:13+00:00"
-    },
-    {
-     "title": "Nebius Expands AI Cloud Access Through Global Technology Partners",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GZTlOZTB1ZVN2MkNxOGdpV1JaZldyRmc1d1M1elNRdVppR0pPdHYySEVjTzJNY2tsVGNSSWU1VTdKb092RTlsQTdYX2RVOWZ3YmVRMGo2UTU?oc=5",
-     "source": "Google News: WWT",
-     "date": "2026-12-01T10:37:42+00:00"
     }
    ]
   },
@@ -1711,6 +1711,33 @@
    ]
   },
   {
+   "name": "Crogl",
+   "score": 2,
+   "signals": [
+    "product news"
+   ],
+   "count": 2,
+   "sources": [
+    "Google News: WWT"
+   ],
+   "first": "2026-12-15",
+   "last": "2026-12-15",
+   "articles": [
+    {
+     "title": "Crogl Expands U.S. Military Cyber Defense Work Through Army's Project Griffin",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVlNsZlR4XzlPWF9FR1NOTExER1A1bmRLQlhSb0gwLUVleWNTZG55M000N2pydW9PZFN1bGYzeVF2WVZudVB6RnFjRTF1QXFjTjFMUzdqT29DajJPQ0tjd0pLbFJzQ3A1ZjdmMl9mTjVJdmNhOV96bkVlaW45MUZXc1pxZGNpaWFrc1d0bnNtUzd2QXR6cldpMy1SQlBIQVRsY2F0bG9paUp4Q0ZCWVE?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-15T15:30:03+00:00"
+    },
+    {
+     "title": "Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZk84MzM4WnZIejdEU2hBM1hjRkc4SmdKQWh1WUhFYlp5N0lNenZSTlc0Q0Z4cmJldGdicjRDRHBaTGlPRnQ1cVE0d21lZTNnQlN2NTFjVGIweXJBR2JmeWljS0pneFVDTjZjb1otS2t0YmlZbGJBX013bzdzZnpBSGYwdDhSck9zQ3JSeGxTaUFhRzh3ay1rNFFhRlN6Nzk5R1Y0SGoxX28tZ0wtVTZDa2JHRmo3MjRERDBlTEQ5dzNEZkQ5emp2UWNEOTFYR0tDaXBJQUhhWmtRQUFoZ0FDa2V3?oc=5",
+     "source": "Google News: WWT",
+     "date": "2026-12-15T14:00:00+00:00"
+    }
+   ]
+  },
+  {
    "name": "Traefik Labs",
    "score": 2,
    "signals": [
@@ -2389,27 +2416,6 @@
      "link": "https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/",
      "source": "Help Net Security",
      "date": "2026-12-15T14:10:50+00:00"
-    }
-   ]
-  },
-  {
-   "name": "Crogl",
-   "score": 1,
-   "signals": [
-    "product news"
-   ],
-   "count": 1,
-   "sources": [
-    "Google News: WWT"
-   ],
-   "first": "2026-12-15",
-   "last": "2026-12-15",
-   "articles": [
-    {
-     "title": "Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZk84MzM4WnZIejdEU2hBM1hjRkc4SmdKQWh1WUhFYlp5N0lNenZSTlc0Q0Z4cmJldGdicjRDRHBaTGlPRnQ1cVE0d21lZTNnQlN2NTFjVGIweXJBR2JmeWljS0pneFVDTjZjb1otS2t0YmlZbGJBX013bzdzZnpBSGYwdDhSck9zQ3JSeGxTaUFhRzh3ay1rNFFhRlN6Nzk5R1Y0SGoxX28tZ0wtVTZDa2JHRmo3MjRERDBlTEQ5dzNEZkQ5emp2UWNEOTFYR0tDaXBJQUhhWmtRQUFoZ0FDa2V3?oc=5",
-     "source": "Google News: WWT",
-     "date": "2026-12-15T14:00:00+00:00"
     }
    ]
   },
