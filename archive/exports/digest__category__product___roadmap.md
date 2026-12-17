@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-17 06:09 PHT
-74 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-17 10:18 PHT
+71 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (74)
+## Product & Roadmap (71)
 ### [Kudelski Group (KUD) Adds Security IP to Axelera AI’s Titania Chiplets](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVlrRmhzVzE1UlExcEtSTXZhc2FaOEM1YzBxT2NVa25BUTNQTzdPS21XTEtHdWdQREI4WHhlbVNTaXM0UGtnZl9OcHc4SzZFVnV1QkR5M2dxUzN5dUxoSGp1eU5Hdjd0ZElDcS1USDB5NklGdm5tQ3Q4czhJSkMwanYwUWxfeGVic0FINVZzOW8wUkQzUXhlZUpld3pGUlRlSVpoel9MTmV0bUFNZE1lVzJHdUxPN0hkZEpGOXVySkxYd0tnekVHd2RB?oc=5)
 2026-12-16 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
@@ -43,7 +43,7 @@ Fortune 500 enterprises in highly regulated industries already run Aurascape in 
 2026-12-16 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
-### [Booz Allen Hamilton Holding (BAH) Unveils Cyber Defense Index, Is The Stock Already Pricey?](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNG9BTVdKWndXT3Y4R2NUWWlYX2ZKMmJGUVZkZ0N2ZmlzNVhEdWVSVWRpbW1PSXdXcjJMbi1aYW1vc1c5Ulpydnc1bGJScEJ2ZmNNd2ZucUdHR3NSdzBnWF9ORm1XaDN0bVhadzdUeGh2YjhTV2hIYVV3SkZJc1p3UElSbTE2cEk?oc=5)
+### [Booz Allen Hamilton Holding (BAH) Unveils Cyber Defense Index, Is The Stock Already Pricey?](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm55eU9pUmdtLUNld0hMUmpDMG1ub1FmbkotMElRZGszVmNRNnZSQjFLajV4cS1sd0RrNk9ndlZLTUdQN3ZBVXQxYkdYeDBCNzJVR0lDQ3dReDBJSF9aTDBPdWE0MDE0TmRXdlNiN1RoZzVtc3VPcWx0Y0VIX2cyVFk3ZFhrNWNhQml6dnk2QUdQY0Z5THNGTm5oM20?oc=5)
 2026-12-16 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
@@ -1657,10 +1657,6 @@ The Last Seen column has been replaced by the Last Active column. If data was se
 
 On the Agent Status Options table filter, instead of filtering by all agents seen in the last 30 days, you can now select Show Active Agents (those seen in the last 15 minutes) and Show Healthy Agents (those seen in the last 15 minutes to 30 days).
 
-### [Bitdefender Launches New Security Bundle for Managed Service Providers Combining Endpoint and Email Protection Plus... - IT Security / Anti-Spam / Cybersecurity - Bitdefender](https://news.google.com/rss/articles/CBMimAJBVV95cUxONXE3RU1TbTFuWnkteHVoY2g1ZERlQktmQ0p4Tm40c2FuSk5rUlhaV1VZMGU3VnR6VU9KbmVjeVlxVVRDR2tKVDdTTFpaOEptbmhtX0ozZGhmeFZtWDRaa2huTkJrdzNVOXBkOVBhQS1iYjViSzlFRGpWQ0RjcTR0TmhSQmx1TTBYWjk2a2lVclNicU5ZeEo5MkVqeEtMcGRka3hhU1hhemNlRjdmckFDcDZnSm13THhPNi05NDhJczVLRG56ODlNUmEwUWQwV2JvRU42eXNXM2diTzU1c2RkTHB1aVlPQV9HVWlRam4tT195ODlkcmxZQnpkYzJPNnNuclRtNWU1UUJkQndqdjJnUlpJUG5SeWZp?oc=5)
-2026-12-14 · Google News: Kudelski Security · Microsoft Security
-Evidence: aggregator · aggregator only · no text
-
 ### [Programmable Flow Protection is now generally available](https://blog.cloudflare.com/programmable-flow-protection-ga/)
 2026-12-14 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
@@ -1815,10 +1811,6 @@ Forward-Looking Statements
 
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties, including statements regarding the Notes offering, the Merger and the expected use of proceeds therefrom, which statements are based on current expectations, forecasts, and assumptions and involve risks and uncertainties that could cause actual results to differ materially from expectations discussed in such statements. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors including, but not limited to, Proofpoint’s ability to complete the offering on favorable terms, if at all, the ability to consummate the Merger, and general market, political, economic and business conditions which might affect the offering. All forward-looking statements contained herein are based on information available as of the date hereof and Proofpoint does not assume any obligation to update these statements as a result of new information or future events.
 
-### [Rubrik Launches Virtual Vault for Immutable Cyber Recovery](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbUtHajQ3QXJGN1FUQzFHRS16UGo1c2NJcS1yUVVkOUxaS1V3TnpmRm9CUmM5RHNadnBIT2RwRTdBWEF3UW9vRUZlTGJnOEpRVV90NWNZdm5nZ0NQV2lxMWY3UExwNXRKQjZVbXEzYVF0MHJZMWVwMXNYNW9jUzJVRlV2clJhSmlLRklTQUNzN19yUmtPUUw0RUVvdjZpNUhzdFpiNE9lOE9odXNveUNPbUtMOTVibGhUSVY5ZHl4WGZfeU9tQkpGN2pRbjBTVDBaRTVTM0cxeEg?oc=5)
-2026-12-14 · Google News: SonicWall · Rubrik
-Evidence: aggregator · aggregator only · no text
-
 ### [Proofpoint Launches Offer of $320 million of Additional 8.500% Senior Secured Notes due 2031](https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-launches-offer-320-million-additional-8500-senior-secured-notes)
 2026-12-14 · Proofpoint Blog · Proofpoint
 Evidence: first-party · single source · full text
@@ -1844,6 +1836,92 @@ Proofpoint, Inc. is a leading cybersecurity and compliance company that provides
 Forward-Looking Statements
 
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties, including statements regarding the Notes offering, the Merger and the expected use of proceeds therefrom, which statements are based on current expectations, forecasts, and assumptions and involve risks and uncertainties that could cause actual results to differ materially from expectations discussed in such statements. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors including, but not limited to, Proofpoint’s ability to complete the offering on favorable terms, if at all, the ability to consummate the Merger, and general market, political, economic and business conditions which might affect the offering. All forward-looking statements contained herein are based on information available as of the date hereof and Proofpoint does not assume any obligation to update these statements as a result of new information or future events.
+
+### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
+
+Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
+
+Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
+
+Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
+
+In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
+
+“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
+
+“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
+
+What this means for partners and businesses
+
+The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
+
+Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
+
+Structured support: Partners provide technical support to their customers, backed by Anthropic.
+
+Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
+
+Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
+
+Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
+
+### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
+
+A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
+
+People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
+
+The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
+
+“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
+
+Matching the model to the task
+
+At launch, Auto picks a model based on the type of work in the first message:
+
+Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
+
+Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
+
+Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
+
+How Auto matches models to tasks may change over time, including as new models become available.
+
+Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
+
+Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
+
+Managing cost
+
+Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
+
+Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
+
+There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
+
+Measuring impact
+
+Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
+
+Managing Auto access
+
+Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
+
+Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
+
+Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
+
+Getting started
+
+Visit the Help Center to learn how to turn on Auto for your organization.
 
 ### [Introducing Kangal: Open source macOS forensics for incident response and threat hunting](https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/)
 2026-12-14 · Datadog Security Labs
@@ -1966,92 +2044,6 @@ Source code and issues: https://github.com/DataDog/kangal
 Documentation: https://datadoghq.dev/kangal/
 
 Contributing: https://datadoghq.dev/kangal/CONTRIBUTING/
-
-### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
-
-Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
-
-Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
-
-Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
-
-In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
-
-“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
-
-“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
-
-What this means for partners and businesses
-
-The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
-
-Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
-
-Structured support: Partners provide technical support to their customers, backed by Anthropic.
-
-Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
-
-Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
-
-Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
-
-### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
-
-A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
-
-People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
-
-The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
-
-“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
-
-Matching the model to the task
-
-At launch, Auto picks a model based on the type of work in the first message:
-
-Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
-
-Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
-
-Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
-
-How Auto matches models to tasks may change over time, including as new models become available.
-
-Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
-
-Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
-
-Managing cost
-
-Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
-
-Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
-
-There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
-
-Measuring impact
-
-Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
-
-Managing Auto access
-
-Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
-
-Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
-
-Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
-
-Getting started
-
-Visit the Help Center to learn how to turn on Auto for your organization.
 
 ### [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
 2026-12-11 · OpenAI Blog
@@ -2782,92 +2774,6 @@ Shalini is a Compliance Program Manager at AWS. She has over 8 years of experien
 Chinmaee Parulekar
 
 Chinmaee is a Compliance Program Manager at AWS. She has 6 years of experience in information security. Chinmaee holds a Master of Science degree in Management Information Systems and professional certifications such as CISA, HITRUST CCSF.
-
-### [Check Point Exposure Management Adds Post-Quantum Readiness Scanning](https://blog.checkpoint.com/exposure-management/check-point-exposure-management-adds-post-quantum-readiness-scanning/)
-2026-12-08 · Check Point Blog · Check Point
-Evidence: first-party · single source · full text
-
-> Connecting cryptographic assessment with the attack surface The new capability adds cryptographic readiness findings to the external assets already monitored through Check Point...
-
-Organizations accelerating their move to post-quantum cryptography need to identify which services require changes. For internet-facing applications, that means checking more than whether a connection is encrypted. Security teams need to understand the key exchange a service supports and whether its certificate chain faces an upcoming trust restriction.
-
-Check Point Exposure Management’s new Post-Quantum Readiness capability scans monitored domains and subdomains for these conditions. A dedicated dashboard lists the affected services, their technical details, and finding status, helping teams identify where upgrades require follow-up.
-
-Why the assessment is needed now
-
-The NSA’s December 2 advisory calls on owners, operators, and vendors of national security systems to accelerate their transition to post-quantum cryptography (PQC). Its recommendations include identifying cryptographic dependencies and planning their modernization.
-
-OpenAI and Anthropic have clarified that their recently disclosed cryptographic findings do not affect the post-quantum standards and do not pose an immediate threat to the public. Nevertheless, cryptographic migration takes time, particularly when applications depend on different hosting providers, software versions, and certificate authorities.
-
-Check Point’s explanation of the recent developments outlines the broader response. The accompanying webinar discusses what organizations should do next.
-
-What the scanner checks
-
-The capability assesses external HTTPS services by hostname, extending Transport Layer Security (TLS) checks to monitored subdomains. It addresses two separate conditions.
-
-Post-quantum TLS support. TLS 1.3 does not automatically provide post-quantum key exchange. The assessment checks support and classifies endpoints as Ready, Partially Supported, or Not Supported, alongside their key-exchange and TLS-version information.
-
-Certificate-chain risk. The scanner also identifies chains affected by Chrome’s plan to stop trusting certificate authority keys using P-256 from March 15, 2027. This is a separate finding: a service can support post-quantum key exchange while still using an affected certificate chain.
-
-These checks help distinguish a service requiring key-exchange modernization from one requiring certificate replacement. The two may involve different changes and different providers.
-
-What security teams see
-
-The Post-Quantum Readiness dashboard brings together assessed readiness, certificate-chain findings, and services without post-quantum key exchange.
-
-Figure 1. The dashboard summarizes post-quantum readiness and certificate-chain findings.
-
-Security teams can move from the summary to the affected assets and associated findings. The assessment provides context to support follow-up:
-
-Information
-
-How it supports follow-up
-
-Asset and port
-
-Identifies the assessed endpoint.
-
-Readiness classification
-
-Shows the endpoint’s assessed post-quantum TLS support.
-
-Key exchange and TLS version
-
-Provides technical details for investigating the required change.
-
-TLS termination
-
-Indicates whether the connection terminates at a content delivery network (CDN) or origin.
-
-Finding type and status
-
-Separates the issue identified from progress in addressing it.
-
-The capability also includes a dashboard summary and a detailed report of assets requiring attention. The not-ready alert is opt-in and rated Low. The Chrome certificate-chain alert is enabled by default and rated High, with an option to disable it.
-
-How the findings direct the work
-
-Consider two subdomains belonging to the same organization. One connects through a CDN, while the other terminates TLS on an origin server. Updating the CDN configuration does not establish that the origin service has changed.
-
-The termination information helps teams direct each finding to the appropriate provider or technical owner. A CDN-managed endpoint may require a provider setting, while an origin endpoint may depend on server software or application configuration. An affected certificate chain requires coordination with the certificate authority or hosting provider.
-
-Figure 2. The affected-assets list identifies services requiring follow-up.
-
-The capability provides guidance for CDN or origin changes and reporting to track outstanding findings. It does not apply the upgrades. Implementation remains with the teams and providers responsible for the services.
-
-What the assessment covers
-
-The initial release covers external HTTPS services on monitored domains and subdomains. It does not cover direct IP-address scanning, SSH, or post-quantum certificate assessment. Internal-asset coverage is planned for a second phase.
-
-The results should therefore be used as an assessment of the external services checked, rather than certification of organization-wide PQC readiness. Internal communications, software signing, firmware, and other cryptographic dependencies remain part of the broader migration program.
-
-Connecting cryptographic assessment with the attack surface
-
-The new capability adds cryptographic readiness findings to the external assets already monitored through Check Point Exposure Management.
-
-Security teams can identify services requiring attention, inspect the connection details, and track the findings in the same environment used to assess their external attack surface. That provides a concrete starting point for assigning upgrades and reporting what remains outstanding.
-
-Request a Free Post-Quantum Readiness Scan to identify gaps in post-quantum TLS support and certificate-chain risks across your external services.
 
 ### [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
 2026-12-08 · OpenAI Blog
@@ -3859,6 +3765,10 @@ Evidence: aggregator · aggregator only · no text
 2026-12-01 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
+### [EY announces the development and demonstration of an implementation of AI agent controls and execution evidence using NVIDIA technologies](https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcTcxY3BtbUFZTjNLaWtHNFBWQUt2cUdTRkpIcW00WDA4Z0RuRS1xT21jV1Z6UkN2ZHhoSlZYeHlpX2pDazczNVY4OXphUUZ1ak5qandLcnl1NjRRMjh5VTJObWdIc0RQa01yM2FVclRFY0xYZmU5UXV2b3VJTk4xcnRTQ1ExQnhhRXkyRF9hTE8wX0NXWUU5QkdTQjd6NHdFV3FncVV0azZoT0FQNmJEZXh6TElPZDdydGdLQVA1YTh4Vjg2QUo2S1IwY0FBX0xLOW9KRjItUHdHRkc1WUVPVXBlRHBkNkI0U3gtZFVVSEJYQk5QWkNqTWJXbzJ0NWg3UkE3aW9xRVYwN2s?oc=5)
+2026-12-01 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview](https://www.wiz.io/blog/wiz-workstation-sensor-public-preview)
 2026-11-30 · Wiz Blog · Wiz
 Evidence: first-party · single source · full text
@@ -3992,6 +3902,10 @@ Evidence: first-party · single source · excerpt only
 > 30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud
 
 As runtime becomes the standard for cloud security, CrowdStrike extends unified proactive and runtime protection across hybrid and multicloud environments AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Nov. 30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud
+
+### [Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzg3N3ktQ0Y0Zi0zRC0tTi1NMkI4NS10dXAyNjFkQlpLWFk4cmZGdnM0bnFEZGZrZ25rMHpDdTVyeDlqZVRpTFV0ZUdCVmJ4UUdOT3JfNW81WFJuZ240YVJsLXNjYmZ5NHo1SHNXMkhVUFFvS3RvcllXRHhUX24xcXRHSDF2U0JlRldnUFRLSnNUcUZ4YkZhSGJhMUZNZmZYRnhxaWFDbHhGSjFGcjM0R3EyTGREVW9VT1hGWThUMHZaT2xoYUM4M01wNzlCeXp4dzZNQ1E0anFSQVNJOEE?oc=5)
+2026-11-30 · Google News: Booz Allen Hamilton · Anthropic
+Evidence: aggregator · aggregator only · no text
 
 ### [Claude projects are now in beta on Team and Enterprise plans](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
 2026-11-30 · Claude Blog · Anthropic
@@ -4943,67 +4857,11 @@ AgentSense is available as part of Cato AI Security for Users and Local Agents. 
 
 The post Introducing Cato AgentSense: Stop Unsafe Agent Actions Before They Execute appeared first on Cato Networks.
 
-### [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales)
-2026-11-17 · OpenAI Blog
-Evidence: first-party · single source · no text
-
 ### [SonicWall introduces AI-driven firewall assessment tool](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkFyRlFnR2pnUVc4UXFMOXNyeWZfYlZnaGpVeFR4YTY0YllveHFMM0p5R3NOZHJtS2hSeU9qZ1Z5ejNidTJjRjFwY0tVTVgyQ1RtY3RZbExVWmptaEV2a0xZN1B5c0o5eXhvRXFVeE94UzN1LWhTOWx6ZDUzU1lyV0s3MDVQODhRaG9ka2VvSWM?oc=5)
 2026-11-17 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
-### [Introducing OpenAI for Chile](https://openai.com/index/introducing-openai-for-chile)
+### [Introducing ChatGPT for Sales](https://openai.com/index/introducing-chatgpt-for-sales)
 2026-11-17 · OpenAI Blog
 Evidence: first-party · single source · no text
-
-### [Varonis Expands Microsoft 365 Automations to Reduce Stale Access in SharePoint and OneDrive](https://www.varonis.com/blog/varonis-new-automations-sharepoint-and-onedrive)
-2026-11-17 · Varonis Blog · Varonis
-Evidence: first-party · single source · full text
-
-> Varonis now automatically removes stale permissions and group memberships across SharePoint Online and OneDrive, reducing the blast radius before an attacker can exploit them
-
-In a recent analysis of customer environments, Varonis found that 90% of groups with permissions in SharePoint Online and OneDrive were stale, resulting in access nobody’s using — remaining after people changed roles, moved on from projects, or no longer needed temporary access. Permissions like this get added constantly but rarely removed at the same pace, and periodic access reviews can’t keep up. Often by the time one review catches a batch of stale access, the next batch has already piled up.
-
-That accumulation can quickly turn into a compromised account. And the more stale permissions and memberships pile up, the more likely an attacker is to land somewhere that leads to sensitive data, inheriting all that forgotten access.
-
-Varonis now automatically removes stale permissions and group memberships across SharePoint Online and OneDrive, reducing the blast radius before an attacker can exploit them.
-
-How Varonis removes stale access in Microsoft 365
-
-Varonis already provides a broad set of automations across Microsoft 365 to continuously reduce risk, including applying Microsoft Purview sensitivity labels to data, removing risky or outdated sharing links, and managing external and guest access. The new automations expand coverage to address stale access that persists through direct permissions and group memberships in SharePoint Online and OneDrive.
-
-‍Direct permissions: Varonis scans every user and group with direct access to SharePoint Online and OneDrive and, by default, checks whether that access has actually been used in the last 120 days, with a customizable window up to 180 days. If every assignee on a permission has become inactive within that window, Varonis automatically removes the permission and updates the resulting permission structure.‍
-
-Group memberships: Remediation applies to SharePoint’s built-in Members and Site Visitors groups. If all members of a group, including nested members, are inactive for the configured period, Varonis removes the membership. The inactivity period is 120 days by default but can be customized to 180 days. This also applies to nested groups when all members are inactive.
-
-Access is removed on a rolling basis, per policy, before it has a chance to sit long enough to become someone’s forgotten path into sensitive data.
-
-By removing unused direct permissions, organizations can reduce unnecessary exposure, eliminate forgotten permission paths, maintain cleaner permission structures, and continuously enforce least-privilege access.
-
-Continuously enforce least privilege in SharePoint and OneDrive
-
-Rather than simply flagging stale access for security and IT teams to review, Varonis automatically removes unnecessary permissions and group memberships based on clearly defined policies.
-
-This helps organizations:
-
-Reduce unnecessary exposure to sensitive data.
-
-Limit oversharing across Microsoft 365 environments.
-
-Continuously enforce least-privilege access.
-
-Accelerate time to remediation.
-
-Lower operational overhead.
-
-These automations enable organizations to remove stale access before it accumulates, helping security teams maintain a safer and more manageable Microsoft 365 environment.
-
-Reducing the blast radius at scale
-
-Stale access is one instance of a broader pattern. Varonis connects risk context to action across the Microsoft 365 environment in order to prioritize what matters most: right-sizing access, removing risky sharing, managing identities, correcting configurations, and applying protective controls based on a given dataset’s sensitivity and risk.
-
-This shifts remediation from periodic, manual cleanup to continuous risk reduction. By automating remediation wherever possible, organizations can reduce risk at the same scale it is discovered, accelerate time to remediation, continuously enforce security policies, and reduce the operational burden on security and IT teams.
-
-Automate security outcomes with Varonis
-
-Want to see automation-first remediation in action? Request a demo to learn how Varonis helps organizations continuously reduce risk across Microsoft 365.
 

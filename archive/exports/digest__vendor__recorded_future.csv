@@ -148,6 +148,117 @@ Through continuous threat actor tracking. Teams watch each actor's infrastructur
 What tools are used in threat actor profiling?
 
 Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.",first-party,1,full
+167ea45c8cc6,747ae08aa600,2026-12-16 00:00 UTC,Vulnerabilities & Patching,Recorded Future,Recorded Future,Vulnerability Management; Threat Intelligence; Endpoint Security,Article,Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability,https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix,"From exposure to fix: Triage, validate, and remediate CVE-2026-142748 Finding a vulnerable host is only half the equation when it comes to a critical vulnerability like NemesIIS","On December 8, 2026, Microsoft patched a critical pre-authentication remote code execution flaw dubbed NemesIIS (CVE-2026-142748) in classic ASP.NET applications running on Microsoft IIS. Recorded Future's Attack Surface Intelligence (ASI) has signatures to detect it. They’re designed to test how a server behaves without running the exploit, so you can find unpatched servers without putting production systems at risk.
+
+By the next morning, a public proof of concept was on GitHub, and CISA had added the flaw to its Known Exploited Vulnerabilities catalog. An attacker's earliest logged activity came about five and a half hours after that proof of concept appeared.
+
+In the days since, fast-moving exploitation by multiple threat actors has reportedly compromised numerous organizations, including roughly 80 federal, state, and local U.S. government entities. Exploitation attempts number in the hundreds of thousands and originate from broad, globally distributed attacker infrastructure. Post-compromise activity includes potential theft of ASP.NET machine keys and deployment of web shells, cryptominers, a self-spreading worm, and ransomware.
+
+The latest update
+
+Recorded Future’s Insikt Group® has recently published TTP instances for NemesIIS. They cover an alleged proof-of-concept (PoC) exploit and an analysis of reported exploitation chains. Several follow-up notes track how exploitation has spread since then. As of December 15, 2026, these notes report:
+
+Patch status: Microsoft released security updates for NemesIIS on December 8, 2026. Patching alone doesn’t fully fix the problem. Threat actors are reportedly stealing ASP.NET machine keys, and installing the patch doesn't replace those keys. Organizations should therefore rotate exposed keys after they patch. Legacy path handling, which the exploit chain relies on, is turned on by default for applications that target .NET Framework versions earlier than 4.6.2.
+
+Exploitation status: NemesIIS is being actively and widely exploited. Here's what security vendors have seen so far:
+
+Payloads: web shells, Cobalt Strike, cryptominers, and ransomware
+
+AI-driven attacks: post-exploitation activity using agentic offensive frameworks such as ARTEX
+
+A worm: a self-spreading worm, NemesIIS Autohunt, that automatically finds and infects internet-facing IIS servers
+
+A second IIS flaw: CVE-2026-105519
+
+On December 10, 2026, Microsoft separately patched a second, separate IIS flaw, CVE-2026-105519, which also requires its own update.
+
+While CVE-2026-142748 affects ASP.NET on .NET Framework and involves code injection during dynamic compilation, CVE-2026-105519 concerns how IIS resolves path equivalence. Microsoft describes the second flaw as a mismatch in which the part of IIS that checks whether a request is authorized evaluates a different path from the part that decides how to handle it. Depending on how an application is configured, an unauthenticated attacker could bypass access restrictions, expose sensitive information, or cause a denial of service. In the worst case, the attacker could execute code remotely.
+
+The practical point for defenders is that the two flaws are fixed by two different updates. Microsoft confirmed that the IIS fix doesn’t replace the .NET Framework update, and that servers must be rebooted after installing both. A server can be patched for one flaw and still be exposed to the other.
+
+Recorded Future added Attack Surface Intelligence signatures for CVE-2026-105519 on December 14, 2026, four days after Microsoft's out-of-band update. Signatures for both flaws are designed to test how a server behaves without running the exploit, so you can check your internet-facing assets for either one while managing risk to production servers.
+
+NemesIIS
+
+CVE-2026-105519
+
+Where
+
+ASP.NET on .NET Framework
+
+IIS itself
+
+Fixed by
+
+.NET Framework update, Dec 8
+
+Windows out-of-band update, Dec 10
+
+Exploited
+
+Yes, in CISA KEV
+
+Extra step
+
+Reboot required, rotate machine keys
+
+Reboot required, update every farm server
+
+Table 1: Comparing NemesIIS and CVE-2026-105519
+
+Mapping your attack surface
+
+For defenders, this raises two important questions: Where are we running IIS that's exposed to the internet? And which of those hosts do we fix first? Answering both in hours rather than weeks requires continuous visibility into your external attack surface, plus vulnerability intelligence that helps convey real-world severity, not just a CVSS score.
+
+Recorded Future's Attack Surface Intelligence (ASI) assists in closing that gap. It continuously discovers the domains, subdomains, hosts, IP addresses, and other network infrastructure tied to your organization, including internet-facing assets you may not know you own, and it helps you confirm the ones you're unsure of.
+
+Each asset is checked against more than 38,000 risk factors, from CVEs to exposed admin panels and development environments. Newly discovered assets flow automatically into Domain, IP, Tech Stack, and Vulnerability Watch Lists that drive your alerts and dashboards. For a vulnerability like NemesIIS and CVE-2026-105519, this means seeing every asset the CVE affects across your environment, tagging those hosts, and checking them with on-demand scans.
+
+From exposure to fix: Triage, validate, and remediate CVE-2026-142748
+
+Finding a vulnerable host is only half the equation when it comes to a critical vulnerability like NemesIIS. Paired with threat context from the Recorded Future Intelligence Graph® and newly published exposure context enrichment, ASI guides teams through triaging, validating, and remediating vulnerabilities like NemesIIS.
+
+Every exposure starts with a header everyone can work from. The exposure panel is organized around the three teams most likely to act on it: SOC teams (for identification and assessment), vulnerability management teams (for validation), and DevOps teams (for remediation).
+
+Figure 1: Exposure panels in ASI guide teams through triage, validation, and remediation of vulnerabilities
+
+Triage: This step gives SOC analysts a quick overview of the vulnerability and a prioritized list of mitigation steps, each with its rationale, estimated deploy time, and false-positive risk. For NemesIIS, install the December 2026 .NET Framework update and restart each server you update (the fix isn't active until the restart), starting with internet-facing IIS/ASP.NET servers. If patching will take time, remove ASP.NET from IIS wherever it isn't needed, and use Microsoft's Azure WAF custom rules as a temporary safeguard until the patch is in.
+
+Validate: This process helps vulnerability management teams confirm an issue before passing it to system owners, importantly noting how signature detection works. For NemesIIS, ASI sends a small set of malformed requests to ASP.NET and SharePoint pages that don't require a login and compares how the server handles them. A finding means the server still behaves like an unpatched one, so the fix isn't working even if the update shows as installed.
+
+Remediate: Finally, the remediation step provides DevOps teams and system owners a plan they can follow instead of a ticket they have to research. For NemesIIS, ASI checks whether the December 2026 .NET Framework update is actually in effect on a host, not just whether it was installed, using a test designed to avoid running the exploit.
+
+Steps to triage, validate, and remediate CVE-2026-105519
+
+Triage: Microsoft recommends starting with internet-facing IIS servers and systems that host sensitive or business-critical applications. Azure Web Application Firewall mitigations are available as interim guidance for teams that can't patch immediately.
+
+Validate: ASI checks whether the December 10 Windows update is in effect, using a test designed to avoid running the exploit. A finding means the update isn't installed or the server hasn't been restarted since.
+
+Remediate: Install the Windows out-of-band update in addition to the .NET Framework update, since the IIS fix doesn’t replace it. Restarting IIS or the application pool isn’t enough, so reboot the server. Hotpatch updates are the exception and take effect without a restart. For SharePoint, update every server in the farm. Windows Server 2012 and 2012 R2 receive no update, so those servers need to be migrated, isolated, or retired.
+
+Access Attack Surface and Vulnerability Intelligence via Recorded Future MCP
+
+Recorded Future MCP lets security teams ask the fundamental questions about vulnerabilities and exposures directly within the same AI interface, whether connected to Claude, ChatGPT, Copilot, Cursor, or Gemini CLI. An analyst can ask: ""What's the latest exploitation activity for CVE-2026-142748 and CVE-2026-105519, and which of our internet-facing IIS hosts should we look at first?"" They’ll find both answers in one place.
+
+Recently, a Recorded Future customer at a large U.S. financial services company applied this workflow to help resolve a weekend security event at a recently acquired subsidiary. The issue was related to another pressing vulnerability, PHP2Shell. Newly acquired companies are often blind spots, because their full external footprint isn't documented yet. Instead of waiting for formal detection signatures, the analyst used ASI asset data and ran hunts through Recorded Future MCP and the team's other connected tools. The analyst quickly mapped every external domain belonging to the subsidiary and found vulnerable PHP assets before detections for the vulnerability were live. With that data available immediately, the analyst’s team was able to respond quickly to the incident and show leadership a clear operational win.
+
+Act now and prepare for what’s next
+
+NemesIIS shows how little time now passes between a publicly reported patch, attacker proof of concept, and a compromise. Within days of Microsoft's fix, the flaw was on CISA's KEV list, attackers were exploiting it with agentic tooling, and a self-spreading worm was carrying it to new servers. And patching isn't the end of it, because attackers who stole ASP.NET machine keys can keep access even after the update is installed.
+
+If your organization runs classic ASP.NET on IIS, Recorded Future recommends starting with these steps:
+
+Find every internet-facing IIS host.
+
+Patch each one, and then confirm that the fix is in effect.
+
+Rotate ASP.NET machine keys.
+
+Hunt for web shells, unexpected w3wp.exe child processes, and scheduled tasks you don't recognize.
+
+Recorded Future connects those steps. Vulnerability Intelligence shows what attackers are exploiting right now. Attack Surface Intelligence shows where you could be exposed and guides each team from triage to a verified fix. Recorded Future MCP brings both into the AI tools your team already uses, so the answer is one question away. When the next critical vulnerability hits, the teams that already know their attack surface can respond in hours instead of weeks.
+
+Learn more about Recorded Future’s Attack Surface Intelligence or request a demo.",first-party,37,full
 0bfeb07a29a3,0bfeb07a29a3,2026-12-16 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Endpoint Security; Threat Intelligence,Article,HashWhisker: A New Windows RAT with 22 Commands,https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis,"The implant was found in an open directory of mostly public tooling, including modified Ligolo-mp agents, which suggests an operator pairing public tools with custom malware","Executive Summary
 
 Insikt Group identified a new Windows remote-access implant in an open directory that also held agents for the “Ligolo-mp” tunneling framework. The implant, which Insikt Group has named HashWhisker, enables threat actors to remotely control compromised systems, monitor user activity, and exfiltrate files.
@@ -2072,16 +2183,3 @@ The Tech Stack Watch List Connector is designed to put that data to work. It dra
 The connector adds to Recorded Future’s Watch List automation capabilities. Customers can already automate their IP, Domain, and Vulnerability Watch Lists, including with the Watch List Connector for Tenable Vulnerability Management, and the Tech Stack Watch List now joins them. Together, these connectors help teams get more from their Watch Lists with less manual effort.
 
 Figure 1: The Tech Stack Watch List populated automatically from the tools you already run. Attack Surface Intelligence in this example. Products appear as they’re discovered, with no manual updates.",first-party,1,full
-7d55f93e6742,7d55f93e6742,2026-11-17 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,What Is Threat Intelligence Worth? 142 Security Teams Did the Math.,https://www.recordedfuture.com/blog/threat-intelligence-roi,Visibility comes first: 75% found risks they didn't know they had Security teams can't act on what they can't see,"Your board doesn't ask how many alerts your team closed. It wants to know what your security investments are worth in terms it already uses: revenue protected, losses avoided, and costs reduced.
-
-That question is hard to answer when attacks are faster and cheaper to scale, the attack surface reaches well past the perimeter, and teams are expected to do more without more headcount. We wanted real numbers on the value Recorded Future customers have experienced, so we partnered with UserEvidence to publish our 2027 ROI Report. It was built from a survey that asked 142 Recorded Future customers about the returns they're seeing.
-
-The average result is a 468% annual ROI.*
-
-Here's a first look at how they get there.
-
-Visibility comes first: 75% found risks they didn't know they had
-
-Security teams can't act on what they can't see. Many of the biggest blind spots sit outside the corporate network, where typosquatted domains, leaked credentials, and vendor exposure never trigger an internal alert.
-
-Of the customers surveyed, 75% gained visibility into previously unknown risks, the most commonly reported outcome. Among those who gained new visibility, 72% identified lookalike domains before they were weaponized, and 67% caught compromised credentials circulating on dark web markets. For Citizens Financial Group, that outside-in view of exposed credentials means a smaller attack surface and fewer openings for attackers:",first-party,1,full

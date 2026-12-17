@@ -426,7 +426,7 @@ WebShell - Java Staging and Post-Exploitation
 
 WebShell - Linux Reconnaissance and Network Discovery
 
-WebShell - System Enumeration and Credential Harvesting",first-party,36,full
+WebShell - System Enumeration and Credential Harvesting",first-party,37,full
 b215abf93223,b215abf93223,2026-12-11 14:00 UTC,"Attacks, Breaches & Threat Intel",Rapid7,Rapid7 Blog,Threat Intelligence; Threat and Exposure Management; AI Security; Vulnerability Management,Article,"2027 Cybersecurity Predictions: AI, Attackers, and Exposure",https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure,"Now available on demand, the session connects changes in the threat landscape with practical questions about governance, defensive priorities, and business risk, offering a...","As AI gains more authority inside organizations and accelerates vulnerability discovery, security leaders face decisions that reach well beyond adopting new technology. They need to establish what automated systems can do, recognize attacks carried out through legitimate access, and respond to emerging vulnerabilities without creating unnecessary disruption.
 
 Rapid7’s 2027 Security Predictions webinar brought together Sabeen Malik, Christiaan Beek, and Rik Ferguson, hosted by cybersecurity journalist Dan Raywood, to explore those challenges. Now available on demand, the session connects changes in the threat landscape with practical questions about governance, defensive priorities, and business risk, offering a useful starting point for the year ahead.
@@ -1061,7 +1061,7 @@ December 9, 2026: Added Intelligence Hub coverage.
 
 December 9, 2026: Added the Rapid7 observed exploitation and Indicators of compromise section, added InsightIDR and Managed Detection and Response coverage.
 
-December 9, 2026: Updated Overview section to reflect CVE addition to CISA KEV.",first-party,36,full
+December 9, 2026: Updated Overview section to reflect CVE addition to CISA KEV.",first-party,37,full
 acc9ef1583c1,acc9ef1583c1,2026-12-08 21:50 UTC,Vulnerabilities & Patching,Rapid7,Rapid7 Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Patch Tuesday - December 2026,https://www.rapid7.com/blog/post/em-patch-tuesday-december-2026,"Exchange admins should be aware of CVE-2026-145693, a spoofing vulnerability published on December 6, 2026, and marked as already exploited in the wild at that time","Microsoft is publishing 1,329 own-product vulnerabilities on December 2026 Patch Tuesday, including 811 vulnerabilities in Windows. December has historically been a quieter month where Microsoft often avoided publishing large swathes of updates, but as 2026 draws to a close, that now seems like a quaint tradition from the distant past. Nothing published today is known to be exploited, although Microsoft has published two exploited vulnerabilities out of band since last Patch Tuesday. Microsoft is aware of public disclosure for two other vulnerabilities published today.
 
 Exchange OWA: zero-day spoofing

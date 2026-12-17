@@ -132,7 +132,7 @@ Cato has deployed the NemesIIS signature through its cloud-delivered IPS. It is 
 
 Figure 2. Cato IPS blocks matching requests at the PoP when policy is set to Block.
 
-The post Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers appeared first on Cato Networks.",first-party,36,full
+The post Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers appeared first on Cato Networks.",first-party,37,full
 c5ef5d532074,c5ef5d532074,2026-12-08 03:35 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security; Data Security Posture Management; Mobile Security; Network Security,Article,Cato AI Gateway controls and secures AI apps and agents from one place,https://www.catonetworks.com/blog/cato-ai-gateway-controls-and-secures-ai-apps-and-agents-from-one-place/,"Applications can only use the models IT approves, and provider keys stay in the gateway, so apps hold no key an attacker could steal and use","AI used to be a chat app employees opened in a browser tab. Today, teams also build AI into their own apps and agents, from a support assistant that answers customer questions to an agent that reconciles invoices overnight.
 
 In many organizations, each of those apps calls its model provider directly, with its own API key. Costs are spread across provider invoices with no link to a team or a person.

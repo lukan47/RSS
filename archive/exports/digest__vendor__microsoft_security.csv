@@ -113,129 +113,6 @@ Explore how Microsoft Security helps secure and govern AI.
 To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
 
 The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog.",first-party,1,full
-0196b99f5734,0196b99f5734,2026-12-15 17:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Orca Security Blog,AI Security; Cloud Risk Management; Data Security Posture Management; Threat Intelligence,Article,What CISA’s Agentic Attack Alert Means for Cloud Defenders,https://orca.security/resources/blog/cisa-agentic-offensive-frameworks-cloud-defenders/,"Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints","On November 30, CISA confirmed what researchers have been tracking for months: AI attack tools are now part of real intrusions against US networks. The agency said it has “observed and responded to numerous incidents” involving agentic offensive frameworks, AI-driven tools that plan and run intrusions with little human help, across federal, state and critical infrastructure organizations. These attacks are no longer research demos or vendor predictions.
-
-The speed is what should worry cloud teams. Canada’s Cyber Centre and the FBI have both described ARTEX-driven attacks that went from picking a target to holding privileged access to cloud systems in less than three hours.
-
-That leaves one question for every cloud security team, and it’s one we ask customers all the time: if an attacker can obtain privileged access, how long does it take you to know what they could reach?
-
-What CISA said
-
-CISA’s alert describes agentic offensive frameworks as tools that use AI to “increase the speed and scale of intrusions relative to traditional offensive cyber campaigns.” It names five: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. It says there are others.
-
-The incidents span federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure. Other reporting in recent weeks fills in the picture:
-
-The FBI says ARTEX “enables threat actors with minimal technical expertise to conduct complex, multi-target operations.”
-
-Amazon reported that attackers used Cairn to discover an apparent zero-day while breaching universities in Asia.
-
-The most important line: no new tactics
-
-The most instructive sentence in CISA’s assessment is also the least dramatic, “AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target.” While the tactics are the same, they let attackers operate at greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths.
-
-That should reshape how security teams respond. An AI attack agent mostly walks the same paths human attackers have always walked:
-
-an internet-exposed workload nobody remembers deploying
-
-a long-lived access key sitting in an environment variable or a forgotten repository
-
-an identity with far more permission than its job needs
-
-a known, unpatched vulnerability on a machine that can reach sensitive data
-
-Even when agents running on the Cairn framework found a new lock, a zero-day in a medical imaging application, they found it on a system the attacker could already reach.
-
-The difference is that the agent tries all of them, everywhere, at once, and does not get tired. Gaps that were tolerable when exploiting them took a skilled operator days of work become fatal when a tool can chain them in an afternoon.
-
-So the answer is to combine AI and Cloud security, ideally on the same platform. It’s about closing the gaps, faster than an agent can find them.
-
-Posture management is the precondition
-
-You cannot defend an asset you do not know exists, and an attack agent will find it before your next quarterly review does. Strong posture management starts with complete coverage: every account, workload, data store, identity and AI service across every cloud, including the ones nobody owns anymore.
-
-Coverage alone is not enough. Attack agents do not care about individual findings; they care about paths. A medium-severity misconfiguration on an isolated test box is noise. The same misconfiguration on an internet-facing VM that holds a key to a production database is a breach that turns into a major problem. Posture management has to connect those dots:
-
-Exposure: what can an attacker reach from the internet?
-
-Identity: what can each human and non-human identity actually do?
-
-Secrets: where are credentials stored, and what do they unlock?
-
-Vulnerabilities: which flaws sit on assets that are both reachable and close to sensitive data?
-
-Data: where does sensitive data live, and what can reach it?
-
-When those signals are read together, a long list of findings becomes a short list of attack paths. That short list is what an AI attacker is looking for, so it is what defenders need to see first.
-
-That’s the picture we want every security team to have before an attacker’s agent builds it for them.
-
-Machine speed is the requirement
-
-Good posture that is only checked weekly is a snapshot of a cloud that has already changed. New workloads spin up, permissions drift, a developer pastes a key into a config file. If an attacker needs under three hours, a defender who sees that change tomorrow morning has already lost the race.
-
-Moving at machine speed means three things:
-
-See changes as they happen. New assets and new exposures should appear in your inventory continuously.
-
-Prioritize automatically. No human team can triage thousands of findings against a three-hour clock. Risk has to be ranked by context (reachability, privilege, data sensitivity) before a person ever looks at it.
-
-Shorten the path to a fix. Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints.
-
-AI belongs on your side of the race too. The same speed that helps attackers can help your team investigate, explain and fix risk faster. But a defender’s AI is only as good as the complete, contextual picture underneath it.
-
-Runtime is the backstop
-
-Runtime security watches what is actually happening in your environment as it happens: processes running on workloads, network connections, and API calls against your cloud accounts. Posture work cuts down the paths an agent can find, but it never gets them to zero, and a zero-day like the one found with Cairn won’t show up in any scan. When prevention misses, runtime is how you catch the agent at work.
-
-Agents are easy to spot if you’re watching. They pack days of human work into minutes, and it shows up in three places:
-
-Workloads: unexpected processes, shells spawned by web services, connections to unfamiliar hosts.
-
-Cloud control plane: bursts of API calls, rapid permission enumeration, keys used from new locations.
-
-AI workloads: agents calling tools, endpoints or data they have never touched before.
-
-Runtime alerts are best when they come with posture context. Runtime tells you a suspicious process is running on a VM. Posture tells you that VM is internet-facing and two steps from customer data. Together, they tell you to start containment right away.
-
-What to do this week
-
-None of these steps require new tools. They require knowing your estate as well as an attack agent will.
-
-Inventory what is exposed. List every internet-reachable asset across all cloud accounts, and confirm each one has an owner.
-
-Hunt long-lived credentials. Find access keys in code, CI/CD variables, environment variables and third-party integrations. Rotate anything old or unused.
-
-Require MFA wherever a person signs in. Attack agents guess passwords at machine speed, and MFA makes a correct guess worthless on its own. Start with cloud consoles, SSO, VPN and admin access, and use phishing-resistant methods where you can.
-
-Cut standing privilege including third party apps. Look for identities, especially service accounts and AI agents, with admin or wildcard permissions they do not use. Review which third-party apps and integrations have access to your cloud and SaaS accounts and what they can do. Remove any that nobody owns.
-
-Map paths to your crown jewels. For your most sensitive data stores, ask what can reach them and through how many steps.
-
-Patch by reachability, not by score. Fix exploitable vulnerabilities on exposed assets near sensitive data first, whatever their CVSS number.
-
-Alert on runtime and noise. For now, attack agents are loud. Make sure the detections you already have flag bursts of failed logins, rapid permission enumeration and scanner-like traffic. Decide in advance which alerts start containment, because there won’t be time to decide during an incident.
-
-Time your response. Measure how long it takes from a risky change appearing in your cloud to someone knowing about it. Compare that number to three hours.
-
-Where Orca fits into all of this
-
-That checklist is hard to run by hand across hundreds of accounts, and harder to keep current. It’s the work we built the Orca Cloud Security Platform to do continuously.
-
-Coverage that starts working in hours. Orca’s SideScanning technology reads workloads from the cloud provider’s side, so we see every asset, including the forgotten ones, without deploying anything to them. The Orca Sensor and Cloud Detection and Response (CDR) add runtime detection across workloads and cloud logs, and every alert shows the asset’s exposure and its path to sensitive data. Together, they give you both what could happen and what is happening, in one view.
-
-Attack paths, not alert lists. Orca combines exposure, identity, secrets, vulnerability and data context to show which findings chain into a real path to your crown jewels.
-
-Code, cloud and AI in one place. One platform covers the code that builds your cloud, the cloud itself, and the AI services and agents running in it, including the permissions they hold.
-
-AI working for defenders. Orca’s AI Agent Red Pod attacks and validates your infrastructure continuously to identify weak spots. The Blue and Green Pods help your team investigate and remediate risk at the pace these attacks demand.
-
-The time to act is now
-
-For years, cloud security teams have been told attackers are getting faster. CISA’s advisory and the reports on Agentic Offensive Frameworks show the pace has changed. Attack agents are not inventing new ways in. They are finding the ways in that were always there, faster than any manual process can match.
-
-The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
-
-Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.",first-party,1,full
 29101c609f0a,29101c609f0a,2026-12-15 21:40 UTC,Vulnerabilities & Patching,Microsoft Security,The Hacker News,Cloud IPS,Article,Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC,https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html,Hardware wallet maker Ledger released fixes late last week for a flaw that could allow an attacker to derive Taproot private keys from public signatures,"Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.
 
 Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they belong to.
@@ -473,7 +350,6 @@ Publication Date
 2
 
 Initial CISA Republication of Siemens ProductCERT SSA-489635 advisory",first-party,1,full
-321545dbdb5f,321545dbdb5f,2026-12-14 21:24 UTC,Product & Roadmap,Microsoft Security,Google News: Kudelski Security,Email and Collaboration Security; Endpoint Security,Article,Bitdefender Launches New Security Bundle for Managed Service Providers Combining Endpoint and Email Protection Plus... - IT Security / Anti-Spam / Cybersecurity - Bitdefender,https://news.google.com/rss/articles/CBMimAJBVV95cUxONXE3RU1TbTFuWnkteHVoY2g1ZERlQktmQ0p4Tm40c2FuSk5rUlhaV1VZMGU3VnR6VU9KbmVjeVlxVVRDR2tKVDdTTFpaOEptbmhtX0ozZGhmeFZtWDRaa2huTkJrdzNVOXBkOVBhQS1iYjViSzlFRGpWQ0RjcTR0TmhSQmx1TTBYWjk2a2lVclNicU5ZeEo5MkVqeEtMcGRka3hhU1hhemNlRjdmckFDcDZnSm13THhPNi05NDhJczVLRG56ODlNUmEwUWQwV2JvRU42eXNXM2diTzU1c2RkTHB1aVlPQV9HVWlRam4tT195ODlkcmxZQnpkYzJPNnNuclRtNWU1UUJkQndqdjJnUlpJUG5SeWZp?oc=5,,,aggregator,0,none
 fd896d4868bc,fd896d4868bc,2026-12-14 18:45 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Code Security; Threat Intelligence; Endpoint Security,Article,Agentic offensive framework used in software supply chain attack affecting hundreds,https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/,"Use of an agentic offensive framework Microsoft’s investigation found that the threat actor used an AOF, potentially ARTEX-derived, to fully or partially automate the attack","In this article
 
 Attack chain overview
@@ -1701,7 +1577,7 @@ CVE-2026-142748: Compile-and-child-process footprint (hourly device count)
 
 This query counts devices per hour where an IIS worker process compiled code (vbc.exe or an App_Web_*.dll load) and then started an unexpected child process within 10 seconds. Legitimate ASP.NET compilation can also match; correlate with request logs before concluding compromise.
 
-let lookback = 7d; let endTime = now(); let startTime = endTime - lookback; let followWindow = 10s; let scanStart = startTime - followWindow; let machineIds = dynamic([]); let Anchors = materialize( union ( DeviceImageLoadEvents | where Timestamp between (scanStart .. endTime) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where FileName startswith ""App_Web_"" and FileName endswith "".dll"" | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, AnchorTime = Timestamp ), ( DeviceProcessEvents | where Timestamp between (scanStart .. endTime) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where FileName =~ ""vbc.exe"" | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | where ProcessId > 0 and isnotnull(ProcessCreationTime) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, AnchorTime = Timestamp ) | distinct DeviceId, IisPid, IisBirth, AnchorTime | extend TimeBucket = bin(AnchorTime, followWindow) ); let AnchorDevices = Anchors | distinct DeviceId; Anchors | join kind=inner ( DeviceProcessEvents | where Timestamp between (startTime .. endTime) | where DeviceId in (AnchorDevices) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where isnotempty(FileName) and FileName !in~ ( ""vbc.exe"", ""csc.exe"", ""cvtres.exe"", ""conhost.exe"", ""werfault.exe"", ""wermgr.exe"" ) | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | where ProcessId > 0 and isnotnull(ProcessCreationTime) | extend RoutineNoiseReason = iff( FileName =~ ""splwow64.exe"" and FolderPath =~ @""C:\Windows\splwow64.exe"" and tostring(column_ifexists(""SignatureStatus"", """")) =~ ""Valid"" and tostring(column_ifexists(""SignerType"", """")) =~ ""OsVendor"" and ProcessCommandLine in~ ( ""splwow64.exe 12288"", ""splwow64.exe 16384"" ), ""RoutinePrintBridgePattern"", """" ) | where isempty(RoutineNoiseReason) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, ChildTime = Timestamp | mv-expand TimeBucket = pack_array( bin(ChildTime, followWindow), bin(ChildTime, followWindow) - followWindow ) to typeof(datetime) ) on DeviceId, IisPid, IisBirth, TimeBucket | where ChildTime >= AnchorTime and ChildTime <= AnchorT [truncated for CSV - full text is in the JSON export]",first-party,36,full
+let lookback = 7d; let endTime = now(); let startTime = endTime - lookback; let followWindow = 10s; let scanStart = startTime - followWindow; let machineIds = dynamic([]); let Anchors = materialize( union ( DeviceImageLoadEvents | where Timestamp between (scanStart .. endTime) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where FileName startswith ""App_Web_"" and FileName endswith "".dll"" | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, AnchorTime = Timestamp ), ( DeviceProcessEvents | where Timestamp between (scanStart .. endTime) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where FileName =~ ""vbc.exe"" | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | where ProcessId > 0 and isnotnull(ProcessCreationTime) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, AnchorTime = Timestamp ) | distinct DeviceId, IisPid, IisBirth, AnchorTime | extend TimeBucket = bin(AnchorTime, followWindow) ); let AnchorDevices = Anchors | distinct DeviceId; Anchors | join kind=inner ( DeviceProcessEvents | where Timestamp between (startTime .. endTime) | where DeviceId in (AnchorDevices) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where isnotempty(FileName) and FileName !in~ ( ""vbc.exe"", ""csc.exe"", ""cvtres.exe"", ""conhost.exe"", ""werfault.exe"", ""wermgr.exe"" ) | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | where ProcessId > 0 and isnotnull(ProcessCreationTime) | extend RoutineNoiseReason = iff( FileName =~ ""splwow64.exe"" and FolderPath =~ @""C:\Windows\splwow64.exe"" and tostring(column_ifexists(""SignatureStatus"", """")) =~ ""Valid"" and tostring(column_ifexists(""SignerType"", """")) =~ ""OsVendor"" and ProcessCommandLine in~ ( ""splwow64.exe 12288"", ""splwow64.exe 16384"" ), ""RoutinePrintBridgePattern"", """" ) | where isempty(RoutineNoiseReason) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, ChildTime = Timestamp | mv-expand TimeBucket = pack_array( bin(ChildTime, followWindow), bin(ChildTime, followWindow) - followWindow ) to typeof(datetime) ) on DeviceId, IisPid, IisBirth, TimeBucket | where ChildTime >= AnchorTime and ChildTime <= AnchorT [truncated for CSV - full text is in the JSON export]",first-party,37,full
 81be91b70877,81be91b70877,2026-12-11 17:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Threat Intelligence; Endpoint Security,Article,ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal,https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/,"We also provide protection guidance to mitigate the impact of these threats, as well as detection and hunting guidance to help organizations identify and respond to attacks","In this article
 
 ShadowWraith backdoor
@@ -4346,7 +4222,6 @@ If you are already running the Delinea Platform, you are recording this activity
 If you run Sentinel today, adding Delinea gives you two things at once. The Delinea Platform reduces the standing privilege attackers rely on by using just-in-time access and authorization at the moment of action so a stolen credential has less impact, and the remaining activity flows into Sentinel with detection already in place.
 
 The Delinea Platform Sentinel Solution is available now in the Microsoft Sentinel content hub and the Microsoft Marketplace. It’s also listed in the Microsoft Intelligent Security Association (MISA) Member Catalog. Setup guidance is in the Delinea documentation.",first-party,1,full
-1357769c9e18,1357769c9e18,2026-12-03 08:00 UTC,General Security News,Microsoft Security,Google News: PwC,AI Security,Article,Agentic AI threats are here: What defenders can do now,https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5,,,aggregator,0,none
 231df0c4eaec,231df0c4eaec,2026-12-03 02:34 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Endpoint Security; Threat Intelligence; Code Security,Article,Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor,https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/,"In this article Activity Overview Attack chain overview Technical analysis Mitigation and protection guidance Learn more As of November 9, 2026, Microsoft Threat Intelligence...","In this article
 
 Activity Overview

@@ -749,7 +749,7 @@ Troj/XML-DG
 
 .sorry DeviceHealth scheduled task task.xml (Incident 2)
 
-CryptoGuard intervened against the .sorry encryption on both Incident 2 servers.",first-party,36,full
+CryptoGuard intervened against the .sorry encryption on both Incident 2 servers.",first-party,37,full
 48b4adde542c,747ae08aa600,2026-12-11 00:00 UTC,General Security News,Sophos,Sophos Blogs,Server & Workload Protection; Vulnerability Management; Endpoint Security; File Security,Article,NemesIIS - Check your servers with Sophos AI Threat Hunter,https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter,"Distinguish confirmed IIS application-pool code execution, attempted exploitation, ordinary compilation, and unavailable evidence","Before you start Whatever the check finds, do these first to protect your servers:
 
 Install the three December Microsoft updates on every IIS server, then restart:
@@ -860,7 +860,7 @@ Block: block any download or command-and-control IP addresses the check found, a
 
 Rotate everything: machine keys, all the secrets listed above, and any credentials the attacker may have seen.
 
-Tell us: reply on your MDR case with what you found and what you've done.",first-party,36,full
+Tell us: reply on your MDR case with what you found and what you've done.",first-party,37,full
 4b2e37a5d36a,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Network Security; Vulnerability Management; Server & Workload Protection; Cloud IPS,Article,NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance,"Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths","Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
 
 Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
@@ -875,7 +875,7 @@ Contain a compromised web server. Block outbound traffic from web servers by def
 
 Turn on Active Threat Response (ATR) and Synchronized Security. Set ATR to log and drop, where your license includes it (Xstream Protection bundle). With Synchronized Security, the firewall can isolate a server when endpoint sees w3wp.exe launching suspicious processes. With the network protection bundle, you can start an ATR trial from Fusion if you haven't used a free trial in the last 90 days.
 
-Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.",first-party,36,full
+Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.",first-party,37,full
 0d30b90de93f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Network Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance,"Turn it on globally first: if the global setting is off, per-server settings have no effect","Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
 
 Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
@@ -892,7 +892,7 @@ Protect Network Traffic ->
 
 Prevent malicious network traffic with packet inspection (IPS).
 
-Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.",first-party,36,full
+Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.",first-party,37,full
 34dfc0bee2b8,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management; Attack Surface Discovery,Article,NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance,Open the latest external vulnerability and attack surface management reports in Report History,"Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
 
 Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
@@ -901,4 +901,4 @@ Find exposed servers. Open the latest external vulnerability and attack surface 
 
 Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
 
-Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.",first-party,36,full
+Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.",first-party,37,full

@@ -1,4 +1,57 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+a532658e75af,07e61eedff27,2026-12-16 23:31 UTC,General Security News,Check Point,Check Point Blog,Email and Collaboration Security,Article,The Phish That Passed Every Check: What SoftSeal Means For Your Security Strategy,https://blog.checkpoint.com/email-security/the-phish-that-passed-every-check-what-softseal-means-for-your-security-strategy/,"What happened According to Guardio’s research, as reported by The Hacker News, attackers found a way to make Microsoft cryptographically seal their forged emails as genuine","Authenticated phishing that passed SPF, DMARC and ARC shows why a passing check is not proof of trust.
+
+For years, security teams have taught users and systems to trust email that passes authentication. In December 2026, Guardio disclosed SoftSeal, a campaign that turned that assumption upside down. Starting in October 2026, attackers used a malicious Microsoft 365 tenant to send an estimated tens of millions of forged emails that impersonated more than 100 brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, and passed SPF, DMARC and ARC checks.
+
+What happened
+
+According to Guardio’s research, as reported by The Hacker News, attackers found a way to make Microsoft cryptographically seal their forged emails as genuine. Every impersonated brand had properly configured email authentication, and the messages still reached inboxes. In one example, a fake GitHub account suspension notice landed in a Gmail inbox showing [email protected] as the sender. GitHub never sent it.
+
+Guardio illustrates why this is so dangerous. Imagine an email from your credit card company saying your card was blocked and you need to log in. You check the sender and it is the real address, and Gmail shows no warning. Or picture a software engineer who receives a “merge conflict” notice from github.com, logs in, and hands attackers a path to the company’s code, configuration files and secrets. Both messages look legitimate, and both are fake.
+
+Guardio saw more than 50,000 of these emails in its own visibility over two months, and extrapolated to tens of millions globally and more than 10 million users reached. The campaign was accelerating: in its final 30 days it produced more than 40,000 emails across 76 brands. Those larger figures are estimates, not a confirmed count of recipients or victims. Guardio also noted that any domain whose SPF record includes spf.protection.outlook.com could be spoofed this way, which it estimates covers roughly one in six of the world’s top 10,000 domains. That is a measure of potential exposure, not a count of domains seen in the campaign.
+
+How the attack worked
+
+The technique chained together legitimate Exchange Online features. Guardio describes four steps:
+
+The attacker opens a free Microsoft 365 tenant and links a rented mail server through an on-premises inbound connector, which Microsoft trusted without checking who owned the sender domain.
+
+Exchange stamps mail from that server as internal (HybridOnPrem) and relays it while keeping the forged brand domain in the envelope sender.
+
+The attacker adds a forged header with an IP address copied from the brand’s SPF record, so Enhanced Filtering records spf=pass.
+
+Microsoft signs that verdict with ARC and sends the message through its shared outbound servers. Because the mail comes from trusted infrastructure, the receiving system, such as Gmail, also passes SPF and DMARC.
+
+In Guardio’s words, SoftSeal “chained together legitimate enterprise features built over decades of SMTP edge cases, where each layer assumed the previous one had already verified ownership.”
+
+Why it matters
+
+SoftSeal is a reminder that authentication results confirm where a message passed through, not who truly wrote it. The forged messages did not use look-alike domains or misleading display names. They carried the brands’ real addresses and valid signatures, so the usual cues users and filters rely on were absent. Because the mail originated in an attacker’s tenant, it would also not appear in the impersonated organization’s own outbound logs.
+
+Notice what the attackers did not do. They did not breach a single impersonated brand, and they did not need to defeat any cryptography. They chained together standard features, each trusting the step before it without checking domain ownership. That is the pattern defenders should expect more of: abuse of trusted platforms and legitimate features, rather than exploits of a single bug.
+
+A stricter DMARC policy alone would not have stopped it, since the messages already passed aligned SPF. SoftSeal is a preview of a broader shift: as attackers learn to borrow the trust of legitimate infrastructure, protocol-level checks become table stakes rather than a verdict. Email security has to evolve from asking “where did this come from?” to asking “what is this message trying to get the recipient to do?”
+
+What security teams can do now
+
+Layer your defenses. Pair authentication checks with content, link and attachment inspection, and behavioral analysis that does not depend on sender reputation alone. Prevention-first, API-based approaches such as Check Point Harmony Email & Collaboration are built around this idea: evaluate the message itself, whatever the headers claim.
+
+Investigate headers. Check the X-OriginatorOrg header for an unfamiliar tenant, and compare full headers with known legitimate messages. An unfamiliar tenant is a lead, not proof.
+
+Review DMARC aggregate reports. Receiving systems report unexpected sending sources that your own outbound logs miss.
+
+Sign with DKIM. Microsoft recommends DKIM for every sending domain and subdomain, including mail sent through third-party services.
+
+Train for the unexpected notice. For surprise suspension or security alerts, go to the service directly instead of clicking the email.
+
+The bottom line
+
+When foundational mail infrastructure has a blind spot, every organization built on top of it inherits the risk, even those that did everything right. Treat a passing SPF, DKIM or DMARC result as one signal among many, and build prevention that inspects what a message does, not just where it claims to come from. That is the principle behind how we think about email security at Check Point: trust is earned by behavior and content, not assumed from a signature.
+
+Curious how prevention-first email security can help close the gaps that authentication checks leave open? Learn more about Check Point email security and see how your team can stop threats like SoftSeal before they reach the inbox.
+
+Sources: Guardio Labs, “SoftSeal” research by Shaked Biner (Dec 14, 2026); The Hacker News (Dec 14, 2026); Cyber Security News (Dec 15, 2026).",first-party,4,full
 6dd429f198e3,6dd429f198e3,2026-12-16 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security,Article,The Year AI Got the Keys: 2026 in AI Security and Eight Predictions for 2027,https://blog.checkpoint.com/ai-security/ai-security-predictions-2027/,Google reported the first case it had seen of attackers fully automating vulnerability discovery and exploitation with no human in the loop,"This is our look back at 2026 in AI security and our eight predictions for 2027, written for security leaders planning the year ahead. One thread runs through almost all of it, and that thread is access. In January, most AI at work still waited for a person to type a question. By December, agents were working for hours at a time with employees’ credentials, changing code and production systems as they went. Nearly every security story of the year came back to that access: who handed it over, who took it, and what agents did with it when nobody was attacking at all.
 
 This interactive needs JavaScript.
@@ -482,7 +535,7 @@ Huge focus on the US
 
 In terms of geographic distribution of exploitation our findings show a great focus on the US as can be seen in the attached graph
 
-Check Point Research continues to monitor for exploitation and will update this post as more becomes known.",first-party,36,full
+Check Point Research continues to monitor for exploitation and will update this post as more becomes known.",first-party,37,full
 fbb42a6c8150,414d1dcfa160,2026-12-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Email and Collaboration Security; Network Security; Server & Workload Protection; Threat Intelligence,Article,Caspian Raven Targets Energy and Defense Across the Caucasus,https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/,"A threat actor who already has access to a host can abuse the same capability to maintain remote access, reach Remote Desktop Protocol (RDP) or internal web applications, and...","Key Notes
 
 Check Point Research has been tracking Caspian Raven activity since April 2026. The actor conducts cyber espionage against government entities and organizations in the energy, defense, and aviation sectors. The activity focuses on the broader Caspian region, with observed targets in Armenia, Kazakhstan, Uzbekistan, Türkiye, Georgia, and Azerbaijan.
@@ -765,85 +818,6 @@ Hybrid Mesh Network Security places enforcement close to cloud workloads while c
 Protect your cloud environments without slowing down how they grow or how you work.
 
 Explore Check Point Cloud Firewall",first-party,1,full
-c5c833a05e99,c5c833a05e99,2026-12-08 13:00 UTC,Product & Roadmap,Check Point,Check Point Blog,Threat and Exposure Management; Endpoint Security,Article,Check Point Exposure Management Adds Post-Quantum Readiness Scanning,https://blog.checkpoint.com/exposure-management/check-point-exposure-management-adds-post-quantum-readiness-scanning/,Connecting cryptographic assessment with the attack surface The new capability adds cryptographic readiness findings to the external assets already monitored through Check Point...,"Organizations accelerating their move to post-quantum cryptography need to identify which services require changes. For internet-facing applications, that means checking more than whether a connection is encrypted. Security teams need to understand the key exchange a service supports and whether its certificate chain faces an upcoming trust restriction.
-
-Check Point Exposure Management’s new Post-Quantum Readiness capability scans monitored domains and subdomains for these conditions. A dedicated dashboard lists the affected services, their technical details, and finding status, helping teams identify where upgrades require follow-up.
-
-Why the assessment is needed now
-
-The NSA’s December 2 advisory calls on owners, operators, and vendors of national security systems to accelerate their transition to post-quantum cryptography (PQC). Its recommendations include identifying cryptographic dependencies and planning their modernization.
-
-OpenAI and Anthropic have clarified that their recently disclosed cryptographic findings do not affect the post-quantum standards and do not pose an immediate threat to the public. Nevertheless, cryptographic migration takes time, particularly when applications depend on different hosting providers, software versions, and certificate authorities.
-
-Check Point’s explanation of the recent developments outlines the broader response. The accompanying webinar discusses what organizations should do next.
-
-What the scanner checks
-
-The capability assesses external HTTPS services by hostname, extending Transport Layer Security (TLS) checks to monitored subdomains. It addresses two separate conditions.
-
-Post-quantum TLS support. TLS 1.3 does not automatically provide post-quantum key exchange. The assessment checks support and classifies endpoints as Ready, Partially Supported, or Not Supported, alongside their key-exchange and TLS-version information.
-
-Certificate-chain risk. The scanner also identifies chains affected by Chrome’s plan to stop trusting certificate authority keys using P-256 from March 15, 2027. This is a separate finding: a service can support post-quantum key exchange while still using an affected certificate chain.
-
-These checks help distinguish a service requiring key-exchange modernization from one requiring certificate replacement. The two may involve different changes and different providers.
-
-What security teams see
-
-The Post-Quantum Readiness dashboard brings together assessed readiness, certificate-chain findings, and services without post-quantum key exchange.
-
-Figure 1. The dashboard summarizes post-quantum readiness and certificate-chain findings.
-
-Security teams can move from the summary to the affected assets and associated findings. The assessment provides context to support follow-up:
-
-Information
-
-How it supports follow-up
-
-Asset and port
-
-Identifies the assessed endpoint.
-
-Readiness classification
-
-Shows the endpoint’s assessed post-quantum TLS support.
-
-Key exchange and TLS version
-
-Provides technical details for investigating the required change.
-
-TLS termination
-
-Indicates whether the connection terminates at a content delivery network (CDN) or origin.
-
-Finding type and status
-
-Separates the issue identified from progress in addressing it.
-
-The capability also includes a dashboard summary and a detailed report of assets requiring attention. The not-ready alert is opt-in and rated Low. The Chrome certificate-chain alert is enabled by default and rated High, with an option to disable it.
-
-How the findings direct the work
-
-Consider two subdomains belonging to the same organization. One connects through a CDN, while the other terminates TLS on an origin server. Updating the CDN configuration does not establish that the origin service has changed.
-
-The termination information helps teams direct each finding to the appropriate provider or technical owner. A CDN-managed endpoint may require a provider setting, while an origin endpoint may depend on server software or application configuration. An affected certificate chain requires coordination with the certificate authority or hosting provider.
-
-Figure 2. The affected-assets list identifies services requiring follow-up.
-
-The capability provides guidance for CDN or origin changes and reporting to track outstanding findings. It does not apply the upgrades. Implementation remains with the teams and providers responsible for the services.
-
-What the assessment covers
-
-The initial release covers external HTTPS services on monitored domains and subdomains. It does not cover direct IP-address scanning, SSH, or post-quantum certificate assessment. Internal-asset coverage is planned for a second phase.
-
-The results should therefore be used as an assessment of the external services checked, rather than certification of organization-wide PQC readiness. Internal communications, software signing, firmware, and other cryptographic dependencies remain part of the broader migration program.
-
-Connecting cryptographic assessment with the attack surface
-
-The new capability adds cryptographic readiness findings to the external assets already monitored through Check Point Exposure Management.
-
-Security teams can identify services requiring attention, inspect the connection details, and track the findings in the same environment used to assess their external attack surface. That provides a concrete starting point for assigning upgrades and reporting what remains outstanding.
-
-Request a Free Post-Quantum Readiness Scan to identify gaps in post-quantum TLS support and certificate-chain risks across your external services.",first-party,1,full
 b9488a1b6243,b9488a1b6243,2026-12-07 15:08 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Vulnerability Management; Endpoint Security; Identity Security Posture Management,Article,7th December– Threat Intelligence Report,https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/,"WP Rocket has addressed CVE-2026-125812, a critical, actively exploited remote code execution vulnerability in its WordPress caching plugin","For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES

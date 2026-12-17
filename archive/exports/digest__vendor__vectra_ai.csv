@@ -185,7 +185,7 @@ Treat one intrusion as several. Bitdefender saw the same servers hit more than o
 
 Watch what the web server connects to. New outbound connections, internal directory queries and cloud credential requests from a web server are the part of this that stays visible after the patch.
 
-I will update this as the reports firm up, especially on whether the stolen keys get used. The three detection gaps are walked end to end in the Mind Your Gaps in the Age of AI-Powered Attacks whitepaper.",first-party,36,full
+I will update this as the reports firm up, especially on whether the stolen keys get used. The three detection gaps are walked end to end in the Mind Your Gaps in the Age of AI-Powered Attacks whitepaper.",first-party,37,full
 6aaea976518b,6aaea976518b,2026-12-09 00:00 UTC,"Attacks, Breaches & Threat Intel",Vectra AI,Vectra AI Blog,AI Security,Article,"The Consolidation Paradox: Why the Era of Autonomous AI Attacks Demands More Innovation, Not Less  by Hitesh Sheth",https://www.vectra.ai/blog/cybersecurity-consolidation-autonomous-ai-attacks,"When an attacker operates through a legitimate identity or exploits the trust between applications, agents and services","The cybersecurity industry is once again in the midst of a wave of consolidation. Large vendors are expanding their portfolios, platforms are getting broader, and the narrative around the benefits of consolidation is becoming increasingly pervasive.
 
 We've seen this movie before.

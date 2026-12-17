@@ -1,8 +1,78 @@
-# CI Overwatch digest: 2026-12-17 06:09 PHT
+# CI Overwatch digest: 2026-12-17 10:18 PHT
 73 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
 ## Policy, Legal & Compliance (73)
+### [US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
+2026-12-16 · Bleeping Computer
+Evidence: press · single source · full text
+
+> While SOCRadar found evidence to the of an AI-powered offensive security framework in these attacks, the researchers also discovered other attackers using ARTEX to exploit the...
+
+The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.
+
+NemesIIS, tracked as CVE-2026-142748, is a critical remote code execution vulnerability in classic ASP.NET on Microsoft IIS that allows unauthenticated attackers to execute code on vulnerable servers using a single malicious HTTP request. Microsoft patched the vulnerability on December 8, but threat actors have since exploited it in widespread attacks.
+
+As first reported by Forbes, researchers at cybersecurity firm Gambit Security discovered the breach after the threat actors mistakenly exposed logs from ARTEX, an AI-powered penetration testing framework increasingly used in cyberattacks.
+
+The compromised system is used to notify Justice Department personnel during emergencies, with the attackers' logs indicating they accessed databases believed to contain government employees' phone numbers and text communications.
+
+A source familiar with the incident told Forbes that there was evidence the hackers had stolen data on federal law enforcement personnel.
+
+Gambit Security reportedly notified the DOJ late last week, with the affected system taken offline.
+
+In a statement to Reuters on Wednesday, the Justice Department confirmed that the incident affected a legacy system that was already being decommissioned.
+
+"It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," a DOJ spokesperson told Reuters.
+
+In a report published earlier this month, Gambit Security said it had investigated hundreds of AI-assisted and fully autonomous cyberattacks over the past year.
+
+The researchers found that AI agents could independently exploit vulnerabilities, develop custom attack tools, and adapt to organizations' defensive measures with minimal human intervention.
+
+A wave of AI-powered cyberattacks
+
+The reported Justice Department breach follows a wave of AI-assisted cyberattacks targeting numerous U.S. government agencies over the past two weeks.
+
+In a report published last week, cybersecurity firm SOCRadar said it discovered attacker logs exposed online that documented successful exploitation of NemesIIS (CVE-2026-142748) at 96 organizations, predominantly U.S. federal, state, and local government entities.
+
+The logs indicated the deployment of 150 webshells across 92 servers at 78 organizations, with the attackers gaining SYSTEM-level privileges on 38 hosts.
+
+While SOCRadar found evidence to the of an AI-powered offensive security framework in these attacks, the researchers also discovered other attackers using ARTEX to exploit the same vulnerability.
+
+On December 12, managed detection and response (MDR) company Huntress reported that attacks exploiting NemesIIS had impacted at least 3,395 servers across 3,066 organizations.
+
+Cybersecurity firm Infrawatch also reported that a threat actor believed to be using the ARTEX AI-powered penetration testing framework compromised 81 U.S. government servers in less than 13 hours.
+
+On Monday, Reuters reported that data from hackers exploiting NemesIIS identified approximately 80 U.S. government entities as victims, including NASA, the Department of Energy, the National Park Service, and the U.S. Patent and Trademark Office.
+
+Maryland Governor Wes Moore also declared a state of emergency on Friday after a cyberattack forced the state's unemployment insurance portal offline, describing a coordinated AI-driven campaign targeting unemployment systems in at least 17 states.
+
+Last week, it was also reported that hackers had breached U.S. Cyber Command and separately targeted the Pentagon's software supply chain.
+
+The attacks come amid a surge in cybersecurity incidents affecting the U.S. insurance industry, with Principal Financial Group, MetLife, and Liberty Mutual recently disclosing security incidents.
+
+On Tuesday, insurance giant Allstate disclosed that it believes widespread service disruptions that began in mid-November were caused by AI-driven cyberattacks.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Deloitte discloses data breach affecting employee payroll info
+
+Nestlé confirms cyberattack impacting customer, partner data
+
+Australia Post discloses data breach affecting 5 million customers
+
+DoorDash discloses data breach caused by AI-powered cyberattack
+
+Port of Rotterdam Authority discloses data breach after cyberattack
+
 ### [EU and UK issue fresh cyber sanctions](https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/)
 2026-12-16 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -292,136 +362,6 @@ Christine is a Principal Technical Product Manager at AWS, where she specializes
 Bhavish Khatri
 
 Bhavish is a Senior Delivery Engineer at AWS, where he builds enterprise-scale solutions to help large organizations achieve their compliance goals. Bhavish started at AWS in 2018, specializing in multi-account AWS deployments and focusing on LZA and the Universal Configuration solution. He helps organizations build secure, scalable cloud environments that align with global compliance frameworks and regulatory requirements across diverse sectors.
-
-### [What CISA’s Agentic Attack Alert Means for Cloud Defenders](https://orca.security/resources/blog/cisa-agentic-offensive-frameworks-cloud-defenders/)
-2026-12-15 · Orca Security Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints
-
-On November 30, CISA confirmed what researchers have been tracking for months: AI attack tools are now part of real intrusions against US networks. The agency said it has “observed and responded to numerous incidents” involving agentic offensive frameworks, AI-driven tools that plan and run intrusions with little human help, across federal, state and critical infrastructure organizations. These attacks are no longer research demos or vendor predictions.
-
-The speed is what should worry cloud teams. Canada’s Cyber Centre and the FBI have both described ARTEX-driven attacks that went from picking a target to holding privileged access to cloud systems in less than three hours.
-
-That leaves one question for every cloud security team, and it’s one we ask customers all the time: if an attacker can obtain privileged access, how long does it take you to know what they could reach?
-
-What CISA said
-
-CISA’s alert describes agentic offensive frameworks as tools that use AI to “increase the speed and scale of intrusions relative to traditional offensive cyber campaigns.” It names five: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. It says there are others.
-
-The incidents span federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure. Other reporting in recent weeks fills in the picture:
-
-The FBI says ARTEX “enables threat actors with minimal technical expertise to conduct complex, multi-target operations.”
-
-Amazon reported that attackers used Cairn to discover an apparent zero-day while breaching universities in Asia.
-
-The most important line: no new tactics
-
-The most instructive sentence in CISA’s assessment is also the least dramatic, “AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target.” While the tactics are the same, they let attackers operate at greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths.
-
-That should reshape how security teams respond. An AI attack agent mostly walks the same paths human attackers have always walked:
-
-an internet-exposed workload nobody remembers deploying
-
-a long-lived access key sitting in an environment variable or a forgotten repository
-
-an identity with far more permission than its job needs
-
-a known, unpatched vulnerability on a machine that can reach sensitive data
-
-Even when agents running on the Cairn framework found a new lock, a zero-day in a medical imaging application, they found it on a system the attacker could already reach.
-
-The difference is that the agent tries all of them, everywhere, at once, and does not get tired. Gaps that were tolerable when exploiting them took a skilled operator days of work become fatal when a tool can chain them in an afternoon.
-
-So the answer is to combine AI and Cloud security, ideally on the same platform. It’s about closing the gaps, faster than an agent can find them.
-
-Posture management is the precondition
-
-You cannot defend an asset you do not know exists, and an attack agent will find it before your next quarterly review does. Strong posture management starts with complete coverage: every account, workload, data store, identity and AI service across every cloud, including the ones nobody owns anymore.
-
-Coverage alone is not enough. Attack agents do not care about individual findings; they care about paths. A medium-severity misconfiguration on an isolated test box is noise. The same misconfiguration on an internet-facing VM that holds a key to a production database is a breach that turns into a major problem. Posture management has to connect those dots:
-
-Exposure: what can an attacker reach from the internet?
-
-Identity: what can each human and non-human identity actually do?
-
-Secrets: where are credentials stored, and what do they unlock?
-
-Vulnerabilities: which flaws sit on assets that are both reachable and close to sensitive data?
-
-Data: where does sensitive data live, and what can reach it?
-
-When those signals are read together, a long list of findings becomes a short list of attack paths. That short list is what an AI attacker is looking for, so it is what defenders need to see first.
-
-That’s the picture we want every security team to have before an attacker’s agent builds it for them.
-
-Machine speed is the requirement
-
-Good posture that is only checked weekly is a snapshot of a cloud that has already changed. New workloads spin up, permissions drift, a developer pastes a key into a config file. If an attacker needs under three hours, a defender who sees that change tomorrow morning has already lost the race.
-
-Moving at machine speed means three things:
-
-See changes as they happen. New assets and new exposures should appear in your inventory continuously.
-
-Prioritize automatically. No human team can triage thousands of findings against a three-hour clock. Risk has to be ranked by context (reachability, privilege, data sensitivity) before a person ever looks at it.
-
-Shorten the path to a fix. Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints.
-
-AI belongs on your side of the race too. The same speed that helps attackers can help your team investigate, explain and fix risk faster. But a defender’s AI is only as good as the complete, contextual picture underneath it.
-
-Runtime is the backstop
-
-Runtime security watches what is actually happening in your environment as it happens: processes running on workloads, network connections, and API calls against your cloud accounts. Posture work cuts down the paths an agent can find, but it never gets them to zero, and a zero-day like the one found with Cairn won’t show up in any scan. When prevention misses, runtime is how you catch the agent at work.
-
-Agents are easy to spot if you’re watching. They pack days of human work into minutes, and it shows up in three places:
-
-Workloads: unexpected processes, shells spawned by web services, connections to unfamiliar hosts.
-
-Cloud control plane: bursts of API calls, rapid permission enumeration, keys used from new locations.
-
-AI workloads: agents calling tools, endpoints or data they have never touched before.
-
-Runtime alerts are best when they come with posture context. Runtime tells you a suspicious process is running on a VM. Posture tells you that VM is internet-facing and two steps from customer data. Together, they tell you to start containment right away.
-
-What to do this week
-
-None of these steps require new tools. They require knowing your estate as well as an attack agent will.
-
-Inventory what is exposed. List every internet-reachable asset across all cloud accounts, and confirm each one has an owner.
-
-Hunt long-lived credentials. Find access keys in code, CI/CD variables, environment variables and third-party integrations. Rotate anything old or unused.
-
-Require MFA wherever a person signs in. Attack agents guess passwords at machine speed, and MFA makes a correct guess worthless on its own. Start with cloud consoles, SSO, VPN and admin access, and use phishing-resistant methods where you can.
-
-Cut standing privilege including third party apps. Look for identities, especially service accounts and AI agents, with admin or wildcard permissions they do not use. Review which third-party apps and integrations have access to your cloud and SaaS accounts and what they can do. Remove any that nobody owns.
-
-Map paths to your crown jewels. For your most sensitive data stores, ask what can reach them and through how many steps.
-
-Patch by reachability, not by score. Fix exploitable vulnerabilities on exposed assets near sensitive data first, whatever their CVSS number.
-
-Alert on runtime and noise. For now, attack agents are loud. Make sure the detections you already have flag bursts of failed logins, rapid permission enumeration and scanner-like traffic. Decide in advance which alerts start containment, because there won’t be time to decide during an incident.
-
-Time your response. Measure how long it takes from a risky change appearing in your cloud to someone knowing about it. Compare that number to three hours.
-
-Where Orca fits into all of this
-
-That checklist is hard to run by hand across hundreds of accounts, and harder to keep current. It’s the work we built the Orca Cloud Security Platform to do continuously.
-
-Coverage that starts working in hours. Orca’s SideScanning technology reads workloads from the cloud provider’s side, so we see every asset, including the forgotten ones, without deploying anything to them. The Orca Sensor and Cloud Detection and Response (CDR) add runtime detection across workloads and cloud logs, and every alert shows the asset’s exposure and its path to sensitive data. Together, they give you both what could happen and what is happening, in one view.
-
-Attack paths, not alert lists. Orca combines exposure, identity, secrets, vulnerability and data context to show which findings chain into a real path to your crown jewels.
-
-Code, cloud and AI in one place. One platform covers the code that builds your cloud, the cloud itself, and the AI services and agents running in it, including the permissions they hold.
-
-AI working for defenders. Orca’s AI Agent Red Pod attacks and validates your infrastructure continuously to identify weak spots. The Blue and Green Pods help your team investigate and remediate risk at the pace these attacks demand.
-
-The time to act is now
-
-For years, cloud security teams have been told attackers are getting faster. CISA’s advisory and the reports on Agentic Offensive Frameworks show the pace has changed. Attack agents are not inventing new ways in. They are finding the ways in that were always there, faster than any manual process can match.
-
-The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
-
-Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.
 
 ### [Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying](https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/)
 2026-12-15 · Wired Security
@@ -1881,50 +1821,6 @@ CISA BOD 26-04, “Prioritizing Security Updates Based on Risk”
 
 CISA Known Exploited Vulnerabilities Catalog
 
-### [Akira Ransomware Gang Disrupted: One Arrest and EUR 3 Million Seized](https://securityaffairs.com/205549/cyber-crime/akira-ransomware-gang-disrupted-one-arrest-and-eur-3-million-seized.html)
-2026-12-14 · Security Affairs
-Evidence: press · single source · full text
-
-> The gang is linked to thousands of attacks on large corporations, smaller businesses, schools, hospitals and government bodies
-
-Europol-led operation hits Akira ransomware, with 300 servers disrupted, one arrest and over EUR 3 million seized.
-
-On 9 December 2026, police and prosecutors across Europe, North America and Asia hit the Akira ransomware group as part of a law enforcement operation codenamed Operation Dystopia. The gang is linked to thousands of attacks on large corporations, smaller businesses, schools, hospitals and government bodies. Europol says it’s the first broadly coordinated action against Akira.
-
-Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the UK and the US worked on it together, coordinated by Europol and Eurojust. Singapore’s police also appears on the list of authorities involved. Bitdefender, Intel 471, Group-IB and Qintel backed the operational actions.
-
-Romanian authorities arrested a suspect who ran a bulletproof hosting service used by Akira and other cybercrime groups. These services rent servers to criminals and allow them to operate without asking questions. Investigators seized or disrupted more than 300 servers and domains used by Akira. They also made forensic copies of more than 750 servers.
-
-German authorities sent more than 1,650 notifications to victims, while investigators issued over 600 abuse reports. Police also seized more than EUR 3 million in cryptocurrencies and traditional currencies. They collected logs, cryptocurrency wallets and communications linked to Akira as evidence.
-
-The investigation lasted three years and revealed how the group operates. Many ransomware groups work like software companies, allowing affiliates to use their tools in exchange for a share of the profits. Akira follows a different model. It recruits and checks its members, assigns them specific roles and pools its income to pay for infrastructure, recruitment and profits.
-
-“Unlike many ransomware operations that function as ‘software leases’, and where affiliates pay for access to the criminal tool in exchange for sharing their illegal profits, Akira’ operates in a highly structured way. Members are hired, vetted, and assigned specific roles, with revenues pooled to fund infrastructure, recruitment, and profit-sharing.” reads the press release published by Europol. “While semi-closed in nature, Akira’ shares operational traits and members with other groups like Conti’, Karakurt’, and Schoolboys’, all linked to the Russian-speaking hacker group ‘Wizard Spider‘, and has also used other brands like Royal’.”
-
-A few suspects sit at the core and make the strategic decisions, from choosing targets to negotiating ransoms. A group of technicians, including software developers and intrusion specialists, maintains the ransomware and adds advanced evasion techniques. They get in through weaknesses in remote desktop protocols, phishing campaigns or purchased access.
-
-A separate team handles negotiation and extortion. Trained negotiators use psychological pressure and social engineering to push up ransom demands, based on what the victim can pay and what the stolen data seems worth. The group runs an extortion website where it shames victims in public and auctions off stolen data.
-
-“Active since March 2023, the `Akira’ ransomware group has extorted an estimated EUR 355 million globally, with about EUR 224 million in ransom proceeds since September 2025.” states the press release. “Law enforcement has identified over 12 000 businesses worldwide who have fallen victim of this ransomware group.”
-
-Ransom payments are only part of the damage. Companies have lost several billion dollars, while data leaks have also affected customers, employees and business partners. Fewer than 20% of victims report attacks to the police, and many do not say whether they paid a ransom. Europol says Akira has caused serious economic and social harm.
-
-Investigators traced much of Akira’s IT infrastructure and cryptocurrency transactions, and identified several key members. Their analysis showed that the group rented much of its infrastructure through a public-facing service that supported its internal operations. Evidence suggests that the Romanian suspect, who was arrested during the operation, may have set up this service.
-
-The operation targeted active infrastructure across hundreds of servers in 25 countries. Europol coordinated the cross-border work and provided analytical, crypto-tracing and forensic support to law enforcement partners. Cyber threat intelligence moved through the Cyber Intelligence Exchange Programme, a pilot that brings private-sector cybersecurity experts and law enforcement analysts together.
-
-On action day, Europol ran a Virtual Command Post at its headquarters in The Hague. It oversaw enforcement actions, analysed seized servers and handled real-time data transfers. Europol also supported local command posts in key locations, including Germany, and sent four experts to Romania to help national authorities carry out the enforcement measures.
-
-The Joint Cybercrime Action Taskforce (J-CAT) at Europol supported the operation too. It’s a team of cyber liaison officers from different countries who work from the same office at Europol’s headquarters. They help with high-profile cybercrime investigations in various ways.
-
-“Eurojust ensured that prosecutors were able to exchange information in real-time and decide on a common investigative approach.” Europol said. “A joint investigation team (JIT) was set up at Eurojust between 10 countries, one of the largest JITs in the Agency’s history.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Akira ransomware)
-
 ### [A Child Safety Bill Would Make Using Encryption a Liability for Companies](https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/)
 2026-12-14 · Wired Security
 Evidence: press · single source · full text
@@ -2110,6 +2006,14 @@ Read now: New Zealand Orders Review of Manage My Health Breach Affecting 100,000
 ### [International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
 2026-12-11 · Dark Reading
 Evidence: press · single source · no text
+
+### [ShinyHunters FBI data raid affected 100,000+ people, congressman reveals](https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143)
+2026-12-11 · The Register Security
+Evidence: press · single source · full text
+
+> Describing the breach as "the result of extreme negligence," Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months,...
+
+ShinyHunters’ September cyberattack on the FBI compromised the data of "at least 100,000 people," and the number is expected to be "significantly higher," according to information provided to congress and revealed by a congressman. The revelation came via a letter [PDF] sent by House Judiciary Committee ranking member Jamie Raskin to Kash Patel on Thursday, which admonished the FBI director for a series of recent cybersecurity disasters. Raskin called the ShinyHunters attack "a massive, embarrassing, and entirely avoidable security failure." The breach is believed to have exposed personnel records of current and former FBI, as well as other law enforcement officers nationwide. In case you missed the story in September, or have been buried under the deluge of cybersecurity news that has emerged since then: Prolific cybercrime group ShinyHunters breached FBI records via its recruitment portal, FBIJobs.gov. At the time, the crooks claimed to have stolen between 2-3 TB of data, and in a break from their usual playbook, said the attack was not financially motivated. In an interview with The Register, the group said the attack was part of a PR drive to refute claims the FBI made about it in a May Flash Alert following its attack on Instructure’s Canvas platform. The September attack also compromised security clearance investigation files on US judges and White House staffers, which Raskin warned foreign adversaries could use to identify each person's pressure points. "It is hard to overstate the damage this hack has wrought to national security and public safety," Raskin wrote. "Part of the purpose of security clearance investigations is for the FBI to identify any secrets, vulnerabilities, or compromising information that adversaries or bad actors could use to coerce or pressure someone into disclosing classified information or violating security rules. "In this case, the FBI collected this information on some of our country’s highest-level government officials, then allowed those records to be stolen by professional blackmailers." The democrat politician also tore into Patel for the FBI’s failure to patch the vulnerability that opened the door to ShinyHunters’ intrusion. Describing the breach as "the result of extreme negligence," Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months, despite CISA saying in June that federal agencies must patch it within three days. The vulnerability in question is thought to be CVE-2026-35273, a remote code execution flaw in Oracle PeopleSoft that ShinyHunters claimed to have used in attacks on more than 100 organizations. The FBI and its contractor took down its recruitment portal, Raskin said, but restored it a month later on a different version of PeopleSoft that "inexplicably" still lacked Oracle's fix for CVE-2026-35273. "As a result, this security gap stayed open for more than two months and was closed only after the FBI discovered it had been hacked," Raskin wrote. "In short, the FBI left some of its most sensitive personnel files on a system with a well-known, easily exploited vulnerability for months, where they sat unprotected until a group of cyber extortionists walked in and collected them." He went on to criticize Patel’s FBI for failing to notify affected individuals, noting many agents first learned of the breach after reading news reports it, and at the time the FBI briefed congress on the attack, weeks after the incident, tens of thousands of staff had still not received notifications. Alleged cover-up The breach of FBIJobs.gov was the first of two major cybersecurity failures Raskin raised, with the more recent case relating to an attack on the National Crime Information Center (NCIC), the US’ main criminal justice database. The ranking member said that while the breach was playing out in November, potentially compromising the circa 18 million records held on the system, Patel was "partying at Mar-a-Lago," the location of president Trump’s Florida vacation home and club. Raskin also highlighted that Patel, while in Mar-a-Lago, skipped a Committee on Homeland Security hearing related to the 25-year anniversary of the 9/11 disaster, where he was expected to brief congress after receiving the invite in August. "The Judiciary Committee’s information also indicates that you have been trying to cover up this gross cybersecurity failure," Raskin claimed, referring to the NCIC attack. "The Committee has learned that, instead of ensuring a thorough investigation, you instructed FBI personnel not to put anything in writing about the investigation. "You have similarly limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and US attorneys’ offices. "Your instruction not to document the hack, if followed, would only serve to undermine the FBI’s incident response - which should require reconstructing how the attackers accessed vulnerable systems and sharing detailed written analyses, logs, and findings across response teams." The FBI has since issued a public statement following the allegations of a cover-up, questioning Raskin’s information. "Mr. Raskin may be misinformed but the FBI is statutorily required to inform congress of incidents like this - and we did so before the mandated timeline," it stated via X. "This FBI did not hide anything." While Raskin’s scathing criticisms were largely directed at Patel, he also took aim at the current Trump administration for gutting workforces, including those devoted to defending the US from cyber threats. He cited figures showing that the FBI lost hundreds of agents since Trump's second term began, and that many of those remaining have been being reassigned from previous roles to immigration enforcement duties. CISA, the US’ cybersecurity agency, has likewise seen swathes of staff leave or succumb to rounds of layoffs as the administration slashes its budget - an approach it looks set to continue. Raskin has demanded Patel appear before the Judiciary Committee by the end of the year to brief members, and by extension the public, about the two major cyberattacks and its plans to prevent repeated failures. ®
 
 ### [Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies](https://www.catonetworks.com/blog/turning-early-signals-into-operational-resilience-and-regulatory-readiness-microsoft-and-aws-outage-case-studies/)
 2026-12-11 · Cato Networks Blog · Cato Networks
@@ -4871,6 +4775,10 @@ Huntress has partnered with DEFCERT to chart an upgrade path to 800-171 Revision
 
 Learn more about how Huntress helps you achieve and maintain CMMC compliance.
 
+### [Trump taps Pentagon CIO to replace Cairncross as top WH cyber official](https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2hIMGRDNkpQdmJycmpFTVF3X2NZa0ljSlJVMW9NXy1hTkRXbTVlcENrenlKSldzRVJrbm52VU13Nkp4MnhoUm02aDdlUmtZU0FUaU9XX2hHMDZCVjVPVVZabURLcUxxQzNDWG5SUDRuVGZZRDJUX1pKbFJYVS1pWHZDNWJQbVNLbVhiZGk5OENLMjdXV0pVbjhndXV6ejBwZk5Kak9JSHlUaG1QeXFOMXBJYw?oc=5)
+2026-11-20 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
 ### [From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder](https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder)
 2026-11-19 · Elastic Security Labs · Elastic Security
 Evidence: first-party · single source · full text
@@ -5390,8 +5298,4 @@ In June this year, it was revealed that scammers had registered a number of fake
 ### [Pentagon elevates AI as a ‘fundamental requirement’ for cybersecurity staff training](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc3pJdmFiSi1ib0tuclBfdGNwdjE2TGI2TkZmUFczV1FDLXNMYkV3eS1icE80UjBoVzVPMmNDVVN3SEp6R01iUHBOd2dkWC1HbTNpenA4NjRUNFFGNVJMSl83NnlnTTl4bjF0emM3TG9oSi1PR25GTFptZHI4RHdTbEVQdkQwckFMTGg0?oc=5)
 2026-11-17 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
-
-### [Strengthening NATO and allied cyber defenses with AI](https://openai.com/index/strengthening-nato-allied-cyber-defences-ai)
-2026-11-17 · OpenAI Blog
-Evidence: first-party · single source · no text
 

@@ -1449,7 +1449,7 @@ IP:port
 
 180.71.194[.]241:5999 and :9999 path /s
 
-Saved as C:\ProgramData\b.bat, execu [truncated for CSV - full text is in the JSON export]",first-party,36,full
+Saved as C:\ProgramData\b.bat, execu [truncated for CSV - full text is in the JSON export]",first-party,37,full
 a4262cdb8cef,a4262cdb8cef,2026-12-10 10:48 UTC,"Attacks, Breaches & Threat Intel",Elastic Security,Elastic Security Labs,Endpoint Security,Article,PHANTOMPULSE revisited: a new resolver and persistent PowerShell,https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell,"These portals may provide an operator interface for the malware, although their exact role remains unconfirmed","PHANTOMPULSE's operators read our research and patched the weakness that it exposed. Our earlier research posts covered delivery through abused Obsidian plugins and a blockchain command-and-control (C2) mechanism. The second research post showed a resolver that anyone could redirect with a single transaction. The updated resolver still reads its C2 URL from Ethereum, Base, and Optimism, but the fixed 0x580c prefix that hunting relied on is gone, and the key now comes from a 32-byte secret that the wallet address alone won’t reproduce. PowerShell runs inside the implant's own process, so powershell.exe never appears in the process tree. We also recovered the loader that decrypts and maps the payload.
 
 Key takeaways
@@ -1847,7 +1847,7 @@ About Elastic Security Labs
 
 Elastic Security Labs is the threat intelligence branch of Elastic Security dedicated to creating positive change in the threat landscape. Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then integrates that research with the built-in detection and response capabilities of Elastic Security.
 
-Follow Elastic Security Labs on Twitter @elasticseclabs, and check out our research.",first-party,36,full
+Follow Elastic Security Labs on Twitter @elasticseclabs, and check out our research.",first-party,37,full
 b3c7656c1d48,b3c7656c1d48,2026-12-08 09:59 UTC,"Attacks, Breaches & Threat Intel",Elastic Security,Elastic Security Labs,AI Security; Data Security Posture Management,Article,Machine learning threat detection in Elastic Security,https://www.elastic.co/security-labs/blog/machine-learning-threat-detection,"Some commonly used functions in security detections include: high_count: Detects unusually high event counts within a given time period, such as a sudden increase in failed...","Elastic Security has seven prebuilt machine learning (ML) integrations, wired to 60 detection rules that are mapped to MITRE ATT&CK. Prebuilt anomaly detection jobs run alongside them. The jobs learn what normal looks like for each user and host in your environment and then flag the deviations. Supervised classifiers take a different route, scoring each event as malicious or benign. You can enable the jobs from the Elastic Security app or install an entire integration with one /security-ml-integrations command in Claude Code or Cursor. Neither path asks you for training data.
 
 In this blog post, we cover what ships and how to read the results in Anomaly Explorer and Discover. And we look at how to tune the jobs and rules when your environment disagrees with the baseline.
