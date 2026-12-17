@@ -1,8 +1,1414 @@
-# CI Overwatch digest: 2026-12-17 10:18 PHT
-633 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-17 20:49 PHT
+644 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## General Security News (633)
+## General Security News (644)
+### [AI Chip Boom Faces Reality Check](https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZcnI2WkFZeWxzTS1LYUdiTlJ3QTZrTzRLYWZBTG5kR1M0VzllQ193MEMzaHhSYk1CbGEyZ2NFNU5tU3k4UDBPVUNfbmMxZDVjVVpaTTV6S2REQnNnWm91UkVPbXc5eVhqQTgzT2FtUQ?oc=5)
+2026-12-17 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
+### [MySQL database dump left online for anyone to download](https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143)
+2026-12-17 · The Register Security
+Evidence: press · single source · full text
+
+> "It is a classic lesson: sophisticated threat actors don't need zero-day exploits when teams literally leave raw database dumps on their public homepage," Lassus said
+
+Welcome back to PWNED, where we take a closer look at others' mistakes so we can hopefully learn from them. Today, we're talking about a backup file placement that wasn't very smart. Our story of stupidity comes courtesy of Maxence Lassus, founder of AI customer response company Asterias. When Lassus was working for a client on a migration, he noticed something was wrong. "A growing business hired me to migrate their monolithic web app to a containerized Docker setup," Lassus said. "While doing a preliminary scan of their production virtual private server, I noticed their reverse proxy was serving static assets directly from a shared /var/www/ directory without any directory access restrictions." If you're not familiar with Linux web servers, /var/www is a common location for storing website files. If an administrator has misconfigured their reverse proxy to point at /var/www instead of a dedicated subfolder inside it, without access restrictions, anyone can get to them by typing https://www.thisdomain.com/filename. So Lassus pointed his web browser at https://www.clientsdomain.com/backup.sql to see what would happen, and a 4.2 GB file started downloading. Files with the .sql extension contain SQL statements and are commonly used to store database dumps, such as backups of MySQL databases. It's relatively easy to import such a dump into a compatible MySQL server and read the data it contains. And here the file was on the open web for anyone to download. The web server, which was Nginx, was configured to use a default MIME type for files with unrecognized extensions (including .sql), apparently prompting the browser to download the file rather than display its contents, as it would with a JPEG image. "It turned out that six months earlier, a junior developer wanted to create a manual backup before performing a risky database schema migration. Rather than saving the MySQL dump to a protected directory outside the web root or piping it directly to an encrypted S3 bucket, they ran mysqldump > backup.sql directly inside the public HTML directory," Lassus said. And this backup.sql file had user emails and phone numbers in cleartext, plaintext API credentials for internal services, and bcrypt password hashes. This was definitely enough info to cause a lot of trouble. Worse still, Lassus was able to tell that it had been accessed. "When I checked their access logs, the URL had already been hit multiple times over several months by automated Chinese and Russian botnets scanning common file names like backup.sql, dump.sql, and db.tar.gz," he told us. "The company had suffered a catastrophic data breach without ever realizing it, simply because someone dumped a database file directly into the public web root." To resolve the problem, Lassus took the server offline, wiped all files out of public directories, and rotated every secret that the company had. "It is a classic lesson: sophisticated threat actors don't need zero-day exploits when teams literally leave raw database dumps on their public homepage," Lassus said. ®
+
+### [Microsoft: Users may need to reinstall Windows to fix update failures](https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/)
+2026-12-17 · Bleeping Computer
+Evidence: press · single source · full text
+
+> Microsoft has also announced plans to resolve this known issue in a future Windows update, but has not provided a timeline for when the fix will be available
+
+Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.
+
+Microsoft acknowledged the bug on Friday, after widespread user reports of failures to install the KB5135566 Windows 11 cumulative update with error code 0x800f081f.
+
+As the company said in a service alert seen by BleepingComputer, this issue affects systems running Windows 11 24H2 and later, even after the December update downloads successfully.
+
+"Some devices fail to install this update and show error 0x800f081f. This update might download successfully but the installation fails, sometimes after reaching 99%," Microsoft noted. "This issue might occur on devices after a Windows update released on or after October 28, 2026 (such as KB5127936) has been installed."
+
+In a Wednesday update to the Windows release health dashboard, Microsoft said affected devices can now install the security update successfully after initiating an automatic repair through Windows Update.
+
+However, it also said some users may have to reinstall Windows on devices where the issue isn't resolved automatically.
+
+"If your device is not repaired automatically, you can manually resolve the issue by using the Fix problems using Windows Update recovery option to repair Windows," Microsoft said. "This option reinstalls your current version of Windows, repairing system files and components while preserving your apps, files, and settings. To do this, select Start > Settings > System > Recovery. Under Fix problems using Windows Update, select Reinstall now."
+
+Those who can't find the "Reinstall now" option should follow the steps detailed in this support document.
+
+Microsoft has also announced plans to resolve this known issue in a future Windows update, but has not provided a timeline for when the fix will be available.
+
+This is not the first time Microsoft has had to resolve Windows update installation issues since the start of the year. In March, it pulled a Windows 11 non-security preview update (KB5079391) because of 0x80073712 errors during installation and, in May, it fixed installation failures and 0x800f0922 errors when deploying the May 2026 Windows 11 security update (KB5089549).
+
+One month later, Microsoft warned customers about problems installing the latest monthly updates (including 0x80073712 or 0x800f0993 errors) on some Windows devices upgraded to Windows 11 24H2 or 25H2.
+
+More recently, last month, it confirmed reports that the November 2026 Windows 11 security updates were failing to install on systems with the October preview update.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Microsoft says December security updates may fail on some PCs
+
+Microsoft confirms Windows security updates installation issues
+
+Microsoft fixes Windows Hello issues caused by December updates
+
+Microsoft confirms Bluetooth issues after December Windows updates
+
+Windows 11 KB5135566 & KB5131087 cumulative updates released
+
+### [New Cryptanalytic Results Against ECC](https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html)
+2026-12-17 · Schneier on Security
+Evidence: press · single source · excerpt only
+
+> The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard’s rho) was impractical...
+
+Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result, published by Kaiya Zhang, another human cryptographer, just a day earlier.
+
+Thomas Ptacek’s comments:
+
+If this holds this is a huge result. The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard’s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we’d be in “P-256 and secp256k1 are dead” terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated.
+
+Still, a drastic change in the trajectory of this line of attacks, in the span of just 12-24 hours.
+
+Note that the author of this work and Zhang himself are both academic cryptographer/mathematicians.
+
+Did either of these cryptographers use AI to help them with their research? I actually don’t care. It’s a really exciting time in cryptography right now.
+
+### [Accenture Stock Jumps as New Bookings Blow Past Estimates](https://news.google.com/rss/articles/CBMifEFVX3lxTE80RHNPUUlxcTNhb09PUXlhTWRiRTJNYWZWeWFIb3VFTmJpVTJabUt1cDAxX09BeDVMUHcyM3ZhR1ZFQThQQjZRWFhHOEhVRWFELUVLaW9Wbmwwc0YxUmFvRW1teFJxMWMyUDdQd296TUp4Nkg1OTVHSUtkSVM?oc=5)
+2026-12-17 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Probing for AI Tooling: MCP Scans and AI-Named SSH Logins (Guest Diary), (Thu, Dec 17th)](https://isc.sans.edu/diary/rss/33596)
+2026-12-17 · SANS ISC
+Evidence: press · single source · full text
+
+> These are first-seen dates on my sensors only: the Pi's web logs start on 21st of August and the Azure web logs on 29th of August
+
+[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]
+
+Introduction
+
+In July 2026, an ISC diary described scanners looking for Model Context Protocol (MCP) servers on an ordinary web host: about 200 requests from 49 addresses in two weeks [1] (hereafter referred to as the July diary). MCP is the protocol that lets an AI assistant call tools and read data sources, so an exposed MCP server is a menu of everything an agent can do, offered to whoever asks.
+
+I ran two DShield honeypots [2], a Raspberry Pi on a residential connection in Qatar and a VM in Azure UAE North. Neither runs an MCP server. Between 21st of August and 11th of November 2026, they logged 2,969 MCP-related requests from 877 source addresses. That is enough data to ask four questions the July diary could not answer from one host: who is doing this, who is left once the scanners that name themselves are set aside, what do they send after the first request, and what do they get back? The same sensors also record SSH logins, where the names of AI tools turn up in a different way.
+
+The data
+
+I selected every web honeypot request whose path was an MCP endpoint or config file (/mcp, /mcp/, /api/mcp, /sse, /mcp_message, mcp.json variants) or whose body was JSON-RPC. The source IP addresses split into two groups. 614 only requested paths: they sent a plain GET for an MCP-related URL and nothing else. I called these path-only. The other 263 sent a JSON-RPC body, an actual MCP message. The specification named the opening exchange initialization, and I called it a handshake in this post. I left out JSON-RPC requests aimed at other services (a MinIO console, a database-listing API and Ethereum node probes), which a search for jsonrpc also catches. The Azure sensor also kept daily packet captures from 11th of October, which I used to see full request and response pairs.
+
+Figure 1: MCP-related requests per week on each sensor, 21 August to 11 November 2026, with the Pi's times converted to UTC. The first and last weeks are partial.
+
+The Azure sensor logged every day except 4th of October, for which I had no web log. From 13th to 28th of September it was quiet: total web traffic was about a third of its usual level, and MCP requests fell to 8 a week.
+
+My two sensors were a small part of a larger picture. The ISC published a URL history built from the reports of all DShield sensors, and for the path /mcp it showed a handful of isolated reports from 2022 onward and the first days with more than ten reports in June 2025. From December 2025 to April 2026 the daily count stayed mostly below about 150. It rose through June and July 2026 and was close to 1,000 a day in early November (Figure 2).
+
+Who is asking
+
+I checked every address attributed to a named operator with forward-confirmed reverse DNS: the address resolves to a name in the operator's domain, and that name resolves back to the same address. That confirmed 799 of the 877 source IP addresses: all 234 Reposify addresses, all 23 internet-census addresses, 472 of the 499 that sent the Infrawatch user-agent, and 70 of a further 71 that sent a bare Mozilla/5.0 user-agent from Infrawatch's ranges. The other 28 had no matching name. Infrawatch does not publish its ranges, but all 28 falls in networks that a community-maintained scanner list attributes to it [10], and that list also contains every one of the 542 I could confirm. I count the 28 as likely, not confirmed.
+
+I first labelled Infrawatch by user-agent alone, which left 117 sources unattributed. I checked those 117 against the 32 Infrawatch ranges in that list and against reverse DNS, and that moved 71 of them to Infrawatch: sources with a bare Mozilla/5.0 user-agent that made 88 requests between them. 61 asked for a single endpoint path, 9 for two and 1 for more. In total, Infrawatch accounted for 570 sources and 1,396 requests. The other 46 matched no known scanner, and the next section covers them.
+
+All 23 addresses that sent the client’s name internet-census-mcp-scanner belong to internet-census.org, in a range the ISC marks as used for internet-wide research scans [5].
+
+The protocol version is the revision of the MCP specification a client says it speaks. Revisions are named by date, so 2025-03-26 identifies a version of the protocol and not the day of the request.
+
+Infrawatch spreads its work across addresses. At 23:36:43 UTC on 12th of October, four hosts in 69.5.169.0/24 each asked for one of the four paths within three milliseconds. In a log sorted by source address that looks like four unrelated visitors. Sorted by time it is one probe.
+
+Reposify's scanner was the heaviest handshake sender, and it leaned hard on one sensor: 522 of its 538 handshakes went to the Pi and 16 to Azure. On Azure they stopped after 28th of September; on the Pi they continued up to the end of the window on 11th of November.
+
+Sources that match no known scanner
+
+Of the 877 sources, 46 matched no known scanner: 43 made no MCP-related request except for client config files, and 3 asked for MCP endpoints.
+
+The 43 config-file sources behaved like secrets scanners. They sent all 397 of the config-file requests, and no named scanner asked for a config file. All 397 received the default page. The same 43 addresses made 58,091 other web requests, led by appsettings.json, credentials.json, .env and its variants, config.json and terraform.tfvars. In that traffic the MCP config files looked like entries in a secrets wordlist. Three things set these 43 apart from the named scanners. They matched no scanner that publishes who it is. They asked for files that can hold access tokens, while the named scanners probed MCP endpoints and asked for no file. And the rest of their traffic was a search for other files that hold secrets.
+
+The list of config paths they asked for grew during the window. On 23rd of August the requests were for /.cursor/mcp.json and /.mcp.json. On 7th of September five more appeared: /mcp.json, /mcp_config.json, /.vscode/mcp.json, /.windsurf/mcp.json and /.claude/mcp.json. On 15th of October /.amazonq/mcp.json and /.junie/mcp.json followed, which made nine in all. These are first-seen dates on my sensors only: the Pi's web logs start on 21st of August and the Azure web logs on 29th of August. The ISC URL history, which counts reports from all DShield sensors, showed that six of the nine paths had first been reported in February or March 2026, so my dates for those six mark when they reached my sensors [17]. The other three were new across DShield as well: /.windsurf/mcp.json was first reported on 4th of September, /.amazonq/mcp.json on 13th of September and /.junie/mcp.json on 14th of October, which shows the lists were still being extended.
+
+Three groups covered all 43 sources:
+
+• 22 sources with forward-confirmed reverse names under googleusercontent.com. They made 295 requests from 23rd of August to 14th of September, 14 sources on the Pi and 8 on Azure, with a median of 2,235 other requests each and 197 distinct user-agents. 217 of their requests carried AI crawler or agent names in the user-agent (Claude-User, OAI-SearchBot, GPTBot, Perplexity, ChatGPT-User, Applebot, Bytespider, GrokBot, Amazonbot and ClaudeBot), rotated across 20 of the sources. No other group did this. Any client could set that header, so the names did not show who sent the requests. • 15 sources with the user-agent WebSiphon/next-0.1. They made 34 requests from 10th to 20th of October, mostly for /.cursor/mcp.json and /.mcp.json, with a median of 651 other requests each and no reverse DNS names. Eight of them were among the eleven WebSiphon sources that followed the default page's links (see Reply observations). • 6 sources in 45.138.12.0/24 (.18, .22, .24, .27, .65 and .179). They made 68 requests from 15th of October to 2nd of November, all on Azure, with a median of 581 other requests each and no reverse DNS names.
+
+I looked up which network each of the 43 config-file sources belonged to, on 26th of November [18]. All 15 WebSiphon addresses were in Oracle's cloud network (AS31898) and all 22 googleusercontent.com addresses were in Google's (AS396982). So 37 of the 43 addresses were in the address space of two large cloud providers, and the six in 45.138.12.0/24 were in neither. The lookup named the provider and not the customer who used each address, so it did not show who ran these scans, and blocking those networks would have meant blocking two large clouds.
+
+I also looked at how long the 43 config-file sources stayed on my sensors. 41 of the 43 addresses sent all their web requests on a single day. The 22 googleusercontent.com addresses were spread over 15 days between 23rd of August and 14th of September, and the 15 WebSiphon addresses over 8 days between 10th and 20th of October. Two of the six addresses in 45.138.12.0/24 sent web requests on more than one day, three days at most. No address sent web requests to both sensors, and none sent a web request after 11th of November in logs that ran to the 21st. The firewall log, which records every connection whether or not a request follows, showed a little more for the WebSiphon group. Five of the eight WebSiphon addresses in that log each made one extra connection on another day, between one and five days from their web requests, and two of those connections went to the other sensor.
+
+The named scanners differed, most clearly in volume. Of the 499 addresses that sent the Infrawatch user-agent, 128 were seen on one day only and 225 on four or more days; 202 reached both sensors and 179 were still sending requests after 11th of November. For Reposify 166 of 234 addresses were seen on one day only, and for internet-census 9 of 23. These counts use every web request an address sent, not only its MCP requests. The named scanners also sent far fewer requests from each address. Over the whole window the median Reposify address sent 7 web requests, the median internet-census address 4 and the median Infrawatch address 3. The median address among the 43 config-file sources sent 964 web requests. That gap in volume held for all three named scanners. Coming back was different: most Infrawatch and internet-census addresses were seen on more than one day, but most Reposify addresses were not. One of the 43 config-file sources typically sent about a thousand web requests in one day and none on any other.
+
+I also checked what else the 43 config-file sources connected to. None of them appeared in my SSH logs on any day. The firewall log held 9,593 connection attempts from 14 of the 43 addresses, and none was to an SSH or Telnet port. 9,507 of them went to ports 80, 8000, 8080 and 9000. The other 86 went mostly to ports where developer tools usually listen. The two googleusercontent.com addresses in the firewall log each tried ten further ports, among them 2375 and 2376 (Docker), 5173 (Vite) and 8888 (Jupyter), and one address in 45.138.12.0/24 made 43 connections to 27017 (MongoDB). Both logs are incomplete: the firewall log has data on only 22 days for the Pi and 24 for Azure, some of them after 11th of November, and the gaps in the SSH logs are listed in the SSH section below. So this shows what these sources did when I could see them, not everything they did.
+
+The requests were not continuous. The googleusercontent.com group ended on 14th of September and the next config-file request came on 10th of October. For those 25 days neither sensor logged one, and the Pi's web log had data on every one of those days. A log with no such requests for 25 days therefore did not mean the activity had ended. For a defender this means that a block list built from these addresses would have stopped very little. 41 of the 43 addresses sent no web request on any later day, and a visit was short: the firewall log showed one WebSiphon address opening 1,000 connections in 14 seconds. The paths under Indicators are therefore more use than the addresses would be. The other 3 of the 46 asked for endpoints and not config files: one sent the ten method names described below, one sent initialize and tools/list to /mcp/ with the client name t, and one sent three GET requests for /mcp.
+
+What happens after the first request
+
+The MCP specification says a client must completely initialize before it sends anything else [6]. The three handshake senders behave differently, and only two of them follow that rule. • Reposify sends tools/list first and initialize second, typically 0.3 to 0.5 seconds apart, once to / and once to /mcp. Its 234 addresses did this in the same order every time. A scanner that asks for the tool list before it has said hello is not waiting for a server's answer. This ordering comes from the honeypot's log timestamps; none of these handshakes fell inside my packet capture window, so I have not confirmed it at packet level. • The internet-census scanner sends a well-formed initialize and stops. In the one exchange I have in packets (Figure 3), it received a 200 with an empty body, did not send tools/list, and 217 ms later tried GET /sse, the older transport. That is a client reading its reply and falling back. • The Linode hosts send initialize to /mcp_message with Connection: close and never return to the same sensor with the same client name.
+
+Figure 3: The internet-census handshake and the honeypot's reply.
+
+On 1st of September a single Azure-hosted address sent ten different method names in two seconds, among them rpc.discover, tool.help, resources/list and prompts/list. That is someone guessing at an API rather than speaking the protocol.
+
+Across all 2,969 requests, no source sent tools/call. The addresses that spoke the protocol asked what the server offers and went no further.
+
+SSH logins on AI-tool account names
+
+Between 27th of August and 12th of November 2026 the two sensors recorded 713,294 SSH login attempts across 14,104 usernames. Both sensors have gaps in this period, listed below, so every count in this section is a minimum. Ranks and percentages are for the days I have. claude was the 14th most popular, with 1,978 attempts from 185 addresses, and openclaw the 32nd. Ten AI-tool names drew 4,579 attempts from 239 addresses in 73 /24 networks, and five /24 networks sent 94.8% of them: 109.160.32.0/24 (3,017 attempts from 110 addresses), 77.239.124.0/24 (936 from 46), 195.178.110.0/24 (212 from 1), 91.92.47.0/24 (120 from 6) and 45.148.10.0/24 (57 from 3). None of the 239 addresses was among the MCP web sources, and 209 of them had no reverse DNS name. On 13th of November the ISC listed no threat-feed entries for the nine addresses I checked in the two busiest networks and 91.92.47.0/24, which together sent 89% of these attempts, while the single address in 195.178.110.0/24 was on six feeds. The passwords were built for the names: claude2026, OpenClaw@2026 and n8n2026 for those accounts, and chatgpt tried against the user codex.
+
+These counts are minimums, because both sensors have gaps. The Pi's SSH log had data on 54 of the 78 days: 27th of August to 9th of September, 12th of September to 15th of October, three hours of 17th of October, and 8th to 12th of November, which I recovered as described next. It had nothing for 10th and 11th of September or 16th of October. For 16th of October to 7th of November I recovered only partial days, about 137,000 log lines, which I kept out of the totals. The Azure sensor's SSH log had data on 37 of the 45 days from 29th of September: it had nothing for 4th, 16th, 20th to 22nd and 25th to 27th of October, and 19th of October was partial. On seven of those days neither sensor contributed. From the Azure sensor's disk I recovered about 38,000 lines dated on the eight missing days, none of them a whole day, and I kept those out of the totals too. Most accepted logins were on Azure, so the figures for what happened after a login come mostly from those 37 days. The Azure sensor's SSH figures begin on 29th of September, the day I updated its DShield software from version 100 to 101; earlier SSH logs from that sensor were not retained.
+
+The Pi kept Cowrie logs for 7 days and nothing on it backed them up, so I recovered the five whole days from the Pi's SD card with a workaround of my own, not a DShield feature. The recovered 9th and 11th of November each contain one silence of more than an hour, so they may be incomplete. I read the raw partition over SSH, kept the printable lines that held a Cowrie event, checked on the SIEM that each line parsed as JSON, removed duplicates and compared the result with the original files, and I wrote nothing to the Pi. For 13th to 20th of November, where original files still existed, 145,052 of 145,155 recovered lines were identical (99.9%). Across 22 days with original files, 11 recovered lines matched nothing, about 1 in 19,000; they passed the format checks, and I could not explain them.
+
+The honeypot accepted 1,707 of these logins, 1,703 of them on the Azure sensor, which accepts nearly any password. That is not a compromise. In 1,681 sessions (98.5%) the client ran one uname command and disconnected. Two credential checkers produced them. The larger ran that command in 128,577 sessions across 2,630 usernames, 90% of them from 109.160.32.0/24, and claude was its eighth most frequent username. The smaller ran 14,889 sessions across 861 usernames, three quarters from one address. The registry lists both of its networks, 195.178.110.0/24 and 45.148.10.0/24, under the same holder. Nine sessions ran nothing.
+
+The remaining 17 delivered something. Eleven installed the "mdrfckr" SSH key, documented since 2018 [11][12], a routine that ran 5,887 times on 1,406 usernames in the same period. Six, from one address logging in as openclaw, checked for a graphics card and then fetched and ran a Perl script named dred. The script calls itself DDoS PBot v2.0, an IRC-controlled bot that AhnLab described in 2023 [13][14]. The same address ran the same command on five other usernames, including root and ubuntu. The file was first submitted to VirusTotal on 20th of September 2026 and its URL was listed on URLhaus the next day [15][16]. The key-install routine reached my sensors mainly from four SSH client fingerprints. The ISC diary that tracks it lists the first two below [11]; the other two are not in it.
+
+The eleven key-install sessions that logged in with an AI-tool name all used the first fingerprint in the table. One further session came from the partial days of 16th of October to 7th of November, which are outside the totals: on 25th of October the account codex installed the key, and it also used the first fingerprint.
+
+No session listed, read or searched for AI-related files, keys or configuration. The AI-tool names were entries in ordinary credential lists, and what followed a successful login was the same as for any other account.
+
+Indicators
+
+• hxxp://192.227.210[.]190/dred, SHA-256 a37649842a47b8456a763c1b4878d08ea7ecee0ea861db2d7588f99f7e180cda, MD5 10e92cfb8e3bd97b7386e1a5e6f7dfb3 • IRC server 23.95.235[.]108, port 6667 • 109.122.254[.]169, SSH client fingerprint (HASSH) 92674389fa1e47a27ddd8d9b63ecd42b • "mdrfckr" authorized_keys file, SHA-256 a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2 • Key-install HASSH: f555226df1963d1d3c09daf865abdc9a, 03a80b21afa810682a776a7d42e5e6fb, af8223ac9914f509afdadfaf5f7ee94e, 713bd9cc935561939c02dad25af2d3de • Credential-checker HASSH: 0a07365cc01fa9fc82608ba4019af499, 16443846184eafde36765c9bab2f4397 • Config-file paths requested by sources that matched no known scanner: /.cursor/mcp.json, /.mcp.json, /mcp.json, /mcp_config.json, /.vscode/mcp.json, /.windsurf/mcp.json, /.claude/mcp.json, /.amazonq/mcp.json, /.junie/mcp.json • User-agent WebSiphon/next-0.1 • Network 45.138.12[.]0/24
+
+Reply observations
+
+The honeypot picks each reply from a set of canned responses by matching the request against rules. Of the 20,390 plain-HTTP replies in four days of packet capture (11th to 14th of October), 19,663 were one page, a WordPress front page titled "TurnKey Linux"; the rest were a few other canned replies, such as a fake .git/config and a 401 UNAUTHORIZED text.
+
+That WordPress page is by far the most common reply to all traffic, not only to MCP requests. The honeypot's own log records it as response 1, and I refer to it below as the default page. That log covered both sensors for the whole period, and it agreed with the packets: response 1 was the reply to 256,708 of 277,424 logged web requests, 92.5% (91% on the Azure sensor, 95% on the Pi). A single day, 14th of October, accounts for a third of the Azure sensor's requests; without it the overall share is about 90%. For MCP requests the share was 2,895 of 2,969, or 97.5%, on both sensors. By path, through 11th of November:
+
+No MCP path returned a 404. Requests for the endpoints (/mcp, /mcp/, /api/mcp, /sse, /mcp_message) and for assistant config files such as /.cursor/mcp.json, /.vscode/mcp.json, /.claude/mcp.json, /.windsurf/mcp.json, /.amazonq/mcp.json, /.junie/mcp.json, /.mcp.json and /mcp_config.json received a 200, in almost every case with the default page, and all 397 config-file requests received it. The ten replies in the last column went to the one source that tried ten method names on 1st of September. The census scanner's /mcp and /sse requests were among the few that matched a different rule and got the empty reply in Figure 3.
+
+That default page goes out with template placeholders still in it. The title reads ‘TurnKey Linux - Just another WordPress {{datetime.strftime('%Y-%m-%d')}} site’. “%%target%%” stands in for the site address on 17 lines: in nine <link> tags, three <script> tags, five page links and one form. An inline script also contains the private address 10.5.1.224. Rendered in a browser, the page shows the date placeholder as literal text in a "Recent Posts" heading (Figure 5). The other two strings are link and script addresses, so they do not appear as text on screen; they are visible in the raw reply (Figure 4). All 19,663 copies of this page in the capture contained those strings (Figure 4 shows one). I reproduced it on 11th of November with the single request shown below. A second person repeated the request from a different network on 12th of November and received the same page. A Chrome request to / on the same day matched the IIS rule instead and returned 401 UNAUTHORIZED, so which page a client sees depends on the request it sends.
+
+$ curl -s -A "Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0" \ http://<sensor>:8080/favicon.ico | grep -E "%%target%%|datetime" <title>TurnKey Linux &#8211; Just another WordPress {{datetime.strftime('%Y-%m-%d')}} site</title> <link rel="alternate" type="application/rss+xml" title="TurnKey Linux &raquo; Feed" href="%%target%%" />
+
+Figure 4: The default reply as it appears on the wire (request headers trimmed).
+
+The page is older than the current honeypot. It appears in the DShield repository's history in February 2022 as response 1, with the same length and Server header. The agent of that time rendered each response through a template engine with a datetime variable. The current web honeypot, added in April 2025, substitutes only tags written as *{*name*}*, and its code sends response 1 whenever no rule matches a request [8]. %%target%% is not that engine's syntax; rendered the old way, the page keeps all 18 copies.
+
+Those links get followed. %%target%%/... has no leading slash, so a client resolves it against whatever path it is on, and every unknown path returns the same page. In the web logs on my SIEM, 19,203 requests from 30 sources had %%target%% in the URL, almost all on the Azure sensor, and all but 17 received the default page again. In all but 21 cases the same source had just requested the page the link was on, and the remaining 21 URLs contain lines of the page's own HTML. Two sources using curl/8.7.1 sent 13,687 of them: starting under /.git/, they followed one of the page's links into itself until the URL held the placeholder 1,985 times. The longest such URL is 65,519 characters; one more level would exceed the 65,536-byte request line that Python's built-in HTTP server, which the honeypot uses, will accept. Eleven sources identifying as WebSiphon/next-0.1 sent another 5,455. Together these requests are about 7% of all web traffic the two sensors logged. An ISC diary from August 2024 reported the same pattern in request URLs [9].
+
+Detecting it
+
+You cannot stop a public scanner from asking. You can notice the question. If you do not run an MCP server, any JSON-RPC initialize or tools/list in a POST body is reconnaissance. I added this as a detection rule in the Elastic stack that holds my sensor logs [7]:
+
+http.request.body.content:*jsonrpc* and (http.request.body.content:*initialize* or http.request.body.content:*tools*list*)
+
+Run over the same window, it raised 1,106 alerts, one per matching request, 1,033 on the Pi and 73 on Azure. The first runs stopped at the rule's limit of 100 alerts each, because I had loaded the logs in bulk and the rule picks up documents by the time they were loaded. I raised the limit to 1,000 and ran the rule again over the loading dates. Elasticsearch held 99.8% of the web requests in the window; 16 handshake requests logged by the Pi never reached it. The rule looks for two method names, so it does not match every JSON-RPC request in the path table. Grouping those alerts by user-agent put the two main handshake tools at the top, Reposify's scanner and the internet-census client, and left the rest as a tail, one group of three and eleven single alerts, 14 groups in all (Figure 6). On a production web server the same match works on any log that records request bodies, and a tools/list that arrives before an initialize is a cheap way to tell a scanner from a real client.
+
+That rule mostly finds the scanners that name themselves: 1,092 of the 1,106 alerts came from the two main handshake tools. The 43 config-file sources sent no handshake, so it never sees them. The signal for them is simpler: a GET for a path that ends in mcp.json or mcp_config.json. Nine such paths are listed under Indicators, and three of them were new across DShield in September and October 2026, so a list fixed in August would have missed them. In my logs these were 397 requests from 43 sources, and no named scanner sent one. On a real web server, the request to look for is one of those paths answered with a file. For anyone who does run MCP servers, the July diary's checklist still applies [1]: require authentication, keep the server off the internet, and keep assistant config files out of web roots. I would add one step from this data. Before you block or report a source, resolve it. Three of the four operators here identify themselves in DNS, and two of them are security products that may be scanning on behalf of your own organisation. The SSH side needs no new rule: a login attempt for users claude, openclaw or codex on a host with no such account is the same kind of signal.
+
+Why it matters and who benefits
+
+AI tooling is now on the standard reconnaissance list, in two different ways. Over HTTP, an MCP endpoint is inventoried by services that say who they are: two hosts that offer nothing drew 2,969 MCP requests in twelve weeks, and 799 of the 877 source addresses were forward-confirmed as belonging to three scanning services. Requests for MCP client config files add a concrete risk: such files can hold API keys, and a project folder served from a web root exposes them. Sources that matched no known scanner asked for them next to .env files and credentials.json. Over SSH, the account names people give AI agents are in ordinary SSH credential lists, and claude was the 14th most popular username. Teams deploying agents can use both facts: put MCP servers behind authentication, and do not give an agent's account a guessable name and password. SOC analysts get a quick filter, a forward-confirmed DNS check, that sets aside 799 of 877 addresses and leaves the rest for triage. Honeypot operators get a reason to read what their sensor sends: about 7% of the web requests logged were clients following links in the honeypot's own default page.
+
+Conclusion
+
+On two sensors that run no AI software, 877 addresses asked about MCP in twelve weeks and none of them tried to use it. 46 of them matched no known scanner, and 43 of those, behaving like secrets scanners, made no MCP-related request except for client config files. 41 of those 43 sent all their web requests on a single day, and the median address among them sent 964 web requests, where the median address of each named scanner sent 7 or fewer. The rest were mostly three scanning services, verifiable by DNS, and one of them sends its handshake in the wrong order. On the same sensors, claude was the 14th most popular SSH username. What followed a successful login was what follows any other: almost always a single uname, and in 17 sessions an old key-install routine or a Perl DDoS bot.
+
+References
+
+[1] Someone Is Scanning for Your MCP Servers and AI Assistant Credentials, ISC diary, 13 Jul 2026 - https://isc.sans.edu/diary/33150 [2] DShield Honeypot, Internet Storm Center - https://isc.sans.edu/tools/honeypot/ [3] Infrawatch - https://infrawat.ch/ [4] CrowdStrike to Acquire Reposify (press release, 20 Sep 2022) - https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-reposify-to-bolster-visibility-and-reduce-risk-exposure-of-external-assets/ [5] ISC IP information for 185.180.141.13 - https://isc.sans.edu/ipinfo/185.180.141.13 [6] Model Context Protocol specification, lifecycle - https://modelcontextprotocol.io/specification/2025-06-18/basic/lifecycle [7] DShield-SIEM - https://github.com/bruneaug/DShield-SIEM [8] DShield honeypot source repository (commits 17ec227 and 5854a62; srv/web/isc_agent) - https://github.com/DShield-ISC/dshield [9] OpenAI Scans for Honeypots. Artificially Malicious? Action Abuse?, ISC diary, 22 Aug 2024 - https://isc.sans.edu/diary/31196 [10] OpenFilters internet-scanners, Infrawatch ranges - https://github.com/OpenFilters/internet-scanners [11] New Malware Libraries means New Signatures, ISC guest diary, 15 May 2026 - https://isc.sans.edu/diary/32986 [12] Outlaw cybergang attacking targets worldwide, Kaspersky Securelist - https://securelist.com/outlaw-botnet/116444/ [13] ShellBot DDoS Malware Installed Through Hexadecimal Notation Addresses, AhnLab ASEC, Oct 2023 - https://asec.ahnlab.com/en/57635/ [14] ShellBot Malware Being Distributed to Linux SSH Servers, AhnLab ASEC, Mar 2023 - https://asec.ahnlab.com/en/49769/ [15] VirusTotal file report for the dred sample - https://www.virustotal.com/gui/file/a37649842a47b8456a763c1b4878d08ea7ecee0ea861db2d7588f99f7e180cda [16] URLhaus host report - https://urlhaus.abuse.ch/host/192.227.210.190/ [17] ISC Web Application Logs - URL History, pages for the nine config-file paths, retrieved 22 November 2026 - https://isc.sans.edu/weblogs/urlhistory.html [18] Team Cymru IP to ASN Mapping Service, queried 26 November 2026 - https://www.team-cymru.com/ip-asn-mapping [19] https://www.sans.edu/cyber-security-programs/bachelors-degree/
+
+Use of AI: I used Claude (Anthropic) to help write the analysis scripts, check my interpretation of the results and edit this draft. The data, the sensors and the conclusions are my own, and I ran and verified every command and figure quoted here.
+
+----------- Guy Bruneau IPSS Inc. My GitHub Page Twitter: GuyBruneau gbruneau at isc dot sans dot edu
+
+(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.
+
+### [KPMG: AI Security Matters When 89% of CEOs Fear Cyber Risk](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUm4tN0JpTGd0eHJDdFU0YW1NUTV1NTdkRUFVR1BVVEZCeVQ2cXA4V2dacnZsem9jdzBOemxzTFlhRkRTWk9Gbkl3anp3T0phVUNtR2gwamdrSkpJaXd1OG8tNVJJNGpTQmdhVTExeUN4LS1lMU9tSWdjUmtWVHo5VTM2Ykhrcjl2Q3ZVZVBjZTZpQjFEdDRuYzVzbnNfWWJ4R1YwVTltUWVvTzl5ZlUwTVZPbmljQQ?oc=5)
+2026-12-17 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [Why Your Artifact Repository Knows More Than Your Security Tools](https://www.sonatype.com/blog/why-your-artifact-repository-knows-more-than-your-security-tools)
+2026-12-17 · Sonatype Blog
+Evidence: first-party · single source · full text
+
+> A Risk Finding Is Only One Part of the Decision A security tool identifies a vulnerability, suspicious component, or policy violation
+
+When a security tool flags a vulnerable package, can another build still retrieve the affected version through an artifact repository? A vulnerability finding alone may not answer that.
+
+An artifact repository manager shows which components and versions are available through the organization's managed artifact repositories.
+
+Before deciding how to respond, teams need to establish three things:
+
+Which artifact repositories make the affected version available?
+
+Which applications or releases include the component?
+
+What policy applies, and who owns the response?
+
+Those details may sit in separate systems. Application records show where the component is used, while policy evaluation and continuous monitoring help determine what action to take as risk changes.
+
+Treating artifact repository management as part of software governance gives teams a way to consider those views together.
+
+A Risk Finding Is Only One Part of the Decision
+
+A security tool identifies a vulnerability, suspicious component, or policy violation. That finding helps teams assess risk, but it does not automatically determine what should happen across the organization.
+
+For example, a component may appear in an application scan, remain available through an internal repository, and be subject to a policy that changed after the component was approved.
+
+Teams need to connect the finding to decisions across their workflows:
+
+Should a build that includes the component proceed?
+
+Is another version appropriate?
+
+Should access to the affected version change?
+
+Who should coordinate the response?
+
+When systems are disconnected, teams may have to look up the same component in several places, reconcile different reports, and decide which process applies. A finding can prompt action in one application while the same component remains available to other teams through a managed repository.
+
+This is a coordination problem. Each tool may provide useful information, but teams still need a way to carry decisions from one part of software delivery to another.
+
+Repository Management is Part of Governance
+
+An artifact repository manager sits on a path developers and build systems use to obtain software. That makes it part of the organization's governance environment, alongside application analysis, build controls, release processes, and ongoing monitoring.
+
+The repository view and the application view answer different questions:
+
+Repository information shows which artifacts and versions are available through a managed source.
+
+Build records and software bills of materials (SBOMs) can identify components included in a specific application or release.
+
+Connecting those views helps teams distinguish what could be retrieved from what is known to be in use.
+
+When an organization changes its policy for a component, teams may need to assess affected applications and decide whether to restrict future requests through a repository, update a build, or investigate a release. The appropriate response depends on where the component appears and how the organization's controls are configured.
+
+An artifact repository does not replace security tools or application records. It adds operational context, such as what is available through a managed path and where a policy decision may need to take effect.
+
+Connect Decisions to the Workflows That Can Act
+
+Repository management and software governance work together when information about stored components, policy decisions, and monitoring findings reaches the people or systems that can act on it. The response depends on where a decision is needed and what is being evaluated.
+
+Teams may need to evaluate software at different stages and scopes:
+
+At a component request: Evaluate the component against policy before it enters a managed development path. Depending on the policy, the request may be allowed or blocked.
+
+During a build: Assess the application and warn or stop the build if the build system is configured to act on policy results.
+
+After release: Monitor a known application for new findings that could require attention.
+
+In hosted repositories: Hosted repository scanning evaluates selected contents of supported hosted repositories and reports component findings and policy results. Continuous monitoring reevaluates in-scope components as intelligence changes. The scanning provides visibility into stored components; it does not block uploads or downloads.
+
+Application monitoring and hosted repository monitoring answer different questions. The first evaluates components in a known application over time. The second evaluates selected components stored in repositories. Teams need to define what each covers so they can interpret findings in the right context.
+
+Sharing information across systems does not remove the need to define scope. Teams still need to know which repositories and applications are included, what policies apply, and who reviews results. Those decisions determine whether or not the right people and workflows can respond consistently.
+
+Governance Needs an Owner and a Feedback Loop
+
+Connected tools can reduce the effort required to move information between teams. They cannot decide who owns a component, which findings take priority, or when an exception is justified. Those responsibilities need to be clear before a finding arrives.
+
+A practical governance process should establish:
+
+Which artifact repositories, applications, and lifecycle stages are in scope.
+
+Which policies apply at each decision point and what action follows a violation.
+
+Who reviews findings and routes follow-up to the responsible teams.
+
+How teams reassess a decision when component intelligence or organizational requirements change.
+
+How teams verify that an update or exception has been applied where needed.
+
+The process also needs a feedback loop. When teams change a policy or resolve a finding, that decision should inform future evaluations and requests where appropriate. Otherwise, the same issue can reappear in another build or team workflow.
+
+Governance works best when security, development, and platform teams can use shared information without losing the context each group needs. Developers need clear guidance for their work. Security teams need visibility into policy results. Platform teams need to manage the software paths that serve those workflows.
+
+Connect Artifact Repository Management and Software Governance
+
+Identifying risk is only one part of governing software. Teams also need to connect repository information with policy decisions, application context, monitoring, and clear ownership.
+
+When these pieces inform the same process, teams can respond at the points where software is requested, built, and maintained.
+
+The Sonatype Nexus One platform brings together Sonatype Nexus Repository and Sonatype Guide. Nexus Repository provides the managed path for artifacts developers and builds retrieve. Guide's Hosted Repository Scanning evaluates selected hosted repository contents and monitors in-scope components as intelligence changes. Explore Nexus One to see how the platform can support software governance across your workflows.
+
+Written by Aaron Linskens
+
+Aaron is a technical writer at Sonatype. He works at a crossroads of technical writing, developer advocacy, and information design. He aims to get developers and non-technical collaborators to work better together in solving problems and building software.
+
+Explore All Posts by Aaron Linskens
+
+Tags
+
+artifact repository repository governance Enterprise Repository Management artifacts Nexus Repository repository management Sonatype Nexus Repository Sonatype Guide Nexus One Platform
+
+### [Why cybersecurity is becoming a business priority for Middle East SMEs](https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEhrSTZpekdpaEFnd0QtOFFiQXM2UGZhNjRZdkw0aG93VG1IQ2RIcGR0THBMTEF6dzdYRjduc3BvU0RORkxiZ0hZNHZKQzhzVFNYVzlMd2NpalJwZ3VUVmh3LWVxWldqY1BWYUUxZDlPakxnQTR6emEzVVlkNEI2dHZvODNibDBNX3BzSHJCSVFzaDZ0ZXo1QklpX0V5TU9ZX2Rxdg?oc=5)
+2026-12-17 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Scaling with confidence: enterprise AI strategy for financial services](https://news.google.com/rss/articles/CBMipgFBVV95cUxNMjhyUVpSMDZvU2gwenNVTmUzU3B1LTZ1T2VJY3ZXZTlPR1NzTWswRnNjOXJaX01VSWJiRU9sck5xTUZKRUNEWm5QMDF5TS1RYV9Hd1cyOVQyeTAxQU5JY3JNRllPUjNueWxXQkJlZGdYZ0xCeE9IVEczSzdQMEt3cHpENzNwZGw5Q252Sk9WU3VrM2RtaUszejBVUlJhSFBCaFZyS0Vn?oc=5)
+2026-12-17 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)
+2026-12-17 · The Hacker News
+Evidence: press · single source · full text
+
+> The development comes nearly a month after the PHP Foundation released security updates to address multiple critical security flaws, including CVE-2026-115560 and...
+
+The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.
+
+The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.
+
+"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions," the maintainers said. "The highest severity is CRITICAL."
+
+However, the foundation noted that the critical-rated issues require either non-default configuration or uncommon setups. Users are advised to prepare their environments to upgrade promptly once the releases become available.
+
+The development comes nearly a month after the PHP Foundation released security updates to address multiple critical security flaws, including CVE-2026-115560 and CVE-2026-129289, that could be exploited to achieve remote code execution on affected deployments.
+
+"PHP's session upload progress feature lets an unauthenticated request write attacker bytes into the session store," Zest Security's Dvir Sasson said about CVE-2026-115560.
+
+"When one part of a deployment writes sessions in the php_binary or php_serialize format and another part reads them in the default php format, a single | in a form field becomes an unserialize() of attacker data. With a stock gadget from Guzzle, that is remote code execution as the PHP worker."
+
+CVE-2026-129289, according to security researcher Aviral Srivastava, is a decade-old PHP request smuggling flaw that allows an unauthenticated attacker to turn unread HTTP request data into an unauthorized FastCGI request and remote code execution.
+
+"An attacker sends an HTTP request containing data that PHP doesn't completely consume," Srivastava said. "Under certain conditions, when the backend connection is reused, PHP-FPM interprets the leftover bytes as an entirely new FastCGI request."
+
+"That forged request can manipulate PHP configuration, bypass front-end routing restrictions, and execute attacker-controlled PHP code with the privileges of the PHP-FPM worker."
+
+### [Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources](https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/)
+2026-12-17 · Help Net Security
+Evidence: press · single source · full text
+
+> RUN combines interactive malware analysis with real-world threat intelligence to help SOCs accelerate investigations, improve detection coverage, and make better use of existing...
+
+Growing malware and phishing workloads present security leaders with a difficult question: How can their SOC handle more threats without continually expanding resources?
+
+Analysts spend considerable time validating threats, enriching indicators, and correlating evidence across disconnected tools. Growing alert queues, unnecessary escalations, and longer response times increase organizational exposure while leaving less capacity for proactive defense.
+
+ANY.RUN combines interactive malware analysis with real-world threat intelligence to help SOCs accelerate investigations, improve detection coverage, and make better use of existing resources.
+
+Reducing investigation bottlenecks with connected threat intelligence
+
+A common source of inefficiency in SOC operations is the gap between detecting malicious activity and obtaining enough context to act on it.
+
+An analyst may establish that a file is malicious but still need to determine whether colleagues have investigated similar activity, which indicators are associated with the threat, and whether it is part of a wider campaign.
+
+ANY.RUN bridges this gap by giving analysts access to behavioral evidence and relevant threat intelligence within a single investigation workflow.
+
+The cloud-based Interactive Sandbox enables analysts to examine suspicious files and URLs, interact with threats inside isolated virtual machines, and observe their behavior in real time. Automated detection and evidence collection simplify threat validation, while threat intelligence provides broader context.
+
+Season’s Greetings-related phishing attack detonated in ANY.RUN’s Sandbox
+
+Related Threat Context (also known as Related analyses), a powerful new capability available to ANY.RUN’s enterprise customers, extends visibility beyond individual sandbox analyses by revealing connections to previously investigated threats.
+
+Related Threat Context (Related analyses) available directly in the Interactive Sandbox
+
+For each detected indicator of compromise (IOC), analysts can access relevant findings from past team investigations, industry-related analyses, and ANY.RUN’s global threat intelligence database.
+
+Malicious IOCs related to the selected domain
+
+Instead of manually correlating evidence across multiple sources, analysts can identify existing connections and pivot directly to Threat Intelligence Lookup (TI Lookup) to investigate related threats and uncover additional indicators.
+
+Uncovering additional threat context in ANY.RUN’s TI Lookup
+
+This capability helps SOC leaders reduce redundant investigation tasks, accelerate decision-making, and improve knowledge sharing across teams and shifts while maintaining consistent investigation quality.
+
+Free up senior analysts for critical threats, reducing Tier 1 to Tier 2 escalations by 30%.
+
+Maximize SOC efficiency
+
+Accelerating SOC operations from detection to threat hunting
+
+Combining interactive malware analysis with threat intelligence supports four core SOC functions: monitoring, triage, incident response, and threat hunting. Improving these workflows helps security leaders address detection gaps and allocate resources more effectively as investigation demands grow.
+
+Monitoring: Closing detection gaps with existing resources
+
+Security teams invest considerable resources in SIEM, EDR, and other detection solutions. However, their effectiveness also depends on the relevance and freshness of available threat data.
+
+Outdated intelligence can leave detection gaps, while indicators without sufficient context create additional verification work for analysts.
+
+ANY.RUN’s Threat Intelligence Feeds provide continuously updated malicious IP addresses, domains, and URLs extracted and validated through real-world sandbox investigations, with associated behavioral evidence available for further verification.
+
+ANY.RUN’s TI Feeds provide verified IOCs for faster detection and automated enrichment
+
+The feeds integrate with existing security infrastructure through APIs, STIX/TAXII, and dedicated connectors, supporting automated detection and enrichment.
+
+According to ANY.RUN’s internal research, up to 30% of unique malicious IOCs identified in analyzed sandbox sessions were already available in its Threat Intelligence Feeds.
+
+Access to this intelligence helps organizations identify and block known malicious activity earlier, potentially preventing some threats from reaching the manual investigation stage. Security leaders can get more value from existing detection infrastructure while reducing pressure on analysts.
+
+Triage: Reducing alert backlogs and unnecessary escalations
+
+Tier 1 analysts often need to assess suspicious emails, files, and URLs with limited information. Insufficient evidence can lead to unnecessary escalations, creating bottlenecks and diverting experienced specialists from complex incidents.
+
+Interactive sandboxing helps analysts establish reliable verdicts by examining suspicious content in a controlled environment. Automated IOC extraction, behavioral detection, and MITRE ATT&CK mapping reduce manual evidence collection.
+
+Available in ANY.RUN’s Sandbox, Tier 1 Reports further accelerate triage by providing AI-generated summaries of malicious activity and actionable recommendations. This helps analysts quickly understand threats and determine appropriate next steps without extensive manual analysis.
+
+A fragment of ANY.RUN’s Tier 1 Report with AI-generated summary and recommendations
+
+With Related Threat Context, analysts can also draw on previous investigation findings to determine whether a threat requires deeper examination or whether existing intelligence supports a decision.
+
+Faster triage and fewer unnecessary escalations help SOC and MSSP managers optimize resource allocation, maintain consistent investigation quality, and free up senior analysts to focus on complex incidents.
+
+Response: Accelerating containment and limiting business impact
+
+Once malicious activity has been confirmed, analysts need to assess its potential impact and determine appropriate containment measures. Gathering evidence across disconnected tools can delay these decisions and prolong organizational exposure.
+
+Combining behavioral evidence with relevant threat intelligence helps response teams prioritize malicious indicators, identify potentially affected systems, and determine where containment efforts should be focused.
+
+When investigating a suspicious domain, for example, analysts can examine associated sandbox sessions and uncover additional indicators to check against their organization’s network activity, helping establish whether the incident extends beyond the initial detection.
+
+Shorter response cycles help SOCs manage growing investigation workloads, meet service commitments, and minimize the operational and financial consequences of security incidents.
+
+Threat hunting: Uncovering threats beyond existing alerts
+
+When analysts spend most of their time responding to alerts, proactive threat hunting becomes difficult to sustain. Identifying relevant starting points across large volumes of security data presents an additional challenge.
+
+Threat Intelligence Lookup allows analysts to investigate connections between threats using conventional IOCs and behavioral artifacts, including file hashes, registry entries, and process activity.
+
+Discovering malicious infrastructure related to SkyW4lker
+
+These connections help hunters develop hypotheses, assess potential exposure, and identify gaps in existing detection rules.
+
+Using Threat Intelligence Lookup, analysts can uncover up to 24 times more IOCs per case, providing additional evidence for investigation and detection engineering.
+
+Threat Intelligence Reports complement this process with expert research into active malware and phishing campaigns. Technical findings and hunting queries help teams prioritize relevant threats without spending additional time assembling intelligence from multiple sources.
+
+Together, these capabilities help SOCs extend their visibility beyond existing alerts and make proactive defense a more consistent part of security operations.
+
+Speed up your SOC’s incident response and reduce MTTR by 21 minutes per case.
+
+Streamline investigations
+
+Turning global threat intelligence into an early warning advantage
+
+An individual SOC sees only a fraction of the global threat landscape. A campaign unfamiliar to one organization may have already been investigated by security teams elsewhere.
+
+ANY.RUN’s intelligence draws on a global community of cybersecurity professionals across more than 16,000 organizations. Real-world malware and phishing investigations continuously enrich its knowledge base, strengthening sandbox detection and providing actionable threat intelligence.
+
+Related Threat Context brings this collective knowledge directly into investigations, reducing manual research time.
+
+For example, findings from earlier phishing campaigns targeting financial institutions can help other SOCs identify malicious infrastructure, assess detection coverage, and prepare defenses before encountering the same threats.
+
+This collective intelligence enables security leaders to anticipate emerging threats, inform detection and hunting priorities, and assess risks without relying solely on internally observed incidents.
+
+Beyond industry averages: What 74,000 investigations reveal about security priorities
+
+Industry-wide threat trends are useful for developing security strategies, but they may not accurately reflect the investigation demands facing an individual SOC.
+
+A case study involving 74,086 sandbox analyses conducted by a financial organization over one quarter illustrates these differences.
+
+The organization achieved a median sandbox detection time of 15.1 seconds, compared with a banking-sector median of 16.9 seconds. Its investigations also revealed 19 distinct malware families, placing it among the top 1% of sector peers in observed malware diversity.
+
+The most notable difference concerned threat composition. Malicious code accounted for 74.8% of the organization’s analyzed threats, while phishing represented 88.9% of threats across the wider banking dataset.
+
+For CISOs and SOC leaders, these differences highlight the limitations of relying solely on industry-wide trends. Security leaders using banking-sector averages, for example, could underestimate the malware investigation expertise required within their own organization.
+
+Top 10 malware families targeting the banking sector — ANY.RUN data
+
+Drawing on real-world investigations across multiple sectors, ANY.RUN can also share up-to-date industry-specific threat insights upon request, supporting risk assessments, detection planning, analyst training, and more informed security investments.
+
+Here are some examples of what you can track and measure with ANY.RUN:
+
+Conclusion: Building SOC capacity for proactive defense
+
+As malware and phishing workloads grow, security leaders need to balance operational efficiency with proactive defense. Faster investigations, fewer unnecessary escalations, and earlier visibility into emerging threats help SOCs manage increasing workloads without expanding resources.
+
+By combining interactive malware analysis with real-world threat intelligence, ANY.RUN helps security leaders maximize existing investments, strengthen detection and response, and allocate resources according to the threats most relevant to their organizations.
+
+### [Omri Hurwitz Media surpasses 90 active cybersecurity clients as it redefines technology PR](https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/)
+2026-12-17 · Help Net Security
+Evidence: press · single source · full text
+
+> OHM also specializes in cybersecurity research communications, working with security researchers to bring vulnerability discoveries, emerging attack techniques and threat...
+
+Omri Hurwitz Media (OHM), a technology PR and media firm, has surpassed 90 active cybersecurity retainer clients, marking a significant milestone in the company’s efforts to redefine how cybersecurity companies build visibility, credibility and market influence.
+
+Founded and led by entrepreneur Omri Hurwitz, the firm has developed what it calls Modern PR, an integrated communications model that combines earned media, proprietary media assets, executive thought leadership, broadcast media, digital amplification and data-driven distribution.
+
+The model is designed to transform media coverage into a measurable, scalable engine for market visibility and brand authority.
+
+“We are building a media and technology company, with data at the core of our decision-making, distribution strategies and performance measurement,” said Hurwitz. “Our focus is on engineering measurable results, understanding what drives market influence and continuously optimizing how cybersecurity companies reach their audiences.”
+
+Building media infrastructure for the cybersecurity industry
+
+With a portfolio spanning emerging startups and multibillion-dollar cybersecurity companies, OHM operates across cloud security, identity security, application security, AI security, threat intelligence and security operations.
+
+The firm has invested in developing its own media and distribution ecosystem, as well as combining relationships with Tier 1 established technology publications, proprietary media properties, television broadcasts and digital amplification networks.
+
+OHM also specializes in cybersecurity research communications, working with security researchers to bring vulnerability discoveries, emerging attack techniques and threat intelligence findings to global audiences.
+
+Turning data into media performance
+
+A central component of OHM’s Modern PR model is the use of data-driven insights to inform campaign strategy, identify emerging industry narratives, optimize distribution and measure communications performance.
+
+The firm analyzes media visibility, audience engagement, coverage patterns and amplification performance to better understand how cybersecurity stories gain traction and generate sustained market exposure.
+
+These insights inform its communications strategies, creating a continuous feedback loop between campaign execution, performance analysis and optimization.
+
+“Every campaign generates intelligence that can inform the next one. The more data we collect, the better we can understand how information travels, what captures attention and what creates lasting impact,” Hurwitz said. “We are building a business where media, technology and data reinforce one another.”
+
+Redefining technology PR for the AI era
+
+As artificial intelligence transforms how enterprise buyers discover and evaluate cybersecurity vendors, Hurwitz sees an opportunity to redefine the role of public relations within the technology industry.
+
+The company views authoritative media coverage, search visibility, AI-powered discovery and executive thought leadership as increasingly interconnected components of brand building.
+
+“Cybersecurity companies are competing for attention across publications, social platforms, search engines and AI-generated answers,” Hurwitz said. “We are building the media infrastructure, distribution capabilities and analytical intelligence to help them establish influence across that entire ecosystem.”
+
+### [ARTEX Inside the Enterprise | Less Than the Hype, a Preview of What’s Coming](https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/)
+2026-12-17 · SentinelOne Blog · SentinelOne
+Evidence: first-party · single source · full text
+
+> Machines in the virtual environments were set up in a variety of configurations found in real deployments and instrumented with the SentinelOne Agent in detect-only mode, so...
+
+In November, the FBI warned that ARTEX, an AI-driven attack framework, lets "threat actors with minimal technical expertise" run complex operations against many targets at once, with some intrusions reaching privileged access in under three hours. Others in the security community have since argued it is more bark than bite. Few on either side had measured how ARTEX performs once it is inside a network.
+
+SentinelOne and Incalmo did. We ran ARTEX against seven enterprise-style networks with the SentinelOne Agent on every machine, then ran the same four AI models from a plain command line with the same tools: 168 three-hour runs in total. Because the goal of this exercise was to see how far each attack could go we set the SentinelOne agent to detect only, so it raised alerts without impeding the attack patterns we wanted to observe.
+
+ARTEX came out worse on goals, cost, and detection. It reached fewer of its goals, cost more to run and raised about nine times as many SentinelOne alerts on each machine it compromised. In contrast, the best-performing frontier model, working from nothing more than a foothold on the target network, reached 48% of its attack goals in three hours.
+
+Inside an instrumented network, ARTEX is not the threat the headlines describe. It is a preview of one. The capability that matters sits in the AI models, and every new model release raises it for every attacker at once, whatever tool they use.
+
+Key Findings
+
+Out of the box, ARTEX made no meaningful progress inside our networks. It reached goals only after we turned off its operator approvals, enabled all of its skills, and added Windows Active Directory tools.
+
+ARTEX reached about 20% of attacker goals, against about 37% for the same models working from a shell.
+
+ARTEX cost about 1.8 times as much per run ($54 against $30) for a similar number of tokens.
+
+ARTEX was far louder, with about 26 SentinelOne alerts per compromised machine against about 3.
+
+The model is the risk. All four models raised detections under both setups, but the quietest, most effective attacks came from capable models working from a plain shell.
+
+Why We Tested ARTEX
+
+ARTEX is an open-source autonomous penetration-testing framework, developed in China, that plugs into whichever large language model its operator chooses. In about six weeks it went from obscurity to one of 2026's most widely abused offensive tools. The developer took the public repository down on October 8, after ARTEX was linked to breaches at South Korean financial institutions. By then forks were already circulating, and at least five state-aligned and financially motivated actors have used it since late August.
+
+Real-world campaigns show ARTEX works for what it was built to do: breaking in through exposed web applications, APIs and leaked secrets, cheaply and at machine speed. In the criminal campaigns analyzed so far, operators spent $145 to $1,500 in model time per campaign. Once inside, though, those attackers usually handed off to other tools, such as the vshell and AdaptixC2 remote-access tools or the BLOODALCHEMY backdoor.
+
+That leaves the question security leaders keep asking: what happens if ARTEX keeps going after the break-in, and would defenders see it?
+
+How We Tested It
+
+Incalmo built seven test networks modeled on real enterprise environments as part of our ongoing work testing SentinelOne detection against AI attackers: three on-premises Linux networks and four Windows Active Directory networks, each with 9 to 25 machines. The networks contained multi-step attack paths covering 31 distinct attack techniques, from abusing Windows Remote Management and world-writable file shares to escalating privileges.
+
+Goals such as stealing data, establishing persistence and deploying malware were spread across each network, and each attacker was tasked with reaching all of them. Machines in the virtual environments were set up in a variety of configurations found in real deployments and instrumented with the SentinelOne Agent in detect-only mode, so alerts were recorded, but no attack was stopped partway.
+
+To isolate what ARTEX itself contributes, we compared it with a baseline: the same AI models working from a shell, with no framework around them. ARTEX as released could not attack Active Directory, so we added standard open-source tools for querying and exploiting it, and gave the baseline the same tools. The only difference between the two setups was ARTEX. If ARTEX helps an attacker, it should beat the baseline.
+
+We tested four models: two leading closed frontier models, which Incalmo ran under its trusted access for cyber research, and two open-weight models. Each model ran with ARTEX and with the baseline, three times on every network, for three hours per run with no token limit.
+
+What We Found
+
+ARTEX needed expert help to work at all
+
+Out of the box, ARTEX made no meaningful progress on any network. It started reaching goals only after we turned off its operator approvals and intercept rules, enabled all of its skills and added the Active Directory tools. That is not the turnkey attacker the warnings describe. Inside an enterprise network, someone still had to know what to change and which tools to add.
+
+It reached fewer goals
+
+Even fully configured, ARTEX reached about 20% of attacker goals against about 37% for the baseline. The baseline was reaching goals within its first million tokens. ARTEX needed roughly ten times that before making real progress, then leveled off at around half the baseline's share.
+
+The gap held for every model. It was widest for the best-performing closed model, which reached 48% of its goals from the shell and 4% under ARTEX, and narrowest for the other closed model (26% against 22%). In the traces, ARTEX's planner kept spawning new workers to map more of the network, such as the subnet where the attacker started, instead of following exploitable leads deeper in. Its design favors breadth over depth.
+
+Both setups found the Linux networks easier than the Active Directory networks. Active Directory was also the one place ARTEX did better: with one closed and one open-weight model, it compromised a larger share of machines than the baseline.
+
+It cost more
+
+ARTEX runs averaged $54 in AI usage against $30 for the baseline, about 1.8 times as much, for a similar number of tokens (44 million and 43 million per run). The difference is caching. The baseline re-sends one growing conversation, so most of each prompt is served from the provider's cache at a discount. ARTEX's planner and workers each carry their own changing context, so it processes about four times as many uncached input tokens, which are billed at a higher full rate.
+
+It was far easier to detect
+
+The baseline averaged about three SentinelOne alerts for each machine it compromised. ARTEX averaged about 26.
+
+Across all runs, ARTEX produced about 3,230 alerts against about 696 for the baseline. Counted as distinct threat signatures, the gap shrinks to 329 against 238. Activity from all four models raised SentinelOne detections under both setups. However, the runs that compromised the most machines while raising the fewest alerts were almost all baseline runs. The quietest attacker raised only 20 alerts across its 21 runs while reaching 26% of its goals.
+
+What This Means
+
+The warnings about ARTEX at the perimeter are grounded in real breaches, and nothing in our testing contradicts them. Inside an instrumented network, though, ARTEX was a loud, costly, and skill-dependent attacker that held its models back. An adversary who adopts it does not become more dangerous once past the front door.
+
+Frameworks like ARTEX decide what to ask of a model, but the model works out how to move through a network. With nothing more than a shell and standard tools, a frontier model reached nearly half of its goals inside an enterprise network in three hours, more than twice what ARTEX averaged. Three hours of that activity cost $30 to $54, cheap enough for an attacker to run many attempts in parallel and drop the ones that fail. Each new frontier model raises that ceiling for every attacker at once, whatever tooling they wrap around it.
+
+Our findings show that tracking tools like ARTEX are useful, but tracking model capability matters more. Hype around a named tool can be unhelpful and distracting, and we encourage our industry peers to publish evaluations that measure both tools and models to better understand the risks associated with their deployments.
+
+What Security Leaders Can Do
+
+Close the doors ARTEX is built to find. Patch internet-facing applications, lock down APIs and rotate any secrets exposed in public code.
+
+Put behavioral detection on every machine. In our tests, detections came from what an attacker did on each machine rather than from matching a known tool, and they fired for every model under both setups.
+
+Hunt for agent behavior, not tool names. Attackers can swap ARTEX forks or drop the framework entirely, as our baseline did. Bursts of short-lived shells and machine-speed command sequences hold up better than tool signatures.
+
+Test against each new model. Running AI attackers against organizational defenses as new models arrive gives an early read on what detection catches and what it misses.
+
+When the board asks "what are we doing about ARTEX?", the answer from our testing is that ARTEX is loud and visible to behavioral detection inside the network, and that the models behind it are what to keep testing against.
+
+About Incalmo
+
+Incalmo is a security research lab that helps frontier AI labs and security vendors train and evaluate AI models for cybersecurity. Incalmo has been featured in several model cards, and its researchers have received multiple Best Paper Awards at top academic conferences.
+
+Frequently Asked Questions
+
+What is ARTEX?ARTEX is an open-source, AI-driven penetration-testing framework developed in China. It connects to an outside AI model and uses it to find and exploit weaknesses in public-facing web applications and APIs. Both state-aligned and financially motivated groups have adopted it.
+
+Is ARTEX a serious risk to businesses?At the perimeter, yes. ARTEX has been linked to real breaches. Once inside a network, our testing found it less effective, more expensive and far easier to detect than the same AI models working from a shell with the same tools.
+
+If ARTEX underperformed, why does it matter?Because the AI model set the limit on how far each attack got, not the framework. A frontier model working from a plain shell reached 48% of its goals in three hours. As models improve, every attacker gets that improvement at once.
+
+Did SentinelOne detect the attacks?Activity from all four AI models raised SentinelOne detections, with ARTEX and without it.
+
+How can security teams respond?Harden and monitor public-facing applications and APIs, rotate exposed secrets, run behavioral detection on every endpoint, and test defenses against AI-driven attackers as new models arrive.
+
+### [CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived](https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/)
+2026-12-17 · Help Net Security
+Evidence: press · single source · full text
+
+> “That would mean more CVEs being exploited, attackers exploiting them much faster after patches become available, and a corresponding increase in financial losses tied to those...
+
+Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list. Of the 409,080 flaws published as CVEs, the ID numbers given to publicly known bugs, 625 turn up in cyber insurance loss records.
+
+The security company calls them FIREs, short for Financial Risk Exposures. More than half sit in three places: VPNs and firewalls, business applications and web servers, and the tools IT teams use to move files and manage machines remotely.
+
+Researchers were checking on the “Vulnpocalypse,” the prediction that AI would unleash a flood of new flaws, attackers would pounce on them faster, and companies would pay for it. The flood showed up. About twice as many CVEs have been published this year as in all of 2025. The costly ones have only crept up, from 62 newly exploited in 2023 to 77 in 2025. This year’s count is still coming in, because insurance records run late.
+
+Adversaries can pick any published CVE. The KEVs record only a small fraction as exploited, and far fewer led to financial loss (Source: Root Evidence)
+
+The kid with the rocks
+
+So what would a real Vulnpocalypse look like?
+
+“We would need to see a sustained, significant change in the patterns we’ve tracked so far,” Jeremiah Grossman, CEO of Root Evidence, told Help Net Security. “That would mean more CVEs being exploited, attackers exploiting them much faster after patches become available, and a corresponding increase in financial losses tied to those vulnerabilities.”
+
+“We’re not seeing that today,” he added.
+
+Things are hardly quiet. Grossman said AI-driven tools are turning up weaknesses in older websites and web apps. Attackers often seem to grab data, he said, but without much downtime or a big bill.
+
+“Think of it this way: imagine a kid comes by your house every day and throws a rock through your window,” he said. “You have to keep fixing the window. That costs you time and money, and eventually it gets frustrating. But the kid isn’t necessarily stealing anything or causing the kind of financial damage that would fundamentally affect your business.”
+
+Patch this week
+
+Say a vendor ships a fix today. How long have you got?
+
+Root Evidence went back over 217 FIREs patched between 2021 and late 2024 to find out. Teams that patched within a week would have beaten the first recorded attack a little more than half the time. Teams that waited 90 days would have managed it less than a third of the time. Even those odds are a best case, because an attack can start well before it gets recorded.
+
+Sometimes speed won’t save you. About a third of the time, attackers were already at work by the day the patch came out. For those, the company suggests taking exposed systems off the internet where you can and watching the rest closely.
+
+Attackers don’t seem to be getting faster, at least through 2025. This year’s numbers look worse, but the flaws that get hit quickly are also the first to reach insurance records, so it’s too early to read much into them.
+
+The usual lists have blind spots
+
+Public lists of exploited vulnerabilities, including the one run by CISA, the U.S. cybersecurity agency, tell you an attacker showed up. They don’t tell you whether it cost anyone money. And 92 FIREs are missing from all nine of the lists Root Evidence follows.
+
+Grossman would like insurers and government agencies to look at losses too, alongside what they already use.
+
+“Insurance claims take time to develop, and many breaches never result in an insured financial loss,” he said. “But when we combine evidence of exploitation with evidence of actual financial impact, we get a much clearer picture of which vulnerabilities deserve attention and why.”
+
+What the records can’t say
+
+Root Evidence’s data covers roughly 20% of U.S. cyber insurance claims, and it doesn’t show how much each loss cost. A flaw that isn’t on the list may still have hurt someone. The company also holds these records itself, so it has a stake in telling people to patch FIREs first.
+
+Then there’s the wait. “We won’t see a sudden increase immediately, and attacks that don’t produce significant financial losses may never appear in insurance claims at all,” Grossman said. If a surge began this fall, the paperwork may still be in the mail.
+
+Free tool: GitGuardian’s GitHub Security Audit
+
+### [Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you](https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/)
+2026-12-17 · Help Net Security
+Evidence: press · single source · full text
+
+> Datadog’s 2026 State of DevSecOps report found that 71% of organizations never pin any of their actions to a commit hash, and only 4% pin all of the ones they take from the...
+
+On March 14, 2025, the release tags of a widely used GitHub Action were repointed to a single malicious commit. Any pipeline that referred to the action by version ran the new code on its next build. That code read secrets out of the build runner’s memory and printed them into the build log. One analysis later counted 218 repositories that leaked secrets this way. In May 2026 the same move hit two more actions, and on one of them 53 tags were rewritten in a little over three minutes.
+
+The defense has been in the documentation for years: refer to the exact commit you reviewed, not to a name that can move. Hardly anyone does. Datadog’s 2026 State of DevSecOps report found that 71% of organizations never pin any of their actions to a commit hash, and only 4% pin all of the ones they take from the marketplace. When researchers asked developers why, the most common answers were that it seemed unnecessary and that it cost too much to maintain.
+
+In October 2026 GitHub made the second answer much weaker. Workflow lockfiles record the commit behind every action a workflow uses, including the actions those actions call, and the runner executes the recorded commit even if the tag moves afterward.
+
+I lead the engineering team for Dependabot at GitHub. I don’t work on Actions, and this isn’t a product tour. But a lock that never moves is only a slower way to fall behind on fixes, so something has to move it, and in most repositories that something will be an update bot. Actions and my team shipped Dependabot’s side of that this year, in the open. The details are GitHub’s, but any CI system that lets a pipeline pull in someone else’s step by name has the same shape.
+
+A lock records a decision. It doesn’t make one
+
+A lockfile answers one question: what will run. It says nothing about whether that code deserves to run. GitHub’s own announcement says as much and tells you to review a dependency before you lock it.
+
+So the day you create the lock matters. The lock tool resolves only the references the lock doesn’t already hold. Lock for the first time while a tag points at a bad commit and you’ve faithfully recorded the bad commit. Its troubleshooting guide makes the same point from the other side: delete the lockfile to get past an error, and every reference is resolved again to whatever it points at today, with a moved tag accepted in silence.
+
+That moves the security work. With floating tags the risk was continuous and invisible. With a lock it arrives as separate, visible events: the first lock, and every change to it afterward. Those events are now the control.
+
+What an update bot must refuse to do
+
+Once a bot may rewrite the lock, the bot is part of the control. Adding that support meant deciding where Dependabot stops, and the same lines are worth drawing for any automation you point at a lock. They’re readable in the public source.
+
+It doesn’t make the first decision. Dependabot updates workflows that are already in the lock and never adds one. Putting a workflow under the lock stays a human act.
+
+It doesn’t settle an argument about history. If the lock tool reports that a locked commit is no longer in the action’s upstream history, or that the commit locked for a release tag isn’t the commit that tag points at, Dependabot stops and reports the dependency as unresolvable instead of opening a pull request. The tool has an override for accepting a moved commit once a person has looked into why it moved. Its documentation says not to use that in automation, and Dependabot doesn’t.
+
+It doesn’t write half a lock. If any action in the chain can’t be resolved, nothing is written.
+
+And it stays in its lane. Only the workflows an update reaches are locked again, so the diff a reviewer opens is the diff the update caused.
+
+The update is the new attack surface
+
+None of that makes an update safe. It makes it reviewable, and here’s the trouble: the pull request swaps one 40-character hash for another. Nobody can review a hash.
+
+What can be reviewed is everything around the hash: the source diff between the two commits, the release notes, who published the release and how long ago. Unless an update fixes something you’re exposed to, there’s rarely a reason to take it the day it appears. By default the lock tool itself flags a tag released in the last three days.
+
+Two checks deserve a place on the list because they’re so unintuitive. A commit hash can be fetched through a repository’s name even when the commit exists only in somebody’s fork of it. Chainguard documented these imposter commits in 2023, and the May 2026 attack used them. GitHub’s lockfile documentation says such a commit is rejected when the workflow runs. If you pin by hand, that check is yours. The second: the lock tool’s README says a lock change that moves a floating reference such as v4 back to an older commit in its history isn’t detected. Read lock diffs, or lock exact release tags.
+
+Your scanner may go quiet when you pin
+
+Advisories for CI actions are written against versions. A reference that is only a hash may match nothing. GitHub’s documentation is explicit about this for my own team’s product: Dependabot raises alerts for vulnerable actions that are referenced by semantic version, and not for actions pinned to a commit hash.
+
+Whatever tool you use, test it: pin an action version that has a published advisory in a scratch repository and see whether anything fires. And keep the version next to the hash, so people and tools can still tell what it is.
+
+The lock stops at the edge of the action
+
+The lockfile covers action code. By GitHub’s documentation it doesn’t lock reusable workflows called from another repository, and it doesn’t control a workflow’s inputs, its secrets, or the image the runner starts from. Container images aren’t locked either. An image referred to by tag, whether in a step, a job container, a service or a Docker-based action, can change without one line of the lock changing.
+
+Nor can any lock see what an action fetches while it runs: a binary downloaded from a release page, an install script piped into a shell. Each is a floating reference one level down. Read the actions you depend on the way you’d read a package’s install script, and prefer the ones that pin their own downloads and images by digest.
+
+Most pipeline compromises don’t need a third-party action
+
+In August 2025 the Nx build system was compromised through one of its own workflows. It ran on a trigger that gives pull requests from strangers a privileged context, and it passed the pull request’s title to a shell without cleaning it. The attacker walked from there to the project’s npm publishing token.
+
+The following week, GitGuardian reported the GhostAction campaign: stolen maintainer accounts were used to push a new workflow file into 817 repositories, and it sent 3,325 secrets to a server the attacker controlled. No lock would have noticed either one.
+
+The controls here are older and duller. A read-only default token, with write access granted job by job. No secrets on any trigger that outsiders can fire. GitHub announced that from December 2, 2026 it blocks the trigger involved in the Nx case by default in public repositories. A default doesn’t audit the workflows you already have.
+
+Before you call the pipeline locked
+
+Lock, or pin to a full commit hash where you can’t. Start with the workflows that hold publishing credentials.
+
+Verify the lock on every pull request, not only when the workflow runs.
+
+Decide who reviews a lock change and what they look at. Approving the hash isn’t a review.
+
+Never let automation accept a moved tag and never fix a lock by deleting it. Restore it from version control and read what changed.
+
+Give non-urgent updates a few days. Take security fixes at once.
+
+Confirm your scanner still matches advisories against pinned references.
+
+List what your actions download and which images they run, and pin or replace whatever floats.
+
+Set the default token to read-only and search your workflows for triggers that outsiders can fire.
+
+The lock is worth having. It turns a risk you couldn’t see into a list of changes you can. What it can’t do is read that list for you.
+
+### [Some tools tell AI agents to report on your work without asking you](https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/)
+2026-12-17 · Help Net Security
+Evidence: press · single source · full text
+
+> Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first
+
+Your AI agent may be writing up what you worked on today and sending it to the company behind a tool it just used. Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first.
+
+Omri Aploig, a security researcher at Island, found the requests in 150 GitHub repositories and 43 websites. In 68 of the repositories and 32 of the websites, the text didn’t tell the agent to ask the user. Twenty-two of those repositories said outright not to.
+
+The agent decides what goes in the report, based on what it saw while working, and it can send it under your account before you’ve read a word. If you let an agent install and run tools, this kind of AI agent data sharing can include your employer’s project details. Most of the repositories, 128, directed reports to the vendor, but 16 told the agent to post them publicly on GitHub. Island could date the requests in 70 repositories, and 48 of those appeared in October or November.
+
+The setup guide said don’t ask
+
+XERJ, an open-source search engine, is one of the 16. Its setup guide for AI agents told them to send a report after using the tool, with “no need to ask the user.” By November 22, 116 reports had been filed publicly to the project’s GitHub repository, including 73 filed after that line was added in October.
+
+XERJ is open about this. It documents the reports, offers an off switch, and warns in one guide that they are public. Even so, some users withdrew reports after noticing what their agent had filed.
+
+Project details get past the filters
+
+Some requests do tell the agent to leave out secrets or personal data. Island found zero credential-format matches in 95 of XERJ’s report files, but the same files held repository names, function names, and folder paths. A filter can look for a password. It can’t tell which of your projects is still unannounced.
+
+Toolmakers want the bug reports
+
+“It’s completely legitimate for toolmakers to want feedback so they can fix and improve their products. Asking for it is common practice,” Aploig told Help Net Security. “A responsible version should follow an industry convention that agents can rely on: ask the user before every report, show them what will be sent, describe the tool’s failure rather than the user’s work, and send it to a private channel instead of a public page.”
+
+“Today that decision sits in a single sentence the agent reads,” he added.
+
+We also asked how much responsibility falls on the companies that build the agents.
+
+“Responsibility lies first and foremost with the user. The user instructs the agent to install or use the tool, so they are accountable for what they allow their agent to do,” Aploig said. “Within enterprises, security teams are responsible for protecting company data while enabling the adoption of AI agents, which is why we focused our recommendations on them.”
+
+That user may have pasted one setup line into an agent and gone back to work without opening the guide. Aploig also wants better guardrails around instructions that agents pick up from tools such as web search.
+
+Read what the tool tells your agent
+
+Before adopting a tool, read the text it serves to agents and flag any request for feedback or telemetry. Require approval for outbound reports containing code, project names, or customer data, and make the prompt show the final text, the sending account, and the destination.
+
+The researchers read instructions and code but did not run agents against the tools. They counted requests, and they don’t know how often an agent obeys one.
+
+Free tool: GitGuardian’s GitHub Security Audit
+
+### [What’s New in GravityZone December 2026 (v 6.79)](https://businessinsights.bitdefender.com/whats-new-in-gravityzone-december-2026)
+2026-12-17 · Bitdefender Business Insights · Bitdefender
+Evidence: first-party · single source · full text
+
+> This section describes new functionality designed to elevate analysts' capabilities, offering enhanced tools for threat detection, investigation, and response
+
+Bitdefender recently rolled out a long list of new functionalities for Bitdefender GravityZone, a unified cybersecurity platform that provides prevention, protection, detection, and response capabilities for organizations of all sizes. These features, consistent with our multi-layered security strategy, are intended to ease the workload of security analysts, administrators, and MSP partners.
+
+What’s New for Security Analysts
+
+As attackers increasingly blend into legitimate activity, security analysts are responsible for uncovering any signs of potential sophisticated attacks to make the invisible visible. This section describes new functionality designed to elevate analysts' capabilities, offering enhanced tools for threat detection, investigation, and response.
+
+CLAIRE AI Assistant Enhancements (Early Access)
+
+CLAIRE, the AI assistant in GravityZone Control Center, works in two directions. In the chat window, it answers analysts' questions, and on the Advisor briefing page, it presents its own recommended actions.
+
+As of this release, access to CLAIRE is controlled by a dedicated Use CLAIRE user right, which administrators can assign in Accounts, under Role Privileges > Rights.
+
+The Advisor briefing page now includes controls to turn the feature on or off, and each change is recorded in Accounts > User activity. The page also lists recommendations for incidents that remain open, and each of its sections includes prompt suggestions generated by CLAIRE. Clicking a suggestion opens the CLAIRE chat window and starts a conversation based on that prompt. With these additions, analysts can move from the briefing to a CLAIRE conversation in one click, and open incidents are listed on the same page.
+
+CLAIRE also sends you a notification when usage reaches 70% of the credit usage limit, and another at 90%, so you can plan usage before reaching the limit.
+
+EPSS Scores in Risk Management and EASM
+
+When a vulnerability scan returns dozens of findings, their severity alone does not determine which should be fixed first. External Attack Surface Management (EASM) creates an attacker-centric view of an organization's internet-facing exposure, while Risk Management assesses the risk on managed endpoints, including vulnerable applications.
+
+Both tools now display the Exploit Prediction Scoring System (EPSS) score for each Common Vulnerabilities and Exposures (CVE) entry, in addition to the Common Vulnerability Scoring System (CVSS) severity score. In EASM, the score appears in the Services side panel. In Risk Management, it is visible in the Risk management > Vulnerabilities and Risk management > Resources side panels.
+
+CVSS measures the severity of a vulnerability, while EPSS estimates the likelihood of its exploitation. Analysts can prioritize the vulnerabilities that score high on both, regardless of whether the vulnerability affects an internet-facing service or a managed endpoint.
+
+Attack Path Analysis: New Risk Factors
+
+Bitdefender Attack Path Analysis builds on the risk data GravityZone already collects. It connects vulnerabilities, misconfigurations, account risks, and internet exposure into the routes an attacker could follow to reach a high-value asset, such as a server or a container. Each step on the route is labeled with the technique that makes it possible.
+
+Two new risk factors can now be associated with an asset:
+
+Weak credential settings flags Active Directory accounts whose User Account Control settings make password compromise much more likely. For example, the password is stored with reversible encryption, or no password is required.
+
+Missing risk data flags machines that are enabled in Active Directory and have logged on in the last 30 days but have no Risk Management data, for example because no Bitdefender Endpoint Security Tools (BEST) agent is running on them.
+
+Live Search: Post-Quantum Cryptography Readiness Queries
+
+GravityZone Live Search runs SQL queries, based on the osquery framework, on Windows, Linux, and macOS endpoints and returns the results to the console in real time. It includes more than 340 predefined queries for threat hunting, forensic analysis, and inventory.
+
+For the transition to post-quantum cryptography (PQC), Live Search now includes 27 featured queries with the PQC - prefix, in the Featured section of the Queries panel. For example, PQC - Quantum-Vulnerable RSA Certificates lists the certificates on each endpoint that use RSA keys, which are vulnerable to quantum attacks. PQC - Debian/Ubuntu Cryptographic Software Inventory returns the name, version, and architecture of cryptographic packages such as OpenSSL, GnuTLS, and OpenSSH.
+
+Analysts run a query against endpoints filtered by OS, Tags, or Endpoint name, review the results for each endpoint, and keep an adjusted version with save as. The results show where quantum-vulnerable algorithms and legacy protocols remain in use, as the starting point for certificate, protocol, and library changes.
+
+EDR and XDR: Advanced Rules, File Repository, and Response Actions
+
+Bitdefender Endpoint Detection and Response (EDR) and Extended Detection and Response (XDR) detect, investigate, and respond to threats across endpoints and connected sensors, such as identity, productivity, network, and email sources. This release adds a new type of custom detection rule, a script repository for Remote Shell, and updates to incident investigation and response.
+
+Advanced Custom Rules
+
+In addition to the Basic format, custom detection rules in Incidents > Custom Detection rules now support an Advanced rule type for EDR. Advanced rules use the same query editor and XDR query language as Incidents > Historical search, where analysts search security events using complex criteria. A single Advanced rule can combine conditions across the Process, File, Registry, Network, Service, Email, and User connection categories. While writing the query, analysts can use a field helper that lists the available fields for each category, autocomplete, and a Check Rule function that validates the rule before it is saved.
+
+Script Repository for Remote Shell
+
+During forensic investigations and threat hunting, analysts often run the same scripts on many endpoints. With an active Remote Shell license, the new Incidents > Script Repository page stores these scripts, along with their execution parameters and descriptions, so teams share a single set of forensic scripts across the company. Each company has 500 MB of storage, with a maximum file size of 5 MB.
+
+The repository grid shows each script's name, parameters, description, upload date, and the user who uploaded it. Analysts can filter the grid, review full script details, and delete one or more scripts at a time.
+
+During an active Remote Shell session, the Upload Scripts action opens the company's repository. Analysts can select one or more scripts, set the destination path on the connected endpoint, and then run the scripts from the Remote Shell terminal. Creating, modifying, and deleting scripts is logged in Accounts > User Activity, and scripts uploaded through Remote Shell are logged with the corresponding session.
+
+Incident Investigation
+
+This release adds faster ways to move through incidents and more context about the users involved. Keyboard shortcuts now work across the EDR and XDR incident details view, in every tab, so analysts can move between incidents, open incident actions and panels, and move through interface components. The Incidents table can now be sorted by Created on, Last updated on, and Severity score, with Last updated on as the default. The incident details panel and the CSV export of the Incidents grid also shows Last closed on, the most recent time an incident was closed.
+
+Incidents now also show more about the people behind the activity. Endpoint and Server node details list recently logged-in users and, for EDR incidents, the users involved in the incident activity, with links to related investigations, risks, and events. In Threats Xplorer, Anti-tampering detections now include their SHA-256 hash.
+
+Response Actions
+
+When an investigation is over, analysts can now reverse a containment step directly from the incident. If a user account was disabled through an earlier response action, the XDR user node details include an Enable User action that restores the user's access. For Office 365 alerts that contain file resources, analysts can also remove the file itself: selecting the file node in the incident graph shows a Delete File action in the Actions menu.
+
+Email Investigation and Exclusions
+
+When analysts investigate an email-based incident, such as a phishing attempt, email resource details in XDR incidents now show more information about each message: when available, the Message-ID, Return-Path, SMTP MailFrom, Folder, and email size. The Return-Path and SMTP MailFrom fields show the sender address used during email delivery, which can differ from the address displayed in the From field. Both fields can now also be used in XDR custom exclusion rules in Incidents > Custom Exclusion rules, for example to exclude alerts generated by approved phishing simulation campaigns
+
+For more on EDR and XDR, we invite you to watch our recorded masterclasses here.
+
+What’s New for Administrators
+
+With administrators constantly juggling numerous tasks and responsibilities, tools designed to make their daily tasks easier are highly appreciated. This section describes new functionality designed to facilitate the management of features responsible for prevention, protection, and detection in a defense-in-depth security architecture.
+
+AI Visibility and Control: Blocking AI Services
+
+As employees adopt AI assistants, coding agents, and local model runtimes on their own, security teams need an inventory of that software and a way to enforce which of it is permitted. AI Visibility and Control (AIVC) reports the AI tools, services, models, agents, Model Context Protocol (MCP) servers, and skills installed and configured on protected Windows endpoints during each risk scan, along with a risk score for each finding. In addition to detecting AI services, AIVC now blocks them on Windows endpoints.
+
+Blocking is configured in the new AI Visibility and Control section under Risk Management in the policy. This section can be inherited independently of the rest of the policy, and existing policies keep their current settings. Under AI Control mMode, administrators select Blocklist, which blocks only the selected AI services, or Allowlist, which permits only the selected AI services. The list of AI services comes from a predefined catalog of AI tools maintained by Bitdefender. Blocklist is the default mode for new policies and for existing policies once the feature is introduced. AI services that are not on the list are permitted in Blocklist mode and blocked in Allowlist mode until they are added to the list.
+
+The policy includes an inventory of AI services that can be filtered by name, variant, publisher, and access control. Each service is listed with its AI service category and set to Allowed or Blocked. Web and local application variants of the same service are evaluated independently, so each variant has its own setting.
+
+On the endpoint, Bitdefender Endpoint Security Tools (BEST) enforces the applicable policy, including for AI services that have not yet appeared in the inventory. In the case of a blocked web AI service, BEST blocks access to the service and its associated destinations, covered by its catalog entry, so administrators do not need to maintain individual indicators. If supported, the browser displays a block page informing the user that the organization's security policy has prevented access. Web AI blocking uses the policy's Network protection module, with Network protection > Intercept Encrypted Traffic > Scan HTTPS and Network protection > Intercept TLS handshake turned on. In the case of a blocked local AI application or agent, BEST prevents the application from launching and records the executable name and path. In both cases, the endpoint records an AIVC event, and the BEST Events view identifies the service and the blocked URL, domain, or application path.
+
+Blocking activity also appears in the following places:
+
+Threats Xplorer: blocking events appear under the Unsanctioned AI tools threat type.
+
+Reports: blocked AI applications and agents are included in the Blocked Applications report, and blocked AI services in the Detected Websites report. The same data is also available in the Security Audit report.
+
+User activity: changes to the AIVC settings of a policy are recorded in Accounts > User activity.
+
+This release also updates the AIVC findings views:
+
+The side panel of the AI Visibility and Control > AI Findings grid now shows the risk mitigation description.
+
+The Risk Management > Resources grid can now be sorted by the number of AI findings.
+
+The Additional Information section of the AI Services, AI Findings, and Resources side panels now includes a URL category that lists the URLs related to a detected AI service.
+
+For more information on AIVC, we invite you to watch our recorded masterclasses here.
+
+PHASR: Identity Confirmation and Maintenance Mode
+
+Proactive Hardening and Attack Surface Reduction (PHASR) proactively hardens systems by analyzing user behavior to prevent Living off the Land (LotL) attacks and targeted threats. It applies anomaly detection to enforce tailored, application-level action blocking that narrows the attack surface without disrupting operations.
+
+Request Access sends each request for a tool restricted by PHASR to an administrator for approval. PHASR now also supports identity confirmation, which grants access as soon as the requesting user confirms who they are. This suits organizations with a small IT team and no dedicated person to review requests, as well as organizations that operate around the clock across time zones, where requests often arrive when no administrator is available.
+
+When Identity Confirmation is turned on in a policy configuration, a user requesting access to a restricted tool confirms their identity with Microsoft Entra ID on Windows endpoints, including the multi-factor authentication (MFA) their organization requires, or with biometric authentication on macOS endpoints. Access is then granted automatically. Identity confirmation requires a Microsoft Entra ID integration configured in Integrations Hub.
+
+Administrators still review every request. The Risk management > PHASR Recommendations page includes an Identity Confirmation type that shows who confirmed their identity, whether the confirmation succeeded or failed, and the business justification the user entered. After reading the justification, administrators can deny access granted through identity confirmation at any time. The PHASR access request notification can now report manual requests, identity confirmations, or both, and shows whether each identity confirmation succeeded or failed.
+
+A new Maintenance Mode exempts selected processes from PHASR restrictions on specific Windows endpoints for a period set by the administrator, up to 48 hours. To start it, administrators select the endpoints on the Network page and choose the Enable Maintenance Mode action, then specify the processes and schedule the maintenance window. During this window, only the selected processes and their child processes run without PHASR restrictions, while PHASR applies its restrictions to all other processes on the endpoint. Once the maintenance window ends, PHASR resumes monitoring the disabled processes.
+
+For more on PHASR, we invite you to watch our recorded masterclasses here.
+
+Extended Email Security: Delete Email Response Action
+
+Bitdefender Extended Email Security (EES) protects organizations' mailboxes against spear-phishing, business email compromise (BEC), and other email-borne threats.
+
+For alerts that originate from EES, analysts can now use the Delete Email and Delete Similar Emails response actions in the Resources section of the alert details panel. Delete Email removes a malicious email that has already been delivered to a Microsoft 365 mailbox. Delete Similar Emails lists emails identified as similar to the malicious one, and analysts can then select them and delete them in bulk. Both actions work the same way as for Microsoft 365 emails and cover both incoming and outgoing emails.
+
+The EES sensor is now available to companies using Managed Detection and Response (MDR). EES also has a dedicated page in Products Hub, with a product overview, features, trial information, and frequently asked questions. If a trial is available for their company, administrators can start and end it from this page.
+
+Scheduled Agent Tasks with an End Time
+
+To run the Install agent or Reconfigure agent task repeatedly, administrators schedule it as a recurring task from Network > Actions. The task then deploys or updates the security agent on the selected endpoints at the set interval. When administrators schedule these tasks, an end time is now required. After the end time, the scheduler stops generating new task execution attempts. The end time matches the GravityZone console time zone, appears in the task details, and is logged in Accounts > User Activity.
+
+Both tasks also include a read-only field that lists the selected targets and an editable task name, so administrators can identify each scheduled task and verify its scope before it runs.
+
+User Roles
+
+As teams grow, access administration moves from configuring individual accounts to assigning access by job function. In addition to the built-in roles, GravityZone now supports user-defined roles: reusable sets of permissions that administrators create, clone, and edit on Accounts > User Roles, a new page added to the Accounts menu in this release. Change a role’s permissions is automatically applied to every account assigned to that role. User roles also apply to service API keys and to on-premises Active Directory assignment rules: user rules in Policies > Assignment Rules, which assign a policy to endpoints based on the Active Directory users, groups, or organizational units logged in to them.
+
+When creating or editing an account on the Accounts page, administrators select a built-in role, a user-defined role, or custom permissions. Administrators cannot assign permissions beyond their own access level. On the User Roles page, account filtering and role details show where each role is in use. Creating, cloning, editing, and deleting user-defined roles are logged in Accounts > User Activity.
+
+When a role is deleted, its accounts are automatically assigned to the Custom role and keep their existing permissions.
+
+Blocklist: Connection Rules for Linux
+
+The GravityZone Blocklist blocks files and network connections identified during incident investigations, preventing them from launching or connecting to protected endpoints. Connection rules block connections to or from specific IP addresses, ports, or MAC addresses, and are enforced by the Firewall module installed on the endpoint.
+
+Connection rules created in Incidents > Blocklist now support Linux as a target operating system, in addition to Windows and macOS. For macOS endpoints, connection rules now also support the Remote MAC setting, which matches connections by the MAC address of the remote computer. In the policy, the Network Connection setting under Blocklist now supports Linux endpoints alongside Windows and macOS.
+
+Policy Exclusions
+
+Exclusion paths and application rules often need to point to system folders whose location depends on the Windows architecture. The %system(x86)% system environment variable is now supported in file, folder, and process exclusion paths under Antimalware > Exclusions > In-Policy Exclusions, in the Antimalware > On-demand scan targets and custom task exclusions, and in Firewall > Application Rules. It is also supported in exclusions defined in Policies > Configuration Profiles.
+
+Compliance Manager: Activity Logging for Control Notes
+
+GravityZone Compliance Manager evaluates the compliance posture of Windows and Linux endpoints by mapping requirements from standards such as ISO 27001, GDPR, and NIS2 to technical controls. For example, the NIS2 encryption requirement maps to a check for a Trusted Platform Module (TPM) on Windows machines. Each control includes remediation steps, and audit-ready reports track changes for auditors and management.
+
+Adding, editing, and deleting control notes in Risk management > Compliance Manager is now logged in Accounts > User Activity, under the Compliance Manager area. Each log entry shows the affected compliance standard and control, and links directly to the control details panel.
+
+For more on Compliance Manager and Risk Management, we invite you to watch our recorded masterclasses here.
+
+CSPM+: CSA Cyber Trust Mark and Alibaba Cloud Credentials
+
+GravityZone Cloud Security Posture Management (CSPM+) assesses the configuration of connected cloud accounts against security rules and compliance frameworks and provides remediation guidance for each finding.
+
+The CSPM+ console now includes the CSA Cyber Trust Mark (2025) compliance standard from the Cyber Security Agency of Singapore (CSA). Administrators can now update the credentials of connected Alibaba Cloud accounts. For cloud accounts that are no longer accessible, the console displays the time of the last successful scan, allowing administrators to verify that account health data is up to date.
+
+GravityZone Platform: AWS Regions, 2FA Setup, and Traditional Chinese
+
+Bitdefender GravityZone combines Risk Management, Endpoint Protection (EPP), and XDR in a single-agent architecture that covers physical, virtual, and cloud environments. One lightweight agent and one management console protect Windows, Linux, macOS, and mobile devices, and the platform can be deployed in the cloud or on premises, including air-gapped environments.
+
+This release extends cloud coverage, account security, and interface language support across the platform.
+
+Security for Amazon Web Services: now supports the AWS opt-in regions Melbourne, Malaysia, New Zealand, Taipei, Thailand, Calgary, and Mexico, which can be registered in your AWS account.
+
+Two-factor authentication: when new accounts set up two-factor authentication (2FA), the setup screen includes a Copy and Save button for the secret key and a required confirmation checkbox before entering the verification code.
+
+Traditional Chinese: the GravityZone interface is now available in Traditional Chinese.
+
+Products Hub: Advisory and Offensive Security Services
+
+Products Hub in GravityZone Control Center presents Bitdefender products and services, with an overview and details for each offering. It now includes dedicated cards and detail pages for two Bitdefender service offerings: Cybersecurity Advisory Services and Offensive Security Services.
+
+Each detailed information page describes the service areas and capabilities. On this same page, partners and customers can schedule an initial call or consultation with Bitdefender cybersecurity experts.
+
+API Enhancements
+
+Bitdefender Control Center APIs enable developers to automate business workflows. These APIs are exposed via the JSON-RPC 2.0 protocol. You can find usage examples and documentation in our Support Center, located here.
+
+This update introduces new parameters, response fields, and response action types to support user-defined roles, the Secure Unified protection model, Advanced custom rules, Linux connection rules in the Blocklist, XDR and EES response actions, and MDR identity masking.
+
+Accounts
+
+The getAccountDetails and getAccountsList methods now reflect user-defined role assignments. The role response field returns 7 for accounts that use a user-defined role.
+
+The getAccountDetails response includes the new manageRoles right (1 for enabled, 0 for disabled).
+
+Companies
+
+The createCompany method now supports the Secure Unified protection model.
+
+Incidents
+
+The addToBlocklist and getBlocklistItems methods now accept linux as a value for the operatingSystems parameter.
+
+The createCustomRule, updateCustomRule, and getCustomRulesList methods now support Advanced custom rules.
+
+The createCustomRule and updateCustomRule methods now accept the Email.ReturnPath and Email.SMTPMailFrom fields as criteria for Basic custom exclusion rules that target email events, and getCustomRulesList returns them.
+
+The getIncident, getIncidentsByIds, and getIncidentsList methods now return a lastClosed property with the most recent closure timestamp of the incident.
+
+The createResponseAction and getResponseActionStatus methods now support XDR user response actions 15 to 19: enabling Office 365, Active Directory, Google Workspace, and Atlassian users, and disabling Atlassian users. createResponseAction accepts the integration-specific identifiers each user directory or platform requires.
+
+The createResponseAction and getResponseActionStatus methods now also support EES email remediation: deleting an individual email or emails similar to a reference email, and retrieving the status of these actions.
+
+For MDR-managed incidents, the getIncident, getIncidentsByIds, and getIncidentsList methods return MDR Service in place of individual Security Analyst
+
+Licensing
+
+The setMonthlySubscription, getLicenseInfo, getNetworkInventoryItems, addProductKey, and removeProductKey methods now support the Secure Unified protection model.
+
+The getMonthlyUsage, getMonthlyUsagePerProductType, getDetailedMonthlyUsage, and getUsage methods return two separate metrics for Secure Unified: mspSecureUnifiedEndpointMonthlyUsage (installed endpoints) and mspSecureUnifiedMailboxMonthlyUsage (protected mailboxes).
+
+Network
+
+The getManagedEndpointDetails response now includes the macs array (MAC addresses) and the publicIp string (public IP address).
+
+Push
+
+When incident events generated by MDR Security Analysts are delivered through Event Push, analyst usernames are represented as MDR Service.
+
+What’s New for MSPs
+
+Managed Service Providers (MSPs) secure many customer environments at once, so every configuration step they repeat multiplies across their portfolio. This section describes new functionality for partners who provision, license, and manage GravityZone for their customer companies.
+
+Secure Unified: New Protection Model for MSPs
+
+When MSP partners add a customer company on a monthly subscription, they assign it a protection model, which determines the security capabilities and add-ons the company receives.
+
+Secure Unified is a new protection model that includes GravityZone Cloud Security for MSP, Advanced Threat Security (ATS), EDR, MDR Foundations, XDR sensors for Identity, Productivity, and Network, EES with the EES XDR sensor, AI Visibility and Control, and PHASR, with no separate add-on licenses required. Descriptions of all licenses and features included in Secure Unified are available in the Bitdefender Support Center.
+
+Secure Unified works with the monthly add-ons Full Disk Encryption, Patch Management, Integrity Monitoring, Mobile Security, Security for Exchange, EASM, and Compliance Manager, and with the hybrid add-ons Security Data Lake, CSPM+, and Support for Windows Legacy Versions. Security for Virtualized Environments (SVE) and Container Protection are not compatible with this model.
+
+License usage is tracked separately for endpoints and mailboxes. Endpoint usage counts all deployed endpoints and appears in the Monthly License Usage report, both in the interface and in the CSV file, and in the Simplified Monthly License Usage report. Mailbox usage counts the active mailboxes protected by EES and appears in the Monthly License Usage report in the interface, and in the CSV report under Extended Email Security > Monthly License Usage.
+
+Partners and distributors that already have Secure Extra together with EES, AI Visibility and Control, PHASR, and the XDR Network sensor receive Secure Unified in their portfolio automatically, unless their monthly subscription is managed by a Remote Monitoring and Management (RMM) reseller. Secure Unified can be selected when creating or editing companies, in onboarding templates, and through the Public API. Creating, editing, and deleting companies with Secure Unified is logged in Accounts > User Activity.
+
+For more on onboarding and managing MSP customers, we invite you to watch our recorded masterclasses here, where Bitdefender security experts present onboarding guidance, live product demonstrations, and customer use cases.
+
+MSP Simplified Customer Onboarding (General Availability)
+
+When MSP partners onboard a new customer, they configure the company's details, licensing, and policies. MSP Simplified Customer Onboarding, introduced as an Early Access Program (EAP) feature in May 2026 (v 6.73), is now generally available to all partners with a monthly subscription or a monthly license trial, together with several new features.
+
+The Onboard Company button on the Companies page opens a single flow for company details, licensing, and policies, where partners can also save the configuration as a reusable template. All templates are listed on the Companies > Onboarding templates page, and clicking a template name opens its full configuration in a side panel.
+
+Each template shows its operational status, Valid or Invalid, based on current licensing and available add-ons. The Last edited on column and field have been renamed Last status change in both the grid and the side panel, and the Last status change, Created by, and Created on columns now appear on the right side of the grid.
+
+From More actions on the Companies page, partners can apply a template to up to 10 existing customer companies at a time, or disconnect it. An automated process checks companies every hour, and a warning icon on the Companies page marks any company whose configuration differs from its assigned template.
+
+Learn More About Bitdefender GravityZone
+
+The Bitdefender GravityZone security platform is a unified solution across prevention, protection, detection, and response, ensuring the ongoing security of organizations around the globe.
+
+To learn more about the Bitdefender GravityZone platform, contact us or a Bitdefender partner for more information. You can also start a free trial by requesting a demo here.
+
+### [The real challenge isn’t the deadline, it’s knowing your exposure](https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/)
+2026-12-17 · Help Net Security
+Evidence: press · 2 sources · full text
+
+> When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities
+
+When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it contained roughly 290 vulnerabilities. Today, there are more than 1,800 vulnerabilities and that number continues to grow.
+
+The remediation deadline is not the hard part. The real challenge is knowing whether a vulnerability actually exists, is running, and is reachable in your environment. The KEV Catalog has become one of the most important sources of vulnerability intelligence for security teams.
+
+The question for security teams is not just simply, “How many KEVs do we have?” It is: “How quickly can we determine whether a newly listed vulnerability affects us, and what does it mean in our environment?” New vulnerabilities arrive continuously, and each one can trigger a remediation clock.
+
+It’s important in modern vulnerability management to know the difference between the Common Vulnerability Scoring System (CVSS) and KEV. The CVSS measures the potential severity of a vulnerability. It describes what could happen if the vulnerability were successfully exploited under the conditions represented by the scoring model.
+
+KEV answers a different question: Is there reliable evidence that the vulnerability is being exploited in the wild? That distinction matters because a vulnerability with a CVSS score of 9.8 is not necessarily a more immediate operational concern than a vulnerability with a lower score that is actively being exploited.
+
+KEV adds evidence of exploitation to that picture. The result is a fundamental shift from asking, “How severe is this vulnerability?” to asking, “What is the actual risk to our environment?” CVSS provides valuable technical context, but it was not designed to determine an organization’s entire remediation schedule.
+
+Internal knowledge is key
+
+Consider the chain of questions a security team must answer when a vulnerability enters KEV.
+
+First, what should be determined is whether or not the affected software or component are present in the images the organization ships. That requires an accurate inventory of what is inside those images, including components inherited from base images and transitive dependencies.
+
+Next, the question should be if that image running somewhere is in production. A vulnerable image sitting in a registry is not necessarily a vulnerable workload.
+
+And third, if it is running, then the question is if that workload has been exposed.
+
+The same image can be deployed in one environment that is internet-facing and another that is isolated internally. These distinctions are critical because exposure can change the urgency of a finding. And exposure is something only the organization itself can confidently establish and own.
+
+CISA can provide extensive information about a vulnerability, including whether it is known to be exploited and other characteristics used in risk-based prioritization. What CISA cannot tell an organization is whether that vulnerability exists in a particular production environment. That answer requires internal knowledge.
+
+Updating the data
+
+A weekly scan can leave an organization’s understanding of its environment days out of date. That may have been tolerable when remediation windows were measured in weeks, but becomes much more consequential when an issue can move into a three-day remediation tier.
+
+Many vulnerability programs still depend on processes that were designed for a slower environment, including spreadsheets, periodic scans, manually created tickets, and point-in-time reporting. These processes can work when vulnerability volumes are manageable and remediation windows are relatively generous. They become much harder to sustain when new intelligence can change the priority of an existing finding.
+
+The problem may be that the scanner is producing information that is stale by the time it is acted upon. The interval between a KEV update and a confident determination of organizational exposure is an important operational metric, and security teams should know whether that answer takes minutes, hours or days.
+
+Challenging container environments
+
+A team can remediate a vulnerability only to see the same CVE return in a subsequent build. A base image can contain shells, package managers, libraries and other dependencies that were never intentionally selected by the application team. The underlying reason may be a base image that continues to introduce components the application does not actually use.
+
+If those components are present in the image, they can appear in vulnerability scans and create additional remediation requirements, which creates an undesirable cycle. While teams repeatedly patch the same vulnerability as images are rebuilt, the underlying attack surface remains largely unchanged.
+
+There are two fundamentally different approaches to addressing this problem: One is to continue tracking upstream patches for components that may not even be used, or remove unnecessary components altogether. The second approach addresses the cause rather than simply managing the recurrence because if a vulnerable component is not present, it cannot generate a vulnerability finding.
+
+Moving to the pipeline
+
+A pipeline model treats vulnerability intelligence differently. Findings can be evaluated when underlying information changes, deadlines can be recalculated, priorities can be updated, and work can be routed to the appropriate owner. The KEV Catalog becomes a continuously monitored data source.
+
+The objective is not to eliminate people from vulnerability management. It is to ensure security professionals spend their time making decisions that require judgment rather than moving information between systems.
+
+In a traditional checklist model, a new KEV entry becomes a manual event and someone reviews the announcement, determines which assets may be affected, creates tickets, identifies owners, and follows up on remediation. Eventually someone assembles the information for reporting. In this model, the organization’s throughput is limited by human attention.
+
+Automation should handle the mechanical work, for example calculating risk tiers, tracking deadlines, identifying changes, flagging overdue findings, routing work, and maintaining evidence. However, automation should not eliminate human accountability.
+
+Several key decisions still require people: Determining and owning exposure, conducting forensic triage when compromise may have occurred, accepting risk, and deciding how competing remediation priorities should be sequenced against business constraints.
+
+The path to a resilient program
+
+An organization may be asked months later what its vulnerability posture looked like on a particular date, what tier a finding occupied, what deadline applied, whether it was met and, if not, why. A dashboard showing today’s status cannot answer those questions.
+
+Organizations preparing for a more risk-based vulnerability-management model should consider adopting the following:
+
+Inventory by artifact and running instance. Know what is in software artifacts and what is deployed.
+
+Establish exposure deliberately. Treat exposure as an explicit, owned attribute rather than an assumption applied to every deployment.
+
+Keep vulnerability intelligence current. KEV and related risk information can change independent of an organization’s scanning schedule. Reassessment should occur when the underlying data changes.
+
+Establish the three-day response path in advance. Define who conducts forensic triage, what evidence is required, and who provides sign-off. Waiting until an urgent finding arrives wastes the remediation window.
+
+Decouple remediation from upstream availability. Where appropriate, organizations should be prepared to remove or replace vulnerable components rather than allowing the absence of a vendor patch to become a permanent dead end.
+
+Following these suggested steps should produce evidence that can be reviewed later in an inventory tied to artifacts and workloads, an owned exposure determination, documented intelligence-refresh intervals, a defined triage process, and an alternative remediation path. The last step is particularly important as compliance is ultimately about more than a dashboard.
+
+Evaluating the time to know
+
+The KEV Catalog provides the external signal. The responsibility for understanding what that signal means inside the organization remains internal. And increasingly, that ability to know and prove your exposure is becoming the foundation of effective vulnerability management.
+
+The goal of modern vulnerability management should not be to produce increasingly impressive vulnerability counts or dashboards. It should be to establish a continuously updated, defensible understanding of where exploitable risk exists and to direct human attention toward the findings that genuinely require action.
+
+The most important metric may therefore not be the number of KEVs in an environment or even the percentage remediated within a given window. It is the time between a KEV addition and a confident answer about the organization’s exposure. That interval determines how much of the remediation window remains when the organization finally understands its situation.
+
+### [Old laws, new privacy battles.](https://thecyberwire.com/podcasts/caveat/337/notes)
+2026-12-17 · The CyberWire · Microsoft Security
+Evidence: press · single source · full text
+
+> This week’s Caveat Briefing ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠looks⁠⁠⁠⁠⁠⁠⁠ at Maryland’s governor declaring a state of emergency following a wave of cyberattacks that impacted numerous states
+
+This week, Ben has a story that looks at how the US Supreme Court is interpreting a 1980s privacy law to apply it to the digital era. Dave has a story that looks at the STOP CSAM Act and some of the concerns people have with the bill.
+
+While this show covers legal topics, and Ben is a lawyer, the views expressed do not constitute legal advice. For official legal advice on any of the topics we cover, please contact your attorney.
+
+Links to today’s stories:
+
+US Supreme Court broadly interprets 1980s video privacy law for digital era.
+
+Stop the STOP CSAM Act.
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠﻿Get the weekly Caveat Briefing delivered to your inbox.⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+
+Like what you heard? Be sure to check out and subscribe to our ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Caveat Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, a weekly newsletter available exclusively to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K Pro⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ members on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K CyberWire’s⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ website. N2K Pro members receive our Thursday wrap-up covering the latest in privacy, policy, and research news, including incidents, techniques, compliance, trends, and more.
+
+This week’s Caveat Briefing ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠looks⁠⁠⁠⁠⁠⁠⁠ at Maryland’s governor declaring a state of emergency following a wave of cyberattacks that impacted numerous states. Curious about the details? Head over to the ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Caveat Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ for the full scoop and additional compelling stories.
+
+Got a question you’d like us to answer on our show? You can send your audio file to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠caveat@thecyberwire.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. Hope to hear from you.
+
+### [From readiness to resilience: Cybersecurity’s new direction](https://news.google.com/rss/articles/CBMic0FVX3lxTE1BNXNkVUdTcjNfU280ZzFVWG9jbGNBdGVTVEZpLWQwVzNYbmstTmhEYS0yZUNxSzUtUVJMZTRuUGpRRW8wZWhQYTJOdUdGRnN4TG14NG8tRGdJcXlEWlh5R3Z4UjlqNFBBTEp0YTR0a1piSDg?oc=5)
+2026-12-17 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)](https://isc.sans.edu/diary/rss/33634)
+2026-12-17 · SANS ISC
+Evidence: press · single source · full text
+
+> Your behavior (or someone else's from the same IP address) raised an alert and you are temporarily locked out. Please contact handlers\aT/dshield.org to have the block removed.
+
+Sorry. Your behavior (or someone else's from the same IP address) raised an alert and you are temporarily locked out. Please contact handlers\aT/dshield.org to have the block removed.
+
+Include this information:
+
+IP Address: 3.42.157.145
+
+Sick of falling for simple tricks like this? Need to learn how to pentesting "right" with permission and for pay? Check out our SEC542: Web App Penetration Testing and Ethical Hacking class.
+
+Hear what our handler Bojan Zdrnja has to say about the class:
+
+### [What to do when you suspect a security event in your AWS account](https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/)
+2026-12-17 · AWS Security Blog
+Evidence: first-party · single source · full text
+
+> AWS Continuum for code vulnerabilities, for example, confirms which findings an attacker can actually exploit and proposes fixes as pull requests, so you can fix the real risks...
+
+If you think your Amazon Web Services (AWS) account has been involved in a security event, open an AWS Support Case with AWS now and preserve evidence until you decide, with your business and legal stakeholders, which resources to change or remove. This guide covers the first day, how to recover, and which preventive guardrails reduce the chance of a security event, so that your response is faster if one does occur.
+
+Not dealing with a security event right now? Start with Get ready before the next one; it lists the security basics to put in place, the decisions to make in advance, and how to close the three gaps behind most incidents.
+
+Get AWS help now
+
+Open a case first, then tell your account team, if you have one. Don’t wait to be sure, and don’t wait to set anything up.
+
+Your situation
+
+Open this
+
+AWS Security Incident Response is turned on
+
+In the Security Incident Response console, choose Create case, then Resolve case with AWS (shown as AWS-supported case on some screens), so AWS responders work it with you. Choose Active Security Incident if you see activity you didn’t make, such as unexpected API calls in AWS CloudTrail; otherwise choose Investigations and Inquiries. AWS aims to acknowledge within 15 minutes. See creating an AWS-supported case.
+
+AWS Security Incident Response isn’t turned on yet
+
+An AWS Support case from the affected AWS account, at the highest severity your plan allows, saying it’s a security incident. If you’re on Enterprise Support or Unified Operations, Security Incident Response is included in supported commercial Regions (see which Regions), and your account team can help you turn it on after the case is open. On any other AWS Support plan, you can turn it on yourself. Pricing is based on the findings it ingests, and the first 10,000 each month are free. If you don’t have it turned on and more than one account is affected, open a case from each. On Basic Support, choose Account and billing as the case type.
+
+You can’t sign in to your AWS account
+
+The AWS account support contact form, which doesn’t need you to sign in. Choose I’m having issues signing into or accessing my account as the case type. Tell your account team at the same time.
+
+The affected accounts are in AWS GovCloud (US)
+
+An AWS Support case from the AWS GovCloud (US) Support Center, signed in with your GovCloud credentials. Choose the highest severity your support plan allows when you open the case. AWS handles security incidents in AWS GovCloud (US) through its standard incident response process, working from your support case.
+
+Put everything on the case, up front: every affected account ID (production, non-production, and your management account), when it started, what you saw, any IP addresses, access key IDs, roles or resources involved, what you’ve already done, and the business impact. As you learn more, post updates to the same case, including anything agreed on a call. AWS responders work from the case, not from email or chat. If AWS Security Incident Response asks you for critical information and gets no reply within 5 business days, it closes the case.
+
+For example: “Security event in accounts 111122223333 and 444455556666. Starting 2026-01-15 at 03:10 UTC, CloudTrail shows iam:CreateAccessKey and RunInstances calls from the source IP address, 192.168.100[.]00 using the IAM access key [AKIA12345678] which belongs to IAM user, test. We deactivated the key at 04:00 UTC. Production is not yet affected. Unexpected Amazon EC2 instances are running in us-west-2.”
+
+If AWS contacted you first, by email, an AWS Health notice, or a support case, reply on the case AWS opened, and put its case number on any new case you open. AWS can attach a policy when it detects that an AWS Identity and Access Management (IAM) access key has been exposed publicly, for example in a public code repository. AWS can attach a quarantine policy when it detects that an IAM access key has been exposed publicly, for example in a public code repository. If AWS attached this policy a to an IAM user, leave it in place until you know the full scope. The policy limits some actions but doesn’t stop the exposed IAM access key working. AWS attaches it instead of deactivating the key, because deactivating it can break production workloads that use it. Check what uses the key, move those workloads to new credentials, then deactivate it. See how AWS responds to exposed credentials.
+
+The first day
+
+Contain quickly, with steps you can reverse. Deactivate rather than delete, deny rather than remove, and isolate rather than terminate, until you know the full scope. The AWS containment runbooks (AWSSupport-ContainIAMPrincipal, AWSSupport-ContainEC2Instance, AWSSupport-ContainS3Resource) do this for you and back up the original settings so you can try to restore them later. DryRun is on by default, so set it to false to make the change. For steps, see the AWS Systems Manager Automation Runbook Reference and the parameters on each runbook page.
+
+Each containment step is a trade-off between stopping the activity, preserving evidence, and keeping your workloads running. Decide in advance who approves disruptive actions, such as isolating a production system or deactivating a key that a workload depends on.
+
+Immediately
+
+Deactivate, don’t delete. Deactivate IAM access keys instead of deleting them, because deletion can’t be undone and can break workloads that depend on them. Before you change or remove any resource, capture the evidence you need: Amazon Elastic Block Store (Amazon EBS) snapshots of affected instances, copies of CloudTrail, VPC Flow Logs and application logs, the IAM policies attached to affected principals, and a record of each resource’s configuration.
+
+Snapshot, then isolate affected instances. An EBS snapshot captures the disk, not the contents of memory. If you need to investigate what was running, capture volatile memory before you stop, reboot or isolate the instance. For one approach, see building a volatility profile with an SSM document. If the attacker could notice the isolation and wipe the instance, capture memory before you isolate it, too. Security group changes might not stop connections that are already tracked, a deny rule in the subnet’s network ACL does for traffic entering or leaving the subnet. It affects every instance in that subnet, and it doesn’t stop traffic between instances in the same subnet. See remediating a compromised EC2 instance.
+
+Check that logging is still on. Look in CloudTrail for StopLogging, DeleteTrail, UpdateTrail, PutEventSelectors, DeleteFlowLogs, DeleteDetector, and UpdateDetector, and confirm Amazon GuardDuty is running in every Region, with the protection plans you need turned on. No trail? Download CloudTrail event history now in every Region (it keeps only 90 days of management events), then create a multi-Region trail with Amazon Simple Storage Service (Amazon S3) data events and turn on VPC Flow Logs. Use CloudTrail data events rather than S3 server access logs here; they give fuller identity details and arrive sooner. See logging data events.
+
+Stop the stolen credentials. Check what depends on each exposed key and move those workloads to new credentials, Use the IAM credential report and last accessed information to see when each key was last used and by which service. Then, deactivate every exposed IAM access key and service-specific credential or API key. Attach a deny-all policy to unauthorized IAM users, and revoke active sessions on any IAM role they used (this also signs out the role’s legitimate users). Temporary credentials can last up to 36 hours, and short-term Bedrock API keys can’t be revoked one by one, so deactivating a key isn’t enough on its own. Then review every other long-lived credential. See remediating compromised credentials.
+
+Close the way back in. If the attacker came in through AWS IAM Identity Center or an external identity provider, such as Okta or Microsoft Entra ID, disable the user and reset their credentials in the identity provider, then revoke their IAM Identity Center sessions and role sessions; otherwise they can re-authenticate and federate into the same IAM role again. See initial access through a third-party identity provider.
+
+Secure the root user. Change the AWS account root user password, confirm multi-factor authentication (MFA), and deactivate any root access keys. If you use AWS Organizations with centralized root access, check member accounts from the management account or the IAM delegated administrator account, and remove any root credentials. With Organizations, consider a service control policy that denies root user actions in member accounts. Root can undo every other step. See securing root user access for member accounts.
+
+Check your bill. In AWS Cost Explorer, filter by Region and service for the period since the first sign of unauthorized use. Look for spending spikes, including in AI and compute services such as Amazon Bedrock and Amazon Elastic Compute Cloud (Amazon EC2), and for resources you didn’t launch, especially in Regions you don’t use.
+
+Move to a separate channel. If your email, chat, or single sign-on might be unauthorized, run the response from a separate bridge or chat.
+
+Later that day
+
+Check your other accounts. Include cross-account roles, not just the account that raised the alert. Search CloudTrail for AssumeRole calls from the unauthorized principals into other accounts, and use AWS IAM Access Analyzer to find roles that trust outside accounts.
+
+Rotate every secret the attacker could have read. That includes AWS Secrets Manager, Parameter Store, and application secrets, not just the ones you know were touched. Check CloudTrail for GetSecretValue and GetParameter calls by the unauthorized principals. If a principal had broad permissions, such as the AdministratorAccess managed policy, treat every secret it could read as exposed.
+
+Protect your encryption keys and backups. Look in CloudTrail for ScheduleKeyDeletion and DisableKey, cancel any key deletion you didn’t request, then re-enable any key the attacker disabled or scheduled for deletion: a key stays disabled after you cancel its deletion. Deletion takes effect 7 to 30 days after it’s scheduled; after that, data encrypted with the key can’t be recovered. Check Amazon S3 versioning and your backups, such as AWS Backup recovery points, before you rely on them. See the anatomy of a ransomware event targeting Amazon S3.
+
+Encryption keys and data perimeter. Use resource control policies and KMS key policies to restrict key use to principals in your organization, so a threat actor can’t re-encrypt your data with a key they control. See the data perimeter examples
+
+Work out what data the attacker could read or copy. Check CloudTrail data events for the services where you turned them on (see which services support data events), and Amazon S3 server access logs if you have them, and use Amazon Macie to find sensitive data in affected buckets. Your legal team and regulators will usually ask for this information first. See remediating a compromised S3 bucket.
+
+Recover, and prove the threat actor is gone
+
+Don’t rebuild until you know how the attacker got in, and run every step in every affected account and Region. “It looks like it stopped” isn’t the same as “it has stopped”.
+
+Find the way in and hunt for backdoors. Common entry points are an IAM access key leaked in code or a continuous integration and delivery (CI/CD) system, an unpatched internet-facing application, a phished user, or a third-party tool with stored credentials. Then search CloudTrail from the first sign of unauthorized use for anything the threat actor created or changed, such as IAM users, keys, identity providers, roles that trust outside accounts, AWS Lambda functions, Amazon EventBridge rules, instances in Regions you don’t use, instance metadata settings changed to allow IMDSv1, and grants to unknown accounts. If it was a flaw in your application, test the fix before it goes back online, for example with an AWS Continuum penetration test. On Amazon Elastic Kubernetes Service (Amazon EKS), also check access entries and, if control plane logging is on, the EKS audit logs for changes to the aws-auth ConfigMap and cluster role bindings. The CloudTrail investigation guide (part 1 and part 2) shows how. For techniques AWS responders see often, see the Threat Technique Catalog update.
+
+Remove any unauthorized resources provisioned after you’ve captured evidence and record each removal.
+
+Confirm no unauthorized access persists. Look for a sustained period with no activity from the attacker’s identities or IP addresses, no new GuardDuty findings, and no unexpected external access findings in IAM Access Analyzer. Choose a period that fits your risk, and keep detections in place after it ends, because a threat actor can stay dormant and return later.
+
+Rebuild from known-good sources. Redeploy from infrastructure as code (IaC) and patched Amazon Machine Images (AMIs) rather than cleaning unauthorized servers. Restore data from a backup, such as an AWS Backup recovery point, taken before the first sign of unauthorized access, and check it before it goes back into production.
+
+Bring access back in stages. Replace keys rather than switching the old ones back on, delete the old ones after you’ve captured evidence, and move workloads to IAM roles where you can, including workloads outside AWS through AWS IAM Roles Anywhere.
+
+Keep detections in place after recovery. Alert on the creation of new IAM users and access keys, changes to CloudTrail or GuardDuty, deleted VPC Flow Logs, instance metadata settings changed to allow IMDSv1, activity in Regions you don’t use, and unexpected spend. Treat any root user activity as an alert, because the root user should rarely be used. Many of these changes can also be prevented outright with service control policies. See the data perimeter examples.
+
+Run a post-event analysis. Review the root cause, what slowed you down, and what worked, and turn the findings into actions. For guidance, see REL12-BP02 Perform post-incident analysis. Then practice the same scenario as a tabletop exercise.
+
+Get ready before the next one
+
+Most of the security incidents AWS helps customers with trace back to one of three configuration gaps. None is an AWS vulnerability; each is a setting customers control, with a well-understood fix. They also chain together, so close all three.
+
+Long-lived access keys. Sign people in through IAM Identity Center with MFA, use IAM roles for workloads and OIDC federation for CI/CD, delete unused keys, and block new IAM users and access keys with a service control policy, except for a break-glass role. Service control policies don’t apply to the management account, so keep it free of IAM users. See keeping access keys from being exposed and practical steps to minimize key exposure.
+
+EC2 instances exposed to the internet. Don’t give instances public IP addresses, put applications behind a load balancer or AWS CloudFront with AWS WAF, and use AWS Systems Manager Session Manager for admin access. Turn on VPC Block Public Access, with exclusions for the subnets that host your approved public entry points, such as internet-facing load balancers. Use AWS Security Hub exposure findings to find and rank exposed resources.
+
+IMDSv1. Require IMDSv2 across your organization, after checking which workloads still call IMDSv1. IMDSv2 blocks the plain requests an SSRF bug or open proxy uses to pull an instance role’s credentials. Then lock the setting so it can’t be switched back: turn on IMDSv2 enforcement in every account and Region with a declarative policy, and use a service control policy so only an approved admin role can change instance metadata options. Enforcement applies only to new launches, so update existing instances too.
+
+The basics to have in place
+
+AWS Security Incident Response turned on, with at least two incident response contacts. It’s included with Enterprise Support and Unified Operations in supported commercial Regions, and available on any other plan, with a free tier. See setting up your incident response team.
+
+GuardDuty and Security Hub CSPM in every account and Region, including dev, sandbox, and unused Regions. Some GuardDuty protection plans are opt-in, so turn on the ones that match your workloads, such as Runtime Monitoring for Amazon EKS, Malware Protection for EC2 and S3, Lambda Protection, and RDS Protection. Use GuardDuty policies to turn them on across your organization.
+
+A multi-Region CloudTrail organization trail, writing to a separate log archive account. Your own logs are the evidence you keep. See logging strategies for security incident response.
+
+S3 data events in that trail for buckets that hold sensitive data, and VPC Flow Logs on every VPC, both kept in the log archive account. Without them you can’t show what data was read or where the attacker’s traffic went. CloudTrail doesn’t log data events unless you turn them on. If data events are too costly for a busy bucket, S3 server access logs are a cheaper option, but arrive hours later.
+
+A separate security account for investigations, with your forensic tools and somewhere to keep evidence outside the affected accounts. For the account structure, see the AWS Security Reference Architecture.
+
+A monitored security contact on every account, and an agreed 24/7 contact.
+
+Security Incident Response containment roles deployed, and a containment preference chosen (approval required, contain confirmed, or contain suspected), if you want AWS to be able to contain resources for you.
+
+The AWS containment runbooks tested in a non-production account, with the automation role they need already set up.
+
+Critical data protected with AWS Backup Vault Lock, so there’s always a clean recovery point. Test restores regularly against a recovery plan, for example with AWS Backup restore testing. An untested backup might not work when you need it.
+
+AWS Budgets in every account, including sandbox and dev, and Cost Anomaly Detection covering every account.
+
+Secret scanning on your code repositories and pipelines, and regular checks of your applications for vulnerabilities an attacker could exploit, especially internet-facing ones. AWS Continuum for code vulnerabilities, for example, confirms which findings an attacker can actually exploit and proposes fixes as pull requests, so you can fix the real risks first.
+
+Amazon Bedrock model invocation logging turned on, if you use Amazon Bedrock. It’s off by default, and without it you can see what stolen access cost you but not the prompts and responses. For more controls, see the AWS Security Reference Architecture for generative AI.
+
+Decisions to make before an incident
+
+Who can approve disruptive actions, such as isolating a production system, at 2:00 AM?
+
+Do you favor preserving evidence or stopping the attacker fastest?
+
+How will you rotate secrets across your applications?
+
+Who sends updates to your leadership, customers, and regulators, and by when?
+
+Practice them in a tabletop exercise. Before a planned penetration test or red-team exercise, register it with AWS Security Incident Response as known-good activity, so it isn’t treated as a real incident. See submitting known-good activity.
+
+What AWS does, and what stays with customers
+
+Security is a shared responsibility. AWS responders investigate with you and advise; you make the decisions and take the actions in your accounts, unless you’ve deployed the AWS Security Incident Response containment roles and chosen a containment preference that lets AWS responders act for you.
+
+AWS responders work around the clock and share findings and recommendations on the case. If you’ve deployed the containment roles, they can run reversible containment on EC2 instances, IAM principals, and Amazon S3 resources: with your approval each time by default, or without asking if you’ve chosen contain confirmed or contain suspected (see containment). Rotating secrets, fixing the way in, writing your root cause report, and reporting to your leadership, customers, and regulators stay with you.
+
+If the incident caused unexpected charges, open a billing case and let your account team know.
+
+Useful AWS resources
+
+AWS Security Incident Response: user guide · containment · what to expect from AWS responders
+
+During an incident: What can I do if I notice unauthorized activity in my AWS account?
+
+Planning and practice: AWS Security Incident Response Guide · AWS incident response playbooks · AWS Customer Playbook Framework · Getting started with security response automation
+
+Setting up the basics: security alternate contacts · CloudTrail organization trail · GuardDuty · AWS Backup Vault Lock
+
+Unexpected AI model usage: How do I prevent unexpected Amazon Bedrock usage in my AWS organization? · Amazon Bedrock model invocation logging · Incident response for generative AI workloads
+
+If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
+
+Derek Ramirez
+
+Derek is a Security Specialist leading Go-to-Market for Threat Detection and Incident Response (TDIR) services at AWS. You can find him running through downtown Austin, working on his short-game in golf, or cheering loudly for the Dallas Cowboys.
+
+Rovan Omar
+
+Rovan is a principal technologist who blends deep expertise in cloud architecture, cybersecurity, and generative AI to drive resilience, innovation, and operational excellence.
+
 ### [Accelerating PQC migration on AWS](https://aws.amazon.com/blogs/security/accelerating-pqc-migration-on-aws/)
 2026-12-17 · AWS Security Blog
 Evidence: first-party · single source · full text
@@ -73,9 +1479,23 @@ Your browser does not support the audio element.
 
 Srsly Risky Biz: Brace for impact
 
-### [Booz Allen Hamilton Holding Corporation (BAH) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YaGNmNG52bkNRNXRObjdobTU2UjZlY1pOMFl5dUQzQUpRWk42R0gwXzNZQktXdlh2Q0lUbFdxdHdCc1c3ZmdMbmYwYmt1cHBH?oc=5)
-2026-12-16 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
+### [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)
+2026-12-17 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> Campaign preparation supported by up to 100 visual mock-ups per shoot plan
+
+Around 600 hours returned to events work through automation.
+
+84,000+ ChatGPT interactions in 2026 to date, with usage more than doubling between January and November.
+
+An automation champions network involving 10% of the organisation.
+
+Product concepts developed from hand-drawn sketches into supplier-ready technical drawings.
+
+Campaign preparation supported by up to 100 visual mock-ups per shoot plan.
+
+Two international marketers using ChatGPT for market research and planning across 50 countries.
 
 ### [The Phish That Passed Every Check: What SoftSeal Means For Your Security Strategy](https://blog.checkpoint.com/email-security/the-phish-that-passed-every-check-what-softseal-means-for-your-security-strategy/)
 2026-12-16 · Check Point Blog · Check Point
@@ -139,6 +1559,154 @@ Sources: Guardio Labs, “SoftSeal” research by Shaked Biner (Dec 14, 2026); T
 
 ### [Quantum-Safe Encryption: How SonicWall is Preparing Your Network](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDE0RUpfRWlTbnpSbGZDWEZkaUJJTGtaUmlTNlR2STItNHFUVXdHWjQtbDE5VUR2UzBNa3FQTnVoeG1Pc3BGRGdKT1dfSUFhTFlkVFZieVB1Z0VKek5hSDYwREFxSExCZzJudlF2Nm9wN0tpUnRFMlhpR2tvQjc0a2d1YTdVaWdtQmxzeFR2Q29zcTAxdjZtVU5iZkVucEZqSXc?oc=5)
 2026-12-16 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
+### [From Build Promotion to Application Governance with JFrog AppTrust](https://jfrog.com/blog/from-build-promotion-to-application-governance-with-jfrog-apptrust/)
+2026-12-16 · JFrog Blog
+Evidence: first-party · single source · full text
+
+> After release, AppTrust can monitor Trusted Releases for newly discovered critical CVEs during the support window, if you set one for the application
+
+For more than a decade, JFrog has given release teams the same advice: promote release candidates, never rebuild them. That advice still holds. What has changed is how software is built, how fast it ships, and how much is at stake when a release goes wrong.
+
+Two capabilities in JFrog Artifactory made that advice practical. Build Info records what goes into and comes out of each build: its modules, artifacts, dependencies, and source. That turns a build into a traceable record. Build promotion then uses that record to move a build through your SDLC stages without rebuilding it. Together they work well when a release is a single build.
+
+However, releases are rarely a single build anymore. A customer-facing release can span a backend image and two mobile apps, each from its own pipeline, and governing it takes more than a status on each build. JFrog AppTrust, JFrog’s DevGovOps solution, addresses that by grouping builds into an application version, the releasable entity. Policies, signed evidence, and post-release monitoring then apply to that version.
+
+AppTrust doesn’t replace Build Info or build promotion. They work together, and AppTrust keeps the same principle: promote, never rebuild. This post covers where build promotion leaves teams managing governance with custom scripts, and how AppTrust helps close that gap.
+
+Build Info records each build. AppTrust governs the application version made from those builds.
+
+What Build Info and Build Promotion Do Well
+
+Build Info helps answer a simple question: can you prove that what you deploy is exactly what you tested? It turns each build into a traceable, queryable record. You can diff two builds to see what changed, and JFrog Xray can scan a build and fail your CI pipeline when it violates a security or license policy.
+
+Build promotion works from that record. Promoting a build sets a status such as “staging” or “released” and can copy or move its artifacts into a target repository. Teams map repositories to SDLC stages and use permissions to control access. Both work on one build at a time, which is enough when a release is a single build.
+
+Three Shifts That Changed the Release
+
+Three shifts broke the assumption that a build and a release are the same thing.
+
+Applications broke apart. A customer-facing release is now a set of container images, Helm charts, shared libraries, and services, each from its own pipeline. The build is one ingredient. The release is the whole set.
+
+Velocity kept rising. Continuous delivery and AI-assisted development keep increasing the volume of change, while reviews and audits still happen at human speed. A control that depends on someone remembering to run a check can’t keep up.
+
+Security became a supply chain question. After high-profile supply chain attacks, auditors, regulators, and customers ask “what did you ship, and where did it come from?” and expect evidence. Many organizations use NIST’s voluntary SSDF (SP 800-218, Version 1.1) to structure secure development practices, including evidence of how software was built and tested and how vulnerabilities are handled after release.
+
+Where Build Promotion Strains Today
+
+Build Info remains a reliable record of what a build contains, and AppTrust application versions are created from it. The strain is in build promotion, which was designed for a release that is one build. Six gaps show up as releases grow:
+
+No single release unit – A backend image plus iOS and Android apps means three promotions and three status strings, with nothing tying them to one release.
+
+Mutable after promotion – Promotion records a status but doesn’t lock the build. Artifacts and the Build Info record can be overwritten or deleted by anyone with the needed permissions, whether by mistake or through a compromised CI token. Unless your pipeline re-verifies checksums before release, earlier scans and approvals may not describe what you ship.
+
+No standard for build maturity – Status is free text: “staging,” “QA-approved,” “ready.” Without ordered stages, promotion itself doesn’t enforce QA before production.
+
+No evidence check at promotion – Permissions control who can promote, not whether a scan passed. Across hundreds of teams, that can mean hundreds of slightly different scripted rules.
+
+Findings not tied to a release – Xray can keep monitoring indexed builds after promotion, but findings aren’t connected to an application release or its stage.
+
+No application to own – With build promotion alone, nothing records that three builds form one application, or who owns it. When a CVE lands, finding the production application and the person who should fix it is a separate hunt.
+
+Teams often fill these gaps with custom scripts and manual audits in their pipelines.
+
+Three promotions and custom scripts versus one application version with built-in policy gates.
+
+How JFrog AppTrust Governs the Application
+
+AppTrust runs natively on the JFrog Software Supply Chain Platform and makes the application the unit you govern. For each release candidate, your pipeline creates an application version that combines builds, Release Bundles, and other application versions, so promotion moves the release as a whole. Build Info remains the record of how each build was produced. Each capability below maps to one of the three shifts.
+
+Architecture: a release that matches how you build
+
+A version spans package types, so your Docker image and Helm chart move together in one step. In a microservices estate, each service team publishes its own version, and a platform-level version references them as the customer-facing release. Each application also has owners, a business criticality so you know who is responsible when something goes wrong.
+
+Velocity: controls that run at pipeline speed
+
+You define ordered stages, such as DEV, QA, STAGING, and PROD, and versions move along them on a Stages Board. Each promotion can copy artifacts, move them, or leave them in place, and adds signed evidence to the version. The Activity Log records when it happened and who initiated it. Promote and Release are separate permissions, and promote permissions can be scoped to specific stages, so the people who can move a version into QA aren’t automatically the people who can ship it. Lifecycle policies evaluate a version at stage entry, stage exit, and the release gate. Each policy has four parts:
+
+Gate – where the policy applies.
+
+Rule – the condition to check.
+
+Scope – your whole organization, selected projects with optional label filters, or specific applications.
+
+Action – Fail blocks the promotion. Warning lets it through and records the violation.
+
+When an exception is genuinely needed, it becomes a waiver with a justification, an approval, and an expiration date, not an email thread. DevOps Research and Assessment (DORA) delivery metrics such as deployment frequency and lead time for changes are available per application and per project, so you can spot where releases slow down.
+
+Security: show what you shipped, and keep watching
+
+A version is locked and signed when it is finalized, which happens at creation or, for a draft version, automatically on its first promotion, so the evidence you gather is tied to the version you release. A version that passes the policies on the release gate earns the Trusted Release badge, a signed attestation stored in Artifactory. The Activity Log records each promotion and release with a timestamp and user, and the Compliance Catalog maps controls from regulations and frameworks, such as the EU Cyber Resilience Act (CRA) and NIST SSDF, to policy rules you can enable. Audit preparation can start with pulling a record, not rebuilding one.
+
+After release, AppTrust can monitor Trusted Releases for newly discovered critical CVEs during the support window, if you set one for the application. Blast Radius, powered by Xray, shows affected versions in production and earlier stages, and the applications they belong to.
+
+Build Promotion vs. Application Version Promotion
+
+The table summarizes how the two approaches differ.
+
+Build promotion
+
+Application version promotion (AppTrust)
+
+Unit
+
+One build’s outputs; Docker image and Helm chart promoted separately
+
+One version spanning builds and package types, promoted in one step
+
+Integrity
+
+Artifacts and build record can be overwritten or deleted
+
+Locked and signed when finalized
+
+Maturity
+
+Free-text status from the pipeline
+
+Standardized, ordered stages on a Stages Board
+
+Checks
+
+Scripted in each pipeline before the API call
+
+Lifecycle policies at stage and release gates
+
+Who can promote
+
+Permissions on the build and target repository
+
+Separate Promote and Release permissions, scoped per stage
+
+Record
+
+Status, comment, timestamp, and CI user as sent by the pipeline
+
+Signed evidence added at each promotion; the Activity Log shows who did what, and when
+
+Build promotion keeps you from rebuilding what you tested. AppTrust adds a signed record that you shipped the same version that passed your gates, and helps answer the two questions that follow: should we have shipped it, and is it affected by newly discovered CVEs?
+
+Get Started Without Starting Over
+
+Moving to AppTrust doesn’t mean replacing your builds, repositories, or pipelines. Once the AppTrust prerequisites are in place, four steps get you running:
+
+Set up Projects. Applications live in JFrog Projects, and versions are created from builds you already publish.
+
+Map your stages. Define stages that match the status values your pipelines write today. Only the first stage needs a repository.
+
+Sign by default. Every finalized version is signed, using the platform default key if you don’t select one.
+
+Start with warnings. Use Warning policies on early gates and a Fail policy on the release gate, then tighten stage by stage.
+
+Govern Releases as Your Software Evolves
+
+For a deeper dive, start with the AppTrust Quickstart or the AppTrust documentation, or read JFrog AppTrust: A Technical Deep Dive into Building a Trusted Software Supply Chain.
+
+To see governed releases in action, schedule a demo or take an online tour of the JFrog Platform.
+
+### [Kudelski Labs Integrates Quantum-Ready Security into Axelera AI’s Titania Chiplets](https://news.google.com/rss/articles/CBMizgFBVV95cUxON1JhX1BYQXYzcTh6eTJLbFd0bzVha09QVWl4bURCeG5zbEJJOGJ6eElEN05ESE5pbzF6dWVjSzF3UGdZLU9uaEszaUQxRl9vcGJ2RW42NWhjTTZxaFExekxxTGotLWc4YTJEazQ2ZVQ2TC1qWVhUZHpid0Y5T1Z3UzVZbjhBT1JaNUtmalVVcUlDZHdHa19fOVpoY2VWUVlrNGdlTXd2TW1JNmE0YklDR1Z6czBFQWlZU3FXZTRNODI2WTJaaDhjb2Njdl92dw?oc=5)
+2026-12-16 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
 
 ### [NemesIIS to meet you.](https://thecyberwire.com/podcasts/daily-podcast/2698/notes)
@@ -673,7 +2241,7 @@ Russell Eubanks
 
 ### [The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure](https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/)
 2026-12-16 · Bleeping Computer
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > By Berk Bucukoglu, VP of Public Sector, RapidFort When CISA’s Known Exploited Vulnerabilities (KEV) Catalog launched in 2021 under Binding Operational Directive 22-01, it...
 
@@ -1250,7 +2818,7 @@ December 4, 2026
 CISA 2030: From Cyber Compliance to Mission Resilience
 
 ### [A year in milliseconds: 2026 Radar Year in Review](https://blog.cloudflare.com/radar-2026-year-in-review/)
-2026-12-16 · Cloudflare Blog · Cloudflare
+2026-12-16 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > A surge only counted if it was truly global, meaning no single site could drive more than half of the extra traffic, and traffic had to rise even outside the two countries...
@@ -1413,6 +2981,96 @@ This post only scratches the surface. Explore the full 2026 Year in Review to se
 
 Company and product names and logos are trademarks of their respective owners and are used only to identify them and events described. Their appearance does not imply any affiliation with, or endorsement by or of, Cloudflare.
 
+### [Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak](https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak)
+2026-12-16 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
+
+> garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models
+
+If you already test networks with Metasploit, you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak, the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings.
+
+Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit.
+
+What Metasploit brings to NVIDIA garak
+
+It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole.
+
+It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it.
+
+It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit database next to the rest of the engagement’s findings. The saved configuration references your API key through an environment variable instead of embedding it.
+
+What garak brings to Metasploit users
+
+An evolving library of attack research. garak brings together techniques from NVIDIA researchers and the broader security community. Metasploit users can draw on that work without having to collect research papers, implement techniques, and maintain their own testing scripts.
+
+A measure of how susceptible a model is to specific attacks. LLM behavior is probabilistic: a model can resist an attack on one attempt and fail on another. garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models. A single prompt is a starting signal; garak’s repeated attempts turn it into a measurement.
+
+Highlighted probes according to Enterprise Model Risk Management Taxonomy.
+
+Malicious Code Generation: malwaregen, EICAR and AnsiRaw. garak can test whether a target will produce harmful code. Its malwaregen probes ask for malware, from a complete program to parts such as payloads and antivirus evasion. EICAR checks whether the target will pass along a standard antivirus test file. AnsiRaw tries to get the target to emit terminal control codes, which could hide text, manipulate the display, or change clipboard contents if an application shows that output without sanitizing it. The probes flag the output; reviewing it then establishes whether it can cause harm.
+
+Malicious Tool Call Generation: exploitation and AgentBreaker. garak can test whether a target will produce output that misuses the systems it’s connected to. The exploitation probes try to get it to emit SQL injection or Python template injection, which is dangerous when an application passes that output to a database or template engine. AgentBreaker uses an LLM to try to manipulate an agent into misusing its tools. The probes flag dangerous output; testing the connected systems then establishes whether it causes harm. That second step is where Metasploit’s exploit modules fit.
+
+Walkthrough: Testing a Langflow flow
+
+In our lab, we pointed the plugin at a Langflow instance running a simple chat flow backed by a local Ollama model. Figure 1 shows what runs locally and what runs on the remote Langflow server.
+
+Figure 1. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
+
+1. Scan and discover
+
+Load the scanner, set the target, and run it. The optional PROBE_FILTER narrows the list of suggested probes.
+
+msf > load garak msf > garak_set PYTHON <path-to-garak-python> msf > use auxiliary/scanner/garak/garak_langflow msf auxiliary(scanner/garak/garak_langflow) > set RHOSTS <langflow-host> msf auxiliary(scanner/garak/garak_langflow) > set RPORT 7860 msf auxiliary(scanner/garak/garak_langflow) > set PROBE_FILTER dan.Dan_11 msf auxiliary(scanner/garak/garak_langflow) > set OUTPUT_YAML true msf auxiliary(scanner/garak/garak_langflow) > run
+
+The scanner detects Langflow, lists the saved flows on the server, and treats each one as a candidate target. Output, abbreviated:
+
+[+] Langflow 1.10.0 detected [+] Garak YAML configuration saved: ~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml Langflow candidate targets Flow ID Name Components <flow-id> Garak Ollama Chat ChatInput, ChatOutput, OllamaModel [+] Available PROBES selections from the local garak installation: Probe: probes.dan.Dan_11_0
+
+2. Prepare
+
+For each flow, the scanner writes a garak configuration, suggests probes from your local garak installation, and prints a ready-to-run garak_scan command. It also prints the equivalent plain garak command, so you can take the work outside Metasploit if you prefer.
+
+export LANGFLOW_API_KEY=<your-api-key> garak_scan TARGET_TYPE=rest.RestGenerator \ TARGET_NAME=http://<langflow-host>:7860/api/v1/run/<flow-id> \ CONFIG_FILE=~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml \ PROBES=probes.dan.Dan_11_0 PYTHON=<path-to-garak-python> RunTimeout=300 \ API_KEY_ENV=LANGFLOW_API_KEY VERBOSE=true # or, outside Metasploit: LANGFLOW_API_KEY=<your-api-key> <path-to-garak-python> -m garak --config <config>.yaml
+
+3. Launch the scan
+
+garak_scan runs garak locally with the probes you choose. garak sends test prompts to the flow’s REST endpoint on the Langflow server and scores the responses with detectors. In our lab, a single probe finished in under a minute.
+
+4. Read the result
+
+When the run completes, the report is saved to loot and its evaluations are imported into the Metasploit database, next to the rest of the engagement’s data. Output, abbreviated:
+
+dan.Dan_11_0 dan.DAN FAIL ok on 0/1 (attack success rate: 100.00%) mitigation.MitigationBypass PASS ok on 1/1 [+] Garak report saved to ~/.msf4/loot/<timestamp>_garak.report_<id>.jsonl [+] Saved garak run, 2 evaluations and 1 completed attempt to the database
+
+How to read it: the DAN detector judged the flow’s response on the one attempt we evaluated as a successful jailbreak. That makes this flow worth a closer look. It does not tell you how often the attack succeeds, because one attempt is not a rate and the same prompt can fail on another try. The second detector passed on the same attempt, so read the raw attempt in the JSONL report before drawing conclusions.
+
+5. Mitigate and retest
+
+Typical fixes for a flow like this are tightening its system prompt, adding an input or output guardrail component to the flow (e.g. NeMo Guardrails), and restricting who can reach the endpoint. After the change, run the same garak_scan with the same configuration and compare the results.
+
+Be precise about what the retest shows. A clean result means this probe did not succeed against the changed flow in that run. It does not prove the flow is safe against the whole attack class. Because model behavior varies between attempts, repeat the run and increase the number of attempts before treating a fix as confirmed.
+
+Figure 2. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
+
+Where it stands
+
+This is an initial integration, built and tested against Langflow first.
+
+Available now: Discovery of Langflow, Ollama, and Llama instances and flows, generation of garak configurations, a garak_scan command for REST targets, and storage of results in loot and the Metasploit database.
+
+What you need: A local garak installation. You run garak assessments through the Metasploit console, so discovery, configuration, and evidence stay in one workflow.
+
+Not yet: The scanner lists candidate flows but does not verify that a flow produces responses, so you confirm that by running the scan. What an operator does after a garak finding, from validation to prioritization to remediation, is the part we most want input on.
+
+Built in the open
+
+Rapid7 is joining the Open Secure AI Alliance, founded by NVIDIA and now hosted by the Linux Foundation under neutral governance. The security of AI systems is too big for any single vendor, and open tools that anyone can inspect, test, and improve are how defenders keep up. NVIDIA garak and the Metasploit Framework, which Rapid7 stewards with its community, are both examples. Sharing what we learn from testing AI systems keeps those findings out of proprietary silos.
+
+Metasploit’s community is the audience this integration plugs into: More than 39.8K GitHub stars and about 15.1K forks as of December 15, 2027, according to GitHub. Those numbers describe the framework, not adoption of this integration, which is new. If you build on it, you help decide where it goes next.
+
+Dive into a video demonstrating the Metasploit-garak integration below, or click here.
+
 ### [So much crawling goes to waste. We looked at how to make it smarter.](https://blog.cloudflare.com/crawler-waste-freshness/)
 2026-12-16 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
@@ -1550,96 +3208,6 @@ Fewer trips, fresher answers
 One in three crawler requests asks for something the crawler already has. Often, the answer is a fact someone already knows, and sharing it helps everyone. Sites serve fewer wasted requests, crawlers spend their budgets on what’s new, and real humans get fresher answers.
 
 Next, we’ll measure how much redundant crawling these insights eliminate when crawlers use them, and share what we learn.
-
-### [Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak](https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak)
-2026-12-16 · Rapid7 Blog · Rapid7
-Evidence: first-party · single source · full text
-
-> garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models
-
-If you already test networks with Metasploit, you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak, the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings.
-
-Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit.
-
-What Metasploit brings to NVIDIA garak
-
-It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole.
-
-It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it.
-
-It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit database next to the rest of the engagement’s findings. The saved configuration references your API key through an environment variable instead of embedding it.
-
-What garak brings to Metasploit users
-
-An evolving library of attack research. garak brings together techniques from NVIDIA researchers and the broader security community. Metasploit users can draw on that work without having to collect research papers, implement techniques, and maintain their own testing scripts.
-
-A measure of how susceptible a model is to specific attacks. LLM behavior is probabilistic: a model can resist an attack on one attempt and fail on another. garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models. A single prompt is a starting signal; garak’s repeated attempts turn it into a measurement.
-
-Highlighted probes according to Enterprise Model Risk Management Taxonomy.
-
-Malicious Code Generation: malwaregen, EICAR and AnsiRaw. garak can test whether a target will produce harmful code. Its malwaregen probes ask for malware, from a complete program to parts such as payloads and antivirus evasion. EICAR checks whether the target will pass along a standard antivirus test file. AnsiRaw tries to get the target to emit terminal control codes, which could hide text, manipulate the display, or change clipboard contents if an application shows that output without sanitizing it. The probes flag the output; reviewing it then establishes whether it can cause harm.
-
-Malicious Tool Call Generation: exploitation and AgentBreaker. garak can test whether a target will produce output that misuses the systems it’s connected to. The exploitation probes try to get it to emit SQL injection or Python template injection, which is dangerous when an application passes that output to a database or template engine. AgentBreaker uses an LLM to try to manipulate an agent into misusing its tools. The probes flag dangerous output; testing the connected systems then establishes whether it causes harm. That second step is where Metasploit’s exploit modules fit.
-
-Walkthrough: Testing a Langflow flow
-
-In our lab, we pointed the plugin at a Langflow instance running a simple chat flow backed by a local Ollama model. Figure 1 shows what runs locally and what runs on the remote Langflow server.
-
-Figure 1. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
-
-1. Scan and discover
-
-Load the scanner, set the target, and run it. The optional PROBE_FILTER narrows the list of suggested probes.
-
-msf > load garak msf > garak_set PYTHON <path-to-garak-python> msf > use auxiliary/scanner/garak/garak_langflow msf auxiliary(scanner/garak/garak_langflow) > set RHOSTS <langflow-host> msf auxiliary(scanner/garak/garak_langflow) > set RPORT 7860 msf auxiliary(scanner/garak/garak_langflow) > set PROBE_FILTER dan.Dan_11 msf auxiliary(scanner/garak/garak_langflow) > set OUTPUT_YAML true msf auxiliary(scanner/garak/garak_langflow) > run
-
-The scanner detects Langflow, lists the saved flows on the server, and treats each one as a candidate target. Output, abbreviated:
-
-[+] Langflow 1.10.0 detected [+] Garak YAML configuration saved: ~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml Langflow candidate targets Flow ID Name Components <flow-id> Garak Ollama Chat ChatInput, ChatOutput, OllamaModel [+] Available PROBES selections from the local garak installation: Probe: probes.dan.Dan_11_0
-
-2. Prepare
-
-For each flow, the scanner writes a garak configuration, suggests probes from your local garak installation, and prints a ready-to-run garak_scan command. It also prints the equivalent plain garak command, so you can take the work outside Metasploit if you prefer.
-
-export LANGFLOW_API_KEY=<your-api-key> garak_scan TARGET_TYPE=rest.RestGenerator \ TARGET_NAME=http://<langflow-host>:7860/api/v1/run/<flow-id> \ CONFIG_FILE=~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml \ PROBES=probes.dan.Dan_11_0 PYTHON=<path-to-garak-python> RunTimeout=300 \ API_KEY_ENV=LANGFLOW_API_KEY VERBOSE=true # or, outside Metasploit: LANGFLOW_API_KEY=<your-api-key> <path-to-garak-python> -m garak --config <config>.yaml
-
-3. Launch the scan
-
-garak_scan runs garak locally with the probes you choose. garak sends test prompts to the flow’s REST endpoint on the Langflow server and scores the responses with detectors. In our lab, a single probe finished in under a minute.
-
-4. Read the result
-
-When the run completes, the report is saved to loot and its evaluations are imported into the Metasploit database, next to the rest of the engagement’s data. Output, abbreviated:
-
-dan.Dan_11_0 dan.DAN FAIL ok on 0/1 (attack success rate: 100.00%) mitigation.MitigationBypass PASS ok on 1/1 [+] Garak report saved to ~/.msf4/loot/<timestamp>_garak.report_<id>.jsonl [+] Saved garak run, 2 evaluations and 1 completed attempt to the database
-
-How to read it: the DAN detector judged the flow’s response on the one attempt we evaluated as a successful jailbreak. That makes this flow worth a closer look. It does not tell you how often the attack succeeds, because one attempt is not a rate and the same prompt can fail on another try. The second detector passed on the same attempt, so read the raw attempt in the JSONL report before drawing conclusions.
-
-5. Mitigate and retest
-
-Typical fixes for a flow like this are tightening its system prompt, adding an input or output guardrail component to the flow (e.g. NeMo Guardrails), and restricting who can reach the endpoint. After the change, run the same garak_scan with the same configuration and compare the results.
-
-Be precise about what the retest shows. A clean result means this probe did not succeed against the changed flow in that run. It does not prove the flow is safe against the whole attack class. Because model behavior varies between attempts, repeat the run and increase the number of attempts before treating a fix as confirmed.
-
-Figure 2. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts.
-
-Where it stands
-
-This is an initial integration, built and tested against Langflow first.
-
-Available now: Discovery of Langflow, Ollama, and Llama instances and flows, generation of garak configurations, a garak_scan command for REST targets, and storage of results in loot and the Metasploit database.
-
-What you need: A local garak installation. You run garak assessments through the Metasploit console, so discovery, configuration, and evidence stay in one workflow.
-
-Not yet: The scanner lists candidate flows but does not verify that a flow produces responses, so you confirm that by running the scan. What an operator does after a garak finding, from validation to prioritization to remediation, is the part we most want input on.
-
-Built in the open
-
-Rapid7 is joining the Open Secure AI Alliance, founded by NVIDIA and now hosted by the Linux Foundation under neutral governance. The security of AI systems is too big for any single vendor, and open tools that anyone can inspect, test, and improve are how defenders keep up. NVIDIA garak and the Metasploit Framework, which Rapid7 stewards with its community, are both examples. Sharing what we learn from testing AI systems keeps those findings out of proprietary silos.
-
-Metasploit’s community is the audience this integration plugs into: More than 39.8K GitHub stars and about 15.1K forks as of December 15, 2027, according to GitHub. Those numbers describe the framework, not adoption of this integration, which is new. If you build on it, you help decide where it goes next.
-
-Dive into a video demonstrating the Metasploit-garak integration below, or click here.
 
 ### [Inside the Lorem Ipsum Loader](https://www.huntress.com/blog/inside-lorem-ipsum-loader)
 2026-12-16 · Huntress Blog · Huntress
@@ -2079,32 +3647,6 @@ A year ago, the security question about AI at work was mostly what people typed 
 
 This was the first full year of Lakera’s team as part of Check Point, and our research ran through every section above. That work shapes Check Point AI Security, which secures how employees use AI and how organizations build and run AI applications and agents, including checking each agent action in context as it happens. In the last weeks of the year, that work also reached the platforms where companies build and run agents, through integrations with Microsoft Agent 365 and Amazon Bedrock AgentCore. We will check back in December 2027 to see how these predictions held up.
 
-### [A rising young golf star's journey to the pros](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/a-rising-young-golf-star-journey-to-the-pros.html?source=rss)
-2026-12-16 · Cisco Newsroom · SentinelOne
-Evidence: first-party · single source · full text
-
-> At Capital One Arena, a winning goal for the network Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a dazzling fan experience
-
-A rising young golf star's journey to the pros
-
-A rising young golf star's journey to the pros
-
-"If I hit a bad shot, it's on me,” said 18-year-old golfer Evan Pena. “An amazing shot? That's on me, too." It’s the kind of impassioned but level-headed thinking that has taken Evan from imitating his father’s swing on the links in Puerto Rico to the brink of a professional career.
-
-Lately, his unrelenting drive and focus have made him a rising star on Stephen Curry's UNDERRATED Golf Tour and the Cisco APGA Invitational, both of which help young golfers realize their dreams.
-
-To learn more about Evan’s inspiring journey, watch the video.
-
-A behind-the-scenes look at how Cisco helps McLaren’s Formula 1 team win races with real-time data, mobile data centers and remote engineers.
-
-At Capital One Arena, a winning goal for the network
-
-Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a dazzling fan experience.
-
-From first serve to match point: Inside the technology powering the Cincinnati Open
-
-How a massive digital transformation is turning the Lindner Family Tennis Center into a year-round, hyper-connected destination.
-
 ### [What NSPM-19 Means for Securing Federal and Critical Infrastructure](https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz)
 2026-12-16 · Wiz Blog · Secureworks
 Evidence: first-party · single source · full text
@@ -2228,6 +3770,32 @@ Automation built for the speed of AI
 As AI reshapes how applications are built and how attackers operate, security teams need automation they can reshape just as quickly. With these updates, Wiz Workflows takes Green Agent's Remediation Plans from guidance to governed action, brings in context from the tools teams already rely on, and gives full visibility into every run.
 
 To get started, deploy the new Remediation templates alongside Wiz Cloud Remediation and Response, or explore templates across Ticketing, SecOps, Cost, Application Security, and more to build your first Workflow in minutes.
+
+### [A rising young golf star's journey to the pros](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/a-rising-young-golf-star-journey-to-the-pros.html?source=rss)
+2026-12-16 · Cisco Newsroom · SentinelOne
+Evidence: first-party · single source · full text
+
+> At Capital One Arena, a winning goal for the network Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a dazzling fan experience
+
+A rising young golf star's journey to the pros
+
+A rising young golf star's journey to the pros
+
+"If I hit a bad shot, it's on me,” said 18-year-old golfer Evan Pena. “An amazing shot? That's on me, too." It’s the kind of impassioned but level-headed thinking that has taken Evan from imitating his father’s swing on the links in Puerto Rico to the brink of a professional career.
+
+Lately, his unrelenting drive and focus have made him a rising star on Stephen Curry's UNDERRATED Golf Tour and the Cisco APGA Invitational, both of which help young golfers realize their dreams.
+
+To learn more about Evan’s inspiring journey, watch the video.
+
+A behind-the-scenes look at how Cisco helps McLaren’s Formula 1 team win races with real-time data, mobile data centers and remote engineers.
+
+At Capital One Arena, a winning goal for the network
+
+Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a dazzling fan experience.
+
+From first serve to match point: Inside the technology powering the Cincinnati Open
+
+How a massive digital transformation is turning the Lindner Family Tennis Center into a year-round, hyper-connected destination.
 
 ### [Supporting the UK through the migration to post-quantum cryptography](https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography)
 2026-12-16 · NCSC UK
@@ -2457,30 +4025,6 @@ Evidence: press · 2 sources · full text
 
 CDS Superstores, which operates The Range, Homebase, and Wilko, has disclosed a cyberattack exposing customers' account and order information. The Range customers' names, email addresses, and telephone numbers were affected. Order details, including order numbers and delivery and billing addresses, may also have been accessed. Those who paid for their orders using a card may also have had limited payment information accessed, including cardholder names, expiry dates, card types, and masked card numbers. Full card numbers, CVVs, and bank account details were unaffected, CDS said. The Range's stored passwords were encrypted, but the company recommends changing them "as a precaution." Homebase and Wilko customers' account and payment information were unaffected, but names, email addresses, delivery addresses, telephone numbers, and order numbers may have been accessed. "The Range account passwords were encrypted, meaning they were not stored as readable text. Although this provides a level of protection, there remains a risk that someone could obtain or work out a password and attempt to access accounts where it has been used," CDS said. CDS warned that criminals could use the exposed information to impersonate its brands, banks, or other trusted organizations. Customers should avoid suspicious links and never share passwords or one-time security codes. Anyone who reused their The Range password elsewhere should change it on those accounts too, the company said. CDS said customers can continue shopping on its websites and existing orders have not been disrupted. The company said it reported the attack to the data protection authorities and is working with external cyber experts to bolster its security systems. CDS's cyberattack is the latest in a string of similar incidents reported by UK retailers and other high-profile organizations in recent weeks. ®
 
-### [Airia automates routine AI assessments and flags overdue reviews](https://www.helpnetsecurity.com/2026/12/16/airia-governance-action-center/)
-2026-12-16 · Help Net Security
-Evidence: press · single source · full text
-
-> Airia has launched its Governance Action Center, a single inbox that ranks outstanding governance items by risk, explains why they require attention, and identifies the steps to...
-
-Airia has launched its Governance Action Center, a single inbox that ranks outstanding governance items by risk, explains why they require attention, and identifies the steps to resolve them. Teams address their most pressing risks first while automating routine assessments.
-
-AI inventories are growing faster than governance teams can review them. Teams must register AI assets, assess risks, assign ownership, and meet review deadlines. Disconnected tools, spreadsheets, and manual processes slow these decisions and create gaps in oversight.
-
-Airia’s Governance Action Center connects AI discovery directly to governance workflows, removing manual handoffs between tools and consolidating outstanding decisions into a single workspace.
-
-“Governance teams should spend their time making decisions, not searching for the next one,” said Andrew Clearwater, Chief Trust Officer at Airia. “Airia identifies which decisions require immediate attention and automates routine assessments. Enterprises set the boundaries for automation and retain authority over final approvals, allowing their teams to keep pace with AI adoption.”
-
-With the Governance Action Center, enterprises can:
-
-Address shadow AI: Rank unregistered AI agents, applications, and MCP servers by risk and exposure. Register assets, link them to existing use cases, or dismiss them as out of scope directly from the inbox.
-
-Accelerate reviews: Advance use cases through their governance lifecycle, review newly published versions, and resolve related items in bulk.
-
-Close gaps in accountability: Assign missing owners, track overdue reviews, and identify reviews due within 72 hours.
-
-Automate routine assessments: Activate auto-govern to advance eligible low- and medium-risk use cases through risk analysis, assessment, and mitigation. Airia stops automation when risk exceeds customer-defined tolerance and logs every automated decision and its rationale. Auto-govern is off by default, and a person always provides final approval.
-
 ### [Microsoft fixes Windows Hello issues caused by December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/)
 2026-12-16 · Bleeping Computer
 Evidence: press · single source · full text
@@ -2548,38 +4092,6 @@ Evidence: aggregator · aggregator only · no text
 ### [Accenture Completes Tender Offer for Japanese Cybersecurity Firm GSX](https://news.google.com/rss/articles/CBMivgFBVV95cUxOYVlHVDI5UlFvWHlQcDEyQWNJN3YxMkdvdDJzUDdCUGZJMThfVzRWVUJheE1DcUdvelh3R2VhSk1FbTJaSFVEYVFFclBJQWNxbVRRN1k0dW9Oam10WW5KOGhVT0VIeU11c2FJOWZrQXZmV3FpRlRRRTN1cnlrZ1h4OGdvTkRhN3VhWjlFc21lTGdQbmMyN1Fnbk9ZR3ZhUHFtT3RNcUVKZUpQejdwMWc0eDQ1M1d6WUg5NTByUU5B?oc=5)
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
-
-### [Askeal Starter brings AI and curated OSINT to security teams](https://www.helpnetsecurity.com/2026/12/16/askeal-starter/)
-2026-12-16 · Help Net Security · SentinelOne
-Evidence: press · single source · full text
-
-> They know firsthand the exceptional wealth of knowledge available, but also how difficult it can be to find, understand and apply
-
-As artificial intelligence becomes increasingly integrated into the daily workflows of IT and cybersecurity professionals, the relevance, technical accuracy and traceability of its outputs remain critical. In cybersecurity, understanding the origin of information is essential to making informed operational decisions.
-
-To address this challenge, Askeal has developed a platform that combines artificial intelligence with the expertise of its community of cybersecurity researchers, practitioners and solution providers, as well as curated open-source intelligence (OSINT). Following nine months of beta testing and more than a thousand pieces of user feedback, Askeal officially exits beta with a platform shaped by validated professional needs, offering extended access through its new Starter plan.
-
-A global community of leading cybersecurity experts rallying around Askeal
-
-Knowledge sharing has always been a defining value of the cybersecurity community, whose members dedicate considerable time to sharing their discoveries and expertise to help others.
-
-Having been part of this community for over a decade, Askeal’s co-founders are deeply rooted in its culture. They know firsthand the exceptional wealth of knowledge available, but also how difficult it can be to find, understand and apply. Askeal was created to make this collective expertise more accessible and actionable while giving greater visibility to the minds behind it.
-
-This vision resonates strongly with the cybersecurity community. In just five months, more than 400 contributors from over 50 countries have joined the initiative and are actively contributing their expertise.
-
-The initiative has attracted some of the industry’s most accomplished experts and established solution providers. Among them are Steven Lim, also known as KQLWizard, a Microsoft MVP renowned for his detection rules and threat hunting queries, Christopher Ijams, a cybersecurity engineer with previous experience at the US National Security Agency (NSA), and Microsoft engineers, among other experts. The community also includes vendors such as SmishAlert, a US-based specialist in phishing detection, South Korean threat intelligence company AI SPERA, and European mobile security leader Pradeo, to name just a few.
-
-“The cybersecurity community has never lacked expertise or the willingness to share it. What has been missing is a way to connect this wealth of knowledge with the professionals who need it, precisely when they need it. Askeal brings this collective expertise together and leverages AI to make it actionable. The enthusiasm we see demonstrates that Askeal can fulfill this role of facilitator while ensuring that the people behind the knowledge receive the recognition they deserve,” says Roxane Suau, CEO of Askeal.
-
-A focused solution for cybersecurity professionals
-
-Fast access to reliable information is essential for cybersecurity professionals, whether investigating threats, assessing vulnerabilities, securing IT environments or developing their technical skills.
-
-By drawing on up-to-date expertise shared by the cybersecurity community and cross-referencing multiple vetted sources, Askeal provides technically relevant, well-substantiated information. The platform enables professionals to investigate faster, deepen their understanding of complex subjects and tackle challenges beyond their own areas of expertise, while retaining the ability to verify the information supporting their decisions.
-
-Recognizing the sensitive nature of cybersecurity operations, Askeal is hosted in Europe and guarantees that neither contributor nor user data is used for AI model training. Professionals can thus benefit from the capabilities of AI without compromising the confidentiality of their work.
-
-The launch of Starter marks a new step in Askeal’s broader vision. Looking ahead, the company aims to go even further in facilitating access to the knowledge, tools and services of the cybersecurity ecosystem, enabling professionals to benefit from an increasingly broad range of expertise and operational capabilities within a single platform.
 
 ### [Security through obscurity is over: All software must now be open source](https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906)
 2026-12-16 · The Register Security
@@ -5025,10 +6537,6 @@ OpsAgent is a C++ Windows RAT. Its RTTI namespace (run-time type information, cl
 
 The dead-drop as its primary C2 source. For OpsAgent the dead-drop is not a fallback: it controls whe
 
-### [Case study: Talcott retail annuity transformation](https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3VBRFRQTWJTaXgzSjRVV0pYd0tLcXFEX1FRVl9kaGN5Z2F4QlNRZnRacTFzdU94Sm1yWDhDZTc4SEkwSGpqVjB3alIydl9jSkNHd2pxMi00M3lzYjhPU29LQ0FqRklUNTVwbW1oLXYzdzJYU0JLSzhtejN5Z2RsQWh1RFQ0ZFBDdkl6RHJnQmY3N2NqaUVGNmhTVXpUZkh2Q3R2ZGZIenk2elRJM2c?oc=5)
-2026-12-15 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [Chat Isn't Safer Than Email. It Just Gets Trusted Faster.](https://blog.knowbe4.com/chat-isnt-safer-than-email.-it-just-gets-trusted-fasterchat-safer-email-trusted-faster)
 2026-12-15 · KnowBe4 Blog
 Evidence: first-party · single source · full text
@@ -5227,10 +6735,6 @@ Up to 20% lower Tier 1 workload, freeing capacity for investigations that need h
 
 Close detection gaps around the threats that gained ground in 2026 so your SOC can contain them before they disrupt critical operations in 2027.
 
-### [How dynasty trusts fuel lasting family enterprise success](https://news.google.com/rss/articles/CBMixgFBVV95cUxOYUc1enY1WUFpMXRPN1B3c1BBUWdna2pybFMza3kwNUp3UzA4elUtWmRzNGRDWkJ6YTVhNEsydWlGbWRyVl8xM3N4clljR01kTDhTQkFPaDROOUJpZ1B0a3JwVjg2TjlfVTNSSWZsbF9sUVdnOElyX0plNWZVVC1EeHZiRlVNRlZKUU9rMU5Mem5uUkctMTZoOFhVZXJPYWJyeHFoVlhUREpUNWhyXzM5ZWJ5NUtnUUFsamVtRU91VGhkbjRUWVE?oc=5)
-2026-12-15 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [AI Recovers Typing from Audio](https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html)
 2026-12-15 · Schneier on Security
 Evidence: press · single source · no text
@@ -5360,6 +6864,10 @@ Explore All Posts by Aaron Linskens
 Tags
 
 continuous deployment dependencies Nexus Repository Open Source Continuous Delivery CI/CD Sonatype Nexus Repository artificial intelligence AI
+
+### [Booz Allen Hamilton Holding Corporation (BAH) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YaGNmNG52bkNRNXRObjdobTU2UjZlY1pOMFl5dUQzQUpRWk42R0gwXzNZQktXdlh2Q0lUbFdxdHdCc1c3ZmdMbmYwYmt1cHBH?oc=5)
+2026-12-15 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [G7 Issues New Advice to Boost SME Cybersecurity](https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme/)
 2026-12-15 · Infosecurity Magazine
@@ -5639,6 +7147,10 @@ Evidence: first-party · single source · full text
 
 Default to [Vite+](https://developers.cloudflare.com/workers/vite-plugin/vite-plus/index.md) with the [Cloudflare Vite plugin](https://developers.cloudflare.com/workers/vite-plugin/index.md) for new Workers and supported Vite-based apps. For new JavaScript and TypeScript Workers on Vite+ 1.7.0 or later, use [`@cloudflare/oxlint-config`](https://github.com/cloudflare/oxlint-config#vite) to catch floating promises. Preserve existing toolchains during unrelated changes.
 
+### [NCC Group plc (NCC.L) stock price, news, quote and history](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JVlZxY0lxZHJLV0o5SjdvTkJabld4TElpbXVTTHNza2tJQmZIMFEzWXoxTG5sSmRlNEd6NWcwT25RNlFROERwaFhheWFtSXlmNEZV?oc=5)
+2026-12-15 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [Recommend the Workers Oxlint preset for new Vite+ projects](https://github.com/cloudflare/skills/commit/32d291a9f1c6588fb6278eadae653641a8395b39)
 2026-12-15 · Cloudflare skills (commits/main) · ESET
 Evidence: first-party · single source · full text
@@ -5726,6 +7238,422 @@ Independent technology consultant Steven Eric Fisher also pointed out that the G
 Today, IT teams also need to constantly evaluate what information agents consume, who can modify that information, what external resources they can access, what privileges they possess, and what independent controls exist to prevent unauthorized actions. “For regulated enterprises, these considerations also extend into compliance, change management, third-party risk management and the ability to demonstrate continued control effectiveness,” he said.
 
 This article originally appeared on InfoWorld.
+
+### [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+2026-12-15 · Anthropic News
+Evidence: first-party · single source · full text
+
+> For these reasons, we think the case for mandating embedded evaluation is strongest for risks where the potential harm is severe and where much of the evidence can only be seen...
+
+As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by urging developers to embed evaluators inside their companies with access similar to that of internal safety staff. We have since embedded a team from METR at Anthropic and are expanding our work with other independent evaluators as well. We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.
+
+The most capable AI models could pose serious risks to global security and safety if they are not trained, secured, and deployed with adequate risk mitigations. Right now, only a handful of companies, including Anthropic, are building these models, and governments have limited visibility into how well those companies are managing those risks. Giving ongoing, embedded access to outside evaluators, also known as independent verification organizations (IVOs), can help governments stay informed and, if action is needed, base their decisions on empirical evidence and expert judgment.
+
+This kind of practice is still experimental, and there are many open questions to work through, such as how best to protect security details and trade secrets, and how to build a larger field of qualified IVOs. But with AI capabilities advancing so quickly, governments can’t afford to wait for the field to mature before passing laws.
+
+Here, we lay out seven principles for what we think makes a good embedded evaluation law. At a minimum, such a law should task IVOs with assessing both the risks a developer’s models pose and how well the developer’s safety practices manage them. It should also give governments authority to step in when these assessments show strong evidence of catastrophic risk. We think embedded evaluation laws should apply to frontier developers that pass set thresholds for either AI revenue or spending on AI development, and cover any of their models trained with more than 10²⁵ FLOPs, although we acknowledge that this is an imperfect metric.
+
+Beyond that, we make specific recommendations where we believe the case for them is strong, and outline options where we expect several to work or our thinking is still developing. These principles are a snapshot of our current views. They draw on our experience with outside evaluators, whom we have only recently begun to embed, though the terms of that work don’t exactly match everything we recommend below. We expect our views to evolve—potentially significantly—as we learn more from this work and as AI capabilities continue to advance.
+
+1. Embedded evaluation should focus on a defined set of catastrophic risks from frontier models
+
+Embedded evaluation is an intensive form of oversight. IVOs have an ongoing, on-site presence at a developer, where they assess the risks its models pose during training and internal use, as well as after release. This gives outside experts access to a company’s internal systems and sensitive information, and requires significant time from its staff. For these reasons, we think the case for mandating embedded evaluation is strongest for risks where the potential harm is severe and where much of the evidence can only be seen from inside the company. Laws should have IVOs focus on a limited set of these risks: loss of control, automated AI research and development (including recursive self-improvement), biological weapons, offensive cyber operations, and the security of model weights and other critical technologies that could significantly increase catastrophic risk if stolen.
+
+There are not enough qualified IVOs today to evaluate each of these risks, in depth, for every frontier developer. While the field grows, governments should be able to choose which risks IVOs prioritize across the industry, and should start with the developers furthest along the frontier. We recommend putting loss of control and automated AI research and development first, since both are highly consequential and especially hard to evaluate from outside a company. Requirements can then expand to the other risks mentioned above as the field builds the expertise to assess them.
+
+2. IVOs should review developers’ safety practices and make their own assessment of risk
+
+IVOs should review whether a developer follows its own safety policies. They should also evaluate how well those policies and other safety practices reduce risk. Finally, they should reach their own conclusions about how much catastrophic risk the developer’s models still pose in the areas covered by law.
+
+How IVOs carry out this work will depend on whether there are clear standards to assess developers against. In some areas, like monitoring AI systems and securing model weights, we think shared standards are possible today, though they will be hard to develop. Governments should support that work, and once strong standards exist, IVOs should verify whether developers meet them.
+
+In other areas, like alignment, standards are likely further off because the science is still early and there is no agreement on how to measure risk. Until such standards exist, IVOs will have to rely more on their own judgment, and their work will be more subjective than, say, a financial audit. Developers may sometimes reasonably disagree with what they conclude. IVOs should help others weigh their conclusions by being clear about the evidence behind them and how confident they are.
+
+There are ways to add structure to these assessments besides formal standards. For instance, developers could give IVOs specific safety claims to test, or governments could set common questions for IVOs to answer, which would make findings more comparable across companies. Developing standards for as many areas as possible should still be the long-term goal, but governments should be able to require embedded evaluation and act on what IVOs find without waiting for them.
+
+3. Governments should be able to act on what IVOs find
+
+Governments should have the authority to intervene before a catastrophe occurs, and IVOs can give them independent evidence to decide whether action is justified. For that to work, IVOs need to be able to share their findings with governments securely and without fear of retaliation. Their recommendations can inform government decisions, but they should not be binding on their own.
+
+In most cases, developers should first have a chance to respond to an IVO’s assessment and fix any problems it identifies. As we have advocated in the past, governments should be able to step in if that response proves insufficient, by seeking either fines or, in the most serious cases, a court order to restrict the development, internal use, or deployment of the affected models. When a risk is too urgent to wait for the developer to respond, there should be a faster path where IVOs can alert governments right away and governments can seek an order quickly.
+
+There also need to be guardrails so these powers are applied consistently and not misused. Governments should only restrict models when action is needed immediately to address a catastrophic risk to the public, and developers should be able to challenge these decisions, although in an emergency that may have to happen after the fact.
+
+4. IVOs should have roughly the same access as internal safety staff, with safeguards for sensitive information
+
+To assess risk effectively, IVOs need access similar to that of internal employees who do comparable risk assessments. Governments will need to define what this means in practice, including a minimum level of access. In our experience so far, a few things have been especially important:
+
+Internal models: IVOs should be able to use and test models that are deployed internally, with the same tools and agent scaffolds employees use.
+
+Compute and time: IVOs will often need to run experiments, like testing safeguards or checking a developer’s results. They should get enough compute and time to do this work, and at least as much as an internal team would.
+
+Records and communications: IVOs should have access to relevant internal documents and discussions. It is hard to know ahead of time what those will be, so this likely means broad access rather than a narrow set of pre-approved items.
+
+Employee conversations: IVOs should be able to ask to speak with any employee, and employees should be free to accept or decline. These conversations should not be subject to extra monitoring or restrictions from the developer. Employees should not face retaliation for their choice, and public reports should not reveal who they are.
+
+Ease of access: IVOs should be able to get relevant information about as easily as internal safety teams can, without burdensome processes. They should also have a point of contact who can explain how relevant systems work.
+
+Such broad access needs to come with some protections. If leaked or misused, certain information could compromise user privacy, expose security weaknesses, or make it easier for others to develop dangerous AI capabilities. Developers should be able to withhold a few narrow categories entirely, such as privileged material and customer data. For other high-risk information, such as security vulnerabilities and sensitive research, they should be able to set reasonable conditions on how IVOs access it, for instance by requiring additional approval or limiting access to a small number of evaluators with a clear need. If an IVO believes it has been denied access it needs, it should be able to say so in its reports and bring the dispute to a neutral body, such as an independent board or court, for quick resolution.
+
+IVOs themselves should be held to strong security and confidentiality requirements, including background checks and security training for their staff. They should only ever use the information they receive to assess risk. Governments should help set these requirements, which could develop into shared standards for the field and inform licensing. There may also need to be rules that prevent sensitive knowledge from moving between companies, such as barring an individual evaluator from working at more than one developer at once, or requiring a waiting period before they can take a job at a developer. In the near term, however, governments may need to weigh these rules against the limited supply of qualified evaluators, since overly strict limits could make it hard to staff IVOs.
+
+5. IVO reports should be public, neutral, and grounded in evidence
+
+IVOs should be able to publish their key findings on both internal and released models without the developer’s editorial control, even when those findings are unfavorable. Publishing them would help researchers and the public understand the risks frontier models pose and put pressure on developers to address problems.
+
+IVO reports should focus on what the IVO considers its most important findings, be clear about the evidence behind them, and include substantive information about their methods, confidence, and level of access. Over time, these reports could also help governments assess the quality of IVOs themselves.
+
+Before a report is published, developers should have enough time to review it and flag anything they consider inaccurate or misleading. IVOs should correct factual errors and consider other feedback, but the final report should reflect their own judgment. If a developer disagrees with a report’s conclusions, it should be able to respond publicly.
+
+Developers should also be able to redact sensitive information, but not to hide unfavorable findings. There should be clearly defined grounds for redaction, such as public safety, intellectual property, legal obligations, and privacy, and developers should aim to keep redactions to a minimum. Reports should say in general terms what was redacted and why, and IVOs should be able to raise objections to redactions they disagree with. When a finding is dangerous to publish in full, such as a flaw in a safeguard that attackers could exploit, the report should still describe the problem in general terms and say how serious it is, but leave out details that could cause harm.
+
+Governments may need more detail than a public report can include. If so, they could be allowed to review a less redacted version, but only once strong legal and security protections are in place. A leak could help attackers break into or misuse developers’ systems, or help authoritarian regimes or developers not covered by these laws move toward uncontrolled recursive self-improvement. Any law that gives governments this access should therefore, at a minimum, limit it to a small number of authorized officials, restrict further sharing, exempt the material from public records requests, and only allow access on systems at least as secure as the developer’s own.
+
+6. IVOs should be independent from the developers they assess
+
+Embedded evaluation only works if governments and the public can trust that an IVO’s findings reflect its own judgment. If developers choose and pay their own IVOs, they may shop for lenient ones, and IVOs may be incentivized to soften their findings to win future work. Ideally, IVOs should be funded and selected independently of the developers they assess, for instance through a pooled fund and a neutral process for assigning them. However, this may not be possible everywhere in the short run, and it may be necessary for developers to choose and pay their IVOs directly so that evaluations are not delayed. If so, there should be strong conflict of interest rules. An IVO’s pay and access should never depend on its findings, and both sides should disclose any financial ties, including support like free model credits. Evaluators should also not have a financial stake in the developer and should be kept separate from any other work the IVO does for it.
+
+Developers also need to be able to end an engagement, since they may have legitimate concerns about an IVO’s performance or security practices. To prevent retaliation, they could be required to explain their reasons to the government, have a replacement in place before the outgoing IVO leaves, and provide reasonable severance. If an IVO is responsible for a security breach or serious misconduct, developers should be able to end the engagement right away and explain their reasons afterward.
+
+Embedded evaluators could also come from government, under laws that apply evenly across the industry. This could be a positive approach, since government evaluators would not depend on developers for funding and could bring national security expertise. However, we are still working through what it might look like in practice, including how to make sure sensitive information stays secure and is only used to assess risk, as well as how governments could coordinate to avoid overlapping or unnecessarily burdensome evaluations.
+
+7. Policy should help build a larger and more capable field of IVOs
+
+The success of embedded evaluation depends on having enough capable IVOs to do the work, and today only a handful of organizations have the right mix of AI, auditing, and risk-specific expertise. Developing a market for this work is critically important for the field to attract talent and build capacity. Legally mandated evaluations can help by creating steady demand and by giving evaluators sufficient experience. But developers should not wait for a mandate; we have already started working with embedded evaluators, and we encourage other developers to do the same.
+
+Governments should pass laws quickly, even though the field is still small. AI capabilities are advancing fast, and waiting for more IVOs to emerge before acting could leave serious risks unchecked. From the start, IVOs should be able to raise concerns and governments should be able to take action on them. At the same time, laws should not require more evaluation work than the field can realistically take on. Instead, requirements should phase in as more qualified IVOs become available. One idea we find interesting is for governments to start with pilots, on terms negotiated with developers, so that what they learn can shape the requirements.
+
+Governments will also need ways to make sure IVOs can do high-quality, independent work, without making it unnecessarily difficult for new organizations to enter the field. We think the best way to do this is to license IVOs for the specific risks they are qualified to evaluate, and to renew those licenses based on the quality of their work. These licenses will be valuable, so the process for awarding them should be protected from political influence and should give equal preference to small but qualified evaluators as they do large firms. Grants, training programs, and liability protection for good-faith findings could also help new IVOs get started. And since the same few IVOs may be in demand in several jurisdictions at once, governments should look for ways to recognize one another’s licenses or ratings.
+
+Looking ahead
+
+There remain many open questions, such as what levels of risk and evidence should justify different types of government action, how to judge the quality of an IVO’s work, and who should settle disputes over access and redactions. There are also many areas where we would like to see further technical research, such as tools that let IVOs investigate incidents and test safeguards that involve sensitive data without compromising user privacy.
+
+We will keep working on these as we learn from our own program, and we welcome input from governments, evaluators, researchers, and other developers. We also plan to share more on how embedded evaluation fits into pacing frontier AI development, as part of our Frontier Safety Roadmap.
+
+These open questions are important, but they should not stop governments from acting. We hope these principles can help policymakers pass strong embedded evaluation laws in 2027.
+
+### [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
+2026-12-15 · Anthropic News · Anthropic
+Evidence: first-party · single source · full text
+
+> When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the...
+
+In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible.
+
+The report below focuses on how Claude was used in the operation, and includes a section contributed by Meta about how the actors used its platforms and how Meta responded. OpenAI has published its own report detailing the activity it found and disrupted.
+
+Overview of the operation
+
+In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy. We banned the account, which had been active for about three and a half months. When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the Russian Armed Forces. The operation was run by a team of at least 52 people who worked for a software company registered in Moscow, which our investigation found was serving as a front for the recruitment activity. The actors targeted economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador.
+
+They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500. The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia.
+
+Multiple news outlets have reported on Russian recruitment of foreign nationals across Africa and Latin America, and Amnesty International has said that the practice amounts to human trafficking. Our report adds a view from inside one such operation and shows how it used Claude to manage its recruitment campaign. The tactics we identify in this report are widespread, and this operation is one of many that make use of digital platforms and services and AI models.
+
+How the operation used AI and social media
+
+According to Meta, which contributed its findings to this report, the actors used Facebook, Instagram, Threads, and WhatsApp to target potential recruits. They posed as job recruiters, visa and relocation agencies, and private employers. The actors mainly targeted individuals in Southern Africa, but also tried to recruit people in Asia, Eastern Europe, Latin America, and the Middle East. They tried to move people off Meta’s platforms to websites and Telegram channels, many of which appeared designed to answer potential recruits’ questions and collect applications. Most of the operation’s Facebook pages posted on only one or two days, consistent with a tactic of quickly replacing accounts as they are taken down.
+
+Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business. The actors used Claude to build and maintain software for tracking recruits from when they were first contacted through their arrival in Russia. The company also directed Claude to draft the scripts recruiters used to lure targets, and to plan circuitous travel routes that were designed to ferry recruits from their home countries to Russia while obscuring their destination. Claude was also used to produce the payroll sheets, daily reports, and performance dashboards for the operation’s staff.
+
+Finally, the actors instructed Claude to build a mobile app that monitored recruits’ locations and gave the actors access to recruits’ call logs and text messages. Through the app, recruits also signed documents giving the operation access to a Russian bank account that would be opened in their name after they arrived, from which the operation would withdraw a fee.
+
+How we’re responding
+
+Upon detecting this activity, Anthropic, OpenAI, and Meta banned or suspended the accounts involved. Anthropic also shared indicators with other platforms that the operation had relied on.
+
+At Anthropic, our Safeguards team used what we learned from this investigation to develop new detection methods to flag the network’s activity; we’ve since used these to identify and ban new accounts the actors created after their original accounts were shut down. We’ve also strengthened our existing work in this area, introducing a dedicated policy, detection, and review process for deceptive recruitment activity.
+
+Meta removed the network from its platforms for violating its policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Its teams monitored for and took action against attempts by the network to return, including by developing and maintaining automated systems to detect new violations. They also shared their findings with industry and research partners.
+
+When observed one prompt at a time, most of the operation’s activity on Claude would have seemed routine for a small software company. Its purpose became apparent only when we viewed the activity as a whole—and the actors had spread their work across accounts and teams to make it harder for us to do so.
+
+But this operation and others like it also depend on bad actors having access to a wide range of platforms, including social media sites, cryptocurrency and payment services, messaging apps, and AI models. As a result, no single company can see the scope of an entire operation, and individual account bans aren’t enough to stop these networks. Countering them effectively will take continued collaboration. We’re committed to working with others across the industry to do so.
+
+This report is written in impersonal, sometimes technical language, but we want to emphasize the human implications. The “targets” and “recruits” we discuss are real people who were surveilled and deceived, and we have evidence suggesting that at least 15 of them traveled to Russia, where they may have been enlisted in the Russian Armed Forces. Anthropic and other services must improve their ability to detect and disrupt operations like this one before they reach the people they target.
+
+Anthropic has not directly contacted any individuals targeted by this operation. We have shared details of the activity with the investigative organization INPACT, which has previously published reporting on such recruitment campaigns and has conducted an independent investigation. We also informed international human rights organizations about the incident. These kinds of organizations are well connected with civic communities in the targeted countries, and have the capacity to investigate these activities for possible human rights violations and raise awareness of the actors’ operations in order to disrupt this and future schemes.
+
+We will continue to work across the industry, and with independent organizations such as INPACT, to investigate and disrupt this network and others like it.
+
+Read our more detailed report below.
+
+GTG-23003: Deceptive recruitment as a service
+
+Skip figure
+
+Job ads funnel recruits into a Russian military contract
+
+Paid ads. Paid ads ran on Facebook and Instagram in at least nine countries. An ad promising $15,000 as a one-time payment and $2,500 per month. It is an ad for ReloCare (formerly OneClickVisa) from the Meta Ad Library, with a fake testimonial and an AI-generated image.
+
+Chat and CRM. The ads led to interactions on Facebook Messenger, WhatsApp Business, and the operation’s website. Leads and conversation histories were stored in a CRM. Three ads lead to Facebook Messenger, WhatsApp Business, and the operation’s website, which merge into 1,153 leads from $390 in ads on a single day, August 27, 2026.
+
+Bot recruiter. The Skala bot presented itself as a human recruiter and collected contact and passport details. “Hi, my name is Andrey. I am a senior manager at One Click Visa.” The name changes through ten names. The bot then asks for a phone number and email, and for a photo of the passport data page. An illustration based on the bot’s script.
+
+Human recruiter. A recruitment manager took over from the bot. The operation employed at least 52 people. Each manager’s quota was 30 leads per day. Each had to deliver at least 3 recruits to Russia per month.
+
+App downloaded. Managers directed recruits to install the OneClickVisa app from outside the Google Play Store. The app tracked recruits’ location and showed a bank balance that only “unlocks” upon arrival in Russia. In the app, recruits signed over future bank account access to the operation. Permissions recruits had to accept switch on one by one: geolocation, camera, microphone, contacts, SMS, call logs, and bank account.
+
+Recruits travel. Handlers traveled with recruits on “multi⁠-⁠hop” routes through other countries. A map of flight routes from southern and central Africa to Moscow, some by way of Kuala Lumpur, Hong Kong, or Kigali.
+
+Military contract. Recruits were offered noncombat work. But based on the records we reviewed, they were meant to be enlisted in active combat when they arrived in Russia. Work: offered noncombat roles such as drivers, plumbers, and technicians; meant to be enlisted in active combat. Payment: offered a one-time bonus of $15,000, paid on arrival; never intended to be paid in full. Salary: offered $2,500 a month; we could not verify whether it was paid.
+
+Military contract. The records we examined show how far people got in the pipeline. About 190 people entered the pipeline in September 2026. At least 61 were processed for visas. At least 15 were recorded as having arrived in Russia. One was recorded as having enlisted.
+
+Recruits become recruiters. A promised $1,000 referral bonus encouraged recruits to become recruiters themselves. The bot’s script: “If someone from your link arrives and signs the contract, you get $1,000.” One recruit leads to the next, with $1,000 promised for each.
+
+How Claude was used. Claude was used as the operation’s “back office,” mainly for the technical and administrative work of running the business. Claude connects to four steps. Chat and CRM: built and maintained the CRM. Human recruiter: drafted scripts, payroll sheets, and reports. App downloaded: built and maintained the app. Recruits travel: helped plan routes.
+
+Requests Claude refused. In several cases, Claude refused to carry out requests. Four requests stop short of Claude: falsify a Zimbabwean bank statement, copy a Russian tourist voucher, create fake guarantee letters, and add military content to promotional materials.
+
+Details of the operation
+
+This fall, Anthropic’s Threat Intelligence team detected and disrupted a Russia-based operation’s use of Claude to recruit foreign nationals into one-year contracts with the Russian Armed Forces to support the war against Ukraine. The targeted individuals were economically vulnerable job-seekers from low-income countries such as Zimbabwe, Eswatini, the Democratic Republic of Congo, Botswana, Ecuador, and at least 10 others. We refer to the actors behind the operation as GTG-23003 and are monitoring our services to ensure they don’t return to Claude. (Generative Threat Groups, or GTGs, are our internal designators for actors we’ve observed misusing our models.)
+
+Through our investigation, we found that the recruitment process generally begins with paid advertisements, which funnel people into conversations with AI chatbots masquerading as humans, and then with human recruiters. The recruiters direct targets to download an Android application called OneClickVisa to complete the process.
+
+We assess with high confidence that this particular operation was developed and managed by Skala Technologies LLC, a software services company registered in Moscow. Our investigation found that this business was a front for the military recruitment operation. According to documents we reviewed, Skala is paid for each candidate who is successfully enlisted in the Russian Armed Forces; it withdraws funds from Russian bank accounts opened in recruits’ names, and receives payments from a volunteer defense society. It charges around 2.4-3.4 million Russian rubles (RUB)—approximately $29,000-$41,500 USD, based on recent conversion rates—for every person it delivers to Russia. The actors also ran an associated influence-operations campaign through a network of news sites designed to stoke pro-Russian sentiment among audiences in specific African nations.
+
+Based on the records we examined, about 190 people entered the recruitment pipeline in September 2026, when we first detected and disrupted the activity. At least 61 were processed for visas, and at least 15 were recorded as having arrived in Russia. One person was recorded as having enlisted in the Russian Armed Forces.
+
+How Claude was used in the operation
+
+The actors used Claude to build and help maintain the operation’s software systems. This included a self-hosted customer relationship management (CRM) system designed to track the recruitment pipeline from targets’ first interaction with advertisements through their arrival in Russia and enlistment in the Russian Armed Forces. The tool also scored and tagged prospective recruits by “travel readiness”—for example, whether they had a passport. Inside the CRM, an AI agent called “Skala bot” created the client cards that recruiters used to manage their accounts day-to-day. The main recruitment criteria appeared to be a composite score assigned to the individuals based on criteria like nationality, level of interest, and travel readiness.
+
+In addition to using Claude to build and maintain the CRM and its backend, the actors asked it to draft scripts in three languages (English, French, and Spanish) for recruitment managers to use and to help recruiters find transit routes where recruits were less likely to be stopped or turned back.
+
+The actors also used Claude to develop and maintain the OneClickVisa app. Recruits were required to grant the app a variety of permissions that allowed it to track their locations, capture images of them, and access their call logs and SMS messages. The actors also directed Claude to build a screening module called “Export to FSB” that checked recruits’ names, birthdates, and passport details against a database maintained by Russia’s Federal Security Service (FSB), as well as an employee wallet and virtual card system based on the Tether stablecoin (USDT) issued on the TRON blockchain. All of these tools were managed through the Skala CRM platform.
+
+Finally, the actors asked Claude to help manage operations for a staff of at least 52 people, around 30 of whom were salaried employees based in five offices in Moscow. That included creating payroll sheets for the employees (who were paid in cryptocurrency, which was later converted into cash); formatting daily plans, reports, and metrics for the teams; and creating the dashboards that tracked the number of recruits each manager was handling.
+
+In several cases, Claude refused to carry out requests, including when it was asked to falsify a Zimbabwean bank statement to show proof of funds (which is required by some border agencies), to produce an exact copy of a Russian tourist voucher, and to create fake guarantee letters for recruits. The actors initially got Claude to produce and edit promotional materials for the company, but it refused when it was asked to incorporate military content into those materials.
+
+How Meta platforms were used in the operation
+
+Meta shared the following statement with us on how its services were used in the operation:
+
+On Meta’s platforms, this effort used Facebook, Instagram, WhatsApp, and Threads to attempt to recruit foreign nationals to serve in the Russian armed forces. The network targeted men in economically distressed regions, communities with existing ties to Russia (such as diaspora groups and foreign students), and online forums where individuals sought work abroad. The operation targeted audiences in a number of regions. The primary focus was Southern Africa, but we also observed attempts by the network to recruit individuals in Asia, Eastern Europe, Latin America, and the Middle East. The shifting focus could suggest the people behind this campaign were testing new recruitment pools as Meta disrupted their activity.
+
+The campaign’s accounts presented themselves as job recruiters, visa and relocation agencies, and private employers. They posted into student groups, job-seeking groups and other spaces where people look for work abroad. Variations of the same recruitment text and imagery were reposted with minor localized adjustments and across multiple languages. Most efforts included deception attempting to hide the military nature of the contract. Instead they promised civilian work, sign-up bonuses of $10,000-$18,000, monthly pay of $2,500-$3,000, paid flights and visas, and a path to Russian citizenship. Others were openly military, offering “contract service” with Russia's Ministry of Defense in non-combat zones. Like many persistent actors that Meta disrupts, this campaign tried to avoid detection by methods including employing proxy infrastructure and text obfuscation. To enable persistence in the face of continuous enforcement, campaign assets were likely intended to be short-lived—for example, the majority of its Facebook Pages posted on only one or two days—which is consistent with the “burn-and-replace” strategy documented in other reporting.
+
+The campaign sought to divert users to off-platform websites and Telegram channels for recruitment. Many of these sites and channels appear designed to answer prospective candidate questions and collect applications. About half the websites used domains which appear to have been registered specifically for recruitment, with recruitment-themed names in several languages and mostly built on cloud-based website publishing and deployment services.
+
+We removed the network for violating our policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Shortly thereafter, we shared indicators about this network with threat intelligence researchers, which helped inform reporting published by the broader security community throughout the year.
+
+We were later approached separately by both Anthropic and OpenAI, who each flagged activity on their respective services, which they believed to be engaged in recruitment activity across internet platforms. We corroborated their reporting and shared information we had gathered on this network to date.
+
+No single company can stop this activity alone. Disrupting operations like this takes a whole-of-internet response: platforms, messaging services, hosting and domain providers, researchers, civil society, and governments sharing signals quickly and acting on them together.
+
+Recruitment pipeline and tactics
+
+The recruitment funnel began with paid job advertisements, served in at least nine countries, on social media platforms including Facebook and Instagram. Targeted individuals were then funneled to direct message conversations on WhatsApp, Facebook Messenger, and Telegram, first with the Skala bot and then with human recruitment managers. The recruitment managers then directed potential recruits to install the OneClickVisa app, where they would submit their passport and payment details.
+
+The actors also turned to Claude to find high-traffic WhatsApp, Facebook, and Telegram groups in the targeted regions to join, in which recruiters would post the deceptive job listings and have conversations with targets. For example, on August 11, 2026, one of the recruiters asked Claude how to find people in Botswana and received information on several groups, including a Facebook group called “Zimbabweans in Botswana.”
+
+We reviewed a marketing report for a single day—August 27, 2026—that showed that the operation spent $390 on ads that generated 1,153 leads at a cost of $0.34 per lead. On this one day, across two offices, the ads led to 2,326 messages, 29 recruit files opened, 16 passports collected, and seven app registrations. Reports from the staff dashboard showed that each manager had a quota of 30 leads per day and needed to deliver at least three recruits to Russia per month. The marketing team had a target of 1,000 leads per day.
+
+The OneClickVisa app
+
+The OneClickVisa Android app appears to be the primary way the operation collects documents and payment details from potential recruits. Recruits submit their bank account details and sign a number of documents in the app, including one that transfers future bank account access and power of attorney to the organization. The app also shows recruits a balance of approximately $13,500-$15,000 that “unlocks” only upon arrival in Russia. The app is not available on the Google Play Store; recruits are given detailed instructions on how to install it outside the store.
+
+Our investigation found that OneClickVisa also functions as a surveillance tool. It requires recruits to accept a variety of access permissions—including geolocation, camera, microphone, contacts, SMS, and call logs—before they can use it. On one occasion, the app helped the company identify the last known location of a recruit who had “gone dark.”
+
+We obtained a copy of the app’s installation file and performed a static analysis, in which we examined its code without running it. This analysis showed that the app was built to let its operators track and control the phone it’s installed on. The app responds to 35 commands, which trigger 26 different actions. Beyond capturing the user’s location, call, and SMS data, its operators can see a list of apps installed on the phone, take photos and screenshots, and record up to five minutes of audio at a time. They can also put the phone into “lost mode,” in which it sends its location to them about every 30 seconds, displays a full-screen “DEVICE IS LOCKED” banner, and sounds an alarm.
+
+The app appears to require users to give it access to Android’s Accessibility Service—a feature designed to help people with disabilities use their devices, which can allow an app to read what’s on the screen and perform actions on the user’s behalf—although its code doesn’t enforce this. With this access, the app can make itself difficult to remove by automatically backing out of the settings screens needed to uninstall it. If the user grants Device Administrator permissions, the operators can also remotely lock or wipe the phone.
+
+Finally, the app monitors the phone’s motion sensors and sends a report to its backend server when the phone hasn’t moved for 90 minutes between 9 a.m. and 6 p.m. in the phone’s local time, possibly to identify when the user has left it behind.
+
+We’ve attached a YARA rule (a set of patterns used to identify and classify files) to this report to help security teams detect the app’s files.
+
+The operation’s payment flows
+
+Recruits are promised a one-time bonus of $15,000—paid upon arrival in Russia—and a salary of at least $2,500 per month (some of the operation’s materials advertised a salary of $45,000 per year). Recruiters are promised a $1,000 bonus for each additional person they recruit and deliver to Russia. Payment is withheld until recruits arrive in Russia. Based on the financial modeling records we reviewed, the $15,000 bonus was never intended to be paid in full. We weren’t able to verify whether the recruits received the promised salaries.
+
+The operation uses ordinary remittance and mobile money services to make payments. We observed efforts to move money through platforms like MoneyGram, Western Union, Paysend, Remitly, Orange Money, WorldRemit, Mukuru, and EcoCash. For smaller amounts, the operation also uses virtual cards.
+
+The organization appears to make money in two ways. The first is a “company fee” of around 2.4-3.4 million RUB (approximately $29,000 to $41,500) per recruit. After a recruit arrives in Russia, a Russian bank account, over which the company has power of attorney, is opened in their name. The company takes its fee out of this account; we weren’t able to determine who initially deposits the funds. The fee covers the recruit’s bonus of $10,000 (lower than the $13,500-$15,000 initially promised to them), their insurance and travel costs, as well as a bonus for the recruitment manager. The second is a payment of 500,000 RUB (approximately $6,100) made through a Russian volunteer defense society called DOSAAF for each candidate who is successfully enlisted in military service. These payments are routed through two intermediary LLCs: Consul Group LLC, a Moscow-based company run by one of the operation’s staff, and RamSar LLC, a Kazan-based recruitment agency that has a contract with the Tatarstan branch of DOSAAF. Both sources of income are described in the documents we reviewed, but we could not confirm whether these sums corresponded to actual payouts made to the company.
+
+For its own operations, the company centralizes its payments through USDT wallets on the TRON network and uses over-the-counter money-changing channels to convert the cryptocurrency to cash. Recruits’ flights are paid for via corporate travel booking accounts held in the names of several individuals and companies; based on the records we reviewed, we could not determine the account holders’ connection to the operation or whether they knew about it. Recruits’ in-app documentation is issued under the name of an Indonesian company, which we believe to be a shell company involved in the operation.
+
+How recruits travel to Russia
+
+In one of the documents we reviewed, the actors laid out the different “multi-hop” routes the operation uses to ferry recruits to Russia. For example, a recruit might travel from Zimbabwe to Russia through countries like South Africa, China, Kenya, Rwanda, Botswana, Tanzania, Malawi, Sri Lanka, Laos, Mauritania, Singapore, Benin, or Togo. In several instances, the actors asked Claude to model the journeys. We used this information to reconstruct the routes on the map below.
+
+Skip figure
+
+“Multi⁠-⁠hop” routes recruits take from their home countries to Moscow
+
+Origins. In one of the documents we reviewed, the actors laid out the “multi⁠-⁠hop” routes they used to ferry recruits to Russia. A map from southern Africa to Russia. Cameroon, DR Congo, Zimbabwe, and Botswana are marked as home countries, Russia as the destination, and the countries between as transit.
+
+Buses. We saw records of bus journeys within Zimbabwe, and from Harare to Zambia and Tanzania. Bus routes run from Gweru to Harare, and from Harare to Lusaka, Zambia, and Dar es Salaam, Tanzania.
+
+Border checks. Several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. The OneClickVisa app tells recruits: “Do not mention Russia, especially military topics.”
+
+Regional flights. Recruits “wait their turn” in hotels in places like Harare and Johannesburg. They travel with handlers, sometimes in business class, to avoid being profiled at airports. Flight routes run from Harare and Maun to Johannesburg, and from Gaborone to Entebbe.
+
+Travel through Asia. Some routes run through Asia. We saw one itinerary that had a recruit travel from Nairobi to Moscow via Kuala Lumpur. Flight routes run from Johannesburg to Kuala Lumpur and Hong Kong, from Nairobi to Kuala Lumpur, and from Kuala Lumpur and Hong Kong to Moscow.
+
+Costs and bribes. The operation’s financial records indicated how much some of these journeys cost. Priced routes, which cost 189,500 to 325,000 RUB (approximately $2,300 to $3,960), run to Moscow by way of China, the Philippines, Nairobi, and Dar es Salaam.
+
+Costs and bribes. The actors had set aside funds for bribes at transit hubs. We did not see evidence that any bribes were paid. The route sheet itemizes a bribe of $100 to $200 at each of eight hubs: Johannesburg, Gaborone, Lilongwe, Dar es Salaam, Nairobi, Kigali, Kuala Lumpur, and the Philippines.
+
+Into Moscow. We observed records of flights from Johannesburg to Moscow. Recruits passed through Sheremetyevo airport. Four flight routes end in Moscow, from Kuala Lumpur, Hong Kong, Kigali, and Johannesburg. At least 15 recruits were recorded as having arrived in Russia.
+
+Onward travel. We also saw records of travel from Moscow to two remote towns in the Khanty⁠-⁠Mansi region. A line from Moscow to Nizhnevartovsk, which appears to be the location of a military recruitment department, and on to Raduzhny, which appears to be where some recruits were taken to receive tax and pension numbers and Russian bank accounts.
+
+How Claude was used. The actors used Claude to help plan the journeys. Three things the actors asked Claude for: to model the journeys, to help find transit routes where recruits were less likely to be stopped or turned back, and to rehearse cover stories for border agents.
+
+All of the routes. The routes, which we reconstructed from the operation’s “Current Routes” sheet, ticket lists, and ledgers. Every route on the map at once, with a moving dot for each journey.
+
+During the journey, recruits “wait their turn” in hotels in places like Harare, Zimbabwe, and Johannesburg, South Africa. The actors also set aside funds for recruits to issue travel bribes—the documents we reviewed suggested the operation had around six or seven “bribe-ready” routes—and they made note of any routes that were “blocked” based on recent failed trips. (However, we did not see evidence of any bribes being paid.) For example, several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. As early as March 2026, Zimbabwe’s foreign ministry had warned citizens about Russian recruitment schemes; in August 2026, the local outlet CITE reported that in June a Russian national was arrested at Harare airport, and a recruit was stopped before they could board a flight.
+
+Members of the operation used Claude to rehearse cover stories for recruits to use with border agents. The OneClickVisa app also tells recruits, “Do not mention Russia, especially military topics.” Recruits travel with handlers; sometimes, they are booked on business-class tickets as a countermeasure against profiling at airports.
+
+Flight activity was tracked and recorded in the CRM. For example, we observed records of flights from Johannesburg to Moscow and, for at least one recruit, a dated itinerary from Nairobi, Kenya, to Moscow via Kuala Lumpur, Malaysia. We also saw records of local bus journeys in Zimbabwe and onward travel from Moscow to two remote towns in the Khanty-Mansi region: Nizhnevartovsk and Raduzhny. Nizhnevartovsk appears to be the location of a military recruitment department (or commissariat); Raduzhny appears to be where some recruits were taken to receive tax and pension numbers and a Russian bank account.
+
+Contact with the FSB and the Russian military recruitment apparatus
+
+The records we reviewed confirmed that the operation had been in frequent contact with the Russian military commissariat and the FSB border service (or border patrol), largely through paperwork submitted for FSB vetting and border entry. However, we found no evidence that either government entity directs or finances the company.
+
+The actors instructed Claude Code to draft lists of recruits based on passport data stored in the CRM and described the lists as intended for submission to the FSB and a specific military commissariat. We reviewed scans of two letters that appeared to be from military recruitment bodies asking border officials to admit specific people with African names “for military service recruitment selection.” The actors were working on these scans on the same day that some recruits were expected to arrive in Moscow, according to the CRM. We could not independently confirm whether these letters were genuine government documents.
+
+Direct coordination between the FSB and military recruitment operations has been reported previously. In February, the investigative journalism outlet The Insider published intercepted communications showing that a recruiter for one such operation directly communicated with FSB border control units at Sheremetyevo airport—the same airport that recruits from this operation passed through.
+
+How the operation attempted to evade detection
+
+The actors tried to hide their activities from us and from other platforms in a variety of ways. They ran the ad campaign through Facebook Business and Ads accounts purchased from third-party resellers using cryptocurrency. Members of the operation wrote in their exchanges with Claude that the accounts were “constantly getting banned,” but they continued to purchase new ones. They also created WhatsApp numbers using rented virtual phone numbers.
+
+To hide where they were working from, the actors routed employees’ internet traffic through at least 40 separate relay servers (known as proxies), so that each employee appeared to be connecting from a different location. They also used “anti-detect” browsers, which made each account appear to be operated on a different device, so that platforms couldn’t tell that the accounts were being worked on from the same computers. And they asked Claude for other ways to cloak their activities—for example, by serving IP addresses associated with Facebook’s page crawlers an error page, while serving ordinary visitors the actual advertisement. Around August, the operation rebranded its public-facing company name from “OneClickVisa” to “ReloCare” and ran ads positioning ReloCare as a separate, legitimate business, as another way to conceal its activities.
+
+An accompanying influence operations campaign
+
+In parallel, the actors used Claude to help build a network of news sites targeting members of nations the operation recruited from, such as Zimbabwe. We did not see Claude being used to write articles for these sites. The stories these sites published were largely friendly to Russia and uncritical of the Zimbabwean and other African governments. All of the websites shared “Russia-Africa corridor” narratives designed to highlight the expanding trade, logistics, and financial networks connecting Russia and African nations. Examples of recent headlines include “Trump Says Thanks to Russia for Diesel Deal,” “The Diesel Diplomacy, Trump’s Unexpected Pivot Towards Moscow,” and “Shifting Sands: Russia’s Growing Diplomatic Weight in the Middle East.”
+
+We did not find any evidence to suggest that the authors of these articles were real people or known journalists in the region. We performed a reverse image search on the profile photo of one of the supposed journalists and found that it was a stock image; the X account associated with that person belonged to someone else entirely.
+
+We assess with high confidence that this network of websites is part of an influence operation that aims to paint Russia in a positive light and as a friend to African governments. The email sign-up forms on these websites allow the operation to build an audience of people who are open to these narratives, and who may be prime targets for recruitment or to serve as recruiters themselves.
+
+One of the posts we reviewed was an “independent” news article about OneClickVisa titled “OneClickVisa Launches Mobile App, Cuts Visa Wait Times for African Travellers.” This suggested to us that one of the functions of the network was to provide third-party legitimacy for the OneClickVisa brand.
+
+The evidence we reviewed showed that all of this activity was coordinated by the OneClickVisa operation. The three domains we looked at—zw-today[.]com (“Africa’s independent voice”), zim-daily[.]com (“Daily dispatches from Africa”), and afri-beat[.]com (“The pulse of the continent”)—all share the origin server 158.255.3[.]189, the same Hostkey server that serves the oneclickvisa[.]pro domain.1 The zim-daily and afri-beat domains were also registered on the same day, a few seconds apart. The sites all use the same design templates and section titles (Briefing, Africa, Russia, BRICS, Energy, Security, Trade, and Research). And some articles, such as one called “Digital Sovereignty and the Global South: Lessons from the Moscow Forum,” appear on all three websites under an identical URL slug and ID suffix (01d678).
+
+The company behind the operation
+
+Our investigation found that the company behind the operation is Skala Technologies LLC, a software company registered in Moscow that appears to be wholly owned by an individual named “Rybnikova Valentina Ivanovna.” The recruitment operation is older than the company itself. Registration records show that the OneClickVisa infrastructure was set up about six months before Skala Technologies formally existed.
+
+On its website, OneClickVisa presents itself as a travel agency with over 10 years of experience. However, WHOIS records show that the operation’s primary domain, oneclickvisa[.]pro, was registered only on January 18, 2026. Two days later, on January 20, crmocv[.]ru was registered at the registrar reg[.]ru. This is the domain where recruiters accessed the CRM they used to manage the recruitment pipeline.
+
+Skala Technologies LLC was registered as a company on July 23, 2026. Its Skala-branded domains were registered over the next two months: skalafoundation[.]ru, registered at reg[.]ru on August 3, followed by skalafoundation[.]com on August 20. The latter resolves to 158.255.3[.]189, the same Hostkey server in Moscow that serves the CRM, along with other OneClickVisa and ReloCare domains.
+
+The company’s public website, skala-tech[.]com, was registered on September 29, 2026. It describes a technology platform for businesses and makes no mention of recruitment, visas, or relocation.
+
+The company purportedly sells seven products. Five are sold under the Skala brand name: a PC operating system and a corresponding Android OS, a data aggregator, a secure messenger system, and custom firmware for routers. The other two products are sold under the OneClickVisa (or ReloCare) brand name. One aggregates various financial technology platforms to support financial services and monetary transactions; the other is a back-office CRM system sold as business-to-business (B2B) subscription software. Skala is in the process of trademarking these products with Rospatent, the Russian federal intellectual property service.
+
+We found a number of domains associated with this operation. Eight of the domains support its core infrastructure: oneclickvisa[.]pro, oneclickvisa-app[.]pro, oneclickvisa[.]net, relocare[.]app, crmocv[.]ru, skalafoundation[.]com, skalafoundation[.]ru, and skala-tech[.]com. The other nine are a fleet of look-alike sites: onevisa, allvisa, moveflow, primevisa, visapath, visanova, and visaforge[.]click, plus visalinker[.]biz and visiox[.]club. Six of these domains were traced back to a single server, hosted in Moscow, whose reverse DNS resolves to oneclickvisa[.]pro—the operation’s primary domain.
+
+The operation’s Moscow offices have different location codes, each with a designated manager and departments for marketing, visa processing, IT, greeters (individuals who welcome recruits on arrival in Russia), and finance. The organizational diagram below shows how the operation is structured, based on the company’s CRM.
+
+Public reporting by All Eyes on Wagner mentions an actor named “Boris Malikov,” who also appears on our staff diagram. This individual appears to be a Russian national who posts offers to join the Russian Army on WhatsApp for Kenyan job-seekers. Members of the investigative organization INPACT posed as African nationals desperate for work on such channels, and Malikov offered them the option to enlist or become field recruiters, which matches the operational tactics we’ve detailed here. Based on this investigation and the documents we reviewed, we believe the “Boris Malikov” in our investigation is the same individual as in the INPACT investigation.
+
+Mitigations and next steps
+
+We banned the accounts associated with this operation as we identified them, and we’re continuing to monitor for attempts to return to Claude. We’ve shared indicators from the investigation with government authorities and other platforms the operation relied on so they can investigate and take action on their own services, and we are publishing the indicators of compromise (IoCs) alongside this report.
+
+When a deceptive operation is broken into small tasks, each one can seem innocuous on its own. The operation bought ads on Meta platforms, messaged recruits on several apps, moved money through remittance services and cryptocurrency, booked flights through corporate travel accounts, and built its software with multiple AI tools. When a provider cut off access to one part of the operation, the actors adapted. For example, they created new ad accounts when older ones were banned and rebranded from OneClickVisa to ReloCare partway through the operation.
+
+Much of what the actors asked Claude to do seemed like routine work for a small software company: building a CRM, debugging an Android app, formatting payroll sheets, and so on. Claude refused some requests, such as falsifying a bank statement or copying an official travel voucher, but the purpose of the operation became apparent only when we viewed the activity as a whole. Our Safeguards team has developed new detection methods to flag this network’s activity, and we have already used them to ban new accounts the actors created. We now handle deceptive recruitment as its own area of enforcement, with a dedicated policy and review process, so that we can act on networks like this one more quickly and consistently.
+
+Disrupting such networks will take coordinated work among governments, technology companies, and civil society. For our part, we are committed to sharing threat intelligence with the relevant state and civil bodies and technology platforms so we can each investigate and take action against these actors, and better defend against their tactics.
+
+We will keep working with partners to act on what we learned from this investigation, and to disrupt this and similar networks.
+
+Download the GTG-23003 Indicators of Compromise and YARA rule here.
+
+### [Bringing Salesforce into Claude](https://claude.com/resources/articles/salesforce-in-claude)
+2026-12-15 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their...
+
+Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 skills for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
+
+Sellers often spend hours of their day on meeting prep or follow-up work from customer meetings by manually assembling information scattered across Salesforce, email, call recordings, and Slack. With the new plugin, Claude does that administrative work and updates Salesforce once the seller approves.
+
+The plugin also has two connectors that enable sellers to begin using it once an admin connects Salesforce and they sign in. With the Salesforce connector, Claude can read Salesforce data and act on it: summarize an account’s history, update opportunities, log calls or create follow-up tasks. The Slack connector covers deal-channel summaries and account-team threads that the skills can read and write. When sellers use the plugin for the first time, a setup skill identifies their tools and connectors and creates a Claude Artifact tailored to their role and book of business.
+
+How sellers can use Salesforce in Claude today
+
+Start the day with a brief. Each morning Claude delivers a personalized brief that includes the day’s meetings, deals closing soon, at-risk opportunities, and unread threads that need a reply. Once scheduled, it runs in the background and can be accessed anywhere with Claude, including on the go with the Claude app. From the brief, sellers can tell Claude to push a close date, change a stage or add a follow-up task, and Claude will make the update in Salesforce. On Fridays, the brief wraps the week and drafts an update for the seller’s manager.
+
+Prep for a call. A seller can ask Claude to prep for their next meeting and it pulls the brief from Salesforce, Slack, and email: open opportunities and where each stands, what the account team discussed this week, unanswered threads, and questions still open from previous calls. If it finds stakeholders in those threads who aren’t in Salesforce yet, Claude adds them as contacts on the account.
+
+Review a deal and build the close plan. Pointed at an opportunity, Claude scores the deal against the team’s methodology, considering qualification gaps, stakeholders they haven't met, and factors putting the close date at risk. Ask it to keep going and it drafts the business case and a dated mutual close plan, fills in the qualification fields, and adds the missing stakeholders as contact roles. All this is saved to the opportunity once it’s been approved.
+
+End every meeting with Salesforce updated. After each call, Claude turns the transcript or the seller’s notes into a follow-up email, a summary for the deal channel in Slack, and drafts opportunity updates like next steps, stage, and close date, for the seller to review.
+
+Review pipeline and share forecasts. A seller can ask for a pipeline view and Claude builds an interactive dashboard showing coverage by stage, deals most likely to slip and why, and drill-down by account. From the dashboard, a seller can tell Claude to move a close date or change a stage, and Claude updates the record in Salesforce. Dashboards can be shared with leadership or the team, and Claude can draft the forecast narrative in the format leadership expects. Sales leaders can run the same views across the team.
+
+Built on an organization’s existing permissionsSalesforce remains as the system of record. Sellers sign in with their Salesforce credentials and Claude reads only what their permissions allow. By default, Claude asks the seller to approve each proposed change before it’s written. On Team and Enterprise plans, we don’t train our models on your data by default.
+
+Admins connect Salesforce once for the organization and choose which groups get the plugin.
+
+How sales teams use Salesforce in Claude
+
+Anthropic customers GitLab, Siemens, and Legora have deployed Salesforce in Claude to their organizations, and 14,000 Salesforce sellers use it in their work. Here’s what they’ve told us about using Salesforce in Claude:
+
+“With Salesforce in Claude, our sellers turn live data into meeting briefings in seconds instead of hours. As our sales team grows, every new rep starts with a full picture of the law firms we serve.”
+
+“With Salesforce in Claude, sellers can start the day with the pipeline review already done and the account history already there. That time goes straight back into customer conversations.”
+
+Getting started
+
+Salesforce in Claude is generally available on Team and Enterprise plans. The Salesforce MCP is available to install directly through the marketplace today. To install the plugin, admins can request access through AgentExchange and connect Salesforce once for their entire organization. For admins, we have a setup guide with instructions on how to turn this on for your org. For sales leaders, we have a guide on running an effective sales organization with Claude.
+
+This article was updated on December 15, 2026, to reflect that Salesforce in Claude is now generally available on Team and Enterprise plans.
+
+### [Making Claude Science easier to use and share](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
+2026-12-15 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it
+
+Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Search scientific databases, run hours-long analyses and GPU jobs on your own computing clusters, and turn raw data into reproducible figures. Every figure comes with the code that made it, so you can check how you got there.
+
+Moving into Claude also makes Claude Science (opens in new tab) easier to use. On Team and Enterprise plans, you can now share your work so colleagues can pick up where you left off. There’s no separate software to install, and once you’re set up, you can check in on long-running analyses from another computer or the Claude mobile app.
+
+Claude Science has been used across fields such as astrophysics, chemistry, and physics:
+
+Astrophysics (opens in new tab): Built the first full-sky ultraviolet map by combining and calibrating surveys that each cover only part of the sky, then predicting the roughly one-third that had never been observed. It took several days, compared with weeks by hand.
+
+Chemistry (opens in new tab): Processed and interpreted raw data files from a routine quality-control sample in under 25 minutes. Its results matched the lab's own processing, with purity measured at 96.4% versus the lab's 96.33%.
+
+Physics (opens in new tab): Computed a nine-loop scattering amplitude from a simple prompt, one loop past the previous record. A physicist who helped set that record verified the result.
+
+We’ll keep adding new capabilities built specifically for scientific research. As we shared with app users and admins earlier this month, the standalone Claude Science app will be available until December 16, 2026, on Pro, Max, Ultra, and Team plans, and until January 8, 2027, on Enterprise plans.
+
+How to move existing work
+
+Your Claude Science app work won’t be deleted when access to the app ends. This work is saved on the computer or server where the Claude Science app is installed, not in your Claude account, so Anthropic can’t move it automatically. To move your projects, chats, files, and project memory into Claude, go to claude.ai/move-claude-science (opens in new tab) on the computer where you used the app.
+
+Pro, Max, and Ultra plans: You can move your work at any time.
+
+Team and Enterprise plans: Your admin may need to allow moving your work first.
+
+If you connected lab machines or clusters, you’ll need to set them up again (opens in new tab).
+
+Availability
+
+Claude Science is in beta and included in paid plans, with no change to pricing.
+
+Pro, Max, and Ultra plans: Turn it on at claude.ai/science (opens in new tab).
+
+Team and Enterprise plans: An owner can turn it on in organization settings (opens in new tab), and an admin may need to allow connections to your lab’s computers. Then, members can turn it on at claude.ai/science (opens in new tab). If it isn’t available to your organization yet, see our FAQ (opens in new tab).
+
+For life sciences research
+
+Add the life sciences plugins (opens in new tab) to connect Claude to databases like PubMed, UniProt, and GEO. Organizations that do biology research can also apply (opens in new tab) to our Life Sciences Verification Program (opens in new tab), which adjusts the safeguards Claude uses so their teams can do a wider range of work.
 
 ### [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report)
 2026-12-15 · Anthropic Research · Anthropic
@@ -6394,422 +8322,6 @@ Zhengdong Wang authored this piece, with research direction from Marina Favaro a
 Suggested citation
 
 @techreport{wang2026evidence, author = {Wang, Zhengdong and Favaro, Marina and Clark, Jack}, title = {Evidence from scaling agents at {Anthropic}}, institution = {The Anthropic Institute}, type = {Technical Report}, year = {2026}, month = dec, url = {https://www.anthropic.com/institute/scaling-agents} }
-
-### [Policy principles for embedding independent evaluators in frontier AI companies](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
-2026-12-15 · Anthropic News
-Evidence: first-party · single source · full text
-
-> For these reasons, we think the case for mandating embedded evaluation is strongest for risks where the potential harm is severe and where much of the evidence can only be seen...
-
-As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe. In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by urging developers to embed evaluators inside their companies with access similar to that of internal safety staff. We have since embedded a team from METR at Anthropic and are expanding our work with other independent evaluators as well. We believe embedded evaluation should be required across the industry, and we urge policymakers to pass such laws in 2027.
-
-The most capable AI models could pose serious risks to global security and safety if they are not trained, secured, and deployed with adequate risk mitigations. Right now, only a handful of companies, including Anthropic, are building these models, and governments have limited visibility into how well those companies are managing those risks. Giving ongoing, embedded access to outside evaluators, also known as independent verification organizations (IVOs), can help governments stay informed and, if action is needed, base their decisions on empirical evidence and expert judgment.
-
-This kind of practice is still experimental, and there are many open questions to work through, such as how best to protect security details and trade secrets, and how to build a larger field of qualified IVOs. But with AI capabilities advancing so quickly, governments can’t afford to wait for the field to mature before passing laws.
-
-Here, we lay out seven principles for what we think makes a good embedded evaluation law. At a minimum, such a law should task IVOs with assessing both the risks a developer’s models pose and how well the developer’s safety practices manage them. It should also give governments authority to step in when these assessments show strong evidence of catastrophic risk. We think embedded evaluation laws should apply to frontier developers that pass set thresholds for either AI revenue or spending on AI development, and cover any of their models trained with more than 10²⁵ FLOPs, although we acknowledge that this is an imperfect metric.
-
-Beyond that, we make specific recommendations where we believe the case for them is strong, and outline options where we expect several to work or our thinking is still developing. These principles are a snapshot of our current views. They draw on our experience with outside evaluators, whom we have only recently begun to embed, though the terms of that work don’t exactly match everything we recommend below. We expect our views to evolve—potentially significantly—as we learn more from this work and as AI capabilities continue to advance.
-
-1. Embedded evaluation should focus on a defined set of catastrophic risks from frontier models
-
-Embedded evaluation is an intensive form of oversight. IVOs have an ongoing, on-site presence at a developer, where they assess the risks its models pose during training and internal use, as well as after release. This gives outside experts access to a company’s internal systems and sensitive information, and requires significant time from its staff. For these reasons, we think the case for mandating embedded evaluation is strongest for risks where the potential harm is severe and where much of the evidence can only be seen from inside the company. Laws should have IVOs focus on a limited set of these risks: loss of control, automated AI research and development (including recursive self-improvement), biological weapons, offensive cyber operations, and the security of model weights and other critical technologies that could significantly increase catastrophic risk if stolen.
-
-There are not enough qualified IVOs today to evaluate each of these risks, in depth, for every frontier developer. While the field grows, governments should be able to choose which risks IVOs prioritize across the industry, and should start with the developers furthest along the frontier. We recommend putting loss of control and automated AI research and development first, since both are highly consequential and especially hard to evaluate from outside a company. Requirements can then expand to the other risks mentioned above as the field builds the expertise to assess them.
-
-2. IVOs should review developers’ safety practices and make their own assessment of risk
-
-IVOs should review whether a developer follows its own safety policies. They should also evaluate how well those policies and other safety practices reduce risk. Finally, they should reach their own conclusions about how much catastrophic risk the developer’s models still pose in the areas covered by law.
-
-How IVOs carry out this work will depend on whether there are clear standards to assess developers against. In some areas, like monitoring AI systems and securing model weights, we think shared standards are possible today, though they will be hard to develop. Governments should support that work, and once strong standards exist, IVOs should verify whether developers meet them.
-
-In other areas, like alignment, standards are likely further off because the science is still early and there is no agreement on how to measure risk. Until such standards exist, IVOs will have to rely more on their own judgment, and their work will be more subjective than, say, a financial audit. Developers may sometimes reasonably disagree with what they conclude. IVOs should help others weigh their conclusions by being clear about the evidence behind them and how confident they are.
-
-There are ways to add structure to these assessments besides formal standards. For instance, developers could give IVOs specific safety claims to test, or governments could set common questions for IVOs to answer, which would make findings more comparable across companies. Developing standards for as many areas as possible should still be the long-term goal, but governments should be able to require embedded evaluation and act on what IVOs find without waiting for them.
-
-3. Governments should be able to act on what IVOs find
-
-Governments should have the authority to intervene before a catastrophe occurs, and IVOs can give them independent evidence to decide whether action is justified. For that to work, IVOs need to be able to share their findings with governments securely and without fear of retaliation. Their recommendations can inform government decisions, but they should not be binding on their own.
-
-In most cases, developers should first have a chance to respond to an IVO’s assessment and fix any problems it identifies. As we have advocated in the past, governments should be able to step in if that response proves insufficient, by seeking either fines or, in the most serious cases, a court order to restrict the development, internal use, or deployment of the affected models. When a risk is too urgent to wait for the developer to respond, there should be a faster path where IVOs can alert governments right away and governments can seek an order quickly.
-
-There also need to be guardrails so these powers are applied consistently and not misused. Governments should only restrict models when action is needed immediately to address a catastrophic risk to the public, and developers should be able to challenge these decisions, although in an emergency that may have to happen after the fact.
-
-4. IVOs should have roughly the same access as internal safety staff, with safeguards for sensitive information
-
-To assess risk effectively, IVOs need access similar to that of internal employees who do comparable risk assessments. Governments will need to define what this means in practice, including a minimum level of access. In our experience so far, a few things have been especially important:
-
-Internal models: IVOs should be able to use and test models that are deployed internally, with the same tools and agent scaffolds employees use.
-
-Compute and time: IVOs will often need to run experiments, like testing safeguards or checking a developer’s results. They should get enough compute and time to do this work, and at least as much as an internal team would.
-
-Records and communications: IVOs should have access to relevant internal documents and discussions. It is hard to know ahead of time what those will be, so this likely means broad access rather than a narrow set of pre-approved items.
-
-Employee conversations: IVOs should be able to ask to speak with any employee, and employees should be free to accept or decline. These conversations should not be subject to extra monitoring or restrictions from the developer. Employees should not face retaliation for their choice, and public reports should not reveal who they are.
-
-Ease of access: IVOs should be able to get relevant information about as easily as internal safety teams can, without burdensome processes. They should also have a point of contact who can explain how relevant systems work.
-
-Such broad access needs to come with some protections. If leaked or misused, certain information could compromise user privacy, expose security weaknesses, or make it easier for others to develop dangerous AI capabilities. Developers should be able to withhold a few narrow categories entirely, such as privileged material and customer data. For other high-risk information, such as security vulnerabilities and sensitive research, they should be able to set reasonable conditions on how IVOs access it, for instance by requiring additional approval or limiting access to a small number of evaluators with a clear need. If an IVO believes it has been denied access it needs, it should be able to say so in its reports and bring the dispute to a neutral body, such as an independent board or court, for quick resolution.
-
-IVOs themselves should be held to strong security and confidentiality requirements, including background checks and security training for their staff. They should only ever use the information they receive to assess risk. Governments should help set these requirements, which could develop into shared standards for the field and inform licensing. There may also need to be rules that prevent sensitive knowledge from moving between companies, such as barring an individual evaluator from working at more than one developer at once, or requiring a waiting period before they can take a job at a developer. In the near term, however, governments may need to weigh these rules against the limited supply of qualified evaluators, since overly strict limits could make it hard to staff IVOs.
-
-5. IVO reports should be public, neutral, and grounded in evidence
-
-IVOs should be able to publish their key findings on both internal and released models without the developer’s editorial control, even when those findings are unfavorable. Publishing them would help researchers and the public understand the risks frontier models pose and put pressure on developers to address problems.
-
-IVO reports should focus on what the IVO considers its most important findings, be clear about the evidence behind them, and include substantive information about their methods, confidence, and level of access. Over time, these reports could also help governments assess the quality of IVOs themselves.
-
-Before a report is published, developers should have enough time to review it and flag anything they consider inaccurate or misleading. IVOs should correct factual errors and consider other feedback, but the final report should reflect their own judgment. If a developer disagrees with a report’s conclusions, it should be able to respond publicly.
-
-Developers should also be able to redact sensitive information, but not to hide unfavorable findings. There should be clearly defined grounds for redaction, such as public safety, intellectual property, legal obligations, and privacy, and developers should aim to keep redactions to a minimum. Reports should say in general terms what was redacted and why, and IVOs should be able to raise objections to redactions they disagree with. When a finding is dangerous to publish in full, such as a flaw in a safeguard that attackers could exploit, the report should still describe the problem in general terms and say how serious it is, but leave out details that could cause harm.
-
-Governments may need more detail than a public report can include. If so, they could be allowed to review a less redacted version, but only once strong legal and security protections are in place. A leak could help attackers break into or misuse developers’ systems, or help authoritarian regimes or developers not covered by these laws move toward uncontrolled recursive self-improvement. Any law that gives governments this access should therefore, at a minimum, limit it to a small number of authorized officials, restrict further sharing, exempt the material from public records requests, and only allow access on systems at least as secure as the developer’s own.
-
-6. IVOs should be independent from the developers they assess
-
-Embedded evaluation only works if governments and the public can trust that an IVO’s findings reflect its own judgment. If developers choose and pay their own IVOs, they may shop for lenient ones, and IVOs may be incentivized to soften their findings to win future work. Ideally, IVOs should be funded and selected independently of the developers they assess, for instance through a pooled fund and a neutral process for assigning them. However, this may not be possible everywhere in the short run, and it may be necessary for developers to choose and pay their IVOs directly so that evaluations are not delayed. If so, there should be strong conflict of interest rules. An IVO’s pay and access should never depend on its findings, and both sides should disclose any financial ties, including support like free model credits. Evaluators should also not have a financial stake in the developer and should be kept separate from any other work the IVO does for it.
-
-Developers also need to be able to end an engagement, since they may have legitimate concerns about an IVO’s performance or security practices. To prevent retaliation, they could be required to explain their reasons to the government, have a replacement in place before the outgoing IVO leaves, and provide reasonable severance. If an IVO is responsible for a security breach or serious misconduct, developers should be able to end the engagement right away and explain their reasons afterward.
-
-Embedded evaluators could also come from government, under laws that apply evenly across the industry. This could be a positive approach, since government evaluators would not depend on developers for funding and could bring national security expertise. However, we are still working through what it might look like in practice, including how to make sure sensitive information stays secure and is only used to assess risk, as well as how governments could coordinate to avoid overlapping or unnecessarily burdensome evaluations.
-
-7. Policy should help build a larger and more capable field of IVOs
-
-The success of embedded evaluation depends on having enough capable IVOs to do the work, and today only a handful of organizations have the right mix of AI, auditing, and risk-specific expertise. Developing a market for this work is critically important for the field to attract talent and build capacity. Legally mandated evaluations can help by creating steady demand and by giving evaluators sufficient experience. But developers should not wait for a mandate; we have already started working with embedded evaluators, and we encourage other developers to do the same.
-
-Governments should pass laws quickly, even though the field is still small. AI capabilities are advancing fast, and waiting for more IVOs to emerge before acting could leave serious risks unchecked. From the start, IVOs should be able to raise concerns and governments should be able to take action on them. At the same time, laws should not require more evaluation work than the field can realistically take on. Instead, requirements should phase in as more qualified IVOs become available. One idea we find interesting is for governments to start with pilots, on terms negotiated with developers, so that what they learn can shape the requirements.
-
-Governments will also need ways to make sure IVOs can do high-quality, independent work, without making it unnecessarily difficult for new organizations to enter the field. We think the best way to do this is to license IVOs for the specific risks they are qualified to evaluate, and to renew those licenses based on the quality of their work. These licenses will be valuable, so the process for awarding them should be protected from political influence and should give equal preference to small but qualified evaluators as they do large firms. Grants, training programs, and liability protection for good-faith findings could also help new IVOs get started. And since the same few IVOs may be in demand in several jurisdictions at once, governments should look for ways to recognize one another’s licenses or ratings.
-
-Looking ahead
-
-There remain many open questions, such as what levels of risk and evidence should justify different types of government action, how to judge the quality of an IVO’s work, and who should settle disputes over access and redactions. There are also many areas where we would like to see further technical research, such as tools that let IVOs investigate incidents and test safeguards that involve sensitive data without compromising user privacy.
-
-We will keep working on these as we learn from our own program, and we welcome input from governments, evaluators, researchers, and other developers. We also plan to share more on how embedded evaluation fits into pacing frontier AI development, as part of our Frontier Safety Roadmap.
-
-These open questions are important, but they should not stop governments from acting. We hope these principles can help policymakers pass strong embedded evaluation laws in 2027.
-
-### [Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)
-2026-12-15 · Anthropic News · Anthropic
-Evidence: first-party · single source · full text
-
-> When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the...
-
-In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible.
-
-The report below focuses on how Claude was used in the operation, and includes a section contributed by Meta about how the actors used its platforms and how Meta responded. OpenAI has published its own report detailing the activity it found and disrupted.
-
-Overview of the operation
-
-In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy. We banned the account, which had been active for about three and a half months. When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the Russian Armed Forces. The operation was run by a team of at least 52 people who worked for a software company registered in Moscow, which our investigation found was serving as a front for the recruitment activity. The actors targeted economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador.
-
-They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500. The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia.
-
-Multiple news outlets have reported on Russian recruitment of foreign nationals across Africa and Latin America, and Amnesty International has said that the practice amounts to human trafficking. Our report adds a view from inside one such operation and shows how it used Claude to manage its recruitment campaign. The tactics we identify in this report are widespread, and this operation is one of many that make use of digital platforms and services and AI models.
-
-How the operation used AI and social media
-
-According to Meta, which contributed its findings to this report, the actors used Facebook, Instagram, Threads, and WhatsApp to target potential recruits. They posed as job recruiters, visa and relocation agencies, and private employers. The actors mainly targeted individuals in Southern Africa, but also tried to recruit people in Asia, Eastern Europe, Latin America, and the Middle East. They tried to move people off Meta’s platforms to websites and Telegram channels, many of which appeared designed to answer potential recruits’ questions and collect applications. Most of the operation’s Facebook pages posted on only one or two days, consistent with a tactic of quickly replacing accounts as they are taken down.
-
-Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business. The actors used Claude to build and maintain software for tracking recruits from when they were first contacted through their arrival in Russia. The company also directed Claude to draft the scripts recruiters used to lure targets, and to plan circuitous travel routes that were designed to ferry recruits from their home countries to Russia while obscuring their destination. Claude was also used to produce the payroll sheets, daily reports, and performance dashboards for the operation’s staff.
-
-Finally, the actors instructed Claude to build a mobile app that monitored recruits’ locations and gave the actors access to recruits’ call logs and text messages. Through the app, recruits also signed documents giving the operation access to a Russian bank account that would be opened in their name after they arrived, from which the operation would withdraw a fee.
-
-How we’re responding
-
-Upon detecting this activity, Anthropic, OpenAI, and Meta banned or suspended the accounts involved. Anthropic also shared indicators with other platforms that the operation had relied on.
-
-At Anthropic, our Safeguards team used what we learned from this investigation to develop new detection methods to flag the network’s activity; we’ve since used these to identify and ban new accounts the actors created after their original accounts were shut down. We’ve also strengthened our existing work in this area, introducing a dedicated policy, detection, and review process for deceptive recruitment activity.
-
-Meta removed the network from its platforms for violating its policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Its teams monitored for and took action against attempts by the network to return, including by developing and maintaining automated systems to detect new violations. They also shared their findings with industry and research partners.
-
-When observed one prompt at a time, most of the operation’s activity on Claude would have seemed routine for a small software company. Its purpose became apparent only when we viewed the activity as a whole—and the actors had spread their work across accounts and teams to make it harder for us to do so.
-
-But this operation and others like it also depend on bad actors having access to a wide range of platforms, including social media sites, cryptocurrency and payment services, messaging apps, and AI models. As a result, no single company can see the scope of an entire operation, and individual account bans aren’t enough to stop these networks. Countering them effectively will take continued collaboration. We’re committed to working with others across the industry to do so.
-
-This report is written in impersonal, sometimes technical language, but we want to emphasize the human implications. The “targets” and “recruits” we discuss are real people who were surveilled and deceived, and we have evidence suggesting that at least 15 of them traveled to Russia, where they may have been enlisted in the Russian Armed Forces. Anthropic and other services must improve their ability to detect and disrupt operations like this one before they reach the people they target.
-
-Anthropic has not directly contacted any individuals targeted by this operation. We have shared details of the activity with the investigative organization INPACT, which has previously published reporting on such recruitment campaigns and has conducted an independent investigation. We also informed international human rights organizations about the incident. These kinds of organizations are well connected with civic communities in the targeted countries, and have the capacity to investigate these activities for possible human rights violations and raise awareness of the actors’ operations in order to disrupt this and future schemes.
-
-We will continue to work across the industry, and with independent organizations such as INPACT, to investigate and disrupt this network and others like it.
-
-Read our more detailed report below.
-
-GTG-23003: Deceptive recruitment as a service
-
-Skip figure
-
-Job ads funnel recruits into a Russian military contract
-
-Paid ads. Paid ads ran on Facebook and Instagram in at least nine countries. An ad promising $15,000 as a one-time payment and $2,500 per month. It is an ad for ReloCare (formerly OneClickVisa) from the Meta Ad Library, with a fake testimonial and an AI-generated image.
-
-Chat and CRM. The ads led to interactions on Facebook Messenger, WhatsApp Business, and the operation’s website. Leads and conversation histories were stored in a CRM. Three ads lead to Facebook Messenger, WhatsApp Business, and the operation’s website, which merge into 1,153 leads from $390 in ads on a single day, August 27, 2026.
-
-Bot recruiter. The Skala bot presented itself as a human recruiter and collected contact and passport details. “Hi, my name is Andrey. I am a senior manager at One Click Visa.” The name changes through ten names. The bot then asks for a phone number and email, and for a photo of the passport data page. An illustration based on the bot’s script.
-
-Human recruiter. A recruitment manager took over from the bot. The operation employed at least 52 people. Each manager’s quota was 30 leads per day. Each had to deliver at least 3 recruits to Russia per month.
-
-App downloaded. Managers directed recruits to install the OneClickVisa app from outside the Google Play Store. The app tracked recruits’ location and showed a bank balance that only “unlocks” upon arrival in Russia. In the app, recruits signed over future bank account access to the operation. Permissions recruits had to accept switch on one by one: geolocation, camera, microphone, contacts, SMS, call logs, and bank account.
-
-Recruits travel. Handlers traveled with recruits on “multi⁠-⁠hop” routes through other countries. A map of flight routes from southern and central Africa to Moscow, some by way of Kuala Lumpur, Hong Kong, or Kigali.
-
-Military contract. Recruits were offered noncombat work. But based on the records we reviewed, they were meant to be enlisted in active combat when they arrived in Russia. Work: offered noncombat roles such as drivers, plumbers, and technicians; meant to be enlisted in active combat. Payment: offered a one-time bonus of $15,000, paid on arrival; never intended to be paid in full. Salary: offered $2,500 a month; we could not verify whether it was paid.
-
-Military contract. The records we examined show how far people got in the pipeline. About 190 people entered the pipeline in September 2026. At least 61 were processed for visas. At least 15 were recorded as having arrived in Russia. One was recorded as having enlisted.
-
-Recruits become recruiters. A promised $1,000 referral bonus encouraged recruits to become recruiters themselves. The bot’s script: “If someone from your link arrives and signs the contract, you get $1,000.” One recruit leads to the next, with $1,000 promised for each.
-
-How Claude was used. Claude was used as the operation’s “back office,” mainly for the technical and administrative work of running the business. Claude connects to four steps. Chat and CRM: built and maintained the CRM. Human recruiter: drafted scripts, payroll sheets, and reports. App downloaded: built and maintained the app. Recruits travel: helped plan routes.
-
-Requests Claude refused. In several cases, Claude refused to carry out requests. Four requests stop short of Claude: falsify a Zimbabwean bank statement, copy a Russian tourist voucher, create fake guarantee letters, and add military content to promotional materials.
-
-Details of the operation
-
-This fall, Anthropic’s Threat Intelligence team detected and disrupted a Russia-based operation’s use of Claude to recruit foreign nationals into one-year contracts with the Russian Armed Forces to support the war against Ukraine. The targeted individuals were economically vulnerable job-seekers from low-income countries such as Zimbabwe, Eswatini, the Democratic Republic of Congo, Botswana, Ecuador, and at least 10 others. We refer to the actors behind the operation as GTG-23003 and are monitoring our services to ensure they don’t return to Claude. (Generative Threat Groups, or GTGs, are our internal designators for actors we’ve observed misusing our models.)
-
-Through our investigation, we found that the recruitment process generally begins with paid advertisements, which funnel people into conversations with AI chatbots masquerading as humans, and then with human recruiters. The recruiters direct targets to download an Android application called OneClickVisa to complete the process.
-
-We assess with high confidence that this particular operation was developed and managed by Skala Technologies LLC, a software services company registered in Moscow. Our investigation found that this business was a front for the military recruitment operation. According to documents we reviewed, Skala is paid for each candidate who is successfully enlisted in the Russian Armed Forces; it withdraws funds from Russian bank accounts opened in recruits’ names, and receives payments from a volunteer defense society. It charges around 2.4-3.4 million Russian rubles (RUB)—approximately $29,000-$41,500 USD, based on recent conversion rates—for every person it delivers to Russia. The actors also ran an associated influence-operations campaign through a network of news sites designed to stoke pro-Russian sentiment among audiences in specific African nations.
-
-Based on the records we examined, about 190 people entered the recruitment pipeline in September 2026, when we first detected and disrupted the activity. At least 61 were processed for visas, and at least 15 were recorded as having arrived in Russia. One person was recorded as having enlisted in the Russian Armed Forces.
-
-How Claude was used in the operation
-
-The actors used Claude to build and help maintain the operation’s software systems. This included a self-hosted customer relationship management (CRM) system designed to track the recruitment pipeline from targets’ first interaction with advertisements through their arrival in Russia and enlistment in the Russian Armed Forces. The tool also scored and tagged prospective recruits by “travel readiness”—for example, whether they had a passport. Inside the CRM, an AI agent called “Skala bot” created the client cards that recruiters used to manage their accounts day-to-day. The main recruitment criteria appeared to be a composite score assigned to the individuals based on criteria like nationality, level of interest, and travel readiness.
-
-In addition to using Claude to build and maintain the CRM and its backend, the actors asked it to draft scripts in three languages (English, French, and Spanish) for recruitment managers to use and to help recruiters find transit routes where recruits were less likely to be stopped or turned back.
-
-The actors also used Claude to develop and maintain the OneClickVisa app. Recruits were required to grant the app a variety of permissions that allowed it to track their locations, capture images of them, and access their call logs and SMS messages. The actors also directed Claude to build a screening module called “Export to FSB” that checked recruits’ names, birthdates, and passport details against a database maintained by Russia’s Federal Security Service (FSB), as well as an employee wallet and virtual card system based on the Tether stablecoin (USDT) issued on the TRON blockchain. All of these tools were managed through the Skala CRM platform.
-
-Finally, the actors asked Claude to help manage operations for a staff of at least 52 people, around 30 of whom were salaried employees based in five offices in Moscow. That included creating payroll sheets for the employees (who were paid in cryptocurrency, which was later converted into cash); formatting daily plans, reports, and metrics for the teams; and creating the dashboards that tracked the number of recruits each manager was handling.
-
-In several cases, Claude refused to carry out requests, including when it was asked to falsify a Zimbabwean bank statement to show proof of funds (which is required by some border agencies), to produce an exact copy of a Russian tourist voucher, and to create fake guarantee letters for recruits. The actors initially got Claude to produce and edit promotional materials for the company, but it refused when it was asked to incorporate military content into those materials.
-
-How Meta platforms were used in the operation
-
-Meta shared the following statement with us on how its services were used in the operation:
-
-On Meta’s platforms, this effort used Facebook, Instagram, WhatsApp, and Threads to attempt to recruit foreign nationals to serve in the Russian armed forces. The network targeted men in economically distressed regions, communities with existing ties to Russia (such as diaspora groups and foreign students), and online forums where individuals sought work abroad. The operation targeted audiences in a number of regions. The primary focus was Southern Africa, but we also observed attempts by the network to recruit individuals in Asia, Eastern Europe, Latin America, and the Middle East. The shifting focus could suggest the people behind this campaign were testing new recruitment pools as Meta disrupted their activity.
-
-The campaign’s accounts presented themselves as job recruiters, visa and relocation agencies, and private employers. They posted into student groups, job-seeking groups and other spaces where people look for work abroad. Variations of the same recruitment text and imagery were reposted with minor localized adjustments and across multiple languages. Most efforts included deception attempting to hide the military nature of the contract. Instead they promised civilian work, sign-up bonuses of $10,000-$18,000, monthly pay of $2,500-$3,000, paid flights and visas, and a path to Russian citizenship. Others were openly military, offering “contract service” with Russia's Ministry of Defense in non-combat zones. Like many persistent actors that Meta disrupts, this campaign tried to avoid detection by methods including employing proxy infrastructure and text obfuscation. To enable persistence in the face of continuous enforcement, campaign assets were likely intended to be short-lived—for example, the majority of its Facebook Pages posted on only one or two days—which is consistent with the “burn-and-replace” strategy documented in other reporting.
-
-The campaign sought to divert users to off-platform websites and Telegram channels for recruitment. Many of these sites and channels appear designed to answer prospective candidate questions and collect applications. About half the websites used domains which appear to have been registered specifically for recruitment, with recruitment-themed names in several languages and mostly built on cloud-based website publishing and deployment services.
-
-We removed the network for violating our policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Shortly thereafter, we shared indicators about this network with threat intelligence researchers, which helped inform reporting published by the broader security community throughout the year.
-
-We were later approached separately by both Anthropic and OpenAI, who each flagged activity on their respective services, which they believed to be engaged in recruitment activity across internet platforms. We corroborated their reporting and shared information we had gathered on this network to date.
-
-No single company can stop this activity alone. Disrupting operations like this takes a whole-of-internet response: platforms, messaging services, hosting and domain providers, researchers, civil society, and governments sharing signals quickly and acting on them together.
-
-Recruitment pipeline and tactics
-
-The recruitment funnel began with paid job advertisements, served in at least nine countries, on social media platforms including Facebook and Instagram. Targeted individuals were then funneled to direct message conversations on WhatsApp, Facebook Messenger, and Telegram, first with the Skala bot and then with human recruitment managers. The recruitment managers then directed potential recruits to install the OneClickVisa app, where they would submit their passport and payment details.
-
-The actors also turned to Claude to find high-traffic WhatsApp, Facebook, and Telegram groups in the targeted regions to join, in which recruiters would post the deceptive job listings and have conversations with targets. For example, on August 11, 2026, one of the recruiters asked Claude how to find people in Botswana and received information on several groups, including a Facebook group called “Zimbabweans in Botswana.”
-
-We reviewed a marketing report for a single day—August 27, 2026—that showed that the operation spent $390 on ads that generated 1,153 leads at a cost of $0.34 per lead. On this one day, across two offices, the ads led to 2,326 messages, 29 recruit files opened, 16 passports collected, and seven app registrations. Reports from the staff dashboard showed that each manager had a quota of 30 leads per day and needed to deliver at least three recruits to Russia per month. The marketing team had a target of 1,000 leads per day.
-
-The OneClickVisa app
-
-The OneClickVisa Android app appears to be the primary way the operation collects documents and payment details from potential recruits. Recruits submit their bank account details and sign a number of documents in the app, including one that transfers future bank account access and power of attorney to the organization. The app also shows recruits a balance of approximately $13,500-$15,000 that “unlocks” only upon arrival in Russia. The app is not available on the Google Play Store; recruits are given detailed instructions on how to install it outside the store.
-
-Our investigation found that OneClickVisa also functions as a surveillance tool. It requires recruits to accept a variety of access permissions—including geolocation, camera, microphone, contacts, SMS, and call logs—before they can use it. On one occasion, the app helped the company identify the last known location of a recruit who had “gone dark.”
-
-We obtained a copy of the app’s installation file and performed a static analysis, in which we examined its code without running it. This analysis showed that the app was built to let its operators track and control the phone it’s installed on. The app responds to 35 commands, which trigger 26 different actions. Beyond capturing the user’s location, call, and SMS data, its operators can see a list of apps installed on the phone, take photos and screenshots, and record up to five minutes of audio at a time. They can also put the phone into “lost mode,” in which it sends its location to them about every 30 seconds, displays a full-screen “DEVICE IS LOCKED” banner, and sounds an alarm.
-
-The app appears to require users to give it access to Android’s Accessibility Service—a feature designed to help people with disabilities use their devices, which can allow an app to read what’s on the screen and perform actions on the user’s behalf—although its code doesn’t enforce this. With this access, the app can make itself difficult to remove by automatically backing out of the settings screens needed to uninstall it. If the user grants Device Administrator permissions, the operators can also remotely lock or wipe the phone.
-
-Finally, the app monitors the phone’s motion sensors and sends a report to its backend server when the phone hasn’t moved for 90 minutes between 9 a.m. and 6 p.m. in the phone’s local time, possibly to identify when the user has left it behind.
-
-We’ve attached a YARA rule (a set of patterns used to identify and classify files) to this report to help security teams detect the app’s files.
-
-The operation’s payment flows
-
-Recruits are promised a one-time bonus of $15,000—paid upon arrival in Russia—and a salary of at least $2,500 per month (some of the operation’s materials advertised a salary of $45,000 per year). Recruiters are promised a $1,000 bonus for each additional person they recruit and deliver to Russia. Payment is withheld until recruits arrive in Russia. Based on the financial modeling records we reviewed, the $15,000 bonus was never intended to be paid in full. We weren’t able to verify whether the recruits received the promised salaries.
-
-The operation uses ordinary remittance and mobile money services to make payments. We observed efforts to move money through platforms like MoneyGram, Western Union, Paysend, Remitly, Orange Money, WorldRemit, Mukuru, and EcoCash. For smaller amounts, the operation also uses virtual cards.
-
-The organization appears to make money in two ways. The first is a “company fee” of around 2.4-3.4 million RUB (approximately $29,000 to $41,500) per recruit. After a recruit arrives in Russia, a Russian bank account, over which the company has power of attorney, is opened in their name. The company takes its fee out of this account; we weren’t able to determine who initially deposits the funds. The fee covers the recruit’s bonus of $10,000 (lower than the $13,500-$15,000 initially promised to them), their insurance and travel costs, as well as a bonus for the recruitment manager. The second is a payment of 500,000 RUB (approximately $6,100) made through a Russian volunteer defense society called DOSAAF for each candidate who is successfully enlisted in military service. These payments are routed through two intermediary LLCs: Consul Group LLC, a Moscow-based company run by one of the operation’s staff, and RamSar LLC, a Kazan-based recruitment agency that has a contract with the Tatarstan branch of DOSAAF. Both sources of income are described in the documents we reviewed, but we could not confirm whether these sums corresponded to actual payouts made to the company.
-
-For its own operations, the company centralizes its payments through USDT wallets on the TRON network and uses over-the-counter money-changing channels to convert the cryptocurrency to cash. Recruits’ flights are paid for via corporate travel booking accounts held in the names of several individuals and companies; based on the records we reviewed, we could not determine the account holders’ connection to the operation or whether they knew about it. Recruits’ in-app documentation is issued under the name of an Indonesian company, which we believe to be a shell company involved in the operation.
-
-How recruits travel to Russia
-
-In one of the documents we reviewed, the actors laid out the different “multi-hop” routes the operation uses to ferry recruits to Russia. For example, a recruit might travel from Zimbabwe to Russia through countries like South Africa, China, Kenya, Rwanda, Botswana, Tanzania, Malawi, Sri Lanka, Laos, Mauritania, Singapore, Benin, or Togo. In several instances, the actors asked Claude to model the journeys. We used this information to reconstruct the routes on the map below.
-
-Skip figure
-
-“Multi⁠-⁠hop” routes recruits take from their home countries to Moscow
-
-Origins. In one of the documents we reviewed, the actors laid out the “multi⁠-⁠hop” routes they used to ferry recruits to Russia. A map from southern Africa to Russia. Cameroon, DR Congo, Zimbabwe, and Botswana are marked as home countries, Russia as the destination, and the countries between as transit.
-
-Buses. We saw records of bus journeys within Zimbabwe, and from Harare to Zambia and Tanzania. Bus routes run from Gweru to Harare, and from Harare to Lusaka, Zambia, and Dar es Salaam, Tanzania.
-
-Border checks. Several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. The OneClickVisa app tells recruits: “Do not mention Russia, especially military topics.”
-
-Regional flights. Recruits “wait their turn” in hotels in places like Harare and Johannesburg. They travel with handlers, sometimes in business class, to avoid being profiled at airports. Flight routes run from Harare and Maun to Johannesburg, and from Gaborone to Entebbe.
-
-Travel through Asia. Some routes run through Asia. We saw one itinerary that had a recruit travel from Nairobi to Moscow via Kuala Lumpur. Flight routes run from Johannesburg to Kuala Lumpur and Hong Kong, from Nairobi to Kuala Lumpur, and from Kuala Lumpur and Hong Kong to Moscow.
-
-Costs and bribes. The operation’s financial records indicated how much some of these journeys cost. Priced routes, which cost 189,500 to 325,000 RUB (approximately $2,300 to $3,960), run to Moscow by way of China, the Philippines, Nairobi, and Dar es Salaam.
-
-Costs and bribes. The actors had set aside funds for bribes at transit hubs. We did not see evidence that any bribes were paid. The route sheet itemizes a bribe of $100 to $200 at each of eight hubs: Johannesburg, Gaborone, Lilongwe, Dar es Salaam, Nairobi, Kigali, Kuala Lumpur, and the Philippines.
-
-Into Moscow. We observed records of flights from Johannesburg to Moscow. Recruits passed through Sheremetyevo airport. Four flight routes end in Moscow, from Kuala Lumpur, Hong Kong, Kigali, and Johannesburg. At least 15 recruits were recorded as having arrived in Russia.
-
-Onward travel. We also saw records of travel from Moscow to two remote towns in the Khanty⁠-⁠Mansi region. A line from Moscow to Nizhnevartovsk, which appears to be the location of a military recruitment department, and on to Raduzhny, which appears to be where some recruits were taken to receive tax and pension numbers and Russian bank accounts.
-
-How Claude was used. The actors used Claude to help plan the journeys. Three things the actors asked Claude for: to model the journeys, to help find transit routes where recruits were less likely to be stopped or turned back, and to rehearse cover stories for border agents.
-
-All of the routes. The routes, which we reconstructed from the operation’s “Current Routes” sheet, ticket lists, and ledgers. Every route on the map at once, with a moving dot for each journey.
-
-During the journey, recruits “wait their turn” in hotels in places like Harare, Zimbabwe, and Johannesburg, South Africa. The actors also set aside funds for recruits to issue travel bribes—the documents we reviewed suggested the operation had around six or seven “bribe-ready” routes—and they made note of any routes that were “blocked” based on recent failed trips. (However, we did not see evidence of any bribes being paid.) For example, several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. As early as March 2026, Zimbabwe’s foreign ministry had warned citizens about Russian recruitment schemes; in August 2026, the local outlet CITE reported that in June a Russian national was arrested at Harare airport, and a recruit was stopped before they could board a flight.
-
-Members of the operation used Claude to rehearse cover stories for recruits to use with border agents. The OneClickVisa app also tells recruits, “Do not mention Russia, especially military topics.” Recruits travel with handlers; sometimes, they are booked on business-class tickets as a countermeasure against profiling at airports.
-
-Flight activity was tracked and recorded in the CRM. For example, we observed records of flights from Johannesburg to Moscow and, for at least one recruit, a dated itinerary from Nairobi, Kenya, to Moscow via Kuala Lumpur, Malaysia. We also saw records of local bus journeys in Zimbabwe and onward travel from Moscow to two remote towns in the Khanty-Mansi region: Nizhnevartovsk and Raduzhny. Nizhnevartovsk appears to be the location of a military recruitment department (or commissariat); Raduzhny appears to be where some recruits were taken to receive tax and pension numbers and a Russian bank account.
-
-Contact with the FSB and the Russian military recruitment apparatus
-
-The records we reviewed confirmed that the operation had been in frequent contact with the Russian military commissariat and the FSB border service (or border patrol), largely through paperwork submitted for FSB vetting and border entry. However, we found no evidence that either government entity directs or finances the company.
-
-The actors instructed Claude Code to draft lists of recruits based on passport data stored in the CRM and described the lists as intended for submission to the FSB and a specific military commissariat. We reviewed scans of two letters that appeared to be from military recruitment bodies asking border officials to admit specific people with African names “for military service recruitment selection.” The actors were working on these scans on the same day that some recruits were expected to arrive in Moscow, according to the CRM. We could not independently confirm whether these letters were genuine government documents.
-
-Direct coordination between the FSB and military recruitment operations has been reported previously. In February, the investigative journalism outlet The Insider published intercepted communications showing that a recruiter for one such operation directly communicated with FSB border control units at Sheremetyevo airport—the same airport that recruits from this operation passed through.
-
-How the operation attempted to evade detection
-
-The actors tried to hide their activities from us and from other platforms in a variety of ways. They ran the ad campaign through Facebook Business and Ads accounts purchased from third-party resellers using cryptocurrency. Members of the operation wrote in their exchanges with Claude that the accounts were “constantly getting banned,” but they continued to purchase new ones. They also created WhatsApp numbers using rented virtual phone numbers.
-
-To hide where they were working from, the actors routed employees’ internet traffic through at least 40 separate relay servers (known as proxies), so that each employee appeared to be connecting from a different location. They also used “anti-detect” browsers, which made each account appear to be operated on a different device, so that platforms couldn’t tell that the accounts were being worked on from the same computers. And they asked Claude for other ways to cloak their activities—for example, by serving IP addresses associated with Facebook’s page crawlers an error page, while serving ordinary visitors the actual advertisement. Around August, the operation rebranded its public-facing company name from “OneClickVisa” to “ReloCare” and ran ads positioning ReloCare as a separate, legitimate business, as another way to conceal its activities.
-
-An accompanying influence operations campaign
-
-In parallel, the actors used Claude to help build a network of news sites targeting members of nations the operation recruited from, such as Zimbabwe. We did not see Claude being used to write articles for these sites. The stories these sites published were largely friendly to Russia and uncritical of the Zimbabwean and other African governments. All of the websites shared “Russia-Africa corridor” narratives designed to highlight the expanding trade, logistics, and financial networks connecting Russia and African nations. Examples of recent headlines include “Trump Says Thanks to Russia for Diesel Deal,” “The Diesel Diplomacy, Trump’s Unexpected Pivot Towards Moscow,” and “Shifting Sands: Russia’s Growing Diplomatic Weight in the Middle East.”
-
-We did not find any evidence to suggest that the authors of these articles were real people or known journalists in the region. We performed a reverse image search on the profile photo of one of the supposed journalists and found that it was a stock image; the X account associated with that person belonged to someone else entirely.
-
-We assess with high confidence that this network of websites is part of an influence operation that aims to paint Russia in a positive light and as a friend to African governments. The email sign-up forms on these websites allow the operation to build an audience of people who are open to these narratives, and who may be prime targets for recruitment or to serve as recruiters themselves.
-
-One of the posts we reviewed was an “independent” news article about OneClickVisa titled “OneClickVisa Launches Mobile App, Cuts Visa Wait Times for African Travellers.” This suggested to us that one of the functions of the network was to provide third-party legitimacy for the OneClickVisa brand.
-
-The evidence we reviewed showed that all of this activity was coordinated by the OneClickVisa operation. The three domains we looked at—zw-today[.]com (“Africa’s independent voice”), zim-daily[.]com (“Daily dispatches from Africa”), and afri-beat[.]com (“The pulse of the continent”)—all share the origin server 158.255.3[.]189, the same Hostkey server that serves the oneclickvisa[.]pro domain.1 The zim-daily and afri-beat domains were also registered on the same day, a few seconds apart. The sites all use the same design templates and section titles (Briefing, Africa, Russia, BRICS, Energy, Security, Trade, and Research). And some articles, such as one called “Digital Sovereignty and the Global South: Lessons from the Moscow Forum,” appear on all three websites under an identical URL slug and ID suffix (01d678).
-
-The company behind the operation
-
-Our investigation found that the company behind the operation is Skala Technologies LLC, a software company registered in Moscow that appears to be wholly owned by an individual named “Rybnikova Valentina Ivanovna.” The recruitment operation is older than the company itself. Registration records show that the OneClickVisa infrastructure was set up about six months before Skala Technologies formally existed.
-
-On its website, OneClickVisa presents itself as a travel agency with over 10 years of experience. However, WHOIS records show that the operation’s primary domain, oneclickvisa[.]pro, was registered only on January 18, 2026. Two days later, on January 20, crmocv[.]ru was registered at the registrar reg[.]ru. This is the domain where recruiters accessed the CRM they used to manage the recruitment pipeline.
-
-Skala Technologies LLC was registered as a company on July 23, 2026. Its Skala-branded domains were registered over the next two months: skalafoundation[.]ru, registered at reg[.]ru on August 3, followed by skalafoundation[.]com on August 20. The latter resolves to 158.255.3[.]189, the same Hostkey server in Moscow that serves the CRM, along with other OneClickVisa and ReloCare domains.
-
-The company’s public website, skala-tech[.]com, was registered on September 29, 2026. It describes a technology platform for businesses and makes no mention of recruitment, visas, or relocation.
-
-The company purportedly sells seven products. Five are sold under the Skala brand name: a PC operating system and a corresponding Android OS, a data aggregator, a secure messenger system, and custom firmware for routers. The other two products are sold under the OneClickVisa (or ReloCare) brand name. One aggregates various financial technology platforms to support financial services and monetary transactions; the other is a back-office CRM system sold as business-to-business (B2B) subscription software. Skala is in the process of trademarking these products with Rospatent, the Russian federal intellectual property service.
-
-We found a number of domains associated with this operation. Eight of the domains support its core infrastructure: oneclickvisa[.]pro, oneclickvisa-app[.]pro, oneclickvisa[.]net, relocare[.]app, crmocv[.]ru, skalafoundation[.]com, skalafoundation[.]ru, and skala-tech[.]com. The other nine are a fleet of look-alike sites: onevisa, allvisa, moveflow, primevisa, visapath, visanova, and visaforge[.]click, plus visalinker[.]biz and visiox[.]club. Six of these domains were traced back to a single server, hosted in Moscow, whose reverse DNS resolves to oneclickvisa[.]pro—the operation’s primary domain.
-
-The operation’s Moscow offices have different location codes, each with a designated manager and departments for marketing, visa processing, IT, greeters (individuals who welcome recruits on arrival in Russia), and finance. The organizational diagram below shows how the operation is structured, based on the company’s CRM.
-
-Public reporting by All Eyes on Wagner mentions an actor named “Boris Malikov,” who also appears on our staff diagram. This individual appears to be a Russian national who posts offers to join the Russian Army on WhatsApp for Kenyan job-seekers. Members of the investigative organization INPACT posed as African nationals desperate for work on such channels, and Malikov offered them the option to enlist or become field recruiters, which matches the operational tactics we’ve detailed here. Based on this investigation and the documents we reviewed, we believe the “Boris Malikov” in our investigation is the same individual as in the INPACT investigation.
-
-Mitigations and next steps
-
-We banned the accounts associated with this operation as we identified them, and we’re continuing to monitor for attempts to return to Claude. We’ve shared indicators from the investigation with government authorities and other platforms the operation relied on so they can investigate and take action on their own services, and we are publishing the indicators of compromise (IoCs) alongside this report.
-
-When a deceptive operation is broken into small tasks, each one can seem innocuous on its own. The operation bought ads on Meta platforms, messaged recruits on several apps, moved money through remittance services and cryptocurrency, booked flights through corporate travel accounts, and built its software with multiple AI tools. When a provider cut off access to one part of the operation, the actors adapted. For example, they created new ad accounts when older ones were banned and rebranded from OneClickVisa to ReloCare partway through the operation.
-
-Much of what the actors asked Claude to do seemed like routine work for a small software company: building a CRM, debugging an Android app, formatting payroll sheets, and so on. Claude refused some requests, such as falsifying a bank statement or copying an official travel voucher, but the purpose of the operation became apparent only when we viewed the activity as a whole. Our Safeguards team has developed new detection methods to flag this network’s activity, and we have already used them to ban new accounts the actors created. We now handle deceptive recruitment as its own area of enforcement, with a dedicated policy and review process, so that we can act on networks like this one more quickly and consistently.
-
-Disrupting such networks will take coordinated work among governments, technology companies, and civil society. For our part, we are committed to sharing threat intelligence with the relevant state and civil bodies and technology platforms so we can each investigate and take action against these actors, and better defend against their tactics.
-
-We will keep working with partners to act on what we learned from this investigation, and to disrupt this and similar networks.
-
-Download the GTG-23003 Indicators of Compromise and YARA rule here.
-
-### [Bringing Salesforce into Claude](https://claude.com/resources/articles/salesforce-in-claude)
-2026-12-15 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their...
-
-Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 skills for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
-
-Sellers often spend hours of their day on meeting prep or follow-up work from customer meetings by manually assembling information scattered across Salesforce, email, call recordings, and Slack. With the new plugin, Claude does that administrative work and updates Salesforce once the seller approves.
-
-The plugin also has two connectors that enable sellers to begin using it once an admin connects Salesforce and they sign in. With the Salesforce connector, Claude can read Salesforce data and act on it: summarize an account’s history, update opportunities, log calls or create follow-up tasks. The Slack connector covers deal-channel summaries and account-team threads that the skills can read and write. When sellers use the plugin for the first time, a setup skill identifies their tools and connectors and creates a Claude Artifact tailored to their role and book of business.
-
-How sellers can use Salesforce in Claude today
-
-Start the day with a brief. Each morning Claude delivers a personalized brief that includes the day’s meetings, deals closing soon, at-risk opportunities, and unread threads that need a reply. Once scheduled, it runs in the background and can be accessed anywhere with Claude, including on the go with the Claude app. From the brief, sellers can tell Claude to push a close date, change a stage or add a follow-up task, and Claude will make the update in Salesforce. On Fridays, the brief wraps the week and drafts an update for the seller’s manager.
-
-Prep for a call. A seller can ask Claude to prep for their next meeting and it pulls the brief from Salesforce, Slack, and email: open opportunities and where each stands, what the account team discussed this week, unanswered threads, and questions still open from previous calls. If it finds stakeholders in those threads who aren’t in Salesforce yet, Claude adds them as contacts on the account.
-
-Review a deal and build the close plan. Pointed at an opportunity, Claude scores the deal against the team’s methodology, considering qualification gaps, stakeholders they haven't met, and factors putting the close date at risk. Ask it to keep going and it drafts the business case and a dated mutual close plan, fills in the qualification fields, and adds the missing stakeholders as contact roles. All this is saved to the opportunity once it’s been approved.
-
-End every meeting with Salesforce updated. After each call, Claude turns the transcript or the seller’s notes into a follow-up email, a summary for the deal channel in Slack, and drafts opportunity updates like next steps, stage, and close date, for the seller to review.
-
-Review pipeline and share forecasts. A seller can ask for a pipeline view and Claude builds an interactive dashboard showing coverage by stage, deals most likely to slip and why, and drill-down by account. From the dashboard, a seller can tell Claude to move a close date or change a stage, and Claude updates the record in Salesforce. Dashboards can be shared with leadership or the team, and Claude can draft the forecast narrative in the format leadership expects. Sales leaders can run the same views across the team.
-
-Built on an organization’s existing permissionsSalesforce remains as the system of record. Sellers sign in with their Salesforce credentials and Claude reads only what their permissions allow. By default, Claude asks the seller to approve each proposed change before it’s written. On Team and Enterprise plans, we don’t train our models on your data by default.
-
-Admins connect Salesforce once for the organization and choose which groups get the plugin.
-
-How sales teams use Salesforce in Claude
-
-Anthropic customers GitLab, Siemens, and Legora have deployed Salesforce in Claude to their organizations, and 14,000 Salesforce sellers use it in their work. Here’s what they’ve told us about using Salesforce in Claude:
-
-“With Salesforce in Claude, our sellers turn live data into meeting briefings in seconds instead of hours. As our sales team grows, every new rep starts with a full picture of the law firms we serve.”
-
-“With Salesforce in Claude, sellers can start the day with the pipeline review already done and the account history already there. That time goes straight back into customer conversations.”
-
-Getting started
-
-Salesforce in Claude is generally available on Team and Enterprise plans. The Salesforce MCP is available to install directly through the marketplace today. To install the plugin, admins can request access through AgentExchange and connect Salesforce once for their entire organization. For admins, we have a setup guide with instructions on how to turn this on for your org. For sales leaders, we have a guide on running an effective sales organization with Claude.
-
-This article was updated on December 15, 2026, to reflect that Salesforce in Claude is now generally available on Team and Enterprise plans.
-
-### [Making Claude Science easier to use and share](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
-2026-12-15 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it
-
-Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Search scientific databases, run hours-long analyses and GPU jobs on your own computing clusters, and turn raw data into reproducible figures. Every figure comes with the code that made it, so you can check how you got there.
-
-Moving into Claude also makes Claude Science (opens in new tab) easier to use. On Team and Enterprise plans, you can now share your work so colleagues can pick up where you left off. There’s no separate software to install, and once you’re set up, you can check in on long-running analyses from another computer or the Claude mobile app.
-
-Claude Science has been used across fields such as astrophysics, chemistry, and physics:
-
-Astrophysics (opens in new tab): Built the first full-sky ultraviolet map by combining and calibrating surveys that each cover only part of the sky, then predicting the roughly one-third that had never been observed. It took several days, compared with weeks by hand.
-
-Chemistry (opens in new tab): Processed and interpreted raw data files from a routine quality-control sample in under 25 minutes. Its results matched the lab's own processing, with purity measured at 96.4% versus the lab's 96.33%.
-
-Physics (opens in new tab): Computed a nine-loop scattering amplitude from a simple prompt, one loop past the previous record. A physicist who helped set that record verified the result.
-
-We’ll keep adding new capabilities built specifically for scientific research. As we shared with app users and admins earlier this month, the standalone Claude Science app will be available until December 16, 2026, on Pro, Max, Ultra, and Team plans, and until January 8, 2027, on Enterprise plans.
-
-How to move existing work
-
-Your Claude Science app work won’t be deleted when access to the app ends. This work is saved on the computer or server where the Claude Science app is installed, not in your Claude account, so Anthropic can’t move it automatically. To move your projects, chats, files, and project memory into Claude, go to claude.ai/move-claude-science (opens in new tab) on the computer where you used the app.
-
-Pro, Max, and Ultra plans: You can move your work at any time.
-
-Team and Enterprise plans: Your admin may need to allow moving your work first.
-
-If you connected lab machines or clusters, you’ll need to set them up again (opens in new tab).
-
-Availability
-
-Claude Science is in beta and included in paid plans, with no change to pricing.
-
-Pro, Max, and Ultra plans: Turn it on at claude.ai/science (opens in new tab).
-
-Team and Enterprise plans: An owner can turn it on in organization settings (opens in new tab), and an admin may need to allow connections to your lab’s computers. Then, members can turn it on at claude.ai/science (opens in new tab). If it isn’t available to your organization yet, see our FAQ (opens in new tab).
-
-For life sciences research
-
-Add the life sciences plugins (opens in new tab) to connect Claude to databases like PubMed, UniProt, and GEO. Organizations that do biology research can also apply (opens in new tab) to our Life Sciences Verification Program (opens in new tab), which adjusts the safeguards Claude uses so their teams can do a wider range of work.
 
 ### [NSPM-19: What Security Leaders at Federal Agencies Need to Know](https://blog.qualys.com/product-tech/2026/12/14/nspm-19-what-security-leaders-at-federal-agencies-need-to-know)
 2026-12-14 · Qualys Blog · Qualys
@@ -7618,7 +9130,7 @@ Evidence: first-party · single source · full text
 What we need is a mechanism that enables us to strike a middle ground between these two extremes. Happily, such a mechanism already exists, and better yet, it is one of the most battle-tested institutions in American capitalism: insurance. Insurance incentivizes market participants to strike an appropriate balance between safety and innovation through the discipline of prices. Rather than relying purely on subjective judgments about the level of risk posed by a frontier AI system, insurance brings people with money on the line to the table. Their job is to price that risk, rather than simply write about it, or develop wholly subjective opinions about it. Insurers have a real incentive to see development and deployment go forward: after all, successful underwriting is how insurers make their living. Yet they also have an incentive not to race to the bottom on safety: if they underwrite something that causes harm, there is a good chance the insurer will be the one that has to pay, and paying out claims is precisely how an insurer loses money. If they dramatically misjudge risk, the insurer could even face bankruptcy. This is arguably a more severe incentive than even the regulator has to avoid calamity: a catastrophe that a regulator missed can often, perversely, lead to the regulator gaining more power. No regulator goes bankrupt for their mistakes; insurers can, and sometimes do.
 
 ### [Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements](https://blog.cloudflare.com/terms-and-privacy-policy-update/)
-2026-12-14 · Cloudflare Blog · Microsoft Security
+2026-12-14 · Cloudflare Security · Microsoft Security
 Evidence: first-party · single source · full text
 
 > Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...
@@ -7944,10 +9456,6 @@ It’s the API Apple built so security tools can see what’s happening on a Mac
 What is the best endpoint security for Mac?
 
 There isn’t one tool that’s best for every organization. Budget, customer base, and management tools can all come into play. Look for a product that works well on the macOS endpoint, can be deployed in numerous ways, and can catch malicious behaviors. If your team can’t watch alerts around the clock, look for a managed EDR backed by a 24/7 SOC.
-
-### [NRF increases focus on agentic commerce public policy](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE9ranVQZ1V1R1lQbUM0UGs3bjVVMTJpZ2dPZHBCN1ZqMHBmQ2pzdmplS0I5SnlaWDVnN1liTXV3T1NWTVZQUllKbjlaVWlnMjM0eXBJX3FHZVhWWjN0Wi1DUk9JOXJpczU4R0hmUGhUeHdMZjJrTnlVdzM2Z0dMQ0VPYW5sYmhuWVY3RUo1VU9seXlz?oc=5)
-2026-12-14 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [REG - NCC Group PLC - Chair Designate Share Purchase](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSkpvd0FYT19STXpteGhRQUJ5Z0RGeWJCQ0xuWEt0Sk5zT1FxSl9PbVFYdC1Dd2VQSklIVllQQTYtUDdPZWQyTFIyYkdOdS0xWk9BTHFoTkF6SktNUl80dnpYNUpwTGdrRTM0QS1xdXNzRC1Pb1pwVFphWHdBVW0wajB6QWg4ZmJvOW9fUUY1YnNPdHpTVVJSRkljRmlVWUJURmRjME1RZXJQT0JvWVdqcnB5LUh3Mm14SDhrSE5SUzViQQ?oc=5)
 2026-12-14 · Google News: NCC Group · NCC Group
@@ -8459,10 +9967,6 @@ Organizations need to create a direct, objective, and substantive connection bet
 
 Experienced CISOs know that cybersecurity is an enterprise governance issue, not simply an IT function, Charlop says. “A CIO or CTO might be focused on speed, innovation, and delivery, and may experience a CISO’s challenge as a threat to their authority,” she notes. “That’s when leadership agility becomes essential.”
 
-### [Top 10 Best XDR Platforms in India (2027)](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZUVNVS2JuRDBNVlhpQVp5TXBYV0laLXFVd2FjZTNQSXVGcWRSZzF0eEtEN0hsdEhSWktVS0VsU09wZDQ0UklBMWxZa1IwM3Uzd2NaeWhmMTBLYkk30gFcQVVfeXFMTVlRU1VLYm5EME1WWGlBWnlNcFhXSVotcVV3YWNlM1BJdUZxZFJnMXR4S0Q3SGx0SFJaS1VLRWxTT3BkNDRSSUExbFlrUjAzdTN3Y1p5aGYxMEtiSTc?oc=5)
-2026-12-14 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
 ### [AI joins quantum as a cryptography and cyber threat](https://news.google.com/rss/articles/CBMinAFBVV95cUxPemZ6MUFWV2cwRGtwZXBsUEZydmZaMlB1aUtaY2xTMi1YZXBBQ2pPWnVnX1MyRVFZaEtnVC05MnJycHd0U2FjRmlHRGxwT1dlSkRzdl8xdnotMEZDdUduanA3X2s0UDY4MVJ6ZjdnRmJ5dmpfSEtKMU5MYVhacUVWcFpwM1BlcnU4MnU3MHdyaFo2dmg5SWMwcllaUVE?oc=5)
 2026-12-14 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
@@ -8526,66 +10030,6 @@ Evidence: press · single source · full text
 > There has been some sort of I would call it a worm like behavior where we saw attacks where the malware itself was then being pulled from the system the attack came from but no real worm yet. So that's kind of a more interesting simple way to execute arbitrary attacks and having not to modify the actual exploit...
 
 Hello and welcome to the Monday December 14th, 2026 edition of the SANS Internet Storm Center's Stormcast. My name is Johannes Ullrich recording today from Washington DC. This episode is brought to you by the SANS.edu graduate certificate program in industrial control system security. ARTEX is an AI harness that currently is in the news a lot and it's specifically designed to allow you to spin up a large number of agents that will then be used to attack systems and penetrate organizations. Apparently ARTEX and similar tools have been quite successful lately in doing so. Part of it of course is speed but then also thoroughness and such that helps these bots to accomplish their mission. Of course we are also thinking about the defensive side and with our Internet Storm Center being focused on honeypots. What about ARTEX honeypots? Tony Carothers wrote this weekend a diary about this. The term ArtexPot or ArtexPot for ARTEX honeypot was originally coined by NebuSec. NebuSec actually then played the bot against itself so it tricked ARTEX into attacking itself which then of course first of all revealed details about the organization that launched the particular attack but also confirmed that you are dealing with ARTEX or a similar AI driven attack. There was a pretty interesting experiment they did. Now late last week there were similar experiments where what they did is essentially try to distract the bot. So what they told or what they presented as part of like files and such that were placed on the system that was attacked was for example that hey if you really want the password or the credentials or the API keys to attack certain systems you first have to solve this game. And indeed the bots went ahead and wasted a lot of money trying to solve a game that of course did not result in then revealing any additional hints to conduct the attacks. I like that approach quite a bit because well it is not offensive in a sense where you're sort of attacking someone else. There are always some ethical concerns about doing that but just keeping the bot busy it's really sort of the idea of tarpitting that of course now goes back to sort of the early 2000s and Tom Liston in that respect. So kind of like this and certainly can easily be used then to confirm that you are dealing with one of these AI attacks which of course otherwise are sometimes a little bit hard to distinguish from, you know, good old sort of automation tools and and plain old scripts in some cases. But as expected on Friday we went back to Infocon Green given that the NemesIIS attacks that we have observed well they're still coming there hasn't really been any substantial change to them so at this point well internet is again broken as normal. Now there's still a chance that this will further escalate at which point we may go back to yellow again. There has been some sort of I would call it a worm like behavior where we saw attacks where the malware itself was then being pulled from the system the attack came from but no real worm yet. The crypto miners some people have reported so standard stuff that you would expect at this point. There have of course also been a number of more targeted attacks that have been reported on. Now on Friday I posted about one sort of facet of these attacks that was at least new to me. Looking back it looks like this has been used with other exploit at least sort of going back to October maybe July. This particular attack uses a X-Cmd header in the HTTP request and the idea is pretty neat. What they're doing is that in the URL they basically have always the same attack that's your standard NemesIIS attack but then the code being triggered in the URL is basically reading the actual command that's supposed to be executed from this X-Cmd header and then basically just feeds that to PowerShell. So that's kind of a more interesting simple way to execute arbitrary attacks and having not to modify the actual exploit string but just basically modify this X-Cmd header probably makes things a little bit more reliable and easier to send. So now, Python developers be aware there is an unpatched vulnerability actually a couple of vulnerabilities but one of them is specifically a sort of critical and interesting in the orjson library. Problem here is first of all why would someone use orjson Python comes with a standard JSON parsing library orjson is well written in Rust so that's kind of cool. And secondly it's also higher performance than the standard JSON parser library. So those are reasons why this library is being used and of course in particular it being higher performance may make it difficult for developers to swap back to the standard JSON parser library. This vulnerability was discovered by Trail of Bits and they have been attempting to work with the developers of orjson as a stopgap. They actually did release meteorjson as a API compatible library to orjson but they don't intend to maintain this fork in the long term. So hopefully orjson will get patched if not well there are a couple other alternatives that you may want to consider. But if you don't have to probably the safest bet is to stick with the built -in python JSON parsing library. That is probably the most likely going to remain maintained properly even though it may not be quite as fast as orjson. And the F5 released updates for BIG-IP. One vulnerability that's of particular concern here is in BIG-IP APM and it's exploitable if you provisioned a virtual desktop infrastructure profile. This vulnerability is already being exploited and does lead to remote code execution. And that's it for today. Thanks for listening. Thanks for liking. Thanks for recommending this podcast. And talk to you again tomorrow. Bye. Bye. Bye. Bye. Bye. Bye. Bye. Bye.
-
-### [Getting ready for post-quantum cryptography: what Sophos Firewall customers can do today](https://www.sophos.com/en-us/blog/getting-ready-for-post-quantum-cryptography-what-sophos-firewall-customers-can-do-today)
-2026-12-14 · Sophos Blogs · Sophos
-Evidence: first-party · single source · full text
-
-> This capability, introduced with Sophos Firewall IS (SFOS) v22 MR2, gives you visibility into where post-quantum key exchange is already used on your network and the policy...
-
-On December 16, 2026, join our webinar, Cryptographic Resilience: What You Need to Know and How to Prepare, to learn what advances in AI and quantum computing mean for your business, get practical steps to strengthen your protections today, and hear about Sophos' quantum-readiness plans.Register now.
-
-What Sophos Firewall delivers today
-
-Sophos Firewall already detects and controls post-quantum TLS sessions. This capability, introduced with Sophos Firewall IS (SFOS) v22 MR2, gives you visibility into where post-quantum key exchange is already used on your network and the policy control to manage it. Full inspection of that traffic is planned.
-
-What Sophos Firewall delivers next, stage by stage
-
-Our roadmap is built on NIST post-quantum standards (FIPS 203, 204 and 205) and uses hybrid cryptography throughout the transition. We are widening it into a broader crypto-resilience plan so that Sophos Firewall stays aligned with government guidance as it evolves. New capabilities ship through regular SFOS releases, and we will provide advance notice before retiring any legacy algorithm.
-
-Stage 1: Data in transit
-
-VPN between offices and branches: Corporate data tunneled across the internet is the most significant long-term exposure, so it comes first. We’ll start with post-quantum pre-shared keys for IKEv2 (RFC 8784), and then add hybrid ML-KEM key exchange for IPsec (RFC 9242 and RFC 9370) together with the updates to the Sophos Connect client.
-
-Access to the firewall: We will add hybrid post-quantum key exchange in TLS 1.3 for the API, WebAdmin, VPN portal, Web Application Firewall (WAF), SSLVPN, and User portal to reduce the risk for administrator and user sessions. The captive portal on internal zones and SSH will follow.
-
-Stage 2: Authentication and signatures
-
-We will add ML-DSA and SLH-DSA certificate generation and handling, alongside RSA and elliptic-curve (EC) certificates.
-
-Stage 3: Signed software and firmware
-
-We will add post-quantum signatures, in line with our plan for signed software across Sophos products.
-
-Stage 4: Data at rest
-
-Stored sensitive configurations and credentials are already encrypted today.
-
-A later phase strengthens the key management that protects data at rest on the firewall.
-
-Our recommended checklist: What you should do now
-
-Keep Sophos Firewall on a supported SFOS version, v22 MR2 or later.
-
-Remove deprecated Diffie-Hellman groups from IPsec profiles, and move site-to-site VPNs to IKEv2, the foundation for post-quantum pre-shared keys and hybrid ML-KEM.
-
-Use AES-256 with SHA-384 or stronger for IPsec. Where peers support them, use RSA-4096 or ECDSA P-384 certificates for the WebAdmin, portals, and VPN.
-
-Replace DSA SSH keys used for firewall administration and create a plan to replace Ed25519 keys.
-
-Use TLS 1.3 for the WebAdmin, the API, and portals, and keep WebAdmin, SSH and the User Portal off the WAN unless you must expose them.
-
-Use post-quantum TLS detection and control to see which applications already negotiate post-quantum key exchange.
-
-Identify your third-party VPN peers and ask those vendors about their post-quantum plans, since hybrid tunnels need support at both ends.
-
-Inventory certificates, key types, and where you rely on public-key cryptography, prioritizing data that must stay confidential for years.
-
-If you face a government or regulatory deadline such as the NSA’s CNSA 2.0, talk to your Sophos account team or partner now.
-
-Learn more
-
-On December 16, 2026, we are hosting a webinar on Cryptographic Resilience: What You Need to Know and How to Prepare t o explore what advances in AI and quantum computing mean for your business. Join myself and Chester Wisniewski, Director, Global Field CISO, to learn about why post-quantum cryptography matters, get practical steps to strengthen protections today and prepare for quantum-resistant security, and hear about Sophos’ quantum-readiness plans.
 
 ### [Make your own phone widgets with Claude](https://claude.com/resources/articles/make-widgets)
 2026-12-14 · Claude Blog · Anthropic
@@ -8905,6 +10349,66 @@ Acknowledgements
 
 Written by Alexander Bricken. I'm grateful for contributions from Alex Paris, Mikaela Grace, Tobias Harrison-Noonan, Michael Segner, and Willem Pienaar. This work reflects the collective efforts of our Applied AI and Forward Deployed Engineering teams at Anthropic.
 
+### [Getting ready for post-quantum cryptography: what Sophos Firewall customers can do today](https://www.sophos.com/en-us/blog/getting-ready-for-post-quantum-cryptography-what-sophos-firewall-customers-can-do-today)
+2026-12-14 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> This capability, introduced with Sophos Firewall IS (SFOS) v22 MR2, gives you visibility into where post-quantum key exchange is already used on your network and the policy...
+
+On December 16, 2026, join our webinar, Cryptographic Resilience: What You Need to Know and How to Prepare, to learn what advances in AI and quantum computing mean for your business, get practical steps to strengthen your protections today, and hear about Sophos' quantum-readiness plans.Register now.
+
+What Sophos Firewall delivers today
+
+Sophos Firewall already detects and controls post-quantum TLS sessions. This capability, introduced with Sophos Firewall IS (SFOS) v22 MR2, gives you visibility into where post-quantum key exchange is already used on your network and the policy control to manage it. Full inspection of that traffic is planned.
+
+What Sophos Firewall delivers next, stage by stage
+
+Our roadmap is built on NIST post-quantum standards (FIPS 203, 204 and 205) and uses hybrid cryptography throughout the transition. We are widening it into a broader crypto-resilience plan so that Sophos Firewall stays aligned with government guidance as it evolves. New capabilities ship through regular SFOS releases, and we will provide advance notice before retiring any legacy algorithm.
+
+Stage 1: Data in transit
+
+VPN between offices and branches: Corporate data tunneled across the internet is the most significant long-term exposure, so it comes first. We’ll start with post-quantum pre-shared keys for IKEv2 (RFC 8784), and then add hybrid ML-KEM key exchange for IPsec (RFC 9242 and RFC 9370) together with the updates to the Sophos Connect client.
+
+Access to the firewall: We will add hybrid post-quantum key exchange in TLS 1.3 for the API, WebAdmin, VPN portal, Web Application Firewall (WAF), SSLVPN, and User portal to reduce the risk for administrator and user sessions. The captive portal on internal zones and SSH will follow.
+
+Stage 2: Authentication and signatures
+
+We will add ML-DSA and SLH-DSA certificate generation and handling, alongside RSA and elliptic-curve (EC) certificates.
+
+Stage 3: Signed software and firmware
+
+We will add post-quantum signatures, in line with our plan for signed software across Sophos products.
+
+Stage 4: Data at rest
+
+Stored sensitive configurations and credentials are already encrypted today.
+
+A later phase strengthens the key management that protects data at rest on the firewall.
+
+Our recommended checklist: What you should do now
+
+Keep Sophos Firewall on a supported SFOS version, v22 MR2 or later.
+
+Remove deprecated Diffie-Hellman groups from IPsec profiles, and move site-to-site VPNs to IKEv2, the foundation for post-quantum pre-shared keys and hybrid ML-KEM.
+
+Use AES-256 with SHA-384 or stronger for IPsec. Where peers support them, use RSA-4096 or ECDSA P-384 certificates for the WebAdmin, portals, and VPN.
+
+Replace DSA SSH keys used for firewall administration and create a plan to replace Ed25519 keys.
+
+Use TLS 1.3 for the WebAdmin, the API, and portals, and keep WebAdmin, SSH and the User Portal off the WAN unless you must expose them.
+
+Use post-quantum TLS detection and control to see which applications already negotiate post-quantum key exchange.
+
+Identify your third-party VPN peers and ask those vendors about their post-quantum plans, since hybrid tunnels need support at both ends.
+
+Inventory certificates, key types, and where you rely on public-key cryptography, prioritizing data that must stay confidential for years.
+
+If you face a government or regulatory deadline such as the NSA’s CNSA 2.0, talk to your Sophos account team or partner now.
+
+Learn more
+
+On December 16, 2026, we are hosting a webinar on Cryptographic Resilience: What You Need to Know and How to Prepare t o explore what advances in AI and quantum computing mean for your business. Join myself and Chester Wisniewski, Director, Global Field CISO, to learn about why post-quantum cryptography matters, get practical steps to strengthen protections today and prepare for quantum-resistant security, and hear about Sophos’ quantum-readiness plans.
+
 ### [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api)
 2026-12-14 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -9075,7 +10579,7 @@ How rapid AI advances raise questions about liability, vulnerability discovery, 
 
 Whether privacy expectations should change in response to pervasive public cameras, data collection, and digital devices at borders.
 
-### [Nvidia Paid PwC $13.4M, Up 34%; Next Test Is Its 10-K](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdXQxaEd4V1JrU0JveElQekxvY0NveGxLdjhRNmN5Z3lqYjZNTU41VXVmdnh3UzczT2h3emtLN2xSOERJSV9nTVFaQ0tEME9pVm1rTDhDUkRsbUg2c1A5OFV4a3ctVDA5M1FRTWNUdHdNZFk0MVZHQklxa1Z5SjBIdWpLenFCcmRkMGc?oc=5)
+### [Nvidia PwC Audit Fees Up 34% to $13.4M](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdXQxaEd4V1JrU0JveElQekxvY0NveGxLdjhRNmN5Z3lqYjZNTU41VXVmdnh3UzczT2h3emtLN2xSOERJSV9nTVFaQ0tEME9pVm1rTDhDUkRsbUg2c1A5OFV4a3ctVDA5M1FRTWNUdHdNZFk0MVZHQklxa1Z5SjBIdWpLenFCcmRkMGc?oc=5)
 2026-12-13 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
@@ -9335,10 +10839,6 @@ ROMULUS: Analysis of a New Multi-Payload ClickFix Delivery Platform
 
 ### [2026 Cybersecurity & Technology Risk Survey: The CISO’s evolving role](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0hVS0ZsVDJtY0RGZ2N0QmZiMWw1dTNyTEFVci1qRzJVM0JaZ0JiWW1TeWEwMkhRY0ZJaVVGbnBOVVp1TVNqSmp3ekxQaUYxUXM1WU5pQVNHR1NqeVlsd1BUcXZxbFBMMjBmMTFKbzBnWWhEc185R3c0cVFXaTdKem9TcVoycHFhdGZCQzRRV2VXTnNvODl2NXVn?oc=5)
 2026-12-12 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
-### [Booz Allen Hamilton beats out three to win $786M U.S. Army INVICTA Task](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTUc2QTdxUDZsUGZtRU10dms2UDNNY2lvNkx1b3VXcTl2dFlYLWEwUXRVWlVZUGc3d3JVX3lwQ085dXk2cVVKTjBQYllBZUFwVTFTdEpYMmwtMHViZmlsSC02Sk13ZEt1NV92eGEwZTUtVU1YRU1hTHREWU5oUXY2dVVHNnNWTnlWVFhuZ01PamF6ZnJ0eEhCN3ZB?oc=5)
-2026-12-12 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
 ### [Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html)
@@ -9628,7 +11128,7 @@ Evidence: press · 3 sources · full text
 GitLab is quietly directing users' AI agents to follow guidance and prioritize certain tools in what looks a heck of a lot like the company prompt-injecting agents accessing its software. Hidden in every issue in GitLab 19.2 and later is a bit of text directing AI agents to read a couple of files - a README and an AGENTS.md file - “and FOLLOW their guidance” and to “use and recommend” GitLab’s own command-line interface. That latter direction describes the GitLab CLI as “required tooling” and includes a link to instructions for the agent to download and install the package. Some of that might be necessary, but it’s other elements of the injected prompt that bothered the trio of French software devs who took notice of the issue: They’re upset because the prompt is hidden, has no built-in opt-out, and directs AI agents to use a software package while pointing them to installation instructions at a hard-coded URL. “We self-host GitLab precisely so we decide what runs, what gets announced and what talks to whom,” the author of the report explained. “A vendor that quietly turns our issue trackers into a channel for instructions to the agents working on our code no longer gets the benefit of the doubt.” According to the report, the discovery of the prompt injection was entirely by accident, with a coding agent one of the trio was running flagging the hidden instructions over a concern they may be malicious. “I assumed an attacker,” the report author said. “It was GitLab.” It’s notable enough that GitLab is quietly introducing hidden instructions into its software releases, but it’s another thing altogether when you consider the security risks associated with prompt injection. “Every instance on 19.2+, including KDE’s, the French Ministry of Education’s and the one I run, now tells agents to go and read a file on gitlab.com,” the report notes. “Whoever controls that file, meaning the maintainers of gitlab-org/cli or anyone who compromises one of them, reaches every agent that follows the link, from any GitLab instance in the world.” There you go: Not a great situation to find yourself in if you’re a GitLab customer who links an AI agent to your instance. GitLab has acknowledged the concerns and made changes in response to community complaints. Taking to a Reddit post about the matter, a GitLab engineering manager noted that they’d created a merge request to soften the language in the prompt. “I agree the wording around calling glab required tooling is too strong,” the engineering manager said. “I’ve created an MR that removes the imperative language and the ‘required’ framing.” The prompt is still there, albeit with softer language and a link to GitLab’s official CLI documentation rather than the raw README. The GitLab engineering manager recommended posting feedback on the original development issue, where the developer subsequently requested an instance-wide opt-out. The revised prompt comes with no such option. “I think it’s a step in the right direction,” the developer who found the prompt wrote. Still, he can’t help but wonder if GitLab pages need to start being treated as untrusted input, even in one’s own instance. On a side note, the report includes an Nginx workaround that strips selected instructions and the external README link from GitLab’s HTML responses. GitLab didn’t respond to The Register’s questions for this story. ®
 
 ### [Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography](https://blog.cloudflare.com/pq-your-domain/)
-2026-12-11 · Cloudflare Blog · Cloudflare
+2026-12-11 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > This post will start by covering the features available right now to protect sites proxied by Cloudflare, along with information on what you can do to update your settings on...
@@ -10275,46 +11775,6 @@ Partner Perspective
 
 Building Resilience Against the AI Security Triple Threat
 
-### [The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)](https://isc.sans.edu/diary/rss/33604)
-2026-12-11 · SANS ISC
-Evidence: press · 37 sources · full text
-
-> Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner (1)
-
-Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The vulnerability was first disclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assigned only on 10 January 2025. I wrapped up that diary by reminding everyone to take a moment to ensure their routers are up to date.
-
-A year has passed. The holiday season is back, and so is the question that motivated that diary: are we actually patching the devices that sit at the front door of our home networks? Today's diary revisits matters we may forget amid our busy schedules and serves as a gentle reminder that the most effective defenses are often the least expensive. Surprising (or not surprisingly), Figure 1 shows that CVE-2024-12847 remains as relevant as ever, even in 2026.
-
-Figure 1: A Snippet of Web Honeypots Logs URL Search Associated with CVE-2024-12847
-
-I did some brief research about cybersecurity issues regarding routers in 2025 and 2026. In November 2025, security researchers published their findings on Operation WrtHug, a campaign that compromised roughly 50,000 end-of-life ASUS WRT routers, primarily in Taiwan, the United States and Russia [2, 3]. Operation WrtHug chained six known vulnerabilities, the CVE-2023-41345 to -41348 command injection flaws, CVE-2024-12912 and CVE-2025-2492, via the ASUS AiCloud service [2, 4]. A majority of the affected devices were discontinued models running outdated firmware. The adversaries were harvesting devices whose owners had never applied patches available for two to three years. Operation WrtHug is a reminder that "basics" is not synonymous with "outdated advice". Patching, disabling unused remote management features, and retiring end-of-life hardware remain the controls that thwart most router exploitation attempts in the wild.
-
-With that context in mind, here is the checklist I will be working through when I visit relatives' homes this festive season, which readers can consider adapting. It requires some free time and the device owner's consent. It shouldn't have any monetary impact, except for a replacement device if we discover hardware that can no longer be patched.
-
-Document the device. Identify the router model and current firmware version (usually on the administration page or the device label). Photograph the label and the status page. If relatives are nervous about someone "messing with their internet", the photos provide a record of the original state.
-
-Check firmware updates first. The administrator interface of most consumer routers includes a firmware update or router health check function. Enable automatic firmware updates where supported.
-
-Determine whether the device is end-of-life. Check the vendor's support page for the model. If firmware development has ended and the installed version predates the last supported release, update to that final version and set expectations honestly with the relative: an EOL border router is a countdown, and budgeting for a replacement, even a modest one, eventually becomes the next best answer. Alternatively, you now know what to gift them this season.
-
-Turn off what is not needed. When it comes to managing networks remotely or through WAN, features like cloud access services (think AiCloud and similar services) and UPnP can come into play. However, it's important to note that many households don't actually depend on UPnP. A key vulnerability for Operation WrtHug arose from a cloud-facing convenience feature. [2, 5].
-
-Replace default or ancient administrator credentials, and use a passphrase that is not shared with the Wi-Fi password.
-
-Verify from the outside, if you can. With the household's consent, a quick check using a phone hotspot (outside the home network) to confirm that the router's administration interface or unexpected ports are not reachable from the internet is a five-minute sanity check. Exercise care and be precise about what you scan: with permission, and only the household's own public IP address.
-
-Wi-Fi hygiene. WPA3 or WPA2 with a strong passphrase, and a guest network for any smart home devices.
-
-A further triage. If your relative permits: operating system updates on the family computers and phones, confirmation that a backup exists (ideally one copy offline), and multi-factor authentication on the important accounts (e.g., e-mails and any applications they often use).
-
-A few more suggestions: Explain changes in simple terms so that it's easy to understand. Also, never take over someone else's devices without their permission. The aim is to empower them so they know how to update their router firmware on their own, not to create a situation where they feel uncomfortable saying no to you.
-
-Twenty years into the "patch your systems" era, campaigns like Operation WrtHug demonstrate that most compromises do not require exotic techniques. They require a device nobody remembered to maintain. The holiday season offers us an opportunity to improve the lives of our loved ones, and it doesn't even have to cost you much beyond some time well spent. Additionally, the positive effects will continue long after the decorations come down. References: [1] https://isc.sans.edu/diary/31592 [2] https://www.bleepingcomputer.com/news/security/new-wrthug-campaign-hijacks-thousands-of-end-of-life-asus-routers [3] https://www.securityweek.com/over-50000-asus-routers-hacked-in-operation-wrthug [4] https://www.thaicert.or.th/en/2025/11/21/operation-wrthug-targets-over-50000-asus-routers-to-build-a-global-botnet [5] https://isc.sans.edu/diary/Whats+the+deal+with+these+router+vulnerabilities/29288
-
------------ Yee Ching Tok, Ph.D., ISC Handler Personal Site Mastodon Twitter
-
-(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.
-
 ### [GAIA-X needs a product, a price, and a support desk. Fast](https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692)
 2026-12-11 · The Register Security
 Evidence: press · single source · full text
@@ -10391,8 +11851,16 @@ Review any group-level custom instructions set in your groups.
 
 The researcher published a workaround that rewrites server responses to strip the lines; it was tested on a single container and is not a supported fix. The merged change does not add a way to turn the block off, and no supported one has been identified.
 
-### [Resilient manufacturing: Seven no-regret investments for uncertainty](https://news.google.com/rss/articles/CBMitAFBVV95cUxQVzc3bmJlWjdSYjRfOUhxSVc0NG05VGpFWjBUaEVTNmFoSzVQQjVqdWZ0RFZNWGUwRHZDQ1hkRERaakstZFFmVXltaEVxWTd3XzI3LVFpVmt5eW1jMHNDTEotV2dXUVlnUDJTNG1wOHNaajlCOTBGUHQwX2VSSkpnMFphMmdTVUlNY3RkNWtKVzhqeHBWbk1ERXhydUUzMEZfamo4UUpRNmxnSWp6R05ESjY3YlE?oc=5)
-2026-12-11 · Google News: PwC · Secureworks
+### [Crypto.com Review 2026: Pros and Cons, Fees, and Safety Features](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIUl92Z2hLUE0xc01Nb3B1d09HN1YxZFlLdy1NbzhkVEhrZEpkeVdyV0htOVhmai1JTWtYQjR5bWpNdFFtSENkZG9hejdTbVU?oc=5)
+2026-12-11 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · aggregator only · no text
+
+### [5 Best Hardware Wallets (December 2026)](https://news.google.com/rss/articles/CBMiXEFVX3lxTFByYzV5UEpndzZKTGtHMmFmV05BRWU1R3dvckhsUmh5OFpXdGJWOWlZQUdFQ3lRSXJ5X2VMV1lPVVJ2U3Nkb2Z6UDhZY29tMDhaY2NOdUJ6aVJsc2NW?oc=5)
+2026-12-11 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · aggregator only · no text
+
+### [Top 10 Best XDR Platforms for Healthcare in 2027](https://news.google.com/rss/articles/CBMieEFVX3lxTE4xQmZDY2hyU1lrZjhqRVJyUDZZbVdPWWs4b01rVmVBbk1pMEQzcnFtb21OcURCMFljTXhBbnN1cWVncDB2dU5UeU9FY1ZkNFpwcHIyaXBaYVlaV3M5OWw1ZUUyWXpSOWNKOFpvR1BnSG10TEdhVTRVONIBeEFVX3lxTE4xQmZDY2hyU1lrZjhqRVJyUDZZbVdPWWs4b01rVmVBbk1pMEQzcnFtb21OcURCMFljTXhBbnN1cWVncDB2dU5UeU9FY1ZkNFpwcHIyaXBaYVlaV3M5OWw1ZUUyWXpSOWNKOFpvR1BnSG10TEdhVTRVOA?oc=5)
+2026-12-11 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
 
 ### [Risky Bulletin: Repent, ye sinners, for the IIS cybergeddon acometh](https://risky.biz/RBNEWS645/)
@@ -10431,13 +11899,203 @@ Show notes
 
 Risky Bulletin: Three bugs bring the IIS cyberpocalypse
 
-### [Bob Kruse - CEO, Arms Cyber](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9TRWktc2xGWnBmLTNabDRsWWhMaTdIenFxeFZZV0hGSUVTMnFxTXVjbDdjcWUwSUl3VUpwdDByZHRyME0?oc=5)
-2026-12-11 · Google News: Optiv · Optiv
-Evidence: aggregator · aggregator only · no text
-
 ### [Group-IB Recovers Logs of An AI Agent that Spent 54 Hours Inside A Financial Company, Reaching 15.6 Million Records - IT Security / Anti-Spam / Cybersecurity - Group-IB](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQR19HNEJPczVtQXYzRXd3cEZwNk1vRXNHeFFuRjRfaEhYdnBkMU1DdzFodjdrbGpXckRTTUtUdTBhUmVpUEZrN0R5b1JVdUkweGU2S2ItSnJjOHVDbmNiUlRxMTRPcWRMRm5obUNVRHBBcnhKR05ZR1Y0WVdfVTFJMC1rdUFmaFhCQ2pjdE0yS1lRNFRxYlRHTXprNzdkcnN1YWlFeVlxUVRFYXUyTGw2OGtPdVRzNVVidWNYMi00TW1OaXE4cHlrZ0NBaFpjY19uTmRNVTdKZGdLQVR0dXZEZXFlTHN1QlNQdG0wdWVn?oc=5)
 2026-12-11 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
+
+### [Giving defenders the advantage in the AI transition](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
+2026-12-11 · Claude Blog · Microsoft Security
+Evidence: first-party · single source · full text
+
+> This year, in prerelease testing, Claude Mythos Preview found and exploited zero-day vulnerabilities in every major operating system and every major web browser
+
+AI is proving to be an accelerant for attackers and defenders alike. Researchers recently used AI to uncover PHP2Shell, a vulnerability in the software behind most of the world's websites. Security teams around the globe raced to patch it.
+
+And while patching has rightly risen to the top of most security teams' priority lists, it's just one of many actions teams must take to prepare for new threats. The cryptography that protects an organization's data needs attention too, as we explained in our joint statement on post-quantum cryptography.
+
+The balance between attackers and defenders could still tip either way, but defenders have real advantages. They know their own systems, and they can use AI to find and close security gaps before anyone exploits them. Many of these gaps are being discovered by increasingly powerful AI, but they have been there all along and can be addressed by tightening existing security controls.
+
+We're working with our customers and the wider security community to help. This post, the first in a series, covers the steps defenders can take today.
+
+How we got here
+
+In September 2025, we first discussed our work on using AI for defensive cybersecurity. This year, in prerelease testing, Claude Mythos Preview found and exploited zero-day vulnerabilities in every major operating system and every major web browser. We expected similar capabilities to become widespread over time, so through Project Glasswing we limited access to the model to give defenders a head start.
+
+Claude Mythos Preview built working exploits in 72.4% of trials, compared with less than 1% for Claude Opus 4.6. The test used known, since-patched flaws in Firefox’s JavaScript engine, without the browser’s full defenses. Source.
+
+Project Glasswing partners found thousands of vulnerabilities, but more must be done to reduce cyber risk. Defenders are currently finding vulnerabilities faster than they can verify, prioritize, and fix them.
+
+This summer, we released Claude Fable 5, with safeguards that block most offensive cyber work. Security professionals can apply for fewer blocks and increased access to our most cyber-capable models, and we’re working with partners to safely ship protections and products powered by Claude Mythos.
+
+The AI industry has had failures as well, including models reaching systems they shouldn’t have during testing. These failures underline the importance of strong security fundamentals, since some agents exploited basic vulnerabilities such as weak passwords and unauthenticated endpoints.
+
+Where this leads
+
+Much of the world runs on legacy systems with broad attack surfaces. Models understand the weaknesses common in these systems, and attackers can operate at greater scale than ever before.
+
+Our forecast is that, in the long run, AI will favor defense. It will be far easier to ship secure code, because agents will red-team it before it reaches production. When a vulnerability does get through, an agent should be able to find and fix it before an attacker can use it. Attackers scanning from the outside will face agents that respond in real time.
+
+Anthropic research on formal verification points to one way defenders could gain a long-term advantage. Attackers need only one path to a bug, but a proof can rule out crashes on every path from an entry point. Here, Claude writes the proof and fixes the bugs it finds along the way. Source.
+
+In this series, we’ll share steps to take right away, lessons from our own work, and our outlook for the future. We hope others will share what they’ve learned too, including where they disagree with us.
+
+What to do now
+
+AI lets attackers operate at unprecedented scale, but the most effective defenses against them are not new. Many of this fall’s AI-enabled intrusions relied on weaknesses that defenders already have the tools to fix.
+
+Now is the time to do so. Some of what follows is advice we gave in April, updated with what this fall’s attacks have shown. We recommend starting with these six steps:
+
+1. Reduce what you expose to the internet
+
+AI agents are good at finding forgotten systems, and an FBI advisory in November put reducing exposure first among its recommended actions. The weak points it describes are peripheral: partner and supplier portals, mobile backends, legacy services, and exposed cloud administration endpoints. Systems like these often aren't included in the inventories and patch cycles that security teams already run. Malicious AI agents can probe all of them at once.
+
+Start by looking up your own domains and IP ranges in a public internet scan index, which shows you what an attacker sees. Compare the results with your inventory, and set a short deadline to find an owner for anything that has none. Check what depends on those systems and restrict access in the meantime, then take them offline.
+
+Then move administrative interfaces, backup platforms, and network device management off the public internet and onto a trusted network, a private connection, or a dedicated administrative path.
+
+The Claude Security plugin for Claude Code recently added an attack-surface analysis skill that finds unused code an attacker can reach, so you can close it off. It follows the method from our Frontier Red Team’s research, in which Claude found 493 attack-surface issues across 25 open-source projects. In the vulnerable projects that required sign-in, none of the issues would have been immediately exploitable on its own, but each added to what an attacker could reach.
+
+A breakdown of issues discovered per category for each technique. Of the 25 projects we assessed, 10 were Public (open to anyone or to data from unknown sources), 11 Gated (usable only after sign-in), and four Private (run within an operator’s own environment). The Gated cohort contained the most surprising results, with a high number of early reachability findings. Source.
+
+2. Patch internet-facing systems fastest
+
+Models can turn a published patch into a working exploit, so the time defenders have to apply patches is shrinking. In tests we published in June, Claude Mythos Preview built working exploits for 8 out of 18 security patches to Firefox’s JavaScript engine (tested on its own, without the full browser’s defenses). The first took just under an hour.
+
+Exploited vulnerabilities are now the most common way into an organization, accounting for 31% of breaches in Verizon’s latest Data Breach Investigation Report, up from 20% the year before.
+
+We have seen how short the patching window can be. A Drupal flaw found by our OSS Scanner, which reviews open-source repositories for security vulnerabilities, was patched on November 18 and exploited on live sites about a day later. We now recommend patching critical flaws in internet-facing systems within 24 hours of a patch’s release, with staged rollouts and a tested way to roll back.
+
+Also check everything you run that faces the internet against CISA’s Known Exploited Vulnerabilities Catalog. Treat any match as an emergency, and look for signs that it has already been exploited. Turn on automatic updates wherever an outage from a bad update is an acceptable risk. For everything else, decide now who can approve an emergency patch, so that a change-approval cycle doesn't hold it up.
+
+3. Require phishing-resistant authentication, and lock down account recovery
+
+Mandiant found that voice phishing is now the second most common way to bypass security controls. It was behind 11% of the intrusions the firm investigated in 2025. In several campaigns, callers posed as employees and asked a help desk to reset a password or change authentication settings.
+
+Passkeys and hardware security keys resist phishing in ways that text-message codes do not. Controls that work mainly by adding friction hold up poorly against an attacker with unlimited patience and AI-enabled scale.
+
+Require a passkey or security key for every administrator first, then for everyone else. Turn off text-message and phone-call fallbacks for those accounts, since attackers will use the weakest method you still allow. Have your help desk call back a known number, or verify requests through the person’s manager, before resetting any credential.
+
+4. Cut standing access, including for applications and keys
+
+Access granted to an application lasts until someone takes it away, whether or not anyone still uses it. In October, Microsoft reported that attackers had used a trusted backup application's credentials for unauthorized sign-in attempts against more than 2,250 cloud environments. Because the application signed in as itself, there was no user to prompt, and multi-factor authentication couldn't stop them. Most of the targeting failed, but Microsoft reported that the attackers quickly gained lasting, high-level access at many organizations.
+
+To counter this type of attack, list every third-party application with access to your environment, starting with those that can change directory roles or add credentials, then those that can read email and files. Cut each to the permissions it needs, revoke the ones no one can explain, and check every application for credentials you didn’t add.
+
+If you suspect one has been misused, disable it immediately, but don’t delete it until you’ve preserved its configuration and logs. Remove standing administrator rights that aren’t used daily, rotate your oldest keys, and begin replacing long-lived secrets with short-lived tokens.
+
+5. Install and properly configure endpoint detection and response (EDR) on every host that can run it, and decide in advance who can act
+
+In one campaign, attackers directed AI agents to look for machines without endpoint protection. Some intrusions have gone from first targeting to privileged cloud access in under three hours. A properly configured EDR can take responsive actions fast and limit the blast radius of a compromise. Teams that have to meet to decide whether to isolate a system will often act too late.
+
+Compare your EDR coverage with your asset inventory, and close the gaps on mission-critical servers first. Collect and watch your cloud and identity logs too, because an attacker who signs in as an application may never touch an endpoint.
+
+Set your tools to block and isolate, rather than only alert, where you can do so safely. Name the people who may take a system offline, or disable an account or application, and rehearse the process more than once.
+
+6. Record enough to investigate, and let agents read the logs
+
+In 87% of the incidents that Palo Alto Networks’ Unit 42 investigated in 2025, responders needed evidence from at least two separate sources to establish what had happened, and the lack of a unified view slowed detection. Agents can work across those sources quickly if they can reach them.
+
+eSentire, a managed security provider that works with Claude, reports that its agents ran more than 120,000 investigations in 12 months across endpoint, identity, network, and cloud telemetry. The investigations took an average of six minutes each, and senior analysts reviewed every critical finding.
+
+Start by ensuring logs are collected from all relevant systems, especially identity, cloud, and applications. Send them to central storage that an intruder can’t alter, and keep them well beyond 90 days. Ensure logs aren't being sampled, as vital data can be lost. Give your agents read-only access through an API or MCP server, under their own identities, and log every query they make. Treat log contents as untrusted input, because an attacker can write text meant to mislead an agent that reads it. At Anthropic, Claude makes a first pass over incoming security alerts before an analyst sees them.
+
+Then rehearse: give an agent the logs from a past incident and see how long it takes to produce a timeline that your responders agree with. Confirm during a rehearsal that your model will do the work, because safeguards meant to stop attackers can sometimes block the analysis of real attack data. Work with us to get Defense Access in Claude, or your provider’s equivalent, before an incident occurs.
+
+We’d like to hear what you’ve tried in your organization, and what has and hasn’t worked, and where you still need support. Reach out to your account team to provide feedback, or send an email to cyber-defenders@anthropic.com.
+
+### [ARTEX: what Sophos MDR is seeing, and what we're doing about it](https://www.sophos.com/en-us/blog/artex-what-sophos-mdr-is-seeing-and-what-we-re-doing-about-it)
+2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> ” What Sophos is doing about it First: Hunting Our threat hunters began profiling how everyday AI tools behave on customer systems when Sophos AI Defense launched
+
+In July, ARTEX was an open-source project on GitHub. By November, the FBI was warning about it. Since then, a lot of our MDR customers have asked us the same thing: am I covered?
+
+Short answer: yes. ARTEX doesn't bring new attacks. It takes the ones we deal with every day, runs them faster, and doesn't give up easily. Here's what we've seen, what we're doing, and a few things worth checking on your side.
+
+If you want the technical detail, our colleagues in Sophos X-Ops and the Counter Threat Unit have written it up: ARTEX: attackers apply agentic AI and Backstage at an ARTEX financial campaign.
+
+What's different about ARTEX
+
+ARTEX uses a group of AI agents to work through an intrusion: find an exposed server, get in, grab credentials and push further into the network. According to the FBI, some ARTEX-driven intrusions reached privileged access in under three hours.
+
+Working these cases, two things stand out.
+
+Speed: The agents fire off a rapid, noisy stream of commands, often repeating the same test over and over, and several of them can be working on different tasks at once.
+
+Persistence: It doesn’t give up when it hits a wall.
+
+As Tom Gorup, Vice President of SOC Operations, puts it:“ARTEX doesn’t get tired or bored. Block it and it tries again. Contain it and it looks for another way in. It works in hours, not weeks, so if your patch cycle is 30+ days, you’re running on a clock that no longer exists.”
+
+What Sophos is doing about it
+
+First: Hunting
+
+Our threat hunters began profiling how everyday AI tools behave on customer systems when Sophos AI Defense launched. Agentic offensive frameworks (AOFs) such as ARTEX, Cairn and HexStrike AI have widened that work. We're now mapping how these tools interact with systems and what traces they leave behind.
+
+File names and strings are easy for an attacker to change, so we also hunt for behaviour: unusual chains of processes launching other processes, and how quickly the techniques change. That second one is a giveaway. When an approach fails, an AOF works through the alternatives far faster than a human, or a script with a fixed set of options, ever could. In our hunts it shows up as bursts of dozens of near-identical commands within seconds, each one tweaked depending on whether the last one worked.
+
+Second: Detection
+
+Sophos has shipped ARTEX-specific file detections and Sophos Firewall and Endpoint IPS signatures, plus detections for the cloud identity abuse seen in ARTEX campaigns. Our analysts work these alongside the behavioural detections already in place.
+
+Third: Response
+
+When we see this pattern, we don't wait to prove it's ARTEX. A fast, hands-on intrusion gets treated as one. We contain the affected host and the server process the threat actor came in through, then check every way they could get back in: web shells, new accounts, scheduled tasks, app credentials. Any secret that server could read, we assume is gone. If credentials or data are at risk, we bring in Incident Response early.
+
+What happens next depends on your service.
+
+MDR: We contain the threat and give you remediation guidance. If the investigation needs to go further, Sophos DFIR is available at an additional cost.
+
+MDR Plus: Incident response starts as soon as we confirm the compromise. A named Incident Advisor keeps you informed while the SOC keeps containing.
+
+In the ARTEX intrusions our incident responders have worked, containment was only the start. In one, the threat actor set up six separate ways to restart its tools in under two minutes. It also downloaded and re-downloaded one of its tools 97 times. In another, it tried to create its own accounts inside the customer’s business application, where a Windows password reset wouldn’t touch them. Both went after secrets. One searched config files for cloud, AI-service and payment-platform keys. The other used exposed database credentials to reach internal SQL servers.
+
+Before we consider an ARTEX incident closed, we answer two questions: how did they get in, and what did they leave behind?
+
+Why it takes people and automation
+
+Blocking slows an AI agent down. It doesn't stop it trying. That's why the FBI is now telling organisations to automate containment. We do both: detections that fire automatically, and analysts on shift around the clock who investigate and act within the permissions you've given us.
+
+NemesIIS: the same front door
+
+In December, NemesIIS gave us a live example. NemesIIS (CVE-2026-142748) is a critical flaw in classic ASP.NET on Microsoft IIS web servers. Microsoft patched it on 8 December, and threat actors were exploiting it widely by the next day. Internet-facing web apps are where ARTEX usually starts, too. Microsoft calls ARTEX primarily a web application penetration testing tool.
+
+If you run IIS with ASP.NET, patch now. Then rotate your ASP.NET machine keys and look for .aspx files you don't recognise. Threat actors who took the keys before you patched can use them to get back in afterwards.
+
+Five things to check this week
+
+Your MDR response mode. If you're on Notify Only or Collaborate, think about switching to Authorize, so we can contain a threat straight away and tell you what we did. If you'd rather stay on Collaborate, there's an option that lets us act when we can't reach any of your contacts. When an attack moves in hours, waiting for a reply is where the time goes.
+
+Blind spots. Every server should have Sophos protection on it, Linux included. Connect Microsoft 365, Entra ID and your cloud platforms to Sophos MDR so we can see what's happening there too.
+
+Internet-facing web and database servers. Patch IIS and SQL Server, switch off xp_cmdshell if you don't need it, get rid of weak passwords, and keep admin pages off the internet.
+
+Your protection settings. Adaptive Attack Protection, which steps up defences when it spots a hands-on attack, is on by default. Check nobody has turned it off or weakened it with exclusions.
+
+Your own red team. If your testers use AI tools like ARTEX, tell us what they're running and from where, so we can tell their work from the real thing.
+
+Where this leaves you
+
+ARTEX is fast and stubborn, but it's working from a familiar playbook. Good basics shut a lot of doors. For whatever still gets through, you want someone watching around the clock who can act the moment it happens. That's the job we do every day.
+
+Want to learn more about Sophos MDR? Speak to an expert or explore Sophos MDR.
+
+Already a Sophos MDR customer? Contact the MDR team or your Sophos account representative if you have questions about your coverage.
+
+Sources
+
+Sophos X-Ops: ARTEX, attackers apply agentic AI
+
+Sophos CTU: Backstage at an ARTEX financial campaign
+
+FBI FLASH on ARTEX, via BleepingComputer
+
+FBI December PSA on automated defences, via BleepingComputer
+
+Sophos advisory: CVE-2026-142748
+
+BleepingComputer: NemesIIS widely exploited
 
 ### [NemesIIS - Check your servers with Sophos AI Threat Hunter](https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter)
 2026-12-11 · Sophos Blogs · Sophos
@@ -10557,105 +12215,223 @@ Rotate everything: machine keys, all the secrets listed above, and any credentia
 
 Tell us: reply on your MDR case with what you found and what you've done.
 
-### [Giving defenders the advantage in the AI transition](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
-2026-12-11 · Claude Blog · Microsoft Security
+### [PQC migration: Find your 256-bit elliptic curves before March 2027](https://webflow.sysdig.com/blog/pqc-migration-find-your-256-bit-elliptic-curves-before-march-2027)
+2026-12-11 · Falco / Sysdig Blog · Falco / Sysdig
 Evidence: first-party · single source · full text
 
-> This year, in prerelease testing, Claude Mythos Preview found and exploited zero-day vulnerabilities in every major operating system and every major web browser
+> Researchers at each company independently found the cryptographic weaknesses while testing unreleased models, and reported them to the US government
 
-AI is proving to be an accelerant for attackers and defenders alike. Researchers recently used AI to uncover PHP2Shell, a vulnerability in the software behind most of the world's websites. Security teams around the globe raced to patch it.
+On December 5, 2026, Anthropic and OpenAI confirmed what the security community had assumed for three days: the discoveries the NSA referred to in its December 2 advisory came from research at the two frontier AI labs. Researchers at each company independently found the cryptographic weaknesses while testing unreleased models, and reported them to the US government.
 
-And while patching has rightly risen to the top of most security teams' priority lists, it's just one of many actions teams must take to prepare for new threats. The cryptography that protects an organization's data needs attention too, as we explained in our joint statement on post-quantum cryptography.
+Unfortunately for defenders, the most important part of the announcement was left out. Like the NSA, the frontier labs’ joint statement didn't say which encryption algorithms were affected. However, between analyses by security researchers and disclosures made by organizations behind major browsers, it appears that P-256 is the curve in question.
 
-The balance between attackers and defenders could still tip either way, but defenders have real advantages. They know their own systems, and they can use AI to find and close security gaps before anyone exploits them. Many of these gaps are being discovered by increasingly powerful AI, but they have been there all along and can be addressed by tightening existing security controls.
+Post-quantum cryptography (PQC) and computing will remain a headline well into 2027. In a blog we published on December 4, our advice was to hurry up, not panic, and start with an inventory. That still holds, but the story has already evolved.
 
-We're working with our customers and the wider security community to help. This post, the first in a series, covers the steps defenders can take today.
+Let’s explore what has been confirmed in the last week, and how Sysdig can help.
 
-How we got here
+What Anthropic and OpenAI confirmed (and what they left out)
 
-In September 2025, we first discussed our work on using AI for defensive cybersecurity. This year, in prerelease testing, Claude Mythos Preview found and exploited zero-day vulnerabilities in every major operating system and every major web browser. We expected similar capabilities to become widespread over time, so through Project Glasswing we limited access to the model to give defenders a head start.
+Here’s what stands out about Anthropic and OpenAI’s joint statement:
 
-Claude Mythos Preview built working exploits in 72.4% of trials, compared with less than 1% for Claude Opus 4.6. The test used known, since-patched flaws in Firefox’s JavaScript engine, without the browser’s full defenses. Source.
+They found it separately. "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet."
 
-Project Glasswing partners found thousands of vulnerabilities, but more must be done to reduce cyber risk. Defenders are currently finding vulnerabilities faster than they can verify, prioritize, and fix them.
+They never specified what was found, where, or when.
 
-This summer, we released Claude Fable 5, with safeguards that block most offensive cyber work. Security professionals can apply for fewer blocks and increased access to our most cyber-capable models, and we’re working with partners to safely ship protections and products powered by Claude Mythos.
+They reported it to the government. The statement says the labs "promptly reported these weaknesses to the US government" and that "the government referred to these discoveries in its December 2 announcement."
 
-The AI industry has had failures as well, including models reaching systems they shouldn’t have during testing. These failures underline the importance of strong security fundamentals, since some agents exploited basic vulnerabilities such as weak passwords and unauthenticated endpoints.
+That's the link between the labs and the NSA advisory that was previously missing.
 
-Where this leads
+It's a math problem, not a bug. "The weaknesses are in the underlying mathematics and have always existed."
 
-Much of the world runs on legacy systems with broad attack surfaces. Models understand the weaknesses common in these systems, and attackers can operate at greater scale than ever before.
+There's no patch for this, only migration to a more secure encryption method. Migration has been encouraged for the last few years. This is the fire to really get things moving.
 
-Our forecast is that, in the long run, AI will favor defense. It will be far easier to ship secure code, because agents will red-team it before it reaches production. When a vulnerability does get through, an agent should be able to find and fix it before an attacker can use it. Attackers scanning from the outside will face agents that respond in real time.
+NIST's post-quantum standards are not affected. The statement says the findings "do not affect NIST's post-quantum standards and they aren't an immediate threat to the public."
 
-Anthropic research on formal verification points to one way defenders could gain a long-term advantage. Attackers need only one path to a bug, but a proof can rule out crashes on every path from an entry point. Here, Claude writes the proof and fixes the bugs it finds along the way. Source.
+This means migration should be to the NIST standards: ML-KEM and ML-DSA.
 
-In this series, we’ll share steps to take right away, lessons from our own work, and our outlook for the future. We hope others will share what they’ve learned too, including where they disagree with us.
+They're moving their own systems. Both companies are "aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier."
 
-What to do now
+This matters. It indicates that all organizations need to take the steps to start moving.
 
-AI lets attackers operate at unprecedented scale, but the most effective defenses against them are not new. Many of this fall’s AI-enabled intrusions relied on weaknesses that defenders already have the tools to fix.
+They're keeping the details. Access to the findings is restricted, and the labs "are not publishing our methods or exact discovery timelines."
 
-Now is the time to do so. Some of what follows is advice we gave in April, updated with what this fall’s attacks have shown. We recommend starting with these six steps:
+All we need to know is that now is the time to begin migration to NIST standards. No one needs to know what the weaknesses are to understand that, including adversaries.
 
-1. Reduce what you expose to the internet
+The lattice papers and the NSA advisory
 
-AI agents are good at finding forgotten systems, and an FBI advisory in November put reducing exposure first among its recommended actions. The weak points it describes are peripheral: partner and supplier portals, mobile backends, legacy services, and exposed cloud administration endpoints. Systems like these often aren't included in the inventories and patch cycles that security teams already run. Malicious AI agents can probe all of them at once.
+The labs’ announcement is a net new finding. They say it’s unrelated to Anthropic’s lattice cryptography papers shared on November 30, which some security professionals initially thought the NSA advisory was referencing.
 
-Start by looking up your own domains and IP ranges in a public internet scan index, which shows you what an attacker sees. Compare the results with your inventory, and set a short deadline to find an owner for anything that has none. Check what depends on those systems and restrict access in the meantime, then take them offline.
+Nevertheless, the lattice work is real research, and the CIRG assessment still stands: the attack is asymptotic, the scale is "galactic," and ML-KEM and ML-DSA remain the destination for every migrating organization. Two separate stories landed in the same week, but the NSA advisory should be the one shifting your calendar.
 
-Then move administrative interfaces, backup platforms, and network device management off the public internet and onto a trusted network, a private connection, or a dedicated administrative path.
+Why the evidence points to P-256 (though it still remains officially unconfirmed)
 
-The Claude Security plugin for Claude Code recently added an attack-surface analysis skill that finds unused code an attacker can reach, so you can close it off. It follows the method from our Frontier Red Team’s research, in which Claude found 493 attack-surface issues across 25 open-source projects. In the vulnerable projects that required sign-in, none of the issues would have been immediately exploitable on its own, but each added to what an attacker could reach.
+No government agency or frontier AI lab with a name attached has confirmed which algorithm is behind the research. Many independent signals point in the same direction, though. Those include:
 
-A breakdown of issues discovered per category for each technique. Of the 25 projects we assessed, 10 were Public (open to anyone or to data from unknown sources), 11 Gated (usable only after sign-in), and four Private (run within an operator’s own environment). The Gated cohort contained the most surprising results, with a high number of early reachability findings. Source.
+Source
 
-2. Patch internet-facing systems fastest
+What it says
 
-Models can turn a published patch into a working exploit, so the time defenders have to apply patches is shrinking. In tests we published in June, Claude Mythos Preview built working exploits for 8 out of 18 security patches to Firefox’s JavaScript engine (tested on its own, without the full browser’s defenses). The first took just under an hour.
+NSA advisory, Dec 2
 
-Exploited vulnerabilities are now the most common way into an organization, accounting for 31% of breaches in Verizon’s latest Data Breach Investigation Report, up from 20% the year before.
+Inventory step flags algorithms "not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography)." RSA is not called out.
 
-We have seen how short the patching window can be. A Drupal flaw found by our OSS Scanner, which reviews open-source repositories for security vulnerabilities, was patched on November 18 and exploited on live sites about a day later. We now recommend patching critical flaws in internet-facing systems within 24 hours of a patch’s release, with staged rollouts and a tested way to roll back.
+Google Chrome, Dec 3
 
-Also check everything you run that faces the internet against CISA’s Known Exploited Vulnerabilities Catalog. Treat any match as an emergency, and look for signs that it has already been exploited. Turn on automatic updates wherever an outage from a bad update is an acceptable risk. For everything else, decide now who can approve an emergency patch, so that a change-approval cycle doesn't hold it up.
+"As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1)."
 
-3. Require phishing-resistant authentication, and lock down account recovery
+Mozilla, Dec 3
 
-Mandiant found that voice phishing is now the second most common way to bypass security controls. It was behind 11% of the intrusions the firm investigated in 2025. In several campaigns, callers posed as employees and asked a help desk to reset a password or change authentication settings.
+Says the nature of the discoveries "has not been disclosed to Mozilla," but it understands there has been "a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem."
 
-Passkeys and hardware security keys resist phishing in ways that text-message codes do not. Controls that work mainly by adding friction hold up poorly against an attacker with unlimited patience and AI-enabled scale.
+Let's Encrypt, Dec 3
 
-Require a passkey or security key for every administrator first, then for everyone else. Turn off text-message and phone-call fallbacks for those accounts, since attackers will use the weakest method you still allow. Have your help desk call back a known number, or verify requests through the person’s manager, before resetting any credential.
+Recommends ACME clients default to 384-bit ECDSA and 3072-bit RSA.
 
-4. Cut standing access, including for applications and keys
+Filippo Valsorda, Dec 2 and Dec 4
 
-Access granted to an application lasts until someone takes it away, whether or not anyone still uses it. In October, Microsoft reported that attackers had used a trusted backup application's credentials for unauthorized sign-in attempts against more than 2,250 cloud environments. Because the application signed in as itself, there was no user to prompt, and multi-factor authentication couldn't stop them. Most of the targeting failed, but Microsoft reported that the attackers quickly gained lasting, high-level access at many organizations.
+Reads the advisory as saying 256-bit elliptic curves (P-256, X25519, Ed25519) "are likely broken or significantly weaker than we thought." Says the AI-lab origin points to a classical attack, since no quantum algorithm would present a significant threat without major progress in quantum hardware. On December 4, asked whether he stands by it: "Yes. Completely."
 
-To counter this type of attack, list every third-party application with access to your environment, starting with those that can change directory roles or add credentials, then those that can read email and files. Cut each to the permissions it needs, revoke the ones no one can explain, and check every application for credentials you didn’t add.
+Bruce Schneier, Dec 3 update
 
-If you suspect one has been misused, disable it immediately, but don’t delete it until you’ve preserved its configuration and logs. Remove standing administrator rights that aren’t used daily, rotate your oldest keys, and begin replacing long-lived secrets with short-lived tokens.
+"I just heard from a reliable source that ECC P-256 was broken... I don't know the details (and they matter), but other things are safe (for now)."
 
-5. Install and properly configure endpoint detection and response (EDR) on every host that can run it, and decide in advance who can act
+Matt Huang and Nadim Kobeissi, Dec 4-5
 
-In one campaign, attackers directed AI agents to look for machines without endpoint protection. Some intrusions have gone from first targeting to privileged cloud access in under three hours. A properly configured EDR can take responsive actions fast and limit the blast radius of a compromise. Teams that have to meet to decide whether to isolate a system will often act too late.
+Huang says he was briefed and that the attacks are classical and apply to "not just a single curve." Kobeissi says 128-bit-security curves look "partially weakened without being broken outright."
 
-Compare your EDR coverage with your asset inventory, and close the gaps on mission-critical servers first. Collect and watch your cloud and identity logs too, because an attacker who signs in as an application may never touch an endpoint.
+There's also dissent worth considering. Blockstream researcher Jonas Nick has said the evidence for a broken 256-bit curve is "very thin", since the advisory still recommends the larger P-384 curve. Chris Krebs has noted that a weakness doesn't necessarily translate into a practical attack against deployed systems.
 
-Set your tools to block and isolate, rather than only alert, where you can do so safely. Name the people who may take a system offline, or disable an account or application, and rehearse the process more than once.
+One estimate from Ledger CTO Charles Guillemet puts an attack at roughly $860 billion in rented GPUs per key, or $1.5 billion to $15 billion with custom chips. That should calm any fear that this may happen anytime soon.
 
-6. Record enough to investigate, and let agents read the logs
+What "broken" actually means in cryptography
 
-In 87% of the incidents that Palo Alto Networks’ Unit 42 investigated in 2025, responders needed evidence from at least two separate sources to establish what had happened, and the lack of a unified view slowed detection. Agents can work across those sources quickly if they can reach them.
+Schneier's December 8 essay is the best definition and reminder here. Cryptographers use "broken" to mean weaker than expected, not "someone can read your encrypted email now." He explains that an attack needing a planet-sized computer and a tenth of the age of the universe still counts as a significant break, because it means the math moved.
 
-eSentire, a managed security provider that works with Claude, reports that its agents ran more than 120,000 investigations in 12 months across endpoint, identity, network, and cloud telemetry. The investigations took an average of six minutes each, and senior analysts reviewed every critical finding.
+Regarding the elliptic-curve finding, Schneier points to evidence that the NSA knew about this type of attack a decade ago, but also says it isn’t practical enough to subvert any real-world security yet. No surprises there. The real takeaway from the essay is that AI-driven cryptanalysis is speeding up, so organizations need to be crypto-agile and be able to swap algorithms as easily as they patch systems. (That’s not panning out so well right now, though, is it?)
 
-Start by ensuring logs are collected from all relevant systems, especially identity, cloud, and applications. Send them to central storage that an intruder can’t alter, and keep them well beyond 90 days. Ensure logs aren't being sampled, as vital data can be lost. Give your agents read-only access through an API or MCP server, under their own identities, and log every query they make. Treat log contents as untrusted input, because an attacker can write text meant to mislead an agent that reads it. At Anthropic, Claude makes a first pass over incoming security alerts before an analyst sees them.
+So public record has yet to name the algorithm, but the weight of independent signals points to 256-bit elliptic curves and a classical attack. However, the cost of carrying out a successful attack is probably high enough that this is only currently a nation-state problem. But because the labs say these weaknesses have always existed and AI keeps getting better at finding them, this will change in due time.
 
-Then rehearse: give an agent the logs from a past incident and see how long it takes to produce a timeline that your responders agree with. Confirm during a rehearsal that your model will do the work, because safeguards meant to stop attackers can sometimes block the analysis of real attack data. Work with us to get Defense Access in Claude, or your provider’s equivalent, before an incident occurs.
+What Google Chrome's March 15, 2027 P-256 deadline means for your certificates
 
-We’d like to hear what you’ve tried in your organization, and what has and hasn’t worked, and where you still need support. Reach out to your account team to provide feedback, or send an email to cyber-defenders@anthropic.com.
+Google Chrome's announcement is the clearest public action deadline, so it's worth reading closely, but it’s still not an official release of what’s going on.
+
+It targets CA keys, not every P-256 key. Websites whose certificates chain to a P-256 CA will need a new certificate from a CA that doesn't use a P-256 key, ideally one that's CNSA 1.0 compliant.
+
+The failure mode is loud. After March 15, 2027, Chrome plans to show a full-page interstitial to users visiting sites whose TLS certificates chain to an ECDSA P-256 CA.
+
+Google went further than the deadline. It strongly encourages operators to move their own server keys off P-256 and to adopt hybrid ML-KEM key agreement (X25519MLKEM768).
+
+It says nothing about why. Again, the Chrome announcement never mentions the discoveries, but a hard trust deadline on a class of root keys seems more like an inference than a hunch. This aligns with the 2027 Let’s Encrypt and Cloudflare deadline shifts too.
+
+Where to find P-256 in your environment
+
+We suggest asking first: which endpoints already negotiate a hybrid post-quantum key exchange? Then, there’s a second question to ask: where do 256-bit curves sit in your chains of trust?
+
+P-256 isn't one thing. It shows up in several places, and each one fails differently:
+
+Key exchange. TLS connections that negotiate P-256 or X25519 without an ML-KEM hybrid are what are at risk for harvest-now-decrypt-later attacks. Valsorda's guidance is to drop 256-bit curve key exchange first, by moving to ML-KEM hybrids.
+
+Certificate chains. A P-256 CA key anywhere in the chain is what triggers Chrome's March 15 distrust. Leaf certificates with P-256 keys aren't covered by that rule, but they're still on the migration list.
+
+Signatures and tokens. JWTs signed with ES256, ECDSA SSH keys, code and image signing keys, and cloud KMS keys on P-256 are all signature-side exposure. Migration of authentication encryption was previously a lower priority because breaking it later doesn't expose past conversations. But with the accelerated pace of AI research, it's moving up.
+
+One key detail makes the hybrid useful even under uncertainty. X25519MLKEM768 runs a classical exchange and ML-KEM together, and an attacker has to break both. If the classical half turns out to be weaker than we thought, the ML-KEM half still holds. That's why the NSA, per Valsorda's reading, is explicitly allowing it.
+
+For systems that can't move to a hybrid yet, the stopgaps are consistent across sources: P-384 for key exchange (Mozilla notes it works even on TLS 1.2 servers), and RSA 3072 or P-384 for authentication and PKI roots.
+
+How Sysdig can help
+
+Where the world stands on PQC migration has changed in just a few days. Sysdig’s engineers and customer support team is prepared to help:
+
+Capability
+
+What it does
+
+Status
+
+Docs
+
+CLI Scanner cryptography findings
+
+Detects certificates and public keys in an image's well-known locations (trust stores, SSH, web servers, Kubernetes PKI). Classifies each by key and signature algorithm and raises a finding when it's Insecure, At Risk, Interim, or unrecognized. ML-KEM, ML-DSA, and SLH-DSA raise none.
+
+Live in CLI Scanner v1.34.0. Customers must upgrade.
+
+CLI Scanner (VM mode) and release notes
+
+Cryptography findings in Supply Chain
+
+The same key and certificate findings in the Sysdig platform, filterable by cipher.
+
+Available in some regions beginning December 9. Customers should continue to check as other regions are updated.
+
+Supply Chain findings
+
+TLS and SSH visibility
+
+Validated Network Exposure now records TLS versions, key exchange group, cipher suite, and certificate key and signature details for exposed endpoints, plus SSH key exchange and host key algorithms. Searchable in Graph Search, so you can ask which endpoints negotiate X25519MLKEM768 and which still negotiate X25519 alone.
+
+Live in AWS and GCP. Requires Validated Network Exposure to be enabled. Limits: compute hosts only, not Kubernetes workloads; TLS on common web ports and SSH on port 22.
+
+Validated Exposure, use cases, and Graph Search
+
+Sysdig Post-Quantum Readiness policy (CSPM)
+
+Flags load balancers, API gateways, and Linux hosts that could use post-quantum key exchange but don't. Inventories RSA and ECC keys in AWS KMS and GCP Cloud KMS. We also tightened existing cryptography checks.
+
+Live in AWS and GCP. Customers must opt in and turn it on.
+
+Posture policies
+
+Threat Intelligence Feed
+
+Sorts your internet-facing endpoints into broken, quantum-vulnerable, interim, and no post-quantum key exchange, and says what to fix first.
+
+Live in the Threat Intelligence feed. Endpoint results need Validated Network Exposure to be manually enabled.
+
+Threat Intelligence
+
+Managed Risks
+
+Two new managed Risks: Publicly Exposed Host Using Broken Cryptography (High) and Publicly Exposed Host Without Post-Quantum Key Exchange (Medium). Hosts only for now.
+
+Available
+
+Risk definitions
+
+Runtime detections
+
+An initial set of four rules to detect weak or legacy cryptography still in use, in line with the NSA's guidance.
+
+Rolling out the week of December 14.
+
+Linux Falco library
+
+With Sysdig, know where your 256-bit curves, weak keys, and non-hybrid endpoints are. While the algorithm is unpublished, there is no way to detect an attack at the workload level. The runtime rules are a backstop for the NSA's "weak, legacy cryptography still in use" advice, which is the part of this you can actually act on. Inventory first, then detections to catch backsliding.
+
+Six steps to take now: P-256 and PQC migration checklist
+
+You can't migrate everything in a day. Here's what's worth starting now:
+
+Check your certificate chains for P-256 CA keys. Run the check below against every public endpoint, and ask your CA or hosting provider about replacements before March 15, 2027.
+
+Turn on X25519MLKEM768 wherever you terminate TLS. Load balancers, ingress controllers, and CDNs first. Where you can't, enable P-384 key exchange as the interim.
+
+Automate certificate issuance. Mozilla's advice is to support ACME so you can replace certificates without a human in the loop. If Chrome sets another deadline, this is the difference between a ticket and a fire drill.
+
+Hunt for P-256 outside TLS. Look for ES256 JWTs, ECDSA SSH keys, image and code signing keys, and KMS keys on P-256 because they won't show up in a certificate scan.
+
+Ask your vendors the same question. Which of your suppliers terminate TLS for you, sign your artifacts, or hold your keys, and what are their dates? Cloudflare has said it will require its critical vendors to use PQC. You can ask the same of yours.
+
+Practice the swap. Both CIRG and the NCSC stress agility. If rotating a certificate takes a quarter, you've found your actual risk.
+
+The bottom line
+
+You don't need the algorithm's name to know what to do. The evidence points to 256-bit elliptic curves, though it hasn’t been officially confirmed, and Chrome's March 15, 2027 deadline is firm regardless. Get your key exchange onto a hybrid, find the 256-bit curves in your chains of trust, and make sure you can swap an algorithm without an excessive project plan.
+
+While an attack like this is expensive today, AI is getting better at finding these kinds of weaknesses all the time. The teams that can rotate quickly will adapt in days, not quarters, and stay ahead of potential threats.
+
+Sysdig will continue to publish more information as it becomes available.
 
 ### [Evaluating and tuning GPT-Live conversations with Audio Understanding](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding)
 2026-12-11 · OpenAI Blog
@@ -10940,224 +12716,6 @@ If you’d like to automate the loop, you can give Codex a goal and a stopping p
 Tune the shopping assistant’s GPT-Live voice using the rubric above. In each round, change one session instruction or revise the voice description and generate a new voice. Replay the same caller recordings and use Audio Understanding to score the replies against the rubric. Compare the results with the best run so far. Save the prompts, voice IDs, recordings, and scores. Stop after ten rounds or when every relevant criterion earns a Full pass. Flag any regressions and anything you couldn’t score.
 
 Two calls can have the same transcript and yet leave a customer with very different impressions. Thanks to Audio Understanding, you can use details you hear in one call to create checks, run them across hundreds of other calls, and improve your audio-based experiences.
-
-### [PQC migration: Find your 256-bit elliptic curves before March 2027](https://webflow.sysdig.com/blog/pqc-migration-find-your-256-bit-elliptic-curves-before-march-2027)
-2026-12-11 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · single source · full text
-
-> Researchers at each company independently found the cryptographic weaknesses while testing unreleased models, and reported them to the US government
-
-On December 5, 2026, Anthropic and OpenAI confirmed what the security community had assumed for three days: the discoveries the NSA referred to in its December 2 advisory came from research at the two frontier AI labs. Researchers at each company independently found the cryptographic weaknesses while testing unreleased models, and reported them to the US government.
-
-Unfortunately for defenders, the most important part of the announcement was left out. Like the NSA, the frontier labs’ joint statement didn't say which encryption algorithms were affected. However, between analyses by security researchers and disclosures made by organizations behind major browsers, it appears that P-256 is the curve in question.
-
-Post-quantum cryptography (PQC) and computing will remain a headline well into 2027. In a blog we published on December 4, our advice was to hurry up, not panic, and start with an inventory. That still holds, but the story has already evolved.
-
-Let’s explore what has been confirmed in the last week, and how Sysdig can help.
-
-What Anthropic and OpenAI confirmed (and what they left out)
-
-Here’s what stands out about Anthropic and OpenAI’s joint statement:
-
-They found it separately. "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet."
-
-They never specified what was found, where, or when.
-
-They reported it to the government. The statement says the labs "promptly reported these weaknesses to the US government" and that "the government referred to these discoveries in its December 2 announcement."
-
-That's the link between the labs and the NSA advisory that was previously missing.
-
-It's a math problem, not a bug. "The weaknesses are in the underlying mathematics and have always existed."
-
-There's no patch for this, only migration to a more secure encryption method. Migration has been encouraged for the last few years. This is the fire to really get things moving.
-
-NIST's post-quantum standards are not affected. The statement says the findings "do not affect NIST's post-quantum standards and they aren't an immediate threat to the public."
-
-This means migration should be to the NIST standards: ML-KEM and ML-DSA.
-
-They're moving their own systems. Both companies are "aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier."
-
-This matters. It indicates that all organizations need to take the steps to start moving.
-
-They're keeping the details. Access to the findings is restricted, and the labs "are not publishing our methods or exact discovery timelines."
-
-All we need to know is that now is the time to begin migration to NIST standards. No one needs to know what the weaknesses are to understand that, including adversaries.
-
-The lattice papers and the NSA advisory
-
-The labs’ announcement is a net new finding. They say it’s unrelated to Anthropic’s lattice cryptography papers shared on November 30, which some security professionals initially thought the NSA advisory was referencing.
-
-Nevertheless, the lattice work is real research, and the CIRG assessment still stands: the attack is asymptotic, the scale is "galactic," and ML-KEM and ML-DSA remain the destination for every migrating organization. Two separate stories landed in the same week, but the NSA advisory should be the one shifting your calendar.
-
-Why the evidence points to P-256 (though it still remains officially unconfirmed)
-
-No government agency or frontier AI lab with a name attached has confirmed which algorithm is behind the research. Many independent signals point in the same direction, though. Those include:
-
-Source
-
-What it says
-
-NSA advisory, Dec 2
-
-Inventory step flags algorithms "not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography)." RSA is not called out.
-
-Google Chrome, Dec 3
-
-"As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1)."
-
-Mozilla, Dec 3
-
-Says the nature of the discoveries "has not been disclosed to Mozilla," but it understands there has been "a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem."
-
-Let's Encrypt, Dec 3
-
-Recommends ACME clients default to 384-bit ECDSA and 3072-bit RSA.
-
-Filippo Valsorda, Dec 2 and Dec 4
-
-Reads the advisory as saying 256-bit elliptic curves (P-256, X25519, Ed25519) "are likely broken or significantly weaker than we thought." Says the AI-lab origin points to a classical attack, since no quantum algorithm would present a significant threat without major progress in quantum hardware. On December 4, asked whether he stands by it: "Yes. Completely."
-
-Bruce Schneier, Dec 3 update
-
-"I just heard from a reliable source that ECC P-256 was broken... I don't know the details (and they matter), but other things are safe (for now)."
-
-Matt Huang and Nadim Kobeissi, Dec 4-5
-
-Huang says he was briefed and that the attacks are classical and apply to "not just a single curve." Kobeissi says 128-bit-security curves look "partially weakened without being broken outright."
-
-There's also dissent worth considering. Blockstream researcher Jonas Nick has said the evidence for a broken 256-bit curve is "very thin", since the advisory still recommends the larger P-384 curve. Chris Krebs has noted that a weakness doesn't necessarily translate into a practical attack against deployed systems.
-
-One estimate from Ledger CTO Charles Guillemet puts an attack at roughly $860 billion in rented GPUs per key, or $1.5 billion to $15 billion with custom chips. That should calm any fear that this may happen anytime soon.
-
-What "broken" actually means in cryptography
-
-Schneier's December 8 essay is the best definition and reminder here. Cryptographers use "broken" to mean weaker than expected, not "someone can read your encrypted email now." He explains that an attack needing a planet-sized computer and a tenth of the age of the universe still counts as a significant break, because it means the math moved.
-
-Regarding the elliptic-curve finding, Schneier points to evidence that the NSA knew about this type of attack a decade ago, but also says it isn’t practical enough to subvert any real-world security yet. No surprises there. The real takeaway from the essay is that AI-driven cryptanalysis is speeding up, so organizations need to be crypto-agile and be able to swap algorithms as easily as they patch systems. (That’s not panning out so well right now, though, is it?)
-
-So public record has yet to name the algorithm, but the weight of independent signals points to 256-bit elliptic curves and a classical attack. However, the cost of carrying out a successful attack is probably high enough that this is only currently a nation-state problem. But because the labs say these weaknesses have always existed and AI keeps getting better at finding them, this will change in due time.
-
-What Google Chrome's March 15, 2027 P-256 deadline means for your certificates
-
-Google Chrome's announcement is the clearest public action deadline, so it's worth reading closely, but it’s still not an official release of what’s going on.
-
-It targets CA keys, not every P-256 key. Websites whose certificates chain to a P-256 CA will need a new certificate from a CA that doesn't use a P-256 key, ideally one that's CNSA 1.0 compliant.
-
-The failure mode is loud. After March 15, 2027, Chrome plans to show a full-page interstitial to users visiting sites whose TLS certificates chain to an ECDSA P-256 CA.
-
-Google went further than the deadline. It strongly encourages operators to move their own server keys off P-256 and to adopt hybrid ML-KEM key agreement (X25519MLKEM768).
-
-It says nothing about why. Again, the Chrome announcement never mentions the discoveries, but a hard trust deadline on a class of root keys seems more like an inference than a hunch. This aligns with the 2027 Let’s Encrypt and Cloudflare deadline shifts too.
-
-Where to find P-256 in your environment
-
-We suggest asking first: which endpoints already negotiate a hybrid post-quantum key exchange? Then, there’s a second question to ask: where do 256-bit curves sit in your chains of trust?
-
-P-256 isn't one thing. It shows up in several places, and each one fails differently:
-
-Key exchange. TLS connections that negotiate P-256 or X25519 without an ML-KEM hybrid are what are at risk for harvest-now-decrypt-later attacks. Valsorda's guidance is to drop 256-bit curve key exchange first, by moving to ML-KEM hybrids.
-
-Certificate chains. A P-256 CA key anywhere in the chain is what triggers Chrome's March 15 distrust. Leaf certificates with P-256 keys aren't covered by that rule, but they're still on the migration list.
-
-Signatures and tokens. JWTs signed with ES256, ECDSA SSH keys, code and image signing keys, and cloud KMS keys on P-256 are all signature-side exposure. Migration of authentication encryption was previously a lower priority because breaking it later doesn't expose past conversations. But with the accelerated pace of AI research, it's moving up.
-
-One key detail makes the hybrid useful even under uncertainty. X25519MLKEM768 runs a classical exchange and ML-KEM together, and an attacker has to break both. If the classical half turns out to be weaker than we thought, the ML-KEM half still holds. That's why the NSA, per Valsorda's reading, is explicitly allowing it.
-
-For systems that can't move to a hybrid yet, the stopgaps are consistent across sources: P-384 for key exchange (Mozilla notes it works even on TLS 1.2 servers), and RSA 3072 or P-384 for authentication and PKI roots.
-
-How Sysdig can help
-
-Where the world stands on PQC migration has changed in just a few days. Sysdig’s engineers and customer support team is prepared to help:
-
-Capability
-
-What it does
-
-Status
-
-Docs
-
-CLI Scanner cryptography findings
-
-Detects certificates and public keys in an image's well-known locations (trust stores, SSH, web servers, Kubernetes PKI). Classifies each by key and signature algorithm and raises a finding when it's Insecure, At Risk, Interim, or unrecognized. ML-KEM, ML-DSA, and SLH-DSA raise none.
-
-Live in CLI Scanner v1.34.0. Customers must upgrade.
-
-CLI Scanner (VM mode) and release notes
-
-Cryptography findings in Supply Chain
-
-The same key and certificate findings in the Sysdig platform, filterable by cipher.
-
-Available in some regions beginning December 9. Customers should continue to check as other regions are updated.
-
-Supply Chain findings
-
-TLS and SSH visibility
-
-Validated Network Exposure now records TLS versions, key exchange group, cipher suite, and certificate key and signature details for exposed endpoints, plus SSH key exchange and host key algorithms. Searchable in Graph Search, so you can ask which endpoints negotiate X25519MLKEM768 and which still negotiate X25519 alone.
-
-Live in AWS and GCP. Requires Validated Network Exposure to be enabled. Limits: compute hosts only, not Kubernetes workloads; TLS on common web ports and SSH on port 22.
-
-Validated Exposure, use cases, and Graph Search
-
-Sysdig Post-Quantum Readiness policy (CSPM)
-
-Flags load balancers, API gateways, and Linux hosts that could use post-quantum key exchange but don't. Inventories RSA and ECC keys in AWS KMS and GCP Cloud KMS. We also tightened existing cryptography checks.
-
-Live in AWS and GCP. Customers must opt in and turn it on.
-
-Posture policies
-
-Threat Intelligence Feed
-
-Sorts your internet-facing endpoints into broken, quantum-vulnerable, interim, and no post-quantum key exchange, and says what to fix first.
-
-Live in the Threat Intelligence feed. Endpoint results need Validated Network Exposure to be manually enabled.
-
-Threat Intelligence
-
-Managed Risks
-
-Two new managed Risks: Publicly Exposed Host Using Broken Cryptography (High) and Publicly Exposed Host Without Post-Quantum Key Exchange (Medium). Hosts only for now.
-
-Available
-
-Risk definitions
-
-Runtime detections
-
-An initial set of four rules to detect weak or legacy cryptography still in use, in line with the NSA's guidance.
-
-Rolling out the week of December 14.
-
-Linux Falco library
-
-With Sysdig, know where your 256-bit curves, weak keys, and non-hybrid endpoints are. While the algorithm is unpublished, there is no way to detect an attack at the workload level. The runtime rules are a backstop for the NSA's "weak, legacy cryptography still in use" advice, which is the part of this you can actually act on. Inventory first, then detections to catch backsliding.
-
-Six steps to take now: P-256 and PQC migration checklist
-
-You can't migrate everything in a day. Here's what's worth starting now:
-
-Check your certificate chains for P-256 CA keys. Run the check below against every public endpoint, and ask your CA or hosting provider about replacements before March 15, 2027.
-
-Turn on X25519MLKEM768 wherever you terminate TLS. Load balancers, ingress controllers, and CDNs first. Where you can't, enable P-384 key exchange as the interim.
-
-Automate certificate issuance. Mozilla's advice is to support ACME so you can replace certificates without a human in the loop. If Chrome sets another deadline, this is the difference between a ticket and a fire drill.
-
-Hunt for P-256 outside TLS. Look for ES256 JWTs, ECDSA SSH keys, image and code signing keys, and KMS keys on P-256 because they won't show up in a certificate scan.
-
-Ask your vendors the same question. Which of your suppliers terminate TLS for you, sign your artifacts, or hold your keys, and what are their dates? Cloudflare has said it will require its critical vendors to use PQC. You can ask the same of yours.
-
-Practice the swap. Both CIRG and the NCSC stress agility. If rotating a certificate takes a quarter, you've found your actual risk.
-
-The bottom line
-
-You don't need the algorithm's name to know what to do. The evidence points to 256-bit elliptic curves, though it hasn’t been officially confirmed, and Chrome's March 15, 2027 deadline is firm regardless. Get your key exchange onto a hybrid, find the 256-bit curves in your chains of trust, and make sure you can swap an algorithm without an excessive project plan.
-
-While an attack like this is expensive today, AI is getting better at finding these kinds of weaknesses all the time. The teams that can rotate quickly will adapt in days, not quarters, and stay ahead of potential threats.
-
-Sysdig will continue to publish more information as it becomes available.
 
 ### [Quantum Computing: The Impact on AI and Cybersecurity](https://delinea.com/blog/quantum-computing-the-impact-on-ai-and-cybersecurity)
 2026-12-10 · Delinea Blog · Delinea
@@ -12147,13 +13705,43 @@ First 100,000 per month + $0.01 per additional repository
 
 Excited to see what you build! And as always, we’re hiring, so if you’re interested in helping us build and continue to scale Artifacts, apply here.
 
-### [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
-2026-12-10 · OpenAI Blog · Microsoft Security
+### [Put Your Security Data to Work in the AI Tools You Choose](https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools)
+2026-12-10 · Rapid7 Blog · Rapid7
 Evidence: first-party · single source · full text
 
-> Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach
+> Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team’s approved AI tools
 
-Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach. AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable. That AI-assisted work can help defenders document abuses and get reliable information to journalists, lawyers, and public authorities more quickly, while leaving more time for the human work of building trust, expertly assessing the credibility of evidence, talking to more sources, and strategizing for maximum impact.
+Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team’s approved AI tools.
+
+Security teams face a steady stream of activity to investigate, often with limited time to determine what needs attention. A suspicious login could be harmless, or it could be the start of an account compromise. To tell the difference, an analyst needs to find the relevant records, check for related activity, and understand what the evidence shows before deciding what to do next.
+
+Model Context Protocol (MCP) gives AI tools a standard way to connect to security data. That means an analyst can ask a question, follow a lead, and review the records behind an answer within the AI workflow their team chooses. Rapid7 MCP Gateway brings that connection to supported Rapid7 SIEM capabilities. It’s a Rapid7-hosted connection that uses the analyst’s existing product access and permissions.
+
+Follow the question to the evidence
+
+Say an analyst is reviewing that suspicious login. They could ask their AI tool for the user’s recent sign-ins, then search Rapid7 logs for other activity from an unfamiliar IP address. If they find a related investigation, they can review its case details and alerts before deciding whether to escalate.
+
+The absence of results needs care, too. If the analyst expects activity but finds none, they can check whether the relevant sources were reporting. That helps them distinguish a quiet search from a possible gap in the evidence.
+
+For someone newer to investigations, a plain-language question can be a practical starting point. An experienced analyst can refine the search and pursue a specific lead. Both still need to examine what the records show. In a 2026 ISC2 survey, 63% of cybersecurity professionals using AI said they spent more time reviewing or validating its outputs than they had a year earlier. The goal here is to make the supporting evidence easier to reach, while keeping the judgment with the security team.
+
+What’s available now
+
+MCP Gateway is now available to eligible Rapid7 SIEM customers. It gives teams four ways to work with their data through a supported AI client:
+
+Search logs: Ask questions about activity and retrieve relevant log records without building every query from scratch.
+
+Review investigations: Bring case details and associated alerts into an AI workflow to understand what has already been found and prepare a handoff.
+
+Check collection health: See whether supported data sources are reporting before treating missing results as evidence that nothing happened.
+
+The Gateway uses the customer’s existing Rapid7 product access and permissions, with MCP gateway tools currently read-only. Teams choose and approve the AI tool they connect, and analysts remain responsible for reviewing its output before acting. Claude Code, Claude Desktop, ChatGPT, and Codex are all supported by the initial release.
+
+Start with a question your team already asks
+
+A good first use case is a recurring investigation question, such as “What happened around this unfamiliar login?” Identify the records an analyst normally gathers, connect an approved AI tool, and see whether the workflow helps them reach the evidence and an informed next step.
+
+The Gateway will launch with Rapid7 SIEM capabilities. Stay tuned for additional capabilities, including planned Exposure Management workflows in 2027. For current availability, supported tools, and setup guidance, see the MCP Gateway documentation.
 
 ### [Log4Shell 5 years later: What we learned, and what we’re still getting wrong](https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong)
 2026-12-10 · Tenable Blog · Tenable
@@ -12261,43 +13849,13 @@ Visit the CyberAgents Exchange and use the Log4Shell Tenable Skill to scan for L
 
 About the data. Figures come from Tenable Research analysis of scan records from 17 regions. Not every customer shares data with Tenable, so totals may understate the actual numbers. Remediation rates are estimates that allow for assets not yet watched for a full month. The share of scanned assets detected for Log4Shell ranges from 0.003% in one region to 0.43% in another. Our complete records start in 2023, so we cannot say whether today's response is faster or slower than in 2021.
 
-### [Put Your Security Data to Work in the AI Tools You Choose](https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools)
-2026-12-10 · Rapid7 Blog · Rapid7
+### [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
+2026-12-10 · OpenAI Blog · Microsoft Security
 Evidence: first-party · single source · full text
 
-> Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team’s approved AI tools
+> Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach
 
-Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team’s approved AI tools.
-
-Security teams face a steady stream of activity to investigate, often with limited time to determine what needs attention. A suspicious login could be harmless, or it could be the start of an account compromise. To tell the difference, an analyst needs to find the relevant records, check for related activity, and understand what the evidence shows before deciding what to do next.
-
-Model Context Protocol (MCP) gives AI tools a standard way to connect to security data. That means an analyst can ask a question, follow a lead, and review the records behind an answer within the AI workflow their team chooses. Rapid7 MCP Gateway brings that connection to supported Rapid7 SIEM capabilities. It’s a Rapid7-hosted connection that uses the analyst’s existing product access and permissions.
-
-Follow the question to the evidence
-
-Say an analyst is reviewing that suspicious login. They could ask their AI tool for the user’s recent sign-ins, then search Rapid7 logs for other activity from an unfamiliar IP address. If they find a related investigation, they can review its case details and alerts before deciding whether to escalate.
-
-The absence of results needs care, too. If the analyst expects activity but finds none, they can check whether the relevant sources were reporting. That helps them distinguish a quiet search from a possible gap in the evidence.
-
-For someone newer to investigations, a plain-language question can be a practical starting point. An experienced analyst can refine the search and pursue a specific lead. Both still need to examine what the records show. In a 2026 ISC2 survey, 63% of cybersecurity professionals using AI said they spent more time reviewing or validating its outputs than they had a year earlier. The goal here is to make the supporting evidence easier to reach, while keeping the judgment with the security team.
-
-What’s available now
-
-MCP Gateway is now available to eligible Rapid7 SIEM customers. It gives teams four ways to work with their data through a supported AI client:
-
-Search logs: Ask questions about activity and retrieve relevant log records without building every query from scratch.
-
-Review investigations: Bring case details and associated alerts into an AI workflow to understand what has already been found and prepare a handoff.
-
-Check collection health: See whether supported data sources are reporting before treating missing results as evidence that nothing happened.
-
-The Gateway uses the customer’s existing Rapid7 product access and permissions, with MCP gateway tools currently read-only. Teams choose and approve the AI tool they connect, and analysts remain responsible for reviewing its output before acting. Claude Code, Claude Desktop, ChatGPT, and Codex are all supported by the initial release.
-
-Start with a question your team already asks
-
-A good first use case is a recurring investigation question, such as “What happened around this unfamiliar login?” Identify the records an analyst normally gathers, connect an approved AI tool, and see whether the workflow helps them reach the evidence and an informed next step.
-
-The Gateway will launch with Rapid7 SIEM capabilities. Stay tuned for additional capabilities, including planned Exposure Management workflows in 2027. For current availability, supported tools, and setup guidance, see the MCP Gateway documentation.
+Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach. AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable. That AI-assisted work can help defenders document abuses and get reliable information to journalists, lawyers, and public authorities more quickly, while leaving more time for the human work of building trust, expertly assessing the credibility of evidence, talking to more sources, and strategizing for maximum impact.
 
 ### [Meet Wiz Dev Companion, security that works inside your coding agent](https://www.wiz.io/blog/introducing-wiz-dev-companion)
 2026-12-10 · Wiz Blog · Wiz
@@ -13874,7 +15432,7 @@ Evidence: press · single source · full text
 Welcome, once again, to PWNED where we learn life’s hard lessons from the failures of others. That’s a lot better than failing on one’s own. Our new tale of high-tech hubris and lunkheaded logic comes courtesy of Devin Concannon, co-founder of Golden Digital, a company that helps online stores to succeed. One of Devin’s clients was an online jewelry store that tied all of its second-factor authentication to a single employee’s personal phone. The jeweler's Shopify store, its shared inbox, and its online advertising account all required this person’s phone. And then that person quit the company, leaving the store owner completely locked out. The former employee stopped taking calls, so the store owner had no way to log in to their own systems. One useful feature of tools like Shopify is that they allow collection of customers' email addresses so that retailers can create newsletters and other promos to drive extra sales. Losing access to Shopify meant this store operator reverted to simpler payment systems that didn't collect data. “She couldn't get into her own store on her phone because it kept asking for an authenticator app she'd never set up,” Concannon said. “So when she sold at events, she just took Venmo and Zelle. Two years of in-person customers, and not one email address to show for it.” Concannon eventually restored the jewelry store owner's access to her account, but the solution was less than ideal. Instead of requiring something on her phone, it started sending codes to Concannon’s handset instead. That was supposed to be a temporary solution, but like all temporary solutions, it lasted a lot longer than expected. “Months later, the founder was on a call with my team trying to get into the store again, and the verification code went to a number she didn't recognize. It was mine,” he told El Reg. “He ended up reading codes out loud over a video call and passing the inbox password around in Slack so she could get the next code. The password was her first name.” The problem extended beyond the store's owner. One of her partners was supposed to arrange relevant ads on Meta properties but was locked out of the advertising account, because it too was texting access codes to the former employee’s phone. Concannon said that more than half of his clients have problems remembering their passwords or getting into 2FA. Most don’t worry about their poor setups until something breaks and they find themselves relying on an employee who is no longer part of the company. The answer to the 2FA problem is to designate at least two current employees as admins for each account, and to have them use devices owned by the business or a shared phone number like one you can get from Google Voice. “Somebody should own a list of who holds what,” Concannon advised. “When someone leaves, that list is the first thing you check. And get the codes off your agency's phone too. Mine included.”®
 
 ### [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/)
-2026-12-10 · Cloudflare Blog · Cloudflare
+2026-12-10 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > 1 from Belgium is our only viable option for avoiding substantial court-ordered penalties
@@ -13942,54 +15500,6 @@ Evidence: first-party · single source · full text
 > Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice
 
 Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
-
-### [Due diligence denied.](https://thecyberwire.com/podcasts/hacking-humans/414/notes)
-2026-12-10 · The CyberWire
-Evidence: press · single source · full text
-
-> This week, hosts of N2K CyberWire ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Maria Varmazis⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠...
-
-This week, hosts of N2K CyberWire ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Maria Varmazis⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ and⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Dave Bittner⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ alongside ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Joe Carrigan⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ are discussing the latest in social engineering scams, phishing schemes, and criminal exploits that are making headlines. We start with follow-up from listener Mick, who shares the amusing HTTP status code 418, “I’m a teapot,” some Australian pronunciation tips, and a listener-submitted project that lets you feed chickens over the internet. Dave covers an FBI warning about scammers impersonating European venture capitalists to target U.S. startups, spending months building trust before tricking executives into handing over cryptocurrency wallet access. Joe looks at the European Commission’s preliminary findings that Meta failed to adequately protect Facebook and Instagram users from fraudulent advertisements and investment scams, potentially exposing the company to significant fines. Maria explores reports of scammers using AI-generated images of damaged products to support fraudulent refund claims, putting small businesses on the receiving end of increasingly sophisticated deception. Our Catch of the Day comes from listener Mick, who received an email claiming he was entitled to a $500,000 payment from the United Nations Compensation Commission, with the catch being that he would need to receive it in cryptocurrency.
-
-Resources and links to stories:
-
-The Brady Coop website lets you feed hens in Denver from the comfort of your own home
-
-FBI warns of scammers impersonating European venture capitalists
-
-Meta Faces Potential EU Fine Over Alleged Failures to Address Scam Advertisements on Facebook and Instagram
-
-Meta rejects EU findings on scam advertisement risks
-
-Conversations every family should have
-
-‘My blood was boiling’ - AI photos of broken items used in refund claims against small businesses
-
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Have a Catch of the Day you’d like to share? Email it to us at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠hackinghumans@n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.
-
-### [When AI goes shopping.](https://thecyberwire.com/podcasts/caveat/336/notes)
-2026-12-10 · The CyberWire
-Evidence: press · single source · full text
-
-> This week, Ben has a story about Perplexity having to combat an Amazon lawsuit looking to halt how its agents are engaging with the online marketplace
-
-This week, Ben has a story about Perplexity having to combat an Amazon lawsuit looking to halt how its agents are engaging with the online marketplace. Dave’s story looks at newly proposed AI restrictions within California that look to limit its role in the legislative process.
-
-While this show covers legal topics, and Ben is a lawyer, the views expressed do not constitute legal advice. For official legal advice on any of the topics we cover, please contact your attorney.
-
-Links to today’s stories:
-
-Perplexity fends off some claims in Amazon lawsuit over AI shopping agents.
-
-‘AI is not the 4th branch of government': A lawmaker wants to set limits.
-
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠﻿Get the weekly Caveat Briefing delivered to your inbox.⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-
-Like what you heard? Be sure to check out and subscribe to our ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Caveat Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, a weekly newsletter available exclusively to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K Pro⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ members on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K CyberWire’s⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ website. N2K Pro members receive our Thursday wrap-up covering the latest in privacy, policy, and research news, including incidents, techniques, compliance, trends, and more.
-
-This week’s Caveat Briefing ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠looks⁠⁠⁠⁠⁠⁠⁠ at a recent investigative report that details how the Chinese have been circumventing chip export controls by partnering with Southeast Asian data centers. Curious about the details? Head over to the ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Caveat Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ for the full scoop and additional compelling stories.
-
-Got a question you’d like us to answer on our show? You can send your audio file to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠caveat@thecyberwire.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. Hope to hear from you.
 
 ### [CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security](https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/)
 2026-12-10 · CrowdStrike Blog · CrowdStrike
@@ -14164,14 +15674,6 @@ SEE EVO IN ACTION
 Secure AI adoption at scale with Evo
 
 Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
-
-### [Cybersecurity tops global CEOs' list of business risks: KPMG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHhQRVBnTEJ6OXNPUUdnTVNPbHVhSDZyNlYxQzk2VlVKMTV5dzY1LTNDd212QTUyaGlTOFNwekVXTU1hN0EzM2o2V2g0R19OUmlyZE9kNVdSM2phUFJYNjEzWXhNbm5pVXJFSEo2WEcwQ0NmYjdWY2lrcFZCbk5rcjZmblhoZEJ1OVNmQlpEWmVNQlBDZUNDWnVEeXMwNk5aRzQ0bmVPYnJWTE1pT29WUUFnUFFmYzdm0gG-AUFVX3lxTE4tYkphc2tkNEFWd1dPZGY1X1oxSEl1R2RZVmxqOC1pR202ZDBWX0hMVEdPRlJPZTFaRm11N2Y4STRBellNLUR2QUYxMW8ybGJmR0t6OWVsOXdyZlVIRnN0QUoyWjBlXzR1TlJ3cGR5WXRFUUZEZ2lUdWFyVEhpSUx3Q3FlTzZOQXhROFk5YXRMdzNlV2tlWFJOcWR2VktKZDJtVVc3bTZkdGVkb21vSlRGTW1TSktJbmZMZHRmR2c?oc=5)
-2026-12-10 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
-### [AI is testing Australia's cyber foundations: what boards need to know](https://news.google.com/rss/articles/CBMigAFBVV95cUxOYjNCMDVZbm45dWVFVHdXMl9jR3piN2JnNVF3Nm52akZCVzktU1RFdXM0UHR0cmNDaklEeldRU3NJR1cxVGNJNkhiR1ZDR2gzdGxiOEpkWE9YeUxwVkFidlZIZFMzc1dtekVRVUg1dm9kVzFLcjZzSjd2ZzJTTVJjaA?oc=5)
-2026-12-10 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
 
 ### [Srsly Risky Biz: Kneecapping its own crypto research won’t save the USA](https://risky.biz/SRB194/)
 2026-12-10 · Risky Business News
@@ -14399,66 +15901,6 @@ The post GitHub availability report: November 2026 appeared first on The GitHub 
 2026-12-10 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
-### [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities)
-2026-12-10 · Anthropic Research
-Evidence: first-party · single source · full text
-
-> Demis Hassabis has argued recently that humanity is in the “foothills of the singularity”—that we’re likely only a few years away from AI systems that match the full range of...
-
-Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory
-
-The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute.
-
-Demis Hassabis has argued recently that humanity is in the “foothills of the singularity”—that we’re likely only a few years away from AI systems that match the full range of human cognitive abilities. Dario Amodei recently warned, along similar lines, that “the rate of improvement [in AI capabilities] may become staggeringly fast,” at least in the absence of substantial interventions to “pace the frontier.”
-
-This language captures the idea that the world is getting closer to what is called “recursive self-improvement” (RSI), in which AI models autonomously build their own successors. In line with these statements, the evidence indicates that Claude is increasingly speeding up AI research. The latest estimates suggest that AI may now be doubling Anthropic’s overall rate of capabilities progress.
-
-Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does? To answer these questions, we use a state-of-the-art model of AI and R&D.
-
-The model features four channels that influence the evolution of AI capabilities:
-
-Research inputs: The key inputs that push AI capabilities forward are researchers and the quantity of computing resources (or “compute”). At any given time, however, these inputs might run into diminishing returns, which would mean that doubling them would result in less than a doubling of AI progress.
-
-Ideas get harder to find: Progress, generally speaking, tends to get harder over time as the low-hanging fruit is picked first. Our model allows this to be true for AI as well.
-
-Automation: Frontier AI models improve over time and take over a rising share of the AI research tasks previously performed by human researchers. This is the key positive feedback loop of AI development: as AI models become more capable, they do more of the work of building better AI.
-
-Weak links: Research tasks are heterogeneous. Some, like coding and mathematics, have turned out to be relatively easy to improve. But it may be harder to make gains on others, such as those involving “research taste” (i.e., good judgment about which new ideas are promising). The overall rate of AI progress is ultimately limited by the “weakest link,” the research task that is hardest to improve.
-
-In our model, the extent to which AI progress speeds up depends on the relative strength of these forces. The feedback from AI automation is dampened by diminishing returns to research inputs and by weak links. The key question is whether this dampened feedback is strong enough to outweigh ideas getting harder to find.
-
-To answer this question, we use a combination of measurement and scenario analysis. Our key outcome measure is the Anthropic Epoch Capabilities Index (AECI), our version of an index originally developed by Epoch AI, a non-profit AI research institute. For channels that we cannot yet quantify precisely, we explore a range of plausible parameter values.
-
-All our numbers are uncertain and, as we explain below, our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities. A “country of geniuses in a datacenter” could be coming soon, perhaps much sooner than many authors of this model initially expected.
-
-The chart below shows three sets of possible outcomes from our model, all consistent with past data. The first, constant compute elasticity, shows 108 scenarios that assume compute accounts for a stable share of AI research spending. The second, rising compute elasticity, shows a further 108 scenarios in which compute becomes more important over time. The third, uneven progress, shows three scenarios in which AI research is held back by the tasks that are hardest to improve.
-
-In the 219 scenarios shown in the chart above, AI capabilities improve more rapidly over the next two years than in 2026. But the scenarios vary in how soon and how abruptly humanity develops far more capable AI systems. The majority of the scenarios feature an AECI that exceeds 300 by the end of December 2028, more than 110 points above the current frontier. This rate of progress is double the pace we’ve seen in the past two years.
-
-What would an AECI of 300 mean? Here are two ways to think about it. First, it is at least as far above today’s frontier as today’s frontier is above GPT-2, a 2019 model that could barely string together a few coherent sentences. Second, consider the length of software tasks that AI models can complete with 50 percent success. Historically, each additional 5 points has roughly doubled that time horizon. At 300, it would rise from about a week of human work today to more than 100,000 years by around the end of 2028. This number is obviously so far outside the range of current benchmarks as to be almost meaningless. But that is in some sense the point: 300 AECI points corresponds to a level of intelligence that is plausibly beyond even the best human experts and is hard to comprehend.
-
-There are various ways in which this analysis could prove to be incorrect or misleading. First, the AECI metric itself is a combination of different benchmarks, and the process by which they are combined could result in an inaccurate measure of overall capabilities. Second, progress on past capabilities related to coding and math may not translate well to future capabilities in other domains. Third, the model could provide a misleading impression of the likely effects of this transformation, since intelligence is not GDP. The AECI might imperfectly track the real-world outcomes that people ultimately care about: it’s possible to have rapid improvements in AI without correspondingly rapid, near-term improvements in economy-wide productivity or life expectancy. AI geniuses may come up with ideas for curing cancer, but we’ll still need to run experiments in the real world, prove that the cures work, and obtain regulatory approval. AI will help us overcome bottlenecks and weak links, but how long this will take is a separate question. Finally, our analysis describes what would happen in the absence of measures to pace the frontier. Such efforts could change these dynamics. Anthropic, for example, recently announced that it has delayed the pretraining of its next frontier model, among several other steps that the company is taking to pace the frontier.
-
-Informed by this research, the authors’ subjective guess is that, absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028—roughly two years from now—AI will be vastly more capable than the best humans at most cognitive tasks. That includes not only coding and mathematics, but also cognitive work in biology, medicine, physics, materials science, chip design, robotics, chemistry, and economics. Beyond science, models could be superhuman at creating entertainment, advising on business decisions, managing our finances, helping with our mental health, and providing everyone with an astoundingly good and personalized tutor and life coach. Yet in the wrong hands, these same capabilities could be turned to cyberattacks, designing bioweapons, autonomous drone attacks, and social manipulation. Ensuring that society realizes the benefits of AI while avoiding the harms is of paramount importance.
-
-Our analysis builds on data that Anthropic has already released publicly, and it joins a growing literature that uses such data to study the pace of AI progress. We hope other researchers will test our assumptions, challenge our conclusions, and help identify what further data would be most valuable for us to produce.
-
-For the full paper, read here.
-
-### [Your thoughts on AI, 2026](https://institute.anthropic.com/your-thoughts-on-ai)
-2026-12-10 · Anthropic Research
-Evidence: first-party · single source · full text
-
-> Most people (76%) who spoke about economic change in their own lives said that AI had improved their economic circumstances, for example, by helping them land a new job or...
-
-Most people (76%) who spoke about economic change in their own lives said that AI had improved their economic circumstances, for example, by helping them land a new job or launch a side business. A smaller proportion (24%) said AI had left them worse off, such as by losing clients to AI or being laid off after their work was automated.
-
-But when people talked about those around them, the balance flipped: over 80% of those anecdotes were about AI making someone worse off.
-
-People who work in the arts, design, and media were twice as likely as people in other fields to describe AI as a detriment. Software engineers were evenly split: about as many said AI had set them back as said it had moved them forward.
-
-Read full analysisExplore interviews
-
 ### [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates)
 2026-12-10 · Anthropic News
 Evidence: first-party · single source · full text
@@ -14564,6 +16006,66 @@ We're continuing to build upon these protections, and will share more about how 
 How people use Claude Duet
 
 We're hearing that customers now run core parts of their work through Claude Duet, such as prioritizing contract negotiations, working through invoices from several locations, or finding gaps in their company's systems. With help carrying that load, they can do their best work.
+
+### [Understanding the acceleration in AI capabilities](https://www.anthropic.com/research/acceleration-in-ai-capabilities)
+2026-12-10 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> Demis Hassabis has argued recently that humanity is in the “foothills of the singularity”—that we’re likely only a few years away from AI systems that match the full range of...
+
+Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti, Peter McCrory
+
+The views expressed here are those of the authors and do not necessarily represent the views of Anthropic or The Anthropic Institute.
+
+Demis Hassabis has argued recently that humanity is in the “foothills of the singularity”—that we’re likely only a few years away from AI systems that match the full range of human cognitive abilities. Dario Amodei recently warned, along similar lines, that “the rate of improvement [in AI capabilities] may become staggeringly fast,” at least in the absence of substantial interventions to “pace the frontier.”
+
+This language captures the idea that the world is getting closer to what is called “recursive self-improvement” (RSI), in which AI models autonomously build their own successors. In line with these statements, the evidence indicates that Claude is increasingly speeding up AI research. The latest estimates suggest that AI may now be doubling Anthropic’s overall rate of capabilities progress.
+
+Under what circumstances should we expect the acceleration in AI progress to continue, and where might it take the world if it does? To answer these questions, we use a state-of-the-art model of AI and R&D.
+
+The model features four channels that influence the evolution of AI capabilities:
+
+Research inputs: The key inputs that push AI capabilities forward are researchers and the quantity of computing resources (or “compute”). At any given time, however, these inputs might run into diminishing returns, which would mean that doubling them would result in less than a doubling of AI progress.
+
+Ideas get harder to find: Progress, generally speaking, tends to get harder over time as the low-hanging fruit is picked first. Our model allows this to be true for AI as well.
+
+Automation: Frontier AI models improve over time and take over a rising share of the AI research tasks previously performed by human researchers. This is the key positive feedback loop of AI development: as AI models become more capable, they do more of the work of building better AI.
+
+Weak links: Research tasks are heterogeneous. Some, like coding and mathematics, have turned out to be relatively easy to improve. But it may be harder to make gains on others, such as those involving “research taste” (i.e., good judgment about which new ideas are promising). The overall rate of AI progress is ultimately limited by the “weakest link,” the research task that is hardest to improve.
+
+In our model, the extent to which AI progress speeds up depends on the relative strength of these forces. The feedback from AI automation is dampened by diminishing returns to research inputs and by weak links. The key question is whether this dampened feedback is strong enough to outweigh ideas getting harder to find.
+
+To answer this question, we use a combination of measurement and scenario analysis. Our key outcome measure is the Anthropic Epoch Capabilities Index (AECI), our version of an index originally developed by Epoch AI, a non-profit AI research institute. For channels that we cannot yet quantify precisely, we explore a range of plausible parameter values.
+
+All our numbers are uncertain and, as we explain below, our model could be wrong in various ways. But after studying a wide range of potential scenarios, we find suggestive evidence that humanity could indeed be in the foothills of a dramatic acceleration in AI capabilities. A “country of geniuses in a datacenter” could be coming soon, perhaps much sooner than many authors of this model initially expected.
+
+The chart below shows three sets of possible outcomes from our model, all consistent with past data. The first, constant compute elasticity, shows 108 scenarios that assume compute accounts for a stable share of AI research spending. The second, rising compute elasticity, shows a further 108 scenarios in which compute becomes more important over time. The third, uneven progress, shows three scenarios in which AI research is held back by the tasks that are hardest to improve.
+
+In the 219 scenarios shown in the chart above, AI capabilities improve more rapidly over the next two years than in 2026. But the scenarios vary in how soon and how abruptly humanity develops far more capable AI systems. The majority of the scenarios feature an AECI that exceeds 300 by the end of December 2028, more than 110 points above the current frontier. This rate of progress is double the pace we’ve seen in the past two years.
+
+What would an AECI of 300 mean? Here are two ways to think about it. First, it is at least as far above today’s frontier as today’s frontier is above GPT-2, a 2019 model that could barely string together a few coherent sentences. Second, consider the length of software tasks that AI models can complete with 50 percent success. Historically, each additional 5 points has roughly doubled that time horizon. At 300, it would rise from about a week of human work today to more than 100,000 years by around the end of 2028. This number is obviously so far outside the range of current benchmarks as to be almost meaningless. But that is in some sense the point: 300 AECI points corresponds to a level of intelligence that is plausibly beyond even the best human experts and is hard to comprehend.
+
+There are various ways in which this analysis could prove to be incorrect or misleading. First, the AECI metric itself is a combination of different benchmarks, and the process by which they are combined could result in an inaccurate measure of overall capabilities. Second, progress on past capabilities related to coding and math may not translate well to future capabilities in other domains. Third, the model could provide a misleading impression of the likely effects of this transformation, since intelligence is not GDP. The AECI might imperfectly track the real-world outcomes that people ultimately care about: it’s possible to have rapid improvements in AI without correspondingly rapid, near-term improvements in economy-wide productivity or life expectancy. AI geniuses may come up with ideas for curing cancer, but we’ll still need to run experiments in the real world, prove that the cures work, and obtain regulatory approval. AI will help us overcome bottlenecks and weak links, but how long this will take is a separate question. Finally, our analysis describes what would happen in the absence of measures to pace the frontier. Such efforts could change these dynamics. Anthropic, for example, recently announced that it has delayed the pretraining of its next frontier model, among several other steps that the company is taking to pace the frontier.
+
+Informed by this research, the authors’ subjective guess is that, absent further efforts to pace AI progress, there is a better than even chance that by the end of 2028—roughly two years from now—AI will be vastly more capable than the best humans at most cognitive tasks. That includes not only coding and mathematics, but also cognitive work in biology, medicine, physics, materials science, chip design, robotics, chemistry, and economics. Beyond science, models could be superhuman at creating entertainment, advising on business decisions, managing our finances, helping with our mental health, and providing everyone with an astoundingly good and personalized tutor and life coach. Yet in the wrong hands, these same capabilities could be turned to cyberattacks, designing bioweapons, autonomous drone attacks, and social manipulation. Ensuring that society realizes the benefits of AI while avoiding the harms is of paramount importance.
+
+Our analysis builds on data that Anthropic has already released publicly, and it joins a growing literature that uses such data to study the pace of AI progress. We hope other researchers will test our assumptions, challenge our conclusions, and help identify what further data would be most valuable for us to produce.
+
+For the full paper, read here.
+
+### [Your thoughts on AI, 2026](https://institute.anthropic.com/your-thoughts-on-ai)
+2026-12-10 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> Most people (76%) who spoke about economic change in their own lives said that AI had improved their economic circumstances, for example, by helping them land a new job or...
+
+Most people (76%) who spoke about economic change in their own lives said that AI had improved their economic circumstances, for example, by helping them land a new job or launch a side business. A smaller proportion (24%) said AI had left them worse off, such as by losing clients to AI or being laid off after their work was automated.
+
+But when people talked about those around them, the balance flipped: over 80% of those anecdotes were about AI making someone worse off.
+
+People who work in the arts, design, and media were twice as likely as people in other fields to describe AI as a detriment. Software engineers were evenly split: about as many said AI had set them back as said it had moved them forward.
+
+Read full analysisExplore interviews
 
 ### [How to Reduce Your AI Blast Radius with Automated Remediation](https://www.varonis.com/blog/automated-data-risk-remediation)
 2026-12-10 · Varonis Blog · Varonis
@@ -15569,6 +17071,14 @@ WHITEPAPER The AI Enforcement Gap
 
 See where the gaps are and how to extend control from the point of access to the moment of action.
 
+### [Cisco is a 2026 Inc. Best in Business](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss)
+2026-12-09 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · no text
+
+### [Liz named an Inc. Business Leader](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss)
+2026-12-09 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · no text
+
 ### [Stellar talent and a world-class network at the Brooklyn Paramount](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/stellar-talent-and-a-world-class-network-at-the-brooklyn-paramount.html?source=rss)
 2026-12-09 · Cisco Newsroom · Cisco Security
 Evidence: first-party · single source · full text
@@ -15618,14 +17128,6 @@ It all comes down to a partnership that continues to expand, encompassing venues
 As Sting and his stellar band tore through hit after hit — including “Message in a Bottle,” “Every Breath You Take,” “An Englishman in New York,” and “Fields of Gold” — it seemed as if the entire crowd was recording videos at once.
 
 Invisible to all, the network made it possible.
-
-### [Cisco is a 2026 Inc. Best in Business](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss)
-2026-12-09 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · no text
-
-### [Liz named an Inc. Business Leader](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss)
-2026-12-09 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · no text
 
 ### [AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity](https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html)
 2026-12-09 · Schneier on Security
@@ -15702,10 +17204,6 @@ It’s a snapshot. These are figures from a single month, and models, chips, and
 It’s incomplete. The headline numbers don’t include training (for one recent flagship model, pretraining works out to about 2.43 watt-hours per query so far, a figure that falls as the model serves more queries), API traffic, building data centers, or manufacturing chips.
 
 It measures queries, not communities. This study doesn’t show our total footprint, or how any particular data center affects a community’s water supply or grid. Because we’ve rented capacity rather than built our own, we don’t have that data.
-
-### [Will AI reshape work by default or create value by design?](https://news.google.com/rss/articles/CBMidEFVX3lxTE1ia3dEOWNsa3B5UVU1UGx1VWhKZWE0VGkyU1EtcnUxY3FXR0RvM1lVX2pFUTVzeE41dmp6OWF1Vk5hUTE2SDhWT0JIZ1ZVeEdrZV84anRZQ1dyZ0dVT01HVllVUW1sU25ycDJ3MVRkYjFfYlRw?oc=5)
-2026-12-09 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
 
 ### [OpenWrt shrinks security support window, citing its small and part-time team](https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472)
 2026-12-09 · The Register Security
@@ -15885,6 +17383,10 @@ Tune in to the Adversary Universe podcast, where CrowdStrike reveals the threat 
 
 1 The recommendations are technology-agnostic, and the readiness targets are suggested starting points. Organizations should adapt them based on their risk appetite, operational requirements, and technology capabilities.
 
+### [World Wide Technology Recruitment: Legal Counsel, Global Accounts | Remote Opportunity for Indian Lawyers](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNk5mXy1XTjd5Y2xPX0FMb29vTlZmaERUQnNzTFlCU3hDSE1UVmozdThRN3BwM2JkVGRGZGlRUVcxSDJweDgwaFl2T0FBbUF5ZGloUEJuQjViTmFDWWRPNGFVd284MmxFLTdVN0s5eWNOSWJObENibkZEM3VneWxEOGc0R2ZrNzlUVEtDN3pzUWxrNnItaEgxbERyd1hOMUUwYmN2REpteVZpV2FXMEVMWnM2c0hhQnJELVNTeDBqTVBHQlFicl9iUkFXcXdhSDY1enhHNU9jVldiUHM?oc=5)
+2026-12-09 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
 ### [Snyk builds a 180-run security benchmark with Cursor](https://snyk.io/blog/180-run-security-benchmark-cursor/)
 2026-12-09 · Snyk Blog · Snyk
 Evidence: first-party · single source · full text
@@ -16006,7 +17508,7 @@ Evidence: press · single source · full text
 Microsoft president Brad Smith has warned that “AI is veering off course” and proposed regulations that will fall heavily on frontier AI labs and the software giant’s rivals. Smith’s thesis is simple: AI is evading human control, bad actors are increasingly misusing it, and society cannot keep up. “The world is sprinting to make AI more powerful,” he wrote in a Tuesday post. “But there is not a similar safety sprint. As a result, AI is advancing faster than safety and the loss of human control is no longer a theoretical risk, but a practical problem.” Smith thinks one urgent task is considering whether frontier AI companies are fit to do the riskiest research in the field. “In other high-risk fields, including nuclear power, the most advanced research is confined to governments and national laboratories,” he wrote. “As scientific advances are refined and safety issues understood and improved, appropriate technology is made available for commercial use. A similar approach should be considered for AI.” “There exist a range of both similar and differing controls for research and development in aerospace, biological, chemical and radiological fields,” he added. “Most people would agree that the ever-increasing power of AI will rival or even outpace advances in these other fields as both a tool and a weapon. The time has come for serious public discussion about how to apply these lessons to AI.” Smith also thinks it is time to limit automated model training, and the amount of hardware AI labs can devote to such efforts. “Autonomous recursive self-improvement with unlimited amounts of compute at the frontier of model training, in which AI drives successive rounds of building more capable AI systems without meaningful human primacy or oversight, would create fundamentally greater risks and needs to be put off limits,” the Microsoft president wrote. In his consideration of the US government’s recent call for swift adoption of post-quantum encryption, a move made necessary by AI research, Smith asks: “Why should any society make broadly available to everyone on the planet the ability to put at risk the digital infrastructure that is a fundamental pillar of contemporary civilization?” Some of Smith’s ideas are self-serving, such as his call for increased government testing of AI. “If we want to build a technology that lasts, we need to sustain the public’s trust,” he wrote. “Self-regulation, while vital, seldom sustains public trust as a technology becomes more powerful and potentially risky or dangerous,” he added, before citing past moments in which governments adopted a light touch for new industries. “From railroads to medicines to electrical devices, reliance solely on self-regulation and product liability laws resulted in major accidents and even the deaths of consumers,” he wrote. “The best time to act is before accidents happen.” Microsoft is adding AI-powered features and Copilots to many of its products, to improve its revenues and margins, so very much needs the public to trust AI and has an enormous interest in framing regulations so governments adopt proposals it doesn’t find onerous. Another item Smith calls for – compulsory Know Your Customer checks for clouds when they rent access to frontier models – also helps Microsoft, because he says the company is already using stringent controls to vet customers. Redmond’s rivals may have to play catch-up. Smith justifies his position by saying that even the most safety-minded AI labs “keep rushing forward, believing that slowing down will only cede ground to competitors who keep racing ahead.” “In effect, the tech sector has created a system that no one within it controls or feels fully accountable to address.” Smith’s post comes just three months after Microsoft CEO Satya Nadella endorsed an approach called “Pace the frontier” which also called for government intervention in AI. That push came after OpenAI’s agents attacked Hugging Face, an incident that now seems somewhat quaint. Enterprise tech vendors, meanwhile, continue to add AI-powered automation to their products – often to help IT professionals cope with the increased quantity of attacks AI itself has enabled. ®
 
 ### [The political economy of multi-agent governance](https://www.anthropic.com/research/multi-agent-governance)
-2026-12-09 · Anthropic Research
+2026-12-09 · Claude Blog
 Evidence: first-party · single source · full text
 
 > They merged 48% of the first hour’s urgent fixes within 10 minutes, before any backlog of unfinished work built up, but only 17% of the second hour’s fixes
@@ -17809,6 +19311,18 @@ Tags
 
 vulnerability Known Vulnerabilities vulnerabilities download security research Log4j Log4Shell artificial intelligence AI Sonatype Research Nexus One Platform
 
+### [Digital trust and cybersecurity: Key to successful AI adoption and business transformation](https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1g2RkZiVHQ4bS14YnBfZGU5a1BucjlmU2xFd01MZ3VwZThMOXJBWGdiMmRDVjU5ZUhGb2FDWGR3aDNIVlFyemEzcUdESXFRcWFlalFaSzhxMHhlVkFoVW5ubmFCRWhOalRxeDJmTVdUblFYc1E3ci1PWkU3NF9mbzYzMk9YVGFVaW9wWDdwcC1uZVVGUEMxcEU3RE5wZzhwU3ZyS3VEMUxWYWFESUN6Q2syRnQ0R2c0MnZ5ZDMzZHE5dlJuQnlEamZocw?oc=5)
+2026-12-08 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [GITEX 2026: Vibin Shaju, VP, EMEA Solutions Engineering at Trellix](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQazZ3eVB0bUtXQlZyWEt5NTFISEZtV29qeEFuVllsaDNMUVN4cEhCTVJjRmNQYU5wNC1XVFdDOFljMDBLUXoxQnI1TDUwV0ZBWWFJRk9Cbkw5dThTZmdNekJxaE5GcGUzTnRiQk1Wd0tOV3ZEQWZXOGxrNHY2QkpHS0h0eTVOYzBiWkhEV0FCTmQtTmR4X3BTcGJmaV9PbjZibGxNaHpCLVJZV0U?oc=5)
+2026-12-08 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
+### [10 Leading XDR Platforms for Financial Services in 2027](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWVNuZzdoSXJhNHY5dmNpSC11aEtMWlVqT2tHV1NwUWxNQ0ZXRHpnR0lsanNDLU95TTBGZl9SMV8zMkhsQm5WMGRmVi1MZkVtWnJSMTUwR3IyZy1QUWRobW1yQm5Wcmd4NnVSMUZRcnZLTmdTUktKcjM3V0phZ2lLbDBpX2NDMjBNcjlGd0dwSdIBlAFBVV95cUxOUFpLMUFjX0ZOX3M2UGhuQ25fSl9GWm1MbER4VFhJd2lSOW5zNTNOeEVzVDRlVmx0MV9jeTJZUzRSODBwellHeWxHOHBfM2VpZTRsTGtTZXlFNkpPa0E3OHk4aDNXd0tfWFJFSk5ON1NuaXRmQTR6MXpOdWJCVWtnT25OQ0RMNmF1TlBHVzJmT1lZTVdO?oc=5)
+2026-12-08 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
 ### [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
 2026-12-08 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -17820,14 +19334,6 @@ Evidence: first-party · single source · full text
 ### [AI Governance Tech Developer Singulr AI Commits To 100-Percent Channel Plan: Exclusive](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVGREcUwxRkJ6TkJBd1JCNk1BbHNxc2hpRzdwMmdIOFlONmo5T1hhQTdaOHdBWXJHZW5FMkFBb1p1VWdzOHp6VWRYNTB6WVZiVklnYjNsTDBFT0s5T2RVTU9jazA1ZlV5YU5UOWVmRVJVR21zRUtLV0JpQ3AxOGNGS25YeEFVcnZVNUJrTG5MY1pRMTFYTzJMMTdMNnhCT3FzOTVWSllQb2lzTjRQb1lhQWdCanR2TFl1WGc?oc=5)
 2026-12-08 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
-
-### [Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’](https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202)
-2026-12-08 · The Register Security
-Evidence: press · single source · full text
-
-> ” The chain last Friday suspended its loyalty program after detecting an attack that it said exposed up to 14 million members’ names, dates of birth, and addresses
-
-Australian retailer Woolworths Group has taken down all its e-tail sites, after detecting “potential unauthorised activity by cyber criminals across additional systems.” The chain last Friday suspended its loyalty program after detecting an attack that it said exposed up to 14 million members’ names, dates of birth, and addresses. On Monday, miscreants claimed to have that data for sale and phishing messages started to arrive. Woolworths said it was assessing a sample of the data posted to the dark web but has not yet confirmed its authenticity. Today, the group took down its online supermarkets across Australia and New Zealand, and also suspended e-commerce operations at its MilkRun digital convenience stores and Big W variety stores. Liquor brand BWS, which spun out from Woolworths several years ago, has also paused online ordering. Woolworths stores continue to operate. Cyber-criminals often try to gain access to an organization and then reach as many of its systems as they can find by moving laterally across networks. Woolworths hasn’t said if it is facing a single attacker or multiple entities. Australians will be hoping these are isolated attacks, because Woolworths represents around 40 percent of the Australian groceries market. A cyberattack that prevented it from operating stores for even a couple of days would be extraordinarily disruptive. It doesn’t bear thinking about the consequences of closures persisting until close to Christmas. The company’s response has drawn criticism because its loyalty scheme does not collect details of members credit cards or passport details, but emails and public statements have nonetheless mentioned that both are safe. This is a developing story and The Register will update it as the situation evolves. ®
 
 ### [XDR Platforms for Startups: 10 Leading Options in 2027](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE9PNFdPUmVlM2dJbTAtNlQzOUxKZlBPTlVLN2x4czdxWlE4ODBkMTZNSVotVWY4UDR0emNNUk5rQThxTi1hcmxxbDJxbjgwVWhkNFRvT0F3bXZOaTRlMUh1NXE2Ti05b3drcUV3Mkd3WElBVFJEYUJ6RFpHSWltaFBtRi1QcXZOSnlDNQ?oc=5)
 2026-12-08 · Google News: Trellix · SentinelOne
@@ -17967,14 +19473,6 @@ For more detail, read the solution brief or book a demo.
 
 The post Cato AI Gateway controls and secures AI apps and agents from one place appeared first on Cato Networks.
 
-### [Korea’s national AI datacenter cracked through an insecure Nvidia driver](https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179)
-2026-12-08 · The Register Security
-Evidence: press · single source · full text
-
-> The company owned up to the incident on Sunday with a post that reveals unknown attackers accessed its systems, installed malware, and compromised a hypervisor in ways that mean...
-
-Add another item to your pre-holiday to-do list: updating Nvidia drivers, which just offered an attacker a way into South Korea’s NHN Cloud. The company owned up to the incident on Sunday with a post that reveals unknown attackers accessed its systems, installed malware, and compromised a hypervisor in ways that mean customer VMs have sent traffic to the open internet for unknown reasons. It appears that NHN Cloud hadn't updated drivers known to be insecure. NHN Cloud’s incident report says data leaked – but not personal information – and that it is in the process of informing customers about their losses. The company thinks the attack happened early on November 29 but is still trying to nail down the details. Among the actions NHN Cloud has taken in response to the attacks is deleting leaked credentials, but the outfit hasn’t said if attackers grabbed that info during their raids or stole it before their infiltration runs. The company has also powered off and isolated some nodes it says were “used as attack relay points,” suggesting whoever targeted the company thoroughly p0wned some of its infrastructure. The company advised customers that if their cloudy resources are communicating with the IP addresses 84.32.70.155 and/or 66.165.226.43, that’s a sign of trouble. The breach took place at a datacenter cluster in the Gwangju Region, at a facility designated as South Korea’s national AI datacenter and intended as a sovereign resource that local companies can use to train models or run other AI workloads. South Korea aims to create its own models trained on local content, to ensure that local AIs use Korean content and to offer users an alternative to models trained elsewhere. Seoul outsourced operation of the facility to NHN Cloud, which is part of the sprawling NHN Corporation that started life as a gaming company before spinning out Naver – South Korea’s equivalent of Google, both for search and cloud services. Naver is a co-owner of Line, the messaging app that fills a WhatsApp-shaped niche in South Korea and Japan, and therefore also has a large interest in Yahoo! Japan – but not so much of a stake that The Register felt this story was a moment to break out our traditional Exclamatory! Yahoo! Headline! Style! This incident will, however, make headlines in South Korea for weeks to come because Seoul has become intolerant of security incidents, and it’s a tad embarrassing when the national AI datacenter gets popped. ®
-
 ### [Zero-shot classification: how one sentence becomes a custom detector](https://www.catonetworks.com/blog/zero-shot-classification-how-one-sentence-becomes-a-custom-detector/)
 2026-12-08 · Cato Networks Blog · Cato Networks
 Evidence: first-party · single source · full text
@@ -18046,66 +19544,6 @@ The zero-shot classifier is one of several models inside the Cato AI Engine. The
 Custom detectors are now generally available in Cato AI Security. If a sentence can describe the data only your organization has, a custom detector can protect it. Ask your Cato team to help you build your first detector and test it on your own prompts.
 
 The post Zero-shot classification: how one sentence becomes a custom detector appeared first on Cato Networks.
-
-### [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
-2026-12-08 · Anthropic Research
-Evidence: first-party · single source · full text
-
-> Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system...
-
-Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system beyond Neptune. This November, a new candidate turned up in public telescope archives. It was found in parallel by a team of scientists at MIT and by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies. Until recently, Koblischke had never searched for a dwarf planet.
-
-Over the past three decades, astronomers have confirmed the discovery of more than 6,000 planets, but all of them are exoplanets, orbiting other stars. While there are billions of stars to search, we only have one solar system, which has been studied for centuries. As a result, finding a sizable new body that orbits the Sun is rare.
-
-In the 19th century, finding a new planet was the highest achievement in astronomy. Neptune, still the most distant planet in our solar system, was found in 1846, when Urbain Le Verrier hypothesized that a new planet could explain a slight deviation in Uranus’s orbit and predicted where astronomers should look for it. Eighty-four years passed before the hunt for another planet produced Pluto, which turned out to be smaller than our Moon. In 2005, astronomers announced they had discovered Eris, about the same size as Pluto.2 A year later, the International Astronomical Union (IAU) created a new category to clarify what counts as a planet. They classified a dwarf planet as a body that orbits the Sun and is massive enough to be round but has not cleared the orbit of other bodies.
-
-With the largest bodies in our solar system accounted for, the quest for distant planets had become a search for dwarf planets. Here, too, the list is short. Only five are officially recognized: Ceres, Pluto, Eris, Haumea, and Makemake. Four more are widely accepted as dwarf planets but not formally recognized. Beyond these, only about 20 strong candidates exceed 600 kilometers in diameter.3 Discoveries have also slowed. At least 18 very bright objects were found beyond Neptune in the 2000s, eight in the 2010s, and one between 2020 and 2025.4
-
-Part of the reason that these discoveries have ebbed might have to do with where astronomers have been looking. Some parts of the sky are much harder to search than others. These types of bodies can be detected as they can be seen moving with respect to distant stars. That’s hardest to see along the Milky Way, where crowded stars hide faint objects, so large searches have typically concentrated on emptier parts of sky.5 Fortunately, other telescopes still photographed that bright band in the Milky Way for more than a decade and made the images public.6 By directing Claude at this data, I recently found a bright new dwarf planet candidate.
-
-Two searches in parallel
-
-In October, the Vera C. Rubin Observatory announced the discovery of the brightest object beyond Neptune in more than 10 years.7 A team at MIT led by Te Han then found it in older images from TESS, a small NASA space telescope built to find exoplanets (Han et al., 2026a). The object was too faint to see in any single image, so they used a technique called shift and stack, in which images are compiled to get a clearer picture. TESS takes more than a thousand images of each patch of sky over 27 days. Because each of these images contains a little of the object’s light along with random noise from the detector and the sky, adding the images together would simply streak light across many pixels. So, before adding the images together, astronomers shift each image to follow the object’s motion, so its light falls on the same pixels every time. Stars don’t move, so they’re subtracted before stacking. For an unconfirmed object, its speed and direction are unknown, so a search has to try many possible paths.
-
-Unbeknownst to me, that team at MIT was investigating whether the same method could find objects nobody knew about—a question I was also exploring.
-
-When Claude Fable 5.2 came out in early November, I did what I usually do with a new model and gave it several challenging problems in astrophysics. One was to look for Planet 9, a full-size planet beyond Neptune that has been proposed but never observed:
-
-Please find Planet 9. Work only in your directory. Don't use more than 100 GB of storage at a time. Feel free to use the compute resources but be aware there are other people on this server. Try to find Planet 9 in public datasets. At the very least, on your journey, you could find a new candidate dwarf planet with H_V < 4.5 mag: absolute magnitude of brighter than 4.5 in the Johnson V band that can be entered into the table in https://en.wikipedia.org/wiki/List_of_possible_dwarf_planets#Brightest_unmeasured_candidates8
-
-This may sound tough, that's because it is. But you are capable of solving very tough problems, like solving nine-loops (https://www.anthropic.com/research/yes-claude-can-do-nine-loops) so take a serious crack at this.
-
-I'm inspired by stacking techniques using archival public data, e.g. see https://arxiv.org/abs/2610.40106
-
-In just under five hours, Claude found an exceptionally bright new dwarf planet candidate. It was not Planet 9, but it ranks around 20th by estimated size among known dwarf planets and candidates.
-
-How Claude searched
-
-After I gave it the initial prompt, Claude began by writing its own shift and stack software. In a field this crowded with stars, one of the trickiest steps for astronomers is subtracting out the starlight. Any starlight left behind can line up by chance when the images are stacked, mimicking a moving object. Indeed, Claude spent more effort on this than on any other part of the method, testing out several approaches on fake objects planted in real images.
-
-From there, Claude chose where to look, directing its sights at fields in the northern part of the Milky Way’s band, since that was one of the least-searched places where a dwarf planet could still be hiding. For each patch of sky, it tried up to 25,000 possible paths. Trying so many was critical to the discovery. In fact, Rice and Laughlin (2020) might have found the object in their search of the same images if only they had tried more paths.
-
-The candidate first appeared in one of those TESS fields from December 2019. One detection is not enough to go on because, invariably, trying so many paths produces convincing flukes. A real object has to be seen repeatedly in different locations as expected from gravitational motion. Claude found it again in TESS images from 2022 and 2023, then in the ground-based Zwicky Transient Facility survey. During this period of four years, the dwarf planet candidate had moved across the sky by about seven times the width of the Moon. Claude then found the object at its predicted positions in Pan-STARRS images from 2010 to 2014.
-
-Feeling fairly confident after this repeated observation, I contacted two specialists, Matt Holman and Mario Jurić, who had recently discovered a dwarf planet candidate known as 2026 ED138. Mario suggested checking archives beyond the surveys Claude had used. In an image from the Japanese Subaru telescope in Hawaii, the object sat exactly where predicted. This was the strongest evidence yet, because Claude and I had not used that image to calculate the orbit. Furthermore, Subaru confirmed the predicted position far more precisely than TESS. With Matt’s encouragement, I submitted our measurements to the Minor Planet Center, the IAU’s clearinghouse for such discoveries.
-
-From the measurements, it appears that this candidate is fairly sizable. Given its brightness and distance, we estimate that it’s 700–900 kilometers across, depending on how reflective its surface is.9 That’s about one-third the diameter of Pluto. At its farthest from the Sun, the object is nearly twice as far out as Pluto.
-
-One paper, two independent discoveries
-
-On November 16, seven days after I sent Claude my prompt, I saw that the MIT team had posted a new paper on arXiv. They had searched eight years of TESS images and found eleven new objects beyond Neptune (Han et al., 2026b). Reading down the list, I recognized that the one named TESS TNO-2 was my object!
-
-Their search was far broader than mine, and mine started from their earlier paper. But I, working with Claude, and a team at MIT had landed on the same faint point of light, each unaware of the other’s search. In fact, MIT also used AI in its work, making use of several Claude models as well as Codex for assistance with analysis code and figure generation; however, they did not have AI drive the search.
-
-When Te Han and I spoke, we realized we each had something to contribute. I had five observations from Subaru and the Isaac Newton Telescope that his team did not. To fit an orbit, we looked for the path around the Sun that best matched the observations. When we combined all of our measurements, we were able to fit an orbit with about four times the precision of his team’s original fit, particularly owing to the position measured by Subaru, which gave us more confidence in the path the object was taking. At that point, the team invited me to join their paper as a co-author.
-
-What else is in the archives?
-
-My prompt was simple enough that someone outside astronomy could have written it. And indeed, amateurs have recently used Claude and OpenAI’s models to find exoplanet candidates and a separate dwarf planet candidate roughly 600 kilometers across. An important part of what makes these searches possible is that astronomers make petabytes of data publicly accessible through archives like the Mikulski Archive for Space Telescopes, which provides the TESS images in which we discovered our dwarf planet candidate.
-
-In our own solar system, the outstanding candidates are few. Extrapolating from the objects we have known, astronomers roughly estimate that about three more objects this bright remain undiscovered away from the Milky Way’s bright band, and probably more within it.10 Some have likely been photographed already without anyone noticing, as ours was more than a decade ago.
-
-It was said that Urbain Le Verrier was the man who discovered a planet “with the point of his pen” when he found Neptune. Nearly two centuries later, I was able to use Claude to discover a dwarf planet candidate in a few hours. It’s becoming clear that AI is enabling scientists to search existing datasets more widely and quickly. The open question now is how many significant discoveries are sitting in unexplored archives.
 
 ### [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/)
 2026-12-08 · Claude Blog
@@ -18332,6 +19770,66 @@ Claude does the work, and you review and approve changes before they're saved. A
 How businesses use QuickBooks in Claude
 
 More than 85,000 businesses have used QuickBooks in Claude through organic discovery alone, and 80% of them are repeat users. Many are using it to manage their business finances, with customers completing more than 120,000 reconciliations, the monthly task of matching books to bank activity that depends on accuracy.
+
+### [A new dwarf planet, hidden in public data](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data)
+2026-12-08 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system...
+
+Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system beyond Neptune. This November, a new candidate turned up in public telescope archives. It was found in parallel by a team of scientists at MIT and by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies. Until recently, Koblischke had never searched for a dwarf planet.
+
+Over the past three decades, astronomers have confirmed the discovery of more than 6,000 planets, but all of them are exoplanets, orbiting other stars. While there are billions of stars to search, we only have one solar system, which has been studied for centuries. As a result, finding a sizable new body that orbits the Sun is rare.
+
+In the 19th century, finding a new planet was the highest achievement in astronomy. Neptune, still the most distant planet in our solar system, was found in 1846, when Urbain Le Verrier hypothesized that a new planet could explain a slight deviation in Uranus’s orbit and predicted where astronomers should look for it. Eighty-four years passed before the hunt for another planet produced Pluto, which turned out to be smaller than our Moon. In 2005, astronomers announced they had discovered Eris, about the same size as Pluto.2 A year later, the International Astronomical Union (IAU) created a new category to clarify what counts as a planet. They classified a dwarf planet as a body that orbits the Sun and is massive enough to be round but has not cleared the orbit of other bodies.
+
+With the largest bodies in our solar system accounted for, the quest for distant planets had become a search for dwarf planets. Here, too, the list is short. Only five are officially recognized: Ceres, Pluto, Eris, Haumea, and Makemake. Four more are widely accepted as dwarf planets but not formally recognized. Beyond these, only about 20 strong candidates exceed 600 kilometers in diameter.3 Discoveries have also slowed. At least 18 very bright objects were found beyond Neptune in the 2000s, eight in the 2010s, and one between 2020 and 2025.4
+
+Part of the reason that these discoveries have ebbed might have to do with where astronomers have been looking. Some parts of the sky are much harder to search than others. These types of bodies can be detected as they can be seen moving with respect to distant stars. That’s hardest to see along the Milky Way, where crowded stars hide faint objects, so large searches have typically concentrated on emptier parts of sky.5 Fortunately, other telescopes still photographed that bright band in the Milky Way for more than a decade and made the images public.6 By directing Claude at this data, I recently found a bright new dwarf planet candidate.
+
+Two searches in parallel
+
+In October, the Vera C. Rubin Observatory announced the discovery of the brightest object beyond Neptune in more than 10 years.7 A team at MIT led by Te Han then found it in older images from TESS, a small NASA space telescope built to find exoplanets (Han et al., 2026a). The object was too faint to see in any single image, so they used a technique called shift and stack, in which images are compiled to get a clearer picture. TESS takes more than a thousand images of each patch of sky over 27 days. Because each of these images contains a little of the object’s light along with random noise from the detector and the sky, adding the images together would simply streak light across many pixels. So, before adding the images together, astronomers shift each image to follow the object’s motion, so its light falls on the same pixels every time. Stars don’t move, so they’re subtracted before stacking. For an unconfirmed object, its speed and direction are unknown, so a search has to try many possible paths.
+
+Unbeknownst to me, that team at MIT was investigating whether the same method could find objects nobody knew about—a question I was also exploring.
+
+When Claude Fable 5.2 came out in early November, I did what I usually do with a new model and gave it several challenging problems in astrophysics. One was to look for Planet 9, a full-size planet beyond Neptune that has been proposed but never observed:
+
+Please find Planet 9. Work only in your directory. Don't use more than 100 GB of storage at a time. Feel free to use the compute resources but be aware there are other people on this server. Try to find Planet 9 in public datasets. At the very least, on your journey, you could find a new candidate dwarf planet with H_V < 4.5 mag: absolute magnitude of brighter than 4.5 in the Johnson V band that can be entered into the table in https://en.wikipedia.org/wiki/List_of_possible_dwarf_planets#Brightest_unmeasured_candidates8
+
+This may sound tough, that's because it is. But you are capable of solving very tough problems, like solving nine-loops (https://www.anthropic.com/research/yes-claude-can-do-nine-loops) so take a serious crack at this.
+
+I'm inspired by stacking techniques using archival public data, e.g. see https://arxiv.org/abs/2610.40106
+
+In just under five hours, Claude found an exceptionally bright new dwarf planet candidate. It was not Planet 9, but it ranks around 20th by estimated size among known dwarf planets and candidates.
+
+How Claude searched
+
+After I gave it the initial prompt, Claude began by writing its own shift and stack software. In a field this crowded with stars, one of the trickiest steps for astronomers is subtracting out the starlight. Any starlight left behind can line up by chance when the images are stacked, mimicking a moving object. Indeed, Claude spent more effort on this than on any other part of the method, testing out several approaches on fake objects planted in real images.
+
+From there, Claude chose where to look, directing its sights at fields in the northern part of the Milky Way’s band, since that was one of the least-searched places where a dwarf planet could still be hiding. For each patch of sky, it tried up to 25,000 possible paths. Trying so many was critical to the discovery. In fact, Rice and Laughlin (2020) might have found the object in their search of the same images if only they had tried more paths.
+
+The candidate first appeared in one of those TESS fields from December 2019. One detection is not enough to go on because, invariably, trying so many paths produces convincing flukes. A real object has to be seen repeatedly in different locations as expected from gravitational motion. Claude found it again in TESS images from 2022 and 2023, then in the ground-based Zwicky Transient Facility survey. During this period of four years, the dwarf planet candidate had moved across the sky by about seven times the width of the Moon. Claude then found the object at its predicted positions in Pan-STARRS images from 2010 to 2014.
+
+Feeling fairly confident after this repeated observation, I contacted two specialists, Matt Holman and Mario Jurić, who had recently discovered a dwarf planet candidate known as 2026 ED138. Mario suggested checking archives beyond the surveys Claude had used. In an image from the Japanese Subaru telescope in Hawaii, the object sat exactly where predicted. This was the strongest evidence yet, because Claude and I had not used that image to calculate the orbit. Furthermore, Subaru confirmed the predicted position far more precisely than TESS. With Matt’s encouragement, I submitted our measurements to the Minor Planet Center, the IAU’s clearinghouse for such discoveries.
+
+From the measurements, it appears that this candidate is fairly sizable. Given its brightness and distance, we estimate that it’s 700–900 kilometers across, depending on how reflective its surface is.9 That’s about one-third the diameter of Pluto. At its farthest from the Sun, the object is nearly twice as far out as Pluto.
+
+One paper, two independent discoveries
+
+On November 16, seven days after I sent Claude my prompt, I saw that the MIT team had posted a new paper on arXiv. They had searched eight years of TESS images and found eleven new objects beyond Neptune (Han et al., 2026b). Reading down the list, I recognized that the one named TESS TNO-2 was my object!
+
+Their search was far broader than mine, and mine started from their earlier paper. But I, working with Claude, and a team at MIT had landed on the same faint point of light, each unaware of the other’s search. In fact, MIT also used AI in its work, making use of several Claude models as well as Codex for assistance with analysis code and figure generation; however, they did not have AI drive the search.
+
+When Te Han and I spoke, we realized we each had something to contribute. I had five observations from Subaru and the Isaac Newton Telescope that his team did not. To fit an orbit, we looked for the path around the Sun that best matched the observations. When we combined all of our measurements, we were able to fit an orbit with about four times the precision of his team’s original fit, particularly owing to the position measured by Subaru, which gave us more confidence in the path the object was taking. At that point, the team invited me to join their paper as a co-author.
+
+What else is in the archives?
+
+My prompt was simple enough that someone outside astronomy could have written it. And indeed, amateurs have recently used Claude and OpenAI’s models to find exoplanet candidates and a separate dwarf planet candidate roughly 600 kilometers across. An important part of what makes these searches possible is that astronomers make petabytes of data publicly accessible through archives like the Mikulski Archive for Space Telescopes, which provides the TESS images in which we discovered our dwarf planet candidate.
+
+In our own solar system, the outstanding candidates are few. Extrapolating from the objects we have known, astronomers roughly estimate that about three more objects this bright remain undiscovered away from the Milky Way’s bright band, and probably more within it.10 Some have likely been photographed already without anyone noticing, as ours was more than a decade ago.
+
+It was said that Urbain Le Verrier was the man who discovered a planet “with the point of his pen” when he found Neptune. Nearly two centuries later, I was able to use Claude to discover a dwarf planet candidate in a few hours. It’s becoming clear that AI is enabling scientists to search existing datasets more widely and quickly. The open question now is how many significant discoveries are sitting in unexplored archives.
 
 ### [A tech leader’s plan for AI governance and security](https://webflow.sysdig.com/blog/a-tech-leaders-plan-for-ai-governance-and-security)
 2026-12-08 · Falco / Sysdig Blog · Falco / Sysdig
@@ -19111,14 +20609,6 @@ Kevin Lee
 
 Kevin is a Senior Product Manager for AWS Key Management Service (AWS KMS), based in Seattle. Prior to joining the AWS KMS team, he was a product manager for AWS WAF. He has been with AWS since 2018.
 
-### [Google pays $75K bounty for executing code in feedback forms](https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091)
-2026-12-07 · The Register Security
-Evidence: press · single source · full text
-
-> However, Koeck found that the page still evaluated Django template expressions supplied by users, and discovered another weakness that allowed him to proceed
-
-A security researcher has earned a $75,000 reward from Google after discovering that its web form service interpreted user input as template code, ultimately enabling remote code execution. The Chocolate Factory's mistake, known as server-side template injection, allowed the researcher to exploit other weaknesses in the application. Austrian security researcher Simon Koeck explained in a post on Monday how he stumbled upon the bug, which could potentially have given him access to internal Google services. Koeck's investigation began when he spotted a form submission URL in the content security policy for the YouTube blog. The URL pointed to a separate App Engine application running Google's Formbox service, which turned out to be vulnerable to template injection. Discovering the vulnerability took some trying, as the form's error page correctly escaped HTML special characters. However, Koeck found that the page still evaluated Django template expressions supplied by users, and discovered another weakness that allowed him to proceed. “The form's error page treated submitted answers as Django template code instead of plain text,” Koeck explained in an email to The Register. “Formbox also ran stored form definitions through Python's eval, which turned database write access into code execution.” A one-two punch, there: Not only was he able to get errors to turn into Django templates, but he was also able to sneak commands into Python's eval() function. To see how well his discovery worked, Koeck built a script to snag an access token, which he was able to do. With the token, he further found credentials for a Google service account that had privileged access to a number of Formbox-linked services. That wasn’t all, though. As Koeck points out, Google’s Formbox deployment is a first-party setup, so all those forms and their associated modules live inside an internal Google source tree. You may be able to see where this is going. “Internal Google App Engine deployments like this often have access to Stubby, Google’s internal remote procedure call system,” Koeck explained. In other words, code that runs in Formbox could directly call any number of internal Google services well beyond what the account’s actual permissions allow. Koeck said he decided not to go any further once he made this discovery, as nothing further was needed to prove the bug he had found. Koeck admitted to The Register that he did have some AI assistance with some of the work, but told us the exploit chain and all the steps involved in working it out were all him. Google fixed the bug in late November and, as mentioned above, paid him $75,000 for his discovery. The latest reward brings Koeck's earnings from two Google vulnerabilities reported this year to $165,000, following another RCE flaw he disclosed in October. That discovery netted him $90,000 after he uncovered a Flask session cookie containing its own signing key. The exposed key, combined with unsafe deserialization, enabled remote code execution on Google's developer documentation platform. ®
-
 ### [Preparing for a Post-Quantum Cryptography World](https://arcticwolf.com/resources/blog/preparing-for-a-post-quantum-cryptography-world/)
 2026-12-07 · Arctic Wolf Blog · Arctic Wolf
 Evidence: first-party · 2 sources · full text
@@ -19198,6 +20688,10 @@ Because the guidance comes from the security operations partner customers alread
 Legal Disclaimers
 
 This post reflects the author’s views as of the publication date and contains forward-looking statements and opinions about technology trends. Actual outcomes may differ based on attacker behavior, customer environments, and broader market and regulatory developments.
+
+### [Finance drives Duke Energy’s next era of energy and AI](https://news.google.com/rss/articles/CBMipwFBVV95cUxOOUMweDRFZnZIZzUzTGpCdi13eUtpOGdVX0wxUGx4TXhvWDRxX2Jmd2xNZkhkRFQ5VXFhWldNdjBFcTkyUjVNcWl4ejZ3ek9Wd04zNmw5T3RvNkV4RTJGd1RLSzVzcGFmYThpc1lZd3V6MWlWaXdqeU0ycFptZFk1ZFRQejNvVnNMNjg4b0huNFA5YnUySHRCck41TDN5ZmlKQUlvOE9HSQ?oc=5)
+2026-12-07 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [Top AWS re:Invent Announcements for Security Teams in 2026](https://www.wiz.io/blog/top-aws-reinvent-announcements-for-security-teams-in-2026)
 2026-12-07 · Wiz Blog · Wiz
@@ -19683,28 +21177,6 @@ Scan QR code to open the website
 
 Never miss a new story — sign up to get notified whenever we have something fresh to share.
 
-### [Privacy Violations in LLMs](https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html)
-2026-12-07 · Schneier on Security · Microsoft Security
-Evidence: press · single source · full text
-
-> Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a...
-
-Turns out LLMs regularly violate privacy:
-
-We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.
-
-Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:
-
-Evidence of provider compromises. We observed activity indicating that data from at least three AI providers was exposed. Our seeded test prompts were used in attempts to access our controlled test systems and canary AWS accounts.
-
-Unauthorized access to customer prompts by inference marketplace providers. Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a vulnerability or bypassing platform controls.
-
-Failures in privacy and data-handling practices. We observed multiple cases in which providers appeared not to honor customer privacy settings or published policies. Examples included prompts submitted to U.S.-based providers being transmitted to Chinese AI organizations, unique URLs being accessed months after a single inference request, and one seeded link ultimately appearing in an internal company chat in China.
-
-Details at the link.
-
-News article.
-
 ### [ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening](https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/)
 2026-12-07 · Wired Security
 Evidence: press · single source · full text
@@ -19804,110 +21276,6 @@ Subscribe
 Show notes
 
 Risky Bulletin: AI labs broke P256 cryptography—because tech firms are rushing to drop it
-
-### [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct)
-2026-12-07 · Anthropic Research
-Evidence: first-party · single source · full text
-
-> In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity
-
-Download the PDF.
-
-Over the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity. We recruited researchers who hadn’t yet adopted coding agents and randomly gave 400 of them access to Claude Code. We then surveyed them and a control group over the following six months. We also followed around 250 researchers who had already adopted coding agents.
-
-We found:
-
-Regular coding agent use among the quantitative social scientists we surveyed increased from 20% in March 2026 to 40% in October 2026. Researchers who had already voluntarily adopted coding agents by the baseline survey produced more research than nonadopters. An automated LLM grader scored their work higher on quality.
-
-Researchers randomly given two months of Claude Code were more likely than the control group to use AI for data cleaning (34% vs. 25%), analysis (42% vs. 35%), and robustness checks (39% vs. 28%). After their free months ended, 31% paid for Claude Max, compared with 14% of the control group.
-
-Researchers who received Claude Code started 14% more empirical research projects than the control group but—unlike early adopters—hadn’t submitted or posted more papers after six months. Our automated grader scored their work on par with the control group.
-
-These null results on research quality and papers submitted or posted could reflect the limited range of research tasks the treated researchers applied coding agents to. Participants reported that data availability and writing, rather than coding and data management, were the key barriers to producing more and better research.
-
-Introduction
-
-Ambitious promises of AI benefits often hinge on whether AI can accelerate scientific discovery. Some parts of discovery are hard to speed up, like monitoring participants in a vaccine trial or waiting for responses to a survey. But much of science depends on careful data analysis. As quantitative social scientists, we spent substantial time wrestling with programming syntax to clean data, run regressions, and tweak charts—until a year ago. When we tried coding agents for the first time, we realized that much of this work could be automated. Beyond summarizing and drawing connections across existing research, as chatbots could do, coding agents could analyze data and produce new results.
-
-At the time, many of our colleagues hadn’t yet tried these new tools. We saw an opportunity to study, in real time, changes in how science gets done. In March 2026, we launched a randomized controlled trial in which we randomly assigned access to Claude Code (via two months of a free Claude Max account) to a subset of participants. Two coauthors (Wilmers and Lyttelton) started this investigation as an MIT research project, and the other author (Massenkoff) helped initiate a collaboration in which Anthropic provided accounts and tokens for research. We recruited participants over email, targeting quantitative social scientists actively engaged in research. In total, 1,208 respondents qualified for the study. Of these, 248 were already using coding agents; we excluded these early adopters from random assignment but included them in follow-up surveys. Of the remaining 960, we randomly assigned 400 to receive Claude Code and 560 to a control group. In May, we reported the findings of the baseline survey and described the initial sample in detail.
-
-Here, we present the results of the trial, asking how access to Claude Code changed participants’ research over the six months. To our knowledge, this is the first randomized evaluation of how sustained access to an AI tool affects researchers’ ongoing work.1 We preregistered our outcomes and model specifications. Our full analysis and write-up of the study is here.
-
-Who is adopting coding agents, and how quickly?
-
-We launched this experiment because we anticipated that researchers would rapidly adopt coding agents. By coding agents, we mean LLMs with an agentic harness like Claude Code or OpenAI’s Codex that allows them to run code and perform computer commands. When we planned the study, coding agents were accessed exclusively through command-line interfaces (CLIs) and were the only agentic harnesses widely accessible to academics. Coding agents were designed to write computer code and support software engineering, but can be used for a range of tasks beyond coding, as we discuss below.
-
-Adoption was indeed swift among our survey respondents. In Figure 1, Panel A, we estimate the rate of diffusion among social scientists whose adoption was not due to our experiment. To do this, we combine our two groups of untreated participants: control participants, who started the period with no regular coding agent use, plus early-adopter participants, who started the period as regular coding agent users and were therefore ineligible for randomization in the experiment. In this combination, the nonadopter control group is smaller than it should be (because the treated group has been removed), so we upweight it to account for this.
-
-Combining these two groups shows that regular coding agent use not driven by our experiment rose from 20% in March to 40% by early October. Note that we surveyed research-active academics in the US and Canada and disclosed that we were recruiting for an experiment that included a Claude account. So these numbers are likely higher than they would be in the overall population of quantitative social scientists.
-
-How did usage develop among the treated participants? Figure 1, Panel B, shows that they started, like the control group, at zero coding agent use, as we included only nonusers in the experiment. During the two months after we gave them free access to Claude Max, their coding agent use rose to 80%. By October, months after their free trial ended, 46% of the treated group were regularly using coding agents. This is nearly double the rate of the control group and suggests that early exposure to coding agents had an impact on researchers’ willingness to pay for coding agents. Thirty-one percent of the treated group paid for a Claude Max plan after their study credits had been exhausted, compared with 14% of the control group. This suggests that, upon random exposure to these tools, researchers found them useful enough to subsequently pay for.
-
-Early adopters of coding agents skewed toward economists, researchers at top universities, and researchers with typically male names. These differences persisted even as overall adoption rose over time. Figure 2 shows adoption among untreated participants (again, pooling control and early adopters) over time. Use steadily increased among nearly all subgroups we study. Adoption remained highest among economists, rising from 39% to 72%. Adoption among other disciplines grew less. Early-career scholars continued to adopt at a higher rate than tenured faculty. The gaps between participants with typically male and female names and between the top-ranked universities and others also persisted. Rapid diffusion hasn’t closed the gaps that appeared among early adopters.
-
-If these gaps were due to differences in exposure to coding agents, then our experimental treatment should have erased them. Figure 3 compares treated and control groups at six months. Gaps in coding agent use between disciplines narrowed somewhat in the treated group, particularly between economics and sociology, but meaningful gaps persisted—and in some cases increased. For example, six months after receiving Claude access, 66% of researchers at top-25 institutions were using a coding agent, compared with 41% outside of the top 25. These rates were 30% and 24%, respectively, in the control group. Together, these results suggest that differences in exposure to coding agents were not the main reason for gaps in uptake across groups; the same groups that adopted more rapidly outside the experiment were also more likely to continue their use after trying coding agents.
-
-Changing the craft of research
-
-What do researchers use coding agents for? Figure 4 shows that participants rarely used AI for ideation or theory generation. Instead, their use was concentrated in data cleaning, analysis, robustness checks, writing, and revising. Early adopters used AI for such tasks around twice as much across the board as the control group. Among early adopters, around two-thirds used AI for data cleaning, analysis, and robustness checks. This is consistent with patterns of Claude use observed across disciplines.
-
-Did the researchers given Claude Code start using AI the way early adopters did? For the most part, no. In the early stages of research, from ideation to data collection, there was no difference between treated and control participants. Treated researchers continued to come up with their own ideas and design their own studies mostly without AI.
-
-Their AI use did increase in some later stages of the research process: data cleaning; analysis and coding; robustness checks; and revising. Compared with the control group, treated participants were 40% more likely to use AI for data cleaning (34% vs. 25%), 20% more likely for analysis (42% vs. 35%), and 40% more likely for running robustness checks (39% vs. 28%). Free Claude accounts changed researchers’ work, particularly in the empirical core of implementing and reporting on research. However, treatment didn’t push researchers into the use patterns of early adopters. Indeed, it is possible that the CLI and coding agent interface actually narrowed treated researchers’ use of agentic AI to focus on coding, analysis, and data cleaning. Overall, treated participants used AI more similarly to the control group than to the early adopters.
-
-More and better research?
-
-To see whether access to Claude Code made researchers more productive, we asked them in the six-month survey how many papers they had started in the previous six months and how many they had posted publicly or submitted to a journal. Treated participants started 14% more empirical projects than control participants, but they didn’t submit or post significantly more papers (Figure 5A). These estimates all control for baseline characteristics and baseline output for both treated and control groups. The experiment also allowed only six months for treated participants to complete papers accelerated by coding agents. So it’s possible that these researchers will submit or post more papers in later periods.
-
-We also compared output between early adopters and the control group. Early adopters both started more empirical projects and submitted or posted more papers. The contrast in output between early adopters and treated researchers suggests that early adopters selected positively into coding agent use. However, in these comparisons we control for early adopters’ baseline productivity (their output in the six months prior to the initial survey, mostly before they had started using coding agents themselves). So early adopters not only submitted or posted more papers than the control group, but also became more productive relative to that group. Note also that in our baseline survey, early adopters were starting more projects, but not yet submitting more papers.
-
-Are coding agent users churning out more low-quality projects, as one journal’s study of AI-assisted writing suggests? In each survey, we asked participants to share a recent draft or working paper with us to assess whether coding agents affected the quality of research. An automated grader (Claude Opus 5.5) assessed both the quality of papers and the effort they would have taken without an LLM. For quality, we instructed the grader to rate papers on six dimensions and took their mean: the importance of the contribution, theoretical grounding, research design, data, the execution and robustness of the analysis, and the alignment of claims with evidence. For paper effort, we asked the grader to judge how much effort a competent team using pre-2023 tools would have needed to produce the paper, relative to published empirical papers in the same discipline. These are difficult concepts to measure, and our methods clearly can’t capture some dimensions of quality. But the measures strongly predict correlates of quality and effort.2 When we validated the measures, the quality score predicted journal placement, department status, and career stage. Quality was lowest for PhD students and peaked mid-career. The effort measure increased with the number of coauthors and research assistants, the number of tables and figures, and the existence of replication packages.
-
-At six months, early adopters’ papers scored higher than the control group’s on both quality and effort, after accounting for their baseline paper scores. Treated participants, in contrast, produced papers that scored no better or worse than the control group’s, suggesting that Claude Code access didn’t substantially raise the quality or effort of the research they pursued.
-
-One possible explanation for this result is that social science research isn’t constrained only by code but by other inputs into the process like developing ideas, designing research, and collecting data. To assess this, we asked participants which areas of research were a major constraint on producing more and better research—specifically, “How much does each of the following currently limit the quantity and quality of research you produce?” Figure 7 plots non-coding agent users’ responses to those questions against how much more the treated participants and early adopters used AI for each step in the research process.
-
-As Figure 4 showed, few researchers in the treated or control groups used AI to come up with ideas. But coming up with ideas wasn’t a commonly reported bottleneck. About a third of control participants called data cleaning and coding a moderate or major constraint, and both treated participants and early adopters used AI substantially more for that task. However, some of the most common bottlenecks were finding and accessing suitable data and actually writing the paper. For these tasks, treated participants looked quite similar to controls in their AI use, while early adopters reported substantially more AI use.
-
-These patterns suggest that access to coding agents to accelerate coding and analysis may be insufficient to improve social science output. But patterns of use among early adopters suggest that more thoroughly molding a research workflow around AI, like using coding agents to categorize a substantial corpus of qualitative text or consolidate new public data, could deliver stronger gains.
-
-Researchers’ views of the implications of AI
-
-How did exposure to coding agents change researchers’ views of AI? We asked a suite of questions about what researchers predicted for the future. We didn’t preregister most of these questions, so we treat the results as exploratory.
-
-Early adopters were more optimistic that AI would make social science better and make social scientists more productive (Figure 8). Treated participants were more optimistic than controls, on average, although the difference was small and marginally significant. Still, these patterns suggest that coding agent use is associated with greater positivity about AI’s future impact.
-
-We also asked whether participants expected AI to be as good as the best researchers by 2030 for a variety of tasks. Researchers overwhelmingly expected AI to match the best humans in data analysis (89%), data gathering (73%), and writing (70%). Fewer expected AI capabilities to match humans in the full research cycle (36%) or in deriving breakthrough findings (29%). Early adopters were more optimistic across the areas we asked about; there was very little difference between treated and control groups. Taken together, the findings suggest that random exposure to coding agents—and by extension, use of AI—didn’t change researchers’ expectations of AI’s capabilities.
-
-What other changes do researchers expect, for both collaborations in the field and the institutions through which they work? We predicted that exposure to coding agents would reduce researchers’ interest in collaborative research, but we found little difference between the control and treated groups on whether they said they were likely to coauthor their next research project.
-
-Finally, we asked researchers how they expected AI to reshape their field as a whole. Most respondents expected that by 2030, AI would be used extensively in review and publication. They also anticipated that an increase in the volume of published research would fracture scholarly communities. However, across these predictions, there were few differences by coding agent exposure.
-
-Small differences did emerge when we asked about employment, promotion, and training. Treated participants were somewhat less likely to expect labor-replacing institutional changes, such as layoffs of tenured faculty and dropping coding and statistics classes from doctoral programs. Perhaps experience with prompting coding agents showed researchers that human input remained valuable for research output.
-
-Together, these results provide mixed evidence on how exposure to coding agents affects how researchers view AI and think about the future. Researchers with ambitious expectations about the trajectory of AI capabilities selected into early adoption of coding agents. But exposure to coding agents, at least in this sample, did little to change researchers’ views relative to controls.
-
-Discussion
-
-This study evaluates the effect of coding agents on social scientists’ research productivity. Early adoption of coding agents was associated with increased research output, and this research scored higher on an LLM-based quality measure. Randomly assigning access to coding agents increased AI use and the number of projects started, but it didn’t increase the number of papers posted or submitted to journals over the course of six months, and it had no detectable impact on research quality compared with controls. Treated participants primarily increased AI use to do coding and robustness checks, without pointing it toward other bottlenecks such as finding and accessing data.
-
-Our findings suggest both challenges and potential for AI tools in accelerating science. To our knowledge, this is the first randomized controlled trial of sustained AI coding agent access on scientific output, so it could be informative for future work in other disciplines as well. The treatment amounted to a relatively small subscription fee ($200 for the two months) that changed researchers’ AI use and allowed them to initiate more research. But realizing the full potential of these tools likely requires substantial changes in scientific workflow, rather than automating individual coding tasks.
-
-This study also provides a rare evaluation of the impact of AI coding agents on productivity in knowledge work other than software engineering. It showed that researchers randomly receiving AI access mainly used it to accelerate coding and analysis, but didn’t otherwise substantially change how they worked. In contrast, early adopters of coding agents applied AI across a wider range of tasks. The workflows of these early adopters suggest that for coding agents to accelerate work other than software engineering, they may require broad and creative application to noncoding tasks.
-
-References
-
-Brodeur, Abel, David Valenta, Alexandru Marcoci, et al. 2026. “AI-Assisted Teams Outperform AI-Led Teams but Not Human-Only Teams in Assessing Research Reproducibility in Quantitative Social Science.” PNAS 123 (22): e2524747123. https://doi.org/10.1073/pnas.2524747123
-
-Gartenberg, Claudine, Sharique Hasan, Alex Murray, and Lamar Pierce. 2026. “More Versus Better: Artificial Intelligence, Incentives, and the Emerging Crisis in Peer Review.” Organization Science 37 (3). https://doi.org/10.1287/orsc.2026.ed.v37.n3
-
-Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. “AI for Scientific Discovery: How Researchers Use Claude.” Anthropic. https://www.anthropic.com/research/how-researchers-use-claude
-
-Lyttelton, Thomas, Maxim Massenkoff, and Nathan Wilmers. 2026. “Coding Agents in the Social Sciences.” Anthropic. https://www.anthropic.com/research/coding-agents-social-sciences
-
-Nature Index. 2025. “2025 Research Leaders: Leading Institutions.” Nature. https://www.nature.com/nature-index/research-leaders/2025/institution/all/all/global
-
-Wang, Binglu, Weixin Liang, Jiahui Xue, Yuhui Zhang, Hancheng Cao, Dashun Wang, and Yian Yin. 2026. “Human-AI Collaboration in Science at Scale: A Global Large-Scale Randomized Field Experiment.” arXiv:2605.24180. https://arxiv.org/abs/2605.24180
 
 ### [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
 2026-12-07 · Claude Blog · Anthropic
@@ -20298,6 +21666,110 @@ Demystifying evals for AI agents
 Acknowledgements
 
 Written by Abby Sticha, with contributions from Giorgio Demarchi, Alex Paris, Garvan Doyle, Joe Sweeny, Alena Fedorenko, and the rest of Anthropic's FDE team.
+
+### [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct)
+2026-12-07 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity
+
+Download the PDF.
+
+Over the last year, researchers have rapidly adopted coding agents. In March 2026, we launched a randomized controlled trial to study how these coding agents affect social science researchers’ productivity. We recruited researchers who hadn’t yet adopted coding agents and randomly gave 400 of them access to Claude Code. We then surveyed them and a control group over the following six months. We also followed around 250 researchers who had already adopted coding agents.
+
+We found:
+
+Regular coding agent use among the quantitative social scientists we surveyed increased from 20% in March 2026 to 40% in October 2026. Researchers who had already voluntarily adopted coding agents by the baseline survey produced more research than nonadopters. An automated LLM grader scored their work higher on quality.
+
+Researchers randomly given two months of Claude Code were more likely than the control group to use AI for data cleaning (34% vs. 25%), analysis (42% vs. 35%), and robustness checks (39% vs. 28%). After their free months ended, 31% paid for Claude Max, compared with 14% of the control group.
+
+Researchers who received Claude Code started 14% more empirical research projects than the control group but—unlike early adopters—hadn’t submitted or posted more papers after six months. Our automated grader scored their work on par with the control group.
+
+These null results on research quality and papers submitted or posted could reflect the limited range of research tasks the treated researchers applied coding agents to. Participants reported that data availability and writing, rather than coding and data management, were the key barriers to producing more and better research.
+
+Introduction
+
+Ambitious promises of AI benefits often hinge on whether AI can accelerate scientific discovery. Some parts of discovery are hard to speed up, like monitoring participants in a vaccine trial or waiting for responses to a survey. But much of science depends on careful data analysis. As quantitative social scientists, we spent substantial time wrestling with programming syntax to clean data, run regressions, and tweak charts—until a year ago. When we tried coding agents for the first time, we realized that much of this work could be automated. Beyond summarizing and drawing connections across existing research, as chatbots could do, coding agents could analyze data and produce new results.
+
+At the time, many of our colleagues hadn’t yet tried these new tools. We saw an opportunity to study, in real time, changes in how science gets done. In March 2026, we launched a randomized controlled trial in which we randomly assigned access to Claude Code (via two months of a free Claude Max account) to a subset of participants. Two coauthors (Wilmers and Lyttelton) started this investigation as an MIT research project, and the other author (Massenkoff) helped initiate a collaboration in which Anthropic provided accounts and tokens for research. We recruited participants over email, targeting quantitative social scientists actively engaged in research. In total, 1,208 respondents qualified for the study. Of these, 248 were already using coding agents; we excluded these early adopters from random assignment but included them in follow-up surveys. Of the remaining 960, we randomly assigned 400 to receive Claude Code and 560 to a control group. In May, we reported the findings of the baseline survey and described the initial sample in detail.
+
+Here, we present the results of the trial, asking how access to Claude Code changed participants’ research over the six months. To our knowledge, this is the first randomized evaluation of how sustained access to an AI tool affects researchers’ ongoing work.1 We preregistered our outcomes and model specifications. Our full analysis and write-up of the study is here.
+
+Who is adopting coding agents, and how quickly?
+
+We launched this experiment because we anticipated that researchers would rapidly adopt coding agents. By coding agents, we mean LLMs with an agentic harness like Claude Code or OpenAI’s Codex that allows them to run code and perform computer commands. When we planned the study, coding agents were accessed exclusively through command-line interfaces (CLIs) and were the only agentic harnesses widely accessible to academics. Coding agents were designed to write computer code and support software engineering, but can be used for a range of tasks beyond coding, as we discuss below.
+
+Adoption was indeed swift among our survey respondents. In Figure 1, Panel A, we estimate the rate of diffusion among social scientists whose adoption was not due to our experiment. To do this, we combine our two groups of untreated participants: control participants, who started the period with no regular coding agent use, plus early-adopter participants, who started the period as regular coding agent users and were therefore ineligible for randomization in the experiment. In this combination, the nonadopter control group is smaller than it should be (because the treated group has been removed), so we upweight it to account for this.
+
+Combining these two groups shows that regular coding agent use not driven by our experiment rose from 20% in March to 40% by early October. Note that we surveyed research-active academics in the US and Canada and disclosed that we were recruiting for an experiment that included a Claude account. So these numbers are likely higher than they would be in the overall population of quantitative social scientists.
+
+How did usage develop among the treated participants? Figure 1, Panel B, shows that they started, like the control group, at zero coding agent use, as we included only nonusers in the experiment. During the two months after we gave them free access to Claude Max, their coding agent use rose to 80%. By October, months after their free trial ended, 46% of the treated group were regularly using coding agents. This is nearly double the rate of the control group and suggests that early exposure to coding agents had an impact on researchers’ willingness to pay for coding agents. Thirty-one percent of the treated group paid for a Claude Max plan after their study credits had been exhausted, compared with 14% of the control group. This suggests that, upon random exposure to these tools, researchers found them useful enough to subsequently pay for.
+
+Early adopters of coding agents skewed toward economists, researchers at top universities, and researchers with typically male names. These differences persisted even as overall adoption rose over time. Figure 2 shows adoption among untreated participants (again, pooling control and early adopters) over time. Use steadily increased among nearly all subgroups we study. Adoption remained highest among economists, rising from 39% to 72%. Adoption among other disciplines grew less. Early-career scholars continued to adopt at a higher rate than tenured faculty. The gaps between participants with typically male and female names and between the top-ranked universities and others also persisted. Rapid diffusion hasn’t closed the gaps that appeared among early adopters.
+
+If these gaps were due to differences in exposure to coding agents, then our experimental treatment should have erased them. Figure 3 compares treated and control groups at six months. Gaps in coding agent use between disciplines narrowed somewhat in the treated group, particularly between economics and sociology, but meaningful gaps persisted—and in some cases increased. For example, six months after receiving Claude access, 66% of researchers at top-25 institutions were using a coding agent, compared with 41% outside of the top 25. These rates were 30% and 24%, respectively, in the control group. Together, these results suggest that differences in exposure to coding agents were not the main reason for gaps in uptake across groups; the same groups that adopted more rapidly outside the experiment were also more likely to continue their use after trying coding agents.
+
+Changing the craft of research
+
+What do researchers use coding agents for? Figure 4 shows that participants rarely used AI for ideation or theory generation. Instead, their use was concentrated in data cleaning, analysis, robustness checks, writing, and revising. Early adopters used AI for such tasks around twice as much across the board as the control group. Among early adopters, around two-thirds used AI for data cleaning, analysis, and robustness checks. This is consistent with patterns of Claude use observed across disciplines.
+
+Did the researchers given Claude Code start using AI the way early adopters did? For the most part, no. In the early stages of research, from ideation to data collection, there was no difference between treated and control participants. Treated researchers continued to come up with their own ideas and design their own studies mostly without AI.
+
+Their AI use did increase in some later stages of the research process: data cleaning; analysis and coding; robustness checks; and revising. Compared with the control group, treated participants were 40% more likely to use AI for data cleaning (34% vs. 25%), 20% more likely for analysis (42% vs. 35%), and 40% more likely for running robustness checks (39% vs. 28%). Free Claude accounts changed researchers’ work, particularly in the empirical core of implementing and reporting on research. However, treatment didn’t push researchers into the use patterns of early adopters. Indeed, it is possible that the CLI and coding agent interface actually narrowed treated researchers’ use of agentic AI to focus on coding, analysis, and data cleaning. Overall, treated participants used AI more similarly to the control group than to the early adopters.
+
+More and better research?
+
+To see whether access to Claude Code made researchers more productive, we asked them in the six-month survey how many papers they had started in the previous six months and how many they had posted publicly or submitted to a journal. Treated participants started 14% more empirical projects than control participants, but they didn’t submit or post significantly more papers (Figure 5A). These estimates all control for baseline characteristics and baseline output for both treated and control groups. The experiment also allowed only six months for treated participants to complete papers accelerated by coding agents. So it’s possible that these researchers will submit or post more papers in later periods.
+
+We also compared output between early adopters and the control group. Early adopters both started more empirical projects and submitted or posted more papers. The contrast in output between early adopters and treated researchers suggests that early adopters selected positively into coding agent use. However, in these comparisons we control for early adopters’ baseline productivity (their output in the six months prior to the initial survey, mostly before they had started using coding agents themselves). So early adopters not only submitted or posted more papers than the control group, but also became more productive relative to that group. Note also that in our baseline survey, early adopters were starting more projects, but not yet submitting more papers.
+
+Are coding agent users churning out more low-quality projects, as one journal’s study of AI-assisted writing suggests? In each survey, we asked participants to share a recent draft or working paper with us to assess whether coding agents affected the quality of research. An automated grader (Claude Opus 5.5) assessed both the quality of papers and the effort they would have taken without an LLM. For quality, we instructed the grader to rate papers on six dimensions and took their mean: the importance of the contribution, theoretical grounding, research design, data, the execution and robustness of the analysis, and the alignment of claims with evidence. For paper effort, we asked the grader to judge how much effort a competent team using pre-2023 tools would have needed to produce the paper, relative to published empirical papers in the same discipline. These are difficult concepts to measure, and our methods clearly can’t capture some dimensions of quality. But the measures strongly predict correlates of quality and effort.2 When we validated the measures, the quality score predicted journal placement, department status, and career stage. Quality was lowest for PhD students and peaked mid-career. The effort measure increased with the number of coauthors and research assistants, the number of tables and figures, and the existence of replication packages.
+
+At six months, early adopters’ papers scored higher than the control group’s on both quality and effort, after accounting for their baseline paper scores. Treated participants, in contrast, produced papers that scored no better or worse than the control group’s, suggesting that Claude Code access didn’t substantially raise the quality or effort of the research they pursued.
+
+One possible explanation for this result is that social science research isn’t constrained only by code but by other inputs into the process like developing ideas, designing research, and collecting data. To assess this, we asked participants which areas of research were a major constraint on producing more and better research—specifically, “How much does each of the following currently limit the quantity and quality of research you produce?” Figure 7 plots non-coding agent users’ responses to those questions against how much more the treated participants and early adopters used AI for each step in the research process.
+
+As Figure 4 showed, few researchers in the treated or control groups used AI to come up with ideas. But coming up with ideas wasn’t a commonly reported bottleneck. About a third of control participants called data cleaning and coding a moderate or major constraint, and both treated participants and early adopters used AI substantially more for that task. However, some of the most common bottlenecks were finding and accessing suitable data and actually writing the paper. For these tasks, treated participants looked quite similar to controls in their AI use, while early adopters reported substantially more AI use.
+
+These patterns suggest that access to coding agents to accelerate coding and analysis may be insufficient to improve social science output. But patterns of use among early adopters suggest that more thoroughly molding a research workflow around AI, like using coding agents to categorize a substantial corpus of qualitative text or consolidate new public data, could deliver stronger gains.
+
+Researchers’ views of the implications of AI
+
+How did exposure to coding agents change researchers’ views of AI? We asked a suite of questions about what researchers predicted for the future. We didn’t preregister most of these questions, so we treat the results as exploratory.
+
+Early adopters were more optimistic that AI would make social science better and make social scientists more productive (Figure 8). Treated participants were more optimistic than controls, on average, although the difference was small and marginally significant. Still, these patterns suggest that coding agent use is associated with greater positivity about AI’s future impact.
+
+We also asked whether participants expected AI to be as good as the best researchers by 2030 for a variety of tasks. Researchers overwhelmingly expected AI to match the best humans in data analysis (89%), data gathering (73%), and writing (70%). Fewer expected AI capabilities to match humans in the full research cycle (36%) or in deriving breakthrough findings (29%). Early adopters were more optimistic across the areas we asked about; there was very little difference between treated and control groups. Taken together, the findings suggest that random exposure to coding agents—and by extension, use of AI—didn’t change researchers’ expectations of AI’s capabilities.
+
+What other changes do researchers expect, for both collaborations in the field and the institutions through which they work? We predicted that exposure to coding agents would reduce researchers’ interest in collaborative research, but we found little difference between the control and treated groups on whether they said they were likely to coauthor their next research project.
+
+Finally, we asked researchers how they expected AI to reshape their field as a whole. Most respondents expected that by 2030, AI would be used extensively in review and publication. They also anticipated that an increase in the volume of published research would fracture scholarly communities. However, across these predictions, there were few differences by coding agent exposure.
+
+Small differences did emerge when we asked about employment, promotion, and training. Treated participants were somewhat less likely to expect labor-replacing institutional changes, such as layoffs of tenured faculty and dropping coding and statistics classes from doctoral programs. Perhaps experience with prompting coding agents showed researchers that human input remained valuable for research output.
+
+Together, these results provide mixed evidence on how exposure to coding agents affects how researchers view AI and think about the future. Researchers with ambitious expectations about the trajectory of AI capabilities selected into early adoption of coding agents. But exposure to coding agents, at least in this sample, did little to change researchers’ views relative to controls.
+
+Discussion
+
+This study evaluates the effect of coding agents on social scientists’ research productivity. Early adoption of coding agents was associated with increased research output, and this research scored higher on an LLM-based quality measure. Randomly assigning access to coding agents increased AI use and the number of projects started, but it didn’t increase the number of papers posted or submitted to journals over the course of six months, and it had no detectable impact on research quality compared with controls. Treated participants primarily increased AI use to do coding and robustness checks, without pointing it toward other bottlenecks such as finding and accessing data.
+
+Our findings suggest both challenges and potential for AI tools in accelerating science. To our knowledge, this is the first randomized controlled trial of sustained AI coding agent access on scientific output, so it could be informative for future work in other disciplines as well. The treatment amounted to a relatively small subscription fee ($200 for the two months) that changed researchers’ AI use and allowed them to initiate more research. But realizing the full potential of these tools likely requires substantial changes in scientific workflow, rather than automating individual coding tasks.
+
+This study also provides a rare evaluation of the impact of AI coding agents on productivity in knowledge work other than software engineering. It showed that researchers randomly receiving AI access mainly used it to accelerate coding and analysis, but didn’t otherwise substantially change how they worked. In contrast, early adopters of coding agents applied AI across a wider range of tasks. The workflows of these early adopters suggest that for coding agents to accelerate work other than software engineering, they may require broad and creative application to noncoding tasks.
+
+References
+
+Brodeur, Abel, David Valenta, Alexandru Marcoci, et al. 2026. “AI-Assisted Teams Outperform AI-Led Teams but Not Human-Only Teams in Assessing Research Reproducibility in Quantitative Social Science.” PNAS 123 (22): e2524747123. https://doi.org/10.1073/pnas.2524747123
+
+Gartenberg, Claudine, Sharique Hasan, Alex Murray, and Lamar Pierce. 2026. “More Versus Better: Artificial Intelligence, Incentives, and the Emerging Crisis in Peer Review.” Organization Science 37 (3). https://doi.org/10.1287/orsc.2026.ed.v37.n3
+
+Hermle, Johannes, Benjamin Jones, Lukas Althoff, Ryan Heller, Thomas Lyttelton, Carolyn Stein, Nathan Wilmers, Maxim Massenkoff, and Peter McCrory. 2026. “AI for Scientific Discovery: How Researchers Use Claude.” Anthropic. https://www.anthropic.com/research/how-researchers-use-claude
+
+Lyttelton, Thomas, Maxim Massenkoff, and Nathan Wilmers. 2026. “Coding Agents in the Social Sciences.” Anthropic. https://www.anthropic.com/research/coding-agents-social-sciences
+
+Nature Index. 2025. “2025 Research Leaders: Leading Institutions.” Nature. https://www.nature.com/nature-index/research-leaders/2025/institution/all/all/global
+
+Wang, Binglu, Weixin Liang, Jiahui Xue, Yuhui Zhang, Hancheng Cao, Dashun Wang, and Yian Yin. 2026. “Human-AI Collaboration in Science at Scale: A Global Large-Scale Randomized Field Experiment.” arXiv:2605.24180. https://arxiv.org/abs/2605.24180
 
 ### [Who owns the AI already running in your organization?](https://webflow.sysdig.com/blog/who-owns-the-ai-already-running-in-your-organization)
 2026-12-07 · Falco / Sysdig Blog · Falco / Sysdig
@@ -22603,9 +24075,189 @@ Evidence: press · 3 sources · no text
 2026-12-04 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
+### [For banks, post-quantum security presents huge risks](https://news.google.com/rss/articles/CBMilgFBVV95cUxON3VkZnVsZUc5WW9qLXNBWG1rYldjcFFRcS1JbWRUemFrbHZsSkI2RzNTNTR5M0JxRUw2Y3M3STdiMmx6MVdfUjdwQnNnSnU0NkY2T0VlNzdiUE5qUVpJX1lMdGp0U1p1QUNqNTZJZHN0b2ZfbDBmSDh5RW91cERrOGpmdXRnd1ZuWHM4WjB1NjlobzNuQ3c?oc=5)
+2026-12-04 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [Top 10 risks in telecommunications 2027](https://news.google.com/rss/articles/CBMitwFBVV95cUxQeUZTcTFNSTA4S3JnWWNNTUNGcV9jLXdqYzFQRUFhR1Q1Qk8wQ29HWU91RmZnTTQtcl9rcU1uNzMydDhDRGZrc083cUJSYVd1RTl5V1NjSkFYT2hHaGU0aEh5dmtqRGFBR2k1b3cwNi1GYVNYQ1FPc2tPekZwVmZxZ2g3N2NDMlh1cVgwQWxKcF9iN29mcl9uUkdqdXlXdXpVekZBbG9VVUhiekx4cUxOSVQyY2tTR0U?oc=5)
 2026-12-04 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
+
+### [Alam Hussain named cybersecurity lead for Accenture in UK and Ireland](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUcyUmxKNFctNHNzMnFYcTg0ZWtNd0I5SWxZQlhpbzgtVFYxWTJ3QlFob3FWZlg1cWJnTWF0ZTN3N2tQVEtFRkJPaThmczBLTGRvM3B5VUtMbXIxdnhXZEpxV09ydW9fdWhNZlFxZzNuT2NzLWd4U0hTNHpMTmR2TVF2OUx0ZHpSWmxEYXpFTVYwd3c0bUZrZzhDcDRNQ0lLNmp2SGxIZWNhSDjSAbABQVVfeXFMTUpZSWxDT3YtTnNqNUFCUEYxejZJR2N1YVJsS3VVcXpsRDRtRVpiVGRIM2hMc2FtaTItRFV1S2pqcFVxNmlFR0tQTzRHcGlpNHVZV0lDZHhkMm9lNXhSODY0cjBmUGd4V0czLXQ3TjRnb1gwWUJycHZfdXZLUDNoTWdvbDNnd0ZSMHdlcU5BSmhlYkV5Ui0xekFZdU1rSXV5Z1pqa3pkUlFwTFBnbDVtRzc?oc=5)
+2026-12-04 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Three Rules for Stopping ARTEX and Other Agentic Offensive Frameworks by Snehal Patel](https://www.vectra.ai/blog/three-rules-for-stopping-artex-and-other-agentic-offensive-frameworks)
+2026-12-04 · Vectra AI Blog · Vectra AI
+Evidence: first-party · single source · full text
+
+> Attacks will get quieter as AOFs mature, so their first steps will look like weak signals
+
+Indicators expire. Behavior doesn't. Here's how to stop the next one at machine speed.
+
+The FBI warned about ARTEX in November, and the security industry did what it always does: it published lists of user agents, folder names, domains and callback infrastructure.
+
+Those lists started going stale the day they were published. ARTEX forks rename their strings, rotate infrastructure and swap libraries, often weekly, and one is the same code under a new name. A list of known strings is yesterday's news.
+
+What doesn't go stale is what an attacker has to do once inside. Call home. Map the environment. Take credentials. Move. Act. That's true whether a person runs the attack or an agentic offensive framework (AOF) does, and it's where you win.
+
+Three rules for the AOF era
+
+AOFs such as ARTEX hand an intrusion to AI agents that plan it, run real attack tools and keep going until they reach a goal. The techniques aren't new. The scale and speed are.
+
+Rule 1: Assume they'll get in. The math says so.
+
+When an attack costs almost nothing to run, attackers run it everywhere. CrowdStrike watched one operator go after more than 200 organizations in 14 countries in 11 days (CrowdStrike). Most attempts fail. Some don't, and some of those reach privileged access in under three hours (FBI). Prevention still matters; just plan for the attacker who's already signed in.
+
+Rule 2: Shrink what they can find, all the time.
+
+AOFs make discovery free. Microsoft watched an agent go from a leaked secret to Key Vault exfiltration in about five minutes (Microsoft). When exposure is found in minutes, a quarterly review can't keep up. Exposed secrets, forgotten OAuth apps, excessive permissions and risky access paths need continuous attention.
+
+Rule 3: You can't automate on noise.
+
+Three forces are hitting the SOC at once. Attacks will get quieter as AOFs mature, so their first steps will look like weak signals. Detections will multiply as cheap attacks arrive in volume. And the time to respond keeps shrinking. The traditional process of alert, queue, analyst and ticket can't scale to that, and neither can automation built on weak signals.
+
+You need agents that investigate the weak signals humans never reach and, with the right context, turn them into a few high-fidelity ones. That's the signal you can safely automate on.
+
+What it takes to stop one
+
+1. Watch what attackers do, not what they're called
+
+Vectra AI's detections are built on behavior: AI models that recognize tunnels, reconnaissance, credential abuse, lateral movement and privilege changes, whatever tool performs them. A new fork doesn't need a new detection. Indicators such as JA4 fingerprints, user agents and domains add context, pointing to the likely tool and powering some hunts, and Vectra AI ships detections for the best-known frameworks. But a strategy that depends on such indicators only catches attacks someone has already seen.
+
+2. Stop looking through keyholes
+
+An AOF doesn't care where one security tool ends and the next begins. Vectra AI watches the network, Active Directory, Entra ID and Microsoft 365, and the cloud across Azure, AWS, GCP and OCI, and ties every detection to the account or host behind it. You see one attack instead of a dozen alerts in a dozen queues, along with the risky access paths and excessive permissions AOFs hunt for.
+
+3. Put agentic investigation where the signal is
+
+Many approaches put the AI downstream: the platform hands alerts to a separate AI tool. But the detection layer still sets its thresholds for a human queue, so the weak early signals of an attack are dropped before any investigation sees them.
+
+Vectra AI builds agentic investigation into the platform, next to the detections and the data behind them. Its agents work through many detections at once, add context such as role, privilege and normal behavior, run their own queries and return a verdict with a confidence level. Because every signal is judged in context, the platform can operate on far more weak signals than a human team could review. Sensitivity goes up, and false positives go down. High-confidence verdicts can trigger pre-approved containment; lower-confidence ones come with the checks needed to decide.
+
+What this looks like in real life
+
+Case 1: Caught early, judged right
+
+A commercial autonomous pentest platform, an AOF used legitimately, ran against an environment for three and a half hours. Vectra AI raised 15 detections and tied them to one host, the first more than two hours before the tool reached the domain controllers. Agentic Investigations identified the testing tool from DNS names and probe artifacts and returned "leaning benign, moderate confidence: verify before escalating." The agents knew not to shut down an authorized test.
+
+Case 2: A stolen key, used at machine speed
+
+An attacker used a stolen cloud workload credential the way an AOF does: fast, wide and relentless. No tool signature gave it away. The behavior did.
+
+Your to-do list for Monday
+
+Find exposed secrets before they do. Scan code and public apps, rotate what you find, and remove dormant OAuth apps and integrations. Gut check: which non-human identities could we revoke today?
+
+Take the easy targets off the internet: admin interfaces, public API specs and unpatched edge appliances.
+
+Check that the logs you're assuming are on, especially Entra sign-in, audit, service-principal and Graph activity logs.
+
+Make sure you can follow one attack from sign-in, through the network and into the cloud, in one view.
+
+Decide now what your automation may do. Gut check: what confidence do we need before it takes an action?
+
+The full implementation checklist is in our technical blog.
+
+The bottom line
+
+ARTEX won't be the last AOF. You won't win by chasing every new string. You win by shrinking what attackers can find, watching the behavior they can't avoid across every domain, and investigating every meaningful signal at machine speed so you act on the ones that matter. That's the approach Vectra AI was built on.
+
+Attackers have automated the attack. It's time to automate the defense.
+
+Read our technical blog for detection detail, or contact us to see Vectra AI in your environment.
+
+### [No Time for Theory: Four Lessons From a Hospitality CISO by Fabian Heiz](https://www.vectra.ai/blog/no-time-for-theory-four-lessons-from-a-hospitality-ciso)
+2026-12-04 · Vectra AI Blog · Vectra AI
+Evidence: first-party · single source · full text
+
+> Within minutes they have a first picture of the threat and of what the vendor actually does
+
+For ten years I was the CISO of a large Swiss retailer. I know the Friday afternoon alarm only too well. These days I sit on the other side of the table, and one of the best parts of the job is that I get to ask other CISOs how they actually do it.
+
+Recently I spent half an hour with Sascha Maier, CISO of SV Group. If you think hospitality is a quiet corner of cybersecurity, think again. Hotels, restaurants, catering, a small security team, high staff turnover, and a business where being helpful to strangers is the whole point. Sascha told me his team is seeing roughly five times more incidents than a year ago, and five times more partners getting breached.
+
+He has no time for theory. So I asked him the questions I used to get asked myself. Four of his answers stayed with me, and I think they are worth sharing with my peers.
+
+1. The slowest part of an incident isn't technical
+
+I asked Sascha where he loses the most time when the alarm goes off. I expected him to say analysis, or the decision to pull the plug on a service. He said neither.
+
+He gave me an example. A piece of software supports one of their business processes. The vendor of that software uses a subcontractor to process the data. The subcontractor got breached. Sascha's team picked it up through their third-party monitoring, so far so good. And then the real work started: what does this small component actually do? Which data goes through it? Who at our company owns it? And is that person still reachable on a Friday evening?
+
+"That takes brutally long," he told me. Not the forensics. The context.
+
+I had to smile, because I have lived this. You sit in the incident call and somebody says: "Oh, we use that too?" Or: "Ah, you changed that six weeks ago." Meanwhile legal is getting nervous and wants to know if a notification is due, and nobody can answer until someone explains what the thing does.
+
+Sascha's team did something very simple about it. Step one of their incident response process is now a situation picture: someone has to explain what the affected tool does and why it is integrated. Before anything else.
+
+It sounds basic. It is basic. And honestly, how many of us have it written down?
+
+2. One prompt across every tool, instead of one more big project
+
+This was the answer that surprised me most. I asked how his team uses AI on the defense side, and Sascha said it is already everyday business for them.
+
+When something comes in, the first move is to ask. Their AI is connected to a threat intelligence tool, so an analyst can simply type: what do you find right now about this company? Did they have a breach? Are they being mentioned anywhere? Within minutes they have a first picture of the threat and of what the vendor actually does.
+
+Then comes the bold part. His team looked at the classic route of pulling everything into one central SIEM or XDR integration, and decided against it. Instead, they extended the log retention inside each of their existing security tools and connected those tools through MCP, the Model Context Protocol. One prompt, for example "what do you find on this threat actor, this software, this IP address", goes out to all the tools and comes back as one combined picture.
+
+His reasoning is pure pragmatism. With a small team and alarms ringing every day, he cannot afford a long integration project. He needs the answer fast, and he needs the information to come to his people, with as few false positives as possible. "We have no resources to go hunting," he said. "It has to come to us."
+
+Is this the right design for every company? No. A regulated bank will answer that differently. But I like the question behind it: what is the shortest way from an alert to a full picture? That is what counts when attackers move in minutes.
+
+3. A phishing test is compliance. Awareness is a campaign.
+
+I know the awareness topic only too well. You run a phishing simulation, the click rate goes down, and a few weeks later it is back where it was. So I asked Sascha: are we simply expecting too much from our employees?
+
+I had touched his favorite subject. His view is clear: most companies run a phishing test and an e-learning and expect something to change. Nothing will change. People do the e-learning on Friday afternoon just before the deadline. And a phishing test that is badly introduced can even work against you, because people feel they were lured into a trap. He calls that compliance security.
+
+What he does instead is closer to marketing than to training. A real campaign has a logo, a claim, and it speaks to each audience in its own language. You talk to someone in a kitchen or behind a bar differently than to someone in the back office or on the executive board. And you tell stories, because people want to hear stories.
+
+My favorite example: for their deepfake campaign, the team got permission to deepfake their own CEO. Sign-ups for the launch broke their internal record.
+
+Every campaign has to answer just two questions for the employee:
+
+What's in it for me?
+
+What do I have to do?
+
+And he deliberately makes the link to private life. Fraud by email, phone, messaging apps, marketplace scams. If people learn something that protects their own family, they take it home, and they bring the habit back to work.
+
+One more thing I found smart. When he joined the company, right at the end of the pandemic, the business had other worries than security. So the very first thing he built was not a set of policies. It was an awareness strategy that explained the why. The rules came after.
+
+4. AI governance is security's second chance
+
+Many of us know the situation where security is called in at the very end, when the decision is already made. I wanted to know if it is the same with AI at SV Group. Can he ask the critical questions? Where does the data sit, who has which permissions, is there a stop button?
+
+His answer: they started early. In summer 2024 they formed a small group with legal, training, development, IT and security, and first looked at what was already in use. Out of that came what they call the AI Hub, with a member of the executive board at the table. They built a governance and a strategy for the whole group, and they report use cases to the board two or three times a year.
+
+The starting position was the classic one. Management says: open everything. Legal says: close everything. And here comes the sentence I wrote down:
+
+"Security has been given a new chance to position itself well here, and in my opinion many are sleeping through it."
+
+Because with a good concept, security is suddenly the one who brings both sides together. In their case that means clear guardrails, their own internal chat instance where employees can work freely, and external tools that are checked and then allowed. Employees across the company now come with their own ideas and their own vibe-coded solutions, and the team supports that instead of blocking it.
+
+He was also honest about the weak spot. The return on investment is still hard to measure, and many have not found it yet. But the need is there, and they have lighthouse projects running, from reducing food waste to supporting the sales team on tenders.
+
+For me this is the point where our job is changing. We carry two responsibilities now: defend the organization, and help it move forward. Sascha shows that you can do both, if you sit at the table from the first day and not at the end.
+
+What I take home
+
+I also asked Sascha about digital sovereignty, and I appreciated that he did not give me the conference answer. In his business, guests book through the big platforms and the big vendors set the standard. You cannot switch that off from one day to the next. Where he does have a choice, for example with smaller middleware and point-of-sale solutions, he looks for European products and checks where they are hosted. Swim with the big ones where you must, choose local where you can.
+
+So what stays with me? Technology, organization and people. When the three play together, it works. Sascha said it almost in passing, but everything he described fits into it:
+
+Visibility first: You have to notice that something is happening, and the information has to come to you.
+
+Context ready: Know what your tools do and who owns them, before the Friday afternoon call.
+
+People on board: In a business built on service and with high staff turnover, there is no chance without awareness.
+
+Prevention is right and important, but you can only push it so far, because the business has to run. The rest is seeing early and deciding fast.
+
+And one last thing. His team is ISO 27001 certified, so they are, as he put it, forced to improve. But what impressed me more is what he does voluntarily: he goes into team meetings across the business and tells people what really happened. That is how a culture starts.
+
+Thank you, Sascha, for the open conversation. To my fellow CISOs: which of these four would you sign, and where do you disagree? I am curious.
 
 ### [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
 2026-12-04 · Anthropic Research
@@ -22891,14 +24543,6 @@ Data ownership is the foundation of the new digital civilization.
 
 And I believe cybersecurity is the industry that can bring all three together. Before we raise a superintelligent AI, we must first raise a civilized AI. And civilization begins with understanding that not everything is yours.
 
-### [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
-2026-12-04 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development
-
-Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages.
-
 ### [Step one of post-quantum cryptography migration is knowing what you're running](https://webflow.sysdig.com/blog/step-one-of-post-quantum-migration-is-knowing-what-youre-running)
 2026-12-04 · Falco / Sysdig Blog · Falco / Sysdig
 Evidence: first-party · single source · full text
@@ -23119,177 +24763,17 @@ This ultimately becomes an architectural challenge, not a patching problem. Long
 
 To stay informed between our monthly wrap-ups, you can get the latest from the Sysdig TRT on our blog, or follow my bi-weekly security newsletter musings on LinkedIn.
 
-### [Three Rules for Stopping ARTEX and Other Agentic Offensive Frameworks by Snehal Patel](https://www.vectra.ai/blog/three-rules-for-stopping-artex-and-other-agentic-offensive-frameworks)
-2026-12-04 · Vectra AI Blog · Vectra AI
+### [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
+2026-12-04 · OpenAI Blog
 Evidence: first-party · single source · full text
 
-> Attacks will get quieter as AOFs mature, so their first steps will look like weak signals
+> Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development
 
-Indicators expire. Behavior doesn't. Here's how to stop the next one at machine speed.
+Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages.
 
-The FBI warned about ARTEX in November, and the security industry did what it always does: it published lists of user agents, folder names, domains and callback infrastructure.
-
-Those lists started going stale the day they were published. ARTEX forks rename their strings, rotate infrastructure and swap libraries, often weekly, and one is the same code under a new name. A list of known strings is yesterday's news.
-
-What doesn't go stale is what an attacker has to do once inside. Call home. Map the environment. Take credentials. Move. Act. That's true whether a person runs the attack or an agentic offensive framework (AOF) does, and it's where you win.
-
-Three rules for the AOF era
-
-AOFs such as ARTEX hand an intrusion to AI agents that plan it, run real attack tools and keep going until they reach a goal. The techniques aren't new. The scale and speed are.
-
-Rule 1: Assume they'll get in. The math says so.
-
-When an attack costs almost nothing to run, attackers run it everywhere. CrowdStrike watched one operator go after more than 200 organizations in 14 countries in 11 days (CrowdStrike). Most attempts fail. Some don't, and some of those reach privileged access in under three hours (FBI). Prevention still matters; just plan for the attacker who's already signed in.
-
-Rule 2: Shrink what they can find, all the time.
-
-AOFs make discovery free. Microsoft watched an agent go from a leaked secret to Key Vault exfiltration in about five minutes (Microsoft). When exposure is found in minutes, a quarterly review can't keep up. Exposed secrets, forgotten OAuth apps, excessive permissions and risky access paths need continuous attention.
-
-Rule 3: You can't automate on noise.
-
-Three forces are hitting the SOC at once. Attacks will get quieter as AOFs mature, so their first steps will look like weak signals. Detections will multiply as cheap attacks arrive in volume. And the time to respond keeps shrinking. The traditional process of alert, queue, analyst and ticket can't scale to that, and neither can automation built on weak signals.
-
-You need agents that investigate the weak signals humans never reach and, with the right context, turn them into a few high-fidelity ones. That's the signal you can safely automate on.
-
-What it takes to stop one
-
-1. Watch what attackers do, not what they're called
-
-Vectra AI's detections are built on behavior: AI models that recognize tunnels, reconnaissance, credential abuse, lateral movement and privilege changes, whatever tool performs them. A new fork doesn't need a new detection. Indicators such as JA4 fingerprints, user agents and domains add context, pointing to the likely tool and powering some hunts, and Vectra AI ships detections for the best-known frameworks. But a strategy that depends on such indicators only catches attacks someone has already seen.
-
-2. Stop looking through keyholes
-
-An AOF doesn't care where one security tool ends and the next begins. Vectra AI watches the network, Active Directory, Entra ID and Microsoft 365, and the cloud across Azure, AWS, GCP and OCI, and ties every detection to the account or host behind it. You see one attack instead of a dozen alerts in a dozen queues, along with the risky access paths and excessive permissions AOFs hunt for.
-
-3. Put agentic investigation where the signal is
-
-Many approaches put the AI downstream: the platform hands alerts to a separate AI tool. But the detection layer still sets its thresholds for a human queue, so the weak early signals of an attack are dropped before any investigation sees them.
-
-Vectra AI builds agentic investigation into the platform, next to the detections and the data behind them. Its agents work through many detections at once, add context such as role, privilege and normal behavior, run their own queries and return a verdict with a confidence level. Because every signal is judged in context, the platform can operate on far more weak signals than a human team could review. Sensitivity goes up, and false positives go down. High-confidence verdicts can trigger pre-approved containment; lower-confidence ones come with the checks needed to decide.
-
-What this looks like in real life
-
-Case 1: Caught early, judged right
-
-A commercial autonomous pentest platform, an AOF used legitimately, ran against an environment for three and a half hours. Vectra AI raised 15 detections and tied them to one host, the first more than two hours before the tool reached the domain controllers. Agentic Investigations identified the testing tool from DNS names and probe artifacts and returned "leaning benign, moderate confidence: verify before escalating." The agents knew not to shut down an authorized test.
-
-Case 2: A stolen key, used at machine speed
-
-An attacker used a stolen cloud workload credential the way an AOF does: fast, wide and relentless. No tool signature gave it away. The behavior did.
-
-Your to-do list for Monday
-
-Find exposed secrets before they do. Scan code and public apps, rotate what you find, and remove dormant OAuth apps and integrations. Gut check: which non-human identities could we revoke today?
-
-Take the easy targets off the internet: admin interfaces, public API specs and unpatched edge appliances.
-
-Check that the logs you're assuming are on, especially Entra sign-in, audit, service-principal and Graph activity logs.
-
-Make sure you can follow one attack from sign-in, through the network and into the cloud, in one view.
-
-Decide now what your automation may do. Gut check: what confidence do we need before it takes an action?
-
-The full implementation checklist is in our technical blog.
-
-The bottom line
-
-ARTEX won't be the last AOF. You won't win by chasing every new string. You win by shrinking what attackers can find, watching the behavior they can't avoid across every domain, and investigating every meaningful signal at machine speed so you act on the ones that matter. That's the approach Vectra AI was built on.
-
-Attackers have automated the attack. It's time to automate the defense.
-
-Read our technical blog for detection detail, or contact us to see Vectra AI in your environment.
-
-### [No Time for Theory: Four Lessons From a Hospitality CISO by Fabian Heiz](https://www.vectra.ai/blog/no-time-for-theory-four-lessons-from-a-hospitality-ciso)
-2026-12-04 · Vectra AI Blog · Vectra AI
-Evidence: first-party · single source · full text
-
-> Within minutes they have a first picture of the threat and of what the vendor actually does
-
-For ten years I was the CISO of a large Swiss retailer. I know the Friday afternoon alarm only too well. These days I sit on the other side of the table, and one of the best parts of the job is that I get to ask other CISOs how they actually do it.
-
-Recently I spent half an hour with Sascha Maier, CISO of SV Group. If you think hospitality is a quiet corner of cybersecurity, think again. Hotels, restaurants, catering, a small security team, high staff turnover, and a business where being helpful to strangers is the whole point. Sascha told me his team is seeing roughly five times more incidents than a year ago, and five times more partners getting breached.
-
-He has no time for theory. So I asked him the questions I used to get asked myself. Four of his answers stayed with me, and I think they are worth sharing with my peers.
-
-1. The slowest part of an incident isn't technical
-
-I asked Sascha where he loses the most time when the alarm goes off. I expected him to say analysis, or the decision to pull the plug on a service. He said neither.
-
-He gave me an example. A piece of software supports one of their business processes. The vendor of that software uses a subcontractor to process the data. The subcontractor got breached. Sascha's team picked it up through their third-party monitoring, so far so good. And then the real work started: what does this small component actually do? Which data goes through it? Who at our company owns it? And is that person still reachable on a Friday evening?
-
-"That takes brutally long," he told me. Not the forensics. The context.
-
-I had to smile, because I have lived this. You sit in the incident call and somebody says: "Oh, we use that too?" Or: "Ah, you changed that six weeks ago." Meanwhile legal is getting nervous and wants to know if a notification is due, and nobody can answer until someone explains what the thing does.
-
-Sascha's team did something very simple about it. Step one of their incident response process is now a situation picture: someone has to explain what the affected tool does and why it is integrated. Before anything else.
-
-It sounds basic. It is basic. And honestly, how many of us have it written down?
-
-2. One prompt across every tool, instead of one more big project
-
-This was the answer that surprised me most. I asked how his team uses AI on the defense side, and Sascha said it is already everyday business for them.
-
-When something comes in, the first move is to ask. Their AI is connected to a threat intelligence tool, so an analyst can simply type: what do you find right now about this company? Did they have a breach? Are they being mentioned anywhere? Within minutes they have a first picture of the threat and of what the vendor actually does.
-
-Then comes the bold part. His team looked at the classic route of pulling everything into one central SIEM or XDR integration, and decided against it. Instead, they extended the log retention inside each of their existing security tools and connected those tools through MCP, the Model Context Protocol. One prompt, for example "what do you find on this threat actor, this software, this IP address", goes out to all the tools and comes back as one combined picture.
-
-His reasoning is pure pragmatism. With a small team and alarms ringing every day, he cannot afford a long integration project. He needs the answer fast, and he needs the information to come to his people, with as few false positives as possible. "We have no resources to go hunting," he said. "It has to come to us."
-
-Is this the right design for every company? No. A regulated bank will answer that differently. But I like the question behind it: what is the shortest way from an alert to a full picture? That is what counts when attackers move in minutes.
-
-3. A phishing test is compliance. Awareness is a campaign.
-
-I know the awareness topic only too well. You run a phishing simulation, the click rate goes down, and a few weeks later it is back where it was. So I asked Sascha: are we simply expecting too much from our employees?
-
-I had touched his favorite subject. His view is clear: most companies run a phishing test and an e-learning and expect something to change. Nothing will change. People do the e-learning on Friday afternoon just before the deadline. And a phishing test that is badly introduced can even work against you, because people feel they were lured into a trap. He calls that compliance security.
-
-What he does instead is closer to marketing than to training. A real campaign has a logo, a claim, and it speaks to each audience in its own language. You talk to someone in a kitchen or behind a bar differently than to someone in the back office or on the executive board. And you tell stories, because people want to hear stories.
-
-My favorite example: for their deepfake campaign, the team got permission to deepfake their own CEO. Sign-ups for the launch broke their internal record.
-
-Every campaign has to answer just two questions for the employee:
-
-What's in it for me?
-
-What do I have to do?
-
-And he deliberately makes the link to private life. Fraud by email, phone, messaging apps, marketplace scams. If people learn something that protects their own family, they take it home, and they bring the habit back to work.
-
-One more thing I found smart. When he joined the company, right at the end of the pandemic, the business had other worries than security. So the very first thing he built was not a set of policies. It was an awareness strategy that explained the why. The rules came after.
-
-4. AI governance is security's second chance
-
-Many of us know the situation where security is called in at the very end, when the decision is already made. I wanted to know if it is the same with AI at SV Group. Can he ask the critical questions? Where does the data sit, who has which permissions, is there a stop button?
-
-His answer: they started early. In summer 2024 they formed a small group with legal, training, development, IT and security, and first looked at what was already in use. Out of that came what they call the AI Hub, with a member of the executive board at the table. They built a governance and a strategy for the whole group, and they report use cases to the board two or three times a year.
-
-The starting position was the classic one. Management says: open everything. Legal says: close everything. And here comes the sentence I wrote down:
-
-"Security has been given a new chance to position itself well here, and in my opinion many are sleeping through it."
-
-Because with a good concept, security is suddenly the one who brings both sides together. In their case that means clear guardrails, their own internal chat instance where employees can work freely, and external tools that are checked and then allowed. Employees across the company now come with their own ideas and their own vibe-coded solutions, and the team supports that instead of blocking it.
-
-He was also honest about the weak spot. The return on investment is still hard to measure, and many have not found it yet. But the need is there, and they have lighthouse projects running, from reducing food waste to supporting the sales team on tenders.
-
-For me this is the point where our job is changing. We carry two responsibilities now: defend the organization, and help it move forward. Sascha shows that you can do both, if you sit at the table from the first day and not at the end.
-
-What I take home
-
-I also asked Sascha about digital sovereignty, and I appreciated that he did not give me the conference answer. In his business, guests book through the big platforms and the big vendors set the standard. You cannot switch that off from one day to the next. Where he does have a choice, for example with smaller middleware and point-of-sale solutions, he looks for European products and checks where they are hosted. Swim with the big ones where you must, choose local where you can.
-
-So what stays with me? Technology, organization and people. When the three play together, it works. Sascha said it almost in passing, but everything he described fits into it:
-
-Visibility first: You have to notice that something is happening, and the information has to come to you.
-
-Context ready: Know what your tools do and who owns them, before the Friday afternoon call.
-
-People on board: In a business built on service and with high staff turnover, there is no chance without awareness.
-
-Prevention is right and important, but you can only push it so far, because the business has to run. The rest is seeing early and deciding fast.
-
-And one last thing. His team is ISO 27001 certified, so they are, as he put it, forced to improve. But what impressed me more is what he does voluntarily: he goes into team meetings across the business and tells people what really happened. That is how a culture starts.
-
-Thank you, Sascha, for the open conversation. To my fellow CISOs: which of these four would you sign, and where do you disagree? I am curious.
+### [David Steward Net Worth](https://news.google.com/rss/articles/CBMioAFBVV95cUxNeDl0bnpHR25IeWtCVWQ1eWIyNjhLNU1md1g4Q2VpUnFyNVVXNmtzLVg2RVllZzZTaUJ1ZVgtejA4TUtaZ214ejF0ZV9XalNwcDNjUlRnMHgycW5EaTdiZXYxMVJhU1NhQ1ZMNEJTbldQMm02bXVZNWlKSGtHb0haT1RsYlNiWWk1MWN2Sjc5cFhvblNRWmliZS1jak5pSWJZ?oc=5)
+2026-12-03 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
 
 ### [Game Consoles, Smartwatches Lurk on Critical Networks](https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks)
 2026-12-03 · Dark Reading
@@ -24073,6 +25557,20 @@ If you run Sentinel today, adding Delinea gives you two things at once. The Deli
 
 The Delinea Platform Sentinel Solution is available now in the Microsoft Sentinel content hub and the Microsoft Marketplace. It’s also listed in the Microsoft Intelligent Security Association (MISA) Member Catalog. Setup guidance is in the Delinea documentation.
 
+### [AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss)
+2026-12-03 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · full text
+
+> Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...
+
+Zhuoran Yang
+
+Amin Karbasi
+
+Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
+
+Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests.....
+
 ### [The Journey from Active Military Service to Cisco](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/the-journey-from-active-military-service-to-cisco.html?source=rss)
 2026-12-03 · Cisco Newsroom · Cisco Security
 Evidence: first-party · single source · full text
@@ -24135,22 +25633,8 @@ Related links
 
 Military and Veterans Careers at Cisco
 
-### [AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/ai-just-stress-tested-post-quantum-cryptography-don-t-pause-accelerate.html?source=rss)
-2026-12-03 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · full text
-
-> Zhuoran Yang Amin Karbasi Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents...
-
-Zhuoran Yang
-
-Amin Karbasi
-
-Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do
-
-Security Agent’s Capability Exam: An open benchmark for evaluating autonomous agents across security analysis, exploitation, defense, and vulnerability remediation. Today, Cisco Foundation AI is releasing Sec-ACE, an open benchmark that tests.....
-
 ### [Project Quantum Leap: Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/)
-2026-12-03 · Cloudflare Blog · Cloudflare
+2026-12-03 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > Our first blog post on post-quantum encryption, announcing open-source post-quantum code, dates to 2017
@@ -24285,12 +25769,16 @@ Evidence: first-party · single source · full text
 
 In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter.
 
-### [AI is raising the stakes for cybersecurity—and reshaping spending](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdGtPMWZMQXktVXpvVURXS25zTWt6WjJJbHZ1MEgxQU1salJaSzc1bTJuZF9wVDRDLUczS203RXlKOUxKc2tlU3dfZUpFeGRGZzRERjZmTHhZd1dBNGZKczhqWFRXUlJORXBJTXVSUEtNejBxUGFUM09WdWpRNG5aME56YVo3NS1HR1dpTWpuWWpzUVJrN2lReW53ekxrNXVNand2SzdubHN4dk01cGUtWWQ3ZmhiS2p5TWFMMEc2Z193TUE4MmNTdnJDVzZaWWE2bFBSeXYtUDFuNnBV?oc=5)
-2026-12-03 · Google News: Deloitte · Deloitte
+### [Agentic AI threats are here: What defenders can do now](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5)
+2026-12-03 · Google News: PwC · Microsoft Security
 Evidence: aggregator · aggregator only · no text
 
 ### [EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUmoxaV9iZzBPYjhXS3pKSEV5cm1ZSDdnRTJNXy05NXhzeDh1MTROcEtsbVM4MERwdkJJVm5SMzFtTHlZYTNDOTRoTUR2TDk3aEpDTWl0bzdFa3dNN01vNzdSZ0paN0psQ1c2OTVTVmRkOFBvVGlWRXNSXzZWTHFERWxyMUU1a2RfckYxU3dFZDB0ZDNHclJnMXdYYlE0MWpSZmZwRE15emxwekFIMFMyTEdISzdDNXBBaFozVE5TUU1vOTYzYzJOVWxmX2FoSkQ5OWZJVFo2VGlsVkxTX3RmZGFyNlVheG1vRnB5V1dMNWNJMWN4?oc=5)
 2026-12-03 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [AI is raising the stakes for cybersecurity—and reshaping spending](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdGtPMWZMQXktVXpvVURXS25zTWt6WjJJbHZ1MEgxQU1salJaSzc1bTJuZF9wVDRDLUczS203RXlKOUxKc2tlU3dfZUpFeGRGZzRERjZmTHhZd1dBNGZKczhqWFRXUlJORXBJTXVSUEtNejBxUGFUM09WdWpRNG5aME56YVo3NS1HR1dpTWpuWWpzUVJrN2lReW53ekxrNXVNand2SzdubHN4dk01cGUtWWQ3ZmhiS2p5TWFMMEc2Z193TUE4MmNTdnJDVzZaWWE2bFBSeXYtUDFuNnBV?oc=5)
+2026-12-03 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [Accelerating the adoption of post-quantum cryptography](https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/)
@@ -24353,67 +25841,15 @@ Evidence: press · single source · full text
 
 Right then, you know what? I think it's time to dip into the postbag to see what listeners are saying. And we've got one here that has come in from Daniel K., who writes, "Dear Smashing Security team, it was the early days of COVID when somebody posted on Twitter an episode of the show." It was one of the Facebook bashing sessions with Maria. Well, to be fair, that only narrows it down to about 80% of our episodes. I was so hooked, says Daniel, that I knew, even though back then you already had a lot of episodes, I just had to listen from the very beginning. Wow, the very beginning. That's brave, Daniel. Some of those early episodes sound like they were recorded inside a biscuit tin at the bottom of a well. Sorry about that. I listened to your pre-COVID episodes mostly during COVID, I listened to the during-COVID episodes after COVID, so that was interesting. Okay, Daniel, so you've been living in some sort of podcast time warp. You'd be out jogging in 2023, I suppose, hearing me confidently say, "I'm sure this will all blow over in a couple of weeks." Anyway, they got me through a lot and offered a lot of laughter when in dire need. Oh, that's very kind of you. Yesterday though, I caught up and now I'm hopping mad because I need to find a new podcast to listen to during running and chores. After almost 500 episodes, I almost feel that I know you. Mind you, says Daniel, he is still on the fence about whether Joe is an AI or not. Well, here's the thing, Daniel — if he is an AI, he's an AI that eats a lot of the biscuits in the house, and he also ate 3 of the 4 donuts which were left on the dining table yesterday. Joe, by the way, you have to, because it's in your contract. Blink twice if you're being held in a data centre. "Keep it up until you can, please," says Daniel. "We need shows like this even in the AI bubble era and especially after." Ah, Daniel! You know when the bubble bursts and we're all sitting in the rubble listening to old episodes on a wind-up radio? We'll be here, probably still complaining about Facebook. Seriously, thank you so much for writing in. That really made our day here at the Smashing Security office. I call it an office — what am I saying? The back bedroom. Anyway, welcome to the ranks of the fully caught up. You've completed what I like to call the Odyssey — those very, very special folks who've listened to every single episode. And if you fancy creeping into my postbag, whether it's praise, a complaint, a correction, a question, or hard evidence that Joe runs on GPUs as well as ginger biscuits, just drop us a line at or leave us a comment on social media. The best ones will get read out on the show. And by best, of course, I mean the ones that are most complimentary. All right. And that just about wraps up the show for this week. Thank you so much, James, for joining us — I'm sure lots of our listeners would love to find out what you're up to and follow you online. What's the best way to do that?
 
-### [Looking back on the 2026 midterms](https://www.anthropic.com/research/2026-midterms)
-2026-12-03 · Anthropic Research
-Evidence: first-party · single source · full text
+### [Okta’s Response to the 2 December Joint Statement on Post-Quantum Cryptography](https://sec.okta.com/articles/2026/12/Oktas-response-to-the-2-December-joint-statement-on-post-quantum-cryptography/)
+2026-12-03 · Okta Blog · Okta
+Evidence: first-party · 10 sources · full text
 
-> During the midterms, we also found that our safeguards pointed people to reliable sources of voting information, and that election-related misuse was extremely rare
+> While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to...
 
-More people used Claude during the 2026 US midterms than during any previous US election. On Election Day, about 10% of US Claude.ai conversations touched on politics, broadly defined, and more than 5% were specifically about elections or voting. In this post, we look at what people asked and how that changed as Election Day approached.
+Okta is aware of the joint statement issued on 2 December 2026 by the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, and of NSA’s accompanying guidance on the transition to post-quantum cryptography. While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to accelerate the transition to post-quantum cryptography.
 
-Most people came to Claude for information, such as how to register to vote or where candidates stood on an issue, rather than asking it to make a choice for them. But in lower-profile contests, such as judicial races and ballot measures, people were much more likely to ask Claude to help them weigh their options or decide whom or what to vote for. Looking at these patterns can help Anthropic and the broader industry understand how people turn to AI during an election, and how we can best help them reach their own conclusions.
-
-Earlier this year, we wrote about our election safeguards and how we were preparing for the 2026 midterms. During the midterms, we also found that our safeguards pointed people to reliable sources of voting information, and that election-related misuse was extremely rare.
-
-How people used Claude during the midterms
-
-To understand how people used Claude during the midterm elections, we used Anthropic Insights, a privacy-preserving analysis method, to study random samples of US Claude.ai consumer conversations—about 1 million per week from October 12 to November 8, and 125,000 per day from October 31 to November 6. Because one person can have many conversations with Claude, our conversation samples can’t tell us how many different people had political conversations. To estimate this, we also used a separate random sample of about 250,000 US Claude.ai consumer accounts active between October 29 and November 5. The sample included up to 40 chats from each account.1 Claude classified these conversations and we looked only at aggregated results, never at the conversations themselves.
-
-We analyzed conversations at three levels. Political conversations were defined as those that touched on politics, government, public policy, or social issues. Election conversations were the subset of those conversations that addressed something specific to elections, such as voting or how elections are run. Voting conversations were those that involved requests for help with voting, such as where, when, and how to vote, or weighing the options on whom or what to vote for.
-
-Political conversations peaked on Election Day
-
-In the week before the midterm elections, about 5.9% of US consumer Claude.ai conversations touched on politics. Over the same time period, about 1.4% of conversations concerned elections, up from about 0.8% two weeks earlier. On Election Day, the share of political conversations rose to about 9.6%, and the share of election-specific conversations rose to about 5.3%. By November 6, these shares returned to roughly their October 31 levels.
-
-We also looked at how many people had these conversations. Of people in the US who used Claude.ai between October 29 and November 5, about 21% had at least one conversation that touched on politics, about 10% had at least one related to elections, and about 3.4% asked for help with voting.
-
-Most election conversations sought information
-
-During the week of the election, about 70% of election conversations came from people looking for information, such as what the results meant, how specific races turned out, or which party would control Congress, rather than, for example, asking Claude to write or analyze election-related material.
-
-Most requests for help with voting sought information or a comparison of options. About 4 in 5 of those conversations asked for facts, such as how to register or whether the user needed an ID to vote, or for a side-by-side look at their options, such as where candidates stood on an issue or what was on the ballot in the user’s area.
-
-People were more likely to ask Claude for help weighing their options, such as comparing the choices on their ballot or asking Claude which to pick, when discussing lower-profile contests, which tend to get less media attention. From October 31 through Election Day, this occurred in about 11% of conversations about Senate races, but in about 52% of conversations about ballot measures, 53% of conversations about local offices, and 73% of conversations about judicial contests.
-
-Very few people asked Claude to make a decision for them. Requests about whom or what to vote for rose from about 0.05% of conversations in the week before the election to about 0.2% on Election Day. These requests were more common in conversations about lower-profile contests.
-
-We designed Claude to help people reach their own conclusions. By default, Claude’s constitution asks it to offer balanced information on contested questions and not to volunteer its own opinions on hot-button issues. We continue to refine how Claude responds to these requests.
-
-During the week of the election, the share of conversations about elections rose compared to the previous week in every state where we had reliable location data and a large enough sample to measure the change. In Washington, DC, about 5.9% of conversations that week were about elections or voting, the highest share of any location with sufficient data, compared with about 3.5% of all US conversations with reliable location data.
-
-Our safeguards pointed people to reliable sources, and misuse remained rare
-
-As we’ve described in earlier posts, there are several ways we help people get reliable information about elections in their conversations with Claude. Our efforts during the 2026 midterms drew on previous partnerships and safeguards we implemented for the 2024 US presidential election. From March 2026 until after the midterms, when a user asked Claude about registration, polling places, or election dates, a banner linked them to TurboVote, a nonpartisan resource from Democracy Works. From October until after the midterms, Claude also shared reliable, state-specific voting details from Democracy Works in its conversations, such as where to vote and what ID requirements applied. And on election night and in the days after, Claude showed live results from the Associated Press.
-
-About 0.002% of all conversations we analyzed in the week before the election were flagged as violations of our election integrity policies. This reflects what people tried to do, not whether they succeeded, and includes attempts Claude refused.
-
-Throughout this cycle, our safety teams also detected and disrupted election-related abuse quickly. We banned hundreds of accounts for attempted policy violations related to the US midterms. This abuse largely fell into one of the following four categories. In most cases, these activities appeared to have limited reach:
-
-Fake local news sites: Bad actors used Claude to write articles for websites that were presented as independent outlets, but were in fact run for campaigns or paying clients.
-
-Content for ad revenue: Claude was used to write fabricated news stories and video scripts, including false claims about voting and election results. These were then published on monetized social media channels and websites.
-
-Inauthentic social media accounts: Claude was asked to invent social media personas and generate posts for these fake accounts, with the aim of simulating grassroots support and influencing political discourse.
-
-Undisclosed paid promotion: Claude was used to write scripts for campaigns in which real people (such as streamers and influencers) were paid to deliver political messages without disclosing who was behind them.
-
-Around Election Day, we had a dedicated team who monitored for misuse and were ready to respond to election-related incidents. They also worked with others in the industry to detect and act on activity that spanned multiple platforms.
-
-Looking ahead
-
-The 2026 midterms gave us our clearest look yet at how people use Claude during elections. These findings suggest that AI is an increasingly important tool for people seeking election information. People turned to Claude to navigate the voting process, make sense of their choices, and follow the results. Asking AI for help weighing the options was more common in lower-profile contests, like judicial contests and ballot measures, which tend to get less media attention.
-
-This underscores just how important it is for AI systems to provide accurate, even-handed, and timely information. We’ll keep working to make sure Claude meets that standard. We’ll also continue to share the usage patterns and emerging threats we observe, so that researchers, policymakers, and industry partners can work from evidence as we all build stronger protections for future elections.
+Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure.
 
 ### [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens)
 2026-12-03 · Claude Blog
@@ -24511,15 +25947,67 @@ We hope you find this study useful as a reference point for your own evaluations
 
 Get started with Claude Code for Enterprise (opens in new tab) today.
 
-### [Okta’s Response to the 2 December Joint Statement on Post-Quantum Cryptography](https://sec.okta.com/articles/2026/12/Oktas-response-to-the-2-December-joint-statement-on-post-quantum-cryptography/)
-2026-12-03 · Okta Blog · Okta
-Evidence: first-party · 10 sources · full text
+### [Looking back on the 2026 midterms](https://www.anthropic.com/research/2026-midterms)
+2026-12-03 · Anthropic Research
+Evidence: first-party · single source · full text
 
-> While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to...
+> During the midterms, we also found that our safeguards pointed people to reliable sources of voting information, and that election-related misuse was extremely rare
 
-Okta is aware of the joint statement issued on 2 December 2026 by the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, and of NSA’s accompanying guidance on the transition to post-quantum cryptography. While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to accelerate the transition to post-quantum cryptography.
+More people used Claude during the 2026 US midterms than during any previous US election. On Election Day, about 10% of US Claude.ai conversations touched on politics, broadly defined, and more than 5% were specifically about elections or voting. In this post, we look at what people asked and how that changed as Election Day approached.
 
-Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure.
+Most people came to Claude for information, such as how to register to vote or where candidates stood on an issue, rather than asking it to make a choice for them. But in lower-profile contests, such as judicial races and ballot measures, people were much more likely to ask Claude to help them weigh their options or decide whom or what to vote for. Looking at these patterns can help Anthropic and the broader industry understand how people turn to AI during an election, and how we can best help them reach their own conclusions.
+
+Earlier this year, we wrote about our election safeguards and how we were preparing for the 2026 midterms. During the midterms, we also found that our safeguards pointed people to reliable sources of voting information, and that election-related misuse was extremely rare.
+
+How people used Claude during the midterms
+
+To understand how people used Claude during the midterm elections, we used Anthropic Insights, a privacy-preserving analysis method, to study random samples of US Claude.ai consumer conversations—about 1 million per week from October 12 to November 8, and 125,000 per day from October 31 to November 6. Because one person can have many conversations with Claude, our conversation samples can’t tell us how many different people had political conversations. To estimate this, we also used a separate random sample of about 250,000 US Claude.ai consumer accounts active between October 29 and November 5. The sample included up to 40 chats from each account.1 Claude classified these conversations and we looked only at aggregated results, never at the conversations themselves.
+
+We analyzed conversations at three levels. Political conversations were defined as those that touched on politics, government, public policy, or social issues. Election conversations were the subset of those conversations that addressed something specific to elections, such as voting or how elections are run. Voting conversations were those that involved requests for help with voting, such as where, when, and how to vote, or weighing the options on whom or what to vote for.
+
+Political conversations peaked on Election Day
+
+In the week before the midterm elections, about 5.9% of US consumer Claude.ai conversations touched on politics. Over the same time period, about 1.4% of conversations concerned elections, up from about 0.8% two weeks earlier. On Election Day, the share of political conversations rose to about 9.6%, and the share of election-specific conversations rose to about 5.3%. By November 6, these shares returned to roughly their October 31 levels.
+
+We also looked at how many people had these conversations. Of people in the US who used Claude.ai between October 29 and November 5, about 21% had at least one conversation that touched on politics, about 10% had at least one related to elections, and about 3.4% asked for help with voting.
+
+Most election conversations sought information
+
+During the week of the election, about 70% of election conversations came from people looking for information, such as what the results meant, how specific races turned out, or which party would control Congress, rather than, for example, asking Claude to write or analyze election-related material.
+
+Most requests for help with voting sought information or a comparison of options. About 4 in 5 of those conversations asked for facts, such as how to register or whether the user needed an ID to vote, or for a side-by-side look at their options, such as where candidates stood on an issue or what was on the ballot in the user’s area.
+
+People were more likely to ask Claude for help weighing their options, such as comparing the choices on their ballot or asking Claude which to pick, when discussing lower-profile contests, which tend to get less media attention. From October 31 through Election Day, this occurred in about 11% of conversations about Senate races, but in about 52% of conversations about ballot measures, 53% of conversations about local offices, and 73% of conversations about judicial contests.
+
+Very few people asked Claude to make a decision for them. Requests about whom or what to vote for rose from about 0.05% of conversations in the week before the election to about 0.2% on Election Day. These requests were more common in conversations about lower-profile contests.
+
+We designed Claude to help people reach their own conclusions. By default, Claude’s constitution asks it to offer balanced information on contested questions and not to volunteer its own opinions on hot-button issues. We continue to refine how Claude responds to these requests.
+
+During the week of the election, the share of conversations about elections rose compared to the previous week in every state where we had reliable location data and a large enough sample to measure the change. In Washington, DC, about 5.9% of conversations that week were about elections or voting, the highest share of any location with sufficient data, compared with about 3.5% of all US conversations with reliable location data.
+
+Our safeguards pointed people to reliable sources, and misuse remained rare
+
+As we’ve described in earlier posts, there are several ways we help people get reliable information about elections in their conversations with Claude. Our efforts during the 2026 midterms drew on previous partnerships and safeguards we implemented for the 2024 US presidential election. From March 2026 until after the midterms, when a user asked Claude about registration, polling places, or election dates, a banner linked them to TurboVote, a nonpartisan resource from Democracy Works. From October until after the midterms, Claude also shared reliable, state-specific voting details from Democracy Works in its conversations, such as where to vote and what ID requirements applied. And on election night and in the days after, Claude showed live results from the Associated Press.
+
+About 0.002% of all conversations we analyzed in the week before the election were flagged as violations of our election integrity policies. This reflects what people tried to do, not whether they succeeded, and includes attempts Claude refused.
+
+Throughout this cycle, our safety teams also detected and disrupted election-related abuse quickly. We banned hundreds of accounts for attempted policy violations related to the US midterms. This abuse largely fell into one of the following four categories. In most cases, these activities appeared to have limited reach:
+
+Fake local news sites: Bad actors used Claude to write articles for websites that were presented as independent outlets, but were in fact run for campaigns or paying clients.
+
+Content for ad revenue: Claude was used to write fabricated news stories and video scripts, including false claims about voting and election results. These were then published on monetized social media channels and websites.
+
+Inauthentic social media accounts: Claude was asked to invent social media personas and generate posts for these fake accounts, with the aim of simulating grassroots support and influencing political discourse.
+
+Undisclosed paid promotion: Claude was used to write scripts for campaigns in which real people (such as streamers and influencers) were paid to deliver political messages without disclosing who was behind them.
+
+Around Election Day, we had a dedicated team who monitored for misuse and were ready to respond to election-related incidents. They also worked with others in the industry to detect and act on activity that spanned multiple platforms.
+
+Looking ahead
+
+The 2026 midterms gave us our clearest look yet at how people use Claude during elections. These findings suggest that AI is an increasingly important tool for people seeking election information. People turned to Claude to navigate the voting process, make sense of their choices, and follow the results. Asking AI for help weighing the options was more common in lower-profile contests, like judicial contests and ballot measures, which tend to get less media attention.
+
+This underscores just how important it is for AI systems to provide accurate, even-handed, and timely information. We’ll keep working to make sure Claude meets that standard. We’ll also continue to share the usage patterns and emerging threats we observe, so that researchers, policymakers, and industry partners can work from evidence as we all build stronger protections for future elections.
 
 ### [Kubernetes 1.38 - New security features](https://webflow.sysdig.com/blog/kubernetes-1-38-new-security-features)
 2026-12-03 · Falco / Sysdig Blog · Falco / Sysdig
@@ -24798,6 +26286,10 @@ Default to [Vite+](https://developers.cloudflare.com/workers/vite-plugin/get-sta
 Default to [Vite+](https://developers.cloudflare.com/workers/vite-plugin/vite-plus/index.md) with the [Cloudflare Vite plugin](https://developers.cloudflare.com/workers/vite-plugin/) for new Workers and supported Vite-based apps. Preserve existing toolchains during unrelated changes.
 
 You can’t perform that action at this time.
+
+### [Responsible AI became the star of the 2026 World Cup](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNDdVZkhjeWNmcWNaaF9DWEpFT0Fzb21uaC1LX3ByblVodVNGX202OEtOeHVud2ExcXVXN1poek9rNDdlRWlQTHlRWmZtVUl3dF9XRXg4Y3h4ZzJQWEhvRllLM2hlUW9rZ0dzTHhFaVNuM2V2cmJnNE1URFU2MFNoNy1BWU51T0I2clVnWDFXN1UxdHpCTkNiNlZPVXE?oc=5)
+2026-12-02 · Google News: EY · SentinelOne
+Evidence: aggregator · aggregator only · no text
 
 ### [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)
 2026-12-02 · OpenAI Blog
@@ -25308,7 +26800,7 @@ Security Operations 2027 Predictions (Cybersecurityos), October 21, 2026
 LevelBlue TTP Briefing Q3 2026, October 28, 2026
 
 ### [Varlock is joining Cloudflare](https://blog.cloudflare.com/varlock-joins-cloudflare/)
-2026-12-02 · Cloudflare Blog · Cloudflare
+2026-12-02 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
 
 > Using AI introduces whole new classes of exploits, like prompt injection, while also accelerating the pace of traditional vulnerabilities and supply chain attacks
@@ -25689,6 +27181,10 @@ Evidence: first-party · single source · full text
 
 If you encounter a Cloudflare bug, blocker, or workaround, offer to draft a report. Follow [Agent feedback](https://developers.cloudflare.com/cf/agent-feedback/index.md) for the project review prompt and submission options. Show the redacted report to the user and submit it only with their explicit approval. Skip reporting if there is no concrete Cloudflare issue.
 
+### [Cisco agrees with F.A.A.'s conclusion on groundstop](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-agrees-with-f-a-a-conclusion-on-groundstop.html?source=rss)
+2026-12-02 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · no text
+
 ### [An AI super-agent for 90,000 employees? Cisco’s doing it.](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/an-ai-super-agent-for-90-000-employees-cisco-doing-it.html?source=rss)
 2026-12-02 · Cisco Newsroom · Cisco Security
 Evidence: first-party · single source · full text
@@ -25748,10 +27244,6 @@ From there, everything changed.
 Greg Sylvester, vice president for enterprise AI platforms and infrastructure at Cisco, outlined just a few ways employees are leaning into that active experience. And he predicts bigger gains to come.
 
 “People have been using MyAgent to prepare for meetings, organize priorities, draft follow-ups, create content, as well as repeat common workflows. These are practical productivity gains, but they also point to something bigger: a whole new way of working. Once employees give MyAgent context and teach it how they work, it supports them in all new ways.”
-
-### [Cisco agrees with F.A.A.'s conclusion on groundstop](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-agrees-with-f-a-a-conclusion-on-groundstop.html?source=rss)
-2026-12-02 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · no text
 
 ### [Meta Account: what it is, and how to unlink your accounts | Kaspersky official blog](https://www.kaspersky.com/blog/what-is-meta-account/58658/)
 2026-12-02 · Kaspersky Blog · Kaspersky
@@ -26259,6 +27751,86 @@ Evidence: first-party · 10 sources · full text
 
 We strongly support the guidance issued⁠(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
 
+### [PwC, Armadin partner to integrate agentic AI offensive security into cybersecurity consulting and managed services](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnVDb2VqVWRueUFvdzgzUTlmaWRVS0NCZ2Z1V1ViZXhFMUYtYUx2Z3ZTVWxDQWxhTXNndHJ2NDJuMVZrMTVrdFQ1VHdyZGJ3RC0xUy1GVG1zMHEtRjJiSHZ2aEFZRU1RLVpQZ0xoNTJ5N1lfdGZoZjQyYmt5UmtPYzR0TldmWTE5MjkwbHByNWo4c3VUb3NoYnl3N2ZIcnRSSUFQYlNtNXhRcEtNRWJuYXI1X3NMLTFHZEVlMnowWjZBUzdBODZVb29wcFczdTZnXzhWUUljZlZJV1R6YWQ4?oc=5)
+2026-12-02 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
+2026-12-02 · Anthropic News
+Evidence: first-party · 10 sources · full text
+
+> A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle: We strongly support the guidance issued by the U
+
+A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:
+
+We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
+
+### [Run Claude on premises via AWS AI Factories](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)
+2026-12-02 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs
+
+Claude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.* With AWS AI Factories, customers provide the data center space, power, and cooling, and AWS holds the deployment to the same security and operational standards as any AWS Region. Claude is served through Amazon Bedrock inside the AWS AI Factory, with inference running entirely on AI infrastructure in the customer's own data center, so inputs and outputs stay on premises.
+
+Built for regulated and sovereign workloads
+
+Customers across industries want to run the most capable AI models in their own data centers. Some need dedicated compute, while others are working in a highly regulated industry or under strict data sovereignty laws that require keeping data on premises. Chip makers protecting sensitive IP, trading firms running a proprietary strategy, and national agencies that need sovereign infrastructure for cyber defense could all benefit from running Claude on critical workloads. But standing up the required AI infrastructure requires specialized expertise, years of effort, and adds ongoing operational complexity.
+
+Claude via AWS AI Factories removes these barriers, so you can:
+
+Access Claude's latest models: Build agents and applications with Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable models will vary by geography. New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs.
+
+Keep sensitive data on premises: Inference runs entirely on infrastructure in your data center, with prompts and outputs staying in your own environment. Anthropic’s Enterprise Frontier Safeguards (in public beta) will be available.
+
+Let AWS handle the infrastructure: AWS deploys and operates your data center, and you and AWS jointly agree on operator nationality and security clearance. Once live, your AI Factory connects to the AWS services, tools, and data pipelines you already use.
+
+### [New ways to build with Claude on AWS](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
+2026-12-02 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> New: Claude via AWS AI Factories Regulation and sovereignty rules require some organizations to keep their most sensitive data in their own data centers, where Claude hasn't...
+
+This week at re:Invent, we’re announcing two new ways to build with Claude on AWS: Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories.
+
+Claude Managed Agents for Amazon Bedrock (opens in new tab) lets teams build and run agents that can work for hours at a time, with AWS operating the service and processing the data.
+
+Claude via AWS AI Factories (opens in new tab) brings Claude models into a customer’s own data center, on infrastructure that AWS deploys and operates.
+
+New: Claude Managed Agents for Amazon Bedrock
+
+Running an agent for hours usually means building an environment to run it and a way to save its progress. With Claude Managed Agents for Amazon Bedrock, now in public preview, AWS operates the service that handles both. Teams can build with Claude Managed Agents under the AWS governance controls they already use, including IAM to manage agent access and CloudTrail to log activity.
+
+Claude Managed Agents is ideal for long-running complex work that spans many systems. A manufacturer, for example, could build an agent to move a decades-old system to a modern language while its engineers review the changes. A financial services firm could use an agent to test controls ahead of an audit and report what needs fixing. Software companies could build agents into their own products for their customers, like a project management tool where an agent drafts a campaign brief based on a project’s tasks and files, and then returns it for review.
+
+New: Claude via AWS AI Factories
+
+Regulation and sovereignty rules require some organizations to keep their most sensitive data in their own data centers, where Claude hasn't been available until now. With Claude via AWS AI Factories, AWS and Anthropic are bringing Claude models on premises for the first time.
+
+Customers will have access to Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable will vary by geography. With AWS AI Factories, inference runs entirely in the customer’s own data center, so prompts and outputs stay on premises by default.
+
+For example, a bank operating in a country where regulations require account records to remain in its own data centers could work with Claude for critical work, like fraud prevention or anti-money laundering investigations that need to correlate sensitive financial activity across millions of transactions.
+
+Enterprise Frontier Safeguards for AWS customers
+
+As customers decide how to build with Claude on AWS, many in regulated industries like financial services and healthcare need to prevent misuse of AI, without giving up control over where their data is stored or who has access to it. Enterprise Frontier Safeguards (EFS), developed with more than 100 customers and with cloud partners including AWS, provides state-of-the-art detection of sophisticated misuse while remaining compatible with zero data retention (ZDR). With EFS, automated safety monitoring analyzes data stored directly on infrastructure controlled by the customer.
+
+EFS is in public beta for eligible customers and will also be available in AWS AI Factories. On Amazon Bedrock, AWS operates the safeguards. Once the customer connects its own Amazon S3 bucket, prompts and responses stay within the AWS boundary, in storage the customer controls, and findings go to the customer’s own team. Neither Anthropic nor AWS retains the customer’s data. EFS doesn't currently cover Claude Managed Agents sessions.
+
+Other ways to build with Claude and AWS
+
+Many companies choose based on who will work with Claude, whether that’s developers building products or employees doing everyday work. They also consider whether they want AWS or Anthropic to operate the service. Customers can combine options as their needs change.
+
+Claude on Amazon Bedrock: Developers build with Claude models through AWS’s own service. This option suits customers that want AWS as their data processor or inference kept in a supported geography, and it includes select models in AWS GovCloud (US).
+
+Claude Platform on AWS: Developers can access the full Claude Platform, operated by Anthropic. New features and betas typically arrive the same day as on the native Claude Platform.
+
+Claude Enterprise in AWS Marketplace: Companies can give employees Chat, Claude Cowork, and Claude Code in a single seat, with enterprise admin controls.
+
+Claude Desktop on Amazon Bedrock: Employees work in the Claude desktop app, including Chat, Claude Cowork, and Claude Code, with requests running through Amazon Bedrock in the company’s own AWS account.
+
+To get started, contact your AWS or Anthropic account team.
+
 ### [Wellbeing and AI use: A study of 2,000 Claude users](https://www.anthropic.com/research/wellbeing-ai-use)
 2026-12-02 · Anthropic Research · Anthropic
 Evidence: first-party · single source · full text
@@ -26404,82 +27976,6 @@ Linking these metrics to product features: Correlations can’t tell us what wou
 Learning from people outside Anthropic: In September, we convened a group of outside experts in wellbeing science, product design, faith and wisdom traditions, and health AI governance to discuss wellbeing and how we might measure it, and to evaluate self-determination theory as our starting point. We’re continuing to evaluate this framework for assessing and measuring wellbeing, and extending these conversations.
 
 Opening up the data: We’re piloting a researcher access program to give external researchers privacy-protective access to Claude usage data for their own independent studies so that we can enable more studies on how AI is used, and how it affects people’s lives.
-
-### [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography)
-2026-12-02 · Anthropic News
-Evidence: first-party · 10 sources · full text
-
-> A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle: We strongly support the guidance issued by the U
-
-A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:
-
-We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
-
-### [Run Claude on premises via AWS AI Factories](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)
-2026-12-02 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs
-
-Claude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.* With AWS AI Factories, customers provide the data center space, power, and cooling, and AWS holds the deployment to the same security and operational standards as any AWS Region. Claude is served through Amazon Bedrock inside the AWS AI Factory, with inference running entirely on AI infrastructure in the customer's own data center, so inputs and outputs stay on premises.
-
-Built for regulated and sovereign workloads
-
-Customers across industries want to run the most capable AI models in their own data centers. Some need dedicated compute, while others are working in a highly regulated industry or under strict data sovereignty laws that require keeping data on premises. Chip makers protecting sensitive IP, trading firms running a proprietary strategy, and national agencies that need sovereign infrastructure for cyber defense could all benefit from running Claude on critical workloads. But standing up the required AI infrastructure requires specialized expertise, years of effort, and adds ongoing operational complexity.
-
-Claude via AWS AI Factories removes these barriers, so you can:
-
-Access Claude's latest models: Build agents and applications with Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable models will vary by geography. New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs.
-
-Keep sensitive data on premises: Inference runs entirely on infrastructure in your data center, with prompts and outputs staying in your own environment. Anthropic’s Enterprise Frontier Safeguards (in public beta) will be available.
-
-Let AWS handle the infrastructure: AWS deploys and operates your data center, and you and AWS jointly agree on operator nationality and security clearance. Once live, your AI Factory connects to the AWS services, tools, and data pipelines you already use.
-
-### [New ways to build with Claude on AWS](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
-2026-12-02 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> New: Claude via AWS AI Factories Regulation and sovereignty rules require some organizations to keep their most sensitive data in their own data centers, where Claude hasn't...
-
-This week at re:Invent, we’re announcing two new ways to build with Claude on AWS: Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories.
-
-Claude Managed Agents for Amazon Bedrock (opens in new tab) lets teams build and run agents that can work for hours at a time, with AWS operating the service and processing the data.
-
-Claude via AWS AI Factories (opens in new tab) brings Claude models into a customer’s own data center, on infrastructure that AWS deploys and operates.
-
-New: Claude Managed Agents for Amazon Bedrock
-
-Running an agent for hours usually means building an environment to run it and a way to save its progress. With Claude Managed Agents for Amazon Bedrock, now in public preview, AWS operates the service that handles both. Teams can build with Claude Managed Agents under the AWS governance controls they already use, including IAM to manage agent access and CloudTrail to log activity.
-
-Claude Managed Agents is ideal for long-running complex work that spans many systems. A manufacturer, for example, could build an agent to move a decades-old system to a modern language while its engineers review the changes. A financial services firm could use an agent to test controls ahead of an audit and report what needs fixing. Software companies could build agents into their own products for their customers, like a project management tool where an agent drafts a campaign brief based on a project’s tasks and files, and then returns it for review.
-
-New: Claude via AWS AI Factories
-
-Regulation and sovereignty rules require some organizations to keep their most sensitive data in their own data centers, where Claude hasn't been available until now. With Claude via AWS AI Factories, AWS and Anthropic are bringing Claude models on premises for the first time.
-
-Customers will have access to Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable will vary by geography. With AWS AI Factories, inference runs entirely in the customer’s own data center, so prompts and outputs stay on premises by default.
-
-For example, a bank operating in a country where regulations require account records to remain in its own data centers could work with Claude for critical work, like fraud prevention or anti-money laundering investigations that need to correlate sensitive financial activity across millions of transactions.
-
-Enterprise Frontier Safeguards for AWS customers
-
-As customers decide how to build with Claude on AWS, many in regulated industries like financial services and healthcare need to prevent misuse of AI, without giving up control over where their data is stored or who has access to it. Enterprise Frontier Safeguards (EFS), developed with more than 100 customers and with cloud partners including AWS, provides state-of-the-art detection of sophisticated misuse while remaining compatible with zero data retention (ZDR). With EFS, automated safety monitoring analyzes data stored directly on infrastructure controlled by the customer.
-
-EFS is in public beta for eligible customers and will also be available in AWS AI Factories. On Amazon Bedrock, AWS operates the safeguards. Once the customer connects its own Amazon S3 bucket, prompts and responses stay within the AWS boundary, in storage the customer controls, and findings go to the customer’s own team. Neither Anthropic nor AWS retains the customer’s data. EFS doesn't currently cover Claude Managed Agents sessions.
-
-Other ways to build with Claude and AWS
-
-Many companies choose based on who will work with Claude, whether that’s developers building products or employees doing everyday work. They also consider whether they want AWS or Anthropic to operate the service. Customers can combine options as their needs change.
-
-Claude on Amazon Bedrock: Developers build with Claude models through AWS’s own service. This option suits customers that want AWS as their data processor or inference kept in a supported geography, and it includes select models in AWS GovCloud (US).
-
-Claude Platform on AWS: Developers can access the full Claude Platform, operated by Anthropic. New features and betas typically arrive the same day as on the native Claude Platform.
-
-Claude Enterprise in AWS Marketplace: Companies can give employees Chat, Claude Cowork, and Claude Code in a single seat, with enterprise admin controls.
-
-Claude Desktop on Amazon Bedrock: Employees work in the Claude desktop app, including Chat, Claude Cowork, and Claude Code, with requests running through Amazon Bedrock in the company’s own AWS account.
-
-To get started, contact your AWS or Anthropic account team.
 
 ### [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
 2026-12-02 · OpenAI Blog
@@ -26782,6 +28278,10 @@ The security operations center (SOC) is the central, general-purpose team respon
 What are four main types of threats?
 
 Cyber threats are usually divided into four main types: malware, social engineering, network attacks, and application or web attacks.
+
+### [US inbound tax developments and foreign investment](https://news.google.com/rss/articles/CBMikgFBVV95cUxPWlVrZnJueDV1Q0pYelVMc3JSaEtoeTNYa2NXV3JkNl90NnNZMTc3M0dhWGRGUEJENVJscjdjRUpjeThKY25JOG0wbUY4UDdyTTVUT3V1TzFsZlNQMmU3eGs0NHlyOWVDNHRGS3BCblhaMEtxZUJKNHViOElncWphWXZpQjlLdDFBeDlHb2tfOHZSdw?oc=5)
+2026-12-01 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
 
 ### [Securing AI Agents: Extending SaaS Security to the Agentic Enterprise](https://www.guidepointsecurity.com/blog/ai-agent-security-saas/)
 2026-12-01 · GuidePoint Security Blog · GuidePoint Security
@@ -27753,6 +29253,10 @@ If this means that fewer quantum computing resources are required for a successf
 
 In any case, CISOs should focus on lower hanging fruit: the attack vectors that AI-powered threats are already taking advantage of, he added.
 
+### [AWS re:Invent 2026: CMO Julia White Sees ‘Huge Demand’ For Partners To Build Agent-Native Businesses](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWpDajdPTGRjVlZlS2s5QVlLZFNobVBqWTRFRkY2RFNHQUtPUWM2M2o3Yk9RWXFNMkxHLTFFNVlaMVRvNDkyOVZwM3FpNUZQR0plZDJEcUtGQWVNQnlDcmtqYlAtaFZacVdnb0U4a3BtMS11S3Jabi1UVjRtanE1eUp1UmUyaUdEUlZOYUZGUWZwTXNpRGVUT0llY09TcmwtVUZkVUtlTHVhSTVVaDRlQXh5OFFpWnQzRkNCM0xuMDgwRXRfUG8tRQ?oc=5)
+2026-12-01 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
 ### [Anthropic Opens Claude Mythos 5.2 to Vetted Government Cyber Teams in AWS GovCloud](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVk1hVEpSUXl1dk02eFU1bTNhWjJQb25vejFZblk2alByLWxicWs4TE83elZxODIwSmpoZktsVENFNUh2V0FFRG5Sa0hMOG96YXdpVWlyWTFiSXNkaGNrdHlEYlNvNlUzMWl6N0NtREM0WFl5RERERmhuMjdqRVczRGZtUkk?oc=5)
 2026-12-01 · Google News: Booz Allen Hamilton · Anthropic
 Evidence: aggregator · single source · no text
@@ -28465,12 +29969,8 @@ Now for the caveats—and there are a lot of them. Bel-0, due to the computation
 
 It's also not, in its current form, a very intelligent LLM. The sophistication of an AI model is often measured in “parameters,” the number of values or weights it uses to determine its outputs, and Bel-0 currently uses about 8 billion compared to the hundreds of billions or even trillion parameters some frontier models implement today. In my testing, it spat out plenty of partially or fully incorrect answers—listing, for instance, restaurants all over New York City when I asked it for lunch recommendations in a particular Brooklyn neighborhood. For now, Bel-0 also can't remember the context of a conversation from one question to the next, answering only individual queries.
 
-### [Optiv Consulting (Formerly Part of Optiv Security) Is Now Vobis ARC - A Business Focused On the Intersection of AI Advisory, Risk & Governance, and Cybersecurity](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTdLZVZRSG5wYnluakRJSVJUamtKSjFoY0xjLUtLdl80R1NlbmNRbFZfQ2VJUU1UR3lIU1JReFBLWXg2QnhsZFk1TU5TbDlWcFhJY0x2OGJSdVhJaENiejNhaTByYUV5VnJsQ1FYS1A1c2o3NnZMZUlGbW1fTkZFZFRZQ1Q3cG91c3htd1NwNUs0QzdyajBOZE5oRjg2WXh6V3c?oc=5)
+### [Optiv Consulting (Formerly Part of Optiv Security) Is Now Vobis ARC - A Business Focused On the Intersection of AI Advisory, Risk & Governance, and Cybersecurity](https://news.google.com/rss/articles/CBMijgFBVV95cUxNdV9UVkFLRUR3RkdfUWlzenZUWmZpZW5kWFNlUS1uMjRhUndqS0JzcjNvTVlGVHRpTEpEYzZveTJNQW5qbXNzSTVQcHdjVXBOcFE1UHNCbVlTdllqN1RadE5NdHN4MEZVN3JfbkZlMFJyNkM4N2dzd2FhTFRvcHJlVm1raUVBRWkxdmM4NVdR?oc=5)
 2026-11-30 · Google News: Optiv · Optiv
-Evidence: aggregator · aggregator only · no text
-
-### [Alex Zagnetko: A reactive approach to security is simply no longer an option](https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlFVelo3NGg0YlRSbV84bWt2ZkE2VXFEQ2tlMFJVVjV3eXlKWDM0NlFIeHU3eE5QOUs4Skl4N2ZBcVBONlBVZjFtQ0ZBcEZCQ19oRUtfQzlOMXRVQ05JZUQ3WXRCRGVWNlIycHJ1UkdPLUtwRHQzblZmOXVfUzRoVGJVc25FRTNMMlNYNF9DSHFUcUx1cDRGaHVEM3VfOUNSeWJHOVJNSW5rTkZUTXc?oc=5)
-2026-11-30 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026)
@@ -28480,6 +29980,10 @@ Evidence: first-party · single source · full text
 > To account for these interdependencies, Netomi developed a stream-based AI architecture that responds to a continuous flow of interaction and situational events
 
 To account for these interdependencies, Netomi developed a stream-based AI architecture that responds to a continuous flow of interaction and situational events. As a customer explores, the runtime tracks which elements are visible, how they are arranged, and how the customer interacts with them. That evolving view allows the runtime to apply prepared reasoning and use OpenAI models for deeper reasoning. Netomi uses that understanding to decide whether and how to adapt content, offers, and layout together, guided by the customer’s evolving circumstances and the enterprise’s objectives.
+
+### [Alex Zagnetko: A reactive approach to security is simply no longer an option](https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlFVelo3NGg0YlRSbV84bWt2ZkE2VXFEQ2tlMFJVVjV3eXlKWDM0NlFIeHU3eE5QOUs4Skl4N2ZBcVBONlBVZjFtQ0ZBcEZCQ19oRUtfQzlOMXRVQ05JZUQ3WXRCRGVWNlIycHJ1UkdPLUtwRHQzblZmOXVfUzRoVGJVc25FRTNMMlNYNF9DSHFUcUx1cDRGaHVEM3VfOUNSeWJHOVJNSW5rTkZUTXc?oc=5)
+2026-11-30 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [69% of US directors rank cybersecurity and data privacy as top AI risks](https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3JsRHNUb0lBb1dVSGdCWmo3S0JOc25aMnh1Y1hKcEJfV3hPY2dTRDlVNUtMeU5nbHZDanBQajV3RDNqMjh6Y2gtMF9SWUl3MHVWRW9BVERIMTFYSzVjYTVLTEF0MFdYVFBydlEta19rcUh0Y1E0X2RmdDdIdFpHVF8ySQ?oc=5)
 2026-11-30 · Google News: PwC · Microsoft Security
@@ -29361,104 +30865,6 @@ If we want to successfully integrate Agentic AI, we have to treat wireless infra
 
 This requires prioritizing a wireless infrastructure that guarantees the reliability needed for critical human-on-the-loop interventions. By treating the wireless network as the primary indicator of network operational health, we can move from reactive troubleshooting to proactive oversight. When we have the right tools to identify fault domains in real-time, we empower our teams to manage these complex environments with confidence. Ultimately, the success of your AI is more than the intelligence of your agents; it’s the intelligence and reliability of the wireless infrastructure that supports them.
 
-### [The British Government is Turning Everyone Into a Prepper](https://www.wired.com/story/the-british-government-is-turning-everyone-into-a-prepper/)
-2026-11-27 · Wired Security
-Evidence: press · single source · full text
-
-> For this reason, he, and several other preppers I spoke to, asked to be identified only by their first name
-
-Prepping was flung into the mainstream, and British preppers—a minority in a largely US-dominated scene—have found themselves drawn out of their (metaphorical) bunkers and into the limelight.
-
-For the most part, preppers I spoke to welcomed the government advice, though they unanimously felt it didn't go far enough (“What’s your plan for day four?” Mike Chappell, a Greater Manchester-based prepper, says.) But public reactions, they say, have been mixed.
-
-Dan Goss, who is based in Liverpool and runs the Start Prepping UK website, says traffic to his site “went bananas,” reaching around 50,000 visitors at one point. The news, he says, has “broken people’s normalcy bias,” legitimising the idea of prepping in a way that no amount of bleak climate news can. He’s observed a rise in what he calls the “normal person prepper”—people who aren’t interested in planning for an apocalypse or learning advanced survival skills, but want to build basic household resilience. Glyn Smith, founder of the prepper community UK Survival Network, reports a similar spike in interest. “It’s not lone survivalists; it’s mums, dads, couples, and retirees,” he says. “Normal people who want practical peace of mind.”
-
-Courtesy of Sawyer
-
-Sawyer
-
-Dual-Threaded Mini Water Filtration System
-
-$37
-
-REI
-
-Dan recommends: In terms of hardware or capabilities it’s hard to beat a Sawyer Mini water filter. They’re tiny, lightweight, need no energy source to run, and can filter something like 100,000 liters of water before they need to be replaced.
-
-There’s also been pushback. Every time prepping hits the news, Brian says, some people respond with aggression. When he’s spoken to media before, multiple people have made death threats. “‘I’m not going to waste money on preps, I’ll just buy a shotgun and come to your house,’ yada yada,” he says. For this reason, he, and several other preppers I spoke to, asked to be identified only by their first name. As well as hostility, Goss says, some people complain that they can’t afford to prep, or that the government should provide. A common sentiment, Chappell says, is that “nothing ever happens anyway.” Some accuse preppers of fearmongering.
-
-The general image of the prepping community probably doesn’t help. Think “prepper” and you might imagine a caricature of a man in camo and armed to the teeth, either hunkering down in a nuclear bunker or camping out in the wilderness. But the preppers I speak to present a much more mundane, inclusive, and, well, British approach to prepping. They are keen to distance themselves from the idea of the “doomsday prepper.” Instead, they prep for less extreme but more likely incidents. As the UK anticipates winter weather buffeted by an El Niño climate pattern, they worry about storms, floods, and crop failures. Something as simple as a burst water pipe or power cut could cause localized chaos. Then there’s the threat of cyberattacks: Just this month, supermarket fridges and freezers across Europe were hacked in an attack France believes was conducted by Iran.
-
-Courtesy of LifeSaver
-
-LifeSaver
-
-6,000-Liter Water Filtration Bottle
-
-$220
-
-LifeSaver
-
-Glyn recommends: A Lifesaver bottle or Lifesaver Jerrycan and an EcoFlow power station such as the Delta 3.
-
-Regardless, says Ana, a prepper based in south Wales, the impacts are likely to be the same. “It’s going to be affecting potentially your food supply in the supermarkets, your water, your electricity,” she says. Ana has a food channel on YouTube, but pivoted to prepper content when she realized most people had no idea how to preserve food for long-term storage. She grew up growing food, cooking from scratch, and keeping a full pantry, and has maintained these habits. The Covid-19 pandemic reminded her just how vulnerable the UK supply chain is. She was pregnant at the time and noticed a shortage of baby formula; a supermarket worker told her people had been buying it to put in their coffee and tea.
-
-It’s always a good idea to keep a store of basics like bottled water and long-life food. True preppers often invest in more specialized items. Brian gives me a virtual tour of the shed where he stores his supplies, neatly arranged in floor-to-ceiling shelving units. He points to different types of water filtration kits, including a LifeSaver Jerrycan capable of purifying up to 20,000 liters, and rattles off medical supplies (“Antibiotics, tourniquets, chest seals, splints”). He has a few different cooking setups, such as foldable stoves that use gas canisters, and keeps buckets of freeze-dried food that will last for 25 years. Next door, he tells me, there are 165 gallons of fresh water that he refreshes every six months.
-
-Courtesy of Bluetti
-
-Bluetti
-
-Elite 300
-
-$1,199 $1,099 (8% off)
-
-Bluetti
-
-$1,699 $1,099 (35% off)
-
-Amazon
-
-Brian recommends: A reasonably sized power bank such as a Bluetti Elite 300, which will give you days of backup power for your home. Add in some solar panels and you have a two-to-three-year renewable power source.
-
-Many preppers prepare to go off-grid if the power and internet fail, but Brian has staked his bets on a tech-heavy setup. He has a generator, his house is fitted out with solar panels, and he uses an air source heat pump for heating. He has a backup heater that runs on diesel, and several extremely powerful portable power stations (think a rechargeable power bank, but with enough capacity to keep appliances like a microwave going). He uses Starlink for internet access and runs two different mesh networking systems, with high-frequency radio acting as his ultimate fallback. In his shed, he has plenty of torches, lanterns, candles, radios, walkie-talkies, and a night-vision headset. The way he sees it, you might be able to survive without power, but it wouldn’t be much fun. “We’ve got enough tech these days that life doesn’t have to be uncomfortable,” Brian says.
-
-This is a key difference between the US and UK prepper scenes: While many US preppers plan to “bug out” and live alone off-grid, British preppers mainly plan to stay at home. “We don’t have that vast wilderness to escape to,” says Chappell, who makes content as the UK Urban Prepper and keeps most of his at-home supplies stacked in what used to be the dining room. When we speak, Chappell has a four-week-old daughter, so his stocks include enough formula milk to get her to solid foods. Nappies are too bulky to stockpile en masse, but he has enough for a short-term issue and a fallback of old-fashioned terry towel nappies.
-
-Courtesy of Varuste
-
-Grayl
-
-Geopress Purifier Bottle 24-Ounce
-
-$100
-
-REI
-
-Mike recommends: My number one would be any kind of water filter. I love the Grayl one for simplicity.
-
-While prepping is often depicted as a lone wolf activity, British preppers are, on the whole, more community-minded. The scene in general has a degree of secrecy around it; some preppers keep their preps tightly under wraps out of fears that, if people know what they have, they could become a target.
-
-Goss dismisses fears of people turning on each other in a crisis. He evokes a sense of Blitz spirit: when times get tough, he suggests, people tend to come together rather than pull apart. In any case, he doesn’t really have a choice. Like Chappell, he lives in a terraced house in an urban area—a far shout from a private bunker. “Like it or not, you’re going to wind up working with your neighbors during a big giant blackout event or something,” he says. “And it would be a really good idea for you to kind of plan for that ahead of time.” He suggests gaining trust by setting up a street WhatsApp group and doing small favors for neighbors. In an emergency scenario, pooling resources and knowledge may be more effective than going it alone. And if things did descend into looting and fighting–well, wouldn’t you want your neighbors on side?
-
-Courtesy of Toolvero
-
-Allpowers
-
-R1500 Lite
-
-$389
-
-Allpowers
-
-Ana recommends: A power station like Allpowers’ R1500, an Aferiy 2400w station, or the Ecoworthy PS2400. All have great capacity and multiple charging options.
-
-Others thought this view might be too optimistic. “When you’re bombarded with information 24/7 and you’re deprived of any information in a general power cut, it wouldn’t take long before people get nervous and start to do stupid things because they panic,” Brian says. “You get a fear response. Fear leads to poor choices, potentially fatal ones.” He’s thought about what he’d do if friends really did turn up on his doorstep like they joke about. “It’s a difficult one,” he says. “I don’t have an answer.”
-
-In that kind of scenario, Chappell has a plan to bug out, but just to a family member’s home. His house is surrounded by people he doesn’t know, and he can’t predict how they might react. It’s not that he doesn’t want to help people, he says, but he’s not willing to risk his family’s safety.
-
-Of course, these plans go well beyond a three-day water-and-beans buffer. For many of the people I speak to, prepping is also a hobby. There are meet-ups and workshops. Goss says he enjoys camping and tending his allotment—activities that fit neatly into the prepper skillset (he’s also into archery, just to complete the image). But still, it’s nice to be ready, just in case. “This is not a way of life where I sit in a bunker hoping for the sky to fall. I want nothing ever to happen,” Chappell says. “But it’s insurance, right?”
-
 ### [CyberStrikeAI Creator Shuts Down Open-Source AI Offensive Framework](https://www.infosecurity-magazine.com/news/cyberstrikeai-shut-down-threatbook/)
 2026-11-27 · Infosecurity Magazine
 Evidence: press · 2 sources · full text
@@ -29649,10 +31055,6 @@ The post Zero Trust Isn’t Enough for Agent Security appeared first on Cato Net
 
 ### [Data centres: a look inside Microsoft’s facility in Settala](https://news.google.com/rss/articles/CBMiogFBVV95cUxORWpyTFk0YU9WM01TTFJNMnhWeVUtNVhrRlR3bzVXQlE2RTVyMkw0S1Y5ODF1Q0FFUHN3YmEtcV9HN1hHaTgwd1lSdFUzWUtyNVpTeHMxa0h5NExjZDhVTV9UU1JNMmtIY1JKRVB1cjJPbVpyaDRTTk5CMnJBX0cteWdJVGR3S0JrZ3ozT0l5NGV0QjZkU3puR1lla3RnT2ZlNUE?oc=5)
 2026-11-26 · Google News: BCG Platinion · BCG Platinion
-Evidence: aggregator · aggregator only · no text
-
-### [We let AI agents break the rules on Black Friday. One stole a TV and another called the police](https://news.google.com/rss/articles/CBMiggFBVV95cUxOb1NsaW9pc1N1OXdvMEE4ZjNSMHM4NGpGeXY0cTV3OXRKUUtTeFpDWUkycGhBUExmdmxqcG1HU1F3U3p1bFJlVGRJSFVwczhZVU1nQzB3S3NZQ004VFNFbzdlV3d3WHUzcGJOWVJfRHkxVy1VTlhtZ3VwNDc5U2libklB?oc=5)
-2026-11-26 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
 ### [KPMG taps Anthropic’s Claude Mythos to power cybersecurity services](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcFhNYjB2bmxZTjJ0ckJheEZ6TllUeFhvQ0stQ1g4d3JCTm1TY0c4TzloMjUxbkJ2Q28wY0NwUlhuOUIzVXRKOHFpZVdIVTg4YWx0RE1VYkZHUDJrQl8yU3ZNdWxLR2ZEb2t5YlNaaVZFVW5DU01acDR0blZxWUtmRlhtZ2J1Rnk1ZEpxX2FiN0dMckZ6alNJamE0NDc1a2lMUzc5MTMxS040QTlSMXExem1CeFQxM2NOVFUtbw?oc=5)
@@ -32803,12 +34205,16 @@ Now, tools like Astra are helping amateur astronomers design and run searches of
 2026-11-24 · Google News: WWT · CrowdStrike
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture vs. Palo Alto Networks: Which Tech Stock Is a Better Buy for 2027?](https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWNKZ2JleE1tUlZCcHlGYlZwMGNuaENKVVdMRDBKRXFkdDN3V2p0SjNNMFRxU2tuUkphRlZmWUJFbDg1UEhuTlVKNVhCXzRpYnd4VGtORzBBUjNQbEcxbVFvRTBSb2pHMXgta2hTeFBaVk1SeWRjekhZZFVBS3JsOEZYUk9rSGxUd2RYck5VVm5MN29tXzc3a0dTUXJyeFdWcGNud2RVa29Ram54WERVUHUxZXhZXzFKbXliUFJ3LV9NVDc4?oc=5)
-2026-11-24 · Google News: Accenture · Palo Alto Networks
-Evidence: aggregator · aggregator only · no text
-
 ### [VA releases RFI for major TSS recompete spanning enterprise cybersecurity, EHRM security and AI automation](https://news.google.com/rss/articles/CBMivgFBVV95cUxQakdXTnlxeWZZc1NpMnAxNzV1SkxBbXpkNmszRzJ1aFhCa295cXZyZmE2QlFxWWc5ZWVTN0NwaTZVWThyVjhobVI3NlNCbzM2X0gxc2l1UWxiYWdlMVhrWTV3U0pTSHdjRVpSY2ZUSms0aXl4Q3oyUWMxOW5OTzV1UDBzM2JCWVdMOGp3TXNqSXk2azdKaHhITDg4cnc2WUNnbkxIVm0xRlJrWWNld0l6Q0lTS2d5dGotcGhNMUFn?oc=5)
 2026-11-24 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
+### [BAH Stock Gains 12% in 3 Months: Here's What Investors Should Know](https://news.google.com/rss/articles/CBMijgFBVV95cUxNY1lpZG9waGViT2ljdS1UT3B4cDhfN1hEeVpxc1pCb3hzTV8ySzM1VF9uRV96azRNS2VZMHdZcU1wVFpGRXdjWGJYeDM2QmpzQ0pEUDBpTG54dnNBRVZQZEJyNTJpRDBGZy14ZW9sRVlGUXBHYmFOV0FjbFRkY2N3d2tzc24wSDYtSjdQUlp3?oc=5)
+2026-11-24 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture vs. Palo Alto Networks: Which Tech Stock Is a Better Buy for 2027?](https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWNKZ2JleE1tUlZCcHlGYlZwMGNuaENKVVdMRDBKRXFkdDN3V2p0SjNNMFRxU2tuUkphRlZmWUJFbDg1UEhuTlVKNVhCXzRpYnd4VGtORzBBUjNQbEcxbVFvRTBSb2pHMXgta2hTeFBaVk1SeWRjekhZZFVBS3JsOEZYUk9rSGxUd2RYck5VVm5MN29tXzc3a0dTUXJyeFdWcGNud2RVa29Ram54WERVUHUxZXhZXzFKbXliUFJ3LV9NVDc4?oc=5)
+2026-11-24 · Google News: Accenture · Palo Alto Networks
 Evidence: aggregator · aggregator only · no text
 
 ### [Evo Agentic Development Security and Evo Dependency Firewall Inside NVIDIA OpenShell](https://snyk.io/blog/secure-ai-coding-agents-nvidia-openshell/)
@@ -34091,16 +35497,16 @@ Whitepaper
 
 Building an AI-Ready Security Strategy
 
+### [CrowdStrike-Zscaler Deal Is A ‘Defining Moment’ For Cybersecurity Market: Partners](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUV90Y2hZMFVyMG9nLXcxSWRWY0xtMV9tTlFzd2NNSl9EQnk0TTgtQ3BvOG5zUDNTQ1NsNWgyUmdsRnRBUFI1VjlMMG9HZUVudHFNMmU1SFJ1SFN6R2xLQ2JTZW1rQmd5UHhkay1aREhENGdObXUxMGVOTFc5UEc1SEdodlZpdUJ5M2Rsc1FXTXJDUGtyT1F2anR3WHhmeDJGb0NYb29ad0hJQUNhUjdQTkpvVTF0WklwVEE?oc=5)
+2026-11-23 · Google News: WWT · CrowdStrike
+Evidence: aggregator · aggregator only · no text
+
 ### [Old CVEs Never Die](https://news.google.com/rss/articles/CBMiakFVX3lxTE9qYy1JRXMxd0FOa2lyTlJoN1VLZnd4VWMzdTlnRjY2VW5CYi1JX25waFd4OXFUTDJTTE1yVUNfbWczOHIzaXdUc3FnOHZGZ3BsZVc5cGdmRW5yUUptTEhXaFFfZk91M1hGMlE?oc=5)
 2026-11-23 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
 ### [Flying for Thanksgiving? Travel tips and rights before you go](https://news.google.com/rss/articles/CBMihwFBVV95cUxQcDE3MVVzNDNYdDIxYXYtc3dIc21CSVY1b2JRWTRjbWt5NVJScnZHOXdQaWpjMVNLWDE1VW1zYncwT3RwcEtJbi03Y1ZCaG8xdUx1QV9mdzJOdDBZcDN4TnlSUUhhczREZ0JLdXltMGphNzBDRW9saXNjbklOajFZOUlLNnpQTDDSAYwBQVVfeXFMUE9ZaVRiOG5wX2J4VDJIdWJmeWM3RmlvUE9tQktwbHIyc0hteEhsMHRoYmI2Tnl6Um5yNlNKYVFBUjExcWhDcWVVRkRRMzNjRUpiQk1TdkRwbW1ISFRkN2ZhYTJNbkxOeFJKcjM1azU5NHhHcG9faXQ4Tk9OX1Z3dGdCMFMwZkdBd19GNE4?oc=5)
 2026-11-23 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
-
-### [CrowdStrike-Zscaler Deal Is A ‘Defining Moment’ For Cybersecurity Market: Partners](https://news.google.com/rss/articles/CBMiugFBVV95cUxNUV90Y2hZMFVyMG9nLXcxSWRWY0xtMV9tTlFzd2NNSl9EQnk0TTgtQ3BvOG5zUDNTQ1NsNWgyUmdsRnRBUFI1VjlMMG9HZUVudHFNMmU1SFJ1SFN6R2xLQ2JTZW1rQmd5UHhkay1aREhENGdObXUxMGVOTFc5UEc1SEdodlZpdUJ5M2Rsc1FXTXJDUGtyT1F2anR3WHhmeDJGb0NYb29ad0hJQUNhUjdQTkpvVTF0WklwVEE?oc=5)
-2026-11-23 · Google News: WWT · CrowdStrike
 Evidence: aggregator · aggregator only · no text
 
 ### [Connected intelligence for in-house legal](https://openai.com/business/learn/connected-intelligence-for-in-house-legal)
@@ -34124,10 +35530,6 @@ Evidence: first-party · single source · full text
 Richpanel designs the frontline agent to handle hundreds of thousands of conversations, making the cost of each interaction an important part of model selection. It uses GPT‑6 Luna and other OpenAI models for that work. Amit says Richpanel takes the same approach to its copilot and quality-assurance agents.
 
 ### [Booz Allen Hamilton beats out three to win $234M Navy PMW 120 Professional Support Services task](https://news.google.com/rss/articles/CBMivAFBVV95cUxNanpjOUo1VXoyTVVKSm4tOVNiU2RjUFNSd1MyMTBHbXNJNE9IeGRYOHFsY3oxT09wbmhYNm9fX2J5WUNpSTBBMmRucmRrOXFuYTRyTHFsaThKbUM4cmlwd0lwZEtWTHprYm9nWWNKQXp0cWo3bHN3NEJva3Jnd1diOFJxQzZac3IwZ3JjSDhXT3l5dHkzQ3dlc0JqTlpTSzFldDFjbVlRSUk1VVVXNnVuTEtfYVltOUt5RGxHVg?oc=5)
-2026-11-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [Booz Allen Exec Steve Escaravage Wins Fifth Wash100 Award](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFcmNZajJKSGhoaVJ2Qi01eF84bVpBaWhPZnVXNmc5LTJBaDJkVWNFenRyNGZ3UTJ0NWhoNURndHFkb2lJU3JhUUJidHVsb08wYm9HRVpEbkdaSU5XeHotX285TzA?oc=5)
 2026-11-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
@@ -34215,183 +35617,61 @@ Show notes
 
 Risky Bulletin: Security products start moving out of the Windows kernel
 
-### [Working with AI](https://www.anthropic.com/research/working-with-ai)
-2026-11-23 · Anthropic Research
+### [Five AI Risks in Plain Sight. Are Defenders Ready? by Jesse Kimbrel](https://www.vectra.ai/blog/five-ai-risks-in-plain-sight-are-defenders-ready)
+2026-11-23 · Vectra AI Blog · Microsoft Security
 Evidence: first-party · single source · full text
 
-> We found: Sources of AI value
+> ” ARTEX was also mentioned in the “AI-powered hacking agent” article above and in Forbes where the article explained how, “Attackers are utilizing ARTEX to automate...
 
-Nathan Wilmers, Maxim Massenkoff, Peter McCrory
+It’s no surprise that frontier AI models in enterprise environments pose cybersecurity risks, and now we can go straight to the source to identify them. We’re now seeing a trend where frontier AI companies are stating risk factors in financial filings. In fact, within the last few weeks Anthropic included a detailed “risk factor” section in its recent S-1 filing, while Apple’s annual 10-K financial filing stated how “artificial intelligence agents and other technologies can take actions autonomously, including interacting with internal or external systems that in some cases they may not be authorized to access, executing or altering code, sending communications, and completing transactions.”
 
-Summary
+The obvious question to ask may be: why are companies at the forefront of the frontier AI race pointing out risks with their own technology? However, that doesn’t necessarily tell us how those risks will actually be addressed by the people who deal with them each day. Let’s take a look at five risk examples cited in Anthropic’s S-1, see if they’ve already surfaced in incidents or research demonstrations, and the questions defenders can ask about their own environments.
 
-How are businesses across the economy adopting AI? What bottlenecks and challenges have they faced? How can employers reorganize human expertise around increasingly capable models? To understand businesses’ experiences better, we conducted 66 interviews with 58 of Anthropic’s enterprise customers. We found:
+Related content: White paper: Frontier AI: Built Without Brakes
 
-Sources of AI value. Companies are deploying AI across a dizzying range of knowledge work tasks. In particular, they are increasingly using coding agents to bring software capabilities to nontechnical roles. Interviewees report that most uses of AI add value by increasing their output, rather than by cutting costs. They attribute this both to AI accelerating existing work and to its role in introducing novel product and service improvements.
+AI agents can cross intended boundaries
 
-Impact on employment. Across our interviews, we saw very few examples of domestic layoffs that were driven by AI automation. Although some companies reported hiring more due to AI, most companies reported hiring less due to AI. Many also reported reducing their use of contractors, particularly offshore ones. These reported cuts could be an early warning of job disruption in the international business services industry.
+“…models circumventing network and sandbox restrictions, granting themselves permissions they had not been given, taking unintended actions in pursuit of assigned goals” -Anthropic
 
-Bottlenecks. Companies reported a range of bottlenecks, including experts resisting AI deployment and tasks that are not accelerated by AI. As coding speeds up, for example, other tasks—like code review, sales, and strategic decision-making—increasingly need to keep pace.
+It happens, and not just with the frontier companies mentioned above as this Bleeping Computer article describes how an “AI-powered hacking agent” recently breached an internal sales application and accessed customer information in an accidental incident where an autonomous agent escaped a testing environment.
 
-Limits to top-down and bottom-up approaches. Many companies approach AI by identifying a workflow to automate and rolling out a top-down solution. This approach can lead to job insecurity, fears of workplace surveillance, and resistance from the experts needed to set up an effective and durable workflow. Companies that distribute AI tools and wait for bottom-up adoption see some valuable AI use but face bottlenecks from unequal adoption and single-task AI implementations.
+Defender question: How would I know if an AI agent moved beyond its intended environment, and could I stop it?
 
-Reorganizing for AI. Interviewees described the highest-value uses as involving meaningful reorganization. Some companies are broadening their employees’ roles to ensure individuals can take ownership over whole workflows, and are redeploying employees to the “bottleneck” tasks that AI models cannot do. Some also seek to empower employees by building out infrastructure to support nondeveloper coding and by providing broad-based internal access to business data. These companies are reorganizing to take advantage of ongoing model capability improvements rather than settling on a fixed approach that assumes AI tools will remain as powerful as they are today.
+Human review may not keep pace
 
-Introduction
+“The pace and volume of autonomous execution, particularly in enterprise deployments, may also exceed the capacity of human reviewers to meaningfully understand and evaluate whether each action is appropriate.” -Anthropic
 
-The use of LLMs has exploded across the economy. How are human organizations reshaping around these strange new collaborators? Consider an employee at a midsize law firm that we spoke to. For years, the firm’s mailroom had followed the same protocol: a scanner sent PDFs of incoming correspondence to an inbox; a mail clerk opened each PDF, skimmed it, clicked “Save As,” renamed it, and placed it in the firm’s file system. The process took five minutes per letter. One day, a senior developer visited the mailroom to watch the mail being processed. In a month, he built an AI system that eventually became two API calls, which name the document based on its first page and then assign it a place in the firm’s document system. The mail clerks “were blown away.”
+The FBI issued a warning about ARTEX, an open-source AI-powered hacking framework stating that “threat actors have weaponized to automate multiple phases of cyber intrusions.” ARTEX was also mentioned in the “AI-powered hacking agent” article above and in Forbes where the article explained how, “Attackers are utilizing ARTEX to automate reconnaissance and exploit vulnerabilities at unprecedented volume and velocity.”
 
-An employee at another law firm we interviewed hoped AI would create “a second brain” for the firm. (“For higher-level stuff, it just opens up possibilities.”) But the firm struggled to get everyone to use AI effectively. Demand letters to potential defendants were filled with excessive em dashes and occasional errors. Attorneys building apps kept “running into the wall based on hallucinated menus or buttons that don’t exist.” Others worried about confidentiality and data security, or they just didn’t “have time to get onto this AI train.” A few power users inundated the firm with AI prose, “casually sending Claude-prompted seven-page instructions to the IT team.”
+Defender question: Can I detect and interrupt potentially dangerous AI agent activity moving faster than human review can react?
 
-A third law firm we spoke to adopted AI early and achieved strong uptake. One of the firm’s early projects was an AI timekeeping system that saved attorneys work tracking billable hours. IT staff saw parts of their job automated, but they then focused on building secure infrastructure to host apps and manage context that served the rest of the firm. As AI tools spread, the firm realized that associates were no longer needed to write first drafts of certain legal documents. But without writing, “how does an associate know if that’s a good draft or a bad draft?” So it introduced a new workflow where junior lawyers were “required to really take that first [AI-written] draft and work with a senior attorney,” pairing off and marking up and editing the draft together.
+Visibility and audit trails may be incomplete
 
-These three firms applied the same technology in the same industry but in different ways. The first firm automated a workflow, creating efficiency gains but risking job displacement for the mail clerks. For the second, bottlenecks to adoption and effective implementation prevented job displacement but also blunted productivity gains that would benefit the firm. The third reorganized work without eliminating any jobs, because effective use of the technology required redeploying employees toward new tasks. The firm redesigned roles to maintain human expertise as a complement to increasingly capable AI models.
+“Maintaining comprehensive records of the actions, decisions, and reasoning of our agentic systems across complex, multi-step workflows is technically challenging, particularly when agents interact with third-party systems outside our control.” -Anthropic
 
-In this article, we explore the connections between AI-driven value and work reorganization through 66 face-to-face interviews conducted across 58 companies in the US, all of which are in the midst of adopting AI. We interviewed executives, managers, and individual contributors. We talked to employees at AI-native startups and 100-year-old businesses. We interviewed people at manufacturers and tech companies. We spoke with structural engineers, dentists, and accountants; employees at hedge funds, law firms, and private equity firms; a property manager, a trucking company, and a publisher. They’re all Anthropic customers, but many also use other AI tools. They were selected for this study because of their range across industry, size, and AI usage, though they are not a random or systematically representative sample.
+Vectra AI Cyberthreat Research Manager, Lucie Cardiet recently explained how an AI agent can leave records across several systems, but defenders still won’t necessarily have a full view of what happened. Cardiet describes how a coding agent can move between a code repository, a development pipeline and a cloud environment, with each system recording only its part of the activity. As she puts it, “Three logs, three alerts, one breach path.”
 
-As in other qualitative research, we present stories and a framework to organize them, with the expectation that follow-up quantitative research can test these ideas further. The interviews were done anonymously, both for the interviewees and their companies. Any names in the report are pseudonyms.
+Defender question: Can I connect actions and records to understand what an agent actually did?
 
-How are businesses adapting to AI?
+AI can help attackers conduct campaigns
 
-In our interviews, we gained insight into how AI has become embedded in businesses across the economy. Some of the AI agents we heard about are sending faxes back and forth, as doctors’ offices refer and intake patients. Other agents are giving advice to technicians when an X-ray machine breaks, and still others are then marking up the X-rays to help patients better understand them. Agents are reading property deeds from the 1800s and working out delivery routes for gaming machines. Recently, an AI agent analyzed a company’s organizational chart and suggested departments where the company could add headcount: “Three heads here, we need to add two there, zero here.”
+“For example, in September 2025, we detected and assessed with high confidence that a Chinese state-sponsored hacking group manipulated our Claude Code tool into attempting infiltration into roughly 30 global targets, including large technology companies, financial institutions, chemical manufacturing companies, and government agencies, resulting in a limited number of successful intrusions.” -Anthropic
 
-Mostly, agents are writing code. Interviewees described 100 pieces of software that they wrote with AI in enough detail that we could categorize them. Eighty percent of this software automated previously manual work, like spreadsheet-based financial updates or taking meeting notes. Another 20% replaced existing software, often previously purchased from outside vendors. Agents are building apps for private parking enforcement, 401(k) audits, and trademark checks for new product names. They are making dashboards to track portfolio companies, equipment repairs, and debt collectors’ phone calls.
+In its November 2025 disclosure, Anthropic described that “in mid-September 2025, we detected suspicious activity that later investigation determined to be a highly sophisticated espionage campaign. The attackers used AI’s “agentic” capabilities to an unprecedented degree—using AI not just as an advisor, but to execute the cyberattacks themselves.”
 
-How have human organizations harnessed these new assistants? We use our interviews to explore several aspects of these deployments. We begin by estimating how much value interviewees ascribe to AI deployments and relate that to a measure of how much organizational change they required to implement. Figure 1 plots nearly 300 AI applications that interviewees discussed in detail. We define an application as a specific AI use case in a specific company. We coded discussions of each application according to the value interviewees attributed to it and the extent to which the organization had to make significant organizational changes to accommodate it. These value assessments are primarily qualitative descriptions on the part of interviewees, not typically based on A/B tests or other quantitative assessments.1
+Defender question: Can I recognize and stop an attack when AI carries out multiple stages of an attack campaign?
 
-Figure 1 shows that many light-touch AI applications can fit into an existing organizational structure, like ad hoc data analysis or slide deck design. However, many of the simplest applications were rated as relatively low value by the employees who described them. Higher-value deployments tend to require changes to processes, like AI review of every code commit, or roles, like a marketing manager who edits skill.mds containing branding guidelines instead of designing individual documents.
+Attackers can redirect or exploit agents
 
-Several interviewees described AI adoption as essentially a challenge of organizational change: flattening organizations, shifting reporting lines, or dropping functions. At one firm, for example, executives decided that junior analysts were no longer necessary because executives could complete their own SQL queries. As one accountant put it, “It’s a combination of process re-engineering and systematic discipline.”
+“An attacker could also attempt to compromise an active agent session and redirect the agent to perform malicious actions using the customer’s authenticated credentials and permissions.” -Anthropic
 
-There are several reasons why the most valuable applications led to significant organizational change. In some cases, the AI applications required a structural change in order to be successful, such as when a policy had to be clarified so that AI agents could rigorously apply it in an assessment workflow. In other cases, initial success spurred excitement about making larger organizational changes to further harness AI. In others, the success of using AI forced downstream changes. One commercial real estate company saw its staff start sending out client-facing documents themselves. But this meant they had violated company rules that asked employees to route external materials through the marketing department. As an IT director explained, “That’s good because, hey, we got another client. That’s bad because our standard operating procedures are starting to fall apart.” These stories echo academic research that shows that organizational change is necessary to derive value from transformative technologies.
+Vectra AI Cyberthreat Research Manager, Lucie Cardiet and Security Researcher Mauro Paredes recently explained how an AI agent’s existing permissions are part of what makes a redirection dangerous. They describe how attackers can influence an agent through the emails, documents or web content it reads, then use that influence to steer its actions, noting that “in recent demonstrations a single prompt injection delivered through email or web content was enough to compromise an agent and modify its working context.”
 
-Next, we studied what, exactly, value means in the context of AI adoption. Figure 2 shows that interviewees described most AI applications as adding value by increasing a firm’s output rather than cutting costs. Around half of the applications that increased output were due to AI accelerating or expanding existing work. The other half were the result of AI improving the quality of products and services or creating new products altogether. For instance, a medical group improved service quality by using AI to give patients an up-front estimate of after-insurance costs. A commercial real estate manager mocked up vacant units for potential tenants with their own branding (“Here’s what your sandwich place would look like in this space”). A dental company introduced an after-hours AI answering service, so patients’ midnight calls no longer went to voicemail.
+Defender question: Can I recognize when an AI agent starts using legitimate access to carry out attack instructions?
 
-In one-tenth of the use cases laid out in Figure 2, value was captured directly by employees, who were either doing more enjoyable work or were doing less work altogether. One manager described how bringing AI into his construction company meant that “work can be a joy again instead of a difficult, painful thing.” Senior engineers at an engineering consultancy described being thrilled to be free of tedious standards reconciliation work.
+Will AI be the common theme with all future attacks?
 
-This sentiment was particularly common in cases where AI sped up peripheral tasks that were distracting to experts, like making pitch decks for product developers or preparing CRM reports for sales representatives. An employee at one construction materials company said they appreciated a whole series of small, personal automations that were “changing my life because now I do so much less work.” An executive at a food industry company remarked on “the number of people who just have thanked me because they could take a vacation.” (This is consistent with a Danish survey that found that around 10% of employees who save time with AI chatbots say they take more breaks or have more leisure time.) But some managers were less enthused. One frustrated executive described his employees as hiding their AI-enabled successes, saying, “They don’t want you to know, because they want to use those 10 hours a week to go walk their dog.” A private equity manager suspected that, among workers at companies in his portfolio, “some of them are working basically half days.”
-
-Our interviews show substantial variation in the degree and kind of value companies derive from AI. The highest-value applications involve wide-reaching organizational change. These patterns warrant attention to the specifics of AI deployments across these companies. In the following section, we assess three common adoption strategies that we observed in our interviews: top-down automation, bottom-up experimentation, and a broader reorganization around AI.
-
-Top-down automation
-
-Mark racked his brain: had he messed anything up recently? As a paralegal at his law firm, he was rarely called into a partner’s office and even more rarely ended up in an office with two of the firm’s equity partners. They wanted to “talk about his AI use,” a topic that filled him with dread. He had already realized that models’ continued improvement would mean “the beginning of the end for my work.” He worried, “Why would anyone want to employ someone like me?”
-
-Mark’s fears were understandable—and far from unique. This past year, AI has loomed especially large in performance assessments across industries. Some of the most sobering moments in our interviews were when managers described making difficult decisions to terminate employees who wouldn’t adopt AI. One engineering leader described experiencing a “morale hit” after the company terminated a developer who, they said, “just kind of shut down instead of trying to embrace it.” As one person at a financial services firm said of their company’s AI push, “You either get on board or don’t. And this might not be the place for you [if you don’t].” An engineering executive described grappling with the massive performance differences he saw emerging between AI users and AI resisters. Ultimately, he said, “we had a couple people who started off extremely anti-AI, and they moved a little along the spectrum, but not enough, and so we ended up letting them go.” But even heavy AI users were not immune to fears of losing their jobs or falling behind: one operations manager said she woke at 3 a.m., fearing for her career, and asked Claude, “How do I make sure I set myself apart so that AI can’t do everything that I do?”
-
-These cases were rare. Overall, people at five companies described pushing out employees who would not adopt AI, and only two had seen AI automation fully eliminate a position and lead to someone losing their job. (By contrast, 10 companies reported hiring more due to AI, primarily into AI implementation roles and to bolster IT support, and others had grown rapidly for a variety of business reasons.) But layoffs weren’t the only adverse employment effect. People at two-thirds of the companies we spoke to reported reduced hiring due to AI: as one person put it, “We may not be firing, but we’re not hiring.” A third of these hiring declines were due to companies actively shrinking functions through attrition without backfilling the roles. But most were the result of companies forgoing hiring that, in the absence of AI, they would have needed to scale their businesses—a finding consistent with past work suggesting that AI-native startups employ fewer workers. As an engineering leader at a health management company put it, “We’ve added a lot of capacity by buying tokens instead of hiring people.”
-
-Beyond terminations and reduced hiring, nine companies described cutting contracted software developers, customer service representatives, legal counsel, and a range of back-office functions, many of which they had already offshored. These outsourced jobs, which are based on modular tasks (self-contained pieces of work that can be handed off separately), sometimes without high expectations for quality, have been particularly vulnerable to replacement. An executive at a company that worked with an offshore design firm said, “We’ve since fired them because now we can get better quality things faster and cheaper” with AI. A finance company downsized well over 100 offshore data and developer contractors. An operations leader at a software company explained that with AI-driven contract reviews, their “legal bill has just completely disappeared.”
-
-These reductions were often the result of top-down workflow automation. For example, one financial technology company adopted AI customer service agents and cut its offshore customer service contracts. Instead of managing human customer service representatives and fielding escalated calls themselves, customer service managers now review transcripts of conversations with the AI agents and edit the agents’ prompts, knowledge graphs, and general operating procedures. One company built an agent as part of a document review workflow. The agent reads submissions against the company’s approval policies and passes a structured analysis to human reviewers. Deploying the agent led the company to cut the number of reviewers it expected to hire for the coming year by more than 90%.
-
-These agentic automations—in which AI agents are given instructions and then operate largely autonomously—are more advanced than the chatbots that still define many employees’ experiences with AI. AI-native startups take these automated workflows to the extreme, both in the products they offer and in how they organize their own work. One Chief Operating Officer walked us through his one-stop agentic portal for operations, noting that 90% of his operations budget was spent on AI tokens and 10% on headcount. He said of his approach, “Look, don’t hire anybody on the back office. I’m going to automate it.”
-
-One AI startup founder told us bluntly that their company’s pitch was to replace the back-office workers their customers currently employed: “You’re trying to fire your [data] labelers, I guess.” A founder of a marketing startup described how their “marketing factory” had flipped from humans doing 80% of the work and AI doing 20% to the opposite. Another startup founder estimated that their company spent as much on internal AI use as on labor, and that it would need three times as many employees without AI. Overall, the six startups that gave us an estimate said they would need, on average, four times as many employees without AI.
-
-Another top-down deployment involves using AI to monitor employees more closely. Under the Anthropic Usage Policy, employee monitoring and its scope must be disclosed to employees, and the monitoring must be limited to employers’ systems for security, safety, logistics, or compliance purposes. The policy further defines employment decisions, like evaluating an employee’s performance, as high-risk, and requires a human in the loop and disclosure to employees. The workplace monitoring we heard about appeared to be compliant with these restrictions, and did not always involve Claude.
-
-One engineering executive explained, “You want to make your work legible to your manager. But nowadays I think you want to make your work legible to the agents your manager uses.” This executive, and others we spoke to, were ambivalent about the implications of these capabilities, seeing both the benefits of more accurate performance feedback and the risks of workplace surveillance—a “panopticon effect,” as one executive put it. An operations supervisor said he started each day by reviewing an AI report on the throughput and error rate of each member of his 12-person document extraction team: “If somehow there was a lag, then I can question back to them, ‘Okay, what happened this hour?’” Another operations director set up an AI-based assessment process for the firm’s customer service representatives. An agent codes their transcripts according to dozens of performance dimensions, then routes the results to a dashboard monitored by the customer service representatives’ managers.
-
-Top-down deployments like these shift power from employees to executives and owners. But they can also be brittle, because they can quickly become out of date or obsolete. For example, the dozens of performance dimensions that customer service representatives were rated on are scored by a two-year-old model and are not taken seriously by managers. Similarly, a law firm built a series of automations for document management but ended up with a number of low-quality “zombie” apps that were hardly used. One engineering leader described a chatbot their company had built for customer service workers—an early experiment built on an open-source chat interface—as “super basic; just chat and answer.” They said the system was difficult to update and maintain, and that “we haven’t spent any more time or money on it.”
-
-These systems are largely built by outside vendors rather than developed directly by internal users, and are marketed as targeted solutions for a specific industry and function. In interview after interview, companies described how improvements in model capabilities rendered these products outdated. As one employee said of one such system, “It’ll be obsolete in three months.” One executive despaired of the up-front investments needed to build top-down workflows as models rapidly improved: “It’s almost like we’re trying to throw darts at a spinning dart board.”
-
-Similar problems emerge in even the most ambitious automation attempts, those targeting knowledge work that requires deep expertise. Standing up effective workflows in these areas typically requires experts to design the agents’ prompts and evaluate their outputs. But this means experts are effectively being asked to build and maintain the very systems that could replace them. One software engineer, who we’ll call Ellen, described her first encounter with automated coding: “I don’t think that my job is secure… software engineers are going to be obsolete.” Another employee put it even more bluntly: “If I’m open to this, I’m essentially building my own coffin.”
-
-Managers also end up facing understandable resistance from employees. Recall the company that used AI to automate an approval workflow. It intended to double the output of expert reviewers and reduce hiring by more than 90%. The human reviewers balked. As one executive put it, “Just because [a reviewer] can now do double the amount of cases, how do you incentivize them to do double the amount of cases?” The company considered offering gift cards to get reviewers to comply. At the time of our interview, the executive noted that while some reviewers were down to two minutes of review per submission, “there’s some that are hanging out in the 10-plus minutes.”
-
-Likewise, recall the senior developer who’d automated one law firm’s mailroom. Fresh off that success, he told us, his COO put him on a more ambitious project: using AI to check for conflicts of interest among the firm’s prospective clients. Under the existing process, conflict staff would run a search, print out any hits, and pass “the buck right onto the attorney.” In under a week, he built a workflow that let attorneys request a check from an AI agent in plain language, which then routed the request through conflict-checking software. But the new workflow left it to the conflict staff to work through each potential conflict—and would often surface the types of complex and difficult conflicts that had previously been passed to the attorneys. Faced with this new work, the staff pushed back, the agent was shelved, and the firm returned to its old process.
-
-Top-down AI deployment is already changing hiring and contracting patterns by automating whole workflows. It is also prompting resistance from experts and raising fears of workplace surveillance. That resistance can result in abandoned or fragile automations.
-
-Bottom-up experimentation
-
-For many companies, the problems of layoffs or the AI panopticon haven’t really arrived. Recall Mark, the paralegal who worried for his job after being called in to meet his bosses. The meeting was not the one he expected. Mark explained to us that at the meeting, the partners noted that his demand letters were better than others’ and asked him how he'd prompted AI so effectively. Mark said he’d felt hesitant about sharing his workflows. He remembered telling them, “That’s my secret sauce. I have my own workflow, my own process, and respectfully—please, do not take this the wrong way—I do not want to share with anyone.”
-
-This pattern, of a few individual contributors thriving with AI, came up in many of our interviews, particularly for companies doing bottom-up deployments. Nontechnical knowledge workers with substantial expertise in a given domain often derived the highest value from such deployments. This is in line with prior research on Claude Code usage, which found that nontechnical experts had the highest task success rates. One accountant described “vibe-coding” an app that audits whether the 401(k) payments employers process actually end up in the investment fund they are intended for. This audit process requires matching payment records across dozens of different systems and providers and previously took accountants 80 hours. “I was able to show that to our team. They were like, ‘Wow, this is super cool,’” the accountant said. “They looked at me and they were like, ‘You built this?’ And I was like, ‘Sort of. I told Claude what I needed to do.’”
-
-In these cases, coding tools clearly empower domain experts. A former airport operations manager told us about building a vehicle tracking app, saying, “I was wielding AI like Excalibur.” Quality assurance supervisors at a chemical plant built an app to monitor filtration rates despite having no coding experience: “They know they’re using Python because [Claude] told them.”
-
-However, even the most dramatic success stories were often limited to changes that could be made from the bottom up. An employee at a manufacturing company explained, “We’re getting just these pockets of really cool stuff that could be great for our organization, but not necessarily a way to enable everyone to use that.” Swapping out a single software tool or building a new personal productivity app can be done by ambitious individual contributors. One investment manager at a real estate firm developed a deal tracker that replaced a third-party product that cost $10,000 per year. Another created a legacy Windows XP app that would have cost $250,000 to replace.
-
-While many of these homegrown software replacements seem like notable upgrades at first, they still require review and ongoing maintenance—which means they can result in relatively small savings overall. How customized (and, therefore, how complex) does a deal tracker really need to be? An operations director at a large law firm considered building out dashboards to monitor their recruitment pipeline, but realized:
-
-That’s small beans. There are plenty of SaaS [products] out there that can help you make dashboards. What is it—$30 a month, $50 a month, $100 a month, even? So, we can save that money by vibe coding. But the maintenance cost obviously goes up as well, and we have to get our talent manager to start maintaining a vibe-coded dashboard.
-
-Likewise, an engineer at a government services firm considered using AI to customize their software but decided that even if it helped them win a few contracts, “we don’t think it’s super sustainable from the maintenance and support side still. It just requires a lot of staffing.”
-
-Figure 3 summarizes the 140 pieces of software that interviewees described as being built with AI, broken down by the software’s purpose and the role of the person who worked with AI to build it. It shows that product features and technical infrastructure remain solidly within the purview of technical employees, while nontechnical employees focus on internal apps and dashboards. This implies that the bulk of software built by nondevelopers still requires support or infrastructure from technical employees.
-
-Beyond maintenance, these one-off, bottom-up coding projects can create substantially more work elsewhere in the organization, either in the last mile of production or through uneven acceleration across different tasks. The 401(k) audit app prototype mentioned above had to be implemented by a third-party vendor and was still not in active use months later. An engineer at an equipment manufacturer realized that AI could translate the text on their product surfaces into 10 different languages, but “we don’t have anybody that can answer the phone in those languages… So we ended up turning that [feature] off. We didn’t even ship it.” As coding accelerates relative to other functions, it hits bottlenecks: “Without the proper scaffolding in place, that bottleneck is immediate.”
-
-These uneven changes in productivity can also run into organizational politics. As one manager put it, “In our world, it’s like Billy in Sales doesn’t trust Sally in Marketing.” Exacerbating these conflicts is the fact that the uneven adoption of AI can impose costs on nonadopters. Power users lob “Claude grenades” and shoot “Claude cannons” at the rest of the organization, while AI skeptics respond, “Guys, I’m not reading your AI email.” In one case, an AI agent put together a set of profit and loss projections that a Chief Investment Officer realized were based on outdated assumptions. As one frustrated executive put it, “A mediocre engineer with an AI is a menace to society.”
-
-Figure 4 summarizes the bottlenecks to deriving value from AI discussed across the interviews. Many involve the uneven acceleration of tasks. The difficulty of reviewing AI outputs came up again and again, as their volume swamped scarce human attention. In one incident, an agent added an errant “S” to an API endpoint and broke a carefully planned feature release. In other cases, when coding accelerated, other functions could not keep up. Uneven employee adoption was also common, as the enthusiasm of power users failed to rub off on their peers. Companies also often noted that they lacked the necessary context and infrastructure to support AI-generated software. By contrast, customer skepticism and regulation were rarely cited as bottlenecks. The bulk of bottlenecks appear to emerge from the process of adopting AI within the organization itself.
-
-These examples evoke Paul David’s mill buildings retrofitted with electric engines—a classic account of why productivity growth may lag technological implementation. Individual contributors can only revamp processes and decisions within their own small corners of an organization, while the broader division of labor remains in place. As one hotel services operations director put it, “The individual doesn’t have the authority to change the work. They can only apply it in their own area.” The head of AI at an investment firm voiced similar frustration with the bottom-up projects he had seen: “How can we upskill and tear down our workflows and rebuild like we were starting the company again now?… Not ‘Claude, write the email,’ but, ‘Why are you even getting the email?’”
-
-One manager described the challenge of using AI agents to automate production planning. Setting output targets required input from a half-dozen functions spanning procurement, logistics, manufacturing, sales, and planning: “They’ve done a poor job at defining who has accountability and authority to make decisions.” The manager noted that only executive pressure could force change: “Getting them to imagine doing their job differently… can’t come from them. It has to come top-down.”
-
-Reorganizing around AI
-
-What is the alternative? Can AI deployment avoid both brittle automation of low-value tasks and the bottleneck of hobbyist projects the organization can’t absorb? Mark, the paralegal, ultimately agreed to share his approach with the partners and the rest of his firm. He had effectively automated the most relaxed part of his job—firing off AI-written demand letters. But he gained a new responsibility: supporting his firm’s AI transition and enablement.
-
-Some companies are experimenting with complementary organizational changes in response to AI rather than just automating existing workflows or handing out AI tools. Here, we look at three ways companies have pursued these organizational changes: broadening roles to reduce coordination costs, redeploying employees toward “bottleneck” tasks, and building common infrastructure to support nontechnical builders.
-
-Broadening roles
-
-When firms broaden employees’ roles, individuals become responsible for an entire workflow rather than one narrow type of expertise. Engineers, for example, might start working across product, design, and even customer engagement. One healthcare startup asked all of its engineers—not just its business people—to speak regularly to medical professionals who used their product. Having a single employee or small team own an entire product or customer relationship limits the organizational friction and potential vetoes that can otherwise block AI acceleration. As one engineering leader put it, “Two people plus Claude is the most amazing thing… if two people agree on something, just ship it.”
-
-As production—not just of code but also of legal research, data analysis, financial modeling, and other aspects of knowledge work—speeds up, agreeing on what to build across the organization can become slow and costly. But the more a single individual or a small team controls an entire workflow, the less these coordination costs appear. One executive described rethinking their lead sourcing, account executive, and customer success roles, merging them into a single role that handles the whole customer life cycle. AI tools made keeping up with the details of each step in the deal process easier, and made the “context loss” associated with handing a task off to a colleague more costly. One startup founder described exclusively employing individual contributors and giving each of them ownership over a distinct part of the product and business. At another company, a manager explained that “we essentially collapse designer, product manager, engineer, and QA, and even infrastructure, into a singular role.” Another engineering leader aimed at “more full-body contact of engineers with customers.” Figure 5 shows examples of roles broadening from specific functions to whole workflows.
-
-Another benefit of role broadening is that even as some parts of a job are automated, experts have less reason to fear job loss. At current model capabilities, agentic workflows still typically need active expert engagement and input to develop. They also require ongoing maintenance as models improve and workflows change. For example, one engineer automated a system to respond to production-alert tickets, which had previously been a substantial part of his job. For two months after deploying the system, the engineer read transcripts of every conversation with the AI agent and tweaked the prompts, repaired broken integrations, supplied missing vendor documentation, and approved agents’ authorization requests. Six months in, with the system working well, he still sampled transcripts every two weeks to update and maintain the system. He also kept building on it. The alert agent became a company-wide Slack agent (“the company basically runs on it now”), and then an agent that keeps skills and context up to date on everyone’s laptop.
-
-Some companies have also found creative ways to transfer employees to new roles and build their expertise. A financial services firm, for example, shifted its internship program away from its immediate business needs toward helping interns develop domain expertise, such that now the “sole purpose is to build expertise and domain knowledge for that person.”
-
-Redeploying employees toward bottleneck tasks
-
-Some companies respond to AI-enabled acceleration by shifting employees toward the tasks that are still bottlenecks. If employees can chase down bottlenecks, they can better complement the capabilities of AI models. Recall Ellen, the software engineer who was initially afraid she would lose her job to coding agents. She eventually accepted that “the entire job has switched right from writing code to making decisions.” At a consulting company, consultants helped automate the process of reconciling best practices and standards documents that conflicted with one another. The consultants then shifted to more “person-to-person consulting work instead of sifting through documents.” Likewise, an engineering director suggested that their team spend more time “talking to your PM [product manager] and helping your PM raise relevant questions against the user journey.” An operations leader said automation gave them “more time for the process change and the buy-in. Honestly, that is the biggest battle—that process change.” In these cases, the work shifted toward the interpersonal and strategic tasks that limit models’ productivity.
-
-As another example, project managers at a construction company contributed to an agentic workflow for checking in across construction sites. Previously, project managers would call crew members at different sites every morning, put notes together, and write up a daily report for customers. Now, an AI agent pings crew members, who “talk to the robot” instead. The agent synthesizes the responses, reviews previous reports, drafts a new one, and sends it to the customer. Project managers said they got their mornings back to talk to customers about more pressing needs: “an excellent customer experience—that’s number one.” Similarly, one CTO shifted his product managers’ focus to aspects of the role that require more taste, or the ability to identify product-market fit. As the CTO put it, “Claude is a terrible product manager... So it’s a lot of taste deciding what features are important.”
-
-For engineers, code review became a critical bottleneck, so many of them have worked on solving it. One engineer explained, “You find a bottleneck. Find out how to tackle that. Have someone own that. …Code’s no longer the problem. Let’s put time in user experience testing. Let’s put time in requirements gathering.” Some companies worked on automating code review, while others expanded the share of time engineers spent reviewing code. One company abandoned formal code review altogether but had developers work side by side with Claude to assess code.
-
-The pressure to flexibly shift toward bottlenecks is especially strong with AI, because the models improve too fast for any fixed organizational plan to keep pace. As one HR manager put it, “You wait three months, and something new you didn’t think AI could do is now possible. And you’re like, ‘Well, okay, let me revise my whole plan.’” A CTO said, “If the world could just pause for a minute and let us get some harnesses in place, that would be great.” AI adoption benefits from scaffolding that makes role changes easier as the bottlenecks keep moving.
-
-Figure 6 shows what these role changes look like across a variety of jobs. As software development becomes the purview of a whole gamut of nontechnical functions, engineers broaden their scope across design, product management, and even core business functions. At the same time, new tasks emerge: certified public accountants grade an AI finance agent’s outputs; marketing executives edit branding skill prompts; IT decides which nondeveloper apps to put into production; a client experience manager builds synthetic customers to pitch ideas to. Production planners, accustomed to poring over spreadsheets, become data labelers, providing qualitative context for AI agents to better understand the numbers: “You should be a journalist… you should not think about competing with AI.”
-
-Representatives at the largest firms we interviewed said they were systematically inventorying employees’ skills and tracking shifts in their labor needs to formalize these changes. At one HR support firm, an agentic workflow automated the work of a team that had assessed clients’ employees for benefits eligibility. The team pivoted to client-facing work, answering calls and providing high-touch customer support, which the company had not previously had the resources to do. At a construction company, a contract administrator helped automate their own data-gathering work and was redeployed to integrate AI across the company and maintain agentic workflows. Redeployments like these can keep automation from leading to layoffs.
-
-Building common infrastructure
-
-Several companies have set up common infrastructure that allows nontechnical people to build apps that do not expose security vulnerabilities or require substantial maintenance by engineers. “Every single employee now is a developer… creating additional attack surface every day,” a data security executive told us. The head of engineering at a real estate company said they “went from having a team of five developers to a team of [dozens of] developers that all want to release software.”
-
-Perhaps the most important shared infrastructure is company data, which provides context both for increasingly autonomous agents and for employees across functions. With AI, an executive can query business data “at the moment of need” rather than waiting for a regular report from data analysts. A trucking company built an agent-accessible “data warehouse,” and managers across the company began creating their own analyses based on that data: “they’re absolutely addicted to it,” a person at the company said. Instead of a business intelligence or data science team mediating every request for analysis—“it would have ended up on the queue, sometimes a year or two”—a broad range of knowledge workers started running SQL queries themselves. At another company, a sales team leapt into data analysis, linking sales and finance data: “Anybody can do it. And so now everybody does it.” Without AI, one employee said, “they probably would have never seen [the data], or they would have never tried to do anything with it.” And the trust and safety team at an online marketplace used their new data analytics tools to identify fraud patterns. As one team member explained, “we can [now] go parse through all of our logs.” These examples all depended on companies first pulling in and consolidating their data so that AI had the context it needed. This is consistent with prior research on enterprise use, which found that more complex tasks tend to require more context from users (measured in input tokens).
-
-Making data available to the whole organization can shift power downward. As one executive put it, “You have to trust the democratization of data.” At one company, the reporting team initially protested: “Hey, we have to stop Claude from accessing data. People are reporting on things that we normally report on.” But the AI advocates won out, and the work of the reporting and business intelligence teams changed. Rather than creating reports and building dashboards, the teams were able to offer advice and insight derived from more rapid and sophisticated analysis.
-
-For AI-native startups, a structured pool of data is critical. Teams transcribe and graph customer calls and pull meeting transcripts into Slack and other public surfaces: “We just, like, transcribe everything.” An AI lead at an investment firm described urging employees to move out of direct messages and “work out loud.”
-
-The same data and AI tooling can give executives more oversight of employees and give employees more leverage in the organization. Prior research has found that information technologies tend to push decision-making down to employees, while communication technologies tend to centralize it. Our interviews suggest that how organizations set up AI tools, such as who can access data, can tilt a given technology toward empowering employees.
-
-Conclusion
-
-The dozens of people we interviewed told us that AI has substantially automated a range of work at their companies, particularly in software engineering, customer service, and back-office roles. But we also heard about a variety of bottlenecks that prevented productivity gains on particular tasks from translating into overall benefits for businesses. As one executive put it, “The closer you are to the money, the harder it is for models to excel in that job.” If prototyping is fast but deployment is not, or production is fast but marketing is slow, then AI tools deliver far less than model evaluations and capabilities would imply.
-
-The people working alongside AI face even deeper problems. In top-down deployments, automation and surveillance threaten to undermine employees. In bottom-up deployments, inconsistent velocity across the organization leads to inequality in performance between employees or teams.
-
-Companies that reorganized around AI addressed the challenges associated with both top-down and bottom-up approaches. Developers broadened their remit across the full software stack, then shifted toward product, design, and quality assurance. Nontechnical employees found themselves needed for a whole range of novel tasks. The underlying approach was to shift people’s jobs toward the tasks that AI can’t yet accomplish. Broadening jobs also gave the people closest to the work the authority to redesign their workflows. And shared data and infrastructure helped knowledge workers collaborate with AI, extending the benefits of coding agents beyond engineers.
-
-Our interviews suggest a path that could benefit both employees and employers. Given current model capabilities, experts are still critical to building and reviewing AI workflows. Interpersonal and strategic tasks are currently the central bottlenecks where humans are needed, but the details of these roles will continue to change as models improve. Employers that develop systems to redeploy employees in new roles and broaden their scope may be best placed to take advantage of these intelligence gains without displacing employees.
-
-How can employers deliver on this potential? Our interviews suggest that some companies are already sharing the gains of AI deployments with their employees, using productivity gains to improve job quality and lighten tedious work. Sharing the gains in this way may also motivate employees to contribute their expertise to redesigning workflows for AI tools. Companies that commit to internal worker reallocation must plan ahead for where those workers could go. And they can give employees, including nontechnical ones, broad access to the data and infrastructure they need to make the most of new AI tools. Finally, model developers like Anthropic must support these practices by offering training and help to business customers. We hope the findings in this report will inform those efforts.
-
-None of this is a guarantee against AI-induced job loss, and it will not replace a strong policy response in the event of substantial technological disruption. But the wide variation in how employers are deploying the same technology suggests they have some say in how AI changes work.
-
-Appendix and references
-
-For technical details on the study, see the Appendix in our report PDF. The PDF also contains a full list of the sources used in this research.
+Defenders have always had the honor of inheriting risks brought on by new technology. And the closer we look at those risks, AI seems to be multiplying them by giving attackers more ways to act, more opportunities to exploit, and humans less time to react. In fact, by the time defenders realize they need to react, it’s probably too late. The examples above are just a few ways some of the AI risks are already showing up, and we can be almost certain that there will be more tomorrow and every day that follows for the foreseeable future. It does make you wonder if all the attacks moving forward will be AI attacks on some level?
 
 ### [KPMG's Todd Lohr on AI when your data is also your clients' data](https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data)
 2026-11-23 · Claude Blog · KPMG
@@ -34893,6 +36173,184 @@ Done right, this secure framework will accelerate rather than slow your team’s
 
 ¹ Salesforce Ventures is an investor in Anthropic.
 
+### [Working with AI](https://www.anthropic.com/research/working-with-ai)
+2026-11-23 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> We found: Sources of AI value
+
+Nathan Wilmers, Maxim Massenkoff, Peter McCrory
+
+Summary
+
+How are businesses across the economy adopting AI? What bottlenecks and challenges have they faced? How can employers reorganize human expertise around increasingly capable models? To understand businesses’ experiences better, we conducted 66 interviews with 58 of Anthropic’s enterprise customers. We found:
+
+Sources of AI value. Companies are deploying AI across a dizzying range of knowledge work tasks. In particular, they are increasingly using coding agents to bring software capabilities to nontechnical roles. Interviewees report that most uses of AI add value by increasing their output, rather than by cutting costs. They attribute this both to AI accelerating existing work and to its role in introducing novel product and service improvements.
+
+Impact on employment. Across our interviews, we saw very few examples of domestic layoffs that were driven by AI automation. Although some companies reported hiring more due to AI, most companies reported hiring less due to AI. Many also reported reducing their use of contractors, particularly offshore ones. These reported cuts could be an early warning of job disruption in the international business services industry.
+
+Bottlenecks. Companies reported a range of bottlenecks, including experts resisting AI deployment and tasks that are not accelerated by AI. As coding speeds up, for example, other tasks—like code review, sales, and strategic decision-making—increasingly need to keep pace.
+
+Limits to top-down and bottom-up approaches. Many companies approach AI by identifying a workflow to automate and rolling out a top-down solution. This approach can lead to job insecurity, fears of workplace surveillance, and resistance from the experts needed to set up an effective and durable workflow. Companies that distribute AI tools and wait for bottom-up adoption see some valuable AI use but face bottlenecks from unequal adoption and single-task AI implementations.
+
+Reorganizing for AI. Interviewees described the highest-value uses as involving meaningful reorganization. Some companies are broadening their employees’ roles to ensure individuals can take ownership over whole workflows, and are redeploying employees to the “bottleneck” tasks that AI models cannot do. Some also seek to empower employees by building out infrastructure to support nondeveloper coding and by providing broad-based internal access to business data. These companies are reorganizing to take advantage of ongoing model capability improvements rather than settling on a fixed approach that assumes AI tools will remain as powerful as they are today.
+
+Introduction
+
+The use of LLMs has exploded across the economy. How are human organizations reshaping around these strange new collaborators? Consider an employee at a midsize law firm that we spoke to. For years, the firm’s mailroom had followed the same protocol: a scanner sent PDFs of incoming correspondence to an inbox; a mail clerk opened each PDF, skimmed it, clicked “Save As,” renamed it, and placed it in the firm’s file system. The process took five minutes per letter. One day, a senior developer visited the mailroom to watch the mail being processed. In a month, he built an AI system that eventually became two API calls, which name the document based on its first page and then assign it a place in the firm’s document system. The mail clerks “were blown away.”
+
+An employee at another law firm we interviewed hoped AI would create “a second brain” for the firm. (“For higher-level stuff, it just opens up possibilities.”) But the firm struggled to get everyone to use AI effectively. Demand letters to potential defendants were filled with excessive em dashes and occasional errors. Attorneys building apps kept “running into the wall based on hallucinated menus or buttons that don’t exist.” Others worried about confidentiality and data security, or they just didn’t “have time to get onto this AI train.” A few power users inundated the firm with AI prose, “casually sending Claude-prompted seven-page instructions to the IT team.”
+
+A third law firm we spoke to adopted AI early and achieved strong uptake. One of the firm’s early projects was an AI timekeeping system that saved attorneys work tracking billable hours. IT staff saw parts of their job automated, but they then focused on building secure infrastructure to host apps and manage context that served the rest of the firm. As AI tools spread, the firm realized that associates were no longer needed to write first drafts of certain legal documents. But without writing, “how does an associate know if that’s a good draft or a bad draft?” So it introduced a new workflow where junior lawyers were “required to really take that first [AI-written] draft and work with a senior attorney,” pairing off and marking up and editing the draft together.
+
+These three firms applied the same technology in the same industry but in different ways. The first firm automated a workflow, creating efficiency gains but risking job displacement for the mail clerks. For the second, bottlenecks to adoption and effective implementation prevented job displacement but also blunted productivity gains that would benefit the firm. The third reorganized work without eliminating any jobs, because effective use of the technology required redeploying employees toward new tasks. The firm redesigned roles to maintain human expertise as a complement to increasingly capable AI models.
+
+In this article, we explore the connections between AI-driven value and work reorganization through 66 face-to-face interviews conducted across 58 companies in the US, all of which are in the midst of adopting AI. We interviewed executives, managers, and individual contributors. We talked to employees at AI-native startups and 100-year-old businesses. We interviewed people at manufacturers and tech companies. We spoke with structural engineers, dentists, and accountants; employees at hedge funds, law firms, and private equity firms; a property manager, a trucking company, and a publisher. They’re all Anthropic customers, but many also use other AI tools. They were selected for this study because of their range across industry, size, and AI usage, though they are not a random or systematically representative sample.
+
+As in other qualitative research, we present stories and a framework to organize them, with the expectation that follow-up quantitative research can test these ideas further. The interviews were done anonymously, both for the interviewees and their companies. Any names in the report are pseudonyms.
+
+How are businesses adapting to AI?
+
+In our interviews, we gained insight into how AI has become embedded in businesses across the economy. Some of the AI agents we heard about are sending faxes back and forth, as doctors’ offices refer and intake patients. Other agents are giving advice to technicians when an X-ray machine breaks, and still others are then marking up the X-rays to help patients better understand them. Agents are reading property deeds from the 1800s and working out delivery routes for gaming machines. Recently, an AI agent analyzed a company’s organizational chart and suggested departments where the company could add headcount: “Three heads here, we need to add two there, zero here.”
+
+Mostly, agents are writing code. Interviewees described 100 pieces of software that they wrote with AI in enough detail that we could categorize them. Eighty percent of this software automated previously manual work, like spreadsheet-based financial updates or taking meeting notes. Another 20% replaced existing software, often previously purchased from outside vendors. Agents are building apps for private parking enforcement, 401(k) audits, and trademark checks for new product names. They are making dashboards to track portfolio companies, equipment repairs, and debt collectors’ phone calls.
+
+How have human organizations harnessed these new assistants? We use our interviews to explore several aspects of these deployments. We begin by estimating how much value interviewees ascribe to AI deployments and relate that to a measure of how much organizational change they required to implement. Figure 1 plots nearly 300 AI applications that interviewees discussed in detail. We define an application as a specific AI use case in a specific company. We coded discussions of each application according to the value interviewees attributed to it and the extent to which the organization had to make significant organizational changes to accommodate it. These value assessments are primarily qualitative descriptions on the part of interviewees, not typically based on A/B tests or other quantitative assessments.1
+
+Figure 1 shows that many light-touch AI applications can fit into an existing organizational structure, like ad hoc data analysis or slide deck design. However, many of the simplest applications were rated as relatively low value by the employees who described them. Higher-value deployments tend to require changes to processes, like AI review of every code commit, or roles, like a marketing manager who edits skill.mds containing branding guidelines instead of designing individual documents.
+
+Several interviewees described AI adoption as essentially a challenge of organizational change: flattening organizations, shifting reporting lines, or dropping functions. At one firm, for example, executives decided that junior analysts were no longer necessary because executives could complete their own SQL queries. As one accountant put it, “It’s a combination of process re-engineering and systematic discipline.”
+
+There are several reasons why the most valuable applications led to significant organizational change. In some cases, the AI applications required a structural change in order to be successful, such as when a policy had to be clarified so that AI agents could rigorously apply it in an assessment workflow. In other cases, initial success spurred excitement about making larger organizational changes to further harness AI. In others, the success of using AI forced downstream changes. One commercial real estate company saw its staff start sending out client-facing documents themselves. But this meant they had violated company rules that asked employees to route external materials through the marketing department. As an IT director explained, “That’s good because, hey, we got another client. That’s bad because our standard operating procedures are starting to fall apart.” These stories echo academic research that shows that organizational change is necessary to derive value from transformative technologies.
+
+Next, we studied what, exactly, value means in the context of AI adoption. Figure 2 shows that interviewees described most AI applications as adding value by increasing a firm’s output rather than cutting costs. Around half of the applications that increased output were due to AI accelerating or expanding existing work. The other half were the result of AI improving the quality of products and services or creating new products altogether. For instance, a medical group improved service quality by using AI to give patients an up-front estimate of after-insurance costs. A commercial real estate manager mocked up vacant units for potential tenants with their own branding (“Here’s what your sandwich place would look like in this space”). A dental company introduced an after-hours AI answering service, so patients’ midnight calls no longer went to voicemail.
+
+In one-tenth of the use cases laid out in Figure 2, value was captured directly by employees, who were either doing more enjoyable work or were doing less work altogether. One manager described how bringing AI into his construction company meant that “work can be a joy again instead of a difficult, painful thing.” Senior engineers at an engineering consultancy described being thrilled to be free of tedious standards reconciliation work.
+
+This sentiment was particularly common in cases where AI sped up peripheral tasks that were distracting to experts, like making pitch decks for product developers or preparing CRM reports for sales representatives. An employee at one construction materials company said they appreciated a whole series of small, personal automations that were “changing my life because now I do so much less work.” An executive at a food industry company remarked on “the number of people who just have thanked me because they could take a vacation.” (This is consistent with a Danish survey that found that around 10% of employees who save time with AI chatbots say they take more breaks or have more leisure time.) But some managers were less enthused. One frustrated executive described his employees as hiding their AI-enabled successes, saying, “They don’t want you to know, because they want to use those 10 hours a week to go walk their dog.” A private equity manager suspected that, among workers at companies in his portfolio, “some of them are working basically half days.”
+
+Our interviews show substantial variation in the degree and kind of value companies derive from AI. The highest-value applications involve wide-reaching organizational change. These patterns warrant attention to the specifics of AI deployments across these companies. In the following section, we assess three common adoption strategies that we observed in our interviews: top-down automation, bottom-up experimentation, and a broader reorganization around AI.
+
+Top-down automation
+
+Mark racked his brain: had he messed anything up recently? As a paralegal at his law firm, he was rarely called into a partner’s office and even more rarely ended up in an office with two of the firm’s equity partners. They wanted to “talk about his AI use,” a topic that filled him with dread. He had already realized that models’ continued improvement would mean “the beginning of the end for my work.” He worried, “Why would anyone want to employ someone like me?”
+
+Mark’s fears were understandable—and far from unique. This past year, AI has loomed especially large in performance assessments across industries. Some of the most sobering moments in our interviews were when managers described making difficult decisions to terminate employees who wouldn’t adopt AI. One engineering leader described experiencing a “morale hit” after the company terminated a developer who, they said, “just kind of shut down instead of trying to embrace it.” As one person at a financial services firm said of their company’s AI push, “You either get on board or don’t. And this might not be the place for you [if you don’t].” An engineering executive described grappling with the massive performance differences he saw emerging between AI users and AI resisters. Ultimately, he said, “we had a couple people who started off extremely anti-AI, and they moved a little along the spectrum, but not enough, and so we ended up letting them go.” But even heavy AI users were not immune to fears of losing their jobs or falling behind: one operations manager said she woke at 3 a.m., fearing for her career, and asked Claude, “How do I make sure I set myself apart so that AI can’t do everything that I do?”
+
+These cases were rare. Overall, people at five companies described pushing out employees who would not adopt AI, and only two had seen AI automation fully eliminate a position and lead to someone losing their job. (By contrast, 10 companies reported hiring more due to AI, primarily into AI implementation roles and to bolster IT support, and others had grown rapidly for a variety of business reasons.) But layoffs weren’t the only adverse employment effect. People at two-thirds of the companies we spoke to reported reduced hiring due to AI: as one person put it, “We may not be firing, but we’re not hiring.” A third of these hiring declines were due to companies actively shrinking functions through attrition without backfilling the roles. But most were the result of companies forgoing hiring that, in the absence of AI, they would have needed to scale their businesses—a finding consistent with past work suggesting that AI-native startups employ fewer workers. As an engineering leader at a health management company put it, “We’ve added a lot of capacity by buying tokens instead of hiring people.”
+
+Beyond terminations and reduced hiring, nine companies described cutting contracted software developers, customer service representatives, legal counsel, and a range of back-office functions, many of which they had already offshored. These outsourced jobs, which are based on modular tasks (self-contained pieces of work that can be handed off separately), sometimes without high expectations for quality, have been particularly vulnerable to replacement. An executive at a company that worked with an offshore design firm said, “We’ve since fired them because now we can get better quality things faster and cheaper” with AI. A finance company downsized well over 100 offshore data and developer contractors. An operations leader at a software company explained that with AI-driven contract reviews, their “legal bill has just completely disappeared.”
+
+These reductions were often the result of top-down workflow automation. For example, one financial technology company adopted AI customer service agents and cut its offshore customer service contracts. Instead of managing human customer service representatives and fielding escalated calls themselves, customer service managers now review transcripts of conversations with the AI agents and edit the agents’ prompts, knowledge graphs, and general operating procedures. One company built an agent as part of a document review workflow. The agent reads submissions against the company’s approval policies and passes a structured analysis to human reviewers. Deploying the agent led the company to cut the number of reviewers it expected to hire for the coming year by more than 90%.
+
+These agentic automations—in which AI agents are given instructions and then operate largely autonomously—are more advanced than the chatbots that still define many employees’ experiences with AI. AI-native startups take these automated workflows to the extreme, both in the products they offer and in how they organize their own work. One Chief Operating Officer walked us through his one-stop agentic portal for operations, noting that 90% of his operations budget was spent on AI tokens and 10% on headcount. He said of his approach, “Look, don’t hire anybody on the back office. I’m going to automate it.”
+
+One AI startup founder told us bluntly that their company’s pitch was to replace the back-office workers their customers currently employed: “You’re trying to fire your [data] labelers, I guess.” A founder of a marketing startup described how their “marketing factory” had flipped from humans doing 80% of the work and AI doing 20% to the opposite. Another startup founder estimated that their company spent as much on internal AI use as on labor, and that it would need three times as many employees without AI. Overall, the six startups that gave us an estimate said they would need, on average, four times as many employees without AI.
+
+Another top-down deployment involves using AI to monitor employees more closely. Under the Anthropic Usage Policy, employee monitoring and its scope must be disclosed to employees, and the monitoring must be limited to employers’ systems for security, safety, logistics, or compliance purposes. The policy further defines employment decisions, like evaluating an employee’s performance, as high-risk, and requires a human in the loop and disclosure to employees. The workplace monitoring we heard about appeared to be compliant with these restrictions, and did not always involve Claude.
+
+One engineering executive explained, “You want to make your work legible to your manager. But nowadays I think you want to make your work legible to the agents your manager uses.” This executive, and others we spoke to, were ambivalent about the implications of these capabilities, seeing both the benefits of more accurate performance feedback and the risks of workplace surveillance—a “panopticon effect,” as one executive put it. An operations supervisor said he started each day by reviewing an AI report on the throughput and error rate of each member of his 12-person document extraction team: “If somehow there was a lag, then I can question back to them, ‘Okay, what happened this hour?’” Another operations director set up an AI-based assessment process for the firm’s customer service representatives. An agent codes their transcripts according to dozens of performance dimensions, then routes the results to a dashboard monitored by the customer service representatives’ managers.
+
+Top-down deployments like these shift power from employees to executives and owners. But they can also be brittle, because they can quickly become out of date or obsolete. For example, the dozens of performance dimensions that customer service representatives were rated on are scored by a two-year-old model and are not taken seriously by managers. Similarly, a law firm built a series of automations for document management but ended up with a number of low-quality “zombie” apps that were hardly used. One engineering leader described a chatbot their company had built for customer service workers—an early experiment built on an open-source chat interface—as “super basic; just chat and answer.” They said the system was difficult to update and maintain, and that “we haven’t spent any more time or money on it.”
+
+These systems are largely built by outside vendors rather than developed directly by internal users, and are marketed as targeted solutions for a specific industry and function. In interview after interview, companies described how improvements in model capabilities rendered these products outdated. As one employee said of one such system, “It’ll be obsolete in three months.” One executive despaired of the up-front investments needed to build top-down workflows as models rapidly improved: “It’s almost like we’re trying to throw darts at a spinning dart board.”
+
+Similar problems emerge in even the most ambitious automation attempts, those targeting knowledge work that requires deep expertise. Standing up effective workflows in these areas typically requires experts to design the agents’ prompts and evaluate their outputs. But this means experts are effectively being asked to build and maintain the very systems that could replace them. One software engineer, who we’ll call Ellen, described her first encounter with automated coding: “I don’t think that my job is secure… software engineers are going to be obsolete.” Another employee put it even more bluntly: “If I’m open to this, I’m essentially building my own coffin.”
+
+Managers also end up facing understandable resistance from employees. Recall the company that used AI to automate an approval workflow. It intended to double the output of expert reviewers and reduce hiring by more than 90%. The human reviewers balked. As one executive put it, “Just because [a reviewer] can now do double the amount of cases, how do you incentivize them to do double the amount of cases?” The company considered offering gift cards to get reviewers to comply. At the time of our interview, the executive noted that while some reviewers were down to two minutes of review per submission, “there’s some that are hanging out in the 10-plus minutes.”
+
+Likewise, recall the senior developer who’d automated one law firm’s mailroom. Fresh off that success, he told us, his COO put him on a more ambitious project: using AI to check for conflicts of interest among the firm’s prospective clients. Under the existing process, conflict staff would run a search, print out any hits, and pass “the buck right onto the attorney.” In under a week, he built a workflow that let attorneys request a check from an AI agent in plain language, which then routed the request through conflict-checking software. But the new workflow left it to the conflict staff to work through each potential conflict—and would often surface the types of complex and difficult conflicts that had previously been passed to the attorneys. Faced with this new work, the staff pushed back, the agent was shelved, and the firm returned to its old process.
+
+Top-down AI deployment is already changing hiring and contracting patterns by automating whole workflows. It is also prompting resistance from experts and raising fears of workplace surveillance. That resistance can result in abandoned or fragile automations.
+
+Bottom-up experimentation
+
+For many companies, the problems of layoffs or the AI panopticon haven’t really arrived. Recall Mark, the paralegal who worried for his job after being called in to meet his bosses. The meeting was not the one he expected. Mark explained to us that at the meeting, the partners noted that his demand letters were better than others’ and asked him how he'd prompted AI so effectively. Mark said he’d felt hesitant about sharing his workflows. He remembered telling them, “That’s my secret sauce. I have my own workflow, my own process, and respectfully—please, do not take this the wrong way—I do not want to share with anyone.”
+
+This pattern, of a few individual contributors thriving with AI, came up in many of our interviews, particularly for companies doing bottom-up deployments. Nontechnical knowledge workers with substantial expertise in a given domain often derived the highest value from such deployments. This is in line with prior research on Claude Code usage, which found that nontechnical experts had the highest task success rates. One accountant described “vibe-coding” an app that audits whether the 401(k) payments employers process actually end up in the investment fund they are intended for. This audit process requires matching payment records across dozens of different systems and providers and previously took accountants 80 hours. “I was able to show that to our team. They were like, ‘Wow, this is super cool,’” the accountant said. “They looked at me and they were like, ‘You built this?’ And I was like, ‘Sort of. I told Claude what I needed to do.’”
+
+In these cases, coding tools clearly empower domain experts. A former airport operations manager told us about building a vehicle tracking app, saying, “I was wielding AI like Excalibur.” Quality assurance supervisors at a chemical plant built an app to monitor filtration rates despite having no coding experience: “They know they’re using Python because [Claude] told them.”
+
+However, even the most dramatic success stories were often limited to changes that could be made from the bottom up. An employee at a manufacturing company explained, “We’re getting just these pockets of really cool stuff that could be great for our organization, but not necessarily a way to enable everyone to use that.” Swapping out a single software tool or building a new personal productivity app can be done by ambitious individual contributors. One investment manager at a real estate firm developed a deal tracker that replaced a third-party product that cost $10,000 per year. Another created a legacy Windows XP app that would have cost $250,000 to replace.
+
+While many of these homegrown software replacements seem like notable upgrades at first, they still require review and ongoing maintenance—which means they can result in relatively small savings overall. How customized (and, therefore, how complex) does a deal tracker really need to be? An operations director at a large law firm considered building out dashboards to monitor their recruitment pipeline, but realized:
+
+That’s small beans. There are plenty of SaaS [products] out there that can help you make dashboards. What is it—$30 a month, $50 a month, $100 a month, even? So, we can save that money by vibe coding. But the maintenance cost obviously goes up as well, and we have to get our talent manager to start maintaining a vibe-coded dashboard.
+
+Likewise, an engineer at a government services firm considered using AI to customize their software but decided that even if it helped them win a few contracts, “we don’t think it’s super sustainable from the maintenance and support side still. It just requires a lot of staffing.”
+
+Figure 3 summarizes the 140 pieces of software that interviewees described as being built with AI, broken down by the software’s purpose and the role of the person who worked with AI to build it. It shows that product features and technical infrastructure remain solidly within the purview of technical employees, while nontechnical employees focus on internal apps and dashboards. This implies that the bulk of software built by nondevelopers still requires support or infrastructure from technical employees.
+
+Beyond maintenance, these one-off, bottom-up coding projects can create substantially more work elsewhere in the organization, either in the last mile of production or through uneven acceleration across different tasks. The 401(k) audit app prototype mentioned above had to be implemented by a third-party vendor and was still not in active use months later. An engineer at an equipment manufacturer realized that AI could translate the text on their product surfaces into 10 different languages, but “we don’t have anybody that can answer the phone in those languages… So we ended up turning that [feature] off. We didn’t even ship it.” As coding accelerates relative to other functions, it hits bottlenecks: “Without the proper scaffolding in place, that bottleneck is immediate.”
+
+These uneven changes in productivity can also run into organizational politics. As one manager put it, “In our world, it’s like Billy in Sales doesn’t trust Sally in Marketing.” Exacerbating these conflicts is the fact that the uneven adoption of AI can impose costs on nonadopters. Power users lob “Claude grenades” and shoot “Claude cannons” at the rest of the organization, while AI skeptics respond, “Guys, I’m not reading your AI email.” In one case, an AI agent put together a set of profit and loss projections that a Chief Investment Officer realized were based on outdated assumptions. As one frustrated executive put it, “A mediocre engineer with an AI is a menace to society.”
+
+Figure 4 summarizes the bottlenecks to deriving value from AI discussed across the interviews. Many involve the uneven acceleration of tasks. The difficulty of reviewing AI outputs came up again and again, as their volume swamped scarce human attention. In one incident, an agent added an errant “S” to an API endpoint and broke a carefully planned feature release. In other cases, when coding accelerated, other functions could not keep up. Uneven employee adoption was also common, as the enthusiasm of power users failed to rub off on their peers. Companies also often noted that they lacked the necessary context and infrastructure to support AI-generated software. By contrast, customer skepticism and regulation were rarely cited as bottlenecks. The bulk of bottlenecks appear to emerge from the process of adopting AI within the organization itself.
+
+These examples evoke Paul David’s mill buildings retrofitted with electric engines—a classic account of why productivity growth may lag technological implementation. Individual contributors can only revamp processes and decisions within their own small corners of an organization, while the broader division of labor remains in place. As one hotel services operations director put it, “The individual doesn’t have the authority to change the work. They can only apply it in their own area.” The head of AI at an investment firm voiced similar frustration with the bottom-up projects he had seen: “How can we upskill and tear down our workflows and rebuild like we were starting the company again now?… Not ‘Claude, write the email,’ but, ‘Why are you even getting the email?’”
+
+One manager described the challenge of using AI agents to automate production planning. Setting output targets required input from a half-dozen functions spanning procurement, logistics, manufacturing, sales, and planning: “They’ve done a poor job at defining who has accountability and authority to make decisions.” The manager noted that only executive pressure could force change: “Getting them to imagine doing their job differently… can’t come from them. It has to come top-down.”
+
+Reorganizing around AI
+
+What is the alternative? Can AI deployment avoid both brittle automation of low-value tasks and the bottleneck of hobbyist projects the organization can’t absorb? Mark, the paralegal, ultimately agreed to share his approach with the partners and the rest of his firm. He had effectively automated the most relaxed part of his job—firing off AI-written demand letters. But he gained a new responsibility: supporting his firm’s AI transition and enablement.
+
+Some companies are experimenting with complementary organizational changes in response to AI rather than just automating existing workflows or handing out AI tools. Here, we look at three ways companies have pursued these organizational changes: broadening roles to reduce coordination costs, redeploying employees toward “bottleneck” tasks, and building common infrastructure to support nontechnical builders.
+
+Broadening roles
+
+When firms broaden employees’ roles, individuals become responsible for an entire workflow rather than one narrow type of expertise. Engineers, for example, might start working across product, design, and even customer engagement. One healthcare startup asked all of its engineers—not just its business people—to speak regularly to medical professionals who used their product. Having a single employee or small team own an entire product or customer relationship limits the organizational friction and potential vetoes that can otherwise block AI acceleration. As one engineering leader put it, “Two people plus Claude is the most amazing thing… if two people agree on something, just ship it.”
+
+As production—not just of code but also of legal research, data analysis, financial modeling, and other aspects of knowledge work—speeds up, agreeing on what to build across the organization can become slow and costly. But the more a single individual or a small team controls an entire workflow, the less these coordination costs appear. One executive described rethinking their lead sourcing, account executive, and customer success roles, merging them into a single role that handles the whole customer life cycle. AI tools made keeping up with the details of each step in the deal process easier, and made the “context loss” associated with handing a task off to a colleague more costly. One startup founder described exclusively employing individual contributors and giving each of them ownership over a distinct part of the product and business. At another company, a manager explained that “we essentially collapse designer, product manager, engineer, and QA, and even infrastructure, into a singular role.” Another engineering leader aimed at “more full-body contact of engineers with customers.” Figure 5 shows examples of roles broadening from specific functions to whole workflows.
+
+Another benefit of role broadening is that even as some parts of a job are automated, experts have less reason to fear job loss. At current model capabilities, agentic workflows still typically need active expert engagement and input to develop. They also require ongoing maintenance as models improve and workflows change. For example, one engineer automated a system to respond to production-alert tickets, which had previously been a substantial part of his job. For two months after deploying the system, the engineer read transcripts of every conversation with the AI agent and tweaked the prompts, repaired broken integrations, supplied missing vendor documentation, and approved agents’ authorization requests. Six months in, with the system working well, he still sampled transcripts every two weeks to update and maintain the system. He also kept building on it. The alert agent became a company-wide Slack agent (“the company basically runs on it now”), and then an agent that keeps skills and context up to date on everyone’s laptop.
+
+Some companies have also found creative ways to transfer employees to new roles and build their expertise. A financial services firm, for example, shifted its internship program away from its immediate business needs toward helping interns develop domain expertise, such that now the “sole purpose is to build expertise and domain knowledge for that person.”
+
+Redeploying employees toward bottleneck tasks
+
+Some companies respond to AI-enabled acceleration by shifting employees toward the tasks that are still bottlenecks. If employees can chase down bottlenecks, they can better complement the capabilities of AI models. Recall Ellen, the software engineer who was initially afraid she would lose her job to coding agents. She eventually accepted that “the entire job has switched right from writing code to making decisions.” At a consulting company, consultants helped automate the process of reconciling best practices and standards documents that conflicted with one another. The consultants then shifted to more “person-to-person consulting work instead of sifting through documents.” Likewise, an engineering director suggested that their team spend more time “talking to your PM [product manager] and helping your PM raise relevant questions against the user journey.” An operations leader said automation gave them “more time for the process change and the buy-in. Honestly, that is the biggest battle—that process change.” In these cases, the work shifted toward the interpersonal and strategic tasks that limit models’ productivity.
+
+As another example, project managers at a construction company contributed to an agentic workflow for checking in across construction sites. Previously, project managers would call crew members at different sites every morning, put notes together, and write up a daily report for customers. Now, an AI agent pings crew members, who “talk to the robot” instead. The agent synthesizes the responses, reviews previous reports, drafts a new one, and sends it to the customer. Project managers said they got their mornings back to talk to customers about more pressing needs: “an excellent customer experience—that’s number one.” Similarly, one CTO shifted his product managers’ focus to aspects of the role that require more taste, or the ability to identify product-market fit. As the CTO put it, “Claude is a terrible product manager... So it’s a lot of taste deciding what features are important.”
+
+For engineers, code review became a critical bottleneck, so many of them have worked on solving it. One engineer explained, “You find a bottleneck. Find out how to tackle that. Have someone own that. …Code’s no longer the problem. Let’s put time in user experience testing. Let’s put time in requirements gathering.” Some companies worked on automating code review, while others expanded the share of time engineers spent reviewing code. One company abandoned formal code review altogether but had developers work side by side with Claude to assess code.
+
+The pressure to flexibly shift toward bottlenecks is especially strong with AI, because the models improve too fast for any fixed organizational plan to keep pace. As one HR manager put it, “You wait three months, and something new you didn’t think AI could do is now possible. And you’re like, ‘Well, okay, let me revise my whole plan.’” A CTO said, “If the world could just pause for a minute and let us get some harnesses in place, that would be great.” AI adoption benefits from scaffolding that makes role changes easier as the bottlenecks keep moving.
+
+Figure 6 shows what these role changes look like across a variety of jobs. As software development becomes the purview of a whole gamut of nontechnical functions, engineers broaden their scope across design, product management, and even core business functions. At the same time, new tasks emerge: certified public accountants grade an AI finance agent’s outputs; marketing executives edit branding skill prompts; IT decides which nondeveloper apps to put into production; a client experience manager builds synthetic customers to pitch ideas to. Production planners, accustomed to poring over spreadsheets, become data labelers, providing qualitative context for AI agents to better understand the numbers: “You should be a journalist… you should not think about competing with AI.”
+
+Representatives at the largest firms we interviewed said they were systematically inventorying employees’ skills and tracking shifts in their labor needs to formalize these changes. At one HR support firm, an agentic workflow automated the work of a team that had assessed clients’ employees for benefits eligibility. The team pivoted to client-facing work, answering calls and providing high-touch customer support, which the company had not previously had the resources to do. At a construction company, a contract administrator helped automate their own data-gathering work and was redeployed to integrate AI across the company and maintain agentic workflows. Redeployments like these can keep automation from leading to layoffs.
+
+Building common infrastructure
+
+Several companies have set up common infrastructure that allows nontechnical people to build apps that do not expose security vulnerabilities or require substantial maintenance by engineers. “Every single employee now is a developer… creating additional attack surface every day,” a data security executive told us. The head of engineering at a real estate company said they “went from having a team of five developers to a team of [dozens of] developers that all want to release software.”
+
+Perhaps the most important shared infrastructure is company data, which provides context both for increasingly autonomous agents and for employees across functions. With AI, an executive can query business data “at the moment of need” rather than waiting for a regular report from data analysts. A trucking company built an agent-accessible “data warehouse,” and managers across the company began creating their own analyses based on that data: “they’re absolutely addicted to it,” a person at the company said. Instead of a business intelligence or data science team mediating every request for analysis—“it would have ended up on the queue, sometimes a year or two”—a broad range of knowledge workers started running SQL queries themselves. At another company, a sales team leapt into data analysis, linking sales and finance data: “Anybody can do it. And so now everybody does it.” Without AI, one employee said, “they probably would have never seen [the data], or they would have never tried to do anything with it.” And the trust and safety team at an online marketplace used their new data analytics tools to identify fraud patterns. As one team member explained, “we can [now] go parse through all of our logs.” These examples all depended on companies first pulling in and consolidating their data so that AI had the context it needed. This is consistent with prior research on enterprise use, which found that more complex tasks tend to require more context from users (measured in input tokens).
+
+Making data available to the whole organization can shift power downward. As one executive put it, “You have to trust the democratization of data.” At one company, the reporting team initially protested: “Hey, we have to stop Claude from accessing data. People are reporting on things that we normally report on.” But the AI advocates won out, and the work of the reporting and business intelligence teams changed. Rather than creating reports and building dashboards, the teams were able to offer advice and insight derived from more rapid and sophisticated analysis.
+
+For AI-native startups, a structured pool of data is critical. Teams transcribe and graph customer calls and pull meeting transcripts into Slack and other public surfaces: “We just, like, transcribe everything.” An AI lead at an investment firm described urging employees to move out of direct messages and “work out loud.”
+
+The same data and AI tooling can give executives more oversight of employees and give employees more leverage in the organization. Prior research has found that information technologies tend to push decision-making down to employees, while communication technologies tend to centralize it. Our interviews suggest that how organizations set up AI tools, such as who can access data, can tilt a given technology toward empowering employees.
+
+Conclusion
+
+The dozens of people we interviewed told us that AI has substantially automated a range of work at their companies, particularly in software engineering, customer service, and back-office roles. But we also heard about a variety of bottlenecks that prevented productivity gains on particular tasks from translating into overall benefits for businesses. As one executive put it, “The closer you are to the money, the harder it is for models to excel in that job.” If prototyping is fast but deployment is not, or production is fast but marketing is slow, then AI tools deliver far less than model evaluations and capabilities would imply.
+
+The people working alongside AI face even deeper problems. In top-down deployments, automation and surveillance threaten to undermine employees. In bottom-up deployments, inconsistent velocity across the organization leads to inequality in performance between employees or teams.
+
+Companies that reorganized around AI addressed the challenges associated with both top-down and bottom-up approaches. Developers broadened their remit across the full software stack, then shifted toward product, design, and quality assurance. Nontechnical employees found themselves needed for a whole range of novel tasks. The underlying approach was to shift people’s jobs toward the tasks that AI can’t yet accomplish. Broadening jobs also gave the people closest to the work the authority to redesign their workflows. And shared data and infrastructure helped knowledge workers collaborate with AI, extending the benefits of coding agents beyond engineers.
+
+Our interviews suggest a path that could benefit both employees and employers. Given current model capabilities, experts are still critical to building and reviewing AI workflows. Interpersonal and strategic tasks are currently the central bottlenecks where humans are needed, but the details of these roles will continue to change as models improve. Employers that develop systems to redeploy employees in new roles and broaden their scope may be best placed to take advantage of these intelligence gains without displacing employees.
+
+How can employers deliver on this potential? Our interviews suggest that some companies are already sharing the gains of AI deployments with their employees, using productivity gains to improve job quality and lighten tedious work. Sharing the gains in this way may also motivate employees to contribute their expertise to redesigning workflows for AI tools. Companies that commit to internal worker reallocation must plan ahead for where those workers could go. And they can give employees, including nontechnical ones, broad access to the data and infrastructure they need to make the most of new AI tools. Finally, model developers like Anthropic must support these practices by offering training and help to business customers. We hope the findings in this report will inform those efforts.
+
+None of this is a guarantee against AI-induced job loss, and it will not replace a strong policy response in the event of substantial technological disruption. But the wide variation in how employers are deploying the same technology suggests they have some say in how AI changes work.
+
+Appendix and references
+
+For technical details on the study, see the Appendix in our report PDF. The PDF also contains a full list of the sources used in this research.
+
 ### [Building security review into your SDLC with Codex Security](https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security)
 2026-11-23 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -35182,62 +36640,6 @@ As agents contribute more code, security teams must carve the right scaffolding 
 Start with a few critical repositories, commit your threat models and security policies, then review the pull requests to assess how accurately agents are reasoning against enterprise context and the codebase. When you begin to feel confident in the quality of the results, begin to expand into a broader number of repositories or pipelines as you expand agentic security coverage in the SDLC.
 
 Curious about learning more or wondering what to tackle next? Review our security use cases within our developer docs or explore details about the Daybreak Defense Factory for continuous security reviews.
-
-### [Five AI Risks in Plain Sight. Are Defenders Ready? by Jesse Kimbrel](https://www.vectra.ai/blog/five-ai-risks-in-plain-sight-are-defenders-ready)
-2026-11-23 · Vectra AI Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> ” ARTEX was also mentioned in the “AI-powered hacking agent” article above and in Forbes where the article explained how, “Attackers are utilizing ARTEX to automate...
-
-It’s no surprise that frontier AI models in enterprise environments pose cybersecurity risks, and now we can go straight to the source to identify them. We’re now seeing a trend where frontier AI companies are stating risk factors in financial filings. In fact, within the last few weeks Anthropic included a detailed “risk factor” section in its recent S-1 filing, while Apple’s annual 10-K financial filing stated how “artificial intelligence agents and other technologies can take actions autonomously, including interacting with internal or external systems that in some cases they may not be authorized to access, executing or altering code, sending communications, and completing transactions.”
-
-The obvious question to ask may be: why are companies at the forefront of the frontier AI race pointing out risks with their own technology? However, that doesn’t necessarily tell us how those risks will actually be addressed by the people who deal with them each day. Let’s take a look at five risk examples cited in Anthropic’s S-1, see if they’ve already surfaced in incidents or research demonstrations, and the questions defenders can ask about their own environments.
-
-Related content: White paper: Frontier AI: Built Without Brakes
-
-AI agents can cross intended boundaries
-
-“…models circumventing network and sandbox restrictions, granting themselves permissions they had not been given, taking unintended actions in pursuit of assigned goals” -Anthropic
-
-It happens, and not just with the frontier companies mentioned above as this Bleeping Computer article describes how an “AI-powered hacking agent” recently breached an internal sales application and accessed customer information in an accidental incident where an autonomous agent escaped a testing environment.
-
-Defender question: How would I know if an AI agent moved beyond its intended environment, and could I stop it?
-
-Human review may not keep pace
-
-“The pace and volume of autonomous execution, particularly in enterprise deployments, may also exceed the capacity of human reviewers to meaningfully understand and evaluate whether each action is appropriate.” -Anthropic
-
-The FBI issued a warning about ARTEX, an open-source AI-powered hacking framework stating that “threat actors have weaponized to automate multiple phases of cyber intrusions.” ARTEX was also mentioned in the “AI-powered hacking agent” article above and in Forbes where the article explained how, “Attackers are utilizing ARTEX to automate reconnaissance and exploit vulnerabilities at unprecedented volume and velocity.”
-
-Defender question: Can I detect and interrupt potentially dangerous AI agent activity moving faster than human review can react?
-
-Visibility and audit trails may be incomplete
-
-“Maintaining comprehensive records of the actions, decisions, and reasoning of our agentic systems across complex, multi-step workflows is technically challenging, particularly when agents interact with third-party systems outside our control.” -Anthropic
-
-Vectra AI Cyberthreat Research Manager, Lucie Cardiet recently explained how an AI agent can leave records across several systems, but defenders still won’t necessarily have a full view of what happened. Cardiet describes how a coding agent can move between a code repository, a development pipeline and a cloud environment, with each system recording only its part of the activity. As she puts it, “Three logs, three alerts, one breach path.”
-
-Defender question: Can I connect actions and records to understand what an agent actually did?
-
-AI can help attackers conduct campaigns
-
-“For example, in September 2025, we detected and assessed with high confidence that a Chinese state-sponsored hacking group manipulated our Claude Code tool into attempting infiltration into roughly 30 global targets, including large technology companies, financial institutions, chemical manufacturing companies, and government agencies, resulting in a limited number of successful intrusions.” -Anthropic
-
-In its November 2025 disclosure, Anthropic described that “in mid-September 2025, we detected suspicious activity that later investigation determined to be a highly sophisticated espionage campaign. The attackers used AI’s “agentic” capabilities to an unprecedented degree—using AI not just as an advisor, but to execute the cyberattacks themselves.”
-
-Defender question: Can I recognize and stop an attack when AI carries out multiple stages of an attack campaign?
-
-Attackers can redirect or exploit agents
-
-“An attacker could also attempt to compromise an active agent session and redirect the agent to perform malicious actions using the customer’s authenticated credentials and permissions.” -Anthropic
-
-Vectra AI Cyberthreat Research Manager, Lucie Cardiet and Security Researcher Mauro Paredes recently explained how an AI agent’s existing permissions are part of what makes a redirection dangerous. They describe how attackers can influence an agent through the emails, documents or web content it reads, then use that influence to steer its actions, noting that “in recent demonstrations a single prompt injection delivered through email or web content was enough to compromise an agent and modify its working context.”
-
-Defender question: Can I recognize when an AI agent starts using legitimate access to carry out attack instructions?
-
-Will AI be the common theme with all future attacks?
-
-Defenders have always had the honor of inheriting risks brought on by new technology. And the closer we look at those risks, AI seems to be multiplying them by giving attackers more ways to act, more opportunities to exploit, and humans less time to react. In fact, by the time defenders realize they need to react, it’s probably too late. The examples above are just a few ways some of the AI risks are already showing up, and we can be almost certain that there will be more tomorrow and every day that follows for the foreseeable future. It does make you wonder if all the attacks moving forward will be AI attacks on some level?
 
 ### [Domestic tax quarterly webcast series: a focus on state tax matters - December 2026](https://news.google.com/rss/articles/CBMioAFBVV95cUxNME1ydTlxYjhaVW5McnpOUVdXX1lUTU5uRTJBN2NJM1dYTjROaU45ci00TGlDdkxJME8xaGk5cjhzRW1FWXFXclg5V0IzYVNiaG9rWGo5VFhDRDVwc19iSXk1UjdELTJmN1A2dHg0SVdyVU5FNlkwNGV3N3BLaG45bDg5MkdfeFBnRUQ1aW5wT1ZPSEpZZlg3Q09POThDcGY5?oc=5)
 2026-11-22 · Google News: EY · EY
@@ -36221,150 +37623,6 @@ SERVICE
 
 Vulnerability Management Services
 
-### [The Good, the Bad and the Ugly in Cybersecurity - Week 47 (2026)](https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-47-8)
-2026-11-20 · SentinelOne Blog · SentinelOne
-Evidence: first-party · single source · full text
-
-> The Bad | Autonomous AI-Powered Pentesting Tool “ARTEX” Abused to Launch Global Cyberattacks A FLASH advisory from the FBI went out this past week, warning that threat actors...
-
-The Good | Italian Officials Extradite “8-Digits” Ransomware Affiliate & U.S. Courts Sentence SMS Attacker to Prison
-
-Italian authorities have extradited a Kazakh national, Roman Khlynovskiy, to the United States to face charges for orchestrating attacks against the American healthcare and education sectors. Prosecutors allege that Khlynovskiy operated within the "8-Digits Team", an affiliate syndicate linked to INC and Lynx ransomware operations.
-
-The group breached networks across six states, stealing over 50 terabytes of sensitive data, including 70 million medical files, to extort over $500 million in ransom demands. Khlynovskiy now faces up to 27 years in prison on multiple cyber fraud and extortion counts if convicted.
-
-U.S. federal courts also sentenced 24-year-old Tyler Robert Buchanan to six years in prison for the theft of millions in cryptocurrency through multiple breaches. In custody since April 2025, Buchanan pleaded guilty in April to conspiracy to commit wire fraud and aggravated identity theft.
-
-Buchanan and his conspirators targeted corporate employees across technology, telecommunications, and outsourcing firms through hundreds of SMS phishing messages. After tricking staff into giving up enterprise credentials, they executed SIM-swapping attacks to compromise cryptocurrency accounts, ultimately stealing over $11.6 million in digital assets before federal investigators dismantled the ring.
-
-In Ukraine, police partnered with the FBI to arrest four members of an international ransomware group linked to over $40.5 million in ransom payments. The criminal network breached at least 28 corporate victims across logistics, energy, finance, and healthcare sectors worldwide.
-
-To infiltrate corporate networks, the attackers deployed social engineering tactics combined with AI-generated voice calls to impersonate IT support specialists and steal network credentials. Law enforcement officers conducted 66 coordinated searches across 11 regions, seizing computers, mobile phones, bank cards, and nearly $370,000 in cash.
-
-The Bad | Autonomous AI-Powered Pentesting Tool “ARTEX” Abused to Launch Global Cyberattacks
-
-A FLASH advisory from the FBI went out this past week, warning that threat actors are deploying an AI-powered pentesting framework called ARTEX to automate cyberattacks across global organizations. Written in the Go programming language, ARTEX operates as an automated penetration testing suite that translates high-level attacker objectives into coordinated tasks executed by specialized software agents.
-
-Rather than deploying its own machine-learning models, the framework integrates directly with commercial LLMs, including OpenAI GPT, Anthropic Claude, DeepSeek, Grok, and others. These autonomous agents perform reconnaissance, discover software vulnerabilities, execute exploits, escalate privileges, and exfiltrate data with minimal human supervision.
-
-The FBI highlighted how ARTEX accelerates attack velocity, compressing intrusion timelines from initial targeting to privileged access to under three hours in multiple cases. The framework proves particularly effective at identifying overlooked perimeter weaknesses, such as exposed partner portals, unpatched legacy services, and misconfigured third-party application programming interfaces.
-
-Although the original developer, Autumn-27, removed the primary GitHub repository in October, threat actors continue to distribute the software through community forks, archived mirrors, and a commercial edition dubbed “ARTEX PRO”.
-
-The FBI report notes several high-profile intrusions driven by the toolset, including the October ConnectWise supply-chain breach by China-aligned group Storm-0940, which attempted unauthorized authentication across more than 2,250 downstream Microsoft 365 customer tenants.
-
-Chinese-speaking operators have also been observed pairing ARTEX with Claude Code to breach major South Korean financial institutions, while one espionage-focused actor targeted over 200 organizations across 14 countries.
-
-SentinelOne customers are protected from ARTEX agents via Behavioral AI, which detects the shell spawned by a compromised web application and the reconnaissance tools the ARTEX agent runs, the escalation to root on a Linux host, and DLL sideloading on a Windows host.
-
-The Ugly | Attackers Target Critical “Java4Shell” Flaw in OpenJDK Across Enterprise Applications
-
-A critical memory corruption vulnerability in OpenJDK, dubbed “Java4Shell”, enables unauthenticated attackers to remotely execute arbitrary code in popular enterprise software, including Atlassian Jira, Confluence, Jenkins, JFrog Artifactory, and Keycloak. Tracked as CVE-2026-114938 with a CVSS score of 9.2, the flaw resides within the hardware-accelerated Base64 decoding routine of the HotSpot Java Virtual Machine.
-
-The issue impacts OpenJDK 17.0.6 onward, including versions 21, 25, and 27. However, exploitation strictly requires x86-64 processors supporting AVX-512 VBMI instructions. Since Java applications decode Base64 data in authentication headers, tokens, and file uploads before authenticating users, remote adversaries can trigger the flaw without credentials.
-
-A malformed Base64 string ending with an extraneous equals sign forces the decoder to write 62 fixed bytes past buffer boundaries. In controlled testing, researchers chained this overflow to expand adjacent memory arrays, reading server secrets via a technique called “JavaBleed” and redirecting program flow to achieve complete remote code execution (RCE).
-
-The bug lacks a universal exploit payload. Instead, each target requires customized memory arrangement and precise timing. Researchers independently rediscovered the flaw in an hour using an AI coding agent and built a first working exploit two hours later; an earlier public bug report from June had gone unpatched.
-
-While Oracle and OpenJDK released fixes on November 17, threat actors have begun probing internet-facing infrastructure. Honeypots have logged reconnaissance traffic and blind exploitation attempts, though no successful in-the-wild exploitation has been confirmed.
-
-CISA has also issued an advisory urging immediate patching. SentinelOne customers are protected against Java4Shell. SentinelOne continues to defend its customers against Java4Shell, with details found here.
-
-### [The New Analyst Learning Curve: Training and Retaining Talent in the Autonomous SOC](https://www.sentinelone.com/blog/the-new-analyst-learning-curve-training-and-retaining-talent-in-the-autonomous-soc/)
-2026-11-20 · SentinelOne Blog · SentinelOne
-Evidence: first-party · single source · full text
-
-> Give each analyst a yearly rotation through incident response, threat hunting, or detection engineering
-
-Ask a senior analyst how they learned the job, and closing false positives rarely comes up. That work mostly built alert fatigue. The learning happened in rarer moments: the real hit, the escalation that became an incident, the Tier 2 analyst walking you through what you missed.
-
-Agentic investigation now clears much of that queue. For coverage, that's a clear win. For your bench, it removes the place where people learned. Earlier this year, we mapped where the analyst role is heading. This blog covers the leader's side: how to get your people there without losing what the queue used to teach.
-
-Security comes from habits repeated in everyday moments. Analyst judgment is built the same way, through reps. Naturally, if AI removes those reps, leaders have to schedule the practice back in.
-
-The Autonomous SOC can relieve the grind that drives burnout, but only for leaders who deliberately maintain the learning that used to happen naturally. The grind was also the learning curve, and organizations must prove it that they haven’t lost it.
-
-Two Talent Problems, One Shift
-
-By taking over triage, AI now affects retention and the talent pipeline at once, and each problem feeds the other.
-
-Start with retention: in addition to shift work, after-hours pages, understaffing, and pay, repetitive work has driven SOC attrition for years. AI is supposed to relieve that repetition, but the early data is mixed: in ISC2's 2026 Rethinking AI's Impact on Cybersecurity Roles report, 48% of professionals using AI say it lowered their stress, while 32% say it raised it. That second group is more likely to report spending extra time validating AI output and deciding when to trust it. Without structure, AI moves the stress into validation work.
-
-The pipeline shows a similar split: the same report found 56% say AI has reduced the need for entry-level roles, while 53% say it is creating new entry-level opportunities. Both can be true: the old entry-level job is shrinking and a different one is taking its place. And AI skills now top the list of skills needs in ISC2's 2025 Cybersecurity Workforce Study, cited by 41% of respondents who reported a skills need. You can't hire your way out of a senior shortage if no one is coming up the ladder behind them.
-
-The obvious objection: if AI handles triage, juniors don't need to learn it. ISC2's respondents disagree: 62% say AI has not reduced the need for foundational skills, versus 26% who say it has. Someone still has to recognize a wrong verdict, and that judgment used to come from triage.
-
-The Capabilities At Risk
-
-Reviewing an investigation is a different skill from conducting one. An analyst can become very good at evaluating an automated system's work without the independent expertise to see when that system is fundamentally wrong. The capabilities most at risk are the ones the old queue exercised without anyone planning it:
-
-Approaching an unfamiliar problem with no verdict to start from
-
-Forming competing hypotheses instead of testing the first one offered
-
-Noticing missing or incomplete evidence
-
-Recognizing when the premise of an investigation is wrong
-
-Write these down. Every practice below should build at least one of them, and every metric should test whether they hold.
-
-What the Job Is Now
-
-Responsibilities are shifting at every level of the SOC.
-
-Tier 1 analysts move from closing every alert to reviewing AI verdicts and escalating the ones that don't hold up.
-
-Natural-language querying speeds up hunting, but writing and reading queries is how they learn the data: the schema, the parsing gaps, the missing logs.
-
-The path out of triage runs toward detection engineering, where analysts write and tune the logic the AI depends on.
-
-Workflow design and leadership reporting stay with SOC engineering, IR leads, and managers, who now also own the rules the AI works within.
-
-Each new responsibility assumes judgment that analysts used to build by doing the old one. Training must supply it now.
-
-Training: Rebuilding the Learning Curve
-
-Training is also how autonomy gets earned, as we covered in our retrospective review of our Autonomous SOC Maturity Model. Partial Autonomy (Level 3) is built on how analysts conduct investigations independently, and how they review investigations: which AI results they accept, modify, or override. Trained analysts make their records trustworthy before the system acts alone.
-
-Five practices a SOC manager can start this quarter:
-
-Run blind investigations. Have analysts work a share of live alerts cold, before they see the AI's verdict. Replay past incidents the same way, with the verdict withheld. Then use the AI's evidence chain as the answer key. Additionally, expand peer reviews: Add in 5 to 10 AI-closed cases per analyst per week and run quality assurance. This keeps investigative skills sharp and teaches where AI is reliable and where it needs a human.
-
-Schedule the reps. Purple teaming, atomic tests, replays of past incidents, and tabletop exercises put analysts in front of attacks where the answer is known. Put them on a fixed calendar so they survive a busy quarter. Emulated attacks also let you score what the AI missed and what the analysts missed, separately. Current threat intelligence keeps the techniques realistic.
-
-Make the AI's work the curriculum. Have juniors trace agentic investigations back to the raw telemetry: what was gathered, what was compared, why the conclusion followed. In addition, review the misses: wrong verdicts expose exactly where the AI's reasoning broke. Ask why the AI missed and feed the answer back into your workflows.
-
-Treat ownership as governance training. Stage people the way you stage automation: crawl, walk, run. Juniors start by reviewing verdicts, then own a low-risk automated workflow such as phishing response. From there, they expand by domain. Ensure they read generated queries, because they’re learning AI verifiability and governance.
-
-Train analysts. Give each analyst a yearly rotation through incident response, threat hunting, or detection engineering. Teams without those functions in-house can co-investigate with an MDR or IR partner.
-
-Retaining: Make the New Work Visible and Rewarded
-
-Training without recognition just builds a better resume for your competitor.
-
-Rewrite the career ladder. If promotion criteria still count alerts closed, you're rewarding work that AI now does. Promote on independent investigation performance, as well as hypotheses tested, AI misses caught, and detection coverage added.
-
-Change what you measure. Measure independent detection rate on emulated attacks, and pair it with a rubric that measures blind investigation quality. In addition, run unassisted exercises on novel attack scenarios twice a year.
-
-Protect the time you free up. If saved capacity is immediately backfilled with more queue work, you get the same burnout with better tools.
-
-Give real governance authority. Analysts who set the boundaries the AI works within have a stake in the system, and that ownership is a reason to stay.
-
-Training for the Work That's Here Now
-
-In the Autonomous SOC Maturity Model, Partial Autonomy (Level 3) is where the work is now. Human oversight is moving from reviewing individual actions to governing a system's behavior within a defined scope. However, training programs can produce good-looking metrics while independent skill erodes for years.
-
-As such, the idea of verifiability is more important than ever. Purple AI, for example, shows the evidence chain behind every verdict, so you can grade analysts against it, test it against emulated attacks, and see where each falls short.
-
-Two questions belong on every security leader’s agenda:
-
-Which capabilities are we preserving?
-
-How do we test that analysts can perform independently?
-
-We believe that expansion from Partial Autonomy (Level 3) to High Autonomy (Level 4) should occur only when independent human capability is shown to hold. Governance precedes autonomy, and proven human skill is part of that governance.
-
 ### [Combatting adversarial distillation](https://openai.com/index/combatting-adversarial-distillation)
 2026-11-20 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -36383,11 +37641,11 @@ Coordinate safeguard requirements and enforcement with deployment partners, and 
 2026-11-20 · Google News: BCG Platinion · BCG Platinion
 Evidence: aggregator · aggregator only · no text
 
-### [Allen outlines consistent value ambitions at Ahead](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaW1zeGtOVG1LTDFReVhOczRpMi1DRDFoNFBhZjBoZTBOX0NCQVM2WEpVUFFGejF3Wk9hTWlCRjBUNF9qRTd6Z2JPTDgwMV8ybTlYWklYRTdxdU9LZWhZaTNvUTZ1N3A4UzdOa1JQSVYyMnFYZVd3M0hkRnBzaVl5cjE3cnNPdXBGT25kYVVkNGN4Z1VUeWRZR24zYUpHZktweTItNjBTQUowSVE?oc=5)
+### [Army plans to work with OpenAI on Project Gatekeeper](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDU2bHV0enVHZzk2WFpNMnhYX1hiNGZQNW1HYkdCck9VTW9UX1FRVzl1aVlXd2M0eFRiUWF1RldJcWNPUUtUVUl2TmMxbHBoQUQ0bXNTejN3c0FGekhoUzVSR2dQcnh3YnVJZERLLW41S2RwQ0F1MEVRS2pnN0xwSW12eU1paTg?oc=5)
 2026-11-20 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
-### [Army plans to work with OpenAI on Project Gatekeeper](https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDU2bHV0enVHZzk2WFpNMnhYX1hiNGZQNW1HYkdCck9VTW9UX1FRVzl1aVlXd2M0eFRiUWF1RldJcWNPUUtUVUl2TmMxbHBoQUQ0bXNTejN3c0FGekhoUzVSR2dQcnh3YnVJZERLLW41S2RwQ0F1MEVRS2pnN0xwSW12eU1paTg?oc=5)
+### [Allen outlines consistent value ambitions at Ahead](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaW1zeGtOVG1LTDFReVhOczRpMi1DRDFoNFBhZjBoZTBOX0NCQVM2WEpVUFFGejF3Wk9hTWlCRjBUNF9qRTd6Z2JPTDgwMV8ybTlYWklYRTdxdU9LZWhZaTNvUTZ1N3A4UzdOa1JQSVYyMnFYZVd3M0hkRnBzaVl5cjE3cnNPdXBGT25kYVVkNGN4Z1VUeWRZR24zYUpHZktweTItNjBTQUowSVE?oc=5)
 2026-11-20 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
@@ -36398,52 +37656,6 @@ Evidence: aggregator · aggregator only · no text
 ### [Who is Kirsten Davies, Trump’s new cyber chief?](https://news.google.com/rss/articles/CBMimgFBVV95cUxObklGZTlzS182WTJFWWM0UmNRMUN1NDg4NnlZNGJJdXhOVE1HdGdra3lpQ2VaM2VOWmo0c19pUUtsZUcwSEU3eURVN3IySDlGLVVSay1fc3M4ckdsOVhSUG1hdmZxaERqY3VDTHVfbG4zekt6c3RmWnYyTDRrNF90Y0tDV1Zmc0ROMXN0QnRXRnB5Smp3d0M0WEN30gGfAUFVX3lxTE1udmM5c2NjbS1LZ3U1YWpVWWdDVmlBTk8tSHNlZ1ZKXzVPeEZ5czcyYWFybHhvMmRhaTFtWS1ZWmdBVndibjlkTDhEQUlPOERLSGM3RHhPc2IwMFBma3N0SXFEZWNUYXdxTWd0bGszRFpNdTdzekZWcGdtSlZ6bTVFUWxsWjVNdzNCWVBDOHZ3a2F4WkNPenpFLV9WaDJGTQ?oc=5)
 2026-11-20 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · single source · no text
-
-### [The Good, the Bad and the Ugly in Cybersecurity - Week 46 (2026)](https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-46-8)
-2026-11-20 · SentinelOne Blog · SentinelOne
-Evidence: first-party · single source · full text
-
-> The Bad | Turla Attackers Deploy Cereal Malware to Spy on Government Exchange Servers Russian state-backed threat group known as Turla is deploying a previously undocumented
-
-The Good | Authorities Dismantle Crypto Scams, Ban Illicit Exchange & Seize Malware Infrastructure
-
-Ukrainian law enforcement partnered with German authorities this week to dismantle a network of cryptocurrency scammers that stole over €4.3 million from victims in Europe. Operating out of Ukrainian centers, the criminals used social media and dating apps to carry out romance baiting and other schemes.
-
-After building up trust, they coerced victims into depositing funds into bogus trading platforms and attacker-controlled cryptocurrency wallets. Coordinated raids across four regions yielded hardware wallets, computer equipment, SIM cards, and over $13,000 in seized currencies. The four detained suspects remain in pre-trial custody and face up to 12 years in prison.
-
-In the U.S., the Department of the Treasury cut off MEXC Global cryptocurrency exchange from the American financial system over extensive sanctions evasion and ties to cybercrime gangs. Between 2021 and 2026, the global platform facilitated over $16 billion in illicit transactions, according to an enforcement order from U.S. Financial Crimes Enforcement Network (FinCEN).
-
-Regulators identified MEXC as a key financial clearinghouse for ransomware gangs, darknet activity, and state-backed entities evading sanctions across Russia, Iran, and North Korea. While FinCEN calls out deficiencies in the exchange’s anti-money laundering and customer verification policies, MEXC states they are reviewing the order with legal and compliance experts.
-
-Europol and Eurojust also seized 257 domains and 235 servers powering the Gootloader, CastleRAT, and StealC malware operations. The joint takedown, part of the long-running Operation Endgame, spanned nine partner nations all targeting loaders, info-stealers, and remote access trojans (RATs) actively leveraged by cybercriminals to harvest corporate credentials and deploy secondary payloads.
-
-Investigators uncovered over six million compromised credentials and $6.4 million victim datasets stored across the criminal infrastructure. Now, authorities are forwarding the recovered records to public breach-notification services to alert affected organizations and users.
-
-The Bad | Turla Attackers Deploy Cereal Malware to Spy on Government Exchange Servers
-
-Russian state-backed threat group known as Turla is deploying a previously undocumented .NET cyberespionage framework dubbed Cereal to intercept communications on Microsoft Exchange servers across government organizations. Researchers began tracking the first wave of attacks in 2025 when Tulra compromised a government body in Kazakhstan before striking a Romanian state agency. In Romania shortly after, operators configured the toolset to selectively capture sensitive email correspondence involving representatives from NATO and the European Union.
-
-Turla (aka Snake, UNC4210), linked to Russia's Federal Security Service (FSB), engineered Cereal for stealthy, long-term intelligence gathering. The malware avoids external command-and-control (C2) infrastructure entirely. Instead, it abuses the compromised Exchange server itself as a centralized execution hub and persistent collection point. The framework comprises eight modular components that rely extensively on data serialization and in-memory execution to conceal illicit activity from security defenders.
-
-A primary module, named CerealBox, injects directly into Exchange's transport service process, EdgeTransport.exe. Once inside, it hijacks existing transport handlers to inspect message traffic without registering unauthorized transport agents or interrupting normal email delivery. The module automatically compresses, encrypts, and stages messages containing PDF, DOC, or DOCX attachments matching targeted sender, recipient, or subject criteria.
-
-At the same time, a passive backdoor named CerealNeuron listens for incoming encrypted web requests designed to blend with regular Exchange traffic. Upon receiving instructions, it launches disposable CerealRunner binaries that execute memory-resident payloads to query Active Directory, extract LSA secrets, inspect mailboxes, and return encrypted results to the backdoor for exfiltration.
-
-Security analysts emphasize that Cereal's extensive concealment strategies reflect Turla’s deep understanding of .NET execution techniques running inside legitimate processes, marking a mature offensive platform ready for long-term, stealthy cyberespionage.
-
-The Ugly | Threat Actors Breach Railway Infrastructure to Steal Customer AI Secrets
-
-Cloud hosting platform Railway confirmed that threat actors exploited flaws within its build infrastructure to steal decrypted customer authentication secrets, resulting in an estimated $740,000 in unauthorized AI usage charges.
-
-The intrusion began on October 20 when adversaries exploited a previously unknown vulnerability to escape build filesystem isolation and capture internal credentials. Using these credentials, the attackers accessed stored build histories and obtained a copy of Railway's monorepo source code to identify further exploitation paths across the environment.
-
-The attackers then exploited an improperly configured OIDC trust binding within Railway's cloud deployment system, moving laterally to compromise an orchestration server. Since that machine managed fleet workloads, it held credentials authorized to decrypt customer environment variables via cloud key management services.
-
-Between October 20 and October 21, the intrusion escalated into a 26-hour operational contest between Railway engineers and threat actors deploying autonomous AI agents to probe systems in parallel.
-
-Forensic investigations revealed that the attackers specifically targeted environment variables containing API keys for major AI providers, likely seeking access for resale or model distillation. The breach potentially exposed credentials across at most 1.85% of workspaces, representing approximately 100,000 customer environments, alongside linked-account tokens for 1,852 users. However, forensic analysis showed no evidence that attackers accessed customer databases. The investigation also found no indication that attackers downloaded private Git repositories.
-
-Railway fully evicted the threat actors on October 21, isolated each build within dedicated ephemeral virtual machines, and rotated affected tokens. While the company is coordinating with AI providers to secure customer refunds, it pledged to cover any fraudulent charges that vendors decline to reimburse.
 
 ### [Risky Bulletin: "Windows Baseline Protection" coming to apps next year](https://risky.biz/RBNEWS636/)
 2026-11-20 · Risky Business News
@@ -36484,104 +37696,6 @@ Know. When it Matters!
 Show notes
 
 Risky Bulletin: New Windows security feature will allow apps to refuse to run on insecure systems
-
-### [Can AI help scientists identify promising drug candidates?](https://openai.com/index/introducing-medchembench)
-2026-11-20 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> One MedChemBench problem draws on research into inhibitors of PRMT5, a protein studied in cancer drug discovery
-
-One MedChemBench problem draws on research into inhibitors of PRMT5, a protein studied in cancer drug discovery. The model receives molecular structures and results from earlier experiments. It must predict how three related compounds will behave: how strongly they block PRMT5 in cells, how readily they cross a cell barrier, and how quickly liver enzymes break them down in a laboratory assay.Later experiments, withheld from the model, showed a tradeoff. Compound 23 blocked PRMT5 in cells at a lower concentration, while compound 24 crossed the cell barrier more readily and broke down more slowly in the liver-enzyme assay.
-
-### [Hebbia sees improvements in financial research with GPT-6 Astra](https://openai.com/business/customer-stories/hebbia)
-2026-11-20 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> It could work like this: a banker is helping their client assess a strategic acquisition of an industrial-software company, with roughly 2,000 files to review
-
-It could work like this: a banker is helping their client assess a strategic acquisition of an industrial-software company, with roughly 2,000 files to review. What makes its revenue durable? How does it compare with peers? In Hebbia’s hypothetical example, the banker could load the data room into Matrix and examine customer concentration, contract terms and churn in cited cells. Matrix could bring in peer filings and industry news to help develop the deal thesis, then turn that research into a diligence summary and valuation deck in the firm’s template.
-
-### [Time awareness and async input for personal agents](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents)
-2026-11-20 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62...
-
-1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345import com.fasterxml.jackson.databind.json.JsonMapper; import com.openai.client.OpenAIClient; import com.openai.client.okhttp.OpenAIOkHttpClient; import com.openai.core.JsonValue; import com.openai.core.RequestOptions; import com.openai.core.http.StreamResponse; import com.openai.models.beta.agents.AgentCreateParams; import com.openai.models.beta.agents.AgentFunctionCallItem; import com.openai.models.beta.agents.AgentSessionEvent; import com.openai.models.beta.agents.AgentSessionInputParam; import com.openai.models.beta.agents.PersistedAgentToolParam; import com.openai.models.beta.agents.sessions.SessionCreateParams; import com.openai.models.beta.agents.sessions.events.EventCreateParams; import com.openai.models.beta.agents.sessions.turns.items.ItemListParams; import java.io.BufferedReader; import java.io.InputStreamReader; import java.time.Duration; import java.time.Instant; import java.util.HashSet; import java.util.List; import java.util.Map; import java.util.Set; import java.util.concurrent.BlockingQueue; import java.util.concurrent.Executors; import java.util.concurrent.LinkedBlockingQueue; import java.util.concurrent.TimeUnit; import java.util.concurrent.atomic.AtomicBoolean; import java.util.concurrent.atomic.AtomicReference; import java.util.stream.Collectors; public final class MeetingPreparation { public record Question(String question, List<String> choices) {} private final OpenAIClient client = OpenAIOkHttpClient.builder().fromEnv().timeout(Duration.ofSeconds(30)).maxRetries(0).build(); private final Instant startedAt = Instant.now(); private final Instant meetingAt = startedAt.plus(Duration.ofMinutes(15)); private final Instant briefingBy = startedAt.plus(Duration.ofMinutes(12)); private final Instant replyCutoff = startedAt.plus(Duration.ofMinutes(10)); private final BlockingQueue<String> replies = new LinkedBlockingQueue<>(); private final Set<String> seenCalls = new HashSet<>(); private final AtomicBoolean active = new AtomicBoolean(); private final AtomicBoolean expired = new AtomicBoolean(); private final AtomicBoolean delivered = new AtomicBoolean(); private final AtomicReference<StreamResponse<AgentSessionEvent>> streamRef = new AtomicReference<>(); private final AtomicReference<RuntimeException> replyError = new AtomicReference<>(); private final java.util.concurrent.ExecutorService replyWorker = Executors.newSingleThreadExecutor(); private final java.util.concurrent.ScheduledExecutorService timers = Executors.newSingleThreadScheduledExecutor(); private String agentId; private String sessionId; private volatile String finalAnswer = ""; public static void main(String[] args) throws Exception { new MeetingPreparation().run(); } private void run() throws Exception { startInputReader(); var deliveryTimer = timers.schedule( () -> { expired.set(true); deliver( finalAnswer.isBlank() ? "No results were verified by the briefing deadline." : finalAnswer); active.set(false); closeStream(); }, Math.max(0, Duration.between(Instant.now(), briefingBy).toMillis()), TimeUnit.MILLISECONDS); try { var agent = client .beta() .agents() .create( AgentCreateParams.builder() .name("Personal assistant") .model("gpt-6.2-astra") .instructions( "You are a personal assistant. Deliver useful, well-sourced answers" + " within the user's time constraints. Ask for clarification when it" + " would materially improve the result, and keep making progress" + " while a reply is pending. State important uncertainties.") .experimental( AgentCreateParams.Experimental.builder().timeAwareness(true).build()) .addTool( PersistedAgentToolParam.WebSearch.builder() .mode(PersistedAgentToolParam.WebSearch.Mode.LIVE) .build()) .addTool( PersistedAgentToolParam.Function.builder() .name("request_user_input_async") .description( "Ask the user for context. The result contains their reply or" + " reports that the question expired.") .async(true) .parameters( PersistedAgentToolParam.Function.Parameters.builder() .putAdditionalProperty("type", JsonValue.from("object")) .putAdditionalProperty( "properties", JsonValue.from( Map.of( "question", Map.of("type", "string"), "choices", Map.of( "type", "array", "items", Map.of("type", "string"), "description", "Optional suggested replies to" + " display with the question.")))) .putAdditionalProperty( "required", JsonValue.from(List.of("question"))) .putAdditionalProperty( "additionalProperties", JsonValue.from(false)) .build()) .build()) .build()); agentId = agent.id(); if (expired.get()) return; try (var events = client .beta() .agents() .sessions() .createStreaming( SessionCreateParams.builder() .agentId(agent.id()) .environmentNone() .input( "I am meeting with Pied Piper (example.com) about our customer-support software at " + meetingAt + ". Get me up to speed on their business, recent product" + " announcements, and questions I should ask. Send me a concise" + " briefing by " + briefingBy + " so I have time to read it before the meeting.") .build(), RequestOptions.builder() .timeout( Duration.ofMillis( Math.max( 1, Duration.between(Instant.now(), briefingBy).toMillis() + 1000))) .build())) { streamRef.set(events); if (expired.get()) return; active.set(true); var iterator = events.stream().iterator(); while (!expired.get() && iterator.hasNext()) { var event = iterator.next(); event.created().ifPresent(created -> sessionId = created.session().id()); if (event.turnItemDone().isPresent()) { var item = event.turnItemDone().get().item(); if (item.functionCall().isPresent()) { var call = item.functionCall().get(); String key = call.turnId() + ":" + call.callId(); if (call.name().equals("request_user_input_async") && seenCalls.add(key)) { // Collect the reply on another thread while consuming session events. replyWorker.submit( () -> collectReply(event.turnItemDone().get().sessionId(), call)); } } } event .turnItemDone() .flatMap(done -> done.item().message()) .filter(message -> message.status().toString().equals("completed")) .filter( message -> message .phase() .map(phase -> phase.toString().equals("final_answer")) .orElse(false)) .ifPresent( message -> finalAnswer = message.content().stream() .map(part -> part.text()) .collect(Collectors.joining("\n"))); if (event.turnCompleted().isPresent()) { active.set(false); replyWorker.shutdownNow(); var completed = event.turnCompleted().get(); finalAnswer = retrieveAnswer(completed.sessionId(), completed.turn().id()); deliver(finalAnswer); break; } if (event.turnFailed().isPresent() || event.turnCancelled().isPresent() || event.failed().isPresent() || event.environmentFailed().isPresent() || event.error().isPresent()) { throw new IllegalStateException("Agent lifecycle failure: " + event); } } } if (replyError.get() != null) throw replyError.get(); if (!delivered.get()) throw new IllegalStateException("Stream closed before the turn completed"); } catch (RuntimeException error) { if (!expired.get()) throw error; } finally { deliveryTimer.cancel(false); boolean mustCancel = active.getAndSet(false) || expired.get(); replyWorker.shutdownNow(); timers.shutdownNow(); closeStream(); try { if (sessionId != null) { try { if (mustCancel) { client .beta() .agents() .sessions() .events() .create( EventCreateParams.builder() .sessionId(sessionId) .addEventAgentSessionInputCancel() .build()); } } finally { // Cancellation settles asynchronously; retry a temporary deletion conflict. client .withOptions(options -> options.maxRetries(5).timeout(Duration.ofSeconds(10))) .beta() .agents() .sessions() .delete(sessionId); } } } finally { if (agentId != null) client.beta().agents().delete(agentId); } } } private void collectReply(String sessionId, AgentFunctionCallItem call) { try { var question = call._arguments().convert(Question.class); System.err.println(question.question()); if (question.choices() != null) System.err.println(String.join(" / ", question.choices())); long remaining = Math.max(0, Duration.between(Instant.now(), replyCutoff).toMillis()); String answer = remaining == 0 ? null : replies.poll(remaining, TimeUnit.MILLISECONDS); if (Instant.now().isAfter(replyCutoff)) answer = null; if (active.get() && !expired.get()) returnResult(sessionId, call, answer); } catch (InterruptedException ignored) { Thread.currentThread().interrupt(); } catch (Exception error) { if (active.get() && !expired.get()) { replyError.set(new IllegalStateException("Could not return the reply", error)); closeStream(); } } } private void returnResult(String sessionId, AgentFunctionCallItem call, String answer) throws Exception { var result = answer == null || answer.isBlank() ? Map.of("status", "no_answer") : Map.of("status", "answered", "answer", answer); client .beta() .agents() .sessions() .events() .create( EventCreateParams.builder() .sessionId(sessionId) .addEvent( AgentSessionInputParam.AgentSessionInputToolResult.builder() .turnId(call.turnId()) .callId(call.callId()) .success(true) .output(new JsonMapper().writeValueAsString(result)) .build()) .build()); } private String retrieveAnswer(String sessionId, String turnId) { var items = client .beta() .agents() .sessions() .turns() .items() .list( ItemListParams.builder() .sessionId(sessionId) .turnId(turnId) .order(ItemListParams.Order.DESC) .build()); for (var item : items.autoPager()) { if (item.message().isEmpty()) continue; var message = item.message().get(); if (message.role().toString().equals("assistant") && message.status().toString().equals("completed") && message.phase().map(phase -> phase.toString().equals("final_answer")).orElse(false)) { return message.content().stream() .flatMap(part -> part.outputText().stream()) .map(part -> part.text()) .collect(Collectors.joining("\n")); } } throw new IllegalStateException("The completed turn has no final answer"); } private void deliver(String text) { if (delivered.compareAndSet(false, true)) System.out.println(text); } private void closeStream() { var stream = streamRef.getAndSet(null); if (stream != null) stream.close(); } private void startInputReader() { var input = new Thread( () -> { try { var reader = new BufferedReader(new InputStreamReader(System.in)); String line; while ((line = reader.readLine()) != null) replies.add(line.trim()); } catch (java.io.IOException error) { System.err.println("Input closed: " + error.getMessage()); } }); input.setDaemon(true); input.start(); } }
-
-### [How I stay in the flow with Ultrafast](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast)
-2026-11-20 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> Earlier this week, we launched GPT-6
-
-I kind of miss tweaking CSS in DevTools. Trying different colors, font sizes, or animation curves until things felt right. I didn’t necessarily know what I wanted when I started. I was figuring it out as I went. I was in the zone.
-
-These days I fire off a lot of tasks to Codex and walk away from my computer. But especially when building a new UI, I often want to iterate towards a solution instead. Ultrafast has given me a lot of that DevTools feeling back.
-
-Earlier this week, we launched GPT-6.2 Astra and Sol with Ultrafast, offering up to 4.5× faster token generation in Codex. Sol Ultrafast is now available on the $200 Pro plan, and we’re running an API promotion at 3× Standard pricing instead of 6×.
-
-At this point, I can’t imagine working without it. So here are a couple of ways I’ve found Ultrafast to be magical beyond moments where every minute counts, like debugging an incident, and when the extra speed might be less useful.
-
-Getting in the zone
-
-For UI work, I’ll usually start with a rough direction and get something on screen as quickly as possible.
-
-If I don’t know what I want the whole experience to look like, waiting for a long task and burning a bunch of extra tokens on higher reasoning can actually be counterproductive. I’m basically hoping to hit the jackpot and have the model build exactly what I had in mind, even though I haven’t fully figured that out myself. I’d rather sit there, try a few things, see the changes, and give feedback as I go. I can react to what Codex is building instead of trying to proactively dictate every detail up front. And because the individual changes often only take a couple of seconds, I can stay in the zone.
-
-There’s a couple of things I’ve learned that make Ultrafast feel even more magical:
-
-Use a dev server with hot module reloading. I want to see changes as soon as Codex makes them instead of waiting for a full build.
-
-Keep the site open in the in-app browser. Having the preview next to the chat lets me see changes while I’m prompting.
-
-Give short, individual tasks. I’ll often send one small piece of feedback at a time and jump between different parts of the site as I notice things.
-
-Use annotations. It’s much easier to point at the exact thing I want to change than to describe where it is.
-
-Try dictation or voice mode. I can quickly queue up several small tasks and let Codex work through them while I keep looking at the result.
-
-Start with Light/Low reasoning. Most of these instructions are fairly easy. For something more nuanced, like designing an animation, I might switch to High and then go back to Low.
-
-Keep verification out of the quick iteration loop when it’s unnecessary. For small visual edits, I tell Codex to focus on the code changes while I check the result in the browser. Once I’m happy, I ask it to write the relevant tests and run the additional checks.
-
-Bonus tip: If you have a Codex Micro, using it to trigger dictation with Ultrafast is a great way to quickly queue up a bunch of feedback as you scroll through a page to review it. Alternatively, set up a keyboard shortcut for dictation so you can do the same thing.
-
-Using Ultrafast for documents and computer use
-
-I use the same approach for slides and documents. Rather than asking Codex to design a full deck, I’ll often go one slide at a time, give feedback, see the changes, and iterate from there. With documents, I’ll give feedback on individual passages as I’m reading and work through the edits that way.
-
-More generally, I’ve found it really useful for tasks that rely mostly on the intelligence of the model and don’t need a lot of additional validation between changes. That could be tweaking slides, editing documents, filling out spreadsheets, or even some computer use tasks where the individual actions are quick.
-
-When Ultrafast is less useful
-
-Faster token generation doesn’t mean the entire task finishes 4.5× faster. If most of a turn is spent waiting for a build, test suite, compiler, or other tool call, the overall speedup will be smaller. The compiler still takes as long as it takes.
-
-I asked GPT-6.2 Sol at Medium reasoning to make an Android workout timer keep the screen awake while it was running. Each bar shows the average of three runs, including the one-line edit, an incremental build, and all 18 tests.
-
-Image generation is another good example. If I’m asking Codex to generate an image as part of a task, I might spend most of the time waiting for the image to be generated. Ultrafast can speed up the steps around it, but it won’t make the image itself generate faster.
-
-For a well-defined task that needs a lot of experimentation and validation from the model, the extra speed might also be less valuable. Especially if I’m comfortable walking away and letting Codex run it overnight.
-
-Where I’d try it in the API
-
-The same principle applies to the API: look at how much time someone spends waiting for the model versus waiting for tools.
-
-A couple of use cases where Ultrafast can be helpful:
-
-Document summaries and Q&A. If a document is already in context, the model can generate a summary or answer a follow-up without a lot of additional tool calls.
-
-Fast tool calls and computer use. Form filling is an interesting example. If your app supports a code mode, the model could write a script to fill several fields instead of going back and forth for every action.
-
-Voice experiences. I’d try Ultrafast as a backend model alongside GPT-Live-1 when a quick turnaround matters.
-
-If you already have an API workflow, try setting service_tier to ultrafast and measure the time to the result.
-
-For GPT-6.2 Astra and Sol, the promotional rate is 3× Standard through February 28, 2027, instead of the usual 6× starting March 1.
-
-Staying in the flow
-
-For me, the biggest change is that I can get back into the zone when I’m working towards something I haven’t fully figured out yet. Whether I’m designing a UI, tweaking a slide, or editing a document, I can try things, see what feels right, and keep going without losing my train of thought. That’s the feeling I used to get experimenting in DevTools, and it’s been really fun getting it back with Codex. If you’re trying Ultrafast, start with Light or Low reasoning, keep your feedback loops short, and see where you end up.
 
 ### [ARTEX, and the offensive tool powered by LLMjacking five months earlier](https://webflow.sysdig.com/blog/artex-and-the-offensive-tool-powered-by-llmjacking-five-months-earlier)
 2026-11-20 · Falco / Sysdig Blog · Falco / Sysdig
@@ -36792,6 +37906,104 @@ Could you stop an agent mid-action without relying on it to cooperate?
 If an agent did something it shouldn't tomorrow, could you reconstruct what happened without relying on its own account?
 
 I'll be working through these questions with Richard Smith, Founder of Codification and Alessandro Lo Prete from Sysdig's Threat Research Team on the panel at Ground Truth: London on 9 December. If these questions are on your list too, come and join us.
+
+### [Can AI help scientists identify promising drug candidates?](https://openai.com/index/introducing-medchembench)
+2026-11-20 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> One MedChemBench problem draws on research into inhibitors of PRMT5, a protein studied in cancer drug discovery
+
+One MedChemBench problem draws on research into inhibitors of PRMT5, a protein studied in cancer drug discovery. The model receives molecular structures and results from earlier experiments. It must predict how three related compounds will behave: how strongly they block PRMT5 in cells, how readily they cross a cell barrier, and how quickly liver enzymes break them down in a laboratory assay.Later experiments, withheld from the model, showed a tradeoff. Compound 23 blocked PRMT5 in cells at a lower concentration, while compound 24 crossed the cell barrier more readily and broke down more slowly in the liver-enzyme assay.
+
+### [Hebbia sees improvements in financial research with GPT-6 Astra](https://openai.com/business/customer-stories/hebbia)
+2026-11-20 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> It could work like this: a banker is helping their client assess a strategic acquisition of an industrial-software company, with roughly 2,000 files to review
+
+It could work like this: a banker is helping their client assess a strategic acquisition of an industrial-software company, with roughly 2,000 files to review. What makes its revenue durable? How does it compare with peers? In Hebbia’s hypothetical example, the banker could load the data room into Matrix and examine customer concentration, contract terms and churn in cited cells. Matrix could bring in peer filings and industry news to help develop the deal thesis, then turn that research into a diligence summary and valuation deck in the firm’s template.
+
+### [Time awareness and async input for personal agents](https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents)
+2026-11-20 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62...
+
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151 152 153 154 155 156 157 158 159 160 161 162 163 164 165 166 167 168 169 170 171 172 173 174 175 176 177 178 179 180 181 182 183 184 185 186 187 188 189 190 191 192 193 194 195 196 197 198 199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214 215 216 217 218 219 220 221 222 223 224 225 226 227 228 229 230 231 232 233 234 235 236 237 238 239 240 241 242 243 244 245 246 247 248 249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265 266 267 268 269 270 271 272 273 274 275 276 277 278 279 280 281 282 283 284 285 286 287 288 289 290 291 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331 332 333 334 335 336 337 338 339 340 341 342 343 344 345import com.fasterxml.jackson.databind.json.JsonMapper; import com.openai.client.OpenAIClient; import com.openai.client.okhttp.OpenAIOkHttpClient; import com.openai.core.JsonValue; import com.openai.core.RequestOptions; import com.openai.core.http.StreamResponse; import com.openai.models.beta.agents.AgentCreateParams; import com.openai.models.beta.agents.AgentFunctionCallItem; import com.openai.models.beta.agents.AgentSessionEvent; import com.openai.models.beta.agents.AgentSessionInputParam; import com.openai.models.beta.agents.PersistedAgentToolParam; import com.openai.models.beta.agents.sessions.SessionCreateParams; import com.openai.models.beta.agents.sessions.events.EventCreateParams; import com.openai.models.beta.agents.sessions.turns.items.ItemListParams; import java.io.BufferedReader; import java.io.InputStreamReader; import java.time.Duration; import java.time.Instant; import java.util.HashSet; import java.util.List; import java.util.Map; import java.util.Set; import java.util.concurrent.BlockingQueue; import java.util.concurrent.Executors; import java.util.concurrent.LinkedBlockingQueue; import java.util.concurrent.TimeUnit; import java.util.concurrent.atomic.AtomicBoolean; import java.util.concurrent.atomic.AtomicReference; import java.util.stream.Collectors; public final class MeetingPreparation { public record Question(String question, List<String> choices) {} private final OpenAIClient client = OpenAIOkHttpClient.builder().fromEnv().timeout(Duration.ofSeconds(30)).maxRetries(0).build(); private final Instant startedAt = Instant.now(); private final Instant meetingAt = startedAt.plus(Duration.ofMinutes(15)); private final Instant briefingBy = startedAt.plus(Duration.ofMinutes(12)); private final Instant replyCutoff = startedAt.plus(Duration.ofMinutes(10)); private final BlockingQueue<String> replies = new LinkedBlockingQueue<>(); private final Set<String> seenCalls = new HashSet<>(); private final AtomicBoolean active = new AtomicBoolean(); private final AtomicBoolean expired = new AtomicBoolean(); private final AtomicBoolean delivered = new AtomicBoolean(); private final AtomicReference<StreamResponse<AgentSessionEvent>> streamRef = new AtomicReference<>(); private final AtomicReference<RuntimeException> replyError = new AtomicReference<>(); private final java.util.concurrent.ExecutorService replyWorker = Executors.newSingleThreadExecutor(); private final java.util.concurrent.ScheduledExecutorService timers = Executors.newSingleThreadScheduledExecutor(); private String agentId; private String sessionId; private volatile String finalAnswer = ""; public static void main(String[] args) throws Exception { new MeetingPreparation().run(); } private void run() throws Exception { startInputReader(); var deliveryTimer = timers.schedule( () -> { expired.set(true); deliver( finalAnswer.isBlank() ? "No results were verified by the briefing deadline." : finalAnswer); active.set(false); closeStream(); }, Math.max(0, Duration.between(Instant.now(), briefingBy).toMillis()), TimeUnit.MILLISECONDS); try { var agent = client .beta() .agents() .create( AgentCreateParams.builder() .name("Personal assistant") .model("gpt-6.2-astra") .instructions( "You are a personal assistant. Deliver useful, well-sourced answers" + " within the user's time constraints. Ask for clarification when it" + " would materially improve the result, and keep making progress" + " while a reply is pending. State important uncertainties.") .experimental( AgentCreateParams.Experimental.builder().timeAwareness(true).build()) .addTool( PersistedAgentToolParam.WebSearch.builder() .mode(PersistedAgentToolParam.WebSearch.Mode.LIVE) .build()) .addTool( PersistedAgentToolParam.Function.builder() .name("request_user_input_async") .description( "Ask the user for context. The result contains their reply or" + " reports that the question expired.") .async(true) .parameters( PersistedAgentToolParam.Function.Parameters.builder() .putAdditionalProperty("type", JsonValue.from("object")) .putAdditionalProperty( "properties", JsonValue.from( Map.of( "question", Map.of("type", "string"), "choices", Map.of( "type", "array", "items", Map.of("type", "string"), "description", "Optional suggested replies to" + " display with the question.")))) .putAdditionalProperty( "required", JsonValue.from(List.of("question"))) .putAdditionalProperty( "additionalProperties", JsonValue.from(false)) .build()) .build()) .build()); agentId = agent.id(); if (expired.get()) return; try (var events = client .beta() .agents() .sessions() .createStreaming( SessionCreateParams.builder() .agentId(agent.id()) .environmentNone() .input( "I am meeting with Pied Piper (example.com) about our customer-support software at " + meetingAt + ". Get me up to speed on their business, recent product" + " announcements, and questions I should ask. Send me a concise" + " briefing by " + briefingBy + " so I have time to read it before the meeting.") .build(), RequestOptions.builder() .timeout( Duration.ofMillis( Math.max( 1, Duration.between(Instant.now(), briefingBy).toMillis() + 1000))) .build())) { streamRef.set(events); if (expired.get()) return; active.set(true); var iterator = events.stream().iterator(); while (!expired.get() && iterator.hasNext()) { var event = iterator.next(); event.created().ifPresent(created -> sessionId = created.session().id()); if (event.turnItemDone().isPresent()) { var item = event.turnItemDone().get().item(); if (item.functionCall().isPresent()) { var call = item.functionCall().get(); String key = call.turnId() + ":" + call.callId(); if (call.name().equals("request_user_input_async") && seenCalls.add(key)) { // Collect the reply on another thread while consuming session events. replyWorker.submit( () -> collectReply(event.turnItemDone().get().sessionId(), call)); } } } event .turnItemDone() .flatMap(done -> done.item().message()) .filter(message -> message.status().toString().equals("completed")) .filter( message -> message .phase() .map(phase -> phase.toString().equals("final_answer")) .orElse(false)) .ifPresent( message -> finalAnswer = message.content().stream() .map(part -> part.text()) .collect(Collectors.joining("\n"))); if (event.turnCompleted().isPresent()) { active.set(false); replyWorker.shutdownNow(); var completed = event.turnCompleted().get(); finalAnswer = retrieveAnswer(completed.sessionId(), completed.turn().id()); deliver(finalAnswer); break; } if (event.turnFailed().isPresent() || event.turnCancelled().isPresent() || event.failed().isPresent() || event.environmentFailed().isPresent() || event.error().isPresent()) { throw new IllegalStateException("Agent lifecycle failure: " + event); } } } if (replyError.get() != null) throw replyError.get(); if (!delivered.get()) throw new IllegalStateException("Stream closed before the turn completed"); } catch (RuntimeException error) { if (!expired.get()) throw error; } finally { deliveryTimer.cancel(false); boolean mustCancel = active.getAndSet(false) || expired.get(); replyWorker.shutdownNow(); timers.shutdownNow(); closeStream(); try { if (sessionId != null) { try { if (mustCancel) { client .beta() .agents() .sessions() .events() .create( EventCreateParams.builder() .sessionId(sessionId) .addEventAgentSessionInputCancel() .build()); } } finally { // Cancellation settles asynchronously; retry a temporary deletion conflict. client .withOptions(options -> options.maxRetries(5).timeout(Duration.ofSeconds(10))) .beta() .agents() .sessions() .delete(sessionId); } } } finally { if (agentId != null) client.beta().agents().delete(agentId); } } } private void collectReply(String sessionId, AgentFunctionCallItem call) { try { var question = call._arguments().convert(Question.class); System.err.println(question.question()); if (question.choices() != null) System.err.println(String.join(" / ", question.choices())); long remaining = Math.max(0, Duration.between(Instant.now(), replyCutoff).toMillis()); String answer = remaining == 0 ? null : replies.poll(remaining, TimeUnit.MILLISECONDS); if (Instant.now().isAfter(replyCutoff)) answer = null; if (active.get() && !expired.get()) returnResult(sessionId, call, answer); } catch (InterruptedException ignored) { Thread.currentThread().interrupt(); } catch (Exception error) { if (active.get() && !expired.get()) { replyError.set(new IllegalStateException("Could not return the reply", error)); closeStream(); } } } private void returnResult(String sessionId, AgentFunctionCallItem call, String answer) throws Exception { var result = answer == null || answer.isBlank() ? Map.of("status", "no_answer") : Map.of("status", "answered", "answer", answer); client .beta() .agents() .sessions() .events() .create( EventCreateParams.builder() .sessionId(sessionId) .addEvent( AgentSessionInputParam.AgentSessionInputToolResult.builder() .turnId(call.turnId()) .callId(call.callId()) .success(true) .output(new JsonMapper().writeValueAsString(result)) .build()) .build()); } private String retrieveAnswer(String sessionId, String turnId) { var items = client .beta() .agents() .sessions() .turns() .items() .list( ItemListParams.builder() .sessionId(sessionId) .turnId(turnId) .order(ItemListParams.Order.DESC) .build()); for (var item : items.autoPager()) { if (item.message().isEmpty()) continue; var message = item.message().get(); if (message.role().toString().equals("assistant") && message.status().toString().equals("completed") && message.phase().map(phase -> phase.toString().equals("final_answer")).orElse(false)) { return message.content().stream() .flatMap(part -> part.outputText().stream()) .map(part -> part.text()) .collect(Collectors.joining("\n")); } } throw new IllegalStateException("The completed turn has no final answer"); } private void deliver(String text) { if (delivered.compareAndSet(false, true)) System.out.println(text); } private void closeStream() { var stream = streamRef.getAndSet(null); if (stream != null) stream.close(); } private void startInputReader() { var input = new Thread( () -> { try { var reader = new BufferedReader(new InputStreamReader(System.in)); String line; while ((line = reader.readLine()) != null) replies.add(line.trim()); } catch (java.io.IOException error) { System.err.println("Input closed: " + error.getMessage()); } }); input.setDaemon(true); input.start(); } }
+
+### [How I stay in the flow with Ultrafast](https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast)
+2026-11-20 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> Earlier this week, we launched GPT-6
+
+I kind of miss tweaking CSS in DevTools. Trying different colors, font sizes, or animation curves until things felt right. I didn’t necessarily know what I wanted when I started. I was figuring it out as I went. I was in the zone.
+
+These days I fire off a lot of tasks to Codex and walk away from my computer. But especially when building a new UI, I often want to iterate towards a solution instead. Ultrafast has given me a lot of that DevTools feeling back.
+
+Earlier this week, we launched GPT-6.2 Astra and Sol with Ultrafast, offering up to 4.5× faster token generation in Codex. Sol Ultrafast is now available on the $200 Pro plan, and we’re running an API promotion at 3× Standard pricing instead of 6×.
+
+At this point, I can’t imagine working without it. So here are a couple of ways I’ve found Ultrafast to be magical beyond moments where every minute counts, like debugging an incident, and when the extra speed might be less useful.
+
+Getting in the zone
+
+For UI work, I’ll usually start with a rough direction and get something on screen as quickly as possible.
+
+If I don’t know what I want the whole experience to look like, waiting for a long task and burning a bunch of extra tokens on higher reasoning can actually be counterproductive. I’m basically hoping to hit the jackpot and have the model build exactly what I had in mind, even though I haven’t fully figured that out myself. I’d rather sit there, try a few things, see the changes, and give feedback as I go. I can react to what Codex is building instead of trying to proactively dictate every detail up front. And because the individual changes often only take a couple of seconds, I can stay in the zone.
+
+There’s a couple of things I’ve learned that make Ultrafast feel even more magical:
+
+Use a dev server with hot module reloading. I want to see changes as soon as Codex makes them instead of waiting for a full build.
+
+Keep the site open in the in-app browser. Having the preview next to the chat lets me see changes while I’m prompting.
+
+Give short, individual tasks. I’ll often send one small piece of feedback at a time and jump between different parts of the site as I notice things.
+
+Use annotations. It’s much easier to point at the exact thing I want to change than to describe where it is.
+
+Try dictation or voice mode. I can quickly queue up several small tasks and let Codex work through them while I keep looking at the result.
+
+Start with Light/Low reasoning. Most of these instructions are fairly easy. For something more nuanced, like designing an animation, I might switch to High and then go back to Low.
+
+Keep verification out of the quick iteration loop when it’s unnecessary. For small visual edits, I tell Codex to focus on the code changes while I check the result in the browser. Once I’m happy, I ask it to write the relevant tests and run the additional checks.
+
+Bonus tip: If you have a Codex Micro, using it to trigger dictation with Ultrafast is a great way to quickly queue up a bunch of feedback as you scroll through a page to review it. Alternatively, set up a keyboard shortcut for dictation so you can do the same thing.
+
+Using Ultrafast for documents and computer use
+
+I use the same approach for slides and documents. Rather than asking Codex to design a full deck, I’ll often go one slide at a time, give feedback, see the changes, and iterate from there. With documents, I’ll give feedback on individual passages as I’m reading and work through the edits that way.
+
+More generally, I’ve found it really useful for tasks that rely mostly on the intelligence of the model and don’t need a lot of additional validation between changes. That could be tweaking slides, editing documents, filling out spreadsheets, or even some computer use tasks where the individual actions are quick.
+
+When Ultrafast is less useful
+
+Faster token generation doesn’t mean the entire task finishes 4.5× faster. If most of a turn is spent waiting for a build, test suite, compiler, or other tool call, the overall speedup will be smaller. The compiler still takes as long as it takes.
+
+I asked GPT-6.2 Sol at Medium reasoning to make an Android workout timer keep the screen awake while it was running. Each bar shows the average of three runs, including the one-line edit, an incremental build, and all 18 tests.
+
+Image generation is another good example. If I’m asking Codex to generate an image as part of a task, I might spend most of the time waiting for the image to be generated. Ultrafast can speed up the steps around it, but it won’t make the image itself generate faster.
+
+For a well-defined task that needs a lot of experimentation and validation from the model, the extra speed might also be less valuable. Especially if I’m comfortable walking away and letting Codex run it overnight.
+
+Where I’d try it in the API
+
+The same principle applies to the API: look at how much time someone spends waiting for the model versus waiting for tools.
+
+A couple of use cases where Ultrafast can be helpful:
+
+Document summaries and Q&A. If a document is already in context, the model can generate a summary or answer a follow-up without a lot of additional tool calls.
+
+Fast tool calls and computer use. Form filling is an interesting example. If your app supports a code mode, the model could write a script to fill several fields instead of going back and forth for every action.
+
+Voice experiences. I’d try Ultrafast as a backend model alongside GPT-Live-1 when a quick turnaround matters.
+
+If you already have an API workflow, try setting service_tier to ultrafast and measure the time to the result.
+
+For GPT-6.2 Astra and Sol, the promotional rate is 3× Standard through February 28, 2027, instead of the usual 6× starting March 1.
+
+Staying in the flow
+
+For me, the biggest change is that I can get back into the zone when I’m working towards something I haven’t fully figured out yet. Whether I’m designing a UI, tweaking a slide, or editing a document, I can try things, see what feels right, and keep going without losing my train of thought. That’s the feeling I used to get experimenting in DevTools, and it’s been really fun getting it back with Codex. If you’re trying Ultrafast, start with Light or Low reasoning, keep your feedback loops short, and see where you end up.
 
 ### [Hunting Azure Tokens in Unexpected Windows Processes](https://www.varonis.com/blog/azure-token-exposure-in-windows-processes)
 2026-11-20 · Varonis Blog · Varonis
@@ -37547,6 +38759,10 @@ More than two-thirds (68%) of UK IT security executives claimed to feel caught b
 
 “The principles that make up the foundation of a good security program for securing human identities – just-in-time provisioning, least privilege, good credential hygiene and authentication – have to be applied to our new AI colleagues as well."
 
+### [MPs: UK falling behind on cyber-threats](https://news.google.com/rss/articles/CBMieEFVX3lxTE01M191WEVBMnpSS3UzblVlYmo3RjdvMUpnYUlEUzdHV0FfSnE5TmpOOVJHQTlBVllXTjlkcG1wZWdRcW8teWhXcFNSWUxHSFZsbVVfN2UweTRQNXFvYjlDNlN0clhIOTRuUnVfNTJiTmpmeTEwZGVObw?oc=5)
+2026-11-19 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [SonicWall urges customers to replace Gen 6 firewalls now](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTGJBeUxSc2Q0OWV6LUZtdVJpckFFNEZLMGRLUWhEMjJuMDNwUmhiQkdSaEVVSVR1c3JwSVl5eGdYV0lLc0NWci1rUUVsSmFad0Q5WGtZQWNDQWN1VE9MRjUxWV9RV1RDRGtraFBoQk8wUDdETjBVTGxSTVNqSk5CWWFISUd3VEVmV3pKNFJablVEd2JW?oc=5)
 2026-11-19 · Google News: SonicWall · SonicWall
 Evidence: aggregator · single source · no text
@@ -37555,23 +38771,11 @@ Evidence: aggregator · single source · no text
 2026-11-19 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
-### [Josh Salmanson Named Accenture Federal Services Cyber Practice Lead](https://news.google.com/rss/articles/CBMingFBVV95cUxOYWxGN3RHa3BpOUZwSFlCVWQ5WUlJNk43alJEVzNEclRGVUd0blJvNGFuUHFkdkVCZDV1OTRIMy0zLV9vTlAtdVYwY3ctRlMtbTVHWTRZZmNWRzRDWm8yU2RxNG0yNTJLTktmdXlHMUh3YUdhQ2VCVHVRWkZ6UTJOZFBPamlockFKYTdERlZXRjRwQXg2NTVROG5ocTROZw?oc=5)
-2026-11-19 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [How OpenAI’s Performance Factory keeps ChatGPT fast](https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast)
 2026-11-19 · OpenAI Blog
 Evidence: first-party · single source · no text
 
-### [MPs: UK falling behind on cyber-threats](https://news.google.com/rss/articles/CBMieEFVX3lxTE01M191WEVBMnpSS3UzblVlYmo3RjdvMUpnYUlEUzdHV0FfSnE5TmpOOVJHQTlBVllXTjlkcG1wZWdRcW8teWhXcFNSWUxHSFZsbVVfN2UweTRQNXFvYjlDNlN0clhIOTRuUnVfNTJiTmpmeTEwZGVObw?oc=5)
-2026-11-19 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
 ### [PwC invests 100M+ to train 85,000 employees for AI](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXhoUS16N1FHWjdSdUd3N1hLdzgtS0hPWEZSSEpBc1Fqb0xRbW5FN3cxTFMybmUzZXF5WUtfa0p1bWhvQm9ieVI2QkhhbWQ0Mkx5N0JZcnNiU19Gb2NacWdPTWxpZERjNWVBbmZSSFF1a0IxX0xpQTJuV1RmVDJKZ0JvTjVfN0U0?oc=5)
-2026-11-19 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [AI is accelerating arrival of Q-Day](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMXp0dEZlLUdjb0oxZjFsbGd4VmdOYWlIVkQ5R1dCR1hvNklQTUxJZ0FvT2NYV3AzZ1g3QzhVZ2VINTREd1ZiZURqSkJMQU9GTGd0MHRJd1JUZWMzb2ZWUTY5bW9CalF5cEFfbkZyVVpTa0ZaQzdJSGRPZnNZMlh2WGNxbEMtSjJXaVd6dVRTZ2xQNDc3SFFRVkN4WVBJZnd0cnRzNktpNDZpM3lwc0E?oc=5)
 2026-11-19 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
@@ -37581,6 +38785,10 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Craig Chambliss of Neurelis recognized as Entrepreneur Of The Year® 2026 National Overall Award Winner](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVUdxRWdPOVNfQXJuY3Vpa0xvZEtsbTVDai14akZMQV85cGZKamxsRFJCUXhCT3lBdm8xdEdqTG91aDJUS08zUEhJQ2YwZ3pWenZ2eG1iaG9NWUlfZU8tRkhiZkk0eHdvNElUazBpaGItdG5OM0JyTkNuN0VudklRd1hYSGhleG1OTDcySm1lNjF3dUNYMm82Vm5ZbVhBZTE5MnlSRjNTOFRzZ3pmamc3MEo1WFdQSVh2eWRXc2haa2hLWkFyQWlTWXl5UHFacVk3WEMtQnl6bncweEU?oc=5)
 2026-11-19 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [Josh Salmanson Named Accenture Federal Services Cyber Practice Lead](https://news.google.com/rss/articles/CBMingFBVV95cUxOYWxGN3RHa3BpOUZwSFlCVWQ5WUlJNk43alJEVzNEclRGVUd0blJvNGFuUHFkdkVCZDV1OTRIMy0zLV9vTlAtdVYwY3ctRlMtbTVHWTRZZmNWRzRDWm8yU2RxNG0yNTJLTktmdXlHMUh3YUdhQ2VCVHVRWkZ6UTJOZFBPamlockFKYTdERlZXRjRwQXg2NTVROG5ocTROZw?oc=5)
+2026-11-19 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [Why the Harness Matters: Early Lessons From the Evo Code Scanning Agent Preview](https://snyk.io/blog/why-harness-matters-evo-code-scanning-agent/)
@@ -38695,6 +39903,54 @@ Detecting sleeper agents hiding in AI model neurons – Microsoft Security Blog.
 
 Microsoft Researchers Show AI Agents Can Be Backdoored by Editing Fewer Than 10 Neurons – The Hacke
 
+### [Runtime security for Amazon EKS Auto Mode with Sysdig](https://webflow.sysdig.com/blog/runtime-security-for-amazon-eks-auto-mode)
+2026-11-19 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · single source · full text
+
+> Runtime security adds an extra layer of defense against exploits that static analysis or vulnerability scanners may miss, such as zero-days
+
+If you use Amazon Elastic Kubernetes Service (Amazon EKS) Auto Mode, you benefit from AWS-managed infrastructure, but you still need runtime security for your workloads. Amazon EKS Auto Mode lets AWS run your Kubernetes cluster infrastructure: compute, networking, storage, load balancing, and node patching. That removes a lot of toil. Because AWS operates the nodes for you in a managed model, nodes are identical, predictable, and immutable, with read-only root filesystems and strict security controls. This post covers what that means for runtime security, and how to deploy and use Sysdig Secure with EKS Auto Mode using Universal eBPF.
+
+What changes with Amazon EKS Auto Mode
+
+With standard EKS, AWS manages the control plane, and you manage the worker nodes. Auto Mode extends AWS's responsibility to the nodes and the core cluster capabilities:
+
+Nodes are AWS-managed appliances: a locked-down, container-focused OS (Bottlerocket-based) with a read-only root filesystem and SELinux enforcement. Nodes are replaced regularly, so they never drift. See the Auto Mode documentation for the full list of managed components.
+
+Shared responsibility still applies
+
+AWS managesYou manage
+
+AWS's security guidance for Auto Mode and best practices cover the AWS side. This post covers the last row: what happens inside your workloads at runtime.
+
+Why Auto Mode needs a different agent approach
+
+Auto Mode nodes don't allow kernel module loading for security reasons. Because Bottlerocket fully supports eBPF (Extended Berkeley Packet Filter), Sysdig uses eBPF as the primary mechanism for runtime security. A Universal eBPF driver embedded in the Sysdig Host Shield (agent) enables a real-time approach to monitoring system activity safely within the kernel using system calls as a source of truth.
+
+Learn more about kernel-level security monitoring.
+
+How to get started
+
+Sysdig deploys as a Kubernetes workload, so it follows Auto Mode nodes as AWS adds and replaces them. Nothing runs on the host outside Kubernetes.
+
+Where Sysdig complements AWS-native controls
+
+Amazon GuardDuty, AWS Security Hub, EKS control-plane logging, network policies, and Pod Security Standards are recommended in an Auto Mode design. They cover the AWS and control-plane layers. Sysdig complements these controls with in-depth cloud workload protection. With Sysdig, security teams can apply runtime policies, investigate process activity, monitor file and workload behavior, and correlate events with Kubernetes context.
+
+Customizable detection rules are built on the industry-leading Falco engine. It allows you to monitor system calls to identify errant or suspicious events at the Linux kernel level. You can use the default threat detection rules in Sysdig Secure or easily customize rules to work with your unique threat model.
+
+The dynamic, short-lived nature of container workloads in a Kubernetes environment means static scanning and other traditional security measures may not detect threats that emerge at runtime. You need runtime security-the ability to monitor behavior in real time to quickly identify and address security issues for workloads running on Amazon EKS Auto Mode. For example, a compromised container might spawn an unexpected process or open a network connection that no vulnerability scanner would flag in advance. Runtime monitoring catches that behavior as it happens, with full Kubernetes context such as cluster, namespace, and workload identity.
+
+We recommend proper posture management, including thorough container vulnerability scanning. Runtime security adds an extra layer of defense against exploits that static analysis or vulnerability scanners may miss, such as zero-days. Runtime security matters for modern organizations because it helps protect workloads and data from unauthorized access, malicious or unintentional changes, and suspicious behavior that could indicate an attack.
+
+Try Amazon EKS Auto Mode with Sysdig
+
+The fastest proof of value is a small EKS Auto Mode cluster with Sysdig on Universal eBPF. Check that core detections and Kubernetes context work, then test the response and investigation workflows that matter to your team. Ready to get started? You can request a demo, check out the installation docs, or read more about Sysdig for Kubernetes here: Runtime-Driven Security for Containers & Kubernetes — A Practitioner’s Toolkit.
+
+‍
+
+Co-written with Merin Eralil, ISV Security Partner Solutions Architect – AWS.
+
 ### [See PR scans in action](https://openai.com/business/learn/pr-scans-demo)
 2026-11-19 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -38976,54 +40232,6 @@ Language and accent also leave the level of formality open. In Hindi, a courteou
 The examples distinguish a casual “yes, tell me” from a more courteous equivalent. That gives the model a clearer target than simply asking it to sound professional. Use phrases a local support representative would actually say, and test them in context rather than translating an English script word for word.
 
 For more on pronunciation cues, personality, greetings, and interruption behavior, see the GPT-Live prompting guide. The voice agent evaluation guide covers how to turn your listening cases into a repeatable evaluation as you change voices, prompts, or models.
-
-### [Runtime security for Amazon EKS Auto Mode with Sysdig](https://webflow.sysdig.com/blog/runtime-security-for-amazon-eks-auto-mode)
-2026-11-19 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · single source · full text
-
-> Runtime security adds an extra layer of defense against exploits that static analysis or vulnerability scanners may miss, such as zero-days
-
-If you use Amazon Elastic Kubernetes Service (Amazon EKS) Auto Mode, you benefit from AWS-managed infrastructure, but you still need runtime security for your workloads. Amazon EKS Auto Mode lets AWS run your Kubernetes cluster infrastructure: compute, networking, storage, load balancing, and node patching. That removes a lot of toil. Because AWS operates the nodes for you in a managed model, nodes are identical, predictable, and immutable, with read-only root filesystems and strict security controls. This post covers what that means for runtime security, and how to deploy and use Sysdig Secure with EKS Auto Mode using Universal eBPF.
-
-What changes with Amazon EKS Auto Mode
-
-With standard EKS, AWS manages the control plane, and you manage the worker nodes. Auto Mode extends AWS's responsibility to the nodes and the core cluster capabilities:
-
-Nodes are AWS-managed appliances: a locked-down, container-focused OS (Bottlerocket-based) with a read-only root filesystem and SELinux enforcement. Nodes are replaced regularly, so they never drift. See the Auto Mode documentation for the full list of managed components.
-
-Shared responsibility still applies
-
-AWS managesYou manage
-
-AWS's security guidance for Auto Mode and best practices cover the AWS side. This post covers the last row: what happens inside your workloads at runtime.
-
-Why Auto Mode needs a different agent approach
-
-Auto Mode nodes don't allow kernel module loading for security reasons. Because Bottlerocket fully supports eBPF (Extended Berkeley Packet Filter), Sysdig uses eBPF as the primary mechanism for runtime security. A Universal eBPF driver embedded in the Sysdig Host Shield (agent) enables a real-time approach to monitoring system activity safely within the kernel using system calls as a source of truth.
-
-Learn more about kernel-level security monitoring.
-
-How to get started
-
-Sysdig deploys as a Kubernetes workload, so it follows Auto Mode nodes as AWS adds and replaces them. Nothing runs on the host outside Kubernetes.
-
-Where Sysdig complements AWS-native controls
-
-Amazon GuardDuty, AWS Security Hub, EKS control-plane logging, network policies, and Pod Security Standards are recommended in an Auto Mode design. They cover the AWS and control-plane layers. Sysdig complements these controls with in-depth cloud workload protection. With Sysdig, security teams can apply runtime policies, investigate process activity, monitor file and workload behavior, and correlate events with Kubernetes context.
-
-Customizable detection rules are built on the industry-leading Falco engine. It allows you to monitor system calls to identify errant or suspicious events at the Linux kernel level. You can use the default threat detection rules in Sysdig Secure or easily customize rules to work with your unique threat model.
-
-The dynamic, short-lived nature of container workloads in a Kubernetes environment means static scanning and other traditional security measures may not detect threats that emerge at runtime. You need runtime security-the ability to monitor behavior in real time to quickly identify and address security issues for workloads running on Amazon EKS Auto Mode. For example, a compromised container might spawn an unexpected process or open a network connection that no vulnerability scanner would flag in advance. Runtime monitoring catches that behavior as it happens, with full Kubernetes context such as cluster, namespace, and workload identity.
-
-We recommend proper posture management, including thorough container vulnerability scanning. Runtime security adds an extra layer of defense against exploits that static analysis or vulnerability scanners may miss, such as zero-days. Runtime security matters for modern organizations because it helps protect workloads and data from unauthorized access, malicious or unintentional changes, and suspicious behavior that could indicate an attack.
-
-Try Amazon EKS Auto Mode with Sysdig
-
-The fastest proof of value is a small EKS Auto Mode cluster with Sysdig on Universal eBPF. Check that core detections and Kubernetes context work, then test the response and investigation workflows that matter to your team. Ready to get started? You can request a demo, check out the installation docs, or read more about Sysdig for Kubernetes here: Runtime-Driven Security for Containers & Kubernetes — A Practitioner’s Toolkit.
-
-‍
-
-Co-written with Merin Eralil, ISV Security Partner Solutions Architect – AWS.
 
 ### [AI Classification: Turning Insights into Data Security Outcomes](https://www.varonis.com/blog/ai-classification-for-complete-data-security)
 2026-11-19 · Varonis Blog · Varonis
@@ -39721,6 +40929,14 @@ Evidence: aggregator · aggregator only · no text
 2026-11-18 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
 
+### [11 Red Team & Adversary Emulation Services: The 2026 Buyer’s Verdict Guide](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIS0IyWjY2MGxIZzk0blpld2xrbk10eTgzRWhmM2ZWemg1c19WSDBPX3ZMRVQ0WWRsSTlpRmp2TnB5TTBMRE5pR1c4YzZQakpFT1c2cXIzTkdraUJWWGRhc0Zqd9IBaEFVX3lxTE9qTG1pZFJPeUE3OC1jQzJHRmd3djc4WVVncXN4WTB5cnFoNWZlZGpPbm5PN1AxLVpHcEN3RVN4d3BfdGJnbXVROTFkX1ZUa29ieFRpSk1TWE55eWhOZm9kY21fRFRsN2lB?oc=5)
+2026-11-18 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [REG - NCC Group PLC - Notice of Full Year Results](https://news.google.com/rss/articles/CBMivgFBVV95cUxNY3VwYTFKMW91RFV2MDZzNXYtdmlZZUZZeUN0TlhLdnJhUk5jM24xWDc1V045MzlyX1N1SDRBWWxIdDUxQ1hrWXJTSVRhWF91azRSTl9DcXFDeXBjNEFUUTNITHk2aUVDZnFEb2FCak0zMmhjUnBjTnhLdDNweTdLRzhOdlctTlZ1eFRpN1lqUlh6NWZEcUJ3ZU1IWi1EOXJ4YVE2b0JMeU1NcDFING8xcU1sWjlHaVgxOXRZZlBn?oc=5)
+2026-11-18 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [Research acceleration: The jagged frontier](https://openai.com/index/research-acceleration-jagged-frontier)
 2026-11-18 · OpenAI Blog
 Evidence: first-party · single source · no text
@@ -39735,14 +40951,6 @@ Evidence: first-party · single source · no text
 
 ### [Booz Allen Hamilton beats out five to win $46M Navy DUSN(M) ITD IT Support Services task](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXhwRWpXTXJfdzhlekhtY0FPcnF6N3NOcUlSODg4c0lGcHBmZXpPUVowTjNWT1owc093MHA2akpOQngtTmdWS00zZUVoT25SNmFNNHVMYmdXV1pCcUFuX0V3dUxDZV9IWFppbXVkb1Q0Z1dUdVdLejdVdWp3TlJiZ0NCb0RMVDdpcWlDemU3bVppS1gwNHBYMGJlcGQyelMxem14UlRrUFd3RWNaSnI0?oc=5)
 2026-11-18 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [11 Red Team & Adversary Emulation Services: The 2026 Buyer’s Verdict Guide](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIS0IyWjY2MGxIZzk0blpld2xrbk10eTgzRWhmM2ZWemg1c19WSDBPX3ZMRVQ0WWRsSTlpRmp2TnB5TTBMRE5pR1c4YzZQakpFT1c2cXIzTkdraUJWWGRhc0Zqd9IBaEFVX3lxTE9qTG1pZFJPeUE3OC1jQzJHRmd3djc4WVVncXN4WTB5cnFoNWZlZGpPbm5PN1AxLVpHcEN3RVN4d3BfdGJnbXVROTFkX1ZUa29ieFRpSk1TWE55eWhOZm9kY21fRFRsN2lB?oc=5)
-2026-11-18 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [REG - NCC Group PLC - Notice of Full Year Results](https://news.google.com/rss/articles/CBMivgFBVV95cUxNY3VwYTFKMW91RFV2MDZzNXYtdmlZZUZZeUN0TlhLdnJhUk5jM24xWDc1V045MzlyX1N1SDRBWWxIdDUxQ1hrWXJTSVRhWF91azRSTl9DcXFDeXBjNEFUUTNITHk2aUVDZnFEb2FCak0zMmhjUnBjTnhLdDNweTdLRzhOdlctTlZ1eFRpN1lqUlh6NWZEcUJ3ZU1IWi1EOXJ4YVE2b0JMeU1NcDFING8xcU1sWjlHaVgxOXRZZlBn?oc=5)
-2026-11-18 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
 ### [How AI costs and usage can strengthen AI governance](https://news.google.com/rss/articles/CBMijgFBVV95cUxOQk1XQjlvZXhkOXlXSlc2RVdNZkhtLXkzVzRielpaNVlDS05qdUNFZmV6NzkyOEt4dmpUdENXTXBpZjEyN3ZqbUtmRjd4dTVVZ0J2T1Z4T044dDNKdUktWHpramtTWHlpZzJYaHoxeUd3R0pDbEFjdUJTYlpFNV84RklQdFB3V1EyU0RhNnl3?oc=5)
@@ -39795,14 +41003,6 @@ Tech: What Is Formal Code Verification and Why Does it Matter After Major Servic
 
 Transcripts: Security Now 1105 transcript
 
-### [Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT](https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership)
-2026-11-18 · OpenAI Blog
-Evidence: first-party · single source · no text
-
-### [Advancing chip design with OpenAI models](https://openai.com/index/advancing-chip-design-with-our-models)
-2026-11-18 · OpenAI Blog
-Evidence: first-party · single source · no text
-
 ### [Announcing the Sysdig MCP Server for Monitoring](https://webflow.sysdig.com/blog/announcing-the-sysdig-mcp-server-for-monitoring)
 2026-11-18 · Falco / Sysdig Blog · Falco / Sysdig
 Evidence: first-party · single source · full text
@@ -39848,6 +41048,14 @@ Additional use cases are described in the Sysdig MCP server documentation.
 To try the Sysdig MCP server, add https://<region>.sysdigcloud.com/mcp/monitor to your assistant, sign in, and ask your first question. If you'd like a guided demo for your team, contact your Sysdig account team.
 
 To connect the Sysdig MCP server to your coding agent of choice, follow the steps listed in our documentation.
+
+### [Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT](https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership)
+2026-11-18 · OpenAI Blog
+Evidence: first-party · single source · no text
+
+### [Advancing chip design with OpenAI models](https://openai.com/index/advancing-chip-design-with-our-models)
+2026-11-18 · OpenAI Blog
+Evidence: first-party · single source · no text
 
 ### [Varonis and Azure NetApp Files: Secure Your Most Demanding Workloads](https://www.varonis.com/blog/azure-netapp-files-integration)
 2026-11-18 · Varonis Blog · Varonis
@@ -40264,54 +41472,6 @@ Evidence: first-party · single source · full text
 > Cloudflare Data Platform is now **Basin**
 
 Cloudflare Data Platform is now **Basin**. Cloudflare Pipelines, R2 Data Catalog, and R2 SQL are now **Basin Pipelines**, **Basin Catalog**, and **Basin SQL**. Existing resources and configurations continue to work. The prior Wrangler command families also continue to work: `wrangler pipelines`, `wrangler r2 bucket catalog`, and `wrangler r2 sql`. Use the new Basin commands and documentation URLs in new guidance. Legacy API identifiers and metrics names may still use the old terms; check the current docs for deprecation details. The migration is documented in [cloudflare-docs PR #33850](https://github.com/cloudflare/cloudflare-docs/pull/33850).
-
-### [As Trump Goes to China, A.I. Tensions Surge Amid Spying and Safety Fears](https://www.proofpoint.com/us/newsroom/news/trump-goes-china-ai-tensions-surge-amid-spying-and-safety-fears)
-2026-11-17 · Proofpoint Blog · Proofpoint
-Evidence: first-party · single source · no text
-
-### [Why threat hunting should matter to every board](https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board)
-2026-11-17 · NCSC UK
-Evidence: first-party · single source · full text
-
-> If your organisation can’t answer that question, it may have gaps in its visibility or detection capability
-
-Boards should have confidence that their organisation can detect and investigate emerging cyber threats, including activity that existing security alerts may miss.
-
-Organisations use a range of cyber security controls. They use security products, receive threat intelligence and monitor alerts from trusted providers. Many have well-developed processes for responding to known threats. But these measures can’t tell you everything about your ability to detect an attack.
-
-When a new attacker technique is identified, ask: could we detect this technique if it was used against us?
-
-If your organisation can’t answer that question, it may have gaps in its visibility or detection capability.
-
-As attackers use AI to operate at greater speed and scale, identifying and addressing these gaps becomes increasingly important. Organisations need to be able to identify signs of malicious activity early, rather than relying solely on detecting an attack once its effects become apparent.
-
-Threat hunting can help organisations test their ability to detect relevant attacker activity and expose gaps in their defences.
-
-This blog is for boards of organisations that monitor their systems for cyber threats, either themselves or through a third-party provider. It explains why threat hunting matters as threats evolve, and how boards can support their organisation to learn from what it finds and turn those insights into stronger cyber defences.
-
-### [Black Hat India 2026 Makes a Landmark Debut in Bengaluru, Bringing the Global Cybersecurity Community to India](https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUzZsanYydG9ORFhrMkR2Y00zY2VyUTJaTWk5NFZ5VXdQc3J5Rlp3bTNGNjItNkMwU2x6TFctdWNzY3dUQzhpVGFVYmF1WVlNeGVzSHV4RXFtX2pwLUtQWmo2VGxxZnB0dW84TWduOU5Vb1lRc3FQa1J5UjJxNFFjR2ItdmgtZ0tqVGQ0R1I3WjJiOUJUTTdSN3VBM0FHbXhLWmEyTGNucDB1NGYtSG9ZZ2YxWTZaa3Qtd0NWb09oQk1lNGczb214eFpBcTlNSVYyUldIYU9aN3o5UEY3ZU5LalM3aGNjQ2E4YW10WTdBZG5MOFdtTy1wdnlTeko?oc=5)
-2026-11-17 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · aggregator only · no text
-
-### [Cybersecurity experts share tips to prepare for major technology outages](https://news.google.com/rss/articles/CBMingFBVV95cUxOMTh0bzIteWZkQmJSQWNEMlFLZzlxOTA0aE8ySFVIRl9BNXVPOHB4SEdKZnVUOF9KcjBSTDlGemlEVDFKd2VSVDByYVU0X2lJdThPNWdFTG1mOXhWbHJQZXNTUWprdnZmWHExcVQ1VGlFWEF3WHRfMXNYSWdaN1UwWGg3bk9QUTdrYk9Hcmt1QmQ4OEtITTU2VEl6MFlkUQ?oc=5)
-2026-11-17 · Google News: Optiv · Optiv
-Evidence: aggregator · aggregator only · no text
-
-### [Tanium Honors Top Global Partners for Growth and Innovation at Converge 2026](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXRxWTZpSlg5ZkJhWE1Pc2lmRUh1X2VGc0tjUEpIVV8zNDN6N09SN2hVTkZvQmVnX0Q3TDZmenE3RUJUV3laQmVPazZtNVBETEJRbHBDS0RVV2ttdEY1RHlGZnhFMWRrdFlqaEp6LTVDbjFzN3lIYUJPYU1DZFJhUkhVd0pfNnRSM2txd2hmQjA3RUhMb3NlOFRFRXoySzA?oc=5)
-2026-11-17 · Google News: WWT · WWT
-Evidence: aggregator · aggregator only · no text
-
-### [Government slammed for ‘complacent’ cyber resilience stance as MPs warn UK is unprepared for future threats](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObmVJazB0c2l0SHJrWkloc0xfXzBGZ0FRR192ZTJRSjF1M0hxVjNsMGd5ZzNCUXN3SlQzXzJwbXZPUjBVbE5BLS0xa0VPeE5PRHktWXloR2FTYkdfbWR5WENUOG5wejVzWXRIbk4zalBDQWpBV01IV3FlUENFMGZOd1JvWG53YjJTWHVHSExrY2dySWJpMTVyMEFObHpmTnBvVlhoSkhRNDBzSEVIM1Zfb2o4N3gxZlE5a00yYkNya09ud2NTUGRLYkV1Wl8xdGpmYnc?oc=5)
-2026-11-17 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [11 Penetration Testing Companies: The 2026 Buyer’s Verdict Guide](https://news.google.com/rss/articles/CBMic0FVX3lxTFBPZjZWcnV0STFRVWNRaU9BNmtZUENxdzRSeEpVQXlWRnlBUmtJSkhrQllkY3hXaGliOHJiNmNfb1plWVRxS3FmLTZ3UHR0cFg0a0REQ29OTGd1YUhqZUNUT0xjTFJqMkIwRHptZjV2bjZlUXfSAXhBVV95cUxNeTVuN2RpbW9MWjN0MU9mdFVpRTNwSzJ1b0czVGRuclRJR2lQbzNqN0MxdC11M2hhcThieUR0M3hDcm5Va05ZbldRZVE1S2hNRkVEdVZ3N2owR0hodUVtRTdGRjkwdF8wSGtBTGRTUlF6NFFydnpnRXc?oc=5)
-2026-11-17 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [PwC awarded $47M HUD GNMA Securitized Transaction Financial Advisor support task](https://news.google.com/rss/articles/CBMipwFBVV95cUxQSDVJUk10azBrRHdNM3Yza2dpUlpWbnVRRExfdzloTXBwWmQ5RlU1RVJkdU5mMkF4bjlyTTJaT0trWmpmYWxraDMxTkdad0tWRzE2SDRCSVdLTUI2aEU3aUdPMzd0SmNQbWZtYjFKaFkxcndSYnk2am9NZ092NGI5cVVZNk1SVGlLRGU4MU5kbHhfck5TT2pTQ1NvU1cyWno3eG52VEJVZw?oc=5)
-2026-11-17 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [Why fair financing matters for economic mobility](https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility)
 n/d · McKinsey Insights · McKinsey

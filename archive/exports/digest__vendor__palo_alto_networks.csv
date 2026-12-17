@@ -932,39 +932,6 @@ Data
 This feature allows a defender to view the issue from an attacker’s perspective to see where the vulnerability sits, how an attacker could exploit it and the potentially affected area. Security teams can then break the path at its weakest link before an attacker uses it.
 
 Figures 1 and 2 show this feature in Cortex Cloud.",first-party,37,full
-48cdb58474e0,48cdb58474e0,2026-12-10 23:48 UTC,Vulnerabilities & Patching,Palo Alto Networks,The Hacker News,Identity Security Posture Management; Network Security; Vulnerability Management,Article,Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls,https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html,Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild,"Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.
-
-The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.
-
-""An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services,"" the company said in an advisory.
-
-""Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.""
-
-The issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series) that have any SAML Authentication Profile configured and active on the device. Cloud NGFW is not affected by the vulnerability.
-
-The following versions are impacted -
-
-PAN-OS < 12.2.4-h5
-
-PAN-OS < 12.1.4-h16, < 12.1.7-h16, < 12.1.10-h7, < 12.1.11-h1
-
-PAN-OS < 11.2.4-h26, < 11.2.7-h26, < 11.2.10-h20, < 11.2.13-h7, < 11.2.16-h4
-
-PAN-OS < 11.1.4-h41, < 11.1.6-h43, < 11.1.7-h15, < 11.1.10-h39, < 11.1.13-h19, < 11.1.16-h8
-
-PAN-OS < 10.2.7-h42, < 10.2.10-h46, < 10.2.13-h30, < 10.2.16-h15, < 10.2.18-h16
-
-Prisma Access < 12.1.10-h7
-
-Prisma Access < 11.2.7-h26
-
-Prisma Access < 10.2.10-h46
-
-The network security company credited Rotem Bar, Hadrian, and OpenAI for discovering and reporting the issue, stating it ""has become aware of exploit attempts on unpatched PAN-OS devices without mitigations applied.""
-
-Palo Alto Networks has emphasized that the security risk posed by the vulnerability is partially minimized if access to the management interface is secured and access to the User-ID Authentication Portal (aka Captive Portal) is limited to trusted internal IP addresses.
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added the flaw to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by December 24, 2026.",press,3,full
 0de5c5df86f5,0de5c5df86f5,2026-12-10 03:21 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,The Register Security,Data Security Posture Management,Article,Australian minister likens cyberattacks to wildfires: manageable but inevitable,https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760,"On Tuesday, the company took down its e-commerce services to contain damage inflicted by attackers","The situation at retail giant Woolworths has gone from scary to farcical. Woolworths holds around 40 percent of Australia’s grocery market and last Friday suspended its loyalty program after detecting an unauthorized intrusion. On Tuesday, the company took down its e-commerce services to contain damage inflicted by attackers. Behind the scenes, the chain is reportedly trying to restore access to some of its back office applications and has resorted to manual operations in some distribution centers and warehouses. When Woolworths closed its e-commerce operations, its delivery partner DoorDash quickly informed customers it could still arrange deliveries from the supermarket chain. But DoorDash didn’t proactively disclose that it, too, suffered a data breach. The company meekly posted news of that incident on December 4 but didn’t email users. On December 9, however, it sent an email with the subject line “Keep shopping Woolies with DoorDash.” Breach reporting service Have I Been Pwned (HIBP) posted details of the breach on December 7 and emailed subscribers on the 9th, delivering the melancholy news that 273.9 million people may have had their data lifted by a group that calls itself “The Cabal” and shared a sample containing email addresses, names, phone numbers and physical addresses. That’s the same data Woolworths leaked! In the days after the Woolworths incident, Australia experienced a spate of other incidents. Postal service Australia Post leaked five million customers’ PII and was slow to inform regulators or its sole shareholder – Australia’s government. Fertility clinic Monash IVF also leaked “health and treatment information” belonging to at least 53 clients. National Australia bank was whacked by a DDoS attack that impaired its online banking service and apps. Big box store 4WD Supacentre leaked credit card numbers. Megaport saw a handful of its bare metal servers invaded. Cybersecurity and Home Affairs Minister Tony Burke has asked Australians not to panic buy food and suggested that cyberattacks are now like wildfires – disasters that careful management can sometimes prevent or ameliorate, but which Australians must expect are now part of the landscape. Australia’s Signals Directorate has convened a meeting it expects hundreds of major corporations and financial institutions will attend to get its advice on coping with conventional cyberattacks and post-quantum security. Woolworths’ main rival, Coles, has responded to extra demand for its website by queueing would-be visitors. When your correspondent tried to visit its e-commerce facility, that queue was seven minutes long. Just to visit a supermarket web page. ®",press,1,full
 5adaf74a550f,5adaf74a550f,2026-12-09 17:40 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security; Threat Intelligence; Data Security Posture Management; Identity Security Posture Management,Article,How Agentic AI Is Changing the Healthcare Cyberthreat Landscape,https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/,We recommend: Strong identity management Visibility across connected systems Continuous monitoring Rapid detection and response Rapid threat intelligence sharing among trusted...,"Introduction
 

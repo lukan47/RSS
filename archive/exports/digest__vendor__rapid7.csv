@@ -121,7 +121,7 @@ Exposure Command, Vulnerability Management, and Nexpose customers can assess exp
 
 Updates
 
-December 16, 2026: Initial publication.",first-party,3,full
+December 16, 2026: Initial publication.",first-party,4,full
 943606f8d973,943606f8d973,2026-12-16 14:00 UTC,General Security News,Rapid7,Rapid7 Blog,AI Security; Endpoint Security; Vulnerability Management,Article,Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak,https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak,"garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models","If you already test networks with Metasploit, you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak, the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings.
 
 Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit.

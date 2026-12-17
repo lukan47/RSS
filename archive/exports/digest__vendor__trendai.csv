@@ -48,55 +48,6 @@ Trend Micro customers are advised to change the passwords they use to log in to 
 Image credits: photo_gonzo / JHVEPhoto / Shutterstock.com
 
 Read now: NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",press,37,full
-aa8abe088a3f,747ae08aa600,2026-12-16 11:04 UTC,Vulnerabilities & Patching,TrendAI,Help Net Security,Identity Security Posture Management; Server & Workload Protection; Vulnerability Management; Endpoint Security,Article,NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers,https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/,"Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s IIS servers and steal partner portal login data, the security company has confirmed","Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s IIS servers and steal partner portal login data, the security company has confirmed.
-
-The compromised data includes partners’ first and last names, company names, email addresses, usernames, and partner portal login passwords.
-
-The disclosure was published on Tuesday on Trend Micro’s Japanese website.
-
-The notice doesn’t say how the passwords were stored or whether they were hashed or encrypted. Trend Micro says it has reset all affected passwords and reported the incident to the relevant authorities.
-
-“At this time, no unauthorized logins using leaked information have been confirmed,” the company added.
-
-Help Net Security has reached out to Trend Micro to ask whether partners (i.e., resellers, distributors and managed service providers), end customers or both were affected, and will update this article when we hear back.
-
-According to the company, its products, services, and contracts were not affected, but partners and/or customers should be on the lookout for spoofed Trend Micro emails and should change the compromised password on any other service where they (re)used it.
-
-“The [NemesIIS] vulnerability was announced on December 8, and attacks began on a global scale immediately after that,” the company explained.
-
-“We identified more than 50,000 assets across the group that could be affected by the announced attack methods and immediately took defensive measures. In addition, we detected an attack attempt at an early stage and immediately contained it,” it added.
-
-Obviously, some vulnerable assets escaped the company’s sweep.
-
-A self-spreading NemesIIS worm
-
-Ransomware gangs and other attackers are exploiting this critical ASP.NET flaw and the number of affected organizations is rising worldwide.
-
-In related news, ESET researchers reported on Monday that they’ve identified NemesIIS Autohunt, a self-spreading worm that scans for, finds, exploits and reports vulnerable internet-facing Microsoft IIS / ASP.NET web servers.
-
-“It supports both attacker-specified targets and automatic victim selection,” the researchers shared.
-
-“The worm appears to have been written by a Chinese-speaking author, as all progress and status messages are in Simplified Chinese. The payload is a downloader that fetches the next-stage malware,” they added, but did not say which malware that is.
-
-How the worm spreads
-
-Microsoft says that the Autohunt campaign uses two components: the loader and the worm.
-
-“The loader installs itself, creates a recurring scheduled task running as SYSTEM, and downloads and launches the worm component. It also attempts to add its installation paths and processes to Microsoft Defender Antivirus exclusions,” the company says.
-
-“Observed loader filenames include iis.exe, iisadmin.exe.exe, iisadmin.exe, dllhost.exe, and dll.exe; this list is not exhaustive,” it added.
-
-According to Microsoft, once the worm compromises a server, it uses remote commands to download and run a malicious iis.exe on the next one. It uses PowerShell and falls back to certutil if that fails. It also tries to create two scheduled tasks that run as SYSTEM.
-
-The loader then deploys the worm on the newly compromised server, and the cycle starts again.
-
-UPDATE (December 16, 2026, 07:55 a.m. ET):
-
-“Following Microsoft’s security update, Trend Micro performed due diligence to patch and mitigate potentially affected servers. Through this process, we found that a specific resource server for Japan was impacted,” a spokesperson told Help Net Security.
-
-“In line with our responsibilities, Trend Micro addressed the issue on the affected server and directly notified the affected parties,” they added, but did not clarify who the affected parties were.
-
-They did say that the incident affected only Trend Micro’s Japanese partner portal, and that the company is “actively ensuring that its SaaS products and services have been properly mitigated and protected.”",press,37,full
 80d83e129bde,747ae08aa600,2026-12-16 04:50 UTC,"Attacks, Breaches & Threat Intel",TrendAI,The Register Security,Identity Security Posture Management; Vulnerability Management,Article,Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack,https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920,"We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and","What’s the best metaphor here? A plumber with a leaky tap? Shoemaker’s children running around barefoot? Or perhaps a Reg reader with flaky Wi-Fi at home? We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and .NET Framework. On Tuesday, the Tokyo-headquartered company revealed unknown attackers exploited the flaw on one server and gained access to a partner portal. The attacker stole partner company names, usernames, email addresses, and passwords. The security company quickly changed all partners’ passwords and says it has found no unauthorized logins. Other Trend Micro customers may have something to worry about, too, as machine translation of the company’s announcement states “some customers” are also impacted. The document also includes a request for customers to consider changing any passwords they re-use, and to be careful of suspicious emails that might be impersonation attempts. While it’s obviously embarrassing for a security company to get hacked, this incident is also an example of how hard it is to defend infrastructure these days because Trend Micro says it identified “over 50,000 assets” that are susceptible to NemesIIS attacks and “immediately implemented defensive measures.” The post says Trend Micro also “detected and contained attack attempts at an early stage.” The company might take a little comfort in the fact that it is far from alone in having been nipped by NemesIIS. On Wednesday, rival security outfit Huntress said it’s spotted 2,945 organizations fall victim to attacks. Organizations including NASA and the US Department of Energy have also been the target of successful exploitation attempts. The outlook is grim for the unpatched because researchers have detected a worm named NemesIIS Autohunt that automates the process of finding exposed systems and then infecting them. ®",press,37,full
 1df042fd2f9d,747ae08aa600,2026-12-15 22:07 UTC,"Attacks, Breaches & Threat Intel",TrendAI,Security Affairs,Data Security Posture Management; Email and Collaboration Security; Identity Security Posture Management,Article,Trend Micro Confirms Partner Portal Leak After NemesIIS Attack,https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html,Trend Micro has confirmed that the attacks exploiting the Microsoft IIS flaw known as NemesIIS reached its own systems,"Trend Micro confirms a NemesIIS attack leaked partner portal data, including names, emails and passwords. Passwords are reset, and no misuse is confirmed.
 

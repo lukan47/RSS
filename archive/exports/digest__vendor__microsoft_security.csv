@@ -1,4 +1,121 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+02a602efa9d9,02a602efa9d9,2026-12-17 11:21 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Malwarebytes Labs,Other/General,Article,Your private conversation could end up on someone else’s Apple Watch,https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch,Both features are currently available to beta testers but have yet to be rolled out to the general public,".kadence-column499287_397e16-50 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column499287_397e16-50 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column499287_397e16-50 > .kt-inside-inner-col{flex-direction:column;}.kadence-column499287_397e16-50 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column499287_397e16-50 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column499287_397e16-50 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column499287_397e16-50{position:relative;}@media all and (max-width: 1024px){.kadence-column499287_397e16-50 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column499287_397e16-50 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
+
+In this article
+
+Apple has delayed the public release of Siri Recap and Live Rewind, two features that allow its smartwatches to listen to and summarize conversations
+
+New Hampshire is examining the features’ privacy implications following reporting by cybersecurity outlet 404 Media
+
+Both features remain available to beta testers, and Apple still plans to release them more widely
+
+Apple has delayed two controversial new Apple Watch features after concerns from the public and US states that they can capture private conversations without people’s knowledge or consent.
+
+The two features, Siri Recap and Live Rewind, listen to conversations that are happening near the wearer. Live Rewind enables someone to retrieve a transcript of the last 15 seconds of a conversation by doubl- pressing a button on their watch. Siri Recap provides AI-generated summaries of conversations that happen throughout the day.
+
+The features are designed for Apple Watch Series 12 and Ultra 4 models. Both features are currently available to beta testers but have yet to be rolled out to the general public. Both are opt-in and turned off by default.
+
+Loose lips feed chips
+
+In its marketing material for Siri Recap, Apple said:
+
+“Siri Recap transforms your conversations into high-level notes, so you can stay focused and present.”
+
+Joseph Cox, a journalist for 404 Media, decided to test out that claim and found that it worked a little too well, capturing conversations other than his own.
+
+Cox sat in a coffee shop as his watch summarized conversations that he wasn’t involved in. The summaries included details of strangers’ vacation plans, a group’s drunken night out, and where a girlfriend’s family lived.
+
+The watch did a poor job of alerting bystanders that it was listening to them. The Siri Recap feature has no light or sound, and the chime from the Live Rewind feature is often inaudible, Cox said.
+
+Apple puts the privacy issue on the wearer
+
+Apple is marketing these features under the banner “Audio Intelligence,” facilitated by the Apple Watch’s new S11 chip. In a document about the features, Apple argues that it doesn’t retain audio recordings or identify speakers by name.
+
+It uses what it calls a “Secure Exclave,” an isolated section of the chip, to process the audio and generate the summaries. Those summaries can be sent to a paired iPhone, though, and can also sync with a user’s iCloud account. Siri Recap also uses other information, such as your calendar appointments and location, to help make its summaries more accurate.
+
+Apple encourages users to “be mindful of those around you” when using the feature. However, we know from experience that users can’t always be expected to act respectfully. Some users of Meta’s Ray-Ban glasses have been found filming people and posting the footage on social media without their consent.
+
+New Hampshire raises privacy concerns
+
+After Cox published his initial findings, New Hampshire’s Data Privacy Unit contacted Apple about its plans.
+
+New Hampshire imposes all-party consent, meaning that one party can only record a conversation if all other parties consent. But does processing audio to generate a written summary count as recording a conversation under the law?
+
+In a statement to 9to5Mac on Monday, Apple said:
+
+“Audio Intelligence offers Apple Watch Series 12 and Apple Watch Ultra 4 users convenient, opt-in features designed to help them stay present and recall key moments, with privacy built in from the start. We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community. Both features will remain in the developer and public betas and we look forward to bringing them to more users soon.”
+
+That means these features could eventually make their way to a coffee shop or bus stop near you. And because they’re still available to beta testers, they may already be in use.
+
+How to protect other people’s privacy
+
+If you’re using these Apple Watch features in beta:
+
+Keep Siri Recap turned off unless you specifically need it. Use the settings to limit when and where it runs.
+
+Get consent in all-party states (or, to be respectful, everywhere).
+
+Check saved recaps for other people’s conversations and delete any captured without their consent.
+
+Avoid using these features in shared spaces where private conversations could be picked up unintentionally.
+
+For everyone else, the options are limited. You can ask people to turn off listening features before discussing sensitive information, but you may have no way of knowing whether a nearby Apple Watch is listening.
+
+That’s a privacy issue Apple still needs to address before making these features more widely available.
+
+Your name, address, and phone number may already be for sale.
+
+Data brokers collect and sell your personal details to anyone willing to pay. Malwarebytes Personal Data Remover finds them and gets your information removed, then keeps watch so it stays that way.",first-party,1,full
+4a5d270190f9,4a5d270190f9,2026-12-17 09:12 UTC,Vulnerabilities & Patching,Microsoft Security,Help Net Security,Vulnerability Management; AI Security,Article,Google opens its new zero-day hunting AI to vetted defenders only,https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/,"Access comes with vetting Titanium is available only through Fairwind Beacon, a new tier of Google’s Fairwind cyber defense program","Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners.
+
+Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional vetting and safeguards.” She also noted that attackers have started using agents to automate cyberattacks.
+
+Access comes with vetting
+
+Titanium is available only through Fairwind Beacon, a new tier of Google’s Fairwind cyber defense program. The tier is more tightly governed, with extra vetting and the company’s strongest security controls.
+
+Beacon is open to critical infrastructure operators, allied governments, and authorized red-team and security research providers. Through the API, the model costs $6 per million input tokens and $30 per million output tokens.
+
+More partners, government agencies and critical infrastructure providers will get access as the rollout continues. Google is also working to offer Titanium beyond Beacon through agents such as CodeMender and Red Agent.
+
+Chromium bugs and a cloud bypass
+
+The Chrome security team ran Titanium through CodeMender on Chromium’s C++ codebase. It found five times more verified vulnerabilities than competing models in its class, including 140 previously unknown ones. Its patches were better than those from other leading models in over 97% of cases.
+
+At Wiz, Titanium found an undiscovered route buried in a JavaScript file and chained it through an internal proxy allowlist bypass. In a single run against one target, it went from the first clue to a complete bypass in 15 minutes. Earlier agents had spent more than 370 hours without producing one top-severity finding. Wiz is putting the model into production, including in its Scan for Good program.
+
+Mandiant ran simulated exercises in which the model rebuilt nearly 99.05% of a standalone program byte for byte. Google’s previous cyber model managed less than 1%. On a test network of nine computers with 37 vulnerabilities, Titanium found all known privilege escalation paths in under two hours.
+
+Early testers
+
+The zero-days from the pre-launch test are all going through responsible disclosure. Companies in the Beacon tier also tested the model, among them Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake and Zscaler.
+
+Guardrails
+
+Protections against chemical, biological, radiological and nuclear threats stay active, along with anti-distillation controls, which are meant to stop others from copying the model by training on its output. Beacon partners can configure the cyber misuse controls for authorized security testing.
+
+Titanium was built to resist prompt injection. On Gray Swan’s Indirect Prompt Injection Benchmark 2.0, attacks against it succeeded 0.3% of the time, compared with 2.3% for Google’s Gemini 4 Neon.
+
+Source: Google
+
+“As AI transforms both the opportunities ahead and the threats we face, we’re focused on continuing to push the frontier of AI-powered defense, securing our own systems, and partnering with trusted defenders, researchers, and critical infrastructure partners to improve security for the world,” concluded Popa.",press,1,full
+1bcc8fc60e33,1bcc8fc60e33,2026-12-17 06:00 UTC,General Security News,Microsoft Security,The CyberWire,Compliance Management,Podcast,"Old laws, new privacy battles.",https://thecyberwire.com/podcasts/caveat/337/notes,This week’s Caveat Briefing ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠looks⁠⁠⁠⁠⁠⁠⁠ at Maryland’s governor declaring a state of emergency following a wave of cyberattacks that impacted numerous states,"This week, Ben has a story that looks at how the US Supreme Court is interpreting a 1980s privacy law to apply it to the digital era. Dave has a story that looks at the STOP CSAM Act and some of the concerns people have with the bill.
+
+While this show covers legal topics, and Ben is a lawyer, the views expressed do not constitute legal advice. For official legal advice on any of the topics we cover, please contact your attorney.
+
+Links to today’s stories:
+
+US Supreme Court broadly interprets 1980s video privacy law for digital era.
+
+Stop the STOP CSAM Act.
+
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠﻿Get the weekly Caveat Briefing delivered to your inbox.⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+
+Like what you heard? Be sure to check out and subscribe to our ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Caveat Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, a weekly newsletter available exclusively to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K Pro⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ members on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K CyberWire’s⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ website. N2K Pro members receive our Thursday wrap-up covering the latest in privacy, policy, and research news, including incidents, techniques, compliance, trends, and more.
+
+This week’s Caveat Briefing ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠looks⁠⁠⁠⁠⁠⁠⁠ at Maryland’s governor declaring a state of emergency following a wave of cyberattacks that impacted numerous states. Curious about the details? Head over to the ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Caveat Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ for the full scoop and additional compelling stories.
+
+Got a question you’d like us to answer on our show? You can send your audio file to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠caveat@thecyberwire.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. Hope to hear from you.",press,1,full
 50b2dd0cf199,50b2dd0cf199,2026-12-16 14:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Dark Reading,Compliance Management,Article,Privacy Is Hard. NIST Updates Framework to Make It Easier,https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help,,,press,1,none
 e9d2fcf7fad8,e9d2fcf7fad8,2026-12-15 19:15 UTC,General Security News,Microsoft Security,Microsoft Security Blog,AI Security; Data Security Posture Management; Endpoint Security; Identity Security Posture Management,Article,Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026,https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/,"Microsoft links AI findings with surrounding context such as identity privileges, access to sensitive data, vulnerabilities, internet exposure, runtime alerts, threat...","AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents, and run business processes with growing autonomy. Every one of those actions draws on an identity, a permission, a data source, and a runtime path. Understanding the risks agents can introduce to an organization is an important step to preventing security threats.
 
@@ -113,6 +230,129 @@ Explore how Microsoft Security helps secure and govern AI.
 To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
 
 The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog.",first-party,1,full
+0196b99f5734,0196b99f5734,2026-12-15 17:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Orca Security Blog,AI Security; Cloud Risk Management; Data Security Posture Management; Threat Intelligence,Article,What CISA’s Agentic Attack Alert Means for Cloud Defenders,https://orca.security/resources/blog/cisa-agentic-offensive-frameworks-cloud-defenders/,"Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints","On November 30, CISA confirmed what researchers have been tracking for months: AI attack tools are now part of real intrusions against US networks. The agency said it has “observed and responded to numerous incidents” involving agentic offensive frameworks, AI-driven tools that plan and run intrusions with little human help, across federal, state and critical infrastructure organizations. These attacks are no longer research demos or vendor predictions.
+
+The speed is what should worry cloud teams. Canada’s Cyber Centre and the FBI have both described ARTEX-driven attacks that went from picking a target to holding privileged access to cloud systems in less than three hours.
+
+That leaves one question for every cloud security team, and it’s one we ask customers all the time: if an attacker can obtain privileged access, how long does it take you to know what they could reach?
+
+What CISA said
+
+CISA’s alert describes agentic offensive frameworks as tools that use AI to “increase the speed and scale of intrusions relative to traditional offensive cyber campaigns.” It names five: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. It says there are others.
+
+The incidents span federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure. Other reporting in recent weeks fills in the picture:
+
+The FBI says ARTEX “enables threat actors with minimal technical expertise to conduct complex, multi-target operations.”
+
+Amazon reported that attackers used Cairn to discover an apparent zero-day while breaching universities in Asia.
+
+The most important line: no new tactics
+
+The most instructive sentence in CISA’s assessment is also the least dramatic, “AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target.” While the tactics are the same, they let attackers operate at greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths.
+
+That should reshape how security teams respond. An AI attack agent mostly walks the same paths human attackers have always walked:
+
+an internet-exposed workload nobody remembers deploying
+
+a long-lived access key sitting in an environment variable or a forgotten repository
+
+an identity with far more permission than its job needs
+
+a known, unpatched vulnerability on a machine that can reach sensitive data
+
+Even when agents running on the Cairn framework found a new lock, a zero-day in a medical imaging application, they found it on a system the attacker could already reach.
+
+The difference is that the agent tries all of them, everywhere, at once, and does not get tired. Gaps that were tolerable when exploiting them took a skilled operator days of work become fatal when a tool can chain them in an afternoon.
+
+So the answer is to combine AI and Cloud security, ideally on the same platform. It’s about closing the gaps, faster than an agent can find them.
+
+Posture management is the precondition
+
+You cannot defend an asset you do not know exists, and an attack agent will find it before your next quarterly review does. Strong posture management starts with complete coverage: every account, workload, data store, identity and AI service across every cloud, including the ones nobody owns anymore.
+
+Coverage alone is not enough. Attack agents do not care about individual findings; they care about paths. A medium-severity misconfiguration on an isolated test box is noise. The same misconfiguration on an internet-facing VM that holds a key to a production database is a breach that turns into a major problem. Posture management has to connect those dots:
+
+Exposure: what can an attacker reach from the internet?
+
+Identity: what can each human and non-human identity actually do?
+
+Secrets: where are credentials stored, and what do they unlock?
+
+Vulnerabilities: which flaws sit on assets that are both reachable and close to sensitive data?
+
+Data: where does sensitive data live, and what can reach it?
+
+When those signals are read together, a long list of findings becomes a short list of attack paths. That short list is what an AI attacker is looking for, so it is what defenders need to see first.
+
+That’s the picture we want every security team to have before an attacker’s agent builds it for them.
+
+Machine speed is the requirement
+
+Good posture that is only checked weekly is a snapshot of a cloud that has already changed. New workloads spin up, permissions drift, a developer pastes a key into a config file. If an attacker needs under three hours, a defender who sees that change tomorrow morning has already lost the race.
+
+Moving at machine speed means three things:
+
+See changes as they happen. New assets and new exposures should appear in your inventory continuously.
+
+Prioritize automatically. No human team can triage thousands of findings against a three-hour clock. Risk has to be ranked by context (reachability, privilege, data sensitivity) before a person ever looks at it.
+
+Shorten the path to a fix. Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints.
+
+AI belongs on your side of the race too. The same speed that helps attackers can help your team investigate, explain and fix risk faster. But a defender’s AI is only as good as the complete, contextual picture underneath it.
+
+Runtime is the backstop
+
+Runtime security watches what is actually happening in your environment as it happens: processes running on workloads, network connections, and API calls against your cloud accounts. Posture work cuts down the paths an agent can find, but it never gets them to zero, and a zero-day like the one found with Cairn won’t show up in any scan. When prevention misses, runtime is how you catch the agent at work.
+
+Agents are easy to spot if you’re watching. They pack days of human work into minutes, and it shows up in three places:
+
+Workloads: unexpected processes, shells spawned by web services, connections to unfamiliar hosts.
+
+Cloud control plane: bursts of API calls, rapid permission enumeration, keys used from new locations.
+
+AI workloads: agents calling tools, endpoints or data they have never touched before.
+
+Runtime alerts are best when they come with posture context. Runtime tells you a suspicious process is running on a VM. Posture tells you that VM is internet-facing and two steps from customer data. Together, they tell you to start containment right away.
+
+What to do this week
+
+None of these steps require new tools. They require knowing your estate as well as an attack agent will.
+
+Inventory what is exposed. List every internet-reachable asset across all cloud accounts, and confirm each one has an owner.
+
+Hunt long-lived credentials. Find access keys in code, CI/CD variables, environment variables and third-party integrations. Rotate anything old or unused.
+
+Require MFA wherever a person signs in. Attack agents guess passwords at machine speed, and MFA makes a correct guess worthless on its own. Start with cloud consoles, SSO, VPN and admin access, and use phishing-resistant methods where you can.
+
+Cut standing privilege including third party apps. Look for identities, especially service accounts and AI agents, with admin or wildcard permissions they do not use. Review which third-party apps and integrations have access to your cloud and SaaS accounts and what they can do. Remove any that nobody owns.
+
+Map paths to your crown jewels. For your most sensitive data stores, ask what can reach them and through how many steps.
+
+Patch by reachability, not by score. Fix exploitable vulnerabilities on exposed assets near sensitive data first, whatever their CVSS number.
+
+Alert on runtime and noise. For now, attack agents are loud. Make sure the detections you already have flag bursts of failed logins, rapid permission enumeration and scanner-like traffic. Decide in advance which alerts start containment, because there won’t be time to decide during an incident.
+
+Time your response. Measure how long it takes from a risky change appearing in your cloud to someone knowing about it. Compare that number to three hours.
+
+Where Orca fits into all of this
+
+That checklist is hard to run by hand across hundreds of accounts, and harder to keep current. It’s the work we built the Orca Cloud Security Platform to do continuously.
+
+Coverage that starts working in hours. Orca’s SideScanning technology reads workloads from the cloud provider’s side, so we see every asset, including the forgotten ones, without deploying anything to them. The Orca Sensor and Cloud Detection and Response (CDR) add runtime detection across workloads and cloud logs, and every alert shows the asset’s exposure and its path to sensitive data. Together, they give you both what could happen and what is happening, in one view.
+
+Attack paths, not alert lists. Orca combines exposure, identity, secrets, vulnerability and data context to show which findings chain into a real path to your crown jewels.
+
+Code, cloud and AI in one place. One platform covers the code that builds your cloud, the cloud itself, and the AI services and agents running in it, including the permissions they hold.
+
+AI working for defenders. Orca’s AI Agent Red Pod attacks and validates your infrastructure continuously to identify weak spots. The Blue and Green Pods help your team investigate and remediate risk at the pace these attacks demand.
+
+The time to act is now
+
+For years, cloud security teams have been told attackers are getting faster. CISA’s advisory and the reports on Agentic Offensive Frameworks show the pace has changed. Attack agents are not inventing new ways in. They are finding the ways in that were always there, faster than any manual process can match.
+
+The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
+
+Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.",first-party,1,full
 29101c609f0a,29101c609f0a,2026-12-15 21:40 UTC,Vulnerabilities & Patching,Microsoft Security,The Hacker News,Cloud IPS,Article,Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC,https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html,Hardware wallet maker Ledger released fixes late last week for a flaw that could allow an attacker to derive Taproot private keys from public signatures,"Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.
 
 Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they belong to.
@@ -867,7 +1107,7 @@ C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\
 Observed payload placement; check contents and policy registration
 
 zz_$COMPUTERNAME_ [truncated for CSV - full text is in the JSON export]",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 
@@ -3077,21 +3317,6 @@ Inside Agentic Offensive Frameworks: Intent IDs (Wiz): https://www.wiz.io/blog/a
 Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns (Check Point): https://research.checkpoint.com/2026/hacking-on-autopilot-inside-artex-cybercrime-campaigns/
 
 ARTEX and Friends: Enter Agentic Offensive Frameworks (Google): https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks",first-party,1,full
-28021a4c2dae,28021a4c2dae,2026-12-07 12:03 UTC,General Security News,Microsoft Security,Schneier on Security,AI Security; Data Security Posture Management,Article,Privacy Violations in LLMs,https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html,"Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a...","Turns out LLMs regularly violate privacy:
-
-We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.
-
-Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:
-
-Evidence of provider compromises. We observed activity indicating that data from at least three AI providers was exposed. Our seeded test prompts were used in attempts to access our controlled test systems and canary AWS accounts.
-
-Unauthorized access to customer prompts by inference marketplace providers. Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a vulnerability or bypassing platform controls.
-
-Failures in privacy and data-handling practices. We observed multiple cases in which providers appeared not to honor customer privacy settings or published policies. Examples included prompts submitted to U.S.-based providers being transmitted to Chinese AI organizations, unique URLs being accessed months after a single inference request, and one seeded link ultimately appearing in an internal company chat in China.
-
-Details at the link.
-
-News article.",press,1,full
 59d95574ed6c,59d95574ed6c,2026-12-07 10:45 UTC,"Policy, Legal & Compliance",Microsoft Security,Infosecurity Magazine,Compliance Management; Data Security Posture Management,Article,Reddit Withdraws Appeal Over £14.5m Data Privacy Fine,https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/,"Second, the ICO found that Reddit failed to carry out a data protection impact assessment (DPIA) to assess and then mitigate risks to children on the platform before January 2025","Online community platform Reddit has withdrawn its appeal against a £14.5m ($18.9m) regulatory fine for failing to use children's personal information (PII) lawfully.
 
 The UK Information Commissioner’s Office (ICO) issued the penalty in February 2026 after finding serious problems with the way Reddit manages children’s PII.
@@ -4222,6 +4447,7 @@ If you are already running the Delinea Platform, you are recording this activity
 If you run Sentinel today, adding Delinea gives you two things at once. The Delinea Platform reduces the standing privilege attackers rely on by using just-in-time access and authorization at the moment of action so a stolen credential has less impact, and the remaining activity flows into Sentinel with detection already in place.
 
 The Delinea Platform Sentinel Solution is available now in the Microsoft Sentinel content hub and the Microsoft Marketplace. It’s also listed in the Microsoft Intelligent Security Association (MISA) Member Catalog. Setup guidance is in the Delinea documentation.",first-party,1,full
+1357769c9e18,1357769c9e18,2026-12-03 08:00 UTC,General Security News,Microsoft Security,Google News: PwC,AI Security,Article,Agentic AI threats are here: What defenders can do now,https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5,,,aggregator,0,none
 231df0c4eaec,231df0c4eaec,2026-12-03 02:34 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Endpoint Security; Threat Intelligence; Code Security,Article,Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor,https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/,"In this article Activity Overview Attack chain overview Technical analysis Mitigation and protection guidance Learn more As of November 9, 2026, Microsoft Threat Intelligence...","In this article
 
 Activity Overview

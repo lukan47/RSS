@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T02:22:49.124663+00:00",
+ "generated": "2026-12-17T12:53:08.689050+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -476,6 +476,27 @@
      "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-announces-intent-acquire-koi-secure-agentic",
      "source": "Palo Alto IR News",
      "date": "2026-02-17T13:14:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Irregular",
+   "score": 3,
+   "signals": [
+    "funding"
+   ],
+   "count": 1,
+   "sources": [
+    "SecurityWeek"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "articles": [
+    {
+     "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+     "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+     "source": "SecurityWeek",
+     "date": "2026-12-17T05:31:30+00:00"
     }
    ]
   },
@@ -1685,6 +1706,27 @@
      "link": "https://www.securityweek.com/exaforce-raises-125-million-for-agentic-soc-platform/",
      "source": "SecurityWeek",
      "date": "2026-05-12T17:23:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Montreal Indigo Consulting",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "articles": [
+    {
+     "title": "Accenture buys Montreal's Indigo Consulting to deepen identity security",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWhxU05yQ3EwT2NBd1JFYUtaSDNiSHBXMjZiNklaQ09YTTdpXzIwTTJVcWhWaVBfdzdGYUFCc3pvUzhWbUxzQnVMcHJ5NHhXYkdQYjZ3dEZnYXNzNVhkY0tfNVh2TzNsUGJzMlp1ZjhSdkNaM2VjZ01fTkQ0MXFhbHZTZS1wcVViRWMyVmptN3ZPTm1zcV9obFpxSnh5Xy1LUGgzRG45U0I?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-17T05:53:08+00:00"
     }
    ]
   },

@@ -1,4 +1,100 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+1b870eeda77b,1b870eeda77b,2026-12-17 08:23 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Data Security Posture Management; Identity Security Posture Management; Threat Intelligence; Network Security,Article,ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft,https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/,"The first occurred on February 19 that year, when NHSDG was told by the National Crime Agency (NCA) that its network was under attack","The UK’s data protection regulator has fined a Scottish NHS Trust £102,900 after serious security failings led to the theft of data on nearly half a million patients and staff.
+
+The Information Commission’s Office (ICO) said in a December 16 statement that NHS Dumfries & Galloway (NHSDG) infringed Article 5(1)(f) and Article 32(1)(b) of the UK GDPR, leading to two serious security incidents in 2024.
+
+The first occurred on February 19 that year, when NHSDG was told by the National Crime Agency (NCA) that its network was under attack.
+
+“The investigation confirmed that NHSDG had been subject to a cyber-attack, with the threat actor(s) having established a malicious VPN session from an external IP address, using valid credentials for an account which should not have been able to access the network,” the ICO’s penalty notice revealed.
+
+The threat actor moved through the network, compromising multiple accounts with domain admin privileges and deploying remote access tool AnyDesk to browse local and remote drives. The targeted data was compressed, staged and exfiltrated to a MEGASync account, the ICO said.
+
+Read more on the NHS Dumfries & Galloway incident: NHS Trust Confirms Clinical Data Leaked by “Recognized Ransomware Group”
+
+A second incident was detected on March 14, with threat actors found trying to access or copy the trust’s Active Directory domain database to steal credential and other information (aka “NTDS dumping”).
+
+The ICO considered it highly likely the second threat actor had obtained privileged access to the network from credentials stolen in the first incident, and had exfiltrated the database to crack passwords offline.
+
+A Huge Data Haul
+
+The attack was subsequently linked to the INC Ransom group. In total, the hackers stole 4.7TB of data, amounting to information on at least 474,741 people, although NHSDG was unable to establish the actual figure.
+
+A “large proportion” of this ended up on the dark web, according to the ICO. It included names, addresses, dates of birth, contact details, National Insurance information and copies of identification documents.
+
+The haul also contained a large quantity of sensitive medical information, including mental health records, sexual health information, genetic testing results, clinical letters and details of medical treatment.
+
+Information belonging to the National Records of Scotland was also stolen, including records relating to births, deaths, marriages, civil partnerships, divorces and stillbirths.
+
+A Litany of Failings
+
+The penalty notice listed a range of security failings at the trust, including:
+
+Inadequate password security: A minimum password length of just five characters, no measures to prevent the use of known weak or compromised passwords, no adequate account lockout duration
+
+A lack of multi-factor authentication (MFA): For remote access (eg VPN) or privileged accounts, leaving access reliant on passwords alone
+
+Excessive account privileges: NHSDG did not properly implement the principle of least privilege resulting in excessive access rights and privileges
+
+Insufficient monitoring: NHSDG lacked effective systems to detect suspicious activity, enabling the threat actors to go undetected continue for more than seven days
+
+Although the fine is fairly small given the seriousness of the incident and the failings by NHSDG, it’s highly unusual for the ICO to fine public sector bodies at all given its current post-COVID policy.
+
+David Doodson, interim head of investigations at the ICO, urged health, education and local government bodies in particular to “check their defenses” now before they’re exposed.
+
+“Behind every piece of information stolen in this attack is a person who trusted the NHS to keep their details safe. For many, that included deeply sensitive information about their physical and mental health, which they would never expect to see exposed online,” he argued.
+
+“This attack shows why basic cybersecurity measures cannot be treated as optional. We recognise that organizations will continue to face determined cyber-attacks, but they must make themselves a harder target.”",press,1,full
+7c29525806d1,7c29525806d1,2026-12-17 13:31 UTC,"Policy, Legal & Compliance",,The Hacker News,AI Security; Vulnerability Management,Article,Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools,https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html,"""It’s the first serious vulnerability in an extremely popular system in the age of agentic attacks","Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.
+
+Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.
+
+""The incident that occurred impacted a legacy system that was being decommissioned,"" a department spokesperson said in an emailed statement yesterday. ""It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time.""
+
+The intrusion was found by Eyal Sela, research lead at Gambit Security, an Israeli cybersecurity firm, after the hackers left their own logs on a server running ARTEX, a tool that uses multiple AI models to carry out cyberattacks.
+
+The firm declined to name the victim, but a source with knowledge of the attacks told Forbes that the target was the department's alert system, run by its Office of the Chief Information Officer, and that the logs indicated stolen data on federal law enforcement personnel.
+
+The attackers copied files, including from the system's databases, on December 10 and used AI to study the system's weaknesses and identify other possible targets, according to the report's findings, reviewed by Politico. ""We believe the data includes phone numbers as well as textual communication,"" the firm said in the report.
+
+The leaked records showed that the attackers accessed databases that appeared to contain the data, and the severity of the attack is unclear. The researchers alerted the department late last week, and the system's server, hosted on Amazon's GovCloud, was offline as of December 13, according to the first report, from Forbes.
+
+The department has not yet said whether any files have been confirmed to have been taken, how many people are affected, or whether any alerts were missed while the system was offline. Its spokesperson did not answer further questions from Reuters, which carried the emailed statement.
+
+Another group of hackers put the same alert system on a target list but did not attack it, security company SOCRadar told Forbes, adding that, in the activity it tracks, it has seen no successful breach of any departmental system.
+
+Wider Attacks on Government Microsoft Servers
+
+The intrusion occurred during a wave of attacks on servers running Microsoft's Internet Information Services (IIS) web software and classic ASP.NET, exploiting a critical flaw called NemesIIS.
+
+The flaw, CVE-2026-142748, allows an attacker to run code on such a server with a single web request and no login, and patches were released with its disclosure on December 8.
+
+Attacks were recorded the next day, CISA added the flaw to the US exploited-flaws catalog on December 9 with an entry noting known ransomware use, and mass exploitation followed within days.
+
+""It's very bad,"" Sela said of the flaw. ""It’s the first serious vulnerability in an extremely popular system in the age of agentic attacks.""
+
+Gambit said the attackers who reached the alert system exploited a flaw in a widely used Microsoft platform, and the department said in an initial statement that it was assessing the impact of the Microsoft vulnerability and moving immediately to fix it. The exact flaw used in the intrusion has not been publicly identified.
+
+Microsoft said its analysts directly observed ARTEX in many of the NemesIIS attacks, and in earlier ARTEX attacks last week the tool's agents searched compromised servers for ASP.NET machine keys and database credentials.
+
+""The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity, increasing the need for layered, automated defenses alongside timely patching,"" company spokesperson Ben Hope said.
+
+Attackers left working web shells, scripts that keep remote access, on 81 US government servers between December 9 and 10, in under 13 hours, according to exposed operator records that security company Infrawatch found on the attacker's own staging server.
+
+The firm believes a Chinese-speaking actor used ARTEX to run the intrusions. The counts are the operator's own records, and the report does not name the Justice Department.
+
+Reuters reported earlier this week that around 80 government agencies, including NASA, the Department of Energy and the US Patent Office, were hit in the same wave, a count of organizations rather than servers. No public account so far names the attacker behind the alert-system intrusion or ties it to those records.
+
+Governments elsewhere have confirmed break-ins of their own. In Luxembourg, an attacker used NemesIIS on the evening of December 9 to break into an internet-facing server at the social security inspectorate, then reached other government servers and one on the state IT network, according to the government's crisis-unit statement. The affected servers were isolated and reinstalled.
+
+Austria's Interior Ministry said yesterday that an AI-generated attack affected part of the network of its state protection and intelligence service, but that the separate networks for classified material and international exchange were unaffected. Which data on unclassified systems was accessed is still under investigation, and the ministry's statement names no flaw or attacker.
+
+San Diego Superior Court said the flaw temporarily disrupted some public services earlier this week, while court calendars kept running and no compromise of sensitive data had been confirmed, according to its court notice.
+
+Trend Micro said earlier this week that data leaked from one of its IIS servers via NemesIIS exposed partner portal names, email addresses, usernames, and passwords, according to its incident notice. It reset the affected passwords and said it had seen no unauthorized logins with the leaked data so far.
+
+Microsoft's technical guidance for the attacks is to install the December 8 .NET Framework update and the December 10 Windows and IIS update, which fixes a second exploited flaw, then reboot the server once.
+
+Restarting IIS or recycling application pools is not enough. Patching alone does not remove access gained with stolen machine keys, which should be replaced where compromise is suspected, and temporary controls such as firewall rules do not replace the updates.",press,1,full
 d726a9519002,d726a9519002,2026-12-16 20:34 UTC,"Policy, Legal & Compliance",,Bleeping Computer,Threat Intelligence; Vulnerability Management; AI Security; Data Security Posture Management,Article,US Justice Department confirms cyberattack amid AI hacking wave,https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/,"While SOCRadar found evidence to the of an AI-powered offensive security framework in these attacks, the researchers also discovered other attackers using ARTEX to exploit the...","The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.
 
 NemesIIS, tracked as CVE-2026-142748, is a critical remote code execution vulnerability in classic ASP.NET on Microsoft IIS that allows unauthenticated attackers to execute code on vulnerable servers using a single malicious HTTP request. Microsoft patched the vulnerability on December 8, but threat actors have since exploited it in widespread attacks.
@@ -297,6 +393,129 @@ Christine is a Principal Technical Product Manager at AWS, where she specializes
 Bhavish Khatri
 
 Bhavish is a Senior Delivery Engineer at AWS, where he builds enterprise-scale solutions to help large organizations achieve their compliance goals. Bhavish started at AWS in 2018, specializing in multi-account AWS deployments and focusing on LZA and the Universal Configuration solution. He helps organizations build secure, scalable cloud environments that align with global compliance frameworks and regulatory requirements across diverse sectors.",first-party,1,full
+0196b99f5734,0196b99f5734,2026-12-15 17:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Orca Security Blog,AI Security; Cloud Risk Management; Data Security Posture Management; Threat Intelligence,Article,What CISA’s Agentic Attack Alert Means for Cloud Defenders,https://orca.security/resources/blog/cisa-agentic-offensive-frameworks-cloud-defenders/,"Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints","On November 30, CISA confirmed what researchers have been tracking for months: AI attack tools are now part of real intrusions against US networks. The agency said it has “observed and responded to numerous incidents” involving agentic offensive frameworks, AI-driven tools that plan and run intrusions with little human help, across federal, state and critical infrastructure organizations. These attacks are no longer research demos or vendor predictions.
+
+The speed is what should worry cloud teams. Canada’s Cyber Centre and the FBI have both described ARTEX-driven attacks that went from picking a target to holding privileged access to cloud systems in less than three hours.
+
+That leaves one question for every cloud security team, and it’s one we ask customers all the time: if an attacker can obtain privileged access, how long does it take you to know what they could reach?
+
+What CISA said
+
+CISA’s alert describes agentic offensive frameworks as tools that use AI to “increase the speed and scale of intrusions relative to traditional offensive cyber campaigns.” It names five: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. It says there are others.
+
+The incidents span federal civilian agencies, state, local, tribal and territorial governments, and critical infrastructure. Other reporting in recent weeks fills in the picture:
+
+The FBI says ARTEX “enables threat actors with minimal technical expertise to conduct complex, multi-target operations.”
+
+Amazon reported that attackers used Cairn to discover an apparent zero-day while breaching universities in Asia.
+
+The most important line: no new tactics
+
+The most instructive sentence in CISA’s assessment is also the least dramatic, “AOFs do not change the tactics, techniques, and procedures (TTPs) cyber threat actors use or the vulnerabilities they target.” While the tactics are the same, they let attackers operate at greater speed and scale, increasing both the number of organizations targeted and the variety of attack paths.
+
+That should reshape how security teams respond. An AI attack agent mostly walks the same paths human attackers have always walked:
+
+an internet-exposed workload nobody remembers deploying
+
+a long-lived access key sitting in an environment variable or a forgotten repository
+
+an identity with far more permission than its job needs
+
+a known, unpatched vulnerability on a machine that can reach sensitive data
+
+Even when agents running on the Cairn framework found a new lock, a zero-day in a medical imaging application, they found it on a system the attacker could already reach.
+
+The difference is that the agent tries all of them, everywhere, at once, and does not get tired. Gaps that were tolerable when exploiting them took a skilled operator days of work become fatal when a tool can chain them in an afternoon.
+
+So the answer is to combine AI and Cloud security, ideally on the same platform. It’s about closing the gaps, faster than an agent can find them.
+
+Posture management is the precondition
+
+You cannot defend an asset you do not know exists, and an attack agent will find it before your next quarterly review does. Strong posture management starts with complete coverage: every account, workload, data store, identity and AI service across every cloud, including the ones nobody owns anymore.
+
+Coverage alone is not enough. Attack agents do not care about individual findings; they care about paths. A medium-severity misconfiguration on an isolated test box is noise. The same misconfiguration on an internet-facing VM that holds a key to a production database is a breach that turns into a major problem. Posture management has to connect those dots:
+
+Exposure: what can an attacker reach from the internet?
+
+Identity: what can each human and non-human identity actually do?
+
+Secrets: where are credentials stored, and what do they unlock?
+
+Vulnerabilities: which flaws sit on assets that are both reachable and close to sensitive data?
+
+Data: where does sensitive data live, and what can reach it?
+
+When those signals are read together, a long list of findings becomes a short list of attack paths. That short list is what an AI attacker is looking for, so it is what defenders need to see first.
+
+That’s the picture we want every security team to have before an attacker’s agent builds it for them.
+
+Machine speed is the requirement
+
+Good posture that is only checked weekly is a snapshot of a cloud that has already changed. New workloads spin up, permissions drift, a developer pastes a key into a config file. If an attacker needs under three hours, a defender who sees that change tomorrow morning has already lost the race.
+
+Moving at machine speed means three things:
+
+See changes as they happen. New assets and new exposures should appear in your inventory continuously.
+
+Prioritize automatically. No human team can triage thousands of findings against a three-hour clock. Risk has to be ranked by context (reachability, privilege, data sensitivity) before a person ever looks at it.
+
+Shorten the path to a fix. Each critical attack path should come with a clear owner and a clear remediation, so the time from detection to closed risk is measured in hours, not sprints.
+
+AI belongs on your side of the race too. The same speed that helps attackers can help your team investigate, explain and fix risk faster. But a defender’s AI is only as good as the complete, contextual picture underneath it.
+
+Runtime is the backstop
+
+Runtime security watches what is actually happening in your environment as it happens: processes running on workloads, network connections, and API calls against your cloud accounts. Posture work cuts down the paths an agent can find, but it never gets them to zero, and a zero-day like the one found with Cairn won’t show up in any scan. When prevention misses, runtime is how you catch the agent at work.
+
+Agents are easy to spot if you’re watching. They pack days of human work into minutes, and it shows up in three places:
+
+Workloads: unexpected processes, shells spawned by web services, connections to unfamiliar hosts.
+
+Cloud control plane: bursts of API calls, rapid permission enumeration, keys used from new locations.
+
+AI workloads: agents calling tools, endpoints or data they have never touched before.
+
+Runtime alerts are best when they come with posture context. Runtime tells you a suspicious process is running on a VM. Posture tells you that VM is internet-facing and two steps from customer data. Together, they tell you to start containment right away.
+
+What to do this week
+
+None of these steps require new tools. They require knowing your estate as well as an attack agent will.
+
+Inventory what is exposed. List every internet-reachable asset across all cloud accounts, and confirm each one has an owner.
+
+Hunt long-lived credentials. Find access keys in code, CI/CD variables, environment variables and third-party integrations. Rotate anything old or unused.
+
+Require MFA wherever a person signs in. Attack agents guess passwords at machine speed, and MFA makes a correct guess worthless on its own. Start with cloud consoles, SSO, VPN and admin access, and use phishing-resistant methods where you can.
+
+Cut standing privilege including third party apps. Look for identities, especially service accounts and AI agents, with admin or wildcard permissions they do not use. Review which third-party apps and integrations have access to your cloud and SaaS accounts and what they can do. Remove any that nobody owns.
+
+Map paths to your crown jewels. For your most sensitive data stores, ask what can reach them and through how many steps.
+
+Patch by reachability, not by score. Fix exploitable vulnerabilities on exposed assets near sensitive data first, whatever their CVSS number.
+
+Alert on runtime and noise. For now, attack agents are loud. Make sure the detections you already have flag bursts of failed logins, rapid permission enumeration and scanner-like traffic. Decide in advance which alerts start containment, because there won’t be time to decide during an incident.
+
+Time your response. Measure how long it takes from a risky change appearing in your cloud to someone knowing about it. Compare that number to three hours.
+
+Where Orca fits into all of this
+
+That checklist is hard to run by hand across hundreds of accounts, and harder to keep current. It’s the work we built the Orca Cloud Security Platform to do continuously.
+
+Coverage that starts working in hours. Orca’s SideScanning technology reads workloads from the cloud provider’s side, so we see every asset, including the forgotten ones, without deploying anything to them. The Orca Sensor and Cloud Detection and Response (CDR) add runtime detection across workloads and cloud logs, and every alert shows the asset’s exposure and its path to sensitive data. Together, they give you both what could happen and what is happening, in one view.
+
+Attack paths, not alert lists. Orca combines exposure, identity, secrets, vulnerability and data context to show which findings chain into a real path to your crown jewels.
+
+Code, cloud and AI in one place. One platform covers the code that builds your cloud, the cloud itself, and the AI services and agents running in it, including the permissions they hold.
+
+AI working for defenders. Orca’s AI Agent Red Pod attacks and validates your infrastructure continuously to identify weak spots. The Blue and Green Pods help your team investigate and remediate risk at the pace these attacks demand.
+
+The time to act is now
+
+For years, cloud security teams have been told attackers are getting faster. CISA’s advisory and the reports on Agentic Offensive Frameworks show the pace has changed. Attack agents are not inventing new ways in. They are finding the ways in that were always there, faster than any manual process can match.
+
+The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
+
+Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.",first-party,1,full
 1def5ee40107,1def5ee40107,2026-12-15 17:24 UTC,"Policy, Legal & Compliance",,Wired Security,Other/General,Article,Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying,https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/,"The House last voted to keep the program running for three more years in April only because 42 Democrats voted for it, making up for 22 Republicans who voted against it","The US House of Representatives is set to vote Tuesday on a bill that would renew Section 702 of the Foreign Intelligence Surveillance Act (FISA) through September 2027. The program lets federal agents read Americans’ communications without a warrant. The renewal would leave that power with FBI director Kash Patel.
 
 Under Patel, the bureau took away the independence and the leader of the office it had created to audit its surveillance compliance. This year his agents also searched federal databases for material on a New York Times reporter after she wrote about his girlfriend.
@@ -1847,6 +2066,7 @@ Image credits: Seita / Casimiro PT / Shutterstock.com
 
 Read now: New Zealand Orders Review of Manage My Health Breach Affecting 100,000+ Patients",press,1,full
 69a382d805f6,69a382d805f6,2026-12-11 21:13 UTC,"Policy, Legal & Compliance",,Dark Reading,Endpoint Security,Article,"International Police Take Down Chaos Ransomware, Arrest 4",https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4,,,press,1,none
+d01b5def5b48,d01b5def5b48,2026-12-11 17:37 UTC,"Policy, Legal & Compliance",EY,Google News: EY,N/A,Article,To the Point - FASB proposes guidance on transfers and lending of digital assets,https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGRfTVNDd1h2UmxCQVZOanEyNmd4WlVwcHBuN0E5Q1dYLU5reTk4Z1pvQVpFWmJMbFdCRGpZbXhTaEp6QkJ4UDE3NEVZMjhIT3k2bG5LUDBwN3ZxRC1vREZCUmlIajdxUlJZaHRRZERSUXc4OWNoZDZkaHMyeWlucFQyRElyMTJLczE3VUI3T2ZIUHZzZThTUXkyZURqa2ZsR2JuaWpiUnpvNEhuXzQzRkpZd2YzWTNHaVZmNFE2eDBHUzZhMmhj?oc=5,,,aggregator,0,none
 db2893d5d6cc,db2893d5d6cc,2026-12-11 16:48 UTC,"Policy, Legal & Compliance",,The Register Security,Vulnerability Management; Data Security Posture Management; Threat Intelligence,Article,"ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143,"Describing the breach as ""the result of extreme negligence,"" Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months,...","ShinyHunters’ September cyberattack on the FBI compromised the data of ""at least 100,000 people,"" and the number is expected to be ""significantly higher,"" according to information provided to congress and revealed by a congressman. The revelation came via a letter [PDF] sent by House Judiciary Committee ranking member Jamie Raskin to Kash Patel on Thursday, which admonished the FBI director for a series of recent cybersecurity disasters. Raskin called the ShinyHunters attack ""a massive, embarrassing, and entirely avoidable security failure."" The breach is believed to have exposed personnel records of current and former FBI, as well as other law enforcement officers nationwide. In case you missed the story in September, or have been buried under the deluge of cybersecurity news that has emerged since then: Prolific cybercrime group ShinyHunters breached FBI records via its recruitment portal, FBIJobs.gov. At the time, the crooks claimed to have stolen between 2-3 TB of data, and in a break from their usual playbook, said the attack was not financially motivated. In an interview with The Register, the group said the attack was part of a PR drive to refute claims the FBI made about it in a May Flash Alert following its attack on Instructure’s Canvas platform. The September attack also compromised security clearance investigation files on US judges and White House staffers, which Raskin warned foreign adversaries could use to identify each person's pressure points. ""It is hard to overstate the damage this hack has wrought to national security and public safety,"" Raskin wrote. ""Part of the purpose of security clearance investigations is for the FBI to identify any secrets, vulnerabilities, or compromising information that adversaries or bad actors could use to coerce or pressure someone into disclosing classified information or violating security rules. ""In this case, the FBI collected this information on some of our country’s highest-level government officials, then allowed those records to be stolen by professional blackmailers."" The democrat politician also tore into Patel for the FBI’s failure to patch the vulnerability that opened the door to ShinyHunters’ intrusion. Describing the breach as ""the result of extreme negligence,"" Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months, despite CISA saying in June that federal agencies must patch it within three days. The vulnerability in question is thought to be CVE-2026-35273, a remote code execution flaw in Oracle PeopleSoft that ShinyHunters claimed to have used in attacks on more than 100 organizations. The FBI and its contractor took down its recruitment portal, Raskin said, but restored it a month later on a different version of PeopleSoft that ""inexplicably"" still lacked Oracle's fix for CVE-2026-35273. ""As a result, this security gap stayed open for more than two months and was closed only after the FBI discovered it had been hacked,"" Raskin wrote. ""In short, the FBI left some of its most sensitive personnel files on a system with a well-known, easily exploited vulnerability for months, where they sat unprotected until a group of cyber extortionists walked in and collected them."" He went on to criticize Patel’s FBI for failing to notify affected individuals, noting many agents first learned of the breach after reading news reports it, and at the time the FBI briefed congress on the attack, weeks after the incident, tens of thousands of staff had still not received notifications. Alleged cover-up The breach of FBIJobs.gov was the first of two major cybersecurity failures Raskin raised, with the more recent case relating to an attack on the National Crime Information Center (NCIC), the US’ main criminal justice database. The ranking member said that while the breach was playing out in November, potentially compromising the circa 18 million records held on the system, Patel was ""partying at Mar-a-Lago,"" the location of president Trump’s Florida vacation home and club. Raskin also highlighted that Patel, while in Mar-a-Lago, skipped a Committee on Homeland Security hearing related to the 25-year anniversary of the 9/11 disaster, where he was expected to brief congress after receiving the invite in August. ""The Judiciary Committee’s information also indicates that you have been trying to cover up this gross cybersecurity failure,"" Raskin claimed, referring to the NCIC attack. ""The Committee has learned that, instead of ensuring a thorough investigation, you instructed FBI personnel not to put anything in writing about the investigation. ""You have similarly limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and US attorneys’ offices. ""Your instruction not to document the hack, if followed, would only serve to undermine the FBI’s incident response - which should require reconstructing how the attackers accessed vulnerable systems and sharing detailed written analyses, logs, and findings across response teams."" The FBI has since issued a public statement following the allegations of a cover-up, questioning Raskin’s information. ""Mr. Raskin may be misinformed but the FBI is statutorily required to inform congress of incidents like this - and we did so before the mandated timeline,"" it stated via X. ""This FBI did not hide anything."" While Raskin’s scathing criticisms were largely directed at Patel, he also took aim at the current Trump administration for gutting workforces, including those devoted to defending the US from cyber threats. He cited figures showing that the FBI lost hundreds of agents since Trump's second term began, and that many of those remaining have been being reassigned from previous roles to immigration enforcement duties. CISA, the US’ cybersecurity agency, has likewise seen swathes of staff leave or succumb to rounds of layoffs as the administration slashes its budget - an approach it looks set to continue. Raskin has demanded Patel appear before the Judiciary Committee by the end of the year to brief members, and by extension the public, about the two major cyberattacks and its plans to prevent repeated failures. ®",press,1,full
 e94878cb0983,e94878cb0983,2026-12-11 14:43 UTC,"Policy, Legal & Compliance",Cato Networks,Cato Networks Blog,Compliance Management; Email and Collaboration Security,Article,"Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies",https://www.catonetworks.com/blog/turning-early-signals-into-operational-resilience-and-regulatory-readiness-microsoft-and-aws-outage-case-studies/,Australia’s APRA CPS 230 similarly requires APRA-regulated entities to maintain critical operations within tolerance levels through severe disruptions and manage service-...,"In November 2026, Microsoft and AWS confirmed separate service disruptions. Microsoft’s post-incident report records Exchange Online mailbox access and dependent Microsoft 365 issues from November 12 at 16:20 UTC to November 13 at 16:10 UTC. AWS’s incident record describes authentication, signup, and connectivity problems in the AWS US East (N. Virginia) Region (us-east-1) on November 15 from 11:05 to 14:10 UTC, with some Network Load Balancers affected until 14:21 UTC.
 
@@ -2261,399 +2481,6 @@ Created after an extensive industry consultation process, the Children’s code 
 
 The regulator is currently looking at mobile gaming sector and has signalled its intent to go after smaller platforms as well as the industry’s biggest names.",press,1,full
 05470ab0e192,05470ab0e192,2026-12-07 08:00 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,From compliance to confidence: Why cyber governance is becoming a growth imperative for CEOs in India,https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3RtTEwwUTVBaWc2V081SHJneDlQZ08wVFRub09XaFRlQjNIdURIcVFmQ0pzdGVHdThCcjAzT1gtU211M3J0Q0pNczdBbVZTc01NZ3h6blA1aHUzVVprT1NPeDFNYU13ZnBPejUxQlM5UHphRk5ieUVMU2ZVVzJGQ2djVzdvbzNYZ1I5VFBRMlQ0RDFEVDhTck5wNEFPVVlzaFhXblNSTkx6X2xjYlkzQkdkbTNWbEQ0YnVBemNScGdMbS1JMl9vU2w2cW5NWHBfSjBOeGZENXE2Zw?oc=5,,,aggregator,0,none
-b6618a4a6f1c,b6618a4a6f1c,2026-12-04 20:53 UTC,"Policy, Legal & Compliance",,Cyble,Other/General,Article,Everything You Need to Know About Post-Quantum Cryptography After the National Security Agency Warning,https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/,"It protects against future quantum attackers and against undiscovered flaws in the newer math, which is why browsers, CDNs and cloud providers adopted it first","On Dec. 2, 2026, the NSA told the people who run US national security systems to ""immediately accelerate"" their move to post-quantum cryptography, according to its press release. The stated reason was not a quantum computer. US frontier AI companies had privately disclosed discoveries that, in the government's joint statement, ""impact the security of some cryptography currently in use.""
-
-Is encryption broken? No, not in the sense most headlines imply. The NSA, CISA and the White House's Office of the National Cyber Director said the advances ""do not present an immediate and widespread threat."" Nobody has published a working attack, and the agencies have not said which algorithm is affected.
-
-But the NSA's advisory carries a clue in its fine print, and cryptographer Filippo Valsorda reads it as a sign that the elliptic curves protecting most of today's key exchanges and signatures, P-256 and X25519 among them, may be weaker than anyone assumed. That makes this the week to find where those curves live in your own systems, turn on hybrid post-quantum key exchange where you can, and warn your users about the scams already riding the panic. Below, we separate what's confirmed from what isn't, then map where you're exposed and what to do next.
-
-Post-quantum cryptography, explained
-
-What is post-quantum cryptography?
-
-Post-quantum cryptography (PQC) is a family of public-key algorithms built to stay secure against attackers with large quantum computers, while running on the classical hardware and networks organizations already use. It is software, not physics. PQC replaces the math behind key exchange and digital signatures, so it can reach browsers, VPNs, servers, HSMs and identity systems through normal updates.
-
-PQC is not the same as quantum key distribution (QKD), which uses quantum physics and dedicated hardware to share keys. The NSA and the UK's NCSC both favor PQC over QKD for protecting government systems.
-
-Why quantum computers threaten today's encryption
-
-Nearly every secure connection relies on public-key cryptography: RSA, elliptic-curve Diffie-Hellman (ECDH) and signature schemes such as ECDSA and EdDSA. Their security rests on two math problems, factoring large numbers and computing discrete logarithms, that classical computers cannot solve in any practical time.
-
-In 1994, mathematician Peter Shor showed that a large enough quantum computer could solve both problems efficiently. A machine that can run Shor's algorithm at scale, often called a cryptographically relevant quantum computer (CRQC), would break RSA and elliptic-curve cryptography outright. None exists today, but the estimated size keeps falling. In May 2025, Google researcher Craig Gidney estimated that RSA-2048 could be factored in under a week with fewer than one million noisy qubits, down from roughly 20 million in a 2019 estimate he co-authored.
-
-Symmetric encryption and hash functions are far less exposed. Grover's algorithm offers only a quadratic speedup against them, so AES-256 and SHA-384 remain strong. The urgent work is on the public-key side.
-
-Harvest now, decrypt later
-
-Attackers do not need a quantum computer today to cause damage later. In a harvest now, decrypt later attack, they record encrypted traffic now and store it until a CRQC can unlock it. Any data that must stay confidential for years, such as health records, intellectual property, financial data and government communications, is already exposed if it travels over quantum-vulnerable key exchange.
-
-Mosca's theorem is a simple way to frame the timing. If the years your data must stay secret, plus the years your migration will take, add up to more than the years until a CRQC arrives, you are already late. That is why key exchange gets fixed first. Signatures matter too, but a forged signature only becomes possible once the quantum computer exists, so they can follow.
-
-The new standards: ML-KEM, ML-DSA and SLH-DSA
-
-NIST published its first three post-quantum standards in August 2024, after an eight-year public competition, and has since chosen backups. Two of the first three rely on lattice math. The third relies only on hash functions, a deliberately conservative choice in case lattices ever fall.
-
-Standard
-
-Algorithm
-
-What it does
-
-Built on
-
-FIPS 203
-
-ML-KEM
-
-Key exchange, replacing ECDH and RSA key transport
-
-Module lattices
-
-FIPS 204
-
-ML-DSA
-
-Digital signatures, replacing RSA, ECDSA and EdDSA
-
-Module lattices
-
-FIPS 205
-
-SLH-DSA
-
-Digital signatures, a conservative backup to ML-DSA
-
-Hash functions
-
-FIPS 206 (in development)
-
-FN-DSA
-
-Compact digital signatures
-
-NTRU lattices
-
-HQC (final standard expected 2027)
-
-HQC
-
-Backup key exchange to ML-KEM
-
-Error-correcting codes
-
-SP 800-208
-
-LMS and XMSS
-
-Firmware and code signing
-
-Hash functions (stateful)
-
-The trade-off is size. An ML-KEM-768 public key is 1,184 bytes, against 32 bytes for X25519, and an ML-DSA-65 signature is 3,309 bytes, against about 64 bytes for ECDSA P-256. Constrained devices, certificate chains and protocols with tight packet limits need testing before rollout.
-
-On Oct. 27, 2026, NIST finalized its transition plan, NIST IR 8547. It deprecates quantum-vulnerable public-key algorithms, including RSA, ECDSA, EdDSA and ECDH, after 2030 regardless of key size, and disallows them after 2035.
-
-Hybrid key exchange and crypto-agility
-
-Most early deployments are hybrid. A hybrid key exchange such as X25519MLKEM768 combines a classical algorithm with ML-KEM, so a connection stays secure as long as either one holds. It protects against future quantum attackers and against undiscovered flaws in the newer math, which is why browsers, CDNs and cloud providers adopted it first.
-
-Crypto-agility is the other lesson. Algorithm guidance can change quickly, as this week showed. Systems that hardcode a single algorithm will be expensive to fix twice, while systems that can swap algorithms through configuration will not.
-
-Two stories, one panic
-
-Much of this week's coverage merged two separate events. Pulling them apart is the first step to deciding what to do.
-
-Story one: Anthropic's lattice papers (Nov. 30). Anthropic published four theoretical papers describing a quantum attack on the structured lattice math behind ML-KEM and ML-DSA, NIST's main post-quantum standards. The UK's NCSC called it ""significant theoretical work"" that ""does not represent a threat"" to the standardized and deployed algorithms, and said the resources needed to make it practical are ""enormous."" CASRAI's write-up of the Cryptography Incident Review Group, a 21-member panel, describes the attack's runtime as ""galactic"" and says Anthropic found no improvement in classical attacks. It still counts ML-KEM and ML-DSA among the strongest public-key algorithms available, though the result lowered its long-term confidence in structured lattices.
-
-Story two: the undisclosed finding (Dec. 2). The joint government statement refers to something else: discoveries AI companies disclosed privately, affecting cryptography in use today. SecureWorld reported that NCSC chief technology officer Ollie Whitehouse told reporters, ""There has been a discovery, and that discovery is new, and that discovery is valid,"" and that the risk isn't immediate. SecureWorld says the NCSC confirmed the finding without describing it. The NCSC's own written statement of Dec. 1 covers only Anthropic's papers, so the quote may not refer to the undisclosed finding.
-
-The first story is about the new post-quantum algorithms, and it's theoretical. Valsorda's reading is that the second is about the old algorithms, and it's the reason for the urgency. The fix for both is the same: move to post-quantum key exchange and signatures, and build systems that can swap algorithms again.
-
-Eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, signed a joint statement urging migration to NIST's post-quantum standards ""as soon as possible.""
-
-What the NSA's fine print suggests
-
-The NSA's advisory, ""Immediate Actions to Push Toward Post-Quantum"" (PP-26-4956), never names the affected algorithm. Its inventory guidance is more revealing. As SecureWorld reports it, the advisory tells operators to find:
-
-DSA
-
-elliptic curves other than P-384 or P-521
-
-EdDSA
-
-deprecated Diffie-Hellman groups
-
-pairing-based cryptography
-
-The Cloud Security Alliance's note quotes the curve item as applying to ECDH and ECDSA, so check the advisory text itself for the exact scope. RSA isn't on the list. Valsorda reads the exclusion as covering P-256, X25519 and Ed25519, which between them carry a large share of the internet's key exchanges and signatures.
-
-Valsorda said 256-bit elliptic curves are ""likely broken or significantly weaker than we thought,"" SecureWorld reported. Because the finding came from AI labs and the advisory mentions no progress in quantum hardware, he infers a classical attack, one that runs on ordinary computers. He also notes that he wrote quickly and that the NSA hasn't confirmed his interpretation.
-
-Mozilla isn't waiting for confirmation. In a Dec. 3 post, it said it understands there has been ""a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem,"" and that it has not been told what was found. It calls such a capability an ""immediate but narrow threat"" to high-value targets, and says one widely deployed system could now be within reach of well-resourced state actors. Firefox will keep preferring hybrid post-quantum key exchange, X25519MLKEM768, and where that isn't available will now promote P-384 ahead of X25519 and P-256.
-
-The honest status is that the 256-bit-curve theory is an expert reading of indirect evidence, not a confirmed break. But acting on it costs little, because the steps it calls for are the same ones the post-quantum migration requires anyway.
-
-The panic is already a phishing lure
-
-Attackers don't need a cryptographic break to profit from one. They need people who are worried and in a hurry, and this week supplied plenty.
-
-Bitcoin and Ethereum sign transactions with secp256k1, another 256-bit elliptic curve. Bitcoin fell as much as 14% to about $51,000, a two-year low, on Dec. 3, CBS News reported, citing CoinDesk data. Exchanges moved to get ahead of fraud. Binance's Dec. 3 post says it will never ask users to move funds to a ""quantum-safe wallet,"" click a link to ""upgrade your encryption"" or share a seed phrase or API keys, and calls such requests ""fake migration scams."" Circle said it will not request private keys or seed phrases.
-
-The same playbook could be pointed at enterprises: fake vendor notices about ""mandatory post-quantum certificate updates,"" lookalike portals asking IT staff to reissue keys, and emails that borrow the NSA's name.
-
-Three defenses help:
-
-Tell users and staff plainly that no legitimate migration asks for a seed phrase, private key or password. Real post-quantum upgrades arrive through software updates and vendor change processes.
-
-Watch for lookalike domains and pages built around your brand and the news, such as ""quantum-safe"" plus your company name, and get them taken down early.
-
-Route any ""urgent"" crypto-update request through your normal change process, however official the sender looks.
-
-Where 256-bit curves hide in an enterprise
-
-With the headlines sorted, the practical question is exposure. Most organizations use these curves in far more places than their TLS settings. A useful inventory goes beyond the website.
-
-Where it lives
-
-Typical 256-bit curve
-
-Better now
-
-Destination
-
-Public websites, APIs, CDNs
-
-X25519 or P-256 key exchange
-
-Hybrid X25519MLKEM768
-
-Post-quantum key exchange by default
-
-Internal services and service mesh
-
-P-256 or X25519, often hardcoded
-
-Hybrid where libraries support it; P-384 fallback
-
-Hybrid or pure ML-KEM
-
-Site-to-site and remote-access VPNs
-
-ECDH on P-256 or Curve25519
-
-Vendor post-quantum or hybrid modes
-
-ML-KEM; ML-KEM-1024 for CNSA 2.0
-
-SSH
-
-Ed25519 host and user keys, Curve25519 key exchange
-
-Post-quantum hybrid key exchange where your SSH version offers it
-
-Post-quantum key exchange and signatures
-
-Certificates and PKI
-
-ECDSA P-256; Chrome will distrust P-256 CA keys from March 15, 2027
-
-Check chains for P-256 CA keys; P-384 or RSA-3072 for private roots (CSA's suggestion)
-
-ML-DSA as CAs and browsers adopt it
-
-Code and firmware signing
-
-ECDSA P-256, Ed25519
-
-Plan replacements now
-
-LMS/XMSS or ML-DSA
-
-Identity: SAML, OIDC, JWTs, FIDO
-
-ES256 (P-256), EdDSA
-
-Inventory by token type and issuer
-
-ML-DSA as identity providers add it
-
-Payments, HSMs, smart cards
-
-Vendor-specific ECC
-
-Ask vendors for dates
-
-Vendor post-quantum roadmap
-
-Three points matter for planning.
-
-Key exchange and signatures need separate plans. Hybrid key exchange, which combines a classical curve with ML-KEM, is already widespread: Mozilla says 52% of Firefox-initiated TLS handshakes are protected. Signatures and certificates are harder. Mozilla is considering moving away from P-256 in the Web PKI, and Chrome plans to stop trusting CA keys that use ECDSA P-256 from March 15, 2027.
-
-Firmware and hardware are the long pole. The NSA warns that firmware signatures and hardware roots of trust ""may be difficult to update throughout a device's operational lifetime"". Equipment bought today without post-quantum support may need replacing early.
-
-P-384 and RSA-3072 are stopgaps, not the destination. Valsorda thinks RSA and P-384 may work as temporary fallbacks, and Mozilla already promotes P-384 ahead of X25519 and P-256. Neither resists a quantum computer.
-
-What to do this week, and what's due next
-
-This week
-
-Turn on hybrid post-quantum key exchange wherever you terminate TLS. X25519MLKEM768 is the common hybrid. Start with VPNs, internal APIs and services that carry data needing to stay confidential for years.
-
-Set stronger classical fallbacks. Where hybrid isn't available, prefer P-384 over P-256 and X25519, as Firefox now does.
-
-Start the inventory against the NSA's list. Search configs, code and certificate stores for DSA, EdDSA, P-256, Curve25519, old Diffie-Hellman groups and pairing-based crypto. Record where each is used and what it protects. Check certificate chains for P-256 CA keys before March 15.
-
-Ask vendors for dates. For each product, ask when it will support post-quantum key exchange and signatures, and which hardware will need replacing.
-
-Warn staff and customers about migration scams. Use the three defenses covered above.
-
-The deadlines
-
-Several policy deadlines were already close before this week, and Chrome has added one of its own.
-
-Date
-
-What's due
-
-Who it binds
-
-About Dec. 19, 2026
-
-Proposed FAR rule requiring federal contractors to comply with NIST's post-quantum standards by Dec. 31, 2030 (EO 14412)
-
-US federal contractors
-
-Dec. 31, 2026
-
-Cryptographic inventory procedures (SAMA quantum circular)
-
-Banks, finance and payment companies supervised by SAMA
-
-Jan. 1, 2027
-
-New national security system purchases must be CNSA 2.0 compliant: ML-KEM-1024, ML-DSA-87, AES-256, SHA-384/512
-
-US national security systems and their vendors
-
-March 15, 2027
-
-Chrome starts distrusting CA keys that use ECDSA P-256; sites see a full-page warning
-
-Sites with a P-256 CA key anywhere in the chain
-
-About March 19, 2027
-
-CISA guidance on a cryptographic bill of materials, due 270 days after EO 14412 (date calculated, not stated in the order)
-
-CISA, for federal use
-
-March 31, 2027
-
-Enterprise quantum risk assessment (SAMA)
-
-SAMA-supervised institutions
-
-Dec. 31, 2030
-
-Post-quantum key establishment for federal high-value assets and high-impact systems (EO 14412)
-
-US federal agencies
-
-Dec. 31, 2031
-
-Post-quantum digital signatures for the same systems
-
-US federal agencies
-
-The UK's NCSC timeline asks organizations to have goals, discovery and an initial migration plan by 2028, to finish their highest-priority migration work by 2031 and to complete migration by 2035. Even if you're not bound by any of these dates, your customers or suppliers probably are, and they'll start asking.
-
-Beyond this week: a PQC migration roadmap
-
-The steps above buy time. A durable PQC program usually runs through six stages:
-
-Discover: Build a cryptographic inventory, often called a cryptographic bill of materials (CBOM), covering protocols, libraries, certificates, keys, HSMs and third-party services.
-
-Prioritize: Rank systems by how long their data must stay secret, how exposed they are and how hard they are to change. Long-lived data and internet-facing key exchange come first.
-
-Pilot: Turn on hybrid key exchange on a few high-value paths and measure handshake size, latency and compatibility with load balancers, firewalls and other middleboxes.
-
-Buy for it: Add PQC and crypto-agility requirements to RFPs and renewals, and ask every vendor for a dated roadmap.
-
-Move PKI and signatures: Plan certificate, code-signing and identity changes as ML-DSA support arrives in CAs, browsers and identity providers.
-
-Govern: Name an owner, track progress against the NIST, NCSC and sector deadlines above, and report it to the board like any other risk program.
-
-Frequently asked questions
-
-Is encryption broken after the NSA warning?
-
-No published attack breaks encryption in use today. The NSA, CISA and the White House cyber office say AI companies disclosed discoveries affecting ""some"" cryptography but that the advances ""do not present an immediate and widespread threat."" The algorithm involved hasn't been named.
-
-What did the NSA say about post-quantum cryptography?
-
-On Dec. 2, 2026, the NSA advised owners, operators and vendors of national security systems to immediately accelerate their move to post-quantum cryptography under CNSA 2.0. Its advisory, PP-26-4956, tells them to inventory cryptography across TLS, IPsec, SSH, PKI and code signing, to buy CNSA 2.0-compliant products, and to deal with firmware signatures and hardware roots of trust first, since those may be hard to update.
-
-Did AI break RSA?
-
-There's no evidence of that. As SecureWorld reports the advisory, RSA isn't among the algorithms it tells operators to flag, and Valsorda reads RSA as acceptable for now as an interim measure. He thinks 256-bit elliptic curves are the more likely concern, though the NSA hasn't confirmed that.
-
-Is X25519 or P-256 still safe to use?
-
-Nobody has published an attack on either. Chrome's announcement says no practical attack on P-256 exists. But the NSA's inventory list covers elliptic curves other than P-384 and P-521, and Mozilla now promotes P-384 over X25519 and P-256 when hybrid post-quantum key exchange isn't available. The safest current choice for key exchange is hybrid X25519MLKEM768, which stays secure as long as either of its two parts holds.
-
-What is X25519MLKEM768?
-
-X25519MLKEM768 is a hybrid key exchange for TLS 1.3 that combines the classical X25519 curve with ML-KEM-768, NIST's post-quantum key encapsulation standard. Mozilla says 52% of Firefox-initiated TLS handshakes are already protected.
-
-Did Anthropic break post-quantum cryptography?
-
-No. Anthropic published a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA, but the NCSC says it does not threaten the standardized algorithms and needs ""enormous"" resources to make practical. It's a separate story from the undisclosed finding the NSA acted on.
-
-What is CNSA 2.0, and when is it required?
-
-CNSA 2.0 is the NSA's algorithm suite for national security systems: ML-KEM-1024, ML-DSA-87, AES-256 and SHA-384/512, with LMS and XMSS for firmware signing. New national security system purchases must support it from Jan. 1, 2027, per Encryption Consulting.
-
-Is Bitcoin safe after the NSA warning?
-
-No public evidence has emerged that the cryptography protecting Bitcoin and other major blockchains has been broken, Binance says. Its post-quantum post says there is ""no action required on your Binance account today,"" and that users should ignore anyone asking them to move funds to a ""quantum-safe wallet"" or to share a seed phrase.
-
-What is post-quantum cryptography?
-
-Post-quantum cryptography is a set of public-key algorithms, standardized by NIST as ML-KEM, ML-DSA and SLH-DSA, that resist attacks from large quantum computers and run on today's classical hardware. It replaces RSA and elliptic-curve cryptography for key exchange and digital signatures.
-
-What does harvest now, decrypt later mean?
-
-Attackers record encrypted data today and decrypt it once a quantum computer is available. Data that must stay secret for years is already exposed if it is protected by quantum-vulnerable key exchange, which is why key exchange is the first priority.
-
-Is AES-256 quantum-safe?
-
-Yes. Quantum attacks on symmetric encryption offer only a quadratic speedup, so AES-256 remains strong. The risk is concentrated in public-key algorithms such as RSA and elliptic curves.
-
-When will RSA and elliptic-curve cryptography be phased out?
-
-NIST's final transition plan, IR 8547, deprecates quantum-vulnerable public-key algorithms after 2030 and disallows them after 2035. CNSA 2.0 and US federal deadlines arrive sooner for national security and federal systems.
-
-Plan the migration, but watch the edges now
-
-The post-quantum migration will take years, and this week compressed the planning window. The fraud that follows the news works on a much shorter clock: days, sometimes hours.
-
-Cyble Brand Intelligence & Protection watches for lookalike domains, cloned pages, fake social profiles and malicious ads that use your brand, including the ""quantum-safe upgrade"" variety appearing now, and moves to take them down. Cyble's threat intelligence tracks vulnerability exploitation and dark web chatter, which can show early whether any of this week's findings start turning into real attacks.
-
-Schedule a meeting to plan your next steps
-
-Talk to Cyble's team about where you stand and what to prioritize first. We'll cover:
-
-01 Your exposure Where quantum-vulnerable crypto likely sits across your domains, VPNs, APIs and vendors.
-
-02 Your score How the PQC Risk Score would rank your assets, business units and vendors for the board.
-
-03 Your roadmap Guide you through the xext steps mapped to the NSA, UK and Australian timelines that apply to you.
-
-Schedule a meeting with Cyble
-
-Disclaimer: The data and content written in this blog is based on on open web information available. Analysts and researchers are advised to confirm once again from original sources.
-
-The post Post-Quantum Cryptography After the NSA Warning appeared first on Cyble.",first-party,1,full
 0ad91711fb89,0ad91711fb89,2026-12-04 14:34 UTC,"Policy, Legal & Compliance",Aqua Security,Aqua Security Blog,Other/General,Article,How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?,https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/,How does Aqua Assist complement Aquasec Support,"How does Aqua Assist complement Aquasec Support?
 
 Aqua Assist extends the ways you can engage with our Support team. You can explore product guidance independently through the Success portal and, when you need additional assistance, ask Aqua Assist to initiate a new support case directly from the conversation. Describe the issue. Explain the behavior and provide relevant environment details.
@@ -2669,119 +2496,6 @@ Continue with Support. Use the Support portal to add logs, screenshots or diagno
 Aqua Assist can create new cases. To check the status of an existing case, share additional diagnostic information or communicate directly with our Support team, continue through the Support portal.
 
 For urgent production incidents, service outages or Severity 1 issues, continue to contact Support directly through the established support and escalation process.",first-party,1,full
-0ef7fff7505b,0ef7fff7505b,2026-12-04 12:16 UTC,"Policy, Legal & Compliance",,Cyble,AI Security; Threat Intelligence; Identity Security Posture Management; Vulnerability Management,Article,How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means,https://cyble.com/blog/aof-cisa-alert/,"Exploitation-aware vulnerability intelligence: prioritization based on what is being actively exploited, not only on severity scores","Agentic offensive frameworks (AOFs) are AI-driven attack toolkits that let threat actors automate intrusions at machine speed. In an alert dated November 30, CISA said it has responded to numerous AOF-linked incidents across U.S. federal agencies, state and local governments, and critical infrastructure. CISA's advice is to tighten the fundamentals. What are they? Reduce exposure, detect automated activity, and rehearse incident response.
-
-CISOs, SOC teams, and CTI teams at U.S. enterprises and public sector organizations should read this for an explainer on what CISA found and to turn the recommendations into concrete, actionable steps.
-
-What are agentic offensive frameworks (AOFs)?
-
-Agentic offensive frameworks are attack platforms where a large language model directs AI agents through the stages of an intrusion. Those stages run from reconnaissance through exploitation to data theft. CISA named five frameworks in active use: ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI.
-
-ARTEX has drawn the most scrutiny. The FBI's Flash report FLASH-20261113-001, issued November 13, describes ARTEX as an open-source, LLM-driven agentic platform built for penetration testing and since weaponized by threat actors. The developer made the original repository unavailable on October 8. ARTEX still circulates through community forks, localized variations, archived copies, and a commercial version, ARTEX PRO. Google Threat Intelligence Group (GTIG) and Mandiant report seeing ARTEX, PentAGI, Cairn, and similar frameworks in incident response engagements since late August.
-
-The FBI also reports that researchers found more than 1,600 publicly exposed ARTEX consoles as of early November. The FBI says total deployments are likely much higher.
-
-Which U.S. organizations has CISA seen targeted by AOFs?
-
-CISA says that, as of November, it has observed and responded to numerous AOF incidents across three groups. These are Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations. The Canadian Centre for Cyber Security contributed to the CISA alert.
-
-The FBI's ARTEX Flash points to where these tools tend to land first. It names organizations running internet-exposed applications, cloud infrastructure, and partner or supplier systems. The FBI adds that ARTEX is especially good at finding peripheral systems that get less security attention than flagship applications.
-
-Do agentic offensive frameworks use new attack techniques?
-
-No. CISA states that AOFs do not change the tactics, techniques, and procedures (TTPs) threat actors use or the vulnerabilities they target. What AOFs change is speed and scale: attackers can hit more organizations and try more attack paths at the same time.
-
-The FBI reports that some ARTEX-driven intrusions went from initial targeting to privileged access in under three hours. For defenders, an unpatched appliance or an exposed access key is no longer a slow-burning risk. Automated tooling can find and use it within a single working day.
-
-How can organizations reduce their exposure to AI-driven attacks?
-
-Cut down what an AOF can reach. CISA's exposure priorities are fewer internet-facing assets, risk-based patching, phishing-resistant MFA, least privilege, and network segmentation.
-
-Limit internet-facing assets. Every exposed service is something an automated scanner will probe. Where an asset must stay public, add compensating controls. CISA's Internet Exposure Reduction Guidance covers the details.
-
-Patch by risk. Apply security updates promptly, starting with the highest-risk vulnerabilities. If a patch can't go in yet, remove the asset or add compensating controls. CISA's Binding Operational Directive (BOD) 26-04 and its implementation guidance set out a framework for prioritizing fixes.
-
-Adopt phishing-resistant MFA. Retire legacy authentication methods that bypass modern protections.
-
-Enforce least privilege. Accounts, roles, and processes should hold only the permissions they need. Public-facing appliances and service principals should reach only the internal resources their function requires.
-
-Segment the network. Physical or logical boundaries limit how far a single compromise can spread.
-
-How should SOC teams detect AOF-enabled intrusions?
-
-Tune detection for machine-speed activity. CISA recommends centralized, tamper-protected logging, alerts on bursts of activity and disabled security tools, and closer review of unusual outbound traffic.
-
-Centralize and protect logs. Send security and operational logs to a separate SIEM that defenders monitor. Protect it from tampering so an attacker can't erase the trail.
-
-Alert on automation patterns. High-volume bursts of activity and security tools that are suddenly disabled both fit AOF-enabled compromise. The FBI notes that ARTEX generates high volumes of forensically noisy traffic that may trigger alerts. Google and Mandiant observed individual execution bursts lasting about 2 to 25 seconds, so the detections that trigger containment need to be chosen in advance.
-
-Baseline outbound traffic. AOFs may connect to external services while exploiting systems or exfiltrating data. Investigate outbound connections that don't match a system's normal behavior.
-
-What should an incident response plan for AOF attacks include?
-
-An AOF response plan needs scenario playbooks, named owners with pre-approved containment authority, and rehearsed forensic collection. CISA lists four scenarios to plan for: public-facing exploitation, identity compromise, API authorization abuse, and exposed secrets or credentials.
-
-Write and exercise AOF playbooks. Build a playbook for each of the four scenarios and run them as regular exercises.
-
-Name system owners. Designate authorized users who can carry out pre-approved, tested containment actions without waiting for sign-off.
-
-Rehearse forensic collection. Confirm teams can quickly preserve evidence across major enterprise platforms. Test the process for collecting support bundles, disk images, files, and memory captures.
-
-How does threat intelligence help defend against agentic attacks?
-
-Threat intelligence shrinks the gap between an exposure appearing and a defender acting on it. When automated attacks can reach privileged access in hours, that gap decides the outcome.
-
-When evaluating a threat intelligence platform against AOF-driven risk, security teams should check four capabilities:
-
-External attack surface visibility: a continuously updated view of internet-facing assets, including forgotten and supplier-connected systems.
-
-Leaked credential and secret monitoring: alerts when credentials, API keys, or tokens surface on the dark web or in public code. Exposed secrets are one of CISA's four AOF scenarios.
-
-Exploitation-aware vulnerability intelligence: prioritization based on what is being actively exploited, not only on severity scores.
-
-Tracking of offensive tooling and threat actors: current intelligence on frameworks such as ARTEX and the groups using them.
-
-Cyble Vision is Cyble's flagship AI-native threat intelligence and digital risk protection platform. It monitors the surface, deep, and dark web for threat actors, campaigns, exposed credentials, compromised infrastructure, and emerging vulnerabilities, and maps that activity to an organization's attack surface.
-
-Next step: Find out which of your internet-facing assets and exposed credentials an automated attacker would find first. Request a free External Threat Assessment or book a personalized demo.
-
-Frequently asked questions
-
-Is ARTEX still available to threat actors?
-
-Yes. According to the FBI, ARTEX's developer made the original repository unavailable on October 8. The framework still spreads through community forks, archived copies, localized variations, and the commercial ARTEX PRO.
-
-Are agentic offensive frameworks only used by nation-state hackers?
-
-No. Microsoft reports that Storm-3358, a financially motivated group it describes as Cambodia-based, began using ARTEX against financial organizations in October 2026. Microsoft also cautions that many unrelated actors use the framework, so ARTEX activity alone does not identify who is behind an attack.
-
-Does defense-in-depth still work against AI-driven attacks?
-
-Yes. CISA says defense-in-depth matters even more against AOFs, because they reuse known TTPs at greater speed and scale. Layered controls slow automated attackers down and create more chances to detect them.
-
-What should a CISO do first after CISA's AOF alert?
-
-Start with exposure, the first action area in CISA's alert. Inventory internet-facing assets, then patch or isolate the highest-risk ones. Confirm that remote access uses phishing-resistant MFA.
-
-Sources
-
-CISA, Defending Against Malicious Use of Agentic Offensive Frameworks, November 30, 2026. The alert also links to CISA's Internet Exposure Reduction Guidance, BOD 26-04, and partner advisories from the FBI, Canadian Centre for Cyber Security, and NCSC-UK.
-
-FBI FLASH-20261113-001, Threat Overview of ARTEX Autonomous Penetration Testing Framework, November 13, 2026
-
-BleepingComputer, FBI warns ARTEX AI hacking tool is powering global cyberattacks, November 15, 2026
-
-SecureWorld, FBI ARTEX Alert: AI Attacks Are Logging in, Not Breaking In, November 17, 2026
-
-Let's Data Science, Microsoft Reports Storm-3358 Using ARTEX Against Financial Sector, summarizing Microsoft Threat Intelligence, ARTEX abuse expands as cybercriminals target financial sector, November 6, 2026
-
-Stingrai, ARTEX and Agentic Offensive Frameworks: What Google Observed, November 13, 2026, summarizing GTIG and Mandiant, ARTEX and Friends: Enter Agentic Offensive Frameworks, October 30, 2026
-
-GBHackers, ARTEX execution-burst findings from Google's reporting
-
-Disclaimer: This article is for general information only and is not security, legal, or compliance advice. It summarizes public advisories and research from CISA, the FBI, Google, Mandiant, Microsoft, and others, accurate as of their publication dates in October and November 2026. The tools and threat actors named are described for defensive awareness only. Threat activity and official guidance change quickly, so check the original advisories and consult your own security team before acting. Third-party names and trademarks belong to their owners.
-
-The post How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means appeared first on Cyble.",first-party,1,full
 d8a8dff38d20,d8a8dff38d20,2026-12-04 10:10 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Vulnerability Management,Article,ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program,https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/,"The European institution ascends to Top-Level Root (TL-Root), a rank only the US Cybersecurity and Infrastructure Security Agency (CISA) and MITRE have held until now","The European Union Agency for Cybersecurity, ENISA, has reached top-tier status of the Common Vulnerabilities and Exposures (CVE) program, after months of onboarding.
 
 The European institution ascends to Top-Level Root (TL-Root), a rank only the US Cybersecurity and Infrastructure Security Agency (CISA) and MITRE have held until now.
@@ -4800,39 +4514,3 @@ Subscribe
 Brought to you by Thinkst
 
 Know. When it Matters!",press,1,full
-938452c00c85,938452c00c85,2026-11-17 10:15 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Data Security Posture Management; Identity Security Posture Management; Email and Collaboration Security; Compliance Management,Article,ICO Issues GTA 6 Scam Warning as Release Date Nears,https://www.infosecurity-magazine.com/news/ico-gta-6-scam-warning-release/,The UK’s data protection regulator has warned gamers to be on the lookout for phishing and other cyber-attacks designed to exploit excitement around the imminent release of...,"The UK’s data protection regulator has warned gamers to be on the lookout for phishing and other cyber-attacks designed to exploit excitement around the imminent release of Grand Theft Auto VI (GTA 6).
-
-The much-anticipated title is set to launch worldwide on November 19, but the Information Commissioner’s Office (ICO) urged caution when opening messages with GTA 6 themes.
-
-These could be crafted to steal passwords that are used to log into victims’ gaming accounts and other online accounts that share the same credentials.
-
-The ICO said that email inboxes, financial information and other personal details could be at risk.
-
-Read more on ICO advice: ICO Publishes Five-Step Plan to Counter Emerging AI-Powered Attacks.
-
-“Phishing emails and other cyber vulnerabilities can be used to access people's personal information. And if you’re using the same password across multiple accounts, one mistake could give criminals the keys to much more than your gaming profile,” said ICO group director – regulatory assurance and cyber, Ian Hulme.
-
-“Our message is simple: enjoy the game, but protect your data. Use unique passwords, switch on two-step verification for your accounts and think carefully before clicking links or sharing personal information.”
-
-Five Steps to Protect Personal Information
-
-The ICO’s advice for GTA 6 fans is useful best practice for any computer user. It urges individuals to:
-
-Use different passwords across multiple accounts to reduce the blast radius of an attack if a scammer gets hold of one
-
-Choose passwords carefully, avoiding those based on personal information such as a pet’s name or date of birth. Consider using a password manager to create and store strong, long and unique passwords
-
-Be wary of suspicious links in unsolicited messages or emails – especially those promising free downloads, exclusive content or early access
-
-Think before sharing personal information online, including full name, date of birth, address and account details
-
-Check you’re using a legitimate website and understand who is collecting your data before entering personal information
-
-Grand Theft Auto and its developer Rockstar Games have been popular targets for attack over recent years.
-
-In 2022, Rockstar Games was hacked by an alleged member of the infamous Lapsus$ collective, with the perpetrator posting around 50 minutes of in-development footage online.
-
-The teen responsible was also linked to a series of extortion attacks on Nvidia, Uber, BT and EE.
-
-In June this year, it was revealed that scammers had registered a number of fake sites falsely claiming to offer early access to GTA 6 in return for crypto payments.",press,1,full
-7aacaae0ac04,7aacaae0ac04,2026-11-17 08:00 UTC,"Policy, Legal & Compliance",WWT,Google News: WWT,N/A,Article,Pentagon elevates AI as a ‘fundamental requirement’ for cybersecurity staff training,https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc3pJdmFiSi1ib0tuclBfdGNwdjE2TGI2TkZmUFczV1FDLXNMYkV3eS1icE80UjBoVzVPMmNDVVN3SEp6R01iUHBOd2dkWC1HbTNpenA4NjRUNFFGNVJMSl83NnlnTTl4bjF0emM3TG9oSi1PR25GTFptZHI4RHdTbEVQdkQwckFMTGg0?oc=5,,,aggregator,0,none
