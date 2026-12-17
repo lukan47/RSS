@@ -1,4 +1,96 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+2a617b6ef7f6,2a617b6ef7f6,2026-12-17 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,What Do ASIC Engineers Do at Cisco?,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/what-do-asic-engineers-do-at-cisco.html?source=rss,I help make sure the design passes the right criteria before the final package is sent to the foundry,"Natalie Kelly, Talent Marketing Manager.
+
+As AI changes what customers need from their networks, Cisco engineers are solving problems that reach across the company: How do we move more data while using less power? How do we build networks that can adapt as AI changes customer needs? And how do we make the pieces, from silicon to software, work better together?
+
+Some of the answers begin inside the networking silicon itself. Cisco Silicon One is a unified, programmable architecture with device families spanning switching, routing, access, and AI-networking roles. By developing our own silicon, we can design it together with Cisco’s systems, software, and optics — the technology that carries data over fiber. That ability to engineer across the full stack gives Cisco greater control over the performance, efficiency, and capabilities we deliver to customers.
+
+Behind that work are ASIC (application-specific integrated circuit) engineers who are designing chip logic, identifying problems before designs reach manufacturing, and building tools that fellow engineers use across projects. Their contributions are shaping both Cisco products and the systems built by customers who use Silicon One.
+
+I recently spoke with three of these engineers from around the world to get a deeper look at how they’re contributing to the technology.
+
+The interview
+
+Natalie: Tell us about yourselves.
+
+ASIC Engineer Dušica Kukrić in her home office in Serbia.
+
+Dušica Kukrić: I’m an ASIC Engineer in Serbia. What I do sits at the frontier of hardware and software. I work on the verification of digital design, looking for potential issues. It takes problem solving, attention to detail, and a broad understanding of how everything fits together for the final device to work the way it should.
+
+Lusine Martirosyan: I’m an ASIC Technical Leader in Armenia. Our team supports the flow and methodology behind the tools used across the design process, from Register-Transfer Level (RTL) to Graphic Database System (GDSII). I help make sure the design passes the right criteria before the final package is sent to the foundry.
+
+Yihan Wang: I joined Cisco as an ASIC Design Engineer, working on new chip projects. I’m responsible for the design documentation, RTL coding, and basic functional verification before handing the work to the next team. If bugs or issues show up later in the process, I step back in
+
+Natalie: What does your work on Silicon One mean to you?
+
+Lusine Martirosyan, a member of Cisco’s global ASIC engineering team.
+
+Dušica: A big focus is building an environment that supports verification and design across a family of chips with similar architecture, but different specifics. Networking keeps evolving, so this environment is important to stay ahead of the curve. This has created a real sense of ownership and a chance to become the kind of expert I want to be.
+
+Lusine: I’m most proud of helping build the Silicon One common flow. When I started, my manager and I were building from scratch with a clear goal: To create something common across projects instead of something hard-coded for one use case. That progress has been exciting because it has made a real impact on how work gets done.
+
+Natalie: What does growth look like on the team, and how is it supported?
+
+ASIC Engineer Yihan Wang enjoys sightseeing during her trip to New York City.
+
+Yihan: The Silicon One team is very collaborative. I start with an idea, then bring it to my team to brainstorm and make it better. That mix of personal ownership and team input has helped me improve.
+
+Dušica: Growth in this role happens when you are surrounded by people who are willing to share what they know. I think that is one of the best parts of being an engineer — someone teaches you, you grow, and one day you get to do that for someone else.
+
+Lusine: My leaders have given me the trust to learn and take ownership. I have the freedom to explore new tools and build my knowledge because they are confident in my work. As a mother of two, I’ve been able to balance family and career because I’m trusted to deliver.
+
+Natalie: What excites you most about the work you and the team are doing?
+
+Yihan: I was drawn to this role because I wanted a broader scope and the chance to work on more complex hardware projects — it's exciting to know I’ve only scratched the surface. I may not see every future step yet, but I know I’m building skills to take on more over time.
+
+Dušica: Networking changes fast, and AI is accelerating that even more. I like being in the middle of this momentum, working on technology that must keep up with what comes next. Seeing how much thought and investment Cisco is putting into the future makes me excited about continuing to grow here.
+
+Looking for your next ASIC opportunity? Explore openings on the Cisco Silicon One team.
+
+You may also like…
+
+Building a Global Tech Career at Home in Costa Rica
+
+The Ripple Effect: How Mentorship Transforms Lives
+
+Why I Sleep Out for Covenant House",first-party,1,full
+965c0210e1ee,965c0210e1ee,2026-12-17 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Compliance Management,Article,"From the Antarctic Peninsula, a call to global action",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html?source=rss,"The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong","Can’t forget the sixth sense.
+
+Yes! Obviously, we’re awed by the surroundings, the beauty, and the sheer remoteness of it all, and yet there is a heaviness and intensity to the delicate nature of the ecosystem. Even the slightest changes in temperature, ocean chemistry, or human activity can trigger major ripple effects across the continent and the rest of the planet. The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong. He has spent decades studying sea-level rise and the changing climate. And his research moves beyond data and science to action, working with governments and businesses around the world to enlighten leaders on the environmental impacts of a changing climate and just how urgent they really are.
+
+I’m sure the conversations are enlightening.
+
+The people are what really set this apart from most trips. Each day, we eat three meals together and interact with different people each time. Then we get into these little Zodiac boats to go ashore. We get into amazing conversations. Again, I feel very honored to be here.
+
+Speaking of everyone carrying forth with a mission after the expedition, five years ago, you founded Cisco’s Engineering Sustainability Office.
+
+Essentially, we wanted to give customers a way to transform their power distribution with Cisco's own IP and technology. So, first we set up a platform around energy measurement, energy telemetry, and energy-management metrics. We set five key energy metrics that have been standardized across Cisco's entire portfolio. That provides credibility and trust in data backed by regulation and compliance. So that gave us the foundation. Now we're in the process of creating new solutions to help solve problems that the whole world is looking at right now, around more efficient, safe, and cheaper power distribution.
+
+That dovetails into Fault Managed Power (FMP), which you are spearheading, and a wider initiative — and film — called A Better Way.
+
+Yes, we’ll be talking about this in a documentary we are producing. And FMP is one of the innovation heroes of the story. Our engineering team continued to build on Cisco's portfolio of Power over Ethernet (PoE) with Fault managed Power (FMP), which is touch-safe power. This eliminates the need for multiple AC/DC conversions and distributed UPS (uninterruptible power supply) systems. We've been partnering with Panduit to offer FMP switches while we continue to work on industry standards and regulations. FMP has the potential to provide business benefits like enhanced efficiency, reduced material use, and simplified installation. Reducing energy usage in buildings, campuses, and data centers could have long-reaching impact.
+
+So, what started as essentially a smart-building solution is expanding to data centers, which are somewhat controversial at the moment.
+
+We know there are concerns and challenges. What we are focusing on are the innovations to help address those challenges. And that is the purpose of filming a documentary that brings awareness of the data and science to understand Antarctica’s critical importance to the regulation of our planet — and an opportunity to highlight specific solutions that represent a better way of doing things. If we can take those better ways and share them across different industries, across different geographies, we can help enable the adoption of smaller, more distributed data centers that are net neutral or regenerative in nature.
+
+Getting the word out is not always easy.
+
+It feels like we are building at breakneck speed these days, but the problem is we're not able to scale new innovations and solutions fast enough. And there is an awareness problem; people don’t always know that there is a better way. A better way to design, build and operate, whether that is a building retrofit or an entirely new data center that uses energy more efficiently without water, for example. It’s possible.
+
+As you say, this has been a life-changing, inspiring trip. But quite sobering. What gives you hope?
+
+What gives me hope? It’s seeing how big enterprises like NTT DATA and Cisco are rolling up their sleeves to act, invest, and execute against ambitious goals. It’s seeing how small start-ups, scientists, academia, and just well-intended individuals know that by acting together, we can not only create ripples, but waves of change. When I think about Cisco and the work we do with investments, circular design in our products, as well as our end-to-end portfolio to drive greater energy management and efficiency, I’m hopeful. And I look forward to continue working with my colleagues and other stakeholders to innovate a better way forward that is safer, more secure, and less impactful on the planet.
+
+I’m stating the obvious, but it’s going to take a team effort.
+
+We can build a better future, but only if we all work together to address complex challenges. One of the personal themes I took away from my experience is simply, “Leave comfort, choose courage.” In other words, leave the comfort of the status quo. And choose the courage to move forward to be better, do better, and find a better way.
+
+Learn more about how Cisco has evolved its sustainability strategy:
+
+Building the infrastructure for a digital society: An update on our sustainability strategy
+
+See how AI infrastructure is shaping our world",first-party,1,full
 c69f8a178a6a,c69f8a178a6a,2026-12-16 11:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,Threat Intelligence,Article,Bridging PR and cyber research with Blake Thompson Heuer,https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/,What does it take to manage public relations for one of the world's most trusted threat intelligence teams,"What does it take to manage public relations for one of the world's most trusted threat intelligence teams? In this episode of Humans of Talos, Blake Thompson Heuer shares his journey from journalism to the heart of the security industry, the challenges of translating technical info for non-practitioners, and why trust is the most important currency in the digital age.Whether you're a researcher looking to amplify your work or a PR pro aiming to better support your technical team, this episode gives practical advice on how to build a stronger, more effective partnership to help keep the internet safe.
 
 Amy Ciminnisi: Let's get started by learning a bit about your career trajectory. How did you get to where you are now? Cybersecurity PR is pretty niche.
@@ -163,7 +255,7 @@ Snort2: 67595, 67594, 67593
 
 Snort3: 301787, 301786, 67594, 67593
 
-Note: Due to the relation to CVE-2026-142748 (NemesIIS) the existing coverage was modified to cover both vulnerabilities.",first-party,37,full
+Note: Due to the relation to CVE-2026-142748 (NemesIIS) the existing coverage was modified to cover both vulnerabilities.",first-party,35,full
 bb435161d767,bb435161d767,2026-12-10 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Vulnerability Management; Server & Workload Protection,Article,"Planning for the holidays, and your next cybersecurity event",https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/,"You may be explaining a new vulnerability, debunking a myth or incorrect information, responding to a question about your ability to detect the newest attack framework, or...","It that time of the year for many of us where we are planning, shopping, and thinking of seasonal dishes, celebrations, and distractions. I know my family and I are already planning what to do weeks from now when there are vacations from school and Cisco's annual shutdown. To me this is a time of lists: who I need to shop for, what I need to buy, what I bought, menus for the various gatherings, etc.
 
 In cybersecurity, staying organized, making your lists, and checking them as many times as you like may save you some peace of mind and prepare you for the next “thing” you need to respond to. You may be explaining a new vulnerability, debunking a myth or incorrect information, responding to a question about your ability to detect the newest attack framework, or handling an incident. Thinking ahead to what questions you anticipate being asked will help to inform you what types of logs and detections you should prepare now.
@@ -274,7 +366,7 @@ Snort2: 67595, 67594, 67593
 
 Snort3: 301788, 301787, 301786, 67594, 67593
 
-Splunk customers can refer to Splunk’s ES Content Updates (ESCU) pre-packaged security content for detections against high-profile vulnerabilities. Existing detections from Splunk cover suspicious indicators and post-exploitation scenarios such as arbitrary command execution or processes and web or application servers spawning shells.",first-party,37,full
+Splunk customers can refer to Splunk’s ES Content Updates (ESCU) pre-packaged security content for detections against high-profile vulnerabilities. Existing detections from Splunk cover suspicious indicators and post-exploitation scenarios such as arbitrary command execution or processes and web or application servers spawning shells.",first-party,35,full
 885ce21a3216,885ce21a3216,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco is a 2026 Inc. Best in Business,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss,,,first-party,1,none
 cc659c38d0a0,cc659c38d0a0,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Liz named an Inc. Business Leader,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss,,,first-party,1,none
 daeab84eec6d,daeab84eec6d,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,Stellar talent and a world-class network at the Brooklyn Paramount,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/stellar-talent-and-a-world-class-network-at-the-brooklyn-paramount.html?source=rss,"In the Brooklyn Paramount, that meant rethinking the entire technology foundation","The Brooklyn Paramount was rocking last month, as Sting ran through a rousing mix of Police hits and solo gems. But it takes more than an 18-time Grammy winner and spellbound fans to make a spectacular night of entertainment.
@@ -1643,26 +1735,6 @@ Sami Badri, SVP, Investor Relations & Strategic Finance
 About Cisco
 
 Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.",first-party,1,full
-2c7b9cc4422a,2c7b9cc4422a,2026-11-24 14:06 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,Cisco to Host 2026 Virtual Annual Meeting of Stockholders,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-to-host-2026-virtual-annual-meeting-of-stockholders.html?source=rss,PST Listen and Watch: A live audio (including closed captioning) webcast of the meeting with synchronized slides will be available online,"SAN JOSE, Calif., November 24, 2026 – Cisco (NASDAQ: CSCO) will host its 2026 Annual Meeting of Stockholders on Tuesday, December 15, 2026, beginning at 8:00 a.m. PST via audio webcast. Participants will include Cisco Chair and CEO Chuck Robbins.
-
-What: 2026 Cisco Virtual Annual Meeting of Stockholders
-
-When: Tuesday, December 15, 2026, 8:00 a.m. PST
-
-Listen and Watch: A live audio (including closed captioning) webcast of the meeting with synchronized slides will be available online. Cisco stockholders of record as of October 16, 2026, can vote and ask questions online during the meeting. Visit http://www.virtualshareholdermeeting.com/CSCO2026 to attend.
-
-Online Annual Report: View Cisco's 2026 Annual Report and Proxy at www.cisco.com/c/en/us/about/annual-reports.html
-
-Replay: A replay of the Annual Stockholder Meeting with synchronized slides will be available on the Cisco Investor Relations website investor.cisco.com within 24 hours of the meeting’s conclusion.
-
-About Cisco
-
-Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.",first-party,1,full
-bb7cd5ba339e,bb7cd5ba339e,2026-11-24 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,The Invisible Race,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/the-invisible-race.html?source=rss,"Braking into the first chicane at Monza, a modern Formula 1 car drops from roughly 340 kilometres an hour to less than 100 in a little over two seconds, and some 300 sensors...","Braking into the first chicane at Monza, a modern Formula 1 car drops from roughly 340 kilometres an hour to less than 100 in a little over two seconds, and some 300 sensors record every part of it. The brake discs pass 1,000ºC. Each tyre reports its own pressure and temperature as it loads up and flexes. Sensors track the suspension compressing, the steering angle, the throttle reopening, the airflow across the wings, and the five-g deceleration that throws the driver forward into his belts. Many of those channels sample hundreds of times a second, every second of the race. Over a single Grand Prix, a team’s two cars produce 2.3 terabytes of data — about a month of round-the-clock HD video streaming.
-
-Almost none of it stays at the track. Where it goes, and how fast, decides a second race, one that the millions watching from Bahrain to Barcelona never see. That race runs on an unseen army of mechanics, engineers, and technicians, which every team splits into two groups: one at the garage, the other at the factory. For McLaren Racing, that means 60 people at the track, shuttling between countries and continents every weekend, and 30 more in Mission Control at the McLaren Technology Centre (MTC) in Woking, England. Those 30 stay put. Both groups matter equally, and both require instantaneous access to those 2.3 terabytes of data.
-
-Overseeing the movement of data from garage to factory and back again is Dan Keyworth, McLaren Racing’s Executive Director of Performance Technology & Systems. “The role of my team is to get the data from the car as it’s going around the circuit and surface all that information to the engineers,” he says.",first-party,1,full
 111f30e53c68,111f30e53c68,2026-11-19 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,Vulnerability Management; Server & Workload Protection,Article,"The internet needs a nap (and you do, too)",https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/,"A vulnerability is not an outage, and an outage is not automatically an attack","“Not everything that is faced can be changed; but nothing can be changed until it is faced.” — James Baldwin
 
 Welcome to this week’s edition of the Threat Source newsletter. I had planned to write about one thing. The week, apparently, had other plans.

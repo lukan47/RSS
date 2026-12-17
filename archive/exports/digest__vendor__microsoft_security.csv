@@ -1,4 +1,90 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+e41dacf27d2d,e33995790c56,2026-12-17 10:29 UTC,"Policy, Legal & Compliance",Microsoft Security,Bleeping Computer,AI Security,Article,FTC seeks $1 billion Google settlement over children’s Gemini privacy,https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/,"The FTC alleges that, in May 2025, Google made the teen version of Gemini available to children under 13 without implementing specific safeguards or informing parents that the...","The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children’s Online Privacy Protection Rule (COPPA) and the FTC Act.
+
+According to the U.S. government agency, Google enabled Gemini-powered services by default for users under the age of 13, without notifying their parents or obtaining their consent.
+
+The FTC alleges that, in May 2025, Google made the teen version of Gemini available to children under 13 without implementing specific safeguards or informing parents that the AI tool would be enabled by default on their children's Google accounts.
+
+This includes the Gemini chatbot and the Gemini-powered Google Search AI Mode, which provides search services with result summaries and conversational functionality.
+
+Allegedly, Google ignored internal employee warnings and abandoned plans to develop an age-appropriate version of Gemini before releasing it, exposing children to harms and risks.
+
+“The company’s own internal testing showed that the version of Gemini it was rolling out to children under 13 would allow them to seek and get information on such topics as vaping and sexual encounters,” FTC says.
+
+“The complaint alleged that Google made a conscious decision to cut parents out of the decision-making by turning Gemini on by default.”
+
+The FTC also underlined that Google did not offer any options to turn off the Gemini-powered search functionality, leaving children exposed both at home and at school.
+
+Settlement requirements and Google response
+
+The FTC has proposed a settlement that would require Google to pay a $1 billion penalty, provide a version of Gemini designed for children under 13, and allow parents to enable or disable the AI tool on their children's accounts.
+
+The agency also wants Google to provide a non-AI version of Google Search and delete all personal information collected from children through Gemini, unless it has obtained consent to retain it.
+
+In response to the FTC settlement, Google announced that it will introduce additional controls for schools and parents over the coming months.
+
+K-12 school administrators worldwide will be able to select a new version of Google Search that excludes AI Overviews, AI Mode, and Google Lens, and parents will be able to configure the same for their children's accounts through Family Link.
+
+Gemini will now be disabled by default for schools, and for accounts that have it activated, Google will notify parents and schools about students’ use of the AI technology.
+
+BleepingComputer has contacted Google to ask whether it will accept the proposed settlement terms or dispute the FTC’s allegations, but we have not received a response as of publication.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Signal to block Siri, Gemini AI from capturing chats on iOS, Android
+
+Google lets users opt out of AI training on Search activity without disabling Search history
+
+Google Chrome adds Gemini-powered scam detection, warns users of ClickFix attacks
+
+DHS bans DeepSeek products across US federal civilian agencies
+
+TikTok fined $2 bilion in Europe over addictive design",press,2,full
+e33995790c56,e33995790c56,2026-12-17 17:00 UTC,"Policy, Legal & Compliance",Microsoft Security,The Hacker News,AI Security,Article,Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations,https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html,""" Last month, Google announced that it would shut off access to Google Search in schools that turn off AI features for K-12 student accounts, sparking immediate backlash","Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.
+
+The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling its AI (aka super intelligence or SI)-powered Gemini chatbot and search services by default without any clear notification or parental consent.
+
+""Google pushed its new and highly sensitive SI-powered chatbot onto children without obtaining their parents' consent and then embedded an SI-feature into Google search without giving parents the option to use search free from SI,"" said Christopher Mufarrige, director of the FTC's Bureau of Consumer Protection. ""Parents, not technology companies, get to decide when and how their children interact with powerful new technologies.""
+
+The FTC alleged that Google ""deceptively and unfairly integrated"" Gemini-powered chatbot features into Google Search for children under the age of 13 without giving parents the ability to turn them off.
+
+It also accused the tech giant of pushing the same version of its Gemini chatbot it deployed to teens without including any additional safeguards, adding that it ignored warnings from employees and went back on its own plan to offer Gemini to young users only after developing a version that was trained to provide responses suitable for those users and after obtaining consent from parents.
+
+The company failed to clearly communicate to parents that its Gemini chatbot would be enabled by default for users under the age of 13 during the Google account signup process.
+
+""Instead, Google included a few oblique references to Gemini and 'generative AI' among the list of services children would have access to, which were buried behind 'show more' buttons that users had to click on to see,"" the FTC said. ""The only notice Google provided to parents who had already created accounts for their children was an email that never explicitly indicated the service would be turned on by default.""
+
+The complaint also pointed out that the company's internal testing of the version of Gemini it was offering to children under 13 would allow them to look up and get information about topics like vaping and sexual encounters.
+
+Furthermore, it said Google made a deliberate decision to remove parents from the decision-making process by turning Gemini on by default and offered no way for parents or schools to disable AI mode integration in search results.
+
+""These practices not only violated the COPPA Rule but also the FTC Act by deceiving parents that they could control their children's use of Gemini,"" the FTC said. ""Google violated the FTC Act by failing to disclose that Gemini had not been tailored for children and their developmental needs and by requiring children using Google Search to interact with a Gemini-powered chatbot that parents and schools cannot disable.""
+
+Besides the $1 billion penalty for violating the COPPA rule, Google has been ordered to provide a version of its search service that does not include the AI mode to users under the age of 13 and requires it to delete any personal information that was collected from those users through Gemini unless it has obtained parental permissions to retain that information or the deletion of such information is managed by schools.
+
+It also requires Google to make available a control for parents and schools that provides a ""Google Search Web mode"" without any Gemini-powered chat services.
+
+In response to the settlement, Google said it ""heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students"" and is planning to roll out a setting that allows K-12 school administrators across the world to choose a version of Search that does not have AI Overviews, AI Mode, or Lens.
+
+Parents also have access to the setting for their kids' accounts through Family Link. It confirmed Gemini will be off by default for schools.
+
+""We continue to believe that responsibly designed, student-appropriate AI features in Search can have a positive impact on students' learning,"" Chris Phillips, vice president and manager for Education, said. ""But the choice to enable these features will belong to schools, with controls to choose the right Search experience for student groups they’ve defined, such as grade level.""
+
+Last month, Google announced that it would shut off access to Google Search in schools that turn off AI features for K-12 student accounts, sparking immediate backlash.
+
+Senator Bernie Sanders called the move ""extortion"" and New York City Mayor Zohran Mamdani said ""no corporation should have the power to dictate how we teach our children."" Rohit Chopra, California Secretary of Business and Consumer Services, said that ""Big Tech giants shouldn't be able to strong-arm schools, and they shouldn't use kids as subjects in their experiments.""
+
+Parul Koul, a software engineer at Google and president of the Alphabet Workers Union, called the settlement a ""step in the right direction,"" stating Google's ""recklessness has caused needless reputational and business harm.""
+
+Google's management ""consistently insulted the technical expertise of its own workers by dismissing their concerns with the claim that 'search and AI are deeply integrated,' implying that an AI-free search option was impossible,"" Koul was quoted as saying to the Associated Press. ""This was known by workers to be a baseless claim, and it is disappointing to have seen management suggest otherwise to both workers and the public.""",press,2,full
 02a602efa9d9,02a602efa9d9,2026-12-17 11:21 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Malwarebytes Labs,Other/General,Article,Your private conversation could end up on someone else’s Apple Watch,https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch,Both features are currently available to beta testers but have yet to be rolled out to the general public,".kadence-column499287_397e16-50 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column499287_397e16-50 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column499287_397e16-50 > .kt-inside-inner-col{flex-direction:column;}.kadence-column499287_397e16-50 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column499287_397e16-50 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column499287_397e16-50 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column499287_397e16-50{position:relative;}@media all and (max-width: 1024px){.kadence-column499287_397e16-50 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column499287_397e16-50 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
 
 In this article
@@ -590,6 +676,7 @@ Publication Date
 2
 
 Initial CISA Republication of Siemens ProductCERT SSA-489635 advisory",first-party,1,full
+321545dbdb5f,321545dbdb5f,2026-12-14 21:24 UTC,Product & Roadmap,Microsoft Security,Google News: Kudelski Security,Email and Collaboration Security; Endpoint Security,Article,Bitdefender Launches New Security Bundle for Managed Service Providers Combining Endpoint and Email Protection Plus... - IT Security / Anti-Spam / Cybersecurity - Bitdefender,https://news.google.com/rss/articles/CBMimAJBVV95cUxONXE3RU1TbTFuWnkteHVoY2g1ZERlQktmQ0p4Tm40c2FuSk5rUlhaV1VZMGU3VnR6VU9KbmVjeVlxVVRDR2tKVDdTTFpaOEptbmhtX0ozZGhmeFZtWDRaa2huTkJrdzNVOXBkOVBhQS1iYjViSzlFRGpWQ0RjcTR0TmhSQmx1TTBYWjk2a2lVclNicU5ZeEo5MkVqeEtMcGRka3hhU1hhemNlRjdmckFDcDZnSm13THhPNi05NDhJczVLRG56ODlNUmEwUWQwV2JvRU42eXNXM2diTzU1c2RkTHB1aVlPQV9HVWlRam4tT195ODlkcmxZQnpkYzJPNnNuclRtNWU1UUJkQndqdjJnUlpJUG5SeWZp?oc=5,,,aggregator,0,none
 fd896d4868bc,fd896d4868bc,2026-12-14 18:45 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Code Security; Threat Intelligence; Endpoint Security,Article,Agentic offensive framework used in software supply chain attack affecting hundreds,https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/,"Use of an agentic offensive framework Microsoft’s investigation found that the threat actor used an AOF, potentially ARTEX-derived, to fully or partially automate the attack","In this article
 
 Attack chain overview
@@ -1817,7 +1904,7 @@ CVE-2026-142748: Compile-and-child-process footprint (hourly device count)
 
 This query counts devices per hour where an IIS worker process compiled code (vbc.exe or an App_Web_*.dll load) and then started an unexpected child process within 10 seconds. Legitimate ASP.NET compilation can also match; correlate with request logs before concluding compromise.
 
-let lookback = 7d; let endTime = now(); let startTime = endTime - lookback; let followWindow = 10s; let scanStart = startTime - followWindow; let machineIds = dynamic([]); let Anchors = materialize( union ( DeviceImageLoadEvents | where Timestamp between (scanStart .. endTime) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where FileName startswith ""App_Web_"" and FileName endswith "".dll"" | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, AnchorTime = Timestamp ), ( DeviceProcessEvents | where Timestamp between (scanStart .. endTime) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where FileName =~ ""vbc.exe"" | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | where ProcessId > 0 and isnotnull(ProcessCreationTime) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, AnchorTime = Timestamp ) | distinct DeviceId, IisPid, IisBirth, AnchorTime | extend TimeBucket = bin(AnchorTime, followWindow) ); let AnchorDevices = Anchors | distinct DeviceId; Anchors | join kind=inner ( DeviceProcessEvents | where Timestamp between (startTime .. endTime) | where DeviceId in (AnchorDevices) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where isnotempty(FileName) and FileName !in~ ( ""vbc.exe"", ""csc.exe"", ""cvtres.exe"", ""conhost.exe"", ""werfault.exe"", ""wermgr.exe"" ) | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | where ProcessId > 0 and isnotnull(ProcessCreationTime) | extend RoutineNoiseReason = iff( FileName =~ ""splwow64.exe"" and FolderPath =~ @""C:\Windows\splwow64.exe"" and tostring(column_ifexists(""SignatureStatus"", """")) =~ ""Valid"" and tostring(column_ifexists(""SignerType"", """")) =~ ""OsVendor"" and ProcessCommandLine in~ ( ""splwow64.exe 12288"", ""splwow64.exe 16384"" ), ""RoutinePrintBridgePattern"", """" ) | where isempty(RoutineNoiseReason) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, ChildTime = Timestamp | mv-expand TimeBucket = pack_array( bin(ChildTime, followWindow), bin(ChildTime, followWindow) - followWindow ) to typeof(datetime) ) on DeviceId, IisPid, IisBirth, TimeBucket | where ChildTime >= AnchorTime and ChildTime <= AnchorT [truncated for CSV - full text is in the JSON export]",first-party,37,full
+let lookback = 7d; let endTime = now(); let startTime = endTime - lookback; let followWindow = 10s; let scanStart = startTime - followWindow; let machineIds = dynamic([]); let Anchors = materialize( union ( DeviceImageLoadEvents | where Timestamp between (scanStart .. endTime) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where FileName startswith ""App_Web_"" and FileName endswith "".dll"" | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, AnchorTime = Timestamp ), ( DeviceProcessEvents | where Timestamp between (scanStart .. endTime) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where FileName =~ ""vbc.exe"" | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | where ProcessId > 0 and isnotnull(ProcessCreationTime) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, AnchorTime = Timestamp ) | distinct DeviceId, IisPid, IisBirth, AnchorTime | extend TimeBucket = bin(AnchorTime, followWindow) ); let AnchorDevices = Anchors | distinct DeviceId; Anchors | join kind=inner ( DeviceProcessEvents | where Timestamp between (startTime .. endTime) | where DeviceId in (AnchorDevices) | where array_length(machineIds) == 0 or DeviceId in (machineIds) | where InitiatingProcessFileName in~ (""w3wp.exe"", ""iisexpress.exe"") | where isnotempty(FileName) and FileName !in~ ( ""vbc.exe"", ""csc.exe"", ""cvtres.exe"", ""conhost.exe"", ""werfault.exe"", ""wermgr.exe"" ) | where InitiatingProcessId > 0 and isnotnull(InitiatingProcessCreationTime) | where ProcessId > 0 and isnotnull(ProcessCreationTime) | extend RoutineNoiseReason = iff( FileName =~ ""splwow64.exe"" and FolderPath =~ @""C:\Windows\splwow64.exe"" and tostring(column_ifexists(""SignatureStatus"", """")) =~ ""Valid"" and tostring(column_ifexists(""SignerType"", """")) =~ ""OsVendor"" and ProcessCommandLine in~ ( ""splwow64.exe 12288"", ""splwow64.exe 16384"" ), ""RoutinePrintBridgePattern"", """" ) | where isempty(RoutineNoiseReason) | project DeviceId, IisPid = InitiatingProcessId, IisBirth = InitiatingProcessCreationTime, ChildTime = Timestamp | mv-expand TimeBucket = pack_array( bin(ChildTime, followWindow), bin(ChildTime, followWindow) - followWindow ) to typeof(datetime) ) on DeviceId, IisPid, IisBirth, TimeBucket | where ChildTime >= AnchorTime and ChildTime <= AnchorT [truncated for CSV - full text is in the JSON export]",first-party,35,full
 81be91b70877,81be91b70877,2026-12-11 17:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Threat Intelligence; Endpoint Security,Article,ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal,https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/,"We also provide protection guidance to mitigate the impact of these threats, as well as detection and hunting guidance to help organizations identify and respond to attacks","In this article
 
 ShadowWraith backdoor
@@ -5886,54 +5973,3 @@ In this post, we looked at access packages in Entra's entitlement management and
 Our next post will explore the impact of access package compromises through examples using access package eligibility, ID Governance roles, and group membership tampering.
 
 We're always eager to hear from you. If you have any questions, thoughts, or suggestions, send us a message at securitylabs@datadoghq.com, or open an issue. You can also subscribe to our newsletter or RSS feed.",first-party,1,full
-7970b101c8a3,7970b101c8a3,2026-11-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Huntress Blog,Email and Collaboration Security; Endpoint Security; Identity Security Posture Management; Threat Intelligence,Article,Huntress Delivers 24/7 Response for Microsoft Defender Incidents Across Endpoints and Microsoft 365,https://www.huntress.com/blog/huntress-response-for-microsoft-defender-incidents-across-endpoints-and-microsoft-365,"Huntress Managed ITDR detections first identified the activity, while Microsoft Entra ID Protection independently flagged the same attacker infrastructure as known threat actor...","Microsoft Defender sees a huge amount of attacker activity, and if you run Microsoft 365 E5 or Defender Suite for Business Premium, you're already paying for that visibility. But when Defender flags a potential attack, someone has to open the incident, understand what happened, and decide how to respond while the attacker is still inside.
-
-That someone can now be the Huntress SOC. Through an expanded integration, Huntress now ingests incidents from across the entire Microsoft Defender ecosystem so our analysts can investigate what Defender finds, determine whether there's an active threat, and respond to the attack. Your team gets 24/7 SOC support for Microsoft security tools, without having to investigate and respond to those incidents on your own.
-
-""We integrate with the Microsoft Defender Suite because organizations of every size need Defense in Depth, and the signals Microsoft customers already own are another layer that makes that defense stronger. The results are already real: Defender Suite signal + Huntress detections, combined, uncovered a token-replay campaign that compromised 97 accounts across 79 organizations. That's what defense in depth looks like: all layers working together.""
-
-Adam Bates, Vice President of Product Management, Huntress
-
-Full Defender Ecosystem Visibility Actioned By The Huntress SOC
-
-Huntress has always leveraged Microsoft signals from Defender for Endpoint and Microsoft Defender Antivirus. Now, the Huntress platform has expanded our integration to bring the rest of the Defender suite along.
-
-Defender for Identity, Defender for Office 365, Defender for Cloud Apps, and Entra ID Protection all send incident data and context to the Huntress Agentic Security Platform. A phishing email caught by Office 365, a risky OAuth app flagged by Cloud Apps, and a compromised-account verdict from Entra ID Protection all land in front of an analyst, even when no device is involved. Your team doesn't stitch these signals together or sort the queue by severity. Our SOC does that, then sends you a report that says what happened and what we did about it.
-
-Expanded Detections to Catch More Attacks
-
-When an attacker replays a stolen session token, no machine in your environment does anything wrong. The target is the account. That's typical of what Defender sees: 85% of medium- and high-severity incidents in a recent two-week period had no device-related evidence at all. So Huntress doesn't wait for a hostname. Each incident goes on the endpoints it involves, the protected identities it names, or both.
-
-A Defender incident tells you what Microsoft concluded, but our analysts want to know what else happened. Using Defender's advanced hunting, the SOC can query the raw data in your own Microsoft tenant, going back as far as 30 days. An analyst can pull the process tree from the machine behind a credential theft alert, check whether the same tool turned up on other devices, or follow a suspicious sign-in to see what that account did next. Huntress sets its own per-tenant query limits so our hunting never eats into the Microsoft quota your other tools share. What you get back is a report built on what happened in your environment.
-
-Real-world results that have already protected organizations
-
-We've already put Huntress and Microsoft data to work against real attackers.
-
-From July 14 to September 22, 2026, Huntress tracked a token-replay campaign targeting Microsoft 365 accounts across 79 organizations. The campaign was first surfaced by a Microsoft alert, backed by intelligence from the Microsoft Threat Intelligence Center (MSTIC). Attackers used techniques including adversary-in-the-middle phishing, where a fake sign-in page relays the victim's login to Microsoft and captures the session token issued after they complete MFA. By replaying that token, the attackers could access the account without entering a password or completing another MFA prompt.
-
-WHAT HUNTRESS FOUND
-
-Figure 1: Overall statistics of the activity Huntress observed
-
-The attackers gained access to accounts without compromising customer endpoints. Once inside, they registered rogue devices and their own authenticator apps to maintain access, then created inbox rules to hide their communications from the account owners. In one case, an attacker used a hijacked mailbox to send a payroll-related email to an outside accountant and hid the accountant's replies, giving the victim little chance to spot the exchange.
-
-Huntress Managed ITDR detections first identified the activity, while Microsoft Entra ID Protection independently flagged the same attacker infrastructure as known threat actor IP addresses across multiple customer environments. Those Microsoft signals gave our analysts additional context on the activity they were already investigating, showing how the two sources can support the same investigation.
-
-This campaign is the reason we rebuilt the pipeline. It now attaches incidents like these to identities and signals every affected account, including when one incident names several of them.
-
-If you suspect a token replay compromise, revoke the user's sessions and reset the password. A reset alone leaves attacker-registered devices and MFA methods in place, so audit both in Entra ID afterward.
-
-One more way Huntress strengthens your Microsoft security
-
-Huntress has been helping organizations get more from their Microsoft security for a while now. This integration adds to what's already in place:
-
-Investigating and responding to signals from Microsoft Defender for Endpoint and Microsoft Defender Antivirus, paired with Huntress's own endpoint telemetry. Because Huntress runs its own agent, the SOC can contain and remediate on the machine itself and doesn't stop at filing a ticket.
-
-Managed ISPM hardens Microsoft 365 environments to protect against misconfigurations and over-privileged accounts before an attacker can use them as a way in. It helps organizations implement best-practice controls and Conditional Access Policies, stay ahead of configuration drift through continuous enforcement, and improve their Microsoft Secure Score.
-
-Managed ITDR stops identity attacks in Microsoft 365 as they unfold, to deliver identity protection for attacks like credential theft, session hijacking and rogue OAuth apps. Its new Adversary Infrastructure capability takes one organization's incident and turns it into a Conditional Access block across every eligible, opted-in P1 tenant the same day.
-
-Get full‑fidelity Microsoft security, operationalized for lean teams
-
-If your Microsoft tenant and Defender for Endpoint is already connected to Huntress, Huntress is now automatically leveraging the extended set of your Defender ecosystem data. If you're new to Huntress, book a demo and we'll walk you through how we help you maximize the value you receive from your Microsoft licensing.",first-party,1,full

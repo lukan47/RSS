@@ -1,8 +1,164 @@
-# CI Overwatch digest: 2026-12-17 20:49 PHT
-73 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-18 02:57 PHT
+78 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (73)
+## Policy, Legal & Compliance (78)
+### [US Justice Department caught up in AI-powered NemesIIS hacking spree](https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290)
+2026-12-17 · The Register Security
+Evidence: press · 35 sources · full text
+
+> The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP
+
+The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®
+
+### [FTC seeks $1 billion Google settlement over children’s Gemini privacy](https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/)
+2026-12-17 · Bleeping Computer · Microsoft Security
+Evidence: press · 2 sources · full text
+
+> The FTC alleges that, in May 2025, Google made the teen version of Gemini available to children under 13 without implementing specific safeguards or informing parents that the...
+
+The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children’s Online Privacy Protection Rule (COPPA) and the FTC Act.
+
+According to the U.S. government agency, Google enabled Gemini-powered services by default for users under the age of 13, without notifying their parents or obtaining their consent.
+
+The FTC alleges that, in May 2025, Google made the teen version of Gemini available to children under 13 without implementing specific safeguards or informing parents that the AI tool would be enabled by default on their children's Google accounts.
+
+This includes the Gemini chatbot and the Gemini-powered Google Search AI Mode, which provides search services with result summaries and conversational functionality.
+
+Allegedly, Google ignored internal employee warnings and abandoned plans to develop an age-appropriate version of Gemini before releasing it, exposing children to harms and risks.
+
+“The company’s own internal testing showed that the version of Gemini it was rolling out to children under 13 would allow them to seek and get information on such topics as vaping and sexual encounters,” FTC says.
+
+“The complaint alleged that Google made a conscious decision to cut parents out of the decision-making by turning Gemini on by default.”
+
+The FTC also underlined that Google did not offer any options to turn off the Gemini-powered search functionality, leaving children exposed both at home and at school.
+
+Settlement requirements and Google response
+
+The FTC has proposed a settlement that would require Google to pay a $1 billion penalty, provide a version of Gemini designed for children under 13, and allow parents to enable or disable the AI tool on their children's accounts.
+
+The agency also wants Google to provide a non-AI version of Google Search and delete all personal information collected from children through Gemini, unless it has obtained consent to retain it.
+
+In response to the FTC settlement, Google announced that it will introduce additional controls for schools and parents over the coming months.
+
+K-12 school administrators worldwide will be able to select a new version of Google Search that excludes AI Overviews, AI Mode, and Google Lens, and parents will be able to configure the same for their children's accounts through Family Link.
+
+Gemini will now be disabled by default for schools, and for accounts that have it activated, Google will notify parents and schools about students’ use of the AI technology.
+
+BleepingComputer has contacted Google to ask whether it will accept the proposed settlement terms or dispute the FTC’s allegations, but we have not received a response as of publication.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Signal to block Siri, Gemini AI from capturing chats on iOS, Android
+
+Google lets users opt out of AI training on Search activity without disabling Search history
+
+Google Chrome adds Gemini-powered scam detection, warns users of ClickFix attacks
+
+DHS bans DeepSeek products across US federal civilian agencies
+
+TikTok fined $2 bilion in Europe over addictive design
+
+### [TikTok fined $2 bilion in Europe over addictive design](https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/)
+2026-12-17 · Bleeping Computer
+Evidence: press · single source · full text
+
+> This follows a warning issued in February 2026, when the Commission said the app's addictive features fuel users' urge to keep scrolling, shifting their brains into an...
+
+The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being.
+
+This follows a warning issued in February 2026, when the Commission said the app's addictive features fuel users' urge to keep scrolling, shifting their brains into an "autopilot mode" by rewarding them with a stream of new content.
+
+It also said that if those findings were confirmed, TikTok could face a fine of up to 6% of its global annual turnover and added that the company needs to change its core service design by implementing screen time breaks, adapting its recommendation system, and disabling key addictive features to avoid being fined.
+
+However, as the Commission explained on Thursday, TikTok has failed to assess and mitigate these "serious risks" and said that TikTok's autoplay, infinite scroll, short videos, and personalized feeds still make it extremely difficult for users to disengage by reinforcing excessive, compulsive use of the service.
+
+"Publicly available data suggests that users can easily watch more than 500 videos per day, while 15% of minors spend more than four hours a day on the platform," the Commission said.
+
+"Research has linked such excessive, compulsive, or addiction-like use to serious negative consequences on the mental and physical well-being of users. Such consequences can include a loss of self-control, poorer attention spans and sleep deprivation. Addiction-like use has also been associated with loneliness, lower self-esteem and symptoms of anxiety and depression."
+
+Today's fine is part of formal proceedings opened on 19 February 2024, which have also led to preliminary findings concerning TikTok's failure to ensure safe accounts for minors and to grant researchers adequate access to public data, as well as the 'rabbit hole effect' of its recommender system.
+
+TikTok now has until the end of May 2027 to submit an action plan with measures to remedy the Digital Services Act infringements. Failure to comply with the Commission's non-compliance decision issued today may lead to further periodic penalty payments.
+
+"We cannot accept that social media platforms put profits over well-being, and today's decision proves it. TikTok's addictive design poses serious well-being risks to all users," added Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy.
+
+"The app functions like a slot machine, that even minors can access 24/7. To protect EU users' well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards."
+
+In August, the US Department of Justice also announced a $400 million settlement with TikTok, parent company ByteDance, and other affiliated companies over allegations that they had violated the Children’s Online Privacy Protection Act (COPPA) since 2019.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Meta faces massive EU fine over Facebook, Instagram scam ads
+
+European Commission confirms data theft in EU Academy breach
+
+Member of The Com sent to prison for blackmail, sextortion
+
+Police seizes over 100 servers in investment scam crackdown
+
+Hackers disrupt refrigeration systems at European supermarkets
+
+### [Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html)
+2026-12-17 · The Hacker News · Microsoft Security
+Evidence: press · 2 sources · full text
+
+> " Last month, Google announced that it would shut off access to Google Search in schools that turn off AI features for K-12 student accounts, sparking immediate backlash
+
+Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.
+
+The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling its AI (aka super intelligence or SI)-powered Gemini chatbot and search services by default without any clear notification or parental consent.
+
+"Google pushed its new and highly sensitive SI-powered chatbot onto children without obtaining their parents' consent and then embedded an SI-feature into Google search without giving parents the option to use search free from SI," said Christopher Mufarrige, director of the FTC's Bureau of Consumer Protection. "Parents, not technology companies, get to decide when and how their children interact with powerful new technologies."
+
+The FTC alleged that Google "deceptively and unfairly integrated" Gemini-powered chatbot features into Google Search for children under the age of 13 without giving parents the ability to turn them off.
+
+It also accused the tech giant of pushing the same version of its Gemini chatbot it deployed to teens without including any additional safeguards, adding that it ignored warnings from employees and went back on its own plan to offer Gemini to young users only after developing a version that was trained to provide responses suitable for those users and after obtaining consent from parents.
+
+The company failed to clearly communicate to parents that its Gemini chatbot would be enabled by default for users under the age of 13 during the Google account signup process.
+
+"Instead, Google included a few oblique references to Gemini and 'generative AI' among the list of services children would have access to, which were buried behind 'show more' buttons that users had to click on to see," the FTC said. "The only notice Google provided to parents who had already created accounts for their children was an email that never explicitly indicated the service would be turned on by default."
+
+The complaint also pointed out that the company's internal testing of the version of Gemini it was offering to children under 13 would allow them to look up and get information about topics like vaping and sexual encounters.
+
+Furthermore, it said Google made a deliberate decision to remove parents from the decision-making process by turning Gemini on by default and offered no way for parents or schools to disable AI mode integration in search results.
+
+"These practices not only violated the COPPA Rule but also the FTC Act by deceiving parents that they could control their children's use of Gemini," the FTC said. "Google violated the FTC Act by failing to disclose that Gemini had not been tailored for children and their developmental needs and by requiring children using Google Search to interact with a Gemini-powered chatbot that parents and schools cannot disable."
+
+Besides the $1 billion penalty for violating the COPPA rule, Google has been ordered to provide a version of its search service that does not include the AI mode to users under the age of 13 and requires it to delete any personal information that was collected from those users through Gemini unless it has obtained parental permissions to retain that information or the deletion of such information is managed by schools.
+
+It also requires Google to make available a control for parents and schools that provides a "Google Search Web mode" without any Gemini-powered chat services.
+
+In response to the settlement, Google said it "heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students" and is planning to roll out a setting that allows K-12 school administrators across the world to choose a version of Search that does not have AI Overviews, AI Mode, or Lens.
+
+Parents also have access to the setting for their kids' accounts through Family Link. It confirmed Gemini will be off by default for schools.
+
+"We continue to believe that responsibly designed, student-appropriate AI features in Search can have a positive impact on students' learning," Chris Phillips, vice president and manager for Education, said. "But the choice to enable these features will belong to schools, with controls to choose the right Search experience for student groups they’ve defined, such as grade level."
+
+Last month, Google announced that it would shut off access to Google Search in schools that turn off AI features for K-12 student accounts, sparking immediate backlash.
+
+Senator Bernie Sanders called the move "extortion" and New York City Mayor Zohran Mamdani said "no corporation should have the power to dictate how we teach our children." Rohit Chopra, California Secretary of Business and Consumer Services, said that "Big Tech giants shouldn't be able to strong-arm schools, and they shouldn't use kids as subjects in their experiments."
+
+Parul Koul, a software engineer at Google and president of the Alphabet Workers Union, called the settlement a "step in the right direction," stating Google's "recklessness has caused needless reputational and business harm."
+
+Google's management "consistently insulted the technical expertise of its own workers by dismissing their concerns with the claim that 'search and AI are deeply integrated,' implying that an AI-free search option was impossible," Koul was quoted as saying to the Associated Press. "This was known by workers to be a baseless claim, and it is disappointing to have seen management suggest otherwise to both workers and the public."
+
 ### [ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft](https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/)
 2026-12-17 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -113,6 +269,96 @@ Microsoft's technical guidance for the attacks is to install the December 8 .NET
 
 Restarting IIS or recycling application pools is not enough. Patching alone does not remove access gained with stolen machine keys, which should be replaced where compromise is suspected, and temporary controls such as firewall rules do not replace the updates.
 
+### [France Widens Cybersecurity Rules to More Than 15,000 Organizations as Resilience Bill Clears Parliament](https://cyble.com/blog/france-national-assembly-cybersecurity-bill/)
+2026-12-17 · Cyble
+Evidence: first-party · single source · full text
+
+> Preparing for the New Obligations with Cyble With thousands of French businesses and local authorities about to come under cybersecurity duties, knowing which threats target...
+
+Key Takeaways
+
+French lawmakers have approved a bill that raises the number of organizations bound by cybersecurity obligations from about 500 to more than 15,000.
+
+The text covers the resilience of critical infrastructure and the strengthening of cybersecurity, and was handled under the accelerated procedure from October 15, 2024.
+
+A joint committee reached agreement on the remaining provisions, and both chambers read the compromise text on December 14 and 15, 2026.
+
+Prime Minister Sebastien Lecornu said cybersecurity should rank alongside the other strategic risks business leaders deal with.
+
+A Much Larger Group of Regulated Entities
+
+France is about to bring far more of its economy under formal cybersecurity requirements. The National Assembly adopted the bill on resilience of critical infrastructure and strengthening of cybersecurity, which extends obligations that once applied to roughly 500 organizations to more than 15,000, according to Prime Minister Sebastien Lecornu.
+
+In a post on X, Lecornu described the goal as helping French businesses and local authorities get ready for cyberattacks and get back on their feet quickly when one hits. "Cybersecurity must be a top priority for business leaders, on an equal footing with the other strategic risks they face," he said.
+
+The jump in scope is the headline change. Companies and public bodies that have so far sat outside the national framework will now have to treat cyber risk as a compliance matter rather than an optional investment.
+
+How the Bill Began
+
+The government launched the accelerated procedure for the text on Tuesday, October 15, 2024. On the same day, Bill No. 33 (2024-2025) was tabled in the Senate by Antoine Armand, then Minister of the Economy, Finance and Industry, and Patrick Hetzel, then Minister of Higher Education and Research. The submission came with an explanatory memorandum, an impact assessment and an opinion from the Council of State.
+
+First Reading in the Senate
+
+A special commission in the Senate took up the bill. Senators Michel Canévet, Patrick Chaize and Hugues Saury filed Report No. 393 (2024-2025) on March 4, 2025, along with a summary of key points, and the commission's text, No. 394 (2024-2025), was submitted the same day.
+
+The chamber debated the bill in public session on March 11 and 12, 2025, with amendments tabled and adopted on the commission's version. The Senate then passed Text No. 78 (2024-2025) on March 12, 2025.
+
+First Reading in the National Assembly
+
+The Senate's version reached the National Assembly as Text No. 1112 on March 13, 2025. A special committee examined it, and on September 10, 2025, deputies Éric Bothorel, Mickaël Bouloux, Catherine Hervieu and Anne Le Hénanff filed Report No. 1779. Volume I contained a summary, commentary on the articles and a list of people heard; Volume II held the minutes. The committee's text, also numbered 1779, was filed that day.
+
+After public session debate, the Assembly amended the bill as Text No. 366 on November 17, 2026. The amended bill, No. 189, was tabled on Tuesday, November 24, 2026.
+
+Joint Committee Reaches Agreement
+
+Because the two chambers had passed different versions, a joint committee (CMP) was convened on November 24, 2026, to propose a text on the provisions still in dispute. The committee reached agreement.
+
+Éric Bothorel of the Together for the Republic group was named rapporteur on Thursday, December 10, 2026. That day, Senator Damien Michallet and Bothorel filed the joint committee's report, No. 266 (2026-2027) in the Senate and No. 3611 in the National Assembly. The Assembly published its copy online on Friday, December 11, at 6:10 PM.
+
+The committee's text was filed the same day as No. 267 (2026-2027) in the Senate, published online on December 10, and as No. 3611-A0 in the National Assembly, published online on December 11 at 3:20 PM.
+
+Final Readings
+
+The National Assembly read the joint committee text on Monday, December 14, 2026, adopting it as Text No. 406, the provisional version known as the "petite loi."
+
+The Senate followed on Tuesday, December 15, 2026, during an afternoon public session that ran for more than five hours in total. Damien Michallet, the Senate's rapporteur for the joint committee, Michel Canévet, rapporteur of the bill, and Anne Le Hénanff, now Minister Delegate for Artificial Intelligence and Digital Technology, all addressed the chamber. Senators then discussed Articles 16 and 40 of the compromise text, and amendments were tabled and adopted on committee text No. 267.
+
+Explanations of vote came from Frank Giletti (UNT), Bernard Fialaire (RDSE), Olivier Cadic (UCI), Corinne Narassiguin (SER), Marianne Margaté (CRCE-K), Vanina Paoli-Gagin (The Independents), Samir Rhimini (The Republicans), Nadège Havet (RDPI) and Thomas Dossus (GEST). Le Hénanff spoke again before senators held a public vote. The Senate's analytical report of the December 15 sitting records the public ballots.
+
+What it Means for Organizations
+
+The move from about 500 covered entities to more than 15,000 means many mid-sized companies, suppliers and local authorities will face cybersecurity duties for the first time. Lecornu's framing puts responsibility with leadership: cyber risk is to be weighed at board level alongside financial, operational and other strategic threats.
+
+For organizations newly in scope, the practical work is likely to involve assessing current security controls, preparing incident response and recovery plans, and making sure management understands its obligations before the new regime takes effect.
+
+Preparing for the New Obligations with Cyble
+
+With thousands of French businesses and local authorities about to come under cybersecurity duties, knowing which threats target them is a practical first step. Cyble's threat intelligence platform helps security teams track threat actor activity, monitor for exposed credentials and leaked data, and spot risks across their attack surface and supply chain, so they can plan defenses and incident response with current information.
+
+Book a personalized demo to see how Cyble can support your organization's cyber resilience.
+
+References
+
+Senate legislative history: Draft law on the resilience of critical infrastructure and the strengthening of cybersecurity
+
+Bill No. 33 (2024-2025), as tabled in the Senate on October 15, 2024
+
+Report No. 393 (2024-2025): Key Points summary by the Senate special commission
+
+Text No. 1112, transmitted to the National Assembly on March 13, 2025
+
+Text No. 366, amended by the National Assembly on November 17, 2026
+
+Report No. 266 (2026-2027) of the Joint Committee
+
+Text No. 267 (2026-2027) of the Joint Committee
+
+LCP: National Assembly approves the cybersecurity bill
+
+Disclaimer: This article is based on publicly available parliamentary records and media reports as of December 16, 2026, and is provided for informational purposes only. It does not constitute legal or compliance advice. The law has yet to be promulgated, and its final scope and obligations will depend on the published text and any implementing decrees. Organizations should refer to the official texts and seek qualified legal counsel to determine how the requirements apply to them.
+
+The post France Widens Cybersecurity Rules to More Than 15,000 Organizations as Resilience Bill Clears Parliament appeared first on Cyble.
+
 ### [US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
 2026-12-16 · Bleeping Computer
 Evidence: press · single source · full text
@@ -190,14 +436,6 @@ Evidence: press · single source · excerpt only
 > Catalin Cimpanu reports: The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty...
 
 Catalin Cimpanu reports: The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty serious consequences this year. The UK sanctioned FSB Center 16, a notorious cyberintelligence arm of the Russian Federal Security Service. UK officials said FSB cyber units hacked “a target...
-
-### [Hong Kong Proposes 48-Hour Mandatory Data Breach Reporting, Fines up to $8M](https://databreaches.net/2026/12/16/hong-kong-proposes-48-hour-mandatory-data-breach-reporting-fines-up-to-8m/)
-2026-12-16 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> TVB News reports: The government is amending the Privacy Ordinance to require organisations to report data breaches within 48 hours
-
-TVB News reports: The government is amending the Privacy Ordinance to require organisations to report data breaches within 48 hours. Data leaks is becoming a serious problem, with organisations in Hong Kong being hacked almost daily. Currently, the Personal Data (Privacy) Ordinance does not specify when or whether organisations must report breaches. […] The proposal...
 
 ### [Privacy Is Hard. NIST Updates Framework to Make It Easier](https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help)
 2026-12-16 · Dark Reading · Microsoft Security
@@ -2639,64 +2877,6 @@ Evidence: press · single source · no text
 2026-12-07 · Dark Reading · Secureworks
 Evidence: press · single source · no text
 
-### [Advancing International Cooperation Against AI-Enabled Crime at the INTERPOL General Assembly](https://feeds.fortinet.com/~/976134080/0/fortinet/blogs~Advancing-International-Cooperation-Against-AIEnabled-Crime-at-the-INTERPOL-General-Assembly)
-2026-12-07 · Fortinet Blog · Fortinet
-Evidence: first-party · single source · full text
-
-> Fortinet remains committed to advancing that work through threat intelligence, collaborative research, and operational partnerships that turn shared understanding into action
-
-Fortinet recently participated in the 94th INTERPOL General Assembly, held November 30–December 3, 2026, in Hong Kong, China. According to INTERPOL, the gathering brought together around 740 delegates from about 160 countries, including 66 police chiefs and 27 ministers, to set priorities for international police cooperation and assess capabilities to address increasingly complex transnational threats.
-
-Derek Manky, chief security strategist and global VP of threat intelligence at FortiGuard Labs, joined a panel focused on combatting AI-enabled crime and terrorism. His participation contributed to broader discussions about strengthening law enforcement’s response to increasingly industrialized cybercrime.
-
-The session’s focus speaks to a practical challenge for governments and industry alike: building the relationships, capabilities, and operational processes needed to respond as criminal methods evolve. In his opening remarks, INTERPOL Secretary General Valdecy Urquiza emphasized that criminal groups exploit divisions and gaps between jurisdictions, making international cooperation an operational necessity for law enforcement.
-
-Preparing for an Industrialized Criminal Economy
-
-Cybercrime relies on an ecosystem of specialized services, shared infrastructure, and networks that cross jurisdictions. Criminal groups can combine capabilities, reuse resources, and adjust their operations when individual components are disrupted. AI further accelerates these activities by automating tasks throughout the attack cycle, from reconnaissance and phishing to extortion and evasion.
-
-For law enforcement, this involves more than adopting new investigative tools. Investigators also need relevant technical expertise, timely intelligence, and established channels for collaborating with partners in other countries. And they must be able to link individual incidents to the broader networks behind them. Meeting these demands requires collaboration between law enforcement and private-sector researchers and experts.
-
-Collective resilience depends on how well these partners’ capabilities work together. A malicious domain, compromised account, or command-and-control server may offer one piece of an investigation. Connecting it with other technical findings and investigative evidence can uncover shared infrastructure and opportunities for coordinated action.
-
-The panel hit on two key themes: (1) current threat landscape, AI and the transformation of crime and terrorism, and (2) strengthening international police cooperation. Discussions around these themes were focused on how AI is reshaping the broader criminal landscape, and the most significant challenges this is posing for law enforcement. As part of these discussions, concrete examples from FortiGuard Labs research were given across law enforcement, counter terrorism, and the private sector.
-
-AI is not only transforming the cybercriminal landscape, but terrorism as well, and it was clear that these domains are crossed through converged crime. Synthetic media, and agentic AI applications are clear drivers of that cybercrime convergence.
-
-Derek Manky highlighted the rise of Crime-as-a-Service (CaaS) which impacts the speed, scale, and sophistication of cybercrime while lowering the barrier of entry. This was a common message throughout the discussion. AI-enabled crime is providing further reach for criminals through campaigns that recruit vulnerable people into cybercrime. Fortinet’s Cybersecurity Predictions for 2027 report was referenced as what can be expected on the horizon when it comes to real-world industry insights based off Fortinet observations on the industrialization of cybercrime.
-
-The second part of the discussion was centered around strengthening international police cooperation. INTERPOL helps member countries translate their individual efforts into coordinated responses to AI-enabled cybercrime and terrorism. While there have been many achievements, technical, organizational, and human-capability gaps remain. To help close them, member countries approved a new resolution on strengthening international police cooperation to address AI-enabled crime and terrorism. Manky highlighted successful operations through public-private information sharing, programs like INTERPOL Gateway, which has contributed to operations such as Operation Red Card, Operation Cyber Protect, and Operation Serengeti.
-
-Turning Shared Intelligence into Operational Action
-
-Public-private cooperation connects cybersecurity research with law enforcement’s investigative capabilities and legal authority. Private-sector researchers can identify malicious infrastructure and analyze threat activity, while investigators can use those findings to build a broader case, pursue suspects, and coordinate enforcement across jurisdictions.
-
-The assembly’s agenda also included INTERPOL’s new task force model for addressing priority crime threats through specialized, multinational investigative teams. That approach reflects the need to organize expertise across borders around shared investigative priorities.
-
-Fortinet contributes through its FortiGuard Labs research teams, its partnership with INTERPOL, and its role in the World Economic Forum’s Cybercrime Atlas. Together, these resources support complementary collaboration, from sharing technical intelligence to mapping connections across criminal networks.
-
-Operation Serengeti III is a recent example of that broader cooperation. INTERPOL reported 1,462 arrests and the recovery of more than $105 million through the operation, which targeted offenses including cyber-enabled fraud, ransomware, business email compromise, and digital extortion. Fortinet and Cybercrime Atlas were among the supporting partners.
-
-Sustaining this work requires trusted channels, actionable intelligence, and ongoing engagement as investigations develop. These capabilities equip partners to respond to emerging threats.
-
-Member-Country Decisions
-
-INTERPOL’s General Assembly voted unanimously to make the Silver Notice a permanent police alert, strengthening member countries’ ability to identify and trace criminal assets across borders. First introduced as a pilot in January 2025, it is INTERPOL’s first new color-coded Notice in more than 20 years.
-
-Silver Notices and Diffusions enable countries to request information about assets linked to criminal activity, including financial accounts, properties, vehicles, and businesses. That information can support subsequent requests for seizure, confiscation, or recovery, subject to national laws. During the pilot, more than 300 Notices and Diffusions sought information on assets valued at $2.5 billion, with more than $55 million traced or identified.
-
-For efforts against industrialized cybercrime, this capability offers another way to address the financial incentives that sustain criminal networks. Connecting technical intelligence and criminal investigations with asset tracing can help authorities pursue the proceeds that allow those networks to maintain infrastructure, recruit participants, and expand their operations.
-
-The INTERPOL Silver Notice pilot has demonstrated success, and this vehicle can enable stronger international asset-tracing capabilities not only across law enforcement but extend to the private sector through existing programs like INTERPOL Gateway. Disrupting cybercriminals themselves, and the assets of such criminal groups is an effective way to create further friction in the cybercriminal ecosystem.
-
-Sustaining Cooperation Beyond the Assembly
-
-The efforts discussed in Hong Kong rely on continued contributions from member countries, law enforcement agencies, cybersecurity researchers, and other partners. Progress should be measured by stronger investigative capabilities, more effective cross-border coordination, and the sustained disruption of the networks and resources that enable cybercrime.
-
-Fortinet remains committed to advancing that work through threat intelligence, collaborative research, and operational partnerships that turn shared understanding into action.
-
-Learn more about Fortinet’s collaboration with INTERPOL and the Cybercrime Atlas.
-
 ### [Reddit Withdraws Appeal Over £14.5m Data Privacy Fine](https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/)
 2026-12-07 · Infosecurity Magazine · Microsoft Security
 Evidence: press · single source · full text
@@ -2737,6 +2917,406 @@ The regulator is currently looking at mobile gaming sector and has signalled its
 2026-12-07 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
+### [Everything You Need to Know About Post-Quantum Cryptography After the National Security Agency Warning](https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/)
+2026-12-04 · Cyble
+Evidence: first-party · single source · full text
+
+> It protects against future quantum attackers and against undiscovered flaws in the newer math, which is why browsers, CDNs and cloud providers adopted it first
+
+On Dec. 2, 2026, the NSA told the people who run US national security systems to "immediately accelerate" their move to post-quantum cryptography, according to its press release. The stated reason was not a quantum computer. US frontier AI companies had privately disclosed discoveries that, in the government's joint statement, "impact the security of some cryptography currently in use."
+
+Is encryption broken? No, not in the sense most headlines imply. The NSA, CISA and the White House's Office of the National Cyber Director said the advances "do not present an immediate and widespread threat." Nobody has published a working attack, and the agencies have not said which algorithm is affected.
+
+But the NSA's advisory carries a clue in its fine print, and cryptographer Filippo Valsorda reads it as a sign that the elliptic curves protecting most of today's key exchanges and signatures, P-256 and X25519 among them, may be weaker than anyone assumed. That makes this the week to find where those curves live in your own systems, turn on hybrid post-quantum key exchange where you can, and warn your users about the scams already riding the panic. Below, we separate what's confirmed from what isn't, then map where you're exposed and what to do next.
+
+Post-quantum cryptography, explained
+
+What is post-quantum cryptography?
+
+Post-quantum cryptography (PQC) is a family of public-key algorithms built to stay secure against attackers with large quantum computers, while running on the classical hardware and networks organizations already use. It is software, not physics. PQC replaces the math behind key exchange and digital signatures, so it can reach browsers, VPNs, servers, HSMs and identity systems through normal updates.
+
+PQC is not the same as quantum key distribution (QKD), which uses quantum physics and dedicated hardware to share keys. The NSA and the UK's NCSC both favor PQC over QKD for protecting government systems.
+
+Why quantum computers threaten today's encryption
+
+Nearly every secure connection relies on public-key cryptography: RSA, elliptic-curve Diffie-Hellman (ECDH) and signature schemes such as ECDSA and EdDSA. Their security rests on two math problems, factoring large numbers and computing discrete logarithms, that classical computers cannot solve in any practical time.
+
+In 1994, mathematician Peter Shor showed that a large enough quantum computer could solve both problems efficiently. A machine that can run Shor's algorithm at scale, often called a cryptographically relevant quantum computer (CRQC), would break RSA and elliptic-curve cryptography outright. None exists today, but the estimated size keeps falling. In May 2025, Google researcher Craig Gidney estimated that RSA-2048 could be factored in under a week with fewer than one million noisy qubits, down from roughly 20 million in a 2019 estimate he co-authored.
+
+Symmetric encryption and hash functions are far less exposed. Grover's algorithm offers only a quadratic speedup against them, so AES-256 and SHA-384 remain strong. The urgent work is on the public-key side.
+
+Harvest now, decrypt later
+
+Attackers do not need a quantum computer today to cause damage later. In a harvest now, decrypt later attack, they record encrypted traffic now and store it until a CRQC can unlock it. Any data that must stay confidential for years, such as health records, intellectual property, financial data and government communications, is already exposed if it travels over quantum-vulnerable key exchange.
+
+Mosca's theorem is a simple way to frame the timing. If the years your data must stay secret, plus the years your migration will take, add up to more than the years until a CRQC arrives, you are already late. That is why key exchange gets fixed first. Signatures matter too, but a forged signature only becomes possible once the quantum computer exists, so they can follow.
+
+The new standards: ML-KEM, ML-DSA and SLH-DSA
+
+NIST published its first three post-quantum standards in August 2024, after an eight-year public competition, and has since chosen backups. Two of the first three rely on lattice math. The third relies only on hash functions, a deliberately conservative choice in case lattices ever fall.
+
+Standard
+
+Algorithm
+
+What it does
+
+Built on
+
+FIPS 203
+
+ML-KEM
+
+Key exchange, replacing ECDH and RSA key transport
+
+Module lattices
+
+FIPS 204
+
+ML-DSA
+
+Digital signatures, replacing RSA, ECDSA and EdDSA
+
+Module lattices
+
+FIPS 205
+
+SLH-DSA
+
+Digital signatures, a conservative backup to ML-DSA
+
+Hash functions
+
+FIPS 206 (in development)
+
+FN-DSA
+
+Compact digital signatures
+
+NTRU lattices
+
+HQC (final standard expected 2027)
+
+HQC
+
+Backup key exchange to ML-KEM
+
+Error-correcting codes
+
+SP 800-208
+
+LMS and XMSS
+
+Firmware and code signing
+
+Hash functions (stateful)
+
+The trade-off is size. An ML-KEM-768 public key is 1,184 bytes, against 32 bytes for X25519, and an ML-DSA-65 signature is 3,309 bytes, against about 64 bytes for ECDSA P-256. Constrained devices, certificate chains and protocols with tight packet limits need testing before rollout.
+
+On Oct. 27, 2026, NIST finalized its transition plan, NIST IR 8547. It deprecates quantum-vulnerable public-key algorithms, including RSA, ECDSA, EdDSA and ECDH, after 2030 regardless of key size, and disallows them after 2035.
+
+Hybrid key exchange and crypto-agility
+
+Most early deployments are hybrid. A hybrid key exchange such as X25519MLKEM768 combines a classical algorithm with ML-KEM, so a connection stays secure as long as either one holds. It protects against future quantum attackers and against undiscovered flaws in the newer math, which is why browsers, CDNs and cloud providers adopted it first.
+
+Crypto-agility is the other lesson. Algorithm guidance can change quickly, as this week showed. Systems that hardcode a single algorithm will be expensive to fix twice, while systems that can swap algorithms through configuration will not.
+
+Two stories, one panic
+
+Much of this week's coverage merged two separate events. Pulling them apart is the first step to deciding what to do.
+
+Story one: Anthropic's lattice papers (Nov. 30). Anthropic published four theoretical papers describing a quantum attack on the structured lattice math behind ML-KEM and ML-DSA, NIST's main post-quantum standards. The UK's NCSC called it "significant theoretical work" that "does not represent a threat" to the standardized and deployed algorithms, and said the resources needed to make it practical are "enormous." CASRAI's write-up of the Cryptography Incident Review Group, a 21-member panel, describes the attack's runtime as "galactic" and says Anthropic found no improvement in classical attacks. It still counts ML-KEM and ML-DSA among the strongest public-key algorithms available, though the result lowered its long-term confidence in structured lattices.
+
+Story two: the undisclosed finding (Dec. 2). The joint government statement refers to something else: discoveries AI companies disclosed privately, affecting cryptography in use today. SecureWorld reported that NCSC chief technology officer Ollie Whitehouse told reporters, "There has been a discovery, and that discovery is new, and that discovery is valid," and that the risk isn't immediate. SecureWorld says the NCSC confirmed the finding without describing it. The NCSC's own written statement of Dec. 1 covers only Anthropic's papers, so the quote may not refer to the undisclosed finding.
+
+The first story is about the new post-quantum algorithms, and it's theoretical. Valsorda's reading is that the second is about the old algorithms, and it's the reason for the urgency. The fix for both is the same: move to post-quantum key exchange and signatures, and build systems that can swap algorithms again.
+
+Eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, signed a joint statement urging migration to NIST's post-quantum standards "as soon as possible."
+
+What the NSA's fine print suggests
+
+The NSA's advisory, "Immediate Actions to Push Toward Post-Quantum" (PP-26-4956), never names the affected algorithm. Its inventory guidance is more revealing. As SecureWorld reports it, the advisory tells operators to find:
+
+DSA
+
+elliptic curves other than P-384 or P-521
+
+EdDSA
+
+deprecated Diffie-Hellman groups
+
+pairing-based cryptography
+
+The Cloud Security Alliance's note quotes the curve item as applying to ECDH and ECDSA, so check the advisory text itself for the exact scope. RSA isn't on the list. Valsorda reads the exclusion as covering P-256, X25519 and Ed25519, which between them carry a large share of the internet's key exchanges and signatures.
+
+Valsorda said 256-bit elliptic curves are "likely broken or significantly weaker than we thought," SecureWorld reported. Because the finding came from AI labs and the advisory mentions no progress in quantum hardware, he infers a classical attack, one that runs on ordinary computers. He also notes that he wrote quickly and that the NSA hasn't confirmed his interpretation.
+
+Mozilla isn't waiting for confirmation. In a Dec. 3 post, it said it understands there has been "a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem," and that it has not been told what was found. It calls such a capability an "immediate but narrow threat" to high-value targets, and says one widely deployed system could now be within reach of well-resourced state actors. Firefox will keep preferring hybrid post-quantum key exchange, X25519MLKEM768, and where that isn't available will now promote P-384 ahead of X25519 and P-256.
+
+The honest status is that the 256-bit-curve theory is an expert reading of indirect evidence, not a confirmed break. But acting on it costs little, because the steps it calls for are the same ones the post-quantum migration requires anyway.
+
+The panic is already a phishing lure
+
+Attackers don't need a cryptographic break to profit from one. They need people who are worried and in a hurry, and this week supplied plenty.
+
+Bitcoin and Ethereum sign transactions with secp256k1, another 256-bit elliptic curve. Bitcoin fell as much as 14% to about $51,000, a two-year low, on Dec. 3, CBS News reported, citing CoinDesk data. Exchanges moved to get ahead of fraud. Binance's Dec. 3 post says it will never ask users to move funds to a "quantum-safe wallet," click a link to "upgrade your encryption" or share a seed phrase or API keys, and calls such requests "fake migration scams." Circle said it will not request private keys or seed phrases.
+
+The same playbook could be pointed at enterprises: fake vendor notices about "mandatory post-quantum certificate updates," lookalike portals asking IT staff to reissue keys, and emails that borrow the NSA's name.
+
+Three defenses help:
+
+Tell users and staff plainly that no legitimate migration asks for a seed phrase, private key or password. Real post-quantum upgrades arrive through software updates and vendor change processes.
+
+Watch for lookalike domains and pages built around your brand and the news, such as "quantum-safe" plus your company name, and get them taken down early.
+
+Route any "urgent" crypto-update request through your normal change process, however official the sender looks.
+
+Where 256-bit curves hide in an enterprise
+
+With the headlines sorted, the practical question is exposure. Most organizations use these curves in far more places than their TLS settings. A useful inventory goes beyond the website.
+
+Where it lives
+
+Typical 256-bit curve
+
+Better now
+
+Destination
+
+Public websites, APIs, CDNs
+
+X25519 or P-256 key exchange
+
+Hybrid X25519MLKEM768
+
+Post-quantum key exchange by default
+
+Internal services and service mesh
+
+P-256 or X25519, often hardcoded
+
+Hybrid where libraries support it; P-384 fallback
+
+Hybrid or pure ML-KEM
+
+Site-to-site and remote-access VPNs
+
+ECDH on P-256 or Curve25519
+
+Vendor post-quantum or hybrid modes
+
+ML-KEM; ML-KEM-1024 for CNSA 2.0
+
+SSH
+
+Ed25519 host and user keys, Curve25519 key exchange
+
+Post-quantum hybrid key exchange where your SSH version offers it
+
+Post-quantum key exchange and signatures
+
+Certificates and PKI
+
+ECDSA P-256; Chrome will distrust P-256 CA keys from March 15, 2027
+
+Check chains for P-256 CA keys; P-384 or RSA-3072 for private roots (CSA's suggestion)
+
+ML-DSA as CAs and browsers adopt it
+
+Code and firmware signing
+
+ECDSA P-256, Ed25519
+
+Plan replacements now
+
+LMS/XMSS or ML-DSA
+
+Identity: SAML, OIDC, JWTs, FIDO
+
+ES256 (P-256), EdDSA
+
+Inventory by token type and issuer
+
+ML-DSA as identity providers add it
+
+Payments, HSMs, smart cards
+
+Vendor-specific ECC
+
+Ask vendors for dates
+
+Vendor post-quantum roadmap
+
+Three points matter for planning.
+
+Key exchange and signatures need separate plans. Hybrid key exchange, which combines a classical curve with ML-KEM, is already widespread: Mozilla says 52% of Firefox-initiated TLS handshakes are protected. Signatures and certificates are harder. Mozilla is considering moving away from P-256 in the Web PKI, and Chrome plans to stop trusting CA keys that use ECDSA P-256 from March 15, 2027.
+
+Firmware and hardware are the long pole. The NSA warns that firmware signatures and hardware roots of trust "may be difficult to update throughout a device's operational lifetime". Equipment bought today without post-quantum support may need replacing early.
+
+P-384 and RSA-3072 are stopgaps, not the destination. Valsorda thinks RSA and P-384 may work as temporary fallbacks, and Mozilla already promotes P-384 ahead of X25519 and P-256. Neither resists a quantum computer.
+
+What to do this week, and what's due next
+
+This week
+
+Turn on hybrid post-quantum key exchange wherever you terminate TLS. X25519MLKEM768 is the common hybrid. Start with VPNs, internal APIs and services that carry data needing to stay confidential for years.
+
+Set stronger classical fallbacks. Where hybrid isn't available, prefer P-384 over P-256 and X25519, as Firefox now does.
+
+Start the inventory against the NSA's list. Search configs, code and certificate stores for DSA, EdDSA, P-256, Curve25519, old Diffie-Hellman groups and pairing-based crypto. Record where each is used and what it protects. Check certificate chains for P-256 CA keys before March 15.
+
+Ask vendors for dates. For each product, ask when it will support post-quantum key exchange and signatures, and which hardware will need replacing.
+
+Warn staff and customers about migration scams. Use the three defenses covered above.
+
+The deadlines
+
+Several policy deadlines were already close before this week, and Chrome has added one of its own.
+
+Date
+
+What's due
+
+Who it binds
+
+About Dec. 19, 2026
+
+Proposed FAR rule requiring federal contractors to comply with NIST's post-quantum standards by Dec. 31, 2030 (EO 14412)
+
+US federal contractors
+
+Dec. 31, 2026
+
+Cryptographic inventory procedures (SAMA quantum circular)
+
+Banks, finance and payment companies supervised by SAMA
+
+Jan. 1, 2027
+
+New national security system purchases must be CNSA 2.0 compliant: ML-KEM-1024, ML-DSA-87, AES-256, SHA-384/512
+
+US national security systems and their vendors
+
+March 15, 2027
+
+Chrome starts distrusting CA keys that use ECDSA P-256; sites see a full-page warning
+
+Sites with a P-256 CA key anywhere in the chain
+
+About March 19, 2027
+
+CISA guidance on a cryptographic bill of materials, due 270 days after EO 14412 (date calculated, not stated in the order)
+
+CISA, for federal use
+
+March 31, 2027
+
+Enterprise quantum risk assessment (SAMA)
+
+SAMA-supervised institutions
+
+Dec. 31, 2030
+
+Post-quantum key establishment for federal high-value assets and high-impact systems (EO 14412)
+
+US federal agencies
+
+Dec. 31, 2031
+
+Post-quantum digital signatures for the same systems
+
+US federal agencies
+
+The UK's NCSC timeline asks organizations to have goals, discovery and an initial migration plan by 2028, to finish their highest-priority migration work by 2031 and to complete migration by 2035. Even if you're not bound by any of these dates, your customers or suppliers probably are, and they'll start asking.
+
+Beyond this week: a PQC migration roadmap
+
+The steps above buy time. A durable PQC program usually runs through six stages:
+
+Discover: Build a cryptographic inventory, often called a cryptographic bill of materials (CBOM), covering protocols, libraries, certificates, keys, HSMs and third-party services.
+
+Prioritize: Rank systems by how long their data must stay secret, how exposed they are and how hard they are to change. Long-lived data and internet-facing key exchange come first.
+
+Pilot: Turn on hybrid key exchange on a few high-value paths and measure handshake size, latency and compatibility with load balancers, firewalls and other middleboxes.
+
+Buy for it: Add PQC and crypto-agility requirements to RFPs and renewals, and ask every vendor for a dated roadmap.
+
+Move PKI and signatures: Plan certificate, code-signing and identity changes as ML-DSA support arrives in CAs, browsers and identity providers.
+
+Govern: Name an owner, track progress against the NIST, NCSC and sector deadlines above, and report it to the board like any other risk program.
+
+Frequently asked questions
+
+Is encryption broken after the NSA warning?
+
+No published attack breaks encryption in use today. The NSA, CISA and the White House cyber office say AI companies disclosed discoveries affecting "some" cryptography but that the advances "do not present an immediate and widespread threat." The algorithm involved hasn't been named.
+
+What did the NSA say about post-quantum cryptography?
+
+On Dec. 2, 2026, the NSA advised owners, operators and vendors of national security systems to immediately accelerate their move to post-quantum cryptography under CNSA 2.0. Its advisory, PP-26-4956, tells them to inventory cryptography across TLS, IPsec, SSH, PKI and code signing, to buy CNSA 2.0-compliant products, and to deal with firmware signatures and hardware roots of trust first, since those may be hard to update.
+
+Did AI break RSA?
+
+There's no evidence of that. As SecureWorld reports the advisory, RSA isn't among the algorithms it tells operators to flag, and Valsorda reads RSA as acceptable for now as an interim measure. He thinks 256-bit elliptic curves are the more likely concern, though the NSA hasn't confirmed that.
+
+Is X25519 or P-256 still safe to use?
+
+Nobody has published an attack on either. Chrome's announcement says no practical attack on P-256 exists. But the NSA's inventory list covers elliptic curves other than P-384 and P-521, and Mozilla now promotes P-384 over X25519 and P-256 when hybrid post-quantum key exchange isn't available. The safest current choice for key exchange is hybrid X25519MLKEM768, which stays secure as long as either of its two parts holds.
+
+What is X25519MLKEM768?
+
+X25519MLKEM768 is a hybrid key exchange for TLS 1.3 that combines the classical X25519 curve with ML-KEM-768, NIST's post-quantum key encapsulation standard. Mozilla says 52% of Firefox-initiated TLS handshakes are already protected.
+
+Did Anthropic break post-quantum cryptography?
+
+No. Anthropic published a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA, but the NCSC says it does not threaten the standardized algorithms and needs "enormous" resources to make practical. It's a separate story from the undisclosed finding the NSA acted on.
+
+What is CNSA 2.0, and when is it required?
+
+CNSA 2.0 is the NSA's algorithm suite for national security systems: ML-KEM-1024, ML-DSA-87, AES-256 and SHA-384/512, with LMS and XMSS for firmware signing. New national security system purchases must support it from Jan. 1, 2027, per Encryption Consulting.
+
+Is Bitcoin safe after the NSA warning?
+
+No public evidence has emerged that the cryptography protecting Bitcoin and other major blockchains has been broken, Binance says. Its post-quantum post says there is "no action required on your Binance account today," and that users should ignore anyone asking them to move funds to a "quantum-safe wallet" or to share a seed phrase.
+
+What is post-quantum cryptography?
+
+Post-quantum cryptography is a set of public-key algorithms, standardized by NIST as ML-KEM, ML-DSA and SLH-DSA, that resist attacks from large quantum computers and run on today's classical hardware. It replaces RSA and elliptic-curve cryptography for key exchange and digital signatures.
+
+What does harvest now, decrypt later mean?
+
+Attackers record encrypted data today and decrypt it once a quantum computer is available. Data that must stay secret for years is already exposed if it is protected by quantum-vulnerable key exchange, which is why key exchange is the first priority.
+
+Is AES-256 quantum-safe?
+
+Yes. Quantum attacks on symmetric encryption offer only a quadratic speedup, so AES-256 remains strong. The risk is concentrated in public-key algorithms such as RSA and elliptic curves.
+
+When will RSA and elliptic-curve cryptography be phased out?
+
+NIST's final transition plan, IR 8547, deprecates quantum-vulnerable public-key algorithms after 2030 and disallows them after 2035. CNSA 2.0 and US federal deadlines arrive sooner for national security and federal systems.
+
+Plan the migration, but watch the edges now
+
+The post-quantum migration will take years, and this week compressed the planning window. The fraud that follows the news works on a much shorter clock: days, sometimes hours.
+
+Cyble Brand Intelligence & Protection watches for lookalike domains, cloned pages, fake social profiles and malicious ads that use your brand, including the "quantum-safe upgrade" variety appearing now, and moves to take them down. Cyble's threat intelligence tracks vulnerability exploitation and dark web chatter, which can show early whether any of this week's findings start turning into real attacks.
+
+Schedule a meeting to plan your next steps
+
+Talk to Cyble's team about where you stand and what to prioritize first. We'll cover:
+
+01 Your exposure Where quantum-vulnerable crypto likely sits across your domains, VPNs, APIs and vendors.
+
+02 Your score How the PQC Risk Score would rank your assets, business units and vendors for the board.
+
+03 Your roadmap Guide you through the xext steps mapped to the NSA, UK and Australian timelines that apply to you.
+
+Schedule a meeting with Cyble
+
+Disclaimer: The data and content written in this blog is based on on open web information available. Analysts and researchers are advised to confirm once again from original sources.
+
+The post Post-Quantum Cryptography After the NSA Warning appeared first on Cyble.
+
 ### [How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?](https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/)
 2026-12-04 · Aqua Security Blog · Aqua Security
 Evidence: first-party · single source · full text
@@ -2758,6 +3338,126 @@ Continue with Support. Use the Support portal to add logs, screenshots or diagno
 Aqua Assist can create new cases. To check the status of an existing case, share additional diagnostic information or communicate directly with our Support team, continue through the Support portal.
 
 For urgent production incidents, service outages or Severity 1 issues, continue to contact Support directly through the established support and escalation process.
+
+### [How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means](https://cyble.com/blog/aof-cisa-alert/)
+2026-12-04 · Cyble
+Evidence: first-party · single source · full text
+
+> Exploitation-aware vulnerability intelligence: prioritization based on what is being actively exploited, not only on severity scores
+
+Agentic offensive frameworks (AOFs) are AI-driven attack toolkits that let threat actors automate intrusions at machine speed. In an alert dated November 30, CISA said it has responded to numerous AOF-linked incidents across U.S. federal agencies, state and local governments, and critical infrastructure. CISA's advice is to tighten the fundamentals. What are they? Reduce exposure, detect automated activity, and rehearse incident response.
+
+CISOs, SOC teams, and CTI teams at U.S. enterprises and public sector organizations should read this for an explainer on what CISA found and to turn the recommendations into concrete, actionable steps.
+
+What are agentic offensive frameworks (AOFs)?
+
+Agentic offensive frameworks are attack platforms where a large language model directs AI agents through the stages of an intrusion. Those stages run from reconnaissance through exploitation to data theft. CISA named five frameworks in active use: ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI.
+
+ARTEX has drawn the most scrutiny. The FBI's Flash report FLASH-20261113-001, issued November 13, describes ARTEX as an open-source, LLM-driven agentic platform built for penetration testing and since weaponized by threat actors. The developer made the original repository unavailable on October 8. ARTEX still circulates through community forks, localized variations, archived copies, and a commercial version, ARTEX PRO. Google Threat Intelligence Group (GTIG) and Mandiant report seeing ARTEX, PentAGI, Cairn, and similar frameworks in incident response engagements since late August.
+
+The FBI also reports that researchers found more than 1,600 publicly exposed ARTEX consoles as of early November. The FBI says total deployments are likely much higher.
+
+Which U.S. organizations has CISA seen targeted by AOFs?
+
+CISA says that, as of November, it has observed and responded to numerous AOF incidents across three groups. These are Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations. The Canadian Centre for Cyber Security contributed to the CISA alert.
+
+The FBI's ARTEX Flash points to where these tools tend to land first. It names organizations running internet-exposed applications, cloud infrastructure, and partner or supplier systems. The FBI adds that ARTEX is especially good at finding peripheral systems that get less security attention than flagship applications.
+
+Do agentic offensive frameworks use new attack techniques?
+
+No. CISA states that AOFs do not change the tactics, techniques, and procedures (TTPs) threat actors use or the vulnerabilities they target. What AOFs change is speed and scale: attackers can hit more organizations and try more attack paths at the same time.
+
+The FBI reports that some ARTEX-driven intrusions went from initial targeting to privileged access in under three hours. For defenders, an unpatched appliance or an exposed access key is no longer a slow-burning risk. Automated tooling can find and use it within a single working day.
+
+How can organizations reduce their exposure to AI-driven attacks?
+
+Cut down what an AOF can reach. CISA's exposure priorities are fewer internet-facing assets, risk-based patching, phishing-resistant MFA, least privilege, and network segmentation.
+
+Limit internet-facing assets. Every exposed service is something an automated scanner will probe. Where an asset must stay public, add compensating controls. CISA's Internet Exposure Reduction Guidance covers the details.
+
+Patch by risk. Apply security updates promptly, starting with the highest-risk vulnerabilities. If a patch can't go in yet, remove the asset or add compensating controls. CISA's Binding Operational Directive (BOD) 26-04 and its implementation guidance set out a framework for prioritizing fixes.
+
+Adopt phishing-resistant MFA. Retire legacy authentication methods that bypass modern protections.
+
+Enforce least privilege. Accounts, roles, and processes should hold only the permissions they need. Public-facing appliances and service principals should reach only the internal resources their function requires.
+
+Segment the network. Physical or logical boundaries limit how far a single compromise can spread.
+
+How should SOC teams detect AOF-enabled intrusions?
+
+Tune detection for machine-speed activity. CISA recommends centralized, tamper-protected logging, alerts on bursts of activity and disabled security tools, and closer review of unusual outbound traffic.
+
+Centralize and protect logs. Send security and operational logs to a separate SIEM that defenders monitor. Protect it from tampering so an attacker can't erase the trail.
+
+Alert on automation patterns. High-volume bursts of activity and security tools that are suddenly disabled both fit AOF-enabled compromise. The FBI notes that ARTEX generates high volumes of forensically noisy traffic that may trigger alerts. Google and Mandiant observed individual execution bursts lasting about 2 to 25 seconds, so the detections that trigger containment need to be chosen in advance.
+
+Baseline outbound traffic. AOFs may connect to external services while exploiting systems or exfiltrating data. Investigate outbound connections that don't match a system's normal behavior.
+
+What should an incident response plan for AOF attacks include?
+
+An AOF response plan needs scenario playbooks, named owners with pre-approved containment authority, and rehearsed forensic collection. CISA lists four scenarios to plan for: public-facing exploitation, identity compromise, API authorization abuse, and exposed secrets or credentials.
+
+Write and exercise AOF playbooks. Build a playbook for each of the four scenarios and run them as regular exercises.
+
+Name system owners. Designate authorized users who can carry out pre-approved, tested containment actions without waiting for sign-off.
+
+Rehearse forensic collection. Confirm teams can quickly preserve evidence across major enterprise platforms. Test the process for collecting support bundles, disk images, files, and memory captures.
+
+How does threat intelligence help defend against agentic attacks?
+
+Threat intelligence shrinks the gap between an exposure appearing and a defender acting on it. When automated attacks can reach privileged access in hours, that gap decides the outcome.
+
+When evaluating a threat intelligence platform against AOF-driven risk, security teams should check four capabilities:
+
+External attack surface visibility: a continuously updated view of internet-facing assets, including forgotten and supplier-connected systems.
+
+Leaked credential and secret monitoring: alerts when credentials, API keys, or tokens surface on the dark web or in public code. Exposed secrets are one of CISA's four AOF scenarios.
+
+Exploitation-aware vulnerability intelligence: prioritization based on what is being actively exploited, not only on severity scores.
+
+Tracking of offensive tooling and threat actors: current intelligence on frameworks such as ARTEX and the groups using them.
+
+Cyble Vision is Cyble's flagship AI-native threat intelligence and digital risk protection platform. It monitors the surface, deep, and dark web for threat actors, campaigns, exposed credentials, compromised infrastructure, and emerging vulnerabilities, and maps that activity to an organization's attack surface.
+
+Next step: Find out which of your internet-facing assets and exposed credentials an automated attacker would find first. Request a free External Threat Assessment or book a personalized demo.
+
+Frequently asked questions
+
+Is ARTEX still available to threat actors?
+
+Yes. According to the FBI, ARTEX's developer made the original repository unavailable on October 8. The framework still spreads through community forks, archived copies, localized variations, and the commercial ARTEX PRO.
+
+Are agentic offensive frameworks only used by nation-state hackers?
+
+No. Microsoft reports that Storm-3358, a financially motivated group it describes as Cambodia-based, began using ARTEX against financial organizations in October 2026. Microsoft also cautions that many unrelated actors use the framework, so ARTEX activity alone does not identify who is behind an attack.
+
+Does defense-in-depth still work against AI-driven attacks?
+
+Yes. CISA says defense-in-depth matters even more against AOFs, because they reuse known TTPs at greater speed and scale. Layered controls slow automated attackers down and create more chances to detect them.
+
+What should a CISO do first after CISA's AOF alert?
+
+Start with exposure, the first action area in CISA's alert. Inventory internet-facing assets, then patch or isolate the highest-risk ones. Confirm that remote access uses phishing-resistant MFA.
+
+Sources
+
+CISA, Defending Against Malicious Use of Agentic Offensive Frameworks, November 30, 2026. The alert also links to CISA's Internet Exposure Reduction Guidance, BOD 26-04, and partner advisories from the FBI, Canadian Centre for Cyber Security, and NCSC-UK.
+
+FBI FLASH-20261113-001, Threat Overview of ARTEX Autonomous Penetration Testing Framework, November 13, 2026
+
+BleepingComputer, FBI warns ARTEX AI hacking tool is powering global cyberattacks, November 15, 2026
+
+SecureWorld, FBI ARTEX Alert: AI Attacks Are Logging in, Not Breaking In, November 17, 2026
+
+Let's Data Science, Microsoft Reports Storm-3358 Using ARTEX Against Financial Sector, summarizing Microsoft Threat Intelligence, ARTEX abuse expands as cybercriminals target financial sector, November 6, 2026
+
+Stingrai, ARTEX and Agentic Offensive Frameworks: What Google Observed, November 13, 2026, summarizing GTIG and Mandiant, ARTEX and Friends: Enter Agentic Offensive Frameworks, October 30, 2026
+
+GBHackers, ARTEX execution-burst findings from Google's reporting
+
+Disclaimer: This article is for general information only and is not security, legal, or compliance advice. It summarizes public advisories and research from CISA, the FBI, Google, Mandiant, Microsoft, and others, accurate as of their publication dates in October and November 2026. The tools and threat actors named are described for defensive awareness only. Threat activity and official guidance change quickly, so check the original advisories and consult your own security team before acting. Third-party names and trademarks belong to their owners.
+
+The post How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means appeared first on Cyble.
 
 ### [ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program](https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/)
 2026-12-04 · Infosecurity Magazine

@@ -1,153 +1,75 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
-ee89df749ac5,ee89df749ac5,2026-12-16 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat Intelligence,Article,How to Build a Threat Actor Profile for Your Organization,https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future,"Turn each overlap into a detection, a hunt, or a patch priority, using exploitation data such as that from Vulnerability Prioritization to decide which patches come first","Most security teams are not short on adversary information. Threat reports, indicator feeds, and alerts arrive every day. What they lack is clear answers to two simple questions: who is most likely to target us, and how?
+5d5061239f67,5d5061239f67,2026-12-17 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Threat and Exposure Management; Threat Intelligence,Article,CTEM is Only as Good as the Intelligence Behind it,https://www.recordedfuture.com/blog/ctem-threat-intelligence,"Track how fast you fix the vulnerabilities attackers are actually exploiting, not raw volume, as we outlined in our view on threat and vulnerability management","Key takeaways
 
-Threat actor profiling helps answer both. It pulls scattered evidence into a structured view of an adversary's motives, methods, infrastructure, and targets, and then measures that view against the organization's own industry, technology, and exposure.
+Not every exposure carries the same risk, and the ones attackers target change quickly. Recorded Future observed 446 actively exploited CVEs in 2025 against approximately 50,000 disclosed, less than 1%.
 
-The result is a working reference that helps teams prioritize which alerts to escalate, which vulnerabilities to patch first, and where to hunt, all while using threat actor tracking to adjust those priorities as adversaries change.
+Discovering exposures is no longer the bottleneck. Deciding which ones matter, and getting them fixed, is where programs stall.
 
-Key takeaways
+Threat intelligence shows which exposures attackers are targeting right now, at every stage of the program.
 
-Threat actor profiling turns scattered indicators into an evidence-based picture of the adversaries most likely to target an organization.
+Continuous threat exposure management (CTEM) has become one of the most discussed ideas in security, and one of the easiest to misread. It encompasses five stages and a long list of tools that each cover part of the problem. What gets less attention is the question that decides whether a program works: What tells you which exposures carry the biggest risk?
 
-A useful profile covers who the actor is, how it operates, and whether it matters to the organization, with a confidence rating and source for each field.
+Gartner introduced CTEM as a program for working through exposures in five stages: scoping, discovery, prioritization, validation, and mobilization. At Recorded Future, we agree with that framing, and we think it gets the shape of the problem right. The same idea goes by other names in the industry, including exposure management, and Forrester calls the broader category proactive security. Whatever the name, it is not a scan you run once or a report you file. It is a loop that decides what is in scope, finds what is exposed, works out which exposures matter, checks that they are real, moves the right ones to the people and processes that can get them fixed, and then starts all over again.
 
-Profiles drive better prioritization and faster defense decisions, even when attribution remains uncertain.
+Where programs stall
 
-Threat actor tracking monitors each adversary after the profile is built, so the profile stays current as adversaries change tools, infrastructure, and targets.
+Look at where that loop breaks, and it is rarely at the discovery stage. As we covered in At Mythos Speed, frontier AI models have made finding vulnerabilities cheap, fast, and broadly accessible, and discovery tools were already producing more than any team could work. The loop breaks later, when a long list has to become a short one, and when that short list has to be remediated, deployed, and verified.
 
-What threat actor profiling means and why it matters
+Prioritization and mobilization are where programs stall. Both depend on something a scanner cannot produce, which is knowing what attackers are actually doing.
 
-Threat actor profiling is the threat intelligence practice of building an evidence-based picture of a specific adversary: what they want, how they operate, and who they target.
+Mobilization also runs into limits. Exposures are not uniform: Leaked credentials need resetting, misconfigurations need closing, exposed assets need hardening, third-party risks need escalating, and each requires a different owner, a different workflow, and a different timeline. Even when the fix is a patch, it carries its own friction. Patches need testing, they can break production systems, and sometimes they do not exist yet. And even when a fix is ready, it has to compete for analyst time and wait for change management approval as well as maintenance windows that only open periodically. With all of that in play, the real constraint is not finding the fix but deciding which fix justifies the disruption, and doing it fast enough to matter.
 
-It sometimes gets confused with attribution and threat modeling because all three draw on similar evidence, yet each answers a different question:
+Our position: Not every exposure carries the same risk
 
-Practice
+CVEs are the exposure type with the clearest tracking data, but the principle holds across every category the program covers. Most leaked credentials are low risk because the account is inactive, unrelated to work, or already rotated. A small number are live, privileged, and actively circulating in criminal markets. Most misconfigurations are theoretical gaps. A small number are reachable, known to adversaries, and already being scanned. Most exposed assets sit outside any active threat campaign. A small number match the exact profile a threat actor is targeting this week in your sector. In every case the question is the same: Is there an active threat behind this right now, and does it apply to this organization specifically? Severity scores cannot answer that. Intelligence can.
 
-Question it answers
+A program that treats every finding as equally urgent is not managing exposure. It is managing a queue.
 
-What it produces
+Intelligence belongs in every stage, not just one
 
-Attribution
+Most programs add threat intelligence at the prioritization step and stop there. At Recorded Future, we think that undersells it. Intelligence shapes what belongs in scope, starting from what adversaries are actively targeting in your sector rather than only what your asset inventory knows exists. It enriches every new disclosure with exploitation context in minutes, so discovery outputs arrive already ranked rather than requiring a separate prioritization pass. It turns hundreds of critical CVEs into the few with an active attacker behind them right now. It identifies which prioritized exposures are genuinely exploitable in your specific environment rather than just theoretically possible. And it gives the owner of the fix the specific evidence they need to justify the disruption. It tells them not just that something is vulnerable, but that someone is actively trying to use it against organizations like theirs.
 
-Who is behind this specific activity?
+At every stage the job is the same: Replace a guess with evidence.
 
-A confidence-rated judgment linking activity to an actor
+What it looks like when it works
 
-Threat modeling
+Consider what happens when a new vulnerability is disclosed. Someone has to know whether it matters, someone has to know whether the organization is exposed, and someone has to get it fixed. With intelligence behind the program, each stage is better informed and moves faster:
 
-How could our systems be attacked?
+Prioritize. Vulnerability Prioritization scores the CVE by combining dark web exploit trading, sandbox analysis of live samples, scanning aimed at organizations like yours, exploitation evidence, ransomware use, and a match to your technology, a compounding effect that makes the signal materially more confident than any single source. Plus, Recorded Future identifies new vulnerabilities an average of 11 days before National Vulnerability Database publication.
 
-A map of attack paths and controls for a system or asset
+Discover. Attack Surface Intelligence and automatic detection signatures turn the disclosure into a check on your environment in 31 minutes or less on average.
 
-Threat actor profiling
+Validate. Through our partnership with Pentera, leaked credentials are automatically tested against your external attack surface to confirm which are live, and Picus, Cymulate, and SafeBreach use Recorded Future intelligence to inform attack simulations.
 
-How does this adversary operate, what do they want, and why does it matter to us?
+Beyond CVEs. For third-party exposures, Recorded Future surfaces supplier breaches, ransomware activity, and dark web exposure days or weeks before formal vendor notification, giving security teams time to restrict access or escalate contractually before the exposure is actioned against them.
 
-A living profile of motives, TTPs, infrastructure, and targets
+Mobilize. Attack Surface Intelligence for ServiceNow Vulnerability Response adds newly found assets to your Configuration Management Database (CMDB) and automates the creation and closure of vulnerable items, so findings reach the people who own the fix. In Attack Surface Intelligence, analysts can also open any exposure to find patch how-to guidance in one place, including ordered fix tasks, the risks of each step, and how to verify the fix.
 
-Many threat actors are active at any time, but only a small share are likely to target any one organization. A good profile uses evidence to separate those few from the noise, so the security operations center (SOC), threat hunters, and leadership can focus on the adversaries that matter most.
+When the fix is not a patch. Intelligence can deliver detection rules and blocklists to the tools you already run, takedowns for domains impersonating you, and early evidence of supplier breaches delivered into the vendor-risk and GRC tools your procurement and legal teams already use — all as a documented, auditable record.
 
-That focus only holds if the profile stays current. Actors constantly swap tools, rotate infrastructure, and pick up new targets, so an unmaintained profile loses value fast.
+We are already seeing teams move this way. As we covered in our At Mythos Speed blog, a large financial services enterprise used the Recorded Future Platform to build automation between its vulnerability scanning and IT service management tools after a major patching effort, and estimates a weekly time savings of over 20 hours for the team.
 
-What to include in a threat actor profile
+Customers have seen a 29% improvement in asset visibility and a 51% reduction in vulnerable attack surface within the first year.
 
-An effective profile answers two questions: who is most likely to target the organization, and how. Building that picture requires gathering information across three areas.
+What Recorded Future brings to CTEM
 
-Who the actor is and what it wants
+A CTEM program is built from the tools you already own, the asset inventory you already maintain, and the teams who already do the work. What we bring is the part those tools cannot produce on their own: threat intelligence across different attack surfaces, covering Cyber Operations (including Vulnerability Prioritization), Third-Party Risk, and Digital Risk Protection, built on more than 15 years of the Recorded Future Intelligence Graph, which holds 270 billion nodes of interconnected data.
 
-Identity and aliases: the group’s primary name, the names other security vendors use for them, and suspected affiliations. BlueDelta, for example, is also known as APT28, Fancy Bear, and Forest Blizzard. Mapping aliases prevents missed or double-counted activity.
+We connect that intelligence to the scanners, ticketing, and validation tools you already run, and our professional services help your team put the program into practice.
 
-Motivation: financial gain, espionage, disruption, or ideology. Motive predicts what the actor wants once inside, which suggests what to protect first.
+What we would tell a security leader
 
-How the actor operates
+If you are building or maturing a CTEM program, three principles guide how we would approach it:
 
-TTPs: initial access, persistence, lateral movement, and exfiltration methods, mapped to the MITRE ATT&CK framework. These deserve the most attention. An actor can swap an IP address in minutes, but changing how it operates takes real effort.
+Scope by business impact. Start with what the business depends on, not every asset you can find, and write down the questions leadership needs answered and treat them as standing requirements that your program will monitor continuously.
 
-Tooling and malware: malware families, loaders, abused legitimate tools, and exploited vulnerabilities, which link the actor to detection rules and patch priorities.
+Put intelligence in front of the ticket queue. Decide what is worth a ticket before anyone opens one.
 
-Infrastructure: command-and-control (C2) servers, domains, hosting providers, and registration patterns, which support blocking and connect new activity to a known actor.
+Measure time to remediate for what is being exploited. Track how fast you fix the vulnerabilities attackers are actually exploiting, not raw volume, as we outlined in our view on threat and vulnerability management.
 
-Whether the actor matters to the organization
+The question is no longer whether your organization has a CTEM program, because most are building one. It is whether the program can show, with evidence, why it fixed what it fixed first and why it let the rest wait. That is the job threat intelligence does best, and it is the position we are building around.
 
-Targeting: the sectors, regions, company sizes, technologies, and timing the actor favors.
-
-Organizational relevance: where that targeting overlaps with the organization's assets, technologies, suppliers, and exposed vulnerabilities, indicating whether the actor deserves priority.
-
-Every field also needs a confidence rating and a source. Separating observation from inference, and dating each update, keeps a hunch from being treated as fact.
-
-How to build a threat actor profile step by step
-
-Strong profiles come together from many sources over time. The five steps below work for a team’s first profile and scale as its threat intelligence program matures.
-
-Start with a trigger and a question. Profiling should serve a decision. Typical triggers include an intrusion, a campaign hitting peers in the same sector, a review of which actors matter most to the organization’s sector, or a recurring cluster of alerts. Write down the question the profile must answer, such as whether a group's favored exploits should top the patch queue.
-
-Collect evidence from multiple sources. Combine internal telemetry from the SIEM, EDR, and past incidents with external threat intelligence, malware analysis, and public reporting. Finished research, such as Insikt Group® reporting, can provide a head start, and dark web sources can surface credential sales or access listings tied to the actor.
-
-Cluster behavior, not single indicators. Group activity by overlapping TTPs, shared infrastructure, code similarities, and consistent targeting. One shared IP address is weak evidence, since attackers often reuse shared or commercially available infrastructure.
-
-Document assumptions, gaps, and confidence. Record what is known, what is suspected, and what is not yet visible. Each gap becomes a collection requirement.
-
-Map the profile to the environment, then act and review. Compare the actor's TTPs and exploits with the organization's assets and detection coverage. Turn each overlap into a detection, a hunt, or a patch priority, using exploitation data such as that from Vulnerability Prioritization to decide which patches come first. Then move ongoing monitoring to threat actor tracking, so the profile is revisited whenever the actor changes.
-
-How threat actor tracking strengthens the profile over time
-
-Profiling builds the picture of an adversary. Threat actor tracking keeps that picture current by monitoring changes in infrastructure, tooling, TTPs, and targeting. Tracking often feeds a profile from the start, and it continues for as long as the actor matters.
-
-Tracking watches for change in four areas:
-
-Infrastructure: new domains, C2 servers, or hosting providers
-
-Tooling: new malware versions, loaders, or newly exploited vulnerabilities
-
-TTPs: a shift from phishing to exploiting edge devices, or new evasion techniques
-
-Targeting: new sectors, new regions, or a sudden focus on the organization's suppliers
-
-Watching all four areas manually does not scale, so alerting, such as the threat actor alerts in Recorded Future Cyber Operations, can help flag these changes as they happen. Rebrands add a second challenge, especially for ransomware groups that dissolve and re-form. Behavior usually survives a rebrand, though, so tracking TTPs and infrastructure can link a renamed group back to its existing profile.
-
-In practice, threat actor tracking is what makes a profile operational. Alerts tied to a tracked actor can move up the triage queue, and a newly observed technique becomes the next hunt hypothesis, which is where threat hunting and threat intelligence work best together. Responders who know an actor's usual next move, such as data theft before encryption, can contain faster.
-
-Is threat actor profiling worth the effort for your organization?
-
-For most organizations that face targeted threats, yes, as long as the effort matches the decisions it supports.
-
-Profiling pays off most when an organization's sector is a frequent target, a campaign is hitting its peers, or the same activity keeps returning. In those situations, skipping it has a real cost. Without profiles, alerts are harder to rank by adversary relevance, patching leans heavily on severity scores, and responders may have to rediscover an actor's playbook mid-incident.
-
-Smaller teams do not need a full dossier on every group, though. Start with three to five actors most relevant to the organization's industry and region, whether state-sponsored groups or cybercriminals. A maintained one-page profile is enough to improve triage. Expand depth for actors that keep returning.
-
-How Recorded Future helps teams operationalize threat actor intelligence
-
-One profile is manageable by hand. Keeping dozens of them updated is where most teams run out of steam.
-
-Recorded Future Cyber Operations supports several stages of the work, from identifying relevant actors to putting profiles to use.
-
-Find the actors that matter. Threat Maps show which threat actors and malware may pose elevated risk to a specific organization.
-
-Build profiles from live intelligence. The Intelligence Graph® continuously indexes more than 1 million sources, from the open web and dark web to technical feeds, and links 4,000 tracked threat actors to their malware, infrastructure, and tactics. Insikt Group research adds expert analysis of actor activity.
-
-Put profiles to work. Integrations bring intelligence into SIEM, SOAR, EDR/XDR, and threat intelligence platform (TIP) tools, where internal telemetry can be enriched with associated threat actors and TTPs. Insikt Group hunting packages add pre-written YARA, Snort, and Sigma rules.
-
-Together, these capabilities support continuous threat actor tracking. As the Intelligence Graph picks up new activity, analysts have current intelligence on the actors they follow, and integrations carry that intelligence into the tools teams already use.
-
-To see how this works for the actors most likely to target your organization, schedule a personalized demo.
-
-Threat actor profiling FAQs
-
-How is threat actor profiling different from threat intelligence?
-
-Threat actor profiling is a focused practice within threat intelligence. Threat intelligence covers threats of all kinds, from vulnerabilities and malware to active campaigns, while profiling follows one adversary's motives, methods, and targets over time.
-
-What is threat actor and APT profiling?
-
-APT profiling is threat actor profiling focused on advanced persistent threats (APTs): well-resourced, often state-sponsored groups pursuing long-term goals such as espionage. Threat actor profiling is broader, also covering cybercriminals, ransomware groups, hacktivists, and insiders. The method is the same.
-
-How do teams keep threat actor profiles current?
-
-Through continuous threat actor tracking. Teams watch each actor's infrastructure, tooling, TTPs, and targeting, and revise the profile when evidence shifts. Many pair event-driven updates with scheduled reviews, such as quarterly for lower-priority actors, and log what changed and why.
-
-What tools are used in threat actor profiling?
-
-Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.",first-party,1,full
+See how Recorded Future supports CTEM. Visit our Manage Threat Exposure page to see how intelligence supports every stage of your exposure program, from scoping to mobilization. Recorded Future also brings deep experience in continuous threat exposure management and offers professional services to help your team put the program into practice.",first-party,1,full
 167ea45c8cc6,747ae08aa600,2026-12-16 00:00 UTC,Vulnerabilities & Patching,Recorded Future,Recorded Future,Vulnerability Management; Threat Intelligence; Endpoint Security,Article,Meet Your NemesIIS (CVE-2026-142748): Resolving the Microsoft IIS Vulnerability,https://www.recordedfuture.com/blog/nemesiis-vulnerability-fix,"From exposure to fix: Triage, validate, and remediate CVE-2026-142748 Finding a vulnerable host is only half the equation when it comes to a critical vulnerability like NemesIIS","On December 8, 2026, Microsoft patched a critical pre-authentication remote code execution flaw dubbed NemesIIS (CVE-2026-142748) in classic ASP.NET applications running on Microsoft IIS. Recorded Future's Attack Surface Intelligence (ASI) has signatures to detect it. They’re designed to test how a server behaves without running the exploit, so you can find unpatched servers without putting production systems at risk.
 
 By the next morning, a public proof of concept was on GitHub, and CISA had added the flaw to its Known Exploited Vulnerabilities catalog. An attacker's earliest logged activity came about five and a half hours after that proof of concept appeared.
@@ -258,7 +180,7 @@ Hunt for web shells, unexpected w3wp.exe child processes, and scheduled tasks yo
 
 Recorded Future connects those steps. Vulnerability Intelligence shows what attackers are exploiting right now. Attack Surface Intelligence shows where you could be exposed and guides each team from triage to a verified fix. Recorded Future MCP brings both into the AI tools your team already uses, so the answer is one question away. When the next critical vulnerability hits, the teams that already know their attack surface can respond in hours instead of weeks.
 
-Learn more about Recorded Future’s Attack Surface Intelligence or request a demo.",first-party,37,full
+Learn more about Recorded Future’s Attack Surface Intelligence or request a demo.",first-party,35,full
 0bfeb07a29a3,0bfeb07a29a3,2026-12-16 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Endpoint Security; Threat Intelligence,Article,HashWhisker: A New Windows RAT with 22 Commands,https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis,"The implant was found in an open directory of mostly public tooling, including modified Ligolo-mp agents, which suggests an operator pairing public tools with custom malware","Executive Summary
 
 Insikt Group identified a new Windows remote-access implant in an open directory that also held agents for the “Ligolo-mp” tunneling framework. The implant, which Insikt Group has named HashWhisker, enables threat actors to remotely control compromised systems, monitor user activity, and exfiltrate files.

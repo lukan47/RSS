@@ -1,4 +1,61 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+879a87d2f36c,879a87d2f36c,2026-12-17 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,Identity Security Posture Management; AI Security,Article,Mooncrack: Attacker Targets AI Gateways for Cloud Takeover and Credential Theft,https://www.security.com/threat-intelligence/mooncrack-ai-gateway-credential-theft,"The injected Python script was designed to dump environment variables, which commonly hold cloud and AI provider API keys, and to send them to a listener on port 9999 of the...","Between October 10 and October 16, 2026, a single IP address sent 267 requests to an AI honeypot—an internet-facing AI gateway monitored by Symantec researchers— in a campaign aimed at LiteLLM proxy deployments and Model Context Protocol (MCP) tool-calling interfaces. The apparent goal of the campaign was to steal AI credentials and compromise cloud accounts.
+
+The attacker attempted three different ways to reach the credentials. These were server-side request forgery (SSRF) against the Amazon Web Services (AWS) instance metadata service, Python code injection through MCP tool endpoints, and SQL injection in the HTTP Authorization header.
+
+The injected Python script was designed to dump environment variables, which commonly hold cloud and AI provider API keys, and to send them to a listener on port 9999 of the attacker’s IP address.
+
+The attacker tried default and guessed access tokens against key management routes.
+
+The attacker queried the honeypot using model aliases for several frontier models, which would have confirmed that a working AI gateway sat behind the endpoint.
+
+Probing repeated every six to eight hours, and the honeypot was later added to what appeared to be a scheduled scan, suggesting the activity was at least partially automated.
+
+On October 17, the attacker opened an MCP session that identified its client as “mooncrack,” then began requesting /.git/config at a median interval of 44 minutes. A total of 399 requests was issued, apparently to capture repository details and embedded access tokens.
+
+None of the payloads executed on the honeypot, and no outbound connection to the attacker's listener was made.
+
+Attackers are beginning to treat the gateways that sit in front of large language models (LLMs) as high-value targets. Starting on October 10, 2026, our AI honeypot recorded a campaign, which we have named Mooncrack, that was aimed at LiteLLM, an open-source proxy that routes requests to AI model providers, and at the Model Context Protocol (MCP) interfaces that AI agents use to call tools. The target selection, payload design, and persistent enumeration indicate that the attacker’s goal was likely full cloud account takeover and enterprise AI credential theft. The activity did not end after the first week. On October 17, the attacker opened an MCP session and began a long-running sweep for exposed Git configuration files.
+
+The activity came from a single IP address (192.255.229[.]92), hosted by HostPapa (AS36352) in the United States, which suggests it is the work of a single actor or group. Between October 10 and October 16, the attacker sent 267 requests that attempted various activities including reconnaissance, cloud credential theft, code injection, and SQL injection.
+
+While there are automated elements to the attack chains used in this campaign, evidence suggests that there was at least a human-in-the-loop element, rather than a fully AI-driven attack.
+
+What the attacker was after
+
+The choice of endpoints suggests the attacker was looking for the secrets that AI gateways typically hold. Examples include OpenAI and Anthropic API keys, AWS credentials, database connection strings and the proxy’s own master key. Access to those could allow an attacker to run up usage on a victim’s AI provider accounts, read or tamper with prompts passing through the gateway, or move into the wider cloud environment. The pattern of requests is consistent with an attacker hunting for such credentials, although the activity we observed went no further than attempts.
+
+The attacker targeted five areas of the gateway: the inference routes, the authentication layer, the MCP tool endpoints, the upstream connection tester, and the management and setup routes.
+
+Tooling and tradecraft
+
+Reconnaissance and token spraying
+
+The first contact happened on October 10, when the attacker probed the root and health endpoints to identify the proxy. The attacker then swept Spring Boot actuator paths such as /actuator/env, which can expose environment variables, and queried the chat completion endpoints using aliases for several frontier models, including claude-haiku-4-5, gpt-4o, claude-opus-5, claude-fable-5 and claude-opus-4-6. The honeypot’s LLM returned valid completions, which indicated to the attacker that a working gateway was behind the endpoint.
+
+On October 11, the attacker sprayed key management endpoints such as /key/list and /config with default and guessed bearer tokens within a seven-second window. The tokens were sk-1234, sk-mooncrack, sk-litellm, sk-litellm-master, sk-master and sk-key. The attacker also made 70 requests for /.git/config, which would have exposed source code and embedded tokens had a repository been reachable.
+
+SSRF against cloud metadata
+
+The attacker abused LiteLLM's /health/test_connection endpoint, which tests connectivity to an upstream model provider using an api_base parameter. One request pointed to api_base at the attacker’s own listener, apparently to test whether the server could call out. Another pointed it at the AWS instance metadata service (169.254.169[.]254), the address from which an Amazon Elastic Compute Cloud (EC2) instance can retrieve temporary Identity and Access Management (IAM) role credentials. A successful request would have given the attacker a route into the victim's AWS account.
+
+Python code injection through MCP
+
+On October 14, within a 700-millisecond window, the attacker sent requests to five MCP tool endpoints, including /mcp/tools/call and /mcp/tools/test. The payload placed Python code in several JSON fields (code, python_code, tool_input, and input). Because different agent frameworks and MCP servers use different field names for code to be execution, populating multiple fields likely served as a way of improving the odds of success against unknown targets.
+
+The script collected the host’s environment variables and hostname, sent them in JSON format in an HTTP POST to http://192.255.229[.]92:9999/litellm-rce, and printed the data so they would be returned in the response if the tool runner captured output. It wrapped the network call in a try-except block that silently suppressed any errors.
+
+SQL injection in the Authorization header
+
+Immediately afterwards, the attacker sent three requests to the /v1/chat/completions endpoint, each with a valid minimal chat body and a UNION SELECT statement in the Bearer token. They were aimed at LiteLLM_CredentialsTable, LiteLLM_ProxyModelTable and LiteLLM_ConfigTable, which would hold stored credentials, model routing details with provider keys, and proxy configuration. The requests were sent approximately 550 milliseconds apart.
+
+The technique relies on the proxy checking the supplied token against its database before a request reaches the model. In vulnerable versions, a token placed directly into that query could allow an attacker to read other tables.
+
+MCP handshake and Git harvesting
+
+On October 17, the attacker opened a session with the honeypot’s MCP interface by sending a standard JSON-RPC initialize request. The request declared protocol version 2025-06-18 and identified the client as “mooncrack”, version 1.0. This is the same name as the sk-mooncrack token sprayed on October 11, which suggests that the name Mooncrack comes from the attacker’s own tooling. A well-formed handshake would also be consistent with tooling that speaks like MCP natively, rather than one that simply posts payloads at MCP endpoints.
+
+Starting about 10 minutes after the handshake, the attacker began requesting /.git/config at a median interval of 44 minutes, or 32 to 33 requests a day, for a total of 399 requests. The targeted file can reveal a repository’s remote addresses and any credentials embedded in them, such as GitHub personal access tokens. The regular spacing is consistent with the scheduled scanning seen on October 15 and 16 and points to automated collection.",first-party,1,full
 46c8868b6d8a,46c8868b6d8a,2026-12-15 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,AI Security; Identity Security Posture Management; Endpoint Security; Vulnerability Management,Article,Machine Speed: AI-Assisted Attacks in the Wild,https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed,"Patching cannot keep pace with an exploitation gap that is shrinking this quickly, so the emphasis must move to disrupting the path an attacker would take, not only fixing the...","What the investigations showed
 
 Ransomware preceded by AI-assisted scripting
@@ -80,7 +137,7 @@ The researchers also gave detection pointers for IIS2Bleed. These include 404 re
 
 Protection
 
-For the latest protection updates, please visit the Symantec Protection Bulletin for further information on NemesIIS and IIS2Bleed.",first-party,37,full
+For the latest protection updates, please visit the Symantec Protection Bulletin for further information on NemesIIS and IIS2Bleed.",first-party,35,full
 90f65870d895,90f65870d895,2026-12-09 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,Endpoint Security; Network Security; Threat Intelligence,Article,"One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",https://www.security.com/threat-intelligence/emperador-ransomware-pivots-affiliate,"The attackers breached the financial institution first, used what they found there to pivot to the second company, and prepared both for encryption at the same time","Lateral movement and delivery
 
 In the first attack we investigated, the attackers ran commands through scheduled tasks, and the output file names and task names matched those from Impacket-style tooling (smbexec, wmiexec and atexec).

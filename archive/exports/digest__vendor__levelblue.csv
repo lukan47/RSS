@@ -1,4 +1,79 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+af4f87ed1702,af4f87ed1702,2026-12-17 15:00 UTC,"Attacks, Breaches & Threat Intel",LevelBlue,LevelBlue Blog,Threat Intelligence; Vulnerability Management; AI Security; Professional Services,Article,The Future of the Threat Landscape | 2027 Predictions: Part 2,https://www.levelblue.com/blogs/levelblue-blog/the-future-of-the-threat-landscape-2027-predictions-part-2,"LevelBlue Global Head of DFIR, Devon Ackerman, shared how high-profile vulnerabilities drove much of that and the speed in which flaws are found and exploited being attributed...","In Part 1 of this series, we explored why our experts believe 2027 will be the year organizations shift from AI experimentation to AI accountability. But AI isn’t only changing how businesses operate. It’s changing how they’re attacked.
+
+So, what will the threat landscape actually look like?
+
+If you’re expecting a wave of exotic, never-before-seen attack techniques, our experts have a more sobering prediction. Most of what’s coming will look familiar. It will simply arrive faster, at greater scale, and aimed at the places where defenders are least prepared: trust, identity, and shared dependencies.
+
+Jim Trainor, LevelBlue Senior Vice President, expects AI to shift the economics further in attackers’ favor, helping them identify targets, develop campaigns, and discover vulnerabilities at scale. But as he explains, “The result won’t necessarily be more sophisticated attacks. It will be more attacks, launched faster and against a broader range of targets.”
+
+He also expects law enforcement and private-sector partners to push back with takedowns, sanctions, and seizures that make ransomware groups harder to sustain. The result, in his view, will be a more fragmented and dynamic threat landscape in which criminals are constantly adapting.
+
+The vulnerability onslaught
+
+The first pressure point is sheer volume.
+
+Ziv Mador, LevelBlue VP of Security Research, points out that the average number of vulnerabilities discovered each day is roughly 15 times higher than it was a decade ago, and that large language models are now finding serious bugs in code that has been inspected many times before.
+
+Requests for emergency responses from over team has risen fivefold year over year, with October 2026 alone sparking a 60% in incidents our team handled compared to the same month last year. LevelBlue Global Head of DFIR, Devon Ackerman, shared how high-profile vulnerabilities drove much of that and the speed in which flaws are found and exploited being attributed to Artificial Intelligence, saying, “I expect clusters of critical vulnerabilities to become a regular pattern. Organizations that use the quieter months to secure retainers, test how quickly they can patch and rehearse their response will be in a much stronger position when the next surge arrives.”
+
+Karl Sigler, LevelBlue Senior Research Manager, concurs, urging organizations to prepare accordingly: “It’s vitally important to prepare for an onslaught of vulnerabilities in the coming year or two.” He expects not just more vulnerabilities, but critical ones, and recommends prioritizing based on the risk a vulnerability presents and the value of the affected system to the business. That, he notes, depends on having an up-to-date inventory of active systems.
+
+Ed Williams, LevelBlue VP of EMEA Consulting and Professional Services, sees this forcing a change in how risk itself is ranked. “You stop ranking risk by CVSS scores and quarterly scans and start ranking it by what an attacker can actually reach right now and how quickly you can close or contain it.” In practice, that means continuous exposure management, automated fixes where possible, and hard isolation where it isn’t.
+
+There is some balance on the horizon. Ziv notes that software vendors are also using AI to find and fix their own bugs faster, and that security vendors are using it to detect and block attacks. After a stormy period, he suggests, exploitation attacks and breaches may level off and even decrease, though he cautions that may come later than 2027.
+
+Anticipate threats and protect your business with LevelBlue.
+
+Explore Services
+
+Detection will favor behavior over indicators
+
+As attack volume climbs, our experts expect defenders to rely less on knowing who the attacker is and more on recognizing what the attacker does.
+
+Ziv predicts detection will focus primarily on behavioral and generic indicators drawn from tactics, techniques, and procedures (TTPs), and much less on indicators of compromise (IOCs) and traditional threat intelligence. The logic is simple: different attackers using the same known techniques, or variations of them, can still be caught.
+
+Karl points to similar signals. “Network- and host-based anomalies will be your first indicators.” Think of software launching that isn’t normally used, or network traffic connecting at odd times or from unusual geographies.
+
+Trust becomes the attack surface
+
+For decades, organizations have trained people to look for suspicious emails, bad grammar, and strange links. According to Cian Harrington, LevelBlue Director of Global MSSP & Channel, AI is systematically removing those warning signs, which is why he names “the weaponization of trust” as the risk most likely to be underestimated in 2027.
+
+Highly personalized phishing, convincing synthetic voices, deepfakes, and impersonation of trusted individuals are already here. As Cian puts it, “When seeing and hearing someone is no longer enough to prove they are who they claim to be, organizations have to rethink what ‘trust’ actually means.” The incident data he cites from LevelBlue’s own response work points in the same direction, with phishing and social engineering accounting for 58% of initial access.
+
+He also expects traditional multi-factor authentication to become less reliable, as phishing kits increasingly capture session tokens and bypass it. The question is shifting from whether MFA has been deployed to whether it is phishing-resistant.
+
+Grant Hutchons, LevelBlue Director of Security Solutions Engineering (APAC), sees the same weakness at the help desk. Of identity verification there, he says, “Almost every organization I speak with treats it as a solved problem, and in 2027 it will be one of the weakest links in the chain.” Voice cloning needs only a short sample, and personal details are sitting in years of breach data, so the usual signals of sounding right and knowing a few facts are now cheap to fake. “Attackers will keep aiming at the reset rather than the factor.” His fix is unglamorous but effective: verification that an attacker can’t simply perform, such as a callback through a known channel, manager approval, or an in-person check for privileged accounts.
+
+Karl adds a practical reminder. Social engineering often leans on appeals to authority and a sense of urgency, so “If you’re feeling rushed or frightened, take a step back and revisit the request with fresh eyes.”
+
+Attackers log in rather than break in
+
+This points to a broader shift. As Cian explains, “Attackers increasingly aren’t trying to break the technology head-on. They’re finding ways to circumvent the control by exploiting identity, trust, and legitimate access.”
+
+Grant believes one of the next big targets is hiding in plain sight: the web of OAuth tokens, API keys, and service accounts that quietly connects an organization’s CRM, collaboration tools, and finance platforms. Few organizations can produce an accurate inventory of them. He points to 2025, when stolen OAuth tokens from the Salesloft Drift integration were used to pull data from a large number of Salesforce environments, and he expects the next incident to land closer to home. Boards will ask a simple question: were we exposed? “Most organizations will not be able to answer that quickly. That is the real risk.”
+
+Grant’s inventory problem is about to get larger. Scott Swanson, LevelBlue Advisory Practice Leader and Global Advisory Solutions Leader, points out that AI agents differ from the service accounts organizations already struggle to track: “Unlike traditional service accounts, AI agents can independently interpret information, make decisions, access sensitive systems, and execute transactions. That creates an entirely different level of operational risk.” An attacker who gets hold of an agent’s access gets those capabilities along with it.
+
+The cloud faces its own reckoning. Ed expects 2027 to challenge the assumption that “the cloud is more secure by default,” as major cloud incidents and misconfigurations, amplified by the speed of AI, make securing the cloud more important than ever. His advice is to treat identity, cloud, and third-party paths as the primary problem.
+
+When the goal is disruption
+
+Not every attacker wants your data.
+
+LevelBlue Chief Strategy Officer, Sundhar Annamalai notes, “We’re already seeing attacks designed to stop operations rather than steal data.” He points to recent attacks on supermarket refrigeration systems across Europe that forced stores to discard stock and close, with no data exfiltration required. That, he says, is the kind of impact boards understand immediately.
+
+The same logic applies to operational technology. Nolen Johnson, LevelBlue Director of Hardware and OT Security, cautions that “AI isn’t creating new weaknesses in OT environments, it is simply making existing weaknesses faster and easier to exploit.” Unlike in IT, the consequences can reach production lines, power, and water systems, and can even affect human lives. Connected products raise a related problem: they can stay in service for decades, long after their software stops receiving security updates, often on the same networks as corporate data.
+
+Then there is a concentration risk. Jo Salisbury, LevelBlue VP of APAC Sales, warns that a remarkably small number of cloud platforms, managed service providers, and security vendors now underpin a very large share of critical operations. The global outage of July 2024, caused by a single faulty security software update, was in her words a preview. No attacker was involved, yet airlines, hospitals, and banks stopped working on the same morning. Her concern is what happens when someone does it deliberately, timed for peak demand: “When hundreds of organizations lose the same capability at the same time, each of them discovers that its resilience plan quietly assumed someone else would still be standing.”
+
+Jo also expects the annual third-party security questionnaire to break down, as suppliers change faster than any annual cycle can track and AI drafts answers that read beautifully but reveal very little. Her verdict: “A completed spreadsheet is not assurance. It never really was.”
+
+None of these threats are entirely new. What’s new is the speed, the scale, and the number of places where trust, identity, and dependency can be turned against an organization.
+
+No organization can prevent all of them. Which raises the question at the heart of this series: if incidents are going to happen, how should success actually be measured?
+
+View Part 1 of our 2027 Predictions series.",first-party,1,full
 61b6c6ddb474,61b6c6ddb474,2026-12-16 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,Attack Surface Discovery,Article,"15 Days, 90 Days, 12 Months: The NSPM-19 Sprint Most Agencies Aren’t Staffed For",https://www.levelblue.com/blogs/levelblue-blog/15-days-90-days-12-months-the-nspm-19-sprint-most-agencies-arent-staffed-for,This still doesn't tell an agency how much of its environment an attacker could actually exploit,"NSPM-19 asks federal agencies to do more, faster, with the teams they already have. Here is how to close the gap between mandate and mission without losing ground on today’s threats.
 
 On December 11, 2026, the White House started a clock. National Security Presidential Memorandum 19 (NSPM-19), Strengthening American Cybersecurity in the Era of Super Intelligence, gives federal civilian agencies 15 days to name an accountable Action Officer, 90 days to assess the risk of their internet-facing systems and 12 months to remove or replace outdated and end-of-life technology.

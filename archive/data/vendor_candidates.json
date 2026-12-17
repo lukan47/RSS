@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:53:08.689050+00:00",
+ "generated": "2026-12-17T19:02:05.108880+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -261,6 +261,33 @@
      "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
      "source": "SecurityWeek",
      "date": "2026-12-15T16:32:56+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Global Security Experts",
+   "score": 4,
+   "signals": [
+    "acquired"
+   ],
+   "count": 2,
+   "sources": [
+    "Google News: Accenture"
+   ],
+   "first": "2026-12-16",
+   "last": "2026-12-16",
+   "articles": [
+    {
+     "title": "Accenture to Acquire Global Security Experts in Japan",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkM0cnJJTFFnZ1FBdlRzQ0kzQUgwOGNvZm92UFNOTktPWnFoZE1xWmFfY2kxVnpLbk9CZXpLZWpqUFkwajFOc2VNVWsteHRSbkJGRmxONW1jWXRCRTVCTWhBNVpaQWUwRF9BMXgwSFpfYlhlejZXeXg3LTl1MU1XX1ZMYVFCTllZOFdsVjYyUlJxSTBRVzdiVGItMmFvVDhCLTE0UjRCMFQ1amFOM25N?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-16T04:45:00+00:00"
+    },
+    {
+     "title": "Accenture to Acquire Global Security Experts in Japan",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeTRqVFdMaHdVRWtOZGJ5bU15OWtfSEtPc0EyZzdCNW5GMEtZQWVUaHo2d3JDVDA4d0VOZHhoZUdzM1QxbC1TTVlzWjNLN1ZFTGgzTUlDUlRBYTZQQ0ZXYnZqdzJmak1aZUNuMVNaYUl4MF9XcHEweVZBUExLdXdHY2dUMU90dVlXTHd3TGZvalIxZEtFT2xGclVB?oc=5",
+     "source": "Google News: Accenture",
+     "date": "2026-12-16T04:17:30+00:00"
     }
    ]
   },
@@ -1710,6 +1737,54 @@
    ]
   },
   {
+   "name": "PHP",
+   "score": 2,
+   "signals": [
+    "product news"
+   ],
+   "count": 2,
+   "sources": [
+    "Infosecurity Magazine"
+   ],
+   "first": "2026-11-19",
+   "last": "2026-12-17",
+   "articles": [
+    {
+     "title": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
+     "link": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-12-17T15:05:00+00:00"
+    },
+    {
+     "title": "PHP Releases Patches to Fix 18 Vulnerabilities",
+     "link": "https://www.infosecurity-magazine.com/news/php-releases-patches-fix-18/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-11-19T15:28:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Clutch Security",
+   "score": 2,
+   "signals": [
+    "acquired"
+   ],
+   "count": 1,
+   "sources": [
+    "Palo Alto IR News"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "articles": [
+    {
+     "title": "Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise",
+     "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-clutch-security-discover-and-secure",
+     "source": "Palo Alto IR News",
+     "date": "2026-12-17T09:00:00-05:00"
+    }
+   ]
+  },
+  {
    "name": "Montreal Indigo Consulting",
    "score": 2,
    "signals": [
@@ -1769,27 +1844,6 @@
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObm1TZTBLbGt1YlJpSmJDTWVNd0c4bkVaV2NibkM2OXJTVWF6Y1NvbFgzOXB5aktoT3RrOEFsaHlZaFpxVk5Zb0ExQzNrV0I0NlZKVFk1NnBud09CZ0dpV0t4NXNtdERnSVE2Rk1FRFBJRDFJc1lpZmtkb1l5UVJFX295Q3V6N0RTd2c1SDRvR0VQb1A3ZmdaTV8wOXVUUVdWNHphZVgzNXljSWhiODdOX041cGFlWnoteXc?oc=5",
      "source": "Google News: Accenture",
      "date": "2026-12-16T04:51:29+00:00"
-    }
-   ]
-  },
-  {
-   "name": "Global Security Experts",
-   "score": 2,
-   "signals": [
-    "acquired"
-   ],
-   "count": 1,
-   "sources": [
-    "Google News: Accenture"
-   ],
-   "first": "2026-12-16",
-   "last": "2026-12-16",
-   "articles": [
-    {
-     "title": "Accenture to Acquire Global Security Experts in Japan",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdkM0cnJJTFFnZ1FBdlRzQ0kzQUgwOGNvZm92UFNOTktPWnFoZE1xWmFfY2kxVnpLbk9CZXpLZWpqUFkwajFOc2VNVWsteHRSbkJGRmxONW1jWXRCRTVCTWhBNVpaQWUwRF9BMXgwSFpfYlhlejZXeXg3LTl1MU1XX1ZMYVFCTllZOFdsVjYyUlJxSTBRVzdiVGItMmFvVDhCLTE0UjRCMFQ1amFOM25N?oc=5",
-     "source": "Google News: Accenture",
-     "date": "2026-12-16T04:45:00+00:00"
     }
    ]
   },
@@ -2472,6 +2526,27 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Rein Security",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "articles": [
+    {
+     "title": "Rein Security partners with E2B to bring runtime protection to sandboxed AI agents",
+     "link": "https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/",
+     "source": "Help Net Security",
+     "date": "2026-12-17T14:00:05+00:00"
     }
    ]
   },
@@ -3253,6 +3328,27 @@
    ]
   },
   {
+   "name": "Wenable",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: SonicWall"
+   ],
+   "first": "2026-11-27",
+   "last": "2026-11-27",
+   "articles": [
+    {
+     "title": "Wenable brings AI-enabled endpoint security to businesses through channel partners",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORlRvUXdSbXAyWXNDTnp3QS0wMVRqWC1ST1pIbXpJQXB4RHNCUlBnWEdxakpRNldIeXlrZndDcDVZbWlfMVozUWw0bE5KdTNBN0NwWU1MWDhzZFZWTTk1UVpHN0JWc3ItZlZOWnBZSFV4b2NWdGNrUkpYd2VqWUhkZlQ3endWYjdWTWVkNV9UQkowTC0tMHkwNFFMVEVBaHRuVmxESTdXT0RpRFFTYzhVWA?oc=5",
+     "source": "Google News: SonicWall",
+     "date": "2026-11-27T08:00:00+00:00"
+    }
+   ]
+  },
+  {
    "name": "Proxmox",
    "score": 1,
    "signals": [
@@ -3463,6 +3559,27 @@
    ]
   },
   {
+   "name": "Texas Cyber Command",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Booz Allen Hamilton"
+   ],
+   "first": "2026-11-20",
+   "last": "2026-11-20",
+   "articles": [
+    {
+     "title": "Texas Cyber Command adds 63 companies to Project Watershed 250 to bolster water utility security",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSHhXd295YTloYWpYZVdSTk1Ec1lLSzJFVl9CbFYwQjZWRmNMRl9OcWlONUlZQ0JvVlp4S3prbDFlc2FZZ2RQaEROUmZ6aDNVMGhmaGlWR2hlNmFMV3YtdUhvcDk2V0I3TEMzd0lzZDU1RWpVMTRYUzZKeWhFSDIxSWdXbnFVNTA1YVk1aFZCTFRTNHJUUjN0bkhpWmFMWXM5SFFrQlpfbUR6WTA1Zm8zYk14N18wVllhc3RETHNHMEF2UTEwTFIwdXdGbzFIeHFjbmYzV1pnWTlKM1Zrb3Q4M0hhdWVsNnpsdUdzYUlJc2g?oc=5",
+     "source": "Google News: Booz Allen Hamilton",
+     "date": "2026-11-20T08:00:00+00:00"
+    }
+   ]
+  },
+  {
    "name": "Chaotic Eclipse",
    "score": 1,
    "signals": [
@@ -3480,27 +3597,6 @@
      "link": "https://securityaffairs.com/203537/hacking/chaotic-eclipse-releases-fastunlock-a-new-windows-zero-day-vulnerability.html",
      "source": "Security Affairs",
      "date": "2026-11-19T21:43:09+00:00"
-    }
-   ]
-  },
-  {
-   "name": "PHP",
-   "score": 1,
-   "signals": [
-    "product news"
-   ],
-   "count": 1,
-   "sources": [
-    "Infosecurity Magazine"
-   ],
-   "first": "2026-11-19",
-   "last": "2026-11-19",
-   "articles": [
-    {
-     "title": "PHP Releases Patches to Fix 18 Vulnerabilities",
-     "link": "https://www.infosecurity-magazine.com/news/php-releases-patches-fix-18/",
-     "source": "Infosecurity Magazine",
-     "date": "2026-11-19T15:28:00+00:00"
     }
    ]
   },
@@ -3542,6 +3638,27 @@
      "title": "Aureon Launches Unified IT and Cybersecurity Portfolio",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQUltNnhnWnJManAxRkpwcy1SLXBXMks4cGxnZFBWVk1iR0pobjNUUy12S0JXQUt2NlNHZ1d3QllDcmFRVFFkWlh0c1IyS1Bscjlna3J2WnNZVGQzVnEyVHUxVE5rY3ZLS3dfZ3BaWUJpN2pCZWxHRUZaeXJfMlFvVWpUR25yQzhtbUFVcDdncm5PamJkQ0NnQmtteHYtWjA?oc=5",
      "source": "Google News: Optiv",
+     "date": "2026-11-19T08:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Visa Cyberattack",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: SonicWall"
+   ],
+   "first": "2026-11-19",
+   "last": "2026-11-19",
+   "articles": [
+    {
+     "title": "Visa Cyberattack Raises Banking Security Alarm",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQXzRVRUhqdVZ6d3oyMUo2QkNjbUVsX3Y5cl9RSnJWZGRPZkxrOW5nUnRlVmw3N0xSRERpenl6VXRPRmstRVMzOXotWUM1SEtiOWF1M0QwM05Ed1J6VnVGNEJWa3NkT1M1NkszbUVReEdNMG5ZTUx4M3Y5TU5hX3Y4VWpR?oc=5",
+     "source": "Google News: SonicWall",
      "date": "2026-11-19T08:00:00+00:00"
     }
    ]

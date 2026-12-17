@@ -1,4 +1,102 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+5e8c95faa34a,5e8c95faa34a,2026-12-17 13:05 UTC,Product & Roadmap,Check Point,Check Point Blog,AI Security,Article,Check Point AI Security Now Available as a Third-Party Guardrail for Amazon Bedrock AgentCore,https://blog.checkpoint.com/ai-security/check-point-ai-security-now-available-as-a-third-party-guardrail-for-amazon-bedrock-agentcore/,"On December 1, Check Point announced its integration with Amazon Bedrock AgentCore through third-party guardrails, a new capability in AgentCore Policy announced during AWS...","AI agents are rapidly changing how enterprises use artificial intelligence. As organizations move from assistants that answer questions to agents that perform work across applications, data and enterprise systems, securing every action and interaction becomes critical.
+
+On December 1, Check Point announced its integration with Amazon Bedrock AgentCore through third-party guardrails, a new capability in AgentCore Policy announced during AWS re:Invent, and now generally available.
+
+Extending Security Beyond the Prompt
+
+As enterprises move from AI assistants that answer questions to agents that perform work, every action becomes a potential attack surface. Security teams need a consistent way to protect these interactions without adding security logic to every application.
+
+This protection comes in two parts: First, Amazon Bedrock AgentCore helps organizations build, connect and optimize agents securely at scale, while AgentCore Policy provides a centralized way to control what agents can do. Second, with Check Point’s integration with Amazon Bedrock AgentCore, customers can add Check Point AI Security as a third-party guardrail for AgentCore Policy.
+
+This combination of security features extends threat detection beyond the conversation to the interactions between agents and their tools, bringing detection of jailbreak attempts, indirect prompt injection hidden in tool responses, sensitive data exposure and DLP, and harmful content into centralized policy enforcement outside the agent’s code.
+
+Check Point provides the security detection results, while AgentCore Policy evaluates those signals against the customer’s policy to determine whether selected agent actions are allowed or denied. This integration gives organizations consistent enforcement without having to rebuild security controls for every AI application.
+
+“With Check Point AI Security integrated with Amazon Bedrock AgentCore, organizations can move beyond securing the prompt to securing agents at scale.”
+
+Get Started
+
+Learn more in the Check Point press release.
+
+Ready to strengthen security for your enterprise AI? Explore Check Point AI Defense Plane on AWS Marketplace",first-party,1,full
+2b7975935fb8,2b7975935fb8,2026-12-17 13:00 UTC,General Security News,Check Point,Check Point Blog,Endpoint Security; Network Security; Threat Intelligence; Threat and Exposure Management,Article,Is Your Security Stack Really in Sync?,https://blog.checkpoint.com/security/is-your-security-stack-really-in-sync/,"A vulnerability scanner identifies a critical weakness, endpoint security holds information about the affected device, and threat intelligence suggests attackers are actively...","Organizations have spent years investing in security technologies, from firewalls and endpoint protection to vulnerability scanners, cloud security platforms, and threat intelligence tools. Yet even with these technologies in place, security teams can struggle to turn what they know into action.
+
+A vulnerability scanner identifies a critical weakness, endpoint security holds information about the affected device, and threat intelligence suggests attackers are actively exploiting the vulnerability. Meanwhile, an existing firewall may already provide some protection. Connecting these findings and deciding what to do next can still involve multiple teams, disconnected systems, and manual effort.
+
+A security stack is only as effective as its ability to work together.
+
+As organizations continue investing in specialized solutions, coordinating action across different vendors deserves as much attention as the capabilities of individual products.
+
+The Challenge of a Multi-Vendor Security Stack
+
+Enterprise security environments have evolved through acquisitions, changing business requirements, and new security challenges. Organizations often combine products from several vendors, such as Check Point firewalls, CrowdStrike endpoint protection, Microsoft security technologies, and specialized vulnerability management tools. Each serves a purpose, and organizations should be able to retain effective tools regardless of who provides them.
+
+The challenge arises when those technologies operate independently. Security teams already manage enormous volumes of vulnerabilities, alerts, and threat intelligence. When that information remains scattered across systems, understanding an exposure requires additional investigation.
+
+A vulnerability might appear critical in one tool, but its business context sits elsewhere. Another system holds information about existing protections, while the team responsible for remediation works in an entirely different environment. Before anyone can act, teams must bring that information together.
+
+This creates an operational burden that grows alongside the security stack. Teams spend time reconciling findings, checking protection coverage, and coordinating changes, a challenge that becomes harder as infrastructure expands across on-premises, cloud, and remote environments.
+
+Disconnected asset records add work before a response can begin. Read CAASM Was Never Meant to Stand Alone to see how asset intelligence connects with prioritization, validation, and action.
+
+Integration Needs to Go Beyond Sharing Information
+
+Connecting security tools is an important starting point, but bringing information together doesn’t automatically translate into coordinated remediation.
+
+Consider a vulnerability affecting a critical application. A scanner identifies the weakness, asset information establishes its importance, and threat intelligence helps determine whether attackers are actively exploiting it. Existing security controls may already provide protection or offer an interim response while a permanent fix is prepared.
+
+Understanding those relationships can change how teams respond. A firewall or web application firewall might provide temporary mitigation, while an endpoint security control could offer another option, depending on the affected systems.
+
+Teams should be able to move from identifying a weakness to evaluating their options and coordinating remediation without repeatedly rebuilding the same context across different systems.
+
+Figure 1. Shared context connects exposure findings with action through existing security controls.
+
+Through supported integrations and APIs, exposure intelligence can inform remediation workflows across existing security technologies, including those provided by other vendors. This helps organizations use the protections they’ve already invested in while reducing manual coordination.
+
+Why CTEM Requires Security Tools to Work Together
+
+This need for coordination is central to Continuous Threat Exposure Management (CTEM), which connects five stages into an ongoing process for reducing exposure:
+
+Scoping: Establish which business services, assets, and areas of exposure the program needs to address.
+
+Discovery: Identify relevant assets, vulnerabilities, misconfigurations, and other weaknesses.
+
+Prioritization: Assess urgency using exploitability, threat activity, business impact, and existing protection.
+
+Validation: Establish whether exposures are exploitable and whether controls provide the expected protection.
+
+Mobilization: Bring the appropriate owners, teams, and controls into the remediation process.
+
+Each stage may involve different security technologies, making cooperation essential. Information must move between these stages without losing the context behind each decision.
+
+Existing security controls also influence prioritization. Finding a vulnerability doesn’t automatically establish how exposed an asset is, particularly when a firewall, endpoint solution, or another control may already provide protection.
+
+Knowing whether that protection exists, applies to the affected asset, and operates effectively helps teams make informed decisions. It can also reveal opportunities to reduce exposure through existing controls while permanent remediation is underway.
+
+With better coordination, teams can spend less time investigating disconnected findings and more time addressing exposures.
+
+Turning Existing Security Controls into Coordinated Action
+
+Exposure management brings together vulnerability information, threat intelligence, asset context, and existing protections to help teams understand risk and identify appropriate remediation options.
+
+Through supported integrations, remediation decisions can be connected to existing controls, including operating systems, next-generation firewalls, web application firewalls, endpoint detection and response, SASE, and native cloud security tools, depending on the integration and use case.
+
+For example, a newly identified exposure might require network protection while an application team prepares a patch. Check Point’s Exposure Management Firewall Package demonstrates this approach with existing Check Point gateways, evaluating recommended protections against customer traffic before enforcement to help assess their potential impact.
+
+The same principle applies to multi-vendor environments. Security teams should be able to use existing technologies, with appropriate validation and approvals, to support remediation wherever the necessary controls are available. Confirming that the intended protection is in place then helps complete the process.
+
+Figure 2. Coordinated action connects environmental evidence with validation, enforcement, and confirmation.
+
+Explore how Safe Remediation connects these steps across existing security controls.
+
+Making Your Security Stack Work Together
+
+Organizations will continue investing in specialized security technologies, and the freedom to choose the right tools should remain an advantage. What determines their effectiveness is how well those technologies work together to identify, prioritize, and remediate exposures across the environment.
+
+Check Point Exposure Management supports this approach by connecting threat intelligence, asset context, vulnerabilities, and security control coverage. Through supported integrations and APIs, teams can coordinate prioritization, validation, and safe remediation across existing Check Point and third-party technologies.
+
+Schedule a demo to see how Check Point Exposure Management helps your security tools work together to reduce exposure.",first-party,1,full
 a532658e75af,07e61eedff27,2026-12-16 23:31 UTC,General Security News,Check Point,Check Point Blog,Email and Collaboration Security,Article,The Phish That Passed Every Check: What SoftSeal Means For Your Security Strategy,https://blog.checkpoint.com/email-security/the-phish-that-passed-every-check-what-softseal-means-for-your-security-strategy/,"What happened According to Guardio’s research, as reported by The Hacker News, attackers found a way to make Microsoft cryptographically seal their forged emails as genuine","Authenticated phishing that passed SPF, DMARC and ARC shows why a passing check is not proof of trust.
 
 For years, security teams have taught users and systems to trust email that passes authentication. In December 2026, Guardio disclosed SoftSeal, a campaign that turned that assumption upside down. Starting in October 2026, attackers used a malicious Microsoft 365 tenant to send an estimated tens of millions of forged emails that impersonated more than 100 brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, and passed SPF, DMARC and ARC checks.
@@ -535,7 +633,7 @@ Huge focus on the US
 
 In terms of geographic distribution of exploitation our findings show a great focus on the US as can be seen in the attached graph
 
-Check Point Research continues to monitor for exploitation and will update this post as more becomes known.",first-party,37,full
+Check Point Research continues to monitor for exploitation and will update this post as more becomes known.",first-party,35,full
 fbb42a6c8150,414d1dcfa160,2026-12-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Email and Collaboration Security; Network Security; Server & Workload Protection; Threat Intelligence,Article,Caspian Raven Targets Energy and Defense Across the Caucasus,https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/,"A threat actor who already has access to a host can abuse the same capability to maintain remote access, reach Remote Desktop Protocol (RDP) or internal web applications, and...","Key Notes
 
 Check Point Research has been tracking Caspian Raven activity since April 2026. The actor conducts cyber espionage against government entities and organizations in the energy, defense, and aviation sectors. The activity focuses on the broader Caspian region, with observed targets in Armenia, Kazakhstan, Uzbekistan, Türkiye, Georgia, and Azerbaijan.
@@ -775,49 +873,6 @@ Even a well-prepared bank may rely on systems or partners that are upgrading at 
 That’s why this week’s joint industry statement matters. This is an industry-wide challenge, not a problem any single company can solve on their own.
 
 The question every board and executive team should be asking is not just “are we ready?” but, also, when a security assumption changes, how quickly can the organizations that hold and transmit our data respond?",first-party,1,full
-d579e1ed42d5,d579e1ed42d5,2026-12-09 13:00 UTC,General Security News,Check Point,Check Point Blog,Cloud Risk Management; Network Security; Server & Workload Protection; Compliance Management,Article,"When the Cloud Changes by the Minute, Shouldn’t Your Security Policy Too?",https://blog.checkpoint.com/security/when-the-cloud-changes-by-the-minute-shouldnt-your-security-policy-too/,"Hybrid Mesh Network Security places enforcement close to cloud workloads while connecting policy, visibility, and threat intelligence across the enterprise","Static Controls Create Risk in Environments Built to Change
-
-Cloud capabilities set organizations up for success in the long term by being able to evolve and adapt without requiring security teams to manually perform every step behind the scenes. Workloads can rise and fall, applications can expand into new regions or accounts, teams can adopt new services and connect new APIs — all without requiring infrastructure to be built at every turn.
-
-But when security still depends on static rules and manual updates, policy can quickly fall behind the environment it is meant to protect.
-
-The Cloud Doesn’t Have One Perimeter
-
-We’re willing to bet that your enterprise cloud strategy extends across more than one environment. Public clouds, private clouds, and on-premises infrastructure… all with applications and data moving among them. Traffic moves in and out of cloud environments, but it also travels between workloads, services, and virtual networks inside those environments.
-
-Traffic moves within these environments (workloads, services, and virtual networks) as well as in and out of different clouds. Each private and public cloud platform can introduce its own security tools, controls, naming conventions, and management mode, which can easily result in policy inconsistency, fragmented visibility, and more work for teams already managing rapid change.
-
-See how AI is changing what security leaders need from their network.
-
-Download Our CISO Guide
-
-Policy Has to Follow the Workload
-
-Cloud infrastructure is far more dynamic than the IP address-based network details traditional data center policies often rely on. Cloud security should instead use the context the environment already provides, such as cloud objects, workload identities, application roles, and other metadata, to determine which policies apply. As infrastructure changes, security controls can adapt automatically instead of waiting for someone to rewrite a rule.
-
-That matters for both security and speed for on-premises, private, and public cloud networks. Dynamic policies help reduce manual work, limit configuration drift, and give development teams room to move without leaving protection behind.
-
-Automation Must Be Part of the Control Model
-
-Obviously, security can’t be relegated to a ticket submitted at the end of a cloud deployment. It has to integrate with the tools and processes used to build the environment.
-
-Infrastructure-as-Code, CI/CD pipelines, automated provisioning, and elastic scaling allow protection to arrive alongside the workload. Network security can be deployed, assigned, and adjusted up or down, as cloud infrastructure changes.
-
-But automation alone is not enough! When every cloud automates a different policy model, inconsistency can spread faster. Security leaders still need unified visibility, centralized governance, and a consistent view of logs, events, and risk across cloud and on-premises environments.
-
-Go deeper into dynamic policy, automation, segmentation, and multi-cloud protection.
-
-Download Our Cloud Security E-book
-
-How to Connect Cloud Agility with Enterprise Control
-
-Cloud environments are part of a broader business ecosystem that includes data centers, users, branches, SaaS platforms, APIs, and AI systems. The danger? Securing each one separately creates gaps between them.
-
-Hybrid Mesh Network Security places enforcement close to cloud workloads while connecting policy, visibility, and threat intelligence across the enterprise. Check Point Cloud Firewall brings advanced threat prevention, dynamic object- and tag-based policies, cloud-native automation, and unified management to public, private, hybrid, and on-premises environments. Check Point Cloud Firewall as a Service can also reduce the operational burden of maintaining cloud firewall infrastructure by leveraging security experts in the Check Point Network Operations Center.
-
-Protect your cloud environments without slowing down how they grow or how you work.
-
-Explore Check Point Cloud Firewall",first-party,1,full
 b9488a1b6243,b9488a1b6243,2026-12-07 15:08 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Vulnerability Management; Endpoint Security; Identity Security Posture Management,Article,7th December– Threat Intelligence Report,https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/,"WP Rocket has addressed CVE-2026-125812, a critical, actively exploited remote code execution vulnerability in its WordPress caching plugin","For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES

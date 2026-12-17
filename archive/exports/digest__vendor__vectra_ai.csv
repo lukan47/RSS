@@ -1,5 +1,112 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
-5e1570c52a32,747ae08aa600,2026-12-14 00:00 UTC,Vulnerabilities & Patching,Vectra AI,Vectra AI Blog,Vulnerability Management; Server & Workload Protection; AI Security; Endpoint Security,Article,NemesIIS: ARTEX ran full attack chains hours after the first exploit by Lucie Cardiet,https://www.vectra.ai/blog/nemesiis-artex-ran-full-attack-chains-hours-after-the-first-exploit,Bitdefender timed the first ARTEX-style deployment at 4 hours and 25 minutes after the first exploitation,"Microsoft shipped a fix for a web server flaw called NemesIIS on Tuesday, December 8. By Wednesday morning attackers were using it. By Wednesday afternoon, AI agents were doing the follow-up work on the servers that had been hit.
+12880c146ed5,12880c146ed5,2026-12-17 00:00 UTC,"Attacks, Breaches & Threat Intel",Vectra AI,Vectra AI Blog,AI Security; Threat Intelligence,Article,CERT-In named an AI attacker. Here is what it does before the money moves. by Lucie Cardiet,https://www.vectra.ai/blog/cert-in-named-an-ai-attacker-here-is-what-it-does-before-the-money-moves,"Google's Threat Intelligence Group and Mandiant say they have found attackers running ARTEX, PentAGI and Cairn in their incident response cases since late August 2026","On November 4, India's national cyber agency, CERT-In, published an advisory rated Critical. It gives a name, Crafty Falcon, to a group that has been taking money out of Indian lenders by using the lenders' own payment systems. And it says, in a government document, that the group works with AI attack tools.
+
+The advisory is built on incidents that financial firms reported to CERT-In's finance team, CSIRT-Fin. So this is a description of attacks that already happened, written by the people who received the reports.
+
+Five warnings in four weeks
+
+October 8 and 9. Two Mumbai NBFCs reportedly lost about $2 million in more than 700 unauthorized transfers. A police complaint cited in press reports says the system that sends loan payout instructions was compromised.
+
+October 9. CERT-In published its first advisory on misuse of payment and loan payout systems.
+
+October 15. A second CERT-In advisory covered AI agents as a way in.
+
+November 3. The Reserve Bank of India sent banks a confidential advisory on fund transfers made through APIs, according to The Head and Tale, which says it saw the document. Banks had until December 3 to add an approved-beneficiary list or a second approval step on their existing links.
+
+November 3. I4C, the Home Ministry's cybercrime center, warned banks, NBFCs and fintech firms that criminals were using AI agents to compromise systems at ""machine speed.""
+
+November 4. CERT-In named Crafty Falcon.
+
+CERT-In listed four AI attack tools by name
+
+The advisory is CIAD-2026-0058. It updates an earlier one from October 9 about attackers misusing payment and disbursement APIs. An API is the connection one system uses to tell another what to do. Here, the instruction is ""pay this account.""
+
+The targets are non-bank lenders (NBFCs), digital lending apps, fintechs, payment aggregators, payment service providers and crypto exchanges.
+
+CERT-In names four publicly available tools: ARTEX, PentAGI, Cairn and CyberStrikeAI. It says they run a whole attack from start to finish on their own, write and rewrite large numbers of attack scripts, and change approach depending on how the target responds. The attackers' own servers change address every few hours to days.
+
+ARTEX is the best known of the four. It was published in July 2026 as a free, open-source tool for security testers. You connect it to an AI model and point it at a target, and a team of AI agents plans and runs the test. India is not alone in seeing it misused. Google's Threat Intelligence Group and Mandiant say they have found attackers running ARTEX, PentAGI and Cairn in their incident response cases since late August 2026.
+
+The advisory names no victim and gives no loss figure.
+
+CERT-In has widened the warning since. On November 20 it published a further advisory saying unauthorized payments of this kind are not limited to financial firms. They also reached technology providers that handle government-linked payments, and platforms that pay vendors and partners. The same advisory reports AI-driven attack frameworks in use against companies, government bodies and universities.
+
+The transfer is the last step of a longer chain
+
+The headlines are about the money. The advisory spends most of its length on what happens before it.
+
+They get in through test systems. Lenders keep copies of their applications for testing (UAT, staging). Some of those copies are reachable from the internet and less protected than the real thing.
+
+They move from test to production. This works wherever the two share passwords, access tokens or a network route.
+
+They use the cloud's own admin features to run commands. CERT-In names AWS Systems Manager and Lambda, and notes this is mixed in with legitimate administrator activity.
+
+They take the lender's app apart. They learn how it talks to the server, then send their own requests from a modified copy.
+
+They borrow a trusted address. Many lenders only accept requests from an approved list of internet addresses. The group routes its requests through shared third-party services that are already on that list.
+
+They send ₹1 to a new beneficiary. If it goes through, the large transfers follow.
+
+Why does the last step work so easily? Non-bank lenders in India usually pay out through a direct link between their own systems and their bank (a host-to-host arrangement). The lender's system sends the instruction and the bank pays, in bulk. Nobody logs into net banking, so there is no login and no one-time code to get past. Banks have now asked I4C and the Reserve Bank of India to restrict these arrangements, according to an Economic Times report of November 25 summarized by Elets BFSI.
+
+So to the bank, the instruction came from the right place in the right format. This is what I call Gap 1, nothing looks wrong.
+
+Two more details. The attacks are timed for weekends, holidays and other periods when fewer people are watching. And firms that had already been warned and had fixed things were hit again, sometimes because the cleanup was incomplete.
+
+In my three detection gaps, steps 2 and 3 are Gap 3, movement isn't visible. The attacker crosses from test to production and into the cloud control layer, and each system only sees its own piece.
+
+Reported losses since October run into hundreds of crores
+
+CERT-In gives no numbers, but press and police reports do. The Economic Times put losses at smaller NBFCs at nearly ₹300 crore over two months, as relayed by The Head and Tale on November 5. Three clusters have more detail.
+
+Spandana Sphoorty. The Hyderabad microfinance lender told the stock exchanges on November 2 that about ₹7.80 crore left one of its bank accounts on November 1. The money went to 82 beneficiary accounts.
+
+Telangana. The Times of India reported on November 14 that three NBFCs saw 304 fraudulent transactions worth about ₹18.14 crore between October 19 and November 6, as summarized by RMAI.
+
+Delhi-NCR. The Indian Express, citing senior Delhi Police officers, reported about ₹65 crore diverted from 12 NBFCs over three months, among more than 150 police complaints (FIRs) filed by NBFCs across India. The figures here are as relayed by Medianama.
+
+Arrests have started. On December 13, Delhi Police said it had arrested 41 people in seven cases covering nearly ₹84 crore taken from NBFCs, with about ₹27 crore frozen. In the largest case, ₹41.27 crore reportedly left one NBFC’s bank account in 121 transactions inside three and a half hours on November 16. A day earlier, India’s Central Bureau of Investigation said it had arrested three people over what it called an AI-enabled attack on a fintech it did not name, with losses above ₹26 crore.
+
+The Reserve Bank of India has since asked banks and NBFCs to review the security of their APIs, BW Businessworld reported on November 17.
+
+On November 23, RBI Governor Sanjay Malhotra asked NBFCs to strengthen their cyber defenses, with oversight from their boards and senior management. The same day, the RBI published draft rules for banks on preventive safeguards for electronic banking transactions. They were open for comment until December 14.
+
+One caution. CERT-In has not linked any named incident to Crafty Falcon, and the arrest reports don’t name it either. The pattern in these reports matches the advisory, but that is my reading, not a finding. And on the AI part, the Delhi officer quoted said only that police had ""detected traces of AI,"" and put most of the blame on weak public-facing systems.
+
+What a defender could see before the ₹1 test
+
+The ₹1 payment and the transfers after it are a payments problem. CERT-In's advice there is transaction rules: flag a small payment to a new beneficiary followed by a large one, and add a waiting period for new beneficiaries. That is not network or identity detection, and I won't pretend it is.
+
+The steps before it are different. A defender watching network, identity and cloud activity together would have had things to look at:
+
+a test server opening connections to production systems it has never talked to
+
+a password or token issued for testing being used in production
+
+cloud admin commands run on servers by an account that doesn't normally do that, on a Sunday
+
+a server calling an AI model service, which CERT-In specifically asks firms to monitor
+
+CERT-In's own list includes inspecting traffic between internal systems (east-west traffic) for the same reason. This is the part of the chain Vectra AI works on. Attack Signal Intelligence reads network, identity and cloud activity as one sequence, so a test-to-production hop followed by cloud admin commands shows up as a single attack in progress, before any money moves.
+
+Six things to check this week
+
+The first five come from the advisory. The sixth is the reporting rule.
+
+List every test or staging system that can be reached from the internet, and what it shares with production. Shared passwords, tokens and network routes are the bridge.
+
+Find out who can run remote commands through your cloud provider's management tools, and whether anyone is alerted when they do.
+
+Look at who is watching on weekends and holidays. CERT-In asks for extra staff and lower alert thresholds in those periods.
+
+Ask your payments team whether a ₹1 transfer to a new beneficiary, followed by a large one, would be stopped or delayed.
+
+If you already had an incident, assume they can still get back in. CERT-In asks for full removal checked by forensics, not just restored systems.
+
+Time yourself against the six-hour clock. Financial firms must report an incident to CERT-In within six hours of noticing it, and banks and NBFCs must also report to the RBI through its DAKSH portal within six hours. Could you do both on a Sunday?
+
+The advisory is public and short enough to read in ten minutes. The three detection gaps are walked end to end in the Mind Your Gaps in the Age of AI-Powered Attacks whitepaper.",first-party,1,full
+5e1570c52a32,5e1570c52a32,2026-12-14 00:00 UTC,Vulnerabilities & Patching,Vectra AI,Vectra AI Blog,Vulnerability Management; Server & Workload Protection; AI Security; Endpoint Security,Article,NemesIIS: ARTEX ran full attack chains hours after the first exploit by Lucie Cardiet,https://www.vectra.ai/blog/nemesiis-artex-ran-full-attack-chains-hours-after-the-first-exploit,Bitdefender timed the first ARTEX-style deployment at 4 hours and 25 minutes after the first exploitation,"Microsoft shipped a fix for a web server flaw called NemesIIS on Tuesday, December 8. By Wednesday morning attackers were using it. By Wednesday afternoon, AI agents were doing the follow-up work on the servers that had been hit.
 
 Last month I went through three campaigns where ARTEX was used in real attacks. ARTEX is an open-source framework that runs a penetration test on its own: an operator names a target and a goal, and the agents plan and carry out the steps. This week it showed up again, in the middle of a mass exploitation. Bitdefender timed the first ARTEX-style deployment at 4 hours and 25 minutes after the first exploitation.
 
@@ -185,7 +292,7 @@ Treat one intrusion as several. Bitdefender saw the same servers hit more than o
 
 Watch what the web server connects to. New outbound connections, internal directory queries and cloud credential requests from a web server are the part of this that stays visible after the patch.
 
-I will update this as the reports firm up, especially on whether the stolen keys get used. The three detection gaps are walked end to end in the Mind Your Gaps in the Age of AI-Powered Attacks whitepaper.",first-party,37,full
+I will update this as the reports firm up, especially on whether the stolen keys get used. The three detection gaps are walked end to end in the Mind Your Gaps in the Age of AI-Powered Attacks whitepaper.",first-party,1,full
 6aaea976518b,6aaea976518b,2026-12-09 00:00 UTC,"Attacks, Breaches & Threat Intel",Vectra AI,Vectra AI Blog,AI Security,Article,"The Consolidation Paradox: Why the Era of Autonomous AI Attacks Demands More Innovation, Not Less  by Hitesh Sheth",https://www.vectra.ai/blog/cybersecurity-consolidation-autonomous-ai-attacks,"When an attacker operates through a legitimate identity or exploits the trust between applications, agents and services","The cybersecurity industry is once again in the midst of a wave of consolidation. Large vendors are expanding their portfolios, platforms are getting broader, and the narrative around the benefits of consolidation is becoming increasingly pervasive.
 
 We've seen this movie before.

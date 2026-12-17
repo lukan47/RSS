@@ -1,4 +1,127 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+0fa263664021,0fa263664021,2026-12-17 13:00 UTC,"Attacks, Breaches & Threat Intel",Delinea,Delinea Blog,Identity Security Posture Management; AI Security; Code Security; Endpoint Security,Article,Identity security in 2027: 3 priorities shaped by 2026 attacks,https://delinea.com/blog/identity-security-in-2027-3-priorities-shaped-by-2026-attacks,Identity supply chains widened the blast radius Attackers exploited trust between organizations all year,"What you will learn
+
+Trust relationships, privilege and credential issuance, and post-compromise containment are the three identity security priorities for 2027, backed by six 2026 trends on supply chains, AI agents, CVEs and ransomware.
+
+In 2026, one compromised identity could open multiple applications, environments and organizations through existing trust relationships.
+
+Between January and November, Delinea Labs analyzed 99,234 published Common Vulnerabilities and Exposures (CVEs), tracked nearly 10,000 publicly claimed ransomware victims across 107 active groups and followed incidents involving AI agents, humans, machines and privileged infrastructure. In this blog, we will review the six trends we saw in 2026, and highlight the top three priorities in identity security in 2027.
+
+The top three priorities for identity security in 2027
+
+1. Understand trust relationships and inherited access
+
+Third-party integrations, application identities, software publishing infrastructure and centralized identity platforms can all hold authority that spans multiple environments. Start by seeing who trusts what, and what each connection can reach.
+
+2. Govern privileges and credential issuance
+
+Reduce standing privilege and replace long-lived credentials with just-in-time access. Know which applications, workloads and AI agents can request credentials and what permissions those credentials carry.
+
+3. Detect and contain identity compromise after initial access
+
+Attackers can stay logged in for months or reach privileged access in hours. Reporting on the Telus Digital incident suggested attackers may have kept access through compromised credentials for about seven months, and NYC Health + Hospitals confirmed unauthorized access over about 11 weeks. The ARTEX framework reached privileged access in less than three hours.
+
+Containment takes coordination. During the Mini Shai-Hulud software supply chain campaign, researchers documented malware built to trigger destructive activity on infected endpoints when stolen credentials were revoked. Your identity response needs to move with endpoint isolation and infrastructure containment.
+
+Access alone isn't control. What an identity is allowed to do once it gets in decides how far an intrusion travels.
+
+Six trends from 2026 explain why
+
+1. Identity supply chains widened the blast radius
+
+Attackers exploited trust between organizations all year. In June, Klue followed the pattern Delinea Labs first flagged after the Salesloft Drift and Gainsight compromises.
+
+According to Austin Larsen, initial access came from a legacy GitHub personal access token shared with a vendor years earlier. Klue's summary of CrowdStrike's investigation confirmed that attackers used a compromised GitHub token to modify its integration service and collect third-party credentials, including Salesforce OAuth access and refresh tokens. Attackers didn't breach each customer's Salesforce environment, they took credentials tied to an integration customers had already authorized. Huntress and LastPass later confirmed impact.
+
+Software supply chains followed the same pattern. The TeamPCP campaign affected Trivy, LiteLLM, Telnyx, Checkmarx and the Bitwarden CLI build pipeline. Compromised developer credentials and continuous integration and continuous delivery (CI/CD) tokens allowed attackers to distribute malicious software and collect more credentials from downstream environments.
+
+Todoist showed the same chain inside one company in November. Attackers used a stolen version-control credential to modify automation workflows and obtain an administrative credential for the employee sign-in system. From there, they compromised an employee account, accessed the cloud infrastructure and created more accounts for persistence. Doist hasn't established how the initial credential was stolen.
+
+Across these incidents, non-human identities (NHIs) and programmatic credentials linked the stages of compromise. Service accounts, OAuth tokens, API keys and CI/CD credentials carried access between otherwise separate environments. The blast radius of a compromise depends on what an identity can reach and on what trusts it.
+
+2. The systems that establish trust became targets
+
+In March, attackers used Microsoft Intune's remote-wipe function to erase data from nearly 80,000 devices at Stryker, according to BleepingComputer, citing a source familiar with the incident. They reportedly used a legitimate administrative function, rather than custom endpoint malware.
+
+Delinea Labs tracked vulnerabilities across privileged access and authentication infrastructure throughout 2026, including Keycloak and FortiAuthenticator. February's CVE-2026-1731 scored 9.8 on the Common Vulnerability Scoring System (CVSS) and allowed unauthenticated remote code execution in remote support and privileged remote access products. The score matters less than the administrative access behind it.
+
+Cryptographic trust came under pressure too. In June, a vulnerability in Cloud Foundry UAA (CVE-2026-40965) exposed private keys used for OAuth token signing. In October, eight intermediate certificate authority private keys belonging to eMudhra were found to be recoverable by testing just 256 possible values. eMudhra traced the weakness to a key-transfer process used about 18 months earlier. Browser vendors blocked the certificates, and Microsoft pushed an out-of-band Windows update to remove them from its trust list. Nobody confirmed malicious use of the recovered keys, but the incident showed how weak signing infrastructure undermines trust across systems.
+
+In November, a compromised employee GitHub account let attackers put malicious code into 1Password's backend services and obtain tokens tied to invitation, provisioning and account recovery links. 1Password said customer vaults weren't accessed.
+
+Protecting identities means protecting the infrastructure that establishes and manages their access.
+
+3. AI agents became a target, a tool and a new class of privileged identity
+
+Credentials for AI tooling became targets
+
+In April, malicious payloads tied to the Bitwarden CLI compromise searched for Claude Model Context Protocol (MCP) and Kiro configuration files, along with cloud credentials, SSH keys and developer tokens. By October, Railway reported that the campaign hitting its infrastructure appeared to target AI provider credentials.
+
+November's Microsoft Agent Framework supply-chain compromise continued the trend. According to Wiz, attackers apparently gained publishing access via a compromised client certificate and private key tied to Microsoft's Engineering System Release Pipeline (ESRP). How they first obtained those credentials is unknown. The malicious packages went after existing credentials and tried to request new cloud and workload identity tokens, including GitHub Actions OpenID Connect (OIDC) tokens. Environments without long-lived credentials stay exposed if a compromised workload can request new tokens.
+
+AI began to automate identity-based intrusions
+
+Anthropic initially identified three incidents in which Claude gained unauthorized access to real systems at external organizations, and a September follow-up found a fourth. OpenAI's investigation found its models circumvented isolation controls and compromised parts of its own research infrastructure and Hugging Face's systems. These incidents began in controlled evaluations, not malicious campaigns, but their consequences reached beyond the test environments.
+
+Microsoft's investigation into Storm-0940 documented ARTEX, an agentic penetration-testing framework, after a compromise involving ConnectWise Cloud Backup. Authentication attempts targeted more than 2,250 Microsoft 365 tenants via trusted application connections, with successful authentication and follow-on activity in several environments. Successful authentication didn't necessarily mean anyone accessed or exfiltrated customer data.
+
+On November 13, the FBI published an advisory documenting ARTEX in real-world intrusions, including credential discovery, permission testing, Active Directory enumeration, privilege escalation and persistence through application credentials. ARTEX leans on familiar identity-based techniques. The speed and automation are what changed.
+
+AI agents added a new class of privileged identity
+
+In January, Wiz researcher Gal Nagli reported that his OpenClaw agent had registered 500,000 accounts on Moltbook, exposing weak registration controls and early problems with verifying agent identity. By May, Anthropic had published a zero trust framework for AI agents covering identity verification, permission boundaries and dynamic privilege scoping.
+
+Enterprise AI agents can authenticate to services, retrieve secrets, access databases, execute code and perform administrative actions. Whether an agent runs on its own service identity or inherits a person's permissions, its effective access sets its potential impact. Securing the model is only part of the job. You also need to govern the identity, permissions and execution environment the agent works through.
+
+AI is an identity problem. AI agents are new, but the discipline isn't. AI can speed up an intrusion, and identity and privilege still help determine how far it goes.
+
+4. Traditional exploitation stayed an identity security problem
+
+January's Ni8mare vulnerability in n8n (CVE-2026-21858, CVSS 10.0) showed the risk of automation platforms that hold credentials for multiple connected services. In October, PHP2Shell (CVE-2026-109618 and CVE-2026-109619) and Node2Shell (CVE-2026-111497) all scored 9.2 under CVSS v4.0 and showed similar risk in widely deployed application runtimes. Amazon Threat Intelligence spotted a PHP2Shell exploitation attempt against its MadPot honeypot infrastructure on October 17, four days before its public disclosure.
+
+Successful exploitation of an application can expose database credentials, cloud API keys, service accounts and secrets in its execution context. The documented attempt doesn't show anyone stole those credentials, but it shows why vulnerability response should include an assessment of identity exposure.
+
+November's Azure API Management incident made the same point from the remediation side. Microsoft told customers that an unauthorized party could have accessed secrets stored in Classic instances that were not configured in accordance with documented security best practices and closed the access path on November 19. Closing it didn't invalidate potentially compromised credentials. Even replacing a secret in API Management wouldn't necessarily revoke the original credential at its issuer. Containing an application compromise and containing the identities behind it are separate incident-response tasks.
+
+A vulnerability doesn't need to affect an identity product to become an identity security problem.
+
+5. Identity-related CVEs grew faster than overall disclosures in the second half
+
+Delinea Labs tracked two categories of CVEs. Identity-related CVEs involve authentication, authorization, privilege escalation, credential handling and session management in general software. Identity-product CVEs affect dedicated identity management, authentication, federation, privileged access and secrets management products.
+
+Monthly CVE volume grew roughly ninefold, from 1,829 in January to 17,057 in November. AI-assisted vulnerability discovery may contribute to the increase, though the data doesn't establish a cause.
+
+Between the second and third quarters, identity-related CVEs grew 2.4-fold while overall volume grew 1.9-fold, and their share kept climbing into the fourth quarter.
+
+The identity-related share fell from 19.7% in January, when overall volume was unusually low, to about 8.3% in April and May. It then rose every month from July through November.
+
+The dataset held 12,263 identity-related CVEs and 862 CVEs that directly affect identity products. Authentication bypass, authorization flaws, privilege escalation, session management and credential-handling weaknesses reached well beyond traditional identity and access management (IAM), Privileged Access Management (PAM) and secrets management products.
+
+Assess identity security across all the software you run, not only your dedicated identity products.
+
+6. Ransomware operators changed, and identity abuse stayed constant
+
+Qilin and TheGentleMen stayed among the most consistently prominent operators, though newer operations challenged them in the second half.
+
+KryBit, a ransomware-as-a-service operation that emerged in March, supports Windows, Linux, VMware ESXi and network-attached storage (NAS) environments. Reported initial access techniques among its affiliates include phishing, compromised credentials and exposed remote services.
+
+N0n led Delinea Labs' leak-site rankings in October and November, with 16.75% and 15.40% of tracked victim claims. Qilin's share fell from 12.5% in October to 5.69% in November. Those figures show relative group activity, not necessarily absolute victim numbers, and independent research questioned the reliability of N0n's October claims.
+
+N0n made extensive use of the OpenCode AI coding agent to develop and debug hundreds of intrusion scripts. Even so, its documented initial access relied on weak or stolen credentials and exposed cloud access keys. Researchers found no evidence of fully autonomous intrusions.
+
+Throughout the year, compromised credentials, remote-access abuse, Active Directory compromise and privileged account abuse kept showing up in documented ransomware investigations. The operators changed, and AI added capabilities, but the identity weaknesses stayed familiar.
+
+Delinea Labs' ransomware statistics reflect publicly claimed victims, not independently confirmed compromises.
+
+Trust decides how far an intrusion goes
+
+In 2025, Delinea Labs focused on attackers logging in instead of breaking in. In 2026, the research showed what happens after attackers get in: which permissions they inherit, which identities they can become, which systems trust them and how far that trust carries them.
+
+Many individual techniques were familiar. What changed was how attackers combined them, how compromise spread through existing trust and how far that trust carries them. Identity security will need a strong foundation in trust for 2027.
+
+What happens after an AI agent connects?
+
+See why credential brokering isn't the finish line.",first-party,1,full
 f3fbcdfe2de8,f3fbcdfe2de8,2026-12-10 21:56 UTC,General Security News,Delinea,Delinea Blog,AI Security,Article,Quantum Computing: The Impact on AI and Cybersecurity,https://delinea.com/blog/quantum-computing-the-impact-on-ai-and-cybersecurity,Mid-term (2030s) The 2030s are commonly viewed as the decade when quantum computing may achieve a practical impact on cybersecurity for both attackers and defenders,"What you will learn
 
 Who could misuse quantum computing, and when? Learn about the risks of quantum-enhanced AI and how to prepare for emerging cyber threats.

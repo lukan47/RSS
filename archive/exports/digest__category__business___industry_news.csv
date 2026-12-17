@@ -1,5 +1,191 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
-f4bc377014e5,f4bc377014e5,2026-12-17 08:05 UTC,Business & Industry News,SentinelOne,SentinelOne Blog,AI Security,Article,SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses,https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/,"As AI-driven attacks become the norm, human-only workflows struggle to keep pace","Defending against AI-driven threats requires autonomy. Yet, building systems that operate reliably in production takes more than isolated engineering–it requires real-world research and deep partnership.
+d263722dd4d7,d263722dd4d7,2026-12-17 12:30 UTC,Business & Industry News,Tenable,Tenable Blog,AI Security,Article,Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards,https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners,"Each fix gets a composite score from exposure, exploitation, Vulnerability Priority Rating (VPR), asset criticality, attack-path position, and blast radius, then lands in a “Fix...","Discover how the winning open-source AI agents, skills, and MCP servers of the inaugural Agentic Cyber Awards can help your team codify security expertise, empower AI to reason across your security data, and orchestrate multi-step agentic workflows end-to-end.
+
+Key takeaways
+
+The Agentic Cyber Awards celebrate the security pros building open-source AI tools. The inaugural awards recognize four open-source AI builds, one community champion and one industry partner advancing collective cyber defense.
+
+Match the winning AI agents, skills, and MCP servers to your security workflows today. Use agents to orchestrate multi-step tasks, skills to codify repeatable security expertise and MCP servers to connect AI to the tools and data they need.
+
+Practitioner-led AI innovation will become a cybersecurity advantage in 2027. Security teams that embrace a builder’s mindset and empower practitioners to develop and continuously improve their agentic AI tooling will likely be better positioned to counter emerging threats and maximize the value of their existing security investments into next year and beyond.
+
+From frontier AI to frontline cyber defense
+
+In 2026, a clear trend developed in which security practitioners went from simply adopting AI to building it. Threat hunters developed their own agents. Detection engineers turned runbooks into reusable skills. And by sharing their work, they made one team's innovation available to the entire global security community.
+
+That’s what we witnessed in the CyberAgents Exchange, the first open-source, vendor-agnostic registry for cybersecurity AI agents, skills, Model Context Protocol (MCP) servers, and multi-agent playbooks. Since its launch on August 4, 2026, the CyberAgents Exchange, powered by Tenable, has grown to more than 150 listings built by over 100 contributors.
+
+Today, we recognize six winners of the inaugural Agentic Cyber Awards: the AI builds, practitioners, and partners advancing collective defense through open-source AI innovation.
+
+Six awards celebrating open-source AI innovators in cybersecurity
+
+Building an agentic AI tool that solves a real security problem takes ingenuity. Sharing it to the global security community opens up opportunities to showcase its builder’s expertise, collaborate with peers, and discover new ways to extend its capabilities. Across six award categories, we’re celebrating the practitioners and partners whose open-source innovations are helping to advance cybersecurity.
+
+We automatically considered every eligible listing published by December 4, 2026, looking for original, technically sound, and reliable innovations that solve real-world security challenges, deliver business value, and advance collective defense. Community nominations helped guide our review. Tenable made the final selections. Visit the Agentic Cyber Awards page for more details on our judging criteria.
+
+Now, let’s meet this year’s winners, celebrate what makes their contributions stand out, and explore how you can make the most of their work.
+
+Agent of the Year: Exception Guardian CLI
+
+Built by Narasimha Tiruveedula (@Alien0ne) and Ilakkiya Vijayakumar | Pull request #235
+
+The problem: Risk exceptions for vulnerabilities, misconfigurations, and other findings are usually made once and never revisited. But risk changes. For example, among all of the CVEs that CISA added to its KEV catalog between November 2, 2025 and November 2, 2026, 56% appeared low risk just three months before their inclusion in the catalog — low enough to potentially warrant a risk exception. But an exception that made sense then when it was deemed low risk turns into a serious risk exposure once known to have been exploited in the wild.
+
+What it does: The CLI re-grades every Tenable risk exception against CISA KEV, EPSS, and asset exposure data, then recommends “revoke,” “review,” or “OK,” backed by evidence from when the exception was accepted and from today. Its grades come from tested code rather than an AI model, so the same input always produces the same result. For each revocation, it tests Sigma detection rules, converts them into security information and event management (SIEM) queries, and writes an approval plan. On a real Tenable lab, it flagged seven of 324 exceptions for revocation.
+
+How best to use it: Run the CLI through the Exception Guardian playbook on the CyberAgents Exchange, which chains it with two AI components and a human checkpoint:
+
+Exception Guardian CLI reads your exceptions, grades each one, tests the detections, and writes the approval plan.
+
+Claude Code runs the Exception Guardian CLI, explains the evidence behind each grade, and drafts Sigma rules wherever SigmaHQ has no rule for the CVE, none that converts to a query for your SIEM, or none that catches the attack.
+
+SOC-Hunter uses the generated hunt briefs to look for signs of attack during the time each CVE was treated as a risk exception.
+
+A human approver must confirm each Tenable rule change, one at a time, in their own terminal.
+
+Results and where to start: Exception Guardian took first place at Tenable’s SWARM Global agentic AI build event. The workflow is built to be trusted: it doesn’t change anything in Tenable unless a person approves the action. A red team launched 21 attacks on its guardrails, including 14 prompt injections hidden in the data, but achieved zero breaches.
+
+Skill of the Year: Tabletop GM
+
+Built by Eric Shin (@eshin087) | Pull request #232
+
+The problem: A tabletop exercise is one of the best ways to find the gaps in an incident response plan. But a generic scenario only tests a generic plan. Building a realistic exercise that reflects your own environment is slow work that teams often hand to outside consultants.
+
+What it does: Tabletop GM builds the scenario from your Tenable findings, including the entry point, the pivot, and the crown jewel. It applies the breach notification deadlines that cover your organization, such as those in HIPAA, state breach laws, and GDPR, and tests the procedures in your incident response plan. Claude presents each inject, reacts to the team’s decisions, plays the CEO, the regulator, and the press when discussion stalls, and logs every decision. The team then gets a scored after-action report and an executive summary in minutes.
+
+How best to use it: Run the /tabletop command in Claude Code and put the chat on a projector. In a short intake, you choose your industry pack, a 30-, 60-, or 90-minute length, and the severity of the simulated incident. A chosen person must approve the outline of the exercise, including each inject and the decision it forces, before anything runs. For a facilitator-led session, it can instead build a projector deck, facilitator guide, participant handouts, and a decision tracker.
+
+Results and where to start: Tabletop GM placed second at SWARM Global, and we estimate it saves 20 to 40 hours compared with an exercise designed by an outside consultant. Its facts, deadlines, and scores come from a deterministic engine covered by 132 automated tests, and it ships with 10 industry packs that tailor the roles, notifications, and deadlines to your sector. The healthcare pack, for example, brings in a privacy officer and HIPAA’s 60-day limit for notifying patients, while the banking pack applies the 36-hour limit for notifying federal regulators. Start with the bundled sample exercise, which runs on synthetic data with no API key, then build your first exercise from your own data.
+
+MCP Server of the Year: Chokepoint Finder MCP Server
+
+Built by Tarek Houni (@tarhou), Zane Killingsworth, and Abdellatif Jouibli | Pull request #111
+
+The problem: Most vulnerability tools rank findings one at a time, but that’s rarely how fixes happen. One patch rolled out across every affected device, one rebuilt base image, or one closed security group can retire hundreds of findings at once.
+
+What it does: Chokepoint Finder MCP Server groups findings by the fix they share, then prescribes the shortest list of actions that removes the most risk, each with change-request text for Jira or ServiceNow. Before a fix goes ahead, it checks the affected assets for serious endpoint detection and response (EDR) alerts in the past 24 hours, change freezes, and blast radius, and holds the change if that evidence is missing or stale. Afterward, it re-queries the source of truth, such as your Tenable instance, to prove which findings were retired.
+
+How best to use it: Connect the server to Claude Code or Claude Desktop and run it through the Chokepoint Remediation Playbook, an eight-stage remediation chain that pairs it with these components:
+
+Chokepoint Finder Agent carries the loop end-to-end, collapsing findings into shared fixes and ranking them, with no write tools of its own.
+
+Chokepoint Finder MCP Server provides the typed tools for ingesting, ranking, pre-flight checks, plan hashing, and verification.
+
+Community MCP Server for Tenable collects findings and asset context read-only, and runs the rescan that verification compares against.
+
+AWS MCP Server collects cloud posture read-only and carries out approved cloud changes under your own credentials.
+
+A human approver signs off before every external change, from the fix itself to opening a ticket or launching a verification scan.
+
+Results and where to start: Team Vauban won first place with this build at Tenable’s first SWARM event, held at Black Hat USA 2026. Its Tenable and AWS collectors are read-only, and its test suite enforces its safety checks. Start with the built-in demo, which runs the full workflow on a simulated environment with no credentials, so your team can see exactly how it works before connecting real data.
+
+Hexa AI-Powered Build of the Year: Remediation Priority & Impact Agent
+
+Built by Sean Jennings (@smjennings) | Pull request #16
+
+The problem: Every vulnerability management team starts the day with the same question: what should I fix today? Severity scores alone can’t answer it, because they don’t show which flaws attackers are actually exploiting or which assets sit on an attack path.
+
+What it does: Remediation Priority & Impact Agent pulls live data from the Tenable One Exposure Management Platform, confirms which vulnerabilities are being exploited in the wild, and maps each one to MITRE ATT&CK tactics. It uses Tenable’s Attack Path Analysis to flag assets on real attack paths. Each fix gets a composite score from exposure, exploitation, Vulnerability Priority Rating (VPR), asset criticality, attack-path position, and blast radius, then lands in a “Fix First, Next, and Soon” plan with Tenable’s exact remediation steps.
+
+How best to use it: Run the /fix-today command in Claude Code with the Tenable Hexa AI MCP server connected. Review the briefing and its interactive dashboard, with a priority table, MITRE ATT&CK heatmap, and risk-reduction forecast, then ask for ready-to-paste change tickets for the hosts at the top of the list.
+
+Results and where to start: We estimate it saves two to three hours of patch planning each week. It’s also the only one of the four winning builds with the CyberAgents Exchange AI Inspector “vetted” tag, the Exchange’s highest level of security review. It shows what Tenable Hexa AI makes possible: an agent that pinpoints highly efficient patching practices. Start by running /fix-today against your own Tenable One data and comparing its Fix First list with your current patch queue.
+
+Community Champion of the Year: Terry Richards
+
+Winner: Terry Richards (@Agent9AI) | Builds: KeenDreams Security Memory (Pull request #189) and Exposure Radio (Pull request #236)
+
+Terry Richards, founder of Agent9, is an independent builder with no commercial tie to Tenable. His work shows how far the Exchange reaches beyond Tenable’s own customers, with two published Exchange listings to date that take on very different problems for security teams:
+
+His first contribution, KeenDreams Security Memory, gives security agents a shared memory of what the team already knows, such as which hosts a CVE affects and who accepted the risk. Agents propose these facts from scan results, tickets, and chat logs. Every fact cites its evidence, and by default a person must confirm it, so text an attacker plants in a scan or ticket can’t quietly become trusted. It also connects to the Tenable Hexa AI MCP server, so an agent triaging a finding can see whether the team already accepted, dismissed, or fixed it.
+
+His second contribution, Exposure Radio, turns the changes between two Tenable scans into a radio-style briefing for small IT teams that don’t hold a security standup. It’s a computer-voiced audio show the team can play while it works: two synthetic hosts walk through what to fix first, what’s new, and which fixes a rescan confirmed, between segments of security news, weather, and music. Every spoken fact is checked against the scan evidence before it airs. It earned an honorable mention at SWARM Global.
+
+Terry keeps improving his work in the open. Continuously shipping updates to KeenDreams since listing it, with more updates than any other solo builder on the Exchange, and he regularly joins our Exchange Hours, our weekly open Discord call for questions, demos, and ideas. To see his work in action, start with Exposure Radio’s pre-rendered sample hour, a full show built from made-up Tenable scan data. You can play it on your own computer without a Tenable account or any API keys.
+
+Partner of the Year: SentinelOne
+
+Winner: SentinelOne | Pull request #77
+
+The 2026 Agentic Cyber Award for Partner of the Year goes to SentinelOne. A founding member of the CyberAgents Exchange, SentinelOne brought its security operations expertise to the community through three distinct contributions:
+
+SentinelOne AI Analyst: Claude Skills — a collection of skills and bundled MCP servers supporting threat hunting, alert triage, detection development, and other SOC workflows.
+
+Purple AI MCP Server — a read-only integration that makes Singularity Platform data accessible to natural-language and PowerQuery-driven workflows.
+
+SentinelOne MCP Server — a zero-dependency server connecting agentic workflows to the SentinelOne Management Console, Singularity Data Lake, and other platform capabilities.
+
+Together, these contributions give practitioners a foundation for building agentic SOC workflows that query security data, investigate alerts, hunt threats, and develop detections. By sharing these capabilities on the Exchange, SentinelOne is helping security teams get more from their existing security stacks and empowering them to build entire fleets of open-source, agentic AI tools. That’s the kind of cross-industry collaboration the Exchange was created to encourage.
+
+“In cybersecurity today, it’s possible for one team’s breakthrough to become every defender’s advantage. The CyberAgents Exchange and its growing community of security builders make that possible by enabling everyone in security to enhance one another’s innovations. At SentinelOne, we’re proud to be a founding member of the CyberAgents Exchange and honored to be the first winner of the Agentic Cyber Award for Partner of the Year. Together, we’re harnessing the power of open-source innovation and agentic AI to strengthen our collective defense.” — Melissa K. Smith, SVP, Global Strategic Partnerships & Initiatives, SentinelOne
+
+Move from agentic AI experimentation to operational reality
+
+This year’s winners show what’s possible when security practitioners and technology partners build in the open. Here’s how to build on their innovations and turn them into repeatable capabilities for your own security team:
+
+Build a reusable AI harness: Give your chosen AI models shared context about your security stack, asset and identity mappings, business priorities, runbooks, and approval policies. This makes it easier to integrate compatible agents, skills, and MCP servers without rebuilding context for every workflow.
+
+Create self-improving feedback loops: Continuously incorporate analyst feedback and lessons learned so new runs inform the next. SOC Hunter, for example, records analyst-confirmed false-positive patterns and their rationale, then flags similar findings in future hunts for analyst review rather than automatically dismissing them.
+
+Expand your agentic AI toolkit: Search and filter CyberAgents Exchange listings by the security technologies you already use and the workflows you want to automate. Look for complementary agents, skills, MCP servers, and playbooks that extend the winning builds or address other operational gaps.
+
+Expand your network and build AI with your peers: Join our Discord and attend weekly Exchange Hours to connect with contributors, get feedback on your builds, and find collaborators tackling similar security challenges. To keep up with what the community is building, subscribe to our Weekly Digest.
+
+In 2027, the competitive edge flips to the builders
+
+If 2026 was the year that security practitioners became AI builders, 2027 will be the year they overcome attackers’ head start in AI. Security teams will move beyond ad-hoc experimentation and establish repeatable processes to evaluate, adapt, and deploy open-source AI agents, skills, and MCP servers across their organizations at scale.
+
+As a result, the most successful security leaders in 2027 will foster a builder’s mindset across their teams, properly allocating the necessary time, resources, and guardrails to make continuous, agentic AI innovation part of the job, not a mere side project. The faster defenders turn shared innovations into operational capabilities, the sooner we tip the balance in our favor.
+
+Build in the open. Defend together.
+
+Tomorrow's best defenders will be builders. This year's winners already are. The annual Agentic Cyber Awards celebrates every builder and the open-source community amplifying their impact.
+
+Congratulations again to the 2026 Agentic Cyber Award winners and to every builder making the CyberAgents Exchange stronger. If you’ve built something that could help another defender, share it. The next breakthrough in collective defense might already be sitting in your repository.
+
+Browse the winning builds on the CyberAgents Exchange
+
+Learn more
+
+Read how the Agentic Cyber Awards work
+
+Join the CyberAgents Exchange Discord
+
+Browse the CyberAgents Exchange",first-party,1,full
+43b75acfd4ac,43b75acfd4ac,2026-12-17 16:04 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,"Accenture Revenue Rises on Continued AI, Cybersecurity Demand",https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGR2UGpvMVRGR3FsaUNzblk4dC1CblFUX2pvWEpjQW12Wnl2c01hQ0VkbjA3bmM5bkZEOEtVR3lFN3pfTHVOWGJCT0FfZUNQbmR5SVB5WENBY21oeVBoaEtOekhRZE1RZE91Q2FvcGFjU0RlVzFJdHRFMWhmRWJ6YzVuVVRxVm9sS09jQ2VFaDVOeHpOVG1oWjcwWQ?oc=5,,,aggregator,0,none
+61455fe349f6,61455fe349f6,2026-12-17 14:00 UTC,Business & Industry News,Bitdefender,Help Net Security,AI Security; File Security,Article,Rein Security partners with E2B to bring runtime protection to sandboxed AI agents,https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/,"” Rein is available now as a template within E2B, and teams can get started by launching a sandbox from the Rein template","Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent security.
+
+Approval at deployment, however, settles only part of the risk. The harder question is what that agent does once it is live, and whether anything is watching closely enough to notice when it stops behaving as intended.
+
+Rein Security, which provides runtime security for AI agents, has partnered with E2B to address that question, and Rein is now available as an E2B sandbox template. E2B gives AI agents a full, isolated computer where they can run code, use tools and call application programming interfaces (APIs).
+
+With the new template, Rein runs inside that same sandbox as a sidecar, a companion component that operates right next to the agent. From there, it learns how the agent normally behaves, then detects and blocks anything that breaks from that pattern in real time, even when the agent has legitimate permissions.
+
+Why containment and visibility are not the same thing
+
+A sandbox works much like a secure room. It limits where an agent can go and what it can reach, but on its own, it cannot report on what happens inside. Matan Bar Efrat, co-founder and CEO of Rein, put the gap plainly. “Sandboxes give agents a safe place to run. They can’t tell you what the agent is actually doing once it’s in there,” he said. “Agents with legitimate permissions can still be manipulated, drift from their purpose, or find a way out.”
+
+That point about legitimate permissions is central. Permissions define what an agent is allowed to do, but they say little about whether a specific action makes sense in the moment. An agent that has been manipulated or has drifted from its task can stay within its granted boundaries while still acting out of character, and that is the kind of behavior Rein is designed to catch.
+
+How Rein secures AI agents inside an E2B sandbox
+
+Rein works in three stages. First, it discovers every sandboxed agent running in an organization’s environment. Next, it learns how each agent behaves and sets a baseline, essentially a profile of that agent’s normal activity. Finally, it detects and blocks anything that breaks from that baseline in real time, regardless of whether the agent technically had permission to act.
+
+Because Rein runs as a sidecar inside the E2B sandbox, protection sits right alongside the agent it is watching. For teams building on E2B, adopting it comes down to a single template, and every sandbox launched from that template ships with runtime security built in from the moment an agent starts running.
+
+A clear division of labor between E2B and Rein
+
+The partnership splits responsibilities cleanly. E2B handles isolation, giving each agent a contained computer of its own and producing agents a security team can approve. Rein handles what comes after, watching those agents as they operate and stepping in when their behavior breaks from the norm.
+
+Bar Efrat sees this as removing a familiar trade-off. “Our partnership with E2B means teams no longer have to choose between moving fast and staying protected,” he said. “One template, and every sandbox ships with agentic security built in from day one.”
+
+What the Rein template means for security leaders
+
+For chief information security officers (CISOs) and security architects, the appeal lies in continuity between approval and ongoing protection. The Rein template on E2B pairs the isolation that supports sign-off at deployment with monitoring that carries into day-to-day operation. That covers the situations a sandbox cannot address alone: an agent that is manipulated, one that drifts from its purpose, or one that tries to escape its own sandbox.
+
+Bar Efrat summed up the relationship between the two companies in two sentences. “E2B gets you agents your security team can approve,” he said. “Rein keeps them protected once they’re out in the real world.” Rein is available now as a template within E2B, and teams can get started by launching a sandbox from the Rein template.",press,1,full
+919115aeffc5,919115aeffc5,2026-12-17 09:00 UTC,Business & Industry News,Palo Alto Networks,Palo Alto IR News,AI Security,Article,Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise,https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-clutch-security-discover-and-secure,"Native integration into Prisma AIRS™ will uncover shadow AI, map the intersection of agents and non-human identities and enable real-time protection SANTA CLARA, Calif","Native integration into Prisma AIRS™ will uncover shadow AI, map the intersection of agents and non-human identities and enable real-time protection SANTA CLARA, Calif., Dec. 17, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today its",first-party,1,excerpt
+f4bc377014e5,f4bc377014e5,2026-12-17 13:00 UTC,Business & Industry News,SentinelOne,SentinelOne Blog,AI Security,Article,SentinelOne Partners with CMU CyLab to Bring Cyber Autonomy to Modern Defenses,https://www.sentinelone.com/blog/sentinelone-partners-with-cmu-cylab-to-bring-cyber-autonomy-to-modern-defenses/,"As AI-driven attacks become the norm, human-only workflows struggle to keep pace","Defending against AI-driven threats requires autonomy. Yet, building systems that operate reliably in production takes more than isolated engineering–it requires real-world research and deep partnership.
 
 At SentinelOne®, we are collaborating with Carnegie Mellon University (CMU) as a strategic partner and founding sponsor of CyLab’s Cyber Autonomy Initiative, bringing our experience and DNA in autonomous AI-powered security to this collaborative research effort. Our goal is straightforward: establish the scientific and practical foundations for the next generation of autonomous cyber defense.
 
@@ -71,7 +257,6 @@ Irregular drew attention earlier this year after frontier models from several AI
 44bb509f8d7c,44bb509f8d7c,2026-12-16 21:05 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,Accenture’s Big Bet on Cybersecurity Faces an Earnings Test,https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHRFaEpnRmJHNTBJQ1kwbDJRYlYyak14Nm5Kck1YblNLVTBEV1ZVMUEtRGpERjVRV0tjdUxyWU9TNXFraHlVWlFEaXg0aWV4bVV4cVlSbTh0QTlSb3JHTEVIZDdNM004UXlDX1EyOFpxVndGV0MtN0NsN2YtWWI5eG5abGFjbDZkekdjaWtNTVExNkU?oc=5,,,aggregator,0,none
 f93643e34591,505dea7a259a,2026-12-16 15:40 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings,https://news.google.com/rss/articles/CBMiygFBVV95cUxPbm1YcEd5dWtXWXg3NDlfbUlwNDE4TU12aTZlRERXQnNQQThoaEp3UEExcGlWLXlhZFNSbFJseDJxX0x4NW5zTW5MZVo2MHpNSndPZDhySFBGYVNBZTRkWWVZcFloUTdOdU5mRDNWUWFxR3BYNFdnV1dIUjl5RVY3Tl9VVG90RHRzNTcyblVjQ0kwSVJDc1QxYVVnTEN2OFJON0FDWjFLUjZ3T2VzR0J6cFZ3bjc5RUc5NS02bkh1d0M4LWM1RlJEU21R?oc=5,,,aggregator,0,none
 505dea7a259a,505dea7a259a,2026-12-16 15:40 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings,https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWjI2ZFlaQ0pFOHNMN3lGMDg1NDItS2ZlVkdPN0dJU2tON3I2TEVNYlphYlc5NXFiNWdjQ1lHaEdzYl9pYmdVbTU2YUc3THZwTXhMTUxFT19PYXpSZXkwZC1LaGF0anJaM0J6YnpVOHpxN3dFUTdJbEN5Z001aHlZSmZxNE9NOXhiMmt6XzZfdDlMbUllTWIwTkEtMGgyQ2JBSDZOalFHSmo3Sm1OY2tVNnBmTWF1bmtGdmhFNVIxb3V2cjRWMUVPay1JRXhILURURmZWLU1xSldCb0RKRkE?oc=5,,,aggregator,0,none
-2d32b09982a5,2d32b09982a5,2026-12-16 14:26 UTC,Business & Industry News,Accenture,Google News: Accenture,N/A,Article,Accenture acquires Japanese cybersecurity player,https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUlEY2hfMTAzRHZTSDdVRFM1Mlh5akljay1wM0xpaVMyQnNodGlQWU5zRGFWbUwzdjRMQVhvYTZzLVVZZHhDU0xReEVEalB5dTZMeTd1Wm55SHlNRE1zbUgyOUxkRE92dWV5SDdya21mbk9fQWRjb0hhWTlOR3E5UUFBcHE3WVpWWFNHZ055VDVxUVphb29YeVkwcG1UYmY5bEJuUkxpM3gtUWpRbk5NLXBHRUR6bDhhQ2N4d3g1Y0lZSUFP?oc=5,,,aggregator,0,none
 20d8d7a30d0e,20d8d7a30d0e,2026-12-16 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,AI Security,Article,Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness,https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are,"With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE,...","With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a global cybersecurity leader driving the",first-party,1,excerpt
 689f41691552,689f41691552,2026-12-16 13:00 UTC,Business & Industry News,,SecurityWeek,AI Security; Data Security Posture Management; Threat and Exposure Management,Article,$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion,https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/,"Cyera also announced on Wednesday that Tom Schmit has joined the company as president, being tasked with leading sales, customer success, revenue operations, and partnerships","Data security company Cyera announced Wednesday that it raised $1 billion in a Series H funding round, bringing the company’s valuation to $20 billion.
 
@@ -202,8 +387,7 @@ Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of 
 9bc38be7feca,9bc38be7feca,2026-12-10 14:53 UTC,Business & Industry News,Optiv,Google News: Optiv,N/A,Article,Optiv consulting unit rebrands as Vobis ARC following acquisition,https://news.google.com/rss/articles/CBMingFBVV95cUxNbkhrUkFVQUVzakRGaTE0SWdweUtLSlczZEhtTUZYMFZXM3o5aEd2UkhJTk9mX0pQcGNUcndHSkJzbzctWXNxUnVHT1o5cHB1SVVIQUpRMEZIWXQ1eGRWUVZMWndtdk1tYzR6VG9aWWpKekRZbVAxb0h4aHRjZGotR3lsZ0NqYzBtU1VWQjgwcTlMNDBaLUVnODFES25LZw?oc=5,,,aggregator,0,none
 10154e9c0e19,c39c0780c76b,2026-12-10 12:12 UTC,Business & Industry News,NCC Group,Google News: NCC Group,N/A,Article,NCC Group H2 Earnings Call Highlights,https://news.google.com/rss/articles/CBMinwFBVV95cUxNVDBVam5OM19UM3k2THdIRFhzcDhIeHRrWWdZVWw0RmFrbmNoSl9HckhZc0ZpdE9aQzJiOGVKcTB5TmpiNzVtQTkzQ1gtbUhfbWd0SjhXNzBsWExfRE5uYjRqa2FMcHJlbUxQaUZKczBqcFlzdU94VkgzYm8ydEd2MjF4U2t1S2lRaVZpSl9QOEM1S1VpS0J5cEFSb1N3djQ?oc=5,,,aggregator,0,none
 5540a8653e09,c39c0780c76b,2026-12-10 12:12 UTC,Business & Industry News,NCC Group,Google News: NCC Group,N/A,Article,NCC Group H2 Earnings Call Highlights,https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEttdmtrdzRveUNybEZKTmZaUUwwdnFrMGlWYjltaEN1QWpreUJNUGtsTDhaQmc3QXVjRmdBZEZSSUoydi00UUVJVHkzM2VMNjVvblZVeUdUZm5TcnBRcTM4cDUwNGk5OERTZURMakk5VThDVW5KeUpEV001N2hxcmI0eEgyXzZReUgwTXFGLWlCc1UtcHc?oc=5,,,aggregator,0,none
-85cfe9579c11,85cfe9579c11,2026-12-10 11:33 UTC,Business & Industry News,NCC Group,Google News: NCC Group,N/A,Article,NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26,https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5,,,aggregator,0,none
-de6d3675ba48,dbc5b498cc86,2026-12-10 10:22 UTC,Business & Industry News,NCC Group,Google News: NCC Group,N/A,Article,Earnings call transcript: NCC Group posts FY 2026 turnaround as shares sink 18.8%,https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMllTM0dvV3hGR2h6U0JWektKWGlhRTVhM0FhMVd0RGQ4X01oREczZzdqS0VpbEp0Y1A4YVFwRzBVVFdoejdwWWVBU2RZRmcyX3VqZ09EWDdxQXBFRExoa3E0SllPbF9XUGJxaDk2NEV2MWJoTF85dUxRZnNTZ3hlLWFHMlpKVkxUM3ZqdUFueXpjNUdjRUVVbm9xVFBYcU5QSy13Vy1zWDFYVGsySGIxMWg3NmtwWEcxTDZ6NVA3bU1UdkotOEV6RHVsN0twb1pZREZfcmx3?oc=5,,,aggregator,0,none
+fce779cab41c,dbc5b498cc86,2026-12-10 10:11 UTC,Business & Industry News,NCC Group,Google News: NCC Group,N/A,Article,Earnings call transcript: NCC Group posts FY 2026 turnaround as shares sink 18.8%,https://news.google.com/rss/articles/CBMizwFBVV95cUxNM0xuQzY0b0hLTDhvNkNPblNCQTFyRlNTS2ZVV0NEVEc5U3dWM1hiVmZGUEhaWTIzVjZOaVRhQzJBclpjUllsaklkM1JvZHdtQ082RlRWTEluMk1ScTJvLUNrSktKUTNVdjNtc3pJdGNaaXlnWTB4b1hVTzBYNzlJSk9KYjJYLVFMZ0tfRnFYczBGR1NxbnN3UHRtRG90MzByMlVvZzRTWk5BZ2VPaEVrUTNWaVNMZFZWVzYxNWdYS2doM1U3djhvb25WTjdHQTg?oc=5,,,aggregator,0,none
 a5ccb0505b9c,59a505cf6e84,2026-12-10 09:31 UTC,Business & Industry News,NCC Group,Google News: NCC Group,N/A,Article,NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10,https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5,,,aggregator,0,none
 097f7e52f2c5,e73806ff27a7,2026-12-09 08:07 UTC,Business & Industry News,CrowdStrike,CrowdStrike IR News,Other/General,Article,"CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services",https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-market-shaper-inaugural-gartnerr-emerging,We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver...,"We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver stronger AI security and safety outcomes AUSTIN, Texas --(BUSINESS WIRE)--Dec.",first-party,2,excerpt
 8e9e869d6402,8e9e869d6402,2026-12-09 08:00 UTC,Business & Industry News,WWT,Google News: WWT,N/A,Article,"WWT opens new Singapore office, expands Singapore Technology Centre and ramps up digital hires",https://news.google.com/rss/articles/CBMizwFBVV95cUxObGw1QU0yT3JfSXc3bEQ1T1E0c1ZQWnVlaVdRWG9Ddk9oc2JjYkxWYTlDekY0SU43SlJJRGhGNmxzc2I4RmFJRUtiZTlwellrYS1pM3RRUUlyRmpVbnJnX2pUR0J5cDR3YXBhbk9zLW8zc3lsR01xa0ZYY3lWNmZKNkxqb2lWZ05fcUQ4YkQ3UGZvdTdtdjhIYjA1QjlNcnBwZE8tRHdBTkNrY0tsbWc5NmVPZThzQXJBeGpQeEZ1NndiX0xQZ2paNU5tMlBtczQ?oc=5,,,aggregator,0,none
@@ -459,7 +643,6 @@ Get a suite of agent-native security solutions that secure, protect, and govern 
 2d5dde80d18e,2d5dde80d18e,2026-11-30 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Cloud Risk Management; AI Security,Article,Fortinet Advances AI and Cloud Security at AWS re:Invent 2026,https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-ai-and-cloud-security-aws-reinvent-2026,"New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif","New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking",first-party,1,excerpt
 b73aa5652db6,b73aa5652db6,2026-11-30 08:00 UTC,Business & Industry News,Trellix,Google News: Trellix,N/A,Article,Trellix Deepens Cyber Intelligence Partnership with Europol's European Cybercrime Centre,https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWxibHFnamxtNDk2RndDVHBxNmpZQ0tMWjg0OVdEWWZRRzBsLVg1NzJzTll5M2tPMTlJS1VqdGRCMDNiU1JYdlNDMmxoMTdoX3VYQzBQR2Vqdjd6T0pvRmRneXAtc1RSdFpabktMNzdPanFJeWpmTDQ5c210MTNrelZFbEdCbEpPT09TalFrNENmRFE3LUlxSjYyd1ZneWJTbHBxbHJLUEhqekpvVWhFLUx2aGRKRGFfOXpCU25hWlRwbzhYZk5GMXVsN1k?oc=5,,,aggregator,0,none
 75a338b35036,75a338b35036,2026-11-28 08:00 UTC,Business & Industry News,WWT,Google News: WWT,N/A,Article,World Wide Technology expands Mizzou partnership,https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5,,,aggregator,0,none
-a641890f73a7,a641890f73a7,2026-11-27 08:00 UTC,Business & Industry News,PwC,Google News: PwC,N/A,Article,Women in Tech Excellence Awards 2026: All the winners,https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2ZTWmNTZ2JjdU1PZm04eEs5SEtMcXlZeWFUdTkwNFlHLWZ5OXpGLTNYeTdUT3JjUEJSdnNxTU9KUlcyNDYyZ2hnVkExSWJKRnpSN3JDQm91bTFsQTJ3SzVaZ3JfbVpRQjZPeTAwQm81dkcxRlV1U3VpMmdCNHhQQUZqRTZOckUyaUVr?oc=5,,,aggregator,0,none
 7534a05caefc,7534a05caefc,2026-11-26 13:15 UTC,Business & Industry News,,Infosecurity Magazine,AI Security; Data Security Posture Management,Article,Google Cloud Requires AI Agents to Access Workspace Through Approved Methods,https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/,"First, the tech giant has unveiled its own Workspace model context protocol (MCP) servers, which are dedicated remote servers for Gmail, Google Drive, Docs, Sheets, Slides,...","Google has introduced new purpose-built interfaces to better secure the use of AI agents across its Workspace environments, which will soon become the required way for AI agent to connect to Google Cloud and Workspace tools.
 
 First, the tech giant has unveiled its own Workspace model context protocol (MCP) servers, which are dedicated remote servers for Gmail, Google Drive, Docs, Sheets, Slides, Calendar, Chat and Tasks.
@@ -654,8 +837,8 @@ A registration statement relating to these securities was declared effective by 
 
 Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",first-party,1,full
 762252b7c6c4,762252b7c6c4,2026-11-19 11:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Westlands Advisory Names Fortinet a Leader in OT Cybersecurity Platforms,https://investor.fortinet.com/news-releases/news-release-details/westlands-advisory-names-fortinet-leader-ot-cybersecurity,"Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif","Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT",first-party,1,excerpt
-1f045c43d70b,1f045c43d70b,2026-11-18 16:05 UTC,Business & Industry News,Palo Alto Networks,Palo Alto IR News,Other/General,Article,Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results,https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial,"18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October...","SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October 31, 2026. ""We had a strong start to the year with a record Q1 and delivered one of our highest",first-party,2,excerpt
 47ea13d26ba2,47ea13d26ba2,2026-11-18 16:05 UTC,Business & Industry News,Palo Alto Networks,Palo Alto IR News,Other/General,Article,"Palo Alto Networks to Acquire Applied Compute, Bringing Secure Open-Weight AI to the Enterprise",https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open,"18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a","Combination will help enterprises train, adapt, and deploy open-source and open-weight AI securely, across public and sovereign clouds SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a",first-party,4,excerpt
+1f045c43d70b,1f045c43d70b,2026-11-18 16:05 UTC,Business & Industry News,Palo Alto Networks,Palo Alto IR News,Other/General,Article,Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results,https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial,"18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October...","SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October 31, 2026. ""We had a strong start to the year with a record Q1 and delivered one of our highest",first-party,2,excerpt
 53570e236ed3,53570e236ed3,2026-11-18 09:00 UTC,Business & Industry News,Qualys,Qualys IR News,Cloud Risk Management,Article,Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era,https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk,"(NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an","Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping enterprises detect, prioritize and remediate cyber risk at AI speed FOSTER CITY, Calif., Nov. 18, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an",first-party,1,excerpt
 38c07792ada1,38c07792ada1,2026-11-18 08:00 UTC,Business & Industry News,NCC Group,Google News: NCC Group,N/A,Article,Corma has raised $125 million in Series A funding.,https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmZodlEzR1IwVWx5V1k1ajBNdUNhVk9BUklGQWNseHQzRUJBdjd4Qm00cS1YR1BQaGdHQU1RbVBPbW1iYWpyeDI1WXp1dGlKdG9jTUNxSktLTGltb25HajRTSnIwN3hkMXhkcXQ1RnFYU0NSTlNuT0hGaGVZcU9xV1MzX3JiTHltUnc3R05n?oc=5,,,aggregator,0,none
 eedddd223b55,eedddd223b55,2026-11-18 00:00 UTC,Business & Industry News,Anthropic,Anthropic News,AI Security,Article,Anthropic prices initial public offering,https://www.anthropic.com/news/anthropic-prices-initial-public-offering,The offering is being made only by means of a prospectus,"Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,351,354 of which are being sold by Anthropic and 23,648,646 of which are being sold by certain selling stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders.

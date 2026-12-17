@@ -1,4 +1,38 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+a61c08e01c95,6b10d6ec0951,2026-12-17 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management,Article,Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930,https://sec.okta.com/articles/2026/12/linux-kernel-dirty wrap-security-update-cve-2026-145930/,9) addressing a local privilege escalation flaw in the kernel’s TLS (kTLS) module that allows an unprivileged local user to overwrite the page cache of read-only files and gain...,"What happened?
+
+On December 16, 2026, the Linux kernel project published CVE-2026-145930 (coined “Dirty Wrap”), alongside stable kernel security updates (Linux 6.1.195, 6.6.165, 6.12.122, 6.18.68, and 7.3.9) addressing a local privilege escalation flaw in the kernel’s TLS (kTLS) module that allows an unprivileged local user to overwrite the page cache of read-only files and gain root access.
+
+Okta’s response
+
+Cloud services: Okta’s cloud services are not affected. The change is continuing to roll out across Auth0 production.
+
+On-premise software: Remediation in progress. Okta Access Gateway, our on-premise product, requires a patch. We are working through remediation measures.
+
+We will continue to provide updates as available.
+
+Resources
+
+Linux Kernel CVE Announcement
+
+Last Update: December 17, 2026 10:30am PT",first-party,2,full
+68ef1062d488,68ef1062d488,2026-12-17 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management,Article,December 2026 PHP Critical Security Updates (PHP 8.2 - 8.6),https://sec.okta.com/articles/2026/12/december-2026-php-critical-security-updates/,"According to the PHP Foundation, exploiting these flaws requires non-default configurations or uncommon setups","What happened?
+
+On December 17, 2026, the PHP development team released security updates (PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1) addressing 15 industry-wide third-party vulnerabilities, including critical flaws CVE-2026-128988, CVE-2026-151070, CVE-2026-151113, CVE-2026-150630, and CVE-2026-150691. According to the PHP Foundation, exploiting these flaws requires non-default configurations or uncommon setups.
+
+Okta’s response
+
+Cloud services: Not affected. Okta and Auth0 cloud service platforms are not affected by these vulnerabilities.
+
+On-premise software: Remediation in progress. Okta Access Gateway, our on-premise product requires a patch. We are working through remediation measures.
+
+We will continue to provide updates as available.
+
+Resources
+
+PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 Released
+
+Last Update: December 17, 2026 10:30am PT",first-party,1,full
 6126e065eeb1,2c68ade194f5,2026-12-16 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Vite JavaScript Development Server RCE (CVE-2026-140097),https://sec.okta.com/articles/2026/12/vite-javascript-development-server-rce-cve-2026-140097/,"The vulnerability occurs because the resolver plugin embeds module IDs into virtual modules without proper escaping, allowing an attacker to execute arbitrary server-side code","What happened?
 
 On November 30, 2026, the Vite team disclosed CVE-2026-140097, an unauthenticated Remote Code Execution (RCE) vulnerability in the Vite JavaScript development server. The vulnerability occurs because the resolver plugin embeds module IDs into virtual modules without proper escaping, allowing an attacker to execute arbitrary server-side code.
@@ -98,7 +132,7 @@ Action for Okta IWA Web Agent Customers
 
 Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
 
-Last Update: December 11, 2026, at 3:49 PM PST",first-party,37,full
+Last Update: December 11, 2026, at 3:49 PM PST",first-party,35,full
 2605938c8e3d,747ae08aa600,2026-12-10 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,"NemesIIS & IIS2Bleed: Microsoft ASP.NET RCE Security Updates (CVE-2026-142748, CVE-2026-145705)",https://sec.okta.com/articles/2026/12/nemesiis-iis2bleed-microsoft-asp.net-rce-security-updates-cve-2026-142748-cve-2026-145705/,"Microsoft and researchers disclosed critical vulnerabilities, referred to as “NemesIIS” (CVE-2026-142748) and “IIS2Bleed” (CVE-2026-145705), in the","What happened?
 
 Microsoft and researchers disclosed critical vulnerabilities, referred to as “NemesIIS” (CVE-2026-142748) and “IIS2Bleed” (CVE-2026-145705), in the .NET Framework’s ASP.NET runtime compilation pipeline and HTTP.sys that allow unauthenticated remote attackers to execute arbitrary code on Microsoft IIS servers. The flaw stems from logic errors in legacy path handling and dynamic code generation. By sending a single HTTP request containing specially crafted URL characters, a threat actor can break out of ASP.NET’s compiler directives and inject malicious code directly into the dynamic page generation process, causing it to be compiled and executed within the IIS worker process.
@@ -111,7 +145,7 @@ Action for Okta IWA Web Agent Customers
 
 Customers who run the Okta IWA Web Agent should apply the latest Microsoft security updates to all Windows servers that host the agent. Since the Okta IWA Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
 
-Last Updated: December 10, 2026, at 1:42 PM PST",first-party,37,full
+Last Updated: December 10, 2026, at 1:42 PM PST",first-party,35,full
 476ded247eba,476ded247eba,2026-12-09 13:00 UTC,Product & Roadmap,Okta,Okta Blog,Identity Security Posture Management; Email and Collaboration Security,Article,Okta launches in-line blocking of known malicious infrastructure,https://sec.okta.com/articles/okta-launches-blocking-of-known-phishing-infrastructure/,This free feature within Okta Identity Engine decreases exposure to phishing attacks,"Okta is on a mission to defeat phishing attacks. Starting December 7, 2026, Okta will evaluate inbound authentication traffic and automatically deny requests from adversary infrastructure. This free feature within Okta Identity Engine decreases exposure to phishing attacks. For more information, see this post on the Okta Threat Intelligence blog.",first-party,1,full
 2e643ee0a0bf,2e643ee0a0bf,2026-12-08 00:00 UTC,"Attacks, Breaches & Threat Intel",Okta,Varonis Blog,Identity Security Posture Management,Article,Cookie Monster: Stealing and Replaying Trust in Okta,https://www.varonis.com/blog/cookie-monster-stealing-okta-trust,"Organizations must prevent untrusted MCP integrations, which can give attackers access to critical systems","In Cookie-Bite, we showed how stolen browser cookies let attackers reuse authenticated access and maintain persistence without a victim's sign-in or MFA. With Cookie Monster, we applied that research to Okta and examined three types of access: ordinary browser sessions, protected Admin Console sessions, and application access tokens.
 

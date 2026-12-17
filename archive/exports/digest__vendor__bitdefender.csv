@@ -1,4 +1,66 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+db7a45bcd428,db7a45bcd428,2026-12-17 15:00 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Infosecurity Magazine,Email and Collaboration Security; AI Security,Article,DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes,https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/,"The firm said its findings came from recovered browser-side code, not observed DarkApex attacks, and it had moderate confidence the BEC feature was meant for financial fraud","A phishing kit has paired access to Microsoft 365 mailboxes with AI tools that draft fraud emails from payment conversations in hijacked accounts.
+
+Abnormal AI set out its analysis of captured DarkApex code on December 16 and said it was highly confident the kit's console combined stolen-account management with AI help to profile accounts and write impersonation and business email compromise (BEC) emails.
+
+The firm said its findings came from recovered browser-side code, not observed DarkApex attacks, and it had moderate confidence the BEC feature was meant for financial fraud.
+
+Read more on Microsoft 365 BEC attacks: Widespread Token-Spraying Attacks Target Microsoft 365 Accounts For Email Compromise
+
+From Device Code to Payment Follow-Up
+
+DarkApex's 18 landing pages wore brands from Microsoft apps to Adobe and Docusign, and each used device code authorization, asking visitors to type a code shown on the page into Microsoft's genuine sign-in page.
+
+With an account in hand, the console brought the account's sessions, tokens, mailbox tools and Windows Hello entries into one place. Other controls let an operator hand time-limited slices of that access to other operators.
+
+For BEC, the console first combed the inbox for payment-related threads and contacts, listing subjects, senders and matching keywords. Only then did it request a tailored draft, shown with any suggested strategy.
+
+A general writer took a recipient, a person to pose as and some background, labeling its output as AI-generated phishing. Settings covered the API key, model and temperature, and drafts could be translated into 19 languages.
+
+A Wider Kit Family and How to Respond
+
+With high confidence, Abnormal AIlinked DarkApex to two related kits, BlackApex and SPY, and found all three borrowed parts of GraphSpy, an open-source tool for handling Microsoft 365 identities. None of DarkApex's AI features appeared in captured code from the other two.
+
+Four BlackApex-linked campaigns sent 315 emails to 222 addresses in 83 organizations between November 16 and 20, according to Abnormal's US and European data.
+
+Billing records put 79 organizations in the US and one in the UK, which received all 150 of the campaigns' release-of-funds and Treasury briefing emails.
+
+Abnormal advised blocking device code sign-ins through Conditional Access, with only tightly controlled exceptions, and containing compromised identities fully, from tokens and sessions to unapproved devices, app permissions, inbox rules and forwarding.
+
+Finance teams, it said, should confirm changed payment details through a channel agreed in advance, even if the request arrived in a genuine thread.
+
+Abnormal said defenders should ""follow the account and the business process rather than the brand.""",press,1,full
+61455fe349f6,61455fe349f6,2026-12-17 14:00 UTC,Business & Industry News,Bitdefender,Help Net Security,AI Security; File Security,Article,Rein Security partners with E2B to bring runtime protection to sandboxed AI agents,https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/,"” Rein is available now as a template within E2B, and teams can get started by launching a sandbox from the Rein template","Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent security.
+
+Approval at deployment, however, settles only part of the risk. The harder question is what that agent does once it is live, and whether anything is watching closely enough to notice when it stops behaving as intended.
+
+Rein Security, which provides runtime security for AI agents, has partnered with E2B to address that question, and Rein is now available as an E2B sandbox template. E2B gives AI agents a full, isolated computer where they can run code, use tools and call application programming interfaces (APIs).
+
+With the new template, Rein runs inside that same sandbox as a sidecar, a companion component that operates right next to the agent. From there, it learns how the agent normally behaves, then detects and blocks anything that breaks from that pattern in real time, even when the agent has legitimate permissions.
+
+Why containment and visibility are not the same thing
+
+A sandbox works much like a secure room. It limits where an agent can go and what it can reach, but on its own, it cannot report on what happens inside. Matan Bar Efrat, co-founder and CEO of Rein, put the gap plainly. “Sandboxes give agents a safe place to run. They can’t tell you what the agent is actually doing once it’s in there,” he said. “Agents with legitimate permissions can still be manipulated, drift from their purpose, or find a way out.”
+
+That point about legitimate permissions is central. Permissions define what an agent is allowed to do, but they say little about whether a specific action makes sense in the moment. An agent that has been manipulated or has drifted from its task can stay within its granted boundaries while still acting out of character, and that is the kind of behavior Rein is designed to catch.
+
+How Rein secures AI agents inside an E2B sandbox
+
+Rein works in three stages. First, it discovers every sandboxed agent running in an organization’s environment. Next, it learns how each agent behaves and sets a baseline, essentially a profile of that agent’s normal activity. Finally, it detects and blocks anything that breaks from that baseline in real time, regardless of whether the agent technically had permission to act.
+
+Because Rein runs as a sidecar inside the E2B sandbox, protection sits right alongside the agent it is watching. For teams building on E2B, adopting it comes down to a single template, and every sandbox launched from that template ships with runtime security built in from the moment an agent starts running.
+
+A clear division of labor between E2B and Rein
+
+The partnership splits responsibilities cleanly. E2B handles isolation, giving each agent a contained computer of its own and producing agents a security team can approve. Rein handles what comes after, watching those agents as they operate and stepping in when their behavior breaks from the norm.
+
+Bar Efrat sees this as removing a familiar trade-off. “Our partnership with E2B means teams no longer have to choose between moving fast and staying protected,” he said. “One template, and every sandbox ships with agentic security built in from day one.”
+
+What the Rein template means for security leaders
+
+For chief information security officers (CISOs) and security architects, the appeal lies in continuity between approval and ongoing protection. The Rein template on E2B pairs the isolation that supports sign-off at deployment with monitoring that carries into day-to-day operation. That covers the situations a sandbox cannot address alone: an agent that is manipulated, one that drifts from its purpose, or one that tries to escape its own sandbox.
+
+Bar Efrat summed up the relationship between the two companies in two sentences. “E2B gets you agents your security team can approve,” he said. “Rein keeps them protected once they’re out in the real world.” Rein is available now as a template within E2B, and teams can get started by launching a sandbox from the Rein template.",press,1,full
 f3e78d38d0e0,f3e78d38d0e0,2026-12-17 06:49 UTC,General Security News,Bitdefender,Bitdefender Business Insights,Identity Security Posture Management; Endpoint Security; Vulnerability Management; AI Security,Article,What’s New in GravityZone December 2026 (v 6.79),https://businessinsights.bitdefender.com/whats-new-in-gravityzone-december-2026,"This section describes new functionality designed to elevate analysts' capabilities, offering enhanced tools for threat detection, investigation, and response","Bitdefender recently rolled out a long list of new functionalities for Bitdefender GravityZone, a unified cybersecurity platform that provides prevention, protection, detection, and response capabilities for organizations of all sizes. These features, consistent with our multi-layered security strategy, are intended to ease the workload of security analysts, administrators, and MSP partners.
 
 What’s New for Security Analysts
@@ -263,7 +325,7 @@ The Bitdefender GravityZone security platform is a unified solution across preve
 
 To learn more about the Bitdefender GravityZone platform, contact us or a Bitdefender partner for more information. You can also start a free trial by requesting a demo here.",first-party,1,full
 7116be000559,7116be000559,2026-12-15 22:58 UTC,Vulnerabilities & Patching,Bitdefender,The Register Security,Mobile Security; File Security; Vulnerability Management,Article,"Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850,A bug hunter just released a new iOS zero day because they claim that Apple has been sitting on their report for months without fixing it,"A bug hunter just released a new iOS zero day because they claim that Apple has been sitting on their report for months without fixing it. Successful exploitation of the vulnerability chain, dubbed “hotd0g” by GitHub user lostfnm, who published the discovery on Friday, could let a malicious app on a vulnerable iOS device access files outside its sandbox – including local content associated with other apps and files in the mobile user’s Library directory. Lost said in a post on X that the vulnerability appears to remain unfixed in the stable release of iOS 27.3. According to Lost’s GitHub write-up on the vulnerability, iOS’ siriactionsd system service, which is responsible for handling Shortcuts, isn’t properly checking permissions when it processes file bookmarks. Pair that with a failure to validate the integrity of file identifiers in bookmark data, and a malicious app could gain unauthorized access to files outside its own sandbox. Add in a path traversal issue in the PhotosFileProvider component, and that access could extend to reading and writing files in other applications’ data containers. With that level of access, a malicious app could steal sensitive data, modify files, and pose a significant security risk to Apple users. Given that, one would assume Apple would move quickly to release a fix, but Lost’s account suggests that’s far from the case. That’s why we know about this at all, the security researcher wrote. “I really didn't want to drop this as a 0 day,” Lost wrote in a section of the GitHub readme titled Notes to Apple. “I know the risks that come with releasing it before it is fixed, but your actions force me to do it.” Per Apple’s bug bounty guidelines, disclosing a bug before it’s been patched and has an associated Apple security advisory means the report isn’t eligible for an award anymore. Nonetheless, Lost said they filed the report on July 24 and hadn’t seen any apparent progress on the matter. An estimate that the vulnerability would be fixed in fall 2026 “just disappeared one day,” they added. There seems to be a reputational matter here too, as Lost notes that, while they hadn’t shared the exploit with anyone before publishing it, they knew of at least two other people who already had it in their possession. “I know that I will not receive a payout if anyone releases this publicly before it's patched, and I will also get no recognition if I am not first to release it,” Lost said - they simply couldn’t wait any longer. Apple didn’t respond to questions on the matter. ®",press,1,full
-6d434a987758,747ae08aa600,2026-12-15 16:44 UTC,General Security News,Bitdefender,Bitdefender Business Insights,Server & Workload Protection; Vulnerability Management; Endpoint Security; Network Security,Article,Surviving NemesIIS Is Only Phase One,https://businessinsights.bitdefender.com/surviving-nemesiis-is-phase-one,"In attacks like this, many independent attackers race each other for first access to the same servers, so the intruder you find may not be the only one","After months of mostly hyped warnings about the next internet-wide emergency, NemesIIS turned out to be the real thing. In the first days of December 2026, the internet was on fire.
+6d434a987758,6d434a987758,2026-12-15 16:44 UTC,General Security News,Bitdefender,Bitdefender Business Insights,Server & Workload Protection; Vulnerability Management; Endpoint Security; Network Security,Article,Surviving NemesIIS Is Only Phase One,https://businessinsights.bitdefender.com/surviving-nemesiis-is-phase-one,"In attacks like this, many independent attackers race each other for first access to the same servers, so the intruder you find may not be the only one","After months of mostly hyped warnings about the next internet-wide emergency, NemesIIS turned out to be the real thing. In the first days of December 2026, the internet was on fire.
 
 NemesIIS is the name the security industry uses for CVE-2026-142748, a flaw in ASP.NET, software that many Windows web servers use to run websites and business applications. One web request, with no password, was enough to take over a vulnerable server. Microsoft released a fix on 8 December. Exploitation began within about a day, and it quickly reached thousands of organizations (Bitdefender NemesIIS AI agents analysis, December 2026).
 
@@ -317,7 +379,7 @@ We are sharing our list of indicators of compromise (IOCs) and updating it conti
 
 In 2027. Make agility your priority, meaning how fast you can respond to and contain an attack, with patching coming after. Know what you have, what you can switch off, what the impact will be and how long the business can accept it. Agree in advance with your SOC or MDR provider on pre-approved actions (PAAs): what they can isolate or shut down without asking you first. If agents shrink the gap between the phases, waiting for someone to answer the phone at 2 a.m. on 26 December is too slow. Exploitation of NemesIIS began within about a day of Microsoft’s fix, and teams that could not list their IIS servers spent that day finding out what they owned. Inventory your systems, automate patching and configuration changes, and practice with tabletop exercises (the team talks through a made-up incident) and red team exercises (friendly attackers test your real defenses). Security cannot do this alone, because patch rollouts, outages and cloud changes all need the same speed. Harden servers so each one runs only what it needs, and consider decoys (fake systems that look real) to make every attempt cost the attacker more.
 
-Expect many more situations where defenders shut down systems to contain an attack. Explaining to the public whether a system is down because the company is being cautious or because it has been hacked is a very hard job, especially under pressure. Write your public statement in advance. Say whether the shutdown was a precaution, name the affected services, tell customers what to do, and promise no return-to-service time you cannot guarantee. Transparency will be critical.",first-party,37,full
+Expect many more situations where defenders shut down systems to contain an attack. Explaining to the public whether a system is down because the company is being cautious or because it has been hacked is a very hard job, especially under pressure. Write your public statement in advance. Say whether the shutdown was a precaution, name the affected services, tell customers what to do, and promise no return-to-service time you cannot guarantee. Transparency will be critical.",first-party,1,full
 11ae365f7a93,11ae365f7a93,2026-12-15 13:55 UTC,General Security News,Bitdefender,Bitdefender Business Insights,File Security; Endpoint Security; Threat Intelligence,Article,Pendlock: A Rust Implant That Only Unlocks for Its Victim,https://businessinsights.bitdefender.com/pendlock-rust-implant-malware-research,"TL;DR: Pendlock, which we found in two intrusions, is a two-part Rust implant that opens only for a victim the operator has approved","TL;DR: Pendlock, which we found in two intrusions, is a two-part Rust implant that opens only for a victim the operator has approved. The stager fingerprints the host and waits as the server holds it in “pending,” and only on approval does it receive the main implant. That implant arrives re-encrypted with a fresh key and locked to the computer name the stager reported, so a copy taken anywhere else exits immediately. The gate keeps sandboxes out, and each download is unique, which defeats hash-based detection. We still obtained the implant from the live server, working from a controlled environment. Because every copy differs, defenders are better off blocking what Pendlock does than looking for what it is.
 
 Why Pendlock Matters
@@ -587,7 +649,7 @@ build 3 reads the machine’s Active Directory DNS domain name.
 The loader compares that hash with one embedded in the build. On a mismatch it returns silently and does nothing further, and the host process keeps running. On a match, it derives the payload’s AES-128-CBC key and IV from SHA-256 of the keyed value plus a salt stored in the payload file’s header. AES is the standard symmetric cipher, CBC is a mode that chains each encrypted block to the one before it, and the IV (initialization vector) is a starting value that makes identical data encrypt differently. Because the key comes from the keyed value, and that value is not stored in the loader, the payload cannot be decrypted without knowing it. For build 3, that value is the victim’s domain name.
 
 A payload keyed to a domain name opens on any machine in that domain.  [truncated for CSV - full text is in the JSON export]",first-party,2,full
-ead03e386eed,747ae08aa600,2026-12-10 18:06 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,AI Security; Vulnerability Management; Server & Workload Protection; Network Security,Article,NemesIIS: AI Agents Joined the Edge Exploitation Playbook in Four Hours,https://businessinsights.bitdefender.com/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours,"We first warned about this split in September 2022, when breaches caused by exploited vulnerabilities had roughly doubled in a year and scanners were already handing...","Defenders have earned their fatigue. Every few weeks a flaw arrives with a name, a logo and a countdown, most turn out to be less than advertised, and the industry has learned to roll its eyes at the next one. NemesIIS is the real thing: a critical flaw in Microsoft’s IIS web server software (Bitdefender NemesIIS advisory, December 2026) that needs no login, was being exploited within about a day of Microsoft’s fix, and has already reached thousands of organizations. For once, the internet really is on fire.
+ead03e386eed,ead03e386eed,2026-12-10 18:06 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,AI Security; Vulnerability Management; Server & Workload Protection; Network Security,Article,NemesIIS: AI Agents Joined the Edge Exploitation Playbook in Four Hours,https://businessinsights.bitdefender.com/nemesiis-ai-agents-join-edge-exploitation-playbook-in-four-hours,"We first warned about this split in September 2022, when breaches caused by exploited vulnerabilities had roughly doubled in a year and scanners were already handing...","Defenders have earned their fatigue. Every few weeks a flaw arrives with a name, a logo and a countdown, most turn out to be less than advertised, and the industry has learned to roll its eyes at the next one. NemesIIS is the real thing: a critical flaw in Microsoft’s IIS web server software (Bitdefender NemesIIS advisory, December 2026) that needs no login, was being exploited within about a day of Microsoft’s fix, and has already reached thousands of organizations. For once, the internet really is on fire.
 
 NemesIIS followed the now-familiar playbook: a remote code execution flaw in software exposed to the internet, a high severity score, a public proof of concept and mass exploitation. What is new is what arrived with it. This is the first time we are seeing agentic AI toolkits deployed aggressively alongside the traditional automation and the human attackers.
 
@@ -707,7 +769,7 @@ Assume one intrusion means several. Patching closes the door but does not remove
 
 Contain automatically, on behavior. A hunt for known ARTEX indicators would have missed this deployment: none of the markers, hosts or tooling described in public reporting on the framework appeared on these servers, and the implant was v8agent. What stayed consistent was the behavior: the IIS worker process starting a command interpreter, near-identical retries and full re-runs on a compromised server. Blocking and isolation should trigger on that behavior, without waiting for an analyst. Bitdefender Advanced Threat Control (ATC) works this way: it scores what a process does and blocks it when the behavior is malicious, without needing a signature. A web server’s worker process starting a command interpreter, or running an encoded command line, is the kind of behavior it evaluates.
 
-We do not sound the alarm on every named flaw before we see it exploited, and we have been just as careful with warnings about AI threats. They have been hyped for years, and until late 2026 we had seen little more than anecdotes. NemesIIS is a call to take both seriously. The flaw is being exploited at scale and deserves the urgency, and for the first time agentic offensive tools fit the playbook: they have the capability, they make economic sense, and they remove the bottleneck that kept the second stage slow. The fatigue is justified, but this is the one to act on.",first-party,37,full
+We do not sound the alarm on every named flaw before we see it exploited, and we have been just as careful with warnings about AI threats. They have been hyped for years, and until late 2026 we had seen little more than anecdotes. NemesIIS is a call to take both seriously. The flaw is being exploited at scale and deserves the urgency, and for the first time agentic offensive tools fit the playbook: they have the capability, they make economic sense, and they remove the bottleneck that kept the second stage slow. The fatigue is justified, but this is the one to act on.",first-party,1,full
 a9a0c8a8158f,747ae08aa600,2026-12-09 19:18 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Vulnerability Management; Endpoint Security; Server & Workload Protection,Article,Technical Advisory: NemesIIS Pre-Authentication RCE in IIS and ASP.NET Framework (CVE-2026-142748),https://businessinsights.bitdefender.com/technical-advisory-nemesiis-rce-in-iis-and-aspnet-framework-cve-2026-142748,8 | Active exploitation confirmed | Patch immediately and assess for compromise TL;DR CVE-2026-142748 is a critical remote code execution flaw in ASP,"[CRITICAL] | CVSS 9.8 | Active exploitation confirmed | Patch immediately and assess for compromise
 
 TL;DR
@@ -890,93 +952,8 @@ A request path over about 260 characters with runs of three or more dots between
 
 URL-encoded Unicode quote characters (%E2%80%9C, %E2%80%9D, %EF%BC%82) and line separators (%E2%80%A8, %E2%80%A9) in the path.
 
-Requests that reference WinSxS ASPX files through the URL. The WinSxS directory name varies by build, so expect several attempts with different directory names from the same source.",first-party,37,full
+Requests that reference WinSxS ASPX files through the URL. The WinSxS directory name varies by build, so expect several attempts with different directory names from the same source.",first-party,35,full
 9cc5fcbd70c7,9cc5fcbd70c7,2026-12-09 15:41 UTC,Vulnerabilities & Patching,Bitdefender,Dark Reading,AI Security; File Security,Article,Linux Bug Enables Sandbox Escape in Claude Cowork,https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork,,,press,1,none
-07a3479a0e02,07a3479a0e02,2026-12-09 13:00 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Check Point Blog,Email and Collaboration Security; Identity Security Posture Management,Article,ChameleonKit Tailors Phishing Pages to Corporate Mailboxes and Makes Them Harder to Investigate,https://blog.checkpoint.com/security/chameleonkit-tailors-phishing-pages-to-corporate-mailboxes-and-makes-them-harder-to-investigate/,"Check Point Exposure Management brings external threat intelligence together with asset, identity, vulnerability, and security control context","ChameleonKit can make credential theft look like an ordinary login problem.
-
-A recipient reaches a familiar-looking email sign-in page, enters a password, and receives an error. The kit allows another attempt before redirecting them elsewhere, potentially to the real provider. Behind that sequence, its code reports submitted credentials and requests that the visitor be blocked from returning to the phishing content.
-
-For investigators, the same link may lead to a different experience entirely.
-
-Check Point Exposure Management researchers examined the framework in the new report, No Malware Required, Part 2: Inside the ChameleonKit Behind the Fake Adobe Reader Lure, identifying more than 186 deployments associated with 144 email recipients across 128 domains. Approximately 120 domains appear to belong to legitimate organizations across government, defense, finance, manufacturing, technology, hospitality, healthcare, and professional services.
-
-hese are deployment and apparent-targeting findings, not confirmed compromises.
-
-Key Takeaways
-
-The lure adapts to the recipient. ChameleonKit selects from 25 provider-specific templates or generates a company-branded fallback.
-
-The framework extends earlier Adobe-themed activity. Shared artifacts connect credential phishing with pages delivering ScreenConnect.
-
-Visibility changes after submission. Blacklisting and redirects can prevent investigators from reproducing the original experience.
-
-The observed footprint is incomplete. Researchers linked 66 malicious domains to one visible component, while important functionality remains server-side.
-
-Reuse spans multiple campaigns. Activity extends from late 2025 through much of 2026, possibly involving multiple operators.
-
-Figure 1. Observed deployments and infrastructure do not establish successful credential theft.
-
-The Investigation Began With a Different Destination
-
-In Part 1 of No Malware Required, researchers examined Adobe-themed pages that encouraged recipients to install genuine ScreenConnect clients. A legitimate remote monitoring and management tool became the destination behind a fake document-viewing requirement.
-
-That investigation also identified connections to a credential-phishing kit. This follow-up examines that framework in depth.
-
-The links include encoded infrastructure references, redirect helpers, bot-trap functionality, and elements of the Adobe interface. Earlier observations of the ScreenConnect workflow date to October 2025, supporting an evolving or reused framework.
-
-The familiar document lure remains useful. What changes is the next step: instead of downloading a remote-access client, recipients can be directed toward an imitation of their email login.
-
-The Kit Works Out Which Login to Show
-
-The recipient’s email address is already available to ChameleonKit through a link parameter. The kit uses it to prefill the page and determine which interface to impersonate.
-
-First, it checks domains and subdomains. It then examines mail exchange records, which indicate where the domain receives email. Recognized patterns select templates covering Microsoft interfaces, hosted email services, webmail platforms, and telecommunications-branded mailboxes.
-
-An unfamiliar provider does not necessarily break the flow. The fallback retrieves the company’s logo and a screenshot of its website, then personalizes the page title.
-
-Figure 2. The recipient’s address helps determine the phishing page presented.
-
-This makes the framework reusable across organizations with different mail systems. Operators can supply a target address and let the kit assemble a relevant-looking authentication request.
-
-The Error Message Keeps the Interaction Going
-
-The password error is part of the recovered credential-collection flow.
-
-A shared Telegram reporting function sends the submitted email address, password, provider tag, and client IP. The password field clears, an error appears, and the page permits a second submission.
-
-After the second attempt, the kit requests that the visitor’s IP address be added to its exclusion lists. It then redirects toward a legitimate Adobe document, the real provider login, or the recipient’s email domain.
-
-Figure 3. The two-submission flow ends with blacklisting and redirection.
-
-The recovered bot tokens and related chat identifiers appeared inactive. The analysis establishes the reporting mechanism, rather than confirming ongoing delivery through those channels.
-
-The exit sequence still has an important consequence: reporting the URL does not guarantee that another visit will reveal the same evidence.
-
-Investigators May Meet the Gate Instead
-
-ChameleonKit attempts to control who reaches its phishing pages before credentials are entered.
-
-Browser fingerprinting, automation checks, JavaScript challenges, and CAPTCHA help assess visitors. Four exclusion files contain 388,182 IP-address and network-range entries. Additional checks examine user agents, visit counts, developer tools, and geography.
-
-Flagged visitors can encounter an “Under Construction” page while resource-intensive traps consume browser capacity.
-
-These controls do not establish that every scanner is blocked. They explain why an apparently harmless page, failed revisit, or stalled browser may provide an incomplete view.
-
-The infrastructure reinforces that visibility problem. Researchers identified 66 malicious domains exposing the kit’s /pages/github/index.html component, across likely repurposed websites, older domains, and potentially campaign-operated hosting.
-
-Important PHP functions remain server-side and may require specific parameters or session state. The visible domains therefore represent only part of the potential footprint. Infrastructure diversity supports reuse across campaigns and possibly multiple operators, without establishing a single coordinated operation.
-
-Following the Framework Beyond One Link
-
-ChameleonKit’s changing presentation makes repeated code artifacts, provider-routing behavior, verification steps, and reporting patterns valuable for connecting deployments.
-
-Security teams also need to connect those findings with account activity. An unavailable phishing page does not establish that credentials were never submitted or that access remains secure.
-
-Check Point Exposure Management brings external threat intelligence together with asset, identity, vulnerability, and security control context. It helps teams assess relevant phishing activity, investigate potential credential exposure, and coordinate appropriate responses.
-
-Read the full report for the technical analysis, indicators, and hunting strings.
-
-Schedule a demo to see how Check Point Exposure Management turns threat intelligence into prioritized action.",first-party,1,full
 6e2083bed778,928c66a1f8c7,2026-12-08 16:33 UTC,Vulnerabilities & Patching,Bitdefender,Bitdefender Business Insights,Vulnerability Management,Article,Technical Advisory: Critical Remote Code Execution Chain in TeamViewer Clients (CVE-2026-125690),https://businessinsights.bitdefender.com/technical-advisory-critical-rce-chain-in-teamviewer-clients-cve-2026-125690,"GravityZone customers should watch for Advanced Threat Control alerts that involve a TeamViewer executable, in particular a process that TeamViewer launched, because that is...","[CRITICAL] | CVSS 10.0 | No exploitation reported | Patch immediately
 
 TL;DR
@@ -1253,29 +1230,6 @@ Disclosure Timeline
 Credit
 
 Sina Kheirkhah (@SinSinology) of Summoning Team (@SummoningTeam)",first-party,1,full
-d3b3d813a651,d3b3d813a651,2026-11-24 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1069: (0Day) BusyBox ftpd Directory Traversal Arbitrary File Read and Write Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1069/,Vulnerability Details This vulnerability allows remote attackers to create or delete arbitrary files or disclose sensitive information on affected installations of BusyBox,"Vulnerability Details
-
-This vulnerability allows remote attackers to create or delete arbitrary files or disclose sensitive information on affected installations of BusyBox. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the ftpd service, which listens on TCP port 21 by default. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to create or delete files or disclose information in the context of the service account.
-
-Additional Details
-
-07/31/25 - ZDI reported the vulnerability to the maintainer11/10/25 - ZDI asked for updates12/10/25 - ZDI asked for updates11/09/26 - ZDI notified the vendor of the intention to publish the cases as 0-day advisory
-
--- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
-
-Disclosure Timeline
-
-2025-07-31 - Vulnerability reported to vendor
-
-2026-11-24 - Coordinated public release of advisory
-
-2026-11-24 - Advisory Updated
-
-Credit
-
-Ryota Shiga (GMO Flatt Security Inc.) with takumi-san.ai",first-party,1,full
 61d2e3cf5341,61d2e3cf5341,2026-11-23 09:30 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Infosecurity Magazine,Threat Intelligence; Endpoint Security; Identity Security Posture Management,Article,Badbox Returns to Spread Ad Fraud and Proxyjacking Payloads,https://www.infosecurity-magazine.com/news/badbox-spread-ad-fraud/,"These networks route internet traffic through regular consumer devices and are often abused by threat actors for account takeover, brute-force attacks, malware distribution, and...","Security researchers say they have uncovered what may be the largest ad fraud operation ever discovered by bid volume.
 
 Human’s Satori Threat Intelligence and Research Team claimed Badbox 3.0 accounted for 40 billion bid requests per day at its height, more than three times the previous record holder VastFlux.

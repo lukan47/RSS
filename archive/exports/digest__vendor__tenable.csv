@@ -1,4 +1,397 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d263722dd4d7,d263722dd4d7,2026-12-17 12:30 UTC,Business & Industry News,Tenable,Tenable Blog,AI Security,Article,Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards,https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners,"Each fix gets a composite score from exposure, exploitation, Vulnerability Priority Rating (VPR), asset criticality, attack-path position, and blast radius, then lands in a “Fix...","Discover how the winning open-source AI agents, skills, and MCP servers of the inaugural Agentic Cyber Awards can help your team codify security expertise, empower AI to reason across your security data, and orchestrate multi-step agentic workflows end-to-end.
+
+Key takeaways
+
+The Agentic Cyber Awards celebrate the security pros building open-source AI tools. The inaugural awards recognize four open-source AI builds, one community champion and one industry partner advancing collective cyber defense.
+
+Match the winning AI agents, skills, and MCP servers to your security workflows today. Use agents to orchestrate multi-step tasks, skills to codify repeatable security expertise and MCP servers to connect AI to the tools and data they need.
+
+Practitioner-led AI innovation will become a cybersecurity advantage in 2027. Security teams that embrace a builder’s mindset and empower practitioners to develop and continuously improve their agentic AI tooling will likely be better positioned to counter emerging threats and maximize the value of their existing security investments into next year and beyond.
+
+From frontier AI to frontline cyber defense
+
+In 2026, a clear trend developed in which security practitioners went from simply adopting AI to building it. Threat hunters developed their own agents. Detection engineers turned runbooks into reusable skills. And by sharing their work, they made one team's innovation available to the entire global security community.
+
+That’s what we witnessed in the CyberAgents Exchange, the first open-source, vendor-agnostic registry for cybersecurity AI agents, skills, Model Context Protocol (MCP) servers, and multi-agent playbooks. Since its launch on August 4, 2026, the CyberAgents Exchange, powered by Tenable, has grown to more than 150 listings built by over 100 contributors.
+
+Today, we recognize six winners of the inaugural Agentic Cyber Awards: the AI builds, practitioners, and partners advancing collective defense through open-source AI innovation.
+
+Six awards celebrating open-source AI innovators in cybersecurity
+
+Building an agentic AI tool that solves a real security problem takes ingenuity. Sharing it to the global security community opens up opportunities to showcase its builder’s expertise, collaborate with peers, and discover new ways to extend its capabilities. Across six award categories, we’re celebrating the practitioners and partners whose open-source innovations are helping to advance cybersecurity.
+
+We automatically considered every eligible listing published by December 4, 2026, looking for original, technically sound, and reliable innovations that solve real-world security challenges, deliver business value, and advance collective defense. Community nominations helped guide our review. Tenable made the final selections. Visit the Agentic Cyber Awards page for more details on our judging criteria.
+
+Now, let’s meet this year’s winners, celebrate what makes their contributions stand out, and explore how you can make the most of their work.
+
+Agent of the Year: Exception Guardian CLI
+
+Built by Narasimha Tiruveedula (@Alien0ne) and Ilakkiya Vijayakumar | Pull request #235
+
+The problem: Risk exceptions for vulnerabilities, misconfigurations, and other findings are usually made once and never revisited. But risk changes. For example, among all of the CVEs that CISA added to its KEV catalog between November 2, 2025 and November 2, 2026, 56% appeared low risk just three months before their inclusion in the catalog — low enough to potentially warrant a risk exception. But an exception that made sense then when it was deemed low risk turns into a serious risk exposure once known to have been exploited in the wild.
+
+What it does: The CLI re-grades every Tenable risk exception against CISA KEV, EPSS, and asset exposure data, then recommends “revoke,” “review,” or “OK,” backed by evidence from when the exception was accepted and from today. Its grades come from tested code rather than an AI model, so the same input always produces the same result. For each revocation, it tests Sigma detection rules, converts them into security information and event management (SIEM) queries, and writes an approval plan. On a real Tenable lab, it flagged seven of 324 exceptions for revocation.
+
+How best to use it: Run the CLI through the Exception Guardian playbook on the CyberAgents Exchange, which chains it with two AI components and a human checkpoint:
+
+Exception Guardian CLI reads your exceptions, grades each one, tests the detections, and writes the approval plan.
+
+Claude Code runs the Exception Guardian CLI, explains the evidence behind each grade, and drafts Sigma rules wherever SigmaHQ has no rule for the CVE, none that converts to a query for your SIEM, or none that catches the attack.
+
+SOC-Hunter uses the generated hunt briefs to look for signs of attack during the time each CVE was treated as a risk exception.
+
+A human approver must confirm each Tenable rule change, one at a time, in their own terminal.
+
+Results and where to start: Exception Guardian took first place at Tenable’s SWARM Global agentic AI build event. The workflow is built to be trusted: it doesn’t change anything in Tenable unless a person approves the action. A red team launched 21 attacks on its guardrails, including 14 prompt injections hidden in the data, but achieved zero breaches.
+
+Skill of the Year: Tabletop GM
+
+Built by Eric Shin (@eshin087) | Pull request #232
+
+The problem: A tabletop exercise is one of the best ways to find the gaps in an incident response plan. But a generic scenario only tests a generic plan. Building a realistic exercise that reflects your own environment is slow work that teams often hand to outside consultants.
+
+What it does: Tabletop GM builds the scenario from your Tenable findings, including the entry point, the pivot, and the crown jewel. It applies the breach notification deadlines that cover your organization, such as those in HIPAA, state breach laws, and GDPR, and tests the procedures in your incident response plan. Claude presents each inject, reacts to the team’s decisions, plays the CEO, the regulator, and the press when discussion stalls, and logs every decision. The team then gets a scored after-action report and an executive summary in minutes.
+
+How best to use it: Run the /tabletop command in Claude Code and put the chat on a projector. In a short intake, you choose your industry pack, a 30-, 60-, or 90-minute length, and the severity of the simulated incident. A chosen person must approve the outline of the exercise, including each inject and the decision it forces, before anything runs. For a facilitator-led session, it can instead build a projector deck, facilitator guide, participant handouts, and a decision tracker.
+
+Results and where to start: Tabletop GM placed second at SWARM Global, and we estimate it saves 20 to 40 hours compared with an exercise designed by an outside consultant. Its facts, deadlines, and scores come from a deterministic engine covered by 132 automated tests, and it ships with 10 industry packs that tailor the roles, notifications, and deadlines to your sector. The healthcare pack, for example, brings in a privacy officer and HIPAA’s 60-day limit for notifying patients, while the banking pack applies the 36-hour limit for notifying federal regulators. Start with the bundled sample exercise, which runs on synthetic data with no API key, then build your first exercise from your own data.
+
+MCP Server of the Year: Chokepoint Finder MCP Server
+
+Built by Tarek Houni (@tarhou), Zane Killingsworth, and Abdellatif Jouibli | Pull request #111
+
+The problem: Most vulnerability tools rank findings one at a time, but that’s rarely how fixes happen. One patch rolled out across every affected device, one rebuilt base image, or one closed security group can retire hundreds of findings at once.
+
+What it does: Chokepoint Finder MCP Server groups findings by the fix they share, then prescribes the shortest list of actions that removes the most risk, each with change-request text for Jira or ServiceNow. Before a fix goes ahead, it checks the affected assets for serious endpoint detection and response (EDR) alerts in the past 24 hours, change freezes, and blast radius, and holds the change if that evidence is missing or stale. Afterward, it re-queries the source of truth, such as your Tenable instance, to prove which findings were retired.
+
+How best to use it: Connect the server to Claude Code or Claude Desktop and run it through the Chokepoint Remediation Playbook, an eight-stage remediation chain that pairs it with these components:
+
+Chokepoint Finder Agent carries the loop end-to-end, collapsing findings into shared fixes and ranking them, with no write tools of its own.
+
+Chokepoint Finder MCP Server provides the typed tools for ingesting, ranking, pre-flight checks, plan hashing, and verification.
+
+Community MCP Server for Tenable collects findings and asset context read-only, and runs the rescan that verification compares against.
+
+AWS MCP Server collects cloud posture read-only and carries out approved cloud changes under your own credentials.
+
+A human approver signs off before every external change, from the fix itself to opening a ticket or launching a verification scan.
+
+Results and where to start: Team Vauban won first place with this build at Tenable’s first SWARM event, held at Black Hat USA 2026. Its Tenable and AWS collectors are read-only, and its test suite enforces its safety checks. Start with the built-in demo, which runs the full workflow on a simulated environment with no credentials, so your team can see exactly how it works before connecting real data.
+
+Hexa AI-Powered Build of the Year: Remediation Priority & Impact Agent
+
+Built by Sean Jennings (@smjennings) | Pull request #16
+
+The problem: Every vulnerability management team starts the day with the same question: what should I fix today? Severity scores alone can’t answer it, because they don’t show which flaws attackers are actually exploiting or which assets sit on an attack path.
+
+What it does: Remediation Priority & Impact Agent pulls live data from the Tenable One Exposure Management Platform, confirms which vulnerabilities are being exploited in the wild, and maps each one to MITRE ATT&CK tactics. It uses Tenable’s Attack Path Analysis to flag assets on real attack paths. Each fix gets a composite score from exposure, exploitation, Vulnerability Priority Rating (VPR), asset criticality, attack-path position, and blast radius, then lands in a “Fix First, Next, and Soon” plan with Tenable’s exact remediation steps.
+
+How best to use it: Run the /fix-today command in Claude Code with the Tenable Hexa AI MCP server connected. Review the briefing and its interactive dashboard, with a priority table, MITRE ATT&CK heatmap, and risk-reduction forecast, then ask for ready-to-paste change tickets for the hosts at the top of the list.
+
+Results and where to start: We estimate it saves two to three hours of patch planning each week. It’s also the only one of the four winning builds with the CyberAgents Exchange AI Inspector “vetted” tag, the Exchange’s highest level of security review. It shows what Tenable Hexa AI makes possible: an agent that pinpoints highly efficient patching practices. Start by running /fix-today against your own Tenable One data and comparing its Fix First list with your current patch queue.
+
+Community Champion of the Year: Terry Richards
+
+Winner: Terry Richards (@Agent9AI) | Builds: KeenDreams Security Memory (Pull request #189) and Exposure Radio (Pull request #236)
+
+Terry Richards, founder of Agent9, is an independent builder with no commercial tie to Tenable. His work shows how far the Exchange reaches beyond Tenable’s own customers, with two published Exchange listings to date that take on very different problems for security teams:
+
+His first contribution, KeenDreams Security Memory, gives security agents a shared memory of what the team already knows, such as which hosts a CVE affects and who accepted the risk. Agents propose these facts from scan results, tickets, and chat logs. Every fact cites its evidence, and by default a person must confirm it, so text an attacker plants in a scan or ticket can’t quietly become trusted. It also connects to the Tenable Hexa AI MCP server, so an agent triaging a finding can see whether the team already accepted, dismissed, or fixed it.
+
+His second contribution, Exposure Radio, turns the changes between two Tenable scans into a radio-style briefing for small IT teams that don’t hold a security standup. It’s a computer-voiced audio show the team can play while it works: two synthetic hosts walk through what to fix first, what’s new, and which fixes a rescan confirmed, between segments of security news, weather, and music. Every spoken fact is checked against the scan evidence before it airs. It earned an honorable mention at SWARM Global.
+
+Terry keeps improving his work in the open. Continuously shipping updates to KeenDreams since listing it, with more updates than any other solo builder on the Exchange, and he regularly joins our Exchange Hours, our weekly open Discord call for questions, demos, and ideas. To see his work in action, start with Exposure Radio’s pre-rendered sample hour, a full show built from made-up Tenable scan data. You can play it on your own computer without a Tenable account or any API keys.
+
+Partner of the Year: SentinelOne
+
+Winner: SentinelOne | Pull request #77
+
+The 2026 Agentic Cyber Award for Partner of the Year goes to SentinelOne. A founding member of the CyberAgents Exchange, SentinelOne brought its security operations expertise to the community through three distinct contributions:
+
+SentinelOne AI Analyst: Claude Skills — a collection of skills and bundled MCP servers supporting threat hunting, alert triage, detection development, and other SOC workflows.
+
+Purple AI MCP Server — a read-only integration that makes Singularity Platform data accessible to natural-language and PowerQuery-driven workflows.
+
+SentinelOne MCP Server — a zero-dependency server connecting agentic workflows to the SentinelOne Management Console, Singularity Data Lake, and other platform capabilities.
+
+Together, these contributions give practitioners a foundation for building agentic SOC workflows that query security data, investigate alerts, hunt threats, and develop detections. By sharing these capabilities on the Exchange, SentinelOne is helping security teams get more from their existing security stacks and empowering them to build entire fleets of open-source, agentic AI tools. That’s the kind of cross-industry collaboration the Exchange was created to encourage.
+
+“In cybersecurity today, it’s possible for one team’s breakthrough to become every defender’s advantage. The CyberAgents Exchange and its growing community of security builders make that possible by enabling everyone in security to enhance one another’s innovations. At SentinelOne, we’re proud to be a founding member of the CyberAgents Exchange and honored to be the first winner of the Agentic Cyber Award for Partner of the Year. Together, we’re harnessing the power of open-source innovation and agentic AI to strengthen our collective defense.” — Melissa K. Smith, SVP, Global Strategic Partnerships & Initiatives, SentinelOne
+
+Move from agentic AI experimentation to operational reality
+
+This year’s winners show what’s possible when security practitioners and technology partners build in the open. Here’s how to build on their innovations and turn them into repeatable capabilities for your own security team:
+
+Build a reusable AI harness: Give your chosen AI models shared context about your security stack, asset and identity mappings, business priorities, runbooks, and approval policies. This makes it easier to integrate compatible agents, skills, and MCP servers without rebuilding context for every workflow.
+
+Create self-improving feedback loops: Continuously incorporate analyst feedback and lessons learned so new runs inform the next. SOC Hunter, for example, records analyst-confirmed false-positive patterns and their rationale, then flags similar findings in future hunts for analyst review rather than automatically dismissing them.
+
+Expand your agentic AI toolkit: Search and filter CyberAgents Exchange listings by the security technologies you already use and the workflows you want to automate. Look for complementary agents, skills, MCP servers, and playbooks that extend the winning builds or address other operational gaps.
+
+Expand your network and build AI with your peers: Join our Discord and attend weekly Exchange Hours to connect with contributors, get feedback on your builds, and find collaborators tackling similar security challenges. To keep up with what the community is building, subscribe to our Weekly Digest.
+
+In 2027, the competitive edge flips to the builders
+
+If 2026 was the year that security practitioners became AI builders, 2027 will be the year they overcome attackers’ head start in AI. Security teams will move beyond ad-hoc experimentation and establish repeatable processes to evaluate, adapt, and deploy open-source AI agents, skills, and MCP servers across their organizations at scale.
+
+As a result, the most successful security leaders in 2027 will foster a builder’s mindset across their teams, properly allocating the necessary time, resources, and guardrails to make continuous, agentic AI innovation part of the job, not a mere side project. The faster defenders turn shared innovations into operational capabilities, the sooner we tip the balance in our favor.
+
+Build in the open. Defend together.
+
+Tomorrow's best defenders will be builders. This year's winners already are. The annual Agentic Cyber Awards celebrates every builder and the open-source community amplifying their impact.
+
+Congratulations again to the 2026 Agentic Cyber Award winners and to every builder making the CyberAgents Exchange stronger. If you’ve built something that could help another defender, share it. The next breakthrough in collective defense might already be sitting in your repository.
+
+Browse the winning builds on the CyberAgents Exchange
+
+Learn more
+
+Read how the Agentic Cyber Awards work
+
+Join the CyberAgents Exchange Discord
+
+Browse the CyberAgents Exchange",first-party,1,full
+76f87b3da992,76f87b3da992,2026-12-17 09:00 UTC,General Security News,Tenable,Tenable Blog,AI Security; Threat and Exposure Management; Data Security Posture Management,Article,"Your data, your models, your terms: Tenable’s commitment to AI sovereignty",https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty,"In exposure management, that data is some of the most sensitive an organization holds, including asset inventories, vulnerability findings, identity context, and the attack...","Mistral AI is now an additional model for use in Tenable Hexa AI. You can choose the AI behind your exposure analysis and stay within your approved providers. The agents and workflows stay the same when you switch. Here is why Tenable treats model independence as part of AI sovereignty.
+
+Key takeaways
+
+Tenable is committed to enabling AI sovereignty. Customers decide which models analyze their exposure data, where that processing happens, and what terms apply.
+
+If your organization has already approved specific AI providers or models, our goal is to make it easier to use Tenable Hexa AI within those policies.
+
+Mistral AI is now available as an additional AI model in Tenable Hexa AI, and it extends the openness Tenable already offers for data coming in, insights going out, and the AI tools customers use to act.
+
+Why sovereignty matters more once AI becomes agentic
+
+Sovereignty becomes a critical requirement once AI starts acting independently across an organization's most sensitive systems. Five years ago, chat assistants answered questions and stopped. Today, agents work through complete tasks, including reasoning across several steps, calling tools, pulling data from multiple systems, and deciding what to do next.
+
+In exposure management, that data is some of the most sensitive an organization holds, including asset inventories, vulnerability findings, identity context, and the attack paths that show exactly where defenses are thin.
+
+And the model behind these tasks can influence their accuracy, speed, cost, and privacy.
+
+For instance, the provider’s terms define what can happen to the data and who is accountable. When a platform makes those choices for the customer, customers might inherit trade-offs they never agreed to. But when the platform puts those choices in customers’ hands, they can match AI to their own risk posture, regulatory obligations, and AI strategy.
+
+Customers should decide AI models and terms
+
+AI sovereignty at Tenable means you decide how AI works with your exposure data, including:
+
+Which models analyze your data. Customers should be able to choose the AI models behind their agentic workflows instead of accepting a single bundled model.
+
+Where that processing happens. For many organizations, processing location is a requirement in its own right, shaped by regulation, sector rules, and internal policy. Customers should be able to choose hosting locations that meet their needs.
+
+What terms apply. The terms of the model provider, including how it handles data and who is accountable, should be ones the customer has reviewed and accepted.
+
+These expectations reflect real pressures, such as leadership asking which providers sit behind security decisions. For regulated and public sector organizations, there is even more pressure to explain the tools that inform their risk decisions. And finally, an organization’s exposure data is a map of where an attacker should aim, so customers want a say in who reasons over it.
+
+Working within the AI providers you have already approved
+
+If your organization has already approved specific AI providers or models, our goal is to make it easier to use Tenable Hexa AI within those policies. You shouldn’t have to restart a procurement and risk review or carve out an exception to put agentic exposure management to work.
+
+This is why Tenable added support for Mistral AI as an additional AI model in Tenable Hexa AI to provide customer choice – with current plans to release additional AI models throughout 2027.
+
+Mistral offers an open-weight model alternative to Anthropic Claude for organizations that have specific data sovereignty requirements. Tenable One customers simply choose their preferred AI model family in the settings menu. Everything else is exactly the same with the Tenable Hexa AI experience, including the harness, the agents, the workflows, and the underlying exposure data. However, different AI models may also lead to slightly different answers based on architecture, optimization focus, and model tuning.
+
+More reasons model independence pays off
+
+Sovereignty may be the most urgent driver, but it is not the only one.
+
+Fit with existing AI investments. Many organizations have already vetted, contracted, and secured specific AI providers. Model selection lets security teams build on those decisions instead of starting a separate review for every new tool.
+
+Governance and trust. Teams can pick models that meet their internal validation, auditability, and risk standards, and keep those standards consistent across the business.
+
+Cost control. Being able to pick and change models gives teams a lever over spend as usage scales.
+
+Resilience and future-proofing. A platform that is not welded to one model lets you adopt better options as they emerge, without re-platforming your security program.
+
+Openness is how Tenable builds
+
+At Tenable, we believe open is the future of exposure management. No organization relies on a single vendor to deliver all aspects of cybersecurity, which means the data that defines cyber risk is spread across the enterprise. So rather than asking security leaders to rip and replace their security stack, Tenable connects to it.
+
+Data in. Tenable One brings together security data from across the environment. The Tenable Open Partner Exchange Network (OPEN), announced in May 2026, builds on more than 330 validated integrations. For everything beyond them, the Tenable One Open Connector ingests data from unsupported tools, spreadsheets, and homegrown systems such as internal configuration management databases (CMDBs), with flexible field mapping and automated correlation. Keep the tools that work best for you and still get one unified view of risk.
+
+Insights out. Bi-directional integrations let organizations export Tenable exposure insights into the downstream workflows, analytics, and remediation systems their teams already use, so exposure intelligence reaches the people and platforms that need to act on it.
+
+AI across. In October, Tenable launched Tenable OPEN for AI, delivering validated, ready-to-use AI workflows that let organizations apply Tenable’s exposure intelligence with their preferred AI models, agents, and tools. It supports both standardized MCP connectors, through the Tenable Hexa AI MCP Server, and direct APIs. Launch partners include BeyondTrust, Cohesity, Command Zero, Corelight, Infoblox, Recorded Future, Securonix, SentinelOne, Setyl, Snyk, Sparkle In, and Splunk.
+
+Use cases span cross-platform triage with SentinelOne, network threat and blast radius mapping with Corelight, code-to-runtime risk correlation with Snyk, and identity-enriched exposure triage with BeyondTrust. Each is available as a documented workflow or as a ready-to-use skill on the CyberAgents Exchange, the vendor-agnostic AI agent marketplace powered by Tenable.
+
+The common thread is customer freedom. Use the tools you have, bring in the data you have, and apply the AI you prefer.
+
+AI model selection is a natural next step as part of our open commitment. This approach keeps the decisions that matter, including sovereignty, governance, and cost, in your hands, while we focus on what we do best by delivering deep, trusted exposure management that any approved AI can put to work.
+
+What’s next for Tenable Hexa AI and the open ecosystem
+
+Tenable will continue to add additional AI model families to Tenable Hexa AI to put more control in your hands in 2027.
+
+In the meantime:
+
+Explore the Tenable OPEN for AI use cases available today.
+
+Check out the latest agents and skills in the CyberAgents Exchange.
+
+Learn how the Open Connector can bring more of your security data into one view.
+
+Request a demo of Tenable One to see the open approach in action.",first-party,1,full
+9a1c8024bd8a,9a1c8024bd8a,2026-12-17 13:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Identity Security Posture Management,Article,"[R1] Stand-alone Security Patch Available for Tenable Security Center Versions 6.8.0, 6.9.1, 6.10.0: SC-202612.1",https://www.tenable.com/security/tns-2026-44,"Several of the third-party components (PHP and the Go toolchain) were found to contain vulnerabilities, and updated versions have been made available by the providers","[R1] Stand-alone Security Patch Available for Tenable Security Center Versions 6.8.0, 6.9.1, 6.10.0: SC-202612.1 Arnie Cabral Thu, 12/17/2026 - 08:00
+
+Tenable Security Center leverages third-party software to help provide underlying functionality. Several of the third-party components (PHP and the Go toolchain) were found to contain vulnerabilities, and updated versions have been made available by the providers.
+
+Out of caution and in line with best practice, Tenable has opted to upgrade these components to address the potential impact of the issues. Tenable Security Center Patch SC-202612.1 updates PHP to version 8.2.36 on Security Center versions 6.8.0 and 6.9.1, PHP to version 8.4.28 on Security Center 6.10.0, and Go to version 1.27.5 on Security Center versions 6.8.0, 6.9.1, and 6.10.0.
+
+Several vulnerabilities in Security Center were also found, reported to Tenable, and resolved. Please see the full list of resolved issues below.
+
+An authenticated, low-privileged user could obtain an administrator-level session token by abusing the user-switching function. This would let them reach functionality and data outside their role. - CVE-2026-152696
+
+An authenticated user in one organization could obtain a session token for a user in a different organization, without that user's password. This would expose the other organization's data. - CVE-2026-152701
+
+An authenticated Security Manager could change another user's role, or edit a role definition, so that the result exceeds the Security Manager's own permissions. - CVE-2026-152699
+
+An authenticated Security Manager in one organization could view system logs belonging to another organization. - CVE-2026-152695
+
+Some Security Center service endpoints could be reached without authentication. An unauthenticated remote attacker could read service status and runtime metrics, or send oversized requests that consume server memory and cause a denial of service. - CVE-2026-152689
+
+An organization-0 administrator could create an account whose name matches a linked tenant user. Anyone holding that tenant user's credentials could then switch into an administrator session. - CVE-2026-152700
+
+Component
+
+CVE ID
+
+Severity
+
+CVSSv3 Base/Temporal
+
+CVSSv3 Vector
+
+Missing Authorization
+
+CVE-2026-152696
+
+High
+
+8.8 / 7.9
+
+CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
+
+Incorrect Authorization
+
+CVE-2026-152701
+
+High
+
+8.1 / 7.3
+
+CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
+
+Improper Privilege Management
+
+CVE-2026-152699
+
+High
+
+8.1 / 7.3
+
+CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
+
+Improper Access Control
+
+CVE-2026-152695
+
+High
+
+7.1 / 6.4
+
+CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N/E:P/RL:O/RC:C
+
+Missing Authentication for Critical Function
+
+CVE-2026-152689
+
+High
+
+8.2 / 7.4
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H/E:P/RL:O/RC:C
+
+Incorrect Authorization
+
+CVE-2026-152700
+
+Medium
+
+6.6 / 5.9
+
+CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
+
+PHP
+
+CVE-2026-129496
+
+Critical
+
+9.8 / 8.8
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
+
+PHP
+
+CVE-2026-126714
+
+Critical
+
+9.8 / 8.8
+
+CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
+
+Go
+
+CVE-2026-97053
+
+Medium
+
+5.9 / 5.3
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
+
+Go
+
+CVE-2026-97044
+
+Medium
+
+5.9 / 5.3
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
+
+Go
+
+CVE-2026-97050
+
+Medium
+
+5.9 / 5.3
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
+
+Go
+
+CVE-2026-97049
+
+Medium
+
+5.9 / 5.3
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
+
+Go
+
+CVE-2026-97048
+
+Medium
+
+5.9 / 5.3
+
+CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C",first-party,1,full
 d868285e6557,d868285e6557,2026-12-16 09:00 UTC,"Policy, Legal & Compliance",Tenable,Tenable Blog,Threat and Exposure Management; Cloud Risk Management,Article,"Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",https://www.tenable.com/blog/tenable-one-fedramp-high-in-process,"Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027","Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly.
 
 Key takeaways
@@ -713,7 +1106,7 @@ Tenable: CVE-2026-142748 (NemesIIS) FAQ
 
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
-Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,37,full
+Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,35,full
 615724f462bc,819f0c70e584,2026-12-10 09:00 UTC,General Security News,Tenable,Tenable Blog,Vulnerability Management,Article,"Log4Shell 5 years later: What we learned, and what we’re still getting wrong",https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong,"A Log4Shell attack worked almost anywhere without adjustment, while attacks on the 2026 flaws have to be tailored to each target and usually gave only limited access","Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not.
 
 Key takeaways
@@ -965,8 +1358,8 @@ Searchlight Cyber: NemesIIS: Pre-Authentication Remote Code Execution in Microso
 
 Searchlight Cyber: NemesIIS: The Path to RCE in Microsoft IIS
 
-Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,37,full
-587449646c97,587449646c97,2026-12-08 14:03 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693),https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693,"102Critical 1221Important 0Moderate 0Low Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild","102Critical
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,35,full
+587449646c97,587449646c97,2026-12-08 14:03 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693),https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693,"102Critical 1221Important 0Moderate 0Low Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild","102Critical
 
 1221Important
 
@@ -1901,95 +2294,6 @@ Get more information
 Microsoft’s December 2026 Security Updates
 
 Tenable plugins for Microsoft December 2026 Patch Tuesday Security Updates",first-party,1,full
-dffc006231ef,dffc006231ef,2026-12-07 11:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Cloud Risk Management; Threat and Exposure Management; Attack Surface Discovery,Article,Don't wait for the patch: how to find your risk before vendor coverage arrives,https://www.tenable.com/blog/dont-wait-for-the-patch-to-find-your-risk,"Software inventory, attack surface management, cloud security emerging threats, vulnerability intelligence, and VPR/ACR are designed to help you find, locate, and rank affected...","Plugins confirm you’re vulnerable, and exposure data tells you where to start. Here’s a 24-hour playbook after vulnerability disclosure.
-
-Key takeaways
-
-Start with “where does this software run?” Software inventory, attack surface data, and cloud emerging threats views let you act the day of a vulnerability disclosure.
-
-Use what Tenable One already knows. Software inventory, attack surface management, cloud security emerging threats, vulnerability intelligence, and VPR/ACR are designed to help you find, locate, and rank affected installs before detections exist.
-
-Let Tenable Hexa AI do the legwork. One prompt template inventories the software, classifies each install as Fixed, Vulnerable, or Unknown; ranks by exposure; flags scan gaps; and tags hosts for remediation.
-
-Follow a 24-hour playbook. Refresh scan data, find every install, check the internet edge and cloud, classify and rank, tag and route, patch or mitigate and hunt, then rescan when plugins publish.
-
-Know the limits. Inventory shows where to look; only the CVE-specific plugin confirms you’re vulnerable. Treat backported Linux fixes and unscanned assets as Unknown until then.
-
-The last few weeks have been relentless. PHP2Shell in October, then Java4Shell, Able2Shell, and NGINX2Root in November. Each one landed with a catchy name, a high severity score, and the same question from every security team I talked to: “When will Tenable have a plugin?”
-
-It’s a fair question, and the Tenable Research team works around the clock to answer it. But your first question should be a simpler one: where does this software run in my environment?
-
-How to respond to critical vulnerabilities before vendor patches and plugins ship
-
-Your security team can reduce cyber risk before official patches or detection signatures exist by querying continuous exposure data in the Tenable One Exposure Management Platform. This pre-patch window opens whenever a critical vulnerability goes public, since vendors ship fixes on their own schedules and detection plugins follow. That can take hours or days, but attackers don’t wait for either.
-
-The good news is that if you run Tenable One, you already know what software is installed on your assets, which versions, and which of those assets face the internet. That is most of what you need to start acting. What you can do before the plugin ships with what’s already in your hands:
-
-Software inventory. In Explore in Tenable One Vulnerability Management, the Software tab lets you filter by product and version to find every install of the affected software, including bundled runtimes and end-of-life versions.
-
-External attack surface management. Tenable One Attack Surface Management in Tenable One finds the internet-facing assets running that technology, including the ones you didn’t know you had. Those go to the front of the line.
-
-Cloud emerging threats. Under Risk > Emerging Threats in Tenable One Cloud Exposure, a dedicated view for each major vulnerability lists the affected virtual machines (VMs), machine images, and container images in your cloud.
-
-Vulnerability intelligence. Tracks the CVE and its threat context from the moment it’s published, with affected asset counts filling in as scans complete.
-
-Vulnerability Priority Rating (VPR) and Asset Criticality Rating (ACR). Turn a long list of installs into a short list of the internet-facing, business-critical assets to fix first.
-
-How to speed up CVE response with Tenable
-
-Using details from a vendor advisory, you can run CVE exposure assessment and remediation tagging in one pass with Tenable Hexa AI. All of these capabilities are available in the Tenable One platform.
-
-Instead of building filters by hand, you describe what you need, and Tenable Hexa AI inventories the software, classifies each install, ranks the results, and tags the hosts for remediation in one pass. This is the template we’ve used on recent events. Fill in the brackets from the vendor advisory:
-
-Help me assess and reduce our exposure to [CVE ID] in [PRODUCT].
-
-Inventory: Find every asset where [PRODUCT] is installed or detected, using any version-detection or CVE plugins available in our environment.
-
-Classify: For each asset, report the version and whether it is Fixed ([FIXED VERSIONS] or later), Vulnerable, or Unknown (version cannot be confirmed or a vendor backport is possible).
-
-Prioritize: Rank vulnerable assets by internet exposure first, then asset criticality and exposure score.
-
-Gaps: List assets where we cannot confirm the version, such as unauthenticated scans or assets not scanned in the last 7 days.
-
-Act: Create the tag ""Emergency patch: [NAME]"" and apply it to every Vulnerable asset.
-
-Output: A short summary, then a remediation table with asset, owner, version, exposure and recommended action.
-
-If you’d rather work from your own agents, the CyberAgents Exchange has prebuilt Tenable Skills for major events that run the same workflow through the Tenable Hexa AI MCP server. And while you patch, SOC Hunter, a threat-hunting agent built by our own internal security team, can query your Tenable, system information and event management (SIEM), and endpoint detection and response (EDR) data for signs that someone got there first.
-
-A playbook for closing critical vulnerabilities in the first 24 hours
-
-As new patches are issued and plugins are released into Tenable One, these best practices can help you continuously discover and close critical vulnerabilities:
-
-Keep your data fresh. Run credentialed or agent scans on the affected asset groups, and make sure automatic plugin updates are turned on.
-
-Find every install. Use the Software tab or the Tenable Hexa AI prompt above.
-
-Check the edge and the cloud. Start with what Tenable One Attack Surface Management finds on the internet, then review Emerging Threats in Tenable One Cloud Exposure.
-
-Classify and rank. Compare each install against the vendor’s fixed versions and mark it Fixed, Vulnerable, or Unknown. Rank by internet exposure first, then Asset Criticality Rating and Asset Exposure Score (AES).
-
-Tag and route. Apply a tag such as “Emergency patch” to vulnerable hosts so that owners, dashboards, and tickets all work from the same list.
-
-Patch, mitigate, and hunt. Fix the top of the list, isolate what you can’t patch yet, and look for signs of exploitation.
-
-Get notified and confirm. When the CVE plugins publish, rescan the tagged hosts to confirm the fix and catch anything inventory missed.
-
-Know inventory limits before adding plug-in detections
-
-None of this immediate inventory activity replaces the actions you need to take when plugins are added to the Tenable One platform.
-
-Inventory tells you where to look before vulnerability detections are available. It’s the CVE-specific check that confirms you are vulnerable. Linux distributions often backport fixes under older version numbers, so treat those assets as unknown until the plugin weighs in.
-
-And your results are only as good as your last authenticated scan, which is why the Tenable Hexa AI prompt reports gaps as well as findings. To defend an asset, you’ve got to find it, know what it is, and how it’s used.
-
-Keep up with new and updated Tenable Plugins
-
-You don’t have to keep refreshing a web page to know about Tenable’s newest plugins and updated plugins. Subscribe to the Tenable RSS feeds and check the Plugins Pipeline to see what’s in development or testing.
-
-For each major event, Tenable Research also publishes an FAQ on the Tenable blog with affected versions, fixes, and detection details.
-
-If you want help putting this playbook to work in your environment, reach out to your Tenable account team.",first-party,1,full
 9facdd50ed34,9facdd50ed34,2026-12-04 14:44 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management,Article,[R1] Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-43,"One of the third-party components (Eclipse Temurin) was found to contain vulnerabilities, and updated versions have been made available by the providers","[R1] Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities Arnie Cabral Fri, 12/04/2026 - 09:44
 
 Tenable OT leverages third-party software to help provide underlying functionality. One of the third-party components (Eclipse Temurin) was found to contain vulnerabilities, and updated versions have been made available by the providers.
@@ -7996,7 +8300,7 @@ Low
 3.8 / 3.4
 
 CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C",first-party,1,full
-d76cb0a2f49f,3b78ed20d862,2026-11-19 15:26 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,[R1] Security Center Version 6.10.0 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-39,"Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, PostgreSQL, Apache HTTP Server, SQLite, Valkey) were found to contain vulnerabilities, and updated...","[R1] Security Center Version 6.10.0 Fixes Multiple Vulnerabilities Arnie Cabral Thu, 11/19/2026 - 10:26
+d76cb0a2f49f,3b78ed20d862,2026-11-19 15:26 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,[R2] Security Center Version 6.10.0 Fixes Multiple Vulnerabilities,https://www.tenable.com/security/tns-2026-39,"Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, PostgreSQL, Apache HTTP Server, SQLite, Valkey) were found to contain vulnerabilities, and updated...","[R1] Security Center Version 6.10.0 Fixes Multiple Vulnerabilities Arnie Cabral Thu, 11/19/2026 - 10:26
 
 Tenable Security Center leverages third-party software to help provide underlying functionality. Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, PostgreSQL, Apache HTTP Server, SQLite, Valkey) were found to contain vulnerabilities, and updated versions have been made available by the providers.
 
@@ -10640,204 +10944,5 @@ Oracle Critical Security Patch Update Advisory - November 2026
 OpenJDK Vulnerability Advisory: November 17, 2026
 
 Tenable Blog: Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938)
-
-Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.",first-party,37,full
-4b1b04fbd62d,a3d815e35bcf,2026-11-17 16:45 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management,Article,Oracle November 2026 Critical Security Patch Update Addresses 640 CVEs (CVE-2026-114938),https://www.tenable.com/blog/oracle-november-2026-critical-security-patch-update-addresses-640-cves-cve-2026-114938,"8% of all patches Background On November 17, Oracle released its Critical Security Patch Update (CSPU) for November 2026","Oracle addresses 640 CVEs in its November 2026 Critical Security Patch Update with 655 patches, including 62 critical updates.
-
-Key Takeaways
-
-The November 2026 Critical Security Patch Update (CSPU) contains fixes for 640 unique CVEs in 655 security updates
-
-62 issues (9.5% of all patches) were assigned a critical severity rating
-
-Oracle Hyperion received the highest number of patches at 267, accounting for 40.8% of all patches
-
-Background
-
-On November 17, Oracle released its Critical Security Patch Update (CSPU) for November 2026. Beginning in May 2026, Oracle introduced CSPUs as a monthly release cycle that sits between the larger quarterly Critical Patch Updates (CPUs), addressing a focused set of high-severity issues on a faster cadence. This CSPU contains fixes for 640 unique CVEs in 655 security updates across 21 Oracle product families. Out of the 655 security updates published, 9.5% of patches were assigned a critical severity. Medium severity patches accounted for the bulk of security patches at 41.8%, followed by high severity patches at 38%.
-
-This month's update includes 62 critical patches across 57 CVEs.
-
-Severity
-
-Issues Patched
-
-CVEs
-
-Critical
-
-62
-
-57
-
-High
-
-249
-
-245
-
-Medium
-
-274
-
-268
-
-Low
-
-70
-
-Total
-
-655
-
-640
-
-Analysis
-
-This month's update saw the Oracle Hyperion product family contain the highest number of patches at 267, accounting for 40.8% of the total patches, followed by Oracle Supply Chain at 74 patches, which accounted for 11.3% of the total patches.
-
-Oracle CSPU includes patches for Java4Shell (CVE-2026-114938)
-
-As part of the November CSPU release, Oracle patched CVE-2026-114938, a vulnerability in the Compiler component of Oracle Java SE and GraalVM. It was assigned a CVSSv3 score of 8.1. Researchers have dubbed this flaw “Java4Shell” and technical details about this vulnerability are expected to be released soon. The Research Special Operations (RSO) team plans to publish a FAQ blog post on the Tenable blog with more detail.
-
-A full breakdown of the patches for this CSPU can be seen in the following table, which also includes a count of vulnerabilities that can be exploited over a network without authentication.
-
-Oracle Product Family
-
-Number of Patches
-
-Remote Exploit without Auth
-
-Oracle Hyperion
-
-267
-
-107
-
-Oracle Supply Chain
-
-74
-
-36
-
-Oracle E-Business Suite
-
-71
-
-19
-
-Oracle Fusion Middleware
-
-71
-
-53
-
-Oracle Communications
-
-31
-
-21
-
-Oracle Analytics
-
-29
-
-9
-
-Oracle Siebel CRM
-
-19
-
-9
-
-Oracle PeopleSoft
-
-13
-
-6
-
-Oracle Financial Services Applications
-
-11
-
-1
-
-Oracle Java SE
-
-11
-
-Oracle Virtualization
-
-11
-
-3
-
-Oracle MySQL
-
-10
-
-3
-
-Oracle REST Data Services
-
-8
-
-5
-
-Oracle Database Server
-
-7
-
-3
-
-Oracle Commerce
-
-6
-
-Oracle Enterprise Manager
-
-5
-
-3
-
-Oracle Autonomous Health Framework
-
-3
-
-Oracle Application Testing Suite
-
-3
-
-1
-
-Oracle APEX
-
-2
-
-Oracle Construction and Engineering
-
-2
-
-Oracle JD Edwards
-
-1
-
-0
-
-Solution
-
-Customers are advised to apply all relevant patches in this CSPU. Please refer to the November 2026 advisory for full details.
-
-Identifying affected systems
-
-A list of Tenable plugins to identify these vulnerabilities will appear here as they're released. This link uses a search filter to ensure that all matching plugin coverage will appear as it is released.
-
-Get more information
-
-Oracle Critical Security Patch Update Advisory - November 2026
-
-Oracle November 2026 Critical Security Patch Update Risk Matrices
-
-Oracle Advisory to CVE Map
 
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.",first-party,37,full

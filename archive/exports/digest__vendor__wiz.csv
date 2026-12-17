@@ -1,4 +1,109 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+e2b9b737570e,e2b9b737570e,2026-12-17 18:31 UTC,"Attacks, Breaches & Threat Intel",Wiz,Wiz Blog,AI Security; Vulnerability Management,Article,Defending Against a New Generation of AI-Powered Attacks,https://www.wiz.io/blog/defending-against-ai-powered-attacks,"Earlier in 2026, Wiz introduced A Framework for AI Threat Readiness in anticipation of machine-speed vulnerability discovery and exploitation driven by frontier models","AI-powered attacks are here now, operating at an unprecedented level of speed, scale, and sophistication. Over the past few months, Wiz Research and Wiz CIRT have tracked adversaries deploying Agentic Offensive Frameworks like ARTEX, Cairn, and CyberStrike AI alongside AI-driven cloud intrusions that run hundreds to thousands of actions per hour, generate dozens of tailored scripts in a day, and debug failed exploits within minutes. In October and November alone, 44 AI and developer platforms disclosed intrusions, with attackers leveraging stolen AI API keys to rack up hundreds of thousands in unauthorized model usage.Earlier in 2026, Wiz introduced A Framework for AI Threat Readiness in anticipation of machine-speed vulnerability discovery and exploitation driven by frontier models. Since then, we’ve seen broad improvement in cyber capabilities across models, and the rise of offensive frameworks that make it possible for anyone to launch a sophisticated autonomous attack. Our original recommendations for AI threat readiness still stand: every security team should leverage AI to discover and eliminate critical exposures, accelerate patching, scan code, and detect and respond to threats in real-time. Now that AI-powered attacks have moved from a future concern to active intrusions, those recommendations demand deeper investment across both prevention and response.
+
+Below, we look at what these attacks change for defenders, how teams can combine proactive AI-driven risk reduction with faster security operations, and what Wiz customers can put in place today.
+
+What AI-Powered Threats Change for Defenders
+
+AI-powered attacks look for any way in, move faster than traditional intrusions, and cover more ground. They can go from entry to real damage in minutes, before a security analyst sees the first alert. Here are some of our observations on how these attacks are changing the landscape for defenders.
+
+Obscure entry points beyond classic CVEs: Agents do not rely solely on unpatched vulnerabilities. They test broad surfaces continuously, probing application-layer endpoints, exposed management UIs, and development environments, abusing sign-up or access flows, and chaining logic or authorization flaws that traditional vulnerability scanners miss.
+
+Speed of execution: Agents can pursue multiple paths simultaneously rather than working through a single attack chain. They can harvest tokens, secrets, or metadata, move quickly across cloud environments, and drive high-volume API and inference abuse before manual triage even begins.
+
+Loud execution: Autonomous agents are often noisy in practice, generating thousands of cross-system events in pursuit of their goals. Activity occurs across multiple surfaces, requiring analysts to piece together disparate signals to understand the full shape of the attack.
+
+Shape-shifting tooling: Agentic Offensive Frameworks and harnesses fork, rebrand, and shift quickly across operators, so static indicators like single IPs or tool names lose reliability fast.
+
+None of the above pose an impossible challenge for defenders, but they require updating both tooling and operational practices across prevention and response. Security leaders now need to answer two questions at once: How do we find and close obscure, exploitable paths before autonomous attackers reach them, and can our SOC detect and contain an attack in minutes when one gets through?
+
+Proactively Eliminate Attack Paths in Your Environment
+
+The most effective way to neutralize machine-speed attacks is to remove the entry points and over-permissive paths autonomous agents rely on. Every exposed management UI, shadow API, misconfigured SaaS portal, or leaked API key you close eliminates a way in before an attacker can exploit it.
+
+Test Exposed Surfaces Continuously with AI Pentesting
+
+AI-powered attacks hunt beyond classic CVEs, reasoning about applications dynamically to chain actions and run rapid command sequences that uncover undocumented endpoints, broken authentication flows, and business logic flaws. Traditional signature-based scanners miss these logic-driven flaws, while periodic manual pentests only capture point-in-time snapshots of a limited scope rather than covering every exposure. Moving to continuous AI pentesting closes this gap at scale. Use frontier models to scan all applications continuously, leveraging your defender advantage of full environment context to find and fix logic flaws first. For deeper testing, apply rigorous adversarial probing, including coordinated, multi-agent testing, against external and application surfaces to prove which paths are reachable and what can be chained in practice.
+
+Catch Logic Flaws and Leaked Secrets Earlier
+
+Pair outside-in testing with deep AI-assisted code analysis and continuous secrets scanning across repositories, CI/CD pipelines, and cloud environments. Identifying authorization and business logic flaws in code, and revoking exposed tokens or AI API keys early, prevents a leak from escalating into rapid cross-cloud compromise.
+
+Shrink Blast Radius and Automate Remediation
+
+Discovery alone is not enough if fixes sit in a ticket queue while attackers move in minutes. Restrict over-permissive identities and horizontal trust boundaries to limit how far a compromised credential can travel, and use automated remediation workflows to route fixes to owners and close critical exposures at speed.
+
+Proactive testing also strengthens the SOC directly. Knowing which entry points, logic flows, or cross-surface paths are actually exposed helps teams tune detections around high-risk behavior on those exact paths and build more targeted, automated containment playbooks for when prevention is bypassed.
+
+Transform Security Operations for the New Landscape
+
+Even with strong proactive defenses, no organization can close every path. When an autonomous agent does find a way in, the SOC needs to detect and respond at machine speed, making autonomous defense the north star. Many security operations teams have already operationalized agentic capabilities for threat triage and investigation, keeping human analysts in the loop to review verdicts and carry out containment and response activities. Autonomous threats now demand that we begin automating containment as well, moving from a human-in-the-loop operating model to a human-on-the-loop model, where agents will work autonomously to contain and respond to threats while analysts supervise and step in to reverse decisions when necessary.Teams won’t make this transition overnight. The journey starts with pairing broad runtime visibility with deep environment and threat context. Context is a required foundation for high-fidelity threat detection and surgical, environment-aware containment and response. The future is agentic response that works within policy boundaries your team sets, takes low-impact actions independently, knows when to escalate high-impact response cases to humans, and continuously learns from analyst feedback.Today, teams can start building the visibility and context foundation, expanding detection coverage, and enabling automated response for high-confidence scenarios.Expand Runtime Visibility Across the Developer Ecosystem, Cloud, and SaaS
+
+AI-powered attacks span cloud workloads, workstations, CI/CD pipelines, and SaaS applications. The SOC needs telemetry from every surface to detect and assess the blast radius of threats no matter where they enter or move. SOC teams should deploy runtime sensors across cloud and on-prem workloads, CI runners, and workstations to detect and block threat activity in real-time, at the earliest signal. Additional telemetry from cloud and SaaS control plane logs, VCS logs, and AI model interaction logs enables further detection signals and blast radius visibility.
+
+Improve Detection Coverage Based on Threat Intelligence
+
+Ensure that detection coverage includes rules for activity related to known offensive tools, and behavior typical of AI-powered threats, such as mass access denied activity, mass secret value retrieval, unusual credential use, and unusual privilege escalation. Leverage threat intelligence feeds for the newest IOCs and tactics and techniques used in AI-powered threats. Create, test, and deploy custom detection rules faster by leveraging specialized AI agents for detection engineering.
+
+Start Automating Containment and ResponseWhen facing an active threat, you need the ability to take action without setting up new infrastructure or chasing admins for permissions. Grant response permissions before you need them, and ensure teams have a range of containment and response actions available, such as terminating a malicious process, stopping or terminating a workload, applying a deny all policy to a compromised IAM role, or deactivating IAM access keys.Once you have the capabilities in place, start closing the gap between detection and response by automating response actions for high-fidelity threats. Enable sensor-based runtime response policies to automatically terminate malicious processes in real time. Configure agentic workflows to automate containment and response actions for threat alerts that have been given a malicious verdict by investigation agents.Enable Agentic Investigation and Threat Hunting
+
+When a single AI-powered intrusion generates thousands of events across cloud control planes, workloads, developer tools, identity providers, and AI platforms, manual alert triage and log stitching break down. Deploy investigation agents that can correlate signals across surfaces, decode activity, trace identity and permission chains alongside workload and execution context, and map blast radius. Using this context, agents can draw specific investigation conclusions based on the behaviors they are seeing in the attack and your specific environment context to inform next steps for containment and response. Pair this with agentic threat hunting to sweep across environments for unusual behavioral patterns that did not trip a standalone alert.
+
+How Wiz Helps
+
+Wiz unifies proactive exposure management and runtime threat detection and response on the Wiz Security Graph, combining deep cloud context with autonomous agents to close exploitable paths early and contain active intrusions in minutes. We recommend the following actions for Wiz customers:
+
+Proactively Reduce Critical Exposures with AI
+
+Use Red Agent to continuously pentest your environment from the outside in on exposed, unauthenticated endpoints. Enable API DAST Attacker, API Crawler, SaaS Attacker, and Secrets Blast Radius modules to uncover logic-flaws in internet-facing applications, shadow endpoints, exposed SaaS portals, and leaked secrets with read-only and Safe POST guardrails.
+
+For deeper, targeted testing, Red Agent Penetration Testing, powered by Gemini Titanium, runs in-depth pentests and includes a new agent swarm capability for finding and validating complex multi-step attack chains. It is now open to launch partners.
+
+Run AI SAST on critical repositories to find complex business logic flaws and chained exploits that AI is uniquely positioned to discover. Pair it with deterministic scans including secrets detection across code, pipelines, and cloud environments
+
+Accelerate remediation by pairing Wiz Green Agent and Wiz Workflows to automate owner assignment, pull requests, and critical risk removal
+
+Expand Runtime Visibility Across the Developer Ecosystem, Cloud, and SaaS
+
+Deploy the Wiz Sensor across cloud and on-prem workloads, CI runners, and workstations for runtime workload process visibility and application call-stack visibility with ADR.
+
+Ingest logs into Wiz Defend
+
+Cloud event and audit logs
+
+SaaS audit logs
+
+VPC flow logs
+
+VCS logs
+
+Model invocation logs
+
+Use the Incident Readiness Board to track log and sensor coverage and assess blind spots
+
+Improve Detection Coverage Based on Threat Intelligence
+
+Visit the Threat Intel Center for up-to-date threat advisories with detailed guidance. See the advisory for AI Agent Frameworks Driving Cloud Intrusions for a full list of IOCs, detection rules, and recommendations associated with Agentic Offensive Frameworks.
+
+Review the threat detection rules (TDRs) in the advisory linked above and ensure they are enabled (set to ON) in Wiz Defend. You can also configure TDRs to automatically generate a threat alert.
+
+CIRT Notifications alert you when Wiz CIRT has identified an intrusion. Set up a workflow for CIRT notifications so alerts reach the right owner.
+
+Run Wiz's Attack Simulation for AI-led intrusion patterns to simulate an ARTEX-like attack and test detection logic.
+
+Automate Investigation, Containment, and Response
+
+Enable Sensor-based Runtime Response Policies to terminate malicious processes associated with known IOCs in real time.
+
+Use Blue Agent in Wiz Defend to automate threat investigation and return a verdict
+
+Set up Cloud Remediation and Response and configure roles and permissions for each response action. See setup guides for AWS, GCP, and Azure.
+
+Set up Workflows to automate Cloud Remediation & Response Actions for Threats in Wiz where Blue Agent has returned a malicious verdict. Examples include automatically revoking IAM role sessions and disabling service accounts or keys.
+
+Use Green Agent to remediate any weaknesses and exposed secrets discovered as part of the threat investigation process.
+
+The AI threat landscape requires that organizations manage posture and ready defenses in parallel: proactively using continuous AI penetration testing, code analysis, and automated remediation to identify and close exploitable paths before attackers reach them, and building the telemetry, behavioral detection, agentic investigation, and automated containment needed to stop active intrusions in minutes.Wiz is continuing to invest across prevention and response. That includes expanding Wiz Red Agent with Gemini Titanium and swarm mode for deeper offensive security testing, alongside ongoing investments in agentic case management for automating complex incident investigation, forensics, and response.If you would like to learn more about AI threat readiness with Wiz, reach out to your account team or request a demo.",first-party,1,full
 dc4f89cac3e8,dc4f89cac3e8,2026-12-16 16:00 UTC,General Security News,Wiz,Wiz Blog,AI Security; Vulnerability Management,Article,"Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz,"For customers, Titanium is available through Red Agent’s new swarm capability, which is open to launch partners only against strictly verified domains, as we continue evaluating...","Today, Google DeepMind introduced Gemini Titanium, its frontier cybersecurity model with state-of-the-art performance for cyber defense, trained in collaboration with Wiz. Over the past three months, our researchers worked closely with Google DeepMind to train and evaluate Gemini's cyber models. The results of that work show in Titanium's security testing capabilities, particularly autonomous penetration testing. Titanium is available to approved cyber defense partners through Google's new Fairwind Beacon tier, will come to CodeMender in the coming weeks, and powers the new swarm capability in Red Agent Penetration Testing, now available to launch partners, as well as Scan for Good.
 
 Attackers are already using agentic offensive frameworks like ARTEX to chain reconnaissance, credential abuse, and lateral movement. Static, point-in-time assessments can't keep pace with AI-powered attacks - making agentic penetration testing essential for modern defense. That is why we focused training on red-teaming and penetration testing tasks. Testing with a frontier cybersecurity model gives defenders the head start they need to uncover complex flaws, close attack paths, harden systems before attackers' AI agents find them, and re-test continuously as environments evolve.
@@ -174,7 +279,7 @@ Review what your AI agents can reach. Scope agent roles and put guardrails in fr
 Bring identity provider, cloud, and Kubernetes logs together. An analyst can then follow one identity from sign-in to cloud action in a single threat.
 
 New to Wiz? request a demo to see how Wiz finds the identity attack paths in your environments.",first-party,1,full
-ca3c8f0437a3,747ae08aa600,2026-12-15 20:19 UTC,"Attacks, Breaches & Threat Intel",Wiz,Wiz Blog,Vulnerability Management; Server & Workload Protection; Attack Surface Discovery,Article,"NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent",https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation,ps1 Second-stage drop paths Additional References Wiz: NemesIIS vulnerability analysis and in-the-wild exploitation Wiz: Blocking active NemesIIS exploitation with the Wiz...,"When Microsoft patched NemesIIS (CVE-2026-142748) on December 8, attackers needed only hours to turn a single unauthenticated HTTP request into code execution on internet-facing IIS servers. Our earlier posts covered the vulnerability and how the Wiz Runtime Sensor blocks it. This post looks at what happened next: what attackers actually ran once they were in, and why for many servers patching is not enough.
+ca3c8f0437a3,ca3c8f0437a3,2026-12-15 20:19 UTC,"Attacks, Breaches & Threat Intel",Wiz,Wiz Blog,Vulnerability Management; Server & Workload Protection; Attack Surface Discovery,Article,"NemesIIS Aftermath: What Attackers Ran on 6,000 IIS Servers, Seen Without an Agent",https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation,ps1 Second-stage drop paths Additional References Wiz: NemesIIS vulnerability analysis and in-the-wild exploitation Wiz: Blocking active NemesIIS exploitation with the Wiz...,"When Microsoft patched NemesIIS (CVE-2026-142748) on December 8, attackers needed only hours to turn a single unauthenticated HTTP request into code execution on internet-facing IIS servers. Our earlier posts covered the vulnerability and how the Wiz Runtime Sensor blocks it. This post looks at what happened next: what attackers actually ran once they were in, and why for many servers patching is not enough.
 
 At thousands of compromised servers, attackers went after the ASP.NET machine keys, the secrets IIS uses to sign and encrypt ViewState. With those keys, an attacker can forge a ViewState payload the server trusts and regain code execution through a path the NemesIIS patch does not close, so a server whose keys were stolen stays exploitable until they are rotated. More broadly, on IIS any vulnerability that exposes web.config, machine.config or the keys in memory can become long-term remote code execution.
 
@@ -396,7 +501,7 @@ Searchlight Cyber: NemesIIS technical write-up
 
 Microsoft: Critical ASP.NET/IIS vulnerabilities, exploitation, mitigation and Defender guidance (machine-key rotation)
 
-Datadog Security Labs: NemesIIS exploitation and detection",first-party,37,full
+Datadog Security Labs: NemesIIS exploitation and detection",first-party,1,full
 0f7da8532ebb,0f7da8532ebb,2026-12-14 18:17 UTC,Vulnerabilities & Patching,Wiz,Wiz Blog,Vulnerability Management; AI Security; Cloud Risk Management; Container Security,Article,"ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days",https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results,Seeing a dozen critical zero-days uncovered and responsibly disclosed over the course of 48 hours shows how quickly AI is changing the way both defenders and attackers analyze...,"Across the security industry, the frenzy around AI safety and its impact on well-audited, internet-critical components is hard to miss. At Black Hat Europe in London, that reality was on display live on stage at ZeroDay.Cloud 2026.
 
 Hosted by Wiz Research in partnership with AWS, Google Cloud, and Microsoft, this year's cloud and AI hacking competition built directly on what we started at last year’s inaugural event. In 2025, ZeroDay.Cloud uncovered a record-breaking number of critical CVEs in foundational software and the competitors’ use of frontier models sparked the idea for what eventually became Project Atlas, Wiz Research's autonomous AI vulnerability research system.
@@ -564,7 +669,7 @@ Close the Loop with Patching and Key Rotation
 
 Runtime prevention buys your team immediate breathing room without downtime, so you can patch on your own schedule rather than under active fire. Once prevention is live, apply Microsoft's December 8, 2026 .NET Framework security updates, restart each affected server so IIS loads the patched runtime, and rotate ASP.NET machineKey values and any exposed cloud or API credentials on hosts that were internet-facing and unprotected after disclosure. For additional remediation steps, IIS log-hunting guidance, and temporary Azure WAF mitigations, see our CVE-2026-142748 advisory.
 
-NemesIIS runtime prevention is available now for Wiz Sensor customers. Open the Wiz Threat Center to locate exposed ASP.NET workloads in your environment. If you're an existing Wiz customer without the Sensor, you can start a free Wiz Runtime Sensor trial directly from the Wiz portal to protect exposed IIS workloads immediately while you patch. New to Wiz? Request a live demo to see the Wiz Runtime Sensor prevent NemesIIS exploitation in action.",first-party,37,full
+NemesIIS runtime prevention is available now for Wiz Sensor customers. Open the Wiz Threat Center to locate exposed ASP.NET workloads in your environment. If you're an existing Wiz customer without the Sensor, you can start a free Wiz Runtime Sensor trial directly from the Wiz portal to protect exposed IIS workloads immediately while you patch. New to Wiz? Request a live demo to see the Wiz Runtime Sensor prevent NemesIIS exploitation in action.",first-party,35,full
 0b054bc52432,0b054bc52432,2026-12-11 14:08 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Code Security; Endpoint Security; Identity Security Posture Management,Article,Introducing Wiz Supply Chain Gateway,https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway,"In March 2026, attackers took over an axios maintainer's account and published two malicious versions that dropped a remote access trojan, and those versions stayed live for...","Software development has become a collaboration between developers and AI coding agents, and the agents make many of the choices that used to belong to an engineer, including which open source code to trust. An agent asked to add login through the company's identity provider might choose an authentication SDK, a token library, and a session store, pick a version of each, and install all three before the developer reads the first line of code it wrote. Those decisions happen inside an agent session, often several times an hour, made by a model whose goal is to finish the task in front of it.
 
 Every install lands on a highly privileged machine
@@ -922,7 +1027,7 @@ References
 
 Searchlight Cyber Blogpost
 
-MSRC Security Advisory (CVE-2026-142748)",first-party,37,full
+MSRC Security Advisory (CVE-2026-142748)",first-party,35,full
 f2681d4768f1,f2681d4768f1,2026-12-08 14:30 UTC,Vulnerabilities & Patching,Wiz,Wiz Blog,AI Security; Vulnerability Management; Identity Security Posture Management; Attack Surface Discovery,Article,What Autonomous Offensive Testing Reveals About Modern Cloud Exploitability,https://www.wiz.io/blog/ai-offensive-security-report-key-takeaways,"At the same time, attackers have compressed exploitation timelines nearly to zero","Application security is facing a widening structural gap. Software creation has accelerated dramatically (with 80% of organizations adopting AI IDE extensions and 71% leveraging coding assistants), while vulnerability backlogs continue to grow. According to the 2026 Verizon Data Breach Investigations Report (DBIR), median industry remediation timelines for critical vulnerabilities inflated from 32 to 43 days, leaving 74% of critical backlogs unresolved.
 
 At the same time, attackers have compressed exploitation timelines nearly to zero. Industry tracking from Zero Day Clock shows that across 3,500+ confirmed-exploited CVEs, average time-to-exploitation dropped from 2.3 years in 2018 to 21.5 days in 2025, while median time-to-exploitation collapsed from 2.1 years to 0 hours.
