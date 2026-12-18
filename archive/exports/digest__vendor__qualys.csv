@@ -1,4 +1,697 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+cd997bbe83ac,cd997bbe83ac,2026-12-18 08:25 UTC,General Security News,Qualys,Qualys Blog,Server & Workload Protection; Vulnerability Management; Data Security Posture Management,Article,PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection,https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection,"That makes data theft, web defacement, and malware hosting the likely outcomes, and it gives attackers a foothold for moving further into the network","Executive Summary
+
+PHP shipped security releases for every supported branch on December 17, 2026. The new versions are 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1, and each one fixes the same 15 CVEs. PHP rated five of them Critical. Two are use-after-free bugs in the Apache module (mod_php). The others are a SQL injection in mysqlnd escaping, a command injection in shell escaping, and memory corruption in the OPcache JIT.
+
+The Cybersecurity and Infrastructure Security Agency (CISA) Known Exploited Vulnerabilities (KEV) catalog (version 2026.12.16) lists none of the 15, and the PHP advisories report no attacks. We’d still treat mod_php servers as urgent. One request can crash a worker, and PHP says it ran commands through one of the mod_php bugs in testing.
+
+Updating is the only complete fix. Patch internet-facing PHP first, starting with Apache mod_php, then restart every PHP worker so the fixed code is the code that runs. Assign an owner and a remediation deadline to every host awaiting an update. This blog covers the fixed versions, the configurations each critical flaw needs, and how Qualys helps you find exposure, prioritize, mitigate before you can patch, and verify the fix.
+
+The same fixed builds also close the other 10 flaws in this release, rated High and Medium. They include denial-of-service bugs in upload cleanup, date handling, and SOAP; memory disclosure in mysqlnd and PDO_Firebird; and a cross-site scripting flaw in PHP-FPM’s sample status page. One update per host closes all 15.
+
+What’s at Risk
+
+PHP runs beneath every application on the host, so well-written application code does not protect against a runtime flaw. The five Critical flaws reach four different targets, and each one depends on a specific deployment or setting.
+
+Apache mod_php servers (CVE-2026-151113 and CVE-2026-150630). Both are use-after-free bugs in the Apache handler. One crafted request can crash a worker, and PHP says it ran commands through CVE-2026-150630 in a test application.
+
+Databases behind PHP applications (CVE-2026-151070). On gb18030 connections, the escaping that many applications rely on leaves a quote unescaped, which opens the database to SQL injection without an account.
+
+The operating system under PHP (CVE-2026-128988). When PHP and the shell read multibyte characters differently, shell escaping fails, and commands run as the PHP or web server user.
+
+Shared PHP-FPM pools with OPcache JIT on (CVE-2026-150691). A process killed mid-compile corrupts the shared cache. Workers keep crashing until PHP restarts, and PHP says the corruption could lead to remote code execution.
+
+A compromised PHP worker holds the database credentials, API keys, and session data of the application it serves, and it can usually write to the web root. That makes data theft, web defacement, and malware hosting the likely outcomes, and it gives attackers a foothold for moving further into the network.
+
+Why This Is Also an Application Security Problem
+
+Most organizations do not run “PHP.” They run WordPress, Drupal, Magento, Laravel, Moodle, phpMyAdmin, Nextcloud, and vendor portals built on it. Application teams often own the PHP runtime, and it ships inside containers, hosting panels, and appliances that host-based patching never touches. Find PHP from the outside, through web application scanning and external attack surface discovery, as well as from the inside, through agent inventory.
+
+End-of-Life PHP Is Exposed Too
+
+PHP’s advisories put every build below the fixed release for each branch in the affected range, including 8.1, 7.x, and older. Every end-of-life PHP installation in your environment is therefore exposed to this release and has no upstream fix.
+
+Affected and Fixed Versions
+
+All 15 advisories provide the same affected range, which is every 8.x build below the fixed release for its branch. For 8.2, the range reads “below 8.2.37,” so it also covers 8.1, 7.x, and older.
+
+Branch
+
+Fixed release
+
+Vulnerable version
+
+8.6
+
+8.6.1
+
+8.6.0
+
+8.5
+
+8.5.14
+
+8.5.13
+
+8.4
+
+8.4.29
+
+8.4.28
+
+8.3
+
+8.3.38
+
+8.3.37
+
+8.2
+
+8.2.37
+
+8.2.36
+
+Linux distributions often patch PHP and keep the old version number. Check your vendor’s notice before you judge a host by its version alone.
+
+PHP 8.1 and older get no upstream fixes. PHP 8.2 reaches end of life on December 31, 2026, so 8.2.37 is its last scheduled security release. Obtain a fixed build from your distribution or support vendor for end-of-life branches, or upgrade to a supported release, and plan 8.2 upgrades now.
+
+After updating, restart PHP-FPM pools, Apache (mod_php), and any long-running PHP workers. Running processes keep the vulnerable code in memory until they restart, and the version php -v reports on the command line may differ from the version serving web requests.
+
+Vulnerability Information
+
+The scores are CVSS v4 base scores from PHP’s advisories, highest first.
+
+CVE
+
+Advisory
+
+Component
+
+Weakness
+
+CVSS v4
+
+CVE-2026-151070
+
+GHSA-2pc2-jj6q-5rph
+
+mysqlnd
+
+CWE-89, CWE-116
+
+9.3 Critical
+
+CVE-2026-150630
+
+GHSA-q3c8-9r63-7m6r
+
+mod_php
+
+CWE-416, CWE-460
+
+9.2 Critical
+
+CVE-2026-128988
+
+GHSA-8w5p-3fr7-83xp
+
+ext/standard
+
+CWE-78
+
+9.2 Critical
+
+CVE-2026-150691
+
+GHSA-72xx-jh52-448m
+
+OPcache JIT
+
+CWE-459, CWE-825
+
+9.2 Critical
+
+CVE-2026-151113
+
+GHSA-6mvj-rw88-vq2q
+
+mod_php
+
+Use after free
+
+Critical (PHP rating)
+
+CVE-2024-8928
+
+GHSA-626f-5vcj-8h2p
+
+Engine
+
+CWE-400, CWE-459
+
+8.7 High
+
+CVE-2026-150185
+
+GHSA-m3cg-vcm6-v2vc
+
+ext/standard
+
+CWE-459, CWE-835
+
+8.7 High
+
+CVE-2026-150739
+
+GHSA-2cjx-4p9f-p5vq
+
+ext/date
+
+CWE-770, CWE-834
+
+8.2 High
+
+CVE-2026-151083
+
+GHSA-588p-2r25-9crr
+
+mysqlnd
+
+CWE-125, CWE-130
+
+6.9 Medium
+
+CVE-2026-151112
+
+GHSA-jh9v-8282-q3w8
+
+PDO_Firebird
+
+CWE-130, CWE-908
+
+6.9 Medium
+
+CVE-2026-151055
+
+GHSA-m3cq-rxj5-32q9
+
+ext/soap
+
+CWE-674
+
+6.9 Medium
+
+CVE-2026-151056
+
+GHSA-2j6r-mvv5-p6pf
+
+ext/soap
+
+CWE-674
+
+6.9 Medium
+
+CVE-2026-150728
+
+GHSA-8mvj-9vcm-2r68
+
+ext/session
+
+CWE-23, CWE-204
+
+6.3 Medium
+
+CVE-2026-150690
+
+GHSA-846w-7xwm-8x7c
+
+OPcache
+
+CWE-362, CWE-843
+
+6.3 Medium
+
+CVE-2026-150387
+
+GHSA-q8fm-p8fx-h6r6
+
+PHP-FPM status.html
+
+CWE-79
+
+5.3 Medium
+
+Root Cause Analysis
+
+These five vulnerabilities present the highest risk to customers:
+
+CVE-2026-151113 (mod_php use-after-free during internal redirects):PHP’s Apache handler fails to distinguish a normal include from an internal redirect that initiates a new PHP request. In vulnerable versions, when Apache redirected a request while PHP was still reading the body, a second PHP request started and shut down inside the first. That shutdown freed the request memory and cleared shared state such as SG(server_context), and the first request went on using both. PHP’s test sends a chunked multipart POST with a bad chunk-size line to a server that uses a PHP page as its 400 error document (ErrorDocument 400 /err.php). One such request kills the worker, leading to a use-after-free condition.
+
+CVE-2026-150630 (mod_php memory corruption after an aborted include):Under mod_php, virtual() and SSI includes run one script inside another. In vulnerable versions, when the inner script aborted on a fatal error, a time limit, or a client disconnect, the outer script kept running. This left shared variables and the VM stack broken. In testing, PHP reproduced crashes, leaked memory, and writes the attacker could steer, and it ran native commands in an app built for the test.
+
+CVE-2026-151070 (mysqlnd SQL injection with gb18030):On a gb18030 connection, mysqlnd’s escaper skipped any lead byte that didn’t start a full character. The input 0x81 0x27 came out as 0x81 0x5C 0x27. MySQL reads 0x81 0x5C as one character, so the quote after it stands alone and closes the string. An attacker with no account can then inject SQL through mysqli_real_escape_string(), PDO::quote(), or the emulated prepared statements PDO uses by default. Server-side prepared statements are safe, and so is every charset other than gb18030.
+
+CVE-2026-128988 (command injection through shell escaping):escapeshellarg() and escapeshellcmd() step over multibyte characters with php_mblen(). PHP says the escaping fails when PHP and the shell read the bytes in different character sets. GBK, GB18030, Big5, Shift_JIS, and EUC-TW trigger it, as does a Windows double-byte code page with UTF-8 mode on. The likely way in is mail() with a fifth argument on a sendmail_path that runs through the shell. A successful attack runs commands as the PHP or web server user, though the CVSS vector rates the attack as hard.
+
+CVE-2026-150691 (JIT memory corruption after a killed compile):PHP’s advisory says a process killed during a JIT compile leaves state behind in the OPcache that workers share. Workers then segfault, and new ones fail the same way until PHP restarts. PHP says the corruption could potentially lead to remote code execution. Its lab saw a leaked address and a jump to an address the client chose, but no commands ran. The vulnerability needs opcache.jit_buffer_size above 0 (the default is 0), workers that share one OPcache, and a process killed mid-compile, which PHP calls FPM’s request_terminate_timeout.
+
+CVE
+
+Root Cause
+
+CVE-2024-8928
+
+Requests that fail during startup leave their upload temp files on disk, and repeats can fill the disk or its inodes
+
+CVE-2026-150185
+
+ZTS threads hang in shell escaping after an earlier request set a multibyte locale
+
+CVE-2026-150739
+
+Timestamps from a request make getTransitions() run until the process dies or a worker sits at full CPU
+
+CVE-2026-151083
+
+mysqlnd reads 1 to 11 bytes past the greeting packet, and a hostile server can recover some of them
+
+CVE-2026-151112
+
+PDO_Firebird returns a BLOB at the length the server announced, with uninitialized heap after the bytes that arrived
+
+CVE-2026-151055
+
+A WSDL attribute that refers to itself crashes SoapClient and SoapServer
+
+CVE-2026-151056
+
+WSDL group references with no depth limit crash SOAP
+
+CVE-2026-150728
+
+With strict mode on, the session files handler builds a path from the raw ID and reveals whether files exist
+
+CVE-2026-150690
+
+Shared OPcache entries read as the wrong type (CWE-362, CWE-843) crash workers
+
+CVE-2026-150387
+
+FPM’s sample status.html writes status values with innerHTML, so markup in a query string runs in the operator’s browser
+
+Which Deployments Need Attention First
+
+Each Critical flaw needs a specific deployment or setting. Use the table to decide where to patch first and what to change on hosts you cannot patch today. Patching remains the only complete fix.
+
+CVE
+
+Exposed when
+
+Lower risk when
+
+Interim step until you patch
+
+CVE-2026-151113 (mod_php)
+
+Apache runs PHP as mod_php and internally redirects a request to a PHP page while PHP is still reading the body, for example, a PHP page set as an ErrorDocument
+
+PHP runs under PHP-FPM or another SAPI
+
+Serve Apache error documents as static files
+
+CVE-2026-150630 (mod_php)
+
+mod_php runs one PHP script inside another through virtual() or SSI includes
+
+No virtual() or SSI includes of PHP scripts
+
+Remove virtual() and SSI includes of PHP scripts
+
+CVE-2026-151070 (mysqlnd)
+
+The connection character set is gb18030 and the application escapes input with mysqli_real_escape_string(), PDO::quote(), or PDO’s default emulated prepares
+
+Any other connection charset, or server-side prepared statements
+
+Switch PDO to server-side prepares (PDO::ATTR_EMULATE_PREPARES = false)
+
+CVE-2026-128988 (shell escaping)
+
+PHP and the shell read bytes in different multibyte charsets (GBK, GB18030, Big5, Shift_JIS, EUC-TW, or a Windows double-byte code page with UTF-8 mode on); the likely path is mail() with a fifth argument
+
+UTF-8 locales throughout; no user input reaches escapeshellarg(), escapeshellcmd(), or mail()’s fifth argument
+
+Keep user input out of mail()’s fifth argument
+
+CVE-2026-150691 (OPcache JIT)
+
+opcache.jit_buffer_size is above 0, workers share one OPcache, and a process is killed mid-compile, for example by FPM’s request_terminate_timeout
+
+JIT is off (opcache.jit_buffer_size = 0, the default)
+
+Set opcache.jit_buffer_size = 0 and restart PHP
+
+Quick Checks on Linux
+
+php -v # CLI version (may differ from the web SAPI) apachectl -M 2>/dev/null | grep -i php # is mod_php loaded? php -i | grep -Ei ""opcache.jit|default_charset"" grep -Rn ""request_terminate_timeout"" /etc/php*/ /etc/php-fpm* 2>/dev/null grep -RniE ""ErrorDocument.*\.php"" /etc/apache2 /etc/httpd 2>/dev/null grep -Rni ""gb18030"" /var/www --include=*.php # adjust to your web root dpkg -l | grep -E ""^ii\s+(php|libapache2-mod-php)"" # Debian/Ubuntu rpm -qa | grep -Ei ""^php"" # RHEL/Amazon Linux/SUSE
+
+Where PHP Runs
+
+Where
+
+What to check
+
+Distro packages (Ubuntu, Debian, RHEL, Amazon Linux, SUSE)
+
+Compare the full package version with the distro advisory. Fixes are backported, so the upstream version number can look older than it is.
+
+Third-party repos (Ondřej Surý PPA, Remi)
+
+Often several PHP versions side by side. Each one needs updating.
+
+Upstream and Windows builds
+
+Windows zips are not in the registry. Use a file system search or a Qualys Deep Scan.
+
+Containers (official PHP images, app images)
+
+Rebuild on the fixed base image. Running containers keep the old binary.
+
+Hosting panels (cPanel EasyApache, Plesk)
+
+Panel-managed builds update on the panel vendor’s schedule, and the panel may run its own PHP.
+
+Appliances and vendor software
+
+Bundled PHP waits for the vendor’s patch.
+
+Exploitation Status
+
+As of publication, the CISA KEV catalog lists none of the 15 CVEs, and PHP’s advisories report no attacks.
+
+Plan as if a working exploit will appear within days. PHP’s advisories describe how its own tests reproduced both mod_php flaws, and for CVE-2026-151113 a single malformed request is enough to crash a worker. Even failed attempts can take mod_php sites offline.
+
+What to Do Now
+
+Patch internet-facing mod_php first. Update to 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1, or your distribution’s fixed package, then restart Apache and confirm the served version.
+
+Patch hosts that meet the other Critical conditions next: gb18030 database connections, multibyte shell locales, and PHP-FPM pools with OPcache JIT on.
+
+Apply the interim steps above where you cannot patch today. Set them in server or pool configuration (php_admin_value or php_admin_flag for FPM) so applications cannot override them.
+
+Check backported packages against the distribution advisory. Distributions often backport the fix without changing the upstream version number, so judge each host by the vendor’s notice, not the version alone.
+
+Rebuild containers on fixed base images and redeploy.
+
+Retire or isolate end-of-life PHP, and plan 8.2 upgrades before December 31.
+
+Advice for Risk and Vulnerability Management Teams
+
+Start scoping now. The Qualys CyberSecurity Asset Management (CSAM) queries and existing Qualys Vulnerability Management, Detection and Response (VMDR) detections below find PHP today, alongside the new QIDs.
+
+Count PHP from both sides. Agent inventory and remote detection often disagree. Remote checks find PHP on hosts with no agent, and agents find PHP that is not exposed to the network.
+
+Use the configuration data you already have. QID 48394 reports php.ini values per host. Use it to rank hosts by the settings in the table above.
+
+Watch Apache error logs on unpatched mod_php hosts. Repeated worker segmentation faults can point to attempts against CVE-2026-151113 or CVE-2026-150630.
+
+Do not let “uncommon configuration” set the deadline. Tuned production stacks turn on JIT, multibyte locales, and Apache error documents all the time.
+
+Trust distro advisories over version numbers on backported packages.
+
+Track end-of-life PHP as its own risk. There will be no upstream patch, and 8.2 joins that list on December 31.
+
+How Qualys Can Help
+
+Qualys helps you respond to the December PHP release in four stages: discover and assess exposure, prioritize, and mitigate before patching.
+
+1. Discover and Assess Exposure
+
+Inventory PHP with Qualys CSAM
+
+Qualys CyberSecurity Asset Management (CSAM) shows every asset where PHP is installed, identifies end-of-life versions, and highlights internet-facing assets, so teams can scope remediation in minutes. Run these queries in CSAM > Inventory > Assets and save each as a dynamic tag so new assets join automatically.
+
+All assets with PHP installed
+
+(software: ((name: ""php"")))
+
+Assets with PHP in the affected range on a supported branch
+
+software:(product: PHP and category: ""Programming Languages"" and ((update>=8.2.0 and update<=8.2.36) or (update>=8.3.0 and update<=8.3.37) or (update>=8.4.0 and update<=8.4.28) or (update>=8.5.0 and update<=8.5.13) or update: ""8.6.0""))
+
+Assets running end-of-life PHP (8.1 and earlier)
+
+((software: (((name: ""PHP"") AND (version: (*..8.1))))))
+
+End-of-life PHP on your most critical assets
+
+((asset.criticalityScore: [4..*)) AND (software: (((name: ""PHP"") AND (version: (*..8.1))))))
+
+Distribution packages carry backported fixes, so their version string can look older than it is. Use the CSAM range query to scope upstream and Windows builds, and the distribution QIDs below to confirm Linux packages.
+
+Find Internet-Facing PHP with CSAM External Attack Surface Management
+
+CSAM External Attack Surface Management (EASM) discovers your domains, subdomains, and the internet-facing assets behind them, including ones nobody has registered. Bring those assets into VMDR scanning so the remote PHP detections reach them, and start remediation at the edge.
+
+Find PHP Today with Existing VMDR Detections
+
+Qualys already detects PHP through Information Gathered QIDs that run in authenticated, agent, and remote scans. Search for them in VMDR to find hosts with PHP, including hosts with no agent.
+
+vulnerabilities. vulnerability.qid:[48394,48397,45110,12087,10464]
+
+QID
+
+Title
+
+What it tells you
+
+48394
+
+PHP Installation and Configuration Detected
+
+Install paths and selected php.ini directives
+
+48397
+
+Hypertext Preprocessor (PHP) Windows DeepScan Detection
+
+php.exe found outside MSI installs on Windows
+
+45110
+
+PHP Server Detected
+
+PHP seen remotely, including on hosts with no agent. Finds PHP; does not confirm a vulnerability
+
+12087
+
+Expose_php Set to On in php.ini
+
+The version is in the response headers, so unauthenticated version checks will work
+
+10464
+
+phpinfo Information Disclosure
+
+An exposed phpinfo() page reveals version and configuration
+
+Information Gathered QIDs have no NEW, ACTIVE, or FIXED status, so adding vulnerabilities. Status for this query returns nothing. Filter with vulnerabilities.typeDetected: Information instead.
+
+Find PHP Beyond Standard Locations with Qualys Deep Scan
+
+PHP on Windows is usually unzipped rather than installed, so the registry does not record it. On Windows assets running Cloud Agent 6.2 or later, Deep Scan searches custom application folders and secondary drives for PHP binaries (QID 48397) and feeds the version-based detections. Findings appear in VMDR with the full binary path, installed version, and recommended fixed version. Deep Scan is included with VMDR.
+
+Find PHP in Containers and Cloud Workloads with Qualys TotalCloud
+
+Qualys TotalCloud and Container Security identify vulnerable PHP across machine images, container registries, build artifacts, and deployed workloads, and correlate images with the containers running them. Runtime Vulnerability Reachability, from the eBPF-based Container Runtime Sensor, shows which PHP packages are actually in use in running containers, so you rebuild those images first.
+
+Detect Exposure at Disclosure with Qualys InstaScan
+
+With Qualys InstaScan, powered by Agent Insta, new vendor advisories become exposure findings using the software inventory your environment already reports. For assets in scope, findings typically appear in Qualys Enterprise TruRisk Management (ETM) within minutes of the advisory being processed, without a new scan. As distributions publish their PHP advisories for this release, your team can start prioritizing while the next scheduled scan is still hours away.
+
+Where to look: the InstaScan tab in ETM, or search findings for finding.isInstaScan: TRUE.
+
+One record per issue: when a Cloud Agent or scanner later confirms the same CVE on the same asset, the detections merge.
+
+Limits: InstaScan matches on the installed version. It cannot see php.ini settings or distribution backports, so use the configuration checks above to rank its findings.
+
+Find PHP Behind Web Applications and APIs with Qualys TotalAppSec
+
+Qualys TotalAppSec discovers web applications and APIs, including unknown and shadow ones, and tests them from the outside. It flags applications whose exposed PHP version information falls in the affected range, including applications on hosts that are not scanned for vulnerabilities. Version information is an indicator; confirm with the PHP runtime version and patch status from VMDR or TotalCloud. Use QID 520534, PHP Multiple Vulnerabilities (December 2026), to find affected web applications. This QID reports a potential vulnerability.
+
+The detection QIDs below confirm which PHP builds are vulnerable.
+
+Find Affected Hosts with Qualys
+
+Qualys customers can detect vulnerable versions via the following QID list:
+
+QID
+
+Title
+
+5021496
+
+PHP (Composer) Security Update for sapi-apache2handler (GHSA-6mvj-rw88-vq2q)
+
+5021492
+
+PHP (Composer) Security Update for sapi-apache2handler (GHSA-q3c8-9r63-7m6r)
+
+5021497
+
+PHP (Composer) Security Update for ext-mysqlnd (GHSA-2pc2-jj6q-5rph)
+
+5021501
+
+PHP (Composer) Security Update for ext-standard (GHSA-8w5p-3fr7-83xp)
+
+5021489
+
+PHP (Composer) Security Update for ext-opcache (GHSA-72xx-jh52-448m)
+
+5021503
+
+PHP (Composer) Security Update for engine (GHSA-626f-5vcj-8h2p)
+
+5021498
+
+PHP (Composer) Security Update for ext-standard (GHSA-m3cg-vcm6-v2vc)
+
+5021499
+
+PHP (Composer) Security Update for ext-date (GHSA-2cjx-4p9f-p5vq)
+
+5021493
+
+PHP (Composer) Security Update for ext-mysqlnd (GHSA-588p-2r25-9crr)
+
+5021500
+
+PHP (Composer) Security Update for ext-pdo_firebird (GHSA-jh9v-8282-q3w8)
+
+5021494
+
+PHP (Composer) Security Update for ext-soap (GHSA-m3cq-rxj5-32q9)
+
+5021491
+
+PHP (Composer) Security Update for ext-soap (GHSA-2j6r-mvv5-p6pf)
+
+5021502
+
+PHP (Composer) Security Update for ext-session (GHSA-8mvj-9vcm-2r68)
+
+5021490
+
+PHP (Composer) Security Update for ext-opcache (GHSA-846w-7xwm-8x7c)
+
+5021495
+
+PHP (Composer) Security Update for sapi-fpm (GHSA-q8fm-p8fx-h6r6)
+
+520534
+
+PHP Multiple Vulnerabilities (December 2026)
+
+6060310
+
+Hypertext Preprocessor (PHP) Critical Security Vulnerabilities (December 2026 Security Release)
+
+6060305
+
+Hypertext Preprocessor (PHP) Critical Security Vulnerabilities (December 2026 Security Release)
+
+39053
+
+Hypertext Preprocessor (PHP) Critical Security Vulnerabilities (December 2026 Security Release)
+
+This information will be updated as we add more QIDs.
+
+This VMDR query finds every host with any December 2026 PHP QID.
+
+vulnerabilities. vulnerability.qid: [5021489, 5021490, 5021491, 5021492, 5021493, 5021494, 5021495, 5021496, 5021497, 5021498, 5021499, 5021500, 5021501, 5021502, 5021503, 520534, 6060305, 6060310, 39053]
+
+You can also search by CVE.
+
+vulnerabilities. vulnerability.cveIds: [CVE-2026-151113, CVE-2026-150630, CVE-2026-151070, CVE-2026-128988, CVE-2026-150691, CVE-2024-8928, CVE-2026-150185, CVE-2026-150739, CVE-2026-151083, CVE-2026-151112, CVE-2026-151055, CVE-2026-151056, CVE-2026-150728, CVE-2026-150690, CVE-2026-150387]
+
+Unauthenticated version checks read the HTTP response headers. They miss hosts with expose_php set to Off and can flag backported distribution builds, so confirm with authenticated or distribution QIDs.
+
+2. Prioritize
+
+Prioritize with Qualys Enterprise TruRisk Management
+
+Qualys ETM brings Qualys and third-party findings into one TruRisk score that weighs exploit intelligence, internet exposure, and business context. For this release, rank assets in this order:
+
+Internet-facing Apache mod_php servers
+
+Applications that use gb18030 database connections or pass multibyte input to shell escaping or mail()
+
+PHP-FPM pools with OPcache JIT enabled
+
+Business-critical applications, by CSAM asset criticality score
+
+End-of-life branches that need an upgrade, backport, or isolation plan
+
+Do not run public proof-of-concept scripts against production. They walk the vulnerable code path, and for two of this month’s flaws, a single request can crash a worker. Run them only on an isolated clone.
+
+3. Mitigate Before You Can Patch
+
+Mitigate with Qualys TruRisk Eliminate
+
+TruRisk Eliminate maps each QID to a fix: the vendor patch when one exists, and a Qualys Threat Research Unit (TRU) mitigation when it does not.
+
+Hosts with a Cloud Agent: select Mitigate Now on the detection, or create a mitigation job for many assets.
+
+Hosts without an agent: run the mitigation script from the Custom Assessment and Remediation (CAR) library through a scanner appliance with authenticated access. Many internet-facing PHP servers sit on appliances, DMZ servers, and legacy hosts that cannot run an agent.
+
+Rollback: every mitigation has a rollback job. Rolling back re-exposes the host, so patch first.
+
+Last resort: isolate an end-of-life host that cannot be patched or mitigated, and lift the isolation once it is fixed.
+
+Check PHP Configuration with Qualys Policy Audit
+
+In Qualys Policy Audit, the “Assess PHP Secure Configuration Baseline” policy in the Policy Library already checks the installed PHP version (CID 32813).
+
+4. Patch and Verify
+
+Patch with Qualys TruRisk Eliminate
+
+Add the December QIDs to a TruRisk Eliminate patch job, starting with internet-facing assets. Qualys maps each QID to the distribution patch, such as an Ubuntu USN or Red Hat RHSA for the PHP packages. These usually need a PHP service restart, not an OS reboot.
+
+On Windows and macOS, there is no vendor package to deploy. The TRU PHP upgrade scripts in the CAR library upgrade each PHP installation in place, within its current minor series, via the Cloud Agent or, without an agent, via a scanner appliance. On Windows, the script finds every PHP install, verifies the official build’s hash, backs up the folder, keeps php.ini and extensions, and rolls back if the new version fails its check. On macOS, it upgrades through Homebrew and restarts php-fpm. End-of-life branches are reported, not upgraded. Both scripts restart IIS, Apache, or php-fpm, so plan a maintenance window.
+
+To find the scripts, search the CAR library for “PHP Update to Latest Patch Version” under the PHP2Shell category, and import the script for each platform.
+
+PHP2Shell category in the CAR script library
+
+The PHP Update to Latest Patch Version script in the CAR script library (PHP2Shell category)
+
+Confirm That Remediation Is Complete
+
+Rescan and confirm the December QIDs close as fixed, not reopened.
+
+Check the running PHP workers, not only the installed package. Restart or redeploy anything still on the previous build.
+
+Review emergency changes. Once patched, restore settings you changed as interim steps, such as OPcache JIT, if the application needs them.
+
+Rescan web applications and APIs with TotalAppSec to confirm the exposed PHP version is no longer in the affected range.
+
+Connect Your AI Assistant to Qualys
+
+With qualys-cli-mcp, a Model Context Protocol (MCP) server for the Qualys Cloud Platform, Claude, Cursor, VS Code, and other MCP-capable assistants can query your Qualys environment in plain language. For example, ask “Check in Qualys which of my hosts are vulnerable to CVE-2026-150630 or CVE-2026-151113” without writing API calls. Install it with pip install qualys-cli-mcp, run qualys-cli configure, and add the server to your AI client’s configuration.
+
+Get a demo of Qualys ETM today.
+
+Request a Demo
+
+References
+
+PHP release announcement and security advisories, December 17, 2026
+
+PHP Changelog and supported versions
+
+CISA Known Exploited Vulnerabilities catalog, version 2026.12.16",first-party,1,full
 94764cc38dde,c441bb35aa17,2026-12-16 14:36 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Server & Workload Protection,Article,"Oracle Critical Security Patch Update, December 2026 Review",https://blog.qualys.com/vulnerabilities-threat-research/2026/12/16/oracle-critical-security-patch-update-december-2026-review,Oracle released its December edition of the Critical Security Patch Update,"Oracle released its December edition of the Critical Security Patch Update. The update received patches for 305 security vulnerabilities. Some of the vulnerabilities addressed in this update impact more than one product. These patches address vulnerabilities in various product families, including third-party components in Oracle products.
 
 Out of the 305 security updates published, a total of 40 (13.1%) vulnerabilities are rated critical, 155 are rated important (50.8%), and 94 are rated medium.
@@ -1624,7 +2317,7 @@ CERT-EU: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys
 NHS England Digital: cyber alert CC-4911 (NemesIIS)
 
 Qualys: Microsoft Patch Tuesday, December 2026 Security Update Review",first-party,35,full
-586d45993c7f,586d45993c7f,2026-12-08 20:25 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,"Microsoft Patch Tuesday, December 2026 Security Update Review",https://blog.qualys.com/vulnerabilities-threat-research/2026/12/08/microsoft-patch-tuesday-december-2026-security-update-review,An attacker who successfully exploited this vulnerability could escalate from write privileges on a synced on-premises Entra account to administrator privileges in the Entra...,"As organizations prepare to wrap up the year, Microsoft’s December 2026 Patch Tuesday serves as a reminder that attackers do not take holidays. This month’s release addresses a broad range of security vulnerabilities, including high-severity flaws that could enable remote code execution, privilege escalation, and credential compromise.
+586d45993c7f,586d45993c7f,2026-12-08 20:25 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,"Microsoft and Adobe Patch Tuesday, December 2026 Security Update Review",https://blog.qualys.com/vulnerabilities-threat-research/2026/12/08/microsoft-patch-tuesday-december-2026-security-update-review,An attacker who successfully exploited this vulnerability could escalate from write privileges on a synced on-premises Entra account to administrator privileges in the Entra...,"As organizations prepare to wrap up the year, Microsoft’s December 2026 Patch Tuesday serves as a reminder that attackers do not take holidays. This month’s release addresses a broad range of security vulnerabilities, including high-severity flaws that could enable remote code execution, privilege escalation, and credential compromise.
 
 Microsoft Patch Tuesday for December 2026
 
@@ -2680,165 +3373,4 @@ Is my HTTPS already post-quantum? Possibly, between a modern browser and a large
 Do I need to replace my certificates because of Chrome and Edge?Only if a CA in the chain uses a P-256 key and the certificate is still valid on March 15, 2027. Your own key type does not matter. Check the chain your servers actually send, and ask your CA or platform when it will switch its default.
 
 Do I need to act if I don’t sell to government? Yes. Traffic recorded today can be decrypted later. The NSA advisory applies only to US national security systems, but these dates reach everyone else through contracts, customer security reviews and audits, and regulators in the EU, UK and Saudi Arabia have set their own.",first-party,1,full
-8d329e4395c1,8d329e4395c1,2026-12-02 17:29 UTC,General Security News,Qualys,Qualys Blog,Vulnerability Management; Threat Intelligence; AI Security,Article,Cybersecurity Predictions for 2027: Speed and Proof Redefine Cyber Risk,https://blog.qualys.com/product-tech/2026/12/02/cybersecurity-predictions-2027-speed-and-proof,Boards will stop asking how many critical vulnerabilities exist and start asking how long exploitable exposures survive,"Key Takeaways
-
-Tempo replaces volume. Boards will stop asking how many critical vulnerabilities exist and start asking how long exploitable exposures survive.
-
-AI is changing exploitation, not just discovery. Expect fewer new zero-days and much faster weaponization of known ones.
-
-Response has to happen at machine speed. Security, IT, and operations teams will converge around a shared view of risk through unified risk operations.
-
-Critical infrastructure faces a widening gap. Operators need clear agreement on what is at risk, who owns the fix, and how to verify it.
-
-Everyone wants proof. Insurers, federal customers, and buyers will reward organizations and providers that can show measurable risk reduction.
-
-The organizations that thrive will be calm ones. They will measure exposure in time and money, govern AI agents like staff, and own every risk they accept.
-
-The 1,400-CVE Tuesday
-
-Imagine a Tuesday that brings 1,400 new CVEs. For some security teams, that day means a scramble: triage calls, spreadsheets, and late-night debates over which systems to patch first. For others, it is just another Tuesday.
-
-The difference between those two teams is the story of 2027. Finding vulnerabilities is no longer the hard part. Frontier AI has made discovery faster for everyone, attackers included. What matters now is how quickly an organization can fix what is exploitable, and whether it can prove the fix worked.
-
-We asked Qualys experts across risk technology, threat research, technology alliances, and security leadership what the year ahead holds. Their answers point to two forces that will shape cyber risk in 2027: speed and proof.
-
-Attackers are now outpacing human-scale remediation. See the data behind the shift in the Qualys TRU report, The Broken Physics of Remediation.
-
-Prediction 1: Volume Stops Being News, and Tempo Becomes the Risk
-
-Expert Prediction
-
-“Boards will stop asking ‘how many criticals?’ They will ask how long a reachable, exploitable exposure survives. Call it exposure half-life. Organizations will count fixes, not CVEs, because a single fix can close multiple identifiers.
-
-The attack path becomes the unit of risk. Mature quantification will price risk per path, not per asset or CVE. Risk appetite will read ‘zero externally reachable paths to crown jewels.’ Path count becomes the cyber equivalent of credit exposure, and the board cyber committee starts to look like a credit committee.
-
-By late 2027, the state will often warn you about your own exposure before your vendor does. The norm becomes ‘patch or explain.’ Sit on a known, reachable exposure for months, and you justify it in writing to a regulator, an insurer, or a plaintiff.”
-
-– Ivan Milenkovic, Vice President, Cyber Risk Technology, Qualys
-
-Why It Matters
-
-A vulnerability count tells a board how busy the security team is. It says very little about how exposed the business is. Exposure half-life changes the question to one every executive understands: how long are we open to attack on the paths that lead to what matters most?
-
-That shift also brings accountability. When regulators, insurers, and even courts can ask why a known exposure stayed open for months, the time it takes to fix something becomes a business decision with consequences that reach well beyond the security team.
-
-Prediction 2: Fewer New Zero-Days, Faster Exploitation of Old Ones
-
-Expert Prediction
-
-“In 2027, the hard part won’t be finding vulnerabilities at all. Instead, for organizations, it will be more about deciding which ones matter and fixing them before threat actors weaponize them. We will see more vulnerabilities being exploited on or before the day they’re disclosed.
-
-One thing is for sure: the number of zero-days will not double or increase drastically. We know that threat actors exploit opportunities and not just vulnerabilities. Frontier AI will help threat actors maximize their payoffs by turning patches into n-day exploits. Rather than discovering new zero-days, there will be greater effort to discover easy-to-exploit, unauthenticated n-day vulnerabilities.
-
-As for defenders, they should start ranking vulnerabilities by evidence of reachability and exploitability instead of just their CVSS scores. They should also be ready to ship and apply mitigations because patches will come later. “Patches can take their time. Threats don’t.”
-
-– Mayuresh Dani, Security Research Manager, Qualys Threat Research Unit (TRU)
-
-Why It Matters
-
-Every patch is a clue. When AI can study a fix and work backward to a working exploit, the release of that patch starts a race, and attackers are getting faster at running it.
-
-That makes a severity score a weak guide to urgency. Defenders who prioritize whether an exposure is reachable and exploitable, and who have mitigations in place before the patch arrives, can focus on the small set of vulnerabilities attackers will actually exploit. But speed in one team is not enough when the fix depends on three teams.
-
-Prediction 3: AI-Driven Attacks Demand Unified Risk Operations
-
-Expert Prediction
-
-“In 2027, AI-driven attacks will push government and industry toward unified risk operations. As attackers use AI to personalize phishing and find exposed systems in minutes, the time between the discovery of an exposure that can be rapidly weaponized and our ability to respond will ultimately determine whether an attack reaches critical systems and data, such as payroll, customer records, or public services.
-
-Expect more agencies and companies to bring security, IT, and operations teams together around a shared view of risk. Security operations centers will continue to detect and investigate threats. A unified risk operations model will help teams contextualize findings and turn them into business risk decisions about what to fix first, who can authorize a response, and how to verify that the fix reduced risk.
-
-The test in 2027 will be how quickly a warning from one organization leads to a verified fix in another.”
-
-– Nathan Smolenski, Chief Information Security Officer, Qualys
-
-Why It Matters
-
-Most delays in remediation happen between teams. Security finds the exposure, IT owns the system, operations owns the uptime, and each handoff gives an attacker more time.
-
-A unified risk operations model closes those gaps. When every team works from the same view of risk, they can agree on what to fix first, who approves the change, and how to confirm it worked.
-
-Prediction 4: Funding and Staffing Losses Leave Critical Infrastructure Exposed
-
-Expert Prediction
-
-“The U.S. has long struggled to secure its critical infrastructure. Structural shifts over the past two years have widened the gap between how quickly attackers move and how quickly defenders can respond.
-
-Municipal water utilities, rural hospitals, and regional energy co-ops have been under-resourced for years. Many organizations still rely on operational technology that’s decades old and now connected to modern IT networks. When federal coordination and funding recede, critical infrastructure operators lose ground against attackers. CISA reportedly lost about a third of its workforce by mid-2025, and federal funding for the Multi-State Information Sharing and Analysis Center (MS-ISAC) ended in September 2025.
-
-The federal government will continue to prioritize implementing its 2026 National Cyber Strategy, which includes critical infrastructure and supply chain security. In 2027, operators and suppliers should plan to put CISA’s priorities into practice by having security, IT, and operations teams agree on which essential service is at risk, who owns the fix, and how they’ll verify that the service can keep running.
-
-The FBI and other federal agencies have warned that state-sponsored actors sought access they could use to disrupt U.S. critical infrastructure in a major crisis or conflict. In 2027, expect pressure testing of those scenarios across sectors: an attacker using AI to accelerate an intrusion and an operator’s own AI agent exceeding its authority.”
-
-– Nathan Smolenski, Chief Information Security Officer, Qualys
-
-Why It Matters
-
-Both the attacker landscape and recent regulations make exposure management even more urgent for critical infrastructure, even as direct federal support for U.S. critical infrastructure operators has thinned. For a rural hospital or a local water utility, that gap matters. An outage reaches patients, households, and entire communities, and these operators often run the oldest technology with the smallest teams.
-
-That makes internal clarity their strongest defense. Operators that decide ahead of time which services matter most, who owns each fix, and how continuity will be verified will be ready for both AI-accelerated intrusions and their own automation going too far.
-
-Prediction 5: Cyber Insurers Will Want Proof, Not Paperwork
-
-Expert Prediction
-
-“As 2027 approaches, organizations should expect a stabilizing cyber insurance market. This would likely result in cyber insurers requiring more than annual questionnaires to verify an organization’s cyber resilience. Frontier AI models have already shown this year how quickly they can impact a company’s risk and exposure, and insurers are responding by asking more questions about AI governance, including whether you maintain an inventory of your AI model deployments and how those tools are used across the business.
-
-At the same time, underwriters are looking for evidence of how quickly you can detect, patch, and recover. Organizations should be ready to document measurable risk reduction beyond mean time to remediate (MTTR). One measure gaining interest among insurers is visibility into your window of exposure. Companies that can show this kind of measurable, operational proof will be best positioned to secure favorable coverage in the year ahead.”
-
-– Kim Manibusan, Global Technology Alliances Director, Qualys
-
-Why It Matters
-
-A questionnaire captures what an organization says it does once a year. Underwriters now want to see what it actually does, every day, and how quickly it recovers when something goes wrong.
-
-For security leaders, this is an opportunity to turn good operational habits into stronger coverage. Teams that already track their window of exposure and keep an inventory of their AI deployments will have the evidence ready for renewal.
-
-Prediction 6: Winners Will Be Providers Who Can Prove Risk Reduction
-
-Expert Prediction
-
-“In 2027, the winners will be the providers that can prove they reduced a customer’s risk. Exposure management, cyber risk quantification, and managed risk operations are poised to grow as the U.S. government and industry ask harder questions about security spending and its outcomes. Companies can no longer treat 24/7 monitoring by a service provider as a governance checkbox. They need hard evidence that the monitoring is effective, and they must continuously verify that it stays effective.
-
-Federal compliance will put more weight on evidence of remediation. CISA’s Binding Operational Directive 26-04 requires federal civilian executive branch agencies to prioritize rapid remediation of high-risk vulnerabilities. In 2027, expect federal customers to ask cloud providers and security partners for clearer evidence of which exposures they prioritized, how quickly they acted, and whether remediation worked.
-
-The strongest competitors will pair field expertise with ongoing cyber risk management. Public-private partnerships will be especially valuable where agencies and industry need to share threat information, coordinate fixes, and show that the work reduced mission risk.”
-
-– Nathan Smolenski, Chief Information Security Officer, Qualys
-
-Why It Matters
-
-The questions buyers ask are changing. “What can you see?” is giving way to “What did you change, and can you prove it?” Providers will be judged by evidence of risk reduction: which exposures they prioritized, how fast they acted, and whether the fix held.
-
-For buyers, that changes how providers are chosen and renewed. A contract for 24/7 monitoring should include a way to continuously verify that the monitoring works, and providers that cannot offer that will find renewals harder in 2027. And trust, as the final prediction shows, is what lets an organization stay steady under pressure.
-
-Prediction 7: The Secure Organization of 2027 Is a Calm One
-
-Expert Prediction
-
-“Nobody is ‘secure.’ The UK NCSC says most compromises still exploit patches that were available but not deployed. Frontier AI changed the speed, not the attack. Tempo beats novelty. The secure organization of 2027 is a calm one, not thrown by a 1,400-CVE Tuesday.
-
-It knows what it has, from observation rather than declaration. It measures itself in time and money and can show its work. It fixes at machine speed, within limits set by humans: days for reachable, exploitable exposures, weeks for the rest.
-
-It governs its agents like staff, and its staff’s AI like shadow IT. A calm organization gives every agent an identity, short-lived task-scoped credentials, approval gates outside the agent, and a kill switch it has tested.
-
-Risk is owned, priced, accepted, and expired. The CIO owns the exposure window; the CISO owns the measurement; the board owns the appetite. The Risk Operations Center turns a list into a cycle.”
-
-– Ivan Milenkovic, Vice President, Cyber Risk Technology, Qualys
-
-Why It Matters
-
-No organization can promise it will never be breached. What it can do is make sure that when the next wave of vulnerabilities arrives, every decision already has an owner, a timeline, and a reason.
-
-That is what calm looks like in practice. AI agents are treated as accountable identities, accepted risks carry a price and an expiry date, and nothing stays open without someone accountable for it.
-
-The Throughline for 2027
-
-Back to that 1,400-CVE Tuesday. The team that scrambles and the team that stays calm face the same threats. What separates them is how they work.
-
-The calm team measures exposure in time and money rather than vulnerability counts. It fixes what attackers can actually reach, at machine speed, within limits its people have set. And it can prove that each fix held, whether the question comes from the board, a regulator, an insurer, or a customer.
-
-In 2027, speed and proof will no longer be signs of an advanced security program. They will be the baseline.
-
-Ready to see where your organization stands? Measure your risk the way this year’s predictions describe it: in time, in money, and with proof that each fix held.",first-party,1,full
 53570e236ed3,53570e236ed3,2026-11-18 09:00 UTC,Business & Industry News,Qualys,Qualys IR News,Cloud Risk Management,Article,Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era,https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk,"(NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an","Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping enterprises detect, prioritize and remediate cyber risk at AI speed FOSTER CITY, Calif., Nov. 18, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an",first-party,1,excerpt

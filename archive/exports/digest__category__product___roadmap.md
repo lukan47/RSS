@@ -1,8 +1,52 @@
-# CI Overwatch digest: 2026-12-18 09:27 PHT
+# CI Overwatch digest: 2026-12-18 20:28 PHT
 69 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
 ## Product & Roadmap (69)
+### [GitLab 19.7 adds safeguards for agent-driven software development](https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/)
+2026-12-18 · Help Net Security
+Evidence: press · 4 sources · full text
+
+> GitLab has announced GitLab 19
+
+GitLab has announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skills coding agents follow, catch breaking changes before they merge, find more leaked secrets with a new detection engine, and control daily agent spend.
+
+Agents write a growing share of enterprise code, and that speed only lasts when review, security checks, and spend limits keep pace. GitLab is the foundation for the governed software factory where organizations decide the permissions and approvals work runs under as agents do more of that work. GitLab 19.7 lets platform leaders give every team agent access with a ceiling they set. Teams can cap credits by budget, user, and day while agentic review and security checks run across the software lifecycle, in the same workflow as the code.
+
+Finding and removing risky agent skills with new skill analyzer
+
+Teams rolling out coding agents want to know that the skill files those agents follow are safe, and they need one central place to govern them. GitLab repositories give teams that place, with version control for every skill they host. Skill Analyzer, a new agentic flow in GitLab Duo Agent Platform, finds and removes malicious commands, data exfiltration, and prompt injections. Platform and AI owners govern every agent’s skills from one view and can roll out agents across many teams and projects faster without introducing risk.
+
+Skill Analyzer covers skills used by GitLab Duo Agent Platform and by external agents such as Claude Code, Codex, and Grok Build. It rescans on each successful default branch pipeline and shows risky skills and their projects on the AI Governance dashboard and in the vulnerability report. Skill Analyzer is now in early access for GitLab Ultimate on GitLab.com and GitLab Self-Managed.
+
+Catching breaking changes before they merge with new standard code review level
+
+Teams that run AI code review on every merge request want it to catch the changes that break other code, before those changes reach production. Code Review Flow now has two levels, Standard and Lite.
+
+Standard, a new comprehensive review now in beta, catches breaking changes that affect other services before a change merges. It progressively follows a change beyond the diff into the code that calls it, the history of the affected files, and related projects. Standard reads only the projects the person who requested the review can already access. On GitLab’s own projects, Standard surfaced up to 70% more code-level findings per merge request than Lite, so teams catch more issues before a change merges. Standard runs on Claude Sonnet 5.5 by default, and top-level group owners or instance administrators can switch it to Claude Opus 5.5. GitLab bills Standard by usage during the beta.
+
+Lite, a fast review at a flat rate per review, remains the default and fits internal tools, experiments, and other projects where teams want a second review at a predictable cost. Teams can make Standard the default for a project, group, or instance, or request a Standard review on a single merge request.
+
+Both levels are available to Premium and Ultimate customers on GitLab.com, GitLab Self-Managed, and GitLab Dedicated, and to Free customers on GitLab.com with GitLab Credits. Lite works as it does today. To use Standard, top-level groups on GitLab.com can turn on experiment and beta features, and administrators on GitLab Self-Managed and GitLab Dedicated can turn them on in GitLab 19.7 or later.
+
+“Reducing risk is the problem every company has to solve as teams build, secure, and release software at agent scale,” said Manav Khurana, chief product and marketing officer, GitLab. “GitLab 19.7 gives every customer a broad range of capabilities with an emphasis on reducing that risk, from governing the skills agents use to finding more leaked secrets and capping daily spend.”
+
+Detecting more leaked secrets and triaging less noise with gitlab secret scanning
+
+Agentic development puts credentials into code faster than teams can review them, and reviews often miss generic and encoded secrets. GitLab Secret Scanning is a new GitLab-built secret detection engine and the successor to GitLab Secrets Analyzer. The engine finds generic and encoded secrets, checks which ones still work, and rates each finding by confidence. In GitLab’s testing, the new engine found up to 180% more leaked secrets than the previous secrets analyzer, ran up to 380% faster, and reported up to 86% fewer false positives. Teams revoke exposed credentials before attackers find them and spend less time on noise.
+
+Teams turn on the engine with one variable, and custom rulesets, allowlists, and excluded paths carry over. Findings appear in the same vulnerability report as other GitLab scanners. GitLab Secret Scanning is now generally available for GitLab Ultimate customers on GitLab.com, GitLab Self-Managed, and GitLab Dedicated.
+
+GitLab 19.7 also includes the following updates:
+
+Third-Party SBOM Ingestion to verify supply chain risk, now in beta. Teams can bring third-party CycloneDX SBOMs from any generator into the Dependency list, check them against the advisory database, and see matches in the Vulnerability report. Security teams see supply chain risk in one place and get more value from the scanners they already run.
+
+GitLab for Slack, now generally available on GitLab.com, GitLab Self-Managed, and GitLab Dedicated. Teams mention @GitLab in a channel or thread, and GitLab Duo turns Slack conversations into tracked work items and agent flows under the requester’s GitLab permissions.
+
+Daily credit cap for every user, now available for Premium and Ultimate customers on GitLab.com. Platform leaders can set a flat daily limit on GitLab Credits for every user, on top of monthly limits, so a heavy use day cannot use up an entire month’s budget. Whichever cap a user reaches first blocks further use. On GitLab Flex, a spend control for each capability also sets how far usage can go past the credits you reserved.
+
+Automated Triage and Remediation profiles, now generally available for Ultimate customers on GitLab.com, GitLab Self-Managed, and GitLab Dedicated. Security teams can turn on automated triage and remediation agent flows across all projects at once, and now create and tune custom profiles in the UI, so they work through the vulnerability backlog faster.
+
 ### [Group-IB Launches Cyber Readiness Platform that Turns Tabletop Exercises into A Scalable Service Line for MSSPs](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcVNSbVdfU1N3aFVndDRMWThKRkxwMkJPdGlQNDhFNnptcWVsVEZDV1hBd3NyYl96cGtIZlNRMDBQSWdUblhYZjY0ZjBNUGJ1dG5QY2k4SXFKX1lHYU1FMjJEUU95b1ZMMmFLemJNcGc3LWhwNlJGcFQ3V3h5cmUtelRYTjFaVGNSeTVKMzdqWnZfTkcySHJfcHhVMmFkbXY3M0RrWkQ3NmpjVFJPNXRMNTB6UFJ0MU8wMGF0Q1p3OHR0Smx1N0QxblViTDlfWUN2cW51bjBRY2M2Y3NRY2hNQXRRRlQzanFTVHc?oc=5)
 2026-12-17 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
@@ -208,7 +252,7 @@ Image credits: Google / Stock all / Shutterstock.com
 Evidence: aggregator · aggregator only · no text
 
 ### [Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
-2026-12-17 · Anthropic News · Secureworks
+2026-12-17 · Anthropic Research · Secureworks
 Evidence: first-party · single source · full text
 
 > For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or...
@@ -2575,6 +2619,10 @@ Kartik Gandhi
 
 Kartik is a Senior Technical Program Manager in AWS Security, leading programs that help AWS customers build securely. He leads the launch of Security Architect Agent for AWS (SA3), helping customers apply AWS Security Reference Architecture (SRA) best practices. He aligns engineering, security, and business teams to deliver solutions. In his free time, he enjoys traveling and tennis.
 
+### [NRF Launches Trusted Agentic Commerce Initiative to Promote Responsible Innovation](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHpHbkpSQzdjSDNMZDBfckRMcDUyOHVEQmdMaExYQzM0YkhiS3U4emx1dGdLTF9QODZpZGVBbEpyN01BamVKcDhubmxKYjVXdlgzQlo1QzNIcjRPMTAxbnhjdjRKQk5YcmdTTEtwY3pXb09kajVhb21MWVBwSE5ZSHd2cHQyU0Y3SkI4SkttR2IxekNpZkc4dlQ4VHZzcjVmY0hlX3RobzlPTkJ6WUZGWmdFbzliQVdzZUlTN2RNdVFSWlph?oc=5)
+2026-12-10 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
 ### [Introducing Cloud Workload Security: A policy check before cloud changes](https://blog.cloudflare.com/introducing-cloud-workload-security/)
 2026-12-10 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
@@ -2648,14 +2696,6 @@ The proxy pulls configuration, policies, and the latest operation mappings from 
 Get started with Cloud Workload Security
 
 Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies.
-
-### [NCC Group Announces Chris Stone To Retire As Chair](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [Former Optiv cybersecurity consulting business launches AI implementation services](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHhpZ0hXTWw3Z3BLTlZuT3Nud1lzZTlNSGdtMHBDeTJUMjdRaUVIUjJNWjFXYnRzX2ZDVGRMT0pVNXU1VHN1MXB0VGJQQkJxd1pxa3l3VjNJNVp4UEJVZVBYQUhCVGRya3RoSXNxNC1US2g1cWlTeUFpYzNhMy1LNFNpQXowUWhPTVNJbUZsOGhqa0loRzJIVEFRaXZUb0Frb2M0dkVGNjhOdDVuZFYtWDV2MUdzUmpqSXlzQzlB?oc=5)
-2026-12-09 · Google News: Optiv · Optiv
-Evidence: aggregator · aggregator only · no text
 
 ### [npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits](https://socket.dev/blog/npm-batch-approval?utm_medium=feed)
 2026-12-09 · Socket
@@ -2824,6 +2864,14 @@ Accenture managing director for cybersecurity in the UK, Oliver Neuberger, urged
 “This means they need to know how they can launch their ‘lifeboats,' keep essential operations running, and recover safely if their critical systems go down,” he added.
 
 “A cyber incident can quickly become a major business crisis, halting production, disrupting supply chains and leaving businesses unable to serve their customers. The consequences are no longer confined to the IT department, and neither is the responsibility for managing them.”
+
+### [Former Optiv cybersecurity consulting business launches AI implementation services](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHhpZ0hXTWw3Z3BLTlZuT3Nud1lzZTlNSGdtMHBDeTJUMjdRaUVIUjJNWjFXYnRzX2ZDVGRMT0pVNXU1VHN1MXB0VGJQQkJxd1pxa3l3VjNJNVp4UEJVZVBYQUhCVGRya3RoSXNxNC1US2g1cWlTeUFpYzNhMy1LNFNpQXowUWhPTVNJbUZsOGhqa0loRzJIVEFRaXZUb0Frb2M0dkVGNjhOdDVuZFYtWDV2MUdzUmpqSXlzQzlB?oc=5)
+2026-12-09 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
+
+### [NCC Group Announces Chris Stone To Retire As Chair](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5)
+2026-12-09 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
 
 ### [AWS Organizations adds one-time passcode verification for accepting organization invitations](https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/)
 2026-12-08 · AWS Security Blog
@@ -4357,13 +4405,5 @@ Evidence: aggregator · aggregator only · no text
 
 ### [EY US introduces Assurance Forward Deployed Engineers](https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjFCZHZtVGhMRU5PYXFUQ0RwRUJsYk5Lb1ZCVDR3YnhCSzlyTVFpWUg5T2FlbkhJamJOUS1PMHFTRkVUTlByY2U0S3l6RE5hU1RtdE8tUzJ3ay1OWG82MGM4TVZiZlBhRmJHdFVDZ3lnNkFiV2NjZE1JMlE2UEg0WS1UUXU2WUFzaGZSMGwzNXQwWktGbEszeW5COA?oc=5)
 2026-11-19 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
-### [KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense](https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5)
-2026-11-18 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
-### [EY announces EY Agentic Cyber Defense Center to help AI-powered enterprises scale secure operations](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWxtX3Z6Slp5N3YwV0oyWmhqNmRtOGtBVmpCaTJWQldxS3lDQmprNnNNa1FLcUxad3pHRzBsVWp6WlBkLUNNRnFXZUJMSllaSHlfRjQ2MTRObWlScDlXaC1udzlMQWh6U2NFUWRpaHc5RXJmLTlEM1A2NjliS2IyLXFCUjJjYzc3a1dKZnhxdHAzd195amRuWGJSQ0doZmNRNlRBd05vM1h1TXhwRXU5a0JmSmttQ2E4ZldocGRtV1ZqYjliLTRCUVFVWV9zWjhSOHlzdUw1LTI?oc=5)
-2026-11-18 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 

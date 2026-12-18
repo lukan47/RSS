@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T01:30:39.289083+00:00",
+ "generated": "2026-12-18T12:34:04.442097+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -2526,6 +2526,48 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Persona",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "articles": [
+    {
+     "title": "Persona introduces spoken authorization to defend against phishing and injection attacks",
+     "link": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
+     "source": "Help Net Security",
+     "date": "2026-12-18T11:05:52+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Red Hat",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Help Net Security"
+   ],
+   "first": "2026-12-18",
+   "last": "2026-12-18",
+   "articles": [
+    {
+     "title": "Red Hat offers free readiness review to kick-start post-quantum migration",
+     "link": "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/",
+     "source": "Help Net Security",
+     "date": "2026-12-18T10:56:09+00:00"
     }
    ]
   },

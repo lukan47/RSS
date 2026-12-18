@@ -1,4 +1,43 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+85b2d37862dd,85b2d37862dd,2026-12-18 05:20 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Bleeping Computer,Data Security Posture Management,Article,"Deloitte data breach exposed info of nearly 390,000 employees",https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/,"Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack","Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.
+
+The company sent breach notification letters to affected employees on Friday, saying that it detected the breach on September 21 and that the stolen data has not been misused or leaked online.
+
+""On September 21, 2026, we identified an incident occurring that day in which an unauthorized third party gained access to certain internal data relating to personnel payroll records,"" the accounting and consulting giant said.
+
+""Upon discovery, we took immediate steps to block the unauthorized access and launched an investigation of the incident with the support of leading outside cybersecurity experts. Deloitte also notified law enforcement officials.""
+
+In a filing with the Office of the Texas Attorney General (first flagged by BreachTally on Tuesday), Deloitte said the breach affected 389,450 individuals, including 37,296 Texans.
+
+The exposed information includes affected employees' names, Social Security numbers, dates of birth, compensation information, and financial account and bank routing numbers, or corporate credit card numbers (without the expiration date or security code).
+
+When asked for more details regarding the attack, Managing Director Jonathan Gandal told BleepingComputer that the data breach affects only the internal personnel payroll records of Deloitte's US arm, that the incident has been reported to regulatory and law enforcement authorities, and that ""no clients or client systems were affected.""
+
+""Upon learning of the incident, we immediately investigated the incident, blocked further unauthorized activity, contained the incident, and notified law enforcement,"" Deloitte added. ""We also took remediation steps designed to enhance our cybersecurity safeguards against future cyber threats.""
+
+Deloitte has yet to attribute the security breach, and no extortion gang or ransomware operation has claimed the attack.
+
+Founded in 1845, Deloitte is now a multinational corporation with nearly 500,000 employees, providing audit, consulting, tax, and advisory services to over 9,000 US companies and almost 90% of the Fortune 500.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Deloitte discloses data breach affecting employee payroll info
+
+Australia Post discloses data breach affecting 5 million customers
+
+Port of Rotterdam Authority discloses data breach after cyberattack
+
+Fireworks AI discloses new breach after cloud provider hack
+
+Energy giant ENGIE discloses data breach affecting customers",press,1,full
 4bc3d037c9ed,ca1c8165a908,2026-12-14 23:31 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,Data Security Posture Management,Article,Deloitte data breach exposes US employee payroll records,https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXlSUlRqU2tyczBYeVBVazFhODc4ODN1Y1RvSVhNYjZpMWVJX1NHeXN1YWVpUTdsMnYwWkJsTXpFVjVaZWowc0JKd2VkWWpGVE1Gb3hnSDg5MFBEVnJrby1UMUZGel91cWYwSXFpSDdBdzc0QmVhNFhfaDNRb2FWNmNPcWNoY25vb2dJ?oc=5,,,aggregator,1,none
 3d3672c9b4c8,ca1c8165a908,2026-12-14 13:58 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,N/A,Article,Deloitte breach exposes US employee payroll data,https://news.google.com/rss/articles/CBMijAFBVV95cUxNU2k5aEdqX1BFdDVNLXNWY2k1bjRMVzVkSGx0cGxfRDBIYTg2eHVkR1BKaXZobWVDWGRZbFFrOHMyWG1ESE1PNmFKdXg3d0ZiNDFySkU1ZEtlcEN3eUFGZzJUUmo3eGdzdW5ZLUJnUC02TWYwOG1uVGR5TUFRbG41d0F1djJKYlNnUDN3Yg?oc=5,,,aggregator,1,none
 7af9a60abe25,7af9a60abe25,2026-12-14 11:07 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,N/A,Article,"Deloitte Suffers Cyberattack, Confirms Unauthorised Access to Employee Payroll Records",https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGJTMGppblpnYm8zRzE3cDBNRGw4V3BQX0pJV01zVkEtcU14TldQd3B4ZUFPNzhsMmJ5d05TSW9rVU1pZkNKS0ljYTlibEhjakJ6V3Q1UEM4RVZDS2hPN2FndjlqUDNVX25RZWVuM3U0ME5WaDlqOG93ZGJJVFZUM2hCRXhfVVhwRV9JS3hmS1JlSm8xa2d5R01rNUQxQXJEUzFaa25XZmRyTF9DazRMNHF5M2xkWG5FLVZZNUpB?oc=5,,,aggregator,0,none

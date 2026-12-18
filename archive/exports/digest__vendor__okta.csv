@@ -1,4 +1,15 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+8b21538c5001,8b21538c5001,2026-12-17 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management,Article,Node.js 26.x Security Update (CVE-2026-143945),https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/,"js project published a security advisory addressing CVE-2026-143945, a critical memory corruption vulnerability in JSON","What happened?
+
+On December 17, 2026, the Node.js project published a security advisory addressing CVE-2026-143945, a critical memory corruption vulnerability in JSON.parse() affecting Node.js versions 26.x prior to 26.15.1, allowing both denial-of-service (DoS) and remote code execution (RCE) conditions against vulnerable Node.js 26.x applications.
+
+Okta's response
+
+Our teams are actively investigating to assess any potential impact across the Okta and Auth0 platforms. To date, Okta and Auth0 have observed no evidence of exploitation.
+
+We will continue to provide updates as available.
+
+Last Update: December 17, 2026 at 07:01 PM PST",first-party,1,full
 68ef1062d488,68ef1062d488,2026-12-17 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management,Article,December 2026 PHP Critical Security Updates (PHP 8.2 - 8.6),https://sec.okta.com/articles/2026/12/december-2026-php-critical-security-updates/,"According to the PHP Foundation, exploiting these flaws requires non-default configurations or uncommon setups","What happened?
 
 On December 17, 2026, the PHP development team released security updates (PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1) addressing 15 industry-wide third-party vulnerabilities, including critical flaws CVE-2026-128988, CVE-2026-151070, CVE-2026-151113, CVE-2026-150630, and CVE-2026-150691. According to the PHP Foundation, exploiting these flaws requires non-default configurations or uncommon setups.

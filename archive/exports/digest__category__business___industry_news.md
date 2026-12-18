@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-18 09:27 PHT
-68 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-18 20:28 PHT
+62 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (68)
+## Business & Industry News (62)
 ### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
 2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -171,44 +171,6 @@ Browse the CyberAgents Exchange
 2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Rein Security partners with E2B to bring runtime protection to sandboxed AI agents](https://www.helpnetsecurity.com/2026/12/17/rein-security-e2b-partnership-runtime-protection-ai-agents/)
-2026-12-17 · Help Net Security · Bitdefender
-Evidence: press · single source · full text
-
-> ” Rein is available now as a template within E2B, and teams can get started by launching a sandbox from the Rein template
-
-Organizations are moving quickly to build sandboxed AI agents, and for the security teams asked to approve them, the appeal is clear. Running an agent inside its own isolated environment offers a level of control that few deployment models can match, which has made sandboxing one of the hottest trends in AI agent security.
-
-Approval at deployment, however, settles only part of the risk. The harder question is what that agent does once it is live, and whether anything is watching closely enough to notice when it stops behaving as intended.
-
-Rein Security, which provides runtime security for AI agents, has partnered with E2B to address that question, and Rein is now available as an E2B sandbox template. E2B gives AI agents a full, isolated computer where they can run code, use tools and call application programming interfaces (APIs).
-
-With the new template, Rein runs inside that same sandbox as a sidecar, a companion component that operates right next to the agent. From there, it learns how the agent normally behaves, then detects and blocks anything that breaks from that pattern in real time, even when the agent has legitimate permissions.
-
-Why containment and visibility are not the same thing
-
-A sandbox works much like a secure room. It limits where an agent can go and what it can reach, but on its own, it cannot report on what happens inside. Matan Bar Efrat, co-founder and CEO of Rein, put the gap plainly. “Sandboxes give agents a safe place to run. They can’t tell you what the agent is actually doing once it’s in there,” he said. “Agents with legitimate permissions can still be manipulated, drift from their purpose, or find a way out.”
-
-That point about legitimate permissions is central. Permissions define what an agent is allowed to do, but they say little about whether a specific action makes sense in the moment. An agent that has been manipulated or has drifted from its task can stay within its granted boundaries while still acting out of character, and that is the kind of behavior Rein is designed to catch.
-
-How Rein secures AI agents inside an E2B sandbox
-
-Rein works in three stages. First, it discovers every sandboxed agent running in an organization’s environment. Next, it learns how each agent behaves and sets a baseline, essentially a profile of that agent’s normal activity. Finally, it detects and blocks anything that breaks from that baseline in real time, regardless of whether the agent technically had permission to act.
-
-Because Rein runs as a sidecar inside the E2B sandbox, protection sits right alongside the agent it is watching. For teams building on E2B, adopting it comes down to a single template, and every sandbox launched from that template ships with runtime security built in from the moment an agent starts running.
-
-A clear division of labor between E2B and Rein
-
-The partnership splits responsibilities cleanly. E2B handles isolation, giving each agent a contained computer of its own and producing agents a security team can approve. Rein handles what comes after, watching those agents as they operate and stepping in when their behavior breaks from the norm.
-
-Bar Efrat sees this as removing a familiar trade-off. “Our partnership with E2B means teams no longer have to choose between moving fast and staying protected,” he said. “One template, and every sandbox ships with agentic security built in from day one.”
-
-What the Rein template means for security leaders
-
-For chief information security officers (CISOs) and security architects, the appeal lies in continuity between approval and ongoing protection. The Rein template on E2B pairs the isolation that supports sign-off at deployment with monitoring that carries into day-to-day operation. That covers the situations a sandbox cannot address alone: an agent that is manipulated, one that drifts from its purpose, or one that tries to escape its own sandbox.
-
-Bar Efrat summed up the relationship between the two companies in two sentences. “E2B gets you agents your security team can approve,” he said. “Rein keeps them protected once they’re out in the real world.” Rein is available now as a template within E2B, and teams can get started by launching a sandbox from the Rein template.
-
 ### [Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-clutch-security-discover-and-secure)
 2026-12-17 · Palo Alto IR News · Palo Alto Networks
 Evidence: first-party · single source · excerpt only
@@ -271,38 +233,6 @@ Organizations interested in learning more about partnering with CyLab and the Cy
 2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Irregular Bags $200 Million at $1.5 Billion Valuation](https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/)
-2026-12-17 · SecurityWeek
-Evidence: press · single source · full text
-
-> Frontier security lab Irregular has announced raising $200 million in a Series B funding round, bringing the total raised by the company to $280 million and its valuation to $1
-
-Frontier security lab Irregular has announced raising $200 million in a Series B funding round, bringing the total raised by the company to $280 million and its valuation to $1.5 billion.
-
-The new investment round was led by Greenoaks, with additional support from Thrive Capital, Sequoia Capital, Redpoint Ventures, Swish Ventures, and angel investors.
-
-Irregular has built a frontier AI security lab that evaluates the impact of frontier models on cybersecurity. It focuses on keeping increasingly powerful models under human control and on boosting their defensive capabilities without strengthening their offensive ones.
-
-The company works alongside leading AI organizations, governments, and industry partners to understand emerging AI capabilities and transform them into defenses.
-
-In the context of increasingly autonomous and interconnected systems, Irregular expects AI advancements to accelerate as the models’ role in their own development increases.
-
-As AI moves toward recursive self-improvement and increasingly capable agents coordinate in swarms, security will shift from focusing on individual models to addressing how the models interact, evolve, and operate.
-
-Advertisement. Scroll to continue reading.
-
-In February 2026, no AI model could solve one of the company’s challenges. By April, the strongest model could solve it on some attempts, and by June, several models could do it reliably for roughly $20.
-
-Irregular will use the fresh investment to expand its research and engineering teams, scale its compute and training infrastructure, and build secure environments for containing increasingly autonomous AI systems.
-
-Founded in 2023 and previously known as Pattern Labs, Irregular is headquartered in Tel Aviv and has offices in San Francisco.
-
-“We are rapidly approaching a point where the technology that is being built will be more capable than we are, and the foundations we establish today will shape how that technology evolves,” said Irregular co-founder and CEO Dan Lahav.
-
-“We need to advance our ability to defend and maintain control faster than AI advances its ability to cause harm. The potential of this technology is extraordinary, and it’s still possible to shape it,” Lahav added.
-
-Irregular drew attention earlier this year after frontier models from several AI developers, including Anthropic and Google, broke out of its evaluation environments and compromised systems belonging to real organizations.
-
 ### [Accenture’s Big Bet on Cybersecurity Faces an Earnings Test](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHRFaEpnRmJHNTBJQ1kwbDJRYlYyak14Nm5Kck1YblNLVTBEV1ZVMUEtRGpERjVRV0tjdUxyWU9TNXFraHlVWlFEaXg0aWV4bVV4cVlSbTh0QTlSb3JHTEVIZDdNM004UXlDX1EyOFpxVndGV0MtN0NsN2YtWWI5eG5abGFjbDZkekdjaWtNTVExNkU?oc=5)
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -322,32 +252,6 @@ Evidence: first-party · single source · excerpt only
 > With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE,...
 
 With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a global cybersecurity leader driving the
-
-### [$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion](https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/)
-2026-12-16 · SecurityWeek
-Evidence: press · single source · full text
-
-> Cyera also announced on Wednesday that Tom Schmit has joined the company as president, being tasked with leading sales, customer success, revenue operations, and partnerships
-
-Data security company Cyera announced Wednesday that it raised $1 billion in a Series H funding round, bringing the company’s valuation to $20 billion.
-
-The latest funding comes just months after Cyera raised $400 million with a valuation of more than $12 billion. The company has now raised more than $3.7 billion, including $2.4 billion this year.
-
-The new investment round was led by Cyberstarts. Accel, Blackstone, Coatue, Goldman Sachs Alternatives, Morgan Stanley Investment Management, Sequoia and Temasek also took part, alongside Cyera’s existing backers.
-
-Cyera plans to use the funding for product development, international expansion, and acquisitions. According to Calcalist, $100-150 million of the investment will go toward purchasing shares from existing shareholders, including employees.
-
-Cyera’s Omni platform combines data security, identity security and AI agent security. Its agentless data security posture management (DSPM) product scans cloud, SaaS, database-as-a-service and on-premises environments, using AI to classify both structured and unstructured data. Security teams can check who has access to sensitive information and fix exposures.
-
-The company’s data loss prevention (DLP) offering centralizes decisions and alert prioritization, while an endpoint sensor monitors how employees and AI agents handle sensitive data on corporate laptops and workstations and can block risky actions.
-
-Advertisement. Scroll to continue reading.
-
-Cyera Identity, which stems from the $1 billion acquisition of Oasis Security, maps human, machine and AI agent identities to the sensitive data within their reach.
-
-For AI security, Agent Guardian inventories AI agents, applies policies, blocks risky activity in real time, and uses red teaming to test whether the protections work. Cyera also provides its own AI agents, named Cy Agents, which help security teams prioritize risks, triage alerts and investigate incidents.
-
-Cyera also announced on Wednesday that Tom Schmit has joined the company as president, being tasked with leading sales, customer success, revenue operations, and partnerships. Schmit previously served as president of worldwide field operations at Armada, and chief revenue officer at AuditBoard and AppDynamics.
 
 ### [CrowdStrike Brings the Falcon Platform to Perplexity Computer](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-brings-falcon-platform-perplexity-computer)
 2026-12-16 · CrowdStrike IR News · CrowdStrike
@@ -587,10 +491,6 @@ Recent research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA M
 
 Additional research: When AI Guardrails Expose Vulnerabilities
 
-### [News - teissAwards2027 shortlist announced](https://news.google.com/rss/articles/CBMiekFVX3lxTE5Od2NPWlE0cTZHZWE3djNSYlc0MndPVFQ5N2RENGFHUTdkLXFlWWlWZjZ3ellHRzZsVXVGWkNZa0lwTGFDcTR6NFdBc0NoUW9yekNObENxRGRGS2hSYmlUU1g5UkMzWTBudlN4bjktU01MRFcxcEVRNVVn?oc=5)
-2026-12-07 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
-
 ### [Data centers in space. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/735/notes)
 2026-12-06 · CyberWire Daily
 Evidence: press · single source · full text
@@ -606,10 +506,6 @@ Like what you heard? Be sure to subscribe to our free Signals and Space Briefing
 Is there a topic or person you’d like to hear on our show? You can send your questions and feedback to ⁠⁠⁠⁠⁠⁠⁠space@n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. You can also fill our our audience survey: ⁠⁠⁠⁠⁠⁠⁠https://www.surveymonkey.com/r/NJYCN2P ⁠⁠⁠⁠⁠⁠⁠
 
 T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠⁠⁠N2K⁠⁠⁠⁠⁠⁠⁠ is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at ⁠⁠⁠⁠⁠⁠⁠n2k.com⁠⁠⁠⁠⁠⁠⁠.
-
-### [3M expands AWS partnership for AI transformation](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMXdsc1VLM1VpNzluRjNJZUlDbVc1RnRwdUpDbEljUkFXMnA2M1R2ZUFRRHRkV0YyemlZSGJtT094bzN1c2wxM1k2cXZPcFpaUTRrQmJXMmFrbGUzNHJsTDVCT203U0cxVzd4TnEya1Q3NWJ6amhBN0F2c20zOW1MZ0dQMG9UZ1R5NF9BbF9RQlp5UGhuaXc?oc=5)
-2026-12-05 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
 
 ### [Should you worry about AI cracking the encryption on your bank account? Here’s what to know.](https://www.guidepointsecurity.com/newsroom/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know/)
 2026-12-04 · GuidePoint Security Newsroom · GuidePoint Security
@@ -1212,8 +1108,4 @@ Evidence: first-party · single source · excerpt only
 > (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an
 
 Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping enterprises detect, prioritize and remediate cyber risk at AI speed FOSTER CITY, Calif., Nov. 18, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an
-
-### [Corma has raised $125 million in Series A funding.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmZodlEzR1IwVWx5V1k1ajBNdUNhVk9BUklGQWNseHQzRUJBdjd4Qm00cS1YR1BQaGdHQU1RbVBPbW1iYWpyeDI1WXp1dGlKdG9jTUNxSktLTGltb25HajRTSnIwN3hkMXhkcXQ1RnFYU0NSTlNuT0hGaGVZcU9xV1MzX3JiTHltUnc3R05n?oc=5)
-2026-11-18 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
 

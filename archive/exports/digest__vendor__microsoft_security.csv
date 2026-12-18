@@ -1,4 +1,35 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d02696cad3fd,d02696cad3fd,2026-12-18 09:14 UTC,"Policy, Legal & Compliance",Microsoft Security,Security Affairs,AI Security; Data Security Posture Management,Article,Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy,https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html,The FTC says Google unfairly added Gemini-powered chatbot features to Google Search for children without allowing parents to turn them off,"Google will pay a record $1 billion to settle FTC charges that it switched Gemini on by default for children under 13 without parental consent.
+
+Google will pay a record $1 billion to settle Federal Trade Commission charges over its Gemini chatbot. The FTC says the company turned Gemini on by default for children without clearly notifying parents or getting their consent, despite promises that parents could control their children’s access.
+
+“Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access.” FTC states.
+
+The order also blocks Google from requiring children to interact with a Gemini-powered chatbot to use Google Search.
+
+The FTC says Google unfairly added Gemini-powered chatbot features to Google Search for children without allowing parents to turn them off. The proposed $1 billion penalty would be the largest ever for violating the Children’s Online Privacy Protection Rule (COPPA). The rule requires online services aimed at children under 13 to tell parents what personal data they collect and how they use it. They must also get verifiable parental consent before collecting and using that data.
+
+“The FTC alleges that Google deceptively and unfairly integrated Gemini-powered chatbot features into Google Search for children without giving parents the ability to turn the SI feature off.” FTC continues. “The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule.”
+
+The COPPA Rule also requires companies to notify parents and get their consent before making major changes to how they collect and use children’s data. The FTC says Google failed to do this. After all, few people read the details hidden behind a “show more” button, which is probably the point.
+
+“The company’s own internal testing showed that the version of Gemini it was rolling out to children under 13 would allow them to seek and get information on such topics as vaping and sexual encounters, according to the complaint. The complaint alleged that Google made a conscious decision to cut parents out of the decision making by turning Gemini on by default. In addition, Google layered its Gemini chatbot service into its search services. Yet, unlike its Gemini chatbot, its Gemini-powered Search AI mode cannot be disabled by parents or schools.” FTC concludes. “The FTC alleged that these practices not only violated the COPPA Rule but also the FTC Act by deceiving parents that they could control their children’s use of Gemini.”
+
+Google also layered the Gemini chatbot into Search. Unlike the standalone chatbot, the Gemini-powered AI mode in Search can’t be disabled by parents or schools. The FTC says these practices violated both COPPA and the FTC Act, by deceiving parents who thought they could control their children’s use of Gemini. It also says Google broke the FTC Act by not disclosing that Gemini wasn’t tailored for children and their developmental needs.
+
+Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection, said Google pushed its chatbot onto children without parental consent. He added that Google then embedded an SI feature into Search without giving parents the option to use Search without it. “Parents, not technology companies, get to decide when and how their children interact with powerful new technologies. Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.”
+
+The proposed order requires Google to offer children under 13 a Search version without Gemini chatbots, provide parental controls, and delete children’s data unless parents consent to keep it. Google must also offer a chatbot-free Search option without extra costs or penalties for users who choose it.
+
+Google says it will give schools and families more control over AI features in Search. In the coming months, K-12 schools worldwide will be able to disable AI Overviews, AI Mode and Lens while keeping access to other Search services. Parents will also be able to manage these settings through Family Link. Schools can apply different rules to student groups. Google will continue testing AI learning tools, but schools will decide whether to enable them.
+
+“As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and Search inside and outside of the classroom. And as we’ve previously announced, Gemini will be off by default for schools.” states Google. “We’ve partnered with educators, schools, and parents for over two decades and will continue to listen and work closely with them. We are grateful for the partnership and the feedback.”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, FTC)",press,1,full
 d04127b0498d,d04127b0498d,2026-12-18 00:45 UTC,"Policy, Legal & Compliance",Microsoft Security,Databreaches.net,Endpoint Security,Article,"HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC",https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/,"—DECEMBER 17, 2026—The United States Department of Health and Human Services (HHS) Oﬃce for Civil Rights (OCR) today announced a settlement with Central Kentucky Radiology, PLLC...","Settlement Marks OCR’s 24th Ransomware Enforcement Action and 15th Enforcement Action in OCR’s Risk Analysis Initiative WASHINGTON, D.C.—DECEMBER 17, 2026—The United States Department of Health and Human Services (HHS) Oﬃce for Civil Rights (OCR) today announced a settlement with Central Kentucky Radiology, PLLC (CKR) concerning a potential violation of the Health Insurance Portability and Accountability...",press,1,excerpt
 fa32f74a9325,fa32f74a9325,2026-12-17 21:07 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Other/General,Article,How Project Hyenas found a missing reference in ksmbd,https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/,The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog,"In this article
 
@@ -319,39 +350,6 @@ That’s a privacy issue Apple still needs to address before making these featur
 Your name, address, and phone number may already be for sale.
 
 Data brokers collect and sell your personal details to anyone willing to pay. Malwarebytes Personal Data Remover finds them and gets your information removed, then keeps watch so it stays that way.",first-party,1,full
-4a5d270190f9,4a5d270190f9,2026-12-17 09:12 UTC,Vulnerabilities & Patching,Microsoft Security,Help Net Security,Vulnerability Management; AI Security,Article,Google opens its new zero-day hunting AI to vetted defenders only,https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/,"Access comes with vetting Titanium is available only through Fairwind Beacon, a new tier of Google’s Fairwind cyber defense program","Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners.
-
-Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional vetting and safeguards.” She also noted that attackers have started using agents to automate cyberattacks.
-
-Access comes with vetting
-
-Titanium is available only through Fairwind Beacon, a new tier of Google’s Fairwind cyber defense program. The tier is more tightly governed, with extra vetting and the company’s strongest security controls.
-
-Beacon is open to critical infrastructure operators, allied governments, and authorized red-team and security research providers. Through the API, the model costs $6 per million input tokens and $30 per million output tokens.
-
-More partners, government agencies and critical infrastructure providers will get access as the rollout continues. Google is also working to offer Titanium beyond Beacon through agents such as CodeMender and Red Agent.
-
-Chromium bugs and a cloud bypass
-
-The Chrome security team ran Titanium through CodeMender on Chromium’s C++ codebase. It found five times more verified vulnerabilities than competing models in its class, including 140 previously unknown ones. Its patches were better than those from other leading models in over 97% of cases.
-
-At Wiz, Titanium found an undiscovered route buried in a JavaScript file and chained it through an internal proxy allowlist bypass. In a single run against one target, it went from the first clue to a complete bypass in 15 minutes. Earlier agents had spent more than 370 hours without producing one top-severity finding. Wiz is putting the model into production, including in its Scan for Good program.
-
-Mandiant ran simulated exercises in which the model rebuilt nearly 99.05% of a standalone program byte for byte. Google’s previous cyber model managed less than 1%. On a test network of nine computers with 37 vulnerabilities, Titanium found all known privilege escalation paths in under two hours.
-
-Early testers
-
-The zero-days from the pre-launch test are all going through responsible disclosure. Companies in the Beacon tier also tested the model, among them Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake and Zscaler.
-
-Guardrails
-
-Protections against chemical, biological, radiological and nuclear threats stay active, along with anti-distillation controls, which are meant to stop others from copying the model by training on its output. Beacon partners can configure the cyber misuse controls for authorized security testing.
-
-Titanium was built to resist prompt injection. On Gray Swan’s Indirect Prompt Injection Benchmark 2.0, attacks against it succeeded 0.3% of the time, compared with 2.3% for Google’s Gemini 4 Neon.
-
-Source: Google
-
-“As AI transforms both the opportunities ahead and the threats we face, we’re focused on continuing to push the frontier of AI-powered defense, securing our own systems, and partnering with trusted defenders, researchers, and critical infrastructure partners to improve security for the world,” concluded Popa.",press,1,full
 1bcc8fc60e33,1bcc8fc60e33,2026-12-17 06:00 UTC,General Security News,Microsoft Security,The CyberWire,Compliance Management,Podcast,"Old laws, new privacy battles.",https://thecyberwire.com/podcasts/caveat/337/notes,This week’s Caveat Briefing ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠looks⁠⁠⁠⁠⁠⁠⁠ at Maryland’s governor declaring a state of emergency following a wave of cyberattacks that impacted numerous states,"This week, Ben has a story that looks at how the US Supreme Court is interpreting a 1980s privacy law to apply it to the digital era. Dave has a story that looks at the STOP CSAM Act and some of the concerns people have with the bill.
 
 While this show covers legal topics, and Ben is a lawyer, the views expressed do not constitute legal advice. For official legal advice on any of the topics we cover, please contact your attorney.
@@ -1361,7 +1359,7 @@ C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\
 Observed payload placement; check contents and policy registration
 
 zz_$COMPUTERNAME_ [truncated for CSV - full text is in the JSON export]",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 
@@ -1453,93 +1451,6 @@ What Comes Next
 Operations like this one show what ransomware investigations need. Law enforcement has the authority to seize servers and make arrests, and private researchers can follow a group’s malware and infrastructure for years, often with a view that no single agency has. Europol describes a pilot programme, the Cyber Intelligence Exchange Programme, that brings private-sector cybersecurity experts and law enforcement analysts together, and it was used to share threat intelligence in this case. Neither side can do the other’s part, and the Akira results came from both working together.
 
 We will keep sharing what Bitdefender Labs learns with investigators and with the wider security community, and we will keep working with law enforcement on the groups that follow Akira. The full details of the operation are in Europol’s announcement.",first-party,1,full
-278e5e5eb3bc,278e5e5eb3bc,2026-12-12 17:18 UTC,Vulnerabilities & Patching,Microsoft Security,The Hacker News,Vulnerability Management; Mobile Security,Article,Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps,https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html,"The company said it had found about 1 BTC in transactions ""consistent with potential exploitation"" and that the figure could change","A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.
-
-It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their funds, while their recovery phrases are unaffected.
-
-The company said it had found about 1 BTC in transactions ""consistent with potential exploitation"" and that the figure could change. Two outside firms are more significant, and one says hundreds of Taproot addresses have been emptied since a researcher's public warning earlier this week.
-
-The blockchain does not show which device signed a transaction, so their counts are based on withdrawal patterns and reports from some owners.
-
-The cause is a randomness API in the company's software development kit (SDK), the shared code its device apps call when they sign. In addition to the Bitcoin app, the affected apps include Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, and Solar.
-
-On Bitcoin, the risk is limited to Taproot accounts whose addresses start with bc1p and that sent funds with the older app. Native SegWit (bc1q), nested SegWit, and legacy accounts are not at risk, and neither are Taproot accounts that have only received bitcoin, according to the company.
-
-What Ledger Users Should Do
-
-Ledger's security update and its Taproot guidance give two sets of steps. In both, the update comes first and the move second.
-
-For a Taproot account that sent bitcoin with a Bitcoin app older than 2.6.0, on a Nano S Plus, Nano X, Nano Gen5, Flex, or Stax:
-
-In Ledger Wallet, update the Bitcoin app to version 2.6.0. Install a Ledger OS update first if one is required to get that version.
-
-Only then move the Taproot funds. The recommended destination is a new recovery phrase generated on the device running version 2.6.0.
-
-At minimum, move the funds to a different Bitcoin account or to a bc1q address. The next address in the same Taproot account is not enough.
-
-Check the destination address on the device screen.
-
-Nano S owners get a different instruction. They should move Taproot funds now to a Native SegWit (bc1q) account, with a fee high enough to confirm quickly, and not use Taproot on the old account again.
-
-Holders of Ordinals, inscriptions, or Runes should first move those to a new recovery phrase with a wallet that supports Ordinals, and then move the remaining bitcoin. The guidance says this prevents those assets from being permanently lost.
-
-For the 7 other apps:
-
-Install the Ledger OS update through Ledger Wallet and confirm on the device screen that it is genuine.
-
-Reinstall the device apps and check that each is the latest version.
-
-If you signed many transactions from the same address with one of the 7 apps, move those funds to a new account created after the update.
-
-Updating alone does not protect an account that has already signed. Past signatures remain public on the blockchain, so a key derived from them remains at risk after the fix. Moving the funds puts them under a key those signatures do not expose.
-
-Anyone who believes they have already lost funds is asked to contact the company's support team.
-
-Updates should be installed only through Ledger Wallet. The company says it will never send a direct message or an update link, or ask for the 24-word recovery phrase.
-
-What Is Known About the Flaw and the Suspected Thefts
-
-Some signature schemes require a secret random value used once per signature. In the SDK, those values were not spread evenly across their range.
-
-""The bias is small but with enough signatures from the same key, it can be exploited to recover that key.,"" the company said.
-
-The fault lay in how the SDK converted the output of the device's Secure Element's hardware random number generator into values within the required range. That generator itself is not the cause, according to the company.
-
-The company gives no number for how many signatures are enough, and its move instruction for Taproot accounts applies whatever the count. It advises against reusing Bitcoin addresses because doing so puts more signatures on a single key. Galaxy Research, the research arm of digital asset firm Galaxy, said a key appears to have been exposed after roughly 55 signed inputs from a single address were observed.
-
-Robert Clarke, co-founder of Satflow, issued a public warning on X earlier this week. He said he had spent several days helping people whose Taproot addresses had been emptied, and that in each case other balances under the same recovery phrase were untouched.
-
-He sent his technical findings to the company's security team and plans to publish a write-up. Neither that write-up nor the technical report the company has promised has been published.
-
-The company confirmed the Taproot issue yesterday, about 11 hours after that warning, and published the wider finding the same day.
-
-The Bitcoin app's code had changed earlier. A code change proposed in public on October 8 and merged on October 19 stopped the app from relying only on the device's random number source for Taproot signatures. It now computes the one-time value from the message and extra randomness, as recommended by the BIP-340 signature standard.
-
-Version 2.6.0 contains that change. The app changelog dates the version November 12 and does not mention the signing change.
-
-In statements carried in a Cointelegraph report, the company said version 2.6.0, released in November, also closed the Taproot weakness.
-
-""In this case, the improvement in the Bitcoin app version 2.6.0 was a general security hardening, rather than a response to any potential exploit,"" the company said.
-
-It did not answer questions about when it first learned of the weakness or whether it told users in November to move their funds, the outlet reported.
-
-A user who installed 2.6.0 in November is still covered by the move instruction if the Taproot account sent bitcoin with an older version before that.
-
-The company's figure of about 1 BTC came in an interim update yesterday, before the two firms' latest counts.
-
-In its updated count yesterday, Galaxy Research found 25 withdrawals that fit the pattern, worth 5.67 BTC, up from 22 and 1.1 BTC earlier in the day. They include a 1.60 BTC withdrawal on November 24 that its owner reported, and another made after the warning; none of the bitcoin has since moved.
-
-Bitquery, a blockchain data company, found in its on-chain analysis that 22 Taproot addresses were emptied over the 10 days before the warning for 1.19 BTC. Of those, 16 were emptied in the same block as another, something the same search found in none of 5 other 10-day periods this year.
-
-Since the warning, the analytics firm counts 422 more Taproot addresses emptied into 10 new addresses, and the count was still rising when it read the chain today. Most of the coins taken were small enough to bear inscriptions, and the bitcoin itself totaled 2.03 BTC.
-
-By a stricter test, the figure is 310, and the same search finds 47 such addresses in 10 quiet days in November. The chain cannot prove that these were thefts or show which device signed, and no owner of the first 22 addresses has confirmed a theft to the firm.
-
-The counts use different methods and may overlap, so they cannot be added together. Ledger has not said whether any theft involved the 7 other apps, and neither firm's count covers them.
-
-The two firms set upper limits of 1,211 BTC and 1,646 BTC on the bitcoin at risk, counting heavily used Taproot addresses for each wallet brand.
-
-The flaw is a different problem from the hardware implant the wallet maker described on October 13, which was found in a device sold by the reseller CryptoBilis. That implant was designed to read the recovery phrase from the screen during setup and did not alter transactions or signatures.",press,1,full
 6984242d3926,6984242d3926,2026-12-12 03:20 UTC,Vulnerabilities & Patching,Microsoft Security,Microsoft Security Blog,Vulnerability Management; AI Security,Article,Beyond patching: Protecting your business against AI-enabled attacks like ARTEX,https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/,"Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP","In this article
 
 What's happening

@@ -1,8 +1,138 @@
-# CI Overwatch digest: 2026-12-18 09:27 PHT
-80 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-18 20:28 PHT
+83 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (80)
+## Policy, Legal & Compliance (83)
+### [North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI](https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/)
+2026-12-18 · Infosecurity Magazine
+Evidence: press · single source · full text
+
+> North Korean threat actor TraderTraitor operated a fictitious company to socially engineer DevOps employees of cryptocurrency firms to steal virtual currencies, the FBI has...
+
+North Korean threat actor TraderTraitor operated a fictitious company to socially engineer DevOps employees of cryptocurrency firms to steal virtual currencies, the FBI has revealed.
+
+The agency said that TraderTraitor (aka Jade Sleet, UNC4899, Slow Pisces) listed job postings for a fake blockchain infrastructure provider called CITA Lab on a website it had set up as well as on professional networking and employment platforms, including LinkedIn.
+
+These postings advertised a range of engineering positions.
+
+TraderTraitor operators posed as CITA Lab recruiters, using LinkedIn and its Chinese equivalent, Maimai, to directly message DevOps employees at blockchain and cryptocurrency companies with fraudulent employment opportunities.
+
+Those individuals who responded to the advertisements were asked to undertake a fake recruitment process that led to the installation of malware on their devices, designed to steal cryptocurrency holdings from their employers.
+
+The recruiters asked candidates to conduct a skills test or to review code that required them to clone a repository hosted on git.citalab[.]com or git.citalab[.]net.
+
+“The staged repository contained malware that enabled TraderTraitor actors to gain access to victim devices once the repository was cloned and run locally. Once on the device, the actors stole credentials, escalated privileges, and exfiltrated the victim company's cryptocurrency holdings,” the FBI wrote in the alert dated December 17.
+
+Fake Recruitment Campaign Taken Offline
+
+TraderTraitor’s malicious recruitment activity took place from at least late July 2026, before infrastructure associated with the CITA Lab campaign was taken offline in October 2026, the FBI said.
+
+The IC3 alert did not state whether these tactics were used in the theft of more than $6bn from cryptocurrency exchange Binance in October.
+
+The FBI publicly attributed the record crypto heist to TraderTraitor, which Binance revealed involved a fake recruitment interview of a software engineer to install malicious code on the target’s work computer.
+
+TraderTraitor, believed to be affiliated with the Democratic People’s Republic of Korea (DPRK) regime, has been linked to a host of major cryptocurrency heists in recent years. This includes the theft of $308m worth of cryptocurrency from Japan-based crypto firm DMM in 2024.
+
+North Korean-affiliated actors are believed to conduct crypto thefts as a means of generating revenue for the Pyongyang regime.
+
+A report by TRM Labs said that over 80% of cryptocurrency theft in 2026 ($7.4bn) has been definitively attributed to North Korea.
+
+Crypto Firms Urged to Educate Employees on TraderTraitor Tactics
+
+The FBI has notified the Blockchain and cryptocurrency companies whose DevOps employees were compromised by the CITA Lab campaign.
+
+The agency said it is releasing this information publicly to enable additional companies to alert their employees of the North Korean TraderTraitor campaign and identify any unreported compromises.
+
+It recommends that these firms should ensure employees are aware of how to detect recruitment-based social engineering attacks. This includes:
+
+Conduct thorough research on the purported recruiting company before engaging further, including contacting the company using independently obtained information
+
+Be aware that TraderTraitor registers domains that closely resemble legitimate company websites
+
+Not to download, clone, or fork any Git repositories from unverified sources on company or personal devices, and use a contained environment if necessary
+
+Not to execute any code or files on company devices as part of a purported "code review test" or "skill assessment"
+
+Ask trusted colleagues in the cryptocurrency or blockchain industry whether they can verify the company's legitimacy
+
+Blockchain and crypto companies can deploy the following measures to reduce the risk of devices being infected with malware:
+
+Deploy endpoint detection and response (EDR) solutions on all devices that access the company network, including employee-owned devices if permitted for company use
+
+Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes
+
+### [NIST wants forensic labs’ deepfake findings to stand up in court](https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/)
+2026-12-18 · Help Net Security
+Evidence: press · single source · full text
+
+> National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the...
+
+The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of digital evidence. Through its Guardians of Forensic Evidence initiative, the agency aims to develop an evaluation framework and best practices for identifying manipulated images, videos and audio recordings.
+
+Addressing deepfake detection challenges
+
+The project aims to help forensic examiners and law enforcement agencies improve the reliability of deepfake detection methods and ensure their findings can withstand scrutiny in court.
+
+“Our goals are to develop and share a deepfake evaluation framework and deliver best practices for the forensic sciences,” NIST’s Sahithi Adari, one of the project’s technical leads, explained.
+
+In the initial stage, NIST will gather insights from forensic examiners across the country on how they approach deepfake detection in their laboratories. The findings will inform the development of an evaluation framework consisting of a challenge kit and guidelines.
+
+Given the differences in jurisdictions, budgets, experience and equipment across forensic laboratories, the agency has issued a Request for Information (RFI) to better understand the operational challenges that AI-generated deepfakes pose to forensic examiners.
+
+The agency is inviting forensic examiners to share information about their existing tools, detection procedures, training practices and challenges by February 16, 2027.
+
+“We are assuming we know nothing about their processes and can gain insights from their experience,” Adari said. “We would like to hear from examiners about every aspect of their process. This ranges from deepfake detection handling and examiner training to the definition and prevalence of deepfakes.”
+
+Evaluating deepfake detection methods
+
+The Deepfake Challenge Kit will serve as a hands-on training tool, enabling examiners to independently validate and evaluate their detection methods.
+
+The kit will comprise a preliminary dataset containing authentic and manipulated media, a scoring package for measuring detection performance, and a technical framework document outlining validation and evaluation procedures.
+
+It will help examiners identify the limitations and operational boundaries of their detection methods and assess performance degradation under realistic forensic conditions, including when analyzing compressed videos and low-quality surveillance footage.
+
+The kit is expected to be released in 2027.
+
+The continued evolution of deepfake generation techniques requires forensic examiners to regularly reassess the effectiveness of their detection methods.
+
+### [Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy](https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html)
+2026-12-18 · Security Affairs · Microsoft Security
+Evidence: press · single source · full text
+
+> The FTC says Google unfairly added Gemini-powered chatbot features to Google Search for children without allowing parents to turn them off
+
+Google will pay a record $1 billion to settle FTC charges that it switched Gemini on by default for children under 13 without parental consent.
+
+Google will pay a record $1 billion to settle Federal Trade Commission charges over its Gemini chatbot. The FTC says the company turned Gemini on by default for children without clearly notifying parents or getting their consent, despite promises that parents could control their children’s access.
+
+“Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access.” FTC states.
+
+The order also blocks Google from requiring children to interact with a Gemini-powered chatbot to use Google Search.
+
+The FTC says Google unfairly added Gemini-powered chatbot features to Google Search for children without allowing parents to turn them off. The proposed $1 billion penalty would be the largest ever for violating the Children’s Online Privacy Protection Rule (COPPA). The rule requires online services aimed at children under 13 to tell parents what personal data they collect and how they use it. They must also get verifiable parental consent before collecting and using that data.
+
+“The FTC alleges that Google deceptively and unfairly integrated Gemini-powered chatbot features into Google Search for children without giving parents the ability to turn the SI feature off.” FTC continues. “The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule.”
+
+The COPPA Rule also requires companies to notify parents and get their consent before making major changes to how they collect and use children’s data. The FTC says Google failed to do this. After all, few people read the details hidden behind a “show more” button, which is probably the point.
+
+“The company’s own internal testing showed that the version of Gemini it was rolling out to children under 13 would allow them to seek and get information on such topics as vaping and sexual encounters, according to the complaint. The complaint alleged that Google made a conscious decision to cut parents out of the decision making by turning Gemini on by default. In addition, Google layered its Gemini chatbot service into its search services. Yet, unlike its Gemini chatbot, its Gemini-powered Search AI mode cannot be disabled by parents or schools.” FTC concludes. “The FTC alleged that these practices not only violated the COPPA Rule but also the FTC Act by deceiving parents that they could control their children’s use of Gemini.”
+
+Google also layered the Gemini chatbot into Search. Unlike the standalone chatbot, the Gemini-powered AI mode in Search can’t be disabled by parents or schools. The FTC says these practices violated both COPPA and the FTC Act, by deceiving parents who thought they could control their children’s use of Gemini. It also says Google broke the FTC Act by not disclosing that Gemini wasn’t tailored for children and their developmental needs.
+
+Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection, said Google pushed its chatbot onto children without parental consent. He added that Google then embedded an SI feature into Search without giving parents the option to use Search without it. “Parents, not technology companies, get to decide when and how their children interact with powerful new technologies. Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.”
+
+The proposed order requires Google to offer children under 13 a Search version without Gemini chatbots, provide parental controls, and delete children’s data unless parents consent to keep it. Google must also offer a chatbot-free Search option without extra costs or penalties for users who choose it.
+
+Google says it will give schools and families more control over AI features in Search. In the coming months, K-12 schools worldwide will be able to disable AI Overviews, AI Mode and Lens while keeping access to other Search services. Parents will also be able to manage these settings through Family Link. Schools can apply different rules to student groups. Google will continue testing AI learning tools, but schools will decide whether to enable them.
+
+“As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and Search inside and outside of the classroom. And as we’ve previously announced, Gemini will be off by default for schools.” states Google. “We’ve partnered with educators, schools, and parents for over two decades and will continue to listen and work closely with them. We are grateful for the partnership and the feedback.”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, FTC)
+
 ### [HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC](https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/)
 2026-12-18 · Databreaches.net · Microsoft Security
 Evidence: press · single source · excerpt only
@@ -124,6 +254,10 @@ Google Chrome adds Gemini-powered scam detection, warns users of ClickFix attack
 DHS bans DeepSeek products across US federal civilian agencies
 
 TikTok fined $2 bilion in Europe over addictive design
+
+### [Akira Ransomware Takedown: Halcyon on Why It Matters](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5)
+2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [TikTok fined $2 bilion in Europe over addictive design](https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/)
 2026-12-17 · Bleeping Computer
@@ -416,76 +550,6 @@ LCP: National Assembly approves the cybersecurity bill
 Disclaimer: This article is based on publicly available parliamentary records and media reports as of December 16, 2026, and is provided for informational purposes only. It does not constitute legal or compliance advice. The law has yet to be promulgated, and its final scope and obligations will depend on the published text and any implementing decrees. Organizations should refer to the official texts and seek qualified legal counsel to determine how the requirements apply to them.
 
 The post France Widens Cybersecurity Rules to More Than 15,000 Organizations as Resilience Bill Clears Parliament appeared first on Cyble.
-
-### [US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
-2026-12-16 · Bleeping Computer
-Evidence: press · single source · full text
-
-> While SOCRadar found evidence to the of an AI-powered offensive security framework in these attacks, the researchers also discovered other attackers using ARTEX to exploit the...
-
-The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability.
-
-NemesIIS, tracked as CVE-2026-142748, is a critical remote code execution vulnerability in classic ASP.NET on Microsoft IIS that allows unauthenticated attackers to execute code on vulnerable servers using a single malicious HTTP request. Microsoft patched the vulnerability on December 8, but threat actors have since exploited it in widespread attacks.
-
-As first reported by Forbes, researchers at cybersecurity firm Gambit Security discovered the breach after the threat actors mistakenly exposed logs from ARTEX, an AI-powered penetration testing framework increasingly used in cyberattacks.
-
-The compromised system is used to notify Justice Department personnel during emergencies, with the attackers' logs indicating they accessed databases believed to contain government employees' phone numbers and text communications.
-
-A source familiar with the incident told Forbes that there was evidence the hackers had stolen data on federal law enforcement personnel.
-
-Gambit Security reportedly notified the DOJ late last week, with the affected system taken offline.
-
-In a statement to Reuters on Wednesday, the Justice Department confirmed that the incident affected a legacy system that was already being decommissioned.
-
-"It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," a DOJ spokesperson told Reuters.
-
-In a report published earlier this month, Gambit Security said it had investigated hundreds of AI-assisted and fully autonomous cyberattacks over the past year.
-
-The researchers found that AI agents could independently exploit vulnerabilities, develop custom attack tools, and adapt to organizations' defensive measures with minimal human intervention.
-
-A wave of AI-powered cyberattacks
-
-The reported Justice Department breach follows a wave of AI-assisted cyberattacks targeting numerous U.S. government agencies over the past two weeks.
-
-In a report published last week, cybersecurity firm SOCRadar said it discovered attacker logs exposed online that documented successful exploitation of NemesIIS (CVE-2026-142748) at 96 organizations, predominantly U.S. federal, state, and local government entities.
-
-The logs indicated the deployment of 150 webshells across 92 servers at 78 organizations, with the attackers gaining SYSTEM-level privileges on 38 hosts.
-
-While SOCRadar found evidence to the of an AI-powered offensive security framework in these attacks, the researchers also discovered other attackers using ARTEX to exploit the same vulnerability.
-
-On December 12, managed detection and response (MDR) company Huntress reported that attacks exploiting NemesIIS had impacted at least 3,395 servers across 3,066 organizations.
-
-Cybersecurity firm Infrawatch also reported that a threat actor believed to be using the ARTEX AI-powered penetration testing framework compromised 81 U.S. government servers in less than 13 hours.
-
-On Monday, Reuters reported that data from hackers exploiting NemesIIS identified approximately 80 U.S. government entities as victims, including NASA, the Department of Energy, the National Park Service, and the U.S. Patent and Trademark Office.
-
-Maryland Governor Wes Moore also declared a state of emergency on Friday after a cyberattack forced the state's unemployment insurance portal offline, describing a coordinated AI-driven campaign targeting unemployment systems in at least 17 states.
-
-Last week, it was also reported that hackers had breached U.S. Cyber Command and separately targeted the Pentagon's software supply chain.
-
-The attacks come amid a surge in cybersecurity incidents affecting the U.S. insurance industry, with Principal Financial Group, MetLife, and Liberty Mutual recently disclosing security incidents.
-
-On Tuesday, insurance giant Allstate disclosed that it believes widespread service disruptions that began in mid-November were caused by AI-driven cyberattacks.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Deloitte discloses data breach affecting employee payroll info
-
-Nestlé confirms cyberattack impacting customer, partner data
-
-Australia Post discloses data breach affecting 5 million customers
-
-DoorDash discloses data breach caused by AI-powered cyberattack
-
-Port of Rotterdam Authority discloses data breach after cyberattack
 
 ### [EU and UK issue fresh cyber sanctions](https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/)
 2026-12-16 · Databreaches.net

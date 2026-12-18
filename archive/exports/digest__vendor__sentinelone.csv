@@ -1,4 +1,27 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+2f2169fcce1d,2f2169fcce1d,2026-12-18 10:56 UTC,General Security News,SentinelOne,Help Net Security,Other/General,Article,Red Hat offers free readiness review to kick-start post-quantum migration,https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/,Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting,"Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting. This no-cost, expert-led engagement is designed to help organizations evaluate current Red Hat infrastructure and establish a practical path to quantum readiness.
+
+While fault-tolerant quantum computers are still emerging, the risk to enterprise data is already active with “harvest now, decrypt later” activities. Through this attack vector, adversaries can intercept and store encrypted traffic today to decrypt it once quantum capabilities mature.
+
+With U.S. government directives, including guidance from the National Security Agency (NSA), calling for accelerated migration to PQC, organizations must begin modernizing cryptographic foundations across operating systems, middleware, applications and hybrid cloud environments today.
+
+Because cryptography is embedded throughout enterprise infrastructure, transitioning to quantum-resistant standards requires a structured, multi-year effort rather than a single software update. The PQC Readiness Review from Red Hat Consulting enables IT and security leaders to assess their current Red Hat footprint without disrupting existing architectures.
+
+During the engagement, Red Hat specialists collaborate directly with internal teams to evaluate product-level readiness and identify immediate opportunities to use post-quantum cryptography capabilities already available in Red Hat Enterprise Linux, Red Hat OpenShift, and Red Hat Ansible Automation Platform.
+
+Following the review, organizations receive a structured readout featuring:
+
+A baseline inventory of their current Red Hat estate and cryptographic dependencies.
+
+A technical analysis of product-level readiness and supported upgrade paths.
+
+A prioritized migration and upgrade plan tailored to their operational environment.
+
+For organizations requiring deeper execution beyond the initial assessment, Red Hat Consulting supports subsequent phases of PQC adoption through in-place modernization for standard workloads using existing lifecycle workflows, and collaborative, deep-dive workshops for complex or regulated systems. These workshops map dependencies down to the application and protocol level to help organizations develop a cryptographic bill of materials (CBOM), an impact-ranked risk report, a phased modernization roadmap, and an executive summary.
+
+To sustain long-term crypto-agility, Red Hat Consulting is backed by ongoing skill development through Red Hat Training and Certification and proactive guidance from Red Hat Security Technical Account Managers (TAMs). Additionally, Red Hat works alongside IBM to pair open hybrid cloud platform modernization with IBM’s expertise in PQC, quantum-safe technologies for discovering and assessing cryptographic risks and enterprise consulting services.
+
+“Quantum computing threats are no longer a distant theoretical concern, as encrypted data harvested today can already be at risk. This means that transitioning to post-quantum algorithms is now a strategic imperative for business resilience, not just a technological upgrade. The no-cost PQC Readiness Review helps remove the uncertainty of starting quantum-resistant implementations, helping government agencies and enterprises alike better prioritize risks, tap built-in Red Hat platform capabilities and build a sustainable roadmap to quantum readiness without starting over,” said Kevin Sherry, vice president, Red Hat Services, Red Hat.",press,1,full
 95bfb247acbc,95bfb247acbc,2026-12-17 14:39 UTC,General Security News,SentinelOne,Cloudflare skills (commits/main),Other/General,Article,docs(agents-sdk): link to the current webhook quick start (#310),https://github.com/cloudflare/skills/commit/7d75cd65aafa46b251bbf1eb1ec935a6fd924660,Only then parse the same body and use authenticated payload data to determine the target agent,"docs(agents-sdk): link to the current webhook quick start (#310) · cloudflare/skills@7d75cd6 · GitHub
 
 You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert
@@ -1582,6 +1605,7 @@ Shalini is a Compliance Program Manager at AWS. She has over 8 years of experien
 Chinmaee Parulekar
 
 Chinmaee is a Compliance Program Manager at AWS. She has 6 years of experience in information security. Chinmaee holds a Master of Science degree in Management Information Systems and professional certifications such as CISA, HITRUST CCSF.",first-party,1,full
+ea2fcdf81683,804fc76485cf,2026-12-08 08:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Google News: BCG Platinion,AI Security,Article,"To Make AI Agents Work in Supply Chains, Start with Decisions",https://news.google.com/rss/articles/CBMiekFVX3lxTE4wb0NHN0dvYVZKbk9QeDFVeVM4SkhvN1JGaExqVEdiX2pveFlDVWF2cmlueC02WGNESnVuSXE2aHNfRFN5b2tOUkxPYUNjT1hpWDZ4ajVndmNVR0lKdUJsZG9UZWlPZFlLVTBVNUZnczMwekZoSDBZNWhn?oc=5,,,aggregator,0,none
 d518704e2c01,8e517314db9f,2026-12-08 06:51 UTC,General Security News,SentinelOne,Google News: Trellix,Endpoint Security,Article,XDR Platforms for Startups: 10 Leading Options in 2027,https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE9PNFdPUmVlM2dJbTAtNlQzOUxKZlBPTlVLN2x4czdxWlE4ODBkMTZNSVotVWY4UDR0emNNUk5rQThxTi1hcmxxbDJxbjgwVWhkNFRvT0F3bXZOaTRlMUh1NXE2Ti05b3drcUV3Mkd3WElBVFJEYUJ6RFpHSWltaFBtRi1QcXZOSnlDNQ?oc=5,,,aggregator,0,none
 5097d4dc0a59,5097d4dc0a59,2026-12-07 15:30 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Elastic Security Labs,Identity Security Posture Management; Code Security,Article,30 new rules for GitHub attacks that start with a stolen identity,https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd,"Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then...","Elastic Security now ships 50 production GitHub threat detection rules; 30 of them are new, and eight of the new rules are at high severity. The rules cover what attackers actually use in GitHub: identities and tokens first, and then OAuth apps, Secure Shell (SSH) and deploy keys, self-hosted runners, branch protections, and Actions run history. A compromised account opens paths into continuous integration (CI) infrastructure and production systems, and the audit trail is already sitting in your logs. Most rules read audit events from the GitHub integration, and every query is public in the detection-rules repository. In this post, we include an Elasticsearch Query Language (ES|QL) query that groups the quiet alerts into one investigation. (See Hunt across GitHub alerts with ES|QL.)
 
@@ -4070,58 +4094,3 @@ About LABScon
 This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
 
 Keep up with all the latest on LABScon here.",first-party,1,full
-d51e046d0278,d51e046d0278,2026-11-18 11:45 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Infosecurity Magazine,Data Security Posture Management; Email and Collaboration Security; Identity Security Posture Management; Threat Intelligence,Article,Russian Espionage Actor Star Blizzard Focuses on Cloud Identities for Mass Data Theft,https://www.infosecurity-magazine.com/news/russian-star-blizzard-cloud-data/,"The latest analysis, based on two recent intrusions at US-based organizations, provides new details into the group’s social engineering and post-compromise tradecraft, which...","New analysis from Google has revealed how Russian cyber-espionage group Star Blizzard is using sophisticated social engineering techniques and cloud account compromises to collect intelligence from targets across North America and Europe.
-
-The group, also known as Coldriver, Callisto, Cold Relic and Gossamer Bear, is known for its use of spearphishing techniques to steal credentials from high-value targets in sectors related to policy making and defense.
-
-Once Cold Relic compromises a target, it uses stolen emails and data to establish authentic pretexts and impersonate contacts when reaching out to subsequent targets.
-
-The latest analysis, based on two recent intrusions at US-based organizations, provides new details into the group’s social engineering and post-compromise tradecraft, which includes a growing focus on cloud compromise for data collection and to help facilitate attacks on other organizations.
-
-“Cold Relic’s campaigns demonstrate the convergence of human-centric social engineering and cloud identity abuse. By obtaining access to strategic personnel rosters and operational documents, Russian intelligence services turn legitimate business communications into attack vectors against trusted partners,” Google wrote in a blog dated November 17, 2026.
-
-“Their ability to navigate across multiple cloud ecosystems highlights that organizations must defend their entire identity estate holistically,” the researchers added.
-
-Google has also observed evidence of new phishing operations by the threat actor as recently as November 2026, showing that the group remains an active threat.
-
-Read now: Microsoft and US Government Disrupt Russian Star Blizzard Operations
-
-The Latest Cold Relic Techniques
-
-The first intrusion tracked by Google took place in late 2025, when Star Blizzard compromised the cloud productivity environment of a US-based organization.
-
-The threat actor leveraged a residential proxy network in the US located in close geographical proximity to the victim. It used the stolen credentials of a super admin account in combination with a multi-factor authentication (MFA) push notification fatigue attack to gain access.
-
-After the victim user accepted an MFA request, Star Blizzard used its super admin privileges to download the contents of the entire organization’s cloud storage drive by both mass sharing files to an attacker-operated email account and downloading files directly.
-
-It also exported full employee lists and initiated a domain-wide data export via Google Workspace Customer Takeout via the stolen credentials.
-
-Additionally, the actor took steps to remove forensic evidence of its activity, including deleting Alert Center notifications.
-
-Following this activity, Star Blizzard was found to have maintained access to the victim’s environment for several months, continuing to target cloud drive document access related to credentials, email archives, personnel information and other documents related to its intelligence collection aims.
-
-When the actor was removed from the victim’s environment, Google said it observed email accounts used to impersonate employees from the victim organizations to target individuals in the same professional circles.
-
-The second intrusion tracked by the Google researchers arose from Star Blizzard impersonating an employee from the first compromise. The actor initiated communications over a secure messaging app, ultimately sharing phishing links during the course of the conversation.
-
-These links successfully provided the actor with credentials and authentication tokens for Entra ID, which was used by the second victim as its federated single sign-on provider (SSO) for Google Workspace.
-
-Upon successful authentication, Star Blizzard registered and used a new MFA device in the SSO solution to retain access to the user account throughout the intrusion.
-
-As in the first case, the group performed bulk download of files accessible in the compromised user’s cloud drive.
-
-Google’s analysis of the two incidents noted that in addition to the mass collection of files and email archives, Star Blizzard undertakes searches for data that can support subsequent spear-phishing operations, including organizational rosters, contact lists, resumes, and event schedules to build convincing pretexts for future targets.
-
-Organizations Urged to Harden Systems Against Cold Relic Activity
-
-Google set out a range of recommendations for security teams to mitigate the updated tactics deployed by Star Blizzard. These include:
-
-Given Cold Relic’s use of residential proxy networks, organizations should enrich authentication logs with residential proxy and VPN IP reputation feeds and apply conditional access policies to block or detect logons from known proxy networks
-
-Implement cloud storage data loss prevention (DLP) policies to warn or block users attempting to create, upload, or externally share files matching sensitive patterns. This is because Cold Relic’s intrusions were helped by users storing credentials and other secrets within their organization’s cloud storage platforms
-
-If an intrusion is identified, revoke all user sessions and force password resets for impacted accounts
-
-Enforce phishing-resistant MFA, particularly hardware keys which cannot be intercepted or approved via fatigue attacks
-
-Restrict and audit passkey registrations",press,1,full

@@ -136,31 +136,6 @@ Protecting cryptographic keys is essential to securing identities, sensitive dat
 FortiHSM provides hardware-based key protection and cryptographic processing to support that transition, helping organizations strengthen their existing infrastructure and prepare for evolving cryptographic needs.
 
 Learn how FortiHSM can strengthen cryptographic key protection and support your post-quantum migration strategy.",first-party,1,full
-9e7054753582,9e7054753582,2026-12-16 14:22 UTC,Vulnerabilities & Patching,Fortinet,SecurityWeek,Vulnerability Management; Identity Security Posture Management; Network Security,Article,Recently Patched FortiWeb Vulnerability Comes Under Attack,https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/,Threat actors are exploiting a recently patched vulnerability in Fortinet’s FortiWeb web application firewall (WAF),"Threat actors are exploiting a recently patched vulnerability in Fortinet’s FortiWeb web application firewall (WAF).
-
-Cybersecurity firm Lava observed the exploitation, which aims to enable attackers to establish persistent administrator access on targeted devices, and shared its findings with SecurityWeek.
-
-Tracked as CVE-2026-142383 (CVSS score of 9.8), the vulnerability is a path traversal issue that enables an unauthenticated attacker to perform administrative actions.
-
-Fortinet announced patches on December 9 and proof-of-concept (PoC) exploit code emerged roughly four days later. However, exploitation in the wild does not appear to have been previously reported.
-
-Lava deployed a FortiWeb honeypot on December 15 and saw the first exploitation attempt within two hours. The researchers recorded attacks originating from seven sources on December 15 and 16.
-
-In one case, an intruder logged in using a previously planted administrator account and obtained the appliance’s configuration file, which contained credentials for other systems and the private TLS keys of protected websites.
-
-Advertisement. Scroll to continue reading.
-
-The hacker reconfigured FortiWeb to redirect public website traffic to internal servers and used stolen credentials to access an internal application. Less than two and a half hours after logging in to the appliance, the attacker was attempting to compromise an internal server.
-
-“One unauthenticated web request was enough to start a chain that ended with sign-ins to internal applications,” Lava noted.
-
-Lava warned that patching previously compromised FortiWeb devices is insufficient to evict attackers.
-
-“Upgrading closes the vulnerability but does not remove accounts that were already planted,” the company explained.
-
-Organizations should check for rogue administrator accounts and, if any are discovered, rotate credentials stored on the appliance and reissue certificates.
-
-A similar FortiWeb authentication bypass vulnerability, CVE-2025-64446, was exploited roughly one year ago.",press,6,full
 20d8d7a30d0e,20d8d7a30d0e,2026-12-16 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,AI Security,Article,Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness,https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are,"With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE,...","With AI making phishing and deepfakes more realistic than ever, only 37% of organizations say employees are highly trained and ready to handle AI-based cyberthreats SUNNYVALE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a global cybersecurity leader driving the",first-party,1,excerpt
 19a80b89d036,19a80b89d036,2026-12-15 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Other/General,Article,From Online Persona to Real Person: Inside a Live Cybercrime Atlas Investigation,https://feeds.fortinet.com/~/976880576/0/fortinet/blogs~From-Online-Persona-to-Real-Person-Inside-a-Live-Cybercrime-Atlas-Investigation,"Fortinet, a founding member of both the World Economic Forum Centre for Cybersecurity and the Cybercrime Atlas, continues to contribute to weekly investigations","At the Digital Forensics Conference in Belgrade on November 5, 2026, approximately 60 participants joined a workshop with real investigative stakes. Jethro Cornelissen, lead investigator of the World Economic Forum Cybercrime Atlas, and Brenton Bowen, case lead at the forum’s Cybercrime Atlas, put mixed teams to work on an active case. Their assignment: follow open-source leads, verify connections, and contribute findings that could advance the investigation.
 
@@ -748,6 +723,3 @@ Holiday fraud can start with a fake promotion and continue through delivery and 
 
 Download the FortiGuard Labs Holiday Season Cyber Threats Report 2026 for the full breakdown of malicious domains, examples from underground marketplaces, and the e-commerce vulnerabilities security teams can review before peak shopping days.",first-party,3,full
 762252b7c6c4,762252b7c6c4,2026-11-19 11:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Westlands Advisory Names Fortinet a Leader in OT Cybersecurity Platforms,https://investor.fortinet.com/news-releases/news-release-details/westlands-advisory-names-fortinet-leader-ot-cybersecurity,"Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif","Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT",first-party,1,excerpt
-4bcc7c2342b7,4bcc7c2342b7,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Network Security,Article,Hackers Abuse FortiGate and SonicWall VPN Access to Infiltrate Enterprise Networks,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUanlzVUg4dWx1Yy00UlhqdHN2SWI2MnkzaFJmS3R5X25HSGJyenZYTWx4WFY2T01ZVUk4T0lwVlUyd1BJeUdkWW1MTG9CZzFQdmUyRXpOMTbSAV5BVV95cUxNQmEwZTY1eHpUMWluQ0lBY3lERENjUEhDdktPU01UNnNEUGVUWnVlWUNYUDVjOG9TbmdKRnJHX3hKTGFtbTY2TEJQWHQwU1ZvMzFXR05kdkVVaS04dGJR?oc=5,,,aggregator,0,none
-9feeb9d21c8e,9feeb9d21c8e,2026-11-18 08:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Google News: SonicWall,Endpoint Security; Network Security,Article,Hackers Use Stolen FortiGate VPN Credentials to Access Corporate Networks and Deploy Custom Malware,https://news.google.com/rss/articles/CBMicEFVX3lxTFBuR29xMjFLNjU2aUtSU2lUaFUzSmVBZ1MwdERWYVQwZXJnVkdHZVJrVzlrdVE3Ylc1RFdETUlBYjJveFVLOWRXR2REcVdhZ0RQZWVvNUJLRDR4cWIzekk5THZaMFpRTWFVSjlmV19IUkvSAXZBVV95cUxNR1RwNGh6X2ZuYjhvQTlEUnN0LVV1SzFXT1ZwTndDRURDTkwtRF9VTlgwMlhVcTYtQzV0aERWSU90dl9VaHRHRzUtRXFWV1M1RGc3aVdYT0xGY2JlR0kyT0l5ZU4yY2tFd3o3WGZqcXAzVmU0bWVn?oc=5,,,aggregator,0,none
-2ab776f48c20,2ab776f48c20,2026-11-18 08:00 UTC,Vulnerabilities & Patching,Fortinet,Google News: SonicWall,Network Security; Vulnerability Management,Article,Hackers Target Cisco & Fortinet VPN Vulnerabilities in New Wave of Cyberattacks,https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTlUSFBTcjNJVGlUX0Q5cEZIV1B3ekJmQ2tpUWdDbUdLOFlIcUhLWkI0VEZxbnNwR0pOMmJ5Wm91VVRZVm45ckxoRDJUWEd6dTA2UWhITElwWlQxTEw3OVRBU2ZGamozbW1EUWNHbmZReEFyeGxTNnRrTVNDT2c1aS11TF9ycndyTVVubTlZMVRITUZLNGl2LVV1Q1cwWFZIQW53SA?oc=5,,,aggregator,0,none
