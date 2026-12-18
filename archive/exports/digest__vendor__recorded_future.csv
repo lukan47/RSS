@@ -2088,20 +2088,3 @@ North America Field CISO at Recorded Future
 This summary draws on responses from 347 North American security professionals. They were part of a global survey of 768 that asked how organizations use threat intelligence, apply AI to it, and plan future investments.
 
 The full report covers how intelligence is expanding across the business, what full visibility requires, and what stands between teams and proven impact.",first-party,1,full
-a1301a239891,a1301a239891,2026-11-18 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,Attack Surface Discovery; Vulnerability Management,Article,Recorded Future Launches New Automation Capabilities for Tech Stack Watch List,https://www.recordedfuture.com/blog/tech-stack-automation,"The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for...","Recorded Future Launches the Tech Stack Watch List Connector
-
-Today, Recorded Future is announcing the Tech Stack Watch List Connector, an automation that helps to keep a customer’s Tech Stack Watch List in sync with the products running in their environment. The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for Microsoft Defender XDR.
-
-A Tech Stack Watch List that keeps pace with your environment
-
-Watch Lists are how security teams tell Recorded Future what matters to them. The more accurate the list, the more relevant the intelligence can be that comes back. Accuracy depends on keeping the list current, and the Tech Stack Watch List has the most moving parts. Software is installed, patched, and retired constantly.
-
-The information needed to track those changes already lives in the tools security teams run every day. Moving it into a Watch List by hand works, but exports and CSV uploads take time analysts could spend on the intelligence itself.
-
-Introducing the Tech Stack Watch List Connector
-
-The Tech Stack Watch List Connector is designed to put that data to work. It draws on software discovery data from tools a team has already deployed, populates the Tech Stack Watch List from it, and keeps the list in sync on a schedule the team sets. That means less manual upkeep.
-
-The connector adds to Recorded Future’s Watch List automation capabilities. Customers can already automate their IP, Domain, and Vulnerability Watch Lists, including with the Watch List Connector for Tenable Vulnerability Management, and the Tech Stack Watch List now joins them. Together, these connectors help teams get more from their Watch Lists with less manual effort.
-
-Figure 1: The Tech Stack Watch List populated automatically from the tools you already run. Attack Surface Intelligence in this example. Products appear as they’re discovered, with no manual updates.",first-party,1,full

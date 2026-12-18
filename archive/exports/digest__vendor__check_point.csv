@@ -1,4 +1,49 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+2f8af9305e64,2f8af9305e64,2026-12-17 21:16 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,Email and Collaboration Security; Identity Security Posture Management,Article,Hostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Seconds,https://blog.checkpoint.com/email-security/hostile-harbor-the-phishing-kit-that-takes-over-microsoft-365-accounts-in-18-seconds/,"In as little as 18 seconds after its first sign-in, it registers an authenticator the attacker controls","A familiar email, a link that starts on a trusted domain, and an automated account takeover that survives a password reset.
+
+Phishing emails are getting harder to spot because the links in them increasingly look, and start out, legitimate. Hostile Harbor, a phishing kit documented in mid-December, is a clear example. It is an adversary-in-the-middle (AitM) kit that relays real Microsoft 365 sign-ins, captures the session, and then scripts the takeover. In as little as 18 seconds after its first sign-in, it registers an authenticator the attacker controls. Published reports tie the kit to more than 2,890 successful logins across 286 identities at 265 organizations. Those figures count sign-in events, not individual victims.
+
+In this post we explain how the attack works, how Check Point detected and blocked it for our customers, and how to protect your organization.
+
+Anatomy of the attack
+
+A familiar-looking email arrives. The lure may refer to employee handbook updates, e-signature requests, invoices, or a shared document. Reports suggest many messages come from compromised business contacts. The links often start on trusted services such as SendGrid, Google Apps Script, Smartsheet, or OneDrive.
+
+The link appears legitimate. In one variant, the link points to a genuine login.microsoft.com URL. The attacker builds these URLs by registering applications in their own Microsoft tenants beforehand. Reports link 11 such lure applications to the campaign, each used for up to about two weeks.
+
+The link redirects to a phishing page. The page impersonates the Microsoft sign-in and tries to steal the victim’s credentials. It sits behind Cloudflare Turnstile and anti-analysis checks that filter out researchers and scanners. The kit relays the password through a residential proxy near the victim, so location-based Conditional Access checks see nothing unusual. If the victim approves the real MFA prompt, the kit receives the session token.
+
+The takeover is automated. The kit then uses Microsoft’s My Sign-Ins service to register a software authenticator, often named NO_DEVICE, which gives the attacker a way back in after a password reset. The full takeover sequence appeared in 206 of 256 incidents examined closely in published analysis. The fastest follow-on sign-in came 18 seconds after the kit’s first sign-in, and the median was 3.5 minutes.
+
+One point of context: Microsoft has documented this kind of OAuth redirection as abuse of intended behavior, not a software flaw, and the redirect itself does not hand the attacker a token.
+
+Check Point detection and blocking
+
+Because these emails can look legitimate until the link redirects to a credential-harvesting page, inspecting the link itself is the best way to find them. Our detection looks for links to Microsoft’s sign-in service that use an OAuth authorization request set to skip the login prompt and carry a long-encoded value, which can include the recipient’s email address so the phishing page can prefill it. Attackers may also pad the link path to evade simple string matching. In the last 14 days, Check Point detected 13,395 cases of phishing emails containing these links, affecting over 2,000 customers, and blocked them before they reached users. As with any link-based detection, not every match is necessarily part of this specific campaign, and the pattern may not catch every email in it, so we continue to look at the surrounding signals.
+
+How to protect your organization
+
+Deploy prevention-first email security. Choose a tool that inspects every message before it reaches the inbox, rather than removing threats after delivery, so users never get the chance to click. Check Point Email & Collaboration Security blocks phishing before it reaches your users.
+
+Inspect links, including those on trusted domains. Use email security that checks where a link actually leads, not just the sender or the domain it starts on. A link on a genuine Microsoft domain can still end at a phishing page.
+
+Require phishing-resistant MFA. FIDO2 security keys, passkeys, or Windows Hello for Business stop the relay, because the credential is bound to the legitimate domain.
+
+Protect authentication-method registration. Use Conditional Access to protect the “Register security information” action and require a compliant device for Microsoft 365 access where practical.
+
+Respond fast if an account is compromised. Revoke sessions and refresh tokens, remove unauthorized authentication methods, and reset the password. Resetting the password alone is not enough, because the attacker may have registered their own authenticator. Warn contacts if the mailbox sent phishing emails.
+
+Key takeaway
+
+Hostile Harbor shows how scripted attacks can move faster than most response processes. Stopping the email before it is clicked, backed by identity-side monitoring and phishing-resistant MFA, closes the gap.
+
+Sources
+
+Cyber Security News: Hostile Harbor Phishing Kit Takes Over Microsoft 365 Accounts in as Little as 18 Seconds
+
+BleepingComputer: Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks
+
+Daily Security Review: Hostile Harbor Kit Hijacks Microsoft 365 Accounts by Relaying MFA",first-party,1,full
 5e8c95faa34a,5e8c95faa34a,2026-12-17 13:05 UTC,Product & Roadmap,Check Point,Check Point Blog,AI Security,Article,Check Point AI Security Now Available as a Third-Party Guardrail for Amazon Bedrock AgentCore,https://blog.checkpoint.com/ai-security/check-point-ai-security-now-available-as-a-third-party-guardrail-for-amazon-bedrock-agentcore/,"On December 1, Check Point announced its integration with Amazon Bedrock AgentCore through third-party guardrails, a new capability in AgentCore Policy announced during AWS...","AI agents are rapidly changing how enterprises use artificial intelligence. As organizations move from assistants that answer questions to agents that perform work across applications, data and enterprise systems, securing every action and interaction becomes critical.
 
 On December 1, Check Point announced its integration with Amazon Bedrock AgentCore through third-party guardrails, a new capability in AgentCore Policy announced during AWS re:Invent, and now generally available.
@@ -19,7 +64,7 @@ Get Started
 
 Learn more in the Check Point press release.
 
-Ready to strengthen security for your enterprise AI? Explore Check Point AI Defense Plane on AWS Marketplace",first-party,1,full
+Ready to strengthen security for your enterprise AI? Explore Check Point AI Defense Plane on AWS Marketplace",first-party,2,full
 2b7975935fb8,2b7975935fb8,2026-12-17 13:00 UTC,General Security News,Check Point,Check Point Blog,Endpoint Security; Network Security; Threat Intelligence; Threat and Exposure Management,Article,Is Your Security Stack Really in Sync?,https://blog.checkpoint.com/security/is-your-security-stack-really-in-sync/,"A vulnerability scanner identifies a critical weakness, endpoint security holds information about the affected device, and threat intelligence suggests attackers are actively...","Organizations have spent years investing in security technologies, from firewalls and endpoint protection to vulnerability scanners, cloud security platforms, and threat intelligence tools. Yet even with these technologies in place, security teams can struggle to turn what they know into action.
 
 A vulnerability scanner identifies a critical weakness, endpoint security holds information about the affected device, and threat intelligence suggests attackers are actively exploiting the vulnerability. Meanwhile, an existing firewall may already provide some protection. Connecting these findings and deciding what to do next can still involve multiple teams, disconnected systems, and manual effort.
@@ -818,61 +863,6 @@ Gartner Disclaimer: Gartner, Critical Capabilities for Email Security, Franz Hin
 Gartner is a trademark of Gartner, Inc. and/or its affiliates.
 
 Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner’s business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.",first-party,1,full
-825525f39a26,825525f39a26,2026-12-09 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security; Compliance Management; Vulnerability Management,Article,The Biggest Takeaway from the AI Cryptography News: Build for the Next Change,https://blog.checkpoint.com/security/the-biggest-takeaway-from-the-ai-cryptography-news-build-for-the-next-change/,"On November 30, Anthropic published research describing a theoretical quantum attack on the lattice math that underpins ML-KEM and ML-DSA, the NIST post-quantum standards...","AI has already changed how we write code, find vulnerabilities, and defend networks. This week, it reached cryptography, the layer most of security depends on. Let’s look at the facts. On November 30, Anthropic published research describing a theoretical quantum attack on the lattice math that underpins ML-KEM and ML-DSA, the NIST post-quantum standards organizations are being asked to adopt. Two days later, the NSA told the owners, operators, and vendors of national security systems to immediately accelerate their move to post-quantum cryptography, citing discoveries that frontier AI companies had privately disclosed to the U.S. government. That same day, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a rare joint statement backing the guidance.
-
-It’s tempting to read these as one story, but they’re two different developments: one concerns the math behind the next generation of encryption, the other the encryption we use today. Neither is an emergency. The NSA, CISA, and the Office of the National Cyber Director stressed there is no immediate, widespread threat, and nothing published shows a break in the current encryption.
-
-Still, the warning matters for a reason that has nothing to do with quantum computers: AI is now finding problems in the cryptography we rely on today. Mythos showed how quickly AI can accelerate vulnerability research. Cryptanalysis, the research into how encryption can be broken, may be next.
-
-Privacy and trust: two different risks
-
-Online banking is a useful way to see what’s at stake. Cryptography does two different jobs there: it keeps information private, and it proves that a transaction is genuine. Each job fails in a different way.
-
-Can someone read what went over the connection?
-
-When you bank online, cryptography keeps your account details, statements, and personal information private as they travel between your device and the bank. Governments warn that attackers are already copying encrypted traffic they cannot read yet, betting they can decrypt it later, once a quantum computer or a new weakness breaks the algorithm that protects it. Upgrading encryption protects future connections, but a copy already in an attacker’s hands stays there, even if the bank has since deleted the original. Any information that must stay private for years is at risk today.
-
-Can the bank trust the payment instruction?
-
-When someone requests a transfer, the bank must confirm who sent it and that it hasn’t been altered. Digital signatures, certificates, and authentication methods such as MFA do that work. If the algorithm behind them is broken, an attacker could forge an instruction, impersonate the bank’s website, or push a fake app update that devices accept as genuine. Unlike stolen traffic, this risk doesn’t reach back in time. It starts the moment an algorithm falls and lasts until every key and certificate that depends on it is replaced. Here, the speed of replacement is everything.
-
-The gap between discovery and deployment
-
-When a serious software vulnerability is disclosed, a patch can often be applied within days. Cryptography doesn’t work that way. An upgrade can touch legacy systems and may require coordination with partners and suppliers. It can mean replacing mechanisms built into devices years ago. Hardware purchased today can lock in cryptographic risk for its entire service life, because security built into hardware and firmware is hard to change after deployment.
-
-The timeline is also tightening. A June 2026 executive order already set federal post-quantum deadlines for 2030 and 2031, but those dates may be required to move sooner. Given how long these transitions take, planning has to start now.
-
-An algorithm recommended today may need to be replaced later, and possibly more than once. Systems have to be built to make that change without breaking the business. Cryptographic-agility is becoming an architectural requirement, not a compliance checkbox.
-
-4 steps organizations should take today
-
-The moment requires considered action, not panic. I recommend four steps that business and security leaders can drive together.
-
-Map where you rely on cryptography
-
-Cover both jobs: keeping data private, and proving that identities and transactions are genuine. Record which algorithm each system uses. Most organizations find cryptography in more places than they expect, including applications, devices, partner connections, and third-party services.
-
-Start deploying post-quantum cryptography where it is supported
-
-Begin with the connections that carry your most sensitive, long-lived data, since that’s where the risk is already present. Use the NIST post-quantum standards at the highest security level your systems support, and move services to TLS 1.3, which post-quantum key exchange requires. Where possible, use hybrid modes that combine post-quantum and classical algorithms, so a weakness in one alone doesn’t expose the connection.
-
-Make crypto-agility a buying requirement
-
-Before you buy new equipment or renew a contract, ask whether the product supports post-quantum cryptography today and whether its algorithms, keys, and firmware signing can be updated later without replacing the hardware.
-
-Plan for replacement, not just adoption
-
-Most organizations already rotate keys and renew certificates on a schedule. Extend that process so it can also change the algorithm behind them, while services keep running. Start planning for certificates and signing early; they take longest, because everyone who verifies your signatures, from browsers to partners’ systems, has to support the new algorithm first. Identify where the transition depends on a vendor or partner, since that’s often where timelines slip. For systems that can’t be upgraded, set a replacement date, and isolate and monitor them until then.
-
-Conclusion: Your security moves at the speed of everyone you depend on
-
-This issue is underscoring a hard reality about our interconnected technology ecosystems: our data sits with many organizations, and we have limited control over how each of them protects it.
-
-Even a well-prepared bank may rely on systems or partners that are upgrading at a different pace. Your exposure is shaped not just by your own readiness, but by the readiness of everyone who holds or transmits your data.
-
-That’s why this week’s joint industry statement matters. This is an industry-wide challenge, not a problem any single company can solve on their own.
-
-The question every board and executive team should be asking is not just “are we ready?” but, also, when a security assumption changes, how quickly can the organizations that hold and transmit our data respond?",first-party,1,full
 b9488a1b6243,b9488a1b6243,2026-12-07 15:08 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Threat Intelligence; Vulnerability Management; Endpoint Security; Identity Security Posture Management,Article,7th December– Threat Intelligence Report,https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/,"WP Rocket has addressed CVE-2026-125812, a critical, actively exploited remote code execution vulnerability in its WordPress caching plugin","For the latest discoveries in cyber research for the week of 7th December, please download our Threat Intelligence Bulletin.
 
 TOP ATTACKS AND BREACHES
@@ -1911,26 +1901,3 @@ Conclusion: Cancel More Doom, Build More Doomed Mitigations
 If one is not careful, it’s very easy to look at all these examples and come to the conclusion that the moment gatekeeper asymmetry applies, mitigations are useless. The crowning moment of a script deciphering every “please enable macros” never came. Neither did the static analysis framework that overcame every single possible obfuscation, or the airtight sandbox that could not be evaded. Still, all of this does not imply that improving gatekeepers is useless. To the contrary, it is extremely useful, because fundamentally gatekeeper asymmetry doom is a property of perfect play, and the world is full of non-perfect play. This might be a good time to quote Frank Lantz’s Donkey Space [20]:
 
 You can look at every game as a problem to be solved. We say a game is solved when we can describe how to play perfectly play from any position. Tic Tac Toe is solved. Connect Four is solved. Checkers is solved. [..]But what does it mean to solve Rock Paper Scissors? It’s easy to articulate a strategy which will guarantee that you can’t be beaten, just pick randomly. When I say you “can’t b [truncated for CSV - full text is in the JSON export]",first-party,1,full
-f0d63d97442d,f0d63d97442d,2026-11-17 22:01 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Endpoint Security; Data Security Posture Management,Article,The State of Ransomware Q3 2026,https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/,"Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed","Ransomware reached record levels in Q3 2026, but the scale of activity is only part of what changed. The ecosystem producing those attacks is becoming increasingly fragmented: more ransomware brands are claiming victims, the top groups account for a smaller share of overall activity, and several major organizations are pushing back against high-value ransom demands. At the same time, established operators such as Qilin and The Gentlemen remain firmly at the top, creating a landscape where strong leaders coexist with an increasingly crowded field of ransomware groups.
-
-Key observed findings
-
-Q3 2026 was the highest-volume quarter on record, with 2,830 victims published on data leak sites. July recorded 964 victims, August reached 1,042, and September recorded 824.
-
-The ransomware ecosystem became more fragmented. The top 10 groups’ share of victims fell for the third consecutive quarter, from 71% in Q1 to 58% in Q2 and 49% in Q3. For the first time, groups outside the top ten collectively accounted for the majority of observed victims.
-
-The number of active ransomware brands continued to grow. 117 distinct brands claimed at least one victim in Q3, up from 91 in Q2. Of these, 51 had not claimed a victim in Q2, and 42 made their first observed victim claims during Q3.
-
-Qilin remained on top with The Gentlemen still close by. Following the ending of Q2, when for the first time in 2026 Qilin briefly relinquished the leading position in favor of The Gentlemen for one month, Qilin reclaimed first place in July and August, before being overtaken yet again by The Gentlemen in September. Eventually Qilin remained in top position for yet another quarter by a narrow gap.
-
-LockBit’s decline continued throughout 2026. Once one of the most prolific ransomware operations, LockBit recorded fewer victims in each successive quarter and fell out of the top ten altogether in Q3.
-
-Several major organizations rejected high-value extortion demands. Stadler Rail, the Berlin state government and Manchester Airports Group were among the high-profile organizations that publicly refused ransom demands during the quarter.
-
-Ransomware payment patterns continued to diverge. Average payments fell 45% quarter over quarter to just over $1 million, while the median increased 167% to $400,000, pointing to different dynamics between routine payments and the largest extortion demands.
-
-The ShinyHunters-Clop dispute exposed rivalry within the ransomware ecosystem. ShinyHunters reportedly breached and defaced Clop’s leak site and demanded a public apology alongside payment, while Q3 also brought increased law-enforcement pressure against cybercriminal operations.
-
-To read the full findings, access the State of Ransomware Q2 2026 report from Check Point Research here.
-
-The post The State of Ransomware Q3 2026 appeared first on Check Point Research.",first-party,1,full

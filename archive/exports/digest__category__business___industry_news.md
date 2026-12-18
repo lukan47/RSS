@@ -1,8 +1,12 @@
-# CI Overwatch digest: 2026-12-18 02:57 PHT
-69 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-18 09:27 PHT
+68 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (69)
+## Business & Industry News (68)
+### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
+2026-12-17 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards](https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners)
 2026-12-17 · Tenable Blog · Tenable
 Evidence: first-party · single source · full text
@@ -507,10 +511,6 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [Earnings call transcript: NCC Group posts FY 2026 turnaround as shares sink 18.8%](https://news.google.com/rss/articles/CBMizwFBVV95cUxNM0xuQzY0b0hLTDhvNkNPblNCQTFyRlNTS2ZVV0NEVEc5U3dWM1hiVmZGUEhaWTIzVjZOaVRhQzJBclpjUllsaklkM1JvZHdtQ082RlRWTEluMk1ScTJvLUNrSktKUTNVdjNtc3pJdGNaaXlnWTB4b1hVTzBYNzlJSk9KYjJYLVFMZ0tfRnFYczBGR1NxbnN3UHRtRG90MzByMlVvZzRTWk5BZ2VPaEVrUTNWaVNMZFZWVzYxNWdYS2doM1U3djhvb25WTjdHQTg?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
 ### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -522,6 +522,10 @@ Evidence: first-party · 2 sources · excerpt only
 > We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver...
 
 We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver stronger AI security and safety outcomes AUSTIN, Texas --(BUSINESS WIRE)--Dec.
+
+### [TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI](https://news.google.com/rss/articles/CBMiigJBVV95cUxQX181cDZjcFhTUVVkaGtrOHlHUEhGcVlfLWJ5NlJIc29UN2xlUDBJbHBTdUJkU0ZzcXNGbHdkNzJqZ1l4NmZWVkxjeXlUQXBPQkJiajctZEpGU0toQXZINnpWRUt6bTZER3JjZVpEem1DSXRWeHRwWWxzTGZCUFp6ZHE0eGNlSl96b3FNVk1PUFpBRGhuazFjV2xvUGRjREdIc2k2c201LUZLRWlSVnZUQnVpMlcxQWpraFotbUdQakYxVGlSbzB6WS1MYXhKc3BiUDd3d1lqVkdqYjVmYmFPbGdYNmNDQkVQclI1Y3FNVmduSm1QcUtHM2lRU1Q1NFJURnVjeUhkTzUyZw?oc=5)
+2026-12-09 · Google News: WWT · Secureworks
+Evidence: aggregator · aggregator only · no text
 
 ### [WWT opens new Singapore office, expands Singapore Technology Centre and ramps up digital hires](https://news.google.com/rss/articles/CBMizwFBVV95cUxObGw1QU0yT3JfSXc3bEQ1T1E0c1ZQWnVlaVdRWG9Ddk9oc2JjYkxWYTlDekY0SU43SlJJRGhGNmxzc2I4RmFJRUtiZTlwellrYS1pM3RRUUlyRmpVbnJnX2pUR0J5cDR3YXBhbk9zLW8zc3lsR01xa0ZYY3lWNmZKNkxqb2lWZ05fcUQ4YkQ3UGZvdTdtdjhIYjA1QjlNcnBwZE8tRHdBTkNrY0tsbWc5NmVPZThzQXJBeGpQeEZ1NndiX0xQZ2paNU5tMlBtczQ?oc=5)
 2026-12-09 · Google News: WWT · WWT
@@ -629,10 +633,6 @@ Read More HERE.
 
 ### [PwC partners with agentic cybersecurity provider Armadin](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5)
 2026-12-04 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [PwC appoints Zia Paton as Workforce Transformation leader for South East Asia](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjd1SW54YmNXSTY5NXN5TTNKXzZkaHJpWmxXbGItdkdDMmlzNmRNdGNRRU83V1IxU0dYQ3RKakRROTg5QjJqYnl3MEppY25SLTZxUTZadmVoRmUyemdPSGMxVkRTaks4amFxZmFFa3pDWkVrX1J5aW1Dc3N5UFhZR3gxelNuLVZQa1BRN1VPLWNJQ1BFTUFLLTczSHF4NHJhZHZld3NpU2hpQ1c0aUV1RVBiYUdESVHSAbwBQVVfeXFMUGFSYzZ6MU9kU080cnV4bkE5TEdkcVBGcUpjY3lVNXY0MGplbDhuaGJkbXZlTElkdzhLU00tTFBtWkxkMThrWmJEWHpuU2w4LXU5TG0yazcyM1J0TlVrcVMydzRfWllSVzdoLW1Sek12eThhc3VaVU1ad3VlemItYl80dkQ3OURfbGJRekxyTWE3MkUyalBCNlY5UVVaNnBPWEhpTHVIN2RqX08zUjE0WjJGR2V6anZwekpUUDk?oc=5)
-2026-12-04 · Google News: PwC · Zscaler
 Evidence: aggregator · aggregator only · no text
 
 ### [IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today](https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today)
@@ -1216,18 +1216,4 @@ Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping e
 ### [Corma has raised $125 million in Series A funding.](https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmZodlEzR1IwVWx5V1k1ajBNdUNhVk9BUklGQWNseHQzRUJBdjd4Qm00cS1YR1BQaGdHQU1RbVBPbW1iYWpyeDI1WXp1dGlKdG9jTUNxSktLTGltb25HajRTSnIwN3hkMXhkcXQ1RnFYU0NSTlNuT0hGaGVZcU9xV1MzX3JiTHltUnc3R05n?oc=5)
 2026-11-18 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
-
-### [Anthropic prices initial public offering](https://www.anthropic.com/news/anthropic-prices-initial-public-offering)
-2026-11-18 · Anthropic News · Anthropic
-Evidence: first-party · single source · full text
-
-> The offering is being made only by means of a prospectus
-
-Today Anthropic, PBC priced its initial public offering of its Class A common stock at $83.00 per share. The offering consists of 980,000,000 shares of Class A common stock, 956,351,354 of which are being sold by Anthropic and 23,648,646 of which are being sold by certain selling stockholders. Anthropic will not receive any proceeds from the sale of shares by the selling stockholders.
-
-The shares are expected to begin trading on the Nasdaq Global Select Market on November 19, 2026 under the symbol “ANT.” The offering is expected to close on November 20, 2026, subject to the satisfaction of customary closing conditions. In addition, Anthropic has granted the underwriters a 30-day option to purchase up to an additional 147,000,000 shares of its Class A common stock.
-
-A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026. The offering is being made only by means of a prospectus. Copies of the final prospectus may be obtained, when available, from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.
-
-Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.
 

@@ -1,4 +1,61 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+617e35ed78f0,617e35ed78f0,2026-12-17 20:26 UTC,Vulnerabilities & Patching,Arctic Wolf,Arctic Wolf Blog,Endpoint Security; Threat Intelligence,Article,Attackers Can Bypass Your Endpoint Security. They Can’t Bypass Intent.,https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/,"A New Solution Is Required to Solve BYOVD Attacks A signed driver isn’t malware, it is legitimate software doing what it was built to do, which is why allow and denylisting...","Why are vulnerable driver attacks still prevalent when they are a known challenge in cybersecurity? Because a signed driver isn’t an inherently malicious piece of software. In fact, in a BYOVD attack, the driver is doing exactly what it was built to do. The driver carries a valid signature from a vendor Windows trusts, and when a ransomware operator loads it, the operating system cooperates. That’s why ransomware operators and advanced persistent threat (APT) groups continue to lean heavily on this technique to terminate endpoint detection and response (EDR) processes, blind monitoring agents, and tamper with Windows kernel structures, even though the technique is well known in the security community.
+
+A New Solution Is Required to Solve BYOVD Attacks
+
+A signed driver isn’t malware, it is legitimate software doing what it was built to do, which is why allow and denylisting simply doesn’t work to prevent these types of attacks.
+
+If blocking isn’t the answer, can’t we just turn up detection sensitivity on driver-based detections? This would create two new problems. Either it sweeps ordinary software up with those that have vulnerable drivers, or it generates alerts that need to be reviewed manually, which costs teams the minutes that matter when a real attack may be underway.
+
+Drivers aren’t going anywhere, because they’re the translation layer between the operating system and the hardware. They’re also ubiquitous on Windows machines, so a block-by-default policy doesn’t just risk breaking one machine; it risks breaking a fleet. A quarantined kernel driver can also mean a device that stops working or one that won’t boot, costing teams productivity and flooding helpdesks with time-consuming tickets.
+
+The Impact of BYOVD on the Threat Landscape
+
+Recent BYOVD research shows attacks increasing in sophistication in the new age of AI. In March, Trend Micro covered recent enhancements ransomware group Warlock made to its methods to improve persistence, lateral movement, and evasion.¹ In April, Cisco Talos documented Qilin affiliates stripping an endpoint agent’s monitoring callbacks before killing its processes, with the ability to disable over 300 endpoint drivers from various vendors. In December, Symantec’s Threat Hunter Team documented customer tooling it named SystemKiller, used by the operators behind Emperador ransomware, which has been reported to disable security products from at least 30 vendors.² It works through 1,210 hashed process names and re-sweeps every five seconds.3 The threat group behind it has been active since at least August and has claimed more than 60 victims.
+
+The interesting part here is that threat actors are working with what’s already on the shelf. Drivers are signed and already in circulation, the loaders are forks of public projects, and the barrier to entry is a simple download. Researchers also found the attackers’ scripts being revised and redeployed within seconds of each other, which is consistent with AI-assisted tooling.
+
+The level of AI involvement in the current BYOVD attacks is distinct from attacks run by ARTEX, the autonomous penetration testing framework flagged by the FBI’s Internet Crime Complaint Center (IC3) in November, because there wasn’t evidence of an autonomous agent running the attack, but the implications are similar. Faster attack iteration means less time for defenders to respond before the tools go dark. On Saturday, December 5, IC3 issued a public service announcement telling organizations to configure core containment actions to execute automatically and to have a human in the loop to review the activity afterward.4 The accelerated pressure of attacks now running at machine-speed calls for automated action set as a default rather than an option.
+
+What Happens Before the Driver Loads
+
+In BYOVD-driven intrusions, the driver tends to be the focus of the story, but it actually arrives fairly late in the attack chain. In the incident Symantec documented, for example, the attackers spent four days in the environment prior to deploying the malicious driver. First, the threat actors spent time testing whether a tunnel out of the network could be built, running commands remotely with valid administrator credentials, profiling machines for security products, and enumerating domain trusts. Four days before the ransomware landed, a script tested credentials against a virtual private network (VPN) portal and a firewall admin login at a manufacturer owned by the same corporate group. Late on the fourth day the payload landed via a malicious driver at both companies within about a minute of each other, with encryption set to start simultaneously.
+
+While driver-based attacks are challenging to detect, the way a malicious driver arrives also carries a “tell”. A legitimate driver arrives through an installer, a vendor update, or a package somebody approved. In the example described above, the driver was decrypted out of another program’s data section, written into a temporary folder under a name that changes at runtime, and registered as a kernel service by a process with no business doing it. Nevertheless, Windows validates the file, not the route it took.
+
+Beyond that, each step in the chain looks like typical everyday activity: resolving a hostname, running a command with administrator credentials, enumerating domain trusts, or trying a login. Each has a legitimate twin, so a mechanism that scores events one at a time, or in short chains tied by timing or a shared process tree, has little to object to. The first real indicator of malicious activity comes from the driver, a difficult type of attack to identify, and by this point the encryptor is already scheduled to run. The challenge here is being able to judge what all the telemetry adds up to, which is entirely different to just looking at the telemetry itself.
+
+Why Aurora Adaptive Threat Protection Takes Action Before the Driver Loads
+
+The Aurora® Adaptive Threat Protection looks for indicators of intent rather than indicators of compromise, which is another way of saying it isn’t waiting for an artifact that shows a malicious action has already happened, by which time it may be too late to prevent the attack. It’s designed to match each behavior against our own catalog of attacker techniques, which we continually update and maintain, then places it into a causal graph that continuously maps process, file, registry, and application programming interface call activity over time. What accumulates is a documented chain of events laid out in the order that it happened, and a proprietary small language model (SLM) designed to read that chain to judge where the story is heading.
+
+That matters against a BYOVD chain, because we track it in real time as the attack unfolds. Security product enumeration, a credential harvester writing to disk, a driver written into a temporary folder, a kernel service registered to point at it, services switched to disabled, and finally shadow copies and event logs wiped. These are not separate detections bolted together. They are signal categories the same intelligent engine strings into a single story, and it does not fire on any one of them alone.
+
+To see how Aurora Adaptive Threat Protection would perform in the face of a modern BYOVD attack, we put it to the test. Based on our internal testing, the Aurora Intent Engine flagged the kernel driver load under its Suspicious Kernel Driver Load technique, labeled it a possible defense evasion attempt consistent with a BYOVD attack unfolding and, with protection enforcing, blocked the load. The block here is critical because the attack needs the driver to terminate processes from the kernel to be successful, so stopping the load instantly takes the kill mechanism away instead of just alerting on the activity.
+
+Figure 1. Aurora Adaptive Threat Protection Attack Map, based on Arctic Wolf internal testing, December 2026. Technique identifiers come from our own catalog. Where an attacker action maps to MITRE ATT&CK® we use that identifier, and where our catalog reaches past the framework we extend it. Initial Access and Execution reflect lab staging.
+
+There are two things to pay attention to in the screenshot above. The first is that Aurora Adaptive Threat Protection makes the decision based on the sequence of the activity. The service that installs the driver sits earlier in the chain, and the registry modification attached to it matches the tool’s documented behavior of setting a value so its own process can talk to the driver. Then, once the load fails, the tool deletes the driver file behind it. To a casual observer this looks like a commonplace file operation; the malicious intention behind the driver deletion make sense only when read in sequence.
+
+The second noteworthy observation in Figure 1 is the recovery. Deleting shadow copies, the backup catalog, and even restore points is standard practice by attackers now, because so much recovery tooling depends on them. Arctic Wolf’s Smart Rollback doesn’t have that dependency. Built on proprietary journaling, it is designed to reverse the attack chain to restore the system to the state it was in before persistence was established, including restoring file metadata. It can disable persistence system-wide, rather than just quarantining the one endpoint that tripped the alert. After Aurora Adaptive Threat Protection automatically disrupts the attack, preventing an intruder from gaining further access, it provides time for a human administrator to review and confirm the actions, before reverting the attack chain. That means the administrator can simply restore a device instead of having to spend time rebuilding it.
+
+Deciding whether a run of ordinary actions is heading somewhere bad is a judgement call that can quietly slip past traditional security solutions. The modern threat landscape moves fast and in the new age of AI-powered cyberattacks, threat actors are now trading stealth for velocity, so these attempted intrusions are catchable by a defense that moves at the same speed and identifies signals earlier in the attack chain. This is why Aurora Adaptive Threat Protection can break the chain of credential theft, spot the early warning signs of defense and recovery impairment, and prevent encryption, all in one solution.
+
+Threat actors can disable systems by exploiting the gray zone, but indicators of intent are much harder to hide, because intent isn’t a file you can quarantine or a service you stop. It’s exactly these indicators that Aurora Adaptive Threat Protection’s AI-powered intent detection was designed to identify.
+
+See It In Action On Your Own Endpoints
+
+Reach out to your Arctic Wolf® representative to request a demo and see how Aurora Adaptive Threat Protection complements the endpoint security you already run, and find out what the Aurora Intent Engine sees while an attack is still assembling itself.
+
+Disclaimer: Threat actor names, attributions, and incident details in this post come from the third-party research and government sources cited. They reflect those sources’ assessments as of their publication dates and may change as new evidence emerges. References to threat actor identity and intent are analytical judgments, not statements of legal fact. Arctic Wolf has not independently verified these findings.
+
+¹ Trend Micro, “Web Shells, Tunnels, and Ransomware: Dissecting a Warlock Attack,” March 16, 2026.
+
+² Cisco Talos, research on Qilin affiliate BYOVD tooling, April 2026.
+
+3 Symantec Threat Hunter Team, “One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company,” December 9, 2026.
+
+4 FBI Internet Crime Complaint Center, “Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector,” Alert Number I-120526-PSA, December 5, 2026.",first-party,1,full
 f3d6f48dffb8,747ae08aa600,2026-12-16 20:17 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Vulnerability Management; Email and Collaboration Security; Identity Security Posture Management,Article,2026 Wrapped: Security Lessons for MSPs,https://arcticwolf.com/resources/blog/2026-wrapped-security-lessons-for-msps/,NemesIIS (CVE-2026-142748) is a critical-severity vulnerability enabling unauthenticated remote code execution on vulnerable IIS servers and was exploited within hours of public...,"2026 was a year where there was more of everything: more AI-driven attacks, more vulnerabilities to patch, and more attention on the tools technicians rely on every day. Managed service providers (MSPs) sit at the center of dozens of networks, which makes them some of the busiest defenders around and some of the most efficient targets an attacker can find.
 
 As we head into 2027, let’s look back at a few shifts that shaped the year for MSPs, what each one means for your business, and the priorities worth carrying into the new year.
@@ -1152,46 +1209,3 @@ SwarmView will reflect a variety of steps and actions based on the organization 
 See the Work for Yourself
 
 SwarmView gives Aurora MDR customers a clear record to review before they act on an AI-driven decision. Trust in AI comes from evidence, and SwarmView provides that evidence on every case. Admins can see how AI contributes to each investigation, validate the reasoning, and know when human experts step in.",first-party,1,full
-8065fa630e40,8065fa630e40,2026-12-03 18:53 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,Compliance Management; Data Security Posture Management,Article,Accessing and Analyzing Security Telemetry with Arctic Wolf’s Data Explorer,https://arcticwolf.com/resources/blog/unlocking-security-insights-with-arctic-wolf-data-explorer/,Some managed detection and response (MDR) providers share findings but leave customers without an easy way to examine the underlying data,"Security operations teams face a large volume of telemetry. Turning that data into answers takes time, and many teams struggle to apply it well. Traditional security information and event management (SIEM) platforms require tuning, maintenance, and ongoing care. Some managed detection and response (MDR) providers share findings but leave customers without an easy way to examine the underlying data.
-
-Technical security leaders need full visibility into the signals behind each detection. They also want to avoid the operational load of running their own log analytics platform. Arctic Wolf® Data Explorer addresses that gap.
-
-Our Aurora® Superintelligence Platform ingests, processes, and analyzes trillions of events per week from agents, sensors, and integrated security tools. We use that enriched data to deliver Aurora MDR, and our Agentic SOC relies on it to validate threats, investigate incidents, and remediate issues. Data Explorer is the self-service search and reporting experience, an add-on to Aurora MDR. It gives customers direct, flexible access to their parsed, analyzed, and raw data in the Arctic Wolf Portal.
-
-Search in Plain Language
-
-Natural Language Query lets you type a question in plain English instead of learning menus or query syntax. You can start with a suggested prompt or write your own. Results include a summary of the findings and a visualization of activity over time. You can add more charts, choose which columns to show, sort by column, and filter results by value.
-
-When a query is useful, save it or move it into the Query Builder. From there, you can change the logic, data range, criteria, groups, and rules. The Aurora Security Assistant icon takes you back to Natural Language Query at any time, and the grid icon opens the Query Builder.
-
-Build Precise Queries
-
-The Query Builder gives you point-and-click access to your telemetry. Filter parsed, analyzed data by fields such as process name, IP address, event type, or source log. Combine conditions with AND and OR operators and nested rule groups. Pattern-based and range-based options help you narrow results with precision. You can also focus your search with the Log Source Selector to find the right data and the fields that matter.
-
-Widgets and tables let you review detailed records and summarize them with counts and averages. You can refine results with advanced filters and add visualizations directly in the portal, export the results or use the search to create custom dashboard widgets.
-
-Investigate with Aurora Query Language
-
-Aurora Query Language (AQL) is a pipe-based query language for customers who prefer to write queries directly. It offers regex templates, organized by category and searchable by keyword as a starting point. You can edit any template to fit your investigation. Documentation links at the top of the page cover Data Explorer fields and AQL syntax, operators, and predicates.
-
-Search Raw Logs and Traffic Flow Data
-
-Data Explorer includes raw log access, which expands visibility beyond alerts and summaries. Searches start with a log source selection along with a date range. From there, templates are available, or you can write your own query.
-
-Raw log access supports forensics, application troubleshooting, compliance reviews, threat validation, and historical analysis. Teams can use it to understand normal behavior, spot anomalies, and evaluate changes over time.
-
-Save, Report, and Alert
-
-Saved queries give teams repeatable investigation patterns. Self-service custom dashboards and reports can combine those widgets for operational, security, and audit needs. Share those views with stakeholders who need answers fast.
-
-Custom alerts keep teams informed about activity or conditions that matter to their environment. Flexible data retention options let you choose how much data you can access based on operational, audit, or compliance requirements.
-
-Troubleshoot Operational Issues
-
-Data Explorer is not limited to threat investigation. Because we parse a wide range of security-related logs, it also supports everyday operational troubleshooting. The Aurora Agentic SOC is already monitoring suspicious login behavior. Data Explorer lets your team validate and expand on that insight. It speeds up operational troubleshooting and reduces back-and-forth between IT and security teams.
-
-Summary
-
-Data Explorer gives your team visibility into security activity without the overhead of running a SIEM platform. It turns enriched data and raw logs into answers for threat investigation, operational troubleshooting, and audit questions. It also gives you a shared investigation surface for working with our security teams, who continue to manage detection and response.
-
-To see Data Explorer in action, watch the demo video:",first-party,1,full

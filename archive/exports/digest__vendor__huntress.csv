@@ -1,4 +1,81 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d62c5cfdef98,d62c5cfdef98,2026-12-17 15:00 UTC,General Security News,Huntress,Huntress Blog,Network Security; Endpoint Security; Identity Security Posture Management; Vulnerability Management,Article,Everyday Pests in the Huntress Tragic Quadrant | Huntress,https://www.huntress.com/blog/tragic-quadrant-everyday-pests,""" In one case our SOC investigated, attackers used a vulnerability in a SonicWall VPN to get administrator access and then deployed Akira ransomware, which locks up a company's...","About 70% of the active intrusions our Security Operations Center (SOC) catches start with an attacker logging in through a virtual private network (VPN). That's the kind of attack we call an ""Everyday Pest"" on the Huntress Tragic Quadrant, a ranking of cybercriminal tactics based on how often we see them and how close they put your business to serious damage.
+
+The Everyday Pests corner at the bottom right shows the low-effort but frequent tactics our SOC sees around the clock: exposed edge devices, ClickFix, and malicious attachments. On their own, these threats might not cause major damage. But they're often the start of something bigger. Picture attackers abusing the same remote access tools your IT team uses to take over your systems, or slipping into an inbox to reroute your payments. That's when you start screaming ""OH $#!T.""
+
+Figure 1: The Huntress Tragic Quadrant
+
+Why They Work
+
+When security conversations focus on flashy attacks, they don't often address the small pests that lead up to them and, more importantly, what could have stopped them. A single foothold from one overlooked—some might even say boring—tactic often opens up the attack path to a bigger payout. Every extra step cybercriminals take in your environment increases the potential damage, so it's important to catch them early.
+
+Everyday Pests sit directly under the OH $#!T corner on the Tragic Quadrant, and they're often the first step toward it. Watch Truman Kain explain how a tactic in that quadrant turns into an OH $#!T incident involving a fictional employee named Doris. She fell for a ClickFix paste, which led to a stolen login session, a hidden email rule, and a rerouted invoice in about 24 hours.
+
+The good news is that when you're prepared to squash the pests as they show up, you're not spending most of your time managing full-blown infestations.
+
+The Everyday Pests to Tackle Now
+
+Exposed edge devices (VPNs and remote desktop)
+
+A VPN lets people connect to your company's network from outside the office. Remote Desktop Protocol (RDP) lets someone control a computer from far away. Attackers abuse these exposed, sometimes misconfigured, internet-facing connections to break into your business. They guess passwords, reuse ones stolen from other breaches, or exploit vulnerabilities. Without extra friction, like multi-factor authentication (MFA), to slow them down, attackers can walk right in with a guessed or stolen password, potentially increasing their profit margins at your expense.
+
+Dray Agha, Senior Manager of Tactical Response, says it best: ""Anything you expose to the internet will get hammered.""
+
+In one case our SOC investigated, attackers used a vulnerability in a SonicWall VPN to get administrator access and then deployed Akira ransomware, which locks up a company's files and demands payment.
+
+Figure 2: Timeline of SonicWall VPN breaches related to CVE-2024-40766
+
+That's how OH $#!T incidents can begin and scale quickly.
+
+ClickFix
+
+ClickFix is a sneaky, common technique that tricks the victim into running the scam on the attacker's behalf. A fake CAPTCHA or error message tells them to copy a command and paste it into the Windows Run box (or Terminal on a Mac) to ""prove"" they're human or ""fix a problem."" When they paste the command, it runs the attacker's code in the background.
+
+Someone searched Google for ""docker,"" clicked the top result (a paid ad), and landed on a lookalike Docker page asking them to paste a command to prove they were human. This looks and feels completely normal in a developer's workday. One paste later, the attacker had a backdoor into their computer that used a blockchain network to stay hidden. Anyone can fall for a lure that fits the work they're already doing.
+
+So far in 2026, nearly 99% of ClickFix detections from Huntress Managed Endpoint Detection and Response (EDR) were high severity. That means a ClickFix hit, without the right defenses to catch it, can escalate fast.
+
+Nick Roddy, Security Operations Analyst, says: ""If I did not see [ClickFix] in a given day, I would be incredibly surprised and think something was wrong.""
+
+Attackers are also using AI to create more convincing fake prompts that slide right into your daily workflow, making it easier for anyone to fall for ClickFix scams.
+
+Malicious attachments
+
+Attackers hide nasty links or files inside email attachments that look like your everyday work.
+
+Among suspicious emails reported to Huntress Managed Security Awareness Training (SAT) in 2025, PDFs were by far the most popular attachment type at 57.7%, well ahead of HTML files at 10.2%, according to the Huntress 2026 Cyber Threat Report. Attackers love PDFs because the file itself doesn't have to carry malware. It can carry a link to an attacker-hosted site instead, so email security tools can read it as clean.
+
+Not every malicious attachment is a PDF. Some carry the malware themselves. Here's an example we caught in the wild: A phishing email disguised as a copyright notice carried a ZIP file with a real PDF reader program inside, made to look like a document. When the victim opened it, the program quietly loaded a hidden malicious file. That started a chain that first stole saved passwords and other browser data, and then installed a remote access trojan, a program that lets attackers control a computer from afar. Our SOC isolated the infected computer before the attacker could add more tools.
+
+Figure 3: The attack chain started by a malicious email attachment pest
+
+Squash the pests early
+
+Whether you handle security for your business or outsource it, you can start small by asking these questions.
+
+Exposed edge devices (VPNs and remote desktop)
+
+Can someone log in remotely with just a password? Ask what it takes to get in remotely and whether that applies to everything exposed to the internet.
+
+Are logs being collected with Managed Security Information and Event Management (SIEM) so suspicious logins get spotted early?
+
+ClickFix
+
+Does everyone across the company need access to the Windows Run dialog? If not, consider turning it off to cut off one of the most common ClickFix paths.
+
+If someone does paste a bad command, do we have Managed EDR that can disrupt the attack before it spreads?
+
+Malicious attachments
+
+What should someone do when a signature request or invoice shows up out of nowhere? The safest move is to go straight to the company's official website or app, or confirm with the sender through a separate channel like a phone call, then report it to the security team.
+
+Are people trained to spot these lures with Managed Security Awareness Training?
+
+Know what's normal for your business so when something's not right, it stands out. Build a culture where people feel comfortable reaching out to IT when something feels sketchy or unexpected. After all, security is everyone's job, regardless of your role.
+
+Pick the pest that worries you most and ask questions about it this week. It only takes one conversation to get started.
+
+Want to learn more about the tactics we've ranked? Watch Kyle Hanslovan and Chris Ryan break it down, from everyday pests to overhyped to OH $#!T.",first-party,1,full
 5822eb6d6a1b,5822eb6d6a1b,2026-12-16 14:00 UTC,General Security News,Huntress,Huntress Blog,Endpoint Security; File Security,Article,Inside the Lorem Ipsum Loader,https://www.huntress.com/blog/inside-lorem-ipsum-loader,"To receive the archive, the request needs a fresh session ID from the attackers' /first_allow_host endpoint","Background
 
 In part one of this two-part blog series, we walked a ClickFix intrusion end to end: from a fake Cloudflare check pasted into a terminal, to a human operator escalating to SYSTEM. But we deliberately held back the malware itself, because it deserves its own teardown.

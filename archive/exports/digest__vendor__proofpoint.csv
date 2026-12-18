@@ -1,4 +1,5 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d4d6c2873ece,d4d6c2873ece,2026-12-16 14:22 UTC,"Attacks, Breaches & Threat Intel",Proofpoint,Proofpoint Blog,N/A,Article,"UAE, Saudi Institutions Targeted by Hackers for Hire",https://www.proofpoint.com/us/newsroom/news/uae-saudi-institutions-targeted-hackers-hire,,,first-party,2,none
 83ad1d1b825e,75891eaf76b4,2026-12-14 13:52 UTC,Product & Roadmap,Proofpoint,Proofpoint Blog,Compliance Management,Article,Proofpoint Announces Pricing of $320 million of Additional 8.500% Senior Secured Notes due 2031,https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-announces-pricing-320-million-additional-8500-senior-secured,"If the issue date occurs prior to the closing of the Merger, the Notes will be secured only by a first-priority security interest in the escrow account and all funds deposited...","SUNNYVALE, Calif., December 14, 2026 — Proofpoint, Inc. (“Proofpoint”) announced today that it priced a private offering of $320 million aggregate principal amount of additional 8.500% senior secured notes due 2031 (the “Notes”). The Notes will have a maturity date of December 1, 2031. The closing of the offering of the Notes is expected to occur on December 17, 2026, subject to customary closing conditions. The Notes will be issued at an issue price equal to 102.500% of the principal amount thereof, plus accrued interest from November 25, 2026 to, but excluding, the issue date. The Notes are being offered as additional notes under the indenture, dated as of November 25, 2026, pursuant to which Proofpoint previously issued $1,250 million in aggregate principal amount of 8.500% senior secured notes due 2031 (the “Original Notes”). Upon completion of the offering, the aggregate principal amount of outstanding notes of this series will be $1,570 million.
 
 Unless the previously announced acquisition (the “Merger”) of Varonis Systems, Inc. (“Varonis”) is consummated prior to or on the closing date of the offering, Proofpoint will deposit the gross proceeds from the offering into a segregated escrow account until the date that certain escrow release conditions, including the consummation of the Merger, have been satisfied. The consummation of the Merger is subject to customary closing conditions.
@@ -37,6 +38,34 @@ Proofpoint, Inc. is a leading cybersecurity and compliance company that provides
 Forward-Looking Statements
 
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties, including statements regarding the Notes offering, the Merger and the expected use of proceeds therefrom, which statements are based on current expectations, forecasts, and assumptions and involve risks and uncertainties that could cause actual results to differ materially from expectations discussed in such statements. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors including, but not limited to, Proofpoint’s ability to complete the offering on favorable terms, if at all, the ability to consummate the Merger, and general market, political, economic and business conditions which might affect the offering. All forward-looking statements contained herein are based on information available as of the date hereof and Proofpoint does not assume any obligation to update these statements as a result of new information or future events.",first-party,1,full
+f3da01fdf58d,f3da01fdf58d,2026-12-11 14:25 UTC,"Attacks, Breaches & Threat Intel",Proofpoint,Proofpoint Blog,Email and Collaboration Security; AI Security,Article,ISMG Security Report: AI-Assisted Phishing Gets Real,https://www.proofpoint.com/us/newsroom/news/ismg-security-report-ai-assisted-phishing-gets-real,"And when deception becomes nearly indistinguishable from legitimate business communications, trust itself becomes part of the attack surface","Anti-Phishing, DMARC , Business Email Compromise (BEC) , Cybercrime
+
+ISMG Security Report: AI-Assisted Phishing Gets Real
+
+AI Is Making Cyber Deception More Convincing - and Harder to Detect Tiffany Wang • December 11, 2026
+
+Credit Eligible
+
+A fake biotech conference complete with nationally known keynote speakers. A fraudulent invoice backed by an elaborate email conversation and an 11-page master service agreement. Artificial intelligence is helping cybercriminals manufacture the appearance of legitimacy – at a speed and scale that make traditional phishing warning signs increasingly unreliable.
+
+See Also: How Security Awareness Helps Protect Digital Identities
+
+In this episode of the ""ISMG Security Report,"" Tiffany Wang examines how cybercriminals are using AI to create increasingly convincing lures for ransomware and business email compromise campaigns. Cybersecurity experts discuss how enterprises can adapt their defenses through phishing-resistant authentication, behavioral analytics and AI-assisted security controls, while giving employees better tools to identify and report suspicious activity.
+
+Phishing is nothing new, but AI is removing the imperfections that once helped people recognize it. And when deception becomes nearly indistinguishable from legitimate business communications, trust itself becomes part of the attack surface.",first-party,1,full
+e0806bd640f0,e0806bd640f0,2026-12-08 14:27 UTC,General Security News,Proofpoint,Proofpoint Blog,AI Security,Article,The Hidden AI Agents Putting Enterprise Security At Risk,https://www.proofpoint.com/us/newsroom/news/hidden-ai-agents-putting-enterprise-security-risk,"The real external threat isn’t attackers hijacking your agents directly, though","The Risks Of Agents
+
+Unsanctioned agents can expose proprietary information just by sending company data to external AI systems. Depending on how that system is configured, the data could be retained or used in ways the organization never approved. They can create compliance problems when they touch sensitive information without oversight, and they open the door to manipulation through malware. Attackers are already using fake recruiter and code-review lures to get developers to run malicious code, and the same techniques are now expanding to target AI agent and AI-payment projects specifically.
+
+The real external threat isn’t attackers hijacking your agents directly, though. It’s attackers running their own agents. Offensive security frameworks like ARTEX now hunt for exposed secrets, credentials and vulnerabilities, then chain together a full attack end to end, with little or no human involvement.
+
+Internally, the risk looks nothing like that. It’s accidental: a goal-seeking agent may expose data when responding to a user’s vague prompt, or create new data exposures via all the connections an AI tool quietly makes on its own just to get its job done.​ This is the shadow IT problem companies have dealt with for years: employees using software the IT department never approved. Shadow AI is the same problem, moving a lot faster. Shadow IT usually meant an employee signing up for an app and putting it on a company card. AI doesn’t need that step. It’s already built into tools employees use every day, and vendors keep rolling out new AI features as free trials.​
+
+On top of this, employees are being told to use AI, but most don’t know which tools or agents are actually approved. It used to be simple: you either had access to an application, like a CRM or an ERP system, or you didn’t. Now most major platforms come with native AI built in, agents that can read business data and take action on it. That means AI agents slide into everyday workflows without ever going through an approval or security review.​
+
+Our research found that 76% of organizations are actively piloting or rolling out autonomous agents, while 70% of organizations lack optimized AI governance.
+
+Most organizations think they know how many sanctioned AI agents they’re running. In practice, the real number is 10 to 20 times higher. When your estimate is that far off, your risk is a lot bigger than you think, and it deserves real attention. Until you have an accurate inventory of your AI agents, you can’t understand your exposure. ​",first-party,1,full
 10a4a3a9e5ee,2da76c031fe3,2026-12-03 11:13 UTC,Business & Industry News,Proofpoint,Proofpoint Blog,Email and Collaboration Security; AI Security; Threat Intelligence,Article,Proofpoint Named a Leader in the 2026 Gartner Magic Quadrant for Email Security,https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-named-leader-2026-gartner-magic-quadrant-email-security,"“As malicious actors increasingly leverage agentic AI, attacks are getting better at emulating normal behavior, making them harder for behavioral detection models to identify","Proofpoint recognized for its Ability to Execute and Completeness of Vision as email security evolves for the agentic AI era
 
 SUNNYVALE, Calif., December 3, 2026 – Proofpoint, Inc., a global leader in human and agent cybersecurity, today announced it has been named a Leader in the 2026 Gartner Magic Quadrant for Email Security. This marks the tenth time Proofpoint has been recognized as a Leader in Gartner Magic Quadrant research covering email security, including seven consecutive times through 2015 and each edition published since the report returned in 2024. Additionally, in the companion 2026 Gartner Critical Capabilities for Email Security report, Proofpoint received the highest or tied-for-highest score in all five use cases: Core Email Protection, Outbound Security, Integrated Email Security, AI-Era Threat Defense and Observability, and Communication and Collaboration Security.
@@ -86,5 +115,74 @@ Proofpoint, Inc. is a global leader in human and agent cybersecurity, securing h
 Connect with Proofpoint on LinkedIn
 
 Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners.",first-party,10,full
+5984a8f540ee,5984a8f540ee,2026-11-30 14:28 UTC,General Security News,Proofpoint,Proofpoint Blog,Other/General,Article,CRN’s 2026 Products Of The Year: Security—Email and Web Security,https://www.proofpoint.com/us/newsroom/news/crns-2026-products-year-security-email-and-web-security,And The Trophies Go To … The CRN 2026 Products of the Year awards honor the leading partner-friendly IT products as selected by the solution providers that develop solutions and...,"And The Trophies Go To …
+
+The CRN 2026 Products of the Year awards honor the leading partner-friendly IT products as selected by the solution providers that develop solutions and services around these products and bring them to their customers.
+
+CRN editors selected 189 products as finalists across 28 technology categories from the many products that were newly launched or updated between September 2025 and September 2026 across the IT industry. The categories range from mainstay channel products in network infrastructure, enterprise storage and power protection and management, to products in newer technology areas such as application performance and observability, artificial intelligence infrastructure and AI PCs. The all-important security sector is segmented into 11 product categories.
+
+We then asked solution providers to rate the products based on three subcategories: technology, revenue and profit, and customer need. Products with the highest overall score (the average of the three subcategory scores) in each technology category was named the winner.
+
+In some categories the winning product scored highest across all three subcategories. But in many cases another product, while not winning the category overall, received the highest score for one of the three subcategories.
+
+What follows are the winners, subcategory winners and finalists for 2026. The descriptions of the winning products were developed using information from the vendors’ websites.
+
+Jump to a product category:
+
+*Application Performance and Observability
+
+*Artificial Intelligence: AI PCs
+
+*Artificial Intelligence: Development and Coding Platforms
+
+*Artificial Intelligence: Infrastructure
+
+*Artificial Intelligence: Software and Platforms
+
+*Big Data Platforms
+
+*Edge Computing/Internet of Things
+
+*Enterprise IT Management
+
+*MSP Platforms and Tools
+
+*Network Infrastructure
+
+*Power Protection and Management
+
+*Private Cloud and Virtualization
+
+*Processors—CPUs
+
+*Processors—GPUs
+
+*Security—AI
+
+*Security—Cloud and Application Security
+
+*Security—Data Security
+
+*Security—Email and Web Security
+
+*Security—Endpoint Detection/Extended Detection and Response
+
+*Security—Identity and Access Management
+
+*Security—Managed Detection and Response
+
+*Security—Network Security
+
+*Security—Secure Access Service Edge
+
+*Security—Security Operations Platform/SIEM
+
+*Security—Vulnerability and Exposure Management
+
+*Storage—Data Protection, Management and Resiliency
+
+*Storage—Enterprise
+
+*Unified Communications and Collaboration",first-party,1,full
 df864fd78840,df864fd78840,2026-11-20 12:37 UTC,Vulnerabilities & Patching,Proofpoint,Proofpoint Blog,Vulnerability Management,Article,"AI Speeds Patching, Raises Outage Risks: Expert",https://www.proofpoint.com/us/newsroom/news/ai-speeds-patching-raises-outage-risks-expert,,,first-party,1,none
 6b30b2721e32,6b30b2721e32,2026-11-18 12:27 UTC,General Security News,Proofpoint,Proofpoint Blog,N/A,Article,Designing for Resilience in the AI Era,https://www.proofpoint.com/us/newsroom/news/designing-resilience-ai-era,,,first-party,1,none

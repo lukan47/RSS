@@ -1,5 +1,126 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+63bd410f1b17,63bd410f1b17,2026-12-17 19:36 UTC,Product & Roadmap,Kudelski Security,Google News: Kudelski Security,N/A,Article,Group-IB Launches Cyber Readiness Platform that Turns Tabletop Exercises into A Scalable Service Line for MSSPs,https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcVNSbVdfU1N3aFVndDRMWThKRkxwMkJPdGlQNDhFNnptcWVsVEZDV1hBd3NyYl96cGtIZlNRMDBQSWdUblhYZjY0ZjBNUGJ1dG5QY2k4SXFKX1lHYU1FMjJEUU95b1ZMMmFLemJNcGc3LWhwNlJGcFQ3V3h5cmUtelRYTjFaVGNSeTVKMzdqWnZfTkcySHJfcHhVMmFkbXY3M0RrWkQ3NmpjVFJPNXRMNTB6UFJ0MU8wMGF0Q1p3OHR0Smx1N0QxblViTDlfWUN2cW51bjBRY2M2Y3NRY2hNQXRRRlQzanFTVHc?oc=5,,,aggregator,0,none
+8d5077895bca,a496f4f3023c,2026-12-17 16:56 UTC,Product & Roadmap,,Socket,Code Security; Threat Intelligence,Article,Introducing the Socket Shield Partner Program,https://socket.dev/blog/socket-shield-partner-program?utm_medium=feed,"Today, we're launching the Socket Shield Partner Program to expand our channel network and help cybersecurity solution providers grow their software supply chain security practices","Today, we're launching the Socket Shield Partner Program to expand our channel network and help cybersecurity solution providers grow their software supply chain security practices. The program brings together approximately 15 strategic partners, eight of which provide national coverage, with GuidePoint Security as a flagship partner.
+
+As enterprises accelerate their adoption of AI coding tools, open source dependencies are entering codebases faster than security teams can review them. Attacks targeting package registries, developer tooling, and CI/CD infrastructure are creating demand for security capabilities that extend beyond traditional software composition analysis (SCA).
+
+We're expanding our channel network to meet that demand and equip partners with the technology, resources, and technical expertise to help customers secure their software supply chains.
+
+Building a Collaborative Channel Partner Network #
+
+The Socket Shield Partner Program creates opportunities for partners to collaborate directly with our teams, provide input on our product roadmap, shape joint go-to-market initiatives, and help us address the security challenges their customers face.
+
+Access to demo environments, product training, and presales support enables partners to develop their own expertise in Socket's technology and support customer evaluations and deployments. Joint account planning, co-branded campaigns, and market development funds create additional opportunities to generate demand and reach new customers.
+
+Partners can also bring Socket's security capabilities to organizations while complementing their existing application security investments, opening opportunities within both new and established accounts.
+
+Three Tiers of Partnership #
+
+The Socket Shield Partner Program offers three tiers, with commercial benefits, technical resources, and opportunities for collaboration that scale with partners' sales activity and expertise:
+
+Defender: Partners receive deal registration discounts and protection, renewal protection, sales enablement, access to demo licenses, presales support, and threat research briefings.
+
+Interceptor: Partners gain additional benefits, including joint account planning, co-branded marketing and sales campaigns, eligibility for market development funds, early access to the product roadmap and betas, and priority support escalation.
+
+Zero Day: Our highest partner tier provides executive sponsorship, a seat on Socket's Partner Advisory Council, opportunities for joint blogs and customer case studies, and expanded commercial incentives.
+
+Launching With GuidePoint Security #
+
+GuidePoint Security joins the Socket Shield Partner Program as a flagship partner, bringing extensive experience advising enterprise customers on cybersecurity strategy and technology investments.
+
+“We're seeing growing demand from customers for software supply chain security capabilities that complement their existing application security investments. Socket's investment in its partner ecosystem, particularly in sharing threat research and technical expertise, creates opportunities for us to better serve those customers and grow our practice,” said Justin Iwaniszyn, Director, New & Emerging Alliances at GuidePoint Security.
+
+Become a Socket Partner #
+
+The Shield Partner Program is an opportunity for cybersecurity solution providers to expand their application security offerings with technology and expertise dedicated to securing the software supply chain.
+
+To learn more about the Socket Shield Partner Program or explore partnership opportunities, contact us at partnerships@socket.dev.",first-party,2,full
 c861b91aeed9,c861b91aeed9,2026-12-17 09:00 UTC,Product & Roadmap,Fortinet,Fortinet IR News,AI Security,Article,Fortinet Introduces FortiAgent to Unify Network and Security Operations Across the Security Fabric,https://investor.fortinet.com/news-releases/news-release-details/fortinet-introduces-fortiagent-unify-network-and-security,"New agentic AI workspace gives network and security teams one agent to accelerate investigations, simplify troubleshooting, and execute changes with human approval SUNNYVALE, Calif","New agentic AI workspace gives network and security teams one agent to accelerate investigations, simplify troubleshooting, and execute changes with human approval SUNNYVALE, Calif., Dec. 17, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), a global cybersecurity leader driving the convergence",first-party,1,excerpt
+b2969ea8aaf6,b2969ea8aaf6,2026-12-17 14:00 UTC,Product & Roadmap,Microsoft Security,Huntress Blog,Endpoint Security; Data Security Posture Management,Article,macOS 27.3 Adds Granular Privacy Controls | Huntress,https://www.huntress.com/blog/macos-tcc-privacy-controls,"In October 2026, Apple hinted that changes were coming to its Transparency, Consent, and Control (TCC) framework in the form of ""additional controls to ensure that users who...","In October 2026, Apple hinted that changes were coming to its Transparency, Consent, and Control (TCC) framework in the form of ""additional controls to ensure that users who genuinely wish to grant an app this extraordinary level of access can only do so with very explicit user action.""
+
+These changes went live on December 14 with Apple's release of its latest macOS version, macOS 27.3 Golden Gate.
+
+Before we dig into these changes, let's establish a baseline understanding of Full Disk Access and the TCC framework, which handles this security classification for Applications.
+
+Background
+
+TCC is a framework Apple developed to manage access to sensitive user data on macOS. The primary goal of TCC is to empower users to define how their data is accessed by applications, how applications can access and control peripherals, and how applications can access and control other applications. You may know it as the ""Would you like application-X to have access to resource-Y?"" prompt.
+
+Figure 1: TCC authorisation prompt
+
+These user-informed decisions appear in System Settings -> ""Privacy & Security"", providing a clear window into your consent history. This view combines per-user privacy controls and system-wide configuration, both of which are managed by dedicated instances of tccd, the framework daemon.
+
+Notably, in September 2026, with the release of macOS 27.0 Golden Gate, Apple made significant changes to how the user-level TCC database (TCC.db) was stored and managed via private Apple entitlements. These changes included relocating the per-user database to a SIP-protected directory within: /private/var/containers/Data/ProtectedSystem/[GUID]/Data/Library/Application Support/com.apple.TCC/TCC.db, making it inaccessible to any process not blessed with a plethora of new private Apple binary entitlements.
+
+This system is by no means perfect. If you're brave enough to go down the rabbit hole of user-intent, check out this beautifully detailed blog by Dr Howard Oakley.
+
+Full Disk Access
+
+While some access is gated by TCC permissions and approvals, there are spaces you simply can't reach. For instance, using Terminal.app to access your iMessage folder at ~/Library/Messages is not permitted.
+
+Figure 2: Denied access to TCC-protected location
+
+Full Disk Access gets around this. To avoid the complications of granular user access controls (or at least as granular as the Apple ecosystem allows), developers are increasingly asking users to grant applications Full Disk Access, a classification that allows an application to bypass macOS privacy protections. This is currently gated by an auth prompt and applies to all users on the system (committed to /Library/Application Support/com.apple.TCC/TCC.db database).
+
+As these permissions generally carry down via process lineage, you can see how a malicious script - for instance, an infostealer - executed via an FDA-approved Terminal.app can cause a lot of damage.
+
+Device Control and Data Access
+
+The release of Golden Gate also gave us Device Control and Data Access, a TCC category establishing access to ""view and send email, edit contacts and photos, monitor your keyboard, track websites, record your screen, control any app on your Mac"", punctuated with a splash of Apple-ambiguity: ""and more"".
+
+Previously, these settings were classified under the Accessibility subcategory of TCC, which strictly managed applications that were allowed to ""control your Mac"" and interact with other applications on the system.
+
+Figure 3: New 'Device Control and Data Access' category introduced in Golden Gate
+
+Figure 4: The 'old' design, in macOS Tahoe and prior versions
+
+Changes to macOS 27.3
+
+With the release of Golden Gate 27.3, significant changes have now been made to the TCC framework, and most notably to the Full Disk Access and Device Control and Data Access privacy categories.
+
+As detailed in Apple's Release Notes for macOS 27.3 Golden Gate, more ""granular controls"" have been devised for Device Control and Data Access, and Full Disk Access. Apple goes on to state that their aim is to assist users in making informed decisions about data risks when granting greater access to any application. That guidance is especially relevant as AI agents and automation tools become more common.
+
+These changes materialise with:
+
+Added System & App Protection Override classification
+
+Apple has split Device Control and Data Access into two distinct TCC categories: (1) System & App Protection Override, and (2) Accessibility. The latter is now wholly targeted at assistive technologies, and requires the applications requesting that access to be signed with a designated entitlement, governed by Apple. The former introduces a new category created for applications to create automations and interact with other applications, which may hold or process user data.
+
+Figure 5: System & App Protection Override 'warning screen'
+
+There will be guidance encouraging users to grant access only to the specific apps (for System & App Protection Override), with the option to configure apps to ask every time they require access.
+
+Figure 6: Per-app configuration to enforce request per grant
+
+These per-app controls allow users to tailor access. For instance, a user could grant automations access to applications like Mail, without also providing access to Calendar or Messages, by default.
+
+If a user chooses to override system protections - effectively bypassing these tightly controlled protections - they will need to click through a series of prompts acknowledging the broad scope of access provided to the application.
+
+Figure 7: System & App Protection Override 'scare screen' to assist in informed user consent
+
+A transparency indicator appears when a requesting app is controlling another app using System & App Protection Override.
+
+Refined Full Disk Access workflow
+
+Granting Full Disk Access will now include additional steps designed to steer users away from granting broad, extraordinary system access and to allow access only to prescribed folders that may be required.
+
+Figure 8: Full Disk Access 'warning screen'
+
+This encourages users (and developers) to be more thoughtful with the data that they expose to an application. Any user applying Full Disk Access to an application will now be greeted with a consent prompt detailing protections being bypassed and any personal information that could be exposed by granting this access.
+
+Figure 9: Per-consideration click-through acknowledgement to enable final application of FDA
+
+Any application granted Full Disk Access prior to upgrading to 27.3 will retain this classification. There is no need to re-apply it through the updated workflow.
+
+Considerations when upgrading to Golden Gate 27.3
+
+The changes introduced by Apple appear to be a considered response to the prevalence of AI-agent-driven automation, where data that was once reachable only through a deliberate act by the user is now routinely exposed to autonomous software acting on their behalf. Often the actions themselves were under a blanket permission whose scope the user never fully understood.
+
+Overall, this is largely a step in the right direction when it comes to informed user consent. It will, however, require developers to update their applications to account for situations where users provide specific folder access, as opposed to carte blanche access to the filesystem.
+
+The installation of applications that require justified Full Disk Access permissions, such as the Huntress agent, will require the user to step through the aforementioned screens for manual installation. Some vendor documentation may take time to update, which can break documented installation and setup workflows. Deployments and configurations managed via MDM will not be affected by this change.
+
+As macOS 27.3 will retain all Full Disk Access and Device Control and Data Access configurations, this may be a good time to revisit any applied Privacy & Security permission choices that exist on your system.",first-party,1,full
 5e8c95faa34a,5e8c95faa34a,2026-12-17 13:05 UTC,Product & Roadmap,Check Point,Check Point Blog,AI Security,Article,Check Point AI Security Now Available as a Third-Party Guardrail for Amazon Bedrock AgentCore,https://blog.checkpoint.com/ai-security/check-point-ai-security-now-available-as-a-third-party-guardrail-for-amazon-bedrock-agentcore/,"On December 1, Check Point announced its integration with Amazon Bedrock AgentCore through third-party guardrails, a new capability in AgentCore Policy announced during AWS...","AI agents are rapidly changing how enterprises use artificial intelligence. As organizations move from assistants that answer questions to agents that perform work across applications, data and enterprise systems, securing every action and interaction becomes critical.
 
 On December 1, Check Point announced its integration with Amazon Bedrock AgentCore through third-party guardrails, a new capability in AgentCore Policy announced during AWS re:Invent, and now generally available.
@@ -20,7 +141,7 @@ Get Started
 
 Learn more in the Check Point press release.
 
-Ready to strengthen security for your enterprise AI? Explore Check Point AI Defense Plane on AWS Marketplace",first-party,1,full
+Ready to strengthen security for your enterprise AI? Explore Check Point AI Defense Plane on AWS Marketplace",first-party,2,full
 52a8e7038a4c,52a8e7038a4c,2026-12-17 12:30 UTC,Product & Roadmap,,Infosecurity Magazine,AI Security; Vulnerability Management,Article,Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations,https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/,"Google said that a 48-hour early testing program, which involved five leading cybersecurity researchers and research groups, had resulted in the discovery and reporting of more...","Google said that a 48-hour early testing program, which involved five leading cybersecurity researchers and research groups, had resulted in the discovery and reporting of more than 100 zero-day vulnerabilities in critical internet systems. All findings are undergoing responsible disclosure.
 
 Available Through Google’s Fairwind AI Cyber Defense Program
@@ -1213,7 +1334,6 @@ Proofpoint, Inc. is a leading cybersecurity and compliance company that provides
 Forward-Looking Statements
 
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties, including statements regarding the Notes offering, the Merger and the expected use of proceeds therefrom, which statements are based on current expectations, forecasts, and assumptions and involve risks and uncertainties that could cause actual results to differ materially from expectations discussed in such statements. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors including, but not limited to, Proofpoint’s ability to complete the offering on favorable terms, if at all, the ability to consummate the Merger, and general market, political, economic and business conditions which might affect the offering. All forward-looking statements contained herein are based on information available as of the date hereof and Proofpoint does not assume any obligation to update these statements as a result of new information or future events.",first-party,1,full
-8a02e3e2d55c,8a02e3e2d55c,2026-12-14 11:34 UTC,Product & Roadmap,Rubrik,Google News: SonicWall,N/A,Article,Rubrik Launches Virtual Vault for Immutable Cyber Recovery,https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbUtHajQ3QXJGN1FUQzFHRS16UGo1c2NJcS1yUVVkOUxaS1V3TnpmRm9CUmM5RHNadnBIT2RwRTdBWEF3UW9vRUZlTGJnOEpRVV90NWNZdm5nZ0NQV2lxMWY3UExwNXRKQjZVbXEzYVF0MHJZMWVwMXNYNW9jUzJVRlV2clJhSmlLRklTQUNzN19yUmtPUUw0RUVvdjZpNUhzdFpiNE9lOE9odXNveUNPbUtMOTVibGhUSVY5ZHl4WGZfeU9tQkpGN2pRbjBTVDBaRTVTM0cxeEg?oc=5,,,aggregator,0,none
 75891eaf76b4,75891eaf76b4,2026-12-14 04:14 UTC,Product & Roadmap,Proofpoint,Proofpoint Blog,Compliance Management,Article,Proofpoint Launches Offer of $320 million  of Additional 8.500% Senior Secured Notes due 2031,https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-launches-offer-320-million-additional-8500-senior-secured-notes,(“Proofpoint”) announced today that it has launched a private offering of $320 million aggregate principal amount of additional 8,"SUNNYVALE, Calif., December 14, 2026 — Proofpoint, Inc. (“Proofpoint”) announced today that it has launched a private offering of $320 million aggregate principal amount of additional 8.500% senior secured notes due 2031 (the “Notes”), subject to market and other conditions. The Notes are being offered as additional notes under the indenture, dated as of November 25, 2026, pursuant to which Proofpoint previously issued $1,250 million in aggregate principal amount of 8.500% senior secured notes due 2031 (the “Original Notes”).
 
 Unless the previously announced acquisition (the “Merger”) of Varonis Systems, Inc. (“Varonis”) is consummated prior to or on the closing date of the offering, Proofpoint will deposit the gross proceeds from the offering into a segregated escrow account until the date that certain escrow release conditions, including the consummation of the Merger, have been satisfied. The consummation of the Merger is subject to customary closing conditions.
@@ -1233,78 +1353,6 @@ Proofpoint, Inc. is a leading cybersecurity and compliance company that provides
 Forward-Looking Statements
 
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties, including statements regarding the Notes offering, the Merger and the expected use of proceeds therefrom, which statements are based on current expectations, forecasts, and assumptions and involve risks and uncertainties that could cause actual results to differ materially from expectations discussed in such statements. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors including, but not limited to, Proofpoint’s ability to complete the offering on favorable terms, if at all, the ability to consummate the Merger, and general market, political, economic and business conditions which might affect the offering. All forward-looking statements contained herein are based on information available as of the date hereof and Proofpoint does not assume any obligation to update these statements as a result of new information or future events.",first-party,1,full
-a496f4f3023c,a496f4f3023c,2026-12-14 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,Introducing the reseller program for the Claude Partner Network,https://claude.com/resources/articles/introducing-reseller-program,"We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...","Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
-
-Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
-
-Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
-
-In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
-
-“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
-
-“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
-
-What this means for partners and businesses
-
-The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
-
-Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
-
-Structured support: Partners provide technical support to their customers, backed by Anthropic.
-
-Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
-
-Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
-
-Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.",first-party,1,full
-32c852319de6,32c852319de6,2026-12-14 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Network Security,Article,Introducing a model router for Claude Enterprise,https://claude.com/resources/articles/auto-model-router,"” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5","A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
-
-People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
-
-The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
-
-“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
-
-Matching the model to the task
-
-At launch, Auto picks a model based on the type of work in the first message:
-
-Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
-
-Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
-
-Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
-
-How Auto matches models to tasks may change over time, including as new models become available.
-
-Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like ""Hi, Claude"" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
-
-Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
-
-Managing cost
-
-Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
-
-Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
-
-There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
-
-Measuring impact
-
-Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
-
-Managing Auto access
-
-Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
-
-Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
-
-Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
-
-Getting started
-
-Visit the Help Center to learn how to turn on Auto for your organization.",first-party,1,full
 56065af8d7bc,56065af8d7bc,2026-12-14 00:00 UTC,Product & Roadmap,,Datadog Security Labs,Endpoint Security; Threat Intelligence,Article,Introducing Kangal: Open source macOS forensics for incident response and threat hunting,https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/,"Agent-driven attack tooling, such as ARTEX, shrinks the time between first access and impact","As Datadog's security operations matured, we turned our attention to low-frequency, high-complexity, high-impact problems. Forensics is one of them. Our forensics program has one core goal: to make our investigations faster and more confident. This post focuses on one part of that program: collecting forensic data from our macOS fleet.
 
 For macOS, that means a collector we can run on one Mac or thousands, and that gets the most complete data to our investigators as fast as possible. We looked at existing tools, but none of them met those needs. So, like every self-respecting security practitioner, we started a PoC around Christmas.
@@ -1420,6 +1468,78 @@ Source code and issues: https://github.com/DataDog/kangal
 Documentation: https://datadoghq.dev/kangal/
 
 Contributing: https://datadoghq.dev/kangal/CONTRIBUTING/",first-party,1,full
+a496f4f3023c,a496f4f3023c,2026-12-14 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security,Article,Introducing the reseller program for the Claude Partner Network,https://claude.com/resources/articles/introducing-reseller-program,"We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...","Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
+
+Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
+
+Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
+
+In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
+
+“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
+
+“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
+
+What this means for partners and businesses
+
+The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
+
+Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
+
+Structured support: Partners provide technical support to their customers, backed by Anthropic.
+
+Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
+
+Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
+
+Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.",first-party,2,full
+32c852319de6,32c852319de6,2026-12-14 00:00 UTC,Product & Roadmap,Anthropic,Claude Blog,AI Security; Network Security,Article,Introducing a model router for Claude Enterprise,https://claude.com/resources/articles/auto-model-router,"” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5","A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
+
+People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
+
+The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
+
+“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
+
+Matching the model to the task
+
+At launch, Auto picks a model based on the type of work in the first message:
+
+Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
+
+Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
+
+Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
+
+How Auto matches models to tasks may change over time, including as new models become available.
+
+Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like ""Hi, Claude"" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
+
+Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
+
+Managing cost
+
+Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
+
+Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
+
+There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
+
+Measuring impact
+
+Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
+
+Managing Auto access
+
+Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
+
+Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
+
+Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
+
+Getting started
+
+Visit the Help Center to learn how to turn on Auto for your organization.",first-party,1,full
 183d57eb223a,183d57eb223a,2026-12-11 19:00 UTC,Product & Roadmap,,OpenAI Blog,AI Security,Article,Introducing GPT‑6.3 Astra,https://openai.com/index/introducing-gpt-6-3-astra,"In our tests, OpenAI video perception performed best at spotting details that only show up in motion, like a camera moving past a product label faster than viewers can read it","“
 
 OpenAI’s video perception stands out for how it combines visual reasoning with audio comprehension, from lip sync to speaker attribution and camera-motion analysis. We see real potential for creative and marketing professionals with this model.
@@ -2485,137 +2605,6 @@ Jeff Lombardo
 
 Jeff is a Solutions Architect expert in identity and access managment, application security, and data protection. Through 17 years as a security consultant for enterprises of all sizes and business verticals, he delivered innovative solutions with respect to standards and governance frameworks. Today at AWS, he helps organizations enforce best practices and defense in depth for secure cloud adoption.",first-party,1,full
 e35ee6a9d834,e35ee6a9d834,2026-12-04 20:27 UTC,Product & Roadmap,Zscaler,Zscaler ThreatLabz,Data Security Posture Management,Article,Preparing For The Quantum Era: An Executive Roadmap For Post-Quantum Cryptography,https://www.zscaler.com/blogs/security-research/preparing-quantum-era-executive-roadmap-post-quantum-cryptography,Organizations must not introduce new security blind spots that threat actors can exploit for malware delivery and data exfiltration,"IntroductionPost-quantum cryptography (PQC) has been on the radar of enterprise security leaders for the past several years but has largely been treated as a multi-year compliance horizon. However, recent advances in AI-assisted cryptographic research have heightened the urgency of transitioning to quantum-resistant cryptography, turning PQC readiness from a long-term planning exercise into an immediate architectural priority. It is critical for security leaders and boards to separate signals from noise. While recent advances in the math solving abilities of Frontier AI models is putting pressure on current encryption standards that secures digital communication, there is no immediate security threat and current PQC standards remain secure. Here’s a roundup of recent updates: On December 2, 2026, the National Security Agency (NSA) issued an advisory calling for an accelerated transition to PQC to protect national security systems. That same day, the UK’s National Cyber Security Centre (NCSC) reinforced the need for urgent migration efforts. These developments build on broader global efforts, including the European Commission's recommendation for a coordinated PQC transition roadmap, published in April 2024.Industry trust anchors are moving just as decisively. Today, Google Chrome announced that they are moving to distrust elliptic curve cryptography (ECC) P-256 certificate authority (CA) keys beginning in March 2027, giving organizations months, not years, to adapt affected certificate hierarchies. Whether enforced by national security directives or browser-enforced root cutoffs, the signal to CISOs is unmistakable: widely deployed cryptographic baselines can shift on compressed, externally dictated timelines, making continuous visibility and architectural agility non-negotiable. What Zscaler RecommendsAt Zscaler, we strongly support the accelerated transition to PQC and recommend that enterprise security leaders focus on the following:Maintain continuous cryptographic visibility and discovery. Security teams must retain detailed inventories of algorithm deployments, operational cryptographic footprints, and legacy systems that present modernization challenges.Adopt PQC compliant algorithms for secure communications to protect against harvest now, decrypt later (HNDL) attacks.Embed cryptographic agility into enterprise architectures. Enterprise leaders should assess emerging technology investments based on their structural capability to adapt to future cryptographic developments rather than static algorithm support, enabling algorithm replacement while minimizing disruption to underlying infrastructure.Avoid blind spots by deploying comprehensive data and cyber protection. Perform real-time, wire-speed TLS inspection using quantum-safe key exchange algorithms. How To Establish An Enterprise Quantum Readiness ProgramStep zero is to designate an executive sponsor and migration lead for the program, consistent with the federal guidance outlined in the Office of Management and Budget (OMB) Memorandum M-26-15. A durable enterprise PQC program starts with empirical discovery on the wire, replaces static spreadsheets and vendor questionnaires with continuous visibility, and sequences remediation based on data longevity and business risk. We recommend structuring enterprise PQC execution across three prioritized tiers:Tier 1: Crown-jewel applications and long-lived sensitive data: Inventory cryptographic usage and prioritize systems handling regulated financial records, patient health data, national security or sovereign data, core intellectual property, and authentication/identity infrastructure. Sequence internet-facing applications and remote access entry points first, where untrusted network paths can increase the risk of passive packet capture easiest by adversaries, before progressing to internal east-west private application traffic.Tier 2: Critical third-party vendors, SaaS platforms, and API ecosystems: Your data's quantum resilience is bounded by the weakest link in your digital supply chain. Continuously audit actual TLS versions and key exchange groups negotiated with SaaS providers, payment processors, and B2B API endpoints, and incorporate formal PQC roadmap milestones and crypto-agility service-level agreements (SLAs) into third-party procurement and governance.Tier 3: Remaining enterprise workloads, legacy infrastructure, and IoT/OT: Establish a phased modernization schedule tied to software lifecycle refreshes. Where legacy mainframes, medical devices, or industrial OT controllers cannot natively support TLS 1.3 with hybrid key exchange using ML-KEM, implement Zero Trust compensating controls to minimize public network exposure via Zscaler Private Access (ZPA) user-to-app segmentation. Operationalizing NSA Guidance For PQC MigrationThe NSA’s December 2026 advisory outlines six immediate actions to accelerate the transition to PQC. The following table maps these recommendations to best practices and highlights how Zscaler can help organizations operationalize them.NSA GuidanceBest PracticeHow Zscaler Can HelpInventory where cryptography is currently usedBuild and maintain a cryptographic inventory that identifies where cryptography is used, which algorithms and certificates are in place, and which systems should be prioritized for PQC migration.The PQC Visibility Report and Logging feature in the Zscaler Zero Trust Exchange (ZTE) can help organizations gain visibility into cryptographic usage and identify where classical or weak cryptography remains in use. Move TLS services to TLS 1.3 with approved crypto profilesUpgrade TLS services to TLS 1.3 using approved cryptographic profiles, and prioritize internet-facing, high-value, and sensitive data applications first.Zscaler’s quantum-ready Zero Trust Security Access Service Edge (SASE) supports hybrid PQC key exchange. Additionally, TLS version requirements can be prescribed as part of inspection policies. Crypto agility can help set TLS cipher suites, protocol versions, and key-exchange groups, providing flexibility in crypto usage. Stand up PQC Certificate Authorities (CA) and roots of trustPQC-ready CAs and roots of trust to support quantum-safe authentication, certificate issuance, and future migration of PKI-dependent systems.Enterprises can leverage Zscaler to bring their own trusted certificates or distrust existing certificates from truststore for TLS inspection.Organizations should modernize their PKI for PQC-signed certificates by selecting providers that support standardized PQC signature algorithms and the establishment, governance, and lifecycle management of enterprise root and intermediate CAs.Replace or reconfigure certificates, PKI, and codesigningReplace or reconfigure certificates, PKI, and code signing processes to use approved, PQC-ready algorithms and support crypto-agile certificate management.Zscaler can provide the visibility as well as cryptographic agility through Zscaler and custom CA trust updates and configurable TLS policies, while enterprise PKI and software supply-chain teams manage certificate replacement, certificate lifecycle, and migration to PQC code signing.Update and upgrade software and firmware to enablePQCUpdate software, firmware, and cryptographic libraries to versions that support PQC or hybrid cryptography, prioritizing systems that protect sensitive or long-lived data.ZTE provides a cloud-delivered control point that can help organizations adopt new cryptographic capabilities centrally. This supports crypto agility by reducing reliance on device-by-device upgrades for some traffic paths, while organizations continue updating applications, software, and firmware.Triage non-upgradable systems and add live detection for residual weak cryptographyIdentify systems that cannot be upgraded, assess their risk, apply compensating controls, and monitor for residual weak cryptography until they can be replaced or retired.The PQC Visibility Report and Logging feature in ZTE can help identify residual weak cryptography, while Zscaler Internet Access (ZIA) and Zscaler Private Access (ZPA) can help reduce exposure. Table 1: NSA guidance for PQC migration, corresponding best practices, and supporting Zscaler capabilities. How Zscaler Can HelpZscaler has invested in building post-quantum cryptography capabilities that address core requirements. Establishing cryptographic postureZscaler's inline architecture provides automated, continuous cryptographic discovery based on actual traffic, giving organizations ground-truth visibility into cryptographic capabilities across users, devices, and specific transactions. The Zscaler PQC Visibility Report is a dedicated dashboard within the Zscaler Zero Trust Exchange (ZTE) that gives security teams a real-time view of:Enterprise-wide cryptographic traffic segmentation: Granular analytical metrics designed to assist security teams in sequencing phased modernization priorities across corporate workloads.PQC-compliant user activity: Real-time identification of specific users and sessions active in negotiating post-quantum key exchange mechanisms across TLS traffic.Outdated cryptographic protocol dependencies: Identification of legacy TLS implementations incapable of supporting modern post-quantum cipher suites or hybrid algorithms.Vulnerable legacy key exchange exposure: Ground-truth discovery mapping where classical, quantum-vulnerable key exchanges persist and may present high operational risk.The following figure shows how the Zscaler PQC visibility report provides visibility into post-quantum key exchange adoption and TLS protocol use across enterprise traffic.Figure 1: Zscaler PQC Visibility Report (Analytics > Interactive Reports > Web Activity > Post Quantum Cryptography Visibility). Relevant cryptographic information is readily available in the detailed transaction logs and can be streamed through Zscaler's Nanolog Streaming Service (NSS) at enterprise scale. This enables organizations to support the development of a Cryptographic Bill of Materials (CryptoBOM), a structured inventory of all cryptographic dependencies across the enterprise. The following figure shows transaction level visibility into client-side and server-side key exchange algorithms.Figure 2: Transaction-level cryptographic visibility.Enabling quantum-safe TLS inspection for cyber & data protectionBy leveraging hybrid post-quantum key exchange mechanisms, Zscaler’s inline architecture pairs classical Elliptic-Curve Diffie-Hellman Ephemeral (ECDHE) algorithms with ML-KEM, standardized under FIPS 203. This hybrid strategy is widely recommended as a resilient transition path over sole reliance on post-quantum ciphers, providing robust Defense-in-Depth (DiD) where adversaries must break both classical mathematical problems and PQC primitives to compromise traffic.The following figure illustrates how the Zscaler Zero Trust Exchange (ZTE) supports quantum-safe communications across enterprise traffic ensuring comprehensive cyber and data protection with TLS inspection.Figure 3: Quantum-safe connectivity through the ZTE.Delivering cryptographic agility at scale Zscaler enables enterprise security teams to establish fine-grained control over algorithm enforcement across diverse operational contexts. Security administrators can construct targeted policies mandating hybrid key exchange mechanisms across standard enterprise traffic paths while strictly requiring standalone ML-KEM algorithms for environments subject to regional compliance requirements and mandates. These governance controls can be tailored dynamically across specific user groups, data sensitivity tiers, or regulatory frameworks. Zscaler Cloud Telemetry: PQC Adoption in 2026Because the Zscaler Zero Trust Exchange (ZTE) sits inline across global enterprises and critical infrastructure providers, our cloud telemetry offers a unique view of the adoption of PQC across real enterprise traffic and reveals where gaps remain.Across the Zscaler cloud, client adoption of quantum-safe algorithms is progressing, with quantum-safe key exchange algorithms offered in more than half of observed transactions each month from January through November 2026, as shown in the figure below. Figure 4: PQC vs. non-PQC transactions from January through November 2026.From January through November 2026, more than 50% of observed transactions offered PQC each month, peaking at nearly 56% in June. This trend is consistent with broader PQC adoption in browsers such as Chrome, Firefox and others. The following figure shows the monthly volume of PQC-secured transactions across the Zscaler cloud from June through November 2026.Figure 5: Monthly volume of PQC-secured transactions from June through November 2026With the recent developments pointing out potential risks with existing cryptographic standards, we expect the PQC adoption to increase rapidly over the coming months. ConclusionWhile PQC readiness is not a new enterprise security priority, recent developments have increased the urgency of migration. Migrating to quantum-safe algorithms is only part of the equation. As advances in AI-assisted cryptographic research continue to reshape the cryptographic landscape, enterprises must approach this transition with agility to adapt to evolving security and compliance requirements while maintaining business continuity. Equally important, organizations must ensure that their security stack is engineered to inspect post-quantum traffic at hyperscale. Organizations must not introduce new security blind spots that threat actors can exploit for malware delivery and data exfiltration. By unifying continuous cryptographic discovery, wire-speed TLS inspection with quantum-safe algorithms, sovereign key control, and Zero Trust segmentation on a single cloud-native platform, Zscaler empowers security leaders to secure their organizations for the quantum era while strengthening their defenses in the present.To explore how Zscaler can accelerate your organization's PQC roadmap, visit Zscaler Quantum Security, or speak with your account team to review the PQC Visibility Report in your environment today.",first-party,1,full
-9f7681681679,9f7681681679,2026-12-04 14:43 UTC,Product & Roadmap,,Socket,Threat and Exposure Management; Vulnerability Management,Article,Socket Zero Introduces Automated Remediation PRs,https://socket.dev/blog/automated-remediation-prs?utm_medium=feed,"As new vulnerabilities are discovered and new patches become available, these automations continue running in the background","Today, we're introducing automated remediation PRs in Socket Zero, enabling organizations to continuously remediate vulnerabilities across their GitHub repositories, with or without dependency upgrades.
-
-Security teams can configure remediation policies in just a few clicks, and Socket takes care of preparing security fixes and delivering them as pull requests. As new vulnerabilities are discovered and new patches become available, these automations continue running in the background.
-
-Automated remediation PRs are a core component of Socket Zero, bringing together our security patching, intelligent dependency upgrades, vulnerability intelligence, and application reachability analysis.
-
-Our goal is to make vulnerability remediation a continuous background process, much like the security updates we've come to expect from modern browsers. Developers retain control over what gets merged into their applications without having to manually initiate remediation for every vulnerability.
-
-Decoupling Security Remediation From Dependency Upgrades #
-
-For years, automated vulnerability remediation has largely meant automated dependency upgrades. Even when an upgrade is motivated by a single CVE, it can introduce unrelated code changes, compatibility issues, and significant engineering work.
-
-Socket Zero decouples security remediation from dependency upgrades.
-
-An organization shouldn't have to accelerate a planned dependency migration simply because a CVE is disclosed. It should be able to eliminate the vulnerability as soon as a certified patch is available and undertake the upgrade on its own schedule.
-
-This becomes increasingly important as AI accelerates vulnerability discovery. Engineering teams cannot necessarily accelerate every dependency migration at the same rate.
-
-By applying rigorously tested security patches to existing package versions, Socket Zero enables organizations to address vulnerabilities independently of their dependency upgrade schedules.
-
-Our new remediation automations support three strategies:
-
-Patch or upgrade: Prioritize security patches that preserve existing dependency versions, with intelligent dependency upgrades as a fallback when a usable patch is unavailable.
-
-Patch only: Remediate vulnerabilities without changing dependency versions.
-
-Upgrade only: Automatically open PRs that upgrade vulnerable dependencies to non-vulnerable versions.
-
-For organizations looking to accelerate vulnerability remediation while minimizing dependency churn, we recommend prioritizing security patches where available.
-
-Socket's automations also adapt as our patch coverage expands. If a newly available security patch addresses a vulnerability covered by an open upgrade PR, Socket can incorporate that fix into a patch PR and automatically close the superseded upgrade PR.
-
-One Rolling Patch PR Per Repository #
-
-Automated dependency remediation can generate a considerable volume of pull requests, particularly for organizations with hundreds of repositories and existing vulnerability backlogs. Each PR introduces another change for developers to review, test, and merge.
-
-We designed patch PRs to consolidate that work.
-
-Rather than opening an individual pull request for every vulnerability, Socket maintains a single rolling patch PR for each repository's default branch. As new security patches become available and match your automation criteria, Socket updates the existing PR.
-
-Each patch PR includes:
-
-The packages being patched, along with their associated security advisories and vulnerability severity.
-
-The files changed to apply the patches.
-
-Any package manager configuration changes required to install the patched packages.
-
-Developers can review multiple security fixes together, run their existing CI checks, and merge the PR through their normal development workflow.
-
-Socket respects developers' decisions throughout this process. If you push your own commits to a patch PR, Socket stops automatically updating it. If you close a patch PR without merging it, Socket won't open another PR containing the same set of patches.
-
-Once a patch PR is merged and Socket scans the default branch again, the corresponding vulnerabilities are marked as patched. When additional patches become available, Socket can open a new PR.
-
-Remediation Automations Based on Application Risk #
-
-Security teams managing large application portfolios need to be able to establish remediation policies centrally, with the flexibility to account for the different risk profiles of individual applications.
-
-Socket's remediation automations allow teams to define conditions based on:
-
-Repositories: All connected GitHub repositories or a selected subset.
-
-Ecosystems: The package ecosystems covered by the automation.
-
-Priority: Socket's composite vulnerability priority.
-
-Severity: The severity of the vulnerability.
-
-Reachability: Whether vulnerable code is reachable from the application.
-
-EPSS: The predicted probability of vulnerability exploitation.
-
-Known exploitation: Whether the vulnerability is listed in CISA's Known Exploited Vulnerabilities (KEV) catalog.
-
-For example, a security team could configure a patch-first automation for critical and high-priority vulnerabilities across its entire organization, while establishing a separate automation for reachable vulnerabilities in production applications.
-
-Teams can also choose whether patch automations address their existing vulnerability backlog or focus on newly identified vulnerabilities. A preview shows which repositories and findings would be affected before an automation is applied to existing findings.
-
-These controls connect Socket's vulnerability prioritization capabilities directly to remediation. Security teams can establish their policies centrally, and developers receive actionable security fixes directly in their repositories.
-
-Intelligent Dependency Upgrade PRs #
-
-When a security patch isn't available, upgrading a vulnerable dependency remains an important path to remediation.
-
-Socket Zero's intelligent dependency upgrade technology analyzes dependency relationships to identify an upgrade path, prepares the changes, regenerates the relevant lockfiles, and opens a pull request linked to the corresponding vulnerability alert.
-
-Unlike rolling patch PRs, upgrade PRs are scoped to individual security advisories.
-
-When an upgrade cannot eliminate every vulnerable version of a dependency, Socket documents which vulnerable versions remain and explains why they could not be upgraded. If Socket cannot regenerate every lockfile, such as when a dependency comes from a private registry, it opens a draft PR with instructions for completing the upgrade locally.
-
-Developers can also initiate an upgrade PR directly from a vulnerability alert in the Socket dashboard, independently of their configured automations.
-
-Combining both remediation methods allows organizations to benefit from Socket's expanding security patch coverage while retaining the ability to address vulnerabilities through dependency upgrades.
-
-Centralized Remediation Visibility #
-
-A new Remediation page in the Socket dashboard gives security teams visibility into automated remediation activity across their organization's repositories.
-
-Dedicated views for patch PRs and upgrade PRs show the status of remediation attempts, associated repositories, open and merged pull requests, and the automations responsible for initiating them.
-
-Security teams can inspect the history of patch runs, see what triggered each run, investigate unsuccessful remediation attempts, and initiate a new patch check for an individual repository.
-
-For upgrade PRs, Socket provides visibility into the progress and outcome of each remediation attempt, including whether a pull request was opened, whether additional developer intervention is required, or why an upgrade could not be completed.
-
-This gives security teams a central view of remediation activity without having to track pull requests across hundreds of individual GitHub repositories.
-
-Automated Remediation Across Open Source Ecosystems #
-
-Automated remediation PRs are available for repositories connected through the Socket GitHub App, with support across seven open source ecosystems:
-
-Patch PRs: npm, PyPI, RubyGems, and Go.
-
-Upgrade PRs: npm, PyPI, RubyGems, Go, Maven, NuGet, and Cargo.
-
-Free Socket users can automate the delivery of free critical vulnerability patches. Team, Business, and Enterprise customers also have access to automated dependency upgrade PRs, with expanded patch coverage available through the Socket Patches add-on.
-
-Enterprise customers should contact their Socket representative to enable private code access if needed.
-
-To get started, ensure the Socket GitHub App has the required permissions, enable Remediation PRs in your Socket dashboard, and configure your first automation.
-
-Putting Vulnerability Remediation on Autopilot #
-
-With Socket Zero, we're investing in the infrastructure to eliminate vulnerabilities at ecosystem scale and deliver those security fixes continuously to the applications that need them.
-
-We recently achieved 100% coverage of known, patchable RubyGems CVEs across all severities. As we extend that coverage across more open source ecosystems, organizations using automated remediation PRs can benefit from newly available security patches without having to change their remediation workflows.
-
-Security teams can establish their remediation policies once and let Socket continuously prepare security fixes as vulnerabilities are identified. Developers can spend less time investigating upgrade paths, resolving dependency conflicts, and manually applying security patches, while retaining control over the changes that reach their applications.
-
-Our ambition is to make vulnerability remediation a routine background operation for every organization, even as the volume and pace of vulnerability discovery continue to accelerate.
-
-Explore our Remediation PRs documentation to configure your first automation, or contact our team to bring Socket Zero to your organization.",first-party,1,full
 7ebdec897d42,7ebdec897d42,2026-12-04 13:00 UTC,Product & Roadmap,Wiz,Wiz Blog,AI Security; Attack Path Prediction; Cloud Risk Management; Server & Workload Protection,Article,"Fast, Governed Cloud Response: Wiz Cloud Remediation and Response Is Now Generally Available",https://www.wiz.io/blog/wiz-cloud-remediation-and-response-generally-available,"Wiz Cloud Remediation and Response, now generally available, gives teams a fast, governed way to break attack paths before a patch exists or a permanent fix ships","Security teams are closing out the year with more to protect against and fix than ever before. Attackers are using AI to find and weaponize vulnerabilities faster than vendors can patch them, while agentic frameworks like ARTEX turn exposures into cloud access in hours. Wiz Research has watched them spray credentials, abuse workload identities, and pivot from CI into production the way an administrator would.
 
 When an attack runs through the cloud control plane, the response can too. Revoking a role, isolating a workload, or blocking public access can break an attack path long before a patch ships. Yet most teams still make those changes through custom scripts and console clicks, with no shared playbook, no guardrails, and no record of who changed what.
@@ -2930,8 +2919,8 @@ Put Green Agent to work in your environment
 Offensive AI frameworks like ARTEX have shown what intrusions at machine speed look like in practice, probing cloud environments around the clock and chaining small exposures before a traditional ticket even reaches the right team. Defending against that pace does not mean rushing risky changes into production. With Green Agent investigating priority Issues, generating tailored Remediation Plans, and connecting into Wiz Workflows, security and development teams can shut down attack paths in the way that makes sense in their environment as soon as risk appears.
 
 Green Agent is now generally available to Wiz customers. To see it in action, request a demo or explore our guided tour.",first-party,1,full
-9c04cc591843,9c04cc591843,2026-12-01 08:00 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,"Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5,,,aggregator,0,none
 003a334337f8,003a334337f8,2026-12-01 08:00 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,Nebius expands enterprise access to its AI Cloud through global partner ecosystem,https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMWFRSVMzaTRmUm5pbjB1V0p1ZThmWld1MF84LUJHUTVtSlN2WVVUcWNWZFJRa1lWbTdKcF9FLXFVeFk0SklnOVpVZXBiNTNFNXd6M2N5SWVKQjBsMG5aMF9LeTRxUU0yaXF5S2JjRk4wMEdkS0thcUtPQWYyeG4wTU9zcjEzZUpCZTA1cXZxYXQ2RklSZWVCRlNERjBXdk9INlVUc3ExemF5Qm02eUJ6WERNcnZCX21DSTdlU19LODV4MmxYRFBlNDJVX2RqR3FlN3dyVg?oc=5,,,aggregator,0,none
+9c04cc591843,9c04cc591843,2026-12-01 08:00 UTC,Product & Roadmap,WWT,Google News: WWT,N/A,Article,"Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners",https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5,,,aggregator,0,none
 a956b515a502,a956b515a502,2026-11-30 17:08 UTC,Product & Roadmap,Wiz,Wiz Blog,Endpoint Security; AI Security; Code Security,Article,Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview,https://www.wiz.io/blog/wiz-workstation-sensor-public-preview,"Why Agentic Endpoints Break Traditional Security Boundaries Traditional endpoint detection and response (EDR) tools remain essential for catching binary malware, ransomware, and...","Local AI agents have turned everyday employee laptops into agentic endpoints. Beyond engineering, product managers, analysts, marketers, and finance teams now use tools like Claude Code and Cursor to build apps, pull open-source packages, and query company data and cloud environments. Because those agents act autonomously on machines holding cloud keys and repository tokens, a rogue agent or malicious package on a laptop can quickly become a production cloud incident.
 
 Today, the Wiz Workstation Sensor enters Public Preview, giving security teams visibility into local AI and supply chain exposure, mapping what each machine can reach in the cloud, and stopping threats on the workstation before they hit production.
@@ -3195,101 +3184,6 @@ Starting today, Search for Agents is available to all customers. The usage follo
 We also recommend you check our Agent Readiness page (see announcement) and understand how you can make your sites optimized for agents, from guiding agents on how to authenticate, to controlling what content agents can see, the format they receive it in, and how they pay for it.
 
 Check out the Search for Agents developer docs for more information. Follow us on X or come and talk to us in the Cloudflare Developer Discord. We'd like to hear from site owners making their content searchable to agents.",first-party,1,full
-ba3ce04b55f5,ba3ce04b55f5,2026-11-25 01:19 UTC,Product & Roadmap,,AWS Security Blog,Network Security,Article,Introducing context-aware rules for AWS Network Firewall,https://aws.amazon.com/blogs/security/introducing-context-aware-rules-for-aws-network-firewall/,A rule that names a subnet or VPC applies to each new resource that you launch in it,"AWS Network Firewall now supports context-aware rules, which match traffic by the AWS resources that send and receive it instead of by IP address. A rule can name a virtual private cloud (VPC), a subnet, a security group, or a transit gateway attachment. Rules that match on IP addresses have to keep up with every workload that scales out, is replaced, or moves. Short-lived workloads are the hardest to keep up with. A VPC-attached AWS Lambda function can scale out and start sending traffic before an updated IP list reaches the firewall. With context-aware rules, you can filter a function’s traffic by the security group attached to it.
-
-With context-aware rules, you can:
-
-Write rules that follow your workloads – A rule that names a security group applies to each new resource whose network interface has that security group attached. A rule that names a subnet or VPC applies to each new resource that you launch in it. A rule that names a transit gateway attachment applies to traffic that enters through that attachment.
-
-Apply one policy across accounts – One context store tracks the resources in the accounts that attach to a shared transit gateway. A rule can name context from any of those accounts.
-
-See which resources are behind each connection – Your firewall logs record the resources on each side of a flow, along with their IP addresses.
-
-In this post, we explain how context-aware rules work, set them up across accounts, and show what the logs record.
-
-How context-aware rules work
-
-Context-aware rules require transit gateway-attached firewalls, and they combine a control path and a data path (Figure 1). On the control path, a context store tells the firewall which AWS resources exist. On the data path, the transit gateway adds the context of the sender to each packet. The firewall brings the two together and matches that context against your rules.
-
-Figure 1: How context-aware rules work across accounts
-
-A context store tracks your resources. A context store is a catalog of the AWS resources that can send and receive traffic through a transit gateway. You create it in AWS Network Manager and associate it with the transit gateway that your firewall uses. When you share the transit gateway with workload accounts through AWS Resource Access Manager (AWS RAM), those accounts create transit gateway VPC attachments to it. The context of those attachments, and of the resources behind them, then appears in the same context store. The context store is designed to keep the firewall in sync as you add and remove resources.
-
-The transit gateway tags each packet. When traffic crosses the transit gateway, the transit gateway tags each packet with the context of the resource that sent it. That context is the sender’s VPC, subnet, transit gateway attachment, and the security groups attached to the sender. The firewall gets only the security group IDs, not their rules, so a rule that names any one of those groups matches.
-
-The firewall matches context IDs in your rules. It reads the context on each packet and matches it against your rules. You group context IDs into a context set, a named rule variable that lists resources from the context store associated with the firewall. Then you use the set in the source or destination of a rule, in a Classic or Next Generation firewall policy.
-
-Source context works with every protocol, because each packet carries the context of its sender. Destination context requires TCP-based rules, because the firewall learns the receiving resource from return traffic. For more details, see How context-aware rules work and Matching on destination context. AWS Transit Gateway also shares context with third-party firewalls through Gateway Load Balancer. For that setup, see Introducing resource context for firewall policies with AWS Transit Gateway.
-
-Getting started
-
-In this example, a central networking account owns the transit gateway and the firewall, and shares the transit gateway with workload accounts through AWS RAM. You complete steps 1 and 2 once, in the account that owns the transit gateway.
-
-1. Create a context store. In the AWS Network Manager console, select or create a global network and register your transit gateway with it. Then create a context store and associate it with the transit gateway (). Network Firewall discovers the context store on its own, so there’s nothing to configure on the firewall.
-
-Figure 2: A context store associated with a transit gateway
-
-2. Give Network Firewall access to the context store. In the account that owns the context store, create the AWS Identity and Access Management (IAM) role NetworkFirewallContextStoreReadOnly. Use the trust policy and permissions in Onboarding your transit gateway to a context store. You create the role once for each account that owns a context store.
-
-3. Create a context set. In the Amazon Virtual Private Cloud (Amazon VPC) console, under Network Firewall, create a rule group. On the Rule group variables page, choose Create context set, select your context store, and select the resources for the set. One set can mix context IDs of different resource types, from the accounts in the context store.
-
-Figure 3: Creating a context set from the resources that the context store tracks
-
-4. Check the sync state. Before you write rules, open the firewall’s details page and check the Context store sync state section. It shows the context store that the firewall discovered and its sync state.
-
-Figure 4: The context store sync state on the firewall’s details page
-
-5. Use the context set in your rules. The sample rule from Writing context-aware rules blocks SSH from PROD_RESOURCES to destinations outside your home networks. In a Next Generation firewall rule group, on the Configure rules page, use the Visual rule builder. Choose Drop and TCP. For Sources, choose Match specific criteria, select Context sets, and choose PROD_RESOURCES. For Destinations, choose Match specific criteria, select Destination IP, and enter $EXTERNAL_NET. Set the destination port to 22. Then add the rule group to your firewall policy.
-
-Figure 5: Choosing a context set as a rule’s source in the Next Generation rule builder
-
-The same rule in Suricata-compatible syntax follows. drop:flow is the action and its scope, tcp:all the protocol and connection state, and the rest is the source, destination, and port. In raw rules, you reference a context set with $ and its name; in the console, you pick it from a list.
-
-drop:flow tcp:all $PROD_RESOURCES any -> $EXTERNAL_NET 22 (msg:""Block SSH from production to external""; sid:2001;)
-
-Because the rule names resources and not addresses, it covers each new resource that you launch in those VPCs or attach that security group to.
-
-For Classic policies, the same rule looks like this:
-
-drop tcp $PROD_RESOURCES any -> $EXTERNAL_NET 22 (msg:""Block SSH from production to external""; sid:2001; rev:1;)
-
-What the logs record
-
-After you associate the transit gateway with a context store, Network Firewall adds a context object to its alert log and flow log records. The following records, shortened, show one outbound TLS connection from an application instance to example.com, through a central egress VPC with a network address translation (NAT) gateway. A rule that references the application’s security group blocks the connection and writes this alert log record. The matched list names the security group that the rule matched.
-
-{ ""event"": { ""event_type"": ""alert"", ""flow_id"": 314246768212473, ""src_ip"": ""10.1.1.25"", ""dest_ip"": ""203.0.113.10"", ""dest_port"": 443, ""app_proto"": ""tls"", ""tls"": { ""sni"": ""example.com"" }, ""context"": { ""matched"": [ ""sg-0a1b2c3d4e5f60031"" ] }, ""alert"": { ""action"": ""blocked"", ""signature_id"": 2002, ""signature"": ""Application A: domain not on its allow list"" } } }
-
-The flow log record for the same flow_id lists the full context on each side. The src list holds the sender’s context IDs. Flow logs record this context for every flow, even when no rule matches it.
-
-{ ""event"": { ""event_type"": ""netflow"", ""flow_id"": 314246768212473, ""src_ip"": ""10.1.1.25"", ""dest_ip"": ""203.0.113.10"", ""dest_port"": 443, ""app_proto"": ""tls"", ""context"": { ""src"": [ ""vpc-0a1b2c3d4e5f60001"", ""subnet-0a1b2c3d4e5f60011"", ""tgw-attach-0a1b2c3d4e5f60021"", ""sg-0a1b2c3d4e5f60031"" ], ""dst"": [ ""vpc-0a1b2c3d4e5f60003"", ""subnet-0a1b2c3d4e5f60013"", ""tgw-attach-0a1b2c3d4e5f60023"" ] } } }
-
-The dst list shows how destination context works for traffic to the internet. The firewall learns the destination from the response, and the response reaches the firewall from the NAT gateway. So the destination context is the egress VPC, the NAT gateway’s subnet, and the egress VPC’s transit gateway attachment, not the internet host. You can query these fields by context ID in Amazon CloudWatch Logs Insights. For example, you can see what an application already connects to before you write its rules. For the fields, see Context in your network firewall logs.
-
-Availability and pricing
-
-Context-aware rules are available at no additional charge. Standard AWS Network Firewall and AWS Transit Gateway charges apply to the resources that you use. For details, see AWS Network Firewall pricing and AWS Transit Gateway pricing. They work in the AWS Regions where both Network Firewall and Transit Gateway context sharing are available.
-
-Conclusion
-
-In this post, we showed how you can use context-aware rules in Network Firewall to match traffic on the context of the resources that send and receive traffic. A context store tracks those resources across the accounts that share your transit gateway, and the transit gateway tags each packet with its sender’s context. Your rules and logs then use that context, so your rules can keep up as workloads change. To learn more, see Context-aware rules in AWS Network Firewall.
-
-If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
-
-Lawton Pittenger
-
-Lawton is a Worldwide Security Specialist Solutions Architect at AWS, based in New York City. He helps customers design and implement effective network security controls, and works with AWS service teams to improve security services based on customer feedback. Outside of work, he enjoys skateboarding, snowboarding, and spending time in nature.
-
-Santosh Shanbhag
-
-Santosh is a seasoned product leader, specializing in security, data protection, and compliance. At AWS, he focuses on securing workloads through Network and Application Security services, including AWS Network Firewall and active threat defense.
-
-Rahi Patel
-
-Rahi is a Startups Technical Account Manager at AWS specializing in Networking. He architects cloud networking solutions, optimizing performance across global AWS deployments. Previously a network engineer with Cisco Meraki, he holds an MS in Engineering from San Jose State University. Outside work, he enjoys tennis and pickleball.
-
-Mahesh Elireddy
-
-Mahesh is a Senior Software Development Engineer at AWS, where he has spent 10 years building the network. He has been a part of the teams that built Network Load Balancer, Gateway Load Balancer, and NAT Gateway, and now works on AWS Network Firewall. Outside of work, he likes spending time outdoors in the Pacific Northwest with his family.",first-party,1,full
 3b03b06299c2,3b03b06299c2,2026-11-23 00:00 UTC,Product & Roadmap,,Claude Blog,AI Security; Data Security Posture Management,Article,Zero data retention with Enterprise Frontier Safeguards is now in beta,https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards,"For example, our September threat intelligence report describes an operation against roughly fifty organizations in which an AI agent divided the work of an attack among many...","Now, we're opening up EFS in public beta. In this post, we explain how EFS works in more detail, how it stays compatible with ZDR, and how businesses can join the beta program.
 
 How EFS provides automated safety monitoring with ZDR
@@ -3444,20 +3338,3 @@ Yes. Database Identities discovers service accounts, service principals, and sha
 6b8eded089d3,6b8eded089d3,2026-11-19 08:00 UTC,Product & Roadmap,EY,Google News: EY,N/A,Article,EY US introduces Assurance Forward Deployed Engineers,https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjFCZHZtVGhMRU5PYXFUQ0RwRUJsYk5Lb1ZCVDR3YnhCSzlyTVFpWUg5T2FlbkhJamJOUS1PMHFTRkVUTlByY2U0S3l6RE5hU1RtdE8tUzJ3ay1OWG82MGM4TVZiZlBhRmJHdFVDZ3lnNkFiV2NjZE1JMlE2UEg0WS1UUXU2WUFzaGZSMGwzNXQwWktGbEszeW5COA?oc=5,,,aggregator,0,none
 6cca5c0ed5c4,6cca5c0ed5c4,2026-11-18 08:00 UTC,Product & Roadmap,KPMG,Google News: KPMG,N/A,Article,"KPMG Launches KPMG Vultron, Providing Clients with Frontier AI Cybersecurity Capabilities and Always-On Cyber Defense",https://news.google.com/rss/articles/CBMic0FVX3lxTE5HM3ZqNW9UdENDdnFHNDFYbS1laTVIaTFUZjRyMUxTSlBQNFlST1lsYVdra2JHMl9XUFNCRVVWMVVnbFlMNENkcnpXNGstMW93aXRQRmRHOG9sa0piSy1aUHZ2aHkyRVVHSmRGLXEtaS1qZ1E?oc=5,,,aggregator,0,none
 d89c78b50bc6,d89c78b50bc6,2026-11-18 08:00 UTC,Product & Roadmap,EY,Google News: EY,AI Security,Article,EY announces EY Agentic Cyber Defense Center to help AI-powered enterprises scale secure operations,https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWxtX3Z6Slp5N3YwV0oyWmhqNmRtOGtBVmpCaTJWQldxS3lDQmprNnNNa1FLcUxad3pHRzBsVWp6WlBkLUNNRnFXZUJMSllaSHlfRjQ2MTRObWlScDlXaC1udzlMQWh6U2NFUWRpaHc5RXJmLTlEM1A2NjliS2IyLXFCUjJjYzc3a1dKZnhxdHAzd195amRuWGJSQ0doZmNRNlRBd05vM1h1TXhwRXU5a0JmSmttQ2E4ZldocGRtV1ZqYjliLTRCUVFVWV9zWjhSOHlzdUw1LTI?oc=5,,,aggregator,0,none
-a1301a239891,a1301a239891,2026-11-18 00:00 UTC,Product & Roadmap,Recorded Future,Recorded Future,Attack Surface Discovery; Vulnerability Management,Article,Recorded Future Launches New Automation Capabilities for Tech Stack Watch List,https://www.recordedfuture.com/blog/tech-stack-automation,"The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for...","Recorded Future Launches the Tech Stack Watch List Connector
-
-Today, Recorded Future is announcing the Tech Stack Watch List Connector, an automation that helps to keep a customer’s Tech Stack Watch List in sync with the products running in their environment. The connector pulls from security tools customers already use, including Tenable Vulnerability Management, Recorded Future Attack Surface Intelligence, and coming soon for Microsoft Defender XDR.
-
-A Tech Stack Watch List that keeps pace with your environment
-
-Watch Lists are how security teams tell Recorded Future what matters to them. The more accurate the list, the more relevant the intelligence can be that comes back. Accuracy depends on keeping the list current, and the Tech Stack Watch List has the most moving parts. Software is installed, patched, and retired constantly.
-
-The information needed to track those changes already lives in the tools security teams run every day. Moving it into a Watch List by hand works, but exports and CSV uploads take time analysts could spend on the intelligence itself.
-
-Introducing the Tech Stack Watch List Connector
-
-The Tech Stack Watch List Connector is designed to put that data to work. It draws on software discovery data from tools a team has already deployed, populates the Tech Stack Watch List from it, and keeps the list in sync on a schedule the team sets. That means less manual upkeep.
-
-The connector adds to Recorded Future’s Watch List automation capabilities. Customers can already automate their IP, Domain, and Vulnerability Watch Lists, including with the Watch List Connector for Tenable Vulnerability Management, and the Tech Stack Watch List now joins them. Together, these connectors help teams get more from their Watch Lists with less manual effort.
-
-Figure 1: The Tech Stack Watch List populated automatically from the tools you already run. Attack Surface Intelligence in this example. Products appear as they’re discovered, with no manual updates.",first-party,1,full

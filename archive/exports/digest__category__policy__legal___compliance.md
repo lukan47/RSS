@@ -1,8 +1,66 @@
-# CI Overwatch digest: 2026-12-18 02:57 PHT
-78 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-18 09:27 PHT
+80 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (78)
+## Policy, Legal & Compliance (80)
+### [HHS Office for Civil Rights Settles Ransomware Investigation of Central Kentucky Radiology, PLLC](https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/)
+2026-12-18 · Databreaches.net · Microsoft Security
+Evidence: press · single source · excerpt only
+
+> —DECEMBER 17, 2026—The United States Department of Health and Human Services (HHS) Oﬃce for Civil Rights (OCR) today announced a settlement with Central Kentucky Radiology, PLLC...
+
+Settlement Marks OCR’s 24th Ransomware Enforcement Action and 15th Enforcement Action in OCR’s Risk Analysis Initiative WASHINGTON, D.C.—DECEMBER 17, 2026—The United States Department of Health and Human Services (HHS) Oﬃce for Civil Rights (OCR) today announced a settlement with Central Kentucky Radiology, PLLC (CKR) concerning a potential violation of the Health Insurance Portability and Accountability...
+
+### [Switzerland Indicted Two Russian Nationals in 8Base Ransomware Investigation; They Admitted to Crimes](https://databreaches.net/2026/12/17/switzerland-indicted-two-russian-nationals-in-8base-ransomware-investigation-they-admitted-to-crimes/)
+2026-12-17 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> The Office of the Attorney General of Switzerland announced the indictment on Thursday, December
+
+The 420 reports: An international cybercrime investigation spanning Switzerland, Thailand, the United States and several other countries has reached a significant legal milestone. Swiss federal prosecutors have formally charged two Russian nationals suspected of belonging to the notorious 8Base ransomware network. The Office of the Attorney General of Switzerland announced the indictment on Thursday, December...
+
+### [EU Fines TikTok a Record €1.91 Billion Over Addictive Design](https://securityaffairs.com/205806/laws-and-regulations/eu-fines-tiktok-a-record-e1-91-billion-over-addictive-design.html)
+2026-12-17 · Security Affairs
+Evidence: press · 2 sources · full text
+
+> She said TikTok is only the first step and that Europe must also address addictive features on platforms such as Instagram, Facebook and Snapchat, regardless of who is US president
+
+The EU fines TikTok €1.91bn over addictive design and orders changes to protect minors and vulnerable users.
+
+The European Commission has fined TikTok a record €1.91bn for its addictive app design, saying it encourages excessive use, especially among children and vulnerable adults.
+
+The EU has ordered the platform, which has 189 million users in Europe, to change features such as infinite scroll, introduce screen breaks and prevent children from using the app at night. The penalty is the largest imposed under the Digital Services Act.
+
+TikTok strongly disagrees with the European Commission. It says it tried to address the concerns, but the EU tech enforcer wasn’t interested, and it’ll challenge the fine in court.
+
+“We engaged in good faith and put forward meaningful proposals to address their concerns, yet they chose to disregard them and issue a decision based on political reasons rather than objective evidence,” reads a company’s statement.
+
+It’s the biggest fine under the Digital Services Act (DSA), though EU antitrust rules have produced heavier penalties.
+
+TikTok, owned by ByteDance, has until May to submit an action plan or face daily fines of up to 5% of its average global turnover. Under the EU’s Digital Services Act, platforms can also face fines of up to 6% of global sales.
+
+TikTok’s recommendation algorithm is central to its success and is considered one of its most valuable assets. The platform has 189 million users across the EU.
+
+“The Commission cited public data showing users watching more than 500 videos a day and 15% of minors spending more than four hours a day on the platform. It also criticised TikTok for failing to assess risks to the well-being of users and not doing enough to mitigate these.” states Reuters.
+
+That’s about one video every two minutes for anyone who also sleeps.
+
+EU tech chief Henna Virkkunen presented the decision as a matter of priorities.
+
+“We want to be sure that European users are safe when they’re going online and we cannot allow business ​interests to prevail over the well-being of our users, and in particular minors and vulnerable adults,” EU tech chief Henna Virkkunen told reporters, adding that the regulator was not ‌banning the ⁠business model. “We are expecting that our consumers … will see these changes on TikTok by this summer,”
+
+Virkkunen defended the decision to reject TikTok’s proposed changes. She said the company submitted its proposal too late, and that it was limited and came with conditions.
+
+European Parliament member Kim van Sparrentak called on the Commission to take the same tough approach with US tech companies. She said TikTok is only the first step and that Europe must also address addictive features on platforms such as Instagram, Facebook and Snapchat, regardless of who is US president. Her message was clear: “In Europe, you play by our rules.”
+
+The investigation into TikTok is still ongoing. The Commission launched it in February 2024 and has opened further cases. These focus on the risk of users falling into harmful content loops, the privacy and safety of minors, and researchers’ access to platform data. Decisions are expected in 2027.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, TikTok)
+
 ### [US Justice Department caught up in AI-powered NemesIIS hacking spree](https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290)
 2026-12-17 · The Register Security
 Evidence: press · 35 sources · full text
@@ -69,7 +127,7 @@ TikTok fined $2 bilion in Europe over addictive design
 
 ### [TikTok fined $2 bilion in Europe over addictive design](https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/)
 2026-12-17 · Bleeping Computer
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > This follows a warning issued in February 2026, when the Commission said the app's addictive features fuel users' urge to keep scrolling, shifting their brains into an...
 
@@ -513,6 +571,10 @@ Tenable FedRAMP portfolio
 
 Tenable One on the FedRAMP Marketplace
 
+### [SI in financial reporting: SEC staff statement](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGlHRUVtZm1HSGQwcFl1Yk1ueTdVU2VKVlBRaFlJZGU4TFhWMDRKZHdZME82a2lpejFlQTNGcC1OYk8zcUhJd3hMZkY1QXNMajliQjV4SUFWbDdsdVRia2YwTEVhZ1NlelpXNjNFMEU2WHFXcDBpeVBrMGp6cXFKZmhReDJESTZlaU83MjRDNUxKckpBTVRiNF9ub2xyTlJYNl9xemFFZUFac3NYdHl3?oc=5)
+2026-12-16 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Risky Bulletin: EU and UK issue fresh cyber sanctions](https://risky.biz/RBNEWS647/)
 2026-12-16 · Risky Business News
 Evidence: press · single source · full text
@@ -549,7 +611,7 @@ Show notes
 
 Risky Bulletin: EU and UK issue fresh cyber sanctions
 
-### [Group-IB Threat Intelligence Supports Europol and Eurojust Coordinated Action Against Akira Ransomware in 13 Countries - IT Security / Anti-Spam / Cybersecurity - Group-IB](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRS0wYVJPaUowUGk4Nm9EQ2xyUTBYLUgyRGc1LXotNXM3MlQ0QWJMQjIxdDAwLTFOTXRZTUxLXzdqaFhpNjZKMlRaclNtaW5HcUg4Z0V0ajdhb0h6ejU4eHR2YVFFekl5LXhtUUtmNVlYZFNhMXR3RlZzNWpTV2J2bmtOY0w3djhmbWx5cXdMVU5qTGhwZXY1aXgzNy1FMm9XaHNvbEU3S2FWbjFNLUJXRWJHZUpSWUZDNm5WcFowQlZ2ek1MUGtBeFpLdGozWklKWkZWTnJtYlZfeE5GZVVZeGtzdnozMHVQd1lKNFJOckRjT2c?oc=5)
+### [Group-IB Threat Intelligence Supports Europol and Eurojust Coordinated Action Against Akira Ransomware in 13 Countries](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRS0wYVJPaUowUGk4Nm9EQ2xyUTBYLUgyRGc1LXotNXM3MlQ0QWJMQjIxdDAwLTFOTXRZTUxLXzdqaFhpNjZKMlRaclNtaW5HcUg4Z0V0ajdhb0h6ejU4eHR2YVFFekl5LXhtUUtmNVlYZFNhMXR3RlZzNWpTV2J2bmtOY0w3djhmbWx5cXdMVU5qTGhwZXY1aXgzNy1FMm9XaHNvbEU3S2FWbjFNLUJXRWJHZUpSWUZDNm5WcFowQlZ2ek1MUGtBeFpLdGozWklKWkZWTnJtYlZfeE5GZVVZeGtzdnozMHVQd1lKNFJOckRjT2c?oc=5)
 2026-12-15 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
 
@@ -861,40 +923,6 @@ Section 702, which Congress created in 2008, allows US intelligence agencies to 
 
 That material goes into government databases, where the FBI and other agencies can later search it by an American’s name, phone number, email address, or other identifier without a warrant. The fight over a warrant requirement is about those searches.
 
-### [EU Targets IRGC Cyber Unit Over Attacks on Supermarkets and Hydro Plants](https://securityaffairs.com/205629/cyber-warfare-2/eu-targets-irgc-cyber-unit-over-attacks-on-supermarkets-and-hydro-plants.html)
-2026-12-15 · Security Affairs
-Evidence: press · single source · full text
-
-> In May 2019, the Council added a sanctions framework that allows targeted restrictive measures against cyber-attacks that pose an external threat to the EU or its member states
-
-EU sanctions three Iranians and IRGC cyber unit Shahid Kaveh over attacks on French supermarkets and hydroelectric plants.
-
-The Council of the EU adopted restrictive measures on 14 December against three Iranian individuals and one entity. It says they’re responsible for significant cyber-attacks carried out on EU territory. It describes the move as part of sustained, tailored and coordinated EU action against cyber threat actors.
-
-The entity is Shahid Kaveh, an offensive cyber unit run by the Electronic and Cyber Centre of Iran’s Islamic Revolutionary Guard Corps (IRGC-CEC).
-
-“The Council is listing Shahid Kaveh, an offensive cyber unit run by the Electronic and Cyber Centre of the Islamic Revolutionary Guard Corps (IRGC-CEC) of Iran.” reads the press release published by Council of the EU. “Shahid Kaveh has conducted large-scale campaigns against industrial control systems for sabotage purposes against France and other countries.”
-
-Industrial control systems are computers that manage physical equipment and industrial processes. A cyber attack against them can therefore have real-world consequences. Disrupting refrigeration systems in 700 supermarkets shows how an attack on industrial systems can damage goods and cause major financial losses. The Council does not link the reported fires to a specific attack, so I won’t make that connection either.
-
-The EU also sanctioned three individuals. Hamid Reza Lashgarian heads the IRGC-CEC, while Reza Salarvand and Mahdi Lashgarian are senior officers of the Shahid Kaveh cyber unit.
-
-“Those listed today are subject to an asset freeze, and EU citizens and companies are forbidden from making funds, financial assets or economic resources available to them.” continues the press release. “Natural persons also face a travel ban that prohibits them from entering or transiting through EU territories.”
-
-With these listings, the EU’s horizontal cyber sanctions regime now covers 30 individuals and 13 entities. The Council has published the legal acts in the Official Journal of the European Union.
-
-The tools behind this go back several years. The EU set up its Framework for a Joint Diplomatic Response to Malicious Cyber Activities, the “cyber diplomacy toolbox”, in June 2017. It lets the EU and its member states use all CFSP measures, including restrictive measures if necessary, to prevent, discourage, deter and respond to malicious cyber activities that target their integrity and security.
-
-In May 2019, the Council added a sanctions framework that allows targeted restrictive measures against cyber-attacks that pose an external threat to the EU or its member states. That framework is the one the Council used on Monday.
-
-“Today’s decision confirms EU’s and its member states’ willingness to provide a strong and sustained response to persistent malicious cyber activities targeting the EU, its member states and partners.” concludes the press release. “The EU and its member states will continue to cooperate with our international partners to promote an open, free, stable and secure cyberspace.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, IRGC )
-
 ### [EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe](https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/)
 2026-12-15 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -922,910 +950,6 @@ These three individuals are banned from entering or transiting through EU countr
 “Today’s decision confirms EU’s and its member states’ willingness to provide a strong and sustained response to persistent malicious cyber activities targeting the EU, its member states and partners,” said the EU Council statement.
 
 These new listings bring the total of EU-wide cyber sanctions regime to 30 individuals and 13 entities.
-
-### [CISA Malcolm](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01)
-2026-12-15 · CISA Advisories
-Evidence: first-party · single source · full text
-
-> View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service...
-
-View CSAF
-
-Summary
-
-Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition.
-
-The following versions of CISA Malcolm are affected:
-
-Malcolm <=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308, CVE-2026-140309, CVE-2026-140310, CVE-2026-140311)
-
-CVSS
-
-Vendor
-
-Equipment
-
-v3 8.7
-
-CISA
-
-Malcolm
-
-9 Vulnerabilities
-
-Use of Hard-coded Credentials, Missing Authentication for Critical Function, Improper Link Resolution Before File Access ('Link Following'), Improper Certificate Validation, Synchronous Access of Remote Resource without Timeout, Incorrect Permission Assignment for Critical Resource, Insufficiently Protected Credentials, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal'), Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')
-
-Background
-
-Critical Infrastructure Sectors: Energy, Information Technology, Water and Wastewater Systems
-
-Countries/Areas Deployed: Worldwide
-
-Company Headquarters Location: United States
-
-Vulnerabilities
-
-Expand All +
-
-CVE-2026-140285
-
-With WISE enabled, ARKIME_ALLOW_WISE_GUI_CONFIG=true set, and the example PIN left unchanged, an attacker who can reach the WISE configuration interface submits WISE2019 when prompted for the configuration PIN and the change is accepted, since the PIN is publicly documented rather than operator-specific.
-
-Read More
-
-1 Affected Product
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-Additional Metrics
-
-Relevant CWE: CWE-798 Use of Hard-coded Credentials
-
-CVSS Version
-
-Base Score
-
-Base Severity
-
-Vector String
-
-3.1
-
-7.1
-
-HIGH
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L
-
-4.0
-
-7.1
-
-HIGH
-
-CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N
-
-View CVE Details
-
-CVE-2026-140286
-
-An attacker who can reach an exposed Beats listener on port 5044, such as one deployed behind one of the public Kubernetes ingress examples, connects without presenting a client certificate. Because client authentication was optional, the TLS handshake completes and the attacker can submit arbitrary Beats-compatible events directly into the Logstash pipeline, or send malformed or high-volume traffic to the open port.
-
-Read More
-
-2 Affected Products
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-Additional Metrics
-
-Relevant CWE: CWE-306 Missing Authentication for Critical Function
-
-CVSS Version
-
-Base Score
-
-Base Severity
-
-Vector String
-
-3.1
-
-6.5
-
-MEDIUM
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L
-
-4.0
-
-6.9
-
-MEDIUM
-
-CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N
-
-View CVE Details
-
-CVE-2026-140287
-
-An authenticated SFTP user with access to Malcolm's upload service creates a symbolic link inside the upload directory pointing at a target file in the shared ingestion tree. When the root-privileged watcher processes the path, its os.path.isfile() check and subsequent os.chown() call follow the symlink, changing ownership of the link's target rather than of anything the attacker directly supplied.
-
-Read More
-
-3 Affected Products
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-Additional Metrics
-
-Relevant CWE: CWE-59 Improper Link Resolution Before File Access ('Link Following')
-
-CVSS Version
-
-Base Score
-
-Base Severity
-
-Vector String
-
-3.1
-
-2.2
-
-LOW
-
-CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:N/I:L/A:N
-
-4.0
-
-2.1
-
-LOW
-
-CVSS:4.0/AV:N/AC:H/AT:N/PR:H/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
-
-View CVE Details
-
-CVE-2026-140288
-
-An attacker positioned to intercept or redirect traffic between Malcolm's Nginx and a remote Keycloak server (man-in-the-middle, DNS redirection, a rogue proxy, or a compromised network segment) can present a self-signed or otherwise untrusted certificate. Because verification is disabled by default in keycloak_remote mode, Nginx's Lua client accepts the connection and continues processing token introspection or refresh responses from the attacker-controlled endpoint rather than rejecting it.
-
-Read More
-
-4 Affected Products
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-Additional Metrics
-
-Relevant CWE: CWE-295 Improper Certificate Validation
-
-CVSS Version
-
-Base Score
-
-Base Severity
-
-Vector String
-
-3.1
-
-6.8
-
-MEDIUM
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:N
-
-4.0
-
-7.4
-
-HIGH
-
-CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N
-
-View CVE Details
-
-CVE-2026-140296
-
-An attacker who can reach the readiness endpoint sends concurrent requests to /mapi/ready while a monitored dependency is stalled (accepting a TCP connection but never completing its HTTP response). Each such request occupies a worker for up to the gunicorn worker timeout (30 seconds by default); repeating this at volume, against a single-sync-worker deployment, can exhaust available API workers and delay or block unrelated API requests, including health checks.
-
-Read More
-
-5 Affected Products
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-Additional Metrics
-
-Relevant CWE: CWE-1088 Synchronous Access of Remote Resource without Timeout
-
-CVSS Version
-
-Base Score
-
-Base Severity
-
-Vector String
-
-3.1
-
-LOW
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:L
-
-4.0
-
-2.3
-
-LOW
-
-CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
-
-View CVE Details
-
-CVE-2026-140305
-
-A local unprivileged user on an affected host reads the htpasswd file directly (cat /home//Malcolm/nginx/htpasswd), extracts the bcrypt hashes, and runs them through an offline password-cracking tool. No interaction with the Malcolm web service is needed, so this generates no login alerts or audit trail on the application side.
-
-Read More
-
-6 Affected Products
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-Additional Metrics
-
-Relevant CWE: CWE-732 Incorrect Permission Assignment for Critical Resource
-
-CVSS Version
-
-Base Score
-
-Base Severity
-
-Vector String
-
-3.1
-
-3.3
-
-LOW
-
-CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N
-
-4.0
-
-4.8
-
-MEDIUM
-
-CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N
-
-View CVE Details
-
-CVE-2026-140308
-
-During a build, a local user, process, or CI job with visibility into the build workspace or process table can read GITHUB_TOKEN and MaxMind credentials either from Docker build command-line arguments (via /proc//cmdline on Linux) or from the plaintext environment.chroot files left in the ISO build workspace. In the Arkime Dockerfile variant, anyone who pulled a published Arkime image from GHCR could recover the MaxMind credentials from the image's layer history using docker history, without needing any access to the build workspace itself.
-
-Read More
-
-7 Affected Products
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-Additional Metrics
-
-Relevant CWE: CWE-522 Insufficiently Protected Credentials
-
-CVSS Version
-
-Base Score
-
-Base Severity
-
-Vector String
-
-3.1
-
-5.3
-
-MEDIUM
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N
-
-4.0
-
-6.9
-
-MEDIUM
-
-CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N
-
-View CVE Details
-
-CVE-2026-140309
-
-A local attacker pre-creates a symbolic link at a predictable path (e.g. /tmp/malcolm.answer) pointing at a target file before the root-privileged installation hook executes. When the hook writes its debconf template content via shell redirection to that path, the write follows the symlink and truncates or overwrites the link's target instead of the intended temp file.
-
-Read More
-
-8 Affected Products
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-Additional Metrics
-
-Relevant CWE: CWE-59 Improper Link Resolution Before File Access ('Link Following')
-
-CVSS Version
-
-Base Score
-
-Base Severity
-
-Vector String
-
-3.1
-
-7.1
-
-HIGH
-
-CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H
-
-4.0
-
-6.9
-
-MEDIUM
-
-CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N
-
-View CVE Details
-
-CVE-2026-140310
-
-An attacker supplies, or convinces an administrator to import, a Malcolm configuration file (via `--import-malcolm-config-file`) containing a `raw` dictionary whose keys include relative path traversal sequences, such as `../outside.txt`. When the installer processes the import, it decodes the associated base64 value and writes it to the traversed path rather than confining it to the intended configuration output directory.
-
-Read More
-
-9 Affected Products
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-Additional Metrics
-
-Relevant CWE: CWE-22 Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')
-
-CVSS Version
-
-Base Score
-
-Base Severity
-
-Vector String
-
-3.1
-
-7.1
-
-HIGH
-
-CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:H
-
-4.0
-
-6.8
-
-MEDIUM
-
-CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N
-
-View CVE Details
-
-CVE-2026-140311
-
-An authenticated user with upload access submits an HTML file containing an inline script through FilePond’s process step and receives a transfer ID in the response. They then direct a target, such as another logged-in Malcolm user, to open a URL serving that file back, such as /server/php/?restore= or one of the static transfer-directory paths. The script executes on the Malcolm origin in the victim’s session, can call any Malcolm API endpoint the victim is authorized for, and can exfiltrate the results to an external
-
-Read More
-
-10 Affected Products
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-CISA Malcolm <=26.09.0
-
-Product Status: known_affected
-
-Remediations
-
-Vendor fixThe vulnerabilities were patched in Malcolm Version 26.10.0
-
-Additional Metrics
-
-Relevant CWE: CWE-79 Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')
-
-CVSS Version
-
-Base Score
-
-Base Severity
-
-Vector String
-
-3.1
-
-8.7
-
-HIGH
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N
-
-4.0
-
-9.2
-
-CRITICAL
-
-CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N
-
-View CVE Details
-
-Acknowledgments
-
-Darshan060224 reported CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308 and CVE-2026-140309 to CISA
-
-Sithum Shihara reported CVE-2026-140310 to CISA
-
-Pavan Nallamothu reported CVE-2026-140311 to CISA
-
-Recommended Practices
-
-CISA recommends users take defensive measures to minimize the risk of exploitation of these vulnerabilities.
-
-Minimize network exposure for all control system devices and/or systems, ensuring they are not accessible from the internet.
-
-Locate control system networks and remote devices behind firewalls and isolating them from business networks.
-
-When remote access is required, use more secure methods, such as Virtual Private Networks (VPNs), recognizing VPNs may have vulnerabilities and should be updated to the most current version available. Also recognize VPN is only as secure as the connected devices.
-
-CISA reminds organizations to perform proper impact analysis and risk assessment prior to deploying defensive measures.
-
-CISA also provides a section for control systems security recommended practices on the ICS webpage on cisa.gov/ics. Several CISA products detailing cyber defense best practices are available for reading and download, including Improving Industrial Control Systems Cybersecurity with Defense-in-Depth Strategies.
-
-CISA encourages organizations to implement recommended cybersecurity strategies for proactive defense of ICS assets.
-
-Additional mitigation guidance and recommended practices are publicly available on the ICS webpage at cisa.gov/ics in the technical information paper, ICS-TIP-12-146-01B--Targeted Cyber Intrusion Detection and Mitigation Strategies.
-
-Organizations observing suspected malicious activity should follow established internal procedures and report findings to CISA for tracking and correlation against other incidents.
-
-CISA also recommends users take the following measures to protect themselves from social engineering attacks:
-
-Do not click web links or open attachments in unsolicited email messages.
-
-Refer to Recognizing and Avoiding Email Scams for more information on avoiding email scams.
-
-Refer to Avoiding Social Engineering and Phishing Attacks for more information on social engineering attacks.
-
-No known public exploitation specifically targeting these vulnerabilities has been reported to CISA at this time.
-
-Revision History
-
-Initial Release Date: 2026-12-15
 
 ### [CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture](https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/)
 2026-12-15 · CrowdStrike Blog · CrowdStrike

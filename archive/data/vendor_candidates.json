@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:02:05.108880+00:00",
+ "generated": "2026-12-18T01:30:39.289083+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -2526,6 +2526,48 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Inception",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "The Register Security"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "articles": [
+    {
+     "title": "Inception joins the ARTEX hacking party",
+     "link": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
+     "source": "The Register Security",
+     "date": "2026-12-17T23:28:50+01:00"
+    }
+   ]
+  },
+  {
+   "name": "Group-IB",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Kudelski Security"
+   ],
+   "first": "2026-12-17",
+   "last": "2026-12-17",
+   "articles": [
+    {
+     "title": "Group-IB Launches Cyber Readiness Platform that Turns Tabletop Exercises into A Scalable Service Line for MSSPs",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcVNSbVdfU1N3aFVndDRMWThKRkxwMkJPdGlQNDhFNnptcWVsVEZDV1hBd3NyYl96cGtIZlNRMDBQSWdUblhYZjY0ZjBNUGJ1dG5QY2k4SXFKX1lHYU1FMjJEUU95b1ZMMmFLemJNcGc3LWhwNlJGcFQ3V3h5cmUtelRYTjFaVGNSeTVKMzdqWnZfTkcySHJfcHhVMmFkbXY3M0RrWkQ3NmpjVFJPNXRMNTB6UFJ0MU8wMGF0Q1p3OHR0Smx1N0QxblViTDlfWUN2cW51bjBRY2M2Y3NRY2hNQXRRRlQzanFTVHc?oc=5",
+     "source": "Google News: Kudelski Security",
+     "date": "2026-12-17T19:36:30+00:00"
     }
    ]
   },

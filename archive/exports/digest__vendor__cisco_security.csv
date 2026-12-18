@@ -1,4 +1,407 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+07d4ab214dcc,076715e5313d,2026-12-17 14:59 UTC,Vulnerabilities & Patching,Cisco Security,Tenable Blog,Server & Workload Protection; Vulnerability Management; Network Security,Article,CVE-2026-131524: Frequently asked questions about the Cisco Secure Firewall ASA and FTD VPN web server RCE vulnerability,https://www.tenable.com/blog/cve-2026-131524-frequently-asked-questions-about-the-cisco-secure-firewall-asa-and-ftd-vpn-web,"Cisco says it learned of attacks exploiting the flaw in November 2026, and CISA added the vulnerability to its Known Exploited Vulnerabilities (KEV) catalog on December 16","CVE-2026-131524, a maximum severity heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD Software, could allow an unauthenticated attacker to execute code as root, and Cisco says it has been exploited in the wild.
+
+Key takeaways
+
+CVE-2026-131524 is a CVSS 10.0 heap-based buffer overflow in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software that an unauthenticated, remote attacker could use to execute arbitrary code as root.
+
+Cisco says it learned of attacks exploiting the flaw in November 2026, and CISA added the vulnerability to its Known Exploited Vulnerabilities (KEV) catalog on December 16.
+
+Cisco says the fix shipped in its September 2026 hardening release, no workarounds exist, and those builds do not address four related SSL VPN vulnerabilities disclosed the same day.
+
+Background
+
+Tenable’s Research Special Operations (RSO) team has compiled this blog to answer Frequently Asked Questions (FAQ) regarding CVE-2026-131524, a remote code execution vulnerability in Cisco Secure Firewall ASA and FTD Software.
+
+FAQ
+
+When was CVE-2026-131524 first disclosed?
+
+On December 16, 2026, Cisco published a security advisory for CVE-2026-131524. Cisco says the vulnerability was found while resolving a Cisco Technical Assistance Center (TAC) support case. The advisory was published alongside a separate advisory covering four SSL VPN vulnerabilities in the same products.
+
+What is CVE-2026-131524?
+
+CVE-2026-131524 is a heap-based buffer overflow (CWE-122) in the VPN web server of Cisco Secure Firewall ASA Software and Cisco Secure FTD Software. An unauthenticated, remote attacker could exploit it by sending crafted HTTP requests to an affected device.
+
+CVE
+
+Description
+
+CVSSv3
+
+CVE-2026-131524
+
+VPN web server remote code execution vulnerability
+
+10.0
+
+Which Cisco products and configurations are affected?
+
+Devices running a vulnerable release of Cisco Secure Firewall ASA Software or Cisco Secure FTD Software are affected when at least one of two remote access VPN features is configured:
+
+Software Feature
+
+Possible vulnerable configuration
+
+IKEv2 remote access VPN (with client services)
+
+crypto ikev2 enable client-services port
+
+SSL VPN
+
+webvpn followed by enable
+
+On FTD devices, an administrator can check for these features in Cisco Secure Firewall Management Center (FMC) under Devices > VPN > Remote Access, or in Cisco Secure Firewall Device Manager (FDM) under Device > Remote Access VPN. Cisco says FMC itself is not affected.
+
+How severe is CVE-2026-131524?
+
+Cisco says the flaw is a buffer-handling error in the VPN web server. Successful exploitation could crash the device, causing a denial of service (DoS) condition, or allow the attacker to execute arbitrary code as root, which could result in complete compromise of the device. Cisco scores the vulnerability 10.0 with the vector CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H, meaning it is reachable over the network, requires no privileges or user interaction, and is rated low complexity.
+
+Is CVE-2026-131524 being exploited in the wild?
+
+Yes. Cisco says its Product Security Incident Response Team (PSIRT) learned in November 2026 that attackers were exploiting the vulnerability.
+
+On December 16, CISA added CVE-2026-131524 to its Known Exploited Vulnerabilities (KEV) catalog.
+
+How widespread are the attacks exploiting CVE-2026-131524?
+
+As of December 17, Cisco's advisory and CISA's KEV entry do not say how many devices have been targeted or compromised.
+
+On December 16, Censys reported that it observed about 132,000 internet-facing Cisco Secure Firewall ASA and FTD hosts, and roughly 88,000 of them running the VPN web server. Censys can read the software release on fewer than 1% of devices, so it cannot estimate how many are patched. Censys advises investigating any device that ran a vulnerable release with SSL VPN or IKEv2 client services enabled as potentially compromised, even if it has since been patched.
+
+Which threat actors are exploiting CVE-2026-131524?
+
+As of December 17, no threat actor has been publicly attributed to the exploitation of CVE-2026-131524.
+
+Is there a proof-of-concept (PoC) available for this vulnerability?
+
+As of December 17, Tenable has not identified a public proof-of-concept (PoC) for CVE-2026-131524. If new information becomes available, we will update the blog.
+
+Are patches or mitigations available for CVE-2026-131524?
+
+Cisco has released software updates, and says there are no workarounds. According to Cisco, the vulnerability is fixed in the first fixed releases listed in its September 2026 hardening release advisory, which was first published on September 16, 2026.
+
+Cisco Secure Firewall ASA release
+
+First fixed release
+
+9.16 and earlier
+
+9.16.4.103
+
+9.18
+
+9.18.4.94
+
+9.20
+
+9.20.4.49
+
+9.22
+
+9.22.3.26
+
+9.23
+
+9.23.1.47
+
+9.24
+
+9.24.1.26
+
+Cisco Secure FTD release
+
+First fixed release
+
+7.0 and earlier
+
+7.0.10
+
+7.2
+
+7.2.12
+
+7.4
+
+7.4.8
+
+7.6
+
+7.6.6
+
+7.7
+
+7.7.13
+
+10.0
+
+10.0.2
+
+10.1
+
+10.1.0
+
+Are patches or mitigations available for the additional SSL VPN vulnerabilities?
+
+The September hardening builds do not include fixes for four SSL VPN vulnerabilities that Cisco also disclosed on December 16. Cisco says the Fixed Software section of that SSL VPN advisory gives the fullest list of fixed releases. Cisco says it is not aware of malicious use of those four vulnerabilities.
+
+CVE
+
+Description
+
+CVSSv3
+
+CVE-2026-131525
+
+Remote access SSL VPN authentication bypass
+
+7.4
+
+CVE-2026-131526
+
+Remote access SSL VPN login cancellation DoS
+
+6.8
+
+CVE-2026-131527
+
+Remote SSL VPN login hijack
+
+6.8
+
+CVE-2026-131529
+
+Invalid VPN username match
+
+5.3
+
+Cisco lists these releases as fixing both the VPN web server vulnerability and the four SSL VPN vulnerabilities.
+
+ASA software release
+
+First fixed release
+
+9.18 and earlier; 9.23
+
+Migrate to a fixed release
+
+9.20
+
+9.20.4.54
+
+9.22
+
+9.22.3.50
+
+9.24
+
+9.24.10.3
+
+FTD software release
+
+First fixed release
+
+7.2 and earlier; 7.7; 10.0
+
+Migrate to a fixed release
+
+7.4
+
+Hot fix: 7.4.12-HZ-3 or 7.4.13 (Jan 2027)
+
+7.6
+
+Hot fix: 7.6.10-ES-1 or 7.6.11 (Jan 2027)
+
+10.1
+
+Hot fix: 10.1.1-F-2 for Secure Firewall 200 Series platformsHot fix: 10.1.1-E-1 for all other platforms
+
+Was a fix available before CVE-2026-131524 was disclosed?
+
+Yes, according to Cisco. Cisco says the fix is in the first fixed releases listed in its September 16, 2026 hardening release advisory, which does not name CVE-2026-131524. Cisco says it learned in November 2026 that attackers were exploiting the vulnerability and disclosed it on December 16. Tenable has not confirmed when exploitation began.
+
+Are there indicators of compromise for CVE-2026-131524?
+
+Cisco’s advisory does not list any indicators of compromise (IoCs). We will update this blog if Cisco, CISA or other researchers publish them.
+
+Have Cisco ASA and FTD devices been targeted before?
+
+Yes. Cisco ASA and FTD software has been a repeated target for attackers, including in the VPN web server component.
+
+CVE
+
+Description
+
+Published
+
+Exploited
+
+CVE-2026-20349
+
+VPN denial of service
+
+Aug 2026
+
+Yes
+
+CVE-2026-76418
+
+Remote access SSL VPN denial of service
+
+Oct 2026
+
+Yes
+
+CVE-2025-20333
+
+VPN web server remote code execution
+
+Sep 2025
+
+Yes
+
+CVE-2025-20362
+
+VPN web server unauthorized access
+
+Sep 2025
+
+Yes
+
+Are Tenable products affected by this vulnerability?
+
+At this time, no Tenable products or services are affected by CVE-2026-131524. We will update customers and this blog if more information comes to light. As always, please visit here tenable.com/security to sign up for notifications for the latest security advisories on Tenable products.
+
+Has Tenable Research classified CVE-2026-131524 as part of Vulnerability Watch?
+
+Yes. CVE-2026-131524 has been classified as a “Vulnerability of Interest” as part of Vulnerability Watch.
+
+Has Tenable released any product coverage for CVE-2026-131524?
+
+A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-131524. This link will display all available plugins for these vulnerabilities, including upcoming plugins in our Plugins Pipeline.
+
+Get more information
+
+Cisco Security Advisory: Cisco Secure Firewall ASA and FTD Software VPN Web Server Remote Code Execution Vulnerability
+
+Cisco Security Advisory: Secure Firewall ASA, FTD and FMC Software Hardening Release: September 2026
+
+Cisco Security Advisory: Cisco Secure Firewall ASA and FTD Software SSL VPN Vulnerabilities
+
+CISA Known Exploited Vulnerabilities Catalog
+
+National Vulnerability Database - CVE-2026-131524
+
+Dec 16 Advisory: Cisco Secure Firewall ASA and FTD VPN Web Server Remote Code Execution [CVE-2026-131524]
+
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
+
+Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,6,full
+ac9a3b90b62b,ac9a3b90b62b,2026-12-17 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,Vulnerability Management; Threat Intelligence; Endpoint Security,Article,Pour one out for our incident response friends,https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/,"(Bleeping Computer) CISA: Ransomware gangs now exploiting VMware auth bypass flaw Tracked as CVE-2023-20867, this flaw was found in the vgauth module and can be exploited only...","Whooooweeeee! What a heck of a past 60 days. NemesIIS, am I right? Or was it PHP2Shell? Terminal2Shell? IIS2Bleed? I can’t keep them straight anymore, even the joke websites, and odds are most you can’t either. This is our new normal. The Known Exploited Vulnerability (KEV) database, published by CISA, tracks CVEs that have been weaponized and are doing damage. As of writing this, CISA's KEV catalog has reached 1,826 entries, and 342 of them were added in 2026. That's up roughly 40% (!!!) from 2025's 245 and it’s the biggest year since the catalog's 2022 launch backfill. And the year isn’t even over yet. My bet is we hit 360.
+
+The tempo and severity of our new world has forced me to conclude that there are two classes of consumers as it comes to patching and change management in IT: The Quick and the Dead. The game has changed, and businesses that don’t want to see themselves on a ransomware cartel site are going to be forced to adapt or see agentic offensive framework (AOF)-assisted spray-and-pray attacks ruin them.
+
+Business-critical systems that can’t go offline without cogent recovery and failover are real issues, and no one wants to eat the risk if a patch fails or causes instability. I get it. Consider the alternative: Your 30 day critical patching window is now short by about 29 days, 23 hours. In many ways this was always the case. We knew that patches are reversed, and the vulnerability is discovered and weaponized super fast. What’s changed is the speed and scale, and that’s all thanks to AI and the advent and adoption of AOFs. The amount of damage you can do at scale and in parallel is the new frontier for adversaries. Sucks, doesn’t it?
+
+If you want to hold your finger up in the air and test the winds of change, go look at the current market for retainers in incident response. They are booked up in a way never seen before across every shop and vendor. Many are not accepting new customers! The absolute volume here is stupendous and unprecedented, and I hate to say it, but this is our new normal.
+
+Speaking of new normal — let’s take a moment to give a shout out to our DFIR responders out there. Look after your mental health and look after each other. This is peak burnout territory, so make sure you’re working with your teams and leadership to rotate your work exposure and dosage. The superlative human Matt Linton, who runs DFIR for Mandiant/Google, published an outstanding survey measuring burnout. Matt is a volunteer firefighter, incident responder, and a very experienced IR professional. He understands trauma, burnout, and the high cost of this work to people. Read the blog post. We, as an industry, are running really hot for burnout, and he has the data to prove it.
+
+When this crisis is over, and it eventually must be, there will others hurt by this. Not just the victims, but the helpers. We must look after each other. It’s the only way we all make it.
+
+This is our last newsletter of 2026, so we’ll see you in the new year, friends!
+
+The one big thing
+
+Talos' latest podcast episode highlights the rapid escalation of agentic offensive frameworks (AOFs) like ARTEX and CyberStrikeAI. In recent Talos Incident Response engagements, guests Yuri Kramarz and Craig Jackson have seen these tools operate around the clock to scan networks, identify vulnerabilities, and harvest credentials at unprecedented speeds. By automating the discovery of basic security gaps, these frameworks allow threat actors to establish footholds and move laterally before human defenders even realize what hit them.
+
+Why do I care?
+
+These tools actively hunt for systems lacking endpoint detection and response (EDR) coverage, deliberately establishing footholds in your network's blind spots to evade detection. Furthermore, they completely upend traditional behavioral detection methodologies. Unlike human adversaries who rely on predictable habits and playbooks, AOFs exhibit erratic and illogical behaviors, like executing the same command a dozen times in a single second.
+
+So now what?
+
+Defenders need to get back to basics and make attackers waste their compute tokens on robust cyber hygiene. Start by drastically reducing your attack surface by auditing exposed IP spaces, shutting down forgotten legacy applications, and locking down credential management, including SSH keys. Ensure your EDR deployment is as close to 100 percent as possible and harden those connectors so AI tools cannot easily disable them. Finally, update your tabletop exercises to account for the human toll of fighting a 24/7 automated adversary and start integrating AI into your own defensive workflows.
+
+Listen to the Talos Takes episode for more intel from the defenders who are facing AOF incidents every day.
+
+Top security headlines of the week
+
+Multiple ransomware groups hit Microsoft NemesIIS vulnerability Microsoft shared threat intelligence about active exploitation of the vulnerability Friday. Ransomware groups quickly entered the fray and are targeting vulnerable servers at scale. (Cybersecurity Dive)
+
+AI-powered attack hijacked DEUTZ SerDia updates to push infostealer Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. (Bleeping Computer)
+
+CISA: Ransomware gangs now exploiting VMware auth bypass flaw Tracked as CVE-2023-20867, this flaw was found in the vgauth module and can be exploited only by attackers with ESXi root access. (Bleeping Computer)
+
+Akira ransomware disrupted, bulletproof hosting provider arrested On December 9, a 25-year-old Ukrainian national suspected of providing bulletproof hosting services to Akira and to other cybercrime groups was arrested in Romania, under an arrest warrant issued by Swiss authorities. (SecurityWeek)
+
+Researchers found that video games like Tetris can hinder AI cyber attacks Researchers at security company Tracebit identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks: old-school video games like Tetris, Space Invaders, and Frogger. (TechCrunch)
+
+Can’t get enough Talos?
+
+Bridging PR and cyber research with Blake Thompson Heuer What does it take to manage public relations for one of the world's most trusted threat intelligence teams? Blake shares his journey from journalism to the heart of the security industry, the challenges of translating technical info for media, and why trust is the most important currency in the digital age.
+
+Microsoft releases update to address CVE-2026-105519 Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS.
+
+CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026.
+
+Upcoming events where you can find Talos
+
+JSAC2027 (Jan. 19 – 22) Tokyo, Japan
+
+Insomni’hack (Feb. 1 – 5) Lausanne, Switzerland
+
+Cisco Live London (Feb. 8 – 12) London, U.K.
+
+Most prevalent malware files from Talos telemetry over the past week
+
+SHA256: 9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 MD5: 2915b3f8b703eb744fc54c81f4a9c67f Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 Example Filename: tweet_LandscapeThreat_md5_2915b3f8b703eb744fc54c81f4a9c67f.exe Detection Name: W32.9F1F11A708-100.SBX.TG**
+
+SHA256: d0f39bbf31e91e718f7aa5dd6faa7b346e79efe3fe430c0ac434bd715cb199b2 MD5: 76edd44575108623a4c445c03f8c8786 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=d0f39bbf31e91e718f7aa5dd6faa7b346e79efe3fe430c0ac434bd715cb199b2 Example Filename: tacticalrmm.exe Detection Name: W32.Attribute.29nb.1201
+
+SHA256: fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f MD5: 207d9d891ac756b2bfad88aba5682c65 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f Example Filename: AAct.exe Detection Name: W32.FED979F93B-95.SBX.TG**
+
+SHA256: 9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f MD5: 38de5b216c33833af710e88f7f64fc98 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f Example Filename: SECOH-QAD.exe Detection Name: W32.9896A6FCB9-95.SBX.TG
+
+SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: tweet_LandscapeThreat_md5_f1fe671bcefd4630e5ed8b87c9283534.xlsm.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG",first-party,1,full
+965c0210e1ee,965c0210e1ee,2026-12-17 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Compliance Management,Article,"From the Antarctic Peninsula, a call to global action",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html?source=rss,"The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong","Can’t forget the sixth sense.
+
+Yes! Obviously, we’re awed by the surroundings, the beauty, and the sheer remoteness of it all, and yet there is a heaviness and intensity to the delicate nature of the ecosystem. Even the slightest changes in temperature, ocean chemistry, or human activity can trigger major ripple effects across the continent and the rest of the planet. The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong. He has spent decades studying sea-level rise and the changing climate. And his research moves beyond data and science to action, working with governments and businesses around the world to enlighten leaders on the environmental impacts of a changing climate and just how urgent they really are.
+
+I’m sure the conversations are enlightening.
+
+The people are what really set this apart from most trips. Each day, we eat three meals together and interact with different people each time. Then we get into these little Zodiac boats to go ashore. We get into amazing conversations. Again, I feel very honored to be here.
+
+Speaking of everyone carrying forth with a mission after the expedition, five years ago, you founded Cisco’s Engineering Sustainability Office.
+
+Essentially, we wanted to give customers a way to transform their power distribution with Cisco's own IP and technology. So, first we set up a platform around energy measurement, energy telemetry, and energy-management metrics. We set five key energy metrics that have been standardized across Cisco's entire portfolio. That provides credibility and trust in data backed by regulation and compliance. So that gave us the foundation. Now we're in the process of creating new solutions to help solve problems that the whole world is looking at right now, around more efficient, safe, and cheaper power distribution.
+
+That dovetails into Fault Managed Power (FMP), which you are spearheading, and a wider initiative — and film — called A Better Way.
+
+Yes, we’ll be talking about this in a documentary we are producing. And FMP is one of the innovation heroes of the story. Our engineering team continued to build on Cisco's portfolio of Power over Ethernet (PoE) with Fault managed Power (FMP), which is touch-safe power. This eliminates the need for multiple AC/DC conversions and distributed UPS (uninterruptible power supply) systems. We've been partnering with Panduit to offer FMP switches while we continue to work on industry standards and regulations. FMP has the potential to provide business benefits like enhanced efficiency, reduced material use, and simplified installation. Reducing energy usage in buildings, campuses, and data centers could have long-reaching impact.
+
+So, what started as essentially a smart-building solution is expanding to data centers, which are somewhat controversial at the moment.
+
+We know there are concerns and challenges. What we are focusing on are the innovations to help address those challenges. And that is the purpose of filming a documentary that brings awareness of the data and science to understand Antarctica’s critical importance to the regulation of our planet — and an opportunity to highlight specific solutions that represent a better way of doing things. If we can take those better ways and share them across different industries, across different geographies, we can help enable the adoption of smaller, more distributed data centers that are net neutral or regenerative in nature.
+
+Getting the word out is not always easy.
+
+It feels like we are building at breakneck speed these days, but the problem is we're not able to scale new innovations and solutions fast enough. And there is an awareness problem; people don’t always know that there is a better way. A better way to design, build and operate, whether that is a building retrofit or an entirely new data center that uses energy more efficiently without water, for example. It’s possible.
+
+As you say, this has been a life-changing, inspiring trip. But quite sobering. What gives you hope?
+
+What gives me hope? It’s seeing how big enterprises like NTT DATA and Cisco are rolling up their sleeves to act, invest, and execute against ambitious goals. It’s seeing how small start-ups, scientists, academia, and just well-intended individuals know that by acting together, we can not only create ripples, but waves of change. When I think about Cisco and the work we do with investments, circular design in our products, as well as our end-to-end portfolio to drive greater energy management and efficiency, I’m hopeful. And I look forward to continue working with my colleagues and other stakeholders to innovate a better way forward that is safer, more secure, and less impactful on the planet.
+
+I’m stating the obvious, but it’s going to take a team effort.
+
+We can build a better future, but only if we all work together to address complex challenges. One of the personal themes I took away from my experience is simply, “Leave comfort, choose courage.” In other words, leave the comfort of the status quo. And choose the courage to move forward to be better, do better, and find a better way.
+
+Learn more about how Cisco has evolved its sustainability strategy:
+
+Building the infrastructure for a digital society: An update on our sustainability strategy
+
+See how AI infrastructure is shaping our world",first-party,1,full
 2a617b6ef7f6,2a617b6ef7f6,2026-12-17 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,What Do ASIC Engineers Do at Cisco?,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/what-do-asic-engineers-do-at-cisco.html?source=rss,I help make sure the design passes the right criteria before the final package is sent to the foundry,"Natalie Kelly, Talent Marketing Manager.
 
 As AI changes what customers need from their networks, Cisco engineers are solving problems that reach across the company: How do we move more data while using less power? How do we build networks that can adapt as AI changes customer needs? And how do we make the pieces, from silicon to software, work better together?
@@ -54,43 +457,6 @@ Building a Global Tech Career at Home in Costa Rica
 The Ripple Effect: How Mentorship Transforms Lives
 
 Why I Sleep Out for Covenant House",first-party,1,full
-965c0210e1ee,965c0210e1ee,2026-12-17 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Compliance Management,Article,"From the Antarctic Peninsula, a call to global action",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html?source=rss,"The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong","Can’t forget the sixth sense.
-
-Yes! Obviously, we’re awed by the surroundings, the beauty, and the sheer remoteness of it all, and yet there is a heaviness and intensity to the delicate nature of the ecosystem. Even the slightest changes in temperature, ocean chemistry, or human activity can trigger major ripple effects across the continent and the rest of the planet. The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong. He has spent decades studying sea-level rise and the changing climate. And his research moves beyond data and science to action, working with governments and businesses around the world to enlighten leaders on the environmental impacts of a changing climate and just how urgent they really are.
-
-I’m sure the conversations are enlightening.
-
-The people are what really set this apart from most trips. Each day, we eat three meals together and interact with different people each time. Then we get into these little Zodiac boats to go ashore. We get into amazing conversations. Again, I feel very honored to be here.
-
-Speaking of everyone carrying forth with a mission after the expedition, five years ago, you founded Cisco’s Engineering Sustainability Office.
-
-Essentially, we wanted to give customers a way to transform their power distribution with Cisco's own IP and technology. So, first we set up a platform around energy measurement, energy telemetry, and energy-management metrics. We set five key energy metrics that have been standardized across Cisco's entire portfolio. That provides credibility and trust in data backed by regulation and compliance. So that gave us the foundation. Now we're in the process of creating new solutions to help solve problems that the whole world is looking at right now, around more efficient, safe, and cheaper power distribution.
-
-That dovetails into Fault Managed Power (FMP), which you are spearheading, and a wider initiative — and film — called A Better Way.
-
-Yes, we’ll be talking about this in a documentary we are producing. And FMP is one of the innovation heroes of the story. Our engineering team continued to build on Cisco's portfolio of Power over Ethernet (PoE) with Fault managed Power (FMP), which is touch-safe power. This eliminates the need for multiple AC/DC conversions and distributed UPS (uninterruptible power supply) systems. We've been partnering with Panduit to offer FMP switches while we continue to work on industry standards and regulations. FMP has the potential to provide business benefits like enhanced efficiency, reduced material use, and simplified installation. Reducing energy usage in buildings, campuses, and data centers could have long-reaching impact.
-
-So, what started as essentially a smart-building solution is expanding to data centers, which are somewhat controversial at the moment.
-
-We know there are concerns and challenges. What we are focusing on are the innovations to help address those challenges. And that is the purpose of filming a documentary that brings awareness of the data and science to understand Antarctica’s critical importance to the regulation of our planet — and an opportunity to highlight specific solutions that represent a better way of doing things. If we can take those better ways and share them across different industries, across different geographies, we can help enable the adoption of smaller, more distributed data centers that are net neutral or regenerative in nature.
-
-Getting the word out is not always easy.
-
-It feels like we are building at breakneck speed these days, but the problem is we're not able to scale new innovations and solutions fast enough. And there is an awareness problem; people don’t always know that there is a better way. A better way to design, build and operate, whether that is a building retrofit or an entirely new data center that uses energy more efficiently without water, for example. It’s possible.
-
-As you say, this has been a life-changing, inspiring trip. But quite sobering. What gives you hope?
-
-What gives me hope? It’s seeing how big enterprises like NTT DATA and Cisco are rolling up their sleeves to act, invest, and execute against ambitious goals. It’s seeing how small start-ups, scientists, academia, and just well-intended individuals know that by acting together, we can not only create ripples, but waves of change. When I think about Cisco and the work we do with investments, circular design in our products, as well as our end-to-end portfolio to drive greater energy management and efficiency, I’m hopeful. And I look forward to continue working with my colleagues and other stakeholders to innovate a better way forward that is safer, more secure, and less impactful on the planet.
-
-I’m stating the obvious, but it’s going to take a team effort.
-
-We can build a better future, but only if we all work together to address complex challenges. One of the personal themes I took away from my experience is simply, “Leave comfort, choose courage.” In other words, leave the comfort of the status quo. And choose the courage to move forward to be better, do better, and find a better way.
-
-Learn more about how Cisco has evolved its sustainability strategy:
-
-Building the infrastructure for a digital society: An update on our sustainability strategy
-
-See how AI infrastructure is shaping our world",first-party,1,full
 c69f8a178a6a,c69f8a178a6a,2026-12-16 11:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,Threat Intelligence,Article,Bridging PR and cyber research with Blake Thompson Heuer,https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/,What does it take to manage public relations for one of the world's most trusted threat intelligence teams,"What does it take to manage public relations for one of the world's most trusted threat intelligence teams? In this episode of Humans of Talos, Blake Thompson Heuer shares his journey from journalism to the heart of the security industry, the challenges of translating technical info for non-practitioners, and why trust is the most important currency in the digital age.Whether you're a researcher looking to amplify your work or a PR pro aiming to better support your technical team, this episode gives practical advice on how to build a stronger, more effective partnership to help keep the internet safe.
 
 Amy Ciminnisi: Let's get started by learning a bit about your career trajectory. How did you get to where you are now? Cybersecurity PR is pretty niche.
@@ -223,6 +589,7 @@ Yeah. And I I do want to acknowledge that it's really easy, especially in these 
 Yuri Kramarz 30:43
 
 Well, it's it's only you having doom and gloom. Well, we'll we'll see, you know. I uh I'm I've been long enough in the industry to see that there's a doom and gloom at December every year. So let's say that this December finishes and then into the next December there might be not as much doom and gloom. But you know, the good news is that that the defense side also works, right? You start seeing AI incorporated into products, you start seeing uh kind of AI agents helping to drive some of the security defense and whatnot. I would suggest that you know get on top of that the kind of AI technology. It's here to stay. Uh, you know, we're gonna get to the point where I think lots of folks will be doing uh, you know, rather than firing up five dashboards, you're just gonna go and ask your agents, hey, listen, give me a summary or hold the alerts in the last 24 hours, triage them and tell me which ones are important to look at the manually. Uh and and you know, that kind of prompting. So if you have another chance to catch up with AI, I would say now is a good time to do so. Uh and kind of do so in a way that aligns with with whatever you're doing. So if you're a network admin, you know, let's let's try to learn a [truncated for CSV - full text is in the JSON export]",press,1,full
+888ce3ff00f6,888ce3ff00f6,2026-12-14 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,"Talking digital resilience, scaling AI, and the power of One Cisco with Oliver Tuszik",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/talking-digital-resilience-scaling-ai-and-the-power-of-one-cisco-with-oliver-tuszik.html?source=rss,"From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how...","In this episode, host AB sits down with Cisco’s Chief Sales Officer, Oliver Tuszik, to discuss the evolving landscape of enterprise technology. From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how Cisco is helping customers navigate complexity. They also explore the move toward unified platforms, the role of AgenticOps, and how the ""One Cisco"" strategy is empowering teams to deliver greater value to customers.",first-party,1,full
 d0f5974819b8,d0f5974819b8,2026-12-14 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,Conversations with Cisco leaders,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/conversations-with-cisco.html?source=rss,"Media Executive Media Desk Conversations with Cisco When AI moves faster than people can, staying in control is decided in the infrastructure","KBI.Media Executive Media Desk
 
 Conversations with Cisco
@@ -238,7 +605,6 @@ WhereCisco Live Melbourne
 When9 to 12 November 2026
 
 WhatTrust, resilience, and security in the AI era",first-party,1,full
-888ce3ff00f6,888ce3ff00f6,2026-12-14 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,"Talking digital resilience, scaling AI, and the power of One Cisco with Oliver Tuszik",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/talking-digital-resilience-scaling-ai-and-the-power-of-one-cisco-with-oliver-tuszik.html?source=rss,"From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how...","In this episode, host AB sits down with Cisco’s Chief Sales Officer, Oliver Tuszik, to discuss the evolving landscape of enterprise technology. From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how Cisco is helping customers navigate complexity. They also explore the move toward unified platforms, the role of AgenticOps, and how the ""One Cisco"" strategy is empowering teams to deliver greater value to customers.",first-party,1,full
 5cc4ef37c4c6,747ae08aa600,2026-12-11 01:30 UTC,Vulnerabilities & Patching,Cisco Security,Talos Intelligence,Vulnerability Management,Article,Microsoft Releases Update to Address CVE-2026-105519,https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/,This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately,"Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS. This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately. It has also been added to the CISA Known Exploited Vulnerabilities (KEV) list.
 
 Details
@@ -1208,7 +1574,6 @@ Figure 24. PublishingTools exploit function.
 Stage 4: Applying intelligence from the SD package (arcgis_phase4.py)
 
 The fourth Python script shows that the threat ac [truncated for CSV - full text is in the JSON export]",first-party,1,full
-6626562aa42d,6626562aa42d,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco agrees with F.A.A.'s conclusion on groundstop,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-agrees-with-f-a-a-conclusion-on-groundstop.html?source=rss,,,first-party,1,none
 0eb0ac2e7688,0eb0ac2e7688,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,"An AI super-agent for 90,000 employees? Cisco’s doing it.",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/an-ai-super-agent-for-90-000-employees-cisco-doing-it.html?source=rss,"“The launch of MyAgent represents a monumental shift in how Cisco operates,” said Jeetu Patel, Cisco’s president and chief product officer","Back in June, the Cisco Newsroom reported on the company’s progress in adopting AI, particularly with Circuit, its internal chatbot.
 
 That now feels like a long-ago, bygone era.
@@ -1262,6 +1627,7 @@ From there, everything changed.
 Greg Sylvester, vice president for enterprise AI platforms and infrastructure at Cisco, outlined just a few ways employees are leaning into that active experience. And he predicts bigger gains to come.
 
 “People have been using MyAgent to prepare for meetings, organize priorities, draft follow-ups, create content, as well as repeat common workflows. These are practical productivity gains, but they also point to something bigger: a whole new way of working. Once employees give MyAgent context and teach it how they work, it supports them in all new ways.”",first-party,1,full
+6626562aa42d,6626562aa42d,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco agrees with F.A.A.'s conclusion on groundstop,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-agrees-with-f-a-a-conclusion-on-groundstop.html?source=rss,,,first-party,1,none
 df904d3de667,df904d3de667,2026-12-01 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,"Washington, D.C.’s Capital One Arena Scores With Fans, Assisted by New Technology",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/washington-d-c-capital-one-arena-scores-with-fans-assisted-by-new-technology.html?source=rss,"The data will also be used to track trends and allow the arena to surprise fans with special offers based on foot traffic and available inventory; for example, Myers mentioned...","Sports and Music Fans Appreciate a Frictionless Retail Experience
 
 Retail is an essential component of any event at Capital One Arena. Whether it’s scanning a digital ticket for entry to the venue, purchasing concessions to enjoy during a game or nabbing a concert T-shirt to memorialize a night with your favorite musician, it all demands modern technology to reduce friction and optimize the customer experience.
@@ -2287,36 +2653,3 @@ Thank you, Amy.
 Amy Ciminnisi 33:11
 
 Listeners, thanks for tuning in. I will put both of Chetan's blogs in the show notes below. We will have a brand new episode for you in another two weeks. In the meantime, you can check out Beers with Talos or subscribe to our Threat Source newsletter, which comes out every Thursday. And until then, stay safe out there.",press,1,full
-3c8bfbaead9f,a3d815e35bcf,2026-11-18 01:53 UTC,Vulnerabilities & Patching,Cisco Security,Talos Intelligence,Vulnerability Management,Article,CVE-2026-114938: Critical vulnerability in OpenJDK Java,https://blog.talosintelligence.com/java4shell/,"This vulnerability does require a specific subset of processors that support AVX-512 VBMI; these include commonly deployed processors from both Intel and AMD, resulting in a...","Cisco Talos is tracking the disclosure of a critical vulnerability in OpenJDK Java (CVE-2026-114938), dubbed “Java4Shell,” with a CVSS 4.0 score of 9.2 that may lead to unauthenticated remote code execution (RCE). This vulnerability can be triggered by sending a malformed Base64 input to affected JVMs, which can result in RCE.
-
-Details
-
-This vulnerability affects OpenJDK Java versions 17.0.6 and later running on x86-64 CPUs with AVX-512 VBMI (Vector Byte Manipulation Instructions) support enabled. These vulnerabilities have already been tested against a suite of Java applications with success, but the attack surface is likely much larger as additional targets are tested and confirmed.
-
-This vulnerability does require a specific subset of processors that support AVX-512 VBMI; these include commonly deployed processors from both Intel and AMD, resulting in a large potential attack surface of vulnerable systems, including both on-premise and cloud environments.
-
-Cisco Talos would like to thank Calif.io for sharing the details of the vulnerability in advance of public disclosure.
-
-Observed exploitation
-
-Talos has not observed in-the-wild exploitation of this vulnerability yet. However, we anticipate probing attempts may pick up soon after public disclosure. Talos will continue to monitor for exploitation attempts and will provide updates accordingly.
-
-Recommendations and guidance
-
-Talos recommends applying the software update for this vulnerability. If immediate patching is not possible, other mitigations can be implemented in the interim. The primary mitigation is starting the JVM with AVX-512 support disabled. This can be done by starting the application with “=XX:UseAVX=2”. Note that this is only applicable for x86-64 systems, as ARM-based processors will not recognize the command, likely resulting in failure to start.
-
-Cisco is following its well-established process to evaluate its products and will provide updates shortly. Customers should reach out to their sales teams with specific questions
-
-Coverage
-
-SNORT® SIDs covering this vulnerability for subscribers:
-
-Snort2: 1:67502 - 1:67513
-
-Snort3: 1:301754, 1:67502 - 1:67513
-
-Free community rules are live through our Community Ruleset.
-
-These rules detect malformed base64 data in specific HTTP request fields associated with the vulnerability. This vulnerability is implementation specific. Talos made every effort to identify as many common vulnerable applications as possible and cover potential attack vectors in those applications.
-
-Splunk customers can refer to Splunk’s ES Content Updates (ESCU) pre-packaged security content for detections against high-profile vulnerabilities. Existing detections from Splunk cover suspicious indicators such as heavily encoded content, and post-exploitation scenarios such as arbitrary command execution or processes and web or application servers spawning shells.",first-party,37,full
