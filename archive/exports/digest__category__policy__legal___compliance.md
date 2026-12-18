@@ -1,8 +1,28 @@
-# CI Overwatch digest: 2026-12-18 20:28 PHT
+# CI Overwatch digest: 2026-12-19 02:47 PHT
 83 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
 ## Policy, Legal & Compliance (83)
+### [Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop](https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773)
+2026-12-18 · The Register Security
+Evidence: press · single source · full text
+
+> Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000
+
+Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.” Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000. Despite working in the same role as Casselle, Brown appears to have played a supporting role in this alleged operation. As described in the affidavit [PDF], Brown allegedly took instructions from Casselle, including sending out key forms to customers he or others had recruited and initiating security clearance applications on their behalf. Officials said they have identified at least 20 people suspected of working for him as “money bundlers,” although only three were charged this week, all of whom were US government contractors. Mohammad Usman Pirzada, 28, is a US citizen born in Pakistan who worked as a US Army contractor and had held Top Secret clearance since February 2025. Kwame Korankye Tsiboe, 29, is a US citizen born in Ghana who held Secret clearance as a US Air Force contractor. US citizen Monty Terraze Capri Fenner, 31, held Top Secret/Sensitive Compartmented Information (TS/SCI) clearance as a contractor with the National Geospatial-Intelligence Agency (NGA). Prosecutors claim all three worked as recruiters in Casselle’s scheme, taking a cut of the sales before sending the rest to Casselle. Of the three, only Fenner’s alleged receipts from buyers were disclosed, with prosecutors estimating that he took in at least $260,000. According to the affidavit, the scheme ran from at least May 2024 through September 2026 and involved selling security clearance sponsorships at varying prices. The sponsorships on offer included Secret and Top Secret clearances, the latter also available with SCI access. While the Justice Department said buyers paid up to $3,000, its own court filings detail payments of as much as $3,500. A strong social media presence Much of the evidence in the affidavit related to Fenner, who was far from shy when it came to his role as a recruiter, acting somewhat like a social media influencer to attract buyers. Fenner allegedly made various social media posts advertising his offerings, with varying degrees of opacity, mentioning the need to get clearances as well as technical certifications in order to have the best chance of securing “govtech” roles. One post shared in the court documents appeared to show a chat with a happy customer, which Fenner captioned with the words “money well spent.” In another, he boasted about his “$29,556.26 total net income this month in Gov Tech.” He also encouraged viewers to book a call with him via a link in his profile’s bio. However, social media wasn’t the only recruitment tool that the alleged schemers used. One buyer told investigators their hairdresser had referred them to Casselle, while another said they obtained his contact details from an acquaintance at the gym. The investigation began after the Justice Department’s Corporate Whistleblower Awards Program received a tip alleging that Casselle had offered to help someone obtain a security clearance in exchange for money. Court documents included images of SMS and iMessage exchanges obtained during the investigation, showing buyers discussing payments of varying amounts. Investigators identified nearly 60 buyers who paid Casselle directly. Messages and financial records revealed payments made using Apple Pay, Cash App, Navy Federal Credit Union transfers, and Zelle, with some buyers revealing the reason for their payments in the transaction references. One buyer set their reference as “Secret Clearance [their name],” while another set theirs as “for clear TS and SCI.” Investigators identified around 16,000 iMessages and records of approximately 450 calls between Casselle and Fenner, as well as some 5,149 iMessages between Casselle and Brown. In total, investigators identified more than 1,000 individuals allegedly processed for security clearances through the scheme, around 240 of whom were using those clearances in government or contracting jobs, including approximately 180 working for the Department of Defense. Other affected federal agencies include the Department of Justice, the Department of the Interior, the Treasury, the Food and Drug Administration, the Social Security Administration, and the Federal Reserve Board. The Justice Department’s press release ended with a message to anyone who paid for access to a security clearance to self-report to the FBI by January 17, 2027, if they want to be considered for a non-prosecution agreement. “These defendants put a price tag on access to America’s most sensitive, closely held, and classified information,” said US Attorney Jeanine Pirro. “When trusted insiders conspire with outsiders to offer pay-to-play access to America’s national-security clearance system, criminals profit while our national security pays the price. Security clearances are meant to be earned through trust and vetting, not sold to the highest bidder. The charges brought today by my Office and our law enforcement partners should send a message nationwide and beyond: America’s security is not for sale.” ®
+
+### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
+2026-12-18 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs](https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/)
+2026-12-18 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> Reuters and David Shepardson report: AT&T on Thursday agreed to a $59 million settlement with 43 state attorneys general to resolve allegations the telecom firm failed to...
+
+Reuters and David Shepardson report: AT&T on Thursday agreed to a $59 million settlement with 43 state attorneys general to resolve allegations the telecom firm failed to protect its customers’ personal information from two major data breaches. The states — led by Illinois, Maryland, New York and Texas — said the breaches exposed tens of...
+
 ### [North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI](https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/)
 2026-12-18 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -550,14 +570,6 @@ LCP: National Assembly approves the cybersecurity bill
 Disclaimer: This article is based on publicly available parliamentary records and media reports as of December 16, 2026, and is provided for informational purposes only. It does not constitute legal or compliance advice. The law has yet to be promulgated, and its final scope and obligations will depend on the published text and any implementing decrees. Organizations should refer to the official texts and seek qualified legal counsel to determine how the requirements apply to them.
 
 The post France Widens Cybersecurity Rules to More Than 15,000 Organizations as Resilience Bill Clears Parliament appeared first on Cyble.
-
-### [EU and UK issue fresh cyber sanctions](https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/)
-2026-12-16 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> Catalin Cimpanu reports: The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty...
-
-Catalin Cimpanu reports: The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty serious consequences this year. The UK sanctioned FSB Center 16, a notorious cyberintelligence arm of the Russian Federal Security Service. UK officials said FSB cyber units hacked “a target...
 
 ### [Privacy Is Hard. NIST Updates Framework to Make It Easier](https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help)
 2026-12-16 · Dark Reading · Microsoft Security
@@ -1899,68 +1911,6 @@ These updates reflect the growing capabilities of agentic AI and the need for st
 
 Learn more through the Careful adoption of agentic AI services publication.
 
-### [Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday](https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday)
-2026-12-10 · Malwarebytes Labs · Anthropic
-Evidence: first-party · single source · full text
-
-> The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that...
-
-.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496732_2aff5e-54 > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496732_2aff5e-54{position:relative;}@media all and (max-width: 1024px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column496732_2aff5e-54 > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-Anthropic has banned using Claude to find new ways to break encryption
-
-Microsoft wants government testing of the most advanced AI models
-
-Watch for fake alerts claiming your bank’s encryption is broken
-
-Two technology giants in the AI industry both tried to avert an AI doomsday scenario this week.
-
-Anthropic changed its rules to stop people using Claude to find new ways to break widely used encryption. Microsoft called for governments to step in with stronger regulations on frontier AI.
-
-Claude gets a new rule
-
-Anthropic updated its usage policy to stop people using Claude to develop new or improved ways to break widely used cryptography. The safeguards cover attempts to break cryptographic algorithms or secure communication protocols, which will soon be classified as “cryptanalysis” queries.
-
-The safeguards, now live on the company’s Claude Opus 5.5, Fable 5.2, and Mythos 5.2 models, aren’t supposed to stop people from adding encryption to apps or finding bugs in cryptography code, said Anthropic. Instead, they’re designed to stop people from developing methods that could break the underlying encryption systems themselves.
-
-Anthropic acknowledged that deciding which mathematics research to block won’t be straightforward. The new controls might also block legitimate queries in areas such as cryptography design and number theory, it said.
-
-The announcement came days after Anthropic and its rival OpenAI briefed the US government on weaknesses their unreleased models had found in some of the cryptography that protects the internet. The New York Times reported that the discoveries focused on one form of elliptic curve cryptography, and didn’t mean that the AI models had cracked encryption entirely. However, the concern is that the findings could make attacks on that particular system easier.
-
-The NSA said the findings, alongside existing concerns about quantum computing, posed a significant threat, but a joint statement with the White House and CISA said the recent AI advances did not present “an immediate and widespread threat to that cryptography.” However, it did encourage organizations to move to post-quantum cryptography, which is designed to withstand attacks from future quantum computers. Anthropic has also explored whether AI could chip away at that kind of encryption too.
-
-So much of what you do online, from signing in to your bank account to spending bitcoin, depends on cryptography. Encryption keeps your connection to your bank private, while digital signatures prove you’re authorized to spend your bitcoin. If someone found a flaw in the math behind a widely used system, they could read private data or forge transactions across services that depend on it.
-
-We saw the psychological effect of this in the wake of the government briefing when bitcoin dropped 22% in five days. Stocks in cryptocurrency-linked companies also fell significantly.
-
-The stakes extend to physical infrastructure, too. Water plants and electrical grids rely on cryptography to secure their communications. Experts have long warned that quantum computing will likely threaten some of today’s cryptography. The recent findings have raised concerns that AI could bring that threat forward.
-
-Microsoft wants a law
-
-The threat to encryption is just one risk presented by modern AI that Microsoft identified in a white paper entitled AI Safety Can’t Wait. The company warned that AI is moving more quickly than our ability to keep the public safe, calling for more controls to redress the balance and avert disaster. Other threats include the use of AI to carry out cyberattacks, AI agents going rogue, and the misuse of AI in sensitive areas such as biological research.
-
-The white paper called for mandatory government testing of the most advanced frontier models before they’re released, along with the legal power to halt or delay a release if a model is deemed too dangerous. In a separate blog post, Microsoft called on Congress to pass bipartisan AI safety legislation in the first half of 2027.
-
-The proposed law would put legal limits on the development and use of the most dangerous AI capabilities, impose government evaluations on advanced frontier models, and require cloud service providers to know which customers are accessing their AI models. Microsoft also called for better ways to respond to AI incidents and closer international cooperation on AI safety.
-
-What does this mean for you?
-
-Your bank accounts, messages, and passwords are likely at no more risk today than they were before the government briefing. But the findings are a wake up call about how quickly AI could help people find weaknesses in the encryption we rely on.
-
-Keep your software up to date. Install updates for your operating system, browser, and other apps so you get the latest security fixes.
-
-Protect your accounts. Use passkeys where available. For accounts that use passwords, choose a strong, unique password and turn on multifactor authentication.
-
-Watch for fake encryption alerts. If a message urges you to buy a “quantum-safe” product or click a link to protect your bank account from AI, skip the link. Open your banking app or call the number on the back of your card. Malwarebytes Scam Guard can help you check messages for signs of a scam.
-
-Something feel off? Check it before you click.
-
-Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
-
-Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android.
-
 ### [CMMC Change Control: Block Attacks Without Delay | Huntress](https://www.huntress.com/blog/cmmc-change-control)
 2026-12-09 · Huntress Blog · Huntress
 Evidence: first-party · single source · full text
@@ -3246,10 +3196,6 @@ This publication includes forward-looking statements, including, but not limited
 You are cautioned not to place undue reliance on these forward-looking statements. Any future products, functionality and services may be abandoned or delayed, and as such, you should make decisions to purchase products and services based on features that are currently available.
 
 Any forward-looking statements made in this publication are based on our beliefs and assumptions that we believe to be reasonable as of the date hereof. You should not rely upon forward-looking statements as predictions of future events. Except to the extent required by law, we undertake no obligation to update these forward-looking statements to reflect new information or future events.
-
-### [UK to Ban Ransom Payments & Mandate Incident Reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)
-2026-12-03 · Dark Reading
-Evidence: press · single source · no text
 
 ### [How to Understand the NSA’s and Big Tech’s AI Encryption Warnings](https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/)
 2026-12-03 · Wired Security

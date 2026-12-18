@@ -1,4 +1,34 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+6212d72aa354,6212d72aa354,2026-12-18 18:38 UTC,Vulnerabilities & Patching,Barracuda,Dark Reading,Network Security,Article,"Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack,,,press,1,none
+45c8d96db775,6e8ad4708da8,2026-12-18 13:02 UTC,Vulnerabilities & Patching,Barracuda,Help Net Security,Vulnerability Management,Article,"Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/,"Patching won’t remove what attackers left behind “Applying the patch prevents further exploitation of this vulnerability, but it does not remove files or configuration changes...","A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices’ own log files has been exploited in the wild, Barracuda confirmed in a security advisory.
+
+The fix for the flaw, which has a CVSS score of 9.2, arrived on Wednesday. The company has “identified exploitation activity affecting a limited number of ESG appliances,” but did not say how many customers were compromised or who might be behind the attacks.
+
+“A component of the ESG web interface does not enforce authentication and handles data from the appliance’s own log files without the proper safeguards. An attacker who can reach the web interface can place crafted content into those logs and then trigger the vulnerable component, causing the appliance to execute arbitrary commands,” the company wrote.
+
+Admins who installed the ESG updates from early November should not assume they are protected, since those patches do not address this flaw.
+
+Mandiant, which reported the vulnerability, traced it to a web endpoint that processes mail logs and does not neutralize special characters in logged mail metadata.
+
+“An unauthenticated attacker can execute operating-system commands as the ESG web worker,” the security firm noted in its disclosure, adding that the privileges installed on the appliance may let an attacker escalate to root.
+
+No patch for older firmware
+
+Patch BNSF-40690 is available for firmware 9.2.x, 9.3.x and 9.4.x. Barracuda pushed it to devices with auto-patching turned on, and other customers will have to install it manually. There will be no patch for 9.1.x and older versions, so those customers must upgrade to firmware 9.4.0.033.
+
+“No other Barracuda products are known to be affected by this vulnerability,” the company stated.
+
+Admins should limit access to the ESG web interface to trusted networks, the vendor advises. Appliances that can’t be reached from the internet are less exposed, though Barracuda stresses that this does not solve the problem.
+
+Patching won’t remove what attackers left behind
+
+“Applying the patch prevents further exploitation of this vulnerability, but it does not remove files or configuration changes an attacker may already have made on an appliance,” Barracuda cautioned. The company is reaching out to customers whose appliances show signs of compromise.
+
+“Customers who observe unexpected files, unexpected scheduled tasks, or unexplained gaps in appliance logs, or who believe their appliance may have been compromised, should contact Barracuda Support immediately,” it urged.
+
+On Thursday, CISA added the flaw to its Known Exploited Vulnerabilities catalog and gave federal civilian agencies three days to patch it.
+
+“Do not wait for CISA’s due date,” security firm Rescana warned. “Where the patch is not already applied, copy each appliance’s logs to a separate system before you patch it,” the company advised. “Do not let that step delay the patch.”",press,3,full
 7ae92980eef3,6e8ad4708da8,2026-12-18 06:24 UTC,Vulnerabilities & Patching,Barracuda,Bleeping Computer,Vulnerability Management; Email and Collaboration Security; Threat Intelligence; Endpoint Security,Article,New Barracuda ESG vulnerability exploited in zero-day attacks,https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/,Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks,"Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.
 
 Tracked as CVE-2026-151754, the flaw was reported by Mandiant and allows unprivileged threat actors to inject operating-system commands as the ESG web worker in low-complexity attacks targeting a mail log-related web endpoint that lacks authentication.
@@ -77,9 +107,7 @@ F5 warns of BIG-IP APM, AI security zero-days exploited in attacks
 
 Cisco warns of new Secure Email Gateway zero-day exploited in attacks
 
-CISA orders feds to mitigate exploited Exchange zero-day by Thursday",press,2,full
-c014954a0f42,6e8ad4708da8,2026-12-18 10:17 UTC,Vulnerabilities & Patching,Barracuda,Google News: SonicWall,Vulnerability Management,Article,"Barracuda ESG CVE-2026-151754 exploited, fix BNSF-40690",https://news.google.com/rss/articles/CBMipgFBVV95cUxQUGhFRU9yby1jR3hZZlVpWkltU0xuZ0U4WHNOTUwtMkxIVF9wV3ZlSXBaaHNzQTFVQ3lsYkY5OWh2NVpPWFVBUzY0dE15alUyWEZzd2hUY1FoekNET0JsU0pGMk04Ry1kd2s3dVlMenJGM1JwT1pYdzVmMTJGLWs4ZE5XRTN3ZnlmSUU4T1VRVm10alpIOU9kcExDZDh0T1FSVFY3VnB3?oc=5,,,aggregator,2,none
-13f539aacf9a,6e8ad4708da8,2026-12-18 10:17 UTC,Vulnerabilities & Patching,Barracuda,Google News: SonicWall,Vulnerability Management,Article,"Barracuda ESG CVE-2026-151754 exploited, patch BNSF-40690",https://news.google.com/rss/articles/CBMitgFBVV95cUxQUGpUMU5LLXJvRGVYZWkxc3FoenZCR2t2QjZJVWRSc2U1NmR5T1IyOENwZnpNa3VfS29mNXNNUGdoWmZiaUNtUHM4WjdVSnE1TF80aVZXNFpKcnhBQ0FRN2lRazZadXhDUzdRNktGbWpuMEJrM2pDXzdHQ2s4YkJIb2k1YXVScGhLZ2ctWjdSZUFuU0hQRmh0enhPUEZZNlFfSWNMbE16WWZId2tMSDE5cm5pRkhCZw?oc=5,,,aggregator,2,none
+CISA orders feds to mitigate exploited Exchange zero-day by Thursday",press,3,full
 4e1988227988,4e1988227988,2026-12-18 09:12 UTC,Vulnerabilities & Patching,Barracuda,SecurityWeek,Vulnerability Management; Threat Intelligence; Email and Collaboration Security,Article,Barracuda Warns of Third Exploited ESG Vulnerability Since November,https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/,Barracuda on Wednesday disclosed a critical vulnerability that threat actors have exploited to compromise its Email Security Gateway (ESG) appliances,"Barracuda on Wednesday disclosed a critical vulnerability that threat actors have exploited to compromise its Email Security Gateway (ESG) appliances.
 
 The flaw, tracked as CVE-2026-151754 with a CVSS score of 9.2, is described as a command injection issue that can be exploited remotely without authentication.

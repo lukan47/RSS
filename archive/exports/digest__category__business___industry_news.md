@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-18 20:28 PHT
-62 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-19 02:47 PHT
+64 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (62)
+## Business & Industry News (64)
 ### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
 2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -229,10 +229,6 @@ Sekar emphasized that this kind of ongoing exchange between industry and academi
 
 Organizations interested in learning more about partnering with CyLab and the Cyber Autonomy Initiative can contact Michael Lisanti and the CyLab Partnerships team at partnerships@cylab.cmu.edu.
 
-### [Accenture buys Montreal's Indigo Consulting to deepen identity security](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWhxU05yQ3EwT2NBd1JFYUtaSDNiSHBXMjZiNklaQ09YTTdpXzIwTTJVcWhWaVBfdzdGYUFCc3pvUzhWbUxzQnVMcHJ5NHhXYkdQYjZ3dEZnYXNzNVhkY0tfNVh2TzNsUGJzMlp1ZjhSdkNaM2VjZ01fTkQ0MXFhbHZTZS1wcVViRWMyVmptN3ZPTm1zcV9obFpxSnh5Xy1LUGgzRG45U0I?oc=5)
-2026-12-17 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Accenture’s Big Bet on Cybersecurity Faces an Earnings Test](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHRFaEpnRmJHNTBJQ1kwbDJRYlYyak14Nm5Kck1YblNLVTBEV1ZVMUEtRGpERjVRV0tjdUxyWU9TNXFraHlVWlFEaXg0aWV4bVV4cVlSbTh0QTlSb3JHTEVIZDdNM004UXlDX1EyOFpxVndGV0MtN0NsN2YtWWI5eG5abGFjbDZkekdjaWtNTVExNkU?oc=5)
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -403,19 +399,27 @@ Less than half (47%) said they have questioned whether the data behind AI output
 
 Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of every kind are still trying to figure out the best ways to adopt, deploy, govern and secure AI. Cybersecurity professionals sit at a unique spot of knowing both the potential and risk this technology offers.”
 
-### [Optiv consulting unit rebrands as Vobis ARC following acquisition](https://news.google.com/rss/articles/CBMingFBVV95cUxNbkhrUkFVQUVzakRGaTE0SWdweUtLSlczZEhtTUZYMFZXM3o5aEd2UkhJTk9mX0pQcGNUcndHSkJzbzctWXNxUnVHT1o5cHB1SVVIQUpRMEZIWXQ1eGRWUVZMWndtdk1tYzR6VG9aWWpKekRZbVAxb0h4aHRjZGotR3lsZ0NqYzBtU1VWQjgwcTlMNDBaLUVnODFES25LZw?oc=5)
-2026-12-10 · Google News: Optiv · Optiv
-Evidence: aggregator · aggregator only · no text
-
 ### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVDBVam5OM19UM3k2THdIRFhzcDhIeHRrWWdZVWw0RmFrbmNoSl9HckhZc0ZpdE9aQzJiOGVKcTB5TmpiNzVtQTkzQ1gtbUhfbWd0SjhXNzBsWExfRE5uYjRqa2FMcHJlbUxQaUZKczBqcFlzdU94VkgzYm8ydEd2MjF4U2t1S2lRaVZpSl9QOEM1S1VpS0J5cEFSb1N3djQ?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEttdmtrdzRveUNybEZKTmZaUUwwdnFrMGlWYjltaEN1QWpreUJNUGtsTDhaQmc3QXVjRmdBZEZSSUoydi00UUVJVHkzM2VMNjVvblZVeUdUZm5TcnBRcTM4cDUwNGk5OERTZURMakk5VThDVW5KeUpEV001N2hxcmI0eEgyXzZReUgwTXFGLWlCc1UtcHc?oc=5)
+### [NCC Group PLC (NCCGF) (Q4 2026) Earnings Call Highlights: Return to Growth, 71% EBITDA Surge and a US Turnaround Plan](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMDd0d212TDFNNnVzbEtPV2RpdzRucWNVQXdkVmhPNkxDRjRhRHF1eTYzSGg5V1otN3AxZUIxQTVIVzJKTTROdUstYmNzYWF1WVo3TWtWUmZhQmRuVnpEVXlTVkdTeTNOMzJQRWFPWVRzSTV4X2xEZVh5ZFhydVg0TGZTM2pMb0dtWW5JSFBuU3d3MjRuM000U2Z2R2ZOM09BaEd1UDNTdExmQ0tmdngzZ3JzV05qSERDWjdNLVh5NEc4OFgwaG5IQ2ZkRlFFbUxJLTNYQzZFVGRRZHJuOWI4ajBZQQ?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
+2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [Optiv consulting unit rebrands as Vobis ARC following acquisition](https://news.google.com/rss/articles/CBMingFBVV95cUxNbkhrUkFVQUVzakRGaTE0SWdweUtLSlczZEhtTUZYMFZXM3o5aEd2UkhJTk9mX0pQcGNUcndHSkJzbzctWXNxUnVHT1o5cHB1SVVIQUpRMEZIWXQ1eGRWUVZMWndtdk1tYzR6VG9aWWpKekRZbVAxb0h4aHRjZGotR3lsZ0NqYzBtU1VWQjgwcTlMNDBaLUVnODFES25LZw?oc=5)
+2026-12-10 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
+
+### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
+2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEttdmtrdzRveUNybEZKTmZaUUwwdnFrMGlWYjltaEN1QWpreUJNUGtsTDhaQmc3QXVjRmdBZEZSSUoydi00UUVJVHkzM2VMNjVvblZVeUdUZm5TcnBRcTM4cDUwNGk5OERTZURMakk5VThDVW5KeUpEV001N2hxcmI0eEgyXzZReUgwTXFGLWlCc1UtcHc?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -929,6 +933,10 @@ Evidence: aggregator · aggregator only · no text
 2026-11-23 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
+### [4 companies outside security bought cybersecurity firms in 2026, ranked by deal size](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5)
+2026-11-23 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?](https://projectzero.google/2026/11/virtualbox-process-hardening.html)
 2026-11-23 · Google Project Zero · Bitdefender
 Evidence: first-party · single source · full text
@@ -1059,6 +1067,10 @@ Evidence: first-party · 2 sources · excerpt only
 
 SANTA CLARA, Calif., Nov. 20, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, announced today that members of its management team will be presenting at the following financial community event: Barclays 2026 Global Technology Conference Thursday, December
 
+### [Boardroom AI talks turn from job cuts to cyber threats](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYjlscEdmem14aTNhVHZEYlIwQ204RWR3OS1KT1NNd1NaQnpqS2Rnd0d1T3pkdXhTQ3d2ZU1hUVRLVzViNmpuazVLNjdpbWxmQnRnMTZSbEtOa3RDdW5RQUpGNXRDN3J1eWMyeUF4djJiM29VWGdmbVRYblc5SnE2dkxxbUd0MTY2aDVyRFhIdDnSAZYBQVVfeXFMUGJMaTE5TUhRY01TVzlFbWswR2c0blNEYkhhR1JRSHFpTXBmOG1TSE1qbGpvWjJHa0x0V2liT2tOQTA0eFJLN0pPNzNXT0twc1Ayc2FycnZpX2Y3amNIQ2tQZ2M3dkxzV05WVjAycndvc3dza1hFaVhQQzU5MzR2NFh0RGNVbjl0V3FjRzloVkVOUUs1azVR?oc=5)
+2026-11-20 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
 ### [Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement](https://www.anthropic.com/news/ipo-close)
 2026-11-20 · Anthropic News · Microsoft Security
 Evidence: first-party · single source · full text
@@ -1100,12 +1112,4 @@ Evidence: first-party · 2 sources · excerpt only
 > 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October...
 
 SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October 31, 2026. "We had a strong start to the year with a record Q1 and delivered one of our highest
-
-### [Cognizant Joins Qualys Global mROC Alliance to Deliver Managed Risk Operations for the Frontier AI Era](https://investor.qualys.com/news-releases/news-release-details/cognizant-joins-qualys-global-mroc-alliance-deliver-managed-risk)
-2026-11-18 · Qualys IR News · Qualys
-Evidence: first-party · single source · excerpt only
-
-> (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an
-
-Cognizant brings managed services to Qualys ETM and TruRisk Eliminate, helping enterprises detect, prioritize and remediate cyber risk at AI speed FOSTER CITY, Calif., Nov. 18, 2026 /PRNewswire/ -- Qualys, Inc. (NASDAQ: QLYS), a leading cloud-native cyber risk management company, today announced an
 

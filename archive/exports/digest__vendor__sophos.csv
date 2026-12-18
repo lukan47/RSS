@@ -1,4 +1,483 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+4cb3a47872f5,747ae08aa600,2026-12-18 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Server & Workload Protection; Threat Intelligence; Vulnerability Management; Identity Security Posture Management,Article,The NemesIIS case that wasn’t: how a hands-on intruder hid among the exploiters,https://www.sophos.com/en-us/blog/the-nemesiis-case-that-wasnt,"Most NemesIIS (CVE-2026-142748) activity Sophos Managed Detection and Response (MDR) has handled since disclosure has followed a familiar pattern: an exploited IIS server, some...","Most NemesIIS (CVE-2026-142748) activity Sophos Managed Detection and Response (MDR) has handled since disclosure has followed a familiar pattern: an exploited IIS server, some reconnaissance, perhaps a cryptominer, and in a few cases ransomware.
+
+This incident initially looked like more of the same. But a closer look at the IIS logs revealed two separate sets of threat activity targeting the same servers in the same week. First, a hands-on intruder attempted NemesIIS exploitation without success, then gained access through a compromised domain account and SQL injection against a custom web application. The next morning, NemesIIS exploiters using at least four different exploit tools began running code on two web servers but stopped at reconnaissance.
+
+The hands-on intruder proved to be much more persistent, returning twice after defenders intervened. The investigation uncovered compromised credentials, gaps in endpoint monitoring, and a covert tunnel running inside a Linux virtual machine. ARCH-NemesIIS, an AI investigation agent leveraged by Sophos MDR, caught that tunnel within minutes and isolated the server.
+
+This post walks through what happened, how the IIS logs helped distinguish between the two attacks, where the monitoring gaps were, and what defenders should look for.
+
+Background
+
+NemesIIS is an unauthenticated remote code execution flaw in ASP.NET on .NET Framework hosted by IIS. Microsoft addressed it in the December 8, 2026 .NET Framework updates. Exploitation makes the IIS worker process (w3wp.exe) compile and run the threat actor's code, so the first visible sign is usually a burst of vbc.exe compiles under w3wp.exe. Sophos X-Ops has covered the wider campaign.
+
+What happened
+
+The targeted organization runs several internet-facing IIS servers. One hosts custom line-of-business applications that query an internal Microsoft SQL Server.
+
+An intruder with a password (Days 1–2)
+
+The hands-on threat actor arrived on Day 1 with a valid domain account. The activity unfolded in this order:
+
+Broad scan (Day 1, 15:16 UTC). The first visible activity was a vulnerability scan involving about 14,000 requests to one web server in 18 minutes, checking for WordPress plugins, Java frameworks, CGI scripts, and other potential entry points.
+
+Signed in (16:13 UTC). Less than an hour later, the attacker used curl to sign in to a custom quote-request application with a valid domain account.
+
+Attempted NemesIIS exploitation (17:51–18:06 UTC). The threat actor sent 360 NemesIIS exploit requests to that application, some authenticated and some using a public proof-of-concept user agent. None succeeded.
+
+Switched to SQL injection (20:51 UTC). The attacker began sending thousands of authenticated POST requests to an application lookup page. The next day, they also probed both web servers for web.config, appsettings.json, and logging configuration files.
+
+Reached the database (Day 2, 16:24 UTC). The SQL Server’s xp_cmdshell feature was enabled, and nine minutes later, commands began running under the SQL Server service account. IIS logs from Day 6 helped show how the injection worked (see below).
+
+NemesIIS exploitation activity from someone else (Days 2–3)
+
+While that was happening, many other sources were attempting to exploit NemesIIS on the same two web servers. Over the week, IIS logs show NemesIIS requests from at least 25 IP addresses using at least four tools, with user agents such as nemesiis-cve-2026-142748-poc and nemesiis-go.
+
+Seven of those sources triggered the IIS worker process on the server that hosts the organization's ConnectWise PSA to compile and run their code as SYSTEM. Because NemesIIS is a flaw in ASP.NET, other applications running on the same unpatched IIS server were also exposed. The first observed exploit compile started at 07:22 UTC on Day 2, triggered by a public proof of concept.
+
+Three sources went beyond exploitation to run commands. Two ran whoami. A third ran a short discovery script (systeminfo, ipconfig /all, whoami /priv, net localgroup administrators, net user, and netstat -an) twice, a few hours apart, and accounted for 168 of the server's 188 exploit compiles.
+
+No further post-exploitation activity was observed from these sources. Once the server was patched, every additional attempt got an HTTP 400.
+
+None of those IP addresses appeared in the hands-on intruder's activity. To separate the two, we matched the timestamps of each exploit compile and command in the process journal against the IIS requests in flight at that moment (see Figure 1). Every compile and command traced back to the opportunistic exploiters, while the hands-on intruder's 360 NemesIIS attempts on Day 1 all failed before any code ran.
+
+Figure 1: Timeline of the hands-on intrusion, opportunistic NemesIIS exploitation, and Sophos MDR response, Days 1–7 (UTC). All observed NemesIIS exploit compiles and commands traced back to opportunistic attackers, while the hands-on intruder's NemesIIS attempts failed.
+
+How the SQL injection worked
+
+From here on, this post follows the hands-on intruder. Everything below came through the compromised account and SQL injection.
+
+The lookup page took a customer ID from the request and placed it inside a quoted string in a SQL query, unescaped. Through Day 4, the threat actor sent its injection attempts as POST requests. Since IIS doesn't log request bodies by default, the payloads weren’t captured. On Day 6, however, the attacker switched to GET requests, making the payloads visible in the IIS logs. These showed exactly how the injection worked and how little time it took once the groundwork was done:
+
+14:28 UTC: Test. The attacker started with a single quote in the customer ID, followed by pairs of true and false conditions (1' AND '1'='1, 1' AND '1'='2), then a stacked query (1;SELECT 1--).
+
+14:28–14:29 UTC: Map the query. They used ORDER BY probes to count the columns, then UNION ALL SELECT probes to retrieve the database name, the login name, and whether that login was a sysadmin.
+
+14:29:37 UTC: Run commands. Less than two minutes after the first request, the threat actor used OPENROWSET to open a second connection to the same SQL Server using a different SQL login and password, then ran xp_cmdshell through that connection.
+
+CustID=1' UNION ALL SELECT 1,(SELECT CAST((SELECT * FROM OPENROWSET('SQLNCLI','Server=.;UID=<SQL login>;PWD=<redacted>;','SET NOCOUNT ON; EXEC (N''EXEC master..xp_cmdshell whoami '') WITH RESULT SETS (([output] varchar(4000)))')) AS varchar(4000))),3--
+
+The database server ran SQL Server 2016, patched to its last update. SQL Server 2016 reached end of support on July 14, 2026, so further security fixes now depend on Extended Security Updates. The injection itself didn’t require a SQL Server vulnerability. Instead, it worked because of a chain of application and configuration weaknesses:
+
+An unparameterized query. The application built its SQL query from user input. This was the weakness that made everything else possible.
+
+Mixed-mode authentication. The server accepted SQL and Windows authentication, so a SQL login name and password were enough to connect.
+
+A privileged SQL login whose password the threat actor knew. The login had sysadmin privileges, allowing commands run through xp_cmdshell to execute as the SQL Server service account. The login was years old, and its password had never been changed. We haven't confirmed how the threat actor obtained it; however, five other applications on the same web server kept SQL Server passwords in plain text in their web.config files.
+
+xp_cmdshell and ad hoc distributed queries enabled.OPENROWSET relied on ad hoc distributed queries, while xp_cmdshell allowed operating system commands to run. xp_cmdshell was turned on Day 2, and both stayed on until Day 7.
+
+A domain service account. SQL Server ran under a domain account, so every command executed through xp_cmdshell inherited that account's identity and network access.
+
+SQL Server as a beachhead (Days 2–4)
+
+The threat actor used the SQL Server as its base for the next two days, running more than 2,700 commands on one server through xp_cmdshell. To move scripts in and results out through a channel built for short commands, it performed the following actions:
+
+Echoed Base64 chunks into a .b64 file
+
+Decoded them into a PowerShell script and ran it
+
+Read the output log back in 3,400-character slices
+
+Deleted the artifacts
+
+From there, the attacker performed the following tasks:
+
+Ran a Python remote access tool (pythonw.exe running a .py script) and a JavaScript loader run through a modified copy of the Deno runtime, kept running by a Java process manager (javaw.exe running a .java file). The files were stored in folders made to look like Microsoft Teams, Mozilla, and OneDrive application data. SophosLabs detects the Python tool as Troj/PyRAT-AN, the Java manager as Java/Agent-BMLY, and the loader as JS/Agent-BMLZ. The Python tool collected system details and supported remote commands, file transfers, and an interactive terminal. The loader opened a local file-operations service on TCP port 39695. The payload archive brought its own Java runtime and Python 3.14, so neither needed to be installed on the server.
+
+Tested their footing with small helper scripts. VBScript downloaders checked for and pulled the payload archive. PowerShell helpers tested which ports could reach its own server and tried three sets of credentials against a domain controller over LDAP, SMB, and WMI. SophosLabs now detects these as VBS/DwnLdr-ADVZ, VBS/Agent-BMLL, and Troj/PS-AAY.
+
+Tried to escalate privileges via GodPotato and PrintSpoofer.
+
+Dumped the SAM and SECURITY registry hives from a domain controller through a SYSTEM scheduled task, then retrieved them in Base64 chunks. Sophos raised a credential-access detection on the domain controller during this activity.
+
+Moved laterally using remote scheduled tasks and harvested credentials, and accessed application configuration files and DPAPI material on other servers.
+
+Checked for defenses, looking for Sophos, HitmanPro.Alert, Defender exclusions, PowerShell logging, and log forwarding agents.
+
+Sophos MDR opened an incident, isolated the affected servers, and worked with the targeted organization to reset credentials, rotate the KRBTGT account (twice), patch vulnerable systems, and block the identified infrastructure.
+
+Back in as a domain controller (Day 6)
+
+Two days later, a new IP address made about 35 failed attempts to sign in to the web application before successfully authenticating as the domain controller's own computer account. That account's password hash lives in the SECURITY hive the threat actor had collected. Within a minute, it was back to SQL injection. Over the next five hours, the attacker took the following steps:
+
+Created a new domain account and added it to Domain Admins and Enterprise Admins.
+
+Moved to four more servers using scheduled tasks and WMI.
+
+Downloaded fresh copies of its Python, Java, and JavaScript tooling from an Amazon S3 bucket.
+
+Spread the tooling across several servers. Each copy ran as SYSTEM from its own randomly named folder disguised as Microsoft, Mozilla, Adobe, or Google application data. Each had to be tracked down and removed separately.
+
+Back again, with a virtual machine (Day 7)
+
+On the morning of Day 7, the threat actor started using a different, existing administrator account. Their first logons came from a server that had not yet been isolated, and within four minutes, the attacker changed the account's password. A web server was released from isolation at 08:57 UTC. Less than two hours later, the threat actor signed into it over Remote Desktop from an internal SQL Server. The Sophos agent had been removed from this server six months earlier. Around the same time, the account authenticated from a second unmonitored device. Since neither device had the Sophos agent installed, they couldn't generate endpoint alerts, record what ran, or be isolated through MDR.
+
+Once on the web server, the attacker moved quickly and performed the following actions within approximately four minutes:
+
+Downloaded the gloss2.zip archive (approximately 147 MB) using Microsoft Edge
+
+Extracted a portable QEMU build and a 1 GB virtual disk named dwglo.db into a folder under the Administrator profile
+
+Created a scheduled task named Chrome that runs as SYSTEM at every startup (see Figure 2)
+
+Ran the task, which booted the virtual machine
+
+Figure 2: The command that created the ""Chrome"" task. It boots a portable QEMU VM from the Administrator profile and forwards the web server's port 32147 to the VM’s SSH server.
+
+Twenty-five minutes later, the threat actor used the QEMU VM to connect to the SQL Server over Remote Desktop. The connection appeared to come from the web server's IP address but carried a workstation name the attacker had used earlier in the intrusion. Within a minute of that session starting, a Zoho Assist installer (ZA.exe) appeared in the account’s Downloads folder. Sophos detected it, and it was gone by the time analysts checked.
+
+The threat actor also installed NeoRouter, a commercial mesh VPN, as an auto-start service on another server, which provided a second way back into the network.
+
+Inside the virtual machine
+
+The disk image contains a minimal Alpine Linux installation with the following two startup scripts disguised as logging utilities. The VM also runs an SSH server, which QEMU’s hostfwd option exposes on the web server's port 32147.
+
+/sbin/syslogdb.sh runs the sing-box open-source proxy tool. It opens a VLESS connection over TLS to 172.171.121[.]230:443, using a TLS fingerprint that imitates Google Chrome. To network monitoring, the traffic looks like ordinary HTTPS from a web server.
+
+/sbin/syslogda.sh runs ssh -R 59530 -N through that tunnel, creating a reverse SOCKS proxy that lets the attacker reach internal systems through the compromised web server (see Figure 3).
+
+Figure 3: How the tunnel worked. The guest opens an outbound TLS connection that looks like HTTPS, and the threat actor's traffic comes back through it into the network as the web server.
+
+This approach has practical advantages for a threat actor:
+
+The server sees only QEMU. The tunneling tools run inside the VM, separate from the server's own processes. The only visible process on the web server is qemu-system-x86_64.exe, a legitimate open-source binary.
+
+It survives reboots and some cleanup. The scheduled task starts the VM after every restart, and all the guest VM’s tools and activity stay inside its own disk file.
+
+It was ready in advance. The guest's logs show the image was built in November 2025 and tested in February 2026. Its tunnel settings were last edited on Day 1, when the activity at the targeted organization began. Leftover configuration data on the disk also points to an earlier server and port, suggesting this kit had been used before.
+
+Seen before
+
+Sophos previously reported on this technique in April 2026. In QEMU abused to evade detection and enable ransomware delivery, Sophos MDR analysts described a campaign tracked as STAC4713 that used a similar setup:
+
+A scheduled task running as SYSTEM starts a hidden QEMU virtual machine.
+
+The virtual disk is disguised as a database file.
+
+A high port is forwarded to the guest's SSH server.
+
+The guest opens a reverse SSH tunnel out of the network.
+
+Sophos analysts linked STAC4713 activity, first observed in late 2025, to the PayoutsKing ransomware operation and the GOLD ENCOUNTER threat group. By February 2026, Sophos observed the group shifting away from QEMU-based tunneling. However, after roughly eight months without observed STAC4713 activity, similar QEMU-based tradecraft resurfaced in October. The newer intrusions suggest that GOLD ENCOUNTER may have returned to its earlier approach, this time with some changes to the tooling and techniques.
+
+Those changes were evident at the targeted organization in the December incident. The threat actor used a more sophisticated tunneling setup that combined sing-box over VLESS with a Chrome-like TLS fingerprint to disguise the SSH tunnel’s traffic. Sophos MDR has observed this kit in at least four other intrusions since October, all exhibiting the same folder and disk naming, SYSTEM startup task, and port-forwarding configuration. In one incident, the disk image used the same tunnel endpoint and contained the same operator test address as the one recovered from the targeted organization. Additionally, the same workstation name (WIN-GF98SCDHG6I) appeared in attacker logons across several of these intrusions, including this one. Other observed similarities included deployment of Java and Python-based remote-access tooling, as well as Zoho Assist and NeoRouter to establish persistent remote access.
+
+Devices nobody was watching
+
+As the incident went on, Sophos MDR kept finding devices outside its monitoring coverage. Most of the devices had never had the Sophos agent installed. By Day 7, the count had reached nine (see Table 1).
+
+Device
+
+MDR monitoring when the incident began
+
+What the threat actor did there
+
+Two remote desktop servers
+
+None (Sophos installed on Day 4)
+
+One was a lateral-movement target on Day 6. Once Sophos was on it, analysts found and removed the threat actor's batch scripts and scheduled tasks
+
+One other internal server
+
+None (Sophos installed during the incident)
+
+Still under review
+
+A SQL Server for the ConnectWise applications
+
+None for six months
+
+Scouted from the main SQL Server on Day 2. On Day 7, the source of the Remote Desktop session that planted the VM
+
+A second SQL Server for the same applications
+
+None (Sophos installed on Day 7)
+
+Kerberos tickets requested for it on Day 7. Under review
+
+Three more domain controllers
+
+None (brought under Sophos on Day 7)
+
+Under review
+
+A device the organization hasn't yet identified
+
+None
+
+Authenticated as the compromised administrator account from 08:47 to 13:33 UTC on Day 7, until two minutes after the account was disabled
+
+Table 1: Unmonitored devices identified during the investigation, their protection status, and related threat activity
+
+Sophos MDR could monitor, isolate, and clean up the protected servers, and did all three. The problem was that the attacker kept coming back through devices that were not covered by Sophos protection. On Day 7, the only signs of activity from the threat actor’s two staging points were logons in the domain controllers' event logs. Whatever ran on those devices stayed out of view. It wasn't until the VM started on a protected web server that an endpoint alert was raised (see Figure 4).
+
+Figure 4: The attacker's return on Day 7 (UTC). Two of the three devices used that morning lacked Sophos protection, leaving MDR without endpoint visibility until the VM started on a monitored web server.
+
+One threat actor, or two?
+
+The evidence points to two independent sets of threat activity.
+
+The hands-on intruder appears to be the same actor across Days 1–7:
+
+Same infrastructure: three IP addresses using the same curl build, compromised domain account, and later the domain controller's computer account
+
+Same fingerprints: recurring workstation name; one set of Python, Java, and JavaScript tools; and a shared cloud payload bucket across the SQL Server activity and later activity
+
+Same pattern elsewhere: the same infrastructure, workstation names, and tool pair appear in other intrusions Sophos has investigated
+
+The other threat actors exploiting NemesIIS were part of the mass exploitation activity Sophos MDR has seen on more than 1,800 servers. Their activity was limited to code execution and discovery, with no observed connection to the hands-on intruder.
+
+We can't rule out the possibility that an exploiter accessed configuration secrets and shared them, but the logs provide no evidence of that. The hands-on intruder had valid credentials before any successful NemesIIS exploitation. This overlap isn’t unusual. Clustering post-exploitation activity across Sophos MDR's NemesIIS cases from December 9 to December 17 revealed 45 distinct sets of behavior, with 46% of hosts with clustered activity showing activity from more than one set. Subsequent activity typically appeared more than a day after the initial activity, often on servers that remained exposed. Much of this overlap appears to reflect unrelated actors repeatedly exploiting the same vulnerable servers, rather than coordinated activity.
+
+For defenders, the distinction matters. A successful exploit doesn't necessarily explain everything else happening on the server. Stopping at the NemesIIS activity would have pointed responders toward the wrong threat actor, the wrong entry point, and the wrong fixes.
+
+How our AI agent caught the tunnel
+
+On Day 7, the QEMU detection raised a case at 10:47 UTC. ARCH-NemesIIS, a Sophos MDR AI investigation agent, picked it up at 10:49 UTC (see Figure 5). Within 35 minutes, the agent performed the following actions:
+
+Confirmed earlier NemesIIS exploitation on the same server from historical w3wp.exe activity and routed the case to the NemesIIS response queue. As the IIS logs later showed, that exploitation came from the opportunistic exploiters, while the tunnel came from the hands-on intruder.
+
+Reconstructed the VM deployment, including the Remote Desktop session, the downloaded archive, the staging folder, the ""Chrome"" scheduled task running as SYSTEM, and the hostfwd port forward.
+
+Flagged the wider credential abuse, including the earlier computer account sign-ins from the internet.
+
+Isolated the server and notified the targeted organization at 11:22 UTC. Isolating the server cut off the tunnel ten minutes after the threat actor had used it to reach the SQL Server.
+
+Figure 5: Day 7, 10:40–11:25 UTC. The tunnel was live for 34 minutes, and the agent ran for 33 of them.
+
+Analysts then filled in the gaps. The MDR incident response team pulled the virtual disk, uncovered the command-and-control server and reverse proxy configuration inside it, and removed the VM. They found no evidence that the attacker had dumped the server's credential store on Day 7. Analysts also corrected two of the agent's findings. It had dated the VM staging several days earlier based on timestamps inside the archive, but the file journal showed the files arrived on Day 7. It had also described the source of the Remote Desktop session as an MDR-monitored device, when the Sophos agent had been removed from that server six months earlier. ARCH-NemesIIS investigated and contained the server quickly, which freed our analysts to resolve those gaps and dig into the technical details.
+
+What defenders should do
+
+Based on the observed activity, Sophos analysts recommend that defenders take the following actions:
+
+Patch NemesIIS and restart. Then rotate ASP.NET machine keys and every secret in web.config and appsettings.json on servers that were exploited. Run application pools as low-privilege accounts. In this incident, the exploited server's application pool ran as LocalSystem, so exploitation gave the threat actor SYSTEM access.
+
+Rotate application and API credentials stored on web servers. The intruder read API credentials that the organization had stored in configuration files on the web server. They then used these credentials to query their ConnectWise PSA. The permissions on those API accounts blocked some of its requests, including invoices and schedules.
+
+Treat custom web applications as part of the attack surface. One unparameterized query in a small internal page led to command execution on the SQL Server. Use parameterized queries, test custom applications for injection, and log enough of each request to investigate it.
+
+Harden the SQL Servers. Use Windows authentication where you can, keep SQL passwords out of web.config files, and give each application a login with only the rights it needs. Disable xp_cmdshell and ad hoc distributed queries, and alert when either is turned on. Run SQL Server as a low-privilege service account, and plan the move off SQL Server 2016, which reached end of support in July 2026.
+
+When a threat actor has had domain admin rights, assume every credential is compromised. These credentials include computer accounts, service accounts, and the KRBTGT account, and they should be reset again after any re-entry. A single compromised domain controller computer account hash was enough to get back into the compromised environment.
+
+Cover every server, and alert when coverage drops. Nine devices were unmonitored, including three domain controllers and the two devices behind the Day 7 return. Compare your asset inventory, DHCP leases, and Active Directory computer objects against the endpoints reporting to your security console. Treat any device that has gone more than 30 days without checking in as unmonitored, and treat that as an incident in its own right.
+
+Keep servers isolated until every credential is reset, and sweep each one before release. The threat actor re-entered a cleaned server within two hours of its release, using an account that hadn't been flagged yet. Check what is running and what is set to start on each server, beyond the known indicators, and hunt the whole estate for every tool you find.
+
+Hunting guidance
+
+Hunters can search for the following artifacts:
+
+qemu-system-x86_64.exe (or any QEMU binary) running from a user profile, ProgramData, or a temporary folder, especially as SYSTEM.
+
+Command lines containing hostfwd= or -netdev user.
+
+Scheduled tasks named after browsers or updaters whose action isn't the real browser path.
+
+Logons where the workstation name doesn't match the source IP address's real hostname.
+
+xp_cmdshell turned on, or cmd.exe and powershell.exe as children of sqlservr.exe. The SQL Server error log records the change as Configuration option 'xp_cmdshell' changed from 0 to 1.
+
+IIS query strings containing UNION ALL SELECT, OPENROWSET, xp_cmdshell, or IS_SRVROLEMEMBER.
+
+Outbound TLS from web servers to IP addresses with no matching DNS name.
+
+Remote Desktop and Kerberos logons from IP addresses that don't belong to a monitored endpoint.
+
+pythonw.exe, javaw.exe, or a Deno runtime running from C:\Users\Public or the system profile (C:\Windows\System32\config\systemprofile), and any process listening on localhost TCP port 39695.
+
+Renamed copies of system tools in temporary folders, such as powershell.exe or whoami.exe saved under short or random names. Compare each file’s original filename with its name on disk.
+
+Remote access and mesh VPN software, such as NeoRouter, that is newly installed as a service on a server.
+
+Indicators of compromise
+
+Table 2 lists threat indicators associated with this activity.
+
+Indicator
+
+Type
+
+Notes
+
+172.171.121[.]230
+
+IP
+
+Tunnel VM C2, TCP 443, VLESS over TLS
+
+162.55.129[.]241
+
+IP
+
+Intruder: scanning, failed NemesIIS attempts, authenticated web logons, PrintSpoofer hosting on TCP 7777
+
+194.58.66[.]116
+
+IP
+
+Intruder: vulnerability scanning, SQL injection requests, config file probing, API access with compromised credentials
+
+166.88.186[.]153
+
+IP
+
+Intruder: web application logons with a compromised computer account, SQL injection, API access with compromised credentials
+
+51.158.203[.]95
+
+IP
+
+Opportunistic NemesIIS exploiter that ran code on these servers
+
+143.246.211[.]95
+
+IP
+
+Opportunistic NemesIIS exploiter that ran code on these servers
+
+165.227.148[.]134
+
+IP
+
+Opportunistic NemesIIS exploiter that ran code on these servers
+
+185.177.72[.]45
+
+IP
+
+Opportunistic NemesIIS exploiter that ran code on these servers
+
+hxxps://service-desk1.s3.us-east-1.amazonaws[.]com/download1/kb2923571.r
+
+URL
+
+Payload archive
+
+hxxps://uslegalcloud.s3.us-east-1.amazonaws[.]com/download1/kb3524755.d
+
+URL
+
+Payload archive, Day 2
+
+hxxps://uhccloud1.s3.us-east-1.amazonaws[.]com/download1/kb7600274.v
+
+URL
+
+Payload staging location
+
+kb38891fd1-gvdughbmh7acfrdr.z02.azurefd[.]net
+
+Domain
+
+Python RAT C2, confirmed by SophosLabs
+
+d3spx44i8wask3[.]cloudfront[.]net
+
+Domain
+
+Python RAT C2, HTTPS and WebSocket (SophosLabs)
+
+1ec3a98cff4776bf87c6ddfc500a21f0d8a35c41d11cacce0b11dd7c2a597889
+
+SHA-256
+
+dwglo.db (qcow2 virtual disk)
+
+079305c9ba3e4638ef8c00112126ff732660b44aca2e33b3db0d603dd9d79997
+
+SHA-256
+
+qemu-system-x86_64.exe (QEMU build; legitimate binary, listed for hunting)
+
+85e543efa5e3b5c78b5630f6ef862d255a72708f1f7619fa0228b886516706b4
+
+SHA-256
+
+4w6c5tal7qc.java (Java component)
+
+fb9f9e68d103ed229f6a37ce3d0a7868990fc7046134a7a13f0478aec62625c6
+
+SHA-256
+
+rtqib7rpcup.java (Java component, second script)
+
+c699deeb9a58cdd68b6b3a393bf58024e7c6bc6c74f0ba262288fdabaeef73a1
+
+SHA-256
+
+bwb1a8cxkgu.py (Python RAT script)
+
+bf28b439a3ce3a720a47eb299149181b73b08826efc8a626c084824546357401
+
+SHA-256
+
+1c3rgrtrf.js (JavaScript loader script)
+
+83b4c40f021fc58855e347f5d1c8f22fc078e0715b04bbbcfc8c22621e2eca86
+
+SHA-256
+
+zhegusp2r.sct (loader scriptlet)
+
+0066df3b876f5fa99708cfaf02b839ed14d9bff31c4ed0687183bfc922b76f93
+
+SHA-256
+
+Modified Deno runtime that runs the loader (differs from the official release, per SophosLabs)
+
+Chrome
+
+Scheduled task
+
+SYSTEM, ONSTART, launches QEMU
+
+Table 2: Indicators of compromise
+
+Sophos countermeasures
+
+Table 3 lists Sophos detections associated with this threat.
+
+Detection
+
+What it covers
+
+Troj/PyRAT-AN
+
+Python remote access tool
+
+Java/Agent-BMLY
+
+Java process manager
+
+JS/Agent-BMLZ
+
+JavaScript loader run through the modified Deno runtime
+
+Troj/PSDl-AKG
+
+PowerShell downloader for the payload archive
+
+Troj/PS-AAY
+
+PowerShell helpers for credential testing, port probing, and hive dumping
+
+VBS/DwnLdr-ADVZ
+
+VBScript downloaders
+
+VBS/Agent-BMLL
+
+VBScript payload availability checks
+
+ATK/GPotato-E
+
+GodPotato privilege-escalation tool
+
+Table 3: Associated Sophos countermeasures",first-party,35,full
 a76052d32e3f,a76052d32e3f,2026-12-16 00:00 UTC,"Attacks, Breaches & Threat Intel",Sophos,Sophos Blogs,AI Security,Article,Cybersecurity’s Pandemic Moment: The Growing Strain on Incident Response Capacity,https://www.sophos.com/en-us/blog/cybersecurity-s-pandemic-moment-the-growing-strain-on-incident-response-capacity,"We’re continually investing in AI and automation to help our team manage growing case volumes, so responders can focus on the investigation and judgment calls only people can...","Incident response is over capacity.
 
 Across the industry, incident response and managed detection and response (MDR) teams are under growing pressure. AI is giving attackers the ability to find vulnerabilities, automate attacks, and operate at a speed and scale that would have been difficult to imagine even a year ago.
@@ -893,12 +1372,3 @@ Protect Network Traffic ->
 Prevent malicious network traffic with packet inspection (IPS).
 
 Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.",first-party,35,full
-34dfc0bee2b8,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management; Attack Surface Discovery,Article,NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance,Open the latest external vulnerability and attack surface management reports in Report History,"Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
-
-Find exposed servers. Open the latest external vulnerability and attack surface management reports in Report History. Look for internet-facing IIS hosts, including servers nobody had on the asset list.
-
-Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
-
-Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.",first-party,35,full

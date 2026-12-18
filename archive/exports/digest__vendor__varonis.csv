@@ -1,4 +1,137 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d222fcc4387b,d222fcc4387b,2026-12-18 00:00 UTC,"Attacks, Breaches & Threat Intel",Varonis,Varonis Blog,Identity Security Posture Management,Article,"Stored Safely, Sent Anywhere: How Varonis Threat Labs Made Databases Leak Credentials",https://www.varonis.com/blog/oracle-neo4j-clickhouse-credential-leak,"Varonis Threat Labs found four issues in Oracle Database, Neo4j, and ClickHouse that allowed a low-privileged user to steal credentials that the database was supposed to keep...","Varonis Threat Labs found four issues in Oracle Database, Neo4j, and ClickHouse that allowed a low-privileged user to steal credentials that the database was supposed to keep hidden.
+
+These credentials are the keys a database uses to log in to other services, like API keys for AI providers, cloud account keys, and logins for other databases. They work outside the database too, so whoever holds an AI provider key can use the account behind it while someone else pays the bill.
+
+Admins save these keys in the database once so nobody has to paste them into every query, and regular users never see them. That part worked in all three products. We couldn’t read the keys from a query result, a config page, or any log we could access.
+
+What we could do was choose where the database sent them. In each case, a regular user could direct the database’s request to a server of their choosing, and the database would attach the admin’s saved keys and send them there. When we pointed it at our own listener (a small server that waits for incoming connections), the keys arrived.
+
+Asking a different question
+
+Like most people testing credential storage, we started with the obvious question: “Who can read these credentials?” That went nowhere because the credentials were really protected in every product we tested. So we changed the question to “Who can use them?”
+
+Using a credential takes more steps than reading one. The system must pick a credential, build a request, choose a destination, and attach the credential to it. If those decisions aren’t all made at the same level of trust, an attacker doesn’t need to read the credential at all. They only need to control where the request goes.
+
+That’s what each of these attacks does. We never asked the database to show us the credentials. We asked it to log in to our server for us, which is a bit like asking a bank teller to carry the cash to your house instead of asking for the vault key. We put that question to three products, and each one sent us its credentials.
+
+Oracle: ownership that disappeared
+
+The first finding is in Oracle Database, one of the most widely used enterprise databases. Version 23ai adds a set of AI features. One of them converts text into vectors (lists of numbers that let AI search by meaning), and to do that, it calls external AI services via a built-in package called DBMS_VECTOR.
+
+Those calls require credentials, such as an API key, which an admin or developer saves in the database once. A schema (roughly, one user’s own area of the database) can create its own AI credentials, and the management operations track who owns what. So the natural assumption is that credentials belong to their schema.
+
+That assumption held when we managed credentials, but it broke as soon as we used them. A session with only the CREATE SESSION privilege (the right to log in and nothing else) could call DBMS_VECTOR, name credentials from a completely different schema, and supply the URL for the outbound request.
+
+This is the call we ran from the low-privileged session.
+
+Nothing in that call asks Oracle to reveal the credentials. Oracle just does something more useful for an attacker. It decrypts them, builds the authenticated request, and sends it to the host we specified.
+
+None of the usual protections had failed. Encryption at rest worked; the configuration stayed hidden, and the management APIs verified ownership. The only thing missing was an ownership check at the point where the credentials are used.
+
+How much damage this does depends on what the database can reach. In our test environment, the network ACL (the list of hosts the database is allowed to talk to) was permissive, which is common in practice. With that in place, the same technique also reached the cloud instance metadata service (an internal service that issues temporary cloud credentials).
+
+An on-premises setup with an allowlist of approved hosts isn’t automatically safe either, because those allowlists usually trust the internal network.
+
+The result is that a user with nothing more than login rights could borrow another schema’s credentials, including those of a powerful application, and send them to a server they control. On a database with a permissive network setting, the same technique also returned the cloud identity of the machine it runs on.
+
+Oracle has assigned this issue CVE-2026-101512 and fixed it in the October 2026 Critical Patch Update. Oracle lists Oracle Database Server 23.4.0 through 23.26.3 as affected and rates it 6.5 (CVSS 3.1, high confidentiality impact).
+
+Neo4j: a default filled in the secret
+
+The next two findings are in Neo4j, a graph database that stores data as nodes and relationships. That makes it popular for things like fraud detection and recommendation engines. APOC is its large library of additional procedures, and APOC Extended adds AI integrations that call services such as OpenAI, Anthropic, and AWS Bedrock.
+
+Admins usually save the provider API key in the server settings so it doesn’t end up scattered across application queries. That leaves the server holding a key that costs real money, with the same design problem we found in Oracle. When a query doesn’t include a key, the AI integration falls back to the server’s key.
+
+The catch is that a query can leave the key out and still change the endpoint (the address the request is sent to). When that happens, the server adds its own key and sends the request to the address the query provided.
+
+This is the query we ran from the reader account.
+
+Our listener then showed what the server sent.
+
+There’s nothing wrong with APOC making outbound calls, because that’s its job. The problem is who controls each part of the call. The key comes from the administrator, but the destination comes from whoever runs the query. In our test, that was a plain reader account, which is only supposed to read data.
+
+The key that arrives is an OpenAI, Anthropic, or AWS credential, so it keeps working outside Neo4j. A plain reader account was enough to obtain it, and in Neo4j Enterprise Edition these procedures are open to every user by default. This means a single curious employee account could quietly walk off with the keys to the company’s AI provider accounts.
+
+Neo4j has assigned this issue CVE-2026-135130 (GHSA-wv85-f25f-3xjh, rated High). It affects APOC Extended before 5.26.5 and the 2026.x releases from 2026.01.0 up to, but not including, 2026.10.0. It is fixed in 5.26.5 and 2026.10.0.
+
+Neo4j again: knowing a name was enough
+
+The second Neo4j finding involves vector databases. A vector database stores AI embeddings, the lists of numbers that let apps search by meaning instead of exact words. They’re the memory behind many chatbots and “chat with your documents” tools, so companies fill them with sensitive content.
+
+Pinecone, Qdrant, Chroma, Milvus, and Weaviate are common examples, and each requires an API key or login. To keep those credentials out of queries, Neo4j lets an admin save a connection once under a name like prod-docs.
+
+In practice, knowing the name was enough to use the credentials. From there, a single-endpoint option sent them to a different host than the one they were saved for.
+
+In this example, the reader account calls a Pinecone configuration saved by an admin.
+
+Our listener then received the request.
+
+This is an ordinary authorization problem. Knowing the name of a configuration shouldn’t give a user the right to use the credentials stored inside it.
+
+The user needed no admin rights and never saw the credentials. All they needed was a configuration name, and admins tend to pick easy-to-guess names like prod or main. With the vector database key in hand, an attacker could read the stored vectors.
+
+Neo4j has assigned this issue CVE-2026-135129 (GHSA-5w26-pcxf-9fj9, rated Moderate). It affects APOC Extended from 5.20.0 through 5.26.5, but not 2026.x releases before 2026.10.0. Both are fixed in 5.26.5 and 2026.10.0.
+
+ClickHouse: the host got a second name
+
+The last finding is in ClickHouse, a fast open-source database built for analytics. It can also pull data from other systems, like other databases and cloud storage. To avoid entering passwords in every query, admins create named collections, which are saved bundles of connection settings and credentials that queries reference by name. An admin can also mark a field in a collection as NOT OVERRIDABLE so users can’t change it.
+
+That gave us the cleanest test of the project. We locked the destination host of a collection and gave a lower-privileged user scoped access to it, which is more or less the textbook setup.
+
+The obvious attack failed, as it should. When we tried to override the protected host directly, ClickHouse rejected the query.
+
+So we asked for the same thing a different way. ClickHouse has a second parameter, addresses_expr, that can also point to a host. It didn’t treat that parameter as another name for the field it had just locked, so we used it to send the collection’s connection somewhere else.
+
+This is the query we ran as the lower-privileged user.
+
+Our listener then received the connection.
+
+‍
+
+That shows a check on one field name only works if no other field can do the same job. Security checks need to follow what a value means, not what the field is called.
+
+Named collections are worth targeting because they commonly hold the keys to the systems ClickHouse connects to, including cloud storage buckets, MySQL and PostgreSQL databases, and message queues. With only limited access, we redirected a collection’s connection to a server we controlled and captured the stored credentials.
+
+This creates a scenario where an attacker with only limited access could redirect one of those connections to a server they own and collect the stored credentials. Those credentials are often far more powerful than the ClickHouse user used to steal them, so a small foothold can grow into read or write access to the data behind it. The admin did everything right, even locked the host, and it still didn’t matter. Locking the front gate is great until someone brings a ladder.
+
+We reported this to ClickHouse as well. Their response was: “Thank you for your submission. Unfortunately, we have received this report from another researcher. Therefore, it is considered a duplicate issue.” Another researcher had found the same bypass before we did.
+
+When we later tested current ClickHouse builds, the issue was fixed. ClickHouse shipped a security patch, “Require permission to override named collections,” which checks that NOT OVERRIDABLE bypasses like addresses_expr are handled the same way as any other override. The fix landed in ClickHouse 26.10.1 and was backported to 26.9.20, 26.8.28, 26.7.32, and 26.3.52. In our testing, the bypass still worked on 26.9.19 and was blocked on 26.9.20.
+
+What we’d tell defenders
+
+Looking across all four findings, you could file each one as SSRF (making a server send requests for you), authorization bypass, or credentials exposure, and each label would be technically right. But none of them describe the underlying design problem, which we call credentials and destination binding.
+
+In practice, that comes down to one check. Once a system decides to use protected credentials, it has to check where they’re going. Every way of expressing the destination must be reduced to a single canonical value, and the system must then confirm that these credentials are allowed to communicate with that destination. If the caller changes the destination, the system should either reject the request or require the caller to provide their own credentials.
+
+The same goes for authorization, which must occur every time credentials are used, not only when they’re created, listed, updated, or deleted. A locked front door doesn’t help when a side door can use the same credentials.
+
+What should you do?
+
+All three vendors have shipped fixes, so the first step is to apply the patches. If you run Oracle Database 23ai (23.4.0 through 23.26.3), apply the October 2026 Critical Patch Update, which fixes CVE-2026-101512, or any later update. Check Oracle’s advisory for the exact patch for your release.
+
+If you run Neo4j with APOC Extended, upgrade to APOC Extended 5.26.5 (5.x line) or 2026.10.0 (2026.x line), or later, which covers both CVE-2026-135130 and CVE-2026-135129. The upgrade also changes one behavior. If you combine a server-held API key with a custom endpoint, like a proxy or a self-hosted OpenAI-compatible server, you now need to set that endpoint in apoc.ml.openai.url or pass the credentials explicitly in the call.
+
+If you can’t upgrade right away, follow the workarounds from the Neo4j advisories:
+
+Don’t store credentials server-side. Skip apoc.openai.key, apoc.aws.key.id, and apoc.aws.secret.key, and don’t store credentials with apoc.vectordb.configure. Pass them explicitly in each call instead.
+
+Restrict who can run the affected procedures, for example DENY EXECUTE PROCEDURE apoc.ml.* ON DBMS TO <role> and DENY EXECUTE PROCEDURE apoc.vectordb.* ON DBMS TO <role>, or use the procedures allowlist. In Neo4j Enterprise Edition, these procedures are granted to PUBLIC by default.
+
+If untrusted users ever had access to these procedures, rotate the provider API keys, AWS credentials, and vector database credentials that were configured on the server.
+
+The full details are in the Neo4j advisories: GHSA-wv85-f25f-3xjh and GHSA-5w26-pcxf-9fj9.
+
+For ClickHouse, the fix has already shipped. Upgrade to 26.10.1 or later, or to the patched release on your line (26.9.20+, 26.8.28+, 26.7.32+ or 26.3.52+). Until then, don’t rely on NOT OVERRIDABLE alone to pin the destination of a named collection, and limit who has access to named collections. For Oracle, limit who can execute DBMS_VECTOR and related outbound request features until you’ve patched. For all three, restrict outbound network access from the database host, then rotate any credentials that a low-privileged user could have used to point at a host they control.
+
+The secret never had to be visible
+
+In all four findings, the credential store did what it promised, and the credentials stayed hidden. The problem was in the workflow around them, which assumed that a user who can’t read the credentials also can’t steal them.
+
+The same risk applies anywhere a system holds credentials on someone else’s behalf. Those credentials are only as safe as the most permissive thing the system will do with them when asked.
+
+Trust boundaries in modern data and AI infrastructure. This research follows trusted systems as they make one dangerous mistake: acting on untrusted input with more authority than the caller has.",first-party,1,full
 a2a7bb29799c,a2a7bb29799c,2026-12-17 00:00 UTC,General Security News,Varonis,Varonis Blog,Endpoint Security; AI Security; Data Security Posture Management,Article,Endpoint Security: How to Find and Secure AI on Devices,https://www.varonis.com/blog/ai-endpoint-security,"Even when approved applications are available, much of this activity happens directly on endpoints, where security teams have limited visibility","Employees use AI tools like ChatGPT, Claude, and Gemini across nearly every business function. Even when approved applications are available, much of this activity happens directly on endpoints, where security teams have limited visibility. Developers, meanwhile, run coding agents like Claude Code and Cursor locally, and endpoints accumulate local model files, MCP servers, and AI SDKs that traditional controls were never designed to see. As a result, endpoint security needs to evolve to keep up.
 
 What is AI endpoint security?

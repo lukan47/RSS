@@ -1,4 +1,147 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+ef961a454bdd,ef961a454bdd,2026-12-18 13:00 UTC,"Attacks, Breaches & Threat Intel",Orca Security,Orca Security Blog,Mobile Security,Article,How an attacker finds your organization’s vibe-coded apps before you do,https://orca.security/resources/blog/how-an-attacker-finds-your-organizations-vibe-coded-apps-before-you-do/,"An application discovered without its data store tells you almost nothing about your exposure, because the database is the thing an attacker is actually after","Executive Summary: How attackers find vibe-coded apps through public certificate logs
+
+Vibe-coded apps are applications built by describing what you want to an AI app builder rather than writing code. These apps now ship from teams that have never filed a security review. For security teams, imagine someone in your organization built an application with an AI app builder and put it on one of your domains. You have no record of it. An attacker does not need one either, because the internet publishes the hostname for them.
+
+Every publicly trusted certificate is written to Certificate Transparency logs, by design, within seconds of being issued. That includes the certificate for the app your marketing team generated, for example. From there, working out which of those hostnames are AI-built applications is cheap enough that the Orca Research Pod built it and ran it continuously across four platforms.
+
+The uncomfortable part is the asymmetry vibe coding creates:
+
+You need your whole inventory. An incomplete list of AI-built apps in your estate is a list that misses the one that matters.
+
+An attacker needs one. Incomplete coverage costs them nothing, because they are not doing inventory. They are shopping.
+
+Every limitation we hit in this research, and there are several real ones, hurts the defender and leaves the attacker unaffected. That is the finding, and it is the honest argument for looking from inside your own estate rather than from outside it.
+
+To be clear about what we are claiming: we built the capability and measured it. We are not saying we observed anyone doing this. We are saying it costs almost nothing to build, so the absence of evidence should not be much comfort.
+
+How attackers build a target list from certificate transparency logs
+
+Step 1: Watch Certificate Transparency Logs
+
+Every certificate issued by a public CA is logged and the logs are streamable. You do not scan for these applications. You wait, and the hostnames arrive as they are created. A new app on a custom domain announces itself the moment its certificate is issued.
+
+Step 2: Filter hostnames with a cheap DNS gate
+
+CT emits an enormous volume of hostnames, and probing every one of them means a TLS handshake and a full page fetch each. That does not scale. So before spending anything, ask a much cheaper question: could this host even be one of these platforms? Each of these platforms serves custom domains from identifiable address space, or behind identifiable CNAME targets, so the question is answerable with a single UDP packet.
+
+That gate is the entire trick. It turns an unaffordable problem into an affordable one, and it is available to anyone with a small server and a local resolver.
+
+Step 3: fingerprint the AI app builder from the served page
+
+Whatever survives the gate gets fetched, and the page itself says who built it. A generator meta tag. A badge script, in one case carrying a per-project identifier as a parameter. A default social-preview image nobody replaced. An og:url still pointing at the builder’s own domain because it was never repointed at the custom domain.
+
+None of that is a vulnerability. It is all public information, served to anyone who asks for the page.
+
+From hostname to database: why the Supabase key in the browser matters
+
+A list of hostnames is not worth much on its own. What makes it worth building is that the next step is usually free.
+
+These applications ship their database credentials to the browser, and that is not a mistake. Supabase’s model is explicit about it: the publishable key, formerly the anon key, identifies the project and is meant to be public. It is safe on its own, because row-level security policies inside Postgres are what actually decide who may read which rows. So the frontend bundle of a generated app legitimately contains the project reference and a working key.
+
+Which means discovery does not end at a hostname. Fetch the page, read the bundle, and you have the address of the database and a credential to knock with. We proved that chain end to end against an application we built ourselves on one of these platforms, starting from nothing but its public URL.
+
+Whether the knock is answered is entirely down to configuration.
+
+Where row-level security is properly configured, the key is exactly as harmless as the documentation says. Where it is not, the same request returns rows. Part 4 of this series will measure what these generators actually produce, and close to half of the generated backend functions we surveyed hold an administrative service_role key with no authorization logic in them at all. That key bypasses row-level security entirely.
+
+There is also an escalation path that needs no vulnerability of any kind. Most of the platform-native databases we sampled had open signup with email auto-confirm enabled. An attacker holding the public key registers an account, has it confirmed automatically, and comes back holding the authenticated role rather than the anonymous one. Policies written to keep strangers out routinely grant everything to any logged-in user, because that is the role the app’s own customers hold.
+
+Why write access to an app’s database is worse than read access
+
+Read access gets the attention, because a data breach is easy to picture. Write access is worse and comes from the same misconfiguration, since a policy set is a per-operation thing and insert or update is frequently left open even where select was considered.
+
+Once an attacker can write rows, they are no longer reading your data. They are supplying it.
+
+Any table whose contents the application renders becomes a stored cross-site scripting sink. Write a row containing script, and the app serves it to every user who opens that view, including an administrator. At that point the exposure is not a database read, it is script execution in an authenticated session inside your own application, and the reach is whatever that session can do.
+
+The same primitive covers a lot of ground beyond that. Content on a public page can be defaced. Payment or contact details rendered from a table can be replaced with the attacker’s. Where the application has an AI feature reading from those tables, and on these platforms it very often does, written rows become prompt injection into the app’s own model calls.
+
+None of this requires a platform defect. It is one misconfigured policy set, reached with a key the application published itself.
+
+Research scope: what we tested and what we did not
+
+Everything above was proven against applications we built and own. We also identified live third-party applications carrying this pattern from public source and metadata alone, one of them handling patient data, and we sent no request to any of their databases. Their existence is the point: the chain from a certificate log entry to someone else’s data is short, cheap, and requires no privileged position anywhere.
+
+Separating ‘built by’ from ‘hosted on’ in AI app discovery
+
+Here is where this kind of research usually goes wrong, and the correction is worth more than the method.
+
+There are two entirely separate claims you can make about a hostname:
+
+Claim | What it means | Evidence
+
+Generated by a builder | the app was built by this platform | page content
+
+Running on a platform | this is where it is hosted | DNS, response headers
+
+They are not the same claim and one does not imply the other. We measured how weakly: across our own customer fleet, one platform’s hosting evidence appeared in hundreds of organizations while any tell of its AI builder appeared in a couple. Hosting implied the builder in roughly one percent of cases.
+
+So we store them in separate columns by construction, and hosting can never promote a row to an AI-built verdict. When the gate proves a platform is running something but nothing in the page proves the platform built it, the row is stored as hosting only, with the builder field left empty. That is the honest result.
+
+If you take one thing from this post as a practitioner, take that. Conflating those two columns is how a discovery dataset ends up confidently wrong.
+
+Why grepping response headers for builder names gives the wrong answer
+
+The obvious cheap approach is to grep response headers for builder names. No page fetch, no parsing, and header data is often already retained.
+
+Measured across our fleet, every single match was a Content Security Policy frame-ancestors entry. Every one. That header means the site permits itself to be embedded inside the builder’s interface, which is very nearly the reverse of what you were trying to establish. You get a list of companies that integrated with a builder, not companies that built something with one.
+
+We retired two header-based methods over this. Both proved hosting rather than authorship.
+
+What we got wrong about fingerprinting one AI app builder
+
+An earlier version of this research concluded that one of the four platforms could not be attributed from a served page at all. We were wrong.
+
+The mistake was reading the wrong artifact. We inspected index.html in two of that builder’s repositories, found a stock framework shell with nothing identifying, and concluded there was nothing to fingerprint. But that builder’s deploy pipeline injects a badge into the deployed page. The repository understates what actually ships.
+
+Checked properly, against several hundred live custom domains from our own corpus, ten carried a builder reference, and not one of them was a CSP frame-ancestors entry. Every single one was a genuine authorship artifact.
+
+Two lessons, and the second is the useful one. Inspect the artifact that reaches the browser, not the one in the repository. And be suspicious of your own negative results: “we could not find a fingerprint” is a claim about your method at least as much as about the target.
+
+Limits of external discovery, and why they only hurt defenders
+
+Now the limitations, which matter because of who they inconvenience.
+
+Anything behind a general-purpose CDN disappears. A site proxied through a CDN resolves to the CDN, so the DNS gate never sees the platform and the probe never happens. There is no cheap fix.
+
+Applications on the platform’s own domain never appear in CT at all. Every one of these platforms serves its native zone behind a wildcard certificate, so individual native subdomains are never logged. If your team never attached a custom domain, this entire method is blind to their app.
+
+Apps are not reliably hosted by the builder that made them. One application we studied runs on an unrelated hosting provider with nothing in its repository referencing that provider at all. The only trace is a deployment URL written into a repository metadata field. Any fingerprinting keyed on the builder’s own domain misses these completely.
+
+Some applications carry no marker. The gate proves a platform is running the app and the page proves nothing about who wrote it, so the honest verdict is hosting only.
+
+Read that list as a defender and it is disqualifying. You cannot build an asset inventory on a method that is blind to every app without a custom domain, every app behind a CDN, and every app whose marker was edited out.
+
+Read the same list as an attacker and none of it matters. They were never trying to enumerate your estate. They needed one exposed application, and the method that found some of your fleet found enough.
+
+How to secure vibe-coded apps and the databases behind them
+
+Assume the external list already exists. Your certificates are public and there is nothing to opt out of. Treat any AI-built app on a custom domain as discoverable.
+
+Do not use external discovery as your inventory. It is structurally incomplete in ways that are invisible from the outside, and the gaps are not random.
+
+Look from the inside instead. Package inventory, commit metadata, build artifacts and the cloud identities a builder provisions in your own account are all signals only you have. That is the subject of the previous post in this series.
+
+Pair every app with its database. An application discovered without its data store tells you almost nothing about your exposure, because the database is the thing an attacker is actually after.
+
+Assume the database key is already public. It ships in the browser bundle by design, so row-level security is not defence in depth. It is the only boundary there is, and it needs verifying per table rather than per project.
+
+Check your write policies, not just your read policies. Insert and update are separate operations, and are commonly left open on tables where select was locked down.
+
+Audit existing rows for injected content. If write access has been open, the payload is already in your database, and reading your policy settings will not surface it.
+
+Turn off open signup and email auto-confirm unless you genuinely need self-service registration. Together they hand an attacker the authenticated role for free.
+
+Watch your own CT logs. The same feed an attacker would use is an early warning system for you: a certificate on a hostname nobody filed a ticket for is worth a question.
+
+How Orca helps
+
+The research above comes down to one point: discovery from outside your estate finds some of your AI-built apps, and an attacker only needs one. The complete picture only exists from the inside.
+
+Orca AI AppGen Security extends the agentless discovery that already covers your cloud estate to the apps your teams build with tools like Claude, Replit, Lovable, Vercel and Bolt. Nobody has to report the app, attach a custom domain or point a scanner at a repository. Orca finds it, flags default misconfigurations such as public URLs and missing authentication, and then answers the question this post kept returning to: what is the app connected to?
+
+Findings land in the same risk model as the rest of your cloud, with no new console. An exposed app is weighed against the sensitive data it touches and the overly permissive cloud identities it runs under, so your team sees which AI-built app is one step from a breach, not just a longer inventory. It is part of a unified cloud security platform that covers cloud, code and AI in one place.",first-party,1,full
 26a7188650d0,a1e249615693,2026-12-16 17:35 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management; Data Security Posture Management,Article,CVE-2026-127507 (Oracle24Shell): 24-year-old Oracle Database flaw enables pre-auth remote code execution,https://orca.security/resources/blog/cve-2026-127507-oracle24shell-24-year-old-oracle-database-flaw-enables-pre-auth-remote-code-execution/,"A critical vulnerability in Oracle Database’s XML DB component, CVE-2026-127507 (CVSS 9","A critical vulnerability in Oracle Database’s XML DB component, CVE-2026-127507 (CVSS 9.8), lets attackers execute operating system commands as the oracle service account by sending malformed HTTP authorization headers. No authentication is required. Because exploitation can lead to full database compromise, data exfiltration, and lateral movement, immediate patching is required.
 
 CVE-2026-127507 at a glance
@@ -93,7 +236,7 @@ How can Orca help?
 
 Orca enables customers to quickly identify assets running vulnerable Oracle Database versions and understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality. That lets teams prioritize remediation based on real risk rather than CVSS alone.
 
-Orca’s platform highlights affected assets directly in the news view, helping security teams focus on the most critical remediation paths first.",first-party,4,full
+Orca’s platform highlights affected assets directly in the news view, helping security teams focus on the most critical remediation paths first.",first-party,5,full
 982a8b5a3847,982a8b5a3847,2026-12-15 17:04 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Cloud Risk Management; Attack Surface Discovery; Vulnerability Management,Article,NSPM-19: What the 30-Day Inventory Deadline Means for Federal Cloud Security,https://orca.security/resources/blog/nspm-19-what-the-30-day-inventory-deadline-means-for-federal-cloud-security/,"Section 4 launches an interagency process to update incident response playbooks for SI-enabled threats, and Section 5 directs agencies to protect good-faith vulnerability...","Key takeaways
 
 On December 11, 2026, the President signed NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence,” directing federal civilian agencies to use AI (which the memo calls “Super Intelligence,” or SI) to find and close cyber gaps.
@@ -737,66 +880,3 @@ As a workaround, administrators can disable IPv6 on systems that do not require 
 How Orca helps you find and prioritize vulnerable Linux kernel assets
 
 Orca enables customers to quickly identify assets running vulnerable kernel versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first.",first-party,4,full
-c83772bbf05d,747ae08aa600,2026-12-07 19:52 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Server & Workload Protection; Vulnerability Management; Email and Collaboration Security,Article,Microsoft Exchange Server Zero-Day Actively Exploited in the Wild,https://orca.security/resources/blog/microsoft-exchange-server-zero-day-actively-exploited-in-the-wild/,How do attackers exploit the Exchange OWA zero-day,"A critical spoofing vulnerability (CVE-2026-145693, CVSS 9.3) was disclosed affecting Microsoft Exchange Server’s Outlook Web Access (OWA), allowing attackers to execute arbitrary JavaScript in a victim’s authenticated browser session via specially crafted emails. Due to the potential for data exfiltration, business email compromise, and lateral movement, immediate application of available mitigations is required. No permanent patch is available at this time.
-
-CVE-2026-145693 at a glance
-
-Affected product: Microsoft Exchange Server (on-premises) Outlook Web Access (OWA)
-
-Severity: Critical, CVSS 9.3
-
-Authentication required: None
-
-Impact: Arbitrary JavaScript execution in the victim’s authenticated OWA session (cross-site scripting, CWE-79)
-
-Exploitation status: Confirmed by Microsoft as actively exploited in the wild
-
-Not affected: Exchange Online (Microsoft 365)
-
-Fix: No permanent patch yet; apply Microsoft’s Exchange Emergency Mitigation (M2.1.x) or run the EOMT
-
-What is CVE-2026-145693?
-
-The issue originates from improper neutralization of input during web page generation (CWE-79), where insufficient sanitization of email content leads to cross-site scripting in the OWA interface.
-
-How do attackers exploit the Exchange OWA zero-day?
-
-By sending a specially crafted email containing malicious JavaScript, attackers can execute code in the victim’s browser context when the email is opened and interacted with in OWA, potentially gaining full access to the victim’s mailbox, sending emails on their behalf, and hijacking their session. No authentication is required to exploit this issue.
-
-Which Exchange Server versions are affected?
-
-The following components are affected:
-
-Microsoft Exchange Server Subscription Edition (SE): All deployments, regardless of update level
-
-Microsoft Exchange Server 2019: All cumulative updates (unsupported, permanently vulnerable unless enrolled in Period 2 ESU)
-
-Microsoft Exchange Server 2016: All cumulative updates (unsupported, permanently vulnerable unless enrolled in Period 2 ESU)
-
-Exchange Online (Microsoft 365) is not affected by this vulnerability.
-
-Which Exchange deployments are most at risk?
-
-These components are deployed widely across enterprise environments for on-premises email infrastructure. Organizations running any version of on-premises Exchange Server with OWA enabled are at risk, particularly those with internet-facing OWA deployments.
-
-Why is CVE-2026-145693 high risk?
-
-A security update for Exchange Server SE is forthcoming, but Microsoft has not provided a release date. At the time of writing, exploitation is confirmed in the wild, making this vulnerability high risk, especially for internet-facing OWA deployments.
-
-Successful exploitation could allow attackers to read the victim’s entire mailbox, send emails as the victim to conduct business email compromise, and potentially hijack the authenticated session, leading to data exposure, unauthorized access to sensitive communications, and further compromise of the Exchange environment.
-
-How to mitigate CVE-2026-145693
-
-Microsoft has confirmed active exploitation in the wild and has re-applied the mitigation originally deployed for CVE-2026-42897 (a related spoofing flaw disclosed in May 2026). Administrators should take the following steps immediately:
-
-Verify that the Exchange Emergency Mitigation (EM) Service is enabled and functioning. Mitigation ID M2.1.x should be applied automatically on supported versions. Use the Exchange Health Checker script to confirm.
-
-For disconnected or air-gapped environments, run the Exchange On-premises Mitigation Tool (EOMT): .\EOMT.ps1 -CVE ""CVE-2026-42897""
-
-Be aware that the mitigation does not protect sessions in Internet Explorer or Edge in IE mode, and may cause minor functional issues with OWA Print Calendar, inline images in the reading pane, and OWA light mode.
-
-Organizations still running Exchange 2016 or 2019 should plan migration to Exchange Server SE or Exchange Online, as these versions are unsupported and will not receive patches outside of ESU enrollment.
-
-How Orca helps you find and prioritize vulnerable Exchange Server assets
-
-Orca enables customers to quickly identify assets running vulnerable versions of Exchange Server, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first.",first-party,35,full

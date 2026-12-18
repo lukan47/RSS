@@ -1,4 +1,115 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+1667e4279abe,1667e4279abe,2026-12-18 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Vulnerability Management; Threat Intelligence,Article,Rapid Response Rewind: 2026 Incident Recap | Huntress,https://www.huntress.com/blog/2026-rapid-response-rewind,This company-wide effort typically follows the following workflow: Identify the threat: Our Security Operations Center (SOC) flags a worrisome pattern internally or news spreads...,"When a zero day drops or a SOC analyst notices a widespread pattern of activity across multiple customers, Huntress stands up a ""Rapid Response."" This all-hands-on-deck effort pulls from every department in the company to ensure partners get protected, bugs get patched, and all of it gets communicated clearly. In 2026 we stood up Rapid Responses to several high-profile security incidents, including the axios npm supply chain compromise, php2shell, SCKit worm, and more.
+
+On the latest episode of Tradecraft Tuesday, Principal Threat Intelligence Incident Commander Andrew ""Spike"" Brandt and Senior Principal Security Researcher John Hammond revisited the year's most memorable incidents, shared lessons learned, and looked ahead to 2027.
+
+Note that this episode was recorded the day before we kicked off yet another Rapid Response, this one addressing the widespread NemesIIS vulnerability, which will be the topic of next month's episode. Stay tuned!
+
+Watch the full video below, and keep reading for clips and other highlights.
+
+What is a Rapid Response?
+
+""Rapid Response"" is Huntress' name for the cross-functional coordination that kicks into gear when a major cyber incident affects a significant number of our partner environments.
+
+This company-wide effort typically follows the following workflow:
+
+Identify the threat: Our Security Operations Center (SOC) flags a worrisome pattern internally or news spreads publicly of a new vulnerability or exploit.
+
+Hunt and scope: Our Adversary Tactics and Detection Engineering and Threat Hunting (DE&TH) teams jump on the case, proactively investigating the scale of the impact and applying new detection strategies in real time.
+
+Detect and respond: Automated response triggers where activated, and our support team works directly with affected customers to ensure they are remediating effectively.
+
+Notify and publish: Along with mass customer communications, we often publish our findings and mitigation guidance to the Huntress blog, share technical details on social media, and serve as an authoritative source for media reporting.
+
+Apply lessons learned: When the dust settles, the team meets retroactively to discuss and implement product and process improvements.
+
+As Spike puts it, ""It's Huntress's way of staying on top of the really problematic attacks that we're all subjected to. And this year has been a complete train wreck of Rapid Responses.""
+
+Here are some of the more memorable incidents Huntress responded to in 2026:
+
+RMMs and mSP toolchains
+
+In the following incidents, attackers abused remote management and monitoring (RMM) software and other tools used by managed service providers (MSPs) to pivot to many downstream environments. The people and platforms that hold administrative access are high-value targets, and a response can resume after the initial event appears quiet.
+
+Bomgar: Exploitation returned in a later incident, with broad containment across organizations under one MSP.
+
+N-central: Attackers abused a vendor support account; subsequent investigation led to Huntress-credited CVEs.
+
+ScreenConnect VBS worm: Rogue clients spread scripts to technicians; a related critical vulnerability later enabled further technician-focused activity.
+
+Able2Shell: A public release of N-central exploit code prompted a cloud-service shutdown, rapid communications, and a large hotfix.
+
+SCKit: A ScreenConnect worm spread quickly across organizations by targeting technician access.
+
+Spike shed light on which RMM tools we see abused most often, and how we work with their vendors when disclosing new campaigns:
+
+Edge and server bugs
+
+Throughout 2026, internet-facing servers and appliances remained a recurring exposure; a patch did not always end the incident.
+
+SolarWinds Web Help Desk: Attackers repurposed defender tooling and infrastructure during an intrusion.
+
+SonicWall SMA: Separate actor groups exploited the appliance in the same period.
+
+PaperCut: An urgent vendor advisory led to rapid investigation, exploitation findings, and discovery of an emergency-patch bypass.
+
+AhsayCBS: Exploitation affected partner environments; a proof of concept also worked against a build believed to be patched, leading to corrected guidance and further investigation.
+
+php2shell: Though we ultimately did not observe exploitation, leaked vulnerability details and a flood of questionable proof-of-concept claims required fast validation and careful communication before patch availability.
+
+Revisiting php2shell prompted John and Spike to discuss how AI is complicating every phase of vulnerability disclosure, from initial discovery to slop proofs-of-concept posted to social media:
+
+Identity at scale
+
+We observed attackers abuse tokens, passwords, and trusted application credentials without relying on a conventional software exploit.
+
+Railway campaign: Device-code phishing affected hundreds of organizations.
+
+FortiBleed: An exposed credential collection was matched against partner telemetry.
+
+LSHIY password spray: Legacy authentication flows bypassed expected MFA protections at scale, prompting detections and infrastructure disruption.
+
+SkyKick/ConnectWise app credential: A stolen application credential enabled access across multiple tenants; the app was disabled in affected environments.
+
+John highlighted how our Rapid Response to the Railway device code phishing campaign directly led to the creation of our new Adversary Infrastructure capability in our Identity Threat Detection and Response (ITDR) product.
+
+Supply chain and vendors
+
+Trusted third parties can create exposure even when an organization's own controls are in place, as we saw in the following incidents:
+
+Axios npm compromise: A maintainer account compromise led to malicious package releases and rapid in-the-wild activity.
+
+Canvas/Instructure breach: A cloud service-provider incident affected educational institutions.
+
+Klue breach: A forgotten integration credential exposed multiple victims, including Huntress.
+
+Spike elaborated on how he communicates directly with compromised third-party vendors as part of his role as Incident Commander:
+
+Lessons from 2026
+
+Some high-level takeaways from this wild year of Rapid Responses:
+
+A vendor patch may not be the end of the investigation.
+
+Incidents can arrive on holidays, weekends, and outside normal working hours.
+
+Not every response needs a blog or a full-scale response; We use the term ""RR-lite"" for less widespread incidents that still require focused coordination.
+
+Strong rapid responses can produce product improvements.
+
+Looking ahead to 2027
+
+To wrap things up, Spike and John shared their predictions for what we'll see in 2027:
+
+AI-assisted intrusions will become even more visible and high-volume.
+
+The MSP toolchain is expected to remain a prime target.
+
+Identity attacks will continue to exploit legacy flows and trusted applications.
+
+Expect continued vulnerability research and both responsible and irresponsible disclosures.
+
+Like what you just read? Join us every month for Tradecraft Tuesday—our live webinar where we expose hacker techniques and talk nerdy with live demos. Snag your spot now!",first-party,1,full
 d62c5cfdef98,d62c5cfdef98,2026-12-17 15:00 UTC,General Security News,Huntress,Huntress Blog,Network Security; Endpoint Security; Identity Security Posture Management; Vulnerability Management,Article,Everyday Pests in the Huntress Tragic Quadrant | Huntress,https://www.huntress.com/blog/tragic-quadrant-everyday-pests,""" In one case our SOC investigated, attackers used a vulnerability in a SonicWall VPN to get administrator access and then deployed Akira ransomware, which locks up a company's...","About 70% of the active intrusions our Security Operations Center (SOC) catches start with an attacker logging in through a virtual private network (VPN). That's the kind of attack we call an ""Everyday Pest"" on the Huntress Tragic Quadrant, a ranking of cybercriminal tactics based on how often we see them and how close they put your business to serious damage.
 
 The Everyday Pests corner at the bottom right shows the low-effort but frequent tactics our SOC sees around the clock: exposed edge devices, ClickFix, and malicious attachments. On their own, these threats might not cause major damage. But they're often the start of something bigger. Picture attackers abusing the same remote access tools your IT team uses to take over your systems, or slipping into an inbox to reroute your payments. That's when you start screaming ""OH $#!T.""

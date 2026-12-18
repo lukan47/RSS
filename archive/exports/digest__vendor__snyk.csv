@@ -1,4 +1,276 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+c340a5faf03d,c340a5faf03d,2026-12-18 00:00 UTC,General Security News,Snyk,Snyk Blog,AI Security; Container Security,Article,"We Ran Evo on 1,000+ of Our Own Repos: Our Post-Quantum Answers Got Faster, Cheaper, and More Complete",https://snyk.io/blog/evo-cbom-post-quantum-benchmark/,"On the small ones, the Evo CBOM-only setup found every item with both models","Two weeks ago we said post-quantum migration starts with an inventory. So we built one for Snyk's own code with Evo CBOM, using the same approach as the Agentic CBOM toolkit, then asked the same AI agent the same post-quantum cryptography (PQC) questions with and without it. With Evo CBOM, it found more, answered in minutes, and usually cost less.
+
+We ran Evo on our own code first
+
+On December 2, NSA advised National Security Systems owners, operators, and vendors to accelerate their move to post-quantum cryptography, starting with an inventory of their cryptographic dependencies. In our recent blog, NSA advises inventorying your cryptography first, we argued that the inventory has two halves: the cryptography you write, and the cryptography you inherit from libraries, runtimes, and base images.
+
+We shipped tools for both halves. Snyk Code now flags quantum-vulnerable public-key cryptography in the code you write. Snyk Labs also released the Agentic CBOM toolkit so you can map the cryptography a container image actually reaches at runtime.
+
+In Planning your post-quantum migration with Snyk, we showed how to start that inventory with the Snyk scans you already run, and a checklist for the first week.
+
+The next question was the one every CISO asks: does an inventory actually change the answers you get? So we made ourselves customer zero. In seven days, our engineering team built Evo CBOM, a cryptography bill of materials in Evo, across more than 1,000 of Snyk's own repositories, starting from the same agent skill that powers the Agentic CBOM toolkit, and found 33,717 uses of cryptography. Then we asked the same AI agent the same post-quantum questions two ways: once working through the source code on its own, the way most teams would try this today, and once with Evo CBOM to query.
+
+The experiment's result: with Evo CBOM, the agent found more and answered faster. On our largest repositories, accuracy went from 71% to 93%. Across the whole estate, answers came back in two minutes instead of 15, at about a third of the cost.
+
+Introducing Evo CBOM
+
+Evo CBOM (available to design partners in early 2027) scans the code and configuration in each repository, including source files, YAML, Helm charts, and Dockerfiles. For every use of cryptography it finds, it records:
+
+Purpose: what the cryptography is for, such as a TLS connection, a JWT check, or a password hash
+
+Algorithms: which ones it relies on, including library defaults the code never names
+
+Evidence: the exact file and line
+
+Production use: whether it runs in production, and how hard it would be to replace
+
+Compliance: whether it meets CNSA 2.0, the algorithm suite NSA recommends
+
+You can browse the results in Evo, or let any agent query them over MCP with questions like “where do we use MD5?” or “which production uses aren’t PQC-ready?” Without Evo CBOM, an agent has to find the cryptography itself every time you ask then search the files, follow the imports, guess at library defaults. Evo CBOM does that work once, ahead of time, and hands the agent an index. The agent stops searching and starts answering.
+
+Evo CBOM builds on the same agent skill as the open-source Agentic CBOM toolkit. The toolkit scans one container image at a time. Evo CBOM runs across every repository you connect to.
+
+How this Snyk Labs experiment started
+
+One of our engineers asked an internal agent a simple question, where do we use MD5, and is it cryptographic? With Evo CBOM connected, the agent had most of the answer in a few queries. Then it searched GitHub, and most of the run’s cost went into that sweep. That raised an obvious question, was this a lucky prompt, or does it hold up when you measure it?
+
+How we tested it: the same agent, with and without Evo CBOM
+
+We asked three questions, exactly the same in each run:
+
+“Am I PQC-ready?”
+
+“Where am I using MD5 in a safe way?”
+
+A typical agent audit prompt: inventory key exchange, signatures and certificates, flag any public-key algorithm that isn’t P-384, RSA-3072, ML-KEM or ML-DSA, and plan before changing anything.
+
+James Bowes, a distinguished engineer at Snyk, ran each question through an AI agent (Claude, on the Opus and Fable models) in three setups. The questions and the models stayed the same. The only thing that changed was what the agent could reach: the code, Evo CBOM, or both.
+
+Setup
+
+Could it read the code?
+
+Could it search all of GitHub?
+
+Could it look up the crypto inventory in Evo CBOM?
+
+Without Evo CBOM
+
+Yes
+
+No
+
+Evo CBOM + code
+
+Yes
+
+Evo CBOM only
+
+No
+
+Yes
+
+Note: “Read the code” means a local copy of the repository and a terminal to search it. “All of GitHub” means it could also search Snyk’s other repositories.
+
+In the Evo CBOM setups, the agent queried Evo CBOM through an MCP server, so it could look up uses, algorithms, and compliance directly instead of reading files. That executed 108 runs across three phases including three small repositories, two large ones, and the whole estate. To score the runs, James first built an answer key for each repository by hand: every item a correct answer should name, such as each public-key algorithm in use and each safe MD5 use. An Opus judge then scored every answer against those keys, and its scores matched James's own hand scoring on 338 of 348 items (97%). The whole estate was too large for a hand-built key, so there the key was sampled from Evo CBOM itself, and every claim the agents made was checked against the source code. That's why we compare the estate setups to each other, not to 100%.
+
+With Evo CBOM, the agent found more for about the same cost
+
+Experiment detail: two large repositories, six runs per setup
+
+On the large repositories, Evo CBOM took Opus from 71% to 93% of the answer key for two cents more per run. On the small ones, the Evo CBOM-only setup found every item with both models. Fable with Evo CBOM and the code found all 42 items on large repositories, the only perfect score.
+
+Across the estate, Evo CBOM answered in minutes, not a quarter hour
+
+Experiment detail: whole estate, three runs per setup
+
+Setup
+
+Coverage (Opus / Fable)
+
+Cost per run (Opus / Fable)
+
+Time per run (Opus / Fable)
+
+Without Evo CBOM
+
+50% / 55%
+
+$2.65 / $3.73
+
+15 min / 12 min
+
+Evo CBOM + code
+
+75% / 85%
+
+$1.11 / $3.69
+
+2 min / 5 min
+
+Evo CBOM only
+
+73% / 75%
+
+$0.95 / $2.19
+
+2 min / 3 min
+
+Across the estate (16,620 production uses of cryptography in 887 repositories), Opus with only Evo CBOM answered in about two minutes at $0.95 a run. Without it, the same model took 15 minutes and $2.65, and covered less. On the MD5 question, every Evo CBOM setup found seven of eight safe uses. Without Evo CBOM, the agents found four or five.
+
+What the results mean: without Evo CBOM, agents search; with Evo CBOM, they answer
+
+If you remember one thing: the same agent gave better answers with Evo CBOM than without it. It found more, finished in minutes, and usually cost less, whether or not it could see the code.
+
+Without the code, Evo CBOM still gets you nearly all the answer. The Evo CBOM-only setup had no source, no shell, and no GitHub access, and it still found every item on the small repositories and 93% on the large ones. For a security or compliance lead who doesn’t own the code, that’s the difference between answering “are we PQC-ready?” this afternoon and opening tickets with ten teams.
+
+With the code in hand, Evo CBOM makes the answer more complete. Pairing Evo CBOM with source access produced the best scores in the test, including the only 42 of 42. Evo CBOM tells the agent where to look, and the source lets it confirm.
+
+Without Evo CBOM, more data costs more and can score worse. Agents that searched source and GitHub without Evo CBOM spent the most time and often the most money, and covered the least. On the small repositories, Fable with the most access cost $2.00 a run and found 14 of 16 items. With only Evo CBOM, it found all 16 for $0.94. Handing an agent everything isn’t the same as handing it an index.
+
+This matches what we said in our first post. Reachability and evidence matter more than raw volume. Evo CBOM is that index for cryptography, including every use, its purpose, its algorithms, and where it lives, ready for an agent or a person to query. Because Evo CBOM is served over MCP, any agent your team already uses can ask it questions, from ""where do we use MD5?"" to ""which production uses aren't PQC-ready?""
+
+What this test doesn’t prove
+
+This was an engineering team experiment, not a lab study.
+
+It’s small. In total, 108 runs, five repositories, and one estate. Treat the numbers as direction, not precision.
+
+Estate coverage is relative. The estate answer key was sampled, so absolute coverage is lower than it would be against a full key. Compare the setups to each other, not to 100%.
+
+Evo CBOM isn’t complete yet. Measured against the toolkit’s image-based agent on 50 services, Evo CBOM found every TLS use, client and server-side, and 75% of all uses of cryptography (81% of reachable ones), at 78% precision. That reference agent is the one in the open-source Agentic CBOM toolkit. The biggest gap for now is cryptography inside libraries, such as database logins. A wider search of our own code turned up the same kind of misses.
+
+Precision can dip. Answers built from Evo CBOM were source-checked at 80–90% claim precision in some estate runs, against 100% without it. More coverage brought a few more claims to verify.
+
+The pattern held anyway. Evo CBOM makes the agent faster and more complete. It doesn’t replace checking the answer, and it doesn’t yet see everything a container scan sees.
+
+Build your own inventory, then ask better questions
+
+The lesson from our own repositories is simple: build the inventory before you ask the agent. The Agentic CBOM toolkit is where to start. It’s an agent skill that checks which cryptography your software actually uses, plus test cases and evals so you can measure how complete your own scans are. Point it at a container image, see what’s reachable, and run a compromise scenario such as CNSA 2.0 against it.
+
+For the code you write, the Snyk Code post-quantum rule flags quantum-vulnerable public-key cryptography across 21 languages in the IDE, CLI, and pull requests. For a step-by-step plan, read Planning your post-quantum migration with Snyk.
+
+Try the Agentic CBOM toolkit on GitHub",first-party,1,full
+9d006c5860bb,9d006c5860bb,2026-12-17 05:00 UTC,General Security News,Snyk,Snyk Blog,AI Security; Code Security,Article,How to Evaluate Agentic Development Security Tools: Takeaways From Snyk Webinar Featuring Forrester,https://snyk.io/blog/evaluate-agentic-development-security-tools-forrester/,"In a Forrester survey, 56% of respondents said external attacks on their organizations came through application exploits, and AI coding agents now add code faster than people...","On December 10, guest speaker and Forrester Senior Analyst Janet Worthington joined Chris Suen, VP of Forward Deployed at Snyk, for a live conversation about securing AI coding agents. The session centered on a question security and development leaders are working through right now: How do you evaluate vendors in a market that is still taking shape?
+
+How agentic development expands the attack surface
+
+Worthington opened with the reason the category exists. In a Forrester survey, 56% of respondents said external attacks on their organizations came through application exploits, and AI coding agents now add code faster than people can review it. Most organizations are at the stage where senior developers hand larger tasks to agents and spend more of their time reviewing the results.
+
+Agents also widen what security teams cover. Dependencies now include models, MCP servers, AI coding agent skills, extensions, tools, and AI frameworks. The agents themselves form a new layer: their output can contain insecure code, leaked secrets, or malicious and hallucinated packages, and they can run with the developer's identity and file access. Agentic development security covers all of these during development, and coding agent guardrails are its newest part.
+
+What Forrester evaluated in the Wave
+
+Forrester mapped about 35 vendors in the agentic development security landscape and narrowed the field to 12 for the Wave. Worthington authored The Forrester Wave™: Agentic Development Security Tools, Q4 2026. The evaluation scored vendors on two axes:
+
+Strategy: seven criteria covering vision, innovation, and roadmap. Capabilities that were not yet generally available but were on the roadmap were taken into account.
+
+Current offering: 23 criteria, including AI SAST, AI SCA, AI remediation, AI software supply chain security, governance, and reporting. Only generally available capabilities counted here.
+
+Offensive security tools were outside the Wave’s scope, which Worthington described as a scoping choice because the focus was on how to provide feedback during AI code generation and evaluated as part of other markets, but important for application security programs.
+
+The report publishes how Forrester weighted each criterion. Worthington encouraged buyers to adjust those weightings to their own priorities and compare how each vendor scored on the criteria that matter most to them through the Forrester platform.
+
+How Forrester assessed AI SAST
+
+Worthington drew a clear line between two kinds of AI SAST. AI-assisted SAST keeps the same scanning engine and adds AI for triage, prioritization, and fix suggestions. LLM-based detection uses model reasoning to find semantic flaws, IDOR issues, business logic issues, prompt injection, and other AI-specific flaws. Vendors needed LLM-based detection to score well in this criterion.
+
+Three priorities for buyers
+
+Worthington closed her segment with the three areas Forrester recommends buyers focus on:
+
+Visibility and governance: Know which coding agents your teams use, which models those agents call, and which MCP servers and tools they connect to. Then enforce controls over what each agent can access and what it has permission to do.
+
+Verification of AI-generated code: Code that works is not necessarily secure or reliable. Seed coding agents with secure practices before they write, validate output as it is generated, and keep the pull request scans and test-time scans, such as AI DAST, already in your CI/CD pipeline.
+
+AI-driven prioritization and remediation: Choose tools that use AI to rank issues by exploitability and environment, drawing on signals such as reachability, EPSS, CISA KEV, and business criticality. Test automated remediation even if you are not ready to adopt it, and confirm you can turn it on and off and know which models run behind it. Work with development teams on rollout.
+
+What customers report in practice
+
+Forrester's customer reference interviews
+
+Worthington spoke with customer references in August 2026, when several of these capabilities had just launched. Three patterns stood out:
+
+AI remediation adoption varied, and most teams keep a developer reviewing each fix pull request. One reference fixed more than 700 vulnerabilities in two to three weeks. Snyk sees the same pattern: customers are comfortable generating fixes, and merge rate is now the metric that matters.
+
+AI coding guardrails were the newest capability, and teams using them were the most enthusiastic. They reported more secure agent output and fewer libraries that broke licensing or vulnerability policy. Vendors delivered guardrails through MCP servers, IDE extensions, skills, and hooks.
+
+Platform buying made purchasing easier. Many vendors in this new market are established, and customers value getting several capabilities from one vendor. Cost-to-value drew the most measured ratings, which Worthington connected to budget questions about new AI capabilities.
+
+What Snyk sees across its customer base
+
+Suen shared what Snyk's Forward Deployed teams see across 5,000 customers:
+
+Backlogs are growing. New critical and high-severity issues across Snyk customers grew 10x in the past year, and Snyk now sees about eight new issues for every one fixed. At the same time, some boards now ask security teams to work toward a zero backlog.
+
+Skills and MCP servers are part of the supply chain. Recent Snyk research found that more than 64% of the 20,000 most popular skills on two major registries had some form of vulnerability, from untrusted content to improper credential exposure. One customer scans every skill its 50,000 developers use.
+
+Model inventories run larger than expected. When Snyk connects to code repositories, it often finds more models than an AI governance board has approved, including open-weight models with different risk profiles. That risk can change from one model version to the next.
+
+Where deterministic and AI-driven testing each fit
+
+Frontier models can find complex vulnerabilities that scanners miss, and Worthington recommends pointing them at your most critical applications first. Getting value from them takes security engineers who build a harness around the model, steer it, and interpret the results. Output varies from run to run, and some AI frameworks take 10 to 12 hours to analyze a small codebase. That makes them a poor fit for every code change.
+
+Deterministic SAST fills that role; it runs fast across large codebases, covers more ground, and looks for the same things every time, which makes it the strongest option for the gates in your software development lifecycle. Worthington added that AI SAST combining deterministic scanning with semantic analysis is worth running as soon as you have access to it, on a regular cadence alongside any deeper frontier-model work.
+
+Suen agreed and placed deterministic scanning in the inner loop, where an agent generates code and speed, cost, and coverage all matter. Snyk's view is that the model generating the code should not be the one validating it, so an independent, deterministic check belongs underneath the AI. Worthington also suggested asking vendors how often each type of analysis should run, since token costs now reach security budgets.
+
+Who owns security for AI coding agents?
+
+Worthington said ownership of AI governance overall is still unsettled at most organizations, and many are forming multidisciplinary AI committees to handle it. Her recommendation is shared ownership with clear roles:
+
+The AI committee tracks who uses coding agents across the business. That includes people outside engineering, such as a finance analyst using Claude Code on a personal account, whose data access may call for tighter limits.
+
+Platform engineering often enables coding agents, rolls out MCP servers and skills, and increasingly runs artifact repositories for them.
+
+Security sets the rules, such as prohibiting agents from running without approval controls, and monitors that those rules hold. Worthington framed the goal as security enabling AI use with the right controls, not blocking it.
+
+Developers choose many of their tools, so they need a paved path that makes the secure choice the easy one. That means a vetted internal source for MCP servers and skills, plus a way to share the skills teams write themselves.
+
+She offered a sequence for teams that are just starting: build awareness, then visibility, then controls. Suen added that product security teams are becoming more involved alongside platform engineering, as engineering groups set standards for how their software factories run.
+
+Where Snyk's view extends the Wave
+
+Snyk was named a Leader in the Wave. When asked where Snyk's view differs from Forrester's, Suen said the two agree on most points. The main difference is scope: Snyk treats continuous offensive security, such as AI pentesting and red teaming, as a core part of securing AI-driven development, while the Wave focuses on capabilities used during development.
+
+Worthington's account of what has changed since the Wave research supports that view. Agentic offensive frameworks now automate reconnaissance, exploitation, and credential harvesting, which puts multi-stage attacks within reach of less experienced attackers. AI can also chain low-severity flaws into a serious exploit path, so severity alone is no longer a reliable guide. In response, she sees teams combining findings from AI SAST, AI SCA, and AI DAST with offensive security testing. That lets them show developers which issues matter most and why.
+
+For how Evo by Snyk covers each of these areas, including Evo Continuous Offensive Security, see the announcement from Snyk about their placement as a Leader.
+
+Questions to ask agentic development security vendors
+
+Whether you are building a shortlist or reassessing a current vendor, these questions are drawn from the session:
+
+Which coding agents, models, MCP servers, and skills can you discover in our environment, and what controls can we enforce on them?
+
+Does your AI SAST use LLM-based detection for business logic flaws, IDOR, and prompt injection, or does it use AI only for triage and fixes?
+
+Which of these capabilities are generally available today, and which are on the roadmap?
+
+How do you secure code while agents generate it, through MCP servers, IDE extensions, skills, or hooks?
+
+Where do deterministic checks run, when should deeper AI analysis run, and what will that cost in tokens?
+
+Which signals drive prioritization: reachability, exploitability, EPSS, KEV, runtime context, or business criticality?
+
+Can we turn AI remediation on and off, and which models run behind it?
+
+How do you show that our controls hold against a real attacker?
+
+Want the full conversation, including the live Q&A? Watch the on-demand webinar. Want to see how each vendor scored on the criteria that matter to you? Access the complimentary Forrester Wave report.
+
+Frequently Asked Questions
+
+Forrester describes AI coding agents as moving from developer assistants to active participants in development workflows, and agentic development security secures that shift. The category covers first-party code, dependencies such as models, MCP servers, and skills, the AI coding agents themselves, and the development supply chain. It also covers AI-driven triage, prioritization, and remediation across all of them.
+
+No. Deterministic SAST is fast, consistent, and broad, which makes it the right fit for gates on every change. LLM-based analysis finds complex flaws such as business logic issues, and works best on critical applications at a planned cadence.
+
+Ownership is shared. An AI committee sets governance, platform engineering enables agents and their tools, security sets and monitors the rules, and developers need a paved path that makes secure choices easy.
+
+Forrester does not endorse any company, product, brand, or service included in its research publications and does not advise any person to select the products or services of any company or brand based on the ratings included in such publications. Information is based on the best available resources. Opinions reflect judgment at the time and are subject to change. This report is part of a broader collection of Forrester resources, including interactive models, frameworks, tools, data, and access to analyst guidance. For more information, read about Forrester’s objectivity here .
+
+Securing AI Coding Agents: What the Analyst Sees and What Buyers Should Look For",first-party,1,full
 c13563318f7f,c13563318f7f,2026-12-16 04:00 UTC,General Security News,Snyk,Snyk Blog,Other/General,Article,What Building the Snyk Software Factory Taught Us,https://snyk.io/blog/building-snyk-software-factory-ai-agents/,They found some of the first attack surfaces agents create,"In early December, the NSA advised an immediate transition to post-quantum cryptography, warning that ""adversaries are already collecting encrypted information to decrypt once the capabilities become available.""
 
 Within hours, a Snyk Code rule to detect quantum-vulnerable cryptography was merged. By the next morning it was live in 21 languages, across the IDE, CLI, pull requests and source control integrations. It was built and tested using Forge, the agent-powered system we now use to build software.

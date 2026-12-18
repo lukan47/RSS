@@ -1,4 +1,191 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+5e528a09cb88,5e528a09cb88,2026-12-18 17:00 UTC,General Security News,Microsoft Security,Microsoft Security Blog,AI Security; Vulnerability Management,Article,Accelerating the transition to stronger cryptography,https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/,"We are facing an AI-accelerated threat landscape—increased vulnerabilities, rapid exploitation, autonomous attacks, and now cryptographic risk","We are facing an AI-accelerated threat landscape—increased vulnerabilities, rapid exploitation, autonomous attacks, and now cryptographic risk.
+
+Cryptography underpins everything we do in the digital world. It is the foundation for security for data, identities, and digital infrastructure. Recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind cryptography, raising the risk1 that it may find a critical weakness in today’s algorithms, also known as classical cryptography.
+
+Across the industry, we have been on the journey to adopt new standards of cryptography for several years, specifically the adoption of new post-quantum cryptography (PQC) algorithms designed to withstand attacks possible with future quantum computer capability. While quantum computing advancements was the initial driver, and PQC the solution, this new AI risk solidifies the need to move to PQC more quickly and implement hybrid cryptography. Hybrid cryptography is the use of multiple algorithms together, such as classical and PQC, to strengthen cryptographic security. This also creates resilience against future risk by providing the agility to update algorithms when the standards change.2
+
+In June, I wrote that the quantum-safe timeline had changed and our target to transition critical products and services was 2029. To mitigate this new risk we are taking several actions, starting with the acceleration of our target to end of 2027.
+
+Taking action to mitigate future cryptographic risk
+
+Adopting post-quantum and hybrid cryptography at scale is a significant effort, one we have been working on for years through the Microsoft Quantum Safe Program (QSP). Here is what we are doing next.
+
+1. Accelerating our timeline
+
+Our work on post-quantum cryptography began with research in 2014. In 2023, we created the QSP to unify our efforts across products, services, and infrastructure.
+
+Since then, we have contributed to standards work at the National Institute of Standards and Technology (NIST) and the International Organization for Standardization (ISO), contributed to the Open Quantum Safe project, and delivered PQC capabilities in SymCrypt, our core cryptographic library used in Windows, Azure Linux, .NET, and other products. This is the foundation for modernizing cryptography across our products and services.
+
+Beyond accelerating the adoption of post-quantum cryptography, we continue to invest in studying, developing, and standardizing new and emerging cryptographic algorithms, including FrodoKEM, a conservative, unstructured lattice-based scheme co-designed by Microsoft and standardized by ISO. We will build on this foundation to accelerate our target to transition critical products and services to hybrid cryptography. This work is underway, and we will provide an update on our plan and roadmap in late January 2027.
+
+2. Collaborating with industry
+
+The transition to post-quantum cryptography extends well beyond any one technology provider. Organizations depend on technologies from across the industry, which makes interoperability, shared standards, and coordinated adoption essential. No single company can do this alone.
+
+Microsoft recently joined Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI, and Oracle in a joint statement supporting accelerated adoption of post-quantum cryptography.3
+
+Today, Microsoft has joined the Post-Quantum Cryptography Alliance (PQCA), a Linux Foundation project established in 2024 to advance the development and adoption of cryptography designed to withstand attacks from quantum computers. Microsoft will work with PQCA members and industry partners to stand up a cryptographic agility effort that will establish an industry standard for changing cryptographic algorithms without rewriting applications.
+
+Today, replacing a cryptographic algorithm can require organizations to identify, rewrite, retest, and redeploy applications across their entire technology infrastructure. As AI accelerates the discovery of cryptographic weaknesses, organizations face the prospect of repeating that costly process with increasing frequency. The Linux Foundation PQCA cryptographic agility effort aims to let organizations change cryptographic algorithms through a configuration update, eliminating the need to rewrite individual applications with each upgrade.
+
+3. Developing new solutions to help you mitigate your cryptographic risk
+
+Preparing for post-quantum cryptography starts with knowing where existing cryptography is used across your digital estate. To help, we are building an integrated approach to cryptographic security that brings together the full Microsoft cyber stack to enable organizations to discover cryptographic assets—certificates, algorithms, libraries, and dependencies—across applications, infrastructure, and source code, then assess, prioritize, and remediate the risks they carry.
+
+In early 2027, we will introduce new secure cryptography and PQC Readiness Initiatives in Microsoft Security Exposure Management and Microsoft Perception. These new initiatives will bring cryptographic signals together into one cryptographic inventory to give organizations a comprehensive view of cryptographic risk: where vulnerable or outdated cryptography is used, which assets and systems may be affected, and where to modernize first. New Perception playbooks and agents will help customers assess their hybrid cryptography readiness, pinpoint gaps, and remediate them at machine speed.
+
+For source code, MDASH helps teams find cryptographic risks and surfaces findings as code scanning alerts in GitHub, where developers already work.
+
+Customers can find additional guidance and actions they can take at Secure Now. Any customer with a Microsoft Entra ID will be able to access the guidance.
+
+What you can do today
+
+Get to a modern and resilient stack with strong security fundamentals
+
+Move to the cloud, modernize on-premises systems, and stay up to date on patches. Prioritize internet-facing infrastructure, sensitive data that crosses the open internet, remote access paths back into your network, and the systems your business depends on most to serve customers.
+
+Adopt stronger cryptography with hybrid implementation
+
+Discover cryptographic dependencies by building a living inventory of the protocols, systems, and algorithms across your environment, including those supplied by partners. Move to a crypto-agile stack that implements hybrid cryptography built on PQC standards. Start by implementing modern protocols such as TLS 1.3 for all networks.
+
+Limit exposure and isolate where necessary
+
+Where a system cannot be upgraded, replaced, or retired in time, mitigate risk by segmenting it from the rest of your network, restricting access, and monitoring closely. This helps to protect other systems against attacks on weak cryptography.
+
+Looking ahead
+
+The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The process to accelerate our timeline is underway, and we will provide additional details on our plan and roadmap in late January 2027. As part of this plan, we will be updating our technical guidance and mobilizing our field and partner ecosystem to help customers transition.
+
+Cryptography is fundamental to digital security and trust. Modernizing it is a responsibility shared across technology providers, governments, and the organizations that depend on them. We look forward to working with our customers, partners, and the broader industry on this important and critical work.
+
+Supporting resources and companion content
+
+What is hybrid cryptography
+
+What is TLS 1.3 with PQC
+
+Linux Foundation PQC Alliance
+
+Follow our plan for cryptography
+
+Customer guidance
+
+Strengthen security through modernization
+
+To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
+
+1NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems, National Security Agency/Central Security Service.
+
+2Use hybrid cryptography for data in transit, Microsoft Learn.
+
+3Joint statement on transition to post-quantum cryptography.
+
+The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog.",first-party,1,full
+2c30bbb5fdde,2c30bbb5fdde,2026-12-18 17:00 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Code Security; Threat and Exposure Management,Article,MDASH helps teams strengthen cryptography in source code,https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/,"This detection is now available as part of MDASH and runs by default in MDASH scans, so no extra configuration is needed to see these findings","Moving toward post-quantum cryptography (PQC) starts with a practical question: where does your software depend on cryptography that needs to change?
+
+On December 2, 2026, the National Security Agency (NSA) urged owners, operators, and vendors of National Security Systems to accelerate their transition to post-quantum cryptography. Its accompanying advisory, Immediate Actions to Push Toward Post-Quantum, begins with visibility: identify where cryptography is used and use that inventory to prioritize remediation.1,2 Similarly, Microsoft accelerated the Microsoft Quantum Safe Program (QSP) timeline transitioning our own products and services to PQC.
+
+We have enhanced MDASH capabilities to help security and engineering teams take that first step in their source code. The capability identifies cryptographic usages that fall outside the algorithms approved in the NSA’s CNSA 2.0 suite and its CNSA 1.0 interim baseline and turns them into code-level findings with supporting context and remediation guidance. It helps connect a migration priority to the place where an engineer can act.
+
+What we are introducing
+
+The new detection reports cryptographic usages that fall outside both CNSA 2.0 and the CNSA 1.0 interim baseline, as a weak or risky algorithm (CWE-327) or insufficient key length (CWE-326), with one finding per site. It covers four areas of use:2
+
+Key establishment: Elliptic-curve Diffie-Hellman on curves other than P-384 and P-521 (such as P-256, secp256k1, P-192, and P-224), RSA below 3072 bits, finite-field Diffie-Hellman below 3072 bits or using deprecated groups, and the pre-standard SecP256r1Kyber768Draft00 code point. This includes TLS and SSH configurations pinned to disallowed classical groups.
+
+Digital signatures: Digital Signature Algorithm (DSA) of any size, EdDSA (Ed25519, Ed448, XEdDSA), ECDSA on P-256 and other non-P-384/P-521 curves, RSA below 3072 bits, and pairing curves such as BLS12-381 and BN254.
+
+Symmetric encryption: AES-128 and AES-192, including legacy import and compatibility decrypt paths.
+
+Cryptographic hashing: SHA-256, which falls short of the SHA-384 minimum in CNSA 2.0 and the CNSA 1.0 interim baseline when used for security-relevant digests.
+
+These findings are not a declaration that the algorithm is currently exploitable, and they are not Common Vulnerabilities and Exposures (CVEs). CWE-327 and CWE-326 are the closest classifications available in the tooling, and we use them as a practical way to group findings against the CNSA 2.0 and CNSA 1.0 interim baseline. Many widely deployed products, including Microsoft’s, still support or default to algorithms outside that baseline. Treat these findings as inputs to your cryptographic inventory and migration planning, not as vulnerability alerts.
+
+Context is central to the finding. A classical algorithm used on its own is different from the same algorithm combined with a post-quantum one to create a hybrid. For example, IETF RFC 10024 defines TLS 1.3 hybrid key agreement mechanisms, such as SecP256r1MLKEM768 and SecP384r1MLKEM1024, that pair a classical elliptic curve with ML-KEM. The new detection distinguishes those combinations from standalone classical usage rather than treating every occurrence of a curve name as a migration finding.5
+
+Rather than reporting the same issue at every caller, MDASH is instructed to anchor the finding to the function that directly selects, configures, or invokes the affected primitive. Findings continue through validation, where code evidence can establish that an apparent issue is actually a hybrid, a non-security use, or unreachable code. The intended result is a focused engineering task, not a list of algorithm-name matches.
+
+This detection is now available as part of MDASH and runs by default in MDASH scans, so no extra configuration is needed to see these findings.
+
+The image displays a cryptographic inventory from CNSA 2.0, listing various cryptographic functions, protocols, and standards, including key establishment, digital signatures, encryption, hashing, and their approved or flagged statuses.
+
+Why cryptographic visibility matters now
+
+Post-quantum cryptography is designed to resist attacks from quantum computers. The transition involves more than choosing a new algorithm: teams must understand where key establishment and digital signatures are implemented and which protocols and systems depend on them. The National Institute of Standards and Technology (NIST) has published standards for post-quantum key establishment and signatures, providing a foundation for this work.3
+
+For encrypted information that must remain confidential for years, the concern includes harvest-now-decrypt-later attacks: an adversary can collect encrypted traffic today and attempt to decrypt it when more powerful cryptanalytic capabilities become available. The NSA advisory calls attention to systems protecting long-lived data and to widely depended-on infrastructure.2 MDASH helps teams act on this guidance by identifying cryptographic usage in source code that falls outside the algorithms approved in CNSA 2.0 and the CNSA 1.0 interim baseline, giving them a code-level inventory to inform prioritization.
+
+For software teams, an important question is whether the application selects a cryptographic primitive directly, inherits a library default, or configures a protocol to exclude newer options. Knowing that an application “uses TLS” does not answer all of those questions.
+
+MDASH is Microsoft’s multi-model agentic code scanner. It analyzes source code and uses a staged discovery and validation process to produce findings with evidence. The new capability extends that process with explicit cryptographic transition guidance.4
+
+What a scan result can look like
+
+The following examples show how findings appear for code in open-source projects from our evaluation set. They are simplified representations of finding content, not exact portal layouts.
+
+The image displays a code snippet highlighting a vulnerability in RSA key generation, specifically RSA-2048, where the keys are improperly exposed, potentially allowing for decryption.
+
+The first example is taken from an open-source code repository we found online, where the scanner flags an RSA-2048 key pair generated for encryption. RSA below 3072 bits falls short of the CNSA 1.0 interim floor. The issue has already been fixed.
+
+The image shows a code snippet in which the scanner flags the generateCertificate function. The function creates long-lived TLS identity certificates using ECDSA P-256 (line 119) or PureEd25519 (line 127). Both fall outside CNSA 1.0 and CNSA 2.0, so the scanner reports them as findings.
+
+The second example comes from an open-source code repository we found online. The scanner flags the generateCertificate function, which creates long-lived TLS identity certificates using ECDSA P-256 (line 119) or PureEd25519 (line 127). Both fall outside CNSA 1.0 and CNSA 2.0, so the scanner reports them as findings. The issues have already been fixed.
+
+MDASH findings are available as machine-readable SARIF and human-readable results with remediation guidance. Customers can use those results in their existing review workflows and investigate findings through the Microsoft Defender portal.4 If your code is on GitHub, MDASH findings can be uploaded as SARIF to GitHub Code Security, where they appear as code scanning alerts.
+
+Build crypto-agility into your code
+
+Crypto-agility means building software so you can change its cryptography without reworking the whole system, instead of baking algorithm choices into the code. Post-quantum cryptography and AI-powered cryptographic research make that ability essential: if you know where your cryptography lives and keep algorithm choices out of code, moving to a new algorithm becomes a planned update rather than a painful rewrite.
+
+MDASH findings help with the first step by showing exactly where algorithms are chosen in your code, which is where your crypto-agility work begins.
+
+Building crypto-agility into new code is a must, but retrofitting it into existing systems can be tough, especially when backward compatibility is on the line. To dig deeper, read our post on post-quantum cryptography and crypto-agility.
+
+Replace weak keys in use. Retire old RSA-1024 certificates only after issuing a policy-approved replacement and confirming dependent services accept it. A larger RSA key is an interim fix, not post-quantum migration.
+
+Check configuration before rewriting code. If a TLS library supports post-quantum key exchange but the service restrictions only allows older options, update the allowed-options configuration and test the actual negotiated algorithm.
+
+Centralize algorithm selection. Route signing or other cryptographic operations through a shared component that selects the approved algorithm. This reduces the number of places that must change and makes future migrations easier.
+
+Learn more
+
+Learn more about MDASH and its preview onboarding requirements. Connect with your account representative to be nominated and submit interest via the customer intake form. Nomination does not guarantee acceptance into the gated preview. Use code-level findings to help identify cryptographic migration candidates and plan your next steps with the teams that own the affected services.4 For broader context on Microsoft’s accelerated post-quantum cryptography transition, see “Accelerating the transition to stronger cryptography.”
+
+To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
+
+1NSA press release, “NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems,” December 2, 2026.
+
+2NSA Cybersecurity Advisory PP-26-4956, “Immediate Actions to Push Toward Post-Quantum,” December 2026.
+
+3NIST Post-Quantum Cryptography Standardization project; FIPS 203, 204, and 205.
+
+4Microsoft Learn, “MDASH – FAQ” and “MDASH overview (preview).”
+
+5IETF RFC 10024, “Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3,” August 2026.
+
+The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog.",first-party,1,full
+3fc60c588985,3fc60c588985,2026-12-18 12:53 UTC,General Security News,Microsoft Security,SecurityWeek,Data Security Posture Management; Cloud Risk Management; Email and Collaboration Security,Article,Microsoft Security Scan Triggered Major Azure Outage,https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/,"Microsoft ruled out a cyberattack in that incident, but later uncovered a phishing campaign that exploited the disruption","The major outage that hit Azure on December 13-14 was triggered by an internal security scan, Microsoft revealed on Wednesday.
+
+The problematic scan exposed a dormant bug in the Host Agent, which monitors and manages server health. Due to its failure, Azure automatically disabled affected storage servers to protect customer data.
+
+The disruption spanned multiple cloud regions and affected over two dozen services, including Key Vault, Kubernetes, DevOps, VMs, and databases. Customers experienced storage operation failures, performance degradation, and availability issues.
+
+Microsoft found no evidence that the incident involved malicious activity or unauthorized access.
+
+“Customer data durability was not at risk. The incident affected access to data, and requests retried after recovery completed successfully,” Microsoft explained in a preliminary incident report.
+
+The scan that caused issues concluded roughly one hour into the outage, with later disruption resulting from the time required to bring affected servers back online.
+
+Advertisement. Scroll to continue reading.
+
+According to the tech giant, more than 99.9% of the affected data became accessible again within roughly 11 hours. All customer impact was eliminated after approximately 18.5 hours.
+
+Microsoft has not said how many customers were impacted.
+
+The company plans on introducing new security scans in stages, including future iterations of the problematic scan. It expects to complete the rollout of a permanent software fix in April 2027.
+
+This Azure incident comes roughly one month after a major Microsoft 365 outage disrupted businesses and government agencies worldwide. Microsoft ruled out a cyberattack in that incident, but later uncovered a phishing campaign that exploited the disruption.",press,1,full
 d02696cad3fd,d02696cad3fd,2026-12-18 09:14 UTC,"Policy, Legal & Compliance",Microsoft Security,Security Affairs,AI Security; Data Security Posture Management,Article,Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy,https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html,The FTC says Google unfairly added Gemini-powered chatbot features to Google Search for children without allowing parents to turn them off,"Google will pay a record $1 billion to settle FTC charges that it switched Gemini on by default for children under 13 without parental consent.
 
 Google will pay a record $1 billion to settle Federal Trade Commission charges over its Gemini chatbot. The FTC says the company turned Gemini on by default for children without clearly notifying parents or getting their consent, despite promises that parents could control their children’s access.
@@ -841,7 +1028,6 @@ Publication Date
 2
 
 Initial CISA Republication of Siemens ProductCERT SSA-489635 advisory",first-party,1,full
-321545dbdb5f,321545dbdb5f,2026-12-14 21:24 UTC,Product & Roadmap,Microsoft Security,Google News: Kudelski Security,Email and Collaboration Security; Endpoint Security,Article,Bitdefender Launches New Security Bundle for Managed Service Providers Combining Endpoint and Email Protection Plus... - IT Security / Anti-Spam / Cybersecurity - Bitdefender,https://news.google.com/rss/articles/CBMimAJBVV95cUxONXE3RU1TbTFuWnkteHVoY2g1ZERlQktmQ0p4Tm40c2FuSk5rUlhaV1VZMGU3VnR6VU9KbmVjeVlxVVRDR2tKVDdTTFpaOEptbmhtX0ozZGhmeFZtWDRaa2huTkJrdzNVOXBkOVBhQS1iYjViSzlFRGpWQ0RjcTR0TmhSQmx1TTBYWjk2a2lVclNicU5ZeEo5MkVqeEtMcGRka3hhU1hhemNlRjdmckFDcDZnSm13THhPNi05NDhJczVLRG56ODlNUmEwUWQwV2JvRU42eXNXM2diTzU1c2RkTHB1aVlPQV9HVWlRam4tT195ODlkcmxZQnpkYzJPNnNuclRtNWU1UUJkQndqdjJnUlpJUG5SeWZp?oc=5,,,aggregator,0,none
 fd896d4868bc,fd896d4868bc,2026-12-14 18:45 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Code Security; Threat Intelligence; Endpoint Security,Article,Agentic offensive framework used in software supply chain attack affecting hundreds,https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/,"Use of an agentic offensive framework Microsoft’s investigation found that the threat actor used an AOF, potentially ARTEX-derived, to fully or partially automate the attack","In this article
 
 Attack chain overview
@@ -3849,139 +4035,6 @@ Prioritized adoption of appropriate cryptographic enhancements.
 Continued investment in crypto-agility and post-quantum readiness.
 
 Timely communication of relevant security findings, product enhancements and required customer actions.",first-party,1,full
-ef8f3d7fd5c5,ef8f3d7fd5c5,2026-12-03 17:00 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Identity Security Posture Management; Threat Intelligence,Article,What’s new in Microsoft Security: December 2026,https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/,"During a supported active-attack scenario, Microsoft Defender attack disruption can apply shielding actions based on available organizational, threat, and exploit signals","In this article
-
-Investigate and act on security signals with Microsoft Perception
-
-Protect vulnerable systems and local agents with Microsoft Defender
-
-Turn device findings into policy with Microsoft Intune
-
-Govern agent access and tenant configuration with Microsoft Entra
-
-Stay in the Loop
-
-Security teams need to turn findings into decisions they can defend: establish what happened across an attack, determine which vulnerabilities require immediate protection, and apply appropriate controls as AI agents interact with devices, data, and tools. Doing that work requires more than visibility. It requires enough context to choose a response and clear authority over what happens next.
-
-Many of the capabilities covered in this edition were introduced at Microsoft Ignite, November 17–20, 2026. This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams—from investigating an incident to managing device compliance and maintaining consistent controls across tenants.
-
-Here’s what’s new:
-
-Investigate and act on security signals with Microsoft Perception
-
-Turn more of your alerts into in-depth investigations
-
-For supported alert types, the Triage Agent in Microsoft Perception analyzes available signals, proposes a verdict, and provides supporting reasoning for analyst review. Teams can configure it to run automatically for selected alerts or start it manually. Supported examples include user-reported phishing, password spray, suspicious PowerShell commands, and suspicious OAuth applications. Based on Microsoft’s analysis of approximately 8 million alerts across specified Microsoft Defender workloads, approximately 80% of the analyzed alert volume was within Triage Agent coverage.1 Coverage varies by alert type and customer environment. Teams can configure automatic runs or start one from Defender, then review the reasoning and ask follow-up questions. The supported alert list is being updated in Microsoft Learn.
-
-Figure 1: Triage Agent workflow analyzing a successful MFA login alert in Microsoft Defender.
-
-But knowing which alerts matter is only the beginning. Analysts can launch the Attack Investigation Agent themselves or configure it to start automatically. Its investigation can span multiple alerts and incidents—not only those handled by triage.
-
-The agent analyzes available evidence to help reconstruct potential entry points, attack progression, and affected entities. Its report can bring together a timeline, observed scope and impact, investigation status, classification, and recommended response actions so analysts can decide what to do next.
-
-Figure 2: Attack Investigation Agent report for a resolved, high-severity incident.
-
-The investigation can analyze supported Microsoft and third-party data sources, including supported data from Okta and AWS, to help analysts investigate activity that crosses environments.
-
-Learn more about agentic investigation
-
-Test a new detection against the signals already in your environment
-
-New threat research raises a practical question for detection engineers: would existing rules catch the activity? The Detect emerging threats playbook starts with the Threat Intelligence Agent, which extracts indicators, attacker techniques, and Kusto Query Language (KQL) hunting queries. It also assesses how the threat relates to the organization’s industry and technology stack.
-
-Figure 3: Threat Intelligence Agent extracting indicators, techniques, and KQL queries from threat research.
-
-That intelligence then feeds the Detection Authoring Agent, which reviews existing rules for similar coverage. Where it finds a gap, the agent proposes a KQL-based detection and a Detection Coverage Report explaining the query and recommended analyst actions. The playbook can test the proposal against historical data to estimate alert volume and suggest tuning. Detection engineers can review the results, then open the recommendation in the custom detection wizard with key fields prefilled before deciding whether to save and activate it.
-
-Figure 4: Detection Coverage Report with a proposed KQL detection and recommended analyst actions.
-
-Focus exposure work on the weaknesses that matter
-
-Finding and prioritizing an exposure is only the first step; teams also need to decide how to reduce the risk. Now in preview, the Microsoft Perception Reduce exposure risk playbook uses the Risk Reduction Agent to consider exploitability, reachability, and asset criticality alongside the organization’s environment, then proposes an actionable plan. If patching is the right path, the Vulnerability Remediation Agent in Microsoft Intune can use that context and priority to build a specific, actionable plan grounded in the organization’s device state for IT to review and approve. If a patch cannot be deployed immediately, the playbook can instead propose a tailored, temporary shielding plan for approval. This helps security and IT move from a prioritized finding to a coordinated response while retaining control over changes to affected systems. Learn how agents and playbooks in Microsoft Perception can help teams move from identifying exposure to planning, approving, and validating risk-reduction actions: read the announcement.
-
-Give developers the evidence to find and fix exploitable code
-
-Codename MDASH, available in preview for eligible organizations, uses agent-assisted scanning to analyze supported code and identify potential security findings. It can correlate related findings and, in supported scenarios, attempt to reproduce a weakness with a triggering input so developers have additional evidence to evaluate and prioritize remediation. The Protect web app playbook can use MDASH findings with the Web App Pen Test Agent, in preview, to test weaknesses against a running application. The Run web pen test playbook supports broader, authorized testing without starting from a code finding.
-
-<br />
-
-Explore this interactive demo to see Microsoft Defender in action.
-
-Protect vulnerable systems and local agents with Microsoft Defender
-
-The foundation for agentic security
-
-The integrated SOC in Microsoft Defender brings security information and event management (SIEM) and threat protection together to provide the foundation for the agentic security operations center (SOC). It gives people and agents shared context and the ability to see, understand, and act across the environment, so the security stack works as one system. Its core capabilities including case management, playbooks, workbooks, user and entity behavior analytics (UEBA), workspace creation, and third-party data ingestion are generally available.
-
-An expanded set of SIEM capabilities, including 90 days of built-in Defender data retention are in preview for eligible Defender customers. Existing Microsoft Sentinel customers can also opt in to ISOC.
-
-Learn more about ISOC
-
-Figure 5: Integrated SOC experience in Microsoft Defender.
-
-Shield vulnerabilities adversaries could exploit during an attack
-
-Attackers may exploit some vulnerabilities before organizations can fully deploy a patch. Vulnerability shielding, in preview, applies targeted, temporary protections to supported vulnerable systems while teams work toward permanent remediation. During a supported active-attack scenario, Microsoft Defender attack disruption can apply shielding actions based on available organizational, threat, and exploit signals. Vulnerability shielding is not a replacement for patching, but an additional layer of temporary protection while teams work toward patching.
-
-Inspect local AI agent activity before malicious instructions take effect
-
-Local AI agents can read files, call tools, and act with a person’s access. If an agent encounters malicious instructions hidden in content it reads, those instructions can influence its next action. Microsoft Defender inspects local AI agent activity for such threats. Administrators can select Audit or Block mode to investigate detected activity or attempt to block supported malicious instructions and risky actions before the affected action is completed.
-
-Local AI agent runtime protection on Windows is generally available for supported agents. Customers should consult current product documentation for the supported agent list, technical requirements, regional availability, and applicable licensing.
-
-Read more about vulnerability shielding and local AI agent protection.
-
-Turn device findings into policy with Microsoft Intune
-
-Make an unapproved local agent a device-compliance decision
-
-Discovering an AI agent on a managed device should lead to a clear policy decision. Now in public preview, Microsoft Intune can use its app inventory and Microsoft Agent 365 to discover local agents, apply software compliance policy to mark devices running specific unapproved agents noncompliant such that Microsoft Entra Conditional Access policies can restrict those devices from company data. For an endpoint administrator, the sequence is concrete: identify the agent, determine whether it is approved, apply policy that affects compliance, and guide employees back to a compliant state. Read our guide to governing local AI agents on the endpoint.
-
-For approved agents detected by Defender, Intune policies can also define boundaries on files and network access through Microsoft Execution Containers (MXC). Learn more about MXC and building Windows for AI work.
-
-Assess Windows devices against Center for Internet Security (CIS) standards
-
-Intune’s CIS audit support for Windows devices is intended to give administrators an assessment of device compliance against security standards without a separate auditing tool.2 The capability requires Advanced Analytics, which is included in Microsoft 365 E3, E5, and E7. Now available in preview for commercial customers in addition to Microsoft 365 Government Community Cloud High (GCC High) and Department of Defense (DoD), endpoint teams preparing their audit work can use those assessments to see which managed Windows devices need attention rather than collecting the same information in a separate process. Learn more about CIS and Security Technical Implementation Guides (STIGs) published by the Defense Information Systems Agency (DISA) audit baselines.
-
-Explore your device estate and prioritize remediation work
-
-Endpoint administrators often start with a question about a device estate rather than a predefined report. Perception allows them to have a conversational chat using natural language to examine Intune data and security recommendations, analyze the results, and create reusable reports. The Vulnerability Remediation Agent addresses a different step: identifying Common Vulnerabilities and Exposures (CVEs) based on signals from Defender across managed devices, prioritizing the devices that need action, and helping coordinate remediation. These are private preview Perception workstreams, not generally available Intune features. Read about how Perception helps IT drive outcomes and scale.
-
-Learn more about Microsoft Intune updates
-
-Govern agent access and tenant configuration with Microsoft Entra
-
-Give a discovered agent an identity distinct from its user
-
-An administrator needs to distinguish an agent’s activity from the activity of the person using it. In preview, Microsoft Entra Agent ID can be assigned to discovered local agents, starting with GitHub Copilot CLI and Claude Code. That distinction gives identity teams a more precise account of which agent is requesting access, rather than attributing every action to the human account alone.
-
-Control which tools an agent can reach
-
-An agent’s connection to a tool is another access decision. Microsoft Entra Global Secure Access’ MCP firewall, in preview, controls access to Model Context Protocol (MCP) servers, tools, resources, prompts, protocols, and transports. It gives administrators a way to specify what an agent may reach instead of treating every accessible tool as implicitly permitted. This tool-access control is distinct from assigning an agent an identity.
-
-Keep identity and security settings consistent across tenants
-
-When an organization manages multiple tenants, inconsistent configuration can be hard to find and correct. Entra resource policy and Cross-tenant configuration management in Microsoft Entra Tenant Governance are in preview. They provide a central experience to deploy, monitor, and manage supported identity and security resource configurations across participating tenants.
-
-Prepare to recover after an accidental identity change
-
-Organizations with demanding recoverability requirements need options when an accidental change or security incident disrupts identity operations. Microsoft Entra Backup and Recovery Premium is in preview and is designed to provide supported identity backup and recovery capabilities, including a stated 30-day retention period and integration with Microsoft 365 Backup. Organizations should evaluate the preview capabilities against their specific recovery and regulatory requirements.
-
-Explore Microsoft Entra updates
-
-Stay in the Loop
-
-Security teams need a clear account of what is changing across the portfolio and where those changes can strengthen their operations. In the Loop brings together the latest Microsoft Security updates and their implications for your security strategy. Explore earlier editions and check back for the next drop
-
-Get early access to the latest news and updates, directly from Microsoft’s experts at Microsoft’s RSAC Pre-Day, April 4, 2027, in San Francisco.
-
-To learn more about Microsoft Security solutions, visit our website. Bookmark the Security blog to keep up with our expert coverage on security matters. Also, follow us on LinkedIn (Microsoft Security) and X (@MSFTSecurity) for the latest news and updates on cybersecurity.
-
-1Based on Microsoft’s analysis of approximately 8 million alerts generated across Microsoft Defender workloads (identity, endpoint, email and collaboration, cloud apps, and cloud security), covering the highest-prevalence SOC-actionable alerts of low-to-high severity. Approximately 80% of alert volume was determined to be within Triage Agent coverage. This percentage represents aggregate coverage across the analyzed population and is not a guaranteed triage rate for an individual customer.
-
-2Assessments do not establish certification or guarantee compliance.
-
-The post What’s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog.",first-party,1,full
 dd5e4a42a1fa,dd5e4a42a1fa,2026-12-03 14:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Huntress Blog,Identity Security Posture Management; Email and Collaboration Security; Threat Intelligence; Endpoint Security,Article,M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations,https://www.huntress.com/blog/device-code-phishing-m365-registrations,"26100 Device code sign-ins from datacenter IPs instead of residential proxies Low; similar method only, no shared infrastructure Although this general attack sequence isn't new,...","Background
 
 Huntress is tracking an active device code phishing campaign wherein the threat actor registers their own Windows devices to compromise victims' Microsoft 365 environments. Throughout November 2026, we observed 468 registrations across 326 identities in 305 organizations. The threat actor appears to work weekdays; very few registrations occurred during the weekends. Most devices follow the same naming pattern beginning with MH-, and report the same Windows build, which makes the campaign easy to hunt for.
@@ -4613,481 +4666,6 @@ If you run Sentinel today, adding Delinea gives you two things at once. The Deli
 
 The Delinea Platform Sentinel Solution is available now in the Microsoft Sentinel content hub and the Microsoft Marketplace. It’s also listed in the Microsoft Intelligent Security Association (MISA) Member Catalog. Setup guidance is in the Delinea documentation.",first-party,1,full
 1357769c9e18,1357769c9e18,2026-12-03 08:00 UTC,General Security News,Microsoft Security,Google News: PwC,AI Security,Article,Agentic AI threats are here: What defenders can do now,https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5,,,aggregator,0,none
-231df0c4eaec,231df0c4eaec,2026-12-03 02:34 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Endpoint Security; Threat Intelligence; Code Security,Article,Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor,https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/,"In this article Activity Overview Attack chain overview Technical analysis Mitigation and protection guidance Learn more As of November 9, 2026, Microsoft Threat Intelligence...","In this article
-
-Activity Overview
-
-Attack chain overview
-
-Technical analysis
-
-Mitigation and protection guidance
-
-Learn more
-
-As of November 9, 2026, Microsoft Threat Intelligence investigated a software supply chain compromise affecting Q-Dir and DesktopOK, applications developed by SoftwareOK. Microsoft identified that threat actors tampered with installers and updaters for these two third-party utilities on the vendor’s official SoftwareOK download and update channel, so users who followed normal, trusted update practices were exposed.
-
-The altered files launch the legitimate application as cover while silently installing DeviceSync, a Python-based remote access trojan (RAT). Microsoft Defender investigations identified persistence and recurring command-and-control (C2) communication, with attackers using the Python RAT for system discovery and searches for AI and machine-learning software. On some devices, attackers also deployed a separate native backdoor that maintained its own C2 connections and supported plugin execution, extending the intrusion beyond the Python agent.
-
-Organizations should remove affected packages from deployment paths, isolate devices on which the backdoor ran, remove the persistence mechanisms, and investigate the later native payload separately. Closing or replacing the utility does not remove the threat, due to persistence techniques allowing the backdoor to relaunch during Windows sign-in. Effective recovery requires removing the RAT and its startup entry, checking for the second backdoor, and replacing tampered packages in any software distribution system that could reinstall them.
-
-Activity Overview
-
-How the utilities reach Windows devices
-
-SoftwareOK distributes Windows utilities, including Q-Dir, a file manager, and DesktopOK, which saves and restores desktop icon layouts. Users can run the utilities from downloaded installers or portable packages. Organizations also distribute them through package managers and software-deployment systems; existing Q-Dir installations have their own update path.
-
-The attack added another execution path to the utility package. The outer installer launched a separate runtime and backdoor while the expected application remained available to the user. The application and installer are distinct files: a publisher signature on an embedded utility does not authenticate the surrounding installer or the components it downloads.
-
-Initial access through tampered software packages
-
-Microsoft observed execution after a package-manager updates to Q-Dir 12.83.0. An older Q-Dir installation also launched an updater that retrieved the tampered build. Portable copies ran from synchronized folders, repositories, and file shares, extending distribution beyond the original download location.
-
-The same tampered Q-Dir binary appeared under several filenames, including Q-Dir_Installer_x64.exe, Q-Dir.exe, and Q-Dir_Autoupdate.exe. Match copies across deployment locations by file hash, and check the signature of the file that actually runs instead of trusting its name or displayed publisher.
-
-In the managed-deployment path, the package ran silently without an additional user prompt. These observations establish installer execution as the endpoint entry point; they do not establish separate compromises of the package manager, deployment service, or storage provider. The observed distribution is consistent with a compromised software-supply path; the specific upstream modification mechanism remains unconfirmed.
-
-Attribution
-
-Microsoft has not attributed this activity to a named threat actor. This assessment is based on the malware, infrastructure, and operator behavior observed in this campaign.
-
-Attack chain overview
-
-Figure 1. The installer opens the genuine utility and deploys a Python RAT. Startup entries restart the agent at sign-in. On some devices, operators deploy a separate backdoor that connects to its own command server and runs native plugins.
-
-Technical analysis
-
-Stage 1: The installer sets up a separate backdoor
-
-The installer copied itself to the public user profile and could launch the genuine utility. A dedicated setup component retrieved 7zr.exe, a legitimate reduced command-line extractor from the 7-Zip project, and a .7z archive containing a 64-bit Python 3.9 runtime and the backdoor scripts. The download logic used an IP-based location and a domain-based fallback.
-
-Setup extracted the package under C:\ProgramData\Microsoft\DeviceSync\b2. The b2 package started py_client_b2_dll.py with python.exe; the later dsv2 package used pythonw.exe to start py_client_dsv2.py without a console window. Both packages carried the same primary agent code. Including the interpreter made installation independent of the device’s existing Python environment.
-
-The recovered installer logic also handled incomplete downloads and upgrades. It supported resumable archive transfers, stopped older Python instances associated with the installation directory, and checked a client startup log after launch. These routines supported replacing an existing agent as well as installing a new one.
-
-Persistence was established outside the utility. Campaign activity included a current-user Run value, DeviceSyncUpdate_b2, and the scheduled task \UPnp\MicrosoftEdge_dcntel. They relaunched the packaged interpreter at sign-in, so closing or removing Q-Dir or DesktopOK did not remove the Python RAT.
-
-Stage 2: The Python RAT gives operators a shell
-
-The Python RAT launched from the extracted DeviceSync package identifies itself as VmBaseTool 5.17.6. Microsoft observed operators use the agent for system discovery and to launch a separate native backdoor. Analysis of the recovered client also identified support for file operations, screenshots, Python extensions, and network relays. The presence of those functions in the code does not establish that operators used them.
-
-Registering the device and receiving commands
-
-The client first sends its version, authentication data, and a device record containing operating-system information, account and computer names, the local IP address, and the running interpreter. A stored installation identifier lets the server recognize the client after a restart. The server returns a token, which the client uses to authenticate a second connection for commands and replies.
-
-The client connected to a WebSocket endpoint on Transmission Control Protocol (TCP) port 9876 using ws://. The recovered code applied Advanced Encryption Standard in Galois/Counter Mode (AES-GCM) to application messages, but the transport itself was not protected by Transport Layer Security (TLS). Microsoft also observed TCP connections to 8[.]210[.]69[.]51:9092, including events with the /ws path. The receive loop decrypts incoming messages and routes command requests separately from interactive-terminal and tunnel traffic. Microsoft also observed TCP connections on port 9092.
-
-Figure 2. Through its authenticated command session, the Python client decrypts incoming requests, selects a handler, and returns results. Relay requests also open a connection from the affected device to an operator-selected destination.
-
-Each command contains an operation name, arguments, and a request identifier. The dispatcher maps names such as terminal.exec, plugin.exec, and screen.shot to their handlers. Replies carry the same identifier, allowing the server to associate results with the request.
-
-Executing shell commands and additional Python
-
-The terminal.exec handler passes a server-supplied command to cmd.exe, captures standard output and error output, and returns the result through the command channel. Windows startup flags suppress the child process’s console window. A separate task interface supports longer-running commands: it assigns a task ID, buffers output, records the exit code, and lets the operator retrieve status and output later.
-
-Figure 3. Selected Python excerpts show the request fields, handler dispatch, and shell execution. The shell handler captures command output and uses the client’s hidden-window startup settings.
-
-The plugin.exec handler accepts Python source and parameters from the server. In the recovered script-based package, it starts a child Python interpreter, supplies the requested source through standard input, and captures the child’s output. A related asynchronous handler tracks longer-running Python tasks. This lets operators run additional code without replacing the installed client.
-
-Figure 4. The Python extension handler accepts source and parameters, builds the child-interpreter request, and captures its output. The runner shown is the script-based execution path. These excerpts are separate from the native plugin mechanism used in stage 3.
-
-Accessing files, the desktop, and network services
-
-File handlers browse directories, read selected files, write supplied content, and delete files or folders. Chunked transfers accept a path, offset, and length, allowing the operator to retrieve or update a file in portions. Another handler downloads content from a URL supplied with the command and writes it to a selected local path.
-
-For screenshots, the client copies desktop pixels through Windows graphics APIs, encodes the image as JPEG, and returns it in a command reply. File contents and images are base64-encoded for transport inside the encrypted messages; base64 itself is not encryption.
-
-Figure 5. The file handler reads a requested byte range, while the screenshot handler returns a JPEG in its response. Both package the collected bytes as base64 within the client’s command-response channel.
-
-The relay handler connects to a host and TCP or User Datagram Protocol (UDP) port specified by the operator. It forwards data between that connection and the command channel, using a session identifier to distinguish relay traffic. The destination connection originates from the affected device; the recovered capability does not, by itself, establish lateral movement.
-
-The client also supports file and directory transfers through the MinIO object-storage library. Requests supply the storage endpoint, bucket, credentials, and local path. A separate security-product discovery handler matches running process names against an embedded list; it inventories products rather than disabling them. Microsoft observed both DeviceSync agent variants listening on 127.0.0.1:3660. This was a local health-check listener, not an external command server. When investigating a listener event, verify that the initiating Python process ran from the staged DeviceSync directory.
-
-Observed reconnaissance and the handoff to another backdoor
-
-After DeviceSync agent registration, Microsoft observed commands that queried the Windows version, user and group context, desktop location, and network configuration. Endpoint telemetry showed the bundled DeviceSync Python runtime launch cmd.exe with commands including ver, whoami /groups, and ipconfig /all. A process-list check searched for ToDesk after the Python shell was already available; this was discovery of a remote-desktop application, not evidence that ToDesk provided initial access.
-
-A subsequent PowerShell task searched Python’s site-packages directories for AI and machine-learning tools. Search terms included ollama and vllm for model runtimes, langchain and llama_index for application frameworks, and mlflow for machine-learning workflows. The command inventoried installed software; it does not establish collection of models or training data.
-
-Stage 3: A separate backdoor runs native plugins
-
-After the Python RAT was active, Microsoft observed PowerShell launch C:\Temp\winhost.exe. The executable connected to 8[.]210[.]203[.]136:443 from multiple devices over several days.
-
-A separate native payload, C:\Users\Public\backgroundTask.exe, connected to the campaign C2 at 47[.]239[.]64[.]37 on TCP ports 7006 and 7007 and to 8[.]210[.]20[.]147:443. Both native payloads made network connections independently of the DeviceSync Python agent. Microsoft observed activity from the native payloads over multiple days.
-
-PowerShell tasking checked the new process ID and whether a native payload was still running. Microsoft also observed C:\Users\Public\backgroundTaskHost.exe being created on disk.
-
-The recovered winhost.exe and backgroundTask.exe samples resolve Windows APIs at runtime, copy an embedded buffer into allocated memory, and mark that memory executable. Each launcher then runs the embedded payload in a thread within its own process.
-
-Separating command and control from plugin execution
-
-The main backdoor process holds the command-server connection. To run a native plugin, it starts a short-lived child whose name begins with KKKD.PluginHost. The parent and child exchange modules, commands, and results over a named pipe, a local communication channel between processes. The child loads the supplied module into its own memory and returns the result to the parent.
-
-Figure 6. The native backdoor maintains the external command connection and delegates plugin execution to a child process. Modules, commands, and results pass through a local named pipe, rather than the Python extension interface.
-
-The worker implements a loader for Windows executable images. It maps the image into memory, resolves imports, initializes the module, and locates plugin interface functions such as Plugin_Execute. When a command arrives, the worker invokes that function with the input buffer and copies the returned output into its response.
-
-Figure 7. Reconstructed native pseudocode shows a worker locating a loaded plugin’s execution entry, passing command input, and copying the returned output.
-
-plugin-1001: public-IP discovery
-
-Microsoft observed plugin-1001 launch cmd.exe, which in turn ran curl.exe and nslookup.exe to determine the device’s public IPv4 address. The shell used the marker __KKKD_PUBIP__.
-
-plugin-1009: worker and named-pipe activity
-
-Both winhost.exe and backgroundTask.exe repeatedly launched workers with the group argument master#plugin-1009. Each observed launch specified a dynamically named pipe, and pipe-open events for some instances confirmed that the worker opened the pipe as a client.
-
-Mitigation and protection guidance
-
-Prioritize stopping redistribution, containing active access, and removing both payload stages. Apply the following actions to affected packages and devices.
-
-Prevent redistribution and unapproved execution
-
-Withdraw affected installers and portable packages from deployment shares, internal mirrors, package-manager caches, synchronized folders, and update workflows. Validate replacement packages against a separately trusted release before resuming distribution. Check the outer file that will run, not only the utility extracted from it.
-
-Use App Control for Business to restrict unapproved installers and interpreters, including portable runtimes in writable locations. Test the policy against legitimate deployment and development workflows. Allowing a Python interpreter does not, by itself, restrict the scripts it runs; App Control does not directly enforce script policy inside unenlightened third-party Python hosts.
-
-Keep Microsoft Defender Antivirus security intelligence current and enable cloud-delivered protection and tamper protection. Where a non-Microsoft antivirus product is primary, evaluate endpoint detection and response (EDR) in block mode for eligible devices with Defender Antivirus available and cloud protection enabled.
-
-Detect and contain established access
-
-Use the hunting queries below to identify the packaged interpreter, its startup entries, connections to campaign infrastructure, and native plugin workers. Investigate related process trees and alerts even when the installer itself was prevented or quarantined.
-
-Isolate devices with confirmed backdoor execution using Microsoft Defender for Endpoint or an equivalent containment control. Preserve the installer hash, process lineage, task definition, Run-value data, and process-attributed connections for scoping. Block confirmed malicious files and destinations through the appropriate endpoint and network controls.
-
-Remove persistence and verify recovery
-
-Remediate the Python package and its associated Run value or scheduled task. Investigate and remove the native backdoor and plugin workers separately; reinstalling Q-Dir or DesktopOK does not remove either malicious component. Rebuild affected devices from a trusted image when their integrity cannot be established.
-
-Scope credentials and sessions accessible to the compromised identity. Where exposure is established, revoke sessions and rotate affected credentials from a clean system, then review the corresponding service activity.
-
-Before releasing containment, verify that both backdoors and their startup entries have been removed. During a controlled restart or sign-in under incident-response supervision, check for renewed interpreter launches, plugin workers, and command-server connections. Restore software distribution only from validated replacement packages.
-
-Microsoft Defender XDR detections
-
-Microsoft Defender Antivirus and Microsoft Defender for Endpoint may generate the detections and alerts listed below when associated files or behaviors are observed. Detection availability can vary by product configuration, platform, and security-intelligence version. Investigate alerts together with process lineage, persistence, and network telemetry.
-
-Tactic
-
-Observed activity
-
-Microsoft Defender coverage
-
-Initial access / Execution
-
-An update or download delivers a trojanized Q-Dir or DesktopOK installer.
-
-Microsoft Defender Antivirus – Trojan:Win64/GlassWorm.DB!MTB Microsoft Defender for Endpoint – Possible initial access from an emerging threat
-
-Execution
-
-The installer retrieves an archive containing the Python runtime and backdoor script.
-
-Microsoft Defender Antivirus – Trojan:Python/VmBaseTool.MA!MTB – Trojan:Python/Multiverze!rfn – Trojan:Win64/GlassWorm.DC!MTB – Trojan:Win64/GlassWorm.DD!MTB Microsoft Defender for Endpoint – Possible remote access tool activity
-
-Persistence
-
-A Run value or scheduled task starts the packaged Python interpreter at sign-in.
-
-Microsoft Defender for Endpoint – Anomaly detected in Auto-Start Extensibility Point (ASEP) registry – Suspicious scheduled task – Suspicious Task Scheduler activity – Suspicious Scheduled Task Process Launched
-
-Defense evasion
-
-Files use system-like names or appear in a Run key.
-
-Microsoft Defender for Endpoint– ‘MasqueradingFile’ malware was prevented
-
-Command and control
-
-A later-stage backdoor connects to its own command server. The detection listed here applies to the executable.
-
-Microsoft Defender for Endpoint – Command and Control behavior was blocked – Network Protection blocked a potential C2 connection
-
-Advanced hunting queries
-
-Run each query separately in Microsoft Defender XDR advanced hunting. These examples use Defender for Endpoint tables and a 30-day lookback; adjust the time range to the investigation and available retention. Interpret results alongside the device timeline and related alerts.
-
-Find the Python RAT running from its bundled interpreter
-
-Matches the known installation path and agent script, including console and windowless Python launches. A result identifies agent execution; inspect child processes and subsequent connections to determine what followed.
-
-DeviceProcessEvents | where Timestamp > ago(30d) and ActionType == ""ProcessCreated"" | where FileName in~ (""python.exe"", ""pythonw.exe"") | where FolderPath contains @""\DeviceSync\b2\py39"" | where ProcessCommandLine contains ""py_client_b2_dll.py"" or ProcessCommandLine contains ""py_client_dsv2.py"" | project Timestamp, DeviceId, DeviceName, FileName, ProcessCommandLine, InitiatingProcessFileName, ReportId
-
-Find the backdoor’s Run value or scheduled task
-
-Finds the two documented persistence paths in one query. Review the stored command or task action and the writing process. Registration identifies a startup mechanism; correlate it with process events to establish whether it ran.
-
-union DeviceRegistryEvents, DeviceEvents | where Timestamp > ago(30d) | where (ActionType == ""RegistryValueSet"" and RegistryKey endswith @""\Software\Microsoft\Windows\CurrentVersion\Run"" and RegistryValueName =~ ""DeviceSyncUpdate_b2"") or (ActionType in (""ScheduledTaskCreated"", ""ScheduledTaskUpdated"") and AdditionalFields contains ""MicrosoftEdge_dcntel"") | project Timestamp, DeviceId, DeviceName, ActionType, RegistryValueData, AdditionalFields, InitiatingProcessFileName, ReportId
-
-Find AI-software discovery from the staged interpreter
-
-Finds readable package searches in command shells or PowerShell launched by the bundled Python runtime. Including cmd.exe captures a shell that invokes PowerShell. Review the full command and descendants; the search is a reconnaissance signal, not proof of data collection.
-
-DeviceProcessEvents | where Timestamp > ago(30d) and ActionType == ""ProcessCreated"" | where FileName in~ (""cmd.exe"", ""powershell.exe"", ""pwsh.exe"") | where InitiatingProcessFileName in~ (""python.exe"", ""pythonw.exe"") | where InitiatingProcessFolderPath contains @""\DeviceSync\b2"" | where ProcessCommandLine contains ""site-packages"" | where ProcessCommandLine has_any (""ollama"", ""vllm"", ""langchain"", ""llama_index"", ""mlflow"") | project Timestamp, DeviceId, DeviceName, FileName, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessFolderPath, ReportId
-
-Find successful connections to campaign command servers
-
-Matches documented destinations and ports, including IPv4-mapped IPv6 addresses. Use the initiating process, path, hash, and timestamp to distinguish installer activity from Python and native backdoor connections. If the event is attributed to a proxy or intermediary, corroborate the original process before assigning it to the campaign. A successful connection alone doesn’t establish command execution or data transfer.
-
-DeviceNetworkEvents | where Timestamp > ago(30d) and ActionType == ""ConnectionSuccess"" | where (RemoteIP == ""8.210.69.51"" and RemotePort in (9876, 9092)) or (RemoteIP == ""47.238.130.37"" and RemotePort == 443) or (RemoteIP == ""8.210.203.136"" and RemotePort == 443) or (RemoteIP == ""47.239.64.37"" and RemotePort in (7006, 7007)) or (RemoteIP == ""8.210.20.147"" and RemotePort == 443) | project Timestamp, DeviceId, DeviceName, InitiatingProcessFileName, InitiatingProcessFolderPath, RemoteIP, RemotePort, ReportId
-
-Find native plugin workers and their parent processes
-
-Matches the worker-name prefix and plugin-host arguments without depending on changing process IDs in the filename. Pivot to the parent process and its network activity. A worker launch identifies plugin execution infrastructure, not the purpose of an unidentified plugin.
-
-DeviceProcessEvents | where Timestamp > ago(30d) and ActionType == ""ProcessCreated"" | where FileName startswith ""KKKD.PluginHost."" | where ProcessCommandLine contains ""--plugin-host"" and ProcessCommandLine contains ""--pipe"" | project Timestamp, DeviceId, DeviceName, FileName, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessId, ReportId
-
-MITRE ATT&CK techniques observed
-
-Tactic
-
-Observed technique and campaign example
-
-Initial access
-
-T1195.002 – Compromise Software Supply Chain: tampered utilities reached devices through normal distribution and update paths.
-
-Execution
-
-T1059.006 / .001 / .003 – Python, PowerShell, and Windows Command Shell: the bundled agent and its operator-launched children.
-
-Persistence
-
-T1547.001 / T1053.005 – Registry Run Keys and Scheduled Task: two observed ways to relaunch the client.
-
-Discovery
-
-T1518 / T1057 – Software Discovery and Process Discovery: AI/ML package inventory and the ToDesk process check.
-
-Command and control
-
-T1071.001 / T1105 – Web Protocols and Ingress Tool Transfer: the agent’s command channel and the downloaded components.
-
-Inter-process communication
-
-T1559 – Inter-Process Communication: native KKKD controllers and named-pipe workers.
-
-Indicators of compromise
-
-Network indicators are defanged below.
-
-Role
-
-Indicator and context
-
-Delivery URLs
-
-hxxps[:]//mail[.]c1a2[.]top/dl/7zr[.]exe hxxps[:]//mail[.]c1a2[.]top/dl/dsv2_py39_agent[.]7z
-
-Python agent
-
-8[.]210[.]69[.]51:9876 (TCP) – Primary Python command channel. The address also served downloads. TCP 9092 was observed;
-
-Command server
-
-47[.]238[.]130[.]37:443 (TCP) – Campaign C2.
-
-Later-stage command server
-
-8[.]210[.]203[.]136:443 (TCP) – winhost.exe.
-
-Later-stage command server
-
-47[.]239[.]64[.]37:7006 and 47[.]239[.]64[.]37:7007 (TCP) – backgroundTask.exe.
-
-Later-stage command server
-
-8[.]210[.]20[.]147:443 (TCP) – backgroundTask.exe.
-
-Other associated servers
-
-47[.]238[.]75[.]255 and 47[.]238[.]204[.]139 – Associated with the Python RAT infrastructure.
-
-Domains
-
-mail[.]c1a2[.]top under c1a2[.]top (staging); cloudfronts[.]top (associated infrastructure).
-
-File indicators: trojanized utilities
-
-These SHA-256 values identify the tampered utilities.
-
-Utility
-
-SHA-256
-
-Q-Dir
-
-434b67dd403c74752b336fbb4fc94ee3a6fb615168e3fd31baea71d1a356ecd8
-
-Q-Dir
-
-8ac6901a941788ab9675a9ec9bebdbc00074cb76f19a7d84c2e1b0ddbcee4f48
-
-Q-Dir
-
-cf9e2433540d0b8ae8c9f4c9d5f11770343d413c1cfb201c5edae7155f88585a
-
-Q-Dir
-
-d1a2cf8882c254156848f4a12b6c6837a3cf0e460f876c6f8b00d32a1560640a
-
-Q-Dir
-
-7afa1e77c115eaa7798237039fde67c8a69686e7d9a4034a8df54aff2d1a126d
-
-Q-Dir
-
-1b7b7947527a05f0fae268b16894440549c2dd512d421a06960e27b5fb1d5fa0
-
-Q-Dir
-
-c41bd9eefd7a63fa329b24144a3483abac012ebc11bd5606b6c8295251d46422
-
-Q-Dir
-
-551e5744b24019f016f9ee8dd3a2c00429da587b20321abaef55c18c0a655a5d
-
-Q-Dir
-
-7524fcf3ffc44fc2e9a53af761c2a308edac31d02df3dfb1a4b57504243aec48
-
-Q-Dir
-
-b45ba4a1d9a25116b94e95ef48d63fffda7d77bd358d17d74c7575ce39986b84
-
-DesktopOK
-
-ee782d990bdeb1d8dd12ad36f1202f8810c63be92a56ad382ba8f117a5c05be3
-
-DesktopOK
-
-c12651f2988bb5e05afd1f4b1e6bce618111a4703f1aadc006bfacc6ac7e1d90
-
-DesktopOK
-
-f96cab94d9f0e0000dfef8b9fce16bcefd23679443cc8ba8f7811a55ea5799ec
-
-DesktopOK
-
-8c172c421129bda890b504e89d1bb72af477be9896b22a576920c050442b4a04
-
-DesktopOK
-
-5b43284e48edee4acbab49bc5a68eb21d3a369a058d859689b6a5dd2042a5e2a
-
-DesktopOK
-
-bdbbe28cde3dee061536e524bc2a14316015db0c958cad83023790d32a4f8d99
-
-DesktopOK
-
-393d2f9f05affa88aaa19f29f041d28fe5c3e1fc2fd84c76d1e2f1aa6da74a83
-
-DesktopOK
-
-ff4ec1cca4746e33d1205ed434e1e2ac9cee71fec477b032f56d3bde577626d2
-
-File indicators: runtime installers, archives, and backdoors
-
-File / role
-
-SHA-256
-
-dsv2 runtime installer
-
-1e94b4d50d9d10e20b509d4606c7ca0b35d35c6d7f0bf24242c4050c238e054d
-
-dsv2 console installer
-
-b64997b57f3b9459fef2ba8d5ab5826a72b1532937c8f9104d63c9f5d5266924
-
-b2 agent archive
-
-ca512d73d5b91f415342e8dfd98aaacb8125cbd448ef95e784af64ab45705ff6
-
-dsv2 agent archive
-
-2035d4fd9474e8f765ea23b16b748018c0001cdd82e68991b768d7d4b654ce55
-
-VmBaseTool Python agent
-
-2d382bd5998d06dc6a7ab111c077e4468c6d7694af94933f869976115f8e139c
-
-winhost.exe
-
-288ec3ce9379e2f29f246d2fb1286bdf95c4dade99d6b037ead18db35b2a859c
-
-backgroundTask.exe
-
-be30ca3f9298487611dd1d689d963665d8a74e494ad22006b6257518acf8ca44
-
-backgroundTaskHost.exe
-
-7b4d5c4ab6db6ccdd0a0ad40d4177c85e7c1daa7c58b691303ff9608e8397b6c
-
-KKKD worker / winhost
-
-efff67d3ac9fc5f70710c3d915f58c1e9a35ad86a3bc9f716ba72533f13ee1a1
-
-KKKD worker / backgroundTask
-
-4b2097d8cbec7d29068111628a7689941c047fcf5478ab0796b9638979c2a535
-
-References
-
-SoftwareOK. “Q-Dir” official product page.
-
-@SecurityAura. Public thread on X.
-
-@Kostastsaled. Public thread follow-up analysis on X.
-
-AhnLab ASEC. “Software Supply Chain Attack via the Official SoftwareOK Website.”
-
-EnterProtect. Threat advisory on the Q-Dir and DesktopOK supply chain attack.
-
-@MalwareHunterTeam. DesktopOk Public thread on X
-
-Shodan. Host for 8.210.69.51
-
-Bleeping Computer. “Q-Dir and DesktopOK Windows utilities compromised to push Python RAT.”
-
-View Bert de Jong’s profile Bert de Jong Post | LinkedIn
-
-Microsoft Learn. “Script enforcement with App Control for Business.”
-
-Microsoft Learn. “Configure cloud protection in Microsoft Defender Antivirus.”
-
-Microsoft Learn. “Take response actions on a device: Isolate devices from the network.”
-
-Learn more
-
-For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog.
-
-To get notified about new publications and to join discussions on social media, follow us on LinkedIn, X (formerly Twitter), and Bluesky.
-
-To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast.
-
-Review our documentation to learn more about our real-time protection capabilities and see how to enable them within your organization.
-
-Learn more about securing Copilot Studio agents with Microsoft Defender
-
-Evaluate your AI readiness with our latest Zero Trust for AI workshop.
-
-Microsoft 365 Copilot AI security documentation
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails
-
-Prompt injection protection in Microsoft Defender for Office 365 – official documentation of the prompt injection protection in Microsoft Defender for Office 365.
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails | Microsoft Security Blog
-
-Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Microsoft Security Blog – a related example of an AI-era technique observed in email traffic
-
-Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog – feature announcement introducing prompt injection protection in Microsoft Defender for Office 365.
-
-Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
-
-The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog.",first-party,2,full
 0d5341a68a8d,0d5341a68a8d,2026-12-01 00:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Datadog Security Labs,Identity Security Posture Management; Code Security,Article,Age of Entitlement: Attacking Entra's access packages,https://securitylabs.datadoghq.com/articles/entra-access-packages-part-2-escalations/,This post demonstrates how an attacker with access to certain access packages or ID Governance management roles can escalate their access to privileged roles,"Key points
 
 In the previous post in this series, we covered how Entra's entitlement management and access packages function. We also reviewed how access packages may be configured to assign privileged access, even though direct access of privileged Entra roles is prevented.

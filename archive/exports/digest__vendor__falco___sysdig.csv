@@ -1,4 +1,164 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+928f11362b95,928f11362b95,2026-12-18 00:00 UTC,"Attacks, Breaches & Threat Intel",Falco / Sysdig,Falco / Sysdig Blog,AI Security; Code Security,Article,Why your coding agent looks like a C2 implant,https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant,"In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections","I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
+
+My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
+
+What a coding agent really does
+
+Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
+
+If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
+
+The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
+
+Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
+
+Mistake or hijacking?
+
+If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
+
+Misinterpretation is easy to picture. Ask a colleague to ""clean up the test environment,"" and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
+
+Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection ""is unlikely to ever be fully 'solved.'""
+
+Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
+
+A layered view of the agentic deployment
+
+If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
+
+Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
+
+When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
+
+The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
+
+The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
+
+First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
+
+Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
+
+The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
+
+Outside the agent's loop
+
+Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
+
+The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
+
+It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
+
+It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
+
+It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
+
+The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
+
+Controls that hold up when the agent is wrong
+
+A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
+
+That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
+
+My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
+
+Get the complete kit for defending AI
+
+Seven free resources, all yours.",first-party,1,full
+a9e72e3bd2a3,a9e72e3bd2a3,2026-12-18 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,AI Security; Code Security,Article,The citizen developer: Securing agentic AI use across your organization,https://www.sysdig.com/blog/citizen-developer-securing-agentic-ai-use-across-organization,"In our report, A First Look: Under the Hood of AI Agents, we monitored more than 300 employee devices at a software development company for one month, using a kernel sensor and...","Armed with coding agents, teams like finance and HR are now software developers, or what some are calling citizen developers: people outside engineering who build tools and run code. But today, most security teams have little insight into what these citizen developers are doing with AI agents.
+
+In our report, A First Look: Under the Hood of AI Agents, we monitored more than 300 employee devices at a software development company for one month, using a kernel sensor and agent-side hooks.
+
+Fifty percent of the employees using AI agents at this organization sit outside of engineering, and 43% sit outside of both engineering and product. Marketing, HR, sales, legal, and finance all showed up in the data. Over the course of the study, not a day went by without employees in every department using agents.
+
+Security programs are built to cover entire organizations, but code review, dependency scanning, and scoped credentials, were built with developers in mind. Agents are now putting that kind of work in the hands of everyone else. Today’s organization-wide agentic AI use opens up a slew of new security challenges.
+
+Citizen developers aren't just chatting with AI
+
+Many might assume that non-engineers are only using agents to write emails, summarize meeting notes, and create slide decks. And for many of them that’s true. However, among the non-engineers using agents, an average of 42% had the agent run code, a build, a package install, or a cloud or cluster command.
+
+That matters because engineers are generally required to understand coding languages to a point where they can review and verify the accuracy of an agent’s output. But this isn’t the case for many users outside of the engineering department who are now building with agentic AI.
+
+Furthermore, 12% of non-engineering users in this organization installed packages through agents. That means they used an agent to add new code or a dependency to a system through npm, pip, go, or brew. This has a direct impact on the software supply chain.
+
+Engineers have guardrails when they do this:
+
+Pull request reviews catch things before they ship.
+
+Software composition analysis flags bad dependencies.
+
+Scoped credentials limit the damage if something slips through.
+
+Experience helps them read code and know when something looks off.
+
+Now consider the person in finance who asks an agent to automate a spreadsheet task. The agent writes a script and installs a package to run it. Agents may suggest (or use without asking) old packages that are no longer supported, or packages that never existed at all. Attackers can then register those fabricated names, so when a user runs the install, malicious code is now running on their device. These users aren't equipped to review the output, so they'd almost certainly never know the difference.
+
+None of that requires a sophisticated attacker either. It starts with a user with a little too much trust in an agent, and an overly confident agent with poorly designed controls.
+
+AI risk in the real world
+
+Sysdig AI Defense notified the organization in the study that a non-engineering employee was rebuilding a production automation with Claude Code while signed in to a personal email account. They had even done the same the week before with a different personal account. This was strike two: a pattern.
+
+Over the course of that week, the agent:
+
+Read production automation tokens from the company's secrets manager.
+
+Edited the inline policy on a production IAM role.
+
+Added an MCP server.
+
+Issued more than 200 cloud commands.
+
+Nothing here suggests a malicious insider, just a well-meaning employee — maybe working to meet a deadline and make some improvements — with access to a very capable assistant.
+
+Sysdig AI Defense suggested three things for this organization to educate the employee and reduce risk:
+
+Have the employee sign in to Claude Code with the company account.
+
+Rotate the production tokens.
+
+Have a second person review the IAM policy change.
+
+None of those suggestions are novel or overly difficult concepts to implement, but they do depend on someone knowing the event happened in the first place. For many organizations, that level of AI visibility is still a challenge.
+
+What to do about your organization’s citizen developers
+
+Vibe coding can be risky, and employees outside of engineering shouldn’t push anything to production without a clear, secure path and explicit approval. But outright blocking employees from using these tools just pushes it out of sight, which creates a shadow AI problem all over again.
+
+There are three security gaps that come from enterprise citizen developers, and each one has a fix:
+
+1. You don’t know who your organization’s citizen developers are.
+
+See who is actually using agents, not who you approved. Personal accounts on enterprise devices sit outside your SSO, so a quick scan of work email addresses will never surface them. To that point, 50% of the agents Sysdig AI Defense identified were previously unknown instances. That’s a lot of shadow AI.
+
+Inventory what's running on endpoints, across every department, and then give people a sanctioned, sandboxed path. If the approved route is slower than the personal account, guess which one wins.
+
+2. Not all users are manually approving what they run.
+
+Allow agent actions by risk, and enforce controls at the kernel level. Across the organization analyzed, 61% of tool calls ran without human approval. That covers all users, not just the citizen developers; but think about what that means for someone who can’t evaluate the steps the agent takes.
+
+Enforce a risk-based policy framework the agent can't route around. An agent-level control is a suggestion, because an agent can step around it. A kernel policy stops both the action and the workaround.
+
+3. Agent’s logs won't tell you everything that happened.
+
+An agent's own log is a summary, not strong enough for an audit. For credential file reads, it had no entry 82% of the time, but the kernel caught every one.
+
+Watch installs and cloud CLI calls from non-engineering users, since those are the actions with supply chain and production reach. Baseline them per person, and treat a pattern across alerts as the signal.
+
+Take long-lived credentials off laptops and give agents their own scoped, short-lived ones. The same action that's noise on a short-lived credential is an incident on a long-lived one, and a citizen developer shouldn't be one file read away from a production IAM role.
+
+The bottom line
+
+Everyone is a developer now. That's the promise of AI agents, and honestly, it's kind of great…most of the time. But it's also a security nightmare if not properly managed. Oftentimes, the people newly empowered to write and run code are the people least equipped to spot when it goes wrong.
+
+The security fundamentals haven't changed: least privilege, separation of duties, and verifying instead of trusting. What's changed is how many people you need to apply them to, and the pace at which you must be able to stop or block potential issues.
+
+If an employee in finance ran an agent against your production cloud today, what would you see?
+
+To find out how many agents are running in your organization and what they’re doing, see a demo or get a trial of Sysdig AI Defense. The full findings of Sysdig’s study, including shadow AI, YOLO mode, MCP supply chain risk, and model usage data, are in our full report.
+
+A First Look: Under the Hood of AI Agents",first-party,1,full
 2d512ae58280,2d512ae58280,2026-12-11 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,AI Security; Compliance Management; Vulnerability Management,Article,PQC migration: Find your 256-bit elliptic curves before March 2027,https://www.sysdig.com/blog/pqc-migration-find-your-256-bit-elliptic-curves-before-march-2027,"Researchers at each company independently found the cryptographic weaknesses while testing unreleased models, and reported them to the US government","On December 5, 2026, Anthropic and OpenAI confirmed what the security community had assumed for three days: the discoveries the NSA referred to in its December 2 advisory came from research at the two frontier AI labs. Researchers at each company independently found the cryptographic weaknesses while testing unreleased models, and reported them to the US government.
 
 Unfortunately for defenders, the most important part of the announcement was left out. Like the NSA, the frontier labs’ joint statement didn't say which encryption algorithms were affected. However, between analyses by security researchers and disclosures made by organizations behind major browsers, it appears that P-256 is the curve in question.
