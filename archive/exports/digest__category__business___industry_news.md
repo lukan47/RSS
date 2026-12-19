@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-19 19:50 PHT
-60 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-20 02:18 PHT
+58 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (60)
+## Business & Industry News (58)
 ### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
 2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -229,8 +229,8 @@ Sekar emphasized that this kind of ongoing exchange between industry and academi
 
 Organizations interested in learning more about partnering with CyLab and the Cyber Autonomy Initiative can contact Michael Lisanti and the CyLab Partnerships team at partnerships@cylab.cmu.edu.
 
-### [Accenture’s Big Bet on Cybersecurity Faces an Earnings Test](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHRFaEpnRmJHNTBJQ1kwbDJRYlYyak14Nm5Kck1YblNLVTBEV1ZVMUEtRGpERjVRV0tjdUxyWU9TNXFraHlVWlFEaXg0aWV4bVV4cVlSbTh0QTlSb3JHTEVIZDdNM004UXlDX1EyOFpxVndGV0MtN0NsN2YtWWI5eG5abGFjbDZkekdjaWtNTVExNkU?oc=5)
-2026-12-16 · Google News: Accenture · Accenture
+### [Accenture buys Montreal's Indigo Consulting to deepen identity security](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWhxU05yQ3EwT2NBd1JFYUtaSDNiSHBXMjZiNklaQ09YTTdpXzIwTTJVcWhWaVBfdzdGYUFCc3pvUzhWbUxzQnVMcHJ5NHhXYkdQYjZ3dEZnYXNzNVhkY0tfNVh2TzNsUGJzMlp1ZjhSdkNaM2VjZ01fTkQ0MXFhbHZTZS1wcVViRWMyVmptN3ZPTm1zcV9obFpxSnh5Xy1LUGgzRG45U0I?oc=5)
+2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbm1YcEd5dWtXWXg3NDlfbUlwNDE4TU12aTZlRERXQnNQQThoaEp3UEExcGlWLXlhZFNSbFJseDJxX0x4NW5zTW5MZVo2MHpNSndPZDhySFBGYVNBZTRkWWVZcFloUTdOdU5mRDNWUWFxR3BYNFdnV1dIUjl5RVY3Tl9VVG90RHRzNTcyblVjQ0kwSVJDc1QxYVVnTEN2OFJON0FDWjFLUjZ3T2VzR0J6cFZ3bjc5RUc5NS02bkh1d0M4LWM1RlJEU21R?oc=5)
@@ -400,10 +400,6 @@ Less than half (47%) said they have questioned whether the data behind AI output
 Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of every kind are still trying to figure out the best ways to adopt, deploy, govern and secure AI. Cybersecurity professionals sit at a unique spot of knowing both the potential and risk this technology offers.”
 
 ### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVDBVam5OM19UM3k2THdIRFhzcDhIeHRrWWdZVWw0RmFrbmNoSl9HckhZc0ZpdE9aQzJiOGVKcTB5TmpiNzVtQTkzQ1gtbUhfbWd0SjhXNzBsWExfRE5uYjRqa2FMcHJlbUxQaUZKczBqcFlzdU94VkgzYm8ydEd2MjF4U2t1S2lRaVZpSl9QOEM1S1VpS0J5cEFSb1N3djQ?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [NCC Group PLC (NCCGF) (Q4 2026) Earnings Call Highlights: Return to Growth, 71% EBITDA Surge and a US Turnaround Plan](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMDd0d212TDFNNnVzbEtPV2RpdzRucWNVQXdkVmhPNkxDRjRhRHF1eTYzSGg5V1otN3AxZUIxQTVIVzJKTTROdUstYmNzYWF1WVo3TWtWUmZhQmRuVnpEVXlTVkdTeTNOMzJQRWFPWVRzSTV4X2xEZVh5ZFhydVg0TGZTM2pMb0dtWW5JSFBuU3d3MjRuM000U2Z2R2ZOM09BaEd1UDNTdExmQ0tmdngzZ3JzV05qSERDWjdNLVh5NEc4OFgwaG5IQ2ZkRlFFbUxJLTNYQzZFVGRRZHJuOWI4ajBZQQ?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -1080,12 +1076,4 @@ Goldman Sachs & Co. LLC and Morgan Stanley acted as lead book-running managers f
 A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.
 
 Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.
-
-### [Westlands Advisory Names Fortinet a Leader in OT Cybersecurity Platforms](https://investor.fortinet.com/news-releases/news-release-details/westlands-advisory-names-fortinet-leader-ot-cybersecurity)
-2026-11-19 · Fortinet IR News · Fortinet
-Evidence: first-party · single source · excerpt only
-
-> Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif
-
-Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT
 

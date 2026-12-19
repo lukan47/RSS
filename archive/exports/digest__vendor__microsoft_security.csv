@@ -299,55 +299,6 @@ Two details in the diff explain how that accounting survives an error. A tree ID
 When reviewing a helper that returns a pointer from a shared table, start at the caller’s first use after unlock. Identify the reference that keeps the object alive through its last use. Then consider what the caller may still do if teardown removes the entry in between. In ksmbd the first question governs the read of the tree ID. The second governs the final transition to TREE_CONNECTED.
 
 The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog.",first-party,1,full
-e41dacf27d2d,e33995790c56,2026-12-17 10:29 UTC,"Policy, Legal & Compliance",Microsoft Security,Bleeping Computer,AI Security,Article,FTC seeks $1 billion Google settlement over children’s Gemini privacy,https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/,"The FTC alleges that, in May 2025, Google made the teen version of Gemini available to children under 13 without implementing specific safeguards or informing parents that the...","The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children’s Online Privacy Protection Rule (COPPA) and the FTC Act.
-
-According to the U.S. government agency, Google enabled Gemini-powered services by default for users under the age of 13, without notifying their parents or obtaining their consent.
-
-The FTC alleges that, in May 2025, Google made the teen version of Gemini available to children under 13 without implementing specific safeguards or informing parents that the AI tool would be enabled by default on their children's Google accounts.
-
-This includes the Gemini chatbot and the Gemini-powered Google Search AI Mode, which provides search services with result summaries and conversational functionality.
-
-Allegedly, Google ignored internal employee warnings and abandoned plans to develop an age-appropriate version of Gemini before releasing it, exposing children to harms and risks.
-
-“The company’s own internal testing showed that the version of Gemini it was rolling out to children under 13 would allow them to seek and get information on such topics as vaping and sexual encounters,” FTC says.
-
-“The complaint alleged that Google made a conscious decision to cut parents out of the decision-making by turning Gemini on by default.”
-
-The FTC also underlined that Google did not offer any options to turn off the Gemini-powered search functionality, leaving children exposed both at home and at school.
-
-Settlement requirements and Google response
-
-The FTC has proposed a settlement that would require Google to pay a $1 billion penalty, provide a version of Gemini designed for children under 13, and allow parents to enable or disable the AI tool on their children's accounts.
-
-The agency also wants Google to provide a non-AI version of Google Search and delete all personal information collected from children through Gemini, unless it has obtained consent to retain it.
-
-In response to the FTC settlement, Google announced that it will introduce additional controls for schools and parents over the coming months.
-
-K-12 school administrators worldwide will be able to select a new version of Google Search that excludes AI Overviews, AI Mode, and Google Lens, and parents will be able to configure the same for their children's accounts through Family Link.
-
-Gemini will now be disabled by default for schools, and for accounts that have it activated, Google will notify parents and schools about students’ use of the AI technology.
-
-BleepingComputer has contacted Google to ask whether it will accept the proposed settlement terms or dispute the FTC’s allegations, but we have not received a response as of publication.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Signal to block Siri, Gemini AI from capturing chats on iOS, Android
-
-Google lets users opt out of AI training on Search activity without disabling Search history
-
-Google Chrome adds Gemini-powered scam detection, warns users of ClickFix attacks
-
-DHS bans DeepSeek products across US federal civilian agencies
-
-TikTok fined $2 bilion in Europe over addictive design",press,2,full
 b2969ea8aaf6,b2969ea8aaf6,2026-12-17 14:00 UTC,Product & Roadmap,Microsoft Security,Huntress Blog,Endpoint Security; Data Security Posture Management,Article,macOS 27.3 Adds Granular Privacy Controls | Huntress,https://www.huntress.com/blog/macos-tcc-privacy-controls,"In October 2026, Apple hinted that changes were coming to its Transparency, Consent, and Control (TCC) framework in the form of ""additional controls to ensure that users who...","In October 2026, Apple hinted that changes were coming to its Transparency, Consent, and Control (TCC) framework in the form of ""additional controls to ensure that users who genuinely wish to grant an app this extraordinary level of access can only do so with very explicit user action.""
 
 These changes went live on December 14 with Apple's release of its latest macOS version, macOS 27.3 Golden Gate.
@@ -1741,7 +1692,7 @@ C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\
 Observed payload placement; check contents and policy registration
 
 zz_$COMPUTERNAME_ [truncated for CSV - full text is in the JSON export]",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 
@@ -3737,7 +3688,6 @@ Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Mic
 Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog – feature announcement introducing prompt injection protection in Microsoft Defender for Office 365.
 
 The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog.",first-party,10,full
-06cadfff304c,06cadfff304c,2026-12-08 06:58 UTC,General Security News,Microsoft Security,Google News: Trellix,Endpoint Security,Article,10 Leading Microsoft Defender XDR Alternatives for 2027,https://news.google.com/rss/articles/CBMijwFBVV95cUxQSW9RMmRWUTlZZ1lZSHFlSG1tTEllcnpWb1BrM1NKM3FLWHpjSHE2T2pMT3dlUGd0a3FyaHdNX1YtNmZNWVJ6MnNHdHpYMWJZZ3RBempKSi1zMDNGVFRpTFBwajI4enh2YkJ0M1c1ck53RHhhQjFEM0NqaUNMcVZNdTZ0a2FDT29WNWdabm5sONIBlAFBVV95cUxPT2JYa3I1VktjUVRjX0MwWVppUVR2ZW55MGZHejdMdnl3U056LVlmbWtpWUZWVFhsRjJmUlcxX3FtSktYYkQ1UnNFM2hhZUE3TGFFd1FnTDdJX1hiNHllVHd4YW01NnE1bldCLS1QRm1LMm94MTF1TUNwZUdkU2VHcGUtNjFoVXhuem5BLUQwVnAtNndW?oc=5,,,aggregator,0,none
 8760bdb0a8dc,8760bdb0a8dc,2026-12-07 14:00 UTC,General Security News,Microsoft Security,Huntress Blog,Threat Intelligence; AI Security; Endpoint Security,Article,ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress,https://www.huntress.com/blog/detecting-artex-intrusions,"ARTEX was designed to be a pentesting framework, and it works by building a graph of discovered assets and then exploring multiple potential attack paths in parallel","Acknowledgements: Special thanks to Harlan Carvey, Adam Brown, Michael Tigges, Andrew Brandt, Laura Baginska, Alex Aguilar, Josh Allman, Dray Agha, and Peter Moote for their contributions to this investigation and writeup.
 
 Background
@@ -5143,7 +5093,6 @@ November 10, 2026: N-able publishes an advisory and CVE record for CVE-2026-1259
 November 25, 2026: Rapid7 requests clarity on whether CVE-2026-129271 (Published Nov 17) is a duplicate of CVE-2026-125958 (Published Nov 10).
 
 November 30, 2026: This disclosure.",first-party,1,full
-7ade1a05dc78,7ade1a05dc78,2026-11-30 08:00 UTC,General Security News,Microsoft Security,Google News: PwC,N/A,Article,69% of US directors rank cybersecurity and data privacy as top AI risks,https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3JsRHNUb0lBb1dVSGdCWmo3S0JOc25aMnh1Y1hKcEJfV3hPY2dTRDlVNUtMeU5nbHZDanBQajV3RDNqMjh6Y2gtMF9SWUl3MHVWRW9BVERIMTFYSzVjYTVLTEF0MFdYVFBydlEta19rcUh0Y1E0X2RmdDdIdFpHVF8ySQ?oc=5,,,aggregator,0,none
 79476c79f593,79476c79f593,2026-11-30 00:00 UTC,Vulnerabilities & Patching,Microsoft Security,Claude Blog,AI Security; Vulnerability Management; Cloud Risk Management,Article,Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud,https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud,"This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)","Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
 
 This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.

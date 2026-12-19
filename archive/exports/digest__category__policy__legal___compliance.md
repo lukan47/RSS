@@ -1,18 +1,60 @@
-# CI Overwatch digest: 2026-12-19 19:50 PHT
-82 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-20 02:18 PHT
+77 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (82)
-### [Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop](https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773)
-2026-12-18 · The Register Security
+## Policy, Legal & Compliance (77)
+### [Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure](https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html)
+2026-12-19 · Security Affairs · Secureworks
 Evidence: press · single source · full text
 
-> Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000
+> The FBI said that attacks against industrial control systems can have serious consequences for public safety and critical infrastructure
 
-Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.” Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000. Despite working in the same role as Casselle, Brown appears to have played a supporting role in this alleged operation. As described in the affidavit [PDF], Brown allegedly took instructions from Casselle, including sending out key forms to customers he or others had recruited and initiating security clearance applications on their behalf. Officials said they have identified at least 20 people suspected of working for him as “money bundlers,” although only three were charged this week, all of whom were US government contractors. Mohammad Usman Pirzada, 28, is a US citizen born in Pakistan who worked as a US Army contractor and had held Top Secret clearance since February 2025. Kwame Korankye Tsiboe, 29, is a US citizen born in Ghana who held Secret clearance as a US Air Force contractor. US citizen Monty Terraze Capri Fenner, 31, held Top Secret/Sensitive Compartmented Information (TS/SCI) clearance as a contractor with the National Geospatial-Intelligence Agency (NGA). Prosecutors claim all three worked as recruiters in Casselle’s scheme, taking a cut of the sales before sending the rest to Casselle. Of the three, only Fenner’s alleged receipts from buyers were disclosed, with prosecutors estimating that he took in at least $260,000. According to the affidavit, the scheme ran from at least May 2024 through September 2026 and involved selling security clearance sponsorships at varying prices. The sponsorships on offer included Secret and Top Secret clearances, the latter also available with SCI access. While the Justice Department said buyers paid up to $3,000, its own court filings detail payments of as much as $3,500. A strong social media presence Much of the evidence in the affidavit related to Fenner, who was far from shy when it came to his role as a recruiter, acting somewhat like a social media influencer to attract buyers. Fenner allegedly made various social media posts advertising his offerings, with varying degrees of opacity, mentioning the need to get clearances as well as technical certifications in order to have the best chance of securing “govtech” roles. One post shared in the court documents appeared to show a chat with a happy customer, which Fenner captioned with the words “money well spent.” In another, he boasted about his “$29,556.26 total net income this month in Gov Tech.” He also encouraged viewers to book a call with him via a link in his profile’s bio. However, social media wasn’t the only recruitment tool that the alleged schemers used. One buyer told investigators their hairdresser had referred them to Casselle, while another said they obtained his contact details from an acquaintance at the gym. The investigation began after the Justice Department’s Corporate Whistleblower Awards Program received a tip alleging that Casselle had offered to help someone obtain a security clearance in exchange for money. Court documents included images of SMS and iMessage exchanges obtained during the investigation, showing buyers discussing payments of varying amounts. Investigators identified nearly 60 buyers who paid Casselle directly. Messages and financial records revealed payments made using Apple Pay, Cash App, Navy Federal Credit Union transfers, and Zelle, with some buyers revealing the reason for their payments in the transaction references. One buyer set their reference as “Secret Clearance [their name],” while another set theirs as “for clear TS and SCI.” Investigators identified around 16,000 iMessages and records of approximately 450 calls between Casselle and Fenner, as well as some 5,149 iMessages between Casselle and Brown. In total, investigators identified more than 1,000 individuals allegedly processed for security clearances through the scheme, around 240 of whom were using those clearances in government or contracting jobs, including approximately 180 working for the Department of Defense. Other affected federal agencies include the Department of Justice, the Department of the Interior, the Treasury, the Food and Drug Administration, the Social Security Administration, and the Federal Reserve Board. The Justice Department’s press release ended with a message to anyone who paid for access to a security clearance to self-report to the FBI by January 17, 2027, if they want to be considered for a non-prosecution agreement. “These defendants put a price tag on access to America’s most sensitive, closely held, and classified information,” said US Attorney Jeanine Pirro. “When trusted insiders conspire with outsiders to offer pay-to-play access to America’s national-security clearance system, criminals profit while our national security pays the price. Security clearances are meant to be earned through trust and vetting, not sold to the highest bidder. The charges brought today by my Office and our law enforcement partners should send a message nationwide and beyond: America’s security is not for sale.” ®
+US jails Russian hacker for 100 months over Sector16 attacks on energy infrastructure and a hotel booking fraud scheme.
+
+A US federal court has sentenced Russian national Artem Vladimirovich Revenskii (31) also known as “Digit” and “Digits,” to 100 months in prison for working with a Russian government-sponsored hacking group to target energy infrastructure, including oil and gas facilities. He also took part in a fraud scheme that used stolen payment card details and identities to make hotel reservations.
+
+“Artem Vladimirovich Revenskii, 31, also known as “Digit,” “Digits,” and “.” of Moscow, Russia, was sentenced today to 100 months in prison for conspiring with a Russian government-sponsored hacking group to commit cyberattacks on oil and gas infrastructure in the United States, Ukraine and elsewhere in Europe last year, and for using stolen credit card numbers and identities to make fraudulent reservations at hotels.” reads the DoJ’s press release.
+
+Revenskii pleaded guilty to conspiracy to commit wire fraud, conspiracy to damage protected computer systems, and aggravated identity theft. He has been in US federal custody since November 2025.
+
+According to court documents, Revenskii worked with the Russia-linked group Sector16 between February and October 2025. The group targeted energy infrastructure in the United States, Ukraine, Latvia, France, Germany and other countries considered hostile by the Russian government. Its operations focused on industrial control systems (ICS) and supervisory control and data acquisition (SCADA) systems, which monitor and control physical industrial processes.
+
+Sector16 openly promoted its activities through videos and a public Telegram channel. In January 2025, it published a video with ZPentest, also known as the Cyber Army of Russia_Reborn (CARR), showing an intrusion into a SCADA system controlling oil pumps and storage tanks in Texas.
+
+Revenskii met Sector16’s leader in early 2025 and helped the group attract customers, including the Russian government. He also provided between $7,000 and $10,000 to support attacks against SCADA systems in Ukraine, Europe and the United States.
+
+One of the group’s operations targeted a natural gas facility in Poltava, Ukraine. In September 2025, Sector16 members gained unauthorized access to its SCADA systems and shared screenshots of the internal systems with Revenskii. He then helped plan an attack intended to cause serious damage, including gas leaks, equipment failures, fires and explosions.
+
+“Revenskii also discussed a plan for the cyberattack on the Poltava facility with another co-conspirator, stating that the intended consequences included gas pipeline deformation, overload of ventilation equipment, gas extraction equipment overload, ignition, explosion, failure of the video surveillance system, power supply and distribution, and that they intended to achieve “[t]otal damages from $600,000,” according to court documents.” continues the press release.
+
+In October 2025, Sector16 used its access to change settings in the facility’s SCADA systems, causing the system to report a critical error. The group also targeted at least four to seven SCADA systems in the United States between March and October 2025, including equipment at an oil and gas facility in North Dakota. In another case, a Sector16 member gained access to what court documents describe as the largest oil rig in the United States, but lost access before the group could carry out an attack.
+
+Revenskii also helped Sector16 market access to compromised industrial systems to potential buyers, including the Russian government. The FBI said that attacks against industrial control systems can have serious consequences for public safety and critical infrastructure.
+
+Alongside these cyber operations, Revenskii ran a hotel booking fraud scheme with other criminals, including members of the 22C hacking group. Between October 2024 and October 2025, they used stolen credentials and payment details to make fraudulent hotel reservations. Revenskii shared databases containing tens of thousands of usernames and passwords for travel websites with his accomplices. They also contacted hotels to find employees willing to accept fraudulent bookings in exchange for a share of the proceeds.
+
+The group also created fake travel websites and used malware to gain remote access to victims’ computers and steal personal and payment information. Court documents say the conspirators intended to obtain at least $153,923 through the hotel fraud scheme.
+
+The FBI investigated the case with support from other US government agencies.
+
+“The targeting of critical infrastructure by malicious cyber actors puts communities, businesses, and public safety at risk,” said Operations Director Brett Leatherman of the FBI’s Cyber Branch. “Revenskii conspired to target industrial control systems supporting the oil and gas sector, seeking access to systems whose compromise could have significant real-world impacts. The FBI will continue to use every available tool to protect the American people and safeguard the critical systems we rely on.”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, energy infrastructure)
+
+### [Clinic owner sentenced in multimillion-dollar fraud scheme involving non-existent psychotherapy services](https://databreaches.net/2026/12/19/clinic-owner-sentenced-in-multimillion-dollar-fraud-scheme-involving-non-existent-psychotherapy-services/)
+2026-12-19 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> HOUSTON – A 49-year-old Houston resident has been ordered to prison for submitting fraudulent Medicare claims for mental health services that were not provided
+
+HOUSTON – A 49-year-old Houston resident has been ordered to prison for submitting fraudulent Medicare claims for mental health services that were not provided. Dempsey Spears pleaded guilty July 10. U.S. District Judge Alfred Bennett ordered Spears to serve 60 months in federal prison to be immediately followed by two years of supervised release. At the hearing,...
 
 ### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
-2026-12-18 · Google News: PwC · Deloitte
+2026-12-18 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs](https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/)
@@ -210,74 +252,6 @@ Follow me on Twitter: @securityaffairs and Facebook and Mastodon
 Pierluigi Paganini
 
 (SecurityAffairs – hacking, TikTok)
-
-### [US Justice Department caught up in AI-powered NemesIIS hacking spree](https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290)
-2026-12-17 · The Register Security
-Evidence: press · 35 sources · full text
-
-> The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP
-
-The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®
-
-### [FTC seeks $1 billion Google settlement over children’s Gemini privacy](https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/)
-2026-12-17 · Bleeping Computer · Microsoft Security
-Evidence: press · 2 sources · full text
-
-> The FTC alleges that, in May 2025, Google made the teen version of Gemini available to children under 13 without implementing specific safeguards or informing parents that the...
-
-The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children’s Online Privacy Protection Rule (COPPA) and the FTC Act.
-
-According to the U.S. government agency, Google enabled Gemini-powered services by default for users under the age of 13, without notifying their parents or obtaining their consent.
-
-The FTC alleges that, in May 2025, Google made the teen version of Gemini available to children under 13 without implementing specific safeguards or informing parents that the AI tool would be enabled by default on their children's Google accounts.
-
-This includes the Gemini chatbot and the Gemini-powered Google Search AI Mode, which provides search services with result summaries and conversational functionality.
-
-Allegedly, Google ignored internal employee warnings and abandoned plans to develop an age-appropriate version of Gemini before releasing it, exposing children to harms and risks.
-
-“The company’s own internal testing showed that the version of Gemini it was rolling out to children under 13 would allow them to seek and get information on such topics as vaping and sexual encounters,” FTC says.
-
-“The complaint alleged that Google made a conscious decision to cut parents out of the decision-making by turning Gemini on by default.”
-
-The FTC also underlined that Google did not offer any options to turn off the Gemini-powered search functionality, leaving children exposed both at home and at school.
-
-Settlement requirements and Google response
-
-The FTC has proposed a settlement that would require Google to pay a $1 billion penalty, provide a version of Gemini designed for children under 13, and allow parents to enable or disable the AI tool on their children's accounts.
-
-The agency also wants Google to provide a non-AI version of Google Search and delete all personal information collected from children through Gemini, unless it has obtained consent to retain it.
-
-In response to the FTC settlement, Google announced that it will introduce additional controls for schools and parents over the coming months.
-
-K-12 school administrators worldwide will be able to select a new version of Google Search that excludes AI Overviews, AI Mode, and Google Lens, and parents will be able to configure the same for their children's accounts through Family Link.
-
-Gemini will now be disabled by default for schools, and for accounts that have it activated, Google will notify parents and schools about students’ use of the AI technology.
-
-BleepingComputer has contacted Google to ask whether it will accept the proposed settlement terms or dispute the FTC’s allegations, but we have not received a response as of publication.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Signal to block Siri, Gemini AI from capturing chats on iOS, Android
-
-Google lets users opt out of AI training on Search activity without disabling Search history
-
-Google Chrome adds Gemini-powered scam detection, warns users of ClickFix attacks
-
-DHS bans DeepSeek products across US federal civilian agencies
-
-TikTok fined $2 bilion in Europe over addictive design
-
-### [Akira Ransomware Takedown: Halcyon on Why It Matters](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5)
-2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html)
 2026-12-17 · The Hacker News · Microsoft Security
@@ -1610,14 +1584,6 @@ Evidence: press · single source · no text
 ### [To the Point - FASB proposes guidance on transfers and lending of digital assets](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGRfTVNDd1h2UmxCQVZOanEyNmd4WlVwcHBuN0E5Q1dYLU5reTk4Z1pvQVpFWmJMbFdCRGpZbXhTaEp6QkJ4UDE3NEVZMjhIT3k2bG5LUDBwN3ZxRC1vREZCUmlIajdxUlJZaHRRZERSUXc4OWNoZDZkaHMyeWlucFQyRElyMTJLczE3VUI3T2ZIUHZzZThTUXkyZURqa2ZsR2JuaWpiUnpvNEhuXzQzRkpZd2YzWTNHaVZmNFE2eDBHUzZhMmhj?oc=5)
 2026-12-11 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
-
-### [ShinyHunters FBI data raid affected 100,000+ people, congressman reveals](https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143)
-2026-12-11 · The Register Security
-Evidence: press · single source · full text
-
-> Describing the breach as "the result of extreme negligence," Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months,...
-
-ShinyHunters’ September cyberattack on the FBI compromised the data of "at least 100,000 people," and the number is expected to be "significantly higher," according to information provided to congress and revealed by a congressman. The revelation came via a letter [PDF] sent by House Judiciary Committee ranking member Jamie Raskin to Kash Patel on Thursday, which admonished the FBI director for a series of recent cybersecurity disasters. Raskin called the ShinyHunters attack "a massive, embarrassing, and entirely avoidable security failure." The breach is believed to have exposed personnel records of current and former FBI, as well as other law enforcement officers nationwide. In case you missed the story in September, or have been buried under the deluge of cybersecurity news that has emerged since then: Prolific cybercrime group ShinyHunters breached FBI records via its recruitment portal, FBIJobs.gov. At the time, the crooks claimed to have stolen between 2-3 TB of data, and in a break from their usual playbook, said the attack was not financially motivated. In an interview with The Register, the group said the attack was part of a PR drive to refute claims the FBI made about it in a May Flash Alert following its attack on Instructure’s Canvas platform. The September attack also compromised security clearance investigation files on US judges and White House staffers, which Raskin warned foreign adversaries could use to identify each person's pressure points. "It is hard to overstate the damage this hack has wrought to national security and public safety," Raskin wrote. "Part of the purpose of security clearance investigations is for the FBI to identify any secrets, vulnerabilities, or compromising information that adversaries or bad actors could use to coerce or pressure someone into disclosing classified information or violating security rules. "In this case, the FBI collected this information on some of our country’s highest-level government officials, then allowed those records to be stolen by professional blackmailers." The democrat politician also tore into Patel for the FBI’s failure to patch the vulnerability that opened the door to ShinyHunters’ intrusion. Describing the breach as "the result of extreme negligence," Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months, despite CISA saying in June that federal agencies must patch it within three days. The vulnerability in question is thought to be CVE-2026-35273, a remote code execution flaw in Oracle PeopleSoft that ShinyHunters claimed to have used in attacks on more than 100 organizations. The FBI and its contractor took down its recruitment portal, Raskin said, but restored it a month later on a different version of PeopleSoft that "inexplicably" still lacked Oracle's fix for CVE-2026-35273. "As a result, this security gap stayed open for more than two months and was closed only after the FBI discovered it had been hacked," Raskin wrote. "In short, the FBI left some of its most sensitive personnel files on a system with a well-known, easily exploited vulnerability for months, where they sat unprotected until a group of cyber extortionists walked in and collected them." He went on to criticize Patel’s FBI for failing to notify affected individuals, noting many agents first learned of the breach after reading news reports it, and at the time the FBI briefed congress on the attack, weeks after the incident, tens of thousands of staff had still not received notifications. Alleged cover-up The breach of FBIJobs.gov was the first of two major cybersecurity failures Raskin raised, with the more recent case relating to an attack on the National Crime Information Center (NCIC), the US’ main criminal justice database. The ranking member said that while the breach was playing out in November, potentially compromising the circa 18 million records held on the system, Patel was "partying at Mar-a-Lago," the location of president Trump’s Florida vacation home and club. Raskin also highlighted that Patel, while in Mar-a-Lago, skipped a Committee on Homeland Security hearing related to the 25-year anniversary of the 9/11 disaster, where he was expected to brief congress after receiving the invite in August. "The Judiciary Committee’s information also indicates that you have been trying to cover up this gross cybersecurity failure," Raskin claimed, referring to the NCIC attack. "The Committee has learned that, instead of ensuring a thorough investigation, you instructed FBI personnel not to put anything in writing about the investigation. "You have similarly limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and US attorneys’ offices. "Your instruction not to document the hack, if followed, would only serve to undermine the FBI’s incident response - which should require reconstructing how the attackers accessed vulnerable systems and sharing detailed written analyses, logs, and findings across response teams." The FBI has since issued a public statement following the allegations of a cover-up, questioning Raskin’s information. "Mr. Raskin may be misinformed but the FBI is statutorily required to inform congress of incidents like this - and we did so before the mandated timeline," it stated via X. "This FBI did not hide anything." While Raskin’s scathing criticisms were largely directed at Patel, he also took aim at the current Trump administration for gutting workforces, including those devoted to defending the US from cyber threats. He cited figures showing that the FBI lost hundreds of agents since Trump's second term began, and that many of those remaining have been being reassigned from previous roles to immigration enforcement duties. CISA, the US’ cybersecurity agency, has likewise seen swathes of staff leave or succumb to rounds of layoffs as the administration slashes its budget - an approach it looks set to continue. Raskin has demanded Patel appear before the Judiciary Committee by the end of the year to brief members, and by extension the public, about the two major cyberattacks and its plans to prevent repeated failures. ®
 
 ### [Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies](https://www.catonetworks.com/blog/turning-early-signals-into-operational-resilience-and-regulatory-readiness-microsoft-and-aws-outage-case-studies/)
 2026-12-11 · Cato Networks Blog · Cato Networks
@@ -4270,434 +4236,4 @@ Evidence: aggregator · aggregator only · no text
 ### [Pentagon CIO Kirsten Davies Tapped as Acting White House Cyber Director](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUdvbkpYZUdITVRtS1ROdWpXaTJmeTNLdllMb1F5cC1hTDlWYkJWQURhMURPRjRJVGEyQmtrM25aVEFBTFJybm1ERE5jdk1jMzFNTkdYdnVOSWdqMDliMjBKRENETFU2cXRuaWZSNUFqeXA4Z0lhWHhISnB1eGpqWUM2SXpkUVRDaU5TZ2JURWVZY1BWUmRJUVAzdmNnWW5nSUNCSmxNVHpidw?oc=5)
 2026-11-20 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · single source · no text
-
-### [From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder](https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder)
-2026-11-19 · Elastic Security Labs · Elastic Security
-Evidence: first-party · single source · full text
-
-> On Elastic Cloud Serverless, these capabilities are available on supported project feature tiers (such as Serverless Security Complete)
-
-A single Elastic Agent on each cluster polls OpenShift Compliance Operator APIs every 60 seconds. An Elastic Agent Builder agent on top of that data can tell you what change failed the compliance control. Every scan and check result lands in Elasticsearch, as do the remediations, so the agent answers questions (like, Which clusters failed checks this week? Why did a control start failing, and when?) in plain English. The rules that the scanner marks as manual get evaluated with Common Expression Language (CEL) custom rules, and a scheduled workflow in Elastic Workflows annotates the result back to the manual rule in the cluster. Rescans and remediation patches run through those same workflows and pause for your approval. Everything in this post is on GitHub, including the integration package and workflows, along with the manifests.
-
-The Compliance Operator scans each OpenShift cluster against configured profiles covering the CIS Benchmarks, National Institute of Standards and Technology (NIST) 800-53 moderate (the basis for Federal Risk and Authorization Management Program [FedRAMP] authorization), the Australian Essential Eight and more, and then stores the results on that cluster. For one cluster, that’s fine, but across a fleet, nobody has a single view. A rule that passed last week starts failing after a deployment, and a scheduled scan silently fails to trigger. But the only way to find out is to log in and run oc get compliancecheckresult cluster by cluster.
-
-Why OpenShift compliance is hard to track across a fleet
-
-Scan results stored on each cluster
-
-The Compliance Operator runs scans on each OpenShift cluster and stores the results locally. This approach works across a few clusters, but as the fleet grows, it becomes difficult for OpenShift administrators to maintain visibility across each cluster.
-
-A compliance rule that had previously passed might start to fail after a new workload deployment or a cluster upgrade. Similarly, a scheduled scan can fail to trigger, due to unresolved dependencies. Without a central view of compliance scan status and results, these failures go unnoticed until an OpenShift administrator logs in to the cluster and manually checks, using commands such as oc get compliancecheckresult and oc get compliancescan.
-
-In this blog post, we explore how this challenge can be addressed by ingesting OpenShift compliance data into Elasticsearch, giving platform and security teams a unified way to track compliance posture and investigate drift across the fleet.
-
-Manual compliance rules tracked outside the cluster
-
-Not all compliance rules are automated, so they need a manual assessment. Platform teams usually track these rules and their status in shared spreadsheets or Confluence pages. Those trackers sit apart from the scan results, and someone has to update and reconcile them with each cluster’s findings.
-
-Organizational controls add another layer. A team may exclude certain controls from specific clusters because of internal requirements or operational needs. Without a central record, it’s hard to determine which controls apply to which cluster and why an exception exists, and that’s exactly what an auditor will ask.
-
-Compliance reporting spread across clusters
-
-With scan results spread across clusters, security teams have to find their own way to aggregate the data before they can build a report. Auditors can ask for reports at regular intervals, so this aggregation repeats every cycle. Each report draws on scan output and manual rule status, along with documented exceptions that live in different places. Pulling all of that together can leave gaps.
-
-Centralizing OpenShift compliance data in Elasticsearch
-
-Elastic Agent Builder lets you build interactive AI agents on top of your compliance data. Teams can query compliance posture across their entire fleet in plain English, investigate why specific controls failed, and safely trigger remediations with human-in-the-loop approvals, rather than combing through endless scan JSON or switching between cluster consoles.
-
-A custom Elastic integration collects compliance scan data from each cluster and sends it to Elasticsearch. It uses the HTTP JSON input to query the OpenShift Compliance Operator APIs and retrieve scan results, in addition to ingesting them into Elasticsearch. During ingestion, compliance data is parsed and normalized, making it easier to search, build dashboards, set up alerts, and generate compliance reports.
-
-With the data centralized, the next step is to make it easy for platform and security teams to work with it. Together, the integration and the agent turn compliance data into something that teams can interact with directly instead of static dashboards. The agent helps the team to find the information it needs and decide what to investigate next.
-
-The following diagram illustrates the high-level architecture of the entire workflow discussed in this solution:
-
-Note: The proof of concept (PoC) in this solution has been tested with OpenShift Local version 4.22, Compliance Operator 1.10.0, and Elastic Serverless. On Elastic Stack deployments (self-managed or Elastic Cloud Hosted [ECH]), both Agent Builder and Workflows require version 9.5 or later and an Enterprise subscription. On Elastic Cloud Serverless, these capabilities are available on supported project feature tiers (such as Serverless Security Complete).
-
-Elastic also offers a free, 14-day Elastic Cloud trial to help you get started.
-
-How to ingest OpenShift compliance data into Elasticsearch
-
-We deploy Elastic Agent directly on each OpenShift cluster using a single integration policy. Every 60 seconds, the agent queries the Compliance Operator API endpoints via HTTP JSON and ships the raw scan records into Elasticsearch data streams across your entire fleet.
-
-The integration reads three Compliance Operator resources:
-
-Resource / API
-
-What it provides
-
-compliancescans.compliance.openshift.io
-
-The scans configured in the cluster, including scan name, phase, and result.
-
-compliancecheckresults.compliance.openshift.io
-
-Individual check details, including rule name, status, and severity.
-
-complianceremediations.compliance.openshift.io
-
-Available remediations for checks, including their current state.
-
-Because the HTTP JSON integration appends time-series documents to a data stream on every polling cycle, three Elasticsearch transforms (scans, checks, and remedy) continuously collapse each stream into dedicated latest-state indices (ospm-compliance_-latest). The checks transform deduplicates events by cluster and check resource name (metadata.name). This ensures that checks evaluated across different node roles (such as master and worker) are preserved without creating duplicate records across repeated scan cycles.
-
-The agent queries these latest-state indices for current posture and uses the raw time-series data streams for historical investigations.
-
-The following diagram illustrates the compliance scan data ingestion workflow from multiple OpenShift clusters into Elastic:
-
-Note: This is a custom-built integration and isn’t officially supported by Elastic Support.
-
-Deploy the OpenShift compliance integration in Kibana
-
-The custom integration is a zip file package that has all the required components. To deploy the package, you can upload the package directly using Kibana UI.
-
-The integration follows the standard Elastic package specification and bundles all the required Kibana and Elasticsearch assets into a single archive. When uploaded through the Kibana UI, the package registers three data streams with dedicated ingest pipelines, configures prebuilt dashboards, sets up latest-state index views, and installs the continuous Elasticsearch transforms that maintain current compliance posture:
-
-OpenShift Security Posture Management │ ├── 1. Dashboards (kibana/dashboard/) │ ├── [OpenShift Compliance] Posture Overview │ ├── [OpenShift Compliance] Overall Results │ └── [OpenShift Compliance] Auto Remediations │ ├── 2. Data Views / Index Patterns (kibana/index_pattern/) │ ├── ospm-compliance-*-latest │ └── logs-openshift_security_posture_management.compliance* │ ├── 3. Data Streams (data_stream/) │ ├── compliance_check_results (with Ingest Pipeline) │ ├── compliance_scans (with Ingest Pipeline) │ └── compliance_remediations (with Ingest Pipeline) │ └── 4. Elasticsearch Transforms (elasticsearch/transform/) ├── checks ├── remedy └── scans
-
-Download the integration from the GitHub repository.
-
-The video below walks through deploying and configuring the custom OpenShift Security Posture Management (OSPM) integration package in Kibana Fleet. It covers setting the three compliance endpoints for scans, check results, and remediations, setting the 60-second polling interval, and mapping the orchestrator.cluster.name field from the agent's environment variables.
-
-Configure the Compliance Operator API endpoints and polling interval
-
-The integration has three data collection endpoints that cover compliance scans, check results, and remediations. Each endpoint builds the OpenShift API URL from environment variables that Kubernetes sets in the pod, so the same configuration works on every cluster.
-
-For compliance check results, the URL looks like this:
-
-https://${env.KUBERNETES_SERVICE_HOST}:${env.KUBERNETES_SERVICE_PORT_HTTPS}/apis/compliance.openshift.io/v1alpha1/compliancecheckresults
-
-The integration polls each endpoint every 60 seconds by default. You can change the interval to match how fresh you need the data to be.
-
-When the configuration is complete, create an Elastic Agent policy with these settings and deploy it on your OpenShift cluster to start collecting compliance data.
-
-Deploy Elastic Agent on each OpenShift cluster
-
-To deploy the agent and the integration:
-
-In Kibana, create or update an Elastic Agent policy and add the OSPM integration to it. Confirm that the API endpoints and polling interval match your environment.
-
-The integration automatically enriches each event with orchestrator.cluster.name using the CLUSTER_NAME environment variable configured on the agent.
-
-Generate an enrollment token to be passed along with the Fleet URL endpoint.
-
-Replace the token and Fleet URL in the following reference YAML, and deploy the Elastic Agent on the cluster.
-
-In Fleet, check that the agent is healthy.
-
-Once healthy, add the OSPM integration policy to the agent to start polling data.
-
-In Kibana, open the integration’s data streams. Confirm that documents are arriving and that each one carries the expected cluster name in orchestrator.cluster.name.
-
-Repeat these steps for every OpenShift cluster that you want to monitor, and set the matching cluster name for each environment.
-
-To collect OpenShift compliance data, deploy Elastic Agent as a single-replica deployment on each OpenShift cluster. The manifest below runs the agent with Fleet enrollment enabled and mounts a persistent volume to preserve agent state across pod restarts. It also injects the CLUSTER_NAME environment variable. The integration uses this variable to tag every ingested event with orchestrator.cluster.name, ensuring that multi-cluster scan results remain separated in Elasticsearch.
-
---- apiVersion: apps/v1 kind: Deployment metadata: name: elastic-agent namespace: elastic-agent-ocp labels: app.kubernetes.io/name: elastic-agent spec: replicas: 1 selector: matchLabels: app.kubernetes.io/name: elastic-agent template: metadata: labels: app.kubernetes.io/name: elastic-agent spec: serviceAccountName: elastic-agent containers: - name: elastic-agent image: docker.elastic.co/elastic-agent/elastic-agent:9.5.5 env: - name: CLUSTER_NAME value: "<Replace-cluster-name>" #replace this with your actual cluster name # Set to 1 for enrollment into Fleet server. If not set, Elastic Agent runs standalone. - name: FLEET_ENROLL value: "1" # Set to true to communicate with Fleet with either insecure HTTP or unverified HTTPS. - name: FLEET_INSECURE value: "false" # Fleet Server URL to enroll the Elastic Agent into. # Found in Kibana: Management > Fleet > Settings. - name: FLEET_URL value: "<Replace-fleet-url>" # Enrollment token used to enroll the Elastic Agent in Fleet. - name: FLEET_ENROLLMENT_TOKEN value: "<replace-token>" resources: limits: memory: 500Mi requests: cpu: 100m memory: 200Mi volumeMounts: # Persist Elastic Agent state across pod restarts within the pod's lifetime. - name: elastic-agent-state mountPath: /usr/share/elastic-agent/state volumes: - name: elastic-agent-state persistentVolumeClaim: claimName: agent-state
-
-Note: The above manifest is to deploy a single replica elastic agent pod to scan and ingest compliance data. For OpenShift cluster logs and metrics, use the Elastic Kubernetes integration separately.
-
-Complete Kubernetes manifests and role-based access control (RBAC) are available in the GitHub repository.
-
-How to automate manual OpenShift compliance rules with CEL
-
-Starting with Red Hat OpenShift Compliance Operator version 1.10.0, CEL-based custom rules are generally available (GA). Using this feature, create a CustomRule object for rules tagged as Manual.
-
-For example, the compliance rule accounts-restrict-service-account-tokens is common across the profiles ocp4-cis and ocp4-high. Using a CEL expression, check whether any pods have the property spec.automountServiceAccountToken set to true:
-
-apiVersion: compliance.openshift.io/v1alpha1 kind: CustomRule metadata: name: custom-accounts-restrict-service-account-tokens namespace: openshift-compliance spec: id: xccdf_org.ssgproject.content_rule_accounts_restrict_service_account_tokens title: "Service account tokens should not be automounted unless required" severity: medium checkType: Platform scannerType: CEL expression: | pods.items.all(p, !has(p.spec.automountServiceAccountToken) || p.spec.automountServiceAccountToken == false ) failureReason: "A pod has automountServiceAccountToken set to true" inputs: - name: pods kubernetesInputSpec: apiVersion: v1 resource: pods
-
-Note: In the custom rule above, spec.id is mapped the same as in the original rule with status of Manual.
-
-Custom rules cannot be evaluated directly on their own; they must be enabled through a TailoredProfile object. To execute the checks, bind this TailoredProfile to a ScanSetting using a ScanSettingBinding.
-
-For example, create a TailoredProfile named custom-ocp4-manual-rules for the custom CEL rule custom-accounts-restrict-service-account-tokens:
-
-apiVersion: compliance.openshift.io/v1alpha1 kind: TailoredProfile metadata: name: custom-ocp4-manual-rules namespace: openshift-compliance spec: title: "Custom CEL automation for shared manual rules (cis/e8/high)" description: "Each rule is evaluated once; rationale documents which native profiles it should be patched back to." enableRules: - name: custom-accounts-restrict-service-account-tokens kind: CustomRule rationale: "applies-to: cis,high"
-
-Using a similar pattern, CEL checks for all the rules tagged as MANUAL can be evaluated.
-
-Note: CEL-based evaluation only supports platform type rules.
-
-In the Elastic Workflows for live OpenShift cluster actions section, we define a workflow that reads scan data from these custom rules ingested into Elasticsearch and uses it to annotate MANUAL rules on the OpenShift Container Platform (OCP) cluster based on their custom scan status. Because the OpenShift Compliance Operator automatically propagates custom annotations from Rule custom resources (CRs) to their corresponding ComplianceCheckResult objects during scan runs, these evaluated statuses are automatically ingested into Elasticsearch on the subsequent scan cycle.
-
-The following diagram illustrates the sequence for evaluating MANUAL compliance rules using a CEL-based check and annotating the result to the actual rule:
-
-Build the OpenShift compliance agent in Agent Builder
-
-Agent Builder lets you build purpose-driven AI agents connected to your Elasticsearch data. It provides four core building blocks (instructions, skills, tools, and connectors) that govern how the agent reasons and queries data, along with how it interacts with external platforms.
-
-In this post, we build a custom OpenShift compliance agent, which reviews compliance scan data and identifies noncompliant clusters. It also evaluates failed compliance rules. Using tools, it can also trigger compliance scans and apply auto-remediation patches. Plus, it can generate operational reports.
-
-The goal of this compliance agent is to let platform and security teams query compliance data in natural language, without writing custom queries or manually correlating results across clusters.
-
-The following diagram illustrates the anatomy of the OpenShift compliance agent:
-
-Set the compliance agent’s instructions and guardrails
-
-Configuring an agent in Agent Builder starts with custom instructions, which become part of the system prompt. They set the persona and reasoning habits for everything the agent does, in addition to the guardrails. For an OpenShift compliance agent, the most important decision is what level of actions the agent is allowed to perform. This agent uses a strictly precautionary role. It reviews and queries ingested compliance data and can apply remediation patches or trigger scans on the cluster with user approval. It treats the data in Elasticsearch as the source of truth and asks for any unstated detail, such as the cluster name or scan identifier, rather than assuming defaults.
-
-The instructions are structured in Markdown across six focused sections (goal, steps, guardrails, domain context, output conventions, and edge cases):
-
-Section
-
-What it covers
-
-Goal
-
-The agent only handles OpenShift compliance; the ingested Elasticsearch data is the source of truth.
-
-Steps
-
-Confirm scope, retrieve data with the provided tools, verify the results, summarize, and then ask before acting.
-
-Guardrails
-
-No change without explicit approval; only the provided tools; no invented IDs or remediation; and off-topic requests are declined.
-
-Domain context
-
-Rules that the model cannot infer from the data, such as the custom scan and how manual checks are reported.
-
-Output conventions
-
-Timestamps in local time, plus the ingested and original timestamps for Elasticsearch data; sources are cited.
-
-Edge cases
-
-Missing input means ask; a failed or empty tool result is stated, never read as "compliant."
-
-This excerpt from the directives and guardrails shows the tone:
-
-# Guardrails - **Cluster Mapping**: Cluster name provided by the user must match orchestrator.cluster.name exactly as recorded in compliance data. - **Silent Exclusion of Custom Scans**: By default, completely omit and suppress any scan or check result where scan_name contains custom (case-insensitive *custom*). Do NOT list, mention, or show an "Excluded custom scans" section or table in the output. Filter them out completely silently. Only include them if the user explicitly requests custom scans. - **Handling Manual Rules**: Treat OpenShift's base status MANUAL as manual review. If a custom automated evaluation exists, read manual_scan_status (PASS/FAIL) and last_manual_scan timestamp and report that custom evaluation separately. If absent, report "no manual scan annotation recorded". - **Strict Read-Only Workload Investigation**: When investigating which workload or pod caused a rule to fail, the agent operates in strictly read-only mode. The agent must NEVER mutate, patch, or change application workloads. It identifies the root cause and user attribution, and provides the remediation steps for the OpenShift administrator to execute. - **Safety**: Never execute live cluster changes or scans without presenting the plan and receiving explicit user confirmation. - **Concise Communication**: Answer directly and concisely using clear Markdown tables. Do not ask follow-up questions or offer unsolicited next steps unless clarification is strictly necessary to answer the prompt.
-
-The instructions also carry domain context that a model cannot infer from the data. In OpenShift clusters, a custom scan bound to the custom-ocp4-manual-rules tailored profile tests manual rules. The agent leaves it out of summaries and counts unless the user asks for it.
-
-For manual checks in the other scans, the agent reports two statuses side by side: the original status (MANUAL); and the manual scan status from the annotation that a scheduled Elastic workflow writes back to the cluster. Putting these rules in the instructions keeps them in one place, so no tool or skill needs to repeat them. Also, the whole block is static, with no timestamps or session IDs, so prompt caching keeps working.
-
-Add skills for posture, failure investigation, and reporting
-
-Custom instructions are loaded on every turn, making them ideal for general guardrails and domain context. However, adding detailed task workflows to system instructions creates unnecessary prompt overhead. Instead, define modular skills that the agent loads dynamically when the user request matches the skill description.
-
-The OpenShift compliance agent uses four skills, each covering a single responsibility:
-
-Skill
-
-Reads from
-
-What it does
-
-Posture summary
-
-Latest-state indices
-
-Summarizes current scan results, pass and fail counts, failed controls by severity, manual check status, and remediation state.
-
-Failure investigation
-
-Raw data streams
-
-Explains why a check failed or when it started failing, using history and remediation records. Kubernetes log correlation comes once audit logs are ingested.
-
-Live cluster actions
-
-Live cluster, through workflows
-
-Reads live state, triggers a rescan, and applies or reverts a remediation, always after user approval.
-
-Reporting
-
-Latest and raw data
-
-Produces reports, trends, and scan comparisons, and creates dashboards after user approves.
-
-Each skill includes a description specifying its purpose and trigger criteria. Below is the description for the Posture Summary skill:
-
-Summarize OpenShift compliance posture, scan execution status, check results, manual rule evaluations, and remediation states from latest-state indices (ospm-compliance_*-latest).
-
-Each skill defines its own trigger conditions, available tools, workflow rules, and decision trees, along with output standards, execution steps, examples, and edge cases. For example, the manual check logic described in the previous section is implemented as:
-
-Manual Rules & Custom Automated Evaluations When manual rules are requested, call ocp_compliance.list_checks_by_status with status: "MANUAL". For every manual check, inspect both the base OpenShift status and the custom evaluation annotations: Report the base status as MANUAL. If manual_scan_status contains a value (e.g. PASS or FAIL), present it separately as: "Custom Evaluation Status: (last evaluated at <last_manual_scan>)". If both manual_scan_status and last_manual_scan are empty/null, explicitly state: "No manual scan annotation recorded" (indicating it still requires manual verification). Do not interpret or alter values beyond what the data fields show.
-
-Custom ES|QL tools for querying compliance data
-
-Skills tell the agent how to approach a task, but executing those steps requires tools to query data and perform actions. Because compliance scan data is normalized and stored in Elasticsearch, the agent uses targeted tools to search current posture and historical trends. Following are the tools configured for the compliance agent:
-
-Tool
-
-Type
-
-What it does
-
-ocp_compliance.get_scan_status
-
-Elasticsearch Query Language (ES|QL)
-
-Lists the scans on a cluster with result, phase, and timestamps.
-
-ocp_compliance.list_checks_by_status
-
-ES|QL
-
-Lists checks with a given status, including manual scan annotations for manual checks.
-
-ocp_compliance.list_remediations
-
-ES|QL
-
-Lists auto remediations with their apply flag, state, and target object.
-
-ocp_compliance.get_rule_details
-
-ES|QL
-
-Looks up a specific compliance rule from latest-state data.
-
-ocp_compliance.search_audit_logs
-
-Index search
-
-Searches the OpenShift cluster audit logs ingested into Elasticsearch cluster.
-
-ocp_compliance.search_compliance_history
-
-Index search
-
-Offers open-ended search over the raw event history.
-
-Elastic Workflows for live OpenShift cluster actions
-
-Although large language models (LLMs) excel at reasoning and synthesis, you don't want an AI model improvising arbitrary mutations against a live OpenShift cluster. Elastic Workflows solves this by executing deterministic, YAML-defined steps that run identically every time. When exposed to Agent Builder as tools, the agent decides when to invoke a workflow based on your prompt but cannot alter its underlying execution logic, ensuring strict guardrails around cluster interactions.
-
-Four workflows handle the live cluster interactions supported by the agent, alongside a scheduled automation workflow that reconciles manual rule annotations:
-
-Workflow name
-
-Agent tool
-
-What it does
-
-openshift-compliance-query-live-workload
-
-ocp_compliance.query_live_workload
-
-Executes a strictly read-only HTTP GET request against the live OpenShift API to inspect objects and pinpoint the offending resource.
-
-openshift-compliance-read-live-state
-
-ocp_compliance.live_read_state
-
-Reads the live state of one ComplianceScan, ComplianceCheckResult, or ComplianceRemediation directly from the OpenShift API.
-
-openshift-compliance-trigger-scan
-
-ocp_compliance.trigger_scan
-
-Reruns an existing ComplianceScan on the live cluster by setting the rescan annotation.
-
-openshift-compliance-set-remediation-state
-
-ocp_compliance.set_remediation_state
-
-Applies (apply: true) or reverts a native ComplianceRemediation on the live cluster.
-
-Annotate custom compliance Rule resources
-
-N/A
-
-Checks custom CEL rule outcomes in Elasticsearch and annotates the corresponding rule object on the OpenShift cluster.
-
-Each workflow tool has Require user confirmation set to Always, so Agent Builder pauses and asks to approve every call.
-
-Connect Elastic to the OpenShift API with the Kubernetes connector
-
-The Elastic Kubernetes connector provides secure connectivity between the Elastic Stack and OpenShift API endpoints, allowing workflows to interact directly with cluster resources.
-
-The service account token configured for the connector must follow the principle of least privilege, scoped strictly to the operations required by the workflows.
-
-The connector needs patch permissions on the Compliance Operator custom resource definitions (CRDs), so workflows can trigger scans and apply remediations. Investigations need more than that; the agent has to read pods and service accounts, along with RBAC bindings, to find the workload behind a failed check, which also means read-only access to cluster workloads. You can grant both in two ways:
-
-Approach
-
-Permissions granted
-
-When to use
-
-Dedicated connector service account
-
-Bound to the OpenShift view or cluster-reader ClusterRole for read-only workload queries, plus a scoped role granting patch on compliancescans and complianceremediations in compliance.openshift.io.
-
-Production. The connector’s access is separate from the agent’s and can be audited and revoked on its own.
-
-Extend the existing agent service account
-
-Adds get and list on pods, serviceaccounts, and rolebindings to the existing elastic-agent-ospm ClusterRole.
-
-PoCs and lab environments, where standing up a second service account is more setup than the exercise warrants.
-
-The example below generates a token for the existing elastic-agent service account:
-
-oc create token elastic-agent -n elastic-agent-ocp --duration=720h
-
-Note: When deploying across multiple clusters or staging environments, ensure that connector-id in the workflow matches the specific Kubernetes connector configured for that cluster.
-
-The complete OpenShift compliance agent architecture
-
-The finished agent combines custom instructions, skills, tools, workflows, and connectors. The final structure looks like this:
-
-The complete agent and its supporting components manifests are available in the GitHub repository.
-
-OpenShift compliance agent demo: From failed control to root cause
-
-The demo below follows the OpenShift compliance agent across an end-to-end investigation scenario. It shows how the agent summarizes multi-cluster posture and flags rule failures. It also demonstrates how the agent uses Elastic Workflows to query live pods without leaving the chat interface. From there, the agent correlates OpenShift audit logs in Elasticsearch to trace the exact user and deployment that caused the policy drift and documents the timeline into an Elastic case. And it shows how execution guardrails block unauthorized or destructive cluster commands.
-
-Conclusion: OpenShift compliance monitoring at fleet scale
-
-The OpenShift Compliance Operator does the essential work of auditing cluster configurations, but keeping a multi-cluster fleet compliant shouldn't require juggling spreadsheets or hunting down failed pods manually, nor should it force you to scramble before every audit.
-
-Centralizing compliance findings in Elasticsearch and putting Agent Builder on top shifts the experience from static dashboards to active, evidence-backed investigation. Teams can query posture across clusters in plain English and automate manual checks with CEL and scheduled workflows. They can also trace policy drift down to the exact OpenShift user and timestamp, all while keeping humans firmly in control of live cluster changes.
-
-### [European Commission Confirms AI-Driven Cyber-Attack Took Systems Offline](https://www.infosecurity-magazine.com/news/commission-ai-attack-systems/)
-2026-11-19 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> He said the intrusion was detected on October 22, 2026, and confirmed as a cyber-attack on October 26, which triggered mitigation steps being carried out and an investigation...
-
-The European Commission has confirmed it was hit by an AI-driven cyber-attack that resulted in services being taken offline.
-
-Commission spokesperson Thomas Regnier revealed the incident during a press briefing on November 19. He said the intrusion was detected on October 22, 2026, and confirmed as a cyber-attack on October 26, which triggered mitigation steps being carried out and an investigation launched.
-
-“I can confirm that the Commission has recently taken necessary steps in response to a detected cyber campaign. As a protective and preventive measure, we temporarily took down several applications, and most of them have since then been restored,” Regnier said in response to a journalist question.
-
-No information was given as to the potential perpetrators of the attack, or whether any data was accessed during the incident, with Regnier stating that the investigation was ongoing in response to questions on these points.
-
-However, he said he was “not aware” of a ransomware demand being issued to the Commission and that the investigation has not detected “any evidence of a data breach affecting Commission staff.”
-
-Regnier added that the European Data Protection Supervisor (EDPS) has been notified about the attack.
-
-In a statement emailed to Infosecurity after the press conference, a Commission spokesperson said the attack targeted “individual systems,” with impacted teams informed in line with standard practice.
-
-“The Commission has been working to strengthen the security of its systems and continues to take appropriate measures. We are also preventively checking other systems while staying in close contact with CERT-EU and the EDPS. The investigation is still ongoing. We are taking any necessary steps based on the findings,” the spokesperson continued.
-
-The comments follow a report published earlier in the day by Politico that the European Commission had been hit by a cyber-attack which may have breached the personal information of employees, and resulted in a number of systems being taken offline.
-
-These included Sysper, an HR platform used by EU Commission staff members for payslips and time management and a system for medical reimbursements.
-
-Commission Attack “AI Generated”
-
-Regnier confirmed that the attack was “AI generated” involving the use of a “publicly available” tool.
-
-“We have seen many global cyber-attacks recently and of course no one is immune to this, AI assisted tools can be used and especially misused to detect vulnerabilities. Indeed we can confirm that this was done with AI tools,” he said.
-
-The Politico article claimed the attack had been launched using the Chinese AI penetration-testing tool ARTEX, which is believed to be widely used in campaigns over recent months.
-
-Written in Go with an embedded Next.js web console, ARTEX offers an offensive command-and-control (C2) platform that communicates with several AI agents and can be plugged in to large language models (LLMs).
-
-On November 5, CERT-EU, the EU’s cybersecurity emergency response team, warned that it had observed several threat actors around the world using ARTEX to automate their campaigns.
-
-Similarly, an FBI Flash notice published on November 13 noted that a variety of malicious cyber actors have used ARTEX to conduct campaigns targeting organizations globally since at least August 2026.
-
-Commenting on the incident, Chris Dimitriadis, chief global strategy officer at ISACA, warned that AI is enabling attackers to hack “at the speed of intent”, which organizations from all sectors cannot keep pace with.
-
-“Until organizations deploy AI defensively as fast as criminals deploy it aggressively, we will continue on this trajectory,” he said.
-
-“In the short term, the Commission will investigate whether staff data has been compromised and what weakness hackers were able to use ARTEX to exploit. They should be bolstering their cybersecurity and building long-term resilience by investing in recruiting, training, and upskilling privacy professionals who can build defenses that are stronger than the AI tools now freely available to attackers.”
 
