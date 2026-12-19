@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-19 09:12 PHT
-83 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-19 19:50 PHT
+82 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (83)
+## Policy, Legal & Compliance (82)
 ### [Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop](https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773)
 2026-12-18 · The Register Security
 Evidence: press · single source · full text
@@ -12,7 +12,7 @@ Evidence: press · single source · full text
 Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.” Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000. Despite working in the same role as Casselle, Brown appears to have played a supporting role in this alleged operation. As described in the affidavit [PDF], Brown allegedly took instructions from Casselle, including sending out key forms to customers he or others had recruited and initiating security clearance applications on their behalf. Officials said they have identified at least 20 people suspected of working for him as “money bundlers,” although only three were charged this week, all of whom were US government contractors. Mohammad Usman Pirzada, 28, is a US citizen born in Pakistan who worked as a US Army contractor and had held Top Secret clearance since February 2025. Kwame Korankye Tsiboe, 29, is a US citizen born in Ghana who held Secret clearance as a US Air Force contractor. US citizen Monty Terraze Capri Fenner, 31, held Top Secret/Sensitive Compartmented Information (TS/SCI) clearance as a contractor with the National Geospatial-Intelligence Agency (NGA). Prosecutors claim all three worked as recruiters in Casselle’s scheme, taking a cut of the sales before sending the rest to Casselle. Of the three, only Fenner’s alleged receipts from buyers were disclosed, with prosecutors estimating that he took in at least $260,000. According to the affidavit, the scheme ran from at least May 2024 through September 2026 and involved selling security clearance sponsorships at varying prices. The sponsorships on offer included Secret and Top Secret clearances, the latter also available with SCI access. While the Justice Department said buyers paid up to $3,000, its own court filings detail payments of as much as $3,500. A strong social media presence Much of the evidence in the affidavit related to Fenner, who was far from shy when it came to his role as a recruiter, acting somewhat like a social media influencer to attract buyers. Fenner allegedly made various social media posts advertising his offerings, with varying degrees of opacity, mentioning the need to get clearances as well as technical certifications in order to have the best chance of securing “govtech” roles. One post shared in the court documents appeared to show a chat with a happy customer, which Fenner captioned with the words “money well spent.” In another, he boasted about his “$29,556.26 total net income this month in Gov Tech.” He also encouraged viewers to book a call with him via a link in his profile’s bio. However, social media wasn’t the only recruitment tool that the alleged schemers used. One buyer told investigators their hairdresser had referred them to Casselle, while another said they obtained his contact details from an acquaintance at the gym. The investigation began after the Justice Department’s Corporate Whistleblower Awards Program received a tip alleging that Casselle had offered to help someone obtain a security clearance in exchange for money. Court documents included images of SMS and iMessage exchanges obtained during the investigation, showing buyers discussing payments of varying amounts. Investigators identified nearly 60 buyers who paid Casselle directly. Messages and financial records revealed payments made using Apple Pay, Cash App, Navy Federal Credit Union transfers, and Zelle, with some buyers revealing the reason for their payments in the transaction references. One buyer set their reference as “Secret Clearance [their name],” while another set theirs as “for clear TS and SCI.” Investigators identified around 16,000 iMessages and records of approximately 450 calls between Casselle and Fenner, as well as some 5,149 iMessages between Casselle and Brown. In total, investigators identified more than 1,000 individuals allegedly processed for security clearances through the scheme, around 240 of whom were using those clearances in government or contracting jobs, including approximately 180 working for the Department of Defense. Other affected federal agencies include the Department of Justice, the Department of the Interior, the Treasury, the Food and Drug Administration, the Social Security Administration, and the Federal Reserve Board. The Justice Department’s press release ended with a message to anyone who paid for access to a security clearance to self-report to the FBI by January 17, 2027, if they want to be considered for a non-prosecution agreement. “These defendants put a price tag on access to America’s most sensitive, closely held, and classified information,” said US Attorney Jeanine Pirro. “When trusted insiders conspire with outsiders to offer pay-to-play access to America’s national-security clearance system, criminals profit while our national security pays the price. Security clearances are meant to be earned through trust and vetting, not sold to the highest bidder. The charges brought today by my Office and our law enforcement partners should send a message nationwide and beyond: America’s security is not for sale.” ®
 
 ### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
-2026-12-18 · Google News: Deloitte · Deloitte
+2026-12-18 · Google News: PwC · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs](https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/)
@@ -1471,36 +1471,6 @@ Only the most deliberate conduct—intentionally hosting the material or knowing
 
 A survivor who wins could collect either their actual damages or $300,000, plus legal fees, and courts could add punitive damages and order a company to change how it operates. The bill sets no deadline for filing, and survivors could sue over abuse that happened before the law took effect.
 
-### [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
-2026-12-14 · The Hacker News
-Evidence: press · 4 sources · full text
-
-> "We have worked closely with law enforcement on Akira since 2023, providing malware analysis, infrastructure mapping, monitoring, and forensics," Alexandru Nicola Stoica, senior...
-
-An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.
-
-The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a bulletproof hosting provider for the gang and other cybercrime groups. An arrest warrant for the suspect was issued by Swiss authorities, followed by the Bucharest Court of Appeal ordering his provisional arrest on December 10, 2026.
-
-Other actions taken include the seizure of over 300 servers and domains, along with €3 million ($3.22 million) in cryptocurrency and fiat currencies. Europol said logs, cryptocurrency wallets, and communications linked to Akira’s operations have also been recovered as evidence.
-
-Participating in the joint action were law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the U.K., and the U.S., along with private-sector partners Bitdefender, Intel 471, Group-IB, and Qintel.
-
-"Unlike many ransomware operations that function as 'software leases', and where affiliates pay for access to the criminal tool in exchange for sharing their illegal profits, 'Akira' operates in a highly structured way," Europol said.
-
-"Members are hired, vetted, and assigned specific roles, with revenues pooled to fund infrastructure, recruitment, and profit-sharing."
-
-Since emerging on the threat scene in March 2023, Akira has been linked to 12,000 businesses that have fallen victim to the ransomware group. Akira is estimated to have extorted €355 million ($381.5million) globally, with about €224 million ($240.7 million) in illicit proceeds since September 2025 alone.
-
-"To generate illicit revenues, the Akira group tries to gain access to computer networks by using stolen login credentials or exploiting vulnerabilities in the networks," Eurojust said.
-
-"Once inside an organisation's system, the criminal actors steal and encrypt sensitive files, preventing the organisation from accessing its own data. The criminals then demand ransom payments through emails, phone calls or by pressuring employees."
-
-Bitdefender's cybercrime unit, the DracoTeam, which provided cybersecurity consulting, resources, and guidance throughout the effort, said the takedown represents a major win for cyber defenders.
-
-"We have worked closely with law enforcement on Akira since 2023, providing malware analysis, infrastructure mapping, monitoring, and forensics," Alexandru Nicola Stoica, senior threat researcher at Bitdefender DracoTeam, said in a statement shared with The Hacker News.
-
-"Akira extorted hundreds of millions of dollars from organizations worldwide, including critical infrastructure. This operation shows what public and private sector collaboration can achieve against even the most prolific ransomware groups. The message to threat actors is clear: no operation is beyond the reach of a coordinated, international effort."
-
 ### [Bitdefender Supports Europol Takedown of Akira Ransomware Infrastructure](https://businessinsights.bitdefender.com/bitdefender-supports-europol-takedown-of-akira-ransomware-infrastructure)
 2026-12-14 · Bitdefender Business Insights · Microsoft Security
 Evidence: first-party · single source · full text
@@ -1959,6 +1929,10 @@ The Huntress capabilities listed above contribute to these NIST SP 800-171 requi
 
 Learn more about how Huntress helps you achieve and maintain CMMC compliance.
 
+### [2026 KPMG Global Chief Ethics and Compliance Officer Survey](https://news.google.com/rss/articles/CBMifEFVX3lxTFBDQnM2VTRWSkhWakJSUUhBMVg0aFhZcklyOXpyaERmWmtCSHR0WHByYzBwclVYZjRhZ2lBM0xXTE1Ma25XODNkcVRIOXRjT1p6cUk3X1Z2VmVYVjRLcExkX2FTUVBJTkFhWmNUZ05tSnhBY0w0T2JzTlRDZDY?oc=5)
+2026-12-09 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
 ### [FBI: Artex Won't Wait for Human-Speed Containment Measures](https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures)
 2026-12-07 · Dark Reading
 Evidence: press · single source · no text
@@ -2005,6 +1979,10 @@ The regulator is currently looking at mobile gaming sector and has signalled its
 
 ### [From compliance to confidence: Why cyber governance is becoming a growth imperative for CEOs in India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3RtTEwwUTVBaWc2V081SHJneDlQZ08wVFRub09XaFRlQjNIdURIcVFmQ0pzdGVHdThCcjAzT1gtU211M3J0Q0pNczdBbVZTc01NZ3h6blA1aHUzVVprT1NPeDFNYU13ZnBPejUxQlM5UHphRk5ieUVMU2ZVVzJGQ2djVzdvbzNYZ1I5VFBRMlQ0RDFEVDhTck5wNEFPVVlzaFhXblNSTkx6X2xjYlkzQkdkbTNWbEQ0YnVBemNScGdMbS1JMl9vU2w2cW5NWHBfSjBOeGZENXE2Zw?oc=5)
 2026-12-07 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [2026 KPMG Global Chief Ethics and Compliance Officer Survey](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMG5IaVFqcFNiSFBnQ2t1SnQzcHQtQjlFMllTNHFZRFlUVjN4M0tfN0pDUHNTdFVfbWNsODk4Q2RkRTg5d3hSZGtTMHNrSEJGNzRmNlFnbnpkX2NQeDBtWlZpek55RF8tbnZDdWg4cDh3QW9uOFFNRzFfR2oxUDhWdTdQN2dKWHRQd0MzcQ?oc=5)
+2026-12-05 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [Everything You Need to Know About Post-Quantum Cryptography After the National Security Agency Warning](https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/)
@@ -4722,48 +4700,4 @@ Commenting on the incident, Chris Dimitriadis, chief global strategy officer at 
 “Until organizations deploy AI defensively as fast as criminals deploy it aggressively, we will continue on this trajectory,” he said.
 
 “In the short term, the Commission will investigate whether staff data has been compromised and what weakness hackers were able to use ARTEX to exploit. They should be bolstering their cybersecurity and building long-term resilience by investing in recruiting, training, and upskilling privacy professionals who can build defenses that are stronger than the AI tools now freely available to attackers.”
-
-### [The Cyber Resilience Act explained: requirements and timeline](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNXYwZlBNUUpwWlRJRmtaeWl4YTBrVDNCcThieWJJUWFHNkdLamIxOS1DMWdONWplTkt4YkdsT3dtNzEzRlhqZE9nSkFKYVJIQ2ktVUNwX0hpUEo2dDR1MWZ3RHFfSnAyS0FXa0E3MU5vUFNsV0Uxd3lrbWVsTUc3STNqOGlZZmtDcnoyR0E4VWN0enBweTZYQ1NWQU13LXNEOVBjelh2Q0t2N0FxNWszZUhjVEk2cnNIeU9fNF9ZdVZ6ckM5b3A0a2VhbGEtMWVj?oc=5)
-2026-11-19 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [Srsly Risky Biz: Regulatory relief for AI hacks is a good first step](https://risky.biz/SRB191/)
-2026-11-19 · Risky Business News
-Evidence: press · single source · full text
-
-> This episode is also available on YouTube
-
-Risky Bulletin Podcast
-
-November 19, 2026
-
-Srsly Risky Biz: Regulatory relief for AI hacks is a good first step
-
-Presented by
-
-Amberleigh Jack
-
-Producer and Editor
-
-Tom Uren
-
-Policy & Intelligence
-
-Tom Uren and Amberleigh Jack talk about the Trump administration’s AI task force asking for US federal regulatory agencies to go easy on organisations that fall victim to AI-powered cyber attacks. This makes sense, at least in the short term. But we’d like to see more expansive forward-looking policy that encourages experimentation with AI for defensive purposes.
-
-They also discuss updated regulations on US AI chip exports. They aim to make it harder for China’s AI firms to get access to advanced chips by smuggling or by simply renting access to them in Southeast Asian data centres. It’s a good start, but will need to be backed up with stronger enforcement to make it truly effective.
-
-This episode is also available on YouTube.
-
-Your browser does not support the audio element.
-
-Srsly Risky Biz: Regulatory relief for AI hacks is a good first step
-
-0:00 / 17:51
-
-Subscribe
-
-Brought to you by Thinkst
-
-Know. When it Matters!
 
