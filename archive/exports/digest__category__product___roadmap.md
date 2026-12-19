@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-19 02:47 PHT
-69 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-19 09:12 PHT
+68 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (69)
+## Product & Roadmap (68)
 ### [GitLab 19.7 adds safeguards for agent-driven software development](https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/)
 2026-12-18 · Help Net Security
 Evidence: press · 4 sources · full text
@@ -3008,10 +3008,6 @@ Eric is a Principal on the AWS Security Customer Outcomes Engineering Team. He h
 Kartik Gandhi
 
 Kartik is a Senior Technical Program Manager in AWS Security, leading programs that help AWS customers build securely. He leads the launch of Security Architect Agent for AWS (SA3), helping customers apply AWS Security Reference Architecture (SRA) best practices. He aligns engineering, security, and business teams to deliver solutions. In his free time, he enjoys traveling and tennis.
-
-### [NRF Launches Trusted Agentic Commerce Initiative to Promote Responsible Innovation](https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHpHbkpSQzdjSDNMZDBfckRMcDUyOHVEQmdMaExYQzM0YkhiS3U4emx1dGdLTF9QODZpZGVBbEpyN01BamVKcDhubmxKYjVXdlgzQlo1QzNIcjRPMTAxbnhjdjRKQk5YcmdTTEtwY3pXb09kajVhb21MWVBwSE5ZSHd2cHQyU0Y3SkI4SkttR2IxekNpZkc4dlQ4VHZzcjVmY0hlX3RobzlPTkJ6WUZGWmdFbzliQVdzZUlTN2RNdVFSWlph?oc=5)
-2026-12-10 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [Introducing Cloud Workload Security: A policy check before cloud changes](https://blog.cloudflare.com/introducing-cloud-workload-security/)
 2026-12-10 · Cloudflare Blog · Cloudflare

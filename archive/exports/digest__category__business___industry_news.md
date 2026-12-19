@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-19 02:47 PHT
-64 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-19 09:12 PHT
+61 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (64)
+## Business & Industry News (61)
 ### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
 2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -409,10 +409,6 @@ Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [Optiv consulting unit rebrands as Vobis ARC following acquisition](https://news.google.com/rss/articles/CBMingFBVV95cUxNbkhrUkFVQUVzakRGaTE0SWdweUtLSlczZEhtTUZYMFZXM3o5aEd2UkhJTk9mX0pQcGNUcndHSkJzbzctWXNxUnVHT1o5cHB1SVVIQUpRMEZIWXQ1eGRWUVZMWndtdk1tYzR6VG9aWWpKekRZbVAxb0h4aHRjZGotR3lsZ0NqYzBtU1VWQjgwcTlMNDBaLUVnODFES25LZw?oc=5)
-2026-12-10 · Google News: Optiv · Optiv
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
@@ -1096,20 +1092,4 @@ Evidence: first-party · single source · excerpt only
 > Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif
 
 Fortinet’s fourth straight leader recognition highlights its work to strengthen industrial resilience, simplify IT/OT security, and support secure AI adoption SUNNYVALE, Calif., Nov. 19, 2026 (GLOBE NEWSWIRE) -- Fortinet® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT
-
-### [Palo Alto Networks to Acquire Applied Compute, Bringing Secure Open-Weight AI to the Enterprise](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open)
-2026-11-18 · Palo Alto IR News · Palo Alto Networks
-Evidence: first-party · 4 sources · excerpt only
-
-> 18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a
-
-Combination will help enterprises train, adapt, and deploy open-source and open-weight AI securely, across public and sovereign clouds SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced that it has entered into a
-
-### [Palo Alto Networks Reports Fiscal First Quarter 2027 Financial Results](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial)
-2026-11-18 · Palo Alto IR News · Palo Alto Networks
-Evidence: first-party · 2 sources · excerpt only
-
-> 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October...
-
-SANTA CLARA, Calif., Nov. 18, 2026 /PRNewswire/ -- Palo Alto Networks ® (NASDAQ: PANW), the global AI cybersecurity leader, announced today financial results for its fiscal first quarter ended October 31, 2026. "We had a strong start to the year with a record Q1 and delivered one of our highest
 

@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-19 02:47 PHT
+# CI Overwatch digest: 2026-12-19 09:12 PHT
 83 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -278,54 +278,6 @@ TikTok fined $2 bilion in Europe over addictive design
 ### [Akira Ransomware Takedown: Halcyon on Why It Matters](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5)
 2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
-
-### [TikTok fined $2 bilion in Europe over addictive design](https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/)
-2026-12-17 · Bleeping Computer
-Evidence: press · 2 sources · full text
-
-> This follows a warning issued in February 2026, when the Commission said the app's addictive features fuel users' urge to keep scrolling, shifting their brains into an...
-
-The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being.
-
-This follows a warning issued in February 2026, when the Commission said the app's addictive features fuel users' urge to keep scrolling, shifting their brains into an "autopilot mode" by rewarding them with a stream of new content.
-
-It also said that if those findings were confirmed, TikTok could face a fine of up to 6% of its global annual turnover and added that the company needs to change its core service design by implementing screen time breaks, adapting its recommendation system, and disabling key addictive features to avoid being fined.
-
-However, as the Commission explained on Thursday, TikTok has failed to assess and mitigate these "serious risks" and said that TikTok's autoplay, infinite scroll, short videos, and personalized feeds still make it extremely difficult for users to disengage by reinforcing excessive, compulsive use of the service.
-
-"Publicly available data suggests that users can easily watch more than 500 videos per day, while 15% of minors spend more than four hours a day on the platform," the Commission said.
-
-"Research has linked such excessive, compulsive, or addiction-like use to serious negative consequences on the mental and physical well-being of users. Such consequences can include a loss of self-control, poorer attention spans and sleep deprivation. Addiction-like use has also been associated with loneliness, lower self-esteem and symptoms of anxiety and depression."
-
-Today's fine is part of formal proceedings opened on 19 February 2024, which have also led to preliminary findings concerning TikTok's failure to ensure safe accounts for minors and to grant researchers adequate access to public data, as well as the 'rabbit hole effect' of its recommender system.
-
-TikTok now has until the end of May 2027 to submit an action plan with measures to remedy the Digital Services Act infringements. Failure to comply with the Commission's non-compliance decision issued today may lead to further periodic penalty payments.
-
-"We cannot accept that social media platforms put profits over well-being, and today's decision proves it. TikTok's addictive design poses serious well-being risks to all users," added Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy.
-
-"The app functions like a slot machine, that even minors can access 24/7. To protect EU users' well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards."
-
-In August, the US Department of Justice also announced a $400 million settlement with TikTok, parent company ByteDance, and other affiliated companies over allegations that they had violated the Children’s Online Privacy Protection Act (COPPA) since 2019.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Meta faces massive EU fine over Facebook, Instagram scam ads
-
-European Commission confirms data theft in EU Academy breach
-
-Member of The Com sent to prison for blackmail, sextortion
-
-Police seizes over 100 servers in investment scam crackdown
-
-Hackers disrupt refrigeration systems at European supermarkets
 
 ### [Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html)
 2026-12-17 · The Hacker News · Microsoft Security
@@ -4336,6 +4288,10 @@ Learn more about how Huntress helps you achieve and maintain CMMC compliance.
 ### [Trump taps Pentagon CIO to replace Cairncross as top WH cyber official](https://news.google.com/rss/articles/CBMiswFBVV95cUxPY2hIMGRDNkpQdmJycmpFTVF3X2NZa0ljSlJVMW9NXy1hTkRXbTVlcENrenlKSldzRVJrbm52VU13Nkp4MnhoUm02aDdlUmtZU0FUaU9XX2hHMDZCVjVPVVZabURLcUxxQzNDWG5SUDRuVGZZRDJUX1pKbFJYVS1pWHZDNWJQbVNLbVhiZGk5OENLMjdXV0pVbjhndXV6ejBwZk5Kak9JSHlUaG1QeXFOMXBJYw?oc=5)
 2026-11-20 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
+
+### [Pentagon CIO Kirsten Davies Tapped as Acting White House Cyber Director](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQUdvbkpYZUdITVRtS1ROdWpXaTJmeTNLdllMb1F5cC1hTDlWYkJWQURhMURPRjRJVGEyQmtrM25aVEFBTFJybm1ERE5jdk1jMzFNTkdYdnVOSWdqMDliMjBKRENETFU2cXRuaWZSNUFqeXA4Z0lhWHhISnB1eGpqWUM2SXpkUVRDaU5TZ2JURWVZY1BWUmRJUVAzdmNnWW5nSUNCSmxNVHpidw?oc=5)
+2026-11-20 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · single source · no text
 
 ### [From posture to root cause: Investigate OpenShift compliance with Elastic Agent Builder](https://www.elastic.co/security-labs/blog/openshift-compliance-elastic-agent-builder)
 2026-11-19 · Elastic Security Labs · Elastic Security

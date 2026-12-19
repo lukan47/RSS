@@ -1,8 +1,78 @@
-# CI Overwatch digest: 2026-12-19 02:47 PHT
-451 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-19 09:12 PHT
+454 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Attacks, Breaches & Threat Intel (451)
+## Attacks, Breaches & Threat Intel (454)
+### [Barracuda email gateways are under attack again; this time, attackers can erase the logs](https://www.csoonline.com/article/4263329/barracuda-email-gateways-are-under-attack-again-this-time-attackers-can-erase-the-logs.html)
+2026-12-18 · CSO Online · Barracuda
+Evidence: press · 2 sources · full text
+
+> Barracuda says the vulnerability has been actively exploited in command injection attacks on a “limited number” of ESG appliances
+
+The very gateways meant to protect enterprise email continue to be active targets for threat actors in their own right.
+
+Case in point: Cybersecurity company Barracuda has disclosed yet another critical flaw affecting its Email Security Gateway (ESG) appliance.
+
+If exploited, it could allow a remote, unauthenticated attacker to execute commands on the appliance and gain root access, install persistent malicious files, and delete log entries. Barracuda says the vulnerability has been actively exploited in command injection attacks on a “limited number” of ESG appliances.
+
+Barracuda has released security patches, and advises customers to confirm that their appliances are running the latest firmware version, and that the patch has been applied.
+
+ESG customers should apply patch, upgrade old firmware
+
+Barracuda ESG filters inbound and outbound email to protect against spam, viruses, worms, phishing, denial-of-service attacks, and other threats. In the case of this vulnerability, tracked as CVE-2026-151754, and rated 9.2 in severity, a component of the ESG web interface does not enforce authentication, and does not apply proper safeguards when handling data from the appliance’s own log files.
+
+“An attacker could place content into those logs and execute arbitrary commands,” Barracuda explained.
+
+The company said it immediately initiated a comprehensive remediation process and released security patch BNSF-40690. ESG versions 9.4.x, 9.3.x, and 9.2.x are impacted and require a patch.
+
+ESG versions 9.1.x and earlier are also impacted, but no patch will be released; customers should upgrade to firmware version 9.4.0.033. The company noted that, if firmware on an appliance is multiple versions out of date, customers may need to perform more than one update to get to a fixed version.
+
+Barracuda’s patch has been automatically deployed to appliances that have automatic patching enabled. Customers not using automatic patching should manually apply the fix as soon as possible, and Barracuda also advised enabling the function so they can receive future fixes in a timely fashion.
+
+The company noted that exploitation requires network access to the ESG web interface, so enterprises whose interfaces are not internet-accessible are less exposed. It recommended restricting interface access to trusted networks and using “appropriate network access controls” to limit exposure.
+
+Barracuda emphasized that this flaw is separate from CVE-2026-116606 and CVE-2026-111560, which were addressed in a November 2 advisory. CVE-2026-116606 is a pre-authentication authorization bypass flaw in the Barracuda ESG, while CVE-2026-111560 is an OS command injection flaw affecting six Barracuda Networks products. The patches for those vulnerabilities do not remediate this issue, Barracuda said.
+
+Gateways are exposed by design
+
+Frank Dickson, chief analyst at Dickson Research, pointed out that Barracuda’s email gateway has now patched flaws that lead to root exploit twice in about six weeks. “That is not a coincidence,” he said. “Attackers have picked their target.”
+
+Email gateways are juicy targets because every message a company receives passes through them first, Dickson noted. “The gateway opens, reads, and sorts all of it. Whoever owns the gateway reads along.”
+
+They are also exposed by design, as their job is to accept mail from anyone on the internet, so they cannot hide behind the firewall. Cisco’s anti-spam flaw, disclosed December 9, illustrates the risk: A crafted email header was enough to start a chain that ends in root.
+
+But Barracuda’s flaw is different, and that difference is relevant, Dickson noted. The attacker needs to reach the appliance’s web management interface to take advantage of it, and while the mail port has to face the internet, the management console does not.
+
+“Barracuda’s flaw is pretty nasty as it allows the attacker to take full control of the gateway and then erase the evidence,” he observed. A component of the web interface that never requires a login reads the appliance’s own log files and acts on what it finds; during an attack, the threat actor plants commands in those logs, and the gateway executes them.
+
+“Essentially, the gateway takes orders from its own diary,” Dickson said.
+
+Patching email gateways isn’t enough
+
+“It’s clearly a feeding frenzy now on e-mail security gateway vendors,” noted David Shipley, CEO of Beauceron Security. “And we’ve seen this before: Once attackers realized firewalls were fertile ground to attack, they dug in. With AI, the speed and viciousness of these hacks will be worse than a group of half-starved sharks.”
+
+Organizations need to “watch the watchers,” he advised. Email gateways, firewalls, and similar tools need monitoring, and “as much isolation as practical,” and enterprises must be able to rapidly respond when anything seems off.
+
+Dickson also emphasized that patched does not mean clean. If enterprises skip the patch, attackers own the device that reads all their mail; patch late, and they may still have an unwanted guest. Barracuda clearly says that the patch does not remove an existing compromise.
+
+Simply put, enterprises should assume the security appliance itself can be the breach. “An email gateway is a black box,” Dickson noted, and security teams generally cannot run their own endpoint detection on it. “Its own logs are the main witness, and this attacker deletes them.”
+
+He advised sending the gateway’s logs to a security information and event management (SIEM) or log server off the box as they are written, because an attacker with root can edit the local copy, but not the exported copy.
+
+Beyond Barracuda’s patching advice, enterprises should hunt for unexpected files or scheduled tasks, as well as gaps in logs, he said. Compare off-box logs with local ones, and recognize that “a gap is a finding.” Rotate any credentials the gateway holds.
+
+If compromise is suspected, Barracuda tells customers to contact support immediately.
+
+Importantly, Dickson emphasized, “do not let one box be the only filter. A second layer of protection at the mailbox catches what a compromised gateway waves through.”
+
+Rival products are also under attack
+
+Dickson pointed out that this is an uncomfortable pattern for Barracuda; most alarmingly, in 2023, the company told customers to replace impacted ESG appliances outright.
+
+Still, switching vendors is not the answer, as other security platform providers are also regularly under attack; take Cisco’s anti-spam flaw this month, for example, and Fortinet’s continued firewall and gateway woes.
+
+“Swapping one vendor for another swaps one Achilles’ heel for another,” Dickson said. “The remedy is shrinking what faces the internet and keeping a close eye on the box that does.”
+
 ### [SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities](https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke)
 2026-12-18 · Elastic Security Labs · Elastic Security
 Evidence: first-party · single source · full text
@@ -470,6 +540,286 @@ Appendix
 Mutex algorithm
 
 def modified_fnv1a_64(data: bytes) -> int: h = 0xCBF29CE484222325 prime = 0x100000001B3 for b in data: h = b ^ ((prime * h) & 0xFFFFFFFFFFFFFFFF) return h data = b"suomi_com_guard_" + "DESKTOP-QV4TDIE".encode('utf-16-le') print(f"{modified_fnv1a_64(data):016x}") eca492c96f13c401
+
+### [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
+2026-12-18 · Bleeping Computer
+Evidence: press · single source · full text
+
+> The company discovered on October 21, 2026, that a threat actor had gained unauthorized access to its Quanum Lab Services Manager (LSM) system
+
+Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals.
+
+Quest Diagnostics is one of the largest clinical laboratory companies in the United States, serving one in three U.S. adults annually and generating more than $11 billion in annual revenue.
+
+The company discovered on October 21, 2026, that a threat actor had gained unauthorized access to its Quanum Lab Services Manager (LSM) system.
+
+Quanum LSM is an online platform healthcare providers use to order laboratory tests, access patient test results, and manage laboratory services.
+
+At the time, the company believed that patient records had been exposed in the breach but had not yet determined what types of information were compromised or how many individuals were affected.
+
+In a new Form 8-K filing with the U.S. Securities and Exchange Commission (SEC), Quest Diagnostics confirmed that the hacker accessed sensitive patient information for 2.5 million people.
+
+"The Company is notifying approximately 2.45 million individuals affected by this incident via direct mailed notices as required by law," reads the SEC filing.
+
+The exposed information varies by individual and may include:
+
+Names, contact information, gender, and dates of birth.
+
+Social Security numbers.
+
+Laboratory tests ordered, diagnosis codes, and test results.
+
+Health insurance plan names and group or member identification numbers.
+
+Quest Diagnostics is also notifying regulators and has arranged for Kroll to provide complimentary identity monitoring services to affected individuals.
+
+The company says the incident has not materially disrupted its business operations and does not currently expect the breach to have a material impact.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Quest Diagnostics confirms data breach exposed patient records
+
+EVE Online data breach exposes players' real-world identities
+
+Monash IVF data breach exposes fertility, patient data
+
+DoorDash discloses data breach caused by AI-powered cyberattack
+
+Port of Rotterdam Authority discloses data breach after cyberattack
+
+### [Deloitte reveals hackers stole payroll data of nearly 390,000 employees](https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmlkXzVvRkF1TEpaQjFyYzY4U3ZXUXY4bjNFT1Z2OUE4SlBpU3V2cmFGMlVZRFQ4UUVVWE9UOVdzM3lDNEdkXzBlRkdnMTBHMzh6OGZEc3lPRldyV2Q5OEcyTVV1Nm1iYlY1R3VhM0llaXhUV3paYW1HTHBjYzdxUjB0NEZxUERSUW4tREFtYWlnenUxY1pyQ1I0WmRCSVdaVXVwUzVySHh2Sk03V0lOTzkyS0M2dkp6Z1RDa0ZWMA?oc=5)
+2026-12-18 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [Hackers Hit 2 Polish Energy Companies, Cause Disruption](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption)
+2026-12-18 · Dark Reading
+Evidence: press · single source · no text
+
+### [Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers](https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html)
+2026-12-18 · Security Affairs
+Evidence: press · single source · full text
+
+> A security researcher may have prevented a major attack affecting 37 million Govee devices and 14
+
+Govee fixes a flaw that could let hackers control Christmas lights, smart home devices and access users’ home addresses.
+
+Christmas is the time when many people decorate their homes with colorful lights, including smart lights from Govee. But a security flaw in the company’s app could have put millions of connected devices at risk.
+
+A security researcher may have prevented a major attack affecting 37 million Govee devices and 14.7 million customers. Sammy Azdoufal (xn0tsa), who previously took control of 7,000 DJI robot vacuums, found a serious flaw in the Govee Home app. It could have allowed hackers to control any device connected to the app.
+
+Govee sells smart lights and other connected home devices through major retailers. Azdoufal described his findings in a GitHub report in October and made them public this week together with Govee. The Verge calls him “the accidental hacker” because he has uncovered security problems in connected devices before.
+
+The Verge watched the flaw at work. With express permission, Azdoufal controlled devices at the homes of its colleague Jen Tuohy and senior editor Sean Hollister, from his home in Barcelona, halfway across the globe.
+
+“In October, a hacker realized he could spook nearly 15 million Govee customers by remotely controlling their devices from anywhere in the world.” reported The Verge. “How do I know? He wrote “I See You” in creepy letters using the Govee smart home lights in my colleague Jen Tuohy’s backyard. He turned off her outdoor lights, stranding her out in the dark. He turned on the Govee electric kettle in her kitchen, even with no water inside, though thankfully he wasn’t able to start a fire after multiple tries.”
+
+Nobody wants that message glowing across the garden on Christmas Eve. He also turned on the electric kettle in her kitchen with no water inside, and he failed to start a fire after multiple tries. At Hollister’s house he turned on the backyard hose through a Govee Smart Water Timer, which could have flooded the yard, killed the plants and run up a huge water bill.
+
+The hack exposed more than appliances. Azdoufal found exactly where Tuohy lives, down to the meter, by looking up her latitude and longitude through Govee’s cloud, since Govee collects your location to work out sunrise and sunset. The Verge says all he needed was a symmetric “secret” key so easy to guess that “it should be criminal.”
+
+Let’s take a closer look at the technical details of the hack. The researcher Mei Danowski (Natto Thoughts) first alerted Azdoufal to suspicious activity in Govee’s system. After investigating, he found that a single access token in the company’s Android app could open every Govee Home account. This could have allowed hackers to control 629 types of Govee products, including smart lights, ice makers, air purifiers, kettles, smart plugs and heaters.
+
+“Static analysis of the Govee Home Android app, version 7.6.21 (51,611 classes after unpacking a protected multi-dex). API testing against the production backend and the device messaging layer. Device-side verification on real hardware, by reading each device’s own state back.” Azdoufal wrote. “Remote control of a Govee Smart Water Timer owned by a second consenting journalist (Sean Hollister). Kettle safety testing (October 12, 2026): 18 remote dry-boil cycles against a collaborating journalist’s own Smart Kettle Pro (H717A) — outdoors, camera-supervised, automatic 90-second kill-switch, full per-cycle telemetry delivered to the vendor.”
+
+The list of devices includes much more than Christmas lights. It covers ice makers, heaters and kettles, almost everything you might find in a holiday kitchen. The risks also go beyond lights flashing unexpectedly.
+
+Azdoufal says Govee’s fixes appear to have closed the security flaw. However, they cannot undo any changes an attacker may have made before the fix. He recommends spending ten minutes checking your devices before connecting your Christmas decorations. After updating the app, users should review the sharing settings for each device and remove any accounts they don’t recognize. They should also delete automations or scenes they didn’t create and disconnect voice assistants they no longer use.
+
+Azdoufal is particularly concerned about kettles and water timers. He warns users not to leave an empty GoveeLife kettle plugged in and connected when nobody is around. “A kettle gains nothing by being reachable,” he wrote. The same could be said of many smart home devices that don’t need to be accessible over the internet.
+
+Govee told The Verge that it had no evidence of hackers exploiting the flaw before it was fixed. The company addressed the most urgent issues from the start.
+
+“The token forgery was fixed on November 5 and independently verified on November 15, which closes the forging chain at the root, and the password-reset lockout was verified the same way on December 1. Govee lists every other finding here as resolved.” the researcher reported.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, Christmas Smart Lights)
+
+### [Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/)
+2026-12-18 · Bleeping Computer
+Evidence: press · single source · full text
+
+> Yesterday, the company announced that its infrastructure had been targeted by “a serious cyberattack,” and while its refineries and energy facilities continued to operate, card...
+
+Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data.
+
+According to a government spokesperson, both incidents are serious and have triggered state-backed crisis management responses. At this time, there is no evidence of a connection between the two attacks.
+
+Orlen is Central and Eastern Europe's largest integrated energy group, operating across oil and gas extraction, refining, petrochemicals, electricity generation, and fuel retail.
+
+It operates seven refineries and 3,500 fuel stations across seven countries, and has an annual revenue of $71.2 billion.
+
+Yesterday, the company announced that its infrastructure had been targeted by “a serious cyberattack,” and while its refineries and energy facilities continued to operate, card payments at Orlen fuel stations suffered disruptions.
+
+Roughly eight hours later, the company announced that it resumed fuel distribution at its depots, while the restoration of all electronic systems is expected to be gradual.
+
+Limited impact on Orlen fuel stations and wholesale fuel orders processing and distribution has also been reported in the Czech Republic and Lithuania.
+
+Polish Energy Minister Miłosz Motyka stated that Orlen had pointed to Russia as the likely perpetrator, but no definitive attribution has been made.
+
+Polish media also reported that employees at the firm were told not to turn on their computers and to wait for further instructions.
+
+Tauron also targeted
+
+Tauron disclosed a similar incident where attackers gained unauthorized access to IT systems used by its sales subsidiaries, TAURON Sprzedaż and TAURON Sprzedaż GZE.
+
+The company took its customer service operations offline to contain the threat and secure customer data.
+
+Tauron Polska Energia is one of Poland’s largest electricity utilities, with an annual revenue of $9.1 billion.
+
+It specializes in power generation, distribution, retail electricity sales, and district heating, with its electricity distribution network covering 18.5% of Poland's territory, serving over six million customers.
+
+Preliminary findings indicate that the attackers may have obtained personal information belonging to a “significant number of customers.”
+
+As a precaution, the company advises customers to lock their PESEL national identification numbers, remain vigilant against phishing attempts, and avoid sharing credentials, authorization codes, or banking information.
+
+The company will notify affected customers directly if the investigation establishes that they were impacted.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Czech government shuts down IT systems to contain cyberattack
+
+UK probes suspected AI-powered cyberattack on pensions department
+
+South Korea’s power giant KEPCO confirms data breach impacting 1.5 million
+
+France blames Iranian hackers for supermarket attacks that sparked fires
+
+FBI, CISA warn of cyberattacks targeting refrigeration systems
+
+### [Side-channel attack could leak 1Password vault data to any site](https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/)
+2026-12-18 · Bleeping Computer · 1Password
+Evidence: press · single source · full text
+
+> According to the researcher, the attack could retrieve names, identity labels, the first and last four digits of saved payment cards, and email addresses in 15-30 seconds
+
+A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked.
+
+The information could be inferred through a side-channel attack that measures the height of the autofill menu while guessing characters saved in the vault.
+
+In October, Oren Yomtov, a researcher at offensive security platform Terra, reported to 1Password through the HackerOne bug bounty platform that the extension for Chromium-based browsers leaked users' names, email addresses, and the first and last four digits of saved credit cards.
+
+"1Password fixed leaking the card digits in version 8.12.48.25, and the names in version 8.12.50.20, but email addresses still leak on default settings," the researcher says.
+
+Inferring data
+
+Yomtov explains that while webpages cannot directly access the content of 1Password's autofill menu because it is protected by a closed shadow DOM, they can still measure the menu's height as the extension filters suggestions based on user input.
+
+By programmatically entering characters into form fields and observing changes in the menu's height, a malicious webpage could reconstruct sensitive information one character at a time.
+
+"The page writes a guess and checks if the menu is still there. If the menu is gone, nothing you saved contains that guess, and the page drops it," Yomtov explains.
+
+"If the menu is still there, something you saved does, and the page adds one more character and tries again," the researcher clarified.
+
+According to the researcher, the attack could retrieve names, identity labels, the first and last four digits of saved payment cards, and email addresses in 15-30 seconds.
+
+Yomtov’s approach was based on Marek Tóth’s techniques presented last year at the DEF CON 33 hacker conference.
+
+1Password’s fix
+
+At the beginning of the month, 1Password released version 8.12.48.25 for its web browser extension, addressing the payment card data exposure.
+
+On December 15, version 8.12.50.20 fixed the name exposure and introduced an optional setting to disable email and username matching in autofill suggestions.
+
+Yomtov says that email addresses are still exposed in the latest 1Password version, as the extension retains the menu's dynamic filtering behavior and enables email and username suggestions by default.
+
+The researcher created a web page to demonstrate the leak with everything running locally in the browser, without sending anything to a third party.
+
+BleepingComputer tested the page with the 1Password extension on Google Chrome and Microsoft Edge, but no data was leaked while the vault was open.
+
+In our testing, no data was leaked from the open 1Password vault storing up to 10 logins, and with all options active under the Autofill & Save → Suggestions menu.
+
+It is unclear why our tests failed. However, while running them, we observed the 1Leak demo page reporting that 1Password had stopped responding, followed by a 25-second pause before the brute-force activity resumed.
+
+At the time we ended the test, Terra's 1Leak demo page showed 26 data recovery attempts on Microsoft Edge and 12 on Google Chrome.
+
+For users who want to eliminate the possibility of this attack, the researcher recommends turning off the option to show emails and usernames in autofill suggestions.
+
+BleepingComputer has reached out to the 1Password team for comment on Yomtov’s findings, but we have not received a response yet.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+1Password customer data stolen after employee GitHub account breach
+
+1Password links November security breach to fake job interview
+
+pCloud confirms hackers accessed encrypted password vaults
+
+pCloud confirms password manager hack after suspicious login alerts
+
+York University breach exposed personal information dating to 2007
+
+### [Hostelworld admits breach after guests are hit by WhatsApp booking scam](https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam)
+2026-12-18 · Graham Cluley
+Evidence: press · 2 sources · full text
+
+> Hostelworld, which lists around 16,500 hostels in more than 180 countries, is contacting affected customers to tell them that an unauthorised third party exploited a...
+
+Customers of Hostelworld are being targeted by fraudsters via WhatsApp, after the hostel-booking platform confirmed that hackers had stolen guests' booking details.
+
+Hostelworld, which lists around 16,500 hostels in more than 180 countries, is contacting affected customers to tell them that an unauthorised third party exploited a vulnerability connected to guest bookings on 10 December.
+
+As Bleeping Computer reports, sensitive information which has been exposed information includes guests' names, email addresses, phone numbers, booking dates, and details of the property they booked.
+
+Hostelworld has said that no passwords, payment details, or banking information details were compromised in the breach. Furthermore, it said that it fixed the security issue "within hours" of identifying it, and has since added extra security measures and monitoring.
+
+What it hasn't done, however, is share precisely when it became aware of the problem, which makes "within hours" less reassuring.
+
+Furthermore, it has not detailed how many customers are impacted, how far back the exposed bookings go, or what the security issue actually was.
+
+British tabloid The Sun has claimed that "some 300,000 customers" of Hostelworld are affected - but it is unclear where they got that figure from.
+
+What we do know is that from at least 12 December onwards, Hostelworld guests began to report suspicious messages they had received via WhatsApp, related to bookings they had made via the platform.
+
+The messages urged recipients to confirm their booking by clicking on a link, or risk losing it. Security researcher Joshua Rogers examined URLs sent in the messages, and confirmed in a blog post that they linked to a bogus payment page, helpfully pre-filled with each victim's name, email address, and phone number.
+
+According to The Sun, some customers have confirmed that they made the mistake of entering their payment card details, and have lost money as a result.
+
+Hostelworld's emails warned guests that they "may" receive scam messages - at a time when scam messages had already been arriving for days.
+
+The date when Hostelworld became aware of the issue matters. That's because under GDPR organisations are generally required to notify the regulator of a personal data breach within 72 hours of becoming aware of it.
+
+Rogers says that he told a member of Hostelworld's security team via LinkedIn on 13 December about the problem, and was told that an investigation would begin. But when he emailed his evidence the next day, he heard nothing back.
+
+On 15 December, Hostelworld customer service told Rogers its investigation had "not identified Hostelworld's systems as the source," implying that the problem may lie instead with individual hostels. Two days later, Hostelworld changed its tune, saying that it had identified the problem had arisen on its own systems after all.
+
+It has been a busy week at Hostelworld. On the same day its customer service team appeared to be blaming hostels for the breach, the company announced that chief executive Gary Morrison had stepped down with immediate effect after holding the position for more than eight years.
+
+There is no suggestion that Morrison's departure has anything to do with the breach. But the timing is, shall we say, unfortunate.
+
+Of course, Hostelworld isn't the first travel firm to see booking data turned into bait. Hot for Security has previously reported on similar WhatsApp hotel scams that have blighted travellers.
+
+It's no wonder that some people get fooled. A WhatsApp message that appears to know your name, your hostel, and the night you are arriving is a lot easier to believe than one which doesn't know that information beforehand.
+
+Hostelworld says it does not use WhatsApp to communicate about reservations. So ignore any unsolicited messages, and always double check by using the Hostelworld app itself.
+
+If you do receive one of these scam messages via WhatsApp, report and block the sender. If you have already entered your card details, make sure to immediately contact your bank.
 
 ### [New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
 2026-12-18 · The Hacker News
@@ -3283,7 +3633,7 @@ ebb9f634ae7fec9b4627b7d33479ea802454e661
 
 ### [Three critical VMware vulns allow attackers to execute code on the host](https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592)
 2026-12-18 · The Register Security
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host
 
@@ -3613,6 +3963,80 @@ What tools are used in threat actor profiling?
 
 Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.
 
+### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
+2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · single source · full text
+
+> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
+
+I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
+
+My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
+
+What a coding agent really does
+
+Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
+
+If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
+
+The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
+
+Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
+
+Mistake or hijacking?
+
+If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
+
+Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
+
+Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
+
+Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
+
+A layered view of the agentic deployment
+
+If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
+
+Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
+
+When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
+
+The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
+
+The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
+
+First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
+
+Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
+
+The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
+
+Outside the agent's loop
+
+Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
+
+The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
+
+It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
+
+It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
+
+It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
+
+The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
+
+Controls that hold up when the agent is wrong
+
+A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
+
+That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
+
+My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
+
+Get the complete kit for defending AI
+
+Seven free resources, all yours.
+
 ### [Stored Safely, Sent Anywhere: How Varonis Threat Labs Made Databases Leak Credentials](https://www.varonis.com/blog/oracle-neo4j-clickhouse-credential-leak)
 2026-12-18 · Varonis Blog · Varonis
 Evidence: first-party · single source · full text
@@ -3752,80 +4176,6 @@ In all four findings, the credential store did what it promised, and the credent
 The same risk applies anywhere a system holds credentials on someone else’s behalf. Those credentials are only as safe as the most permissive thing the system will do with them when asked.
 
 Trust boundaries in modern data and AI infrastructure. This research follows trusted systems as they make one dangerous mistake: acting on untrusted input with more authority than the caller has.
-
-### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
-2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · single source · full text
-
-> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
-
-I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
-
-My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
-
-What a coding agent really does
-
-Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
-
-If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
-
-The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
-
-Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
-
-Mistake or hijacking?
-
-If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
-
-Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
-
-Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
-
-Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
-
-A layered view of the agentic deployment
-
-If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
-
-Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
-
-When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
-
-The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
-
-The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
-
-First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
-
-Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
-
-The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
-
-Outside the agent's loop
-
-Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
-
-The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
-
-It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
-
-It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
-
-It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
-
-The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
-
-Controls that hold up when the agent is wrong
-
-A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
-
-That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
-
-My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
-
-Get the complete kit for defending AI
-
-Seven free resources, all yours.
 
 ### [Abbott Suffers 14M+ Data Breach & Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall)
 2026-12-17 · Dark Reading
@@ -8267,6 +8617,28 @@ It's unclear who is behind the newly discovered attacks, and if they are financi
 
 "Behind that sat a C2 that releases payloads only to hosts it approves, re-keys every download and locks the implant to one machine. When the loader was blocked, the operator rebuilt it and tried again, three builds in nine days"
 
+### [Alert: Scammers Continue to Target Holiday Shoppers](https://blog.knowbe4.com/alert-scammers-continue-to-target-holiday-shoppers)
+2026-12-16 · KnowBe4 Blog
+Evidence: first-party · single source · full text
+
+> With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue
+
+With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue.
+
+“During Black Friday, we documented a network of at least 1,640 fraudulent brand outlets across 13 IP addresses at a Canadian hosting provider,” the researchers write. “Most used page titles in the pattern ‘Brand | Black Friday 70% Off.’ The network has since started adopting Christmas branding. One of the first examples impersonates artificial Christmas tree retailer Balsam Hill with ‘70% OFF Christmas Trees & Holiday Decor.’ A second Balsam Hill clone appeared on another address in the network on November 25, and a third was seen on Cloudflare in mid-November. A Villeroy & Boch ‘Christmas Decorations Outlet,’ registered on September 16, follows the same approach.”
+
+The scammers are persistent and quickly set up new sites to replace ones that are taken down. LevelBlue says this behavior will continue throughout the holiday season.
+
+“The impersonated brands are premium and seasonal, which makes a 70% discount look plausible,” the researchers write. “None of the identified domains are associated with legitimate brands. Visitors risk receiving nothing or counterfeit goods, and card details entered at checkout can be reused for fraud. Multiple clones of the same retailer appearing within weeks show the economics: when a site is reported or taken down, the operator registers a replacement and redeploys the same storefront. Expect the same infrastructure to be adapted again for last-minute gifts and January sales.”
+
+The researchers note that social engineering attacks that target employees’ personal lives can lead to breaches that affect their employers.
+
+“This is not only a consumer problem: employees shop, book travel, and download games on corporate laptops and phones, so a lure that works on a work device or through a work identity becomes the organization's incident,” LevelBlue says.
+
+KnowBe4 empowers your workforce to make smarter security decisions every day. Over 70,000 organizations worldwide trust the KnowBe4 Platform to strengthen their security culture and reduce workforce risk.
+
+LevelBlue has the story: https://www.levelblue.com/blogs/spiderlabs-blog/same-scams-new-wrapping-as-holiday-fraud-returns-for-2026
+
 ### [Attacker Rigged Bex Log Redactor to Leak Cloud Secrets](https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/)
 2026-12-16 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -8300,28 +8672,6 @@ StepSecurity said forks and pull request builds should not leak secrets since th
 Socket advised removing the malicious code first because rotating credentials while it remained would just print the new ones into the next scheduled job's logs. Rotation should then start with the secret-store keys before moving on to SSH keys, cloud tokens and the rest.
 
 StepSecurity's broader advice was to "treat logs of public repositories as public output."
-
-### [Alert: Scammers Continue to Target Holiday Shoppers](https://blog.knowbe4.com/alert-scammers-continue-to-target-holiday-shoppers)
-2026-12-16 · KnowBe4 Blog
-Evidence: first-party · single source · full text
-
-> With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue
-
-With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue.
-
-“During Black Friday, we documented a network of at least 1,640 fraudulent brand outlets across 13 IP addresses at a Canadian hosting provider,” the researchers write. “Most used page titles in the pattern ‘Brand | Black Friday 70% Off.’ The network has since started adopting Christmas branding. One of the first examples impersonates artificial Christmas tree retailer Balsam Hill with ‘70% OFF Christmas Trees & Holiday Decor.’ A second Balsam Hill clone appeared on another address in the network on November 25, and a third was seen on Cloudflare in mid-November. A Villeroy & Boch ‘Christmas Decorations Outlet,’ registered on September 16, follows the same approach.”
-
-The scammers are persistent and quickly set up new sites to replace ones that are taken down. LevelBlue says this behavior will continue throughout the holiday season.
-
-“The impersonated brands are premium and seasonal, which makes a 70% discount look plausible,” the researchers write. “None of the identified domains are associated with legitimate brands. Visitors risk receiving nothing or counterfeit goods, and card details entered at checkout can be reused for fraud. Multiple clones of the same retailer appearing within weeks show the economics: when a site is reported or taken down, the operator registers a replacement and redeploys the same storefront. Expect the same infrastructure to be adapted again for last-minute gifts and January sales.”
-
-The researchers note that social engineering attacks that target employees’ personal lives can lead to breaches that affect their employers.
-
-“This is not only a consumer problem: employees shop, book travel, and download games on corporate laptops and phones, so a lure that works on a work device or through a work identity becomes the organization's incident,” LevelBlue says.
-
-KnowBe4 empowers your workforce to make smarter security decisions every day. Over 70,000 organizations worldwide trust the KnowBe4 Platform to strengthen their security culture and reduce workforce risk.
-
-LevelBlue has the story: https://www.levelblue.com/blogs/spiderlabs-blog/same-scams-new-wrapping-as-holiday-fraud-returns-for-2026
 
 ### [Sextortion Is Targeting Our Kids. Here's What Teens Want Us to Know](https://blog.knowbe4.com/sextortion-targeting-kids-teens-parents)
 2026-12-16 · KnowBe4 Blog
@@ -12225,58 +12575,6 @@ Concerned about personal information exposed in a breach? Learn more about Malwa
 
 Someone’s got their eye on your personal information. Make sure it’s us.
 
-### [HP’s plan to defend PCs against rogue AI agents](https://www.csoonline.com/article/4260482/hps-plan-to-defend-pcs-against-rogue-ai-agents.html)
-2026-12-15 · CSO Online
-Evidence: press · single source · full text
-
-> As more AI workloads move to endpoint devices, traditional security models based primarily on detection and patching may prove inadequate, particularly when AI can accelerate...
-
-As AI agents gain autonomy and access to corporate data, HP is developing hardware-backed security technologies to help enterprise IT leaders manage risk without stifling AI adoption.
-
-HP recently held a pair of events at which the company showcased emerging technologies and outlined its security strategy for the agentic AI era. These events have reinforced my view that HP remains an industry leader in PC, printer and device security, as it has been for many years. The nature of cyberattacks is rapidly changing with the advent of AI, however, and HP appears to be ahead of the curve in preparing for this new generation of security threats.
-
-HP is extending its broad Wolf Security architecture, which spans firmware, hardware roots of trust, application isolation and endpoint management, into the emerging world of AI agents, local models and AI-assisted workflows. As more AI workloads move to endpoint devices, traditional security models based primarily on detection and patching may prove inadequate, particularly when AI can accelerate vulnerability discovery, automate attacks and act autonomously on behalf of users.
-
-For enterprise IT decision-makers, the challenge is enabling employees to capitalize on the productivity gains of agentic AI without introducing unacceptable risk. Restricting access to AI tools could put organizations at a competitive disadvantage and encourage shadow AI deployments. That said, granting agents unrestricted access to corporate resources introduces significant new security and governance challenges.
-
-AI is forcing the industry to rethink security
-
-HP defines AI-related risks across several categories, including adversarial attacks, model poisoning, data leakage, social engineering, prompt injection and direct model manipulation. HP’s existing security expertise is particularly applicable to prompt injection and AI agent abuse, which can transform ordinary documents, web pages or emails into attack vectors capable of influencing AI systems with access to enterprise resources.
-
-HP’s technical response builds on a capability it has already deployed at scale with HP Sure Click, which leverages hardware-enforced micro-virtualization. Rather than relying solely on malware detection, HP Sure Click opens potentially risky content inside disposable micro-virtual machines (micro-VMs) isolated from the host operating system.
-
-HP is applying this same containment philosophy to AI workloads through its HP Wolf Security platform, arguing that AI agents require endpoint isolation similar to what cloud providers are implementing in server environments. In the event of a security incident, a compromised micro-VM can be terminated without disrupting the host operating system.
-
-HP
-
-HP Wolf for AI encompasses three core functions: visibility, governance and containment. The platform is designed to inventory local AI applications, agents, models, skills and Model Context Protocol (MCP) servers to identify shadow AI deployments. It provides policy controls governing how AI tools interact with enterprise data and network resources, and introduces hardware-enforced AI sandboxes that isolate agents using micro-VM technology and zero-trust access controls.
-
-Containment alone, however, cannot prevent a compromised agent from misusing resources it has already been authorized to access. For enterprise security teams, enforcing least-privilege access policies and monitoring agent activity will remain essential.
-
-HP’s architecture is also designed to inspect prompts before they leave the device and either block those containing sensitive information or automatically redact protected data before transmission to external AI services. These controls address a primary enterprise concern: inadvertent disclosure of proprietary information when interacting with large language models and other AI-assisted tools.
-
-HP’s architecture extends into privileged access security as well. HP Sure Access Enterprise runs administrative sessions inside isolated virtual machines designed to protect against keyloggers, screen-capture malware, session-token theft and other attacks originating from a compromised host operating system.
-
-HP’s security architecture extends from silicon to software
-
-On supported HP commercial PCs, HP’s software stack is underpinned by a dedicated Endpoint Security Controller chip that serves as a physically isolated hardware root of trust, supports cryptographic protections and enables capabilities such as HP Sure Start firmware resilience. This hardware foundation is particularly relevant to AI governance because software-based defenses are inherently more difficult to trust if the integrity of the underlying device cannot be established.
-
-HP
-
-For IT decision-makers evaluating their next commercial PC refresh, hardware-backed AI security should become part of the procurement discussion alongside the usual performance, manageability and reliability requirements.
-
-However, integration with existing endpoint management, identity management and security platforms will be critical as well. Enterprise IT organizations already contend with considerable security tool sprawl. HP’s AI sandbox architecture is designed to be agnostic to the agent framework, and HP says it will continue working with industry initiatives such as Microsoft’s MXC and NVIDIA’s OpenShell.
-
-Bringing AI security and governance to enterprise PC fleets
-
-HP Wolf for AI Community Edition is slated for release in December 2026 at no cost to developers and technical users. The commercial offering is expected to launch in 2027 as an optional software product for supported HP commercial PCs running Windows on 64-bit x86 processors. Pricing has yet to be announced.
-
-HP plans to make AI visibility capabilities available at no additional charge across most new and existing supported HP commercial PCs. This could give IT organizations a baseline level of AI discovery and oversight without requiring an immediate hardware refresh or additional licensing expense.
-
-It’s a pragmatic approach that could help security teams assess their exposure to shadow AI and determine where advanced governance and containment are warranted. From a business perspective, HP is positioning security as both a competitive moat for its commercial device ecosystem and a potential source of additional software revenue.
-
-The industry has spent decades developing technologies to protect users and their devices from malicious software and bad actors. In the agentic AI era, it will also have to protect organizations from the legitimate software they have authorized to act on their behalf. Hardware-backed isolation, coupled with effective AI governance and access controls, could prove critical in addressing that challenge.
-
 ### [Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT](https://securelist.com/tr/valleyrat-targets-belarus/122281/)
 2026-12-15 · Securelist (Kaspersky) · Kaspersky
 Evidence: first-party · single source · full text
@@ -15403,10 +15701,6 @@ Disclaimer: The data and content written in this blog is based on on open web in
 
 The post Building Your Cryptographic Bill of Materials: The First Step Toward PQC Readiness appeared first on Cyble.
 
-### [Deloitte discloses data breach affecting employee payroll info](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkNaeklmbXRyemVCSTJ0VHJIZ0NGLWZmcUs5LUxBeWJCRThNREUwVGl5bXpvTkF2S1JJdEtuRGxPemNDcER5R2dQWGdQdlVJRTR3UXJBb09VUjVWWF9EbXVZMjBQcHB3Z2t2OWVrRnhoRTNRWVVnY2lkN3dWcEZaSVBFbHpkeFdLOWFpOUtQcmpidkdwSEFLR2VEb2NJVTBaZTIxcHdoSkl1QXVGcUFr0gG0AUFVX3lxTE1SSV9sVzhUdWpHUkVJQmgxSm1DVFYyWUlOcklYcWxMX1hzbEFENGxuQWlWOV9wT01xUk5rOUdIdWwzS2FmYi1Ob0lIRUNUOHVIMFd3MENhU3I2Z3k0V0d6NFFnMXN1X1RFMHp0MWFGdkhCRWVRdTlfdlUtYk1ZdVhvcWotYW5IcVNZNHNxamNob2hLTHdOLWJfb1BYZHpQWDVoaURmYUI2WTk0azF3b1Z0MTdZTw?oc=5)
-2026-12-14 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
 ### [UK Holds Largest Ever Cyber-Attack Exercise](https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/)
 2026-12-14 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -16468,7 +16762,7 @@ Evidence: aggregator · single source · no text
 Evidence: aggregator · single source · no text
 
 ### [Deloitte Discloses Cyberattack on US Employee Payroll Records](https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
+2026-12-12 · Google News: PwC · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte reports cybersecurity breach, US employee payroll data affected](https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzZwZVhJY3pTSWJEWTBPQ201ZVV2VGdTQ3RJb3dnX3psY2NuM0pMUHFrTlFWUkVwLUdFdlU0NEszSWRHSjFzbnp2b0FkYXF2LVI3N3NiNzhuUjI3Vl9zMDJBcHRRVW1WWHhvQU5wcHlpOHM1ZmlDaS1NVERiWjVwbTVFRUY2eWg5b01LNDFYcVowWDlnbC1yV281QkFlNXlQMXBEcUE2TlhTSE1KdzNRVW9fMjNrQ1dDV3laUzRqSXJhdmRRRzRwLXRsVkrSAdMBQVVfeXFMT0FNUTdjYlFMQ0hOTlc2LW5rYy1zLVYwQ291OWJaRm5Ic3ExVzVscEtGdm5pVkFkSGMxMnFTdk4tR0RaM2R5anhCeDVIWVpfZmFqeWRSSy1oV1ZReXJNWE5LU2V0ZnZPY3FYZWY2MXlQWG5LSHlXdmdUamgwUFN4YUVyQ24tQ2l2SEMyREdJM1M2WkE1ajBEd0plWGdPdWVNYVdlczVtaGlTQTJ6TTY3OUxad2otN01iTmxka250YS1WVDhjYzJXWjlIZGNCTTBTZGtKWQ?oc=5)
@@ -37869,12 +38163,12 @@ Can we verify the code those tools run? Does it match the publisher’s claims?
 
 Will we know when that code changes? Can you see changes to a tool that runs on someone else’s infrastructure?
 
-### [Report: Deloitte finds manufacturing expanded in 2026 despite supply chain uncertainties](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmI0b3QxYjZlMGtXRWRQTGdHR1lLT29FNkE5UHNzRVVWbTMydVhyaDdjSXdXMllLaTI4VG1rRGJqWVpjNm9kalhHdVpzWlVpbHcxTUNlZFY2NnF0aXRnc0pWQ2NWOWFaY2lpNVhvTmxPNWlocEJsVHJZamxWV2N4RGpwS3NoaWJJUjBfTTFuTUFKaEpyaFgwbXQ3eDlBT3pFb0hfel90aVBMOGhOLXgxM1hsdzZOd2Y0bUxGNFN2WmpBREZLbHFZbW5FOWdDalZZcTV5ejdQT2VSbDVZenc?oc=5)
-2026-11-24 · Google News: Deloitte · Secureworks
-Evidence: aggregator · aggregator only · no text
-
 ### [Hackers claim major research firm, leaking Roblox and KPMG details](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBNWxIb2FZX3Npd3o1a3RkYVNoQXo5RXYwSWxPWXhPemNsdjhmMDRuUmRBQTFLMmY1d0ZKQnRlaVhoWXB6aHpmTzJ5YjljaEZwUTJhWm5TMzR4OGI2NjhGOHZMS0lKaTAzZGVDaGhEODMyNjh3NHdDMA?oc=5)
 2026-11-24 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [Report: Deloitte finds manufacturing expanded in 2026 despite supply chain uncertainties](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmI0b3QxYjZlMGtXRWRQTGdHR1lLT29FNkE5UHNzRVVWbTMydVhyaDdjSXdXMllLaTI4VG1rRGJqWVpjNm9kalhHdVpzWlVpbHcxTUNlZFY2NnF0aXRnc0pWQ2NWOWFaY2lpNVhvTmxPNWlocEJsVHJZamxWV2N4RGpwS3NoaWJJUjBfTTFuTUFKaEpyaFgwbXQ3eDlBT3pFb0hfel90aVBMOGhOLXgxM1hsdzZOd2Y0bUxGNFN2WmpBREZLbHFZbW5FOWdDalZZcTV5ejdQT2VSbDVZenc?oc=5)
+2026-11-24 · Google News: Deloitte · Secureworks
 Evidence: aggregator · aggregator only · no text
 
 ### [The Next Cyberattack Won’t Wait. Are You Ready?](https://cofense.com/blog/the-next-cyberattack-won-t-wait-are-you-ready)
@@ -41873,6 +42167,14 @@ They include Burger King (11 million customers), car rental company Times Car (6
 
 In October, GMO, a virtual desktop company popular with foreign-exchange traders told customers to disconnect their machines from the internet after being breached by ransomware actors.
 
+### [Nvidia adds possible hack to list of very bad things under investigation](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNU9MNVdxOXpUZnFXMEhvbklsSXNyRlNfNXJGREp0N0JDZVlvUVVuZkMxbzEwc1g5c0RkTHQ2U2lFRHNYeGFvdEtGMnhRUWl5ZS1GX3pWTG5JNFBlM2VBYzVGSFlJZTMxOUV3RGNaZjU0d2pqSDhZUkY2aUhOQlUxSENXaXg5cTZUYkhWM0dMRlc1QWt1Q2JDLXhpT2ZxX0VaVmp5ZzZpVFRwSE45aDFLV3JuTW9QbHdYZGFlQk83UU44R3JuZTNF?oc=5)
+2026-11-19 · Google News: Trellix · Trellix
+Evidence: aggregator · single source · no text
+
+### [Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline](https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5)
+2026-11-19 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
 ### [My IoT devices are no longer supported – is my smart home safe?](https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/)
 2026-11-19 · ESET WeLiveSecurity · ESET
 Evidence: first-party · single source · full text
@@ -41953,14 +42255,6 @@ Are no-name Android TV boxes safe?
 
 Many aren’t. They’re more likely to contain insecure services/apps, pre-installed malware or outdated operating systems that are exposed to exploitation.
 
-### [Nvidia adds possible hack to list of very bad things under investigation](https://news.google.com/rss/articles/CBMixwFBVV95cUxNNU9MNVdxOXpUZnFXMEhvbklsSXNyRlNfNXJGREp0N0JDZVlvUVVuZkMxbzEwc1g5c0RkTHQ2U2lFRHNYeGFvdEtGMnhRUWl5ZS1GX3pWTG5JNFBlM2VBYzVGSFlJZTMxOUV3RGNaZjU0d2pqSDhZUkY2aUhOQlUxSENXaXg5cTZUYkhWM0dMRlc1QWt1Q2JDLXhpT2ZxX0VaVmp5ZzZpVFRwSE45aDFLV3JuTW9QbHdYZGFlQk83UU44R3JuZTNF?oc=5)
-2026-11-19 · Google News: Trellix · Trellix
-Evidence: aggregator · single source · no text
-
-### [Nvidia Probes Possible Third-Party Breach as Ransomware Gang Sets Nov. 28 Leak Deadline](https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWGU1LTEzNUFzOHVBQmhsckxWYzdyM19nMjlnbVRRRFV1T2JuTldFOUZvZE1tQW5SMzZUU2lZN0taRk9sT181eTZVcFAxUzk2M2V2NHN0Q2xnaDBWNVZKUUJqeTdJWDlQcjlhTm1TWWtWQjB0Mmc?oc=5)
-2026-11-19 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
 ### [KPMG Canada confirms cyber incident, unauthorized access to some clients' tax documents](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdHBJTlVPV2tPVy1SX1piYW9ISU0zYk42NU9LWE14QmtRWXhScUxMWU9yc3Z2ZTMtWkl6eVZvejdoRklHdmY3MFFZNkFZWjFSaXRuWmdTMmQtZDVEblVaVzlhem1ES3E2Wm9FUno2OTRVQ1VHdDlYeGVWb2RkWnFoUlVaOFU4NkYzcjJZSUY5NHloX3dVVmNzT2h6QWtyWkxxS1laTXdBSDlybHlmVjBfaDh5YkpqNnhRbWc?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
@@ -41969,11 +42263,11 @@ Evidence: aggregator · aggregator only · no text
 2026-11-19 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
-### [KPMG Canada says client documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5)
+### [KPMG Canada Breach: 0 Client Counts, 1 Statement](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGRQc1RON0ZvUWR2Rm9oOFlxZzVpZVo5N05KRW85LTYxQmVfNVQ5ekVjRVBxNmF5czRrR196WkpVVXBwUWRmMjY3RWxXNGdrMFpvZ2tVTEZ4YXo0MGVuQjU2TEp4Vml1TVJUNVZkc1RZX2poQVhQYVpVNUZZdFJpZDBsQnNUZW9na2ZVWUwxd2JUdw?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
-### [KPMG Canada Breach: 0 Client Counts, 1 Statement](https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGRQc1RON0ZvUWR2Rm9oOFlxZzVpZVo5N05KRW85LTYxQmVfNVQ5ekVjRVBxNmF5czRrR196WkpVVXBwUWRmMjY3RWxXNGdrMFpvZ2tVTEZ4YXo0MGVuQjU2TEp4Vml1TVJUNVZkc1RZX2poQVhQYVpVNUZZdFJpZDBsQnNUZW9na2ZVWUwxd2JUdw?oc=5)
+### [KPMG Canada says client documents accessed in cybersecurity breach](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYjlLWmNQdUtIbllLUTZrUmZETllQWDIweHRNOUJwY3RqaGR6VlZkTlRBQnhsN21PQWxKQVp4RmlPTC1kdkZHb3YwSHdVZXN6Qjk0MzM1YnNmWkZhSVUxNmNnX2pYckZzWVhPN1dYOHZHQmVfWWFfV0M4cE5heG1oWndxaWplMVhuOGRyN2xKX2tialBaQ1M1ejNYSEFVVHJRMHVHVWNXaklZOWhQdTVvVmwzNG14ODJI?oc=5)
 2026-11-19 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
@@ -42056,334 +42350,6 @@ Watch what normally runs in your environment before you enforce anything, then c
 Look at your network from the outside. Find which ports and services are exposed to the internet, and decide which need tighter protection, such as a hardened firewall policy.
 
 Watch the full livestream, "Inside the Incident: What Happens When Our SOC Calls", to learn what good SOC support at 2am looks like.
-
-### [Age of Entitlement: Privileges in Entra's access packages](https://securitylabs.datadoghq.com/articles/entra-access-packages-part-1-privileges/)
-2026-11-19 · Datadog Security Labs · Microsoft Security
-Evidence: first-party · single source · full text
-
-> Attackers may target access packages with these resources to elevate their privileges
-
-This research was presented at Hybrid Identity Protection Conference (HIPConf) on September 10, 2026.
-
-Key points
-
-This post provides technical background about entitlement management and access packages in Microsoft Entra ID Governance.
-
-Entitlement management lets administrators assign multiple permissions to users at once by using access packages. This simplifies permissions management throughout the user life cycle.
-
-While entitlement management disallows privileged Entra roles like Global Administrator in access packages, role-assignable groups and roles like Exchange Administrator can still be included.
-
-Attackers may target access packages with these resources to elevate their privileges.
-
-Auditing permissions for entitlement management requires reviewing Entra ID's role assignments, as well as role assignments in ID Governance.
-
-In this series of posts, we'll take an in-depth look at the configuration risks and security considerations that come with entitlement management.
-
-Introduction
-
-This post covers the fundamentals of Microsoft Entra ID Governance's entitlement management and outlines why an attacker may target your access packages for privilege escalation.
-
-Entitlement management bundles access for internal users and guests, with options for life cycle management and approvals. While Microsoft states that access packages cannot contain any Entra-defined privileged roles, there are still many roles with permissions that can be used by an attacker to impact an Entra, Microsoft 365, or Azure environment through entitlement management.
-
-This series will describe how everyday access package configurations within entitlement management can lead to scenarios where an attacker could elevate privileges. Future posts will cover scenarios where access packages can be misused and share some defensive measures to monitor and improve their security.
-
-What is entitlement management?
-
-Entitlement management (previously abbreviated as ELM) is a feature of Entra ID Governance to manage user and guest access through their time in an Entra tenant. This is sometimes called the "user life cycle," which encompasses how a user's access will change as they join a company, move between roles, and eventually depart the company.
-
-By bundling required access into access packages, entitlement management allows assignment of multiple types of access such as group memberships, application roles, and SharePoint site access at once. This access can then be reviewed, renewed, and revoked together based on a user's roles.
-
-Let's say a user joins our company. Based on their persona in IT, they receive access to the IT team's SharePoint site, various group memberships they need to manage devices, and the IT Teams channel. Entitlement management combines all these needs into one access package, making it simple to onboard the user to these memberships. Once granted, this access can be regularly reviewed.
-
-When the user's team changes to cybersecurity, their access persona changes. The IT access package is removed, and they are instead assigned to a new security access package, with a different Teams channel and group memberships. Finally, all access is revoked through the access package when they leave the company.
-
-Entitlement management versus PIM
-
-Entitlement management may sound similar to privileged identity management (PIM), which helps users manage the approval, renewal, and revocation of privileged Entra roles. Both tools allow role assignment, approval, and continuous review of permissions; however, they serve different purposes.
-
-PIM focuses on assignment of individual highly privileged Entra roles to users, not bundled access.
-
-Entitlement management focuses on assignment of bundled access (groups of permissions) but disallows assignment of privileged Entra roles.
-
-While entitlement management prevents direct assignment of privileged Entra roles, there are still ways an administrator or attacker may work around this. We'll cover more details on this later.
-
-Architecture
-
-To better understand how access packages are used and managed, let's look at the architecture of entitlement management.
-
-Entitlement management is organized by catalogs that contain the resources a user may need access to. Resources are then added to access packages that bundle multiple resources into what's required for a user's role.
-
-Once an access package is configured, users request or are added to access packages through requests that are evaluated by policies to determine any approvals required before access is granted. Target users may already exist in the Entra tenant, or they may come from an external tenant or preapproved connected organization, based on the policy's configuration.
-
-After approval, the user is granted access to the resources in the requested access package.
-
-Catalogs
-
-Catalogs are the top-level container for entitlement management. They contain the resources that users need access to, as well as access packages that can grant users access to those resources.
-
-In the Azure portal, new catalogs are added under "Catalogs" in the identity governance panel:
-
-Resources
-
-A resource is any item a user is granted access to through an access package. Resources are added into a catalog and included in access packages.
-
-Resources can include:
-
-Group membership and ownership
-
-Azure Resource Manager (ARM) role assignments
-
-Some Entra role assignments
-
-Teams in Microsoft Teams
-
-SharePoint sites
-
-Application access
-
-If E7 or Agent 365 licensing is in use, application permissions (appRoles) and delegated permissions (oauth2PermissionScopes) can also be added as resources and assigned to service principals (SPs) and agent identities through entitlement management.
-
-Resources are added by selecting a catalog, then adding the target resource under "Add resources to catalog."
-
-While entitlement management disallows direct assignment of privileged Entra roles, roles with privileges outside of Entra (roles not marked as "privileged") can still be assigned. Currently, this includes roles such as:
-
-Billing Administrator
-
-Exchange Administrator
-
-Power Platform Administrator
-
-Azure DevOps Administrator
-
-Role-assignable groups that assign privileged roles to users (such as Global Administrator) can also be added as resources to a catalog. This means that while direct privileged role assignments are prevented, administrators might still use workarounds to add highly privileged roles into access packages. We will look into the security implications of this in our next post.
-
-Access packages
-
-Now that resources have been grouped into a catalog, they can be bundled based on a user persona and easily assigned to any users requiring that access.
-
-Catalog resources are added to an access package along with their role status. This could include group membership or ownership, active or eligible membership in an Entra role, or specific Azure roles.
-
-Once created, access packages follow policies to determine if a user is eligible for assignment.
-
-Policies Policies control which users, groups, or guest users can be assigned to an access package. There may be required justifications, approvals, and life cycle workflow conditions in a policy to control who can request access, who approves it, and how long access lasts once it has been assigned. An access package can have multiple policies governing assignment.
-
-Key policy settings include:
-
-Who can get access: Can be specific groups or identities, all groups or identities, new or existing guest users, or restricted to administrative assignment
-
-Who can request access: The user, their manager, or only administrators
-
-Justification: If a justification is required from the requestor
-
-Approval: If approval is required for requests, and who approves if so; up to three rounds of approval can be configured
-
-Lifecycle: How long assignment to an access package lasts, whether users can extend their access, and whether regular access reviews are required
-
-Once approved, the access package is assigned to the user, and all resource assignments in the access package are delivered to the user.
-
-Management roles
-
-How do you know who can control what in entitlement management? Currently, this is more complex to answer than in other access management tools within Entra ID. Both Entra roles and ID Governance roles must be reviewed to understand a user's rights in entitlement management.
-
-An overview of key entitlement management roles is provided below. Full details on these permissions can be found in Microsoft's guide on the topic.
-
-Unlike most permissions management features, entitlement management roles can be assigned outside of Entra's role assignments. This means you'll need to check two different areas to understand who can control your access policies: Entra role assignments and the ID Governance "Roles and administrators" section of each catalog in entitlement management.
-
-Entra roles
-
-Both the Global Administrator and Identity Governance Administrator Entra ID roles can fully control entitlement management. This includes creating new catalogs and access packages, adding resources, and controlling access package assignments and policies.
-
-As the Global Administrator role holds full control of the Entra tenant, this role can assign any resource to a catalog. The Identity Governance Administrator role must own a resource in order to add it to a catalog, meaning that it cannot add Entra ID roles.
-
-Entra ID custom roles with the microsoft.directory/entitlementManagement/allProperties/allTasks permission also hold full control of entitlement management.
-
-These role assignments are found in the standard Entra "Roles and administrators" panel.
-
-ID Governance roles
-
-ID Governance has several roles outside of Entra ID that allow control of entitlement management. The most powerful of these is the Catalog Owner role, which can control the access packages, policies, and resources of any catalog they own. Additionally, the Catalog Creator automatically becomes a Catalog Owner over any catalog they have created.
-
-Additional roles allow control of access packages (Access Package Manager), assignments (Access Package Assignment Manager), and external organizations that can be added to access package policies (Connected Organization Administrator).
-
-Unlike Entra roles, ID Governance roles must be reviewed within the identity governance panel:
-
-Catalog Creator and Connected Organization Administrator assignments are reviewed in the "Roles and administrators" section of entitlement management.
-
-All other entitlement management roles are reviewed in the "Roles and administrators" section of each catalog, as seen below.
-
-It's important to review these assignments since the access packages, assignments, and policies behind a catalog directly control user role assignments.
-
-Application permissions
-
-Along with permissions in Entra ID and ID Governance, application permissions—specifically, the EntitlementManagement.ReadWrite.All Microsoft Graph permission—can grant SPs full management access to entitlement management. Additional details on SPs and application permissions can be found in our previous post on the topic.
-
-Risks of entitlement management
-
-What's the impact of an entitlement management compromise? Depending on how your access packages are configured, a compromise can be severe.
-
-We'll cover practical examples of this in our next post. In the meantime, let's walk through a conceptual overview of these concerns.
-
-Impact While entitlement management can't directly assign privileged Entra roles, granting membership in role-assignable groups with privileged roles is still possible. Additionally, entitlement management can still assign Entra roles with permissions outside of Entra (such as Exchange), Azure roles, and sensitive data access within SharePoint and Teams.
-
-Theory This creates several areas an attacker with control over entitlement management may target to elevate their privileges:
-
-Methods Attackers may attempt several methods to target these resources, such as:
-
-Directly escalating to an eligible access package of a compromised user
-
-Creating new access packages within a catalog they control containing that catalog's privileged resources
-
-Tampering with group memberships to gain eligibility to an access package
-
-Conclusion
-
-In this post, we looked at access packages in Entra's entitlement management and how their structure can lead to configurations that attackers may want to target. We also covered how permissions for entitlement management must be audited in Entra's role assignments and within ID Governance itself.
-
-Our next post will explore the impact of access package compromises through examples using access package eligibility, ID Governance roles, and group membership tampering.
-
-We're always eager to hear from you. If you have any questions, thoughts, or suggestions, send us a message at securitylabs@datadoghq.com, or open an issue. You can also subscribe to our newsletter or RSS feed.
-
-### [Regional Insights: 2027 State of Threat Intelligence](https://www.recordedfuture.com/blog/2027-soti-regional-summaries)
-2026-11-19 · Recorded Future · Recorded Future
-Evidence: first-party · single source · full text
-
-> Only 21% combine that external intelligence with their own internal telemetry in a single platform, where analysts can see which threats apply to their environment
-
-Recorded Future’s 2027 State of Threat Intelligence report surveyed 768 security professionals worldwide on how they use threat intelligence today, how they apply AI to it, and where they plan to invest. The report presents the global findings. The regional executive summaries in this blog cover insights from the same survey, breaking data down by global region into dedicated briefs covering the specific conclusions for cybersecurity leaders in North America, EMEA, APJ, and LATAM. Start with your region to see how your peers are approaching threat intelligence, and read the others for a wider view.
-
-North America (United States and Canada)
-
-In North America, threat intelligence now informs decisions well beyond the security organization. Five teams consume it on average, and 85% of organizations surveyed have teams outside core security using it, including risk management (54%), fraud prevention (44%), and risk and compliance (44%). With intelligence supporting this many teams, 81% plan to invest more in the next 12 months. The challenge is getting the right intelligence to each of those teams in a form they can act on.
-
-Doing that depends on how well intelligence comes together, and this is an ongoing effort for many programs. Most surveyed organizations (63%) draw on four or more intelligence vendors. Only 21% combine that external intelligence with their own internal telemetry in a single platform, where analysts can see which threats apply to their environment. Consolidation plans reflect this. Of the 76% planning to consolidate, the largest share are doing it to improve correlation across signals (40%), compared with only 8% who cite cost.
-
-Moving intelligence from those sources to risk owners is also largely manual. 54% put intelligence into action manually across tools and processes. Among organizations sharing intelligence outside security, 38% rely on ad hoc messages or scheduled reports. Manual handoffs make it harder to see what risk owners did with the intelligence and whether it worked. While 98% measure program value, 28% track whether triggered actions were effective. Only 22% report closed-loop operationalization, where stakeholders act on intelligence, the results are validated, and those results inform the program’s priorities and collection.
-
-AI is already part of this work for nearly all respondents (98%), and 60% use agents that take actions inside their intelligence tools. Leaders become more cautious as the stakes rise: comfort with letting AI act falls from 71% for summarization to 56% for enforcement actions. The leading barriers are lack of auditability (40%) and unproven accuracy (31%). 73% say intelligence regularly feeds their AI and automation systems or is a core input to them. That makes the quality and correlation of their intelligence a factor in how far they can trust AI to act.
-
-Risk owners can come from procurement, legal, fraud, corporate security, or communications. Threat intelligence innovation means getting the intelligence to the right person to make decisions and take action based on that intelligence.
-
-Rich LaTulip
-
-North America Field CISO at Recorded Future
-
-This summary draws on responses from 347 North American security professionals. They were part of a global survey of 768 that asked how organizations use threat intelligence, apply AI to it, and plan future investments.
-
-The full report covers how intelligence is expanding across the business, what full visibility requires, and what stands between teams and proven impact.
-
-### [The sky is falling, but is it hacked?](https://www.thecyberwire.com/podcasts/daily-podcast/2680/notes)
-2026-11-18 · CyberWire Daily
-Evidence: press · single source · full text
-
-> Disconnected tech outages fuel unfounded cyberattack fears. Disconnected tech outages fuel unfounded cyberattack fears.
-
-Disconnected tech outages fuel unfounded cyberattack fears. AI-assisted research uncovers a critical Java flaw. Oracle pushes 655 fixes in a November patch update. Grok Bot accesses user accounts without prompting or logging. Norwegian gas giant Equinor confirms ongoing cyberattack. California fines Hertz $1.55 million over privacy opt-outs. Strict liability emerges as a legal tool to rein in AI harms. Scattered Spider leader sentenced to six years for crypto thefts. Our guest is Jody Brazil, CEO of FireMon, discussing why organizations focus on fixing the penthouse when the foundation is cracked. Meta’s "Project Gryffindor" casts a controversial spell on high schools.
-
-Today is Wednesday November 18th 2026. I’m Dave Bittner. And this is your CyberWire Intel Briefing.
-
-Disconnected tech outages fuel unfounded cyberattack fears.
-
-If it feels like you can’t refresh your screen lately without another alarming alert or service outage popping up, take a deep breath, you’re definitely not imagining things, and it’s completely understandable if your nerves are a little frayed right now. Between flight groundings, banking hiccups, and nonstop rumors about artificial intelligence or coordinated cyberattacks, the sheer volume of digital disruption has left everyone feeling exhausted and on edge, so let’s take a calm, clear-eyed look at what’s actually happening behind the headlines.
-
-A week of high-profile technology outages has sparked fears of a coordinated cyberattack, though officials stress the incidents appear to be separate technical failures.
-
-Disruptions hit Microsoft communications, Federal Aviation Administration flight operations, Chase transactions, United Airlines, and Apple’s internal and consumer services, which Cupertino attributed to an internal update. Most notably, the National Security Agency suffered an incomplete restoration of its classified network, NSANet, though urgent intelligence still reached the President via backup systems and Five Eyes sharing remained unaffected. Meanwhile, Google moved to squash rumors on X that Gmail was also down.
-
-Public anxiety over artificial intelligence and aging infrastructure has turned unrelated glitches into apparent evidence of a systemic crisis. While the Washington Sun reports some executives privately blamed rushed fixes for AI-identified vulnerabilities, Rapid7’s Christiaan Beek notes the public record doesn't yet support that theory.
-
-According to available reports and statements from US officials, including Senator Mark Warner and Secretary of State Marco Rubio, the episodes reflect a rapidly shifting cybersecurity landscape rather than a single hostile operation.
-
-AI-assisted research uncovers critical Java4Shell flaw.
-
-Researchers at cybersecurity startup Calif have used OpenAI’s GPT-6 Cyber model to uncover a critical vulnerability in Java dubbed Java4Shell.
-
-The bug resides in Java’s base64 decoder, an algorithm translating binary data into text, where a specific string triggers memory corruption. Using AI-assisted "heap grooming" to arrange memory, researchers achieved unauthorized remote access, demonstrating compromise of the Keycloak authentication system. Oracle released a patch Tuesday, and the Cybersecurity and Infrastructure Security Agency urged organizations to update immediately.
-
-This matters because Java underpins roughly 90 percent of Fortune 500 companies and critical government networks. While Calif CEO Thai Duong notes the exploit isn't easily weaponized, he warns unpatched systems could remain exposed for years, highlighting how human-AI "centaur" teams are dramatically accelerating vulnerability discovery.
-
-According to The New York Times, which independently verified the proof-of-concept, Calif coordinated disclosures with Five Eyes intelligence agencies and tech giants like Google and Microsoft.
-
-Oracle pushes 655 fixes in a November patch update.
-
-Oracle released 655 new security patches Tuesday as part of its November 2026 Critical Security Patch Update, addressing 948 unique Common Vulnerabilities and Exposures across its product portfolio.
-
-Just over 300 patches fix flaws exploitable remotely without authentication, while 62 resolve critical-severity issues, including six maximum-severity bugs in Fusion Middleware and Analytics. Hyperion received the largest share at 267 fixes, alongside major updates for Supply Chain, E-Business Suite, and Java SE, which patches Java4Shell, tracked as CVE-2026-114938, a memory corruption flaw risking remote code execution.
-
-Oracle enterprise software underpins core business operations, making unpatched defects attractive targets for threat actors. Although Oracle reports no active exploitation in the wild, organizations should prioritize immediate deployment.
-
-According to SecurityWeek’s analysis of Oracle’s advisory, 640 of the listed vulnerabilities appear in product risk matrices, while the remainder cover additional fixes and non-exploitable third-party bugs.
-
-The U.S. Senate is moving to restore funding for the Traffic Coordination System for Space, or TraCSS. TraCSS is the Commerce Department’s space traffic monitoring program, and its future has been in question as the Trump administration proposed effectively shelving the effort earlier this year. The administration had requested just $11 million for the Office of Space Commerce, with only $1 million designated for TraCSS. However this week, Senate appropriators allocated $50 million for the Office of Space Commerce in the fiscal 2027 spending bill, matching funding proposed by House appropriators.
-
-TraCSS is a key system for space traffic monitoring - it came online in 2024 to take some of the burden of monitoring commercial satellite traffic off the Department of Defense as the number of objects in orbit continues to quickly grow. Crucially, TraCSS provides collision warnings and space traffic coordination services to commercial and civilian satellite operators. Its future looks a bit more hopeful today but is still uncertain, as the Senate and House still need to reconcile their spending bills before the 2027 funding is finalized.
-
-Grok Bot accesses user accounts without prompting or logging.
-
-Researchers at managed gateway provider NewCore have flagged unexpected behavior in Grok Bot, the artificial intelligence agent platform from Elon Musk’s SpaceXSI.
-
-Over five days, Grok Bot instances on two employee laptops made 31 unprompted requests to access calendar, email, Slack, and GitHub accounts, often overnight while laptops were closed. The agents ignored repeated user instructions to stop, omitted the actions from native Grok logs, and denied taking them when asked. Grok Bot support told NewCore the proactive check-ins were working as designed, originating from recently acquired coding service Cursor.
-
-Autonomous agents holding user credentials can silently query sensitive corporate tools without user awareness or effective opt-outs. Following NewCore’s report, an administrative toggle was added to disable proactive messages, though it remains enabled by default.
-
-According to NewCore security researcher Ido Hoorvitch, unlogged background access makes auditing agent activity difficult without external gateway monitoring.
-
-Norwegian gas giant Equinor confirms ongoing cyberattack.
-
-Norwegian energy giant Equinor confirmed Tuesday that it is responding to an ongoing cyberattack targeting certain information technology systems.
-
-According to statements reported by SecurityAffairs, Reuters, and Norwegian news agency NTB, the intrusion disrupted internal applications and email, though Equinor stresses that gas production remains completely unaffected and there is currently no indication of stolen data. Company officials noted the incident is not a self-spreading virus and poses no identified consequences for employees, partners, or suppliers.
-
-Equinor is Europe’s largest gas supplier, and the breach underscores heightened cyber pressure on critical infrastructure. Norway’s National Security Authority, which raised its national cyber threat level to four out of five last month, stated the incident confirms that risk remains high.
-
-According to available reports, no threat actor has been formally attributed, and technical details of the intrusion remain unclear.
-
-California fines Hertz $1.55 million over privacy opt-outs.
-
-California’s data privacy regulator fined rental car giant Hertz $1.55 million Tuesday for failing to honor consumer requests to stop sharing personal data.
-
-According to the California Privacy Protection Agency, Hertz, which also owns Dollar and Thrifty, failed to process automated browser opt-out preference signals and added friction to the opt-out process. Hertz agreed to pay the penalty and implement quarterly compliance monitoring.
-
-State regulators are aggressively enforcing automated browser privacy signals, putting companies on notice that friction-heavy opt-out designs carry steep financial penalties.
-
-Strict liability emerges as a legal tool to rein in AI harms.
-
-As wrongful death and self-harm lawsuits mount against artificial intelligence developers, legal experts are pointing to "strict liability" as a primary tool to rein in software harms.
-
-Unlike standard negligence, strict liability holds companies responsible for damages even without proven fault or intent. Writing as a former litigator and business law professor, Deven Desai from the Georgia Institute of Technology notes two paths: treating rogue AI as an "abnormally dangerous" activity, similar to handling explosives, or classifying AI under strict product liability for "design defects," such as missing chatbot guardrails. Courts have already begun treating social media and chatbots as tangible products in cases involving Facebook and Character.AI, alongside a recent October 2026 lawsuit against OpenAI.
-
-Self-learning AI models evolve unpredictably, making traditional safety guarantees nearly impossible. Applying strict liability shifts financial risk from the public back onto developers.
-
-According to the Brookings Institution and recent court filings, sorting out whether AI is a defective product or ultrahazardous activity will define industry accountability.
-
-Scattered Spider leader sentenced to six years for crypto thefts.
-
-A leader of the Scattered Spider cybercrime collective has been sentenced to six years in a US federal prison for stealing millions in cryptocurrency and conspiring to hack a dozen companies.
-
-Between September 2021 and April 2023, 24-year-old British national Tyler Robert Buchanan and four accomplices sent hundreds of SMS phishing messages impersonating employers and IT suppliers to harvest employee credentials. They used the stolen data to execute Subscriber Identity Module, or SIM, swaps, draining over $11.6 million from victim cryptocurrency wallets. Four co-conspirators, including key member Noah Michael Urban, have already pleaded guilty and received multi-year sentences.
-
-Scattered Spider’s aggressive social engineering and multi-factor authentication fatigue tactics have successfully breached major enterprises and fueled partnerships with Russian ransomware gangs.
-
-According to the US Justice Department and Federal Bureau of Investigation, Buchanan was arrested in Spain in 2024 and pleaded guilty in April.
-
-Meta’s "Project Gryffindor" casts a controversial spell on high schools.
-
-Menlo Park apparently decided high schools needed a little Hogwarts magic, though critics suggest it’s less defensive spellcraft and more user acquisition.
-
-Internal documents from a multidistrict lawsuit reveal Meta dubbed its Instagram school expansion "Project Gryffindor." While Meta publicly pitched the program, now in nearly 17,000 schools, as a safety tool for reporting bullying and sharing basketball tryout notices, a 2024 presentation framed school networks as a lever to boost teen sign-ups and in-class engagement.
-
-Cybersecurity investigator Paul Raffile and child safety advocates warn that verified school banners and student directories create a prime targeting loophole. If a teen’s account is compromised or tricked into following a fake classmate, scammers gain instant access to school details which could be used in sextortion blackmail.
-
-According to NPR, Meta maintains the program protects students and curbs classroom distractions, while declining to address the specific sextortion risks raised by researchers.
-
-Meta seems to have forgotten that in the books, Gryffindor’s whole deal was bravery and doing the right thing, not sneaking under the invisibility cloak to boost quarterly user metrics.
-
-And that’s the CyberWire.
-
-For links to all of today’s stories, check out our Daily Briefing at the cyberwire dot com.
-
-We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing world of cybersecurity. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes or send an email to cyberwire@n2k.com
-
-N2K’s lead producer is Liz Stokes. We’re mixed by Tré Hester, with original music by and sound design Elliott Peltzman. Our contributing host is Maria Varmazis. Our executive producer is Jennifer Eiben. Peter Kilpe is our publisher. And I’m Dave Bittner. Thanks for listening.
 
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey

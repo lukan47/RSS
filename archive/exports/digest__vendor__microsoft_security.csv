@@ -537,23 +537,219 @@ That’s a privacy issue Apple still needs to address before making these featur
 Your name, address, and phone number may already be for sale.
 
 Data brokers collect and sell your personal details to anyone willing to pay. Malwarebytes Personal Data Remover finds them and gets your information removed, then keeps watch so it stays that way.",first-party,1,full
-1bcc8fc60e33,1bcc8fc60e33,2026-12-17 06:00 UTC,General Security News,Microsoft Security,The CyberWire,Compliance Management,Podcast,"Old laws, new privacy battles.",https://thecyberwire.com/podcasts/caveat/337/notes,This week’s Caveat Briefing ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠looks⁠⁠⁠⁠⁠⁠⁠ at Maryland’s governor declaring a state of emergency following a wave of cyberattacks that impacted numerous states,"This week, Ben has a story that looks at how the US Supreme Court is interpreting a 1980s privacy law to apply it to the digital era. Dave has a story that looks at the STOP CSAM Act and some of the concerns people have with the bill.
+1bcc8fc60e33,1bcc8fc60e33,2026-12-17 06:00 UTC,General Security News,Microsoft Security,The CyberWire,Other/General,Podcast,"Old laws, new privacy battles.",https://thecyberwire.com/podcasts/caveat/337/notes,This week’s Caveat Briefing ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠looks⁠⁠⁠⁠⁠⁠⁠ at Maryland’s governor declaring a state of emergency following a wave of cyberattacks that impacted numerous states,"Dave Bittner: Hello, everyone, and welcome to “Caveat,” N2K CyberWire’s privacy, surveillance, law, and policy podcast. I’m Dave Bittner, and joining me is my co-host, Ben Yelin, from the University of Maryland Center for Cyber, Health, and Hazard Strategies. Hey there, Ben.
 
-While this show covers legal topics, and Ben is a lawyer, the views expressed do not constitute legal advice. For official legal advice on any of the topics we cover, please contact your attorney.
+Ben Yelin: Hello, Dave.
 
-Links to today’s stories:
+Dave Bittner: On today’s show, Ben discusses a Supreme Court decision interpreting a 1980s video privacy law in the digital age. I’ve got a call to action regarding online encryption from a top cryptographer. While this show covers legal topics and Ben is a lawyer, the views expressed do not constitute legal advice. For official legal advice on any of the topics we cover, please contact your attorney. [ Music ] All right, Ben, let’s get going here. What do you got for us this week?
 
-US Supreme Court broadly interprets 1980s video privacy law for digital era.
+Ben Yelin: I love this story, just because you’ve talked about this law so many times on the podcast as an example for various things.
 
-Stop the STOP CSAM Act.
+Dave Bittner: I have.
 
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠﻿Get the weekly Caveat Briefing delivered to your inbox.⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+Ben Yelin: It is the Video Privacy Protection Act of 1988. As you’ve, I think, referenced, this was the result of Supreme Court Nominee, Robert Bork, having his video rentals revealed publicly.
 
-Like what you heard? Be sure to check out and subscribe to our ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Caveat Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, a weekly newsletter available exclusively to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K Pro⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ members on ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠N2K CyberWire’s⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ website. N2K Pro members receive our Thursday wrap-up covering the latest in privacy, policy, and research news, including incidents, techniques, compliance, trends, and more.
+Dave Bittner: Yeah.
 
-This week’s Caveat Briefing ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠looks⁠⁠⁠⁠⁠⁠⁠ at Maryland’s governor declaring a state of emergency following a wave of cyberattacks that impacted numerous states. Curious about the details? Head over to the ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Caveat Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ for the full scoop and additional compelling stories.
+Ben Yelin: Apparently, they were embarrassing. I don’t remember what the actual videos were.
 
-Got a question you’d like us to answer on our show? You can send your audio file to ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠caveat@thecyberwire.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. Hope to hear from you.",press,1,full
+Dave Bittner: I don’t remember either.
+
+Ben Yelin: So Congress stepped in and -- yeah, maybe I don’t want to know.
+
+Dave Bittner: The threshold was a lot lower back then, right?
+
+Ben Yelin: Exactly. Exactly. I’m sure it’d be much worse now.
+
+Dave Bittner: Right.
+
+Ben Yelin: So Congress stepped in and passed this Video Privacy Protection Act, basically giving people a privacy interest in their video rentals. Of course, you might be wondering how this might apply in the Digital Age, because last time I checked, there aren’t really any video stores anymore.
+
+Dave Bittner: No.
+
+Ben Yelin: You stream them, or, you know, for the technologically impaired, maybe you’re still using DVD and Blu-ray, but for most of us, this is a thing of the past. So in the very first Supreme Court case to come out this term, which is amazing, the Supreme Court had an opportunity to interpret the Video Privacy Protection Act in light of digital technology, and the case is called Salazar v. Paramount Global. So Paramount Global operates a website called 247Sports. It’s a website devoted to college athletics, news articles, podcasts, et cetera. This guy, the plaintiff in the case, Michael Salazar, subscribes to the website’s email newsletter, and he’s alleging that Paramount embedded a Meta Pixel in its website that allowed Facebook to identify users and track which videos they watched.
+
+Dave Bittner: Of course, yes, the infamous Facebook tracking pixel, or Meta tracking pixel, yes, yes.
+
+Ben Yelin: Yes, which I’m sure all of us have fallen victim to. If you’re really concerned about that, just log out of Facebook and use Incognito browser, because they are going to track you if you don’t do that.
+
+Dave Bittner: There are also plug-ins available that block it, so you can do that. It’s another avenue of fighting back.
+
+Ben Yelin: Very good. Good, useful tip there.
+
+Dave Bittner: There you go.
+
+Ben Yelin: So according to this complaint, when this guy was logged into Facebook -- when this guy had logged into Facebook and then stayed logged in -- so he’s on a different website, but he had previously logged into Facebook. Then he watches a video on this 247Sports website, the tracking technology transmits information identifying the individual and the video, and this can be used for targeted advertising. So Salazar brings this class-action suit, saying that Paramount, which owns the website, violated this Video Protection Privacy Act by disclosing the video that he watched and his personal information. Interestingly, this decision came down to how the Supreme Court was going to define the word “consumer.”
+
+Dave Bittner: Oh, great.
+
+Ben Yelin: Right, I know. It always gets very, very pedantic.
+
+Dave Bittner: So what the court ended up holding unanimously is that an individual qualifies as a consumer under this act if they “rent, purchase, or subscribe to any good or service offered by a video service provider, even if that good or service has nothing to do with videos.” So that’s applicable here because this person didn’t purchase or even seek to obtain a video from this website. The service he was using had nothing to do with videos, at least as the term was defined in 1988, so it was unclear, prior to this case, whether he was actually a consumer of any good or service offered by a video service provider. Then you get into this definition of what a video service provider is, which, obviously, meant something very different in the 1980s than it does now. What the court emphasizes is that Congress in the 1980s chose the broad phrase “goods or services.” They didn’t say videos, right? They didn’t say you were only protected as it relates to video purchases, and this is relevant because you can imagine in the 1980s, somebody goes into the video store. They ask the clerk, is such and such raunchy movie available? The person searches the computer. The antiquated computer says it’s not available. The person buys some candy and leaves the store. That person would still have protection under the Video Privacy Act because they were still purchasing goods or services. They are still a consumer as defined by the statute. So Congress foresaw that people could do private things in video stores and not purchase or rent videos. If we were to adopt Paramount’s -- the owner of this website -- interpretation, that would require judges to insert the word “video” into the statute, when Congress explicitly did not insert “video” into the statute. Then there’s this kind of textual argument. Congress defined personally identifiable information by referring to specific video materials or services, and the court basically reasoned here that Congress knew how to restrict language to video-related products when it wanted to; so the fact that in the broader statute, a consumer is somebody who purchases goods and services and not necessarily videos, is still a consumer and is still entitled to privacy protection. Okay.
+
+Ben Yelin: The last-ditch argument that Paramount brought up is, like, look at the name of the act. It’s the Video Privacy Protection Act. You are only protected as it relates to videos, and the Supreme Court’s response to this is that, while the statute’s overall purpose did concern video privacy, a title and the general purpose of the law can’t justify narrowing otherwise clear statutory language. Since this person, according to the court, is a consumer for statutory purposes. Therefore, they are protected under this act. So a couple of quick limitations here, and then I promise I will stop talking. [Laughter] So there’s an important distinction that the court pointed out. A person might qualify as a consumer by purchasing a non-video product, but the act doesn’t necessarily protect information about that non-video purchase. Information disclosed still has to satisfy the law’s separate requirement concerning personally identifiable video viewing information. So you can imagine another hypothetical where the collected information wasn’t personally identifiable and also didn’t have to do with the video that this person ended up watching, so even though you don’t have to purchase or rent a video to be a consumer, the law protects you only from personally identifying information and video viewing information, if that makes sense -- so a very interesting decision. We now are applying this 1980s law to digital technology, and it turns out that when Facebook tracks us as we view videos on non-Facebook websites, we can invoke a 1980s law that applied to Blockbuster to protect our privacy.
+
+Dave Bittner: Wow. So this ruling from the Supreme Court, does this mean that this person’s class-action suit can then proceed?
+
+Ben Yelin: It does, exactly, so Paramount has failed here, and like I said, on the merits, the decision was unanimous.
+
+Dave Bittner: Unanimous, that’s noteworthy in itself, isn’t it?
+
+Ben Yelin: It is very noteworthy. Although I will say, usually the opinions the Supreme Court releases early in the term are more likely to be unanimous, just because it doesn’t take as long to write a decision if you don’t have to also have dissents, so you can just release it quickly.
+
+Dave Bittner: Right.
+
+Ben Yelin: There is a concurrence from Justice Amy Coney Barrett to just talk about the standing issue, and she raised the question whether this guy actually suffered a concrete injury under Article 3 of the Constitution, so is this an actual case in controversy? She argues that it does. She thinks this is analogous to public disclosure of private facts, which is a common law concept, and then intrusion upon seclusion. That is also a common-law tort, addressing wrongful intrusions into somebody’s private affairs. That’s just two, kind of, historical groundings to establish that the person had legal standing here.
+
+Dave Bittner: Now, are they going after both Paramount and Meta?
+
+Ben Yelin: This suit was only against Paramount, because if you think about the video store hypothetical from the 1980s, Paramount, through this website is the video store here, so they are the entity against whom this law protects. That means that websites like 247Sports or anything else similarly situated, really, these websites and their owners have significant exposure if they offer video content, and a lot of websites offer video content, if you haven’t noticed.
+
+Dave Bittner: Right.
+
+Ben Yelin: They can face these types of claims involving individuals who subscribe to newsletters or non-video services on their website. As long as the website itself offers videos, which 247Sports does, then they --
+
+Dave Bittner: Do you think it’s 24/7, Ben?
+
+Ben Yelin: I’m sure it’s probably 24/7. I don’t know why I’ve been saying 247.
+
+Dave Bittner: Sorry. I love you, man.
+
+Ben Yelin: No, I -- you totally got me on that one. I was reading the three-digit number way too literally.
+
+Dave Bittner: Right. I’m just imagining our listeners yelling at their --
+
+Ben Yelin: I know. We might have to overdub my voice earlier in this where I acknowledge that this is almost certainly 24/7.
+
+Dave Bittner: Okay.
+
+Ben Yelin: Unless this person, the website’s owner’s lucky number was 247.
+
+Dave Bittner: Could be. It could be, sure.
+
+Ben Yelin: You never know.
+
+Dave Bittner: We’ll go with that.
+
+Ben Yelin: And then, even though Meta wasn’t a party to this case, Meta Pixels are a problem. This type of technology is a problem, and if businesses like 247 Media transmit identifiable video viewing information to advertising platforms, they risk legal exposure, which means they might decide not to transmit identifiable video viewing information to advertising platforms.
+
+Dave Bittner: Right. Wouldn’t that be wonderful if all these platforms decided that the tracking pixels just aren’t worth it?
+
+Ben Yelin: Exactly. The thing is, while that might be a short-term victory, one of the ways a website like 247Sports makes money is through the transmission of this data, and that’s probably their main driver of revenue. In the alternative, if that’s no longer an option, if they are worried about legal liability based on those disclosures, they’re probably going to charge a subscription fee, which, you know, I’d be willing to pay it.
+
+Dave Bittner: Boo-hoo.
+
+Ben Yelin: Right. I’m willing to pay it for websites that I’m interested in, and it makes the experience much better, but just noting the trade-off, it would limit certain people’s access to free content, and so, that’s kind of the balance we have to weigh here.
+
+Dave Bittner: Yeah, it’s interesting that this law from the ‘80s has legs like this. I mean, I guess that happens all the time in law, but --
+
+Ben Yelin: It does. I mean, it’s just one of the bizarre aspects of our legal system, that we are trying to interpret modern problems based on what seem to be clearly antiquated laws. I think what makes this law applicable here is the fact that Congress, and I don’t know whether it was intentional. I was 2 years old at the time, so I was not following the Congressional Debate on the Video Privacy Protection Act, but for one reason or another, when they defined “consumer” here, they didn’t limit it to somebody who was actually purchasing a video.
+
+Dave Bittner: Right.
+
+Ben Yelin: It was somebody who purchased goods or services from a videotape service provider, and if you take that statement literally, you can see why it applies here, even to a person who was not purchasing a video on this website. So yeah, I mean, that’s the fun thematic thing here, is that these seemingly antiquated statutes, all we have to apply to these modern problems, because Congress hasn’t passed a comprehensive data privacy bill, is reliance on statutes that were written in an earlier age. If you think 1988 seems like a long time ago, try 1789. We’ve talked about using the All-Writs Act when the FBI wanted Apple to unlock that San Bernardino terrorist’s phone. So this is certainly a long-running issue, and it’s something that is a unique aspect of our legal system.
+
+Dave Bittner: You know, when I saw that you were going to be talking about this, I was trying to remember if this was directly related to similar laws, or if it was even the same law, regarding people’s library checkout history. Because I want to say around the same time, it became a similar concern, where, you know, you’d have somebody running for public office, and someone would go to their local library and try to find out what books they checked out. You know, they’d slip the librarian a 20, and --
+
+Ben Yelin: Yeah, I mean, these days you don’t even have to slip the librarian a 20. You can get a subpoena, and really, it was a Patriot Act provision that allows you to subpoena library records if you have some individualized suspicion that a person is a threat to national security.
+
+Dave Bittner: Well, I did look it up, and it turns out that the library privacy laws are state laws, and pretty much every state has one. So it just prevents the library system from revealing your checkout history to just anybody.
+
+Ben Yelin: Isn’t that wholesome? We have federal privacy protection in the videos that we rent, or on websites that host video content, and for the most part, we have state privacy protection as it comes to our library records, so we’ll take it. I’m sure states have faced cases where they have to apply that library records provision in novel cases dealing with digital checkouts, that sort of thing.
+
+Dave Bittner: That’s true. Libraries have videos.
+
+Ben Yelin: Libraries do have videos.
+
+Dave Bittner: Worlds collide, Ben.
+
+Ben Yelin: They do. Which, under the statute, now here’s the question, though. I mean, I guess, under the statute, if I go to a library and purchase a good or service --
+
+Dave Bittner: Well, “purchase?”
+
+Ben Yelin: Or borrow? There’s the interesting question there.
+
+Dave Bittner: Are you a consumer? Are you a consumer of the library’s service? So even if something is provided for free --
+
+Ben Yelin: So the statute says you are a consumer if you rent, purchase, or subscribe.
+
+Dave Bittner: So is a library card a subscription?
+
+Ben Yelin: Well, yeah, I mean, that’s the question I don’t know the answer to. Yes, it’s a subscription, but it’s an unpaid subscription.
+
+Dave Bittner: Right, right.
+
+Ben Yelin: So I’m not sure if that would qualify. Somebody’s going to have to rent or borrow something raunchy from a library and give us a test case here.
+
+Dave Bittner: Yeah, back to the Supreme Court we go.
+
+Ben Yelin: Exactly. We’ll see if that decision’s 9-0.
+
+Dave Bittner: Yeah, all right. Well, we will have a link to that story in the show notes. That is interesting indeed.
+
+Ben Yelin: As soon as I saw it, I was like, ah, this is the best “Caveat” material because you’ve been talking about this case. You’ve probably brought it up 10 or 11 -- 10 to 15 times since we’ve been talking about these stories.
+
+Dave Bittner: Yeah, well, and because it’s so applicable to -- like we said, it has legs.
+
+Ben Yelin: Totally.
+
+Dave Bittner: It applies to so many things that we’re dealing with these days. It’s just a fascinating relic, I guess.
+
+Ben Yelin: It certainly is.
+
+Dave Bittner: Yeah. All right. Well, I’ll tell you what. Let’s take a quick break to hear from our show sponsors. We’ll be right back after these messages. [ Music ]
+
+Ben Yelin: We are back. My story this week, Ben, this comes -- it’s actually the personal blog of cryptographer Brian Greene. He is very well known. He’s probably -- if you were to say, “Give me a list of the top five cryptographers,” he’d be on that list, if not near the top. He works at Johns Hopkins University, very well respected, and he has kind of raised the alarm, raised the flag to say that Congress is attempting to pass some legislation that would effectively force tech companies to scan encrypted personal data. He argues that this would bypass constitutional protections. Lawmakers have inserted the STOP CSAM Act into the National Defense Authorization Act to increase the chances of it passing without a bunch of public scrutiny. So Ben, my understanding, like, the NDAA is huge, right? It’s ginormous, and there’s so much legislative log-rolling going on right now, because we’re very close to the end of the 119th Congress. Time is running out, especially on the Senate side, because it takes forever to consider and vote on things with cloture motions and the filibuster, etc. So there’s been an effort to kind of cram everything into a few bills. So the NDAA has this provision, which we’ll talk about, and also, at the moment, contains an extension of FISA Section 702, which I know we’ve discussed. It is doubtful, and obviously, this is as of press time here, but it is doubtful whether this is going to end up passing before the end of this Congress on January 3rd. Because there’s just a lot of moving parts, opposition to various portions of the NDAA, certainly to the FISA provision -- not to get too much into congressional procedure -- but while there is bipartisan support for this bill in the House, in order for the bill to even go on the floor in the first place, you have to pass a rule to consider it. Just by custom, the minority party always votes against the rule as just -- there are exceptions. There was a recent one for the Farm Bill, but you’re, kind of, expected as the minority party to vote against the rule, because the rule is the majority saying you don’t get to propose any amendments. The problem with that is that Republicans have such a narrow majority that they could easily -- and they frequently do -- lose those rule votes, and that effectively kills a bill until they can muster up 218 votes to get it onto the floor. So there are a lot of moving parts here, and for people who are -- and we’ll talk about what this provision is, for people who are concerned about it. I think the possible silver lining here is it might not get enacted into law.
+
+Dave Bittner: Yeah, well, let’s dig into it. I mean, this is one of those, sort of, famously named acts, right?
+
+Ben Yelin: “Protect the children,” yeah, that sounds good.
+
+Dave Bittner: The STOP CSAM Act, and we all want to stop CSAM, so who could possibly be against this? But can we dig in here, Ben? What’s your understanding of the types of things that this would include?
+
+Ben Yelin: So what this measure does is it imposes a liability regime that -- at least according to this author -- would likely require scanning of all encrypted cloud media. So essentially, it would be removing Section 230 protection from the big tech companies if they don’t -- unless they proactively scan user content, including end-to-end encrypted backups. So it’s not that they’re necessarily compelling these companies to do it, but they are essentially compelling them with the threat that they lose their liability shield. This is something that is supported by law enforcement agencies across the country and supported by the National Center for Missing and Exploited Children, and they are included in the act. So under this STOP CSAM Act, if one of these companies identifies flagged material, it would require human review and mandatory reporting to the National Center for Missing and Exploited Children. So this author compares it to a story we talked about in 2021, where Apple, at least temporarily, had this plan to scan the hash values of iCloud photos, arguing that that was a way to protect against CSAM on people’s devices. There was a huge outcry among privacy advocates saying that no matter what the intention was, giving Apple access to our devices was extremely problematic, and they were forced to withdraw that effort. So it’s certainly something that privacy advocates are going to be following closely, because I think the fact that this would give companies the incentive to look over consumer data, even encrypted data, is very concerning.
+
+Dave Bittner: So is it fair to say that this would essentially be a backdoor into that encryption -- a required backdoor into that encryption?
+
+Ben Yelin: I think it is a type of backdoor, although law enforcement doesn’t directly have access to it.
+
+Dave Bittner: I see.
+
+Ben Yelin: The way the law is written, it’s that every provider that offers encrypted or private cloud services has to add some type of scanning system. As the author notes here, the companies that are going to employ this are using AI to monitor our data, so the scanning systems are much more complex and effective than they used to be, and that’s why there’s this fear of mass surveillance. Maybe the capability of the technology 10, 15 years ago would have made this far less problematic, because companies just didn’t have the capacity to scan our systems and identify incriminating content, but now they certainly do. So yeah, I mean, I think that’s the main area of concern here.
+
+Dave Bittner: So my understanding of this, and just to preface this by saying I’m not a cryptographer, but I do follow what they do, so take my loose expertise on this with a grain of salt. My recollection is that because we’re dealing with end-to-end encrypted backups -- in other words, these things are encrypted in a way that, for example, Apple can’t look inside of themselves. They don’t have the keys to it.
+
+Ben Yelin: That is correct.
+
+Dave Bittner: But what they can do is, as you mentioned, is compare the cryptographic hash of that file with a known bit of, let’s say, CSAM material. So they arrest someone who has this big, giant cache of CSAM material. They work up what all of the hashes would be if that stuff were encrypted using, let’s say, the system that Apple uses for their end-to-end encryption, and then they can compare the encrypted files in someone’s, let’s say, iCloud account to the known nasty stuff, and that’s how they would flag that for greater scrutiny.
+
+Ben Yelin: Yes, that’s exactly how it works, and what that means is you have to have already discovered some type of illicit CSAM material and to the extent that you know that hash value so that you can search it on devices. So that’s not going to protect us against all distribution of CSAM because there are going to be new images where we don’t already know what the bad hash values are, but it’s certainly -- from the perspective of trying to stop CSAM, I think this is as effective a tool that the government has the capability of developing.
+
+Dave Bittner: So what’s the Fourth Amendment concern looking at the encrypted packages?
+
+Ben Yelin: So the government cannot directly require providers to search our content without a warrant. This is a well-established Fourth Amendment principle. The end around here is that instead of requiring these companies to search our content without a warrant, we are simply removing liability protections from the big providers if they do not scan our content.
+
+Dave Bittner: Nice company you got here. It’d be a shame if anything happened to it.
+
+Ben Yelin: Exactly, exactly, and the liability shield, as we’ve talked about, is critically important. I mean, this is the law that allows us to have the open internet, and without this type of liability protection, who knows what type of actions Apple and Google will feel that they’re going to have to take? That’s really the concern here: While they might not be forced to comply with this, it’s effectively forcing them because they’d rather do the government’s bidding on scanning for CSAM material than give up their Section 230 liability protection. And obviously, Congress knows that, and that’s why they’ve structured the law in this way.
+
+Dave Bittner: Are there, you know, you and I joke about the -- we would call some of our Congress people “the usual suspects” when it comes to certain points of view.
+
+Ben Yelin: Hello, Ron Wyden.
+
+Dave Bittner: Well, that’s my next question. Are there usual suspects who will be on the lookout for this sort of thing?
+
+Ben Yelin: Yeah, I mean, I’m very curious to see what happens when we get to the Senate, because it’s not just Ron Wyden, but also somebody like Rand Paul, even Josh Hawley, the Republican who’s been interested in these, sort of, digital privacy protection statutes. I’m wondering if they’ll raise a stink about it. I mean, part of the benefit of legislative log-rolling is if you oppose 10 different things in the NDAA, you might focus on one or two of them. You just don’t have the bandwidth to focus your efforts or advocates’ efforts on every single one of these issues. So maybe the big fight in the Senate is going to be about Section 702, surveillance, and that being extended for a period of three years, and this provision will just kind of sail through because it’s part of the legislative log-roll, which is why it would be great if we had single-subject bills, which is what they have in state legislatures. So you can’t tack on an anti-CSAM law to a National Defense Authorization bill, but that’s not how it works in Congress. This is generally how things get done. There are two or three trains leaving the station every year, and you want to get whatever your legislative item is on that train.
+
+Dave Bittner: All right. Well, I mean, I suppose if it does sail through, then that’s a whole different can of worms, right? Then I suppose you have Congress -- or the big companies will be calling on Congress to be more in a reactionary mode of, hey, can we now fix this?
+
+Ben Yelin: Yeah, and I think there’s certainly a possibility if this goes through that maybe the companies can find common ground where there’s some workaround or stronger exceptions for end-to-end encrypted data that exceed the exceptions that are in the bill text. Maybe they can come to some type of agreement. After all, we’ve seen the president call the titans in big tech over to the White House and negotiate these kinds of informal proposals. So maybe that’s the tack we’re going to see here. You let this go through because you don’t want to stop the full National Defense Authorization Act, but then the companies, in order to continue -- in order to comply with the statute but also to maintain their liability shield, will enter into negotiations in, kind of, the interpretation and implementation phases of this law.
+
+Dave Bittner: Yeah, all right. Well, it’s another interesting one for sure. We will have a link to that blog post again. That’s Matthew Greene from Johns Hopkins University. We’ll have a link to that in the show notes, and we would love to hear from you. If there’s something you’d like us to consider for the show, please email us. It’s caveat@n2k.com. [ Music ] That is “Caveat” brought to you by N2K CyberWire. We’d love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing world of cybersecurity. If you like our show, please share a rating and review in your favorite podcast app. Please also fill out the survey in the show notes or send an email to caveat@n2k.com. This episode is produced by Ethan Cook. Our Executive Producer is Jennifer Eiben. The show is mixed by Tré Hester. Peter Kilpe is our publisher. I’m Dave Bittner.
+
+Ben Yelin: And I’m Ben Yelin.
+
+Dave Bittner: Thanks for listening.",press,1,full
 50b2dd0cf199,50b2dd0cf199,2026-12-16 14:46 UTC,"Policy, Legal & Compliance",Microsoft Security,Dark Reading,Compliance Management,Article,Privacy Is Hard. NIST Updates Framework to Make It Easier,https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help,,,press,1,none
 e9d2fcf7fad8,e9d2fcf7fad8,2026-12-15 19:15 UTC,General Security News,Microsoft Security,Microsoft Security Blog,AI Security; Data Security Posture Management; Endpoint Security; Identity Security Posture Management,Article,Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026,https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/,"Microsoft links AI findings with surrounding context such as identity privileges, access to sensitive data, vulnerabilities, internet exposure, runtime alerts, threat...","AI security is shifting from cataloging models to governing what AI agents can reach and do. Agents now read sensitive data, call tools and APIs, work with other agents, and run business processes with growing autonomy. Every one of those actions draws on an identity, a permission, a data source, and a runtime path. Understanding the risks agents can introduce to an organization is an important step to preventing security threats.
 
@@ -5047,182 +5243,3 @@ Goldman Sachs & Co. LLC and Morgan Stanley acted as lead book-running managers f
 A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.
 
 Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.",first-party,1,full
-b1865264dac3,b1865264dac3,2026-11-19 00:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Datadog Security Labs,Identity Security Posture Management; Code Security,Article,Age of Entitlement: Privileges in Entra's access packages,https://securitylabs.datadoghq.com/articles/entra-access-packages-part-1-privileges/,Attackers may target access packages with these resources to elevate their privileges,"This research was presented at Hybrid Identity Protection Conference (HIPConf) on September 10, 2026.
-
-Key points
-
-This post provides technical background about entitlement management and access packages in Microsoft Entra ID Governance.
-
-Entitlement management lets administrators assign multiple permissions to users at once by using access packages. This simplifies permissions management throughout the user life cycle.
-
-While entitlement management disallows privileged Entra roles like Global Administrator in access packages, role-assignable groups and roles like Exchange Administrator can still be included.
-
-Attackers may target access packages with these resources to elevate their privileges.
-
-Auditing permissions for entitlement management requires reviewing Entra ID's role assignments, as well as role assignments in ID Governance.
-
-In this series of posts, we'll take an in-depth look at the configuration risks and security considerations that come with entitlement management.
-
-Introduction
-
-This post covers the fundamentals of Microsoft Entra ID Governance's entitlement management and outlines why an attacker may target your access packages for privilege escalation.
-
-Entitlement management bundles access for internal users and guests, with options for life cycle management and approvals. While Microsoft states that access packages cannot contain any Entra-defined privileged roles, there are still many roles with permissions that can be used by an attacker to impact an Entra, Microsoft 365, or Azure environment through entitlement management.
-
-This series will describe how everyday access package configurations within entitlement management can lead to scenarios where an attacker could elevate privileges. Future posts will cover scenarios where access packages can be misused and share some defensive measures to monitor and improve their security.
-
-What is entitlement management?
-
-Entitlement management (previously abbreviated as ELM) is a feature of Entra ID Governance to manage user and guest access through their time in an Entra tenant. This is sometimes called the ""user life cycle,"" which encompasses how a user's access will change as they join a company, move between roles, and eventually depart the company.
-
-By bundling required access into access packages, entitlement management allows assignment of multiple types of access such as group memberships, application roles, and SharePoint site access at once. This access can then be reviewed, renewed, and revoked together based on a user's roles.
-
-Let's say a user joins our company. Based on their persona in IT, they receive access to the IT team's SharePoint site, various group memberships they need to manage devices, and the IT Teams channel. Entitlement management combines all these needs into one access package, making it simple to onboard the user to these memberships. Once granted, this access can be regularly reviewed.
-
-When the user's team changes to cybersecurity, their access persona changes. The IT access package is removed, and they are instead assigned to a new security access package, with a different Teams channel and group memberships. Finally, all access is revoked through the access package when they leave the company.
-
-Entitlement management versus PIM
-
-Entitlement management may sound similar to privileged identity management (PIM), which helps users manage the approval, renewal, and revocation of privileged Entra roles. Both tools allow role assignment, approval, and continuous review of permissions; however, they serve different purposes.
-
-PIM focuses on assignment of individual highly privileged Entra roles to users, not bundled access.
-
-Entitlement management focuses on assignment of bundled access (groups of permissions) but disallows assignment of privileged Entra roles.
-
-While entitlement management prevents direct assignment of privileged Entra roles, there are still ways an administrator or attacker may work around this. We'll cover more details on this later.
-
-Architecture
-
-To better understand how access packages are used and managed, let's look at the architecture of entitlement management.
-
-Entitlement management is organized by catalogs that contain the resources a user may need access to. Resources are then added to access packages that bundle multiple resources into what's required for a user's role.
-
-Once an access package is configured, users request or are added to access packages through requests that are evaluated by policies to determine any approvals required before access is granted. Target users may already exist in the Entra tenant, or they may come from an external tenant or preapproved connected organization, based on the policy's configuration.
-
-After approval, the user is granted access to the resources in the requested access package.
-
-Catalogs
-
-Catalogs are the top-level container for entitlement management. They contain the resources that users need access to, as well as access packages that can grant users access to those resources.
-
-In the Azure portal, new catalogs are added under ""Catalogs"" in the identity governance panel:
-
-Resources
-
-A resource is any item a user is granted access to through an access package. Resources are added into a catalog and included in access packages.
-
-Resources can include:
-
-Group membership and ownership
-
-Azure Resource Manager (ARM) role assignments
-
-Some Entra role assignments
-
-Teams in Microsoft Teams
-
-SharePoint sites
-
-Application access
-
-If E7 or Agent 365 licensing is in use, application permissions (appRoles) and delegated permissions (oauth2PermissionScopes) can also be added as resources and assigned to service principals (SPs) and agent identities through entitlement management.
-
-Resources are added by selecting a catalog, then adding the target resource under ""Add resources to catalog.""
-
-While entitlement management disallows direct assignment of privileged Entra roles, roles with privileges outside of Entra (roles not marked as ""privileged"") can still be assigned. Currently, this includes roles such as:
-
-Billing Administrator
-
-Exchange Administrator
-
-Power Platform Administrator
-
-Azure DevOps Administrator
-
-Role-assignable groups that assign privileged roles to users (such as Global Administrator) can also be added as resources to a catalog. This means that while direct privileged role assignments are prevented, administrators might still use workarounds to add highly privileged roles into access packages. We will look into the security implications of this in our next post.
-
-Access packages
-
-Now that resources have been grouped into a catalog, they can be bundled based on a user persona and easily assigned to any users requiring that access.
-
-Catalog resources are added to an access package along with their role status. This could include group membership or ownership, active or eligible membership in an Entra role, or specific Azure roles.
-
-Once created, access packages follow policies to determine if a user is eligible for assignment.
-
-Policies Policies control which users, groups, or guest users can be assigned to an access package. There may be required justifications, approvals, and life cycle workflow conditions in a policy to control who can request access, who approves it, and how long access lasts once it has been assigned. An access package can have multiple policies governing assignment.
-
-Key policy settings include:
-
-Who can get access: Can be specific groups or identities, all groups or identities, new or existing guest users, or restricted to administrative assignment
-
-Who can request access: The user, their manager, or only administrators
-
-Justification: If a justification is required from the requestor
-
-Approval: If approval is required for requests, and who approves if so; up to three rounds of approval can be configured
-
-Lifecycle: How long assignment to an access package lasts, whether users can extend their access, and whether regular access reviews are required
-
-Once approved, the access package is assigned to the user, and all resource assignments in the access package are delivered to the user.
-
-Management roles
-
-How do you know who can control what in entitlement management? Currently, this is more complex to answer than in other access management tools within Entra ID. Both Entra roles and ID Governance roles must be reviewed to understand a user's rights in entitlement management.
-
-An overview of key entitlement management roles is provided below. Full details on these permissions can be found in Microsoft's guide on the topic.
-
-Unlike most permissions management features, entitlement management roles can be assigned outside of Entra's role assignments. This means you'll need to check two different areas to understand who can control your access policies: Entra role assignments and the ID Governance ""Roles and administrators"" section of each catalog in entitlement management.
-
-Entra roles
-
-Both the Global Administrator and Identity Governance Administrator Entra ID roles can fully control entitlement management. This includes creating new catalogs and access packages, adding resources, and controlling access package assignments and policies.
-
-As the Global Administrator role holds full control of the Entra tenant, this role can assign any resource to a catalog. The Identity Governance Administrator role must own a resource in order to add it to a catalog, meaning that it cannot add Entra ID roles.
-
-Entra ID custom roles with the microsoft.directory/entitlementManagement/allProperties/allTasks permission also hold full control of entitlement management.
-
-These role assignments are found in the standard Entra ""Roles and administrators"" panel.
-
-ID Governance roles
-
-ID Governance has several roles outside of Entra ID that allow control of entitlement management. The most powerful of these is the Catalog Owner role, which can control the access packages, policies, and resources of any catalog they own. Additionally, the Catalog Creator automatically becomes a Catalog Owner over any catalog they have created.
-
-Additional roles allow control of access packages (Access Package Manager), assignments (Access Package Assignment Manager), and external organizations that can be added to access package policies (Connected Organization Administrator).
-
-Unlike Entra roles, ID Governance roles must be reviewed within the identity governance panel:
-
-Catalog Creator and Connected Organization Administrator assignments are reviewed in the ""Roles and administrators"" section of entitlement management.
-
-All other entitlement management roles are reviewed in the ""Roles and administrators"" section of each catalog, as seen below.
-
-It's important to review these assignments since the access packages, assignments, and policies behind a catalog directly control user role assignments.
-
-Application permissions
-
-Along with permissions in Entra ID and ID Governance, application permissions—specifically, the EntitlementManagement.ReadWrite.All Microsoft Graph permission—can grant SPs full management access to entitlement management. Additional details on SPs and application permissions can be found in our previous post on the topic.
-
-Risks of entitlement management
-
-What's the impact of an entitlement management compromise? Depending on how your access packages are configured, a compromise can be severe.
-
-We'll cover practical examples of this in our next post. In the meantime, let's walk through a conceptual overview of these concerns.
-
-Impact While entitlement management can't directly assign privileged Entra roles, granting membership in role-assignable groups with privileged roles is still possible. Additionally, entitlement management can still assign Entra roles with permissions outside of Entra (such as Exchange), Azure roles, and sensitive data access within SharePoint and Teams.
-
-Theory This creates several areas an attacker with control over entitlement management may target to elevate their privileges:
-
-Methods Attackers may attempt several methods to target these resources, such as:
-
-Directly escalating to an eligible access package of a compromised user
-
-Creating new access packages within a catalog they control containing that catalog's privileged resources
-
-Tampering with group memberships to gain eligibility to an access package
-
-Conclusion
-
-In this post, we looked at access packages in Entra's entitlement management and how their structure can lead to configurations that attackers may want to target. We also covered how permissions for entitlement management must be audited in Entra's role assignments and within ID Governance itself.
-
-Our next post will explore the impact of access package compromises through examples using access package eligibility, ID Governance roles, and group membership tampering.
-
-We're always eager to hear from you. If you have any questions, thoughts, or suggestions, send us a message at securitylabs@datadoghq.com, or open an issue. You can also subscribe to our newsletter or RSS feed.",first-party,1,full

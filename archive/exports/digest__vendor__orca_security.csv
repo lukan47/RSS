@@ -1,4 +1,83 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+e7f676078caa,8b21538c5001,2026-12-18 23:35 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Vulnerability Management,Article,Critical Node.js 26 JSON.parse vulnerability (CVE-2026-143945) enables unauthenticated remote code execution,https://orca.security/resources/blog/critical-node-js-26-json-parse-vulnerability-cve-2026-143945-enables-unauthenticated-remote-code-execution/,"1 released with the backported fix December 17, 2026: Critical security advisory published Is CVE-2026-143945 being exploited in the wild","A critical vulnerability (CVE-2026-143945, CVSS 9.8) was disclosed affecting Node.js 26.x, allowing attackers to achieve remote code execution or crash processes via specially crafted JSON input. Due to the widespread use of Node.js in web services, serverless functions, and containerized workloads, immediate patching is required. The fix is in Node.js 26.15.1.
+
+CVE-2026-143945 at a glance
+
+CVE: CVE-2026-143945
+
+Severity: Critical, CVSS score 9.8
+
+Weakness: Use-after-free (CWE-416) in V8’s iterative JSON parser (V8 14.6)
+
+Affected: Node.js 26.x through 26.15.0, and Node.js 27 alpha through 27.0.0-alpha.0.3.0
+
+Not affected: Node.js 20, 22 and 24
+
+Fixed in: Node.js 26.15.1 and 27.0.0-alpha.0.4.0
+
+Authentication required: None
+
+Exploitation status: Proof-of-concept reproduced by the Node.js project under controlled conditions; no evidence of in-the-wild exploitation; not in the CISA KEV catalog
+
+Security advisory published: December 17, 2026
+
+What causes the Node.js JSON.parse vulnerability?
+
+The issue originates from V8’s iterative JSON parser (V8 14.6), bundled with Node.js 26. When JSON.parse() processes deeply nested, malformed JSON documents (roughly 10,000 levels of nesting, approximately 10 KB of input), the parser’s error-handling paths exit without properly cleaning up internal state. Specifically, handle scopes in ParseJsonValue() are unwound in the wrong order, causing a use-after-free condition (CWE-416).
+
+The call still throws a SyntaxError and the process continues running, but the underlying memory is now corrupted. Wrapping JSON.parse() in try/catch does not prevent the damage, and standard framework JSON body parsers do not block the malformed payload either.
+
+How attackers can exploit CVE-2026-143945
+
+By sending a crafted JSON payload to any endpoint that parses JSON, attackers can corrupt process memory, potentially achieving remote code execution. No authentication is required to exploit this issue.
+
+The Node.js project confirmed that a privately reported exploit successfully achieved code execution against an official 26.15.0 binary running a minimal HTTP application. The exploit required an endpoint that echoes parsed data, the exact target binary, and a direct connection without a reverse proxy. However, denial-of-service through process crashes remains achievable more broadly, including behind reverse proxies, and the project cautions that other exploitation paths may exist.
+
+The malformed payload is approximately 10 KB in size, well below the default body-size limits of common Node.js frameworks, making it trivially easy to deliver to any JSON-accepting endpoint.
+
+Which Node.js versions are affected?
+
+The following components are affected:
+
+Node.js 26.x: all versions through 26.15.0 (the current LTS line)
+
+Node.js 27 alpha: through 27.0.0-alpha.0.3.0
+
+Node.js 22 (V8 12.4), Node.js 24 (V8 13.6), and Node.js 20 (V8 11.3) are confirmed unaffected, as the vulnerable code path was introduced in V8 14.6.
+
+Any application, service, serverless function, or container running an affected Node.js version that processes JSON input is potentially vulnerable. This includes services using Express, Fastify, Koa, Hapi, or any other framework with built-in JSON body parsing. The vulnerability is particularly dangerous in internet-facing deployments where untrusted JSON input is accepted before authentication.
+
+How to fix CVE-2026-143945
+
+There is no workaround: try/catch does not help, proxy configurations reduce but do not eliminate risk, and no depth-checking workaround has been endorsed by the project. Upgrading is the only fix.
+
+Upgrade: Move to Node.js 26.15.1 immediately. Alpha users should update to 27.0.0-alpha.0.4.0.
+
+Restart every Node.js process: This includes long-running services, background workers, and CI runners.
+
+Rebuild containers: Containers built on older base images (e.g., Dockerfiles pinned to node:26.15.0 or earlier) must be rebuilt.
+
+Prioritize exposed services: Upgrade internet-facing HTTP services that parse JSON before authentication first.
+
+Disclosure timeline
+
+October 1, 2026: Upstream V8 fix committed
+
+November 6, 2026: Originally reported as a correctness bug, after a developer noticed that following a failed JSON.parse() on deeply nested input, subsequent string operations returned incorrect results and the process aborted
+
+December 12, 2026: Node.js 26.15.1 released with the backported fix
+
+December 17, 2026: Critical security advisory published
+
+Is CVE-2026-143945 being exploited in the wild?
+
+At the time of writing, while a proof-of-concept exploit has been reproduced by the Node.js project under controlled conditions, there is no evidence of in-the-wild exploitation, and CVE-2026-143945 is not listed in the CISA KEV catalog. Regardless, the critical severity (CVSS 9.8), the small payload size, the lack of authentication requirements, and the ubiquity of Node.js in cloud infrastructure make this vulnerability high risk, especially in internet-facing deployments.
+
+Successful exploitation could allow attackers to execute arbitrary code on the server, crash Node.js processes to cause service disruption, and potentially pivot within the environment, leading to data exposure or full infrastructure compromise.
+
+How can Orca help?
+
+Orca enables customers to quickly identify assets running vulnerable Node.js 26.x versions across cloud workloads, containers, and serverless functions. Security teams can understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the vulnerability view, helping teams focus on the most critical remediation paths first.",first-party,4,full
 ef961a454bdd,ef961a454bdd,2026-12-18 13:00 UTC,"Attacks, Breaches & Threat Intel",Orca Security,Orca Security Blog,Mobile Security,Article,How an attacker finds your organization’s vibe-coded apps before you do,https://orca.security/resources/blog/how-an-attacker-finds-your-organizations-vibe-coded-apps-before-you-do/,"An application discovered without its data store tells you almost nothing about your exposure, because the database is the thing an attacker is actually after","Executive Summary: How attackers find vibe-coded apps through public certificate logs
 
 Vibe-coded apps are applications built by describing what you want to an AI app builder rather than writing code. These apps now ship from teams that have never filed a security review. For security teams, imagine someone in your organization built an application with an AI app builder and put it on one of your domains. You have no record of it. An attacker does not need one either, because the internet publishes the hostname for them.
@@ -805,78 +884,3 @@ CVE-2026-142748, a separate critical (CVSS 9.8) code-injection RCE in classic AS
 How Orca helps you find and prioritize vulnerable Windows and IIS assets
 
 Orca enables customers to quickly identify assets running vulnerable versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first.",first-party,35,full
-1b0d1d7cec62,6c6127fba28d,2026-12-07 19:53 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Network Security; Vulnerability Management; Endpoint Security,Article,21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets,https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/,"A critical vulnerability (CVE-2026-139281, CVSS 9","A critical vulnerability (CVE-2026-139281, CVSS 9.1) was disclosed affecting the Linux kernel’s IPv6 connection tracking subsystem, allowing attackers to bypass stateful firewall rules and reach services that should be blocked. Due to the potential for unauthorized access to internal services, immediate patching is recommended.
-
-CVE-2026-139281 at a glance
-
-Affected component: Linux kernel IPv6 connection tracking (Netfilter nf_conntrack_reasm.c)
-
-Severity: Critical, CVSS 9.1
-
-Authentication required: None
-
-Impact: Bypass of stateful iptables or nftables firewall rules to reach blocked services
-
-Affected versions: Kernel 2.6.15 through 7.3.x with IPv6 conntrack enabled, present for 21 years
-
-Exploitation status: No public proof-of-concept and no in-the-wild exploitation reported at the time of writing
-
-Fix: Upgrade to 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6, or mainline 7.4-rc1
-
-What is CVE-2026-139281?
-
-The issue originates from the IPv6 fragment reassembly code in Netfilter’s connection tracking module (nf_conntrack_reasm.c), where the find_prev_fhdr() function stores a Next Header byte offset in a u8 variable. When a chain of IPv6 extension headers pushes the offset past 255 bytes, the value wraps to zero.
-
-The vulnerability was introduced in kernel 2.6.15 in January 2006 and has been present for 21 years. It was discovered by security researchers at France’s ANSSI (National Agency for Information Systems Security).
-
-How do attackers exploit the IPv6 firewall bypass?
-
-The wrapped offset causes conntrack to record a different transport-layer tuple than what the kernel actually delivers. For example, conntrack may log a packet as UDP port 53 (DNS) while it is delivered to UDP port 9999, allowing blocked traffic through stateful iptables or nftables rules.
-
-No authentication is required to exploit this issue, and the attack is deterministic with no race condition; the attacker controls the header chain layout and therefore the wrapped offset.
-
-Which Linux kernel versions are affected?
-
-The following components are affected: the Linux kernel’s nf_conntrack_reasm.c module, in all versions from 2.6.15 through 7.3.x where IPv6 conntrack is enabled (nf_defrag_ipv6 module loaded). This module is loaded automatically when IPv6 connection tracking or filtering is configured. Virtually all Linux servers, VMs, and containers using IPv6 with stateful firewall rules are potentially impacted.
-
-Which Linux distributions are affected?
-
-RHEL 8: Fixed via RHSA-2026:107608; RHEL 9, RHEL 10, and OpenShift RHCOS fixes are pending.
-
-Debian: Bookworm (12) and Trixie (13) are vulnerable; Sid and Forky carry the fix (7.3.6-1).
-
-Ubuntu: All supported kernel packages are listed as vulnerable, with fixes pending evaluation.
-
-AlmaLinux: Fixed via ALSA-2026:107608.
-
-Why is CVE-2026-139281 high risk?
-
-At the time of writing, no proof-of-concept exploit has been publicly released, and no in-the-wild exploitation has been reported. Regardless, the severity and ease of exploitation make this vulnerability high risk, especially in internet-facing deployments.
-
-Successful exploitation could allow attackers to bypass firewall rules to access restricted services, reach internal network endpoints that should be isolated, and potentially pivot through exposed services, leading to data exposure or further infrastructure compromise.
-
-How to patch and mitigate CVE-2026-139281
-
-Users should upgrade to the following patched kernel versions:
-
-5.10.275
-
-5.15.226
-
-6.1.193
-
-6.6.163
-
-6.12.119
-
-6.18.65
-
-7.3.6
-
-Mainline 7.4-rc1
-
-As a workaround, administrators can disable IPv6 on systems that do not require it, or drop IPv6 fragments at the network border to eliminate the attack path.
-
-How Orca helps you find and prioritize vulnerable Linux kernel assets
-
-Orca enables customers to quickly identify assets running vulnerable kernel versions, understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the alert view, helping security teams focus on the most critical remediation paths first.",first-party,4,full
