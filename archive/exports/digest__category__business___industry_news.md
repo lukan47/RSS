@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-20 02:18 PHT
+# CI Overwatch digest: 2026-12-20 08:51 PHT
 58 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -273,7 +273,7 @@ Evidence: aggregator · aggregator only · no text
 2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
-### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbnR5U0xTSW0tYUZuUnB5dHkzaERqQTVVSGJzbzBxQUlOZTBBUHNHTkFTSlVEOFYya2tCcXBsX3BFVUo2cGJVSUVNMnVkSHpyeDg5M2FSdWpYakZsdlBSdFY2aGotd2xpVlBaYWRFS21PSEgtQ25oeld1N3JrOUdKT1N3UzRnNFItM1RBbUpYSW1hN1VoMVk0TEw1TTZNa1dobU13bDBWbXpWb1VNdUxrTW02X2lMaTlIUEpSTEpMel9JaV9QV0ZfNkF1UnBEdDliM1ZHZ1Rod3RvbHVCaHhxNzBCTm4tQQ?oc=5)
+### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzlROGttTndPOGplNW5NQXlqLU53VC1UbGJVVi1rQTQ5Q3FPbldtMWxMcFdDMlRSRWZjYWRQYzA2RkZqOXNwWVhDTnE2Umg2dFJwcXlzNzMtazBPYldrZTdVb0lYUEZxWFlpNjY3dUFIMHkxTi0xR1AyY1VGOHBWRk5xVzMxVmFt?oc=5)
 2026-12-14 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -412,6 +412,10 @@ Evidence: aggregator · aggregator only · no text
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEttdmtrdzRveUNybEZKTmZaUUwwdnFrMGlWYjltaEN1QWpreUJNUGtsTDhaQmc3QXVjRmdBZEZSSUoydi00UUVJVHkzM2VMNjVvblZVeUdUZm5TcnBRcTM4cDUwNGk5OERTZURMakk5VThDVW5KeUpEV001N2hxcmI0eEgyXzZReUgwTXFGLWlCc1UtcHc?oc=5)
+2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [NCC Group shares sink as revenues fall, dividend cut looms](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnFRdTRhckZGMVpNSkNjb1ZfMlZ4OHVjMGVoc2c5SURiV1VCbzhzVnBZTG5TQnFjTm1kZTZOdnFxWkc0Z2FNM2FFVTlvNXIwbXVVeGZaQ1Z6Q092cUxOczRRaTVCQ3JWLVdtTXE2X2k5ZkdJbGx5ZzN4ajdycGJHdnJ6ZXIzZ1ktOXhBdjdnUkk0TENBZWhJQkVyeGZINjN5OXFSNHVlb1Y?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
@@ -1058,22 +1062,4 @@ SANTA CLARA, Calif., Nov. 20, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: P
 ### [Boardroom AI talks turn from job cuts to cyber threats](https://news.google.com/rss/articles/CBMikAFBVV95cUxPYjlscEdmem14aTNhVHZEYlIwQ204RWR3OS1KT1NNd1NaQnpqS2Rnd0d1T3pkdXhTQ3d2ZU1hUVRLVzViNmpuazVLNjdpbWxmQnRnMTZSbEtOa3RDdW5RQUpGNXRDN3J1eWMyeUF4djJiM29VWGdmbVRYblc5SnE2dkxxbUd0MTY2aDVyRFhIdDnSAZYBQVVfeXFMUGJMaTE5TUhRY01TVzlFbWswR2c0blNEYkhhR1JRSHFpTXBmOG1TSE1qbGpvWjJHa0x0V2liT2tOQTA0eFJLN0pPNzNXT0twc1Ayc2FycnZpX2Y3amNIQ2tQZ2M3dkxzV05WVjAycndvc3dza1hFaVhQQzU5MzR2NFh0RGNVbjl0V3FjRzloVkVOUUs1azVR?oc=5)
 2026-11-20 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
-
-### [Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement](https://www.anthropic.com/news/ipo-close)
-2026-11-20 · Anthropic News · Microsoft Security
-Evidence: first-party · single source · full text
-
-> Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83
-
-Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters of their option to purchase an additional 147,000,000 shares of Class A common stock from Anthropic at the initial public offering price. The offering consisted of 1,103,351,354 shares sold by Anthropic and 23,648,646 shares sold by certain selling stockholders. The aggregate gross proceeds from the offering, before deducting underwriting discounts and commissions and other offering expenses, were approximately $93.5 billion, of which approximately $91.6 billion was received by Anthropic. Anthropic did not receive any proceeds from the sale of shares by the selling stockholders.
-
-Anthropic’s Class A common stock began trading on the Nasdaq Global Select Market on November 19, 2026 under the symbol “ANT.”
-
-In addition to the shares of Class A common stock sold in the initial public offering, Anthropic closed the concurrent sale of an aggregate of 313,253,007 shares of Class N common stock to Advanced Micro Devices, Inc., Broadcom Inc., Google LLC, Micron Technology, Inc., Microsoft Corporation, NVIDIA Corporation, and TSMC Partners, Ltd. at the public offering price of $83.00 per share, in a private placement for an aggregate purchase price of approximately $26.0 billion. The sale of these shares of Class N common stock was not registered under the Securities Act of 1933, as amended (the “Securities Act”). Aggregate gross proceeds from the initial public offering, including the shares sold by the selling stockholders, and the concurrent private placement were approximately $119.5 billion, before deducting underwriting discounts and commissions and other offering expenses.
-
-Goldman Sachs & Co. LLC and Morgan Stanley acted as lead book-running managers for the offering. J.P. Morgan, Citigroup, Barclays, Wells Fargo Securities, BofA Securities, Deutsche Bank Securities, RBC Capital Markets, and UBS Investment Bank acted as book-running managers for the offering. BMO Capital Markets, BNP Paribas, Credit Agricole CIB, Jefferies, Mizuho, MUFG, and TD Securities acted as additional book-running managers for the offering. BTIG, Cantor, Capital One Securities, Macquarie Capital, and Societe Generale acted as co-managers for the offering.
-
-A registration statement relating to these securities was declared effective by the Securities and Exchange Commission on November 18, 2026, and a related registration statement filed pursuant to Rule 462(b) under the Securities Act became effective upon filing on November 18, 2026. The offering was made only by means of a prospectus. Copies of the final prospectus may be obtained from: Goldman Sachs & Co. LLC, Attention: Prospectus Department, 200 West Street, New York, NY 10282, by telephone at (866) 471-2526, or by email at prospectus-ny@ny.email.gs.com; or Morgan Stanley & Co. LLC, Attention: Prospectus Department, 180 Varick Street, 2nd Floor, New York, NY 10014, or by email at prospectus@morganstanley.com.
-
-Today’s announcement does not constitute an offer to sell or the solicitation of an offer to buy these securities, nor shall there be any sale of these securities in any state or jurisdiction in which such offer, solicitation, or sale would be unlawful prior to registration or qualification under the securities laws of any such state or jurisdiction.
 
