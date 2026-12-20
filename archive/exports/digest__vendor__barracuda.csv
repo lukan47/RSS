@@ -293,41 +293,6 @@ What's more, an Intellexa chain built for targeting iPhones targeting iOS versio
 Given that Coruna was likely developed, at least in part, by L3Harris Trenchant, the trail indicates that Kryptos Logic had access to exploits developed by the hacking and surveillance tech division.
 
 ""It is unclear whether Kryptos Logic obtained access to the Primus framework as a customer of L3Harris Trenchant, or if the sharing of these capabilities occurred as part of a formal collaboration between the companies or some other sharing arrangement,"" Amnesty said.",press,2,full
-88f2eca1b1b1,88f2eca1b1b1,2026-12-17 23:40 UTC,Vulnerabilities & Patching,Barracuda,Security Affairs,Vulnerability Management; Identity Security Posture Management; Threat Intelligence,Article,"U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog",https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html,Barracuda confirmed that attackers have exploited the vulnerability against a limited number of appliances,"U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog.
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog:
-
-CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability
-
-CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability
-
-CVE-2026-154269 Drupal Core Missing Authorization Vulnerability
-
-The first flaw, tracked as CVE-2026-133146 (CVSS score of 9.5), affects Ping Identity PingAM, an identity and access management platform. The vulnerability is caused by an incomplete list of disallowed inputs in the self-service registration process. Under certain configurations, an unauthenticated attacker can register a username that matches a reserved identity and gain temporary, unauthorized elevated privileges.
-
-The issue affects self-hosted deployments where self-service registration is exposed in the top-level realm, including some environments using PingIDM or ForgeOps. Its use in ransomware campaigns is currently listed as unknown, and no specific threat actor has been publicly identified.
-
-The second flaw, tracked as CVE-2026-151754 (CVSS score of 9.2), affects Barracuda Email Security Gateway (ESG) appliances. It is an unauthenticated OS command injection vulnerability in the appliance’s web interface. The affected component processes information from the device’s log files without proper security checks. An attacker who can access the web interface can insert specially crafted content into the logs and trigger the execution of arbitrary commands.
-
-Barracuda confirmed that attackers have exploited the vulnerability against a limited number of appliances. The observed attacks allowed them to obtain root access, install persistent malicious files and delete log entries to hide their activity. The company has not publicly attributed these attacks to a specific threat actor. Barracuda released security patch BNSF-40690 and recommends upgrading affected appliances. Importantly, installing the patch does not remove malicious files or changes left by attackers who have already compromised a device.
-
-The third flaw, tracked as CVE-2026-154269 (CVSS score of 7.5), affects Drupal Core, specifically its JSON:API module. The vulnerability is caused by insufficient access controls when the module handles requests for restricted data and values. An unauthenticated attacker could exploit the weakness to access information that should not be publicly available.
-
-The vulnerability affects websites running Drupal with the JSON:API module enabled. Sites that do not use this module are not affected. Drupal confirmed that attackers are already exploiting the flaw in the wild. Interestingly, the vulnerability was discovered with the help of Anthropic’s OSS Scanner, which identified several related security issues during its analysis. There is currently no public attribution linking the exploitation to a specific threat actor or ransomware group.
-
-Drupal released security updates to address the issue, including versions 10.6.24, 11.4.15, 11.5.1 and 12.0.1. Organizations unable to update immediately should consider disabling the JSON:API module until they can install the fixes.
-
-According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog.
-
-Experts also recommend that private organizations review the Catalog and address the vulnerabilities in their infrastructure.
-
-CISA has ordered U.S. federal civilian agencies to address the vulnerabilities by December 20, 2026.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, CISA)",press,2,full
 72930272a57d,72930272a57d,2026-12-17 14:06 UTC,Vulnerabilities & Patching,Barracuda,The Hacker News,Email and Collaboration Security; Vulnerability Management; File Security,Article,Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs,https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html,"Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries,...","Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday.
 
 The appliances filter an organization's email. The company has released a patch and said it has ""identified exploitation activity affecting a limited number of ESG appliances.""

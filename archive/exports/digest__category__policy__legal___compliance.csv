@@ -1,4 +1,59 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+9f5a8bd0b4c5,9f5a8bd0b4c5,2026-12-20 10:26 UTC,"Policy, Legal & Compliance",,Bleeping Computer,Threat Intelligence; Identity Security Posture Management; AI Security,Article,Hacker sentenced for Russian-backed attacks on U.S. energy sector,https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/,"One case highlighted by the DOJ was a Sector16 attack in October 2025, where the hackers manipulated SCADA settings at a natural gas facility in Ukraine, triggering a critical...","A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.
+
+Known online as “Digit,” “Digits,” and “.”, he was also involved in a hotel reservation fraud scheme.
+
+According to the press release, between February and October 2025, Artem Vladimirovich Revenskii worked closely with Sector16, a hacking group backed by the Russian government that targets oil and gas infrastructure in the U.S. and various European countries.
+
+The attacks primarily targeted industrial control systems (ICS) and supervisory control and data acquisition (SCADA) systems.
+
+According to the U.S. Department of Justice (DoJ), Revenskii met the Sector16 group leader in early 2025 and later agreed to fund their attacks and help commercialize the hacking activities.
+
+Revenskii proposed an aggressive pitch for Sector16 to present to prospective customers, highlighting the group’s ability to cause fires, explosions, and even loss of life at targeted facilities.
+
+One case highlighted by the DOJ was a Sector16 attack in October 2025, where the hackers manipulated SCADA settings at a natural gas facility in Ukraine, triggering a critical system error.
+
+The attackers aimed to cause at least $600,000 in damage to the facility, although it remains unclear how much of that objective they achieved.
+
+In the U.S., Sector16 compromised between four and seven SCADA systems, including those at an oil and gas facility in North Dakota.
+
+Hotel reservation fraud
+
+Between October 2024 and October 2025, Revenskii collaborated with various accomplices, including members of the 22C hacking group, to make fraudulent hotel reservations using stolen credentials and payment information.
+
+He obtained and distributed a spreadsheet containing tens of thousands of credentials for travel booking websites, supporting the operation.
+
+“A co-conspirator attempted to use the usernames and passwords to log in to victims’ accounts to see if the victims’ payment information was saved there,” U.S. DOJ says.
+
+“If they were, Revenskii’s accomplices would use that information to fraudulently book hotel rooms. If the username-and-password combination did not work, one co-conspirator used brute force methods such as guessing common passwords.”
+
+Once the bookings were made, hotel employees who were bribed to participate in the scheme would send the proceeds to Revenskii and his co-conspirators.
+
+In parallel, Revenskii created fake travel websites that infected visitors with malware, giving him access to victims’ computers and, by extension, their personal and financial information.
+
+U.S. authorities say the financial goal of the hotel fraud was around $150,000.
+
+Revenskii has been in federal custody since November 2025 and pleaded guilty this year on May 14 to counts of conspiracy to commit wire fraud, conspiracy to intentionally damage a protected computer without authorization, aggravated identity theft.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Polish energy giants hit by cyberattacks disrupting gas station sales
+
+FTC seeks $1 billion Google settlement over children’s Gemini privacy
+
+US Justice Department confirms cyberattack amid AI hacking wave
+
+Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2
+
+American Bar Association battles AI-powered cyberattack",press,1,full
 9428a136aa8f,9428a136aa8f,2026-12-19 16:39 UTC,"Policy, Legal & Compliance",Secureworks,Security Affairs,Threat Intelligence,Article,Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure,https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html,The FBI said that attacks against industrial control systems can have serious consequences for public safety and critical infrastructure,"US jails Russian hacker for 100 months over Sector16 attacks on energy infrastructure and a hotel booking fraud scheme.
 
 A US federal court has sentenced Russian national Artem Vladimirovich Revenskii (31) also known as “Digit” and “Digits,” to 100 months in prison for working with a Russian government-sponsored hacking group to target energy infrastructure, including oil and gas facilities. He also took part in a fraud scheme that used stolen payment card details and identities to make hotel reservations.
@@ -116,72 +171,6 @@ It will help examiners identify the limitations and operational boundaries of th
 The kit is expected to be released in 2027.
 
 The continued evolution of deepfake generation techniques requires forensic examiners to regularly reassess the effectiveness of their detection methods.",press,1,full
-d02696cad3fd,d02696cad3fd,2026-12-18 09:14 UTC,"Policy, Legal & Compliance",Microsoft Security,Security Affairs,AI Security; Data Security Posture Management,Article,Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy,https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html,The FTC says Google unfairly added Gemini-powered chatbot features to Google Search for children without allowing parents to turn them off,"Google will pay a record $1 billion to settle FTC charges that it switched Gemini on by default for children under 13 without parental consent.
-
-Google will pay a record $1 billion to settle Federal Trade Commission charges over its Gemini chatbot. The FTC says the company turned Gemini on by default for children without clearly notifying parents or getting their consent, despite promises that parents could control their children’s access.
-
-“Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access.” FTC states.
-
-The order also blocks Google from requiring children to interact with a Gemini-powered chatbot to use Google Search.
-
-The FTC says Google unfairly added Gemini-powered chatbot features to Google Search for children without allowing parents to turn them off. The proposed $1 billion penalty would be the largest ever for violating the Children’s Online Privacy Protection Rule (COPPA). The rule requires online services aimed at children under 13 to tell parents what personal data they collect and how they use it. They must also get verifiable parental consent before collecting and using that data.
-
-“The FTC alleges that Google deceptively and unfairly integrated Gemini-powered chatbot features into Google Search for children without giving parents the ability to turn the SI feature off.” FTC continues. “The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule.”
-
-The COPPA Rule also requires companies to notify parents and get their consent before making major changes to how they collect and use children’s data. The FTC says Google failed to do this. After all, few people read the details hidden behind a “show more” button, which is probably the point.
-
-“The company’s own internal testing showed that the version of Gemini it was rolling out to children under 13 would allow them to seek and get information on such topics as vaping and sexual encounters, according to the complaint. The complaint alleged that Google made a conscious decision to cut parents out of the decision making by turning Gemini on by default. In addition, Google layered its Gemini chatbot service into its search services. Yet, unlike its Gemini chatbot, its Gemini-powered Search AI mode cannot be disabled by parents or schools.” FTC concludes. “The FTC alleged that these practices not only violated the COPPA Rule but also the FTC Act by deceiving parents that they could control their children’s use of Gemini.”
-
-Google also layered the Gemini chatbot into Search. Unlike the standalone chatbot, the Gemini-powered AI mode in Search can’t be disabled by parents or schools. The FTC says these practices violated both COPPA and the FTC Act, by deceiving parents who thought they could control their children’s use of Gemini. It also says Google broke the FTC Act by not disclosing that Gemini wasn’t tailored for children and their developmental needs.
-
-Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection, said Google pushed its chatbot onto children without parental consent. He added that Google then embedded an SI feature into Search without giving parents the option to use Search without it. “Parents, not technology companies, get to decide when and how their children interact with powerful new technologies. Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.”
-
-The proposed order requires Google to offer children under 13 a Search version without Gemini chatbots, provide parental controls, and delete children’s data unless parents consent to keep it. Google must also offer a chatbot-free Search option without extra costs or penalties for users who choose it.
-
-Google says it will give schools and families more control over AI features in Search. In the coming months, K-12 schools worldwide will be able to disable AI Overviews, AI Mode and Lens while keeping access to other Search services. Parents will also be able to manage these settings through Family Link. Schools can apply different rules to student groups. Google will continue testing AI learning tools, but schools will decide whether to enable them.
-
-“As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and Search inside and outside of the classroom. And as we’ve previously announced, Gemini will be off by default for schools.” states Google. “We’ve partnered with educators, schools, and parents for over two decades and will continue to listen and work closely with them. We are grateful for the partnership and the feedback.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, FTC)",press,1,full
-7334b1d2f911,262bfa2c7fcb,2026-12-17 20:49 UTC,"Policy, Legal & Compliance",,Security Affairs,Compliance Management,Article,EU Fines TikTok a Record €1.91 Billion Over Addictive Design,https://securityaffairs.com/205806/laws-and-regulations/eu-fines-tiktok-a-record-e1-91-billion-over-addictive-design.html,"She said TikTok is only the first step and that Europe must also address addictive features on platforms such as Instagram, Facebook and Snapchat, regardless of who is US president","The EU fines TikTok €1.91bn over addictive design and orders changes to protect minors and vulnerable users.
-
-The European Commission has fined TikTok a record €1.91bn for its addictive app design, saying it encourages excessive use, especially among children and vulnerable adults.
-
-The EU has ordered the platform, which has 189 million users in Europe, to change features such as infinite scroll, introduce screen breaks and prevent children from using the app at night. The penalty is the largest imposed under the Digital Services Act.
-
-TikTok strongly disagrees with the European Commission. It says it tried to address the concerns, but the EU tech enforcer wasn’t interested, and it’ll challenge the fine in court.
-
-“We engaged in good faith and put forward meaningful proposals to address their concerns, yet they chose to disregard them and issue a decision based on political reasons rather than objective evidence,” reads a company’s statement.
-
-It’s the biggest fine under the Digital Services Act (DSA), though EU antitrust rules have produced heavier penalties.
-
-TikTok, owned by ByteDance, has until May to submit an action plan or face daily fines of up to 5% of its average global turnover. Under the EU’s Digital Services Act, platforms can also face fines of up to 6% of global sales.
-
-TikTok’s recommendation algorithm is central to its success and is considered one of its most valuable assets. The platform has 189 million users across the EU.
-
-“The Commission cited public data showing users watching more than 500 videos a day and 15% of minors spending more than four hours a day on the platform. It also criticised TikTok for failing to assess risks to the well-being of users and not doing enough to mitigate these.” states Reuters.
-
-That’s about one video every two minutes for anyone who also sleeps.
-
-EU tech chief Henna Virkkunen presented the decision as a matter of priorities.
-
-“We want to be sure that European users are safe when they’re going online and we cannot allow business ​interests to prevail over the well-being of our users, and in particular minors and vulnerable adults,” EU tech chief Henna Virkkunen told reporters, adding that the regulator was not ‌banning the ⁠business model. “We are expecting that our consumers … will see these changes on TikTok by this summer,”
-
-Virkkunen defended the decision to reject TikTok’s proposed changes. She said the company submitted its proposal too late, and that it was limited and came with conditions.
-
-European Parliament member Kim van Sparrentak called on the Commission to take the same tough approach with US tech companies. She said TikTok is only the first step and that Europe must also address addictive features on platforms such as Instagram, Facebook and Snapchat, regardless of who is US president. Her message was clear: “In Europe, you play by our rules.”
-
-The investigation into TikTok is still ongoing. The Commission launched it in February 2024 and has opened further cases. These focus on the risk of users falling into harmful content loops, the privacy and safety of minors, and researchers’ access to platform data. Decisions are expected in 2027.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, TikTok)",press,2,full
 ea9f402c2daf,747ae08aa600,2026-12-17 16:34 UTC,"Policy, Legal & Compliance",,The Register Security,AI Security; Vulnerability Management,Article,US Justice Department caught up in AI-powered NemesIIS hacking spree,https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290,"The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP","The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. ""The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time,"" the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: ""The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time."" Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. ""The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity,"" a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®",press,35,full
 8abf82076489,8abf82076489,2026-12-17 15:19 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,Endpoint Security,Article,Akira Ransomware Takedown: Halcyon on Why It Matters,https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5,,,aggregator,0,none
 e33995790c56,e33995790c56,2026-12-17 17:00 UTC,"Policy, Legal & Compliance",Microsoft Security,The Hacker News,AI Security,Article,Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations,https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html,""" Last month, Google announced that it would shut off access to Google Search in schools that turn off AI features for K-12 student accounts, sparking immediate backlash","Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.
@@ -2416,7 +2405,6 @@ Vectra AI helps connect that question to the environment you operate. Begin with
 Start with the PQC Readiness dashboard to identify a priority service and build a migration view around it. Acting on the exposure you can observe today supports the work of protecting information that must remain confidential tomorrow.
 
 See our Product Briefing or Demo Video to see how Vectra AI approaches PQC readiness.",first-party,1,full
-fc541c244754,fc541c244754,2026-12-03 22:51 UTC,"Policy, Legal & Compliance",,Dark Reading,Compliance Management,Article,"Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought,,,press,1,none
 7cf9255f49ba,7cf9255f49ba,2026-12-03 22:38 UTC,"Policy, Legal & Compliance",SentinelOne,SentinelOne Blog,Endpoint Security; AI Security,Article,Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption,https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/,An outside panel of cryptographers found the attack far too costly to threaten those standards and recommended continuing the transition,"Executive Summary
 
 On December 2, 2026, the NSA advised users of National Security Systems to immediately accelerate their move to post-quantum cryptography (PQC). The agency cites recent discoveries by frontier AI developers that affect the security of some cryptography in use, alongside the existing threat from quantum computing. It also states that adversaries are already collecting encrypted data to decrypt once they can. The advisory, Immediate Actions to Push Toward Post-Quantum (PP-26-4956), provides six steps organizations need to implement right away.
@@ -3702,58 +3690,3 @@ The case against Palacio marks the latest in a string of recent prosecutions by 
 Around the same time as Dubrovsky’s arrest, the DoJ charged MonsterCloud CEO Zohar Pinhasi, 50, with wire fraud and conspiracy for allegedly charging customers to remediate ransomware attacks without paying the hackers. According to charging documents, Pinhasi secretly went behind his customers’ backs and paid hackers anyway, paying ransomware groups $8 million while charging customers $19 million.
 
 In July, Angelo Martino, a 41-year-old ransomware negotiator from Land O’Lakes, Florida, was sentenced to 70 months in prison for conspiring with the Blackcat/ALPHV ransomware group to extort multiple victims. According to the DoJ, Martino was paid by BlackCat attackers to provide confidential information about the negotiating position and strategy of his employer’s clients and enable the ransomware actors to maximize the ransoms paid by the victims.",press,2,full
-e970e0798067,e970e0798067,2026-11-20 14:00 UTC,"Policy, Legal & Compliance",Huntress,Huntress Blog,Compliance Management; Endpoint Security,Article,Handling the NIST 800-171 Rev 3 Transition,https://www.huntress.com/blog/handling-the-nist-800-171-rev-3-transition,"However, the current requirements for defense contractors, found in DFARS 252","The June 2026 proposed FAR CUI rule requires Revision 3 of NIST Special Publication 800-171 for contractors safeguarding Controlled Unclassified Information. However, the current requirements for defense contractors, found in DFARS 252.204-7012 and 252.204-7021, stipulate Revision 2. This creates a transition period between the two revisions, where defense contractors may need documentation for both revisions, until multi-year contracts with Rev 2 fade out.
-
-What differs in Rev 3
-
-Rev 3 is a restructured set of requirements, sourced from the federal catalog of security and privacy controls (NIST SP 800-53 Revision 5). Three major changes stand out:
-
-More families. Rev 3 organizes requirements into 17 families, versus the 14 used in Rev 2. Planning, System and Services Acquisition, and Supply Chain Risk Management are new.
-
-Merged and withdrawn requirements. Many Rev 2 requirements are folded into other Rev 3 requirements, forming structured lists instead of single-sentence requirements.
-
-Organization-defined parameters. Rev 3 leaves blank variables, such as event types, frequencies, and time periods, to be defined by you or a government customer.
-
-The overall effect is larger, more detailed requirements with more assessment objectives, leading to more documentation that forms more complete processes.
-
-The four-step transition
-
-The good news is that moving from Rev 2 to Rev 3 does not mean starting over. If we walk through the steps to transition an organization from Revision 2 to Revision 3, we can see how this works.
-
-Step 1: Relocate Rev 2 requirements
-
-Rev 3 uses an expanded format. A Rev 2 requirement often becomes a list item inside a different Rev 3 requirement. Build a map from each Rev 2 objective to its new home before anything else.
-
-Rev 2 spread the topic of malicious code protection across three requirements: 3.14.2 (protect at designated locations), 3.14.4 (update the mechanisms), and 3.14.5 (periodic and real-time scans). Rev 3 collects all three into one requirement: 03.14.02. The image above shows where each Rev 2 objective lands. Objective 3.14.2[a], which identifies the designated locations, has no Rev 3 match.
-
-Step 2: Take credit for previous work
-
-Some Rev 2 assessment objectives don't directly satisfy Rev 3 assessment objectives, but some small adjustments will often get us there. The assessment language changed, but actions from a Rev 2 Huntress resource may still meet Rev 3 requirements.
-
-In the 03.14.02 example above, you'll see that some of your Rev 2 efforts require fact-checking to see if they line up with the new language:
-
-Rev 3 gets more specific about where malicious code protections must be implemented. If you identified designated locations for malware protection during your Rev 2 implementation and didn't cover all ""system entry and exit points,"" you might have a gap.
-
-Rev 3 also points to ""configuration management policy and procedures"" as the documents governing malware updates. If policies and procedures don't describe updating malicious code protections when new releases are available, you may have some edits to make.
-
-The malware scanning objectives (3.14.5[a] through [c]) from Rev 2 should satisfy their Rev 3 counterparts. Take credit for work you've already completed!
-
-Step 3: Apply the DoD ODPs
-
-Some Revision 3 requirements provide blank values so an organization can define frequencies, time periods, and other parameters. After 800-171 Rev 3 was published, the Department of Defense published a set of their own parameters for contractors to use in nonfederal systems.
-
-03.14.02 has one blank parameter: how often the malicious code protection mechanisms scan the system.
-
-A value that is stricter than your current practice means a configuration change. In the case above, Managed Antivirus settings can supplement real-time protection with scheduled weekly scans. This frequency is already specified in the Huntress Baseline Configuration created to meet Revision 2 requirements.
-
-Step 4: Attack the gaps
-
-Rev 3 adds requirements and objectives with no Rev 2 equivalent. Backfill them last, once steps 1 through 3 show what is actually missing.
-
-03.14.02 has one new item: configure the mechanisms to block, quarantine, or otherwise mitigate detected malicious code. While Huntress Managed EDR and Microsoft Defender work together to block malicious code, automatic host isolation could easily be one of your ""other actions."" Existing actions we already include in Huntress CMMC resources address this, and so the ""gap"" is really documenting how your Revision 2 implementation meets this new requirement.
-
-How Huntress is handling the transition
-
-Huntress has partnered with DEFCERT to chart an upgrade path to 800-171 Revision 3. This includes an updated Shared Responsibility Matrix, Operations Plan, SSP statements, and evidence. Since Revision 2 remains important for existing contracts, any new documentation will map back to Rev 2.
-
-Learn more about how Huntress helps you achieve and maintain CMMC compliance.",first-party,1,full

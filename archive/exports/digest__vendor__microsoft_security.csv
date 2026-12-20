@@ -186,37 +186,6 @@ Microsoft has not said how many customers were impacted.
 The company plans on introducing new security scans in stages, including future iterations of the problematic scan. It expects to complete the rollout of a permanent software fix in April 2027.
 
 This Azure incident comes roughly one month after a major Microsoft 365 outage disrupted businesses and government agencies worldwide. Microsoft ruled out a cyberattack in that incident, but later uncovered a phishing campaign that exploited the disruption.",press,1,full
-d02696cad3fd,d02696cad3fd,2026-12-18 09:14 UTC,"Policy, Legal & Compliance",Microsoft Security,Security Affairs,AI Security; Data Security Posture Management,Article,Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy,https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html,The FTC says Google unfairly added Gemini-powered chatbot features to Google Search for children without allowing parents to turn them off,"Google will pay a record $1 billion to settle FTC charges that it switched Gemini on by default for children under 13 without parental consent.
-
-Google will pay a record $1 billion to settle Federal Trade Commission charges over its Gemini chatbot. The FTC says the company turned Gemini on by default for children without clearly notifying parents or getting their consent, despite promises that parents could control their children’s access.
-
-“Google will pay a record $1 billion to settle Federal Trade Commission charges that the company turned its super intelligence-powered Gemini chatbot and search services on by default without clearly notifying or obtaining the parents’ consent—despite promises that parents could control their children’s access.” FTC states.
-
-The order also blocks Google from requiring children to interact with a Gemini-powered chatbot to use Google Search.
-
-The FTC says Google unfairly added Gemini-powered chatbot features to Google Search for children without allowing parents to turn them off. The proposed $1 billion penalty would be the largest ever for violating the Children’s Online Privacy Protection Rule (COPPA). The rule requires online services aimed at children under 13 to tell parents what personal data they collect and how they use it. They must also get verifiable parental consent before collecting and using that data.
-
-“The FTC alleges that Google deceptively and unfairly integrated Gemini-powered chatbot features into Google Search for children without giving parents the ability to turn the SI feature off.” FTC continues. “The $1 billion penalty is the largest amount ever obtained for a violation of the Children’s Online Privacy Protection Rule.”
-
-The COPPA Rule also requires companies to notify parents and get their consent before making major changes to how they collect and use children’s data. The FTC says Google failed to do this. After all, few people read the details hidden behind a “show more” button, which is probably the point.
-
-“The company’s own internal testing showed that the version of Gemini it was rolling out to children under 13 would allow them to seek and get information on such topics as vaping and sexual encounters, according to the complaint. The complaint alleged that Google made a conscious decision to cut parents out of the decision making by turning Gemini on by default. In addition, Google layered its Gemini chatbot service into its search services. Yet, unlike its Gemini chatbot, its Gemini-powered Search AI mode cannot be disabled by parents or schools.” FTC concludes. “The FTC alleged that these practices not only violated the COPPA Rule but also the FTC Act by deceiving parents that they could control their children’s use of Gemini.”
-
-Google also layered the Gemini chatbot into Search. Unlike the standalone chatbot, the Gemini-powered AI mode in Search can’t be disabled by parents or schools. The FTC says these practices violated both COPPA and the FTC Act, by deceiving parents who thought they could control their children’s use of Gemini. It also says Google broke the FTC Act by not disclosing that Gemini wasn’t tailored for children and their developmental needs.
-
-Christopher Mufarrige, Director of the FTC’s Bureau of Consumer Protection, said Google pushed its chatbot onto children without parental consent. He added that Google then embedded an SI feature into Search without giving parents the option to use Search without it. “Parents, not technology companies, get to decide when and how their children interact with powerful new technologies. Today’s historic settlement highlights the high price companies will pay when they try to take control away from parents about their children’s online interactions.”
-
-The proposed order requires Google to offer children under 13 a Search version without Gemini chatbots, provide parental controls, and delete children’s data unless parents consent to keep it. Google must also offer a chatbot-free Search option without extra costs or penalties for users who choose it.
-
-Google says it will give schools and families more control over AI features in Search. In the coming months, K-12 schools worldwide will be able to disable AI Overviews, AI Mode and Lens while keeping access to other Search services. Parents will also be able to manage these settings through Family Link. Schools can apply different rules to student groups. Google will continue testing AI learning tools, but schools will decide whether to enable them.
-
-“As part of our agreement with the FTC, we will continue to provide controls and notices for parents and schools when students use Gemini and Search inside and outside of the classroom. And as we’ve previously announced, Gemini will be off by default for schools.” states Google. “We’ve partnered with educators, schools, and parents for over two decades and will continue to listen and work closely with them. We are grateful for the partnership and the feedback.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, FTC)",press,1,full
 fa32f74a9325,fa32f74a9325,2026-12-17 21:07 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Other/General,Article,How Project Hyenas found a missing reference in ksmbd,https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/,The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog,"In this article
 
 A tree becomes visible before it is ready
@@ -3687,7 +3656,7 @@ Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Mic
 Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog – feature announcement introducing prompt injection protection in Microsoft Defender for Office 365.
 
 The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog.",first-party,10,full
-06cadfff304c,06cadfff304c,2026-12-08 06:58 UTC,General Security News,Microsoft Security,Google News: Trellix,Endpoint Security,Article,10 Leading Microsoft Defender XDR Alternatives for 2027,https://news.google.com/rss/articles/CBMijwFBVV95cUxQSW9RMmRWUTlZZ1lZSHFlSG1tTEllcnpWb1BrM1NKM3FLWHpjSHE2T2pMT3dlUGd0a3FyaHdNX1YtNmZNWVJ6MnNHdHpYMWJZZ3RBempKSi1zMDNGVFRpTFBwajI4enh2YkJ0M1c1ck53RHhhQjFEM0NqaUNMcVZNdTZ0a2FDT29WNWdabm5sONIBlAFBVV95cUxPT2JYa3I1VktjUVRjX0MwWVppUVR2ZW55MGZHejdMdnl3U056LVlmbWtpWUZWVFhsRjJmUlcxX3FtSktYYkQ1UnNFM2hhZUE3TGFFd1FnTDdJX1hiNHllVHd4YW01NnE1bldCLS1QRm1LMm94MTF1TUNwZUdkU2VHcGUtNjFoVXhuem5BLUQwVnAtNndW?oc=5,,,aggregator,0,none
+06cadfff304c,06cadfff304c,2026-12-08 08:00 UTC,General Security News,Microsoft Security,Google News: Trellix,Endpoint Security,Article,10 Leading Microsoft Defender XDR Alternatives for 2027,https://news.google.com/rss/articles/CBMijwFBVV95cUxQSW9RMmRWUTlZZ1lZSHFlSG1tTEllcnpWb1BrM1NKM3FLWHpjSHE2T2pMT3dlUGd0a3FyaHdNX1YtNmZNWVJ6MnNHdHpYMWJZZ3RBempKSi1zMDNGVFRpTFBwajI4enh2YkJ0M1c1ck53RHhhQjFEM0NqaUNMcVZNdTZ0a2FDT29WNWdabm5sONIBlAFBVV95cUxPT2JYa3I1VktjUVRjX0MwWVppUVR2ZW55MGZHejdMdnl3U056LVlmbWtpWUZWVFhsRjJmUlcxX3FtSktYYkQ1UnNFM2hhZUE3TGFFd1FnTDdJX1hiNHllVHd4YW01NnE1bldCLS1QRm1LMm94MTF1TUNwZUdkU2VHcGUtNjFoVXhuem5BLUQwVnAtNndW?oc=5,,,aggregator,0,none
 8760bdb0a8dc,8760bdb0a8dc,2026-12-07 14:00 UTC,General Security News,Microsoft Security,Huntress Blog,Threat Intelligence; AI Security; Endpoint Security,Article,ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress,https://www.huntress.com/blog/detecting-artex-intrusions,"ARTEX was designed to be a pentesting framework, and it works by building a graph of discovered assets and then exploring multiple potential attack paths in parallel","Acknowledgements: Special thanks to Harlan Carvey, Adam Brown, Michael Tigges, Andrew Brandt, Laura Baginska, Alex Aguilar, Josh Allman, Dray Agha, and Peter Moote for their contributions to this investigation and writeup.
 
 Background

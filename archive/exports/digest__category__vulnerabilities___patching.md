@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-20 19:56 PHT
+# CI Overwatch digest: 2026-12-21 02:15 PHT
 487 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -1311,7 +1311,7 @@ On Thursday, CISA added the flaw to its Known Exploited Vulnerabilities catalog 
 
 “Do not wait for CISA’s due date,” security firm Rescana warned. “Where the patch is not already applied, copy each appliance’s logs to a separate system before you patch it,” the company advised. “Do not let that step delay the patch.”
 
-### [Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users](https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html)
+### [Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users](https://securityaffairs.com/205878/malware/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html)
 2026-12-18 · Security Affairs
 Evidence: press · 4 sources · full text
 
@@ -3191,48 +3191,6 @@ The code behind Oracle24Shell dates back to 2002. We reproduced command executio
 
 Apply the December 2026 CPU and treat any ORA-07445 crash in qmh_error() as an exploitation attempt. Until patching is complete, allow only trusted clients to reach the database host on any port, because the listener can hand connections to XDB on other ports. If nothing uses XDB, remove its entry from the DISPATCHERS parameter.
 
-### [U.S. CISA adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
-2026-12-17 · Security Affairs · Barracuda
-Evidence: press · 2 sources · full text
-
-> Barracuda confirmed that attackers have exploited the vulnerability against a limited number of appliances
-
-U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds Barracuda, Drupal and Ping Identity PingAM flaws to its Known Exploited Vulnerabilities catalog.
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog:
-
-CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability
-
-CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability
-
-CVE-2026-154269 Drupal Core Missing Authorization Vulnerability
-
-The first flaw, tracked as CVE-2026-133146 (CVSS score of 9.5), affects Ping Identity PingAM, an identity and access management platform. The vulnerability is caused by an incomplete list of disallowed inputs in the self-service registration process. Under certain configurations, an unauthenticated attacker can register a username that matches a reserved identity and gain temporary, unauthorized elevated privileges.
-
-The issue affects self-hosted deployments where self-service registration is exposed in the top-level realm, including some environments using PingIDM or ForgeOps. Its use in ransomware campaigns is currently listed as unknown, and no specific threat actor has been publicly identified.
-
-The second flaw, tracked as CVE-2026-151754 (CVSS score of 9.2), affects Barracuda Email Security Gateway (ESG) appliances. It is an unauthenticated OS command injection vulnerability in the appliance’s web interface. The affected component processes information from the device’s log files without proper security checks. An attacker who can access the web interface can insert specially crafted content into the logs and trigger the execution of arbitrary commands.
-
-Barracuda confirmed that attackers have exploited the vulnerability against a limited number of appliances. The observed attacks allowed them to obtain root access, install persistent malicious files and delete log entries to hide their activity. The company has not publicly attributed these attacks to a specific threat actor. Barracuda released security patch BNSF-40690 and recommends upgrading affected appliances. Importantly, installing the patch does not remove malicious files or changes left by attackers who have already compromised a device.
-
-The third flaw, tracked as CVE-2026-154269 (CVSS score of 7.5), affects Drupal Core, specifically its JSON:API module. The vulnerability is caused by insufficient access controls when the module handles requests for restricted data and values. An unauthenticated attacker could exploit the weakness to access information that should not be publicly available.
-
-The vulnerability affects websites running Drupal with the JSON:API module enabled. Sites that do not use this module are not affected. Drupal confirmed that attackers are already exploiting the flaw in the wild. Interestingly, the vulnerability was discovered with the help of Anthropic’s OSS Scanner, which identified several related security issues during its analysis. There is currently no public attribution linking the exploitation to a specific threat actor or ransomware group.
-
-Drupal released security updates to address the issue, including versions 10.6.24, 11.4.15, 11.5.1 and 12.0.1. Organizations unable to update immediately should consider disabling the JSON:API module until they can install the fixes.
-
-According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog.
-
-Experts also recommend that private organizations review the Catalog and address the vulnerabilities in their infrastructure.
-
-CISA has ordered U.S. federal civilian agencies to address the vulnerabilities by December 20, 2026.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, CISA)
-
 ### [Node.js Patches Critical Remote Code Execution Vulnerability in JSON.parse()](https://socket.dev/blog/nodejs-json-parse-rce?utm_medium=feed)
 2026-12-17 · Socket
 Evidence: first-party · 4 sources · full text
@@ -3754,64 +3712,6 @@ Evidence: press · single source · full text
 > Oracle addressed the vulnerability in its December Critical Security Patch Update, released on Tuesday, which included 305 new security patches across its product portfolio
 
 Oracle has patched a critical flaw dating back to the Windows XP era that could let attackers remotely execute code without a database username or password. Security researchers at Xint this week disclosed details of the vulnerability, tracked as CVE-2026-127507 and dubbed Oracle24Shell on account of its 24 years in the codebase. The bug carries a CVSS severity score of 9.8 out of 10. The researchers traced the flaw back to Oracle Database 9.2.0.1, released in 2002, and found it still present in Oracle Database Free 23.26.3. The bug resides in Oracle XML DB (XDB), a component of the database software that handles XML data and supports web-based access. An error in the way the software processes authentication requests allows an attacker to corrupt memory before their credentials are even checked. Xint demonstrated command execution as the oracle operating-system account against a default installation of Oracle Database Free 23.26.3 on x86-64 Linux. The researchers said the exploit required network access to the database listener and knowledge of the XDB service name, but no valid credentials. The researchers reckon the bug escaped scrutiny for so long because it sat in a relatively neglected part of the software, with much of the security research into Oracle Database over the past two decades focused on its core functions. Xint, which specializes in AI-powered vulnerability discovery, warned that advances in the technology could leave other long-overlooked bits of enterprise software ripe for exploitation. "As the cyber offense and defense capabilities of AI – particularly open-weight models – continue to advance, attacks targeting vulnerabilities in overlooked auxiliary features are expected to increase over the next three to six months," the researchers said. Oracle addressed the vulnerability in its December Critical Security Patch Update, released on Tuesday, which included 305 new security patches across its product portfolio. Big Red lists the affected supported database releases as versions 19.3 through 19.32, 21.3 through 21.24, and 23.4.0 through 23.26.3. Given the vintage of the vulnerable code, organizations still running long-retired versions of Oracle Database have cause for concern too. Xint identifies fixes in 19.33 and 23.26.4, with a December security patch available for 21.x. Oracle doesn't routinely test unsupported releases for the bugs addressed in its patch updates and advises customers still running these versions to upgrade. NHS England has assessed future exploitation as likely and advised affected organizations to apply patches within 72 hours, citing NCSC vulnerability management guidance. Those unable to patch immediately are advised to limit network access to affected services, although Oracle cautions that doing so could interfere with the operation of some applications. The Register has contacted Oracle for comment. ®
-
-### [PHP fixes two critical RCE flaws in Apache mod_php](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/)
-2026-12-17 · Bleeping Computer
-Evidence: press · single source · full text
-
-> The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute...
-
-The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.
-
-However, the critical vulnerabilities only affect servers running PHP as an Apache module (mod_php) under specific configurations. Servers using PHP-FPM or PHP-CGI are not affected by the two flaws.
-
-In a pre-announcement published yesterday, the PHP security team warned that it was addressing vulnerabilities in all supported versions of the scripting language.
-
-"The issues rated CRITICAL require either non-default configuration or uncommon setups," reads the PHP announcement.
-
-The first critical vulnerability, tracked as CVE-2026-151113, is a use-after-free flaw that occurs when Apache internally redirects a request to another PHP handler while an existing PHP request is still being processed.
-
-One example attack targets Apache servers configured to use PHP scripts to generate custom HTTP 400 error pages using the ErrorDocument directive. A malformed HTTP request can trigger memory corruption, allowing an unauthenticated attacker to crash the Apache worker process or potentially execute arbitrary code.
-
-The vulnerability can also be triggered on servers configured with PHP-based HTTP 500 error pages if an application adds attacker-controlled data to a response header that Apache then rejects.
-
-While command execution has been demonstrated using the HTTP 400 error handling mechanism, the attack still requires bypassing address space layout randomization (ASLR).
-
-As a temporary workaround, administrators can configure Apache to use its built-in or static error pages instead of PHP scripts. However, this does not protect against all potential exploitation paths.
-
-The second critical vulnerability, tracked as CVE-2026-150630, is a memory corruption flaw affecting applications that use PHP's virtual() function or Apache Server Side Includes (SSI) to execute another PHP script while one is already running.
-
-If an attacker can prematurely terminate the included script, the original script may continue executing with corrupted memory, potentially leading to crashes, memory disclosure, or code execution.
-
-Command execution has also been demonstrated for this vulnerability, although exploitation depends on the application's behavior and knowledge of the deployed binaries.
-
-Both vulnerabilities received a critical CVSS severity score of 9.2 and can be exploited without authentication.
-
-According to the advisories, the underlying flaws have existed for more than two decades: CVE-2026-151113 dates back to PHP 4.4.1 and PHP 5.0.5, and CVE-2026-150630 dates back to PHP 4.3.4.
-
-The updates also fix other security vulnerabilities, including SQL injection, command injection, cross-site scripting (XSS), information disclosure, and denial-of-service flaws.
-
-Administrators are urged to upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1, depending on their installed version.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-PHP security updates fix 18 flaws, including critical RCE bugs
-
-PHP shares mitigation for new RCE vulnerability with no patch
-
-PHP ships emergency patches for critical PHP2Shell flaws
-
-24-year-old Oracle24Shell database flaw lets remote hackers run commands
-
-Critical Python fastcore flaw unpatched 5 months after disclosure
 
 ### [Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat](https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat)
 2026-12-17 · Rapid7 Blog · Rapid7
@@ -8224,6 +8124,42 @@ Evidence: press · single source · full text
 > A critical Fortinet FortiWeb web UI vulnerability is under active exploitation, with attackers abusing the flaw to plant backdoor admin accounts, steal the device’s...
 
 A critical Fortinet FortiWeb web UI vulnerability is under active exploitation, with attackers abusing the flaw to plant backdoor admin accounts, steal the device’s configuration and stored passwords, and sign in to internal apps with these compromised credentials, according to security researchers. The bug, tracked as CVE-2026-142383, is a critical, unauthenticated path-traversal vulnerability in the Fortinet FortiWeb GUI - FortiWeb is the security provider’s web application firewall (WAF) and API protection product. The CVE allows remote attackers to bypass authentication and execute requests as an administrator, and it received a CVSS score of 9.8 out of 10. Fortinet disclosed and patched the flaw on December 9 and hadn't reported any known exploitation as of Monday. Lava, which secures enterprise AI datacenters, first started seeing attackers exploit CVE-2026-142383 on the internet six days after Fortinet published its advisory. “A day later, an intruder logged in with a backdoor account planted through the vulnerability, and less than two hours later it had stolen the device's configuration, recovered the passwords stored in it, and signed in to an internal application behind the WAF,” Lava security researchers Michael Katchinskiy and Shaul Rachmani said in a Wednesday report. Miscreants found Lava’s honeypot and started trying to exploit it within two hours of it going live. Katchinskiy told The Register that his team has identified at least five different attackers exploiting the vulnerability, “based on differences in tooling, user agents, backdoor account naming, password patterns, and post-exploitation behavior.” Fortinet did not immediately respond to questions about exploitation attempts. There are at least 200 internet-exposed hosts running FortiWeb, Katchinskiy told us, citing data from Shodan, Censys, and other sources. “However, we cannot currently confirm how many of these devices are vulnerable or how many organizations have been compromised,” he added. The exploitation attempts originated from eight distinct IP addresses, and Lava has not attributed the attacks to any named threat groups or geographic regions. “Most of the exploit requests we observed match the publicly available PoC, which appeared around December 13,” Katchinskiy said. “However, the attackers used different post-exploitation techniques, further strengthening our assessment that multiple independent threat actors are actively exploiting this vulnerability.” In one attack detected by Lava’s honeypot sensors, the intruder created a new admin account to guarantee a working login even after the device was patched, and used that access to create additional administrator accounts on the FortiWeb. On December 16, another intruder - also detected by the sensors - logged into a planted account, and then spent more than two and a half hours poking around on the device, reading the configuration, which lists the internal servers behind the WAF and the accounts used to talk to them. From the WAF, the attacker changed which internal server the public website leads to, opened the website after each change, signed in to an internal web application, and tried to take over an internal server. “In one of the attacks, we observed commands being executed approximately 1.5 seconds apart, with subsequent commands adapting to the output of previous ones,” Katchinskiy told The Register. “This behavior is consistent with an automated, potentially AI-driven operator. However, we cannot conclusively confirm the use of AI or identify a specific tool or agentic framework.” In November 2025, attackers exploited a similar FortiWeb login bypass flaw as a zero-day. According to Lava, the versions affected by the new vulnerability are the ones that received a fix for the earlier bug a year ago. ®
+
+### [The Apple Security Update Review for December 2026](https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026)
+2026-12-16 · Zero Day Initiative Blog
+Evidence: first-party · 3 sources · full text
+
+> As of this writing (two days after release), only 97 of the 347 CVEs have a published score
+
+Welcome back to our monthly look at Apple security patches. Apple shipped a big one this cycle, with fixes spanning nearly the whole product line at once. You may have noticed the design is a bit different this month. Let me know if you like it or if further tweaks are needed.
+
+For the December 2026 release, Apple patched 347 unique CVEs across iOS, iPadOS 27.3, iOS/iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Tahoe 26.7.4, macOS Sequoia 15.8.4, tvOS 27.3, watchOS 27.3, visionOS 27.3, Safari 27.3, and Xcode 27.3. As always, Apple doesn't publish CVSS scores or severity ratings of its own, so it takes a day or two after release for NVD and CISA-ADP to start scoring the backlog. As of this writing (two days after release), only 97 of the 347 CVEs have a published score. The other 250 are still sitting in the queue. That's not unusual for an Apple release this size, but it does mean the picture below will keep filling in over the next week or so. Of the ones that do have a score, a couple stand out.
+
+CVE-2026-132473 — OpenSSH (9.8 CRITICAL). A remote, unauthenticated attacker can achieve arbitrary code execution, no user interaction required. It only hits macOS Golden Gate 27.3 so far, but that's the top score in this entire release, and OpenSSH bugs tend to get attention fast once the details leak. Test and deploy this one quickly.
+
+CVE-2026-145393 — CUPS (9.8 CRITICAL). The second 9.8 of the month, and also Mac-only: Golden Gate 27.3, Tahoe 26.7.4, and Sequoia 15.8.4 all carry the fix. A remote user can crash the app or run arbitrary code. CUPS has had a rough couple of years security-wise, and this is a reminder that printing subsystems are still a soft target on any OS.
+
+CVE-2026-132436 — Model I/O (8.8 HIGH). The top of the HIGH tier, and the most dangerous remote content bug in the release: processing a maliciously crafted file can lead to arbitrary code execution. It reaches six of the ten platforms in this release (both iOS/iPadOS tracks, Golden Gate, Tahoe, Sequoia, and visionOS), which makes it the broadest-reach code-exec bug this month. Model I/O handles 3D assets and is reachable from Messages and Quick Look previews, so treat it like the zero-click surface it is.
+
+Worth a mention even though none of them have scores yet: eighteen separate CVEs this release are flavors of “an app may be able to gain root privileges,” spread across components from AirPlay to Disk Utility to syslog. None are confirmed exploited, and NVD hasn't scored any of them, but that's a lot of privilege-escalation surface for one release — something to watch once scoring catches up.
+
+Apple Dec2026 CVE Dashboard
+
+Apple Security Dashboard — December 2026
+
+Release date December 14, 2026 · 347 unique CVEs across 10 advisories · data from support.apple.com and NVD
+
+Severity distribution (scored CVEs)
+
+Top 10 affected components
+
+CVEs per platform, by severity
+
+All 347 CVEs
+
+All severities Critical High Medium Low Not yet scored All platforms Export to CSV Source: Apple security releases, support.apple.com/en-us/100100. CVSS scores and severity ratings from the National Vulnerability Database (NVD). CVE links point to NVD detail pages. “Not yet scored” CVEs have no published CVSS score as of this release.
+
+We’ll continue these macOS updates if people find them useful. Again, reach out to me on Bluesky if you have any feedback - positive or negative. Otherwise, stay tuned for the regularly scheduled Patch Tuesday blog covering Adobe and Microsoft.
 
 ### [CVE-2026-127507 (Oracle24Shell): 24-year-old Oracle Database flaw enables pre-auth remote code execution](https://orca.security/resources/blog/cve-2026-127507-oracle24shell-24-year-old-oracle-database-flaw-enables-pre-auth-remote-code-execution/)
 2026-12-16 · Orca Security Blog · Orca Security
@@ -26191,6 +26127,10 @@ In Nigeria’s Border Management Information System (BMIS), Zveare found records
 2026-12-10 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · 35 sources · no text
 
+### [Windows 11 KB5143579 Emergency Update Fixes IIS Access Bypass, Flags Autodesk Sync Issue](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTUzUS1BMHJJYkhEOGM0aHJlQXFuQWZZYTZEamN5YTl3M3oxVEwwZS05bE0yRF9seG9ESmVGLVZySWZxQ3BfZkpMXzFKTEhkX1V5azgzbU9hWWRET1djMl9WN0d4NElNSy1OMDRHcUFFQzBiWXN6eGNaaXh5TF9wR0RzUEU2NGY4b0Q3SDFwaUROQ0NVMnNzSHo2aFUyeU5XQ2ZiZ21CNEV1bWFnOEVRdzY4WFhNRXhNMXIwWWZvSmNIRVk?oc=5)
+2026-12-10 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · aggregator only · no text
+
 ### [Testing ubiquitous binary formats, Part 1: zlib(s)](https://projectzero.google/2026/12/ubiquitous-binary-zlib.html)
 2026-12-10 · Google Project Zero
 Evidence: first-party · single source · full text
@@ -28148,10 +28088,6 @@ Want to hear your company in the show?
 N2K CyberWire helps you reach the industry’s most influential leaders and operators, while building visibility, authority, and connectivity across the cybersecurity community. Learn more at sponsor.thecyberwire.com.
 
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
-
-### [Patch Tuesday notes: Microsoft breaks yet another record.](https://news.google.com/rss/articles/CBMiakFVX3lxTE9pQUNGT1VFWXZFaUgya3ZpSGQ4bzZ6cXJEX1h2Q3hZeTQ0bmNUZGRDbXNjd1p5ZUZRUkQ3RF9CdzBLbGh2dXRVY0J4YTB6c1dlSURpN0lIVzhlNFNGSFkyVFNuaEIxc2xXaEE?oc=5)
-2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
 2026-12-09 · Cloudflare Security · Cloudflare
@@ -31103,6 +31039,5926 @@ Join the webinar
 
 This Month in Vulnerabilities & Patches
 
+### [The December 2026 Security Update Review](https://www.thezdi.com/blog/2026/12/8/the-december-2026-security-update-review)
+2026-12-08 · Zero Day Initiative Blog
+Evidence: first-party · single source · full text
+
+> Let’s begin by covering some of the more severe and interesting patches released this month, beginning with the bugs under active attack
+
+The final month of 2026, and Microsoft and Adobe have released what we hope will be their last security patches for the year. This will also be my last patch blog – in this format. Starting next month, this blog will provide a more visual guide to the patch releases. With the onslaught on bugs month after month, I feel this new format provides you with the critical information you need in a timelier manner. And no more 1,300-line tables! If you’d rather watch the full video recap covering the entire release, you can check it out here:
+
+Adobe Patches for December 2026
+
+For the first part of the December release, Adobe released 10 bulletins addressing 116 unique CVEs in Adobe ColdFusion, Acrobat Reader, Experience Manager Forms, Illustrator, Dreamweaver, InDesign, Bridge, InCopy, Commerce, and Experience Manager.
+
+Here’s this month’s overview table:
+
+Bulletin ID
+
+Product
+
+CVE Count
+
+Highest Severity
+
+Highest CVSS
+
+Exploited
+
+Deployment Priority
+
+APSB26-192
+
+Adobe ColdFusion
+
+19
+
+Critical
+
+10.0
+
+No
+
+2
+
+APSB26-236
+
+Adobe Experience Manager
+
+2
+
+Critical
+
+9.9
+
+No
+
+2
+
+APSB26-106
+
+Adobe Experience Manager Forms
+
+21
+
+Critical
+
+9.6
+
+No
+
+2
+
+APSB26-224
+
+Adobe Dreamweaver
+
+12
+
+Critical
+
+9.6
+
+No
+
+2
+
+APSB26-204
+
+Adobe Acrobat and Reader
+
+36
+
+High
+
+8.6
+
+No
+
+3
+
+APSB26-177
+
+Adobe InCopy
+
+3
+
+High
+
+7.8
+
+No
+
+3
+
+APSB26-186
+
+Adobe InDesign
+
+5
+
+High
+
+7.8
+
+No
+
+3
+
+APSB26-207
+
+Adobe Illustrator
+
+11
+
+High
+
+7.8
+
+No
+
+3
+
+APSB26-237
+
+Adobe Commerce
+
+3
+
+Medium
+
+6.4
+
+No
+
+3
+
+APSB26-226
+
+Adobe Bridge
+
+4
+
+Medium
+
+5.5
+
+No
+
+3
+
+TOTAL
+
+10 bulletins
+
+116
+
+ColdFusion tops the priority list with 19 CVEs and a perfect 10.0 CVSS. It's frequently internet-facing, has a long history of attacker interest, and a max-severity score doesn't leave room for a relaxed timeline. Experience Manager Forms (21 CVEs, 9.6) and Experience Manager (2 CVEs, 9.9) are best treated as a package — patch them together. Dreamweaver rounds out the Priority 2 group with 12 CVEs at 9.6.
+
+On the Priority 3 side, Acrobat and Reader leads with 36 CVEs — the largest individual bulletin this month. The highest CVSS is 8.6, but Acrobat's ubiquity in enterprise environments makes it the first discretionary patch to schedule. Illustrator, InDesign, and InCopy add another 19 CVEs for Creative Cloud shops. Bridge and Commerce round things out at the lower end of the severity scale.
+
+Adobe's APSA26-01 advisory isn't a traditional vulnerability. It's a certificate trust cleanup. Adobe removed eMudhra root certificates from the Node.js runtime bundled with the Common Extensibility Platform (CEP), the legacy plugin framework used by Creative Cloud desktop apps. Products that include Content Credentials (C2PA) libraries also received precautionary updates.
+
+The scope is broad: 17 products are covered, but for sysadmins, the action is straightforward: push updates through the Creative Cloud desktop app or Admin Console for Creative Cloud products, and through the standard Acrobat update mechanisms for Acrobat/Reader. The Substance 3D apps link to their own release notes rather than Creative Cloud.
+
+No exploits in the wild gives organizations a bit more breathing room than usual, but ColdFusion's perfect score is the kind of thing that tends to attract attention once details go public.
+
+Microsoft Patches for December 2026
+
+Microsoft closes out 2026 with another gargantuan release, but not a record breaker. As always, the overall count is a bit confusing, but I count 1,329 bugs in today’s release. That puts the yearly total just north of 6,600 CVEs patched by Microsoft this year. The previous yearly record was 1,250 CVEs set back in 2020. The Redmond Security Gnomes have certainly been busy, and there’s no indication these numbers will slow down anytime soon.
+
+As for the products affected by this release, we have Windows and Windows components; Office and Office Components; Windows networking and remote access; SQL Server; Visual Studio and Developer Tools; Windows graphics, media and printing; Windows storage file systems and drivers; .NET and Visual Studio; Windows Security and identity; Azure, cloud and identity; Exchange Server; Microsoft Dynamics; Defender; and Microsoft Copilot and AI. We’ll see how close I came to matching Microsoft’s “Cohorts” list.
+
+This month, two bugs are listed as publicly known and two others are listed as under active attack at the time of release. So again, while bug discovery has skyrocketed, the number of 0-day exploits found in the wild remains about the same year-over-year – for closed-source software. The story is a bit different for open-source projects, but I digress.
+
+Let’s begin by covering some of the more severe and interesting patches released this month, beginning with the bugs under active attack.
+
+- CVE-2026-145693 - Microsoft Exchange Server Spoofing VulnerabilityThis actually jumped the gun a bit by being released this past Sunday (Dec 6). That’s quite an unusual step for Microsoft to take, especially considering there is no patch yet. There is a mitigation that you need to apply while they continue working on a fix. The bug itself is a stored XSS in Exchange's Outlook on the Web (OWA). To exploit this, an unauthenticated attacker could send a specially crafted email to an Exchange mailbox. When the target opens the message in OWA, the attacker's script executes in their browser session and can read or send mail on their behalf. There’s no indication of how widespread this is, but this should be your top priority this month if you run Exchange on prem.
+
+- CVE-2026-139934 - Azure API Management Elevation of Privilege VulnerabilityThis is the other bug under active attack. On the one hand, this is a cloud-side fix with no patch to download. However, the CVE is being formally published now because customer action is still required. An incorrect authorization flaw in APIM Classic tiers allowed an unauthenticated attacker to send crafted network requests and perform administrative operations, including reading and managing secrets stored in APIM and referenced Azure Key Vault secrets. If you already rotated after the November 21 or 24 Azure Service Health notifications, you don't need to rotate again. If you haven't acted on those notifications yet, the urgency is real, so rotation and investigation of unexpected activity are the immediate priority.
+
+- CVE-2026-135353 - Windows OLE Remote Code Execution VulnerabilityThis bug is an out-of-bounds write in Windows OLE that lets an unauthenticated attacker execute code remotely. That adds up to wormable, and the exploit vector is about as bad as it gets, and OLE is deeply embedded across Windows. Microsoft also says Exploitation More Likely on this one, so if you’re not running Exchange on prem, this is your top priority.
+
+- CVE-2026-130196/136562 - Microsoft Office SharePoint Remote Code Execution VulnerabilityThese two bugs have an identical impact, so I list them as one. Both are unauthenticated RCEs in SharePoint due to the deserialization of untrusted data and a heap-based buffer overflow, respectively. Both are network-reachable with no authentication required. SharePoint being internet-facing in many organizations makes these high-priority patches. Make sure you audit where you have SharePoint remotely accessible and patch quickly.
+
+- CVE-2026-142748 - .NET Framework Remote Code Execution VulnerabilityThis bug is a code injection vulnerability in .NET Framework, again unauthenticated over the network. .NET Framework's reach across Windows applications and servers makes this broadly impactful, and Microsoft flagging it “Exploitation More Likely” gives it urgency. The critical detail here is the blast radius: Exchange Server and SharePoint Server are also vulnerable through this bug, since both use the ASP.NET compilation pipeline. The good news is you don't need separate patches for them. Installing the .NET Framework update on the underlying Windows/Windows Server system covers all three.
+
+- CVE-2026-132569 - Microsoft Exchange Server Remote Code Execution VulnerabilityAnother Exchange bug tops my list, but at least this one isn’t under active attack yet. A heap-based buffer overflow in Exchange Server triggered by a specially crafted email attachment. An unauthenticated attacker sends the malicious attachment to the Exchange server and, if exploitation succeeds, achieves remote code execution on the server itself. The caveat here is that exploitation depends on the affected Exchange server having specific runtime components for attachment processing installed. If those components aren't present, the vulnerable code path isn't reachable. Still, I wouldn’t ignore this one or hope those mitigations hold. Schedule your downtime for updating your Exchange Server with all of these fixes quickly.
+
+Oh Those Wormable Bugs that Bug Me…
+
+It’s good to see the overall number of wormable bugs decrease again, but it’s still too high for my paranoid self with scar tissue dating back to Blaster and Sasser. Strictly speaking, there are 17 bugs that meet wormability criteria: network-reachable, low complexity, no authentication, no user interaction required, and RCE impact. The standouts include:
+
+CVE-2026-133300 (Azure Center for SAP Solutions) — the only CVSS 10.0 in the release, though its cloud/SAP-specific scope limits real-world spread compared to the Windows ones
+
+Windows OLE (CVE-2026-135353) and Windows Kerberos (CVE-2026-132566) — both CVSS 9.8, deeply embedded in Windows infrastructure, flagged "More Likely" and "Less Likely" respectively; OLE in particular is a strong candidate for a worm vector given how broadly it's used
+
+Windows Imaging Component (CVE-2026-141666) and Microsoft QUIC (CVE-2026-135352) — both 9.8, the Imaging Component is especially concerning given how many services process images server-side
+
+OpenSSH for Windows (CVE-2026-125570) — CVSS 9.8, unauthenticated RCE on a service that's increasingly enabled by default on Windows Server
+
+4 of the 17 are rated "Exploitation More Likely" — the two SharePoint bugs, Windows OLE, and .NET Framework
+
+However, you can add 32 more to that list if you include bugs listed as “Access Complexity: High”. These additions are all CVSS 8.1 and represent cases where exploitation requires some specific condition to be met — a race condition, a particular configuration, or a timing dependency. They're harder to weaponize into a self-propagating worm but not out of reach for a determined attacker. The notable ones in that group:
+
+5 Windows DNS RCEs — DNS servers are universally exposed on networks, AC:H notwithstanding
+
+3 Microsoft Exchange Server RCEs (including CVE-2026-132569 discussed earlier)
+
+3 Windows IIS RCEs
+
+2 Windows DHCP Server RCEs — DHCP is on nearly every Windows Server deployment
+
+Windows Remote Desktop Services, RRAS, NetBIOS, NFS, iSCSI — all network-facing infrastructure roles
+
+Here’s the full list of CVEs released by Microsoft for December 2026:
+
+CVE
+
+Title
+
+Severity
+
+CVSS
+
+Public
+
+Exploited
+
+Type
+
+CVE-2026-139934 †
+
+Azure API Management Elevation of Privilege Vulnerability
+
+Critical
+
+9.8
+
+No
+
+Yes
+
+EoP
+
+CVE-2026-145693 †
+
+Microsoft Exchange Server Spoofing Vulnerability
+
+Critical
+
+9.3
+
+No
+
+Yes
+
+Spoofing
+
+CVE-2026-135312
+
+Windows Narrator Elevation of Privilege Vulnerability
+
+Important
+
+6.8
+
+Yes
+
+No
+
+EoP
+
+CVE-2026-20961
+
+Microsoft Entra Connect Elevation of Privilege Vulnerability
+
+Important
+
+7.2
+
+Yes
+
+No
+
+EoP
+
+CVE-2026-116709
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-116711
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+8.2
+
+No
+
+RCE
+
+CVE-2026-116713
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.2
+
+No
+
+EoP
+
+CVE-2026-118121
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-118158
+
+Microsoft Exchange Server Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-118281
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+8.2
+
+No
+
+EoP
+
+CVE-2026-118284
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-118743**
+
+Microsoft Copilot Elevation of Privilege Vulnerability
+
+Critical
+
+9.6
+
+No
+
+EoP
+
+CVE-2026-119973
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+8.2
+
+No
+
+RCE
+
+CVE-2026-122199
+
+Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability
+
+Critical
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-122200
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122201
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122202
+
+Windows Local Security Authority (LSA) Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122203
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122205
+
+Microsoft Windows Codecs Library Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122206
+
+Windows DNS Remote Code Execution Vulnerability
+
+Critical
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-122209
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122212
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122213
+
+Windows App Client for Windows Desktop Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122214
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122215
+
+Windows Cryptographic Services Remote Code Execution Vulnerability
+
+Critical
+
+8.2
+
+No
+
+RCE
+
+CVE-2026-122216
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-122217
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+8.1
+
+No
+
+EoP
+
+CVE-2026-122218
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122219
+
+Windows GDI+ Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122272
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7
+
+No
+
+RCE
+
+CVE-2026-122273
+
+Windows App Client for Windows Desktop Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122275
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+8.1
+
+No
+
+EoP
+
+CVE-2026-122277
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-122804
+
+Microsoft Office Visio Remote Code Execution Vulnerability
+
+Critical
+
+7.8
+
+No
+
+RCE
+
+CVE-2026-122940
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-124096
+
+Microsoft Windows Search Component Remote Code Execution Vulnerability
+
+Critical
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-125601
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-125602
+
+Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability
+
+Critical
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-125604
+
+Windows DNS Server Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-125605
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-125609
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.2
+
+No
+
+RCE
+
+CVE-2026-125610
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-125611
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7
+
+No
+
+EoP
+
+CVE-2026-126507
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-126515
+
+Windows Imaging Component Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-126517
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-126520
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-128272
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-128282
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.7
+
+No
+
+EoP
+
+CVE-2026-128283
+
+Microsoft Graphics Component Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-128287
+
+Windows SymCrypt Elevation of Privilege Vulnerability
+
+Critical
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-129196
+
+Windows App Client for Windows Desktop Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-129197
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-129198
+
+Windows Connected User Experiences and Telemetry Elevation of Privilege Vulnerability
+
+Critical
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-129199
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-129200
+
+Windows CNG Key Isolation Service Elevation of Privilege Vulnerability
+
+Critical
+
+8.8
+
+No
+
+EoP
+
+CVE-2026-129208
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-129209
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-129210
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-129212
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-129213
+
+Microsoft Office Visio Remote Code Execution Vulnerability
+
+Critical
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-130095
+
+Microsoft Office Visio Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-130098
+
+Microsoft Office Visio Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-130134
+
+Microsoft Office Visio Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-130143
+
+Microsoft PowerPoint Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-130146
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-130183
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-130196
+
+Microsoft Office SharePoint Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-130198
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-130210
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-130217
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Critical
+
+7.8
+
+No
+
+RCE
+
+CVE-2026-130228
+
+Microsoft Office PowerPoint Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-130273
+
+Microsoft Office Outlook Remote Code Execution Vulnerability
+
+Critical
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-130297
+
+Windows TCP/IP Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-130298
+
+Windows Network Address Translation (NAT) Elevation of Privilege Vulnerability
+
+Critical
+
+7.6
+
+No
+
+EoP
+
+CVE-2026-131664
+
+Microsoft Defender for Office 365 Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-132566
+
+Windows Kerberos Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-132569
+
+Microsoft Exchange Server Remote Code Execution Vulnerability
+
+Critical
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-132572
+
+Microsoft Exchange Server Remote Code Execution Vulnerability
+
+Critical
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-132575
+
+Microsoft Exchange Server Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-133300**
+
+Azure Center for SAP Solutions Remote Code Execution Vulnerability
+
+Critical
+
+10
+
+No
+
+RCE
+
+CVE-2026-133375
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-135327
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-135332
+
+Microsoft Defender Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-135352
+
+Microsoft QUIC Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-135353
+
+Windows OLE Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-136562
+
+Microsoft Office SharePoint Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-139922
+
+Microsoft QUIC Remote Code Execution Vulnerability
+
+Critical
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-141661
+
+Microsoft Office Visio Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-141666
+
+Windows Imaging Component Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-141670
+
+Windows Imaging Component Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-141671
+
+Windows Text Shaping Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-142730
+
+Microsoft Windows Codecs Library Remote Code Execution Vulnerability
+
+Critical
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-142747
+
+Windows DNS Remote Code Execution Vulnerability
+
+Critical
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-142748
+
+.NET Framework Remote Code Execution Vulnerability
+
+Critical
+
+9.8
+
+No
+
+RCE
+
+CVE-2026-144367
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-144368
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+8
+
+No
+
+EoP
+
+CVE-2026-144369
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+8
+
+No
+
+EoP
+
+CVE-2026-144371
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+9
+
+No
+
+EoP
+
+CVE-2026-144372
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Critical
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-145328
+
+Windows Secure Kernel Mode Elevation of Privilege Vulnerability
+
+Critical
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-145330
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Critical
+
+8.2
+
+No
+
+EoP
+
+CVE-2026-45477
+
+Microsoft Identity manager (MIM) Remote Code Execution Vulnerability
+
+Critical
+
+7.2
+
+No
+
+RCE
+
+CVE-2026-103566
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Important
+
+8.2
+
+No
+
+EoP
+
+CVE-2026-105019
+
+Microsoft Windows Codecs Library Information Disclosure Vulnerability
+
+Important
+
+6.5
+
+No
+
+Info
+
+CVE-2026-105550
+
+Windows Maps Information Disclosure Vulnerability
+
+Important
+
+4.7
+
+No
+
+Info
+
+CVE-2026-105555
+
+Windows Maps Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-105576
+
+Windows CNG Key Isolation Service Information Disclosure Vulnerability
+
+Important
+
+4.7
+
+No
+
+Info
+
+CVE-2026-109458
+
+Windows Parental Controls Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-118155
+
+Microsoft Exchange Server Elevation of Privilege Vulnerability
+
+Important
+
+8.8
+
+No
+
+EoP
+
+CVE-2026-118738
+
+.NET Spoofing Vulnerability
+
+Important
+
+No
+
+Spoofing
+
+CVE-2026-119915
+
+Windows Input System Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-119926
+
+Windows Kerberos Denial of Service Vulnerability
+
+Important
+
+6.5
+
+No
+
+DoS
+
+CVE-2026-120781
+
+Azure CycleCloud Information Disclosure Vulnerability
+
+Important
+
+6.5
+
+No
+
+Info
+
+CVE-2026-121666
+
+Azure CycleCloud Elevation of Privilege Vulnerability
+
+Important
+
+8.1
+
+No
+
+EoP
+
+CVE-2026-122185
+
+Microsoft QUIC Spoofing Vulnerability
+
+Important
+
+No
+
+Spoofing
+
+CVE-2026-122187
+
+Microsoft QUIC Spoofing Vulnerability
+
+Important
+
+7.4
+
+No
+
+Spoofing
+
+CVE-2026-122195
+
+Microsoft Dynamics 365 On-Premises Remote Code Execution Vulnerability
+
+Important
+
+7.2
+
+No
+
+RCE
+
+CVE-2026-122207
+
+Windows DNS Remote Code Execution Vulnerability
+
+Important
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-122278
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Important
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-122280
+
+Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122281
+
+Windows USB Driver Information Disclosure Vulnerability
+
+Important
+
+4.3
+
+No
+
+Info
+
+CVE-2026-122283
+
+Windows DNS Elevation of Privilege Vulnerability
+
+Important
+
+8.1
+
+No
+
+EoP
+
+CVE-2026-122284
+
+Windows Update Stack Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122285
+
+Windows USB Driver Elevation of Privilege Vulnerability
+
+Important
+
+6.8
+
+No
+
+EoP
+
+CVE-2026-122287
+
+Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability
+
+Important
+
+5.3
+
+No
+
+DoS
+
+CVE-2026-122289
+
+Windows IKE Extension Information Disclosure Vulnerability
+
+Important
+
+5.9
+
+No
+
+Info
+
+CVE-2026-122293
+
+Windows TCP/IP Denial of Service Vulnerability
+
+Important
+
+5.3
+
+No
+
+DoS
+
+CVE-2026-122294
+
+Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122295
+
+Windows Management Instrumentation Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122478
+
+Microsoft Graphics Component Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122479
+
+Windows Push Notification Core Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122480
+
+Windows Connected Devices Platform Service Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122481
+
+Microsoft Trace Data Helper Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122487
+
+Windows CD-ROM Driver Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122488
+
+Microsoft Graphics Component Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122490
+
+Windows Filtering Platform (WFP) Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122492
+
+Microsoft Graphics Component Remote Code Execution Vulnerability
+
+Important
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122497
+
+Microsoft Bluetooth Driver Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122499
+
+Windows Bluetooth Port Driver Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122505
+
+Windows EAP-TTLS Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122506
+
+Windows Mobile Device Management Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122508
+
+Windows Security Center Tampering Vulnerability
+
+Important
+
+5.5
+
+No
+
+Tampering
+
+CVE-2026-122510
+
+Windows Graphics Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122511
+
+Windows Defender Application Control (WDAC) Security Feature Bypass Vulnerability
+
+Important
+
+7.8
+
+No
+
+SFB
+
+CVE-2026-122512
+
+Windows Client for NFS Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122513
+
+Windows Local Security Authority (LSA) Denial of Service Vulnerability
+
+Important
+
+5.5
+
+No
+
+DoS
+
+CVE-2026-122514
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122516
+
+Windows DNS Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122517
+
+Microsoft Graphics Component Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122519
+
+Windows DNS Information Disclosure Vulnerability
+
+Important
+
+7.5
+
+No
+
+Info
+
+CVE-2026-122520
+
+Windows Mobile Device Management Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122523
+
+Windows Update Stack Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122528
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122530
+
+Microsoft Storage Port Driver Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122533
+
+Windows Update Stack Denial of Service Vulnerability
+
+Important
+
+5.5
+
+No
+
+DoS
+
+CVE-2026-122535
+
+Windows Network Setup Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122536
+
+Windows COM Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122537
+
+Windows NTFS Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122538
+
+Windows LUA File Virtualization Filter Driver Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122541
+
+Windows Mobile Device Management Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122542
+
+Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability
+
+Important
+
+5.9
+
+No
+
+DoS
+
+CVE-2026-122546
+
+Windows User Manager Service Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122547
+
+Windows Management Instrumentation Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122548
+
+Windows DNS Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-122549
+
+Microsoft Graphics Component Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122553
+
+Microsoft Office Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122554
+
+Windows Hello Elevation of Privilege Vulnerability
+
+Important
+
+5.5
+
+No
+
+EoP
+
+CVE-2026-122555
+
+Microsoft Graphics Component Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122560
+
+Windows Host Guardian Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122562
+
+Microsoft Office SharePoint Spoofing Vulnerability
+
+Important
+
+3.5
+
+No
+
+Spoofing
+
+CVE-2026-122563
+
+Windows MultiPoint Services Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122566
+
+Windows exFAT File System Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122572
+
+Windows GDI Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122573
+
+Windows Imaging Component Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122577
+
+Windows Services and Controller App Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122578
+
+Windows DNS Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-122580
+
+Windows GDI Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122582
+
+Windows DNS Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-122583
+
+Windows Compressed Folder Elevation of Privilege Vulnerability
+
+Important
+
+6.7
+
+No
+
+EoP
+
+CVE-2026-122585
+
+Windows MIDI Service Module Elevation of Privileges Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122586
+
+Windows DNS Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-122588
+
+Windows MIDI Service Module Elevation of Privileges Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122589
+
+Windows Fast FAT Driver Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122591
+
+Windows exFAT File System Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122592
+
+Windows Remote Assistance Security Feature Bypass Vulnerability
+
+Important
+
+5.7
+
+No
+
+SFB
+
+CVE-2026-122594
+
+Windows Event Logging Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122595
+
+Windows Encrypting File System (EFS) Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122599
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122612
+
+Windows App Client for Windows Desktop Elevation of Privilege Vulnerability
+
+Important
+
+8.8
+
+No
+
+EoP
+
+CVE-2026-122613
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122614
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122615
+
+Windows Portable Device File System Driver Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122616
+
+Windows USB Driver Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122617
+
+Microsoft Office SharePoint Spoofing Vulnerability
+
+Important
+
+6.3
+
+No
+
+Spoofing
+
+CVE-2026-122618
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122619
+
+Windows Program Compatibility Assistant Service Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122620
+
+Windows DHCP Server Denial of Service Vulnerability
+
+Important
+
+6.5
+
+No
+
+DoS
+
+CVE-2026-122625
+
+Windows DNS Elevation of Privilege Vulnerability
+
+Important
+
+6.6
+
+No
+
+EoP
+
+CVE-2026-122626
+
+Windows Wireless Networking Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122628
+
+Windows Fast FAT Driver Information Disclosure Vulnerability
+
+Important
+
+4.7
+
+No
+
+Info
+
+CVE-2026-122630
+
+Windows Remote Assistance Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122633
+
+Windows Event Logging Service Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122634
+
+Windows Cabinet File API Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122635
+
+Windows Management Instrumentation Information Disclosure Vulnerability
+
+Important
+
+4.7
+
+No
+
+Info
+
+CVE-2026-122636
+
+Windows DWM Core Library Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122637
+
+Microsoft Office Excel Information Disclosure Vulnerability
+
+Important
+
+6.5
+
+No
+
+Info
+
+CVE-2026-122638
+
+Windows PushToInstall Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122642
+
+Windows AppX Deployment Service Elevation of Privilege Vulnerability
+
+Important
+
+7.3
+
+No
+
+EoP
+
+CVE-2026-122643
+
+Windows Connected User Experiences and Telemetry Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122645
+
+Microsoft Graphics Component Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122649
+
+Windows Wired AutoConfig Service Remote Code Execution Vulnerability
+
+Important
+
+7
+
+No
+
+RCE
+
+CVE-2026-122677
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122682
+
+Windows Web Platform Storage Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122683
+
+Windows COM+ Event System Service Information Disclosure Vulnerability
+
+Important
+
+7.8
+
+No
+
+Info
+
+CVE-2026-122684
+
+Windows Devices Human Interface Elevation of Privilege Vulnerability
+
+Important
+
+6.4
+
+No
+
+EoP
+
+CVE-2026-122687
+
+PowerShell Elevation of Privilege Vulnerability
+
+Important
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-122688
+
+Windows NTFS Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122689
+
+Windows Hyper-V Denial of Service Vulnerability
+
+Important
+
+5.6
+
+No
+
+DoS
+
+CVE-2026-122690
+
+Windows PKU2U Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122691
+
+Windows Installer Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122694
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122696
+
+Windows Audio Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122704
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122705
+
+Windows Graphics Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122706
+
+Windows Autopilot Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122709
+
+Windows Media Elevation of Privilege Vulnerability
+
+Important
+
+8.8
+
+No
+
+EoP
+
+CVE-2026-122711
+
+Windows Win32k Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122713
+
+Microsoft ActiveX Installer Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122714
+
+Windows Graphics Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122716
+
+Microsoft Windows Search Component Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122717
+
+Windows Connected User Experiences and Telemetry Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122722
+
+Microsoft Graphics Component Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122723
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+Important
+
+6.6
+
+No
+
+EoP
+
+CVE-2026-122724
+
+Windows NFC Class Extension Elevation of Privilege Vulnerability
+
+Important
+
+6.6
+
+No
+
+EoP
+
+CVE-2026-122725
+
+Windows Installer Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122732
+
+Visual Studio Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122733
+
+Windows NFC Class Extension Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-122737
+
+Windows User Manager Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122738
+
+Windows Fast FAT Driver Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122739
+
+Windows Win32k Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122742
+
+Windows CoreShell Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122743
+
+Windows Group Policy Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122744
+
+Windows AppX Deployment Service Security Feature Bypass Vulnerability
+
+Important
+
+8.8
+
+No
+
+SFB
+
+CVE-2026-122745
+
+Windows Shell Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122746
+
+Windows Filtering Platform (WFP) Denial of Service Vulnerability
+
+Important
+
+4.7
+
+No
+
+DoS
+
+CVE-2026-122747
+
+Windows Installer Security Feature Bypass Vulnerability
+
+Important
+
+6.5
+
+No
+
+SFB
+
+CVE-2026-122749
+
+Windows DNS Information Disclosure Vulnerability
+
+Important
+
+4.1
+
+No
+
+Info
+
+CVE-2026-122752
+
+Windows DNS Denial of Service Vulnerability
+
+Important
+
+5.9
+
+No
+
+DoS
+
+CVE-2026-122753
+
+Microsoft Office Excel Information Disclosure Vulnerability
+
+Important
+
+6.5
+
+No
+
+Info
+
+CVE-2026-122754
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122759
+
+Windows Mobile Device Management Security Feature Bypass Vulnerability
+
+Important
+
+5.5
+
+No
+
+SFB
+
+CVE-2026-122762
+
+Windows Registry Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122763
+
+Windows NFC Class Extension Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-122764
+
+Windows Event Logging Service Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122766
+
+Windows NFC Class Extension Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-122767
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Important
+
+8.8
+
+No
+
+EoP
+
+CVE-2026-122768
+
+Windows Devices Human Interface Elevation of Privilege Vulnerability
+
+Important
+
+6.8
+
+No
+
+EoP
+
+CVE-2026-122769
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122770
+
+Windows Connected User Experiences and Telemetry Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122771
+
+Windows DHCP Client Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122773
+
+Windows Mark of the Web Security Feature Bypass Vulnerability
+
+Important
+
+5.4
+
+No
+
+SFB
+
+CVE-2026-122774
+
+Windows DHCP Server Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-122777
+
+Windows DHCP Server Remote Code Execution Vulnerability
+
+Important
+
+7.1
+
+No
+
+RCE
+
+CVE-2026-122779
+
+Windows Assigned Access Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122780
+
+Windows Compatibility Inventory Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122781
+
+Windows DHCP Server Remote Code Execution Vulnerability
+
+Important
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-122783
+
+Microsoft Teams for Android Elevation of Privilege Vulnerability
+
+Important
+
+8
+
+No
+
+EoP
+
+CVE-2026-122786
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122787
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122789
+
+Visual Studio Code Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122791
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122793
+
+Windows DNS Remote Code Execution Vulnerability
+
+Important
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122795
+
+Windows DHCP Server Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-122798
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122800
+
+Windows Encrypting File System (EFS) Information Disclosure Vulnerability
+
+Important
+
+4.6
+
+No
+
+Info
+
+CVE-2026-122801
+
+Windows Win32k Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122802
+
+Windows Autopilot Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122805
+
+Windows Hyper-V Remote Code Execution Vulnerability
+
+Important
+
+7.8
+
+No
+
+RCE
+
+CVE-2026-122810
+
+Windows Autopilot Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122813
+
+Windows Autopilot Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122814
+
+Windows TCP/IP Denial of Service Vulnerability
+
+Important
+
+5.3
+
+No
+
+DoS
+
+CVE-2026-122815
+
+Windows Management Instrumentation Elevation of Privilege Vulnerability
+
+Important
+
+6.7
+
+No
+
+EoP
+
+CVE-2026-122820
+
+Windows Autopilot Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122821
+
+Windows NTFS Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122823
+
+Windows Autopilot Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122824
+
+Windows USB Hub Driver Information Disclosure Vulnerability
+
+Important
+
+4.6
+
+No
+
+Info
+
+CVE-2026-122825
+
+Windows HTTP Protocol Stack Denial of Service Vulnerability
+
+Important
+
+7.5
+
+No
+
+DoS
+
+CVE-2026-122829
+
+Windows Autopilot Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122833
+
+Windows USB Hub Driver Information Disclosure Vulnerability
+
+Important
+
+4.6
+
+No
+
+Info
+
+CVE-2026-122834
+
+Windows WinHTTP Tampering Vulnerability
+
+Important
+
+2.5
+
+No
+
+Tampering
+
+CVE-2026-122837
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122838
+
+Windows CNG Key Isolation Service Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122839
+
+Microsoft Graphics Component Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122840
+
+Windows Win32k Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122841
+
+Windows CNG Key Isolation Service Information Disclosure Vulnerability
+
+Important
+
+4.7
+
+No
+
+Info
+
+CVE-2026-122842
+
+Windows Autopilot Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122846
+
+Windows User Manager Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122848
+
+Windows NTFS Elevation of Privilege Vulnerability
+
+Important
+
+6.8
+
+No
+
+EoP
+
+CVE-2026-122849
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122851
+
+Windows DNS Elevation of Privilege Vulnerability
+
+Important
+
+9.8
+
+No
+
+EoP
+
+CVE-2026-122852
+
+Windows Storage Spaces Controller Elevation of Privilege Vulnerability
+
+Important
+
+6.8
+
+No
+
+EoP
+
+CVE-2026-122853
+
+Windows exFAT File System Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122854
+
+Windows Autopilot Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122855
+
+Microsoft Bluetooth Driver Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122856
+
+Windows NFC Class Extension Elevation of Privilege Vulnerability
+
+Important
+
+6.4
+
+No
+
+EoP
+
+CVE-2026-122857
+
+Windows DHCP Server Remote Code Execution Vulnerability
+
+Important
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-122858
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122859
+
+Windows NFC Class Extension Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-122862
+
+Windows NFC Class Extension Elevation of Privilege Vulnerability
+
+Important
+
+6.8
+
+No
+
+EoP
+
+CVE-2026-122869
+
+Windows Cloud Files Mini Filter Driver Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122873
+
+Windows Storage Spaces Controller Elevation of Privilege Vulnerability
+
+Important
+
+6.8
+
+No
+
+EoP
+
+CVE-2026-122874
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122878
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122879
+
+Windows DNS Remote Code Execution Vulnerability
+
+Important
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-122882
+
+Windows Camera Frame Server Monitor Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122883
+
+Windows DNS Server Information Disclosure Vulnerability
+
+Important
+
+7.5
+
+No
+
+Info
+
+CVE-2026-122887
+
+Microsoft Windows Search Component Information Disclosure Vulnerability
+
+Important
+
+6.5
+
+No
+
+Info
+
+CVE-2026-122891
+
+Windows Update Stack Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122892
+
+Windows DHCP Server Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-122896
+
+Windows NFC Class Extension Elevation of Privilege Vulnerability
+
+Important
+
+6.8
+
+No
+
+EoP
+
+CVE-2026-122897
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122899
+
+Microsoft Windows Search Component Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122901
+
+Windows Local Security Authority Subsystem Service (LSASS) Information Disclosure Vulnerability
+
+Important
+
+4.7
+
+No
+
+Info
+
+CVE-2026-122902
+
+Windows Overlay Filter Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122903
+
+Windows EAPHost Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122905
+
+Microsoft Office SharePoint Elevation of Privilege Vulnerability
+
+Important
+
+7.1
+
+No
+
+EoP
+
+CVE-2026-122906
+
+Windows EAP-TTLS Elevation of Privilege Vulnerability
+
+Important
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-122907
+
+Windows Shell Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122908
+
+Windows Fast FAT Driver Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122910
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122912
+
+Windows Group Policy Information Disclosure Vulnerability
+
+Important
+
+4.7
+
+No
+
+Info
+
+CVE-2026-122915
+
+Windows NFC Class Extension Elevation of Privilege Vulnerability
+
+Important
+
+6.3
+
+No
+
+EoP
+
+CVE-2026-122916
+
+Windows Narrator Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122917
+
+Windows DHCP Server Remote Code Execution Vulnerability
+
+Important
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-122920
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122926
+
+Windows Mobile Device Management Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122929
+
+Windows Routing and Remote Access Service (RRAS) Elevation of Privilege Vulnerability
+
+Important
+
+7.3
+
+No
+
+EoP
+
+CVE-2026-122931
+
+Windows Mobile Device Management Elevation of Privilege Vulnerability
+
+Important
+
+6.7
+
+No
+
+EoP
+
+CVE-2026-122936
+
+Windows COM+ Event System Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122937
+
+Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122941
+
+Windows DNS Remote Code Execution Vulnerability
+
+Important
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-122943
+
+Windows Storage Management Provider Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122945
+
+Microsoft Office Word Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-122947
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-122949
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122951
+
+Windows exFAT File System Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122952
+
+Windows Management Instrumentation Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122960
+
+Microsoft Office Excel Information Disclosure Vulnerability
+
+Important
+
+6.5
+
+No
+
+Info
+
+CVE-2026-122965
+
+Windows TCP/IP Denial of Service Vulnerability
+
+Important
+
+6.5
+
+No
+
+DoS
+
+CVE-2026-122967
+
+Windows DNS Denial of Service Vulnerability
+
+Important
+
+3.1
+
+No
+
+DoS
+
+CVE-2026-122968
+
+Windows Compatibility Inventory Service Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-122969
+
+Windows CloudStore Information Disclosure Vulnerability
+
+Important
+
+6.5
+
+No
+
+Info
+
+CVE-2026-122970
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122972
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122973
+
+Windows AppX Deployment Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-122975
+
+Windows DNS Remote Code Execution Vulnerability
+
+Important
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-122978
+
+Windows Hyper-V Elevation of Privilege Vulnerability
+
+Important
+
+7.2
+
+No
+
+EoP
+
+CVE-2026-122981
+
+Microsoft Office SharePoint Remote Code Execution Vulnerability
+
+Important
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-123397
+
+Windows User Profile Service Information Disclosure Vulnerability
+
+Important
+
+4.7
+
+No
+
+Info
+
+CVE-2026-123399
+
+Windows Diagnostic Policy Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124080
+
+Windows SNMP Service Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-124081
+
+Windows DHCP Server Remote Code Execution Vulnerability
+
+Important
+
+7.2
+
+No
+
+RCE
+
+CVE-2026-124082
+
+Windows Device Query Broker Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-124083
+
+Windows Network Connection Broker Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124084
+
+Windows Named Pipe File System Information Disclosure Vulnerability
+
+Important
+
+5.6
+
+No
+
+Info
+
+CVE-2026-124085
+
+Windows SNMP Service Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-124086
+
+Windows Cloud Files Mini Filter Driver Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124087
+
+Microsoft User Experience Virtualization (UE-V) Information Disclosure Vulnerability
+
+Important
+
+4.7
+
+No
+
+Info
+
+CVE-2026-124088
+
+Windows TCP/IP Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124089
+
+Windows Management Instrumentation Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-124090
+
+Windows Camera Frame Server Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124092
+
+Windows PCI Bus Driver Information Disclosure Vulnerability
+
+Important
+
+4.6
+
+No
+
+Info
+
+CVE-2026-124095
+
+Windows DNS Spoofing Vulnerability
+
+Important
+
+8.8
+
+No
+
+Spoofing
+
+CVE-2026-124097
+
+Windows Camera Frame Server Information Disclosure Vulnerability
+
+Important
+
+4.7
+
+No
+
+Info
+
+CVE-2026-124098
+
+Windows Connect Now Service Information Disclosure Vulnerability
+
+Important
+
+5.7
+
+No
+
+Info
+
+CVE-2026-124100
+
+Windows SNMP Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124101
+
+Microsoft Office SharePoint Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-124103
+
+Windows Network Setup Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124104
+
+Windows Management Instrumentation Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-124107
+
+Windows Camera Frame Server Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124108
+
+Windows Problem Steps Recorder Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-124109
+
+Windows Local Security Authority (LSA) Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124110
+
+Windows Diagnostic Policy Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124118
+
+Windows Diagnostic Policy Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124119
+
+Microsoft Windows Search Component Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-124120
+
+Windows Event Logging Service Elevation of Privilege Vulnerability
+
+Important
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-124121
+
+Windows PCI Bus Driver Elevation of Privilege Vulnerability
+
+Important
+
+6.4
+
+No
+
+EoP
+
+CVE-2026-124122
+
+Windows Bind Filter Driver Security Feature Bypass Vulnerability
+
+Important
+
+6.5
+
+No
+
+SFB
+
+CVE-2026-124123
+
+Windows TPM Security Feature Bypass Vulnerability
+
+Important
+
+4.4
+
+No
+
+SFB
+
+CVE-2026-124124
+
+Windows Frame Server Network Camera Source Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-124127
+
+Windows Connected Devices Platform Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-124129
+
+Windows Biometric Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-124137
+
+Windows Deployment Services Remote Code Execution Vulnerability
+
+Important
+
+8.1
+
+No
+
+RCE
+
+CVE-2026-124138
+
+Windows Internal System User Profile Tampering Vulnerability
+
+Important
+
+6.5
+
+No
+
+Tampering
+
+CVE-2026-124139
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-124140
+
+Windows Problem Steps Recorder Remote Code Execution Vulnerability
+
+Important
+
+6.6
+
+No
+
+RCE
+
+CVE-2026-124150
+
+Windows Hyper-V Security Feature Bypass Vulnerability
+
+Important
+
+4.5
+
+No
+
+SFB
+
+CVE-2026-124154
+
+Windows Device Query Broker Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-124157
+
+Windows BitLocker Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-124160
+
+Windows Mobile Device Management Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-124162
+
+Windows HTTP Protocol Stack Tampering Vulnerability
+
+Important
+
+7.5
+
+No
+
+Tampering
+
+CVE-2026-124167
+
+Windows USB Driver Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-124169
+
+Windows Sensor Data Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124186
+
+Windows Performance Logs and Alerts Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124193
+
+Windows Task Scheduler Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124197
+
+Windows Secure Socket Tunneling Protocol (SSTP) Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124199
+
+Windows Portable Device MTP Driver Elevation of Privilege Vulnerability
+
+Important
+
+6.3
+
+No
+
+EoP
+
+CVE-2026-124201
+
+Windows Portable Device File System Driver Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-124202
+
+Windows Fast FAT Driver Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-124203
+
+Windows Management Instrumentation Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-124204
+
+Windows Hello Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-124208
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-124232
+
+Microsoft Office SharePoint Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-124234
+
+Microsoft SQL Server Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-124235
+
+Microsoft SQL Server Information Disclosure Vulnerability
+
+Important
+
+6.5
+
+No
+
+Info
+
+CVE-2026-124236
+
+Microsoft SQL Server Elevation of Privilege Vulnerability
+
+Important
+
+6.6
+
+No
+
+EoP
+
+CVE-2026-124237
+
+Microsoft SQL Server Elevation of Privilege Vulnerability
+
+Important
+
+8.8
+
+No
+
+EoP
+
+CVE-2026-124238
+
+Microsoft SQL Server Elevation of Privilege Vulnerability
+
+Important
+
+7.2
+
+No
+
+EoP
+
+CVE-2026-124239
+
+Microsoft SQL Server Information Disclosure Vulnerability
+
+Important
+
+6.5
+
+No
+
+Info
+
+CVE-2026-124240
+
+Microsoft SQL Server Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-124241
+
+Microsoft SQL Server Elevation of Privilege Vulnerability
+
+Important
+
+7.1
+
+No
+
+EoP
+
+CVE-2026-124242
+
+Microsoft SQL Server Elevation of Privilege Vulnerability
+
+Important
+
+8.8
+
+No
+
+EoP
+
+CVE-2026-124243
+
+SQL Server Elevation of Privilege Vulnerability
+
+Important
+
+7.5
+
+No
+
+EoP
+
+CVE-2026-124244
+
+Microsoft SQL Server Denial of Service Vulnerability
+
+Important
+
+5.3
+
+No
+
+DoS
+
+CVE-2026-124245
+
+Microsoft SQL Server Information Disclosure Vulnerability
+
+Important
+
+4.9
+
+No
+
+Info
+
+CVE-2026-124246
+
+Microsoft SQL Server Elevation of Privilege Vulnerability
+
+Important
+
+7.1
+
+No
+
+EoP
+
+CVE-2026-124247
+
+Microsoft SQL Server Elevation of Privilege Vulnerability
+
+Important
+
+7.2
+
+No
+
+EoP
+
+CVE-2026-125133
+
+Microsoft Office SharePoint Remote Code Execution Vulnerability
+
+Important
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-125141
+
+Windows Graphics Kernel Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-125145
+
+Microsoft Windows Media Foundation Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-125150
+
+Microsoft Office Excel Information Disclosure Vulnerability
+
+Important
+
+6.5
+
+No
+
+Info
+
+CVE-2026-125151
+
+Windows DNS Server Information Disclosure Vulnerability
+
+Important
+
+4.4
+
+No
+
+Info
+
+CVE-2026-125152
+
+Windows CoreShell Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-125153
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Important
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-125156
+
+Microsoft Office Excel Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-125158
+
+Microsoft Office SharePoint Information Disclosure Vulnerability
+
+Important
+
+5.3
+
+No
+
+Info
+
+CVE-2026-125458
+
+Windows NetBIOS Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-125459
+
+Windows Mark of the Web Security Feature Bypass Vulnerability
+
+Important
+
+5.4
+
+No
+
+SFB
+
+CVE-2026-125462
+
+Azure Storage Library Security Feature Bypass Vulnerability
+
+Important
+
+5.9
+
+No
+
+SFB
+
+CVE-2026-125464
+
+Windows Performance Counters Remote Code Execution Vulnerability
+
+Important
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-125465
+
+Windows Brokering File System Security Feature Bypass Vulnerability
+
+Important
+
+3.3
+
+No
+
+SFB
+
+CVE-2026-125467
+
+Windows EAPHost Service Elevation of Privilege Vulnerability
+
+Important
+
+6.6
+
+No
+
+EoP
+
+CVE-2026-125471
+
+Windows Management Instrumentation Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-125473
+
+Microsoft Windows Search Component Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-125475
+
+Windows Link Layer Topology Discovery Protocol Remote Code Execution Vulnerability
+
+Important
+
+7.5
+
+No
+
+RCE
+
+CVE-2026-125478
+
+Microsoft Color Management Remote Code Execution Vulnerability
+
+Important
+
+7.8
+
+No
+
+RCE
+
+CVE-2026-125480
+
+Windows Isolation Session Service Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-125481
+
+Windows Event Collector Service Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-125483
+
+Windows Management Instrumentation Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-125484
+
+Windows USB Serial Driver Remote Code Execution Vulnerability
+
+Important
+
+6.4
+
+No
+
+RCE
+
+CVE-2026-125486
+
+Microsoft Internet Messaging API Remote Code Execution Vulnerability
+
+Important
+
+7.8
+
+No
+
+RCE
+
+CVE-2026-125488
+
+Microsoft Windows Media Foundation Remote Code Execution Vulnerability
+
+Important
+
+8.8
+
+No
+
+RCE
+
+CVE-2026-125490
+
+Windows EAP-TTLS Information Disclosure Vulnerability
+
+Important
+
+4.3
+
+No
+
+Info
+
+CVE-2026-125492
+
+Windows NetBIOS Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-125494
+
+Windows AppX Deployment Service Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-125495
+
+Windows Group Policy Preference Client Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-125497
+
+Microsoft Windows Codecs Library Remote Code Execution Vulnerability
+
+Important
+
+7.8
+
+No
+
+RCE
+
+CVE-2026-125498
+
+Windows Client/Server Runtime Subsystem Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-125499
+
+Windows Imaging Component Remote Code Execution Vulnerability
+
+Important
+
+7.8
+
+No
+
+RCE
+
+CVE-2026-125501
+
+Windows TCP/IP Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-125505
+
+Microsoft Windows Search Component Remote Code Execution Vulnerability
+
+Important
+
+7
+
+No
+
+RCE
+
+CVE-2026-125509
+
+Windows Kernel Elevation of Privilege Vulnerability
+
+Important
+
+6.6
+
+No
+
+EoP
+
+CVE-2026-125511
+
+Microsoft Windows App Store Information Disclosure Vulnerability
+
+Important
+
+5.5
+
+No
+
+Info
+
+CVE-2026-125513
+
+Windows Management Instrumentation Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-125516
+
+Windows COM Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-125517
+
+Windows Telephony Service Elevation of Privilege Vulnerability
+
+Important
+
+6.3
+
+No
+
+EoP
+
+CVE-2026-125519
+
+Windows Fast FAT Driver Remote Code Execution Vulnerability
+
+Important
+
+6.4
+
+No
+
+RCE
+
+CVE-2026-125524
+
+Microsoft OneDrive Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-125526
+
+Windows Shell Elevation of Privilege Vulnerability
+
+Important
+
+7
+
+No
+
+EoP
+
+CVE-2026-125527
+
+Windows Win32k Elevation of Privilege Vulnerability
+
+Important
+
+7.8
+
+No
+
+EoP
+
+CVE-2026-125528
+
+Windows Active Directory Denial of Service Vulnerability
+
+Important
+
+6.5
+
+No
+
+DoS
+
+CVE-2026-125529
+
+Windows Management Instrumentation Elevation of Privilege Vulnerability
+
 ### [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)
 2026-12-08 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -32566,6 +38422,230 @@ Evidence: press · 2 sources · no text
 ### [Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw](https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day)
 2026-12-07 · Dark Reading
 Evidence: press · 35 sources · no text
+
+### [Vulnerabilities in P-256 elliptic curve encryption](https://www.kaspersky.com/blog/ai-cryptanalysis-p256-2026/58863/)
+2026-12-07 · Kaspersky Blog · Kaspersky
+Evidence: first-party · single source · full text
+
+> The more urgent threat is a classical attack on current algorithms — to which post-quantum algorithms are immune — while an attack on post-quantum algorithms is of only...
+
+Over the past week, even people who don’t follow IT news very closely have learned that conventional encryption is under threat. All major media outlets — including, for example, The New York Times — have reported on this. As a result, the price of Bitcoin plummeted below $45,000 (from nearly $60,000) in just a few days, and the NSA, an independent group of cryptographers, Google, Mozilla, Cloudflare, OpenAI, and Anthropic have all issued statements.
+
+The problem with these statements is that most of them are both vague and lack factual support. It’s not easy to understand from them what’s happened, how dangerous it might be, or (most importantly) what to do about it.
+
+Timeline of events and vague statements
+
+November 23–24. Various AI labs publish solutions to important mathematical problems. Anthropic and OpenAI almost simultaneously publish proofs of the VP≠VNP problem — an algebraic “cousin” of the P≠NP problem, which is of fundamental importance for asymmetric encryption algorithms. But no one has solved P≠NP itself, and the VP≠VNP solution has not yet been verified by humans.
+
+November 24–25. Scientist Scott Aaronson writes in his blog that he is “virtually certain” that labs are sitting on unpublished “bombshells” in the field of cryptography. Social media turns this into rumors that “RSA has been cracked” and “P=NP”.
+
+November 30. Anthropic publishes four papers on lattice-based cryptography, including a quantum algorithm that attacks the mathematics underlying post-quantum encryption algorithms — specifically, the ML-KEM and ML-DSA standards.
+
+On the same day, a group of 21 cryptographers from the CIRG (Cryptography Incident Review Group) concludes that the attack is “galactic” [theoretically real, but wildly impractical] in scale, and so poses no practical threat. (A more techy take on “galactic”: computer scientists describe an algorithm so when it beats the alternatives only on inputs too large to ever compute.)
+
+December 2. The NSA urges owners of critical systems to “immediately accelerate” the transition to post-quantum cryptography due to these discoveries made by AI companies. A joint statement from the NSA and CISA assures the public there’s no “immediate and widespread threat”. Eight companies issue a brief statement supporting this call: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle.
+
+December 2. Cryptographer Filippo Valsorda, who previously worked at Cloudflare, calculates — based on the NSA’s wording — that algorithms based on 256-bit elliptic curves are “likely broken or significantly weaker than thought”.
+
+December 3. The New York Times publishes an article suggesting that the NSA asked both OpenAI and Anthropic to suspend their cryptographic research. and leave it to a small team working closely with the agency. Bitcoin loses about 15% in a single day, falling to $50,000.
+
+December 5. In a joint statement, OpenAI and Anthropic acknowledge that their discoveries were the reason behind the NSA’s warning. Meanwhile an anonymous “U.S. official”, told Axios that “the world isn’t coming to an end”. Still, Bitcoin continued to fall — reaching around $43,000.
+
+Further confusion arose because Anthropic contributed to two stories almost simultaneously. The first was a study on a “galactic” quantum attack against a certain class of post-quantum algorithms. The second involved unpublished and more urgent (though apparently not “fire-level”) findings concerning classical, pre-quantum algorithms, made in parallel with OpenAI. In a joint statement on December 5, both companies explicitly stated that these stories are unrelated.
+
+Statements from the NSA, cryptographers, Mozilla, OpenAI, and Anthropic
+
+NSA, December 2. The recommendation for Immediate Actions to Push Toward Post-Quantum requires owners of critical IT systems to “immediately accelerate” the transition to post-quantum algorithms. As part of the inventory process, the recommendation suggests noting all cryptosystems based on elliptic curves — except P-384 and P-521 — as well as EdDSA. However, the agency doesn’t name any vulnerable algorithms, so what’s most interesting are the omissions — the algorithms that are simply not listed.
+
+NSA, CISA, and ONCD, December 2. Joint statement: Discoveries by AI companies “impact the security of some of the cryptography in use today”, but “do not pose an immediate and widespread threat”.
+
+CIRG, November 30. A group of 21 cryptographers evaluated Anthropic’s paper on lattice cryptography: the attack is theoretical, but the transition to post-quantum algorithms must continue. The group also asks AI labs to share their findings with cryptographers.
+
+Mozilla, December 3. Mozilla didn’t provide details, but according to the company, there’s been a “significant breakthrough in classical cryptanalysis of at least one widely used public-key cryptosystem.” The company calls this an “immediate but narrow threat” to high-value targets of interest to states with significant resources.
+
+OpenAI and Anthropic, December 5. Researchers at both companies independently discovered vulnerabilities in cryptosystems while testing their unreleased models. The vulnerabilities lie in the mathematics itself and “have always existed”. NIST’s post-quantum standards are unaffected; there’s no immediate threat. The findings were immediately reported to the government, and the parties coordinated on what to disclose and when. The methods and timelines of the discoveries aren’t being published, access to the results is restricted, and the models have been equipped with additional protective filters to prevent anyone from quickly replicating this research.
+
+The statement from OpenAI and Anthropic suggests that slowing down legitimate research will not prevent malicious actors from replicating the discoveries. This reads like a polite refusal in response to the NSA’s request to suspend the research.
+
+An above-mentioned anonymous U.S. official made an interesting statement in their conversation with Axios: “Bank accounts aren’t being emptied. There’s no need to stockpile food. The world isn’t falling apart”.
+
+Two things are clear from all these statements: one or more important cryptographic algorithms have turned out to be less reliable than previously thought — but not weak enough to be a full-blown disaster.
+
+Everything else is unclear. Officially, no details have been disclosed regarding the vulnerable algorithms, their parameters, the cost of an attack, or whether a quantum computer is required for such an attack. Without this information, it’s impossible to assess the actual risk, and both information security professionals and mathematicians, are dissatisfied. Gizmodo called the statement from OpenAI and Anthropic “vagueposting” — nothing but vague hints.
+
+Is P-256 under attack?
+
+If we judge by actions rather than words, suspicions about 256-bit elliptic curves are gaining traction. Here’s what the relevant companies have already done:
+
+Cloudflare has brought forward its planned full transition to post-quantum algorithms from 2029 to the end of 2027. OpenAI and Anthropic are transitioning their systems by the first half of 2027, with critical systems migrating earlier.
+
+Starting March 15, 2027, Chrome will no longer trust certificate chains where the certificate authority (CA) key is ECDSA P-256. This specifically refers to CA keys, not the website’s certificate itself. Visitors to websites where certificates are signed with a weak CA key will see a full-screen warning. Google also recommends migrating server certificates away from P-256 and using the hybrid X25519MLKEM768 protocol (classical + post-quantum) for key exchange.
+
+Where hybrid key exchange isn’t available, Firefox will prefer P-384 over X25519 and P-256.
+
+Let’s Encrypt advises clients to request ECDSA P-384 or RSA-3072 certificates by default, and may migrate its intermediate RSA certificates to 3072 or 4096 bits.
+
+All this means that the “breakthrough in cryptanalysis” almost certainly concerns elliptic curves, but it has sparked broader concerns. In its list of “weaker” algorithms, Mozilla cites P-256, Curve25519, and RSA-2048. However, attacks on P-384 and RSA-4096, according to the company, “are not considered an immediate threat”. Filippo Valsorda draws attention to the NSA’s list: when conducting an inventory, special attention should be paid to all curves except P-384 and P-521, plus EdDSA. This leads to the conclusion that all 256-bit curves are under suspicion: P-256 and the Curve25519 family (X25519, Ed25519). P-256 was simply the first to come under fire because a significant portion of web certificates rely on it.
+
+The NSA makes no specific mention of RSA, but it does allow the use of RSA-3072 (and even RSA-2048, for compatibility) for the infrastructure’s root keys. However, Mozilla has still classified RSA-2048 as “weaker”, so extending RSA keys to 3072 bits isn’t just paranoia. That said, switching to RSA-3072 and P-384 buys more time rather than solves the problem (more on this below).
+
+Another important detail: both Mozilla and Valsorda consider this a classical attack. In other words, it doesn’t require a quantum computer, but rather conventional computing power — albeit plenty thereof.
+
+What does this have to do with post-quantum encryption?
+
+Calls to accelerate the transition to post-quantum algorithms were already being heard loudly even before this latest development: in 2026, Google, Microsoft, and Cloudflare each brought forward the deadlines for their own migrations to 2029. The “quantum threat” is drawing ever closer, and the end of the decade is increasingly being cited as the time when a cryptographically significant quantum computer will emerge (“Q-day”).
+
+But recent announcements have added to the confusion here as well. On November 30, Anthropic published four papers — including a quantum algorithm that solves certain variants of the Ring-LWE and Module-LWE problems in quasi-polynomial time rather than exponential time. In plain English, this means that mathematical problems in the field of “structured lattices” can be solved faster than previously thought, and this affects NIST post-quantum standards ML-KEM for key exchange and ML-DSA for digital signatures. However, this has no practical significance, and Anthropic itself has also called the algorithm “galactic”:
+
+an attack requires a quantum computer; no “classical” attacks have been found;
+
+according to CIRG’s assessment, known attacks on ML-KEM and ML-DSA are much cheaper;
+
+the other three Anthropic papers, on the contrary, reinforce confidence in “unstructured lattices“, on which, for example, the FrodoKEM algorithm is based.
+
+Anthropic acknowledges that its findings undermine long-term confidence in algorithms based on structured lattices. In general, post-quantum algorithms are much newer than RSA and elliptic curves, and have been tested significantly less. Therefore, CIRG advises choosing the highest available level of resilience, hybrid schemes based on different mathematical foundations, and advices embedding cryptographic agility — the ability to quickly change algorithms — into systems from the very beginning.
+
+This has nothing to do with the weaknesses of elliptic curves — it’s just that Anthropic, having embarked on cryptanalysis, made several discoveries. But vague statements have caused confusion for many: it seems like “something post-quantum has been broken”, yet everyone is being urged to switch to “something post-quantum”. In reality, everything adds up. The more urgent threat is a classical attack on current algorithms — to which post-quantum algorithms are immune — while an attack on post-quantum algorithms is of only theoretical significance.
+
+The best practical option today is using hybrid algorithms like X25519MLKEM768: to break them, one would need to break both the classical and the post-quantum parts.
+
+The actual scale of the threat
+
+Most likely, the P-256 curve has not been completely cracked, but rather the cost of computing the private key from the public key has been significantly reduced. However, since this has not been declared a world crisis, only governments with substantial computational resources can afford such an attack. This is also indicated by Mozilla’s description of a “narrowly targeted threat to high-value targets”. Cryptographers not involved in the research estimate that the cost of such an attack starts at $10 million. No one is going to break keys to steal a few thousand dollars in a bank account. However, long-lived keys that protect large-scale systems — such as certificate authority certificates, smartphone firmware signatures, DNSSEC, and large cryptocurrency wallets — are at risk.
+
+What’s at risk
+
+Algorithms in use
+
+Difficulty of replacement
+
+Web certificates (TLS)
+
+P-256, RSA-2048
+
+Low: certificates are replaced every few months
+
+Key exchange in TLS
+
+X25519, P-256, X25519MLKEM768 hybrid
+
+Low: major browsers already use the hybrid protocol
+
+Key exchange in SSH
+
+X25519MLKEM768 hybrid
+
+Low, if both parties are using an up-to-date version of OpenSSH
+
+Client certificates in SSH
+
+MLDSA44-ED25519, P-256 hybrid
+
+High: keys must be regenerated; many SSH implementations haven’t yet been updated
+
+WireGuard
+
+Curve25519
+
+Medium: the protocol itself in its first version is strictly based on P-256, but many commercial VPN services implement post-quantum key exchange on top of it
+
+Secure Enclave in the iPhone, passkeys
+
+P-256
+
+High: in many cases, new hardware is required rather than a firmware update
+
+DNSSEC
+
+P-256 (among others)
+
+Medium. Changing the zone algorithm with the registrar’s involvement
+
+Signal, iMessage
+
+Hybrid — Curve25519 / P-256 + post-quantum
+
+Messaging is already secure
+
+WhatsApp, RCS
+
+Curve25519
+
+Low, but depends on the specifics of how encryption is implemented on a particular smartphone
+
+Bitcoin, Ethereum
+
+P-256 (secp256k1)
+
+Very high: requires network consensus and fund transfers by account holders
+
+Solana
+
+Ed25519
+
+High, but asset protection is planned by March 31, 2027
+
+Of the 630 million new TLS certificates issued in November 2026, half use P-256 keys, and another 39% use RSA-2048. In other words, 90% are based on keys that Mozilla considers weaker. Chrome’s decision to revoke trust in March will affect 27% of certificates from 64 CAs using P-256 keys, with three-quarters of them issued by a single CA — Google Trust Services. The scale is large, but the replacement process is routine; certificates in this group are mostly reissued automatically. Let’s Encrypt uses P-384 and RSA keys for its CAs, so its clients won’t be affected by Chrome’s ban.
+
+The situation is better when it comes to key exchange. Hybrid post-quantum key exchange protects 52% of Firefox connections and about 73% of browser connections to Cloudflare. Such traffic cannot be decrypted — even if P-256 becomes insecure.
+
+Where the replacement is truly difficult is with hardware keys. The Secure Enclave in the iPhone works only with P-256 keys, and banking apps’ device binding and Apple app certification are built on them. Virtually all passkeys are signed using the ES256 algorithm, which is also P-256. The same applies to smart cards, TPM modules, and a wide range of IoT devices. Storing the key in a secure chip doesn’t help here: an attacker can derive the private key from the public key. It remains unclear what Apple, Google, and other manufacturers will do about this — or when. Both iOS and Android have long since begun implementing support for post-quantum algorithms, but this is a phased process that so far affects only certain parts of iOS 26 and Android 17.
+
+Messaging apps are also at risk. Their encryption is typically based on Curve25519. However, Signal and iMessage have long since supplemented their classic key exchange with post-quantum methods (PQXDH and PQ3), so this hybrid system protects communications from the compromise of a single component. WhatsApp and Rich Communication Services (RCS), however, have not yet received these updates. Meta informed the EFF that security measures for WhatsApp are “in the process of being implemented”, but did not specify a timeline.
+
+Bitcoin and other cryptocurrencies
+
+Bitcoin and Ethereum use the secp256k1 elliptic curve. It was not mentioned in the announcements by the NSA and AI labs, but it’s also 256-bit, so a universal attack on such curves would affect it as well. Solana uses Ed25519 from the Curve25519 family, and the address in this system is the public key itself. In Bitcoin, the public key is not always visible, but “public” addresses hold about 7.2 million BTC, or 36% of all coins.
+
+Decentralization means it’s impossible to quickly replace the signature algorithm across all software and hardware. Even when post-quantum signatures become available, owners will have to transfer their coins to new wallets themselves, and coins with lost keys will remain vulnerable. Bitcoin Core developers promise to formulate the first proposals by the end of January 2027. Ethereum has moved up its target for post-quantum protection from December 2029 to the end of 2027.
+
+Stablecoins like USDT inherit the risks of their underlying blockchains (Tron and Ethereum use secp256k1, Solana uses Ed25519), but the main target for attacks is the issuer’s administrative keys, which allow for issuing and freezing tokens, as well as updating smart contracts. Tether, on the other hand, can freeze stolen tokens and reissue them without network consensus. However, unlike Circle with USDC, the company hasn’t published a post-quantum plan for USDT.
+
+Specific recommendations
+
+For regular users (worth telling company employees)
+
+Don’t panic. But scammers will surely try to capitalize on the news by urging users to “transfer cryptocurrency to a quantum-secure wallet”, “install an encryption update via the link”, and so on. There’s only one piece of advice here: don’t install anything from questionable sources.
+
+Update software immediately. Operating systems, browsers, banking apps, and messaging apps should be updated without delay — but, again, only from official app stores. It’s through these updates that new algorithms will be introduced.
+
+For truly confidential messaging, it’s best to use Signal or iMessage right now.
+
+Don’t give up on access keys and hardware-based two-factor authentication. Cracking the encryption for each physical key would require a separate attack — and that’s expensive. Such a targeted attack on a key is far from the main threat to a typical account; it’s much rarer than phishing and password theft.
+
+For users of digital signatures: if you’ve a choice of algorithm and key length when obtaining a certificate from a bank or other institution, choose the strongest option: RSA-3072, P-384, or a post-quantum hybrid algorithm.
+
+It’s difficult to give cryptocurrency owners advice that balances cybersecurity with avoiding immediate financial losses. Converting Bitcoin or Ether into fiat currency or niche cryptocurrencies means locking in losses at current market levels.
+
+For organizations
+
+It’s time to update and prioritize plans for crypto agility. The situation isn’t yet critical, but once the “fire” starts (if it does), it will be too late to plan.
+
+When setting your timelines, rely on companies that aim to migrate critical systems to “post-quantum” solutions within the next 6–12 months.
+
+Conduct an inventory of cryptographic dependencies. The NSA recommends analyzing: TLS, VPN, SSH, PKI, code signatures, and firmware signatures. Note all instances where 256-bit curves and RSA-2048 are used.
+
+Identify bottlenecks where migration is impossible or requires external assistance. Pay particular attention to legacy hardware, IoT devices, network devices, and storage systems with built-in encryption — and, of course, HSMs. Contact vendors and obtain clarification on the timeline for supporting post-quantum and hybrid algorithms.
+
+Prepare compensatory measures. Remove certain systems from public access — not only from the internet but also from the organization’s internal office network. Move systems to an additional VPN tunnel protected by hybrid post-quantum encryption.
+
+Update supported software to versions that work with hybrid digital signature and key agreement algorithms. Prioritize server software and SSH, then proceed according to the inventory list.
+
+Review certificates. What certificates does the organization have, and which CA signed them? If the CA’s key is P-256, it may be subject to restrictions after March 15, 2027. A 90-day certificate from such a CA, issued after mid-December, won’t survive until the end of its validity period. Certificate lifespans are already shrinking, so now’s the time to automate issuance via ACME, while also switching the CA and key algorithm to P-384 or RSA-3072, if necessary.
+
+Enable the X25519MLKEM768 hybrid key exchange on web servers, load balancers, and VPNs. Where this isn’t possible, Mozilla recommends at least P-384. For SSH, you need to upgrade to OpenSSH 10.6, and switch to ssh-mldsa44-ed25519 hybrid keys.
+
+Evaluate DNSSEC migration. If zones are signed with algorithm 13 (P-256), plan the algorithm change in coordination with your DNS provider and registrar.
+
+For software and protocol developers
+
+Consult with experts in applied cryptography, and ensure crypto agility in your software. Avoid hard-coded algorithms and key sizes, and block algorithms known to be weak or vulnerable.
+
+Allocate resources for applications or devices to operate with post-quantum keys and signatures. An ML-DSA signature is dozens of times longer than an Ed25519 signature.
+
+Use hybrids of classical and post-quantum algorithms and choose security levels with a margin — no lower than ML-KEM-768, and preferably ML-KEM-1024.
+
+Where classical cryptography is still unavoidable, update the default parameters: P-384 instead of P-256, and RSA keys of 3,072 bits or longer.
 
 ### [Microsoft Urges Exchange Server Vulnerability Mitigation Amid Exploitation Evidence](https://www.infosecurity-magazine.com/news/microsoft-exchange-server/)
 2026-12-07 · Infosecurity Magazine
@@ -35691,6 +41771,52 @@ November 25, 2026: Rapid7 requests clarity on whether CVE-2026-129271 (Published
 
 November 30, 2026: This disclosure.
 
+### [Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+2026-11-30 · Claude Blog · Microsoft Security
+Evidence: first-party · single source · full text
+
+> This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)
+
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
+
+This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
+
+Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
+
+Finding hidden vulnerabilities beneath the surface
+
+Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
+
+When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
+
+Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
+
+“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
+
+What cyber defenders have found with Mythos models
+
+A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
+
+Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
+
+“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
+
+Increasing validation and remediation capacity
+
+Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
+
+As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
+
+Cyber Verification Program now available in AWS GovCloud (US)
+
+To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
+
+CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
+
+Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
+
+Learn more about Anthropic’s solutions for government or read the AWS announcement.
+
 ### [Finding and fixing an 18-year-old vulnerability in server firmware](https://www.anthropic.com/research/server-firmware-vulnerability)
 2026-11-30 · Anthropic Frontier Red Team
 Evidence: first-party · single source · full text
@@ -35755,52 +41881,6 @@ The vulnerability is now fixed in the EDK II reference code on GitHub, and we ha
 
 That time frame is not unique to this flaw. Traditional vulnerability response processes for system firmware are struggling to keep pace with AI-powered vulnerability discovery. New approaches to coordination, testing, mitigation, and security updates are needed to address the growing threat of AI-enabled attacks. Anthropic is investing significantly in proactively hardening foundational system firmware, including through disclosures like this one. As industry-wide discussions about improving firmware security response continue, we will keep working with TianoCore, firmware vendors, and Akrites to help fixes reach machines sooner.
 
-### [Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
-2026-11-30 · Claude Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)
-
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
-
-This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
-
-Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
-
-Finding hidden vulnerabilities beneath the surface
-
-Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
-
-When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
-
-Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
-
-“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
-
-What cyber defenders have found with Mythos models
-
-A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
-
-Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
-
-“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
-
-Increasing validation and remediation capacity
-
-Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
-
-As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
-
-Cyber Verification Program now available in AWS GovCloud (US)
-
-To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
-
-CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
-
-Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
-
-Learn more about Anthropic’s solutions for government or read the AWS announcement.
-
 ### [CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers](https://www.infosecurity-magazine.com/news/cisa-alert-danfoss-critical-flaw/)
 2026-11-26 · Infosecurity Magazine
 Evidence: press · 2 sources · full text
@@ -35842,6 +41922,40 @@ The second wave came on November 1-2 and used the same playbook, although this t
 In both campaigns, affected controllers included older Danfoss models that no longer received security updates (AK-SM800 and AK-SC355) and/or newer models running outdated firmware (AK-SM800A).
 
 Retailers in the UK were largely unaffected as Danfoss is a less popular brand in the country. A major industry effort was launched to ensure that legacy flaws from a manufacturer called RDM were patched to improve cyber resilience in the sector, according to Pen Test Partners.
+
+### [Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks](https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/)
+2026-11-25 · Infosecurity Magazine
+Evidence: press · 37 sources · full text
+
+> Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October
+
+Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
+
+The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
+
+Palo Alto rated the advisory informational and did not assign a CVSS score.
+
+Exploited Through PHP2Shell
+
+Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
+
+That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
+
+Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
+
+Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
+
+Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
+
+Who Needs to Patch Now
+
+Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
+
+Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
+
+The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
+
+That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service.
 
 ### [Microsoft Perception (formerly Project Perception): When Exploits Move at Machine Speed](https://www.levelblue.com/blogs/levelblue-blog/microsoft-project-perception-when-exploits-move-at-machine-speed)
 2026-11-25 · LevelBlue Blog · LevelBlue
@@ -36032,40 +42146,6 @@ References
 11. LevelBlue, "LevelBlue Services for Microsoft Security", accessed 5 November 2026.
 
 12. Microsoft Security Blog, "Security for the agentic era, powered by Microsoft Perception", 17 November 2026. 13. Microsoft, "Microsoft Ignite 2026 Book of News", 17 November 2026.
-
-### [Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks](https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/)
-2026-11-25 · Infosecurity Magazine
-Evidence: press · 37 sources · full text
-
-> Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October
-
-Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
-
-The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
-
-Palo Alto rated the advisory informational and did not assign a CVSS score.
-
-Exploited Through PHP2Shell
-
-Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
-
-That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
-
-Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
-
-Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
-
-Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
-
-Who Needs to Patch Now
-
-Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
-
-Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
-
-The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
-
-That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service.
 
 ### [Three Attacks, Zero Exploits in Microsoft 365](https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365)
 2026-11-25 · Huntress Blog · Huntress
@@ -42750,8 +48830,4 @@ Explore All Posts by Sonatype Research Team
 Tags
 
 vulnerabilities open source vulnerability Sonatype Research
-
-### [AI Speeds Patching, Raises Outage Risks: Expert](https://www.proofpoint.com/us/newsroom/news/ai-speeds-patching-raises-outage-risks-expert)
-2026-11-20 · Proofpoint Blog · Proofpoint
-Evidence: first-party · single source · no text
 

@@ -77,43 +77,6 @@ There’s still more work to do, but this is the direction we need to keep pushi
 Learn more about Enterprise Frontier Safeguards (opens in new tab), now in public beta.
 
 Salesforce Ventures is an investor in Anthropic.",first-party,1,full
-c4a073dea126,74fb08080c6e,2026-12-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Fortinet Threat Research,Endpoint Security; Network Security; Cloud IPS; Vulnerability Management,Article,From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign,https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign,FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda,"Conclusion
-
-Unpatched edge hardware remains an easy foothold. A single script can install an implant designed for the correct CPU in memory-backed storage and schedule it to relaunch at every boot. Once active, it gives operators broad control over the host, while tampered pclntab metadata makes reverse engineering harder. Defenders should update or retire affected devices, keep administrative web panels off the internet, check /etc/rc.local for unexpected entries, and block the listed domains and IP addresses.
-
-Fortinet Protections
-
-The malware described in this report is detected and blocked by FortiGuard Antivirus as:
-
-ELF/VShell.A!tr ELF64/VShell.A!tr BASH/Vshell.B!tr.dldr
-
-The FortiGuard AntiVirus service engine is integrated into FortiGate, FortiMail, FortiClient, and FortiEDR. Customers running these products with up-to-date signatures are protected against the malware components described in this report.
-
-The FortiGuard Web Filtering Service blocks the C2 server.
-
-FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities:
-
-CVE-2018-14558: 49352 Tenda.AC15.AC1900.Authenticated.Remote.Command.Injection.Vulnerability CVE-2020-10987: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2023-30135: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2025-9387: 58784 DCN.DCME-720.ip_block.Command.Injection
-
-Organizations seeking to strengthen foundational security awareness may also consider completing Fortinet Certified Fundamentals (FCF) training in Cybersecurity. This module is designed to help end users learn how to identify and protect themselves from phishing attacks.
-
-The FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks infrastructure associated with this campaign by correlating malicious IP intelligence collected from Fortinet’s global sensor network, CERT collaborations, MITRE, trusted industry partners, and other intelligence sources.
-
-If you believe this or any other cybersecurity threat has impacted your organization, contact our Global FortiGuard Incident Response Team for assistance.
-
-IOCs
-
-URLs
-
-wss://snowgirl[.]zki[.]lol/ws
-
-Hosts
-
-snowgirl[.]zki[.]lol ingest[.]zki[.]lol 5[.]161[.]217[.]124
-
-Files
-
-04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd",first-party,2,full
 74fb08080c6e,74fb08080c6e,2026-12-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Fortinet Blog,Endpoint Security; Network Security; Cloud IPS; Vulnerability Management,Article,From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign,https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign,FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda,"Conclusion
 
 Unpatched edge hardware remains an easy foothold. A single script can install an implant designed for the correct CPU in memory-backed storage and schedule it to relaunch at every boot. Once active, it gives operators broad control over the host, while tampered pclntab metadata makes reverse engineering harder. Defenders should update or retire affected devices, keep administrative web panels off the internet, check /etc/rc.local for unexpected entries, and block the listed domains and IP addresses.
@@ -151,7 +114,44 @@ snowgirl[.]zki[.]lol ingest[.]zki[.]lol 5[.]161[.]217[.]124
 Files
 
 04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd",first-party,2,full
-74071a05ba87,74071a05ba87,2026-12-17 00:00 UTC,Product & Roadmap,Secureworks,Anthropic Research,AI Security,Article,Introducing Claude Conjectures,https://www.anthropic.com/conjectures,"For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or...","Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.
+c4a073dea126,74fb08080c6e,2026-12-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Fortinet Threat Research,Endpoint Security; Network Security; Cloud IPS; Vulnerability Management,Article,From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign,https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign,FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda,"Conclusion
+
+Unpatched edge hardware remains an easy foothold. A single script can install an implant designed for the correct CPU in memory-backed storage and schedule it to relaunch at every boot. Once active, it gives operators broad control over the host, while tampered pclntab metadata makes reverse engineering harder. Defenders should update or retire affected devices, keep administrative web panels off the internet, check /etc/rc.local for unexpected entries, and block the listed domains and IP addresses.
+
+Fortinet Protections
+
+The malware described in this report is detected and blocked by FortiGuard Antivirus as:
+
+ELF/VShell.A!tr ELF64/VShell.A!tr BASH/Vshell.B!tr.dldr
+
+The FortiGuard AntiVirus service engine is integrated into FortiGate, FortiMail, FortiClient, and FortiEDR. Customers running these products with up-to-date signatures are protected against the malware components described in this report.
+
+The FortiGuard Web Filtering Service blocks the C2 server.
+
+FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities:
+
+CVE-2018-14558: 49352 Tenda.AC15.AC1900.Authenticated.Remote.Command.Injection.Vulnerability CVE-2020-10987: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2023-30135: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2025-9387: 58784 DCN.DCME-720.ip_block.Command.Injection
+
+Organizations seeking to strengthen foundational security awareness may also consider completing Fortinet Certified Fundamentals (FCF) training in Cybersecurity. This module is designed to help end users learn how to identify and protect themselves from phishing attacks.
+
+The FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks infrastructure associated with this campaign by correlating malicious IP intelligence collected from Fortinet’s global sensor network, CERT collaborations, MITRE, trusted industry partners, and other intelligence sources.
+
+If you believe this or any other cybersecurity threat has impacted your organization, contact our Global FortiGuard Incident Response Team for assistance.
+
+IOCs
+
+URLs
+
+wss://snowgirl[.]zki[.]lol/ws
+
+Hosts
+
+snowgirl[.]zki[.]lol ingest[.]zki[.]lol 5[.]161[.]217[.]124
+
+Files
+
+04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd",first-party,2,full
+74071a05ba87,74071a05ba87,2026-12-17 00:00 UTC,Product & Roadmap,Secureworks,Anthropic News,AI Security,Article,Introducing Claude Conjectures,https://www.anthropic.com/conjectures,"For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or...","Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.
 
 The catalog spans the tree of life. It includes conjectures about:
 
@@ -919,6 +919,111 @@ Detection Flow Widget: The Tenant and Tenant ID columns in the expanded view of 
 Features
 
 Sophos Endpoint Agent: Sophos Agent for macOS is now available for all XDR tenants. For more information, see So [truncated for CSV - full text is in the JSON export]",first-party,3,full
+1d796e49ab7d,1d796e49ab7d,2026-12-16 15:51 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Kaspersky Blog,AI Security; Vulnerability Management; Identity Security Posture Management; Network Security,Article,Preparing corporate infrastructure for holiday security incidents,https://www.kaspersky.com/blog/business-festive-season-cyber-resilience-2027/58905/,"The first: news breaks on, let’s say, December 23 or 30, about a critical (AI-related) PHP2Shell-level vulnerability that’s widespread and hard to fix","It’s been a packed year in cybersecurity, to put it mildly, and security teams are already counting down the days to the Christmas and New Year break. To keep cyber-incidents from crashing that well-earned rest, company infrastructure, IT, and security processes should be prepared ahead of time. We already shared tips on what a company can do before Christmas to get IT-infrastructure ready for a holiday incident, but a lot has changed since then so that advice needs updating.
+
+Given how 2026 has gone, two crisis scenarios are very plausible. The first: news breaks on, let’s say, December 23 or 30, about a critical (AI-related) PHP2Shell-level vulnerability that’s widespread and hard to fix. The second: in the middle of a holiday night, an organization is attacked by an autonomous AI agent built on a framework like ARTEX or CyberStrikeAI, which are already behind thousands of incidents.
+
+As the FBI explains in a recent warning, such AI attacks are dangerous not because they’re sophisticated (since they rely on well-known, widespread techniques). They’re dangerous because the AI agents involved have stamina. They tirelessly hammer corporate networks – probing login points, guessing passwords, and exploiting any credentials and vulnerabilities they find. AI agents run through these tricks one after another at breakneck speed. If something on the network is unpatched or misconfigured, an agent will probably find it within hours.
+
+Gone are the days when a security officer could read a suspicious activity alert over morning coffee and then spend half the day asking teammates who’s looking into it. By morning, company’s network may already be compromised and confidential data siphoned off. So this year, a holiday contingency plan should put speed and cyber-resilience front and center. Cybersecurity teams need response playbooks that kick in automatically, and someone who’s actually on duty around the clock. Plus, there’s a whole array of measures that can be taken before everyone heads home for the holidays.
+
+Update now and get ready for a holiday patch
+
+Before the break, install the latest updates for all key applications. Start with anything that’s accessible from the internet: VPN gateways, firewalls, email servers, remote access tools, and admin panels. This year, unpatched vulnerabilities became the most common way in. According to the 2026 Data Breach Investigations Report from Verizon, software vulnerabilities were exploited in 31% of incidents. This is the first time in the report’s 19-year history that vulnerability exploitation overtook stolen credentials.
+
+But updating once before the holidays is no longer enough: AI has sharply cut the time between a patch release and a working exploit built by analyzing that patch. Meanwhile, Windows updates still take about a week to reach 90% of devices. So a patch released over the holidays starts the countdown to exploitation, and NemesIIS recently showed that attackers may need just hours – not days.
+
+What to decide and to do:
+
+Appoint someone who can approve an emergency update or setting change over the holidays. Make sure on-call admins know that they don’t need a meeting for this.
+
+Prepare a plan B in case there’s no patch. For every critical internet-facing system, decide in advance what should be done if a critical vulnerability is found. For example, the vulnerable feature can be turned off, access to the admin interface can be restricted, or the devices can be taken off the network.
+
+Turn off any internet-facing services that won’t be needed over the holidays: test environments, legacy portals, admin panels.
+
+Put someone in charge of monitoring vendor security advisories and threat updates. That way, news of a vulnerability as serious as Log4Shell won’t sit unread until January.
+
+Limit access: people, sessions, and machines
+
+Revoking unneeded access and accounts has always been basic security hygiene. Now it’s trickier and more critical: an AI agent could operate through a person’s account that still has access to internal systems.
+
+Check who can connect remotely through VPNs, RDP, or other channels. Remove accounts for former employees and contractors whose projects have ended, along with any technical accounts no one needs.
+
+Turn on multifactor authentication (MFA) wherever it isn’t already enabled.
+
+Consider disabling select admin accounts and generating new passwords for on-call admins. Require admins to use phishing-resistant MFA such as passkeys or hardware security keys.
+
+End sessions that are no longer needed on devices, and in company messaging apps, web apps, and other services. Close unused VPN connections.
+
+Those measures cover people, but covering AI takes some extra steps:
+
+Check which AI tools and third-party apps are connected to employee accounts. One of the most effective ways to check this is to review OAuth permissions.
+
+If certain agents won’t be needed over the holidays, suspend or revoke their access, or significantly restrict the permissions of the accounts they use.
+
+Rotate API keys and service account passwords that haven’t been changed in a long time.
+
+Scan corporate infrastructure thoroughly for secrets stored in places they shouldn’t be. Find and remove forgotten passwords and keys from chats, SharePoint, wikis, Confluence, code repositories, and Jira tickets. Otherwise, an attacker’s AI agent will sniff them out in no time.
+
+Prevent social engineering: password resets and payments
+
+In many attacks today, attackers don’t break MFA at all. They just talk someone into resetting it. Groups like Scattered Spider call the help desk or message employees on Teams pretending to be IT staff. They secure an MFA reset and register their own devices. The holidays make their job easier. The help desk is short-staffed, employees really do get locked out while traveling, and managers who could verify a request are out of reach.
+
+A familiar voice doesn’t prove anything anymore. In a September Gartner survey, 41% of security leaders said their companies had encountered a deepfake on a voice call in the previous year. In one reported case, an employee transferred the equivalent of US$25 million after a video call. The CFO and other colleagues on the call turned out to be deepfakes.
+
+So put a few simple rules in place for the holidays:
+
+No resets without a callback. Only reset MFA or register a new device after verifying the caller’s identity through a separate channel. At a minimum, call back using the number from the company directory (not the one the caller gave), or get approval from the employee’s manager. Require admin-password resets in person. Put the rule in writing so support staff can point to it if someone pressures them.
+
+The same rule applies to payments. Don’t change payment details or make urgent transfers based on a single phone call, video meeting, or chat message – no matter how convincing the voice or face. Year-end payments are a favorite pretext for scammers.
+
+Monitor password resets as high-priority security events. Set up alerts for the on-call team on new MFA devices, new app permissions, or after-hours password resets.
+
+Assign roles and automate initial response
+
+Assign an incident response team in writing and make sure everyone knows their role. Key team members need to be reachable around the clock – both by phone and online. They need a laptop and access to the relevant systems. A phone number on a list isn’t enough. Set up backup channels in case email and company messaging apps go down during an incident.
+
+What’s new here is the speed. An AI agent won’t wait for the on-call engineer to wake up, find their laptop, and join the call. That’s why the FBI now strongly recommends automatically revoking compromised credentials and isolating affected systems. Do the following before the holidays:
+
+Decide which actions should happen automatically. Decide which suspicious events should trigger computer isolation, account lockouts, or session termination.
+
+Decide what the on-call analyst can do without getting approval. The same logic applies as with the urgent patches mentioned above.
+
+Be ready for false alarms. An automated response might isolate a system even when there’s no attack. Isolating a laptop by mistake on December 25 usually costs far less than discovering on December 27 that attackers have taken over the entire network. But it’s worth configuring and testing separate rules for critical systems. There’s generally less activity over the holidays, so a slight rise in false positives shouldn’t overwhelm the SOC or on-call support.
+
+Test all automated workflows. Make sure on-call phone numbers actually work.
+
+Make sure the company can recover
+
+Even if everything that can be done to reduce the risk of a successful attack were indeed done, incidents can still occur. Therefore, it’s necessary to conduct an unscheduled recovery drill:
+
+Check backups. Keep at least one backup offline or immutable so even an attacker with admin rights can’t delete or encrypt it.
+
+Test the recovery process. A test restore confirms that the backup is intact and usable.
+
+Check the employee directory and authentication system separately. If the Active Directory or single sign-on (SSO) system is lost, recovering everything else will be much harder. Plan and test how to restore the AD in advance.
+
+Keep emergency plans offline. Keep the incident response plan, recovery credentials, and contact list somewhere accessible outside the corporate network. Even a sealed envelope in a safe will do.
+
+Run a holiday phishing simulation
+
+If your company has access to a cybersecurity awareness training platform, a holiday-themed phishing simulation can remind employees to watch out for a favored scammer trick.
+
+Even more important, share a reminder that phishing attacks have moved past email. According to Verizon, fake texts, Teams messages, and fake voice and video calls succeed 40% more often than traditional email phishing.
+
+Send a separate pre-holiday email with these reminders:
+
+Remind employees that IT will never ask them to approve an MFA request they didn’t initiate, or ask for a verification code.
+
+Stress that employees should verify any request involving money, passwords, or access by calling back using a number from the company directory. A real manager won’t mind the call.
+
+Give employees a single email address and a single phone number to report suspicious activity. Make sure someone monitors both over the holidays.
+
+Bring in MDR
+
+If holiday prep shows that the corporate security team lacks the staff or capacity for around-the-clock coverage, a Managed Detection and Response (MDR) service can help. To keep up with fast-moving attacks, let the MDR team contain threats rather than just alert employees by email. It’s hard to get this up and running with just two weeks to go before the holidays, so why not make it a New Year’s resolution?
+
+We hope that the advised preparations given above will help security teams have peaceful holidays.",first-party,1,full
 3d4a7474bc28,3d4a7474bc28,2026-12-16 13:00 UTC,General Security News,Secureworks,Wiz Blog,Vulnerability Management,Article,What NSPM-19 Means for Securing Federal and Critical Infrastructure,https://www.wiz.io/blog/nspm-19-critical-infrastructure-cloud-security-wiz,""" Building on Executive Order 14409 from June 2026 and arriving alongside the FBI's newly launched Countershift campaign, the memorandum comes in response to the elevated and...","On December 11, 2026, the White House issued National Security Presidential Memorandum 19 (NSPM-19), ""Strengthening American Cybersecurity in the Era of Super Intelligence."" Building on Executive Order 14409 from June 2026 and arriving alongside the FBI's newly launched Countershift campaign, the memorandum comes in response to the elevated and accelerated agentic threat landscape. It directs the deployment of Super Intelligence (SI) models and enabled tools to secure federal systems, harden critical infrastructure, update incident response, and reduce regulatory barriers to encourage good-faith disclosure of vulnerabilities and defensive activities.
 
 For security and IT leaders across the federal government, NSPM-19 sets many near-term requirements. The good news is many of these can be operationalized quickly, and drive initial vulnerability detection, remediation prioritization, and automated reporting. To support compliance with the IT-related requirements identified within the memorandum, agencies can leverage a Cloud-Native Application Protection Platform (CNAPP) to discover and unify system context, so teams can surface exposed risk within high-impact systems rapidly through automated scanning. Wiz already partners with federal agencies to deploy this capability in minutes, with initial results typically arriving within hours and updating continuously through automated daily scans and runtime analysis. Here is what the memorandum requires and how agencies can meet the operational requirements.
