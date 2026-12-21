@@ -1,4 +1,71 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+4ee30cdc0a5c,0e1a3529a7e6,2026-12-21 17:45 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,Mobile Security; Identity Security Posture Management; Endpoint Security,Article,Coruna and DarkSword hijack Instagram and Telegram accounts | Kaspersky official blog,https://www.kaspersky.com/blog/coruna-darksword-iphone-social-media-hijacking/58927/,"To break into an iPhone, attackers exploit bugs in WebKit – Apple’s browser engine for displaying webpages","This spring, we wrote about two particularly nasty pieces of iOS malware – Coruna and DarkSword – sophisticated cyberespionage tools apparently built for intelligence agencies. Both eventually fell into the hands of ordinary cybercriminals, who put them to far more mundane uses – stealing cryptocurrency, for one.
+
+Now there’s a twist: experts from Kaspersky’s Global Research and Analysis Team (GReAT) have uncovered another campaign targeting everyday users – this time, using both exploit kits. And it’s not just crypto wallets the criminals are after: they’re also targeting Telegram and Instagram accounts. Here’s how the malware gets onto iPhones and what you can do to protect yours.
+
+How Coruna and DarkSword get onto iPhones
+
+Attackers don’t need to talk you into installing anything or granting permissions to infect your iPhone with Coruna or DarkSword. All they need is for a webpage containing malicious code to load on your device. You may not even have to tap a link.
+
+To break into an iPhone, attackers exploit bugs in WebKit – Apple’s browser engine for displaying webpages. But hacking the browser isn’t enough. iOS has built-in safeguards that stop the browser from reading your conversations in messaging apps or accessing your crypto wallets, for example. So the attackers exploit several more vulnerabilities to get around the system’s restrictions one by one. This allows spyware to run on the iPhone and access your data.
+
+Here’s the catch: WebKit isn’t just used in Safari. All sorts of apps use it to display webpages. So you don’t even have to open a browser for your iPhone to get infected.
+
+It looks like that’s exactly what our experts encountered in the new campaign. They spotted exploits being launched right from the Instagram app. We don’t yet know how users ended up on the malicious webpages – the attackers may have been spreading links on social media or in ads.
+
+What Coruna and DarkSword are after: crypto, accounts and more
+
+Perhaps the most interesting thing about the new campaign is that the attackers are now after Telegram and Instagram accounts, too. Our experts confirmed cases of account hijacking on both services. What can criminals do with a stolen account? Send spam, for example, or trick the victim’s friends and family into sending money. They can also use hijacked accounts to spread links to malicious websites, infecting more and more iPhones in the process.
+
+Stealing cryptocurrency still seems to be the attackers’ main goal, though. In particular, they’re after data from these crypto wallets:
+
+Coinbase Wallet;
+
+MetaMask;
+
+imToken;
+
+TokenPocket;
+
+TronLink;
+
+Trust Wallet.
+
+But remember: Coruna and DarkSword were originally designed for spying. They can scoop up all sorts of data: photos and screenshots, files, clipboard contents, audio recordings, information about the device and the apps installed on it, and much, much more. Attackers can even get their hands on the contents of Keychain – Apple’s password vault. With DarkSword, they can remotely choose exactly which data from the app to decrypt and send to their server.
+
+How to protect your iPhone from Coruna and DarkSword
+
+Coruna targets iPhones running vulnerable versions of iOS 13–17. DarkSword can compromise devices running iOS 18, too. And before you write off iOS 18 as ancient history, remember that Apple changed its version numbering last year, jumping straight from iOS 18 to iOS 26 (the latest version at the time of publication is iOS 27).
+
+Both pieces of spyware run in the smartphone’s memory (RAM) and disappear when you restart the phone. But be honest: how often do you restart your devices, especially just as a precaution? That gives attackers not just hours but days or even weeks to steal your money and data.
+
+If you’ve been putting off that iOS update, now’s the time to install it. What else can you do?
+
+Restart your devices regularly. Many iOS spyware programs, including Coruna and DarkSword, don’t embed themselves in the system: they run only in the device’s RAM. Restart your phone and they stop running. We recommend doing this at least once a day – to give attackers far less time to collect your data.
+
+Don’t put off iOS updates. Apple has already patched the vulnerabilities Coruna and DarkSword exploit. But researchers and attackers keep finding new security holes in iOS.
+
+Don’t click unfamiliar links or ads on social media. The average user can’t tell a malicious site from a safe one. That’s why it’s important to use a security solution that will stop you from visiting suspicious websites before it’s too late.
+
+Turn on “Lockdown Mode” if you’re at higher risk (for example, if you run a large company or hold substantial amounts of cryptocurrency). It does limit some iPhone features, but makes sophisticated cyberattacks harder to pull off.
+
+Check your account security. Think your iPhone may have been hacked? Check your active sessions on Telegram and Instagram, end any suspicious sessions and turn on two-factor authentication (after updating iOS, of course). If you hold cryptocurrency, set up new crypto wallets on an uninfected device and transfer your crypto assets to them as soon as possible. Keep your passwords, two-factor authentication codes and other sensitive data in a securely encrypted password manager.
+
+The myth that Apple devices are invulnerable lives on – even though cybercriminals keep proving otherwise. To learn more about how attackers target Apple users and how to protect your devices, check out our other posts:
+
+The iPhone — invincible no more: a look at DarkSword and Coruna
+
+Predator vs. iPhone: the art of invisible surveillance
+
+CrashStealer: notarized malware for macOS
+
+SparkCat trojan stealer infiltrates App Store and Google Play, steals data from photos
+
+Your cat pics are at risk: the threat posed by the new SparkKitty Trojan
+
+ClickFix on macOS: how Apple users are being scammed
+
+Banshee: A stealer targeting macOS users",first-party,3,full
 c4157e960744,c4157e960744,2026-12-18 17:37 UTC,General Security News,Kaspersky,Kaspersky Blog,Identity Security Posture Management; Data Security Posture Management; Mobile Security,Article,What to do if you forgot your password | Kaspersky official blog,https://www.kaspersky.com/blog/what-to-do-if-you-forgot-password/58918/,Try to recall not only the password you’ve forgotten but also its possible variations,"Picture this: you go to a website, enter your login credentials and… get an “Incorrect password” message. You try again. And again. You try to remember what password you might have used a few years ago and run through your favorite combinations – but nothing works.
 
 Sound familiar? In this article, we look at what you can do if you’ve forgotten your password – and how to make sure you never have to memorize passwords again.
@@ -3128,54 +3195,3 @@ How AI tools are used for doxing
 Post-breakup digital hygiene: what to check and shut down
 
 Meta vs. privacy: smart glasses take it a step too far",first-party,1,full
-4acd73631215,4acd73631215,2026-11-27 16:09 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Kaspersky Blog,Email and Collaboration Security; Identity Security Posture Management; Phishing Simulations,Article,Cyberattack playbook: a checklist for employees | Kaspersky official blog,https://www.kaspersky.com/blog/cyberattack-checklist-for-employees/58189/,"This post explains how an employee’s lack of knowledge can make matters worse for their company during a cyberattack, and outlines the steps to take in critical situations","A company can hire the best SOC operators and integrate a wide range of security tools into its infrastructure — and still be easy prey for an attacker. Why? The reason’s simple: employees outside IT and security are often poorly informed about cybersecure behavior.
-
-It’s not that organizations neglect employee training. Most office workers know the drill: be wary of incoming emails, and set complex passwords and change them regularly. The problem is that many employees find themselves at a loss once an incident has already happened. This post explains how an employee’s lack of knowledge can make matters worse for their company during a cyberattack, and outlines the steps to take in critical situations.
-
-How employees unwittingly help attackers
-
-Without realizing it, a non-technical employee can open the door for an attacker to a company’s most critical systems and valuable information. As the adage goes, the road to hell is paved with good intentions.
-
-“Gifting” attackers an MFA code
-
-Cybercriminals routinely exploit various cognitive biases that humans are prone to. One example is the authority bias, which in this case was layered with heavy emotional pressure. It all started when the attacker bought an Uber contractor’s password on the dark web — gaining access to the organization’s internal systems. The account was protected by two-factor authentication, and it could appear that the attack attempt could have ended there — but it didn’t.
-
-The attacker began requesting login confirmation again and again, flooding the victim with push notifications. After bombarding the victim like this for more than an hour, the attacker contacted them via a messaging app posing as a member of the Uber IT team and asking them to confirm the login. The tired contractor did just that.
-
-The fallout was serious. Once inside the network, the attacker gained elevated access privileges for a number of tools and cloud services, including Slack and Google Workspace. In the attacker’s own words (on X), they stole secrets, confidential information, and data from repositories.
-
-Not reporting the problem
-
-Nobody is immune to mistakes, but handling them properly is up to us. Employees who’ve violated cybersecurity policy are often afraid to report the incident to the security team, or they don’t realize they should. That’s what happened in a case we described in detail on our Securelist expert blog. A financial organization was hit by a phishing attack, and although its cybersecurity team responded in time, some employees still got malicious emails. Some of the victims even clicked a link and, apparently, failed to notify the SOC staff.
-
-After gaining control of one victim’s mailbox, the attackers spent several days learning the company’s internal processes before launching a BEC attack. Some time later, they switched to a different, privileged email account. They configured it to send emails as finance staff, and created forwarding rules that hid messages coming from the bank to keep the company in the dark for as long as possible.
-
-The attackers asked the bank to transfer more than US$300 000 from the corporate account, and the bank didn’t question the request. The scheme came to light only after the damage was done: the bank sent a transfer confirmation from an email address that the attackers’ forwarding rules didn’t cover.
-
-Trying to figure it out on their own
-
-We’ll be honest: even we often catch ourselves thinking, “Why bother IT when I can try settling this myself?” This is exactly the kind of problem-solving mindset that the ClickFix technique exploits. Attackers display an error message claiming that an online page or document failed to load, or that there are issues with the camera or microphone. The message offers a fix right away: click a button to copy a special code, open the Run window (Win + R), paste the copied text (Ctrl + V), and hit Enter. After that, malware downloads and installs itself on the victim’s computer. Instead of fixing things, the user infects their own machine.
-
-Cyberattack playbook
-
-When employees realize that something has gone wrong, they often freeze — and that is an entirely natural reaction. In such situations, it’s crucial to pull yourself together, keep a cool head, and follow clear instructions. We’ve prepared a general-purpose checklist that fits most situations and helps employees feel more in control when it matters most.
-
-Notify the security team immediately. If you notice something unusual or think that you may have caused an incident (for example, by clicking a link in a phishing email), notify qualified staff as soon as possible. Any deviation from the norm can signal a cyberattack: a pop-up message, a suspicious file, a login request, or a sudden drop in system performance.
-
-Don’t try to fix the problem yourself. Don’t delete files or run antivirus software. Decline any request for a password or MFA code even if it comes from someone claiming to be an IT employee.
-
-Disconnect your computer from the corporate network. If you have a desktop computer, unplug the network cable. If you’re using a laptop, turn off the Wi-Fi or disconnect the USB modem. This will help contain the infection.
-
-Don’t turn off your computer: doing so may erase key evidence of the attack.
-
-Don’t comment on the incident. Even if you know all the details, don’t spread rumors or share information that the PR and security teams haven’t approved. Rash statements can do more harm to the company than the cyberattack itself.
-
-Don’t stand on the sidelines. Don’t pretend nothing happened even if you only heard about warning signs from a coworker. Explain the correct course of action to them and help notify the specialists as soon as possible. Remember: you’re not an outside observer, and what you do matters as much as what the security team does.
-
-Share a link to this post with your coworkers so that the checklist is always at hand.
-
-Why build a cybersecurity culture
-
-A checklist is a useful tool in a crisis, but mastering cybersecure behavior takes more than just handouts and formal training. Attackers’ tactics and techniques keep evolving, so it’s important to teach employees to assess situations and their own actions independently.
-
-Specialized tools can help with this. One example is the Kaspersky Automated Security Awareness Platform. In addition to evergreen training materials (on phishing, incident response, and protecting personal and confidential data), the platform provides courses on the most relevant topics — such as Artificial Intelligence and Neural Networks, Supply Chain Attacks, and many more. Our experts are among the first in the world to spot new threats, and we immediately translate their knowledge and experience into actionable guidance and training courses for employees on any team. You can watch a video overview and try the platform for free on the Kaspersky ASAP website.",first-party,1,full

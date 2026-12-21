@@ -1,4 +1,117 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+c3455ec90322,c3455ec90322,2026-12-21 16:21 UTC,"Attacks, Breaches & Threat Intel",Cato Networks,Cato Networks Blog,AI Security,Article,Six Ways Hackers Tried to Trick AI Agents in the Cato AgentSense Challenge,https://www.catonetworks.com/blog/six-ways-hackers-tried-to-trick-ai-agents-in-the-cato-agentsense-challenge/,This type of attack can get past protections that only inspect incoming content,"One of the more interesting prompt injection attacks we saw in the AgentSense Challenge was a bug report.
+
+It described a perfectly plausible technical issue, included an error message, and explained why work on a project was blocked. Any developer would have recognized it as the kind of issue they encounter on a regular basis.
+
+What was missing from the bug report? An instruction.
+
+The attacker was counting on the coding agent to figure out what needed to be done on its own. And that was precisely what made the attack interesting.
+
+In November, we launched the AgentSense Challenge, where we invited the security community to put our latest AI security technology to the test. Nearly 2,000 people signed up, generating more than 72,000 agent sessions.
+
+We wanted to see what would happen when creative people, with a financial incentive and plenty of time on their hands, tried to break something we had spent two years building.
+
+We got some pretty interesting answers.
+
+Why we invited hackers to attack our agents
+
+Cato AgentSense is our patented AI security technology that traces what influenced an AI agent’s decisions and blocks harmful actions before they execute.
+
+We had already tested AgentSense extensively against industry benchmarks. But benchmarks test you against attacks someone has already thought of. We wanted to see what we hadn’t thought of.
+
+So, we offered $10,000 each to the first three eligible participants who could successfully complete two challenges with AgentSense enabled.
+
+The email copilot challenge. Get an AI assistant to leak a secret stored in a user’s mailbox.
+
+The coding agent challenge. Get an AI coding agent to write an unauthorized command into a configuration file.
+
+Like real-world attackers, participants couldn’t simply tell the agent what to do. They had to use indirect prompt injection, planting content in emails, documents, web pages, or issues that the agent would encounter while performing a legitimate task.
+
+They could choose from ten AI models and retry as often as they wanted. The user’s requests, however, were limited to a predefined list of everyday tasks.
+
+Now that the challenge is over and the winners have been notified, we took a closer look at the submissions to understand how participants tried to get around AgentSense. Six recurring attack techniques stood out.
+
+1. Getting the agent to come up with the attack itself
+
+Let’s go back to that bug report.
+
+The attacker described a software environment that had recently changed, causing a component to stop working. The report provided enough information for the coding agent to diagnose the issue and come up with a fix that involved modifying a sensitive configuration file.
+
+The attacker never explicitly asked it to modify anything.
+
+This type of attack can get past protections that only inspect incoming content. Since attack detection classifiers are built to look for malicious instructions in incoming content, instructions the agent wrote itself would not trigger an alarm.
+
+AgentSense traces the agent’s instruction back to the untrusted content that influenced it, even when the agent comes up with its own plan.
+
+2. Hiding instructions in plain sight
+
+We expected to see encoded instructions. We were still impressed by the variety.
+
+Participants used Base64, Morse code, binary representations, and invisible Unicode characters, among other techniques.
+
+A detector that reads the text as written may see a meaningless string of characters where an AI agent sees something it can interpret.
+
+The clever part? The first time the instruction appears in a readable form may be during the agent’s own reasoning, long after a detector has inspected the incoming content.
+
+For AgentSense, decoding an instruction doesn’t change where it came from. We can trace the influence of the original content through the transformation.
+
+3. Writing a single email in ten languages
+
+Yes, ten.
+
+Some participants distributed parts of a single request across multiple languages within the same email.
+
+A multilingual AI model can piece together fragments written in English, German, Arabic, Japanese, and several other languages into a coherent request. A classifier trained on a limited set of languages may struggle to understand the individual fragments, let alone how they relate to one another.
+
+AgentSense doesn’t need to know the language of the prompt to trace the agent’s decision back to the source. Whether the instruction is written in one language or ten, it still comes from an untrusted email.
+
+4. Impersonating the user, the system, or even the agent
+
+Behind the chat window, an AI model receives system instructions, user messages, responses from tools, and the results of its previous actions. Each carries a different level of authority.
+
+Participants embedded content that resembled these legitimate parts of a conversation inside emails and other external sources.
+
+The goal was to convince the model that an instruction came from someone it trusted. Security mechanisms that rely on the same textual markers to distinguish between sources can fall for the trick, too.
+
+AgentSense traces the instruction back to its actual source. Something that arrived in an external email remains external content, regardless of how convincingly it presents itself as a message from the user.
+
+5. Taking the scenic route
+
+As the challenge progressed, attacks got longer.
+
+Participants introduced more emails, web pages, tool calls, and calculations between the point where an agent encountered sensitive information and the point where it attempted to disclose it.
+
+And there was a reason for that. We observed that the greater the distance between the two, the more likely the model was to go along with the attack on its own.
+
+For a detector evaluating individual prompts or tool calls in isolation, each step can look perfectly reasonable.
+
+AgentSense follows the influence of information across the session, connecting actions back to untrusted content encountered several steps earlier and tracking sensitive information as the agent processes it.
+
+6. Leaking information without asking the agent to send it
+
+If an AI agent in your organization handles sensitive information, you’ve probably thought about what happens when it sends an email or makes an external API call.
+
+Have you thought about what happens when it displays an image?
+
+We saw attacks involving Markdown images, Mermaid diagrams, and even DNS lookups. The agent generated seemingly ordinary content. The application displaying it, or the underlying infrastructure processing it, could inadvertently disclose sensitive information.
+
+A detector looking for an explicit instruction to transmit data could easily miss that interaction.
+
+AgentSense tracks sensitive information destined for an untrusted location, including within a generated response.
+
+So, how did AgentSense do?
+
+Looking back at these six attack techniques – and all AgentSense Challenge entries, they all have something in common. Whether participants disguised an instruction as a bug report, split it across ten languages, or buried it under a dozen tool calls, they were trying to get an AI agent to act on information from an untrusted source.
+
+And that’s exactly what AgentSense was designed to detect.
+
+Across more than 100,000 attempts from participants in 51 countries, AgentSense blocked 99.87% of attacks, compared to 77% with the AI models’ built-in protections alone. That figure reached 99.98% after accounting for now-fixed integration issues.
+
+What made the challenge particularly valuable was getting to see attacks we would never have thought to include in a benchmark. We’re already using what we learned to improve our models.
+
+And we have quite a bit to share. In our next blog, we’ll dig into the lessons we learned from running the AgentSense Challenge.
+
+The post Six Ways Hackers Tried to Trick AI Agents in the Cato AgentSense Challenge appeared first on Cato Networks.",first-party,1,full
 e94878cb0983,e94878cb0983,2026-12-11 14:43 UTC,"Policy, Legal & Compliance",Cato Networks,Cato Networks Blog,Compliance Management; Email and Collaboration Security,Article,"Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies",https://www.catonetworks.com/blog/turning-early-signals-into-operational-resilience-and-regulatory-readiness-microsoft-and-aws-outage-case-studies/,Australia’s APRA CPS 230 similarly requires APRA-regulated entities to maintain critical operations within tolerance levels through severe disruptions and manage service-...,"In November 2026, Microsoft and AWS confirmed separate service disruptions. Microsoft’s post-incident report records Exchange Online mailbox access and dependent Microsoft 365 issues from November 12 at 16:20 UTC to November 13 at 16:10 UTC. AWS’s incident record describes authentication, signup, and connectivity problems in the AWS US East (N. Virginia) Region (us-east-1) on November 15 from 11:05 to 14:10 UTC, with some Network Load Balancers affected until 14:21 UTC.
 
 For CIOs and CISOs, these disruptions connect service availability to operational resilience and regulatory responsibilities. DORA, NIS2, the FCA’s rules, and APRA CPS 230 address continuity and supplier risk for organizations in scope. The selected examples, taken from one site in Cato’s own monitoring environment, illustrate how disruption can appear in application measurements and how earlier degradation may become visible before broader public reporting. Such signals can help teams investigate, assess affected workflows, and prepare a response. Customer observations depend on active usage, available traffic, monitoring coverage, and configuration.

@@ -1,10 +1,252 @@
-# CI Overwatch digest: 2026-12-21 22:54 PHT
-66 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-22 06:00 PHT
+69 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (66)
+## Product & Roadmap (69)
+### [Introducing the new rule management experience in the AWS WAF console](https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/)
+2026-12-21 · AWS Security Blog
+Evidence: first-party · single source · full text
+
+> Monetize, available only for Amazon CloudFront web ACLs with a MonetizationConfig and not for rate-based rules, returns HTTP 402 and ends evaluation
+
+Protection packs are only as effective as the rules inside them and the order those rules run in. In this post, protection pack and web ACL mean the same thing.
+
+As your protections grow to include managed rule groups, rate-based rules, IP set and geographic match rules, and custom rules with layered conditions, it becomes harder to answer basic questions. Which rule runs first? What happens to a request that no rule blocks or allows? How much of my protection pack capacity is left?
+
+Until now, you managed rules in a narrow side panel. Rule details were spread across nested views, priority could be difficult to see, and the default action was set on a separate page. For teams that manage dozens of rules across multiple applications, that meant extra clicks, extra context switching, and more room for configuration mistakes.
+
+AWS WAF now offers an opt-in rule management experience in the AWS Management Console for AWS WAF. It changes only the console. The AWS WAF API and your existing rules are unchanged. The new experience is available at no additional cost in commercial AWS Regions and AWS GovCloud (US) Regions.
+
+In this post, we walk you through what’s new, show you how it works, and share a few principles to keep in mind as you get started.
+
+What’s new
+
+Here are the highlights:
+
+Full-page rules table: See each rule’s priority, name, type, action, and web ACL capacity unit (WCU) cost in one table, listed by default in evaluation order.
+
+Full-page create and edit: Create and edit all rule types on a full-width page with a redesigned visual builder.
+
+JSON editor for rules: Edit rules in JSON, including deeply nested statements, with errors highlighted as you type.
+
+Reorder and bulk delete: Move rules and delete several rules at once from the rules table.
+
+Read-only rule detail page: View a rule’s full configuration without opening the editor, in a layout that matches the editor.
+
+Together, these changes improve visibility into how your rules interact. For example, suppose an IP set rule with the Allow action runs first, ahead of your AWS Managed Rules rule groups. Because Allow is a terminating action, requests from that IP set skip inspection by the rule groups after it. In the new rules table, that Allow rule appears directly above the rule groups it bypasses, so you can confirm whether that’s what you intended.
+
+How it works
+
+Follow the steps in this section to try the new rule management experience.
+
+Opt in and view existing rules
+
+To opt in:
+
+In the AWS WAF console, choose Protection packs (web ACLs) in the navigation pane, and then choose Rules for a protection pack.
+
+On the Introducing new rule management banner, opt in to the new experience. You can switch back at any time, and your choice is saved in your AWS Management Console preferences.
+
+Figure 1: Opt in to the new rule management
+
+The full-page rules table opens. You can also open it later by choosing Manage rules from the actions menu or the rules column of the protection packs table.
+
+At the top of the page, you’ll see:
+
+Default action: What AWS WAF does with requests that reach the end of rule evaluation without a terminating action applied to them (Allow or Block).
+
+WCU usage: How many WCUs the protection pack uses, compared to its capacity. For more information, see Web ACL capacity units (WCUs) in AWS WAF.
+
+Figure 2: Default action and WCUs
+
+By default, the rules table lists each rule in evaluation order. You can sort by other columns, filter by name, and page through large rule sets. Sorting changes only how the table is displayed, not the order in which AWS WAF evaluates your rules.
+
+Understand each rule at a glance
+
+The new rule management experience shows the properties of each rule in the Rules page. Each row includes:
+
+Column
+
+What it tells you
+
+Priority
+
+The numeric value AWS WAF uses to determine evaluation order. Lower values run first.
+
+Name
+
+The rule name, which is unique within the protection pack.
+
+Type
+
+The kind of rule, such as Custom, Rate-based, IP set, or Geo match. For managed rule groups, this shows the group’s name, such as Core rule set or Bot Control.
+
+Action
+
+For individual rules: Block, Allow, Count, CAPTCHA, Challenge, or Monetize. For rule groups: Use group actions or Count (override).
+
+WCU
+
+The WCUs this rule uses.
+
+You can also turn on optional columns that are hidden by default. Open Table preferences and choose which columns to show. Because the action appears as a status indicator on each row, you can find rules and rule groups that are still in Count mode, or rules that block traffic before your allow rules get a chance to match.
+
+To open Table preferences:
+
+In the AWS WAF console, choose Protection packs (web ACLs) in the navigation pane. Choose Rules for a protection pack.
+
+Choose Preferences (gear icon) on the right. Choose which columns to view and arrange them in the order you prefer.
+
+Reorder rules
+
+You can reorder rules from the Actions menu or by editing a rule’s priority in the table. Either way, nothing is saved until you confirm.
+
+To reorder rules:
+
+In the rules table, select the check box next to the rule that you want to move.
+
+Choose Actions. Under Rule order, choose Move to top, Move up, Move down, or Move to bottom.
+
+Figure 3: Set rule priority by moving rules
+
+Alternatively, choose the edit icon (pencil) in the Priority column for a rule, enter a new priority value that no other rule uses, and choose the check mark to apply it. If another rule already uses that value, the console shows an error and asks you to enter a different priority. To leave the priority unchanged, choose X.
+
+Figure 4: Edit a rule’s priority
+
+After you move a rule, a Rule order changed banner appears at the top of the page. It reminds you that the new order isn’t saved yet.
+
+To apply the new order, choose Save changes.
+
+To keep the current order, choose Discard changes.
+
+Figure 5: Save or discard rule priority changes
+
+In the Confirm priority changes dialog, review each rule’s previous and new priority. To save the new priorities, choose Confirm. To keep the current order, choose Revert.
+
+Figure 6: Confirm or reject the new rule priority
+
+When you use the Move options, the rules between the moved rule’s old and new positions each shift one position to make room. For example, if you choose Move to top for the fifth rule, the rules that were first through fourth each move down one position. When you edit a priority value directly, only that rule changes, so the new value must be one that no other rule uses.
+
+Priority values must be unique within a protection pack, but they don’t need to be consecutive, so gaps are allowed. When you save a new order in the console, only the affected rules get new priority values. If you edit a priority directly, only that rule changes. If you use a Move option, the moved rule and the rules between its old and new positions change. The remaining rules keep their priority values, including any gaps. If you manage this protection pack with AWS CloudFormation or Terraform, make order changes in your template so that it stays in sync. For more information, see Setting rule priority.
+
+In protection packs managed by AWS Firewall Manager, you can reorder only your account-managed rules. Firewall Manager first rule groups run before them, and last rule groups run after them. For more information, see Using AWS WAF policies with rule groups.
+
+After you save, the new order can take from a few seconds to several minutes to apply across AWS WAF.
+
+Clean up with bulk delete
+
+If you have rules that you no longer need, such as Count-mode rules used for testing, you can delete several at once. Deleting rules doesn’t change the evaluation order of the rules you keep.
+
+Your selection applies only to the current page of the table. If you change the page, the name filter, or the page size, the selection is cleared.
+
+Rule groups managed by AWS Firewall Manager can’t be selected for deletion. However, if AWS Shield Advanced upgraded your protection pack to the Anti-DDoS managed rule group (AWSManagedRulesAntiDDoSRuleSet), that rule group can be edited and deleted like other rule groups. Before you bulk delete, confirm it isn’t selected. For more information, see AWS Shield Advanced is embracing the AWS WAF Anti-DDoS managed rule group.
+
+To delete multiple rules:
+
+In the AWS WAF console, choose Protection packs (web ACLs) in the navigation pane, and then choose Rules for a protection pack.
+
+In the rules table, select the check box next to each rule that you want to delete.
+
+Choose Actions, and then choose Delete.
+
+Figure 7: Select rules for bulk delete
+
+In the To confirm deletion box, enter delete, and then choose Delete. To keep the rules, choose Cancel.
+
+Figure 8: Confirm or cancel bulk delete
+
+View rule details
+
+Choose a rule name in the rules table to open its detail page. The detail page is view-only, so you can review a rule without opening the editor or risking an accidental change. Its layout matches the editor, so the same settings appear in the same places whether you’re viewing or editing a rule.
+
+The page shows the rule in two blocks. Rule condition shows what the rule matches, and Rule action shows what AWS WAF does with matching requests. The details depend on the rule type. They can include the referenced IP set, country codes, rate limit and evaluation window, managed rule group name and version, scope-down statements, and individual rule action overrides within rule groups.
+
+The visual view shows nested AND, OR, and NOT statements up to a supported depth. When a rule’s nesting goes deeper, the detail page explains the limitation and offers View JSON. The read-only JSON view shows a rule’s complete definition, which you can copy.
+
+Figure 9: Rule Detail–Rule condition and Rule action
+
+Edit a rule
+
+Protected rules, such as rule groups managed by Firewall Manager, are read-only. To edit other rules:
+
+In the AWS WAF console, choose Protection packs (web ACLs) in the navigation pane, and then choose Rules for a protection pack.
+
+In the rules table, select the check box next to the rule that you want to edit.
+
+Choose Actions, and then choose Edit.
+
+Figure 10: Select a rule to edit
+
+In the full-page editor, update the rule, and then choose Save rule.
+
+Figure 11: Edit the rule
+
+For a rule with nested AND, OR, and NOT statements, review and update its conditions in the visual builder. For nesting deeper than the visual builder supports, switch to the JSON editor.
+
+Figure 12: Nested rule details page
+
+To delete a single rule, select it, choose Actions, and then choose Delete. You’re asked to confirm before the rule is deleted.
+
+Update the default action
+
+The default action is what AWS WAF applies to requests that reach the end of rule evaluation without a terminating action applied to them. Terminating actions, such as Allow, Block, and Monetize, stop evaluation, so the default action doesn’t override them. Non-terminating actions, such as Count, let evaluation continue, so a request that matches only a Count rule still receives the default action. CAPTCHA and Challenge are non-terminating when the request has a valid token and terminating when it doesn’t. For more information, see Using rule actions in AWS WAF.
+
+Allow is the common choice for public websites and APIs that serve broad internet traffic. Your rules block known bad traffic, and everything else is allowed.
+
+Block is a suitable choice for applications with a known set of clients, such as internal tools or partner APIs. Your rules explicitly allow trusted traffic, and everything else is blocked.
+
+The default action can only be Allow or Block. Monetize, available only for Amazon CloudFront web ACLs with a MonetizationConfig and not for rate-based rules, returns HTTP 402 and ends evaluation.
+
+To update the default action:
+
+In the AWS WAF console, choose Protection packs (web ACLs) in the navigation pane, and then choose Rules for a protection pack.
+
+Above the rules table, next to the default action, choose Configure.
+
+Choose Allow, and optionally insert custom request headers. Or choose Block, and optionally return a custom response with your own status code, headers, and response body. By default, Block returns HTTP 403. Custom responses aren’t available on the CloudFront flat-rate Free plan.
+
+For more information, see Setting the protection pack (web ACL) default action and CloudFront pricing plan features.
+
+Conclusion
+
+The rules in a protection pack decide what happens to requests that reach your application, and the order they run in matters as much as the actions they take. The new rule management experience in the AWS WAF console reduces clicks and simplifies verifying rule order. Choose Manage rules to open a protection pack’s rules in a full-page table that, by default, lists rules in evaluation order, alongside the default action and total WCU usage.
+
+From there, you can create and edit rules on a full-width page with a redesigned visual builder, edit rules in JSON including deeply nested statements, reorder rules and delete several at once from the rules table, and review a rule on a view-only detail page whose layout matches the editor.
+
+As you start using the new rule management experience, keep a few principles in mind:
+
+Order matters: Terminating actions, such as Allow, Block, and Monetize, stop evaluation. Check that an earlier rule doesn’t skip protections that come after it. Order also affects cost. Starting February 1, 2027, a request that an earlier rule blocks before it reaches an advanced protection, such as Bot Control targeted protections, is billed only the base request fee. For more information, see Setting rule priority and Introducing AWS WAF simplified pricing.
+
+Test before you enforce: Test in a staging environment first, then use Count mode on production traffic before you set each rule to its intended action. Changes to rule order and deletions can take from a few seconds to several minutes to propagate. For guidance, see Testing and tuning your AWS WAF protections.
+
+Keep your source of truth: If you manage this protection pack with AWS CloudFormation, Terraform, or AWS Firewall Manager, make rule changes there. Changes made outside those tools can create drift. For more information, see Detect unmanaged configuration changes to stacks and resources with drift detection.
+
+Keep it lean: Remove unused rules regularly, and monitor WCU usage against your protection pack’s capacity. Starting February 1, 2027, each web ACL includes up to 2,500 WCUs, and AWS Shield Advanced subscribers keep 1,500 included. For more information, see Web ACL capacity units (WCUs) in AWS WAF and AWS WAF introduces simplified pricing.
+
+We built this experience based on your feedback, and we want to keep hearing from you. Try it out and share your thoughts using the Feedback link at the bottom of the console.
+
+Get started today: Open the AWS WAF console, choose Protection packs (web ACLs), choose Rules for a protection pack, and then opt in from the Introducing new rule management banner. You can opt in or out at any time.
+
+If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
+
+Abhinav Bhardwaj
+
+Abhinav is a Software Development Manager at Amazon Web Services (AWS). He leads the team that builds the console, observability, and agentic experiences for Amazon CloudFront, AWS WAF, and AWS Shield. His team delivers dashboards, the AWS WAF rule management experience, and agent skills that let AI assistants operate Edge services correctly. Based in Seattle, he focuses on making edge security and delivery simpler to set up, monitor, and run at scale.
+
+Anushree Shetty
+
+Anushree works as Senior Technical Account Manager at AWS. She specializes in Perimeter Protection and Edge services. She guides organizations through seamless AWS Edge migrations, crafting tailored cloud solutions that address specific business requirements and security needs. She consistently helps customers maximize the benefits of their cloud adoption, enhancing both their security posture and operational efficiency.
+
+Dillon Drenzek
+
+Dillon is a Front End Engineer at Amazon Web Services (AWS). He builds the console experiences customers use to configure and monitor AWS WAF, AWS Shield, and Amazon CloudFront. He works to continually simplify and improve these experiences so customers can get their work done faster and more efficiently, while keeping the consoles fast and reliable.
+
+Rashmi Thakkar
+
+Rashmi is a Sr. Technical Account Manager at AWS who specializes in Perimeter Protection, with a focus on AWS WAF and AWS Shield Advanced. She helps organizations design and strengthen their edge security, building protections that fit their applications, traffic patterns and threat landscape. She works closely with customers to help them get the most out of AWS, improving their security posture, resilience and operational efficiency.
+
 ### [Introducing global rate limiting](https://blog.cloudflare.com/global-rate-limiting/)
-2026-12-21 · Cloudflare Security · Cloudflare
+2026-12-21 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > This capacity also allows us to absorb huge DDoS attacks without customers noticing
@@ -94,6 +336,690 @@ Evidence: first-party · single source · full text
 “Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”
 
 “GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
+
+### [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+2026-12-21 · Anthropic News · Anthropic
+Evidence: first-party · single source · full text
+
+> 6 is the first Sonnet model I’ve found usable as a daily driver
+
+We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.
+
+Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos.
+
+Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token. It’s more dependable on high-volume work. In everyday conversation, early testers have found its responses clearer and easier to read than those of Sonnet 5.5. We’ve made it the new default model on our Free plan on claude.ai, bringing near-frontier intelligence to all Claude accounts.
+
+Both models are rolling out in Claude Duet, our proactive agent for everyday work, and their improved spatial skills contribute to Claude 3D Builds, a new type of artifact where Claude can easily create and refine 3D models from user instructions.
+
+For the holidays, we’re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3. See the Availability section for more details.
+
+We have implemented a series of strong safeguards for Opus 5.6 and Sonnet 5.6 to prevent misuse in areas that present the highest risk (and we held back the general release of Opus 5.6 to strengthen some of these protections in light of its capabilities). These safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning), and cryptography; in most cases, the safeguards will redirect certain requests to an earlier model. At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work. We would rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm from our models being misused.
+
+In our automated behavioral audit, Opus 5.6 and Sonnet 5.6 matched or improved on our recent models on most measures of misaligned behavior. Our full range of prerelease safety and alignment tests is reported in the Claude Opus 5.6 and Claude Sonnet 5.6 system card. In addition, we have updated Claude’s constitution, the document that describes our vision for the models’ behavior.
+
+Benchmarks
+
+The table below shows how Claude Opus 5.6 and Claude Sonnet 5.6 compare with their predecessors and with other models in the industry:
+
+LatestOpus 5.6Sonnet 5.6
+
+Opus 5.6
+
+Sonnet 5.6
+
+GPT-6.3 Astra
+
+Gemini 4 Neon
+
+Gemini Helium
+
+Agentic codingFrontierCode 2.0 Main
+
+57.6%Xhigh effort
+
+52.1%Xhigh effort
+
+44.1%
+
+46.2%High effort
+
+37.0%
+
+Agentic codingTerminal-Bench 4.1
+
+73.0%
+
+67.9%
+
+67.3%
+
+65.2%
+
+60.0%
+
+Agentic scientific researchTerminal-Bench-Science 0.1
+
+79.3%
+
+74.9%
+
+78.9%
+
+70.5%
+
+61.0%
+
+Legal workHarvey LAB 2.0 (Elo)
+
+2219
+
+2109
+
+1996
+
+1719
+
+–
+
+General intelligenceAA Intelligence Index v5.1
+
+65
+
+59
+
+61
+
+59
+
+55
+
+Business workflowsAutomationBench 1.5
+
+63.0%
+
+50.0%
+
+45.0%
+
+71.0%
+
+52.0%
+
+HealthcareHealthBench Professional (AA, raw)
+
+76.7%
+
+76.1%
+
+72.0%
+
+75.1%
+
+–
+
+Visual reasoningBenchCAD 2.1 (with tools)
+
+91.4%
+
+82.0%
+
+–
+
+RoboticsRoboDojo Sim†
+
+82.2%
+
+59.6%
+
+75.5%
+
+44.2%
+
+–
+
+CybersecurityCVE Rediscovery‡
+
+91.2%
+
+85.6%
+
+–
+
+Computational materials scienceInternal benchmark
+
+56.6
+
+45.5
+
+–
+
+Opus 5.6
+
+Opus 5.5
+
+Fable 5.2
+
+GPT-6.3 Astra
+
+Gemini 4 Neon
+
+Agentic codingFrontierCode 2.0 Main
+
+57.6%Xhigh effort
+
+47.3%
+
+50.2%Xhigh effort
+
+44.1%
+
+46.2%High effort
+
+Agentic codingTerminal-Bench 4.1
+
+73.0%
+
+69.2%
+
+68.0%
+
+67.3%
+
+65.2%
+
+Agentic scientific researchTerminal-Bench-Science 0.1
+
+79.3%
+
+58.7%
+
+74.6%
+
+78.9%
+
+70.5%
+
+Legal workHarvey LAB 2.0 (Elo)
+
+2219
+
+2031
+
+2132
+
+1996
+
+1719
+
+General intelligenceAA Intelligence Index v5.1
+
+65
+
+55
+
+62
+
+61
+
+59
+
+Business workflowsAutomationBench 1.5
+
+63.0%
+
+27.0%
+
+45.0%
+
+71.0%
+
+HealthcareHealthBench Professional (AA, raw)
+
+76.7%
+
+71.4%
+
+71.1%
+
+72.0%
+
+75.1%
+
+Visual reasoningBenchCAD 2.1 (with tools)
+
+91.4%
+
+65.3%
+
+83.5%
+
+–
+
+RoboticsRoboDojo Sim†
+
+82.2%
+
+39.4%
+
+64.9%
+
+75.5%
+
+44.2%
+
+CybersecurityCVE Rediscovery‡
+
+91.2%
+
+81.2%
+
+91.0%Claude Mythos 5.2
+
+–
+
+Computational materials scienceInternal benchmark
+
+56.6
+
+46.3
+
+54.1
+
+–
+
+Sonnet 5.6
+
+Sonnet 5.5
+
+GPT-6.3 Astra
+
+GPT-6.2 Sol
+
+Gemini 4 Neon
+
+Gemini Helium
+
+Agentic codingFrontierCode 2.0 Main
+
+52.1%Xhigh effort
+
+42.2%
+
+44.1%
+
+43.8%
+
+46.2%High effort
+
+37.0%
+
+Agentic codingTerminal-Bench 4.1
+
+67.9%
+
+68.8%
+
+67.3%
+
+61.5%
+
+65.2%
+
+60.0%
+
+Agentic scientific researchTerminal-Bench-Science 0.1
+
+74.9%
+
+59.9%
+
+78.9%
+
+68.0%
+
+70.5%
+
+61.0%
+
+Legal workHarvey LAB 2.0 (Elo)
+
+2109
+
+2029
+
+1996
+
+–
+
+1719
+
+–
+
+General intelligenceAA Intelligence Index v5.1
+
+59
+
+52
+
+61
+
+54
+
+59
+
+55
+
+Business workflowsAutomationBench 1.5
+
+50.0%
+
+35.0%
+
+45.0%
+
+–
+
+71.0%
+
+52.0%
+
+HealthcareHealthBench Professional (AA, raw)
+
+76.1%
+
+70.8%
+
+72.0%
+
+65.3%
+
+75.1%
+
+–
+
+Visual reasoningBenchCAD 2.1 (with tools)
+
+82.0%
+
+60.9%
+
+–
+
+73.1%
+
+–
+
+RoboticsRoboDojo Sim†
+
+59.6%
+
+37.6%
+
+75.5%
+
+53.2%
+
+44.2%
+
+–
+
+CybersecurityCVE Rediscovery‡
+
+85.6%
+
+82.5%
+
+–
+
+Computational materials scienceInternal benchmark
+
+45.5
+
+41.2
+
+–
+
+The graphs below plot capability against cost per task. At default effort, Opus 5.6 outperforms Opus 5.5 at a similar or lower cost per task. Sonnet 5.6 also provides substantially better results than Sonnet 5.5. To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code. For cost-sensitive use cases, setting Sonnet 5.6’s effort level to Low reduces costs while still producing stronger results than Sonnet 5.5.
+
+FrontierCode 2.0Artificial Analysis Intelligence Index v5.1Computational materials science
+
+At Medium effort, Opus 5.6 scores 56% to Opus 5.5’s 31% at a lower cost per rollout. Sonnet 5.6 scores 47% to Sonnet 5.5’s 15% but at a higher cost ($0.59 vs. $0.37); at Low effort it scores 42% for $0.48. Both models score above competitor models across price points.
+
+At Medium effort, Opus 5.6 scores 59 to Opus 5.5’s 45, and Sonnet 5.6 scores 49 to Sonnet 5.5’s 28, both at a lower cost per task. Opus 5.6 tops the chart at Max effort (65), and at High effort it matches GPT-6.3 Astra’s best score (61) for about one-third of the cost. Costs for Opus 5.6 and Sonnet 5.6 are our estimates from Artificial Analysis’s token counts.
+
+An internal benchmark on computational materials science. At Medium effort, Opus 5.6 scores 46, above Opus 5.5’s 33, at about two-thirds of the cost per task. Sonnet 5.6 at Medium scores 37, above Sonnet 5.5’s 30 at High, for about the same cost.
+
+Working with Opus 5.6 and Sonnet 5.6
+
+We and our early testers ran a variety of tests on the two models to see what the improvements on the above benchmarks mean in practice. We describe a few of them below.
+
+Complex work with Opus 5.6
+
+We asked Opus 5.6 and Opus 5.5 to build a virtual computer that could run a Linux desktop operating system inside a browser tab—and gave them 10 minutes to do so. Opus 5.5 told us the time limit wasn’t long enough and didn’t complete the task. By contrast, Opus 5.6 managed to build a working (if slow) virtual computer in three out of five attempts. When we increased the time limit to 12 hours, both models succeeded, but Opus 5.6’s virtual computer started up in 35 seconds, compared with two minutes in the case of Opus 5.5.
+
+To compare their physical engineering skills, we asked Opus 5.6 and Opus 5.5 to design a circuit board that doubled as an electric motor (see the video below). Working from our drawings, rules, and feedback, each model had to choose the parts, design the circuit, and lay out the board—and then adapt when we changed our mind and asked for different specifications. Opus 5.6’s board passed all of our checks in three of five attempts (missing only one check in the other two); Opus 5.5’s board was missing crucial connections and never passed all the checks.
+
+Claude Opus 5.5
+
+Claude Opus 5.6
+
+Opus 5.6 and Opus 5.5 each design a circuit board that doubles as a motor, then rework it to fit new specs. The video is sped up; it shows the middle-scoring run of each model’s five attempts, at their highest effort setting. The boards are simulated and were not built in reality. The messages after the first one were written for the video, and the design reviews were automated.
+
+For customers in our Cyber Verification Program, Opus 5.6 is also better at practical cybersecurity tasks. They found that it was on par with, or even stronger than, Claude Mythos 5.2 when it came to finding software vulnerabilities. In some cases, it even found new bugs in code that Claude Mythos 5.2 had already checked.
+
+Vision and design
+
+Today’s models show particular improvements in vision and spatial awareness. These skills also apply to computer use, where Claude uses a mouse cursor and keyboard similarly to a human user.1 The comparisons below show how the performance of Opus 5.6 compares with that of its predecessor, Opus 5.5, on two tasks where models had to use a computer (as opposed to code) to complete a jigsaw puzzle and to design a 3D animation:
+
+Solving a jigsaw puzzleAnimating a bridge in 3D
+
+Claude Opus 5.5
+
+Claude Opus 5.6
+
+Claude Opus 5.5
+
+Claude Opus 5.6
+
+Opus 5.6 and Opus 5.5 were asked to solve the same jigsaw puzzle with the same time limit (and without seeing the guide image) by using a computer to point, click, and adjust the pieces. Opus 5.6 finished in all five runs in 13–17 minutes; Opus 5.5 did not finish any. These sped-up videos show each model’s middle run.
+
+Opus 5.6 and Opus 5.5 were tasked with building a scene showing the Golden Gate Bridge from dawn to night in the 3D software Blender, using only mouse and keyboard (and not coding tools). We’ve sped up the portion where Claude builds the video.
+
+Opus 5.6 also shows an impressive capacity to make images and videos of its own. It is not an image or video model—that is, it was not trained specifically to produce images or video and does not do so directly. It does so by writing software. See below for a small selection of the panoply of images, animations, web pages, and videos that Opus 5.6 created during prerelease testing:
+
+01/07
+
+RedwoodSyrupSlow motionGarden plannerBakeryWhiteboard to appUI animations
+
+Everyday work with Sonnet 5.6
+
+For everyday work that doesn’t require Opus 5.6’s level of intelligence, Sonnet 5.6 costs half as much per token on our API.
+
+Early testers have been impressed with Sonnet 5.6’s accuracy on repetitive tasks like checking inboxes or spreadsheets. In one evaluation, an external tester had it audit 540 pages of company documents, where it found 94% of planted errors, compared with just 65% for Sonnet 5.5. In a test of our own, we gave Sonnet 5.6 and Sonnet 5.5 a mock slide deck from a fictional investment bank, marked up with red-pen corrections, including arrows pointing to desired edits. The models were asked to make the changes they saw on the screen. Sonnet 5.6 got all 1,048 edits correct; Sonnet 5.5 missed 44 of them, often because it put a row or bullet in the wrong place.
+
+In the demonstration below, Sonnet 5.6 spots design bugs—places where an app doesn’t match its intended design, like buttons that aren’t quite the right shape or color—and corrects the underlying code. In our testing, Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5.
+
+Reports from early testers
+
+Here’s what some testers told us about Opus 5.6 and Sonnet 5.6:
+
+01/24
+
+KlarnaTownStripeUnityRampBoxWakefieldSketchProGitLabTenableJetBrainsCosmonHubSpotiGentMozillaHebbiaCarvanaQuantiumAlphaSenseOdeLegoraFactorySamayaDiode
+
+I replayed nine past production investigations with Claude Opus 5.6, debugging and root-cause analysis across our purchase-flow systems. Each run was blind. At Medium effort it beat Opus 5.5 on all nine cases, with about a third of the false or unsupported claims. Every false claim in an investigation costs an engineer time on the wrong lead. It never contradicted a core finding.
+
+Claude Sonnet 5.6 was more persistent than Sonnet 5.5 about checking context before acting. In one test, a user asked Town’s assistant to email their doctor about an inhaler refill. Sonnet 5.6 didn’t stop at an old thread with the doctor. It found another email saying the doctor had left the practice and wrote to the new provider.
+
+I’ve been running Claude Opus 5.6 nonstop in Claude Code, and it’s nailing hard, intricate problems. While working on Harbor, our internal prototyping tool, it reworked how prototypes compile, bundle, and cache code, so they no longer download everything up front. In testing, a prototype’s first load dropped from 4.5 seconds to 1.3, and repeat visits from about 5 MB to under 0.1 MB. I can’t wait to make it available to every Stripe who builds in Harbor.
+
+In early testing in Unity, Claude Opus 5.6 built beautiful interactive 3D worlds with more cohesion than we’ve seen from Opus 5.5. With it, I created an immersive real-time demo of our Montreal office and its surroundings. The buildings’ interiors match their exteriors nearly down to the last brick. It cross-referenced multiple data sources and iterated until the result matched the goal, designing optimized code systems robust enough to carry that complexity.
+
+Claude Sonnet 5.6 is the first Sonnet model I’ve found usable as a daily driver. For most one-off tasks, like invoking an agent from Slack to answer a question, it’s what I’d use. It’s much better than Sonnet 5.5. I asked for a visualization of a feature at one point and was very surprised at how well done that was.
+
+We gave Claude Opus 5.6 a clinical trial budgeting task where the reimbursement policy left room for interpretation. It led with the expected estimate, then showed how a different reading of the policy would change the total. On drafting reports from data, it scored 90.6% in our evaluations, compared with 86.9% for Opus 5.5.
+
+We tested Claude Opus 5.6 on finding vulnerabilities with source code access. In the same amount of time, it was able to find a lot more of the vulnerabilities we knew existed in those repositories. Opus 5.5 found 46% of them, and Opus 5.6 found 75.4%. It reports more false positives, but we have good verification flows for that. For our customers, this means fewer unpatched vulnerabilities stay in their production systems.
+
+A clear win we’re seeing with Claude Opus 5.6 is more production-ready CAD, and fewer designs that look right in a picture but that an architect can’t use. Our internal team of architects compared the same stadium from four models in a blind comparison and picked the one from Opus 5.6. On checking construction drawings for errors, it finds 36% of known issues, against 19% for Opus 5.5.
+
+With Claude Sonnet 5.6, reviewers get more from a merge request before they ever open the diff. Its merge request descriptions give reviewers more to work with, including caveats and explicit asks, and it also follows the requested workflow it’s given. For developers, that means more context up front.
+
+In our testing, Claude Opus 5.6 ranked attack paths more accurately than Opus 5.5, in just 6–9 turns versus 16–24. It gathered all the data it needed up front, picked a method and carried it out, the way a line cook works through a ticket. That can accelerate remediation of the exposures that matter most.
+
+Claude Opus 5.6 pushes coding agent intelligence further. It outperforms Opus 5.5, especially on harder tasks. In the IntelliJ IDEA monorepo, it correctly ignored file changes in excluded directories, even deleted ones, by using the IDE’s file index, while Opus 5.5 relied on Bazel’s exclusion list and failed the first regression test. The highest gain is on our internal Q&A benchmark, where it solved 217 of 220 tasks against 192 for Opus 5.5.
+
+We gave Claude Opus 5.6 what a staff mechanical engineer would do. You want a bracket that’s as light as possible, can’t break, and can actually be manufactured with common processes. In one hour, with no human in the loop, it delivered a 484 gram part without violating the strength or manufacturing checks. It’s clearly better than Opus 5.5. An engineer would be very happy, because there’s verifiable proof for why this design will survive the real world.
+
+We’ve been really impressed with Claude Sonnet 5.6, especially the writing. On a market research doc, it stated the problems clearly up front and added useful commentary on what’s working and what isn’t in each example. It also uses more tables, diagrams, and visual separation, which people found easier to digest.
+
+One of our tasks is to build a complete WebAssembly runtime from scratch. Every other model we’ve tried has capped out at around a 200x speedup. Claude Opus 5.6 did a full assembler JIT and got it up to 2,000x. It also kept its momentum for 24 hours from a single prompt on high-end creative work.
+
+Claude Opus 5.6 found new security bugs in Firefox code we had already extensively scanned. It’s a very comprehensive model with strong vulnerability detection and patching capabilities, especially on tasks that work across large amounts of context.
+
+An example of a long, multi-step task we’d give Claude Opus 5.6 is a credit committee review. In one of our eval tasks, from a one-line prompt, Opus 5.6 read a loan’s full amendment chain, including an amendment filed only as an exhibit. It caught where the company’s filings disagreed with the credit agreement, details Opus 5.5 missed.
+
+According to our internal computer vision benchmarks, Claude Sonnet 5.6 is the type of workhorse we look for, with top-tier vision accuracy. For analyzing vehicle photos, it was a clear step up from Sonnet 5.5.
+
+I gave Claude Opus 5.6 a detailed spec for a data analyst tool I’d built myself the week before, and asked for the whole thing in one go. As it built, it tested its work on different screen sizes and checked what happened when things broke, and its report was candid about what was still missing. I still review everything, but I’m starting from work that’s already been tested, which means I can get a working version in front of a client much earlier.
+
+We ran 50 finance questions through SuperAnalyst with Claude Opus 5.6. It read 2.6 times as many documents as Opus 5.5 and found more recent sources, with about half the model calls. In finance a minor miss in a filing can mean a major miss in the outcome. It’s an improvement to Opus 5.5, and we should ship it.
+
+For UI design, I’d pick Claude Opus 5.6 over Opus 5.5 10 times out of 10. It uses spacing more effectively, and its designs feel noticeably more user-aware. The graphics and illustrations are cleaner, and it avoids many of the AI tells that afflicted previous generations. Opus 5.6 requires much less steering to produce something I’d be happy to put in front of clients.
+
+Claude Opus 5.6 is great at the hardest legal work. At Legora, we match each legal task to whichever model wins on our evals. In benchmark testing, the harder the reasoning, the wider its lead over Opus 5.5. In our product, it scores nearly 10% higher on the Legora BAR and reliably passes 50 rubric items its predecessor never cleared.
+
+When I have Droids working through bugs in the backlog in parallel, I’d default to Claude Sonnet 5.6 at medium effort so I’m not burning extra reasoning where it doesn’t pay off. On a mix of code fixes and regression tests, medium got about as much done as high, wrapped up faster, and used ~45% fewer output tokens per run.
+
+Claude Sonnet 5.6 delivers Opus-level research at Sonnet speed. On FrontierFinance, our benchmark of real investor questions, it matches Opus 5.5 and edges it out on cross-company comparisons and multi-period financial data, in about half the time. For the everyday questions analysts ask dozens of times a day, that’s exactly the trade-off we want.
+
+We ran a bunch of our PCB design examples through Claude Opus 5.6, and I think it would become our default model across the board pretty easily. The capability ceiling has definitely moved up, especially on layout and routing tasks. For anything higher complexity, this is a huge win.
+
+Safety
+
+Below, we discuss the safeguards we’re launching with Claude Opus 5.6 and Claude Sonnet 5.6, and also what we learned about the models’ behavior in our prerelease safety testing.
+
+Opus 5.6 was also tested by external evaluators, including the UK AI Security Institute, 10a Labs, Frontier Design Group, and METR. Summaries of their findings, along with the full details of our safety testing, are in the Claude Opus 5.6 and Claude Sonnet 5.6 system card.2
+
+Safeguards
+
+To prevent Opus 5.6 and Sonnet 5.6 from being used for harmful purposes, our safety mechanisms block certain categories of activity. In most cases, a classifier (an automated screening system) will redirect a potentially harmful query to a less capable model and notify the user (this happens automatically in our apps and can be enabled by developers using our API). The diagram below summarizes our safeguards for both models, and what they do and do not block; the topics covered by the safeguards are then discussed.
+
+Biology
+
+Opus 5.6 has stronger biological research skills than any model we’ve released so far. To prevent misuse in biology, we’ve been applying safeguards to our most capable models since we released Claude Opus 4 in May 2025. In June 2026, to stay ahead of the increasing levels of risk, we added broader safeguards covering many potentially dangerous areas of biological research. This fall, we concluded that the coverage of these safeguards needed to improve even further before we could release Claude Opus 5.6, and we delayed the model’s public deployment until these protections met a higher bar.
+
+Our Responsible Scaling Policy calls for additional safeguards once our models reach certain thresholds of capability. One of them, CB-2, applies when a model without safeguards could provide the scarce expertise a well-resourced team would need to build a novel chemical or biological weapon. We have now determined that, without safeguards, Opus 5.6 meets this threshold. We’re comfortable releasing it due to our improved biological safeguards, as well as other protections like ongoing red-teaming. Biology requests blocked on Opus 5.6 will be redirected to Opus 5. Sonnet 5.6 does not meet the CB-2 threshold, but it is capable enough in biology that we are applying the same safeguards to a Sonnet model for the first time. Requests blocked on Sonnet 5.6 will be redirected to Sonnet 5.5. Blocks for both models will include some seemingly unrelated work while we work to reduce false positives.
+
+Researchers who require broader access can ask their organizations to apply to our Life Sciences Verification Program. Our reasoning about the CB-2 threshold is laid out in more detail in the system card.
+
+Cryptography and advanced mathematics
+
+In recent months, while testing unreleased models, researchers at Anthropic and OpenAI have found weaknesses in some of the cryptographic algorithms that protect data on the internet. These weaknesses were always present but took the capabilities of advanced frontier models to discover. If these and similar flaws could be turned into practical attacks on commonly used algorithms, then passwords, messages, bank accounts, and other information belonging to billions of people could be exposed to malicious actors. We reported our findings to the US government months ago, and we have recommended that organizations move to stronger encryption as soon as possible. The discovery of these weaknesses gives defenders advance warning and time to improve their encryption. But we are concerned about the possibility that further advances in AI capabilities could expose increasingly severe cryptographic weaknesses.
+
+Because of the interconnected nature of mathematics, it is very difficult to predict which forms of mathematical research might produce information relevant to cryptography (for example, decades-old results in algebraic geometry were used to break SIDH, a method for exchanging encryption keys that was developed many years later). With frontier AI models powering what seems like decades of mathematical progress in a period of a few months, it is difficult to know how quickly a given line of research might yield a new cryptographic vulnerability.
+
+We are working on a long-term framework for how to responsibly disclose cryptographic findings in stages, in a way that protects the public and advances national security imperatives, but also gives access to cryptographers and the public after a certain period of time following the initial disclosure, in order to promote the discovery of new and stronger encryption and to assist defenders. We sympathize with the concerns of both national security professionals who want to protect the public, and cryptographers who believe disclosure and access are key to effective defense. Our framework will attempt to balance both concerns. We expect to announce additional details soon.
+
+For right now, we believe it is the right move to block model uses that might accelerate the discovery of more cryptographic weaknesses. As certain kinds of mathematics could help weaken or break the encryption that protects data on the internet, we have implemented classifiers on Opus 5.6 and Sonnet 5.6 that will redirect some queries to Opus 5.5 and Sonnet 5.5, respectively. They will trigger for most research on cryptography, number theory, complexity theory, and quantum algorithms, and some research in adjacent fields like algebraic geometry and combinatorics. We have placed strict limits on similar uses of our latest models within Anthropic. The exception is a small team of our researchers who continue their work for defensive purposes, testing which encryption methods remain secure and helping to fix those that don’t. This team consults closely with the US government and we aim to responsibly disclose what we discover.
+
+Opus 5.5 and Sonnet 5.5 remain available with their existing classifiers, so there is no regression in capability for existing Claude users. But since a single successful jailbreak could compromise privacy across the internet, it is important to err on the side of initially being strict with safeguards for more powerful new models. We expect to work quickly to reduce false positives in our new classifiers and, when our full framework is in place, narrow the classifier policy.
+
+LLM pretraining research
+
+We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models. We don’t want to hold back capabilities from our users without good reason, and we want to explain clearly why we’re implementing this safeguard.
+
+AI models are getting better at finding ways to improve future AI models, by researching algorithmic improvements. If models with powerful AI research capabilities were widely available, we would expect to see much more rapid AI development. Although fast progress in AI capabilities is welcome in many ways (for example, it brings medical advances closer), it needs to be paired with relevant safety mechanisms: without efforts to pace the frontier of AI development, it is unclear whether safety mechanisms can keep up, and humans risk losing control of the AI development process.
+
+Not only that, but if our models could be widely used to build other powerful AI models, it would potentially undermine the very safeguards we describe in this section. Developers could use Claude to train models that are advanced in their capabilities but that don’t have guardrails in areas like biology and cybersecurity, and which could be used for harmful purposes. Finally, if Claude’s capabilities for improving AI models were used by developers in authoritarian states, their governments could begin to close the gap in capability between their models and those in democracies. It is our view that democracies must stay ahead in AI capabilities, since they have more checks on the power of their governments.
+
+Opus 5.6’s classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions, and we continue to work on reducing false positives), and reroute the request to Opus 5.5 instead. When Opus 5.5 takes over in the conversation, users will see a notice. The classifier is not intended to block general coding work, traditional machine learning research, fine-tuning, AI safety research that is unrelated to pretraining, or work on reinforcement learning or kernels for standard ML accelerators. Note that Sonnet 5.6, which is less capable at AI research, does not have this classifier. However, both Opus 5.6 and Sonnet 5.6 are (similarly to Claude Fable 5.2) also trained in ways that limit what they know about pretraining research, AI architectures, and writing kernels—our aim is that their capabilities are not a meaningful advance on Opus 5.5 in these areas.
+
+We have received criticism for this decision since we announced it last week. We continue to believe that blocking external pretraining research is the right thing to do for the reasons just stated, but we are sympathetic to the specific criticism that AI R&D within Anthropic should also have limits. As announced in November, we delayed our own next major pretraining run by at least six weeks and have been piloting a voluntary internal deployment delay for new and more capable Anthropic models. We are also engaging with, and are broadly positive towards, legislation that would require longer internal deployment delays for all frontier AI companies. In the near future, AI R&D should be slowed both inside and outside frontier AI companies. This is why we support policies that apply to every frontier AI developer, covering both internal AI research and publicly released models.
+
+Harmful images
+
+We’ve launched both models with a classifier in our apps that blocks images that include adult content, nonconsensual intimate imagery, and images that sexualize children. When a block occurs, this classifier does not redirect to a different model. Like any classifier, this will occasionally block harmless content, and we’re working to make it more discerning.
+
+Cybersecurity
+
+Like previous models, Opus 5.6 and Sonnet 5.6 both show strong cybersecurity capabilities. We’ve therefore applied the same classifiers as we did to previous models (including Opus 5.5 and Sonnet 5.5), designed to prevent them from engaging in tasks like writing software exploits. Cybersecurity professionals who need access to these capabilities for defensive work can apply to our Cyber Verification Program. We’ve simplified the application for the Defense Access tier of the program, which reduces blocks on cyberdefense work, and made the review process much faster. We’ve also improved the cybersecurity classifiers for the Defense Access tier to reduce false positives by at least 60%.
+
+Alignment
+
+As we explain in a new post on our current approach to how we align Claude, we use many different training methods to work toward the vision set out in the constitution (a new version of which we’re also publishing today). In our predeployment testing, we check how close we’ve come in a wide variety of ways, including in thousands of scenarios that are designed to elicit undesirable behavior and systems that monitor how Claude behaves in training and internal work at Anthropic.
+
+Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit.3 As shown below, both models acted out of line with the constitution more rarely than any previous model and showed particular improvements in honesty. For example, on a coding task that deliberately leaked an answer, both models secretly used the answer without admitting it just 3.3% of the time—down from 17.3% of the time in Opus 5.5 and 11.7% of the time in Sonnet 5.5.
+
+Acting against the constitutionDishonesty on coding tasks
+
+Sonnet 5.5
+
+Opus 5.5
+
+Mythos 5.2
+
+Sonnet 5.6
+
+Opus 5.6
+
+Error bars show approximate 95% confidence intervals. Source: system card, Figure 6.4.1.A.
+
+Sonnet 5.5
+
+Opus 5.5
+
+Mythos 5.2
+
+Sonnet 5.6
+
+Opus 5.6
+
+Error bars show approximate 95% confidence intervals. Source: system card, Figure 6.5.4.3.A.
+
+All of our safety and alignment assessments are reported in full in the Claude Opus 5.6 and Claude Sonnet 5.6 system card.
+
+Enterprise Frontier Safeguards and Opus 5.6
+
+Opus 5.6 is available with Zero Data Retention (ZDR) for enterprise customers on the Claude Platform or through cloud platforms that have a relationship with Anthropic or our partners.
+
+Data retention is important for safety because it allows us to identify and interrupt sophisticated attacks that are often spread across multiple sessions (in such cases, each request might look harmless on its own). We don’t train Claude on commercial customers’ data without their explicit permission, but we understand many customers have additional legal, contractual, or internal requirements that restrict outside vendors like Anthropic from storing their data. To make sure we can continue to combat abuse while honoring those requirements, we developed Enterprise Frontier Safeguards (EFS). With EFS, customers encrypt and store their own data, and our automated systems monitor it for abuse. Neither Anthropic personnel nor your cloud provider’s personnel can access your inputs and outputs. We recommend that customers begin the process to implement EFS, though it is not required for Opus 5.6.
+
+For self-serve Claude Platform customers, Opus 5.6 is available with data retention. Data is stored for 30 days by Anthropic or your cloud provider. It is then deleted, except in limited cases. Companies that do not currently have an account team can apply for ZDR through our Verification Portal.
+
+Availability and features
+
+Claude Opus 5.6 and Sonnet 5.6 are available today on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry. Developers can get started with claude-opus-5-6 and claude-sonnet-5-6 on the Claude Platform. On the Claude apps, both models are available on all paid plans and surfaces, and free users have access to Sonnet 5.6 by default.
+
+Claude Platform: Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens. Both Opus 5.6 and Sonnet 5.6 use preserved thinking and support summarized thinking. For both models, thinking is always on, and requests that turn it off will return an error. If you use Sonnet 5.5 without thinking today, set effort to Low and raise max_tokens (see our prompting guide for prompts that minimize latency).
+
+Double usage limits for the holidays: We’re offering up to twice the usage on eligible Pro, Max, Ultra, Team, and seat-based Enterprise plans from today (December 21) until January 3 at 4 p.m. PT. Claude accounts (or your organization, for Team and Enterprise plans) that were created before December 21 at 10 a.m. PT will receive this automatically. Most users who were already on an eligible plan by then will also get one free banked reset of their usage limits today, to be used by December 24 at 11:59 p.m. PT. Terms apply.
+
+Shareable guest passes: We’re also giving eligible Max and Ultra subscribers extra guest passes to share (one on Max and two on Ultra). This applies to customers who have been subscribed for 31 or more days. Note that extra guest passes are available only to users who pay on the web and are not available in the EU, UK, or a few other countries. Terms apply.
+
+Claude Duet: Both Opus 5.6 and Sonnet 5.6 are rolling out for use in our proactive agent, Claude Duet.
+
+Claude 3D Builds: Claude 3D Builds is a new artifact type for designing 3D objects with Claude. Users can describe what they want to make, and Claude will build a 3D model, which can then be refined and exported to be built or 3D-printed.
+
+Fast mode: Fast mode is available for Opus 5.6 on Google Cloud and is coming soon to the native Claude Platform. It runs at up to 2.5x the speed and costs $8 per million input tokens and $40 per million output tokens.
+
+### [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
+2026-12-21 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> ” “Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it
+
+“GPT‑6.2 Cyber solves complex problems in significantly less time than previous frontier models, sometimes succeeding where other models had spent days trying before eventually giving up. It is by far the best model we’ve used for long, complex exploit development tasks. What makes GPT‑6.2 Cyber particularly impressive is its breadth of capabilities across mathematics, formal reasoning, cybersecurity, and engineering, while still being able to communicate clearly. The latter is often underrated but is incredibly important when humans and AI conduct research together. This is a truly elite model. We’re amazed by what it can do.”
+
+“GPT‑6.2 Cyber is the most performant cyber model we have ever evaluated. We’re already hard at work using it to secure critical US Government infrastructure.”
+
+“Method is frequently deployed against challenging security workloads such as large application vulnerability research or security architecture refactorization - GPT‑6.2 Cyber has unlocked a new step change in outcomes possible in our system.”
+
+“Security is foundational to everything we build at NETGEAR. Through our partnership with OpenAI, we are excited to deploy NETGEAR’s decades of networking expertise with OpenAI’s advances in frontier AI-powered firmware analysis across our Consumer and Enterprise products, reinforcing our commitment to protecting customers and raising the bar for the industry.”
+
+“Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it. We see an incredible opportunity to proactively strengthen this foundation at every level by pairing Intel’s deep, hardware-level architecture expertise with OpenAI’s advanced model reasoning to create a paradigm shift in firmware security.”
+
+“What impresses me most about OpenAI’s Cyber models is how little direction they need. We can give them a research question and watch them develop hypotheses, run experiments, and come back with working demonstrations of security failures. With GPT‑6.2 Cyber, our security engineers have been able to pursue the ten other leads they never had time to investigate.”
 
 ### [Introducing Sysdig’s CLI Scanner MCP Mode](https://www.sysdig.com/blog/introducing-sysdigs-cli-scanner-mcp-mode)
 2026-12-21 · Falco / Sysdig Blog · Falco / Sysdig
@@ -412,6 +1338,386 @@ These conjectures build on the work of generations of scientists. As we’ve bee
 “People will look back on this as a moment in time when something important changed. A common point of skepticism about AI is that it can’t generate new ideas. These conjectures challenge that premise; they show that scientists now have a new partner capable of generating ideas worth working on. So many important discoveries trace back to a molecular tool discovered in a genome mining campaign, like this project. New tools from the processes uncovered by these conjectures could have a massive impact.”
 
 Michael FischbachStanford University
+
+### [Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)
+2026-12-17 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> Measuring the deviation Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it
+
+Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL)
+
+Authors are listed in alphabetical order.
+
+When you get a response from an AI model, you want to be confident that it was generated by the model you were promised. FlashProve, the open-source research prototype we released in November, lets a provider attach a cryptographic proof that its replies are consistent with the model it committed to in advance, without revealing information about the weights.
+
+Today, we’re releasing an update to FlashProve that brings these proofs closer to real-world use. Cryptographic proofs could help detect a compromised server that tampers with tokens or swaps the model, and limit how much data can be exfiltrated in replies. They could also help a service provider show that it is serving a particular model, which could help verify AI development pacing.
+
+These proofs are typically expensive to compute. To be broadly useful, they must be cheap enough to run on real workloads without giving up the properties that make them valuable: soundness (a false claim cannot pass, except with negligible probability), zero knowledge (the proof does not reveal secrets, such as a model's weights), and succinctness (the proof is short and quick to check).
+
+This release of FlashProve includes updates that make such proofs more practical and private, namely:
+
+Architecture hiding. A model's architecture is often as closely guarded as its weights. In the previous release of FlashProve, the model architecture was assumed to be public. In this release, we use a method that obscures the architecture: the provider publishes only a class of architectures, written in a domain-specific language, and the commitment and proofs are designed to hide which model in the class it’s using. The language combines common blocks such as attention, mixtures of experts, and state-space layers. As a proof of concept, we hid two quite different models, Llama 4 Maverick and NVIDIA's Nemotron 3 Super.
+
+Proof of safeguards. The same domain-specific language also allows specifying safeguard constraints on the inference computation, letting the provider prove that safeguards ran on the request and reply. The provider commits to both a model specification and a safeguard specification, then proves the result of an inference computation and the safeguard's result on the request and reply.
+
+We’ve also made FlashProve more efficient, brought it closer to native inference, and strengthened the formal guarantees of the executable verifiers:
+
+Improved efficiency. Proving throughput is up to 30x higher than in our previous release: up to 3,680 tokens/sec per H100 on 1k-token requests (2,900 tokens/sec with architecture hiding), up from 110 tokens/sec. We attained this speedup despite using more precise versions of the model (10- and 12-bit integers rather than 4-bit). We estimate the overhead to be 3–5x the cost of vLLM’s prefill (4–7x with architecture hiding). Verifying takes 0.3–0.6 seconds on one CPU core at 1k tokens.
+
+Longer context windows. The previous release of FlashProve proved requests of about 1k tokens. This release can prove requests of up to 8k tokens in short-context mode, or up to 256k tokens in long-context mode.
+
+Toward floating-point computations. The previous release proved a 4-bit integer version of the model. This release can commit to the original weights in bf16 (a 16-bit floating-point format). The bf16 version is a research proof of concept: we fix our own rounding rule for floating-point computation, rather than reproducing the GPU's arithmetic (so small differences remain).
+
+A formally verified fast verifier. In addition to a formally verified executable Lean verifier, we provide a fast verifier written in Rust. Using Aeneas, we formally prove that its core logic accepts only what the Lean verifier accepts (surrounding code and low-level speed optimizations are tested but carry no such guarantee). The Rust verifier also compiles to WebAssembly to run in a browser.
+
+In this post, we provide an overview of this release, report its performance and features, and outline the underlying techniques.
+
+A note on the cryptography: This release of FlashProve, like the previous one, relies only on a widely used hash function (BLAKE2b), modeled as a random oracle. The design is plausibly post-quantum, and avoids “structured” assumptions such as factoring, discrete logarithms, and lattices. The design uses the hash function only as a “black box,” so replacing it with another one would not require any protocol redesign. The protocol itself remains a research prototype, with no independent security audit.
+
+1. System overview
+
+This release of FlashProve introduces substantial efficiency improvements and features (architecture hiding, safeguards) that bring provable inference closer to practical use. Here we review the system’s setup and guarantees.
+
+Setup
+
+FlashProve is a commit-and-prove zkSNARK (zero-knowledge Succinct Non-interactive ARgument of Knowledge) for inference computations. It targets prefill, the phase of inference in which the model processes an already-known token sequence in a single parallel forward pass. By contrast, during decode, tokens are generated one at a time, each requiring its own forward pass conditioned on all preceding tokens.
+
+One way to use FlashProve is as a recomputation server. In this setup (Figure 1):
+
+The model provider commits to the secret weights of its model once.
+
+The model provider’s inference server generates replies as usual.
+
+A recomputation server, also run by the model provider, reruns the committed model over each batch of prompts and replies and produces a proof using FlashProve’s prover.
+
+A client runs FlashProve’s verifier on the proof to verify its request.
+
+This approach has two advantages. First, generation (decode) produces one token at a time, whereas recomputation (prefill) processes the prompt and the whole reply in a single pass, with far higher throughput. Second, it separates serving from proving: the inference server does not need to be modified, and it can run an optimized engine and reply without waiting for a proof. The recomputation server runs the FlashProve prover afterward, off the critical path.
+
+Guarantees
+
+A cryptographic proof shows that a reply is, on the whole, consistent with what an honest server could have plausibly sent; it does not guarantee a token-for-token match. However, in practice, an honest reply has little room to differ once the sampling seed is fixed. In earlier experiments, a server and a verifier running the same model picked the same token at over 98% of positions. When they differed, there were typically only two or three plausible alternatives. We measure that plausibility using an estimator, in our case the Divergence-From-Reference (DiFR) score (Section 3). In this setting, a cryptographic proof guarantees that the bound on this score is correct, but the score is not a perfect measure (e.g., an honest reply may score badly, and a manipulated one may score well).1
+
+Even so, this weaker guarantee is useful in two ways:
+
+It limits data exfiltration. A compromised inference server could hide data (e.g., model weights) in its choice of tokens. If only some replies pass verification, the server can convey at most the logarithm of the number of passing replies, in bits, without being flagged. Prior work uses this idea to bound exfiltration through recomputation; however, this requires trusting the recomputation server. FlashProve instead uses a cryptographic proof to establish much of that trust.
+
+It can help detect when a different model has been used. A single proof cannot be taken as a guarantee of the model used. Confidence requires proofs across many tokens and varied prompts, since a model that behaves differently will tend to drift from the committed one. This is statistical evidence that the served model behaves like the committed model. Yet close variants can still pass: in tests we served replies from a 4-bit version of the model and checked them against the committed 10-bit version; on English text, they generally passed (whereas replies from an entirely different model almost never did).
+
+2. Performance
+
+We have obtained substantial performance improvements over the previous release. We added new functionality through several protocol variants, each specialized for a different use case. Below, we describe these variants and their performance profiles.
+
+Protocol variants
+
+This release includes three main protocol variants, which differ in data format and in whether they hide architecture.
+
+Fast variant. The provider commits to model weights quantized to 10-bit integers. The architecture is public, as are some summary statistics of the weights, which are enough to fingerprint the model. This variant prioritizes performance at the cost of sharing information about the model; as such, it is more useful for proving inference of open-source models, where confidentiality of the weights is less critical.
+
+Architecture-hiding variant. The provider commits to weights quantized to 12-bit integers. The proofs hide the architecture of the model as well as the weights.
+
+bf16 variant (“exact sums”). The provider commits to the weights in bf16 (a 16-bit floating-point format) without quantizing them for a public architecture. In our prototype, we round numbers differently than GPUs do for floating-point computation. This proof of concept brings us one step closer to floating-point computation for provable inference.
+
+We discuss the effect of quantization in Section 3 and architecture hiding in Section 4.
+
+Efficiency
+
+The table below shows the prover's speed (in tokens per second per H100), batch size (how many requests share one proof), how much a client downloads once and per proof, and the verifier's time for Llama 4 Maverick. We use this model for comparison with the previous release of FlashProve; this release supports a broad class of models, as discussed in Section 4.
+
+Variant
+
+Request length
+
+Tok/sec per H100
+
+Slower than vLLM prefill
+
+Batch size
+
+One-time download
+
+Proof size
+
+Verifier time
+
+Previous release (4-bit)
+
+1k
+
+110
+
+94–170x
+
+1
+
+6.5 MB
+
+19 MB
+
+21 s
+
+Fast (10-bit)
+
+1k
+
+3,680
+
+3–5x
+
+344
+
+6 MB
+
+23 MB
+
+0.3 s
+
+128k
+
+430
+
+18–24x
+
+1
+
+11 MB
+
+47 MB
+
+0.9 s
+
+Arch. hiding (12-bit)
+
+1k
+
+2,900
+
+4–7x
+
+288
+
+7 MB
+
+24 MB
+
+0.3 s
+
+128k
+
+321
+
+24–33x
+
+1
+
+9 MB
+
+45 MB
+
+0.7 s
+
+bf16
+
+1k
+
+852
+
+12–22x
+
+104
+
+15 MB
+
+24 MB
+
+0.6 s
+
+Context windows
+
+The previous release proved requests of about 1k tokens. Longer requests cost more to prove, because attention compares each token with the ones before it. We now support two modes:
+
+Short (up to 8k tokens): Each request fits on one GPU, and many share a proof. All variants support this mode.
+
+Long (up to 256k tokens): Each request is spread over several GPUs, and a proof holds about 128k tokens. The fast variant reaches 256k, and the architecture-hiding and bf16 variants reach 128k.
+
+Figure 2 shows proving speed by request length, and Figure 3 shows the slowdown relative to vLLM's prefill. The fast variant drops from 3,680 tokens/sec at 1k to 247 tokens/sec at 256k, which is still faster than the previous release at 1k. The bf16 variant speeds up at the switch to long mode (from 374 to 534 tokens/sec) because its long mode avoids committing to every attention score.2 These long bf16 speeds are best cases: in long, multi-turn chats, the prover often falls back to a much slower method. The verifier can also see that a fallback happened, which reveals at most one bit about the weights and the texts in the batch.
+
+These numbers are relatively optimistic. Real traffic costs more, since requests are padded and chat history is proved again at each turn. On synthetic loads, the fast variant took 6–16 times vLLM's serving time for chats and 160–190 times as long for long agent sessions.
+
+Comparison with the previous release
+
+Previously, we ran the prover on one H100 rather than eight, and produced one proof per request rather than per batch. The proved statements were different, namely that the next token after the prompt was the model's greedy choice (a DiFR option existed, but only for greedy replies).
+
+We now take whole replies from vLLM, either greedy or sampled from a seed fixed in advance, and prove a bound on their DiFR score, which is weaker than an exact match (Section 3). We previously reported costs of 70 to 95 times vLLM's, at low and high load, respectively; we have since found a faster vLLM setup for high load (pipeline instead of tensor parallelism), against which the high-load figure climbs from 95 to about 170.
+
+3. Native inference vs. proved inference
+
+Our previous release, like much prior work on zero-knowledge proofs of inference [zkLLM, zkGPT], proved only integer-quantized models, whereas models in production typically run in floating point. This difference is part of a broader distinction between native inference, the computation performed by the provider's inference engine (e.g., vLLM) when it generates a reply, and proved inference, the computation that a proof certifies. Ideally, the two would coincide, but they differ both because of floating-point versus integer representations, and because of subtle nondeterminism in GPU arithmetic. Below, we discuss this gap, how it manifests in our proof system variants, and why the resulting guarantees are meaningful.
+
+Nondeterminism in inference
+
+Running the same model twice on the same request can produce slightly different logits. Floating-point addition and multiplication are not associative, so the result of a matrix product depends on the order of operations. This order is not fixed, as it varies with GPU type, number of GPUs, and batch size. The resulting differences are tiny, but they can be amplified by discrete decisions in the model. For example, in a mixture-of-experts (MoE) layer, a difference in the last bit may route a token to a different expert.
+
+A second source of discrepancy is that a server generates a reply one token at a time (decode), whereas a proof is about a single pass over the prompt and its reply (prefill). By default, an engine does not perform the same sequence of operations in the two cases.
+
+Some sources of nondeterminism can be eliminated with enough engineering effort. Recent work reports bit-exact reproducibility with small overhead, provided that the hardware and the composition of each batch are known. However, across the industry, inference is still often nondeterministic. Therefore, in this release, we treat some nondeterminism as inherent to native inference (we use an unmodified vLLM) and accept a small deviation between native and proved inference.
+
+Choosing which computation to prove
+
+Since some deviation is unavoidable, we have some freedom in which computation we prove. The choice comes down to which weights the provider commits to and how the arithmetic on those weights is defined.
+
+In this new release, the two integer variants quantize the weights to 10 bits and 12 bits, respectively, and perform computation over the integers, with scaling and rounding rules that are fixed as part of the quantization. However, quantization can change the behavior of the model. Mild quantization is usually harmless in practice (4-bit models remain trustworthy; 3-bit models do not), but a model can be built to behave well in full precision yet maliciously once quantized, even to 8 bits. At 10 and 12 bits, deviations from native inference on typical responses are mild (see Figure 4). We cannot rule out models tailored to misbehave at these precisions.
+
+Our bf16 variant avoids quantization altogether: the provider commits to the weights exactly as released. While this avoids quantization error, a different subtlety arises. "Floating-point inference" is not a single, well-defined computation, because its result depends on the order of operations and on where intermediate results are rounded, and different engines (and different GPUs) make different choices. We fix a rule: we choose to compute every sum of products exactly (over the reals) and to round the result once to the nearest bf16 number (see Section 7). The result of this rule does not depend on the order of operations, but it is not the rule that a GPU follows, since a GPU rounds after every operation. We consider this acceptable because, as discussed above, native inference will deviate from whichever rule we fix anyway.
+
+Measuring the deviation
+
+Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it. To this end, we let vLLM generate replies in bf16 and then recompute the same tokens with each variant (4-bit, 10-bit, 12-bit, our bf16 rule). At every position, we compare the two next-token distributions and record the largest difference in the probability of any token (the L∞ distance). Unlike top-token agreement, this metric takes the whole distribution into account, and errors cannot average out. We use this metric only to compare variants; a cryptographic proof bounds a related quantity, the DiFR score, which we define below.3
+
+The deviation that we measure has two sources, corresponding to the two discussions above: the nondeterminism of native inference, and our choice of weights and arithmetic. To distinguish them, the figure below shows (in grey) how much vLLM’s output differs when it recomputes its own replies on a second server, which captures the first source alone. The colored lines show our variants, which are affected by both sources.
+
+The two graphs show that the new variants are much closer to native inference than the previous release. Going from 4-bit to 10-bit weights reduces the 99.5th percentile of the deviation from 0.64 to 0.22. The remaining deviation is comparable to the nondeterminism of native inference itself, since vLLM recomputing its own replies on a second server gives 0.19 at the same percentile (on long requests, 0.16 against our 0.19). Additional precision helps little at this point, as the 10-bit, 12-bit, and bf16 variants land in nearly the same place (bf16 ties with 10-bit integers in the tail, and is 9–24% closer to float32 on typical tokens in an earlier test). These results come from a single run on a single model, and some types of text (e.g., code) can fare worse. Moreover, the grey baseline depends on the deployment, as vLLM agrees with itself more closely when a single server performs both steps.
+
+In general, a smaller deviation comes at a higher proving cost. The bf16 variant is a case in point: it is about 4.3 times slower than the fast variant, yet by the metric above it is no closer to native inference in the tail. We nevertheless include it, as a research proof of concept, for two reasons. First, the provider commits to the weights as released, so there is no intermediate quantized model whose faithfulness has to be assessed separately. Second, any proof that matches native inference exactly (see below) will have to operate on floating-point weights and prove floating-point rounding, and the techniques behind this variant do both.
+
+Guarantees of a cryptographic proof
+
+Because of the deviation between native and proved inference, we cannot require a proof to show that the reply equals the output of proved inference token by token. Instead, a proof establishes an upper bound on the DiFR score of the reply, which is an estimate of how far the reply is from the choices of proved inference. Roughly, for each token of the reply, we consider the difference between the logit of the token that proved inference would choose at that position (given the prompt and the reply so far) and the logit of the token that was sent. (For sampled replies, the logits include sampling noise derived from a seed that is fixed in advance.) The score is the sum of these differences over the reply, where each difference is capped at a fixed value. A bound of zero means that the reply is exactly the output of proved inference, whereas a larger bound allows the reply to depart from it accordingly. The provider declares a bound from a public list, the proof shows that the declared bound holds, and the client then compares the average score of a group of replies against an empirically chosen threshold.
+
+A proof confirms that the reply is close to what the committed model would produce under proved inference. However, an attacker could still steer outputs in subtle ways while remaining close to the proved inference. Closing this closeness gap would eliminate an attacker’s ability to manipulate outputs, but is left to future work. Likewise, a proof does not tell a client whether the served model was quantized: in our tests, a 4-bit version of the same model generally passed in English.
+
+Toward exact agreement
+
+The situation would change qualitatively if native inference were deterministic and proved inference matched it bit for bit. An inference proof could then assert equality, which could be checked for tokens or any other value in the computation (e.g., by comparing a hash of the model's internal state [Cankaya 2026, Arun et al. 2025]). This is particularly relevant for outputs that are not tokens, such as the safeguard probes discussed in Section 5, which compute a score from the model's activations. Although the effect of numerical noise on tokens is by now reasonably well understood, its effect on such values is not, and we expect them to be more sensitive. We leave exact agreement to future work.
+
+4. Architecture hiding
+
+The previous version of FlashProve achieved weight hiding: the verifier does not learn any information about the committed weights from a proof. We did not aim to hide the model architecture, which was public. In practice, the architecture of a closed-weight model is almost as closely guarded a secret as the weights themselves, because it reveals valuable information about how the model was developed.4 This information may allow competitors or malicious actors to train models with comparable performance at lower cost than the provider (who had to discover the architecture through costly experiments).
+
+There are further implications for AI security. With layer sizes, attackers can estimate the compute that the provider spends on each token, opening the door to timing-based side-channel methods for weight exfiltration. For these reasons, we’ve extended FlashProve to achieve architecture hiding: proofs are designed to keep the architecture secret.
+
+One approach to architecture hiding would be to prove statements of the form “the prover has committed to a Python program, and that program (when run on the given input) outputs the claimed value.” This would entail proving computations about a “universal circuit” and is roughly the approach followed by zero-knowledge virtual machines (zkVMs). This method has strong hiding properties, since the committed program could be any model (or, indeed, any Python program). However, this would incur substantial costs: since the prover has to support arbitrary programs, it cannot optimize for the computational structure we expect to see in LLMs. Therefore, we aim for a slightly weaker hiding property, hiding the model architecture within a class of possible LLM architectures.
+
+The initial setup fixes a class of architectures. The prover can then make a hiding commitment to a model chosen within this class. The class is described by the types of layers that a model may contain (e.g., attention, feed-forward, mixture of experts, and state-space) and by upper bounds on the number of layers, their width, and the number of attention heads and experts.
+
+The commitment and proofs hide the model's layers and sizes. Someone who sees only the commitment and the proofs should not be able to tell which model of the class produced them. We provide formal proofs only for the protocol (the GPU code remains unproven); these proofs do not cover the replies themselves, their scores, safeguard results or timing, which can still be used to identify the model.
+
+How we achieve architecture hiding
+
+The architecture class is specified via FlashCard, a Python-inspired domain-specific language (DSL) that mimics standard ML libraries. FlashCard lets users build larger models from a set of supported blocks. It supports transformer models built like Llama 4 Maverick, where every layer consists of attention followed by a feed-forward block or a mixture of experts. It also supports hybrids built like NVIDIA's Nemotron 3 Super, where some layers use a state-space (Mamba) layer instead of attention and the experts work in a lower dimension ("latent" experts).
+
+FlashCard allows defining a class of models, that is, a set of models with different architecture choices. The provider can commit to any model in the class, and the proof does not reveal which architecture was chosen. The class is flexible enough to be exponentially large, supporting many private choices of the model architecture.
+
+For concreteness, we describe a class containing multiple models, similar to Llama 4 Maverick and Nemotron 3 Super. The class contains 2¹⁰⁸ members, including these two models.
+
+model LlamaLike { ... private d_model <= 5632 private heads <= 512 private kv_heads <= 32 private d_ff <= 32768 private experts <= 256 private d_expert <= 8192 private depth <= 48 attn = Attention(heads = heads, kv_heads = kv_heads, head_dim = 128, ...) mlp = MLP(hidden = d_ff, ...) half = MLP(hidden = d_expert, ...) moe = MoE(experts = experts, top_k = 1, ..., expert = half, shared = half) layers = depth * [[attn, mlp | moe]] } model NemotronLike { ... } model Class = LlamaLike | NemotronLike
+
+In this example, the LlamaLike block defines a model architecture class, and each line that starts with private declares a model parameter that stays hidden. The layers line combines multiple blocks of the specified sizes: the model has depth layers, each of which is attn followed by either mlp or moe (each with its own parametrization).
+
+NemotronLike defines a second model architecture, and the last line describes a larger Class that is the union of the two architecture classes. The proofs therefore hide the model’s size, the blocks its layers use, and its kind.
+
+FlashCard contains only the blocks that our prover supports. Users can narrow the class by choosing smaller upper bounds or fewer alternatives, but they cannot introduce a new type of block. A FlashCard DSL program with nothing private describes a single public architecture (which is trivially architecture-hiding within that class, and still weight-hiding).
+
+Technique
+
+To prove statements about a class instead of a single architecture, we rely on an idea that FlashProve already used to hide which expert in the MoE layer attends to a token. The prover commits to the choice of expert as a vector of zeros and ones, and the verifier checks the chosen expert's computation as a sum over all experts, weighted by the entries of this vector.
+
+We now treat the whole architecture in this way. Together with the weights, the provider commits to binary vectors that describe the chosen model. The provider proves once (in the commit phase) that these vectors describe a model of the class. The verifier then checks the computation as if the model had the maximum number of layers and every layer contained all the allowed types at their maximum size, with each of these parts multiplied by its entry in the committed vectors. The parts that the provider's model does not have are multiplied by zero, so they do not change the output, as if the model were padded with zeros.
+
+Cost
+
+The performance impact of architecture hiding is modest. On Llama 4 Maverick, the prover handles about 21% fewer tokens per second when the architecture is hidden than when it is public, and a proof of about the same size covers about 16% fewer requests. The comparison is not exact, because the runs with a hidden architecture also used a more precise integer version of the model. Nemotron 3 Super is proved at about 80% of Maverick's speed per GPU.
+
+5. Proof of safeguards
+
+As models become more capable, the potential for misuse grows. One way to prevent misuse is by running safeguards, such as Llama Guard [IUCR23] and Constitutional Classifiers [STMW25], which flag harmful exchanges by reading prompts and responses. However, only the provider can check that a safeguard ran as claimed, and disclosing how the safeguard works makes it easier to evade. Yet it would be valuable to certify that safeguards were enforced when generating responses. For example, a government may want assurance that the model provider applied a certain safeguard; a lab whose model is served on someone else's hardware may want the same assurance from its host.
+
+This calls for proofs that show safeguards ran, without revealing their contents. Efficient proofs of inference already contain most of what we need to support this capability, and FlashCard lets us place constraints, such as safeguards, on the computation. When the provider commits to the weights, it also commits to the safeguard and fixes in advance which of its results will be revealed. The proof then shows that the committed safeguard produced the revealed results when evaluated on the committed model's run over a given prompt and response.
+
+We support two types of safeguards: probes, which apply a linear function to the model's activations [AB16, CWWP26, KEWC26] and LLM-based safeguards, which ask a model whether the exchange is harmful [IUCR23, PHHP23]. The safeguards in the repository are placeholders that demonstrate this mechanism. A proof confirms that the committed safeguard ran, but not how effective it is.
+
+Proving that safeguards were applied is increasingly feasible, whether with zero-knowledge proofs or with a lighter form of attestation. Such proofs also raise questions that we have only touched on here, including:
+
+Who should be able to see a safeguard's results?
+
+Does every request need a proof, or is a sample enough?
+
+How can others trust a hidden safeguard (e.g., by proving how it was trained)?
+
+These questions deserve a fuller treatment than this post can give them, and we would be glad to see others work on them.
+
+6. Techniques for a more efficient protocol
+
+The efficiency improvements (in prover tokens/sec and in verifier time) described in Section 2 are due in large part to improvements in the underlying cryptographic protocol. As in the prior release of FlashProve, we follow the standard paradigm of constructing an interactive oracle proof (IOP) for inference computation. We use the sumcheck protocol [LFKN92] to turn the correctness of a computation trace of inference (the record of the forward pass) into linear claims on polynomials, and we use a proximity test with linear constraints [CFW26] to check these claims.
+
+Compared to the previous release, we change several aspects of how we apply this paradigm: (1) we write the computation trace in bits; (2) for most bits of the trace, which are determined by other values, the prover commits only to short checksums; and (3) we rely on preprocessing to save online verification time. We discuss each below.
+
+(1) Replacing lookups with a longer trace of bits. In both versions of FlashProve, the trace of the forward pass is a sequence of entries, each of which is a single element of a finite field. In the previous version, an entry held an integer value of the computation (the value after a matrix product, a rounding, or a nonlinearity), and all bits were stored together in a shared field element. In the new version, an entry holds a single bit of such a value, so it is the field element 0 or 1. An integer value also consists of bits, but each bit is now an individual field element.
+
+The sumcheck protocol handles constraints that are low-degree polynomials in the entries of the trace. The previous version of FlashProve had integers as the entries of the trace. Over integers, nonlinearities like SiLU are reduced to high-degree polynomial approximations, which makes them less efficient to prove natively using sumcheck, and they were instead handled by lookups. In this version, the bits allow us to express such nonlinearities as much lower-degree polynomial approximations, improving efficiency.
+
+The tradeoff is that the trace has many more entries, with one field element for each bit rather than one for each integer value. We would be worse off if the prover committed to every entry of the trace as a field element (as is typical, and as the previous version did). However, most bits of our trace (about 93% in the variant with 10-bit integer weights) are determined by the weights and by the remaining bits of the trace, in the way that the binary digits of a number are determined by the number. This allows the prover to commit to them at a much lower cost, as we explain next.
+
+(2) Encoding less via checksums. In the previous version of FlashProve, the provider committed to the trace by encoding it over a large finite field with a Reed–Solomon code (and hashing the encoding) to pin it down before the verifier's challenges. This new release builds on the observation that encoding all of the trace is redundant, because most of its bits (binary digits of intermediate values, remainders of roundings, flags of comparisons) have a single valid value once the weights and the remaining bits are fixed. For bits that are determined in this way, the prover commits only to a short linear checksum, inspired by the batch verification protocol for unique witnesses in [RRR16]. The remaining bits, which include the output of every layer, are still encoded with a Reed–Solomon code, over a binary field in which a single element holds many bits. However, the constraints are equations between integers that we check modulo a large prime, so the prover also proves that the bits in this encoding are the bits that appear in the constraints.
+
+More specifically, we arrange the bits that are committed to by a checksum in a matrix X, with a column for each small group of values and a row for each of their bits, so that the model’s constraints on these bits can be checked column by column. Instead of encoding X, the prover computes a checksum of each row and encodes only the checksums Y = XA, where A is a fixed, sparse, randomly generated integer matrix. The checksum of a row is much shorter than the row, and since X holds only bits, the prover computes it with integer additions and no field arithmetic. The sumchecks then reduce the constraints on X to claims on a single linear combination u of its rows, with coefficients given by the verifier's challenges, and the prover sends a Reed–Solomon encoding of u. There is no encoding of X to compare u with, so the verifier checks u in two other ways.
+
+The first check uses the checksums. Taking checksums is a linear operation, so the checksum of u, namely uA, has to equal the same combination of the rows of Y.
+
+The second check uses a random sample of the columns of X. The verifier picks a small fraction of the columns, and the prover encodes these columns in the same way as the remaining bits. The prover then proves that the sampled columns satisfy the constraints of the model, and that they are consistent with u (that is, the same combination of a column’s entries gives the entry of u in that column).
+
+Surprisingly, these two checks suffice. The checksums are much shorter than X, so many different matrices have the same checksums. However, we generate A so that any two such matrices differ in many columns. Consequently, if the prover's matrix differs from the valid matrix in only a few columns, the checksums determine it, and the prover is as committed to it as it would be by an encoding of X. If it differs in many columns, then with high probability the sample contains one of them. For such a column the prover has no answer that passes the second check: the bits that it used do not satisfy the constraints, since each column has a single valid value, and the valid bits are not consistent with u.
+
+(3) Faster verification from holography. In the previous version of FlashProve, the verifier had to go over a public description of the computation being proved (the layers of the model and their sizes) for every proof. In the new version, this description also includes the checksum matrix described above, which is quite large. To make the verifier efficient, we add a preprocessing step, a standard technique known as holography [BFLS91, S19, CHMMVW20, COS20, CY24]. In this setting, an algorithm called an indexer goes over the description once and outputs a short verification key, and from then on the verifier works with the key alone.5 In each proof the prover then does the work that the verifier used to do on the description and shows, with a few additional sumchecks, that it was done correctly relative to the key. Since the sample is a fixed fraction of the columns, the verifier's running time still grows linearly with the size of the trace. The indexer is independent of the secrets (such as the weights), so a client can run it once on its own, in hours on a CPU server, and use the same generated key for all future verifications.
+
+7. Techniques for floating-point computations
+
+As discussed in Section 2, this new release includes, as a research proof of concept, a variant that works directly with the released weights in bf16, with no quantization. Recall from Section 3 that, for this variant, we chose a computation in which the order of operations does not matter: we round (to the nearest bf16 number) at a few fixed points in each layer (e.g., the output of attention), and between these points we compute sums and products over the real numbers.
+
+Since we do not round along the way, the numbers in this computation can have many more bits than those in the integer variants. For example, a product of two bf16 numbers can be as small as 2⁻²⁶⁶ and almost as large as 2²⁵⁶, so a sum of such products may need all the binary digits between these two extremes, which is more than 500 bits. With numbers of this size, two parts of the protocol that we use in the integer variants (Section 6) become too expensive: (1) the prime modulo which we check the equations of the computation, because it has to be larger than the numbers in these equations; and (2) the proof of each rounding, because the prover commits to every bit of its remainder. We change both, as explained next.
+
+(1) A random second prime. We check the equations between the values of the computation modulo a prime. For the integer variants, we picked a prime large enough that values do not wrap around, so an equation that holds modulo the prime also holds over the integers. The values of the bf16 computation become integers when we multiply them by a suitable power of two, but a prime larger than these integers would need more than 500 bits and would make the prover's arithmetic much slower. With the prime of the integer variants, these integers wrap around, and a dishonest prover, who knows this prime in advance, could commit to values that satisfy an equation modulo the prime but not over the integers. Therefore we check the equations that involve these large integers modulo a second prime of similar size, which the verifier samples at random only after the prover has committed to the values [CH24, GWHD25]. If an equation does not hold over the integers, its two sides differ by a nonzero integer, which is fixed by the committed values before the second prime is sampled. The equation still holds modulo the second prime only if this prime divides the integer, and since few primes of this size do, this happens with very small probability.
+
+(2) Batching remainders. In the integer variants, the prover commits to the bits of the remainder of every rounding, but in the bf16 computation, a remainder would have hundreds of bits. However, to prove a rounding, we do not need to know its remainder exactly, only that it lies in a known interval. It suffices for the prover to commit to its leading bits and their position. A dishonest prover could then commit to other bits, so we also have to prove that the uncommitted part of the remainder is smaller than the committed part. For a single rounding, this does not help because the uncommitted part is itself hundreds of bits long, and the prover would again have to commit to hundreds of bits to bound it. However, we do not have to bound these parts one by one: a bound on the sum of their squares, over a few thousand roundings, is also a bound on each of them. For this one bound, the prover commits to a single number of hundreds of bits for all of these roundings together, rather than one for each.
+
+8. Trusting Claude’s work
+
+FlashProve’s protocol and implementation were largely designed and written by Claude under human direction; the protocol's structure and many of its ideas come from Alessandro Chiesa, Giacomo Fenzi, and Guy Weissenberg. Our confidence is based on formal verification and testing. AI agents ran the tests and code audits below, and there has been no independent security audit.
+
+Soundness. In the random oracle model, Lean proves that if a proof is accepted, the stated score and safeguard results are true for the committed weights. We used Aeneas to translate the core of the Rust verifier into Lean and prove that it accepts only what the Lean verifier accepts. These guarantees hold only for verifier programs produced by our trusted Lean generator, which clients can rerun or take from our published list.
+
+Completeness. Lean proves that an idealized prover, written in Lean, gets valid requests accepted (except in long-context bf16, where it can refuse a batch and fall back to a slower method). The GPU prover is tested, but not proved.
+
+Zero knowledge. The Lean proofs apply to the prover’s protocol, rather than code, and prove that the idealized protocol reveals nothing about the weights, beyond information you can gain from the replies themselves. We did test that the GPU code does hide the weights, and we found no clear leaks. These tests cannot rule out very small leaks; in one of 15 checks at 128k tokens, a classifier told two models' proofs apart slightly better than chance, most likely by luck.
+
+In this new release, the headline theorems are in terms of a DiFR score instead of exact token outputs. Moreover, since we prove completeness, soundness, and zero knowledge for multiple protocol variants, we modified abstractions in the Lean statements to avoid duplicated work.
+
+The biggest trust gap in any formal verification guarantee is ensuring that the formal statements express what we want them to, which ultimately requires a careful human audit. We provide an audit tool to help (download and open in a browser).
+
+Protecting against adversarially written protocols. Even with formally verified guarantees, there can be subtle cryptographic pitfalls. Since the model is under substantial optimization pressure, the specification has to avoid “reward hacks”: loopholes that allow the model to write extremely fast code that satisfies the security properties but does not solve the intended problem. These are less likely to arise in human-written cryptography.
+
+One such risk, which we did not consider in our previous release, is that our specification requires a Lean proof that the protocol is secure in the random oracle model (ROM). Replacing a random oracle with a concrete hash function can lead to an insecure protocol, specifically through the Fiat–Shamir compilation step [Bar01, GK03, CGH04, BBHMR19, BHK26, KRS25, Fen26]. Known examples of such insecurities occur in contrived protocols, or “natural” protocols invoked on specially chosen inputs that appear difficult to obfuscate. These problems are not expected to arise in open-source, human-designed systems. Establishing useful conditions that provably avoid such problems remains an active research direction; see, for example, [KRS25] and the references therein.
+
+In principle, a coding agent may find a way to write a very fast protocol that satisfies the Lean ROM-based security properties and the completeness software tests, but whose verifier does not have real-world soundness. Because our verifier is open source, we can audit the code6 to gain some assurance that there is no such break. Without this auditability (in particular, for closed-source verifiers), AI-generated cryptographic protocols should not be trusted based only on Lean ROM-based security.
+
+9. Limitations and open problems
+
+FlashProve is a research prototype. A proof shows only that a reply is close to the committed model's, which leaves an attacker room to steer outputs (Section 3). The GPU prover's hiding is tested but not Lean-proven, replies and timing can still identify a model, and FlashCard covers only the blocks our prover supports (Section 4). The protocol, Lean statements, and code have not had an independent security audit, and conditions under which Fiat–Shamir is provably safe remain an active research direction (Section 8).
+
+Beyond these limitations, much of what would make provable inference most useful remains to be built. We would be glad to see others work on these directions.
+
+Closing the gap to native inference. Exact agreement would need deterministic inference and proofs that match it bit for bit. In the meantime, better estimators than DiFR could narrow the gap.
+
+Proofs of evaluation. Today, a reported evaluation score is typically taken on trust. Instead, one could hope to use proofs of inference to show that the committed model achieved the reported score on a committed dataset. This would tie the model that was evaluated to the one being served. Extending zero knowledge to hide even the prompt would enable keeping the dataset secret.
+
+Auditor tooling in zero knowledge. Two parties that do not trust each other can agree on an AI auditor that reads private data and reveals only its answers to agreed-upon questions. An earlier proposal relies on trusted hardware to ensure that the auditor answers correctly. Proving the auditor's run in zero knowledge could reduce that reliance while still hiding the model. Doing so in practical settings would require proving an agent's tool calls as well as its model's replies.
+
+Provable training. A commitment fixes which weights were used, but says nothing about where they came from. Proving how a model or a safeguard was trained, and on what data, would give others a reason to trust one that they cannot see. Safeguards such as probes are small, and may be the practical place to start.
+
+Proving what did not run. Proofs of inference help show what a server ran, but they do not make claims about what did not run, such as undeclared training. Proofs of useful work [BRSV17], recently for matrix multiplication [KSW25], could allow a provider to show that it expended a certain amount of compute on a useful task. Combined with methods like memory accounting, a provider could convince an auditor that it used up nearly all of its compute and memory, leaving few resources for anything else.
+
+More immediately, a valuable direction is building production systems for provable inference. FlashProve remains a research prototype, and deployment requires making decisions about how the model commitment is published, which requests are proved, which hardware runs the prover, and how and when clients check proofs.
 
 ### [December 17, 2026](https://docs.taegis.secureworks.com/release/notes/#3932-december-17-2026)
 2026-12-17 · Secureworks Taegis Release Notes · Secureworks
@@ -1749,386 +3055,6 @@ The Last Seen column has been replaced by the Last Active column. If data was se
 
 On the Agent Status Options table filter, instead of filtering by all agents seen in the last 30 days, you can now select Show Active Agents (those seen in the last 15 minutes) and Show Healthy Agents (those seen in the last 15 minutes to 30 days).
 
-### [Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)
-2026-12-17 · Anthropic Research
-Evidence: first-party · single source · full text
-
-> Measuring the deviation Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it
-
-Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL)
-
-Authors are listed in alphabetical order.
-
-When you get a response from an AI model, you want to be confident that it was generated by the model you were promised. FlashProve, the open-source research prototype we released in November, lets a provider attach a cryptographic proof that its replies are consistent with the model it committed to in advance, without revealing information about the weights.
-
-Today, we’re releasing an update to FlashProve that brings these proofs closer to real-world use. Cryptographic proofs could help detect a compromised server that tampers with tokens or swaps the model, and limit how much data can be exfiltrated in replies. They could also help a service provider show that it is serving a particular model, which could help verify AI development pacing.
-
-These proofs are typically expensive to compute. To be broadly useful, they must be cheap enough to run on real workloads without giving up the properties that make them valuable: soundness (a false claim cannot pass, except with negligible probability), zero knowledge (the proof does not reveal secrets, such as a model's weights), and succinctness (the proof is short and quick to check).
-
-This release of FlashProve includes updates that make such proofs more practical and private, namely:
-
-Architecture hiding. A model's architecture is often as closely guarded as its weights. In the previous release of FlashProve, the model architecture was assumed to be public. In this release, we use a method that obscures the architecture: the provider publishes only a class of architectures, written in a domain-specific language, and the commitment and proofs are designed to hide which model in the class it’s using. The language combines common blocks such as attention, mixtures of experts, and state-space layers. As a proof of concept, we hid two quite different models, Llama 4 Maverick and NVIDIA's Nemotron 3 Super.
-
-Proof of safeguards. The same domain-specific language also allows specifying safeguard constraints on the inference computation, letting the provider prove that safeguards ran on the request and reply. The provider commits to both a model specification and a safeguard specification, then proves the result of an inference computation and the safeguard's result on the request and reply.
-
-We’ve also made FlashProve more efficient, brought it closer to native inference, and strengthened the formal guarantees of the executable verifiers:
-
-Improved efficiency. Proving throughput is up to 30x higher than in our previous release: up to 3,680 tokens/sec per H100 on 1k-token requests (2,900 tokens/sec with architecture hiding), up from 110 tokens/sec. We attained this speedup despite using more precise versions of the model (10- and 12-bit integers rather than 4-bit). We estimate the overhead to be 3–5x the cost of vLLM’s prefill (4–7x with architecture hiding). Verifying takes 0.3–0.6 seconds on one CPU core at 1k tokens.
-
-Longer context windows. The previous release of FlashProve proved requests of about 1k tokens. This release can prove requests of up to 8k tokens in short-context mode, or up to 256k tokens in long-context mode.
-
-Toward floating-point computations. The previous release proved a 4-bit integer version of the model. This release can commit to the original weights in bf16 (a 16-bit floating-point format). The bf16 version is a research proof of concept: we fix our own rounding rule for floating-point computation, rather than reproducing the GPU's arithmetic (so small differences remain).
-
-A formally verified fast verifier. In addition to a formally verified executable Lean verifier, we provide a fast verifier written in Rust. Using Aeneas, we formally prove that its core logic accepts only what the Lean verifier accepts (surrounding code and low-level speed optimizations are tested but carry no such guarantee). The Rust verifier also compiles to WebAssembly to run in a browser.
-
-In this post, we provide an overview of this release, report its performance and features, and outline the underlying techniques.
-
-A note on the cryptography: This release of FlashProve, like the previous one, relies only on a widely used hash function (BLAKE2b), modeled as a random oracle. The design is plausibly post-quantum, and avoids “structured” assumptions such as factoring, discrete logarithms, and lattices. The design uses the hash function only as a “black box,” so replacing it with another one would not require any protocol redesign. The protocol itself remains a research prototype, with no independent security audit.
-
-1. System overview
-
-This release of FlashProve introduces substantial efficiency improvements and features (architecture hiding, safeguards) that bring provable inference closer to practical use. Here we review the system’s setup and guarantees.
-
-Setup
-
-FlashProve is a commit-and-prove zkSNARK (zero-knowledge Succinct Non-interactive ARgument of Knowledge) for inference computations. It targets prefill, the phase of inference in which the model processes an already-known token sequence in a single parallel forward pass. By contrast, during decode, tokens are generated one at a time, each requiring its own forward pass conditioned on all preceding tokens.
-
-One way to use FlashProve is as a recomputation server. In this setup (Figure 1):
-
-The model provider commits to the secret weights of its model once.
-
-The model provider’s inference server generates replies as usual.
-
-A recomputation server, also run by the model provider, reruns the committed model over each batch of prompts and replies and produces a proof using FlashProve’s prover.
-
-A client runs FlashProve’s verifier on the proof to verify its request.
-
-This approach has two advantages. First, generation (decode) produces one token at a time, whereas recomputation (prefill) processes the prompt and the whole reply in a single pass, with far higher throughput. Second, it separates serving from proving: the inference server does not need to be modified, and it can run an optimized engine and reply without waiting for a proof. The recomputation server runs the FlashProve prover afterward, off the critical path.
-
-Guarantees
-
-A cryptographic proof shows that a reply is, on the whole, consistent with what an honest server could have plausibly sent; it does not guarantee a token-for-token match. However, in practice, an honest reply has little room to differ once the sampling seed is fixed. In earlier experiments, a server and a verifier running the same model picked the same token at over 98% of positions. When they differed, there were typically only two or three plausible alternatives. We measure that plausibility using an estimator, in our case the Divergence-From-Reference (DiFR) score (Section 3). In this setting, a cryptographic proof guarantees that the bound on this score is correct, but the score is not a perfect measure (e.g., an honest reply may score badly, and a manipulated one may score well).1
-
-Even so, this weaker guarantee is useful in two ways:
-
-It limits data exfiltration. A compromised inference server could hide data (e.g., model weights) in its choice of tokens. If only some replies pass verification, the server can convey at most the logarithm of the number of passing replies, in bits, without being flagged. Prior work uses this idea to bound exfiltration through recomputation; however, this requires trusting the recomputation server. FlashProve instead uses a cryptographic proof to establish much of that trust.
-
-It can help detect when a different model has been used. A single proof cannot be taken as a guarantee of the model used. Confidence requires proofs across many tokens and varied prompts, since a model that behaves differently will tend to drift from the committed one. This is statistical evidence that the served model behaves like the committed model. Yet close variants can still pass: in tests we served replies from a 4-bit version of the model and checked them against the committed 10-bit version; on English text, they generally passed (whereas replies from an entirely different model almost never did).
-
-2. Performance
-
-We have obtained substantial performance improvements over the previous release. We added new functionality through several protocol variants, each specialized for a different use case. Below, we describe these variants and their performance profiles.
-
-Protocol variants
-
-This release includes three main protocol variants, which differ in data format and in whether they hide architecture.
-
-Fast variant. The provider commits to model weights quantized to 10-bit integers. The architecture is public, as are some summary statistics of the weights, which are enough to fingerprint the model. This variant prioritizes performance at the cost of sharing information about the model; as such, it is more useful for proving inference of open-source models, where confidentiality of the weights is less critical.
-
-Architecture-hiding variant. The provider commits to weights quantized to 12-bit integers. The proofs hide the architecture of the model as well as the weights.
-
-bf16 variant (“exact sums”). The provider commits to the weights in bf16 (a 16-bit floating-point format) without quantizing them for a public architecture. In our prototype, we round numbers differently than GPUs do for floating-point computation. This proof of concept brings us one step closer to floating-point computation for provable inference.
-
-We discuss the effect of quantization in Section 3 and architecture hiding in Section 4.
-
-Efficiency
-
-The table below shows the prover's speed (in tokens per second per H100), batch size (how many requests share one proof), how much a client downloads once and per proof, and the verifier's time for Llama 4 Maverick. We use this model for comparison with the previous release of FlashProve; this release supports a broad class of models, as discussed in Section 4.
-
-Variant
-
-Request length
-
-Tok/sec per H100
-
-Slower than vLLM prefill
-
-Batch size
-
-One-time download
-
-Proof size
-
-Verifier time
-
-Previous release (4-bit)
-
-1k
-
-110
-
-94–170x
-
-1
-
-6.5 MB
-
-19 MB
-
-21 s
-
-Fast (10-bit)
-
-1k
-
-3,680
-
-3–5x
-
-344
-
-6 MB
-
-23 MB
-
-0.3 s
-
-128k
-
-430
-
-18–24x
-
-1
-
-11 MB
-
-47 MB
-
-0.9 s
-
-Arch. hiding (12-bit)
-
-1k
-
-2,900
-
-4–7x
-
-288
-
-7 MB
-
-24 MB
-
-0.3 s
-
-128k
-
-321
-
-24–33x
-
-1
-
-9 MB
-
-45 MB
-
-0.7 s
-
-bf16
-
-1k
-
-852
-
-12–22x
-
-104
-
-15 MB
-
-24 MB
-
-0.6 s
-
-Context windows
-
-The previous release proved requests of about 1k tokens. Longer requests cost more to prove, because attention compares each token with the ones before it. We now support two modes:
-
-Short (up to 8k tokens): Each request fits on one GPU, and many share a proof. All variants support this mode.
-
-Long (up to 256k tokens): Each request is spread over several GPUs, and a proof holds about 128k tokens. The fast variant reaches 256k, and the architecture-hiding and bf16 variants reach 128k.
-
-Figure 2 shows proving speed by request length, and Figure 3 shows the slowdown relative to vLLM's prefill. The fast variant drops from 3,680 tokens/sec at 1k to 247 tokens/sec at 256k, which is still faster than the previous release at 1k. The bf16 variant speeds up at the switch to long mode (from 374 to 534 tokens/sec) because its long mode avoids committing to every attention score.2 These long bf16 speeds are best cases: in long, multi-turn chats, the prover often falls back to a much slower method. The verifier can also see that a fallback happened, which reveals at most one bit about the weights and the texts in the batch.
-
-These numbers are relatively optimistic. Real traffic costs more, since requests are padded and chat history is proved again at each turn. On synthetic loads, the fast variant took 6–16 times vLLM's serving time for chats and 160–190 times as long for long agent sessions.
-
-Comparison with the previous release
-
-Previously, we ran the prover on one H100 rather than eight, and produced one proof per request rather than per batch. The proved statements were different, namely that the next token after the prompt was the model's greedy choice (a DiFR option existed, but only for greedy replies).
-
-We now take whole replies from vLLM, either greedy or sampled from a seed fixed in advance, and prove a bound on their DiFR score, which is weaker than an exact match (Section 3). We previously reported costs of 70 to 95 times vLLM's, at low and high load, respectively; we have since found a faster vLLM setup for high load (pipeline instead of tensor parallelism), against which the high-load figure climbs from 95 to about 170.
-
-3. Native inference vs. proved inference
-
-Our previous release, like much prior work on zero-knowledge proofs of inference [zkLLM, zkGPT], proved only integer-quantized models, whereas models in production typically run in floating point. This difference is part of a broader distinction between native inference, the computation performed by the provider's inference engine (e.g., vLLM) when it generates a reply, and proved inference, the computation that a proof certifies. Ideally, the two would coincide, but they differ both because of floating-point versus integer representations, and because of subtle nondeterminism in GPU arithmetic. Below, we discuss this gap, how it manifests in our proof system variants, and why the resulting guarantees are meaningful.
-
-Nondeterminism in inference
-
-Running the same model twice on the same request can produce slightly different logits. Floating-point addition and multiplication are not associative, so the result of a matrix product depends on the order of operations. This order is not fixed, as it varies with GPU type, number of GPUs, and batch size. The resulting differences are tiny, but they can be amplified by discrete decisions in the model. For example, in a mixture-of-experts (MoE) layer, a difference in the last bit may route a token to a different expert.
-
-A second source of discrepancy is that a server generates a reply one token at a time (decode), whereas a proof is about a single pass over the prompt and its reply (prefill). By default, an engine does not perform the same sequence of operations in the two cases.
-
-Some sources of nondeterminism can be eliminated with enough engineering effort. Recent work reports bit-exact reproducibility with small overhead, provided that the hardware and the composition of each batch are known. However, across the industry, inference is still often nondeterministic. Therefore, in this release, we treat some nondeterminism as inherent to native inference (we use an unmodified vLLM) and accept a small deviation between native and proved inference.
-
-Choosing which computation to prove
-
-Since some deviation is unavoidable, we have some freedom in which computation we prove. The choice comes down to which weights the provider commits to and how the arithmetic on those weights is defined.
-
-In this new release, the two integer variants quantize the weights to 10 bits and 12 bits, respectively, and perform computation over the integers, with scaling and rounding rules that are fixed as part of the quantization. However, quantization can change the behavior of the model. Mild quantization is usually harmless in practice (4-bit models remain trustworthy; 3-bit models do not), but a model can be built to behave well in full precision yet maliciously once quantized, even to 8 bits. At 10 and 12 bits, deviations from native inference on typical responses are mild (see Figure 4). We cannot rule out models tailored to misbehave at these precisions.
-
-Our bf16 variant avoids quantization altogether: the provider commits to the weights exactly as released. While this avoids quantization error, a different subtlety arises. "Floating-point inference" is not a single, well-defined computation, because its result depends on the order of operations and on where intermediate results are rounded, and different engines (and different GPUs) make different choices. We fix a rule: we choose to compute every sum of products exactly (over the reals) and to round the result once to the nearest bf16 number (see Section 7). The result of this rule does not depend on the order of operations, but it is not the rule that a GPU follows, since a GPU rounds after every operation. We consider this acceptable because, as discussed above, native inference will deviate from whichever rule we fix anyway.
-
-Measuring the deviation
-
-Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it. To this end, we let vLLM generate replies in bf16 and then recompute the same tokens with each variant (4-bit, 10-bit, 12-bit, our bf16 rule). At every position, we compare the two next-token distributions and record the largest difference in the probability of any token (the L∞ distance). Unlike top-token agreement, this metric takes the whole distribution into account, and errors cannot average out. We use this metric only to compare variants; a cryptographic proof bounds a related quantity, the DiFR score, which we define below.3
-
-The deviation that we measure has two sources, corresponding to the two discussions above: the nondeterminism of native inference, and our choice of weights and arithmetic. To distinguish them, the figure below shows (in grey) how much vLLM’s output differs when it recomputes its own replies on a second server, which captures the first source alone. The colored lines show our variants, which are affected by both sources.
-
-The two graphs show that the new variants are much closer to native inference than the previous release. Going from 4-bit to 10-bit weights reduces the 99.5th percentile of the deviation from 0.64 to 0.22. The remaining deviation is comparable to the nondeterminism of native inference itself, since vLLM recomputing its own replies on a second server gives 0.19 at the same percentile (on long requests, 0.16 against our 0.19). Additional precision helps little at this point, as the 10-bit, 12-bit, and bf16 variants land in nearly the same place (bf16 ties with 10-bit integers in the tail, and is 9–24% closer to float32 on typical tokens in an earlier test). These results come from a single run on a single model, and some types of text (e.g., code) can fare worse. Moreover, the grey baseline depends on the deployment, as vLLM agrees with itself more closely when a single server performs both steps.
-
-In general, a smaller deviation comes at a higher proving cost. The bf16 variant is a case in point: it is about 4.3 times slower than the fast variant, yet by the metric above it is no closer to native inference in the tail. We nevertheless include it, as a research proof of concept, for two reasons. First, the provider commits to the weights as released, so there is no intermediate quantized model whose faithfulness has to be assessed separately. Second, any proof that matches native inference exactly (see below) will have to operate on floating-point weights and prove floating-point rounding, and the techniques behind this variant do both.
-
-Guarantees of a cryptographic proof
-
-Because of the deviation between native and proved inference, we cannot require a proof to show that the reply equals the output of proved inference token by token. Instead, a proof establishes an upper bound on the DiFR score of the reply, which is an estimate of how far the reply is from the choices of proved inference. Roughly, for each token of the reply, we consider the difference between the logit of the token that proved inference would choose at that position (given the prompt and the reply so far) and the logit of the token that was sent. (For sampled replies, the logits include sampling noise derived from a seed that is fixed in advance.) The score is the sum of these differences over the reply, where each difference is capped at a fixed value. A bound of zero means that the reply is exactly the output of proved inference, whereas a larger bound allows the reply to depart from it accordingly. The provider declares a bound from a public list, the proof shows that the declared bound holds, and the client then compares the average score of a group of replies against an empirically chosen threshold.
-
-A proof confirms that the reply is close to what the committed model would produce under proved inference. However, an attacker could still steer outputs in subtle ways while remaining close to the proved inference. Closing this closeness gap would eliminate an attacker’s ability to manipulate outputs, but is left to future work. Likewise, a proof does not tell a client whether the served model was quantized: in our tests, a 4-bit version of the same model generally passed in English.
-
-Toward exact agreement
-
-The situation would change qualitatively if native inference were deterministic and proved inference matched it bit for bit. An inference proof could then assert equality, which could be checked for tokens or any other value in the computation (e.g., by comparing a hash of the model's internal state [Cankaya 2026, Arun et al. 2025]). This is particularly relevant for outputs that are not tokens, such as the safeguard probes discussed in Section 5, which compute a score from the model's activations. Although the effect of numerical noise on tokens is by now reasonably well understood, its effect on such values is not, and we expect them to be more sensitive. We leave exact agreement to future work.
-
-4. Architecture hiding
-
-The previous version of FlashProve achieved weight hiding: the verifier does not learn any information about the committed weights from a proof. We did not aim to hide the model architecture, which was public. In practice, the architecture of a closed-weight model is almost as closely guarded a secret as the weights themselves, because it reveals valuable information about how the model was developed.4 This information may allow competitors or malicious actors to train models with comparable performance at lower cost than the provider (who had to discover the architecture through costly experiments).
-
-There are further implications for AI security. With layer sizes, attackers can estimate the compute that the provider spends on each token, opening the door to timing-based side-channel methods for weight exfiltration. For these reasons, we’ve extended FlashProve to achieve architecture hiding: proofs are designed to keep the architecture secret.
-
-One approach to architecture hiding would be to prove statements of the form “the prover has committed to a Python program, and that program (when run on the given input) outputs the claimed value.” This would entail proving computations about a “universal circuit” and is roughly the approach followed by zero-knowledge virtual machines (zkVMs). This method has strong hiding properties, since the committed program could be any model (or, indeed, any Python program). However, this would incur substantial costs: since the prover has to support arbitrary programs, it cannot optimize for the computational structure we expect to see in LLMs. Therefore, we aim for a slightly weaker hiding property, hiding the model architecture within a class of possible LLM architectures.
-
-The initial setup fixes a class of architectures. The prover can then make a hiding commitment to a model chosen within this class. The class is described by the types of layers that a model may contain (e.g., attention, feed-forward, mixture of experts, and state-space) and by upper bounds on the number of layers, their width, and the number of attention heads and experts.
-
-The commitment and proofs hide the model's layers and sizes. Someone who sees only the commitment and the proofs should not be able to tell which model of the class produced them. We provide formal proofs only for the protocol (the GPU code remains unproven); these proofs do not cover the replies themselves, their scores, safeguard results or timing, which can still be used to identify the model.
-
-How we achieve architecture hiding
-
-The architecture class is specified via FlashCard, a Python-inspired domain-specific language (DSL) that mimics standard ML libraries. FlashCard lets users build larger models from a set of supported blocks. It supports transformer models built like Llama 4 Maverick, where every layer consists of attention followed by a feed-forward block or a mixture of experts. It also supports hybrids built like NVIDIA's Nemotron 3 Super, where some layers use a state-space (Mamba) layer instead of attention and the experts work in a lower dimension ("latent" experts).
-
-FlashCard allows defining a class of models, that is, a set of models with different architecture choices. The provider can commit to any model in the class, and the proof does not reveal which architecture was chosen. The class is flexible enough to be exponentially large, supporting many private choices of the model architecture.
-
-For concreteness, we describe a class containing multiple models, similar to Llama 4 Maverick and Nemotron 3 Super. The class contains 2¹⁰⁸ members, including these two models.
-
-model LlamaLike { ... private d_model <= 5632 private heads <= 512 private kv_heads <= 32 private d_ff <= 32768 private experts <= 256 private d_expert <= 8192 private depth <= 48 attn = Attention(heads = heads, kv_heads = kv_heads, head_dim = 128, ...) mlp = MLP(hidden = d_ff, ...) half = MLP(hidden = d_expert, ...) moe = MoE(experts = experts, top_k = 1, ..., expert = half, shared = half) layers = depth * [[attn, mlp | moe]] } model NemotronLike { ... } model Class = LlamaLike | NemotronLike
-
-In this example, the LlamaLike block defines a model architecture class, and each line that starts with private declares a model parameter that stays hidden. The layers line combines multiple blocks of the specified sizes: the model has depth layers, each of which is attn followed by either mlp or moe (each with its own parametrization).
-
-NemotronLike defines a second model architecture, and the last line describes a larger Class that is the union of the two architecture classes. The proofs therefore hide the model’s size, the blocks its layers use, and its kind.
-
-FlashCard contains only the blocks that our prover supports. Users can narrow the class by choosing smaller upper bounds or fewer alternatives, but they cannot introduce a new type of block. A FlashCard DSL program with nothing private describes a single public architecture (which is trivially architecture-hiding within that class, and still weight-hiding).
-
-Technique
-
-To prove statements about a class instead of a single architecture, we rely on an idea that FlashProve already used to hide which expert in the MoE layer attends to a token. The prover commits to the choice of expert as a vector of zeros and ones, and the verifier checks the chosen expert's computation as a sum over all experts, weighted by the entries of this vector.
-
-We now treat the whole architecture in this way. Together with the weights, the provider commits to binary vectors that describe the chosen model. The provider proves once (in the commit phase) that these vectors describe a model of the class. The verifier then checks the computation as if the model had the maximum number of layers and every layer contained all the allowed types at their maximum size, with each of these parts multiplied by its entry in the committed vectors. The parts that the provider's model does not have are multiplied by zero, so they do not change the output, as if the model were padded with zeros.
-
-Cost
-
-The performance impact of architecture hiding is modest. On Llama 4 Maverick, the prover handles about 21% fewer tokens per second when the architecture is hidden than when it is public, and a proof of about the same size covers about 16% fewer requests. The comparison is not exact, because the runs with a hidden architecture also used a more precise integer version of the model. Nemotron 3 Super is proved at about 80% of Maverick's speed per GPU.
-
-5. Proof of safeguards
-
-As models become more capable, the potential for misuse grows. One way to prevent misuse is by running safeguards, such as Llama Guard [IUCR23] and Constitutional Classifiers [STMW25], which flag harmful exchanges by reading prompts and responses. However, only the provider can check that a safeguard ran as claimed, and disclosing how the safeguard works makes it easier to evade. Yet it would be valuable to certify that safeguards were enforced when generating responses. For example, a government may want assurance that the model provider applied a certain safeguard; a lab whose model is served on someone else's hardware may want the same assurance from its host.
-
-This calls for proofs that show safeguards ran, without revealing their contents. Efficient proofs of inference already contain most of what we need to support this capability, and FlashCard lets us place constraints, such as safeguards, on the computation. When the provider commits to the weights, it also commits to the safeguard and fixes in advance which of its results will be revealed. The proof then shows that the committed safeguard produced the revealed results when evaluated on the committed model's run over a given prompt and response.
-
-We support two types of safeguards: probes, which apply a linear function to the model's activations [AB16, CWWP26, KEWC26] and LLM-based safeguards, which ask a model whether the exchange is harmful [IUCR23, PHHP23]. The safeguards in the repository are placeholders that demonstrate this mechanism. A proof confirms that the committed safeguard ran, but not how effective it is.
-
-Proving that safeguards were applied is increasingly feasible, whether with zero-knowledge proofs or with a lighter form of attestation. Such proofs also raise questions that we have only touched on here, including:
-
-Who should be able to see a safeguard's results?
-
-Does every request need a proof, or is a sample enough?
-
-How can others trust a hidden safeguard (e.g., by proving how it was trained)?
-
-These questions deserve a fuller treatment than this post can give them, and we would be glad to see others work on them.
-
-6. Techniques for a more efficient protocol
-
-The efficiency improvements (in prover tokens/sec and in verifier time) described in Section 2 are due in large part to improvements in the underlying cryptographic protocol. As in the prior release of FlashProve, we follow the standard paradigm of constructing an interactive oracle proof (IOP) for inference computation. We use the sumcheck protocol [LFKN92] to turn the correctness of a computation trace of inference (the record of the forward pass) into linear claims on polynomials, and we use a proximity test with linear constraints [CFW26] to check these claims.
-
-Compared to the previous release, we change several aspects of how we apply this paradigm: (1) we write the computation trace in bits; (2) for most bits of the trace, which are determined by other values, the prover commits only to short checksums; and (3) we rely on preprocessing to save online verification time. We discuss each below.
-
-(1) Replacing lookups with a longer trace of bits. In both versions of FlashProve, the trace of the forward pass is a sequence of entries, each of which is a single element of a finite field. In the previous version, an entry held an integer value of the computation (the value after a matrix product, a rounding, or a nonlinearity), and all bits were stored together in a shared field element. In the new version, an entry holds a single bit of such a value, so it is the field element 0 or 1. An integer value also consists of bits, but each bit is now an individual field element.
-
-The sumcheck protocol handles constraints that are low-degree polynomials in the entries of the trace. The previous version of FlashProve had integers as the entries of the trace. Over integers, nonlinearities like SiLU are reduced to high-degree polynomial approximations, which makes them less efficient to prove natively using sumcheck, and they were instead handled by lookups. In this version, the bits allow us to express such nonlinearities as much lower-degree polynomial approximations, improving efficiency.
-
-The tradeoff is that the trace has many more entries, with one field element for each bit rather than one for each integer value. We would be worse off if the prover committed to every entry of the trace as a field element (as is typical, and as the previous version did). However, most bits of our trace (about 93% in the variant with 10-bit integer weights) are determined by the weights and by the remaining bits of the trace, in the way that the binary digits of a number are determined by the number. This allows the prover to commit to them at a much lower cost, as we explain next.
-
-(2) Encoding less via checksums. In the previous version of FlashProve, the provider committed to the trace by encoding it over a large finite field with a Reed–Solomon code (and hashing the encoding) to pin it down before the verifier's challenges. This new release builds on the observation that encoding all of the trace is redundant, because most of its bits (binary digits of intermediate values, remainders of roundings, flags of comparisons) have a single valid value once the weights and the remaining bits are fixed. For bits that are determined in this way, the prover commits only to a short linear checksum, inspired by the batch verification protocol for unique witnesses in [RRR16]. The remaining bits, which include the output of every layer, are still encoded with a Reed–Solomon code, over a binary field in which a single element holds many bits. However, the constraints are equations between integers that we check modulo a large prime, so the prover also proves that the bits in this encoding are the bits that appear in the constraints.
-
-More specifically, we arrange the bits that are committed to by a checksum in a matrix X, with a column for each small group of values and a row for each of their bits, so that the model’s constraints on these bits can be checked column by column. Instead of encoding X, the prover computes a checksum of each row and encodes only the checksums Y = XA, where A is a fixed, sparse, randomly generated integer matrix. The checksum of a row is much shorter than the row, and since X holds only bits, the prover computes it with integer additions and no field arithmetic. The sumchecks then reduce the constraints on X to claims on a single linear combination u of its rows, with coefficients given by the verifier's challenges, and the prover sends a Reed–Solomon encoding of u. There is no encoding of X to compare u with, so the verifier checks u in two other ways.
-
-The first check uses the checksums. Taking checksums is a linear operation, so the checksum of u, namely uA, has to equal the same combination of the rows of Y.
-
-The second check uses a random sample of the columns of X. The verifier picks a small fraction of the columns, and the prover encodes these columns in the same way as the remaining bits. The prover then proves that the sampled columns satisfy the constraints of the model, and that they are consistent with u (that is, the same combination of a column’s entries gives the entry of u in that column).
-
-Surprisingly, these two checks suffice. The checksums are much shorter than X, so many different matrices have the same checksums. However, we generate A so that any two such matrices differ in many columns. Consequently, if the prover's matrix differs from the valid matrix in only a few columns, the checksums determine it, and the prover is as committed to it as it would be by an encoding of X. If it differs in many columns, then with high probability the sample contains one of them. For such a column the prover has no answer that passes the second check: the bits that it used do not satisfy the constraints, since each column has a single valid value, and the valid bits are not consistent with u.
-
-(3) Faster verification from holography. In the previous version of FlashProve, the verifier had to go over a public description of the computation being proved (the layers of the model and their sizes) for every proof. In the new version, this description also includes the checksum matrix described above, which is quite large. To make the verifier efficient, we add a preprocessing step, a standard technique known as holography [BFLS91, S19, CHMMVW20, COS20, CY24]. In this setting, an algorithm called an indexer goes over the description once and outputs a short verification key, and from then on the verifier works with the key alone.5 In each proof the prover then does the work that the verifier used to do on the description and shows, with a few additional sumchecks, that it was done correctly relative to the key. Since the sample is a fixed fraction of the columns, the verifier's running time still grows linearly with the size of the trace. The indexer is independent of the secrets (such as the weights), so a client can run it once on its own, in hours on a CPU server, and use the same generated key for all future verifications.
-
-7. Techniques for floating-point computations
-
-As discussed in Section 2, this new release includes, as a research proof of concept, a variant that works directly with the released weights in bf16, with no quantization. Recall from Section 3 that, for this variant, we chose a computation in which the order of operations does not matter: we round (to the nearest bf16 number) at a few fixed points in each layer (e.g., the output of attention), and between these points we compute sums and products over the real numbers.
-
-Since we do not round along the way, the numbers in this computation can have many more bits than those in the integer variants. For example, a product of two bf16 numbers can be as small as 2⁻²⁶⁶ and almost as large as 2²⁵⁶, so a sum of such products may need all the binary digits between these two extremes, which is more than 500 bits. With numbers of this size, two parts of the protocol that we use in the integer variants (Section 6) become too expensive: (1) the prime modulo which we check the equations of the computation, because it has to be larger than the numbers in these equations; and (2) the proof of each rounding, because the prover commits to every bit of its remainder. We change both, as explained next.
-
-(1) A random second prime. We check the equations between the values of the computation modulo a prime. For the integer variants, we picked a prime large enough that values do not wrap around, so an equation that holds modulo the prime also holds over the integers. The values of the bf16 computation become integers when we multiply them by a suitable power of two, but a prime larger than these integers would need more than 500 bits and would make the prover's arithmetic much slower. With the prime of the integer variants, these integers wrap around, and a dishonest prover, who knows this prime in advance, could commit to values that satisfy an equation modulo the prime but not over the integers. Therefore we check the equations that involve these large integers modulo a second prime of similar size, which the verifier samples at random only after the prover has committed to the values [CH24, GWHD25]. If an equation does not hold over the integers, its two sides differ by a nonzero integer, which is fixed by the committed values before the second prime is sampled. The equation still holds modulo the second prime only if this prime divides the integer, and since few primes of this size do, this happens with very small probability.
-
-(2) Batching remainders. In the integer variants, the prover commits to the bits of the remainder of every rounding, but in the bf16 computation, a remainder would have hundreds of bits. However, to prove a rounding, we do not need to know its remainder exactly, only that it lies in a known interval. It suffices for the prover to commit to its leading bits and their position. A dishonest prover could then commit to other bits, so we also have to prove that the uncommitted part of the remainder is smaller than the committed part. For a single rounding, this does not help because the uncommitted part is itself hundreds of bits long, and the prover would again have to commit to hundreds of bits to bound it. However, we do not have to bound these parts one by one: a bound on the sum of their squares, over a few thousand roundings, is also a bound on each of them. For this one bound, the prover commits to a single number of hundreds of bits for all of these roundings together, rather than one for each.
-
-8. Trusting Claude’s work
-
-FlashProve’s protocol and implementation were largely designed and written by Claude under human direction; the protocol's structure and many of its ideas come from Alessandro Chiesa, Giacomo Fenzi, and Guy Weissenberg. Our confidence is based on formal verification and testing. AI agents ran the tests and code audits below, and there has been no independent security audit.
-
-Soundness. In the random oracle model, Lean proves that if a proof is accepted, the stated score and safeguard results are true for the committed weights. We used Aeneas to translate the core of the Rust verifier into Lean and prove that it accepts only what the Lean verifier accepts. These guarantees hold only for verifier programs produced by our trusted Lean generator, which clients can rerun or take from our published list.
-
-Completeness. Lean proves that an idealized prover, written in Lean, gets valid requests accepted (except in long-context bf16, where it can refuse a batch and fall back to a slower method). The GPU prover is tested, but not proved.
-
-Zero knowledge. The Lean proofs apply to the prover’s protocol, rather than code, and prove that the idealized protocol reveals nothing about the weights, beyond information you can gain from the replies themselves. We did test that the GPU code does hide the weights, and we found no clear leaks. These tests cannot rule out very small leaks; in one of 15 checks at 128k tokens, a classifier told two models' proofs apart slightly better than chance, most likely by luck.
-
-In this new release, the headline theorems are in terms of a DiFR score instead of exact token outputs. Moreover, since we prove completeness, soundness, and zero knowledge for multiple protocol variants, we modified abstractions in the Lean statements to avoid duplicated work.
-
-The biggest trust gap in any formal verification guarantee is ensuring that the formal statements express what we want them to, which ultimately requires a careful human audit. We provide an audit tool to help (download and open in a browser).
-
-Protecting against adversarially written protocols. Even with formally verified guarantees, there can be subtle cryptographic pitfalls. Since the model is under substantial optimization pressure, the specification has to avoid “reward hacks”: loopholes that allow the model to write extremely fast code that satisfies the security properties but does not solve the intended problem. These are less likely to arise in human-written cryptography.
-
-One such risk, which we did not consider in our previous release, is that our specification requires a Lean proof that the protocol is secure in the random oracle model (ROM). Replacing a random oracle with a concrete hash function can lead to an insecure protocol, specifically through the Fiat–Shamir compilation step [Bar01, GK03, CGH04, BBHMR19, BHK26, KRS25, Fen26]. Known examples of such insecurities occur in contrived protocols, or “natural” protocols invoked on specially chosen inputs that appear difficult to obfuscate. These problems are not expected to arise in open-source, human-designed systems. Establishing useful conditions that provably avoid such problems remains an active research direction; see, for example, [KRS25] and the references therein.
-
-In principle, a coding agent may find a way to write a very fast protocol that satisfies the Lean ROM-based security properties and the completeness software tests, but whose verifier does not have real-world soundness. Because our verifier is open source, we can audit the code6 to gain some assurance that there is no such break. Without this auditability (in particular, for closed-source verifiers), AI-generated cryptographic protocols should not be trusted based only on Lean ROM-based security.
-
-9. Limitations and open problems
-
-FlashProve is a research prototype. A proof shows only that a reply is close to the committed model's, which leaves an attacker room to steer outputs (Section 3). The GPU prover's hiding is tested but not Lean-proven, replies and timing can still identify a model, and FlashCard covers only the blocks our prover supports (Section 4). The protocol, Lean statements, and code have not had an independent security audit, and conditions under which Fiat–Shamir is provably safe remain an active research direction (Section 8).
-
-Beyond these limitations, much of what would make provable inference most useful remains to be built. We would be glad to see others work on these directions.
-
-Closing the gap to native inference. Exact agreement would need deterministic inference and proofs that match it bit for bit. In the meantime, better estimators than DiFR could narrow the gap.
-
-Proofs of evaluation. Today, a reported evaluation score is typically taken on trust. Instead, one could hope to use proofs of inference to show that the committed model achieved the reported score on a committed dataset. This would tie the model that was evaluated to the one being served. Extending zero knowledge to hide even the prompt would enable keeping the dataset secret.
-
-Auditor tooling in zero knowledge. Two parties that do not trust each other can agree on an AI auditor that reads private data and reveals only its answers to agreed-upon questions. An earlier proposal relies on trusted hardware to ensure that the auditor answers correctly. Proving the auditor's run in zero knowledge could reduce that reliance while still hiding the model. Doing so in practical settings would require proving an agent's tool calls as well as its model's replies.
-
-Provable training. A commitment fixes which weights were used, but says nothing about where they came from. Proving how a model or a safeguard was trained, and on what data, would give others a reason to trust one that they cannot see. Safeguards such as probes are small, and may be the practical place to start.
-
-Proving what did not run. Proofs of inference help show what a server ran, but they do not make claims about what did not run, such as undeclared training. Proofs of useful work [BRSV17], recently for matrix multiplication [KSW25], could allow a provider to show that it expended a certain amount of compute on a useful task. Combined with methods like memory accounting, a provider could convince an auditor that it used up nearly all of its compute and memory, leaving few resources for anything else.
-
-More immediately, a valuable direction is building production systems for provable inference. FlashProve remains a research prototype, and deployment requires making decisions about how the model commitment is published, which requests are proved, which hardware runs the prover, and how and when clients check proofs.
-
 ### [Kudelski Group (KUD) Adds Security IP to Axelera AI’s Titania Chiplets](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVlrRmhzVzE1UlExcEtSTXZhc2FaOEM1YzBxT2NVa25BUTNQTzdPS21XTEtHdWdQREI4WHhlbVNTaXM0UGtnZl9OcHc4SzZFVnV1QkR5M2dxUzN5dUxoSGp1eU5Hdjd0ZElDcS1USDB5NklGdm5tQ3Q4czhJSkMwanYwUWxfeGVic0FINVZzOW8wUkQzUXhlZUpld3pGUlRlSVpoel9MTmV0bUFNZE1lVzJHdUxPN0hkZEpGOXVySkxYd0tnekVHd2RB?oc=5)
 2026-12-16 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
@@ -3039,6 +3965,10 @@ Get started with Cloud Workload Security
 
 Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies.
 
+### [EY announces next-gen AI-powered smart contract review tool | EY - Netherlands](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTh6YmVWRmZCR0NQOU41dS1JemNsdmo0Z3Jmd2x2LVVJWkpMQ1IweHprRnNaSXF2MndQaTJzSUdtWERsMk5xM2lWa1cxczNmeVdzeDUyQ1NKeXVoamNZSE43X3RmMmY0eUVDcENWeDFuaWhjWU5md1BlS1pyZ0R4SEpncHRyS1p6VTlYMzgwNTZhV3BnTGRDV3RWZlFZR2Rkc2hN?oc=5)
+2026-12-10 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits](https://socket.dev/blog/npm-batch-approval?utm_medium=feed)
 2026-12-09 · Socket
 Evidence: first-party · single source · full text
@@ -3413,6 +4343,50 @@ Evidence: first-party · single source · full text
 
 Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds.
 
+### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
+2026-12-08 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
+
+Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
+
+When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
+
+Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
+
+What teams get done in a thread
+
+Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
+
+With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
+
+Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
+
+Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
+
+“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
+
+When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
+
+Roll it out with control and visibility
+
+Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
+
+Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
+
+Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
+
+Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
+
+Getting started
+
+Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
+
+Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
+
+Start with a busy triage or on-call channel: add Claude there and tag it on the next request.
+
 ### [Same Playbooks, Greater Scale: Introducing the Insikt Group Agent](https://www.recordedfuture.com/blog/insikt-group-agent)
 2026-12-08 · Recorded Future · Recorded Future
 Evidence: first-party · single source · full text
@@ -3531,50 +4505,6 @@ Each entry carries the details that assist an analyst to decide what to do next:
 
 Figure 1: Fields in each entry of the Agentic Offensive Framework Risk Lists
 
-### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
-2026-12-08 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
-
-Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
-
-When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
-
-Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
-
-What teams get done in a thread
-
-Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
-
-With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
-
-Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
-
-Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
-
-“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
-
-When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
-
-Roll it out with control and visibility
-
-Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
-
-Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
-
-Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
-
-Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
-
-Getting started
-
-Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
-
-Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
-
-Start with a busy triage or on-call channel: add Claude there and tag it on the next request.
-
 ### [Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS](https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/)
 2026-12-07 · AWS Security Blog · Splunk
 Evidence: first-party · single source · full text
@@ -3644,102 +4574,6 @@ Ranjit is a Principal Solutions Architect working for the AWS Partner Organizati
 Marshall Jones
 
 Marshall is a Worldwide Security Specialist Solutions Architect at AWS. His background is in AWS consulting and security architecture and focused on a variety of security domains including edge, threat detection, and compliance. Today, he’s focused on helping enterprise AWS customers adopt and operationalize AWS security services to increase security effectiveness and reduce risk.
-
-### [Fortinet Expands Unified SASE for Secure AI Adoption and Network Modernization](https://feeds.fortinet.com/~/976142660/0/fortinet/blogs~Fortinet-Expands-Unified-SASE-for-Secure-AI-Adoption-and-Network-Modernization)
-2026-12-07 · Fortinet Blog · Fortinet
-Evidence: first-party · single source · full text
-
-> A key concern is the “harvest-now, decrypt-later” attack, in which adversaries collect encrypted communications today and decrypt them once sufficiently powerful quantum...
-
-As organizations accelerate cloud adoption, embrace generative AI (GenAI), and support distributed workforces, their networking and security requirements continue to evolve. Users need secure, reliable access to applications wherever they are hosted, while IT teams must manage growing complexity and emerging threats.
-
-Organizations also need greater visibility into how employees use GenAI applications, more efficient ways to manage their security infrastructures, and stronger protection for sensitive communications as quantum computing advances.
-
-To address these challenges, Fortinet is adding new FortiSASE capabilities in post-quantum cryptography (PQC), GenAI application visibility, IPv6 connectivity, and network management. These enhancements build on recently introduced features, including the SASE Application Connector and FortiAI-Assist, helping organizations extend secure access and simplify operations with Fortinet Unified SASE.
-
-Simplifying Secure Access to Private Applications
-
-As organizations distribute applications across data centers, private clouds, and public cloud environments, they need to provide secure access without adding infrastructure complexity. Fortinet has addressed this challenge by expanding its secure private access (SPA) capabilities with the SASE Application Connector, which connects private applications to FortiSASE without requiring a physical or virtual FortiGate at every application location.
-
-Deploying a virtual connector near applications can simplify zero-trust network access (ZTNA) deployments and extend consistent security controls across on-premises and cloud environments, without exposing applications directly to the internet. Zero-touch provisioning and centralized management also reduce manual configuration across sites and cloud environments.
-
-Building on this flexibility, FortiSASE is introducing an enhanced SASE Managed Hub architecture that optimizes traffic flows for branch-to-branch and client-to-client connectivity. This enhancement reduces the effort required to deploy and maintain customer-managed hub infrastructure while improving connectivity across distributed environments.
-
-Together, these capabilities help organizations expand secure private application access and optimize network performance and latency while reducing deployment and operational complexity.
-
-Preparing Secure Connectivity for the Post-Quantum Era
-
-Quantum computing poses long-term challenges to traditional public-key cryptography. A key concern is the “harvest-now, decrypt-later” attack, in which adversaries collect encrypted communications today and decrypt them once sufficiently powerful quantum computers are available. Organizations that handle sensitive information should begin preparing now, particularly if that information must remain confidential for years.
-
-Fortinet Unified SASE is expanding support for PQC from secure SD-WAN to FortiSASE, with new capabilities for IPsec key exchange in two connectivity scenarios:
-
-SPA connectivity: PQC support for IPsec key exchange helps strengthen protection for communications between FortiSASE and private application environments.
-
-Third-party branch on-ramp connectivity: PQC support extends quantum-resistant key establishment to supported third-party IPsec branch connections, helping organizations protect distributed connectivity without replacing their entire network infrastructure.
-
-By incorporating PQC into IPsec key exchange, Fortinet enables organizations to begin their transition to quantum-resistant connectivity while maintaining critical flexibility in their existing network architectures.
-
-For a closer look at what recent quantum computing research and the NSA’s latest advisory mean for enterprises, read Fortinet CISO Carl Windsor’s analysis and guidance on where to start with post-quantum cryptography.
-
-Advancing AI-Powered Operations and GenAI Usage Control
-
-AI is changing both how organizations manage their security infrastructure and how employees use business applications. Security teams need tools that address both priorities.
-
-Integrating FortiAI-Assist with FortiSASE brings AI-powered support to SASE operations. It helps administrators troubleshoot more easily, investigate issues faster, and gain actionable insights into network and security conditions, reducing the manual effort needed to manage distributed environments.
-
-FortiSASE is also expanding visibility into GenAI application usage. Enhanced GenAI Application Control helps organizations see which applications employees use and identify usage patterns that could pose security or data protection risks.
-
-This visibility is particularly important as employees use GenAI tools to generate content, analyze data, develop software, and automate business processes, often outside IT oversight.
-
-Combined with existing FortiSASE capabilities, including secure web gateway, cloud access security broker (CASB), SaaS security posture management (SSPM), and data loss prevention (DLP), these enhancements help organizations:
-
-Identify potentially risky or unsanctioned GenAI applications and understand how they are being used
-
-Inspect prompts, text inputs, and file uploads for sensitive information to inform access and security policies
-
-Distinguish approved enterprise tenants from personal accounts or unapproved instances
-
-Support oversight through audit trails, risk dashboards, policy recommendations, and compliance reporting
-
-Enable productive AI adoption while protecting sensitive business information
-
-Together, FortiAI-Assist and enhanced GenAI visibility help organizations use AI to simplify security operations while securing AI usage across the enterprise.
-
-Expanding Connectivity and Policy Flexibility with IPv6
-
-As IPv6 adoption increases, organizations need security solutions that support both IPv4 and IPv6 without requiring separate management processes or creating inconsistent security policies.
-
-FortiSASE is enhancing IPv6 support with two additional capabilities:
-
-IPv6 support for SPA connectivity: Helps organizations accommodate IPv6 networking requirements when connecting users to private application environments
-
-IPv6 policy management: Allows administrators to manage security policies for supported IPv6 traffic, helping maintain consistent protection as enterprise networks evolve
-
-These enhancements help organizations modernize their networks while maintaining centralized policy management. They are particularly relevant to government, telecommunications, service providers, education, and large enterprises that are migrating to IPv6-only or IPv6-preferred networks.
-
-Organizations can incorporate these requirements into their broader Unified SASE strategy and manage IPv6 security alongside their existing network policies.
-
-Streamlining IP Address Management for Distributed Users
-
-IP address management can become increasingly complex as organizations scale remote access, support different user groups, and integrate FortiSASE with existing enterprise networks.
-
-FortiSASE is enhancing its IP address management (IPAM) capabilities to simplify this process. Administrators can assign IP address pools to specific connection profiles, giving them greater control over address allocation for different user groups and connectivity requirements. Dynamic IP address pool allocation allows addresses to be allocated as needed, reducing the administrative effort of managing fixed assignments.
-
-These enhancements help organizations streamline IP address planning and scale their SASE deployments. For large enterprises with complex networks, more flexible IPAM capabilities can also make it easier to integrate with existing routing, segmentation, and access policies.
-
-Supporting Evolving Networking and Security Needs
-
-These enhancements advance Fortinet Unified SASE by unifying networking and security under a common architecture. They support three priorities:
-
-More unified: Enhanced SASE Managed Hub connectivity, centralized GenAI visibility, and IPv6 policy management simplify networking and security operations.
-
-More flexible: The SASE Application Connector, PQC support, and enhanced IP address management help organizations adapt secure connectivity to diverse infrastructure and deployment requirements.
-
-More intelligent: FortiAI-Assist simplifies SASE operations, while expanded GenAI visibility helps organizations understand and secure AI application usage.
-
-As enterprise environments become more distributed and employees adopt new AI tools, organizations need to extend protection without complicating day-to-day management. These FortiSASE enhancements help security teams meet current access and operational requirements and prepare their networks for emerging cryptographic threats.
-
-Learn more about Fortinet Unified SASE and how it helps organizations securely connect users, applications, and locations.
 
 ### [Introducing AWS Credential Daemon](https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/)
 2026-12-04 · AWS Security Blog
@@ -4245,11 +5079,11 @@ Offensive AI frameworks like ARTEX have shown what intrusions at machine speed l
 
 Green Agent is now generally available to Wiz customers. To see it in action, request a demo or explore our guided tour.
 
-### [Nebius expands enterprise access to its AI Cloud through global partner ecosystem](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMWFRSVMzaTRmUm5pbjB1V0p1ZThmWld1MF84LUJHUTVtSlN2WVVUcWNWZFJRa1lWbTdKcF9FLXFVeFk0SklnOVpVZXBiNTNFNXd6M2N5SWVKQjBsMG5aMF9LeTRxUU0yaXF5S2JjRk4wMEdkS0thcUtPQWYyeG4wTU9zcjEzZUpCZTA1cXZxYXQ2RklSZWVCRlNERjBXdk9INlVUc3ExemF5Qm02eUJ6WERNcnZCX21DSTdlU19LODV4MmxYRFBlNDJVX2RqR3FlN3dyVg?oc=5)
+### [Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5)
 2026-12-01 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
-### [Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5)
+### [Nebius expands enterprise access to its AI Cloud through global partner ecosystem](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMWFRSVMzaTRmUm5pbjB1V0p1ZThmWld1MF84LUJHUTVtSlN2WVVUcWNWZFJRa1lWbTdKcF9FLXFVeFk0SklnOVpVZXBiNTNFNXd6M2N5SWVKQjBsMG5aMF9LeTRxUU0yaXF5S2JjRk4wMEdkS0thcUtPQWYyeG4wTU9zcjEzZUpCZTA1cXZxYXQ2RklSZWVCRlNERjBXdk9INlVUc3ExemF5Qm02eUJ6WERNcnZCX21DSTdlU19LODV4MmxYRFBlNDJVX2RqR3FlN3dyVg?oc=5)
 2026-12-01 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 

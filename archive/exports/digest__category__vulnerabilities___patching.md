@@ -1,11 +1,223 @@
-# CI Overwatch digest: 2026-12-21 22:54 PHT
-484 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-22 06:00 PHT
+480 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (484)
+## Vulnerabilities & Patching (480)
+### [Apache patches max-severity Traffic Server bugs that could expose protected resources](https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html)
+2026-12-21 · Security Affairs
+Evidence: press · 2 sources · full text
+
+> The first maximum-serverity issue is CVE-2026-150543, and it only impacts ATS 10
+
+Apache fixes 39 Traffic Server flaws, including two CVSS 10.0 vulnerabilities, and urges users to upgrade to patched versions.
+
+Apache patched 39 vulnerabilities in Traffic Server, and two of them received a maximum score of 10. Five carry the vendor’s “important” label, 33 are moderate, and one is low. Apache Traffic Server (ATS) is an open-source, high-performance HTTP proxy and caching server maintained by the Apache Software Foundation (ASF).
+
+In simple terms, it sits between users and web servers, handling HTTP and HTTPS traffic before requests reach their final destinations.
+
+The first maximum-serverity issue is CVE-2026-150543, and it only impacts ATS 10.2.0 through 10.2.1. The bug lives in the access rules tied to client IP addresses.
+
+“Apache Traffic Server skips IP-based remap ACL rules, allowing access to protected resources, when proxy.config.acl.subjects selects PLUGIN and no plugin has set a verified client address.” reads the advisory.
+
+The advisory describes the problem clearly: “Remap ACLs fail open when the PLUGIN subject has no verified client address.” In simple terms, the proxy may allow access to protected resources when it cannot verify the client’s IP address. A security rule that allows access when it cannot check who is requesting it is not doing its job. Omkhar Arasaratnam, Abraxas Labs and the Apache Software Foundation (ASF) reported the flaw.
+
+The CVSS v3.1 score is 10.0 because an attacker can exploit it remotely, without an account or user interaction, to read and modify protected data. The CVSS v4.0 score is lower, at 7.8, and Apache rates the flaw as “important” rather than critical. Apache bases its severity ratings on the impact and likelihood of exploitation in a default setup. This flaw requires a specific configuration: an administrator must set the ACL subject to PLUGIN.
+
+Rapid7 provides further context. It assigns the vulnerability an EPSS score of 1%, and the flaw does not appear in CISA’s Known Exploited Vulnerabilities (KEV) catalog. Rapid7 published its entry on December 17.
+
+The second CVSS 10.0 flaw is CVE-2026-150577, an HTTP request smuggling vulnerability that also affects older releases. It impacts ATS 9.2.15 through 9.2.16, 10.1.4 through 10.1.5, and 10.2.0 through 10.2.1. The proxy mishandles requests containing two Transfer-Encoding: chunked headers. It treats the request as having no body and then interprets the actual body as new requests on the same connection.
+
+CVE-2026-150536 scores 9.3 and is another smuggling bug. ATS treats a header name that collides with a well-known header’s FNV-1a hash and length as that header. In plain terms, an attacker can craft a header that the proxy mistakes for a trusted one.
+
+The last two important flaws are CVE-2026-150534, a buffer overflow in the experimental stek_share plugin, and CVE-2026-150582, a bypass of the ip_allow method ACLs. The 33 moderate bugs cover a long list: out-of-bounds reads, use-after-free, buffer overflows, authorization bypass, identity header forgery, cache key collisions, log injection and null pointer dereferences.
+
+Which flaw affects you depends on the version. Across the advisory, the affected ranges run from 9.0.0 through 9.2.16, 10.0.0 through 10.1.5 and 10.2.0 through 10.2.1. The fixes ship in 9.2.17 and 10.2.2, and people on 10.1.x should jump straight to 10.2.2.
+
+The ASF urges everyone to upgrade promptly and, according to SecurityWeek, says nothing about exploitation in the wild. Not seeing attacks yet is no reason to wait with a proxy that guards other systems. For the 10.2 branch, the advisory’s fix is short: “10.2.x users should upgrade to 10.2.2 or later versions”.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, Apache Traffic Server)
+
+### [GPT-6.2 Cyber is really good at make-me-root exploit chains](https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047)
+2026-12-21 · The Register Security
+Evidence: press · single source · full text
+
+> 2 Cyber, analyzed an unnamed vendor’s network security appliance firmware and discovered how to chain together six vulns across the kernel and userspace, giving a remote...
+
+OpenAI’s latest cyber-focused model, GPT‑6.2 Cyber, analyzed an unnamed vendor’s network security appliance firmware and discovered how to chain together six vulns across the kernel and userspace, giving a remote attacker root access without credentials. The new model did all of this, plus a host of other exploit development tasks, with very little human involvement and barely “more than a high-level goal,” in many cases lacking access to source code or a working development environment. As has been the case with OpenAI’s other newly released cyber-focused models, the product is both the problem and the solution. “It even occasionally built its own emulators to run firmware, reproduce vulnerabilities, and test its own patches,” the model maker said in a Monday blog post announcing GPT‑6.2 Cyber. “We were particularly struck by its ability to chain vulnerabilities across multiple security boundaries.” GPT-6.2 Cyber is OpenAI's “strongest model” when it comes to finding exploits, achieving arbitrary code execution in Chrome’s renderer in 82.7 percent of cases on ExploitBench Plus, according to the company. For comparison, Gemini Titanium made it to code execution in 63.5 percent of cases, while Claude Mythos 5.2 achieved it in 36.5 percent - and, the model maker notes, GPT-6.2 Cyber used less than one-fifth as many output tokens as the Gemini model. GPT-6.2 Cyber is also the AI giant’s strongest ever when it comes to fixing the software bugs it finds. “We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself,” the company said, noting that GPT-6.2 Cyber is only available to a select group of security teams. According to OpenAI, GPT-6.2 Cyber also required very little human guidance during testing. “We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective,” the company said, adding that the model achieved results “far beyond” what earlier models could do. For example: OpenAI President Greg Brockman used GPT‑6.2 Cyber to discover exploitable vulns and chain them together in an unnamed “popular operating system and a hardware security device.” Brockman also found remotely exploitable bugs in a travel router and a “popular mobile phone running the latest software.” In this case, the model also patched the router’s firmware. The AI giant said it discovered “multiple” flaws that allowed attackers already connected to an enterprise’s guest Wi-Fi network to gain root access to the underlying wireless access point. OpenAI says it privately notified the network security appliance vendor and is working with maintainers to fix vulnerabilities GPT-6.2 Cyber discovered. And these examples only “represent a small fraction of the vulnerabilities we’re working with maintainers to fix,” we’re told. On Monday, OpenAI made GPT‑6.2 Cyber available to select Daybreak Red customers, including through Amazon Bedrock. Daybreak Red is its early access program for customers authorized to use OpenAI’s models for offensive security actions such as proof-of-concept exploit development, exploit-chain validation, penetration testing, and red teaming. Also on Monday: all Daybreak Red customers can now access GPT‑6.3 Astra, OpenAI’s “strongest general-purpose model” for things like patching zero-day bugs, with fewer refusals. GPT-6.3 Astra, however, still comes with restrictions on certain offensive security tasks, according to OpenAI. Meanwhile, a larger set of Daybreak Blue individuals and companies - a select group of customers allowed to use the models for defensive cybersecurity workflows - can now test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals. In addition to finding and exploiting vulnerabilities, GPT‑6.2 Cyber has “remarkable capabilities in analyzing raw binaries, especially if the model is given a binary security patch to investigate,” OpenAI said. The model can also write and test fixes for these found vulnerabilities. This means that software developers can use the model to “analyze the final build, including third-party libraries and proprietary firmware,” and fix any flaws it uncovers before the product ships. This extends to bare-metal firmware, we’re told, with the new model being able to “trace program behavior from a disassembler’s output or the raw bytes alone.” Plus, due to the “significant advances” in models' cryptography abilities - and fears about advanced AI models making today’s encryption obsolete - OpenAI notes that it has added “safeguards across our models to limit the risk of them being misused to break widely used cryptography with attacks on modern and post-quantum algorithms or secure communication protocols.” It does add that these safeguards can hinder legitimate mathematical research. ®
+
+### [LiteLLM Proxy Vulnerabilities Put AI Credentials at Risk](https://www.sonatype.com/blog/litellm-proxy-vulnerabilities-put-ai-credentials-at-risk)
+2026-12-21 · Sonatype Blog
+Evidence: first-party · 3 sources · full text
+
+> The advisories did not report confirmed exploitation in the wild at publication, though a proof of concept for the critical request-parsing issue was published
+
+TL;DR
+
+BerriAI published five security advisories for LiteLLM's proxy. They describe four distinct issues, including a Critical-severity flaw that could let a caller with a valid virtual key expose provider credentials and other proxy secrets.
+
+Upgrade to the patched release for your LiteLLM version branch: 1.108.33, 1.112.9, 1.113.7, or 1.114.1. Inventory deployments, review relevant configurations, and investigate possible exposure. Rotate credentials if compromise is suspected.
+
+The December 2026 advisories reflect a broader trend of LiteLLM security disclosures this year, spanning both malicious PyPI releases and vulnerabilities in the proxy.
+
+On December 18, 2026, BerriAI published five security advisories affecting the LiteLLM proxy. Two are rated critical, including a critical 9.9-rated flaw that could expose credentials stored by the proxy. The issues affect different request-handling and proxy features, so the impact depends in part on how LiteLLM is deployed and configured.
+
+LiteLLM acts as a gateway between applications and model providers. It can hold provider API keys, a master key, database credentials, and cloud credentials in its environment. That position makes the proxy an important system to identify and secure when assessing exposure.
+
+These findings are vulnerabilities in the proxy, not another known malicious LiteLLM package release. Earlier this year, we analyzed malicious LiteLLM PyPI versions that delivered a credential stealer and additional payloads. That incident involved compromised package releases, while these December advisories concern flaws in the proxy itself.
+
+A Request-Parsing Flaw Could Expose Credentials
+
+The most severe issue involves a mismatch in how the proxy reads request bodies. LiteLLM checked a request body during authentication, then read it again in the route handler. For a form Content-Type written with mixed case, the authentication check could see an empty body while the handler later read the body as JSON. As a result, request-body restrictions could be applied to different content than the handler ultimately used.
+
+A caller with any valid virtual key, even one restricted to a single model, could use this flaw to redirect a provider request and expose the provider API key. The advisory also says the caller could read environment variables such as the LiteLLM master key, database URL, and cloud credentials. With the master key, the caller could gain full administrative access to the proxy.
+
+Other LiteLLM Proxy Flaws Affect Admin Access, Spend, and MCP
+
+Another issue starts with request fields written to spend logs without adequate type checking. A crafted value could change a database query and allow a caller with a valid key to create a proxy_admin account. That administrator could then configure a custom-code guardrail that escapes its sandbox and runs code as the proxy process. The impact can include access to secrets in the process environment, but the advisory says the code execution remains inside the LiteLLM container.
+
+One of the critical advisories describes an unauthenticated route to that same spend-log issue. It is an additional path to the escalation, not a separate underlying vulnerability. LiteLLM closed that unauthenticated path earlier in some release branches, but those earlier fixes do not address all of the December advisories.
+
+The remaining advisories cover forged spend records and MCP OAuth requests. In the first, an unauthenticated caller could add arbitrary spend to the proxy's records. Where a proxy-wide budget is configured, that false spend could exhaust the budget and block model requests until the record is corrected or the budget resets.
+
+The MCP issue affects proxies with an OAuth MCP server that relies on discovery. An attacker who controls or compromises that server could cause LiteLLM to send requests to internal or cloud metadata addresses and return the response. Proxies without that MCP configuration are not affected.
+
+Upgrade LiteLLM and Review Exposed Deployments
+
+The advisories list these patched releases:
+
+LiteLLM Branch
+
+Patched Release
+
+1.108x
+
+1.108.33
+
+1.112x
+
+1.112.9
+
+1.113x
+
+1.113.7
+
+1.114x
+
+1.114.1
+
+LiteLLM 1.114.0 is affected, and 1.114.1 is the fixed release on that branch. Versions 1.108.21 and 1.111.1 closed the unauthenticated path to the spend-log issue, but they do not fix the full set of December vulnerabilities. The advisories use GitHub Security Advisory identifiers, and no CVE identifiers were assigned when the advisories were published.
+
+Organizations should:
+
+Inventory LiteLLM deployments. Identify versions, owners, and deployment locations, including containers and services managed by another provider.
+
+Upgrade and verify. Apply the patched version for each branch and confirm that the running proxy uses it.
+
+Review configuration. Check database and logging settings, custom-code guardrails, virtual-key access, and whether MCP OAuth discovery is enabled.
+
+Investigate possible exposure. Review available edge, proxy, and audit logs for unexpected destinations, requests, or administrator changes.
+
+Rotate credentials if compromise is suspected. Assess the master key, provider API keys, database credentials, cloud credentials, and other secrets available to the proxy process.
+
+If an immediate upgrade is not possible, LiteLLM lists temporary workarounds for specific issues. These include rejecting form requests with a Content-Type media type that is not lowercase, disabling relevant spend and error logging while avoiding custom-code guardrails, and explicitly setting OAuth endpoints for MCP servers rather than relying on discovery. These controls have operational costs and do not replace upgrading. Follow the guidance for the specific advisory and configuration in use.
+
+Confirm the Proxy Is Patched and Credentials Are Protected
+
+The December 2026 disclosures describe several ways a vulnerable LiteLLM proxy could expose secrets, elevate privileges, alter spend records, or reach internal services. Organizations should identify the versions and configurations they run, apply the appropriate fixes, and verify the result.
+
+The advisories did not report confirmed exploitation in the wild at publication, though a proof of concept for the critical request-parsing issue was published. Prompt patching and a review of prior exposure are appropriate without treating exploitation as established.
+
+For current update and mitigation guidance, see our Sonatype Guide LiteLLM vulnerability page and our Security Event.
+
+### [Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages](https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html)
+2026-12-21 · The Hacker News
+Evidence: press · single source · full text
+
+> The app keeps only the last part of a filename when its own send feature is used, so the crafted attachment must be sent directly through the RCS service
+
+A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown.
+
+The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break it.
+
+RCS is the messaging standard Google Messages uses in place of SMS, and the app downloads incoming RCS attachments in the background by default, before the user opens the chat.
+
+The entry point is a path traversal, a bug that lets a filename escape its intended folder. The app saved an attachment under the name the sender supplied without removing path characters, so a name starting with ../ wrote the file outside the attachment folder.
+
+From there, the attacker plants files elsewhere in the app's private storage, including forged copies of two internal settings files that Google Messages reads to pick the on-device components that screen messages for spam. The next time Android restarts the app, it loads the forged settings, so the spam check points at the attacker's planted files instead of the real ones.
+
+One ordinary text message from a number the phone has not saved as a contact then starts that check, which loads the planted code. The chain runs through the app's built-in TinyScheme interpreter and a heap memory-corruption bug to load and run an attacker-supplied native program.
+
+The result is what the researcher calls zero-click native code execution inside the Google Messages process, detailed in his technical analysis published today.
+
+The researcher built and tested the chain on a Pixel 9 Pro XL running a Google Messages build and says it is not fully reliable because the memory-corruption step depends on heap conditions that do not always align and on addresses specific to that build.
+
+A failed attempt can be repeated by sending another message, and the planted files survive an app crash, functioning as a backdoor until the phone's owner clears the app's data.
+
+The attack also needs a working RCS account. The app keeps only the last part of a filename when its own send feature is used, so the crafted attachment must be sent directly through the RCS service. The work is a research demonstration, and the post reports no real-world attacks using the technique.
+
+What Google Changed, and What It Did Not
+
+Digregorio reported the chain to Google's Mobile Vulnerability Reward Program on September 2, and the program accepted it on September 23. It considered the technique novel and awarded a "$5,000.00 novelty bonus" on November 19.
+
+Part of the chain
+
+Changed after disclosure
+
+RCS attachment filename traversal (entry point)
+
+Yes. Incoming filenames are cut to their last component. First behind a server flag in build 323428063, then for everyone in 328483063.
+
+TinyScheme component type
+
+Yes. Rejected before any embedded code runs, in build 329290063.
+
+Old TensorFlow Lite component format
+
+Yes. No longer accepted, in build 329290063.
+
+SharedPreferences .bak recovery
+
+No.
+
+Forged MDD settings state
+
+No.
+
+Second path traversal in MDD
+
+No.
+
+Spam-classifier trigger path
+
+No.
+
+STRING_PROJECTION memory corruption
+
+No.
+
+vtable hijack and native payload loading
+
+No.
+
+His reading of later builds, which he calls a best-effort reconstruction made with help from an AI model across 47 public versions, puts the filename fix in build 328483063 and the rejection of the two abused component formats in build 329290063. Google told him it removed TinyScheme, the interpreter the chain ran code in, in response to the report.
+
+Two of the underlying bugs are not fixed, he says: the second path traversal and the memory-corruption flaw both remain in current versions. But the attack reached them only through the entry-point bug the fix closes.
+
+Because the fixes ship in the Google Messages app rather than in an Android security update, the only way to get them is to keep the app current through the Play Store, and phones with automatic updates enabled will already have them.
+
+No CVE identifiers have been assigned. He asked which ones would cover the flaws but got no reply, and a search of the U.S. National Vulnerability Database today returned no record naming the chain.
+
+### [SonicWall flags attempted exploitation of critical SMA 1000 flaw](https://news.google.com/rss/articles/CBMilwFBVV95cUxQY0xmQlhMWTdnWXh1d29lQlZCSGtvSnZyQ3NTN2Nja3dtZGtnUDd5ZVAxZWN6ZnoydlNDNi02VXo0cFRKRmpkZW56ZU13WmRDcDVtaDF5NzViUjFaRElodVNGLVVWcGVSNFRNMHpiTkVSblpWa090LXJrblN2TGszYTc3WGtuSk51eFFxTUpDX2NIajgyb1NB?oc=5)
+2026-12-21 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
 ### [Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser](https://blog.virustotal.com/feeds/525452124296536200/comments/default)
 2026-12-21 · VirusTotal Blog
-Evidence: first-party · 2 sources · full text
+Evidence: first-party · 3 sources · full text
 
 > Coruna and DarkSword are two iOS exploit kits that have been public knowledge since March 2026, when Google Threat Intelligence Group described them
 
@@ -431,7 +643,7 @@ Kaspersky GReAT, thread on X about a Coruna and DarkSword campaign against crypt
 
 ### [Max-Severity Vulnerabilities Patched in Apache Traffic Server](https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/)
 2026-12-21 · SecurityWeek
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > 1, the first important defect, CVE-2026-150543, could allow attackers to access protected resources
 
@@ -495,7 +707,7 @@ Read now: Rethinking Patch Management in the AI Era - Is It Time for a Disclosur
 
 ### [DarkSword iPhone Exploit Kit Hid on Lavazza’s Websites. Volvo May Be Next](https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html)
 2026-12-21 · Security Affairs
-Evidence: press · 2 sources · full text
+Evidence: press · 3 sources · full text
 
 > An iPhone exploit kit was found on 30 Lavazza country websites and at least 10 other company websites in Europe, the US and India
 
@@ -754,32 +966,6 @@ Evidence: first-party · single source · full text
 > 0": "AV:N/AC:L/Au:N/C:C/I:C/A:C", "CVSS 3
 
 { "CVSS 2.0": "AV:N/AC:L/Au:N/C:C/I:C/A:C", "CVSS 3.0": "AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "CVSS 4.0": null, "remediation_\u0418\u0434\u0435\u043d\u0442\u0438\u0444\u0438\u043a\u0430\u0442\u043e\u0440": null, "remediation_\u041d\u0430\u0438\u043c\u0435\u043d\u043e\u0432\u0430\u043d\u0438\u0435": null, "\u0412\u0435\u043d\u0434\u043e\u0440 \u041f\u041e": "\u0421\u043e\u043e\u0431\u0449\u0435\u0441\u0442\u0432\u043e \u0441\u0432\u043e\u0431\u043e\u0434\u043d\u043e\u0433\u043e \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u043d\u043e\u0433\u043e \u043e\u0431\u0435\u0441\u043f\u0435\u0447\u0435\u043d\u0438\u044f", "\u0412\u0435\u0440\u0441\u0438\u044f \u041f\u041e": "\u0434\u043e 16.10.9 (XWiki Platform), \u0434\u043e 17.5.0 (XWiki Platform), \u0434\u043e 17.4.2 (XWiki Platform)", "\u0412\u043e\u0437\u043c\u043e\u0436\u043d\u044b\u0435 \u043c\u0435\u0440\u044b \u043f\u043e \u0443\u0441\u0442\u0440\u0430\u043d\u0435\u043d\u0438\u044e": "\u0423\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0439 \u0438\u0437 \u0434\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0445 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u043e\u0432. \u0412 \u0441\u0432\u044f\u0437\u0438 \u0441\u043e \u0441\u043b\u043e\u0436\u0438\u0432\u0448\u0435\u0439\u0441\u044f \u043e\u0431\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u043e\u0439 \u0438 \u0432\u0432\u0435\u0434\u0435\u043d\u043d\u044b\u043c\u0438 \u0441\u0430\u043d\u043a\u0446\u0438\u044f\u043c\u0438 \u043f\u0440\u043e\u0442\u0438\u0432 \u0420\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u043e\u0439 \u0424\u0435\u0434\u0435\u0440\u0430\u0446\u0438\u0438 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0443\u0435\u0442\u0441\u044f \u0443\u0441\u0442\u0430\u043d\u0430\u0432\u043b\u0438\u0432\u0430\u0442\u044c \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u043d\u043e\u0433\u043e \u043e\u0431\u0435\u0441\u043f\u0435\u0447\u0435\u043d\u0438\u044f \u0442\u043e\u043b\u044c\u043a\u043e \u043f\u043e\u0441\u043b\u0435 \u043e\u0446\u0435\u043d\u043a\u0438 \u0432\u0441\u0435\u0445 \u0441\u043e\u043f\u0443\u0442\u0441\u0442\u0432\u0443\u044e\u0449\u0438\u0445 \u0440\u0438\u0441\u043a\u043e\u0432.\n\n\u041a\u043e\u043c\u043f\u0435\u043d\u0441\u0438\u0440\u0443\u044e\u0449\u0438\u0435 \u043c\u0435\u0440\u044b:\n- \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0441\u0440\u0435\u0434\u0441\u0442\u0432 \u043c\u0435\u0436\u0441\u0435\u0442\u0435\u0432\u043e\u0433\u043e \u044d\u043a\u0440\u0430\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f \u0443\u0440\u043e\u0432\u043d\u044f \u0432\u0435\u0431-\u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0439 (WAF) \u0434\u043b\u044f \u0444\u0438\u043b\u044c\u0442\u0440\u0430\u0446\u0438\u0438 HQL-\u0437\u0430\u043f\u0440\u043e\u0441\u043e\u0432;\n- \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u0435 \u0434\u043e\u0441\u0442\u0443\u043f\u0430 \u0438\u0437 \u0432\u043d\u0435\u0448\u043d\u0438\u0445 \u0441\u0435\u0442\u0435\u0439 (\u0418\u043d\u0442\u0435\u0440\u043d\u0435\u0442);\n- \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u0435 \u0434\u043e\u0441\u0442\u0443\u043f\u0430 \u043a \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u043c\u0443 \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u043d\u043e\u043c\u0443 \u043e\u0431\u0435\u0441\u043f\u0435\u0447\u0435\u043d\u0438\u044e, \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u0443\u044f \u0441\u0445\u0435\u043c\u0443 \u0434\u043e\u0441\u0442\u0443\u043f\u0430 \u043f\u043e \u00ab\u0431\u0435\u043b\u044b\u043c \u0441\u043f\u0438\u0441\u043a\u0430\u043c\u00bb; \n- \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0441\u0438\u0441\u0442\u0435\u043c \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u044f \u0438 \u043f\u0440\u0435\u0434\u043e\u0442\u0432\u0440\u0430\u0449\u0435\u043d\u0438\u044f \u0432\u0442\u043e\u0440\u0436\u0435\u043d\u0438\u0439 \u0434\u043b\u044f \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0438\u044f (\u0432\u044b\u044f\u0432\u043b\u0435\u043d\u0438\u044f, \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438) \u0438 \u0440\u0435\u0430\u0433\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f \u043d\u0430 \u043f\u043e\u043f\u044b\u0442\u043a\u0438 \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u0438 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0435\u0439;\n- \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0432\u0438\u0440\u0442\u0443\u0430\u043b\u044c\u043d\u044b\u0445 \u0447\u0430\u0441\u0442\u043d\u044b\u0445 \u0441\u0435\u0442\u0435\u0439 \u0434\u043b\u044f \u043e\u0440\u0433\u0430\u043d\u0438\u0437\u0430\u0446\u0438\u0438 \u0443\u0434\u0430\u043b\u0435\u043d\u043d\u043e\u0433\u043e \u0434\u043e\u0441\u0442\u0443\u043f\u0430 (VPN).\n\n\u0418\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435 \u0440\u0435\u043a\u043e\u043c\u0435\u043d\u0434\u0430\u0446\u0438\u0439:\nhttps://jira.xwiki.org/browse/XWIKI-23247\nhttps://github.com/xwiki/xwiki-platform/commit/743ebf8696ffa55161ed2c5ecf26b09f69e6bcf1\nhttps://github.com/xwiki/xwiki-platform/commit/a45eca2af772abb7324e56d7fd2df1ac937bc445", "\u0414\u0430\u0442\u0430 \u0432\u044b\u044f\u0432\u043b\u0435\u043d\u0438\u044f": "26.05.2025", "\u0414\u0430\u0442\u0430 \u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0435\u0433\u043e \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u044f": "08.10.2025", "\u0414\u0430\u0442\u0430 \u043f\u0443\u0431\u043b\u0438\u043a\u0430\u0446\u0438\u0438": "08.10.2025", "\u0418\u0434\u0435\u043d\u0442\u0438\u0444\u0438\u043a\u0430\u0442\u043e\u0440": "BDU:2025-12562", "\u0418\u0434\u0435\u043d\u0442\u0438\u0444\u0438\u043a\u0430\u0442\u043e\u0440\u044b \u0434\u0440\u0443\u0433\u0438\u0445 \u0441\u0438\u0441\u0442\u0435\u043c \u043e\u043f\u0438\u0441\u0430\u043d\u0438\u0439 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "CVE-2025-52472", "\u0418\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f \u043e\u0431 \u0443\u0441\u0442\u0440\u0430\u043d\u0435\u043d\u0438\u0438": "\u0423\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u044c \u0443\u0441\u0442\u0440\u0430\u043d\u0435\u043d\u0430", "\u041a\u043b\u0430\u0441\u0441 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u0423\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u044c \u043a\u043e\u0434\u0430", "\u041d\u0430\u0437\u0432\u0430\u043d\u0438\u0435 \u041f\u041e": "XWiki Platform", "\u041d\u0430\u0438\u043c\u0435\u043d\u043e\u0432\u0430\u043d\u0438\u0435 \u041e\u0421 \u0438 \u0442\u0438\u043f \u0430\u043f\u043f\u0430\u0440\u0430\u0442\u043d\u043e\u0439 \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u044b": null, "\u041d\u0430\u0438\u043c\u0435\u043d\u043e\u0432\u0430\u043d\u0438\u0435 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u0423\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u044c \u0440\u0435\u0430\u043b\u0438\u0437\u0430\u0446\u0438\u0438 \u0438\u043d\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 REST API \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u044b \u0441\u043e\u0437\u0434\u0430\u043d\u0438\u044f \u0441\u043e\u0432\u043c\u0435\u0441\u0442\u043d\u044b\u0445 \u0432\u0435\u0431-\u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0439 XWiki Platform XWiki, \u043f\u043e\u0437\u0432\u043e\u043b\u044f\u044e\u0449\u0430\u044f \u043d\u0430\u0440\u0443\u0448\u0438\u0442\u0435\u043b\u044e \u0432\u044b\u043f\u043e\u043b\u043d\u0438\u0442\u044c \u043f\u0440\u043e\u0438\u0437\u0432\u043e\u043b\u044c\u043d\u044b\u0439 \u043a\u043e\u0434", "\u041d\u0430\u043b\u0438\u0447\u0438\u0435 \u044d\u043a\u0441\u043f\u043b\u043e\u0439\u0442\u0430": "\u0421\u0443\u0449\u0435\u0441\u0442\u0432\u0443\u0435\u0442 \u0432 \u043e\u0442\u043a\u0440\u044b\u0442\u043e\u043c \u0434\u043e\u0441\u0442\u0443\u043f\u0435", "\u041e\u043f\u0438\u0441\u0430\u043d\u0438\u0435 \u043e\u0448\u0438\u0431\u043a\u0438 CWE": "\u041d\u0435\u043f\u0440\u0438\u043d\u044f\u0442\u0438\u0435 \u043c\u0435\u0440 \u043f\u043e \u0437\u0430\u0449\u0438\u0442\u0435 \u0441\u0442\u0440\u0443\u043a\u0442\u0443\u0440\u044b \u0437\u0430\u043f\u0440\u043e\u0441\u0430 SQL (\u0430\u0442\u0430\u043a\u0438 \u0442\u0438\u043f\u0430 \\\"\u0432\u043d\u0435\u0434\u0440\u0435\u043d\u0438\u0435 SQL\\\") (CWE-89)", "\u041e\u043f\u0438\u0441\u0430\u043d\u0438\u0435 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u0423\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u044c \u0440\u0435\u0430\u043b\u0438\u0437\u0430\u0446\u0438\u0438 \u0438\u043d\u0442\u0435\u0440\u0444\u0435\u0439\u0441\u0430 REST API \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u044b \u0441\u043e\u0437\u0434\u0430\u043d\u0438\u044f \u0441\u043e\u0432\u043c\u0435\u0441\u0442\u043d\u044b\u0445 \u0432\u0435\u0431-\u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0439 XWiki Platform XWiki \u0441\u0432\u044f\u0437\u0430\u043d\u0430 \u0441 \u043d\u0435\u043f\u0440\u0438\u043d\u044f\u0442\u0438\u0435\u043c \u043c\u0435\u0440 \u043f\u043e \u0437\u0430\u0449\u0438\u0442\u0435 \u0441\u0442\u0440\u0443\u043a\u0442\u0443\u0440\u044b \u0437\u0430\u043f\u0440\u043e\u0441\u0430 SQL \u043f\u0440\u0438 \u043e\u0431\u0440\u0430\u0431\u043e\u0442\u043a\u0435 \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u0430 orderField. \u042d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u044f \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438 \u043c\u043e\u0436\u0435\u0442 \u043f\u043e\u0437\u0432\u043e\u043b\u0438\u0442\u044c \u043d\u0430\u0440\u0443\u0448\u0438\u0442\u0435\u043b\u044e, \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u044e\u0449\u0435\u043c\u0443 \u0443\u0434\u0430\u043b\u0435\u043d\u043d\u043e, \u0432\u044b\u043f\u043e\u043b\u043d\u0438\u0442\u044c \u043f\u0440\u043e\u0438\u0437\u0432\u043e\u043b\u044c\u043d\u044b\u0439 \u043a\u043e\u0434 \u043f\u0443\u0442\u0435\u043c \u043e\u0442\u043f\u0440\u0430\u0432\u043a\u0438 \u0441\u043f\u0435\u0446\u0438\u0430\u043b\u044c\u043d\u043e \u0441\u0444\u043e\u0440\u043c\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0445 HQL-\u0437\u0430\u043f\u0440\u043e\u0441\u043e\u0432 \u043a \u0431\u0430\u0437\u0435 \u0434\u0430\u043d\u043d\u044b\u0445", "\u041f\u043e\u0441\u043b\u0435\u0434\u0441\u0442\u0432\u0438\u044f \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u0438 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": null, "\u041f\u0440\u043e\u0447\u0430\u044f \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u044f": null, "\u0421\u0432\u044f\u0437\u044c \u0441 \u0438\u043d\u0446\u0438\u0434\u0435\u043d\u0442\u0430\u043c\u0438 \u0418\u0411": "\u0414\u0430\u043d\u043d\u044b\u0435 \u0443\u0442\u043e\u0447\u043d\u044f\u044e\u0442\u0441\u044f", "\u0421\u043e\u0441\u0442\u043e\u044f\u043d\u0438\u0435 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u041e\u043f\u0443\u0431\u043b\u0438\u043a\u043e\u0432\u0430\u043d\u0430", "\u0421\u043f\u043e\u0441\u043e\u0431 \u0443\u0441\u0442\u0440\u0430\u043d\u0435\u043d\u0438\u044f": "\u041e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0435 \u043f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u043d\u043e\u0433\u043e \u043e\u0431\u0435\u0441\u043f\u0435\u0447\u0435\u043d\u0438\u044f", "\u0421\u043f\u043e\u0441\u043e\u0431 \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u0438": "\u0418\u043d\u044a\u0435\u043a\u0446\u0438\u044f", "\u0421\u0441\u044b\u043b\u043a\u0438 \u043d\u0430 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0438": "https://jira.xwiki.org/browse/XWIKI-23247\nhttps://github.com/xwiki/xwiki-platform/commit/743ebf8696ffa55161ed2c5ecf26b09f69e6bcf1\nhttps://github.com/xwiki/xwiki-platform/commit/a45eca2af772abb7324e56d7fd2df1ac937bc445", "\u0421\u0442\u0430\u0442\u0443\u0441 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u041f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0430 \u043f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u0438\u0442\u0435\u043b\u0435\u043c", "\u0422\u0438\u043f \u041f\u041e": "\u041f\u0440\u0438\u043a\u043b\u0430\u0434\u043d\u043e\u0435 \u041f\u041e \u0438\u043d\u0444\u043e\u0440\u043c\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0445 \u0441\u0438\u0441\u0442\u0435\u043c", "\u0422\u0438\u043f \u043e\u0448\u0438\u0431\u043a\u0438 CWE": "CWE-89", "\u0423\u0440\u043e\u0432\u0435\u043d\u044c \u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438": "\u041a\u0440\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u0443\u0440\u043e\u0432\u0435\u043d\u044c \u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438 (\u0431\u0430\u0437\u043e\u0432\u0430\u044f \u043e\u0446\u0435\u043d\u043a\u0430 CVSS 2.0 \u0441\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u0435\u0442 10)\n\u041a\u0440\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u0443\u0440\u043e\u0432\u0435\u043d\u044c \u043e\u043f\u0430\u0441\u043d\u043e\u0441\u0442\u0438 (\u0431\u0430\u0437\u043e\u0432\u0430\u044f \u043e\u0446\u0435\u043d\u043a\u0430 CVSS 3.1 \u0441\u043e\u0441\u0442\u0430\u0432\u043b\u044f\u0435\u0442 9,8)" }
-
-### [Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/)
-2026-12-19 · SecurityWeek
-Evidence: press · 2 sources · full text
-
-> Acronis published an advisory on December 15 and updated it on December 17 to warn that the two flaws have been exploited in limited, targeted attacks
-
-Acronis this week warned that two recently patched vulnerabilities in the Backup plugin for cPanel & WHM have been exploited in the wild.
-
-Tracked as CVE-2026-152070 and CVE-2026-152079 (CVSS score of 8.8), both could lead to local privilege escalation. The former is an improper authorization in system log collection, while the latter is an OS command injection.
-
-Acronis published an advisory on December 15 and updated it on December 17 to warn that the two flaws have been exploited in limited, targeted attacks. The company has not shared details on the observed activity.
-
-On Friday, the US cybersecurity agency CISA added both flaws to its Known Exploited Vulnerabilities (KEV) catalog, instructing federal civilian agencies to patch them by January 1, 2027.
-
-Fixes for these issues were included in Acronis Backup plugin for cPanel & WHM version 1.9.3.1039 (HF5), which arrived earlier this week. Users running version 1.9.4 of the plugin are advised to downgrade to version 1.9.3 until a patch is released for them.
-
-The update patches three other high-severity bugs and one medium-severity weakness. They could lead to sensitive information disclosure, arbitrary file modification, and local privilege escalation.
-
-Advertisement. Scroll to continue reading.
-
-“After updating, check for unexpected changes to protection plans and unknown pre- or post-commands configured in Backup Options. If you suspect that the system may have been compromised, replace the API client credentials,” Acronis notes.
-
-On Friday, Acronis rolled out Backup plugin for cPanel & WHM version 1.9.3.1040 (HF6) with patches for three security defects, including two high-severity local privilege escalation flaws. The company says it has no evidence that these three bugs have been exploited in the wild.
-
-Threat actors frequently target Acronis cPanel backup plugin weaknesses in attacks. In early December, the company patched CVE-2026-87887, which had been exploited as a zero-day.
 
 ### [U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
 2026-12-19 · Security Affairs
@@ -1351,6 +1537,10 @@ How can Orca help?
 
 Orca enables customers to quickly identify assets running vulnerable Node.js 26.x versions across cloud workloads, containers, and serverless functions. Security teams can understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality, and prioritize remediation based on real risk rather than CVSS alone. Orca’s platform highlights affected assets directly in the vulnerability view, helping teams focus on the most critical remediation paths first.
 
+### [SonicWall SMA 1000 flaw: Suspected exploitation](https://news.google.com/rss/articles/CBMigAFBVV95cUxPb2JDcEZCeUNkX2pwMEJsdnNncXRabkcwZE80OTZuZm50TkxyVkdfN0xOWi05ZWZwWm1fYlBKWVFxU3NCaDdsUDh2UTRpLUJBZExIeUcxUXJ1ZWNWWTBQN3NoVVFMb0J3Q2FHeWtKcDV4Q2JhRGN4YzFDOHRRbWR5Yg?oc=5)
+2026-12-18 · Google News: SonicWall · SonicWall
+Evidence: aggregator · 3 sources · no text
+
 ### [Critical VMware vulnerabilities allow code execution on the host](https://www.csoonline.com/article/4263252/broadcom-issues-advisories-about-four-critical-vmware-vulnerabilities.html)
 2026-12-18 · CSO Online
 Evidence: press · 2 sources · full text
@@ -1394,10 +1584,6 @@ He noted, “the exposure is sharpest where outsiders already have administrator
 ### [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack)
 2026-12-18 · Dark Reading · Barracuda
 Evidence: press · single source · no text
-
-### [SonicWall’s critical SMA 1000 flaw lets attackers skip login. Don’t skip the update.](https://news.google.com/rss/articles/CBMiREFVX3lxTE9tcWY5TldKUWJXTUZBWWN0TDFuTFpsQ1o1bE5MV1JncC1lRm9aV2NOSW91MEM5bEJFVktBY21NcnVEb1ll?oc=5)
-2026-12-18 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
 
 ### [Warning: Critical Authentication Bypass Vulnerability in SonicWall SMA 1000 Series, Patch Immediately!](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdktiNGZoY0lOX1J1cE8zOWJ5QXJ4WmtaVktieTdCWmYzT1ZfU2dpbmE1aDQxd3BJLUdDRzdkNlRHWmlaUXpsLWJVODFtdVBDck11Z3lWdnpYd0VVVVRxdzN5cmM2OUQzOUxQV20wSmhHTDJZQlUwVlEwRDF6TUlOSmlwUFRTQlRycUQ3WEo3eXY4dElMWkVDeU5zUXFwMEFUUDlod3RxQ0lXdm5lUDFSbVlPN1NHUDZ5dFE?oc=5)
 2026-12-18 · Google News: SonicWall · SonicWall
@@ -1945,7 +2131,7 @@ Internet-exposed asset tracking firm Censys has observed roughly 132,000 hosts r
 
 ### [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
 2026-12-18 · The Hacker News
-Evidence: press · 2 sources · full text
+Evidence: press · 3 sources · full text
 
 > Four of the advisories say the issues were under a two-week embargo, with the fix available only in images from the project's private registry during that time
 
@@ -2059,92 +2245,6 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
-### [New Barracuda ESG vulnerability exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)
-2026-12-18 · Bleeping Computer · Barracuda
-Evidence: press · 3 sources · full text
-
-> Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks
-
-Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.
-
-Tracked as CVE-2026-151754, the flaw was reported by Mandiant and allows unprivileged threat actors to inject operating-system commands as the ESG web worker in low-complexity attacks targeting a mail log-related web endpoint that lacks authentication.
-
-Barracuda fixed the vulnerability in Email Security Gateway version 9.4.0.033 and warned customers that attackers have already used CVE-2026-151754 exploits to target unpatched ESG appliances.
-
-"A component of the ESG web interface does not enforce authentication and handles data from the appliance's own log files without the proper safeguards. An attacker who can reach the web interface can place crafted content into those logs and then trigger the vulnerable component, causing the appliance to execute arbitrary commands," it said.
-
-"Barracuda immediately initiated a comprehensive remediation process and released a security patch, BNSF-40690, for affected ESG firmware versions. We have identified exploitation activity affecting a limited number of ESG appliances."
-
-As the company observed while investigating these ongoing attacks, successful exploitation allows malicious actors to gain root access to vulnerable devices, install persistent malware, and remove log entries to evade detection.
-
-Barracuda added that the patch has already been automatically deployed to ESG appliances with automatic patching enabled and asked admins to apply it manually as soon as possible if their systems are still not running the latest firmware.
-
-Admins who can't immediately patch vulnerable appliances are advised to restrict web interface access to trusted networks and use network access controls to limit exposure.
-
-Affected Product
-
-Firmware Version
-
-Patch
-
-Email Security Gateway
-
-9.4.x
-
-BNSF-40690
-
-Email Security Gateway
-
-9.3.x
-
-BNSF-40690
-
-Email Security Gateway
-
-9.2.x
-
-BNSF-40690
-
-Email Security Gateway
-
-9.1.x and earlier
-
-No patch will be released. Upgrade to firmware v. 9.4.0.033.
-
-Barracuda also warned customers to check their appliances for signs of compromise and to contact support immediately if they believe their ESG appliances may have been hacked.
-
-"Applying the patch prevents further exploitation of this vulnerability, but it does not remove files or configuration changes an attacker may already have made on an appliance. Barracuda is contacting customers whose appliances show signs of compromise," it added. "Customers who observe unexpected files, unexpected scheduled tasks, or unexplained gaps in appliance logs, or who believe their appliance may have been compromised, should contact Barracuda Support immediately."
-
-On Thursday, the US Cybersecurity and Infrastructure Security Agency (CISA) also added the flaw to its catalog of actively exploited vulnerabilities and ordered federal agencies to patch their systems by Sunday.
-
-Three years ago, Barracuda patched two ESG zero-days (CVE-2023-7102 and CVE-2023-2868) that the UNC4841 Chinese hacking group exploited in cyber-espionage attacks. The company later revealed that CVE-2023-2868 had been exploited for at least seven months before patches were released to drop previously unknown SeaSpy and Saltwater malware.
-
-Cybersecurity firm Mandiant also reported that almost a third of systems breached in that campaign belonged to government agencies, most of them hacked between October and December 2022.
-
-More recently, in November, attackers have begun exploiting two recently patched ESG vulnerabilities (CVE-2026-116606 and CVE-2026-111560) that let them run commands with root privileges.
-
-Barracuda has more than 200,000 customers worldwide, including small- to medium-sized businesses (SMBs), large enterprises, and managed service providers (MSPs).
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Hackers now exploit critical Barracuda ESG flaws to gain root access
-
-Barracuda warns of critical flaws allowing root access to devices
-
-F5 warns of BIG-IP APM, AI security zero-days exploited in attacks
-
-Cisco warns of new Secure Email Gateway zero-day exploited in attacks
-
-CISA orders feds to mitigate exploited Exchange zero-day by Thursday
-
 ### [Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)
 2026-12-18 · The Hacker News
 Evidence: press · single source · full text
@@ -2248,58 +2348,6 @@ Evidence: aggregator · 3 sources · no text
 ### [SonicWall CVE-2026-152654, flaw 9.8 on SMA 1000 devices](https://news.google.com/rss/articles/CBMimgFBVV95cUxONnhZUmo5Z2NXU29neUxWUk1uLXFrbkJEN1ZhNFRXNUVPbzYyWDZHS0JWNHRfS3V4OXdQQW9QVFktM3RSeG5lY3owTVduV3FEYU9XWEE0aU9EM3pJdjJXeG9jdndLMkRCbjJmVFJ0dkpXX2oyWGZueEQ2cHZ3cTZublZWZEZVMEpvNnBFbTJjTFZyR2lhaFFVSTVn?oc=5)
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · 3 sources · no text
-
-### [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/)
-2026-12-18 · Bleeping Computer · SonicWall
-Evidence: press · single source · full text
-
-> SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday
-
-SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday.
-
-Tracked as CVE-2026-152654, the flaw was found in the management console REST API of SonicWall SMA 1000 Series appliances (6210, 7210, 8200v). Successful exploitation allows remote attackers without privileges to hijack the underlying operating system if the SSH service and the management interface are reachable.
-
-"SonicWall has been made aware of suspected exploitation attempts targeting this vulnerability. However, exploitation affecting customer systems remains unconfirmed," the company warned in a security advisory published yesterday.
-
-"Users running 12.4.3-03670 (platform-hotfix) and 12.4.* older versions immediately upgrade to the mentioned fixed release version to address these vulnerabilities and follow the security recommendations in the SonicWall Knowledge Base article."
-
-Admins who can't immediately install 12.4.3-04052 (platform-hotfix) and higher firmware versions that address these security issues are advised to restrict access to the management interface and block inbound SSH access.
-
-SonicWall also asked customers to check for evidence of compromise if the appliance's management interface was exposed online by checking for suspicious management API requests, SSH logins from unfamiliar addresses (especially as root), unknown entries in SSH authorized keys, changes to SSH settings, as well as new or changed accounts, scheduled tasks, or startup scripts.
-
-Internet security watchdog Shadowserver currently tracks nearly 400 SMA1000 appliances exposed online, but some may already be patched against CVE-2026-152654.
-
-​Attackers often target SMA1000 gateways because many government agencies, large corporations, and Managed Service Providers use them to provide users with VPN access to corporate networks and internal applications.
-
-For instance, in July, threat actors abused two SMA1000 zero-days (CVE-2026-15409 and CVE-2026-15410) for weeks to install custom Sou5, OrangeTail, and RootRun malware on vulnerable appliances.
-
-The US Cybersecurity and Infrastructure Security Agency (CISA) added the flaws to its Known Exploited Vulnerabilities Catalog days later and linked some of these attacks to ransomware gangs.
-
-In September, SonicWall also warned that attackers were chaining two zero-days (CVE-2026-83548 and CVE-2026-83549) in remote code execution attacks targeting SMA1000 gateways.
-
-Most recently, in October, multiple cybersecurity companies flagged another maximum-severity SMA1000 security issue (CVE-2026-102255) as exploited in the wild, but SonicWall has yet to update its security advisory to confirm active exploitation.
-
-Over the last five years, CISA has added 20 SonicWall vulnerabilities to its list of flaws exploited in attacks, tagging 13 of them as used in ransomware attacks.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-CISA: SonicWall SMA1000 flaws now exploited by ransomware gangs
-
-Hackers now exploit max-severity SAP NetWeaver flaw in attacks
-
-Nearly 22,000 Microsoft Exchange servers vulnerable to hijack attacks
-
-CISA: Ransomware gangs now exploiting VMware auth bypass flaw
-
-CISA warns of critical VMware vCenter Server flaw exploited in attacks
 
 ### [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRFcyc1RoR1VqUURiYkVsSTZkNzJpSVllaVJhVldkdXZuTHFxQlVlb3FEeWloc285U3B3MTlzd0JCZmgxSV9pcXIyQ0RlWWdvUjRJckQ4LWVaRDZNczI3SlBEb2hkSFdnUG51TzdZUlNGeF9nYV9WWnhLeWFkdjhDb01rUlFMNExNeUhUckdCLUgtYXRGelZzYXJXM2JEN2JpUnVodnloaWVyVmQt0gGyAUFVX3lxTFA2Mm1FSzFJOE9CRjZ2aUVPUTRnTzVpdTlaSVNYMXpfa3lkSGM0U3ZoeHZRX25kaEVfR3NNZlMxdU9manJrVWZUZDN2T3hWZXlrdFFRYnFEQXg4cnphX1BuY0p6QVVUZFc4ZlhCdERUQzJWOERSenRaTmdIVUJDTnRtc1k0SFdqT2RRYmFxamtRWEJFNDQ0NnBCNko2bnhVNFlSVmN2Ukw5YXZnWF9fR0FVOUE?oc=5)
 2026-12-18 · Google News: SonicWall · SonicWall
@@ -8061,6 +8109,24 @@ Evidence: aggregator · aggregator only · no text
 2026-12-17 · Google News: Trellix · Trellix
 Evidence: aggregator · 3 sources · no text
 
+### [Node.js 26.x Security Update (CVE-2026-143945)](https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/)
+2026-12-17 · Okta Blog · Okta
+Evidence: first-party · 4 sources · full text
+
+> js project published a security advisory addressing CVE-2026-143945, a critical memory corruption vulnerability in JSON
+
+What happened?
+
+On December 17, 2026, the Node.js project published a security advisory addressing CVE-2026-143945, a critical memory corruption vulnerability in JSON.parse() affecting Node.js versions 26.x prior to 26.15.1, allowing both denial-of-service (DoS) and remote code execution (RCE) conditions against vulnerable Node.js 26.x applications.
+
+Okta's response
+
+Our teams are actively investigating to assess any potential impact across the Okta and Auth0 platforms. To date, Okta and Auth0 have observed no evidence of exploitation.
+
+We will continue to provide updates as available.
+
+Last Update: December 17, 2026 at 07:01 PM PST
+
 ### [Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930](https://sec.okta.com/articles/2026/12/linux-kernel-dirty%20wrap-security-update-cve-2026-145930/)
 2026-12-17 · Okta Blog · Okta
 Evidence: first-party · 2 sources · full text
@@ -8084,24 +8150,6 @@ Resources
 Linux Kernel CVE Announcement
 
 Last Update: December 17, 2026 10:30am PT
-
-### [Node.js 26.x Security Update (CVE-2026-143945)](https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/)
-2026-12-17 · Okta Blog · Okta
-Evidence: first-party · 4 sources · full text
-
-> js project published a security advisory addressing CVE-2026-143945, a critical memory corruption vulnerability in JSON
-
-What happened?
-
-On December 17, 2026, the Node.js project published a security advisory addressing CVE-2026-143945, a critical memory corruption vulnerability in JSON.parse() affecting Node.js versions 26.x prior to 26.15.1, allowing both denial-of-service (DoS) and remote code execution (RCE) conditions against vulnerable Node.js 26.x applications.
-
-Okta's response
-
-Our teams are actively investigating to assess any potential impact across the Okta and Auth0 platforms. To date, Okta and Auth0 have observed no evidence of exploitation.
-
-We will continue to provide updates as available.
-
-Last Update: December 17, 2026 at 07:01 PM PST
 
 ### [December 2026 PHP Critical Security Updates (PHP 8.2 - 8.6)](https://sec.okta.com/articles/2026/12/december-2026-php-critical-security-updates/)
 2026-12-17 · Okta Blog · Okta
@@ -8712,10 +8760,6 @@ Exposure Command, Vulnerability Management, and Nexpose customers can assess exp
 Updates
 
 December 16, 2026: Initial publication.
-
-### [Security Advisory](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSGFPQTJ4MVA5cHlPWFJ0OTlQWVJQU2l1STFWdkJZMWd6bW9hdEZoVUU3RllrLWNjR3lfREJRU25HUWVhU25uR0pCOGsxV3R2NmlqQVMtaEZTdkNX?oc=5)
-2026-12-16 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
 
 ### [Oracle Patches Database Bug That Went Unnoticed Since 2002](https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/)
 2026-12-16 · Infosecurity Magazine
@@ -9345,76 +9389,6 @@ Evidence: press · single source · full text
 
 Airbus recorded 65 top-priority security vulnerabilities by the end of August, compared with ten throughout 2025, according to digital executive vice president Catherine Jestin, who linked the surge to AI. These "priority zero" vulnerabilities trigger an "all hands on deck" response from the aerospace company's internal security team to limit exposure and fix the flaws as quickly as possible. "This year, [by the] end of August, we already had 65," Jestin told The Register. Attackers are also moving much faster. Jestin expects the time needed to exploit a publicly disclosed vulnerability to shrink to an hour or less by the end of 2026. "If you look at the time to exploit vulnerabilities, it went from 20 days two years ago. It was around one to two days at the beginning of the year, and it's now in hours," she told The Register. "And we think that by the end of the year, it will be one hour max." "The volume of disclosed flaws has shot up too. I think it has tripled in Q3 this year compared to Q3 last year. So we have three times more vulnerabilities which have been made public," said Jestin, who described the impact of AI as "massive." Britain's National Cyber Security Centre (NCSC) said this month that the latest AI models are getting better at completing complex cyber challenges, even when there is no templated route to compromise. But AI is not only helping miscreants. Airbus is using tools from Mistral and Google Gemini to try to find weaknesses before criminals do. "AI is very much leveraged by the attacker, but as defenders we also leverage AI today. So we have used models to identify vulnerabilities in our code," Jestin said, and then looked for solutions to "help you to patch it" so that mitigations are "available faster." Is Airbus using Anthropic's Mythos? No. It announced a partnership with Mistral AI in May and also uses Google's Gemini models. That does not mean handing security decisions to autonomous agents. In a May analysis of Mythos, Airbus Protect warned about operational risks and argued that human experts should retain control over high-impact actions. ®
 
-### [24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login](https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html)
-2026-12-16 · The Hacker News
-Evidence: press · 5 sources · full text
-
-> 8 out of 10, critical, and says an attacker needs no login and no user interaction
-
-A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.
-
-Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it "Oracle24Shell".
-
-It lives in XML DB, a built-in part of the database that handles web requests and reads the login a caller sends before checking it, which is why no login is required to reach the flaw.
-
-The affected versions, under the identifier CVE-2026-127507, are 19.3 to 19.32, 21.3 to 21.24, and 23.4.0 to 23.26.3. The fixed releases, the firm says, are 19.33 or later and 23.26.4 or later, with 21c covered by the update the vendor shipped yesterday.
-
-The exact patched build numbers are not in the public advisory. They are in the vendor's customer patch document, listed by product and platform, so a version banner alone does not confirm the fix is installed.
-
-Release line
-
-Affected versions
-
-Fix
-
-19c
-
-19.3 to 19.32
-
-19.33 or later
-
-21c
-
-21.3 to 21.24
-
-December update (My Oracle Support CPU465)
-
-23ai
-
-23.4.0 to 23.26.3
-
-23.26.4 or later
-
-Oracle's security advisory rates the flaw 9.8 out of 10, critical, and says an attacker needs no login and no user interaction.
-
-Trend Micro's Zero Day Initiative, which received the report and passed it to the vendor, traces the flaw in its technical advisory to the way XML DB reads the authorization header. Malformed input causes a length calculation to yield a negative value, and the database then writes a byte to memory outside the area set aside for it.
-
-In the firm's technical analysis, that single write can be turned into a running command as the Oracle, the operating-system account that runs the database. The researchers showed this on one build, Oracle Database Free 23.26.3.0.0 on 64-bit Linux.
-
-To reach the flaw, an attacker needs network access to the database and the name of a database on the server, which on the Free edition is set by default. The advisory lists the attack as arriving over HTTPS, but the researchers reached the same code through the ordinary database listener on TCP port 1521, so a server with no separate web port can still be exposed.
-
-Xint says the same mistake has been present in Oracle Database since version 9.2.0.1, released in 2002, which is where the name "Oracle24Shell" comes from. The 2001 release did not have it. In older versions, the weak code was in a different login path that was enabled over a separate web port by default.
-
-The flaw was found by Taisic Yun, a researcher at the firm, while preparing for the Pwn2Own hacking contest.
-
-The flaw is separate from another no-login route into Oracle Database reported in November, which chained a bug in Oracle Text with one in Oracle REST Data Services.
-
-Moving to 19.33 or 23.26.4 also does not clear another Oracle Text flaw rated 9.9, CVE-2026-127506, which is fixed in the same update, but it still affects those builds and requires a database login to use.
-
-To close the flaw, apply the fix for the version in use: move 19c and 23ai systems to a patched build and 21c systems to yesterday's update, following the vendor's instructions. The vendor lists only supported releases, so anyone on an older, unsupported version should plan to upgrade rather than wait for a fix.
-
-Until the patch is in place, the researchers suggest two steps:
-
-Restrict the database listener on TCP port 1521 to trusted clients.
-
-Block the XML DB HTTP path if no application uses it.
-
-A web application firewall is not a substitute, the firm notes, because it may never see traffic aimed at the database listener.
-
-Database login records cannot show whether the flaw was used, because the vulnerable code runs before any login. The researchers point to listener connections and host process logs instead.
-
-As of today, Xint says it is not aware of any attack exploiting the flaw, and it has published a write-up and a demo rather than exploit code. A U.S. government assessment of the flaw also records no known exploitation.
-
 ### [December 2026 Patch Tuesday: 10 Toxic Combinations to Watch Out For](https://blog.qualys.com/vulnerabilities-threat-research/2026/12/15/december-2026-patch-tuesday-10-toxic-combinations)
 2026-12-16 · Qualys Blog · Qualys
 Evidence: first-party · single source · full text
@@ -9838,66 +9812,6 @@ Not always. In combinations #4 through #7, the attacker may already have a machi
 Which combination should I check first?
 
 Start with #1 to #4: Exchange servers, internet-facing Windows Server 2012 and 2012 R2, and IIS servers that have only one of the two December updates. All are seen in attacks this month and are easy to find.
-
-### [CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html)
-2026-12-16 · The Hacker News
-Evidence: press · 6 sources · full text
-
-> Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited...
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-
-The vulnerabilities are listed below -
-
-CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's Directory Service (vmdir) that could be exploited by an unauthenticated remote attacker with network access to the affected service to bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information. (Fixed in November 2026)
-
-CVE-2026-142119 (CVSS score: 9.8) - An insufficient verification of data authenticity vulnerability in ONLYOFFICE Workspace affecting Linux deployments running on Mono that could allow an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account by taking advantage of the fact that the affected authentication page does not validate the integrity of ViewState data. (Fixed in November 2026)
-
-vCenter Flaw Exploited in AI-Assisted Attack
-
-The addition of CVE-2026-123903 to the KEV catalog comes after Hive Pro revealed last week that it observed an unattributed artificial intelligence (AI)-assisted threat actor weaponizing the flaw five days after public disclosure to target an unpatched, internet-facing vCenter Server 8.0.0 appliance located in Japan.
-
-"Using a public proof-of-concept, the actor gained unauthenticated administrator rights over the vCenter Single Sign-On directory of an internet-facing, unpatched vCenter appliance in under a second," Hive Pro said.
-
-"Within 69 seconds it planted a persistent rogue administrator, dumped the entire SSO directory and extracted the identity provider's SAML token-signing private key, enabling Golden SAML token forgery that survives patching and password resets."
-
-Armed with the hijacked session, the threat actor is said to have created a new directory user named "Service Monitor" (svcmon) to blend in with legitimate service accounts and add it to the built-in Administrators group, thereby inheriting system configuration and licensing admin roles.
-
-Subsequently, the attacker logged in with the account's own password so that they could maintain access even after the appliance was patched against the vulnerability. Some of the follow-up actions undertaken by the adversary are as follows -
-
-Dumped the entire SSO directory over the same LDAP session, extracting more than 1,500 entries, including users, groups, service principals, access control lists, certificates, identity provider, relying party settings, and product license keys.
-
-Extracted the raw bytes of the Security Token Service (STS) SAML signing private key and the Kerberos master key, and saved the STS key as a ready-to-use PEM file to forge SAML tokens for any vCenter user and bypass passwords and multi-factor authentication (MFA) until the signing certificate is rotated.
-
-Harvested the Secure Remote Password (SRP) password verifiers of 28 accounts, including human administrators, service principals and machine accounts, and used its planted account's known password to guess the verifier format and then ran offline cracking with common wordlists. No passwords were recovered.
-
-The attacker has also been attempting to obtain hands-on control through the vSphere Client, REST API and appliance management interface (VAMI), although those efforts were unsuccessful as the "appliance's clock and back-end services were already broken," Hive Pro said.
-
-"Live SSH password guesses against the root and svcmon accounts also failed," it added. "The actor prepared further scripts to gain shell access and repoint the identity provider."
-
-CVE-2026-123903 is the second VMware vCenter flaw to come under active exploitation after CVE-2026-123890 (CVSS score: 9.8), which Google disclosed as being exploited as a zero-day by a suspected China-nexus cyber espionage group called Armory Castle in early September 2026.
-
-CVE-2026-142119 Exploited as Zero-Day
-
-As for CVE-2026-142119, Barricade Cyber Solutions said it discovered the flaw in early October 2026 while investigating a live intrusion as part of its incident response efforts.
-
-"ONLYOFFICE Community Server versions before 12.9.0 contain a pre-authentication remote code execution vulnerability when running on Mono, which is the default runtime for Linux and the official Docker image," security researcher Eric J. Taylor said.
-
-"The shipped Web.config turns off ASP.NET ViewState message authentication (enableViewStateMac='false') and defines no machineKey. Microsoft .NET Framework 4.5.2 and later ignore that setting and enforce signing anyway. Mono honors it."
-
-An unauthenticated attacker can leverage this discrepancy to send a crafted __VIEWSTATE value to a WebForms page such as "/Auth.aspx," resulting in command execution as the ONLYOFFICE application user as the value is deserialized with BinaryFormatter.
-
-It's worth noting that Microsoft has emphasized the security risks with BinaryFormatter, urging users to switch to other safer alternatives. In February 2024, the company announced plans to remove BinaryFormatter in .NET 9, while giving the option to opt-in via flags for backward compatibility.
-
-In the attack detected by Barricade Cyber Solutions, the threat actor fingerprinted the internet-facing ONLYOFFICE Community Server 12.8.0.1971 instance, probing it for an older flaw (CVE-2023-34939, CVSS score: 9.8) and then exploiting the flaw to write test files and a web shell.
-
-The attacker has also been observed copying system and web server configuration files into the web root directory, conducting reconnaissance for container escape options, and downloading and executing a reverse_ssh client, which established communications with threat actor infrastructure ("46.8.102[.]144") over TCP port 443.
-
-ONLYOFFICE users who have their instances exposed to the internet while running a version before 12.9.0 are advised to hunt for signs of unexpected bursts of HTTPS POST requests to "/Auth.aspx," suspicious .aspx, .ashx, .txt, or .config files under /var/www/onlyoffice/, including WebStudio/bin, App_Data, and Products directories, and outbound connections to unfamiliar IP addresses.
-
-If immediate patching to version 12.9.0 or later is not possible, it's advised to set enableViewStateMac="true" in "WebStudio/Web.config" and add a <machineKey> element with a randomly generated validation key and decryption key that is unique to the server, followed by restarting the service.
-
-Federal Civilian Executive Branch (FCEB) agencies are being recommended to apply the necessary fixes by December 18, 2026, to safeguard their networks against the threat.
 
 ### [OpenAI floats a technique that makes exploits become more effective as they run](https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880)
 2026-12-16 · The Register Security
@@ -10849,62 +10763,6 @@ About the Orca Cloud Security Platform
 
 Orca offers comprehensive cloud security coverage in a single platform, covering workloads, configurations, identities, data, AI, and applications across AWS, Azure, Google Cloud, Oracle Cloud, Alibaba Cloud, and Kubernetes. Orca’s agentless-first approach delivers full visibility within minutes and prioritizes risk based on context, so teams can focus on what matters most. Request an NSPM-19 exposure assessment to see your internet-facing cloud inventory, exploitable risks, and end-of-life systems mapped to the memo’s deadlines.
 
-### [Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC](https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html)
-2026-12-15 · The Hacker News · Microsoft Security
-Evidence: press · single source · full text
-
-> Hardware wallet maker Ledger released fixes late last week for a flaw that could allow an attacker to derive Taproot private keys from public signatures
-
-Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.
-
-Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they belong to.
-
-Hardware wallet maker Ledger released fixes late last week for a flaw that could allow an attacker to derive Taproot private keys from public signatures.
-
-Neither the study nor the technical report the company published today mentions the other, and neither says whether any of the 678 keys came from the company's devices.
-
-Bitcoin signatures use a one-time secret number, called a nonce, that must stay unpredictable. If part of the nonce follows a fixed pattern, enough signatures from a single key can reveal that key.
-
-Taproot's signing standard, BIP340, describes a way of making nonces that should prevent such a pattern, the researchers say. The cause appears to be software that did not follow the standard correctly.
-
-The six researchers work at Fraunhofer SIT, Ruhr University Bochum and other German institutions. For their research paper, they examined nearly 310 million Taproot signatures. No earlier study had measured Taproot signatures at this scale, they say.
-
-In 202,103 signatures made by the 678 keys since 2022, the lowest 6 bits of the nonce were all zero. About 52 such signatures were enough to recover a key, and the researchers checked each recovered key against its public key to rule out mistakes.
-
-Across the whole study, which covered nearly 10.7 billion signatures from seven sources, the researchers recovered 410,566 private keys. Most were empty, single-use keys on the Cardano blockchain. The 678 Taproot keys held 98% of the funds controlled by all recovered keys at the end of each data set.
-
-The paper is on the arXiv preprint site, and the researchers say it has been accepted at NDSS 2027, a security conference. They have not published the signatures or keys they worked from.
-
-Many owners cannot be warned, the researchers say, because crypto wallets do not reveal who owns them.
-
-They traced three addresses from the wider study to crypto exchanges. One large exchange closed two of their reports as duplicates, and the funds were still in those wallets when the paper was written. They reached the third owner through a business partner.
-
-Funds worth millions of dollars were still at risk in wallets in use at that time, according to the researchers. The paper does not say how much of that sat with the 678 Taproot keys, and it reports no theft from them.
-
-On the Solana blockchain, a different flaw made pairs of keys share a nonce. Funds behind the keys that this flaw made recoverable were emptied in June, "plausibly by an attacker," the researchers say. Similar keys that could not yet be recovered were left alone.
-
-What Is Known About a Link to Ledger
-
-Ledger's earlier warning covered Taproot accounts that sent bitcoin using versions of its Bitcoin app older than 2.6.0, as well as seven other apps on its devices.
-
-In a technical report today, the company traced the flaw to a function in Ledger OS, the operating system on its devices, that generates random numbers for apps. The cx_bn_rng() function returned values whose "6 lowest bits were always 000001," and some apps used them directly as nonces, according to the report.
-
-The researchers call the pattern they found a "6-bit zero suffix".
-
-Juliano Rizzo, whom the company's report thanks for his investigation, wrote in an X thread this week: "The nonce bias described is consistent with the Ledger Schnorr issue".
-
-Whether the two patterns are the same has not been shown.
-
-The company's Bitcoin app changed how it makes nonces on November 12, in version 2.6.0. The researchers' Bitcoin data end in August, so the study cannot show whether the pattern stopped after that change.
-
-The company tells anyone who sent bitcoin from a Taproot account using a version of its Bitcoin app older than 2.6.0 to update the app first and then move their funds right away. Taproot addresses start with bc1p. The company's Taproot guidance lists the steps, and accounts that have only received bitcoin are not affected.
-
-Updating does not protect funds on an address that signed before the update, because its key is still exposed.
-
-The funds should go to a new recovery phrase or, at a minimum, to a different Bitcoin account or a bc1q address, according to the guidance. A new address in the same Taproot account is not enough. Anyone holding Ordinals, Inscriptions, or Runes should first move them to a new recovery phrase using a wallet that supports them, so they are not permanently lost.
-
-Other Taproot holders cannot yet tell whether their keys are among the 678. The researchers have not named the software or published the list. They also say "the signature alone does not indicate whether the nonce was generated as specified."
-
 ### [Patch Me if You Can: How to Prioritize and Defend when a CVE becomes a Celebrity](https://arcticwolf.com/resources/blog/how-to-prioritize-and-defend-when-a-cve-becomes-a-celebrity/)
 2026-12-15 · Arctic Wolf Blog · Arctic Wolf
 Evidence: first-party · single source · full text
@@ -11122,38 +10980,6 @@ Moments later, Weaxor was encrypting files across dozens of folders, with the co
 ThreatDown's case study followed one intrusion and did not identify the victim.
 
 The company advised organizations to install Microsoft's December 8 .NET Framework updates on every Windows server running IIS. If defenders found evidence that code had run on a server, it advised them to "isolate the host immediately, investigate for credential theft or lateral movement."
-
-### [Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses](https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html)
-2026-12-15 · The Hacker News · Microsoft Security
-Evidence: press · single source · full text
-
-> 3, WebTransport now respects the proxy configuration and will only establish a connection if a compatible HTTP/3 proxy server is available
-
-Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.
-
-The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or share their personal information.
-
-Unfortunately, the update has also brought back a bug that Apple addressed with the release of iOS 26.6.1 and macOS 26.6.2 earlier this August, and remained so until iOS 27.2.1.
-
-Security researchers Talal Haj Bakry and Tommy Mysk have described the situation as a "regression" that causes iCloud Private Relay to leak a device's real IP address through WebTransport.
-
-iCloud Private Relay is designed to limit IP address-based tracking on Apple devices. Bundled as part of the iCloud+ subscription, the feature makes use of two separate relays so that no single party, including Apple, can link a user's IP address to a website they visit.
-
-In August, the researchers flagged three different ways through which a user's real IP address is leaked even when iCloud Private Relay was enabled: DNS prefetching, WebAuthn Related Origin Requests, and WebTransport.
-
-The WebKit information disclosure issue, assigned the CVE identifier CVE-2026-65352 (CVSS score: 4.3), was subsequently addressed by Cupertino with improved state management.
-
-"A website may be able to determine a user's IP address with Private Relay turned on," Apple said in an update to its release notes for iOS 26.6.1 and iPadOS 26.6.1 on September 14, 2026.
-
-The security researchers, in an X post published following the official release of iOS 27.3, noted major changes to WebTransport in WebKit, as part of which Apple appears to have revived the bug.
-
-"Prior to these changes, WebTransport bypassed proxy configurations entirely and leaked the device's real IP address in iOS Tor browsers and Psylo," the researchers said.
-
-"In iOS 27.3, WebTransport now respects the proxy configuration and will only establish a connection if a compatible HTTP/3 proxy server is available. Otherwise, the connection fails rather than bypassing the proxy."
-
-Haj Bakry and Mysk have theorized that some of the commits that were made to address the original Private Relay leaks may not have been incorporated into the code branch that introduced these WebTransport proxy changes.
-
-The Hacker News has contacted Apple for comment, and we will update the story if we hear back. Until an official patch is released, the primary mitigation to counter the IP address leak is to enable Lockdown Mode, which disables WebTransport entirely, thereby rendering the attack ineffective.
 
 ### [Apple Patches December 2026, (Tue, Dec 15th)](https://isc.sans.edu/diary/rss/33626)
 2026-12-15 · SANS ISC
@@ -24703,26 +24529,6 @@ Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for fur
 
 Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.
 
-### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
-2026-12-11 · Okta Blog · Okta
-Evidence: first-party · 35 sources · full text
-
-> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
-
-What happened?
-
-Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
-
-Okta’s response
-
-Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
-
-Action for Okta IWA Web Agent Customers
-
-Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
-
-Last Update: December 11, 2026, at 3:49 PM PST
-
 ### [NemesIIS (CVE-2026-142748): Remote code execution in IIS](https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/)
 2026-12-11 · Datadog Security Labs
 Evidence: first-party · 35 sources · full text
@@ -24939,43 +24745,25 @@ WinRAR SFX + NSSM miner (jer1.exe)
 
 DNS lookup observed during Audisrvv NSSM miner installation
 
-### [NemesIIS (CVE-2026-142748) – Sophos MDR Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance)
-2026-12-11 · Sophos Blogs · Sophos
+### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
+2026-12-11 · Okta Blog · Okta
 Evidence: first-party · 35 sources · full text
 
-> We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer
+> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
 
-Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+What happened?
 
-We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
+Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
 
-Help us act faster. Set your response mode to Authorize and deploy agents everywhere you can, so we can see more and contain threats sooner.
+Okta’s response
 
-Act on every recommendation we send.
+Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
 
-If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.
+Action for Okta IWA Web Agent Customers
 
-### [NemesIIS (CVE-2026-142748) – Sophos Firewall Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-firewall-guidance)
-2026-12-11 · Sophos Blogs · Sophos
-Evidence: first-party · 35 sources · full text
+Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
 
-> Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths
-
-Please refer to the guidance below for Sophos Firewall. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Reduce exposure. Remove port forwards and NAT rules for IIS apps that don't need to be public, and put admin portals such as Exchange, SharePoint and RD Web Access behind ZTNA or a VPN with MFA. Servers that can't be patched and rebooted in time, including Server 2012 and 2012 R2, should come off untrusted networks.
-
-Geoblock. Block inbound traffic from countries with no business reason to reach your IIS servers: a Drop rule at the top of the rule list, source and destination zones set to Any, countries as the source. See Block countries using a firewall rule. It reduces noise but is not a silver bullet, so patching is still required.
-
-Check your web server protection (WAF) rules. Terminate TLS on the WAF so requests can be inspected, and set a maximum URL length, because the exploit uses very long paths. Firewall rules aren't evaluated for traffic to a WAF interface, so use a blackhole DNAT rule or the WAF blocked countries setting instead.
-
-Turn on IPS, including on WAF rules. Apply an IPS policy to every rule that allows inbound traffic to IIS servers, set to Drop rather than alert only, with the latest signatures, including signature IDs 2313414, 67593, 67594, 67595 . Check the Sophos advisory and Counter measures for updates. Verify that firewalls have automatic signature pattern updates enabled and are running the latest signature packs containing coverage for CVE-2026-142748
-
-Contain a compromised web server. Block outbound traffic from web servers by default, including raw IP addresses and high ports such as 8000 to 8999, and investigate any traffic to port 8008, a sign of tunnelling out. Keep IIS servers in their own DMZ and block RDP, SMB, RPC and SSH from them to your internal network. In the cloud, also block 169.254.169.254.
-
-Turn on Active Threat Response (ATR) and Synchronized Security. Set ATR to log and drop, where your license includes it (Xstream Protection bundle). With Synchronized Security, the firewall can isolate a server when endpoint sees w3wp.exe launching suspicious processes. With the network protection bundle, you can start an ATR trial from Fusion if you haven't used a free trial in the last 90 days.
-
-Log it and review it. Turn on full logging on web rules and send logs to Sophos Central or your SIEM. Check inbound traffic since Dec 8, using Netflow in Fusion if logs have rotated. A quiet log does not mean a clean server. Customers not on Fusion can still search for firewall tables for up to 90 days of telemetry.
+Last Update: December 11, 2026, at 3:49 PM PST
 
 ### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
 2026-12-11 · OpenAI Blog
@@ -24984,6 +24772,46 @@ Evidence: first-party · single source · full text
 > A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model
 
 Each target goes to an agent in its own virtual machine, with access to Firefox’s source code and Mozilla’s fuzzing tools. The agent develops theories about potential vulnerabilities and tests them. A finding must pass a deterministic check, such as producing a test case that crashes Firefox. A second agent checks whether the finding is valid, including whether the first agent altered the code to create the crash, and assesses its severity against Mozilla’s threat model. “Between those two gates, we actually have an extremely low false positive rate,” Grinstead says.
+
+### [NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance)
+2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 35 sources · full text
+
+> Open the latest external vulnerability and attack surface management reports in Report History
+
+Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
+
+Find exposed servers. Open the latest external vulnerability and attack surface management reports in Report History. Look for internet-facing IIS hosts, including servers nobody had on the asset list.
+
+Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
+
+Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.
+
+### [NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance)
+2026-12-11 · Sophos Blogs · Sophos
+Evidence: first-party · 35 sources · full text
+
+> Turn it on globally first: if the global setting is off, per-server settings have no effect
+
+Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
+
+Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
+
+Deploy agents to every unprotected device. Help customers find servers and computers that have no Sophos agent by comparing the Sophos Fusion device list with Active Directory and their asset inventory, then install one on each. Start with internet-facing servers. Use the Server installer for servers and the Endpoint installer for Windows and macOS computers. Devices must be able to reach Sophos Fusion, so customers may need to adjust routing or firewall rules. See Install software.
+
+Check your threat policy. Verify that any disabled setting has a valid reason, and enable it if not. Your account health check shows what is disabled and is recommended to be enabled: https://fusion.sophos.com/manage/account-health-check-report
+
+Additionally, make sure IPS is on for Servers and Endpoints where possible:
+
+Threat Protection Policy:
+
+Protect Network Traffic ->
+
+Prevent malicious network traffic with packet inspection (IPS).
+
+Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.
 
 ### [Two December Vulnerabilities Put IIS Inventory to the Test](https://www.sonatype.com/blog/two-december-vulnerabilities-put-iis-inventory-to-the-test)
 2026-12-10 · Sonatype Blog
@@ -27549,6 +27377,14 @@ Customers who run the Okta IWA Web Agent should apply the latest Microsoft secur
 
 Last Updated: December 10, 2026, at 1:42 PM PST
 
+### [Firmware Vulnerability Research With Codex](https://openai.com/business/learn/firmware-vulnerability-research-with-codex)
+2026-12-10 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> How do you tell whether a suspected vulnerability affects a device when you don’t have the firmware source code
+
+How do you tell whether a suspected vulnerability affects a device when you don’t have the firmware source code? This guide shows security teams how to use Codex to inspect binaries, trace reachable attack paths, and check their findings against what the device actually does. Researchers set the boundaries of each investigation and validate findings on devices they own or are authorized to test.
+
 ### [NemesIIS (CVE-2026-142748), Unauthenticated Remote Code Execution in ASP.NET on .NET Framework, Exploited Within Hours of Disclosure](https://arcticwolf.com/resources/blog/nemesiis-cve-2026-142748-unauthenticated-remote-code-execution-in-asp-net-on-net-framework-exploited/)
 2026-12-09 · Arctic Wolf Blog · Arctic Wolf
 Evidence: first-party · 35 sources · full text
@@ -28542,7 +28378,7 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
-2026-12-09 · Cloudflare Security · Cloudflare
+2026-12-09 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones
@@ -39857,10 +39693,6 @@ The research and executive brief can be found here:
 
 ⁠Freeze the Controller, Defrost the Food: Uncovering Vulnerabilities in Danfoss Refrigeration Controllers
 
-### [Millions of PLCs at Risk From 40 New CODESYS Bugs](https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs)
-2026-12-04 · Dark Reading
-Evidence: press · single source · no text
-
 ### [(R1) Tenable OT Version 4.8.68 Fixes Multiple Vulnerabilities](https://www.tenable.com/security/tns-2026-43)
 2026-12-04 · Tenable Product Security Advisories · Tenable
 Evidence: first-party · single source · full text
@@ -41917,90 +41749,6 @@ Sam isn’t pretending to know exactly how the future of AI-generated software w
 
 About the series: JFrog’s Leap Frog Leaders celebrates the technology executives shaping what’s next. As part of JFrog’s Built for That campaign, these conversations explore the leadership philosophies, bold decisions, and engineering challenges behind building a more innovative and trusted digital future.
 
-### [CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages](https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages)
-2026-11-30 · Rapid7 Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS
-
-Overview
-
-Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two vulnerabilities in the chain, CVE-2026-86206 and CVE-2026-86207, on September 8, 2026 in conjunction with the availability of vendor supplied updates to remediate the two issues. Today we are disclosing the third vulnerability in the chain, CVE-2026-125958.
-
-CVE ID
-
-Description
-
-CWE
-
-CVSSv4
-
-CVE-2026-125958
-
-Unsigned NSP upgrade packages allow for arbitrary code execution as root
-
-CWE-494
-
-7.5 (High)
-
-N-able has published an advisory for CVE-2026-125958, but has not confirmed if remediation is available or not.
-
-An unauthenticated attacker can chain CVE-2026-86206 and CVE-2026-86207 (Remediated via N-central 2026.3 Hotfix 3) with CVE-2026-125958 to achieve RCE with root privileges on an affected appliance. A proof-of-concept is now available to demonstrate the full chain against a vulnerable 2026.3.1.10 appliance, as shown below in Figure 1.
-
-Figure 1: Unauth RCE chaining CVE-2026-86206, CVE-2026-86207, and CVE-2026-125958.
-
-Product description
-
-N-able N-central is an enterprise-grade Remote Monitoring and Management (RMM) platform designed for Managed Service Providers (MSPs) and IT departments to monitor, manage, and secure complex, large-scale networks from a centralized dashboard.
-
-Credit
-
-This vulnerability was discovered by Stephen Fewer, Senior Principal Security Researcher at Rapid7, and is being disclosed in accordance with Rapid7's vulnerability disclosure policy.
-
-Technical overview
-
-CVE-2026-125958 allows a remote attacker to go from an authenticated N-central administrator user to arbitrary code execution with root privileges on the underlying Operating System by leveraging a package-authenticity weakness in the N-central upgrade worker. An authenticated attacker can upload an .nsp update package (a zstd archive file) through the /dms/rest/nac/version-management/uploadNsp endpoint, and then start processing this update via the /dms/rest/nac/version-management/upgrade endpoint.
-
-The script /opt/nable/var/ncsai/scripts/ManageVersionChild.sh is run by N-central during processing of a new update package. This script checks the uploaded zstd archive against a .sha2 file taken from the same untrusted package (shown at [1] below).
-
-An attacker can create both an arbitrary payload stored in the shell script file n-central-upgrade/upgrade.sh, and a corresponding valid checksum file. The script does not verify a vendor signature before it extracts n-central-upgrade/upgrade.sh from the attacker-controlled zstd archive, and then starts that upgrade script as root via systemd-run (shown at [2] below).
-
-echo "INFO: Checking NSP integrity ..." nc_nsp_checksum_file="$(find "${nc_tmp_folder}" -type f -name '*.sha2' -print | sed "s|${nc_tmp_folder}/||g" | xargs)" # <--- [1] nc_nsp_file_basename="${nc_nsp_checksum_file%%.sha2}" if ! sha256sum --quiet --check "${nc_nsp_checksum_file}"; then echo "ERROR: NSP file ${nc_nsp_file_basename}.nsp is corrupted" email_subject="ERROR: The N-central upgrade to N-central ${nc_nsp_file_basename} failed" email_error_message="The N-central upgrade to N-central ${nc_nsp_file_basename} from: $(rpm -q --qf '%{VERSION}' n-central-release) on: $(gawk '{print tolower($0)}' '/etc/hostname') failed downloading or unpacking the upgrade '.nsp' file, please verify the checksum of the '.nsp' file you have downloaded.\\nIf this issue persists, please contact N-central Technical Support." from_email_address="$(psql --username="${nc_db_username=}" --dbname="${nc_db_name}" --tuples-only --no-align --command="SELECT email FROM soemail WHERE customerid = 1;" | xargs)" if [[ -z "${from_email_address}" ]] || [[ "${from_email_address}" == '' ]]; then from_email_address='upgrade@n-able.com' fi send_email "${to_email_address}" "${from_email_address}" "${email_subject}" "${email_error_message}" exit 1 fi echo "INFO: Extracting the zstd compressed tarball ..." zstd --decompress --stdout --force "${nc_nsp_file_basename}.zstd" | tar --extract --warning=no-timestamp next_script="${nc_tmp_folder}/n-central-upgrade/upgrade.sh" rm -f "${nc_tmp_folder}/n-central-upgrade.nsp" rm -f "${nc_nsp_file_basename}."* echo "INFO: Launching the Upgrade : '${next_script}' '${to_email_address}' &" systemd_unit_name="nos-upgrade" systemd_slice_name="upgrade" trap - ERR trap - EXIT systemctl reset-failed "${systemd_unit_name}" || true sleep 5 systemd-run --unit="${systemd_unit_name}" --slice="${systemd_slice_name}" --property=After=network-online.target --property=Wants=network-online.target bash "${next_script}" "${to_email_address}" & # <--- [2] if [[ $? -ne 0 ]]; then echo "ERROR: The '${next_script}' script failed" exit 1 fi
-
-Remediation
-
-The vendor advisory for CVE-2026-125958 indicates no known available resolution. N-central customers are advised to update their N-central deployment to the latest available version and to contact their N-able support representative for further clarity on their exposure to CVE-2026-125958.
-
-Disclosure timeline
-
-August 27, 2026: Rapid7 makes initial outreach to N-able who respond the same day.
-
-August 28, 2026: Rapid7 provides a detailed technical analysis and exploit script to N-able for a three vulnerability unauthenticated RCE exploit chain, along with a proposed timeline for a coordinated disclosure.
-
-September 8, 2026: Rapid7 and N-able disclose the first two vulnerabilities in the exploit chain (CVE-2026-86206 and CVE-2026-86207). The remaining third vulnerability, a privilege escalation issue, is to be fixed and disclosed on a separate date.
-
-September 15, 2026: Rapid7 requests a status update for the privilege escalation disclosure, and suggests October 28, 2026 as the public disclosure date.
-
-September 29, 2026: Rapid7 requests a status update for the privilege escalation disclosure.
-
-October 10, 2026: N-able provides a status update and request to extend the disclosure date to Friday, November 27, 2026.
-
-October 13, 2026: Rapid7 suggests Monday, November 30, 2026, as a suitable disclosure date.
-
-October 20, 2026: Rapid7 requests a status update for the privilege escalation disclosure.
-
-November 3, 2026: Rapid7 requests a status update for the privilege escalation disclosure.
-
-November 9, 2026: Rapid7 contacts N-able to highlight that a third-party has publicly disclosed numerous issues affecting N-central and the privilege escalation issue previously reported by Rapid7 is amongst the publicly disclosed issues. Rapid7 requests a status update on the privilege escalation disclosure.
-
-November 9, 2026: N-able provides a status update and confirms that they will assign a CVE for the privilege escalation.
-
-November 10, 2026: N-able publishes an advisory and CVE record for CVE-2026-125958, but with no listed resolution.
-
-November 25, 2026: Rapid7 requests clarity on whether CVE-2026-129271 (Published Nov 17) is a duplicate of CVE-2026-125958 (Published Nov 10).
-
-November 30, 2026: This disclosure.
-
 ### [Finding and fixing an 18-year-old vulnerability in server firmware](https://www.anthropic.com/research/server-firmware-vulnerability)
 2026-11-30 · Anthropic Frontier Red Team
 Evidence: first-party · single source · full text
@@ -42152,40 +41900,6 @@ The second wave came on November 1-2 and used the same playbook, although this t
 In both campaigns, affected controllers included older Danfoss models that no longer received security updates (AK-SM800 and AK-SC355) and/or newer models running outdated firmware (AK-SM800A).
 
 Retailers in the UK were largely unaffected as Danfoss is a less popular brand in the country. A major industry effort was launched to ensure that legacy flaws from a manufacturer called RDM were patched to improve cyber resilience in the sector, according to Pen Test Partners.
-
-### [Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks](https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/)
-2026-11-25 · Infosecurity Magazine
-Evidence: press · 37 sources · full text
-
-> Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October
-
-Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
-
-The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
-
-Palo Alto rated the advisory informational and did not assign a CVSS score.
-
-Exploited Through PHP2Shell
-
-Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
-
-That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
-
-Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
-
-Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
-
-Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
-
-Who Needs to Patch Now
-
-Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
-
-Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
-
-The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
-
-That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service.
 
 ### [Microsoft Perception (formerly Project Perception): When Exploits Move at Machine Speed](https://www.levelblue.com/blogs/levelblue-blog/microsoft-project-perception-when-exploits-move-at-machine-speed)
 2026-11-25 · LevelBlue Blog · LevelBlue
@@ -42376,6 +42090,40 @@ References
 11. LevelBlue, "LevelBlue Services for Microsoft Security", accessed 5 November 2026.
 
 12. Microsoft Security Blog, "Security for the agentic era, powered by Microsoft Perception", 17 November 2026. 13. Microsoft, "Microsoft Ignite 2026 Book of News", 17 November 2026.
+
+### [Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks](https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/)
+2026-11-25 · Infosecurity Magazine
+Evidence: press · 37 sources · full text
+
+> Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October
+
+Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
+
+The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
+
+Palo Alto rated the advisory informational and did not assign a CVSS score.
+
+Exploited Through PHP2Shell
+
+Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
+
+That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
+
+Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
+
+Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
+
+Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
+
+Who Needs to Patch Now
+
+Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
+
+Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
+
+The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
+
+That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service.
 
 ### [Three Attacks, Zero Exploits in Microsoft 365](https://www.huntress.com/blog/three-attacks-zero-exploits-microsoft-365)
 2026-11-25 · Huntress Blog · Huntress

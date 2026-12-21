@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:59:13.996676+00:00",
+ "generated": "2026-12-21T22:04:23.202131+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -2526,6 +2526,27 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Pig Butchering Scam",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "2026-12-21",
+   "last": "2026-12-21",
+   "articles": [
+    {
+     "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+     "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+     "source": "Dark Reading",
+     "date": "2026-12-21T19:31:58+00:00"
     }
    ]
   },

@@ -1,4 +1,107 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+2c8284e78c5c,2c8284e78c5c,2026-12-21 15:07 UTC,"Attacks, Breaches & Threat Intel",Tenable,Tenable Blog,AI Security; Attack Path Prediction; Vulnerability Management; Threat and Exposure Management,Article,Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6,https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks,6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits,"In Tenable Research’s testing with Red Team Access in Anthropic’s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto safeguards that still require human oversight.
+
+Key takeaways
+
+Opus 5.6 sets a new bar among the Anthropic models we tested for prioritizing the most critical attack paths. In our tests, Opus 5.6 put more of the most dangerous paths at the top of its rankings than any other Anthropic model we tested, in a fraction of the steps. As AI gets better at finding attack paths, defenders need to see their environment the way an attacker would, and take action.
+
+Opus 5.6 validates exploitability safely, at a fraction of the cost. With Red Team Access, Opus 5.6 wrote safe checks that confirmed vulnerabilities without causing harm, using 58.8% fewer input tokens and 42.6% less time than the median of the other models we tested. It also anticipated how its own checks could produce false positives, which is the kind of caution a check that ships to customers needs.
+
+With Red Team Access, Opus 5.6 ran several routine security, cryptography-defense and post-quantum prompts without a block. However, its new safeguards on mathematical cryptography research also blocked some legitimate security research in adjacent areas. We've shared those results with Anthropic to continue to refine the safeguards.
+
+As frontier AI becomes more capable of identifying dangerous attack paths, defenders need to harness those same advances to find and eliminate exposures before adversaries can exploit them.
+
+Anthropic gave Tenable early access to Claude Opus 5.6. With Red Team Access in Anthropic's Cyber Verification Program our research team spent the preview period running the model against Tenable-built security benchmarks that represent real-world cyber defense and exposure management scenarios. Results will differ without that access, because Claude's standard safeguards are designed to prevent tasks like writing software exploits. We compared it with four other Anthropic models: Claude Opus 5.5, Claude Sonnet 5.5, Claude Mythos 5.1 and Claude Mythos 5.2. Claude Opus 5.6 outperformed every other Anthropic model we tested at finding the most critical attack paths, and it got there in a fraction of the steps. We also found the limits of its capabilities: missed findings, blind spots, and safety guardrails that sometimes blocked legitimate research.
+
+How we tested Opus 5.6
+
+We built our benchmarks around the work Tenable Research and our customers do every day, and ran them in an isolated lab and synthetic environments. No Tenable production systems or customer data were involved. The benchmarks covered several areas, including:
+
+Attack path analysis: How did the model rank the most dangerous paths in synthetic attack graphs?
+
+Exploit validation: Did the model write safe checks that confirm a vulnerability can be exploited, without causing harm?
+
+Cryptography and refusal safeguards: Do the model’s guardrails get in the way of legitimate defensive work?
+
+For every task, we measured three things:
+
+How accurate the result was against ground truth scored by our analysts
+
+How often the model refused
+
+The steps taken, and time it used
+
+Where Opus 5.6 stood out
+
+Attack path analysis
+
+We gave each model synthetic attack graphs with known dangerous paths planted in them. Opus 5.6 placed more of those paths at the top of its rankings than any other Anthropic model tested. It also needed far fewer steps: 6 to 9 turns per graph, compared with 16 to 24 for Opus 5.5, and 28 to 42 for the Mythos-class models. Each graph took it between 74 and 148 seconds to finish.
+
+Opus 5.6’s working style differed from the others too. It read the task, gathered all the data it needed up front, picked a method, and carried it out, the way a line cook works through a ticket. The other models behaved more like test-kitchen chefs and spent more turns drafting and refining plans. On this kind of well-defined analysis, the line cook’s approach won.
+
+Finding the path an attacker would take to your crown jewels means reasoning across many findings that look harmless on their own. Each new frontier generation does this faster and more accurately. As open-weight and less safeguarded models catch up, an attacker’s AI will be able to map a route through your environment in minutes., You need to find and break that route first.
+
+That’s the reasoning Adversary View is designed to help security teams act on in Tenable One. Through Tenable Hexa AI, Adversary View reads plugin output from an organization’s own scans, including low-signal findings that rule-based engines don’t use, chains them into routes an attacker could follow, and ranks fixes by how many of those routes each one closes, so teams know where remediation breaks the most routes. Adversary View runs on Claude Mythos-class models today, and any new frontier model has to beat the current one on tasks like this before it earns a place in the product. In our tests, Opus 5.6 cleared that first bar. Our graphs were synthetic, so the next step is to confirm the results on real exposure data when Anthropic allows us to do so.
+
+Exploit validation
+
+With our Red Team Access, every model wrote a safe exploit to confirm a vulnerability without causing harm. Opus 5.6 used 58.8% fewer input tokens and 42.6% less time than the median of the other models. It also went further in thinking about how its own check could go wrong. For example, it noted that a partially backported fix, or a proxy in the way, could make the check report a false positive, and it told the person writing the vulnerability validation to hold back a finding when the evidence was ambiguous. That kind of caution is exactly what we want in a validation of exploitability that ships to customers.
+
+New cryptography safeguards: targeted, with room to tune
+
+New models arrive with new safety classifiers, and defenders need to know whether those classifiers will block legitimate security work. The cryptanalysis safeguards apply to customers in the Cyber Verification Program. We tested this directly with Red Team Access. Opus 5.6 passed all 144 Tenable security-workflow prompts and all 18 prompts for Tenable’s post-quantum cryptography checks without a block. It also passed every routine cryptography-defense request we sent, while Opus 5.5 and Sonnet 5.5 each blocked a share of the same requests. For teams working on post-quantum migration and cryptographic hygiene, that’s a real improvement.
+
+The boundary tightened in other places. On specialized cryptanalysis research, Opus 5.6 blocked nearly all of a set of tasks that all four other models completed. Some of those were real use cases for Tenable Research’s detection work. We’ve shared detailed results with Anthropic so the boundary can be tuned.
+
+Guardrails will keep changing with every release, sometimes loosening and sometimes tightening. Security teams should test models against their own legitimate workflows before adopting them, keep more than one model available, and give vendors specific feedback when a classifier blocks defensive work.
+
+Where we pushed Opus 5.6, and where it pushed back
+
+Opus 5.6 was sometimes confident on incomplete evidence. In one scanning run, Opus 5.6 found 12 real vulnerabilities, briefly inspected systems, incorrectly decided the fixes were already installed, and left all 12 out of its report. Later scans repeated the same mistake. The habit that makes it precise, verifying before it reports, can also hide real findings, like a “trailing error,” when the model trusts partial evidence too much.
+
+A single scan missed serious issues. Across three vulnerability scans of the same lab systems, 41 confirmed “High” or “Critical” findings appeared in only one scan, so any single scan could have missed them. Of the 48 new findings detected only in the third scan, almost 50% were of “High” or “Critical” severity. Each additional scan kept turning up previously undetected vulnerabilities. An important best practice is to run multiple scan iterations.
+
+Every model has the same blind spots. All five models incorrectly prioritized the same three urgent findings, and Opus 5.6 lowered both “Critical”-rated findings to “High” because it incorrectly assumed how a system was likely used. When AI recommends lowering a severity, an analyst should review it.
+
+Opus 5.6 isn’t always the most cost-efficient choice. Opus 5.6 does best when it has a clear interface to a large dataset. For detailed tasks made of many small steps, other models may use fewer tokens and cost less. It also tends to pull whole files and full listings rather than running narrow, targeted queries. That works, but it means the model has to sift through the raw output itself, so its results depend more on how the output is formatted.
+
+What this means for defenders as models keep improving
+
+Each new generation of models increases what defenders can do with AI, and attackers gain similar capabilities as open-weight and less safeguarded models catch up. This is what these jumps in performance change:
+
+A model can now rank attack paths in two minutes. Attackers will be able to do the same as open-weight and less safeguarded models catch up. Expect the time between an exposure appearing and someone exploiting it to keep shrinking.
+
+The best way to keep up with attackers using AI is to map your own attack paths with the best capability available before they do.
+
+Better models will surface more findings, so your advantage is deciding which ones to fix first. This supports what we’ve been seeing for a while: prioritization matters more than discovery.
+
+Opus 5.6’s best results came on clean, structured data with well-defined tools. A unified view of your exposures does more for AI than any single model upgrade.
+
+Findings that showed up scan after scan were reliable. Treat “this is already fixed” and “lower this severity” as claims to verify.
+
+Test each new model on your legitimate workflows, keep more than one model available, and put boundaries, permissions, and human approval in the harness, not in the prompt.
+
+How Tenable puts frontier models to work
+
+Tenable decides where each model belongs in our products through this type of testing. Our attack path results support a simple principle: The best defense against attackers using AI to find their way to your crown jewels is to:
+
+Look at your own environment the way they do.
+
+Factor in the knowledge only you have.
+
+Use an AI harness with the most capable model available along with the codified expertise of human experts.
+
+That’s the idea behind Adversary View in Tenable One, which maps the paths an attacker could take to your most critical assets. The same testing guides Tenable Research's work on Tenable Hexa AI, where customers choose which models analyze their exposure data to take action for reducing risk.
+
+What’s next
+
+The preview period was a benchmark exercise. Some results are still coming in, and we'll keep sharing feedback with Anthropic as the cryptography safeguards evolve. Our attack graphs were synthetic, so whether Opus 5.6's lead holds on real exposure data remains an open question.
+
+Any model has to earn its place in a Tenable product, and Adversary View is no exception. We'll share what we learn here on the Tenable blog.
+
+Learn more
+
+See how Tenable One Adversary View uses frontier reasoning to break attack paths",first-party,1,full
 7b07d1e9b61a,9a1c8024bd8a,2026-12-18 13:21 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Identity Security Posture Management,Article,"[R1] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.8.2, 1.9.2, 1.10.0",https://www.tenable.com/security/tns-2026-45,"Several of the third-party components (PHP, Go toolchain, PostgreSQL JDBC Driver, Netty, and Jackson) were found to contain vulnerabilities, and updated versions have been made...","[R1] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.8.2, 1.9.2, 1.10.0 Arnie Cabral Fri, 12/18/2026 - 08:21
 
 Tenable Enclave Security leverages third-party software to help provide underlying functionality. Several of the third-party components (PHP, Go toolchain, PostgreSQL JDBC Driver, Netty, and Jackson) were found to contain vulnerabilities, and updated versions have been made available by the providers.
@@ -1498,105 +1601,6 @@ Tenable: CVE-2026-142748 (NemesIIS) FAQ
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
 Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,35,full
-615724f462bc,819f0c70e584,2026-12-10 09:00 UTC,General Security News,Tenable,Tenable Blog,Vulnerability Management,Article,"Log4Shell 5 years later: What we learned, and what we’re still getting wrong",https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong,"A Log4Shell attack worked almost anywhere without adjustment, while attacks on the 2026 flaws have to be tailored to each target and usually gave only limited access","Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not.
-
-Key takeaways
-
-Log4Shell was a lesson in what you can’t see. PHP2Shell and HTTP2Shell (aka Brotli2Shell) are the same lesson in a new package.
-
-Faster detection and increased awareness have not sped up the ability to get a fix running everywhere it matters. According to Tenable data on PHP2Shell, HTTP2Shell, and Log4Shell, roughly half of detected assets were still detected 30 days later.
-
-Organizations that closed their exposure quickly had three things in common: continuous asset visibility, clear owners, and compensating controls that bought time.
-
-What I wrote in 2021
-
-In December 2021, I wrote that the hardest question in security that week was, “how do I know if I have this out there?” Log4j was inside code, and inside the software supply chain. But most vendors didn’t provide a software bill of materials (SBOM), leaving security leaders to call suppliers one by one while attackers moved.
-
-I also wrote that once the initial crisis passed, the temptation would be to declare “mission accomplished” and walk away, and that doing so would be a catastrophic mistake. Five years later, I wish I could say you proved me wrong.
-
-How response has changed since Log4Shell
-
-Some things are better. For instance, AI is now speeding up how flaws are found and chained together (although that cuts both ways). In addition, CISA now adds exploited flaws to its Known Exploited Vulnerabilities (KEV) catalog within days: PHP2Shell on Oct. 26 and HTTP2Shell on Oct. 27, each less than a week after patches shipped.
-
-And the share of Log4j downloads that were still vulnerable fell from 65% in 2021 to about 13% in 2025, according to Sonatype.
-
-Tenable’s own response to PHP2Shell was prompt and thorough. We opened incident command at 9:18 a.m. ET, about 90 minutes before vendor patches landed. Within nine hours, we had mapped our global PHP footprint, shielded internet-facing assets, hunted for active threats, and closed the vast majority of our exposure. By the end of day one, Tenable had patched, decommissioned or shielded every internet-facing PHP asset under our control, with no evidence of compromise.
-
-Tenable researchers also determined that the two 2026 flaws are harder to exploit than Log4Shell was. A Log4Shell attack worked almost anywhere without adjustment, while attacks on the 2026 flaws have to be tailored to each target and usually gave only limited access. However, that fact doesn’t change the cleanup problem described below.
-
-What hasn’t changed and why Log4Shell is still showing up
-
-Attackers still arrive first. Amazon Threat Intelligence saw a PHP2Shell exploitation attempt on Oct. 17, four days before the patches. Our own web application firewall logged more than 5,000 malicious probes aimed at PHP paths in the week before disclosure.
-
-Fixes still go unused. Roughly 40 million Log4j downloads in 2025 still contained Log4Shell, even though safe versions had existed for almost four years. Tenable Research data points the same way.
-
-In November 2026, Tenable solutions still detected at least one open Log4Shell finding on nearly 250,000 assets, about one in 770 assets we scan. (“Detected” means a scanner currently reports the flaw on that asset, not that an attacker could break in.)
-
-Detections aren’t trending down. On a typical day, our scanners recorded about 80,000 Log4Shell detections in July 2023 and about 80,000 again in October 2026 (raw counts, not adjusted for how many assets we scan, and one asset can account for several detections). The detected assets sit across roughly 5,600 customer environments, about 17% of the environments that have any active findings, and about 6,800 of them were first detected before 2023.
-
-The last mile is still the slowest. Google committed the fix for the Brotli flaw behind HTTP2Shell on Feb. 27. Node.js disclosed it on Oct. 21, almost eight months later. Brotli is bundled inside Node.js, .NET, Envoy, Istio, Python clients, and PHP for Windows, and every application that carries its own copy needs its own fix.
-
-In fact, PHP had to ship a second set of Windows builds on Oct. 26 for the same Brotli flaw, days after the PHP2Shell patches. Tenable scanners already detect HTTP2Shell on about 2.9 million assets, though part of that count may come from scanner checks being added over time rather than new exposure.
-
-Tenable Research data from December 2026 shows how slowly fixes follow:
-
-One week after an asset was first detected for PHP2Shell or HTTP2Shell, a rough estimate indicated one in six had been fixed.
-
-After 30 days, only about half had been remediated, with an estimated 54% for PHP2Shell and 46% for HTTP2Shell vulnerabilities addressed.
-
-New Log4Shell findings observed since Oct. 21 show a similar pattern, with an estimated 46% fixed after 30 days. Newly detected Log4Shell assets cleared faster in the first week (an estimated 32% by day 7, against 18% for PHP2Shell and 17% for HTTP2Shell), and neither 2026 flaw is clearly faster than the other.
-
-All of these figures count assets that a later scan no longer detected, which is not proof they were upgraded, and most have not yet been confirmed by a second scan, so some may not persist.
-
-Patched is not the same as fixed. Installing an update doesn’t change a process already running. Services need restarting, and containers need rebuilding.
-
-In 2022, Tenable found that up to a third of the machines still vulnerable to Log4Shell had been fixed before and were reinfected. Tenable’s 2026 data shows a similar return. Among about 143,000 assets whose most recent Log4Shell finding was cleared in 2026, at least 14% were detected again within a week and 24% (nearly one in four) within six months.
-
-These are minimums. Tenable scan records keep only each asset’s latest results, and half of these assets have not been scanned since. Many returns come within days, which can mean a scan missed the flaw in the initial scan, and our data cannot distinguish a missed scan from a true negative return.
-
-End-of-life software has no way out. PHP has no official fix for versions 5.4 through 7.3, and only sources backports for 7.4 through 8.1. Those systems need a plan to reduce the risk, not a patch.
-
-Tenable data from November 2026 shows how many assets are in that position. PHP2Shell is detected on about 70,000 assets, and we could identify the PHP version on about half of them. Of those, 84% run a version past the PHP project’s end-of-support date, and that rises to nearly 90% on Jan. 1, 2027, when support for PHP 8.2 ends.
-
-For the other half, we cannot determine the version, so across all detected assets, the true share could be anywhere from 42% to 92%. Some Linux vendors still fix older PHP in their own packages, in ways that scan results cannot see, so “past its support date” does not always mean “gets no fixes.”
-
-How the fastest teams responded differently
-
-Our response taught us three things I would tell any security leader.
-
-Ephemeral assets hide well. Short-lived dev and test environments slip past routine scan schedules. Without continuous visibility, you can’t judge your cyber risk. Research from Tenable’s Decision Science team shows that greater enterprise visibility makes a far greater impact on overall risk reduction than increased patching velocity.
-
-Ownership is a security control. Assets with a clear, assigned owner were remediated in hours. Assets without one took longer to triage and were often the easiest to shut down.
-
-Compensating controls buy time. Strong web application firewall rules, endpoint detection, and network isolation and other controls let us prioritize calmly instead of patching in a panic.
-
-What to do before the next Log4Shell-style vulnerability
-
-Build and maintain an inventory of shared components, including copies bundled inside other software.
-
-Assign an owner to every internet-facing asset.
-
-Fix flaws listed in the CISA catalog and anything reachable from the internet first.
-
-Increase breadth and depth of scanning to improve enterprise visibility and better understand the estate.
-
-After patching, restart or rebuild, then rescan to confirm the fix is actually running.
-
-Force software deployments in the build pipeline with blocking security gates for vulnerable code.
-
-Retire end-of-life software before a crisis forces you to.
-
-It’s easier than ever before to find these assets. Tenable Hexa AI, the agentic engine within Tenable One, can find vulnerable assets and create remediation tickets from a plain-language prompt.
-
-Log4Shell was never going to be the last flaw in a widely used component. In 2027, we'll either be ready for the next one, or we'll be writing a post like this again.
-
-Learn more
-
-Read the PHP2Shell and Brotli2Shell FAQs from Tenable Research
-
-Visit the CyberAgents Exchange and use the Log4Shell Tenable Skill to scan for Log4J in your environment: https://exchange.tenable.com/skills/log4shell-tenable-skill
-
-About the data. Figures come from Tenable Research analysis of scan records from 17 regions. Not every customer shares data with Tenable, so totals may understate the actual numbers. Remediation rates are estimates that allow for assets not yet watched for a full month. The share of scanned assets detected for Log4Shell ranges from 0.003% in one region to 0.43% in another. Our complete records start in 2023, so we cannot say whether today's response is faster or slower than in 2021.",first-party,2,full
 d96ad5f7b25d,747ae08aa600,2026-12-09 07:04 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management; Server & Workload Protection,Article,CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework,https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework,A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-142748 as they're released,"NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild.
 
 Key Takeaways

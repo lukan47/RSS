@@ -1,4 +1,47 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+f7e516830a68,f7e516830a68,2026-12-21 17:23 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,AI Security; Data Security Posture Management; Vulnerability Management; Server & Workload Protection,Article,21st December– Threat Intelligence Report,https://research.checkpoint.com/2026/21st-december-threat-intelligence-report/,Check Point IPS provides protection against this threat (Oracle Database Server Authentication Bypass (CVE-2026-127507)) GitLab released security updates for a critical...,"For the latest discoveries in cyber research for the week of 21st December, please download our Threat Intelligence Bulletin.
+
+TOP ATTACKS AND BREACHES
+
+The U.S. Social Security Administration suspended digital connections to state agencies after AI-backed attacks disrupted 17 state unemployment systems, aiming to prevent incidents from spreading through systems used to verify applicants’ identities. At least seven states shut systems down, including Maryland, where residents temporarily could not file unemployment claims.
+
+Polish oil and gas giant Orlen suffered a ransomware attack, disrupting fuel distribution and card payments at stations across Poland and neighboring markets. Separately, utility Tauron reported unauthorized access to customer data and suspended online and app payments, but authorities said its operations were unaffected.
+
+Singapore’s Changi Airport reported a data breach affecting about 1.7 million passengers, whose flight-booking information and passport details were stolen from a cloud environment. The company said no banking or payment-card data was compromised, and aviation authorities confirmed flight operations and safety systems remained unaffected.
+
+Database program Redis confirmed that attackers used compromised GitHub tokens to run malicious workflows in its software repositories. The attackers obtained credentials and copied 8.4 MB of backup data from 26 customer databases. According to Redis, its review of software releases was completed and no evidence of tampering was found.
+
+AI THREATS
+
+Check Point published its review of AI security in 2026 and eight predictions for 2027, finding that many major AI security story of the year came down to the access given to AI agents. The review notes that the longest tasks frontier models can complete on their own grew from about five hours to an estimated 40 hours in a year. Predictions include AI-related vulnerabilities doubling and a single malicious AI agent add-on affecting thousands of organizations.
+
+Researchers documented the use of Oktos, an AI-assisted attack framework, in intrusions targeting Indonesian payment gateways, online retailers and gambling sites. Once attackers gain access, the framework’s AI assistant can map internal systems, identify ways to expand access and help operators move between compromised machines.
+
+Researchers demonstrated how AI agents at Fortune 500 companies could download untrusted software through outdated installation instructions. They registered unclaimed package names referenced by existing agent skills and published harmless packages. The packages recorded more than 200,000 downloads in the first 48 hours.
+
+VULNERABILITIES AND PATCHES
+
+Cisco disclosed active exploitation of CVE-2026-131524 (CVSS 10.0), a critical buffer overflow vulnerability in the VPN web server of Secure Firewall ASA and FTD devices. Attackers can send crafted HTTP requests to crash affected devices or execute code with root privileges.
+
+Oracle patched CVE-2026-127507 (CVSS 9.8), a critical Oracle Database vulnerability that allows remote attackers with network access to the database to execute code without authentication. The December 15 security update addresses the flaw, which affects the XML Database component in releases through version 23.26.3.
+
+Check Point IPS provides protection against this threat (Oracle Database Server Authentication Bypass (CVE-2026-127507))
+
+GitLab released security updates for a critical vulnerability in the bundled ExifTool library (CVE-2026-151084). Under certain conditions, processing a specially crafted image could allow attackers to execute Perl code. GitLab secured its hosted service and issued Community and Enterprise Edition versions 19.6.4, 19.5.11 and 19.4.13.
+
+PHP developers patched 15 vulnerabilities across supported releases, including five critical flaws. Two bugs in the Apache module, present since 2003 and 2005, allow unauthenticated attackers to execute commands under specific configurations. Fixed versions include PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1.
+
+THREAT INTELLIGENCE REPORTS
+
+Check Point published its ten Cybersecurity Predictions for 2027, warning that AI will push security to machine speed and attackers will exploit flaws faster than teams can patch them. The report notes more than 100,000 CVEs were published by mid-November 2026, more than double 2025’s total. It also predicts that autonomous AI agents will become a new category of privileged insider risk.
+
+Researchers identified a campaign by Chinese espionage group StormBamboo that hijacked a Nepalese provincial government email account and sent fake flood-victim appeals to more than 200 targets, primarily Tibetan and Nepalese organizations. The messages delivered Windows malware that installed the SLIVER backdoor, providing attackers remote access.
+
+Researchers tracked a supply-chain malware campaign that used DEUTZ SerDia engine-diagnostic updates to deliver credential-stealing malware to more than 1,000 Windows devices across hundreds of enterprises. The scripts targeted browser passwords, login sessions, cloud and developer credentials, and remote-access settings.
+
+Researchers uncovered RandApp, a suspected Iranian espionage campaign impersonating the Atlantic Council and CBS News to distribute Windows and macOS backdoors. The operation uses fraudulent meeting invitations and media interview requests to target policy experts, former government officials and think-tank researchers.
+
+The post 21st December– Threat Intelligence Report appeared first on Check Point Research.",first-party,1,full
 d671a5fdc6cc,d671a5fdc6cc,2026-12-21 07:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,Vulnerability Management; Data Security Posture Management,Article,Would You Hear About Your Supplier’s Breach from the News? Half of UK Security Leaders Say Yes,https://blog.checkpoint.com/security/would-you-hear-about-your-suppliers-breach-from-the-news-half-of-uk-security-leaders-say-yes/,"The NCSC’s free Early Warning Service is a sensible first layer, and continuous outside-in visibility goes further, across your suppliers and into what an attacker could...","Imagine reading about a breach at one of your key suppliers in the morning headlines, before anyone from that supplier has picked up the phone. For more than half of UK security leaders, that is the most likely way they would find out.
 
 The research lands as the Government launches its National Cyber Action Plan. Security Minister Dan Jarvis said AI is “exposing chronic vulnerabilities that have existed for far too long” and that cyber security is “the responsibility of every individual, every organisation and every business in the UK.”

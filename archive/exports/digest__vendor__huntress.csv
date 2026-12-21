@@ -1,4 +1,53 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+60124b87d4b5,60124b87d4b5,2026-12-21 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Threat Intelligence; AI Security; Identity Security Posture Management,Article,How Cybercrime Became 2026’s Business of the Year,https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year,"Affiliates carry out attacks without creating every capability themselves, and dark web marketplaces connect the pieces so a cybercriminal can buy whatever they're missing","Every year, the spotlight lands on the businesses that seem to define the future. In 2026, much of it pointed to AI. In the shadows, another ""industry"" was following a familiar playbook by finding demand and reaching more customers at lower cost.
+
+This ""industry's"" customer base was entirely criminal, and its revenue was stolen from the businesses and people it targeted. By the end of 2026, organized cybercrime was growing the way most CEOs only dream of. By the numbers, it had earned the title of Business of the Year. It's a title no legitimate company would want, since every incoming dollar is illicit.
+
+Cybercrime is a business model
+
+The picture of a lone hacker working from a bedroom is old news. Modern cybercrime is organized and specialized. One group builds tools. Another sells access or stolen data. Affiliates carry out attacks without creating every capability themselves, and dark web marketplaces connect the pieces so a cybercriminal can buy whatever they're missing.
+
+The economics look good from the inside. Dollar for dollar, cybercrime is likely more profitable than the AI labs dominating the headlines. The infrastructure can come down to a few people with laptops and the occasional phone, plus an LLM, and paying upwards of $5 million to $20 million.
+
+Right down to the hiring, it starts to look like a legit company. Dark web job posts read like corporate job descriptions. One asks for deepfake skills, and another wants English speakers for a call center.
+
+In scam compounds, the office-like setup hides a darker reality. People recruited with promises of legitimate work end up trapped, often starting out in debt in places like the Golden Triangle, and forced to scam others. Earlier this year, we spoke with Muhammad ""Red Bull"" Muzahir about his own experiences as a human trafficking victim and cybercrime whistleblower in this region.
+
+Scaling up: Cybercrime's growth year
+
+In January, native English speakers began calling help desks and using corporate lingo to sound like employees. They asked to reset a password or register a new phone, which fits the support team's daily workflow. The story is easy to believe, too. Someone who lost their phone really does need a new one set up.
+
+Once the help desk reset the password or added the new device, the attackers could get past MFA and move laterally through the targeted systems. It didn't take anything sophisticated, and it worked well enough that ShinyHunters, the extortion group behind these attacks, made a lot of money, did a lot of damage, and inspired copycats.
+
+The targets kept getting bigger from there. Over the year, attacks moved from Marks & Spencer and UK department stores to popular software makers, then water utilities, and by year-end to government agencies and US Cyber Command. More organizations of all kinds are getting hit and making headlines because cybercriminals have realized it's a reliable payday with their business model.
+
+Figure 1: The growth of cybercrime in 2026
+
+The human cost of cyberattacks
+
+When an attack shuts down a business, the damage extends to the people supporting it. Jaguar Land Rover was taken down by a cyberattack in 2025, and because so many suppliers depend on it, the UK government ended up providing loans and bailouts. It became an actual GDP event for the UK, with hundreds or thousands of downstream businesses coming close to bankruptcy.
+
+After the Change Healthcare ransomware attack in 2024, attributed to BlackCat, clinic operators were breaking down in tears on the phone with reporters because they couldn't treat patients and pay their staff. This is a common theme amongst ransomware victims, specifically when it comes to unavailable payroll revenue. It takes a human toll very quickly.
+
+The risk of these events happening is only increasing with AI. It's the economic engine driving cybercrime on a massive scale, making smaller businesses more vulnerable than ever. A modest payout from many small targets versus a big payout from an enterprise victim still adds up for the attacker.
+
+Figure 2: The costs of organized cybercrime on legitimate businesses
+
+When crime and statecraft overlap
+
+Geopolitics shapes cybercrime, too. After Russia invaded Ukraine, cybercrime dipped while gangs were disrupted by conscription and bombs falling on their cities. This year, Iran has used supposed cybercrime groups as proxies or fronts, and those groups have continued to push bigger limits. The attack on Stryker and more recent attacks on refrigeration units across Europe all fit that pattern.
+
+Making cybercrime growth harder
+
+The fastest way to slow down cybercrime is to cut off its money. Without the payoff, there's no reason to keep attacking.
+
+Sharing intelligence also works. Not long ago, roughly 200 software vendors were compromised behind the scenes. An MSP posted its intel on Reddit first, kicking off a company-wide Huntress rapid response effort to protect our customers and partners. When defenders work together, they become a much harder target. Watch how this works in Operation Broken Ledger, where defenders from various backgrounds joined forces for a week in Tampa, Florida, to expose cybercrime scams.
+
+Inside an organization, the basics still do the most work. Know what needs protecting and who can make the call when something goes wrong. Give help desk and account recovery processes extra care, because attackers count on the instinct to help. Verify sensitive requests somewhere other than the channel they came in on, such as a call to the person or their manager.
+
+Cybercrime owns the 2026 Business of the Year trophy. Let's work together to keep it from earning a repeat title in 2027.
+
+Watch the full conversation between Huntress CEO Kyle Hanslovan and Wall Street Journal reporter James Rundle on how cybercrime became the 2026 Business of the Year.",first-party,1,full
 7baec69ff948,7baec69ff948,2026-12-21 08:00 UTC,General Security News,Huntress,Huntress Blog,AI Security,Article,AI Agent Governance Needs Human Oversight | Huntress,https://www.huntress.com/blog/ai-agent-governance-human-oversight,"On December 17, 2026, I joined the first informal virtual multi-stakeholder consultation in preparation for the 2027 Global Dialogue on Artificial Intelligence Governance, where...","On December 17, 2026, I joined the first informal virtual multi-stakeholder consultation in preparation for the 2027 Global Dialogue on Artificial Intelligence Governance, where I presented a written statement, ""If an AI Agent Can Act."" The consultation brought together stakeholders from across the globe to exchange perspectives on priorities for international AI governance and help inform preparations for the AI Dialogue.
 
 If an AI Agent Can Act

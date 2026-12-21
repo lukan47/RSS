@@ -1,4 +1,47 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+87ad00f839b3,87ad00f839b3,2026-12-21 16:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,AI Security; Vulnerability Management; Threat Intelligence,Article,How AI Is Accelerating Cyberattacks,https://feeds.fortinet.com/~/977383694/0/fortinet/blogs~How-AI-Is-Accelerating-Cyberattacks,"This capability can transform isolated intrusions into faster, coordinated campaigns spanning multiple attack vectors, compressing the time available for detection and response","For years, defenders have faced an asymmetric challenge: securing every entry point across a sprawling enterprise network while attackers need only one opening. AI is intensifying that imbalance by helping adversaries accelerate research, automate tasks, and scale operations. For CISOs and security operations center (SOC) managers, keeping pace requires defenses that combine timely prevention with behavioral detection and coordinated response.
+
+The Acceleration of Vulnerability Discovery
+
+Discovering a zero-day vulnerability or reverse-engineering a complex software patch has traditionally required specialized expertise, extensive testing, and significant time. Those demands could give security teams time to act between vulnerability disclosure and widespread exploitation, though that window was never guaranteed.
+
+AI is reducing some of that friction. Large language models and automated code-analysis tools can help researchers and attackers review source code, analyze software behavior, and identify potential weaknesses more quickly. Human expertise remains essential to guide investigations and validate findings, but AI can accelerate work that previously required substantial manual effort.
+
+The operational implication is clear: Security teams cannot assume that a complex vulnerability will take attackers weeks to understand or exploit.
+
+Automating More of the Exploitation Chain
+
+Discovery is only the first phase. Traditionally, turning a vulnerability into a reliable exploit has required manual scripting, testing, and custom delivery mechanisms. AI-assisted tools can now support multiple stages of that process:
+
+Automated reconnaissance: Agents can help map exposed infrastructure, identify running services, and correlate software versions with known vulnerabilities.
+
+Exploit development and adaptation: AI tools can assist with writing, testing, and modifying exploit code. They can also help attackers adapt scripts and payloads to different environments, increasing pressure on defenses that rely primarily on known signatures.
+
+AI-assisted lateral movement: After gaining access, attackers can use agents to identify credentials, investigate internal systems, and select subsequent actions, subject to the access and tools available.
+
+These capabilities are already evident in documented operations. MITRE’s entry on the Anthropic AI-orchestrated campaign, for example, describes how attackers used Claude Code agents to support reconnaissance, vulnerability discovery, exploitation, lateral movement, credential harvesting, and exfiltration. While human operators directed the campaign, they delegated substantial operational work to AI.
+
+This capability can transform isolated intrusions into faster, coordinated campaigns spanning multiple attack vectors, compressing the time available for detection and response. It does not make every attack fully autonomous or successful, but it can reduce the time and effort required to conduct complex operations.
+
+Real-World Indicators: The PHP2Shell Phenomenon
+
+These risks are no longer speculative. Recent disclosures, such as the PHP2Shell remote code execution vulnerabilities, demonstrate how AI-assisted research can accelerate vulnerability discovery. The researchers’ technical account describes how AI tools, guided by human expertise, helped uncover exploitable flaws in the PHP runtime.
+
+Reported exploitation attempts also underscore the limited time available for defensive action. Amazon threat intelligence identified an attempt four days before the security fixes were released. Organizations cannot assume they will have a lengthy window between disclosure and exploitation. Traditional patching cycles that defer remediation for weeks can leave critical systems exposed, making emergency patching, interim protections, and continuous monitoring essential.
+
+For security teams, the lesson is practical: Routine maintenance schedules may be insufficient for actively exploited vulnerabilities. Organizations need a process to identify affected assets, prioritize emergency remediation, and apply interim controls while patches are tested and deployed. FortiGuard Labs’ PHP2Shell guidance describes intrusion prevention protections and mitigation measures that can help reduce exposure during that process.
+
+Strengthening Defenses with Behavioral Detection
+
+Static signatures and manual reviews remain useful, but they cannot fully handle rapidly evolving attacks. When adversaries modify payloads or abuse legitimate tools and credentials, defenders also need visibility into the behavior surrounding an intrusion.
+
+Security operations teams can strengthen that visibility by mapping telemetry and detections to documented adversary tactics, techniques, and procedures. This helps analysts connect suspicious activity across systems and recognize malicious execution chains even when individual files or commands change.
+
+MITRE ATT&CK provides a foundation for this approach, and MITRE ATLAS adds specialized coverage of threats involving AI systems. Together, these frameworks can help teams organize detection engineering, identify coverage gaps, and prioritize adversary emulation exercises.
+
+This is the practical value of threat-informed defense: using observed adversary behavior to guide security decisions. When combined with timely patching, layered prevention, and coordinated response, behavioral detection helps organizations reduce opportunities for increasingly automated attackers.
+
+To learn more, download Mastering Modern Threats with MITRE ATT&CK, ATLAS, and Fortinet. For additional context, explore the 2026 Fortinet Global Threat Landscape Report and FortiGuard Labs Cybersecurity Predictions for 2027 report.",first-party,1,full
 bcb958c58b8c,9e7054753582,2026-12-17 14:20 UTC,Vulnerabilities & Patching,Fortinet,CSO Online,Network Security; Vulnerability Management; Identity Security Posture Management; AI Security,Article,FortiWeb bug that makes anyone a firewall admin is under attack,https://www.csoonline.com/article/4262564/fortiweb-bug-that-makes-anyone-a-firewall-admin-is-under-attack.html,"Unpatched Fortinet FortiWeb web application firewalls (WAFs) are under active attack, a week after the vendor supplied fixes for a critical path traversal flaw","Unpatched Fortinet FortiWeb web application firewalls (WAFs) are under active attack, a week after the vendor supplied fixes for a critical path traversal flaw. Attackers have used the bug to create rogue admin accounts, steal sensitive configuration files and, in at least one observed attack, gain access to applications sitting behind the firewall.
 
 The vulnerability, tracked as CVE-2026-142383, carries a critical CVSS score of 9.8. Fortinet disclosed the flaw and released patches on December 9, but the subsequent attacks and the level of access they allowed suggest organizations can’t simply install the latest firmware and call it a day.
@@ -596,95 +639,6 @@ CIRG: Initial Assessment of Anthropic's Findings on Lattice Cryptography
 Fortinet: From Awareness to Action: Helping Organizations Prepare for Post-Quantum Cryptography
 
 FortiOS 8.0.2 Administration Guide: Post-Quantum Cryptography for IPsec key exchange",first-party,1,full
-63fcd9053a52,63fcd9053a52,2026-12-07 16:00 UTC,Product & Roadmap,Fortinet,Fortinet Blog,Zero Trust Secure Access; AI Security; Network Security,Article,Fortinet Expands Unified SASE for Secure AI Adoption and Network Modernization,https://feeds.fortinet.com/~/976142660/0/fortinet/blogs~Fortinet-Expands-Unified-SASE-for-Secure-AI-Adoption-and-Network-Modernization,"A key concern is the “harvest-now, decrypt-later” attack, in which adversaries collect encrypted communications today and decrypt them once sufficiently powerful quantum...","As organizations accelerate cloud adoption, embrace generative AI (GenAI), and support distributed workforces, their networking and security requirements continue to evolve. Users need secure, reliable access to applications wherever they are hosted, while IT teams must manage growing complexity and emerging threats.
-
-Organizations also need greater visibility into how employees use GenAI applications, more efficient ways to manage their security infrastructures, and stronger protection for sensitive communications as quantum computing advances.
-
-To address these challenges, Fortinet is adding new FortiSASE capabilities in post-quantum cryptography (PQC), GenAI application visibility, IPv6 connectivity, and network management. These enhancements build on recently introduced features, including the SASE Application Connector and FortiAI-Assist, helping organizations extend secure access and simplify operations with Fortinet Unified SASE.
-
-Simplifying Secure Access to Private Applications
-
-As organizations distribute applications across data centers, private clouds, and public cloud environments, they need to provide secure access without adding infrastructure complexity. Fortinet has addressed this challenge by expanding its secure private access (SPA) capabilities with the SASE Application Connector, which connects private applications to FortiSASE without requiring a physical or virtual FortiGate at every application location.
-
-Deploying a virtual connector near applications can simplify zero-trust network access (ZTNA) deployments and extend consistent security controls across on-premises and cloud environments, without exposing applications directly to the internet. Zero-touch provisioning and centralized management also reduce manual configuration across sites and cloud environments.
-
-Building on this flexibility, FortiSASE is introducing an enhanced SASE Managed Hub architecture that optimizes traffic flows for branch-to-branch and client-to-client connectivity. This enhancement reduces the effort required to deploy and maintain customer-managed hub infrastructure while improving connectivity across distributed environments.
-
-Together, these capabilities help organizations expand secure private application access and optimize network performance and latency while reducing deployment and operational complexity.
-
-Preparing Secure Connectivity for the Post-Quantum Era
-
-Quantum computing poses long-term challenges to traditional public-key cryptography. A key concern is the “harvest-now, decrypt-later” attack, in which adversaries collect encrypted communications today and decrypt them once sufficiently powerful quantum computers are available. Organizations that handle sensitive information should begin preparing now, particularly if that information must remain confidential for years.
-
-Fortinet Unified SASE is expanding support for PQC from secure SD-WAN to FortiSASE, with new capabilities for IPsec key exchange in two connectivity scenarios:
-
-SPA connectivity: PQC support for IPsec key exchange helps strengthen protection for communications between FortiSASE and private application environments.
-
-Third-party branch on-ramp connectivity: PQC support extends quantum-resistant key establishment to supported third-party IPsec branch connections, helping organizations protect distributed connectivity without replacing their entire network infrastructure.
-
-By incorporating PQC into IPsec key exchange, Fortinet enables organizations to begin their transition to quantum-resistant connectivity while maintaining critical flexibility in their existing network architectures.
-
-For a closer look at what recent quantum computing research and the NSA’s latest advisory mean for enterprises, read Fortinet CISO Carl Windsor’s analysis and guidance on where to start with post-quantum cryptography.
-
-Advancing AI-Powered Operations and GenAI Usage Control
-
-AI is changing both how organizations manage their security infrastructure and how employees use business applications. Security teams need tools that address both priorities.
-
-Integrating FortiAI-Assist with FortiSASE brings AI-powered support to SASE operations. It helps administrators troubleshoot more easily, investigate issues faster, and gain actionable insights into network and security conditions, reducing the manual effort needed to manage distributed environments.
-
-FortiSASE is also expanding visibility into GenAI application usage. Enhanced GenAI Application Control helps organizations see which applications employees use and identify usage patterns that could pose security or data protection risks.
-
-This visibility is particularly important as employees use GenAI tools to generate content, analyze data, develop software, and automate business processes, often outside IT oversight.
-
-Combined with existing FortiSASE capabilities, including secure web gateway, cloud access security broker (CASB), SaaS security posture management (SSPM), and data loss prevention (DLP), these enhancements help organizations:
-
-Identify potentially risky or unsanctioned GenAI applications and understand how they are being used
-
-Inspect prompts, text inputs, and file uploads for sensitive information to inform access and security policies
-
-Distinguish approved enterprise tenants from personal accounts or unapproved instances
-
-Support oversight through audit trails, risk dashboards, policy recommendations, and compliance reporting
-
-Enable productive AI adoption while protecting sensitive business information
-
-Together, FortiAI-Assist and enhanced GenAI visibility help organizations use AI to simplify security operations while securing AI usage across the enterprise.
-
-Expanding Connectivity and Policy Flexibility with IPv6
-
-As IPv6 adoption increases, organizations need security solutions that support both IPv4 and IPv6 without requiring separate management processes or creating inconsistent security policies.
-
-FortiSASE is enhancing IPv6 support with two additional capabilities:
-
-IPv6 support for SPA connectivity: Helps organizations accommodate IPv6 networking requirements when connecting users to private application environments
-
-IPv6 policy management: Allows administrators to manage security policies for supported IPv6 traffic, helping maintain consistent protection as enterprise networks evolve
-
-These enhancements help organizations modernize their networks while maintaining centralized policy management. They are particularly relevant to government, telecommunications, service providers, education, and large enterprises that are migrating to IPv6-only or IPv6-preferred networks.
-
-Organizations can incorporate these requirements into their broader Unified SASE strategy and manage IPv6 security alongside their existing network policies.
-
-Streamlining IP Address Management for Distributed Users
-
-IP address management can become increasingly complex as organizations scale remote access, support different user groups, and integrate FortiSASE with existing enterprise networks.
-
-FortiSASE is enhancing its IP address management (IPAM) capabilities to simplify this process. Administrators can assign IP address pools to specific connection profiles, giving them greater control over address allocation for different user groups and connectivity requirements. Dynamic IP address pool allocation allows addresses to be allocated as needed, reducing the administrative effort of managing fixed assignments.
-
-These enhancements help organizations streamline IP address planning and scale their SASE deployments. For large enterprises with complex networks, more flexible IPAM capabilities can also make it easier to integrate with existing routing, segmentation, and access policies.
-
-Supporting Evolving Networking and Security Needs
-
-These enhancements advance Fortinet Unified SASE by unifying networking and security under a common architecture. They support three priorities:
-
-More unified: Enhanced SASE Managed Hub connectivity, centralized GenAI visibility, and IPv6 policy management simplify networking and security operations.
-
-More flexible: The SASE Application Connector, PQC support, and enhanced IP address management help organizations adapt secure connectivity to diverse infrastructure and deployment requirements.
-
-More intelligent: FortiAI-Assist simplifies SASE operations, while expanded GenAI visibility helps organizations understand and secure AI application usage.
-
-As enterprise environments become more distributed and employees adopt new AI tools, organizations need to extend protection without complicating day-to-day management. These FortiSASE enhancements help security teams meet current access and operational requirements and prepare their networks for emerging cryptographic threats.
-
-Learn more about Fortinet Unified SASE and how it helps organizations securely connect users, applications, and locations.",first-party,1,full
 8c51f5c42365,8c51f5c42365,2026-12-02 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Fortinet and Crime Stoppers International Expand Partnership to Help Keep Students Safe Online Worldwide,https://investor.fortinet.com/news-releases/news-release-details/fortinet-and-crime-stoppers-international-expand-partnership,Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and...,"Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and secondary schools worldwide SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a",first-party,1,excerpt
 2d5dde80d18e,2d5dde80d18e,2026-11-30 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Cloud Risk Management; AI Security,Article,Fortinet Advances AI and Cloud Security at AWS re:Invent 2026,https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-ai-and-cloud-security-aws-reinvent-2026,"New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif","New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking",first-party,1,excerpt
 bb99afc1453e,aaf123dbc47b,2026-11-24 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Vulnerability Management; Identity Security Posture Management; Data Security Posture Management,Article,"Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers,"Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores","A Missed Delivery May Lead to a Fake Payment Page

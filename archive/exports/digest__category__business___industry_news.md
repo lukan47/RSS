@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-21 22:54 PHT
-57 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-22 06:00 PHT
+55 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (57)
+## Business & Industry News (55)
 ### [A new model for space sovereignty.](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/737/notes)
 2026-12-20 · The CyberWire
 Evidence: press · single source · full text
@@ -294,10 +294,6 @@ Evidence: first-party · single source · excerpt only
 > Falcon extends industry-leading protection to autonomous AI agents directly within Perplexity Computer’s execution environments; Perplexity Computer is now available through the...
 
 Falcon extends industry-leading protection to autonomous AI agents directly within Perplexity Computer’s execution environments; Perplexity Computer is now available through the CrowdStrike Marketplace AUSTIN, Texas --(BUSINESS WIRE)--Dec. 16, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it is
-
-### [Accenture buys Montreal's Indigo Consulting to deepen identity security](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWhxU05yQ3EwT2NBd1JFYUtaSDNiSHBXMjZiNklaQ09YTTdpXzIwTTJVcWhWaVBfdzdGYUFCc3pvUzhWbUxzQnVMcHJ5NHhXYkdQYjZ3dEZnYXNzNVhkY0tfNVh2TzNsUGJzMlp1ZjhSdkNaM2VjZ01fTkQ0MXFhbHZTZS1wcVViRWMyVmptN3ZPTm1zcV9obFpxSnh5Xy1LUGgzRG45U0I?oc=5)
-2026-12-16 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
 
 ### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
@@ -689,26 +685,6 @@ Connect with Proofpoint on LinkedIn
 
 Proofpoint is a registered trademark or tradename of Proofpoint, Inc. in the U.S. and/or other countries. All other trademarks contained herein are the property of their respective owners.
 
-### [They Fatally Shot People. One Killed a Dog. DHS Hired Them Anyway](https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/)
-2026-12-02 · Wired Security
-Evidence: press · single source · full text
-
-> The autopsy found seven gunshot wounds, several of them from behind
-
-On the evening of March 16, 2023, a 15-year-old girl was doing her makeup in her bedroom at her home outside Casa Grande, Arizona, when she heard gunshots outside. She looked out the living room window and saw a man standing over and pointing his gun at another man lying on his stomach outside her house, according to a deposition. She turned and ran to her room. Then, she later testified, she heard more shots.
-
-The man on the ground was 36-year-old Micheal Obregon, a family friend. According to court records, the man with the gun was sheriff’s deputy Brady Gibson, who had stopped Obregon minutes earlier for running a stop sign on an unplated dirt bike. Obregon got off his bike, exchanged words with the deputy, and then ran for it but tripped. Gibson later testified that as he climbed onto Obregon's back to cuff him, Obregon pulled a gun. Gibson scrambled backward and opened fire. The autopsy found seven gunshot wounds, several of them from behind.
-
-A neighbor said in a sworn declaration that she heard Gibson fire five or six shots, yell "I bet you're scared of me now!" and then fire three more rounds. Gibson denied saying it.
-
-Obregon's widow later sued Gibson for wrongful death on Micheal’s behalf. In a summary judgment, the court ultimately sided with Gibson on the grounds of qualified immunity, which gives police officers broad protections from personal civil lawsuits. But long before the case concluded, he had a new job: criminal investigator with Homeland Security Investigations, the investigative arm of Immigration and Customs Enforcement.
-
-A WIRED investigation has identified 25 people hired by Department of Homeland Security agencies after careers in local and state law enforcement that involved fatal shootings, deaths in custody, misconduct allegations, or findings of wrongdoing. Some had been fired, resigned under investigation, or faced civil-rights lawsuits over their conduct.
-
-WIRED traced their careers through sworn federal affidavits, state police records, court filings, and leaked DHS personnel data, independently verifying their identities and employment histories. The 25 confirmed cases represent a minimum count, not a measure of how common such histories are across DHS. While whistleblowers and investigators have raised alarms about skipped background checks and shortened training for former police officers during ICE’s hiring surge, WIRED found that DHS was hiring officers with serious misconduct allegations long before Donald Trump returned to office. This dovetails with WIRED’s findings earlier this year that veteran members of US Customs and Border Protection paramilitary units were at the heart of the violent incidents that characterized federal immigration surges in Los Angeles, Chicago, Minnesota, and elsewhere.
-
-Five of the agents DHS hired, including Gibson, had fatally shot someone. One was Kha Duong, a Jacksonville, Florida, sheriff's officer whom the state attorney’s office determined unintentionally fired a shot that killed a man in 2022, as other officers were using Tasers. Duong resigned 10 days later while the shooting was under an independent review. In 2025, he joined ICE as a deportation officer in Florida.
-
 ### [CrowdStrike Named a Leader in the Inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems (ISOC) and a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-leader-inaugural-2026-gartnerr-magic-0)
 2026-12-02 · CrowdStrike IR News · CrowdStrike
 Evidence: first-party · 10 sources · excerpt only
@@ -828,6 +804,10 @@ Evidence: first-party · single source · excerpt only
 > 1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with
 
 Expanded integration brings Falcon Guardian's AI Kill Switch to OpenShell, giving defenders the power to stop rogue agents where they execute AUSTIN, Texas & WASHINGTON --(BUSINESS WIRE)--Dec. 1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with
+
+### [Softchoice CEO To Exit WWT To ‘Begin A New Chapter’ After Successful Mega-Merger](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUERSTUJzZzFkS1RqczZpT3JsNnFxN0libWZlOVdmejh5c1pEY3hQZGRveUkyTFVtX3VnNk1yQUxoTTJySXhVRkZjN2xMTkJVZnJMbW5tSjFBNEJ6aURBZmVkd0JvcGw2NzJQc05tRV92U1FWVHRjZVNBNWJ1dEoxOGpQZWNJb3VJSDhSeGJxdjNPblRnaW9jLTJVTHM5Z0ZmNTFHU0dMZndNLUc4RzdTREFDSHdremhmUlpWc2J3?oc=5)
+2026-12-01 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
 
 ### [Snyk Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing (AST)](https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/)
 2026-12-01 · Snyk Blog · Snyk
@@ -977,10 +957,6 @@ Evidence: aggregator · aggregator only · no text
 
 ### [SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed](https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5)
 2026-11-23 · Google News: WWT · WWT
-Evidence: aggregator · aggregator only · no text
-
-### [4 companies outside security bought cybersecurity firms in 2026, ranked by deal size](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5)
-2026-11-23 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?](https://projectzero.google/2026/11/virtualbox-process-hardening.html)

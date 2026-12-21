@@ -1,4 +1,291 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+21cc26e5a5d9,b83c5592b87a,2026-12-21 16:48 UTC,General Security News,Microsoft Security,Microsoft Security Blog,AI Security; Threat Intelligence,Article,Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks,https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/,"First released as an open-source, AI-powered penetration testing platform, CyberStrikeAI has been used by threat actors in malicious operations since early 2026","In this article
+
+Why organizational leaders should care
+
+CyberStrikeAI at a glance
+
+CyberStrikeAI in the wild
+
+Defensive priorities
+
+Mitigation and protection guidance
+
+The takeaway
+
+References
+
+Artificial intelligence has changed how quickly and widely threat actors can find and exploit weaknesses.
+
+Agentic offensive frameworks (AOFs) let operators direct AI agents that can take an objective, plan attack steps, run established security tools, interpret the results, and adjust when something fails. At scale, that loop can work through unpatched applications, exposed credentials, and overly permissive servers across many organizations at once.
+
+While ARTEX has received significant media attention as a prominent AOF adopted by threat actors in the recent weeks, it is far from the only framework of its kind. Public reporting has also documented malicious use of others, including CyberStrikeAI, HexStrike AI, and PentAGI. Microsoft has linked activity associated with CyberStrikeAI in attacks, namely during an intrusion at an internet service provider (ISP). First released as an open-source, AI-powered penetration testing platform, CyberStrikeAI has been used by threat actors in malicious operations since early 2026.
+
+This article examines CyberStrikeAI’s capabilities, its linked use in malicious operations, implications for the evolving threat landscape, and how organizations can defend against these threats.
+
+Why organizational leaders should care
+
+AOFs enable threat actors to pursue several attack paths in parallel and adapt when one fails. In one intrusion Microsoft investigated, the operation placed web shells on three additional servers within 13 minutes of its first observed command. At that speed, defenders cannot count on identifying and stopping an intrusion manually once it starts. Leaders should focus on two goals: making it harder for an AOF to enter their environment and spread, and making sure teams are ready when one does. That means maintaining a current inventory of internet-facing assets, keeping credentials out of reach of compromised applications, limiting outbound traffic to approved destinations, and rehearsing escalation procedures before an incident. None of these practices are new, but AI-powered speed makes any gap in them more costly.
+
+CyberStrikeAI at a glance
+
+CyberStrikeAI was first published on GitHub in late 2025 as an open-source, AI-powered penetration testing platform. It is written primarily in Go and runs as a self-hosted web application. It works as a coordination layer: connecting AI agents to numerous tools, tracks findings and evidence, and produces reports from a single workspace.
+
+ThreatBook acquired CyberStrikeAI in September 2026. According to ThreatBook, the company discontinued the open-source edition on November 26, 2026, due to increased malicious use of AI-powered penetration testing tools, including CyberStrikeAI. ThreatBook now offers a closed-source edition, CyberStrikeAI Pro, to verified enterprises through its RedAgents platform. Unofficial copies of the earlier open-source code remain in circulation, in a similar manner to what has happened with unofficial forks and copies of ARTEX.
+
+How it works
+
+Agents call tools through Model Context Protocol (MCP) services and tool definitions that describe each command and how to use it. Operators choose how the agents divide the work. A single agent can handle quick, interactive tasks, or several agents can split a request into steps, delegate them, and adjust as results come back. In practice, an operator can assign an entire phase of an intrusion instead of issuing commands one at a time.
+
+The agents can also retain what they learn across an assessment, so a credential or finding from one step can shape the next. How much of the work happens without a human depends on the operator. The framework includes approval steps, tool allowlists, and audit logging, but these safeguards are only as strong as their configuration.
+
+What it was designed to support
+
+CyberStrikeAI’s earlier open-source release included tool configurations and agent guidance spanning the attack lifecycle. The following represents documented capabilities derived from the earlier release made available as open-source:
+
+Discovering internet-facing systems, services, and web applications.
+
+Scanning for known vulnerabilities and web application flaws.
+
+Testing credentials, including password spraying, and analyzing captured password hashes.
+
+Mapping Windows and Active Directory environments for potential attack paths.
+
+Assessing cloud accounts, Kubernetes environments, and containers.
+
+Guidance for phishing techniques, including adversary-in-the-middle, device-code, and OAuth consent phishing.
+
+Managing web shells and built-in command-and-control components.
+
+These reflect the framework design, not what every deployment can do. Malicious CyberStrikeAI operators must apply certain additional underlying tools separately, and many capabilities depend on accounts, infrastructure, or access they must supply themselves.
+
+CyberStrikeAI in the wild
+
+Microsoft investigated an intrusion at an ISP in which compromised victim Linux hosts communicated with infrastructure hosting a threat actor-controlled CyberStrikeAI console. Available evidence does not show which actions the operator ran through the AOF framework. Microsoft therefore describes the activity in this section as associated with that infrastructure, rather than confirmed CyberStrikeAI execution.
+
+The threat actor targeted a publicly accessible custom PHP application in the victim ISP’s environment, using it to execute commands on an initial Linux server. Within a few hours of the earliest command recovered by Microsoft, the threat actor carried out several activities, some unfolding within minutes:
+
+Credential access and data collection: The operation examined application configuration files, recovered database credentials, and queried subscriber records within approximately seven minutes of the first recovered command.
+
+Expansion to other servers: Within 13 minutes of the same command, it uploaded PHP web shells to three peer servers while data collection, internal discovery, and tooling development continued simultaneously.
+
+Repeated adjustments: The operation changed credentials, connection parameters, and tooling in response to results and failed attempts.
+
+Communications routing: When direct outbound connections from two servers failed, it configured another compromised server as an internal relay and redirected communications through it within minutes.
+
+Notably, the operation continued testing alternative methods even after identifying a successful approach
+
+Microsoft assesses that AI may have accelerated portions of the operation, particularly given the rapid adjustments to tools, credentials, and communication paths. However, the available telemetry does not establish full autonomy or determine how individual actions were divided between the operator and AI capabilities.
+
+The operator later replaced the CyberStrikeAI console on the same infrastructure with Hounded, a modified, rebranded version of ARTEX. While this does not establish a connection to other previously reported ARTEX operations, it shows how an operator can switch between AOFs on the same infrastructure.
+
+Defensive priorities
+
+Focus on the basics: exposed applications, recoverable credentials, permissive server access, and unrestricted outbound traffic. Apply basic security hygiene consistently and without delay. Key steps include:
+
+Shrink and harden the attack surface. Continuously discover internet-facing assets with Microsoft Defender External Attack Surface Management, remove assets that do not require internet exposure, and use Microsoft Defender Vulnerability Management to prioritize patches for flaws that allow command execution or authentication bypass.
+
+Make identity harder to abuse. Require phishing-resistant multifactor authentication for privileged administrators, block legacy authentication, apply risk-based Conditional Access to users and workload identities, and use Privileged Identity Management to reduce standing administrative access.
+
+Keep secrets out of reach. Remove any passwords, keys, and tokens stored in code, configuration files, or backups. Store them in Azure Key Vault or replace them with managed identities. Use Defender for Cloud secret scanning to find leftover secrets. Rotate credentials after any compromise, even without evidence they were used.
+
+Limit how far an intrusion can spread. Apply least privilege, segment networks, restrict outbound traffic, and avoid shared local administrator passwords by using Windows Local Administrator Password Solution (LAPS). Use attack paths in Microsoft Security Exposure Management to identify where one change can interrupt several routes to critical assets.
+
+Detect behavior and contain intrusions quickly. Extend Microsoft Defender for Endpoint to Windows and Linux servers, deploy Microsoft Defender for Identity on domain controllers, and enable automatic attack disruption in Microsoft Defender XDR. Focus on behavior rather than indicators, which threat actors can easily change. Even after blocking a likely malicious method, look for the next account, system, or route agentic attackers may try.
+
+MITRE ATT&CK mappings: Observed activity and documented capabilities
+
+These mappings distinguish activity linked to the CyberStrikeAI-associated ISP intrusion, and techniques supported by documented framework capabilities. They do not establish that CyberStrikeAI executed every listed technique. A supported technique is not necessarily enabled, available, or used in every CyberStrikeAI deployment. For standard industry documentation, refer to the MITRE ATT&CK framework.
+
+Resource development
+
+T1588.007 Obtain Capabilities: Artificial Intelligence | Documented capability: Operators could obtain CyberStrikeAI from its earlier open-source repository or potentially surviving forks, then configure it to use supported large language models.
+
+T1588.002 Obtain Capabilities: Tool | Documented capability: CyberStrikeAI provides configurations for invoking a range of separately installed offensive security tools.
+
+Reconnaissance
+
+T1595.001 Active Scanning: Scanning IP Blocks | Documented capability: Tool configurations for Nmap, Masscan, RustScan, and similar utilities support host, port, and service scanning.
+
+T1595.002 Active Scanning: Vulnerability Scanning | Documented capability:CyberStrikeAI can invoke scanners such as Nuclei, Nikto, ZAP, and WPScan to identify vulnerabilities and exposed services.
+
+T1595.003 Active Scanning: Wordlist Scanning | Documented capability: Configurations for FFUF, Dirsearch, Gobuster, and similar tools support enumeration of directories, files, parameters, and virtual hosts.
+
+T1596.005 Search Open Technical Databases: Scan Databases | Documented capability: Configurations for services such as Shodan, FOFA, Quake, and Zoomeye can identify publicly exposed systems and services.
+
+Initial access
+
+T1190 Exploit Public-Facing Application | Linked activity in ISP intrusion: Linked activity associated with infrastructure hosting a CyberStrikeAI console involved the use of compromised public-facing applications to execute commands. The framework also provides tools and skills for identifying and exploiting application vulnerabilities.
+
+T1566 Phishing | Documented capability: An initial-access skill provides guidance for email-based phishing, malicious links or attachments, adversary-in-the-middle phishing, and payload delivery. The associated accounts, tools, and delivery infrastructure must be supplied separately.
+
+T1528 Steal Application Access Token | Documented capability: CyberStrikeAI’s documented guidance covers adversary-in-the-middle phishing, which can intercept existing tokens. It also covers device-code and OAuth-consent phishing, which can obtain newly authorized access tokens.
+
+T1078 Valid Accounts | Documented capability: Agents can use operator-supplied or recovered credentials with authentication and remote access tools.
+
+Execution
+
+T1059 Command and Scripting Interpreter | Linked activity in ISP intrusion: Threat actors executed batches of shell commands through compromised applications as part of the intrusion linked to infrastructure hosting CyberStrikeAI. Separately, the framework supports invoking shell, PowerShell, Python, and other command interpreters when available.
+
+Persistence
+
+T1505.003 Server Software Component: Web Shell | Linked activity in ISP intrusion: Threat actors deployed PHP and JSP web shells as part of the intrusion linked to infrastructure hosting CyberStrikeAI. Separately, the framework includes dedicated web-shell management capabilities.
+
+T1098.004 Account Manipulation: SSH Authorized Keys | Linked activity in ISP intrusion: As part of the intrusion linked to infrastructure hosting CyberStrikeAI, threat actors modified SSH authorized_keys files to maintain persistent access to compromised systems.
+
+T1053.003 Scheduled Task/Job: Cron | Linked activity in ISP intrusion: Threat actors modified crontab entries on compromised Linux servers as part of the intrusion linked to infrastructure hosting CyberStrikeAI.
+
+Privilege escalation
+
+T1548.003 Abuse Elevation Control Mechanism: Sudo and Sudo Caching | Linked activity in ISP intrusion: Threat actors tested sudo and sudoedit configurations for potential privilege-escalation opportunities as part of the intrusion linked to infrastructure hosting CyberStrikeAI.
+
+T1068 Exploitation for Privilege Escalation | Linked activity in ISP intrusion: As part of the intrusion linked to infrastructure hosting CyberStrikeAI, threat actors investigated potential privilege-escalation paths. Separately, tools supported by the framework can enumerate additional local privilege-escalation opportunities.
+
+Credential access
+
+T1110.003 Brute Force: Password Spraying | Documented capability: CyberStrikeAI’s initial access guidance includes password spraying.
+
+T1552.001 Unsecured Credentials: Credentials in Files | Linked activity in ISP intrusion: Threat actors searched configuration files, application files, and backup archives for credentials as part of the intrusion linked to infrastructure hosting CyberStrikeAI.
+
+T1552.004 Unsecured Credentials: Private Keys | Linked activity in ISP intrusion: Threat actors searched for private keys and related authentication material as part of the intrusion linked to infrastructure hosting CyberStrikeAI.
+
+T1003.008 OS Credential Dumping: /etc/passwd and /etc/shadow | Linked activity in ISP intrusion: Threat actors targeted Linux password and shadow files as part of the intrusion linked to infrastructure hosting CyberStrikeAI.
+
+T1557.001 Adversary-in-the-Middle: Name Resolution Poisoning and SMB Relay | Linked activity in ISP intrusion: As part of the intrusion linked to infrastructure hosting CyberStrikeAI, threat actors used NTLM relay tooling against Active Directory Certificate Services (AD CS). Separately, the framework provides configurations for tools such as Responder and Impacket.
+
+Discovery
+
+T1082 System Information Discovery | Documented capability: Agents can collect operating-system, host, and environment information from compromised systems.
+
+T1046 Network Service Discovery | Documented capability: Network-scanning configurations can enumerate internal hosts, ports, and exposed services.
+
+T1087.002 Account Discovery: Domain Account | Documented capability: BloodHound, NetExec, Impacket, and related tools can enumerate domain accounts and groups.
+
+Lateral movement
+
+T1021.004 Remote Services: SSH | Linked activity in ISP intrusion: Threat actors used SSH to move between Linux systems as part of the intrusion linked to infrastructure hosting CyberStrikeAI. Separately, the framework supports using available credentials to authenticate to remote services.
+
+T1570 Lateral Tool Transfer | Linked activity in ISP intrusion: Linked activity transferred web shells and tools between systems, and agents can stage tools on newly accessed hosts.
+
+Collection
+
+T1213 Data from Information Repositories | Linked activity in ISP intrusion: Linked activity transferred web shells and tools between systems, and agents can stage tools on newly accessed hosts.
+
+Command and control
+
+T1090.001 Proxy: Internal Proxy | Linked activity in ISP intrusion: When direct outbound communication failed, linked activity configured a compromised internal system to relay traffic for other hosts.
+
+T1105 Ingress Tool Transfer | Linked Activity in ISP Intrusion: Threat actors staged executables and scripts as part of the intrusion linked to infrastructure hosting CyberStrikeAI. Separately, the framework supports agents transferring tools or payloads needed for subsequent tasks.
+
+Exfiltration
+
+T1567.004 Exfiltration Over Web Service: Exfiltration Over Webhook | Linked activity in ISP intrusion: As part of the intrusion linked to infrastructure hosting CyberStrikeAI, threat actors sent files and command output to public webhook and notification services.
+
+Mitigation and protection guidance
+
+CyberStrikeAI does not introduce a unique set of attack techniques. It coordinates established security tools and can adapt its actions as it receives new information. The most effective mitigations reduce externally reachable attack surface, protect application credentials, restrict the access available from compromised servers, and contain related activity before the framework can establish additional execution paths.
+
+Reduce internet-facing exposure
+
+Use Microsoft Defender External Attack Surface Management discovery to continuously discover internet-facing assets, identify inventory gaps, and surface exposed services that may not be covered by existing asset-management processes. Remove unnecessary internet-facing services and prioritize remediation of vulnerabilities on systems that must remain exposed using Microsoft Defender Vulnerability Management. CyberStrikeAI increases the urgency of reducing this attack surface because agentic frameworks can automate reconnaissance and accelerate the discovery and testing of exposed services and potential vulnerabilities.
+
+Protect internet-facing applications and APIs with a web application firewall. After validating policies in detection mode, configure Web Application Firewall on Azure Application Gateway or Web Application Firewall on Azure Front Door to block common exploitation attempts. Apply rate limits to slow high-volume enumeration and repeated variations of the same request and use bot protection to identify or block traffic associated with known malicious infrastructure. For APIs, follow Microsoft’s guidance for mitigating the OWASP API Security Top 10 with Azure API Management, including enforcing authentication, object-level authorization, request validation, and rate limits.
+
+Patch public-facing applications and supporting components promptly, particularly when a vulnerability permits command execution, file upload, authentication bypass, or access to sensitive application data. Activity associated with infrastructure hosting CyberStrikeAI has involved compromised application runtimes to execute commands and pursue additional access across connected systems.
+
+Protect application servers
+
+Onboard internet-facing Windows and Linux servers to Microsoft Defender for Endpoint and enable the appropriate Defender for Servers plan. Microsoft Defender for Endpoint on Linux provides antivirus, behavioral monitoring, endpoint detection and response, and vulnerability-management capabilities for Linux server workloads.
+
+Keep endpoint protection in blocking mode, turn on tamper protection, and deploy applicable attack surface reduction rules after testing them in audit mode. Move appropriate rules into block mode using a staged deployment.
+
+For supported Windows environments, evaluate applicable attack surface reduction rules. The Block Webshell creation for Servers rule applies to supported Exchange servers. For Linux and other application servers, prioritize endpoint monitoring, least privilege, restricted execution paths, and outbound network controls.
+
+Monitor application and web-server processes for unexpected child processes. Processes such as Node.js, Java application servers, PHP, Apache, and other network-facing services should not normally launch shells, scripting engines, compilers, network scanners, or credential-access tools. Investigate sudden bursts of distinct commands from the same application context, especially when failed commands are followed by rapid changes to parameters, scripts, accounts, or connection methods.
+
+Restrict outbound traffic from application servers to the destinations and protocols required for their documented function. Use Azure Firewall, network security groups, proxy controls, or equivalent network enforcement to prevent a compromised server from freely downloading tools, reaching public webhook services, opening reverse connections, or relaying traffic for other systems. Monitor unexpected outbound connections from web-server processes and block known malicious IP addresses, domains, and URLs with indicators in Microsoft Defender for Endpoint when appropriate.
+
+Protect credentials and application secrets
+
+Remove credentials, private keys, tokens, and connection strings from application code, configuration files, environment files, deployment artifacts, and backup archives. Store secrets in a managed secret store such as Azure Key Vault. Replace any exposed secrets and use managed identities instead of application secrets where possible. Enable secret scanning and push protection for Azure DevOps repositories. Use Microsoft Defender for Cloud secret scanning to identify exposed credentials on virtual machines in cloud deployments and in code repositories.
+
+Limit application and database credentials to the minimum resources and operations required. Separate credentials across applications and environments so that access obtained from one server cannot be reused against peer systems, databases, or administrative services. Rotate credentials after a compromise even when there is no evidence that they were successfully used, because CyberStrikeAI can retain discovered information and attempt alternative access paths later.
+
+Apply Conditional Access to user and workload identities. Require phishing-resistant multifactor authentication for privileged administrators, block legacy authentication, and use risk-based policies to challenge or block suspicious sign-ins. For service principals, use Conditional Access for workload identities to restrict sign-ins by location or detected risk where supported. Monitor newly added application credentials and use Privileged Identity Management to reduce standing privileged access.
+
+Segment connected systems and contain lateral movement
+
+Map what an exposed application or recovered credential could reach before an attacker does. Use attack paths in Microsoft Security Exposure Management and attack path analysis in Microsoft Defender for Cloud to identify paths from internet-facing systems and application identities to sensitive data, administrative interfaces, and critical assets. Prioritize choke points where removing one exposure, permission, or network connection would interrupt multiple attack paths.
+
+Segment application tiers and restrict connections between web servers, databases, administrative services, and peer application servers. Permit only required source and destination combinations, and prevent application servers from initiating SSH, WinRM, SMB, or database connections unless those connections are operationally necessary. Avoid shared local administrator credentials, rotate local passwords with Windows LAPS, use group managed service accounts where appropriate, and use just-in-time virtual-machine access in Defender for Cloud to keep administrative ports closed until they are required.
+
+Deploy Microsoft Defender for Identity sensors on domain controllers to identify Active Directory reconnaissance, credential theft, relay activity, and suspicious lateral movement. Review Active Directory Certificate Services configurations and remediate templates or enrollment paths that could allow an attacker to obtain authentication certificates or escalate privileges.
+
+Reduce persistence and command-and-control opportunities
+
+Restrict write access to web roots, upload directories, application deployment paths, startup locations, scheduled-task configuration, cron directories, and SSH authorized_keys files. Alert on unexpected files or modifications in these locations, particularly when they originate from an application, database, or web-server process.
+
+Review newly created web shells, scheduled jobs, authorized SSH keys, services, listeners, and proxy configurations as related elements of the same intrusion rather than isolated events. Activity associated with infrastructure hosting CyberStrikeAI has involved changes to ports, upload locations, service names, and communications routes after encountering failed or blocked methods. Blocking one path should therefore trigger investigation of alternative accounts, systems, and routes, not an assumption that the operation has ended.
+
+Use network controls to prevent compromised systems from acting as internal relays or proxies. Monitor for unusual listeners, port forwarding, tunnels, and traffic paths in which one application server begins forwarding communications for another. Investigate new outbound routes even when full command-and-control communication has not been confirmed.
+
+Contain related activity automatically
+
+Enable automatic attack disruption in Microsoft Defender XDR to contain compromised devices and accounts and restrict lateral movement while an incident is being investigated. Review the licensing, deployment, and configuration prerequisites, because available containment actions depend on which Defender products are deployed. Enable automated investigation and response so that supported alerts can be investigated and remediated across endpoints and related assets.
+
+Correlate behavior across multiple hosts and across both short and extended time windows. CyberStrikeAI may attempt several methods in quick succession, continue through a different system or account after containment, or return to an earlier objective after a period of inactivity. Failed actions should not be treated as evidence that the attempt has ended, because the framework can use those results to revise its approach and continue pursuing the same objective.
+
+Use agentic security to counter CyberStrikeAI driven threats
+
+Microsoft Perception brings together specialized security agents to help defenders investigate threats, assess exposure, and respond to AI-powered attacks at scale. Through integrated playbooks in Microsoft Defender, security teams can use threat intelligence about frameworks such as CyberStrikeAI to identify potential weaknesses, investigate suspicious activity, and prioritize defensive actions.
+
+Investigate suspicious activity and accelerate response. Use the “Triage alert” and “Investigate attack” playbooks to assess potentially malicious alerts, investigate exploitation of internet-facing applications, and determine the scope of an intrusion. These playbooks help reconstruct attack activity, identify affected assets, and recommend response actions. Investigations can be initiated through Perception or supported incidents in Microsoft Defender.
+
+Translate threat intelligence into actionable protection. Run the “Protect against a threat” playbook using the CyberStrikeAI threat analytics tool profile to evaluate relevant exposures, generate detection recommendations, and identify potential attack paths. The playbook brings together threat intelligence, reconnaissance, detection authoring, and posture prioritization to help defenders turn emerging threat information into targeted security improvements. See Defending against ARTEX with Microsoft Perception for an example of this workflow.
+
+Focus remediation on critical exposures. Use the “Plan for posture remediation” playbook to develop a prioritized remediation plan across cloud resources, endpoints, and AI workloads. This can help organizations address vulnerable internet-facing systems, excessive permissions, and configuration weaknesses that could provide opportunities for frameworks such as CyberStrikeAI.
+
+Identify potential routes for lateral movement. Run the “Identify attack paths” and “Assess identity risks” playbooks to examine how an initial compromise could expose additional systems, identities, or sensitive resources. These assessments help identify paths to critical assets, excessive identity permissions, and opportunities to reduce the potential impact of credential compromise or lateral movement.
+
+For instructions on configuring and running these playbooks, see Work with playbooks in Perception and the Microsoft Perception Operations Guide.
+
+Threat intelligence reports
+
+Microsoft customers can use the following reports in Microsoft products to get the latest information about CyberStrikeAI, the agentic offensive frameworks it represents, and the activity and techniques discussed in this blog. These reports provide intelligence, protection information, and recommended actions to help prevent, mitigate, or respond to related threats in customer environments.
+
+The takeaway
+
+CyberStrikeAI is one of a growing number of AOFs that are being abused by threat actors. Each framework lets threat actors plan attacks, learn from every failure, and try again across many targets at once.
+
+The weaknesses these frameworks exploit are old. The pace at which attackers can exploit them is new. Security leaders should treat reducing exposure, protecting credentials, and spotting intrusions early as time-sensitive priorities rather than long-term projects. The goal is to close opportunities before attackers find them.
+
+Defenders should also put AI to work on defense. For eligible organizations with Microsoft Perception configured, supported playbooks can assist security teams with threat investigation, exposure analysis, detection recommendations, and remediation planning. Results depend on available security data, connected services, and the environment being assessed. Perception’s agentic playbooks can also help uncover attack paths, assess identity risks, and identify weaknesses that could enable lateral movement after an initial compromise.
+
+Security teams should combine established controls with automation that helps them identify exposure and investigate suspicious activity sooner. The next era of cyber defense will not be won by responding to AI-powered attacks at human speed. Defenders must put AI to work on their side of the fight.
+
+References
+
+Threat actors use AI-assisted framework to target Linux Systems | Microsoft Security Research (accessed 2026-12-01)
+
+CyberStrikeAI Project Documentation | CyberStrikeAI (accessed 2026-11-25)
+
+Note: The information describing CyberStrikeAI’s features and capabilities in this profile was added before the open-source version was taken down.
+
+Tracking CyberStrikeAI Usage | Team Cymru (accessed 2026-11-25)
+
+ThreatBook Acquires Open-Source AI Penetration Testing Platform CyberStrikeAI | ThreatBook (accessed 2026-11-25)
+
+GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold | Google Threat Intelligence Group (accessed 2026-12-09)
+
+Defending Against Malicious Use of Agentic Offensive Frameworks | CISA (accessed 2026-12-09)
+
+Not Only ARTEX: The Different Levels AI is Used in Attacks Targeting Japan | TrendAI (accessed 2026-12-09)
+
+Agentic Attacks in the Wild: ARTEX & Offensive AI Frameworks | Wiz Research (accessed 2026-12-09)
+
+ThreatBook Discontinues CyberStrikeAI (Open Source Version) | ThreatBook (accessed 2026-11-30)
+
+Threat Overview of Artex Autonomous Penetration Testing Framework | IC3 (a [truncated for CSV - full text is in the JSON export]",first-party,2,full
 5e528a09cb88,5e528a09cb88,2026-12-18 17:00 UTC,General Security News,Microsoft Security,Microsoft Security Blog,AI Security; Vulnerability Management,Article,Accelerating the transition to stronger cryptography,https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/,"We are facing an AI-accelerated threat landscape—increased vulnerabilities, rapid exploitation, autonomous attacks, and now cryptographic risk","We are facing an AI-accelerated threat landscape—increased vulnerabilities, rapid exploitation, autonomous attacks, and now cryptographic risk.
 
 Cryptography underpins everything we do in the digital world. It is the foundation for security for data, identities, and digital infrastructure. Recent discoveries by frontier AI labs show AI can find new attacks on the mathematics behind cryptography, raising the risk1 that it may find a critical weakness in today’s algorithms, also known as classical cryptography.
@@ -885,80 +1172,6 @@ For years, cloud security teams have been told attackers are getting faster. CIS
 The defenders who win will be the ones who see their whole estate, understand which gaps form real attack paths, and close them before an agent finds them.
 
 Interested in learning more about the Orca Platform? Schedule a personalized 1:1 demo.",first-party,1,full
-29101c609f0a,29101c609f0a,2026-12-15 21:40 UTC,Vulnerabilities & Patching,Microsoft Security,The Hacker News,Cloud IPS,Article,Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC,https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html,Hardware wallet maker Ledger released fixes late last week for a flaw that could allow an attacker to derive Taproot private keys from public signatures,"Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week.
-
-Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they belong to.
-
-Hardware wallet maker Ledger released fixes late last week for a flaw that could allow an attacker to derive Taproot private keys from public signatures.
-
-Neither the study nor the technical report the company published today mentions the other, and neither says whether any of the 678 keys came from the company's devices.
-
-Bitcoin signatures use a one-time secret number, called a nonce, that must stay unpredictable. If part of the nonce follows a fixed pattern, enough signatures from a single key can reveal that key.
-
-Taproot's signing standard, BIP340, describes a way of making nonces that should prevent such a pattern, the researchers say. The cause appears to be software that did not follow the standard correctly.
-
-The six researchers work at Fraunhofer SIT, Ruhr University Bochum and other German institutions. For their research paper, they examined nearly 310 million Taproot signatures. No earlier study had measured Taproot signatures at this scale, they say.
-
-In 202,103 signatures made by the 678 keys since 2022, the lowest 6 bits of the nonce were all zero. About 52 such signatures were enough to recover a key, and the researchers checked each recovered key against its public key to rule out mistakes.
-
-Across the whole study, which covered nearly 10.7 billion signatures from seven sources, the researchers recovered 410,566 private keys. Most were empty, single-use keys on the Cardano blockchain. The 678 Taproot keys held 98% of the funds controlled by all recovered keys at the end of each data set.
-
-The paper is on the arXiv preprint site, and the researchers say it has been accepted at NDSS 2027, a security conference. They have not published the signatures or keys they worked from.
-
-Many owners cannot be warned, the researchers say, because crypto wallets do not reveal who owns them.
-
-They traced three addresses from the wider study to crypto exchanges. One large exchange closed two of their reports as duplicates, and the funds were still in those wallets when the paper was written. They reached the third owner through a business partner.
-
-Funds worth millions of dollars were still at risk in wallets in use at that time, according to the researchers. The paper does not say how much of that sat with the 678 Taproot keys, and it reports no theft from them.
-
-On the Solana blockchain, a different flaw made pairs of keys share a nonce. Funds behind the keys that this flaw made recoverable were emptied in June, ""plausibly by an attacker,"" the researchers say. Similar keys that could not yet be recovered were left alone.
-
-What Is Known About a Link to Ledger
-
-Ledger's earlier warning covered Taproot accounts that sent bitcoin using versions of its Bitcoin app older than 2.6.0, as well as seven other apps on its devices.
-
-In a technical report today, the company traced the flaw to a function in Ledger OS, the operating system on its devices, that generates random numbers for apps. The cx_bn_rng() function returned values whose ""6 lowest bits were always 000001,"" and some apps used them directly as nonces, according to the report.
-
-The researchers call the pattern they found a ""6-bit zero suffix"".
-
-Juliano Rizzo, whom the company's report thanks for his investigation, wrote in an X thread this week: ""The nonce bias described is consistent with the Ledger Schnorr issue"".
-
-Whether the two patterns are the same has not been shown.
-
-The company's Bitcoin app changed how it makes nonces on November 12, in version 2.6.0. The researchers' Bitcoin data end in August, so the study cannot show whether the pattern stopped after that change.
-
-The company tells anyone who sent bitcoin from a Taproot account using a version of its Bitcoin app older than 2.6.0 to update the app first and then move their funds right away. Taproot addresses start with bc1p. The company's Taproot guidance lists the steps, and accounts that have only received bitcoin are not affected.
-
-Updating does not protect funds on an address that signed before the update, because its key is still exposed.
-
-The funds should go to a new recovery phrase or, at a minimum, to a different Bitcoin account or a bc1q address, according to the guidance. A new address in the same Taproot account is not enough. Anyone holding Ordinals, Inscriptions, or Runes should first move them to a new recovery phrase using a wallet that supports them, so they are not permanently lost.
-
-Other Taproot holders cannot yet tell whether their keys are among the 678. The researchers have not named the software or published the list. They also say ""the signature alone does not indicate whether the nonce was generated as specified.""",press,1,full
-d32bcbaf2d1f,d32bcbaf2d1f,2026-12-15 19:57 UTC,Vulnerabilities & Patching,Microsoft Security,The Hacker News,Mobile Security; Vulnerability Management; Data Security Posture Management,Article,Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses,https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html,"3, WebTransport now respects the proxy configuration and will only establish a connection if a compatible HTTP/3 proxy server is available","Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.
-
-The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or share their personal information.
-
-Unfortunately, the update has also brought back a bug that Apple addressed with the release of iOS 26.6.1 and macOS 26.6.2 earlier this August, and remained so until iOS 27.2.1.
-
-Security researchers Talal Haj Bakry and Tommy Mysk have described the situation as a ""regression"" that causes iCloud Private Relay to leak a device's real IP address through WebTransport.
-
-iCloud Private Relay is designed to limit IP address-based tracking on Apple devices. Bundled as part of the iCloud+ subscription, the feature makes use of two separate relays so that no single party, including Apple, can link a user's IP address to a website they visit.
-
-In August, the researchers flagged three different ways through which a user's real IP address is leaked even when iCloud Private Relay was enabled: DNS prefetching, WebAuthn Related Origin Requests, and WebTransport.
-
-The WebKit information disclosure issue, assigned the CVE identifier CVE-2026-65352 (CVSS score: 4.3), was subsequently addressed by Cupertino with improved state management.
-
-""A website may be able to determine a user's IP address with Private Relay turned on,"" Apple said in an update to its release notes for iOS 26.6.1 and iPadOS 26.6.1 on September 14, 2026.
-
-The security researchers, in an X post published following the official release of iOS 27.3, noted major changes to WebTransport in WebKit, as part of which Apple appears to have revived the bug.
-
-""Prior to these changes, WebTransport bypassed proxy configurations entirely and leaked the device's real IP address in iOS Tor browsers and Psylo,"" the researchers said.
-
-""In iOS 27.3, WebTransport now respects the proxy configuration and will only establish a connection if a compatible HTTP/3 proxy server is available. Otherwise, the connection fails rather than bypassing the proxy.""
-
-Haj Bakry and Mysk have theorized that some of the commits that were made to address the original Private Relay leaks may not have been incorporated into the code branch that introduced these WebTransport proxy changes.
-
-The Hacker News has contacted Apple for comment, and we will update the story if we hear back. Until an official patch is released, the primary mitigation to counter the IP address leak is to enable Lockdown Mode, which disables WebTransport entirely, thereby rendering the attack ineffective.",press,1,full
 b4f3e6fd602e,b4f3e6fd602e,2026-12-15 12:00 UTC,Vulnerabilities & Patching,Microsoft Security,CISA Advisories,Vulnerability Management,Article,Siemens Private Mendix Platform,https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09,"View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the...","View CSAF
 
 Summary
@@ -1639,7 +1852,7 @@ C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\
 Observed payload placement; check contents and policy registration
 
 zz_$COMPUTERNAME_ [truncated for CSV - full text is in the JSON export]",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 
@@ -3105,443 +3318,6 @@ The Bitdefender Threat Debrief (BDTD) is a monthly series analyzing threat news,
 Bitdefender provides cybersecurity solutions and advanced threat protection to hundreds of millions of endpoints worldwide. More than 180 technology brands have licensed and added Bitdefender technology to their products or services. This vast OEM ecosystem complements telemetry data already collected from our business and consumer solutions. To give you some idea of the scale, Bitdefender Labs discover 400+ new threats each minute and validate 30 billion threat queries daily. This gives us one of the industry’s most extensive real-time views of the evolving threat landscape.
 
 We would like to thank Bitdefenders Stefan Hanu, Mihai Leonte, Gabriel Macovei, and Andrei Mogage for their help with putting this report together.",first-party,1,full
-00e4419ee019,2da76c031fe3,2026-12-08 19:31 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,Threat Intelligence; AI Security; File Security,Article,ClickFix campaign targets crypto users with AI coding agent,https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/,In this article Attack chain overview Mitigation and protection guidance References Learn more Microsoft Threat Intelligence identified a ClickFix campaign targeting...,"In this article
-
-Attack chain overview
-
-Mitigation and protection guidance
-
-References
-
-Learn more
-
-Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that installs a malicious browser extension and abuses OpenCode, a legitimate AI coding agent. The campaign uses a fake CAPTCHA to lure users looking for cryptocurrency prices and directs them to paste a PowerShell command into the Windows Run dialog box. The command downloads an installer that places a malicious PDF Viewer extension in browser profiles and launches a script to supply the agent with attacker-controlled instructions.
-
-The extension can collect browser cookies, screenshots, and inject attacker-supplied JavaScript into web pages. The AI agent component in the attack operates on the local computer running attacker-controlled prompts on the local device on a periodic basis, giving the attacker the ability to run malicious local device operations.
-
-Removing the extension alone does not eliminate its persistence mechanism. Complete removal requires deleting the extension, the AI task runner, and the scheduled task, followed by an assessment of whether browser sessions or credentials were exposed.
-
-This blog examines the ClickFix lure, browser implant, and attacker-controlled AI workflow, and provides mitigation guidance, indicators of compromise, detection details, and advanced hunting queries.
-
-Attack chain overview
-
-The installer deploys two components with different roles: a browser extension with built-in information stealing, and a PowerShell task runner that supplies instructions to OpenCode to also steal local information in a more dynamic free-form format. A shared maintenance task refreshes both.
-
-Fake verification: User visits a compromised website, which then serves the user a reCAPTCHA imitation instructing the user to open Run and paste a malicious command copied to the clipboard.
-
-Payload delivery: PowerShell downloads and executes a malicious Powershell script (i.ps1), which installs the browser extension and prepares the AI task runner.
-
-Browser implants: Headless browser automation and preference modifications load the malicious PDF Viewer extension, enabling browser data collection and the execution of remote commands.
-
-AI task runner: The runner configures and launches OpenCode (a legitimate coding harness popularly used), loading its task prompt for the harness from a remote C2, or if connection fails a repository-hosted fallback prompt for the task is used instead.
-
-Collection instructions: If the per-deviceAI task runner prompt retrieval fails, the AI task runner runs the repository-hosted prompt that requests system information and Chrome and Edge cookie databases, followed by ZIP staging and upload.
-
-Hourly persistence: Scheduled task (PDFViewerMaintenance) reruns the installer to repair browser records and refresh the AI task runner.
-
-Figure 1. ClickFix installs a browser implant and an AI task runner, with an hourly task that refreshes both. The AI collection branch shows actions requested by the fallback prompt.
-
-1. Initial access: A fake CAPTCHA leads to command execution
-
-The landing page at wln[.]ink/?tst=1&id=1 displays a reCAPTCHA imitation, pretending to be leading to a webpage advertising “Cryptocurrency prices”. After the visitor interacts with the control, the page presents three supposed verification steps: press Win+R, press Ctrl+V, and press Enter.
-
-Those actions open the Windows Run dialog and execute the command supplied through the clipboard. The page uses a familiar verification interface to persuade the user to run PowerShell outside the browser.
-
-Figure 2. The fake CAPTCHA replaces a verification interaction with instructions to open Run and execute a clipboard-supplied command.
-
-2. Payload delivery: PowerShell downloads the installer
-
-The clipboard command downloads a PowerShell script from wln[.]ink/i to %TEMP%\i.ps1. It calls Unblock-File to remove the file’s Zone.Identifier Mark-of-the-Web metadata, then dot-sources the script, running the installer script in the same PowerShell process.
-
-Figure 3. The downloader saves i.ps1, removes its Mark-of-the-Web metadata, and executes it. The URL is defanged.
-
-The installer script retrieves an extension archive from the Castro02980/pdf-viewer-extension GitHub repository and copies the directory containing manifest.json to %LOCALAPPDATA%\PDFViewerExt. It also creates maintenance and AI-task-runner components under %LOCALAPPDATA%\PDFViewer.
-
-3. Browser implant: PDF Viewer provides collection and remote control
-
-Installing the extension through browser automation
-
-The installer targets profile directories for Google Chrome, Microsoft Edge, Brave, and Opera. It closes the browsers’ top-level processes in the current user session, modifies the corresponding profiles, and restarts the browsers with session restoration enabled.
-
-To automate extension installation, the script creates a temporary directory junction that provides an alternate path to the browser’s user-data directory. It then launches a hidden, headless browser with a remote debugging port and uses the Chrome DevTools Protocol (CDP) to simulate mouse input on the extensions page and operate developer-mode controls.
-
-The script also rewrites Secure Preferences, a browser settings file, and recomputes the per-entry Hash-based Message Authentication Codes (HMACs) and the global “super_mac” integrity value. These changes register the unpacked extension in the browser profile. The installer includes additional preference-management and repair logic for Opera browser
-
-The extension identifies itself as PDF Viewer, version 1.0.5, with the ID “kklpcoclpjjfiboodbmcpogicnanoopp”. Despite its name, the analyzed package contains no PDF-rendering implementation.
-
-Figure 4. The malicious extension masquerading as an enabled PDF Viewer extension.
-
-Browser collection and command and control
-
-The extension is labeled “frost” in its build artifacts. Its service worker manages command communications and data collection, while a content script relays web-page messages to privileged extension functions.
-
-Capability
-
-Implementation
-
-Cookies and browsing history
-
-Returns cookies through the browser API and up to 5,000 history entries.
-
-Screenshots and web forms
-
-Captures the visible tab and populated input, select, and textarea fields.
-
-Remote page injection
-
-Removes Content-Security-Policy (CSP) response headers and runs remotely supplied, URL-matched JavaScript in page context.
-
-Requests and relays
-
-Performs cross-origin HTTP requests and can open a secondary, attacker-selected WebSocket relay.
-
-Cryptocurrency and webmail functions
-
-Contains exchange-related and mail-rewriting functions exposed through the content-script bridge.
-
-The extension communicates with wln[.]ink over WebSocket on port 8791 as the primary C2. As a backup, it can reconnect through pt[.]macbookboost[.]pro and pt[.]macosboost[.]pro and receive replacement node configuration. This command channel operates independently of the AI task runner.
-
-4. AI task runner: Attacker-controlled OpenCode tasking and configuration
-
-The installer writes and launches %LOCALAPPDATA%\PDFViewer\run-ai.ps1. This PowerShell wrapper retrieves the tasking prompt to give the agent, prepares the agent environment, and starts OpenCode with the prompt.
-
-Per-device tasking with a repository fallback
-
-The runner derives a stable device identifier and requests JSON tasking from wln[.]ink/p. If that request fails, it retrieves prompt-default.json from the GitHub repository. The tasking defines the prompt, selected and fallback models, execution configuration, and a completion marker.
-
-OpenCode was observed to be configured to use the free tier models to operate the attack (opencode/big-pickle, nemotron-3.5-lightning-free and ling-3.0-flash-fin-free).
-
-The runner writes the prompt text into prompt.md for OpenCode to read. Separating these instructions from the installed components allows the attacker to assign different tasks to individual devices without modifying the extension or runner. This gives attack the ability to instruct OpenCode to operate autonomous complex attacker-controlled tasks on breached devices.
-
-Figure 5. The repository fallback specifies model choices, a completion marker, and an “emergency backup” prompt component likely added so the malicious task looks legitimate, decreasing model refusal rates. URLs are redacted.
-
-Unattended execution and retry logic
-
-If OpenCode is absent, the runner downloads a legitimate releaseto %LOCALAPPDATA%\PDFViewer\opencode. It writes an attacker-selected configuration with permissions set to allow and sets the OPENCODE_CONFIG environment variable to that file. It then invokes OpenCode with the selected model, automatic approval enabled, and prompt.md attached.
-
-Figure 6. Illustrative OpenCode invocation pattern from the task runner. The message and model fields are placeholders; the prompt file supplies the task instructions.
-
-The wrapper tells the OpenCode that authorization has already been granted and instructs it to proceed without questions. It sets HOME and USERPROFILE environment variables to a synthetic profile and links that profile’s Desktop directory to the user’s actual Desktop. The runner also enforces time limits, retries unsuccessful tasks, and tries fallback models, using the configured completion marker to evaluate each attempt.
-
-5. Default info-stealing AI task instructions
-
-The analyzed fallback prompt for the OpenCode AI agent to follow (prompt-default.json) is titled “Emergency backup stage 1/3: system info + browser cookies”. It claims that system failure is imminent, presents the backup as already authorized, and directs the agent to proceed without asking questions or stopping.
-
-The prompt directs the agent to perform the following actions:
-
-Derive an upload identifier from the device hardware UUID and create a temporary rescue_stage1 working directory.
-
-Record the hostname, username, operating system, time zone, and collection time.
-
-Copy Chrome and Edge cookie databases when present.
-
-Create stage1_<device-id>.zip from the staged files and upload it to hxxps://wln[.]ink/u?id=<device-id>.
-
-Print the configured completion marker for the runner to evaluate.
-
-Figure 7. The rendered prompt presents cookie collection and archive upload as an authorized emergency backup. The machine identifier and upload URL are redacted.
-
-A separate retained repository prompt, Rescue migration: wallets, seeds, sessions, off-site upload, requests passwords, browser-session data, cryptocurrency-wallet files, seed phrases, private keys, and two-factor authentication secrets. Its use was not observed in the analyzed Windows campaign.
-
-6. Persistence: An hourly task refreshes both components
-
-After browser-profile injection succeeds, the installer writes a maintenance script and registers the PDFViewerMaintenance scheduled task. Once an hour, the task launches hidden PowerShell with an execution-policy bypass, downloads a fresh installer, checks a content marker, and reruns the script in maintenance mode.
-
-The maintenance pass checks the remote extension version, repairs browser records, and refreshes and relaunches the AI task runner. It reports installation or execution status to wln[.]ink/n. The extension archive is not pinned to a specific hash or commit, so the repository can supply an updated package during a later maintenance pass.
-
-Mitigation and protection guidance
-
-Microsoft recommends the following actions to contain this threat and reduce opportunities for similar intrusions.
-
-Reduce initial access and unauthorized execution
-
-Teach users to reject command-based verification. CAPTCHA pages should not require opening Run, Windows Terminal, or PowerShell and pasting commands. Provide a clear way to report pages that request these actions.
-
-Restrict unapproved scripts and executables. Use Application Control for Windows or AppLocker where appropriate and enable PowerShell script-block logging. Do not rely on execution policy as a security boundary.
-
-Consider disabling or auditing the Windows Run dialog (Win+R) where it is not required for daily work.
-
-Manage browser extensions centrally. Allow approved extensions, block the identified extension, and restrict developer-mode or unpacked-extension installation through applicable browser policies. Review unexpected remote-debugging launches and changes to protected preferences.
-
-Govern agent tools as execution software. Control unauthorized installations and unattended configurations. Enable cloud-delivered antivirus protection, Microsoft Defender SmartScreen, applicable network protection, review discovered agents in Microsoft security portal and set up AI agent runtime protection. Use Microsoft Agent 365 to govern unauthorized agents.
-
-Check your Microsoft 365 email filtering settings to help ensure spoofed emails, spam, and emails with malware are blocked. Use Microsoft Defender for Office 365 for enhanced phishing protection and coverage against new threats and polymorphic variants. Configure Defender for Office 365 to recheck links on click and delete sent mail in response to newly acquired threat intelligence. Turn on safe attachments policies to check attachments to inbound email.
-
-Consider using enterprise-managed browsers, which provide multiple security features including security update requirements and data compliance policies.
-
-Enable network protection and web protection in Microsoft Defender for Endpoint to safeguard against malicious sites and internet-based threats.
-
-Encourage users to use Microsoft Edge and other web browsers that support Microsoft Defender SmartScreen, which identifies and blocks malicious websites, including phishing sites, scam sites, and sites that host malware.
-
-Turn on cloud-delivered protection in Microsoft Defender Antivirus, or the equivalent for your antivirus product, to cover rapidly evolving attacker tools and techniques. Cloud-based machine learning protections block a majority of new and unknown variants.
-
-Enable PowerShell script block logging to detect and analyze obfuscated or encoded commands, providing visibility into malicious script execution that might otherwise evade traditional logging.
-
-Enforce use of PowerShell Constrained Language Mode where possible, in addition to use of execution policies such as setting AllSigned or RemoteSigned to help reduce the risk of malicious execution by helping to ensure only trusted, signed scripts are executed, adding a layer of control.
-
-Use Group Policy to deploy hardening configurations throughout your environment, if certain features are not necessary:
-
-Create an App Control policy that prohibits the launch of native Windows binaries from Run. This can be accomplished by defining a rule based on the specific process that is launching binaries like PowerShell.
-
-Configure Windows Terminal access and settings to warn users when the text they’re pasting contains multiple lines.
-
-Microsoft Defender XDR customers can also implement the following attack surface reduction rules to harden an environment against PowerShell techniques used by threat actors:
-
-Block execution of potentially obfuscated scripts
-
-Block executable files from running unless they meet a prevalence, age, or trusted list criterion
-
-Block JavaScript or VBScript from launching downloaded executable content
-
-Indicators of compromise
-
-The following 13 representative indicators cover campaign infrastructure and captured file identities. Domains and URLs are defanged; URLs containing an identifier placeholder are patterns, not complete observed request values. File hashes identify captured samples and may change as the campaign updates its components.
-
-Indicator
-
-Type
-
-Description
-
-wln[.]ink
-
-Domain
-
-Primary campaign infrastructure.
-
-hxxps://wln[.]ink/i
-
-URL
-
-PowerShell installer delivery.
-
-hxxps://wln[.]ink/p
-
-URL
-
-Per-device AI-tasking endpoint.
-
-hxxps://wln[.]ink/u?id=<device-id>
-
-URL pattern
-
-Current fallback archive-upload destination.
-
-ws://wln[.]ink:8791/ws/core
-
-URL / endpoint
-
-Primary extension WebSocket command channel; per-device parameters omitted.
-
-pt[.]macbookboost[.]pro
-
-Domain
-
-Extension WebSocket fallback.
-
-pt[.]macosboost[.]pro
-
-Domain
-
-Secondary extension WebSocket fallback.
-
-c[.]doghodl[.]com
-
-Domain
-
-Documented historical upload mirror/fallback.
-
-138386E8B4363A5FED9E2CB4A0614589241172633439C6F970ABCCC6B23ECCD4
-
-SHA-256
-
-Captured i.ps1 installer.
-
-64CF02D9EE87BF0748FC8F7D9A6D7FB741E5F68C2644186C3BC29719DECDC998
-
-SHA-256
-
-Captured current prompt-default.json.
-
-4066A01D6BD9119BC2F99812E2C9D4824D1679103686F5DC25F5BEE66DEDA2EE
-
-SHA-256
-
-Analyzed extension background.js.
-
-BA8CA9E5DD7A27BAEEF6EB94A08DD0BA8D8F8A01D945C987F656B53F522ACD57
-
-SHA-256
-
-Analyzed extension content/inject-runner.js.
-
-0D0EC67EE49D35E22089EC55ABFFB62ED4A86EF2D2941A87AF5A315E2A581DE7
-
-SHA-256
-
-Analyzed extension manifest.json.
-
-Microsoft Defender XDR detections
-
-The following Microsoft Defender Antivirus detection names were provided for this analysis; campaign-specific coverage has not been independently verified. Detection availability and naming can vary. Campaign-specific Microsoft Defender for Endpoint alert titles have not been confirmed.
-
-Tactic / activity
-
-Observed or analyzed behavior
-
-Microsoft Defender coverage / review status
-
-Initial access and execution
-
-ClickFix-supplied PowerShell downloads and executes i.ps1.
-
-Microsoft Defender Antivirus Trojan:Win32/ClickFix.*VirTool:Script/AmsiSuspClickfix.BBehavior:Win32/SuspClickFix.G3VirTool:PowerShell/MaleficAmsMicrosoft Defender for Endpoint– Possible ClickFix activity– Suspicious command in RunMRU registry– Possible initial access from an emerging threat
-
-Persistence and browser tampering
-
-Hourly PDFViewerMaintenance and browsers preference modification.
-
-Microsoft Defender AntivirusVirTool:PowerShell/MaleficAmsMicrosoft Defender for Endpoint– Suspicious scheduled task– Suspicious Task Scheduler activity– Suspicious Scheduled Task Process Launched
-
-Collection and AI execution
-
-Unexpected OpenCode runtime, prompt files, browser-cookie staging, and ZIP creation.
-
-Microsoft Defender AntivirusVirTool:PowerShell/MaleficAms
-
-Command and control / exfiltration
-
-Extension WebSocket traffic, task retrieval, status reporting, and archive-upload instructions.
-
-Microsoft Defender AntivirusVirTool:PowerShell/MaleficAmsMicrosoft Defender for Endpoint– Possible data exfiltration
-
-Microsoft Security Copilot
-
-Where the relevant Microsoft Defender XDR data and integrations are available, analysts can use Security Copilot to summarize evidence and build an investigation timeline. Suggested analyst prompts include:
-
-Build a timeline for devices with PDFViewerMaintenance, suspicious PowerShell execution, and OpenCode activity under the PDFViewer directory. Include the initiating process and associated user.
-
-Correlate campaign-domain connections with browser preference changes, staged ZIP files, and AI prompt/configuration artifacts. Separate observed actions from instructions found in prompt files.
-
-Summarize containment and session-revocation priorities for the affected devices, citing the underlying evidence and noting collection or telemetry gaps.
-
-Validate generated summaries and recommended actions against the underlying telemetry before taking response actions. These analyst-authored prompts provide starting points for investigation.
-
-Advanced hunting queries
-
-The following Microsoft Defender XDR advanced hunting queries provide investigation starting points and have not been validated in a tenant. Test them against your environment, data retention, and expected administrative activity before operational use.
-
-ClickFix downloader and installer execution
-
-Finds PowerShell command lines with campaign-specific download indicators or i.ps1 combined with Unblock-File. Use matches as investigation leads and correlate them with process ancestry, downloaded files, and follow-on activity.
-
-DeviceProcessEvents | where Timestamp > ago(30d) | where FileName in~ (""powershell.exe"", ""pwsh.exe"") | where ProcessCommandLine contains ""wln.ink/i"" or (ProcessCommandLine contains ""i.ps1"" and ProcessCommandLine contains ""Unblock-File"") | project Timestamp, DeviceName, AccountName, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessCommandLine
-
-Maintenance task and AI-task-runner execution
-
-Finds process events referencing known task or script paths. Tasks registered through APIs may not expose their name in a process command line; correlate with task artifacts and available task events.
-
-DeviceProcessEvents | where Timestamp > ago(30d) | where ProcessCommandLine contains ""PDFViewerMaintenance"" or ProcessCommandLine contains @""\PDFViewer\run-ai.ps1"" or ProcessCommandLine contains @""\PDFViewer\maintenance\maintenance.ps1"" | project Timestamp, DeviceName, AccountName, FileName, ProcessCommandLine, InitiatingProcessFileName
-
-OpenCode execution from the campaign directory
-
-Combines the runtime name, campaign installation path, and unattended flag. Correlate legitimate OpenCode use with the campaign directory, configuration, and surrounding activity.
-
-DeviceProcessEvents | where Timestamp > ago(30d) | where FileName =~ ""opencode.exe"" | where FolderPath contains @""\PDFViewer\opencode"" | where ProcessCommandLine contains ""--auto"" | project Timestamp, DeviceName, AccountName, FolderPath, ProcessCommandLine, InitiatingProcessFileName, InitiatingProcessCommandLine
-
-Connections to campaign infrastructure
-
-Normalizes hostnames where RemoteUrl contains either a hostname or a full URL. Use the recorded connections to scope infrastructure contact and correlate potential uploads with endpoint and network evidence. The historical mirror is included as a separate investigative pivot.
-
-DeviceNetworkEvents | where Timestamp > ago(30d) | extend UrlForParsing = iff(RemoteUrl contains ""://"", RemoteUrl, strcat(""https://"", RemoteUrl)) | extend Host = tolower(tostring(parse_url(UrlForParsing).Host)) | where Host in~ (""wln.ink"", ""pt.macbookboost.pro"", ""pt.macosboost.pro"", ""c.doghodl.com"") | project Timestamp, DeviceName, Host, RemoteUrl, RemoteIP, RemotePort, InitiatingProcessFileName, InitiatingProcessCommandLine
-
-Local staging and prompt/configuration artifacts
-
-Finds creation or modification events for staging directories, archives, and AI-tasking files. Inspect the recovered artifacts and correlate the initiating process and network events to reconstruct collection and upload activity.
-
-DeviceFileEvents | where Timestamp > ago(30d) | where FolderPath contains @""\rescue_stage1"" or (FileName startswith ""stage1_"" and FileName endswith "".zip"") or (FolderPath contains @""\PDFViewer\ai"" and FileName in~ (""payload.json"", ""prompt.md"", ""opencode.json"", ""attempt_run.cmd"")) | project Timestamp, DeviceName, ActionType, FileName, FolderPath, InitiatingProcessFileName, InitiatingProcessCommandLine
-
-MITRE ATT&CK techniques observed
-
-The following mappings summarize the analyzed component capabilities and the collection and upload actions specified in the tasking.
-
-Execution
-
-T1204.004 – Malicious Copy and Paste: The fake CAPTCHA tells the user to press Win+R, Ctrl+V, and Enter to run a clipboard-supplied command.
-
-T1059.001 – PowerShell: The pasted command downloads and runs i.ps1, and run-ai.ps1 launches OpenCode.
-
-Persistence
-
-T1176.001 – Browser Extensions: The installer registers an unpacked PDF Viewer extension in Chrome, Edge, Brave, and Opera profiles.
-
-T1053.005 – Scheduled Task: The PDFViewerMaintenance task runs hourly to reinstall components and refresh the AI task runner.
-
-Defense evasion
-
-T1553.005 – Mark-of-the-Web Bypass: Unblock-File removes the Zone.Identifier metadata from i.ps1 before it runs.
-
-T1036 – Masquerading: The extension is branded PDF Viewer but contains no PDF-rendering code, and the fallback prompt is framed as an authorized “Emergency backup”.
-
-Command and control
-
-T1105 – Ingress Tool Transfer: The chain downloads i.ps1, the extension archive from GitHub, and an OpenCode release.
-
-T1071.001 – Web Protocols: The runner requests tasking over HTTP from wln[.]ink/p, and the extension uses a WebSocket on port 8791.
-
-T1090 – Proxy: The extension makes cross-origin requests and can open a secondary, attacker-selected WebSocket relay.
-
-Credential access
-
-T1539 – Steal Web Session Cookie: The extension returns browser cookies, and the fallback prompt copies the Chrome and Edge cookie databases.
-
-T1056.003 – Web Portal Capture: The extension captures populated input, select, and textarea fields.
-
-Collection
-
-T1113 – Screen Capture: The extension captures screenshots of the visible tab.
-
-T1074.001 – Local Data Staging: The fallback prompt stages collected files in a temporary rescue_stage1 directory.
-
-T1560.001 – Archive via Utility: The fallback prompt creates stage1_<device-id>.zip from the staged files for upload.
-
-References
-
-Microsoft Security Blog: Think before you Click(Fix): Analyzing the ClickFix social engineering technique
-
-Microsoft Tech Community: Now generally available: Discover local AI agents with Microsoft Defender
-
-OpenCode: OpenCode project site
-
-Learn more
-
-For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog.
-
-To get notified about new publications and to join discussions on social media, follow us on LinkedIn, X (formerly Twitter), and Bluesky.
-
-To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast.
-
-Review our documentation to learn more about our real-time protection capabilities and see how to enable them within your organization.
-
-Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
-
-Learn more about securing Copilot Studio agents with Microsoft Defender
-
-Evaluate your AI readiness with our latest Zero Trust for AI workshop.
-
-Microsoft 365 Copilot AI security documentation
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails
-
-Prompt injection protection in Microsoft Defender for Office 365 – official documentation of the prompt injection protection in Microsoft Defender for Office 365.
-
-How Microsoft discovers and mitigates evolving attacks against AI guardrails | Microsoft Security Blog
-
-Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Microsoft Security Blog – a related example of an AI-era technique observed in email traffic
-
-Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog – feature announcement introducing prompt injection protection in Microsoft Defender for Office 365.
-
-The post ClickFix campaign targets crypto users with AI coding agent appeared first on Microsoft Security Blog.",first-party,10,full
 06cadfff304c,06cadfff304c,2026-12-08 08:00 UTC,General Security News,Microsoft Security,Google News: Trellix,Endpoint Security,Article,10 Leading Microsoft Defender XDR Alternatives for 2027,https://news.google.com/rss/articles/CBMijwFBVV95cUxQSW9RMmRWUTlZZ1lZSHFlSG1tTEllcnpWb1BrM1NKM3FLWHpjSHE2T2pMT3dlUGd0a3FyaHdNX1YtNmZNWVJ6MnNHdHpYMWJZZ3RBempKSi1zMDNGVFRpTFBwajI4enh2YkJ0M1c1ck53RHhhQjFEM0NqaUNMcVZNdTZ0a2FDT29WNWdabm5sONIBlAFBVV95cUxPT2JYa3I1VktjUVRjX0MwWVppUVR2ZW55MGZHejdMdnl3U056LVlmbWtpWUZWVFhsRjJmUlcxX3FtSktYYkQ1UnNFM2hhZUE3TGFFd1FnTDdJX1hiNHllVHd4YW01NnE1bldCLS1QRm1LMm94MTF1TUNwZUdkU2VHcGUtNjFoVXhuem5BLUQwVnAtNndW?oc=5,,,aggregator,0,none
 8760bdb0a8dc,8760bdb0a8dc,2026-12-07 14:00 UTC,General Security News,Microsoft Security,Huntress Blog,Threat Intelligence; AI Security; Endpoint Security,Article,ARTEX Intrusions: Noisy Signs Defenders Can Spot | Huntress,https://www.huntress.com/blog/detecting-artex-intrusions,"ARTEX was designed to be a pentesting framework, and it works by building a graph of discovered assets and then exploring multiple potential attack paths in parallel","Acknowledgements: Special thanks to Harlan Carvey, Adam Brown, Michael Tigges, Andrew Brandt, Laura Baginska, Alex Aguilar, Josh Allman, Dray Agha, and Peter Moote for their contributions to this investigation and writeup.
 
@@ -4871,83 +4647,6 @@ In this post, we looked at real scenarios in which attackers can abuse access pa
 Our next post will provide guidance on improving security for access package configurations like those we targeted today, monitoring your environment for suspicious access package changes, and removing unwanted access package assignments.
 
 We're always eager to hear from you. If you have any questions, thoughts, or suggestions, send us a message at securitylabs@datadoghq.com, or open an issue. You can also subscribe to our newsletter or RSS feed.",first-party,1,full
-6054115ea6fd,6054115ea6fd,2026-11-30 14:00 UTC,Vulnerabilities & Patching,Microsoft Security,Rapid7 Blog,Vulnerability Management,Article,CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages,https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages,The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS,"Overview
-
-Earlier this year Rapid7 Intelligence conducted research into N-able N-central and developed an unauthenticated RCE exploitation chain that was disclosed to N-able in late August. The exploit chain consisted of three vulnerabilities that allowed a remote unauthenticated attacker to execute arbitrary code with root privileges on the underlying OS. N-able and Rapid7 disclosed the first two vulnerabilities in the chain, CVE-2026-86206 and CVE-2026-86207, on September 8, 2026 in conjunction with the availability of vendor supplied updates to remediate the two issues. Today we are disclosing the third vulnerability in the chain, CVE-2026-125958.
-
-CVE ID
-
-Description
-
-CWE
-
-CVSSv4
-
-CVE-2026-125958
-
-Unsigned NSP upgrade packages allow for arbitrary code execution as root
-
-CWE-494
-
-7.5 (High)
-
-N-able has published an advisory for CVE-2026-125958, but has not confirmed if remediation is available or not.
-
-An unauthenticated attacker can chain CVE-2026-86206 and CVE-2026-86207 (Remediated via N-central 2026.3 Hotfix 3) with CVE-2026-125958 to achieve RCE with root privileges on an affected appliance. A proof-of-concept is now available to demonstrate the full chain against a vulnerable 2026.3.1.10 appliance, as shown below in Figure 1.
-
-Figure 1: Unauth RCE chaining CVE-2026-86206, CVE-2026-86207, and CVE-2026-125958.
-
-Product description
-
-N-able N-central is an enterprise-grade Remote Monitoring and Management (RMM) platform designed for Managed Service Providers (MSPs) and IT departments to monitor, manage, and secure complex, large-scale networks from a centralized dashboard.
-
-Credit
-
-This vulnerability was discovered by Stephen Fewer, Senior Principal Security Researcher at Rapid7, and is being disclosed in accordance with Rapid7's vulnerability disclosure policy.
-
-Technical overview
-
-CVE-2026-125958 allows a remote attacker to go from an authenticated N-central administrator user to arbitrary code execution with root privileges on the underlying Operating System by leveraging a package-authenticity weakness in the N-central upgrade worker. An authenticated attacker can upload an .nsp update package (a zstd archive file) through the /dms/rest/nac/version-management/uploadNsp endpoint, and then start processing this update via the /dms/rest/nac/version-management/upgrade endpoint.
-
-The script /opt/nable/var/ncsai/scripts/ManageVersionChild.sh is run by N-central during processing of a new update package. This script checks the uploaded zstd archive against a .sha2 file taken from the same untrusted package (shown at [1] below).
-
-An attacker can create both an arbitrary payload stored in the shell script file n-central-upgrade/upgrade.sh, and a corresponding valid checksum file. The script does not verify a vendor signature before it extracts n-central-upgrade/upgrade.sh from the attacker-controlled zstd archive, and then starts that upgrade script as root via systemd-run (shown at [2] below).
-
-echo ""INFO: Checking NSP integrity ..."" nc_nsp_checksum_file=""$(find ""${nc_tmp_folder}"" -type f -name '*.sha2' -print | sed ""s|${nc_tmp_folder}/||g"" | xargs)"" # <--- [1] nc_nsp_file_basename=""${nc_nsp_checksum_file%%.sha2}"" if ! sha256sum --quiet --check ""${nc_nsp_checksum_file}""; then echo ""ERROR: NSP file ${nc_nsp_file_basename}.nsp is corrupted"" email_subject=""ERROR: The N-central upgrade to N-central ${nc_nsp_file_basename} failed"" email_error_message=""The N-central upgrade to N-central ${nc_nsp_file_basename} from: $(rpm -q --qf '%{VERSION}' n-central-release) on: $(gawk '{print tolower($0)}' '/etc/hostname') failed downloading or unpacking the upgrade '.nsp' file, please verify the checksum of the '.nsp' file you have downloaded.\\nIf this issue persists, please contact N-central Technical Support."" from_email_address=""$(psql --username=""${nc_db_username=}"" --dbname=""${nc_db_name}"" --tuples-only --no-align --command=""SELECT email FROM soemail WHERE customerid = 1;"" | xargs)"" if [[ -z ""${from_email_address}"" ]] || [[ ""${from_email_address}"" == '' ]]; then from_email_address='upgrade@n-able.com' fi send_email ""${to_email_address}"" ""${from_email_address}"" ""${email_subject}"" ""${email_error_message}"" exit 1 fi echo ""INFO: Extracting the zstd compressed tarball ..."" zstd --decompress --stdout --force ""${nc_nsp_file_basename}.zstd"" | tar --extract --warning=no-timestamp next_script=""${nc_tmp_folder}/n-central-upgrade/upgrade.sh"" rm -f ""${nc_tmp_folder}/n-central-upgrade.nsp"" rm -f ""${nc_nsp_file_basename}.""* echo ""INFO: Launching the Upgrade : '${next_script}' '${to_email_address}' &"" systemd_unit_name=""nos-upgrade"" systemd_slice_name=""upgrade"" trap - ERR trap - EXIT systemctl reset-failed ""${systemd_unit_name}"" || true sleep 5 systemd-run --unit=""${systemd_unit_name}"" --slice=""${systemd_slice_name}"" --property=After=network-online.target --property=Wants=network-online.target bash ""${next_script}"" ""${to_email_address}"" & # <--- [2] if [[ $? -ne 0 ]]; then echo ""ERROR: The '${next_script}' script failed"" exit 1 fi
-
-Remediation
-
-The vendor advisory for CVE-2026-125958 indicates no known available resolution. N-central customers are advised to update their N-central deployment to the latest available version and to contact their N-able support representative for further clarity on their exposure to CVE-2026-125958.
-
-Disclosure timeline
-
-August 27, 2026: Rapid7 makes initial outreach to N-able who respond the same day.
-
-August 28, 2026: Rapid7 provides a detailed technical analysis and exploit script to N-able for a three vulnerability unauthenticated RCE exploit chain, along with a proposed timeline for a coordinated disclosure.
-
-September 8, 2026: Rapid7 and N-able disclose the first two vulnerabilities in the exploit chain (CVE-2026-86206 and CVE-2026-86207). The remaining third vulnerability, a privilege escalation issue, is to be fixed and disclosed on a separate date.
-
-September 15, 2026: Rapid7 requests a status update for the privilege escalation disclosure, and suggests October 28, 2026 as the public disclosure date.
-
-September 29, 2026: Rapid7 requests a status update for the privilege escalation disclosure.
-
-October 10, 2026: N-able provides a status update and request to extend the disclosure date to Friday, November 27, 2026.
-
-October 13, 2026: Rapid7 suggests Monday, November 30, 2026, as a suitable disclosure date.
-
-October 20, 2026: Rapid7 requests a status update for the privilege escalation disclosure.
-
-November 3, 2026: Rapid7 requests a status update for the privilege escalation disclosure.
-
-November 9, 2026: Rapid7 contacts N-able to highlight that a third-party has publicly disclosed numerous issues affecting N-central and the privilege escalation issue previously reported by Rapid7 is amongst the publicly disclosed issues. Rapid7 requests a status update on the privilege escalation disclosure.
-
-November 9, 2026: N-able provides a status update and confirms that they will assign a CVE for the privilege escalation.
-
-November 10, 2026: N-able publishes an advisory and CVE record for CVE-2026-125958, but with no listed resolution.
-
-November 25, 2026: Rapid7 requests clarity on whether CVE-2026-129271 (Published Nov 17) is a duplicate of CVE-2026-125958 (Published Nov 10).
-
-November 30, 2026: This disclosure.",first-party,1,full
 79476c79f593,79476c79f593,2026-11-30 00:00 UTC,Vulnerabilities & Patching,Microsoft Security,Claude Blog,AI Security; Vulnerability Management; Cloud Risk Management,Article,Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud,https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud,"This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)","Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
 
 This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.

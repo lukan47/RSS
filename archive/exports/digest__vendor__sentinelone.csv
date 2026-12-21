@@ -1,4 +1,27 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+64ada571f1d0,64ada571f1d0,2026-12-21 16:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Infosecurity Magazine,Data Security Posture Management; Identity Security Posture Management; Mobile Security,Article,Eurostar Warns Travelers of Scams After Supplier App Incident,https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/,Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys,"Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys.
+
+The incident took place on December 17, and Eurostar disclosed it in a December 19 statement on its press site. The high-speed rail operator said customers' payment details, passport information and passwords had not been compromised.
+
+Eurostar did not say which supplier or app was involved, what other data was affected or how many people were told. In response to questions from Infosecurity, a Eurostar spokesperson repeated the company's statement without addressing those points.
+
+Read more on supplier breaches in travel: Iberia Airlines Notifies Customers of Supply Chain Data Breach
+
+Eurostar's Response and Advice to Passengers
+
+Eurostar said it moved at once to bring the incident under control and opened an investigation with its own cybersecurity team.
+
+It said those affected had been informed, though its statement referred to them as ""clients"" and gave no breakdown of who they were. When asked, the company did not clarify whether that covered business clients as well as individual passengers.
+
+In 2018, Eurostar forced a password reset after detecting an unauthorized automated attempt to log in to some customer accounts. On that occasion, the company also said that card and payment details were safe.
+
+Eurostar's advice centered on travel scams. It urged passengers to be wary of unexpected emails, texts or phone calls about their trip, especially any asking them to confirm payment details, passwords or personal information.
+
+It also told them to avoid links and attachments in messages that looked suspicious, to check bookings on its own website or app and, if they thought they had replied to a scam, to get in touch with their bank or service provider quickly.
+
+""Protecting our customers' personal data remains a top priority,"" the company said.
+
+Image credit: Sergii Figurnyi / Shutterstock.com",press,1,full
 cbfb4e383134,cbfb4e383134,2026-12-21 06:38 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Bleeping Computer,Data Security Posture Management,Article,European railway operator Eurostar discloses data breach,https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/,"In a press release shared on Saturday, Eurostar said the attackers accessed customers' data after hacking an unnamed supplier app on Thursday","Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.
 
 The company operates a fleet of 51 high-speed trains that carried 20 million passengers last year between 20 European destinations across Germany, Belgium, France, the Netherlands and the United Kingdom.

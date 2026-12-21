@@ -1,4 +1,249 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d199e5993a87,d199e5993a87,2026-12-21 18:23 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,AI Security; Vulnerability Management; Identity Security Posture Management; Threat Intelligence,Article,Agentic Offensive Frameworks: What Security Teams Can Do Today,https://www.guidepointsecurity.com/blog/agentic-offensive-frameworks/,"When an exploit for a relevant vulnerability becomes available, test affected systems promptly rather than waiting for the next scheduled assessment","Agentic Offensive Frameworks: What Security Teams Can Do Today
+
+December 21, 2026
+
+Conor Murphy
+
+BLOG
+
+5 min.
+
+TL;DR – Agentic offensive frameworks (AOFs) exploit familiar weaknesses, just faster. Defenders already have the means to respond: recurring, practitioner-led adversarial validation with built-in remediation shows which exposures matter and confirms that fixes work.
+
+The emergence of agentic offensive frameworks (AOFs) such as ARTEX, Cairn and PentAGI represents a meaningful evolution in offensive cybersecurity. Adversaries are moving beyond using artificial intelligence (AI) to assist with individual tasks and toward systems capable of autonomously discovering weaknesses, evaluating attack opportunities and pursuing objectives.
+
+At the same time, AI is accelerating vulnerability discovery and exploitation is following. VulnCheck reports that additions to its catalog of known exploited vulnerabilities nearly doubled in 2026 and the median time from Common Vulnerabilities and Exposures (CVE) publication to catalog addition fell from 127 days to 56. That adds pressure on security teams already struggling to identify, prioritize and remediate exposures across increasingly complex environments.
+
+What has fundamentally changed? How does it affect organizational risk? Perhaps most importantly, what can security teams realistically do about it today? Part of the answer may lie in capabilities defenders have had for some time but have yet to fully operationalize.
+
+Familiar Weaknesses, Changing Adversarial Capabilities
+
+Recent threat intelligence illustrates a consistent pattern. Adversaries are using agentic frameworks to accelerate the discovery and exploitation of common security weaknesses.
+
+In October 2026, Google Threat Intelligence Group documented the use of multiple AOFs in real-world intrusions, including a customized PentAGI-based platform conducting systematic reconnaissance and vulnerability scanning against organizations across Asia.
+
+In November 2026, Microsoft Threat Intelligence reported adversaries using agentic tooling to discover exposed secrets across public GitHub repositories and automate follow-on activity against affected cloud environments. In one case, an AI agent moved from scanning GitHub to exfiltrating data from Azure Key Vault in five minutes.
+
+In December 2026, Okta published research that provided additional perspectives:
+
+Four of five highlighted incidents involved identity or authorization-related attack paths.
+
+An ARTEX operation targeting a retailer uncovered application programming interface (API) authentication weaknesses, despite failing to achieve its intended objective.
+
+In another incident, ARTEX facilitated the theft of customer records, passwords and order information in just 42 minutes.
+
+Not every operation succeeded. Technical limitations and effective security controls stopped some frameworks short of their objectives and Microsoft notes that deception controls such as honeypots, decoys and tarpits can pull autonomous attacks away from real assets. However, a common theme runs through the research. Adversaries are finding new efficiencies in exploiting the same weaknesses:
+
+Exposed credentials
+
+Vulnerable applications
+
+Excessive permissions
+
+Ineffective security controls
+
+The underlying weaknesses remain relatively familiar. What is changing is the speed and scale at which adversaries can discover and exploit them, with far less manual effort.
+
+Applying Adversarial Automation to Defensive Security
+
+Much of the defensive guidance surrounding AOFs emphasizes established security principles:
+
+Reducing and monitoring the external attack surface
+
+Protecting identities and promptly rotating exposed secrets
+
+Enforcing least privilege and network segmentation
+
+Testing detection and response against relevant adversary behavior
+
+These recommendations remain valid. But documenting policies, implementing controls and closing remediation tickets do not, on their own, prove that you have reduced risk. Teams need to validate whether those measures prevent relevant attack paths, limit the consequences of compromise and support effective detection and response.
+
+This is where Adversarial Exposure Validation (AEV), a technology category encompassing tooling such as automated penetration testing and Breach and Attack Simulation (BAS), becomes particularly relevant. Through our work with these technologies, we approach security validation from an adversarial perspective. Rather than focusing exclusively on what weaknesses exist, we seek to understand what those weaknesses enable.
+
+Documented AOF capabilities have clear parallels in existing validation technologies:
+
+These capabilities are not equivalent and no single technology provides comprehensive coverage. Nevertheless, they demonstrate that defenders already have mechanisms to address many of the conditions that agentic frameworks seek to exploit.
+
+Applying these principles defensively does not require deploying an unrestricted offensive agent against production systems. Security teams should evaluate validation tooling, whether open source or commercial, for enforceable scope boundaries, controls over potentially disruptive actions, sensitive-data handling and operator oversight. Okta’s research documented agents pursuing an organization outside the original target as a possible route to their objective, illustrating why teams should not treat instructions alone as authorization controls. The priority is repeatable evidence within an authorized scope.
+
+Validate What Weaknesses Enable
+
+One of the most valuable aspects of adversarial validation is the ability to understand relationships between seemingly independent weaknesses.
+
+In one recent engagement, we used an AEV solution to find and exploit a remote code execution (RCE) vulnerability in software running on a Linux server. On its own, that finding would earn a critical rating, but the score said nothing about where it could lead. The solution probed further and found that the compromised service account had unrestricted sudo privileges. This gave root access and exposed a Kerberos keytab file on the host. Using that keytab, the solution requested a Kerberos Ticket-Granting-Ticket (TGT) from the domain controller as the service account, authenticated to Active Directory and moved laterally to business-critical systems. A vulnerability scan would have reported the RCE vulnerability. It would not have shown that a misconfigured account and an exposed credential turned one compromised server into access to the systems that mattered most.
+
+Adversaries are interested in these relationships. Their objective is not to accumulate vulnerability findings but to identify opportunities that advance their goals. Security teams should adopt the same perspective when evaluating exposure:
+
+Automated penetration testing proves whether weaknesses can be chained into real attack paths.
+
+Breach and Attack Simulation tests whether security controls prevent or detect relevant adversarial behavior.
+
+This evidence grounds remediation decisions that would otherwise rely heavily on:
+
+Theoretical severity
+
+Vulnerability scores
+
+Incomplete environment context
+
+As both disclosed and exploited vulnerabilities climb, knowing which weaknesses materially affect organizational risk has never mattered more.
+
+Rethinking the Frequency of Security Validation
+
+The emergence of AOFs also raises questions about how frequently organizations assess their security posture.
+
+Enterprise environments are constantly changing. Teams deploy applications, create identities, modify permissions, provision infrastructure and update security controls. Each change can introduce new exposure or reintroduce previously addressed weaknesses, making point-in-time assessments an incomplete basis for understanding ongoing risk.
+
+As adversarial discovery becomes increasingly automated, the time between a weakness appearing and an attacker finding it is shrinking. A recent campaign illustrates how compressed defensive timelines can become. In December 2026, Infrawatch reported that an actor using ARTEX or a fork established working web shells on 81 U.S. government servers in under 13 hours. Infrawatch estimated that the actor achieved working access within 23 hours of Microsoft releasing a patch for the exploited vulnerability.
+
+Security teams therefore need to shorten the time between exposure, validation and remediation rather than rely primarily on scheduled assessments.
+
+Recurring validation that combines automation with human expertise can help close that gap. Practitioners define scope, guide testing, interpret results and investigate beyond the tool’s coverage, while automation extends the reach and frequency of those efforts. This does not mean continuously testing every asset. It means developing a risk-informed validation strategy that accounts for business-critical systems, environmental changes, emerging threats and the organization’s ability to respond to findings.
+
+Point-in-time assessments may still be required for compliance and these can also combine automated testing with targeted manual investigation. They should complement an ongoing validation program rather than serve as its foundation.
+
+Turning Validation Into Measurable Risk Reduction
+
+Security teams do not need another technology generating an overwhelming volume of findings. More frequent testing without better remediation processes simply accelerates an existing problem.
+
+Validation reduces risk only when each test leads to a decision: what to fix, who owns it and how the team will confirm the fix was implemented effectively. Organizations looking to strengthen their defenses against increasingly automated adversaries should consider six practical steps:
+
+Establish an external exposure baseline. Identify what is reachable from the internet and validate which exposures are exploitable. This includes exposed secrets, such as credentials committed to public code repositories. Outcome: a prioritized view of validated external exposure.
+
+Revalidate when the threat changes. When an exploit for a relevant vulnerability becomes available, test affected systems promptly rather than waiting for the next scheduled assessment. As the Infrawatch campaign shows, the window between patch release and working access may be measured in hours. Outcome: confirmation of whether you are exposed and whether patches or mitigations are effective.
+
+Assess the consequences of initial compromise. Use assumed-compromise testing to evaluate what a compromised endpoint, employee identity or service account could reach. Identity featured in four of the five incidents highlighted by Okta. Outcome: evidence of what each tested identity puts at risk.
+
+Prioritize proven attack paths. Direct remediation toward interconnected weaknesses that lead to critical business assets. Outcome: a remediation list ranked by validated impact, not theoretical risk.
+
+Validate defensive readiness. Emulate relevant adversarial behaviors to determine whether they are prevented, detected and responded to effectively. Outcome: specific gaps in prevention, detection and response, with clear tuning actions.
+
+Assign ownership and verify the fix. Route validated findings to the teams responsible, track how long they remain unresolved and retest to confirm that the attack path has been interrupted. Outcome: evidence that risk has been reduced and the attack path stays closed.
+
+Where to start. These steps do not need to be adopted all at once. A practical starting point is an external baseline and a single assumed-compromise scenario against a high-value identity, with retesting built in from the first cycle.
+
+Measuring progress. Useful indicators include:
+
+Time from relevant exploit availability to validation
+
+Time validated exposures remain unresolved
+
+Proportion of validated attack paths closed and confirmed by retest
+
+Proportion of tested adversary behaviors prevented or detected
+
+Keeping practitioners in the loop. Automation makes validation repeatable; practitioners make it safe and meaningful. They decide what is in scope and what can be tested in production, judge which results reflect real business risk and investigate what tools cannot reach. Automated validation should complement threat hunting, secure development and effective security governance.
+
+Where Do Defenders Have the Edge?
+
+Security leaders should focus on the underlying advantage these frameworks provide adversaries: the ability to systematically discover, evaluate and act on attack opportunities with less manual effort. Defenders can apply many of those same principles through technologies and practices that already exist. They also have advantages no adversary has, including authorized access, knowledge of what matters most and the ability to fix what they find.
+
+AI and automation should extend that reach, with practitioners guiding the work. The goal is a more continuous, evidence-driven approach to understanding exposure, prioritizing remediation and validating defensive effectiveness.
+
+The best measure of success is how well an organization reduces the opportunities available to an AOF.
+
+Where to start: Know your environment better than an attacker does. That starts with two questions: what can an attacker reach from the internet today and what could a single compromised identity reach tomorrow? Validate the answers, then fix what they reveal.
+
+FAQs
+
+What is adversarial exposure validation?
+
+Adversarial exposure validation is a security testing approach that chains automated penetration testing and breach-and-attack simulation to prove which weaknesses are actually exploitable. It goes beyond scanning by showing what an attacker could reach after initial compromise. Organizations that rely on vulnerability scores alone often miss the attack paths that matter most.
+
+What happens if you only run annual penetration tests?
+
+Annual tests capture a single snapshot of risk. Environments change daily through new deployments, permission updates and infrastructure shifts. Weaknesses introduced between tests go unvalidated until the next cycle. Adversaries using agentic frameworks can discover and exploit those gaps in hours, not months.
+
+How do agentic offensive frameworks differ from traditional attack tools?
+
+Traditional tools execute predefined logic. An operator selects targets, configures scans and interprets results at each step. Agentic frameworks can handle that loop autonomously. They discover weaknesses, evaluate which ones chain together and can pursue objectives with minimal human intervention. That compression of effort is what makes defensive validation frequency so critical.
+
+Why do vulnerability scores miss the exposures that matter most?
+
+A critical CVE on an isolated server with no lateral path is lower risk than a medium-severity flaw on a system with domain admin credentials. Scores rate individual weaknesses in isolation. Attack path validation reveals how weaknesses chain together to reach business-critical assets. That context is what drives informed remediation priorities.
+
+How can organizations start validating against agentic threats?
+
+Start with visibility, because you can’t test or secure what you don’t know exists. Build an inventory to include externally-facing assets, internal systems, identities, third-party connections and business critical assets. Then start with two questions: what can an attacker reach from the internet today and what could a single compromised identity access tomorrow? An external exposure baseline paired with one assumed-compromise scenario gives security teams immediate evidence to act on. Build retesting into the first cycle so fixes are confirmed, then repeated the cycle continuously, because your environment and attacker capabilities keep changing
+
+Categories:
+
+Blog
+
+Threat & Attack Simulation
+
+Conor Murphy
+
+Senior Attack Simulation EngineerGuidePoint Security
+
+Conor Murphy is a Senior Attack Simulation Engineer at GuidePoint Security, specializing in offensive security and continuous security validation. He works directly with organizations to stress-test their defenses, validate attack paths and build programs that hold up against today’s threat landscape. His background spans cybersecurity operations, insider threat investigations and program development within the financial industry, giving him a unique perspective on both the offensive and defensive sides of cyber risk. Conor holds a Bachelor of Science and Master of Science in Administration of Justice and Homeland Security, along with a Graduate Certificate in Cybersecurity and Intelligence.
+
+Search
+
+Categories
+
+Category
+
+Cybersecurity
+
+News
+
+Incident Response & Threat Intelligence
+
+Blog
+
+Governance, Risk & Compliance
+
+Vulnerability Management & Penetration Testing
+
+Cloud Security
+
+Threat Advisory
+
+GRIT® Blog
+
+Identity & Access Management
+
+X
+
+Recent Posts
+
+Agentic Offensive Frameworks: What Security Teams Can Do Today
+
+December 21, 2026
+
+Better Cybersecurity Technology Starts Before Launch
+
+December 16, 2026
+
+AI, Post-Quantum Cryptography and Crypto Agility: Why Organizations Must Prepare Now
+
+December 4, 2026
+
+Related Resources
+
+View All >
+
+Whitepaper
+
+Building an AI-Ready Security Strategy
+
+November 16, 2026
+
+Download
+
+Datasheet
+
+Penetration-Testing-as-a-Service
+
+June 23, 2026
+
+Download
+
+Datasheet
+
+Breach-and-Attack-Simulation-as-a-Service (BASaaS)",first-party,1,full
 14cebf2693d6,14cebf2693d6,2026-12-11 12:56 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,Vulnerability Management; AI Security,Article,Is Speed a Virtue?,https://www.guidepointsecurity.com/blog/is-speed-a-virtue/,"), it’s safe to say we’d rather have them discovered and disclosed by researchers as opposed to being revealed through adversary exploitation","Is Speed a Virtue?
 
 November 30, 2026
