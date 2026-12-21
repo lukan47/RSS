@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-21 02:15 PHT
-56 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-21 09:11 PHT
+55 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (56)
+## Business & Industry News (55)
 ### [A new model for space sovereignty.](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/737/notes)
 2026-12-20 · The CyberWire
 Evidence: press · single source · full text
@@ -295,10 +295,6 @@ Evidence: first-party · single source · excerpt only
 
 Falcon extends industry-leading protection to autonomous AI agents directly within Perplexity Computer’s execution environments; Perplexity Computer is now available through the CrowdStrike Marketplace AUSTIN, Texas --(BUSINESS WIRE)--Dec. 16, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it is
 
-### [Accenture acquires Indigo Consulting to expand identity cybersecurity services](https://news.google.com/rss/articles/CBMicEFVX3lxTFBwVEpiNVk0cEowWUpkbG84WGhXb2VTUXI0a1ZRNTk0UUxEd3RuZHZ0bDdUSTl3amZRdS1kSU9OTEdwbEt3ZFBYVjhKUWF1WDctWUYtalUzbm9qRVFLN1c0bHFlMlNhN1BVeXVHUlctY0M?oc=5)
-2026-12-15 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -453,15 +449,15 @@ Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of 
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
 ### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEttdmtrdzRveUNybEZKTmZaUUwwdnFrMGlWYjltaEN1QWpreUJNUGtsTDhaQmc3QXVjRmdBZEZSSUoydi00UUVJVHkzM2VMNjVvblZVeUdUZm5TcnBRcTM4cDUwNGk5OERTZURMakk5VThDVW5KeUpEV001N2hxcmI0eEgyXzZReUgwTXFGLWlCc1UtcHc?oc=5)
+2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
