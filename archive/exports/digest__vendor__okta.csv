@@ -1,4 +1,22 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+f5c467c3467d,f5c467c3467d,2026-12-21 14:00 UTC,"Attacks, Breaches & Threat Intel",Okta,Okta Blog,Identity Security Posture Management; Threat Intelligence,Article,State-aligned ARTEX operator targets chipmakers and newsmakers,https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/,"Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large...","Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this cluster is likely aligned with the interests of the People’s Republic of China (PRC). For this full post, go to the Okta Threat Intelligence blog.",first-party,1,full
+a61c08e01c95,6b10d6ec0951,2026-12-17 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management,Article,Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930,https://sec.okta.com/articles/2026/12/linux-kernel-dirty wrap-security-update-cve-2026-145930/,9) addressing a local privilege escalation flaw in the kernel’s TLS (kTLS) module that allows an unprivileged local user to overwrite the page cache of read-only files and gain...,"What happened?
+
+On December 16, 2026, the Linux kernel project published CVE-2026-145930 (coined “Dirty Wrap”), alongside stable kernel security updates (Linux 6.1.195, 6.6.165, 6.12.122, 6.18.68, and 7.3.9) addressing a local privilege escalation flaw in the kernel’s TLS (kTLS) module that allows an unprivileged local user to overwrite the page cache of read-only files and gain root access.
+
+Okta’s response
+
+Cloud services: Okta’s cloud services are not affected. The change is continuing to roll out across Auth0 production.
+
+On-premise software: Remediation in progress. Okta Access Gateway, our on-premise product, requires a patch. We are working through remediation measures.
+
+We will continue to provide updates as available.
+
+Resources
+
+Linux Kernel CVE Announcement
+
+Last Update: December 17, 2026 10:30am PT",first-party,2,full
 8b21538c5001,8b21538c5001,2026-12-17 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management,Article,Node.js 26.x Security Update (CVE-2026-143945),https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/,"js project published a security advisory addressing CVE-2026-143945, a critical memory corruption vulnerability in JSON","What happened?
 
 On December 17, 2026, the Node.js project published a security advisory addressing CVE-2026-143945, a critical memory corruption vulnerability in JSON.parse() affecting Node.js versions 26.x prior to 26.15.1, allowing both denial-of-service (DoS) and remote code execution (RCE) conditions against vulnerable Node.js 26.x applications.
@@ -27,23 +45,6 @@ Resources
 PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 Released
 
 Last Update: December 17, 2026 10:30am PT",first-party,1,full
-a61c08e01c95,6b10d6ec0951,2026-12-17 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management,Article,Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930,https://sec.okta.com/articles/2026/12/linux-kernel-dirty wrap-security-update-cve-2026-145930/,9) addressing a local privilege escalation flaw in the kernel’s TLS (kTLS) module that allows an unprivileged local user to overwrite the page cache of read-only files and gain...,"What happened?
-
-On December 16, 2026, the Linux kernel project published CVE-2026-145930 (coined “Dirty Wrap”), alongside stable kernel security updates (Linux 6.1.195, 6.6.165, 6.12.122, 6.18.68, and 7.3.9) addressing a local privilege escalation flaw in the kernel’s TLS (kTLS) module that allows an unprivileged local user to overwrite the page cache of read-only files and gain root access.
-
-Okta’s response
-
-Cloud services: Okta’s cloud services are not affected. The change is continuing to roll out across Auth0 production.
-
-On-premise software: Remediation in progress. Okta Access Gateway, our on-premise product, requires a patch. We are working through remediation measures.
-
-We will continue to provide updates as available.
-
-Resources
-
-Linux Kernel CVE Announcement
-
-Last Update: December 17, 2026 10:30am PT",first-party,2,full
 6126e065eeb1,2c68ade194f5,2026-12-16 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Vite JavaScript Development Server RCE (CVE-2026-140097),https://sec.okta.com/articles/2026/12/vite-javascript-development-server-rce-cve-2026-140097/,"The vulnerability occurs because the resolver plugin embeds module IDs into virtual modules without proper escaping, allowing an attacker to execute arbitrary server-side code","What happened?
 
 On November 30, 2026, the Vite team disclosed CVE-2026-140097, an unauthenticated Remote Code Execution (RCE) vulnerability in the Vite JavaScript development server. The vulnerability occurs because the resolver plugin embeds module IDs into virtual modules without proper escaping, allowing an attacker to execute arbitrary server-side code.

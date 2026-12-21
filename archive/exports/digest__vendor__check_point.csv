@@ -1,4 +1,63 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d671a5fdc6cc,d671a5fdc6cc,2026-12-21 07:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,Vulnerability Management; Data Security Posture Management,Article,Would You Hear About Your Supplier’s Breach from the News? Half of UK Security Leaders Say Yes,https://blog.checkpoint.com/security/would-you-hear-about-your-suppliers-breach-from-the-news-half-of-uk-security-leaders-say-yes/,"The NCSC’s free Early Warning Service is a sensible first layer, and continuous outside-in visibility goes further, across your suppliers and into what an attacker could...","Imagine reading about a breach at one of your key suppliers in the morning headlines, before anyone from that supplier has picked up the phone. For more than half of UK security leaders, that is the most likely way they would find out.
+
+The research lands as the Government launches its National Cyber Action Plan. Security Minister Dan Jarvis said AI is “exposing chronic vulnerabilities that have existed for far too long” and that cyber security is “the responsibility of every individual, every organisation and every business in the UK.”
+
+Our new report, AI Without Compromise: Securing the Future of UK Business, surveyed 204 CISOs and Heads of Security at large and medium-sized UK businesses. It shows organisations investing heavily in their own defences while the biggest risks sit in places they cannot see: their suppliers, their forgotten assets, and the speed at which AI now lets attackers move. The National Cyber Action Plan says responsibility sits with every organisation. These are the places where it is hardest to meet.
+
+[Download the full report →] https://www.checkpoint.com/resources/items/securing-the-future-of-uk-business
+
+The supply chain is now the front door
+
+Large enterprises have become harder to breach directly, so attackers go where the defences are thinner. Suppliers, partners and service providers often hold privileged access to their customers’ systems and data, yet receive a fraction of the scrutiny.
+
+Security leaders know it:
+
+• 64% say third-party and supply chain risk worries them far more than their own cybersecurity defences
+
+• 53% would be more likely to hear about a supplier breach from the media than from the supplier itself
+
+That second figure matters. Every hour between a supplier being compromised and the customer finding out is time an attacker can use to move from one environment into the next.
+
+An annual review is a snapshot
+
+The good news is that most organisations are testing themselves. 91% review their cybersecurity systems from an attacker’s perspective once a year. The problem is what happens in between. 46% discovered unknown or forgotten systems belonging to their own organisation in the past 12 months.
+
+New cloud services, acquisitions, supplier integrations and AI tools come online every week. If you only look once a year, you are defending the organisation you had twelve months ago.
+
+AI has handed attackers a head start
+
+AI is compressing the time it takes to find and exploit a weakness. 63% of security leaders say AI is helping attackers find their vulnerabilities faster than they can, and 58% now see AI as a bigger cyber risk to their organisation than nation-state attacks.
+
+At the same time, defenders are stretched. 45% say their security team is overwhelmed by alerts and would be severely under-resourced in a major breach, and 32% say they are less prepared for ransomware than they were a year ago. The National Cyber Action Plan brings in mandatory ransomware reporting for medium to large businesses, which makes that gap harder to ignore.
+
+The NCSC has made the same point: AI does not invent new attacks so much as it lets attackers find long-tolerated weaknesses at a scale that was previously impossible. The Government’s National Cyber Action Plan takes the same view, with the Security Minister saying these weaknesses are “not fixed through greater guardrails on AI alone”. The organisations that cope best will be the ones that know where those weaknesses are first.
+
+Three steps to close the exposure gap
+
+1. See the whole picture, from the outside in. Replace point-in-time reviews with continuous visibility of what is exposed across your own estate and your suppliers’, so you spot a problem through your own tools before it reaches the headlines. The NCSC’s free Early Warning Service is a sensible first layer, and continuous outside-in visibility goes further, across your suppliers and into what an attacker could actually exploit.
+
+2. Fix what attackers can actually exploit, and fix it safely. No team can patch everything. Prioritise the exposures that are genuinely exploitable, validate them, and remediate with safeguards and human oversight.
+
+3. Report exposure in terms the board understands. Show risk reduced, exposures closed and cost avoided in pounds. That is how security leaders earn the budget they need.
+
+This is the thinking behind Check Point Exposure Management, which continuously maps your external attack surface, including third-party exposure, correlates it with live threat intelligence, prioritises what is truly exploitable and applies protections safely across your existing security stack.
+
+There is more in the report
+
+The supply chain is only one part of the story. The full report also covers:
+
+• The ROI catch-22: why 72% of boards expect cyber ROI to be reported like any other investment, yet 37% of security leaders have no reliable way of proving it
+
+• The machine that went rogue: how far security leaders would trust AI to detect and fix threats without human oversight
+
+• Regulating the risks: how ready UK organisations are for the Cyber Security and Resilience Bill, including the new 24/72-hour incident reporting timelines, and whether the ban on ransomware payments will make the UK more secure
+
+• Practical recommendations for CISOs heading into 2027
+
+[Download AI Without Compromise: Securing the Future of UK Business →] https://www.checkpoint.com/resources/items/securing-the-future-of-uk-business
+
+Methodology: Check Point Software commissioned independent research agency Censuswide to survey 204 Chief Information Security Officers and Heads of Security in large and medium-sized businesses across the UK in October 2026.",first-party,1,full
 2f8af9305e64,2f8af9305e64,2026-12-17 21:16 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Blog,Email and Collaboration Security; Identity Security Posture Management,Article,Hostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Seconds,https://blog.checkpoint.com/email-security/hostile-harbor-the-phishing-kit-that-takes-over-microsoft-365-accounts-in-18-seconds/,"In as little as 18 seconds after its first sign-in, it registers an authenticator the attacker controls","A familiar email, a link that starts on a trusted domain, and an automated account takeover that survives a password reset.
 
 Phishing emails are getting harder to spot because the links in them increasingly look, and start out, legitimate. Hostile Harbor, a phishing kit documented in mid-December, is a clear example. It is an adversary-in-the-middle (AitM) kit that relays real Microsoft 365 sign-ins, captures the session, and then scripts the takeover. In as little as 18 seconds after its first sign-in, it registers an authenticator the attacker controls. Published reports tie the kit to more than 2,890 successful logins across 286 identities at 265 organizations. Those figures count sign-in events, not individual victims.

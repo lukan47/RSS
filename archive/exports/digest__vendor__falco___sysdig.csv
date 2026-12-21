@@ -1,4 +1,82 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+247944eb6800,247944eb6800,2026-12-21 00:00 UTC,General Security News,Falco / Sysdig,Falco / Sysdig Blog,AI Security,Article,Your AI agents are grading their own homework,https://www.sysdig.com/blog/your-ai-agents-are-grading-their-own-homework,"That matters when the Team8 2026 CISO survey, cited in SACR's report, found that 80% of respondents run agents in production and only 26% monitor what those agents do at runtime","Listen to the agent, but trust the kernel.
+
+Agents act at machine speed, under authority someone delegated to them. SACR's new Unified Agentic Defense Platforms (UADP) report argues that detection, periodic posture reviews, and one-time authentication all arrive too late for that. The core control has to sit in the path of the action, because a notification cannot recall a disclosed file or reverse a completed transaction.
+
+But a control in the path of the action is only as good as what it can see. Most teams are leaning on the one record every agent produces on its own: the agent's log. Sysdig AI Defense watched agents at one software company for a month, and the agent’s log missed most of what mattered. When an agent read a credential file, its own log had no entry 82% of the time. The kernel recorded every read. Across the month, the kernel saw 2.6 million processes while the agents logged 374,000 tool calls.
+
+The company ran AI Defense in detect-only mode, so nothing was blocked, and those numbers show agent behavior with no controls in the way. Sysdig's report concludes that agent logs are useful for debugging and are not audit evidence. That matters when the Team8 2026 CISO survey, cited in SACR's report, found that 80% of respondents run agents in production and only 26% monitor what those agents do at runtime.
+
+What SACR says sets Sysdig apart
+
+SACR profiles Sysdig AI Defense in the report, where Sysdig is recognized as a UADP Notable Vendor. It names the core strength as kernel-level Falco instrumentation combined with AI runtime defense. It also calls out one advantage in particular: Sysdig correlates agent tool calls with what actually executes at the operating system level, which separates an attempted action from a completed one.
+
+""Sysdig is a strong candidate for enterprises extending cloud runtime security into coding-agent governance."" — Lawrence Pingree, Head of Data Security and AI Research, SACR‍
+
+Sysdig calls this kernel visibility, and it is highly relevant to security operations, DevSecOps, and cloud infrastructure teams responsible for agents that reach production systems.
+
+Kernel visibility has to run from the endpoint to the cloud
+
+An agent's work does not stay on the laptop. Consider one of the anonymized alerts in Sysdig's first-look report. An employee outside engineering was rebuilding a production automation with an AI coding agent while signed in to a personal email account. Over a week, the agent read production automation tokens from the company's secrets manager, edited the inline policy on a production IAM role, added an MCP server, and ran more than 200 cloud commands. Sysdig AI Defense flagged it and suggested rotating the tokens and asking a second person to review the IAM change.
+
+The work started on a device and ended in IAM changes and cloud commands, so the evidence has to follow it the whole way. AI Defense and Sysdig Secure share a unified tenant, and SACR describes Secure adding cloud identity analysis and infrastructure context for agents that touch privileged resources. SACR expects identity, data, and runtime security to converge around shared context. This is how Sysdig approaches it for agents.
+
+Prevention on supported agents, containment everywhere else
+
+On supported agents, hooks inspect the MCP server or tool, its arguments, and its target before an action runs. Policy can block it, ask for confirmation, kill the session, or raise an alert. Agents also try workarounds, such as calling an API directly after a tool call is blocked. Sysdig's report notes that kernel-level policy catches the action regardless of tool or route.
+
+Where activity falls outside supported hooks, SACR notes that OS-level detection and process termination act as the second response. Ask any vendor, Sysdig included, to show which actions are prevented before execution and which are contained afterward.
+
+Test it with your own agents
+
+SACR suggests a simple buyer test. Have a coding agent try to read and exfiltrate production credentials, then check three things:
+
+The action is blocked before it executes.
+
+Any bypass is caught by host telemetry.
+
+The policy decision matches the real process, file, and network activity.
+
+Sysdig always supports testing capabilities in real-world situations, so bring your own agents and workflows.
+
+Agents will keep gaining autonomy. The teams that say yes to the next one fastest are often the teams whose evidence does not depend on what the agent says about itself.
+
+Next steps
+
+‍Read SACR's profile of Sysdig.
+
+‍Read the full Sysdig study.
+
+See it in action. Try out Sysdig AI Defense, or request a demo.",first-party,1,full
+a1a969bb725b,a1a969bb725b,2026-12-21 00:00 UTC,Product & Roadmap,Falco / Sysdig,Falco / Sysdig Blog,AI Security; Container Security; Vulnerability Management,Article,Introducing Sysdig’s CLI Scanner MCP Mode,https://www.sysdig.com/blog/introducing-sysdigs-cli-scanner-mcp-mode,"The scanner ranks by real risk, depending on if the vulnerability is actively exploited, likely to be exploited, or blocking a policy","Here’s a scenario familiar to many developers today: You’ve just scanned your image, and it failed with more than a hundred vulnerabilities. Before the container can ship, someone has to go through the scan results and decide which findings actually matter. To fix these vulnerabilities, they have to trace each one back to the Dockerfile and apply the patch, followed by a rebuild and another scan to check that the fix worked. Even if your scan takes minutes, the remediation process can drag on for weeks.
+
+More of this work now happens in AI coding tools like Claude Code, Cursor, and GitHub Copilot. Developers are already using these tools to write code and fix bugs, so it makes sense for vulnerabilities to be fixed there too. With the latest version of Sysdig’s CLI Scanner, this is now possible.
+
+Your scanner, inside your AI coding tools
+
+Sysdig’s CLI Scanner now includes an MCP Mode, so it can run as an MCP server, connecting directly to the AI coding tool a developer already uses.
+
+This changes how vulnerability remediation works for developers. Now, a developer can simply ask their AI coding tool (let’s say Claude Code) to scan an image. The scan runs through Sysdig, and Claude explains the result. This includes whether the image passes policy, where the vulnerabilities come from, and which ones to fix first. When the developer asks for a fix, Claude proposes a Dockerfile change and waits for approval. It then rebuilds the image under a new tag, scans it again, and compares the two scans to show what was fixed and whether the image now passes.
+
+Here’s what that looks like in practice. A Go-based Alpine image fails its scan because a policy rule is broken. Most of the findings trace back to three sources: the Go toolchain, the x/net module, and OpenSSL in the Alpine base. The developer can simply ask Claude to fix everything that’s fixable, and it will rewrite the Dockerfile with a newer Go builder image, a newer Alpine release, and an updated x/net. After the image is rebuilt and rescanned, it passes, with no new vulnerabilities introduced. The whole loop, from failing image to verified fix, happens in one conversation.
+
+What your developers get
+
+Bringing the CLI Scanner into your AI coding tools changes where the work happens and how your developers work with it. With this scanner, developers get:
+
+A clear starting point. Not every critical CVE is equally urgent. The scanner ranks by real risk, depending on if the vulnerability is actively exploited, likely to be exploited, or blocking a policy. Developers can use this to prioritize vulnerabilities that matter most.
+
+The exact line to fix. Fixes map to the Dockerfile line that introduced the vulnerability. Often a single base image update can clear most of the list, and the scanner tells you when that’s the case.
+
+A fix you can verify and trust. Every fix ends with a before/after report showing what was fixed, what's still open, and which policy failures are resolved. The result is confirmed by a re-scan, not by the AI's word.
+
+The same rules as your pipeline. Every scan applies your own Sysdig policies and risk acceptances, just like CI, and nothing is rebuilt until the developer approves the change.
+
+From “you have vulnerabilities” to “here’s the fix”
+
+Shift left has always been about bringing security to where the code is written. For most teams, that has meant the earliest stages of the software development lifecycle, and shift-left security has involved scanning every build and blocking what fails. Today, more software is built with AI coding agents, and these tools are where developers spend their time. With MCP mode, Sysdig becomes part of that workflow, so finding and fixing vulnerabilities happens in the same place the code does. Instead of just telling your developers what’s vulnerable, Sysdig works with them to fix the problem inside the tools they already use.
+
+Sysdig’s CLI Scanner MCP Mode is available now. If your team already uses the CLI Scanner, just update to v1.33.0 or later and connect it to your AI coding tool. Request a demo to see it in action, or learn how to set it up today.",first-party,1,full
 928f11362b95,928f11362b95,2026-12-18 00:00 UTC,"Attacks, Breaches & Threat Intel",Falco / Sysdig,Falco / Sysdig Blog,AI Security; Code Security,Article,Why your coding agent looks like a C2 implant,https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant,"In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections","I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
 
 My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.

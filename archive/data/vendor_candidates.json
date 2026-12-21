@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:17:15.952447+00:00",
+ "generated": "2026-12-21T14:59:13.996676+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -2526,6 +2526,48 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Quest Diagnostics",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Malwarebytes Labs"
+   ],
+   "first": "2026-12-21",
+   "last": "2026-12-21",
+   "articles": [
+    {
+     "title": "Quest Diagnostics reveals scale of breach as 2.45 million patients are notified",
+     "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
+     "source": "Malwarebytes Labs",
+     "date": "2026-12-21T11:59:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Japanese Gaming Giant Konami",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Infosecurity Magazine"
+   ],
+   "first": "2026-12-21",
+   "last": "2026-12-21",
+   "articles": [
+    {
+     "title": "Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records",
+     "link": "https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/",
+     "source": "Infosecurity Magazine",
+     "date": "2026-12-21T10:10:00+00:00"
     }
    ]
   },

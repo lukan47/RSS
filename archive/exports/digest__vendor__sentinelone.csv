@@ -1,4 +1,49 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+cbfb4e383134,cbfb4e383134,2026-12-21 06:38 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Bleeping Computer,Data Security Posture Management,Article,European railway operator Eurostar discloses data breach,https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/,"In a press release shared on Saturday, Eurostar said the attackers accessed customers' data after hacking an unnamed supplier app on Thursday","Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.
+
+The company operates a fleet of 51 high-speed trains that carried 20 million passengers last year between 20 European destinations across Germany, Belgium, France, the Netherlands and the United Kingdom.
+
+In a press release shared on Saturday, Eurostar said the attackers accessed customers' data after hacking an unnamed supplier app on Thursday.
+
+While Eurostar didn't share how many customers were affected by the data breach, it said that no customer financial information, credentials, or travel documents were compromised in the attack.
+
+""We are aware of a data security incident involving a Eurostar supplier app on 17 December. Importantly, no customer payment, passport, or password information has been compromised,"" the railroad operator said. ""We took immediate action to contain the incident and launched an investigation with our cybersecurity team. All impacted clients have been informed. Protecting our customers' personal data remains a top priority.""
+
+A Eurostar spokesperson told BleepingComputer that ""all impacted clients have been informed"" when asked for more details about the hack, but couldn't share the total number of affected customers or what information was stolen because of an ongoing investigation.
+
+Eurostar also asked affected customers to remain vigilant against potential phishing attacks and scams, advising them to report any suspicious requests.
+
+""We advise customers to be cautious about unexpected emails, text messages or calls referring to their Eurostar journey or asking to confirm payment, passwords or personal details,"" the company said.
+
+""Do not follow links or open attachments in suspicious messages. If you need to check a booking, go directly to the official Eurostar website or app rather than using a link in an unexpected message. If you believe you have responded to a fraudulent request, contact their bank or relevant service provider promptly and report the message through the usual channels.""
+
+No extortion gang or ransomware operation has claimed responsibility for the attack, and Eurostar has yet to attribute the breach.
+
+This is the second cybersecurity incident affecting a major European travel company since the start of the year, with Eurail (a Netherlands-based European train travel company that sells passes for multi-country train travel across Europe) also disclosing a data breach in April.
+
+As Eurail revealed at the time, the attackers stole the personal information of over 300,000 individuals, including their names and passport numbers, after hacking into its network on December 26, 2025.
+
+The European Commission also warned in a separate alert that financial information, passport photocopies, and health information) may have been exposed for travelers who received a pass through DiscoverEU supplier Eurail.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+1Password links November security breach to fake job interview
+
+NRG Energy discloses data breach exposing customer information
+
+easyDNS data breach exposes customer personal info, AWS keys
+
+European Commission confirms data theft in EU Academy breach
+
+McDonald's Japan data breach exposes customer location information",press,1,full
 69d724126b0b,69d724126b0b,2026-12-18 18:06 UTC,General Security News,SentinelOne,SentinelOne Blog,Threat Intelligence; Identity Security Posture Management; Email and Collaboration Security; Endpoint Security,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/,The Ugly | AI-Driven Threat Actors Breach DoJ Alert System Amid NemesIIS Wave The Justice Department is investigating a cyberattack on a legacy emergency communications system...,"The Good | Police Disrupt Akira Ransomware & ARTEX Falters Inside the Network
 
 International law enforcement have banded together to disrupt the Akira ransomware gang, seizing more than 300 servers and domains across 25 countries. “Operation Dystopia” was led by Europol and Eurojust and gathered authorities from 13 countries alongside private partners.
@@ -305,29 +350,6 @@ The sc query ntds check tells the operator whether the web server is itself a do
 We also saw a relay-style channel. The first command prints NEMESIIS-HIT, fetches boot.ps1.txt from /c2.ashx?op=getbuild with an X-C2-Key header and runs it with -Parent and -Src arguments naming the server it came from. The same path was served from many addresses, which suggests compromised hosts serve the next hop, though we have not recovered the script to confirm it.
 
 A PowerShell implant that calls itself BackHole Beacon v2 disables AMSI, speaks raw HTTP over TcpClient with an XOR routine and carries its own SOCKS5 listener. Its server is the IP that hosts the AnyDesk installer above. One operator also tested an HttpListener on hxxp://+:80/Temporary_Listen_Addresses/, a default HTTP.sys reservation any user can bind, which would let the application pool identity se [truncated for CSV - full text is in the JSON export]",first-party,1,full
-2f2169fcce1d,2f2169fcce1d,2026-12-18 10:56 UTC,General Security News,SentinelOne,Help Net Security,Other/General,Article,Red Hat offers free readiness review to kick-start post-quantum migration,https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/,Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting,"Red Hat has announced the global availability of the Post-Quantum Cryptography (PQC) Readiness Review from Red Hat Consulting. This no-cost, expert-led engagement is designed to help organizations evaluate current Red Hat infrastructure and establish a practical path to quantum readiness.
-
-While fault-tolerant quantum computers are still emerging, the risk to enterprise data is already active with “harvest now, decrypt later” activities. Through this attack vector, adversaries can intercept and store encrypted traffic today to decrypt it once quantum capabilities mature.
-
-With U.S. government directives, including guidance from the National Security Agency (NSA), calling for accelerated migration to PQC, organizations must begin modernizing cryptographic foundations across operating systems, middleware, applications and hybrid cloud environments today.
-
-Because cryptography is embedded throughout enterprise infrastructure, transitioning to quantum-resistant standards requires a structured, multi-year effort rather than a single software update. The PQC Readiness Review from Red Hat Consulting enables IT and security leaders to assess their current Red Hat footprint without disrupting existing architectures.
-
-During the engagement, Red Hat specialists collaborate directly with internal teams to evaluate product-level readiness and identify immediate opportunities to use post-quantum cryptography capabilities already available in Red Hat Enterprise Linux, Red Hat OpenShift, and Red Hat Ansible Automation Platform.
-
-Following the review, organizations receive a structured readout featuring:
-
-A baseline inventory of their current Red Hat estate and cryptographic dependencies.
-
-A technical analysis of product-level readiness and supported upgrade paths.
-
-A prioritized migration and upgrade plan tailored to their operational environment.
-
-For organizations requiring deeper execution beyond the initial assessment, Red Hat Consulting supports subsequent phases of PQC adoption through in-place modernization for standard workloads using existing lifecycle workflows, and collaborative, deep-dive workshops for complex or regulated systems. These workshops map dependencies down to the application and protocol level to help organizations develop a cryptographic bill of materials (CBOM), an impact-ranked risk report, a phased modernization roadmap, and an executive summary.
-
-To sustain long-term crypto-agility, Red Hat Consulting is backed by ongoing skill development through Red Hat Training and Certification and proactive guidance from Red Hat Security Technical Account Managers (TAMs). Additionally, Red Hat works alongside IBM to pair open hybrid cloud platform modernization with IBM’s expertise in PQC, quantum-safe technologies for discovering and assessing cryptographic risks and enterprise consulting services.
-
-“Quantum computing threats are no longer a distant theoretical concern, as encrypted data harvested today can already be at risk. This means that transitioning to post-quantum algorithms is now a strategic imperative for business resilience, not just a technological upgrade. The no-cost PQC Readiness Review helps remove the uncertainty of starting quantum-resistant implementations, helping government agencies and enterprises alike better prioritize risks, tap built-in Red Hat platform capabilities and build a sustainable roadmap to quantum readiness without starting over,” said Kevin Sherry, vice president, Red Hat Services, Red Hat.",press,1,full
 46a14c5af4df,46a14c5af4df,2026-12-18 00:00 UTC,General Security News,SentinelOne,Claude Blog,AI Security; Server & Workload Protection; Network Security,Article,Seven security projects for defenders to start now,https://claude.com/resources/articles/seven-security-projects-defenders-start-now,VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published,"In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away to find and close security gaps. Most of them are within a security team's reach in days or weeks. Now we’re sharing the work that requires more investment.
 
 These projects take time and budget, and many need buy-in from teams beyond security. None of them are new ideas, but what has changed is how much time defenders have when something goes wrong. In our September threat intelligence report (opens in new tab), we described a compromise that went from one stolen developer token to full administrative control of a cloud environment in roughly three hours.
@@ -1135,7 +1157,6 @@ Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a d
 From first serve to match point: Inside the technology powering the Cincinnati Open
 
 How a massive digital transformation is turning the Lindner Family Tennis Center into a year-round, hyper-connected destination.",first-party,1,full
-0bc135b0d72d,38bc08b96a1b,2026-12-16 10:22 UTC,General Security News,SentinelOne,Google News: SonicWall,Network Security,Article,Firewall Solutions for Startups: 10 Leading Options in 2027,https://news.google.com/rss/articles/CBMidkFVX3lxTE9wUXJaUG13VnNObVh3bHpDMl93SEVTUjkyek5TU052MFdMWE55QnBVVFZjWGd4U3JLU3g3YXRTamZDbzRGSExUWXdUcXh3YnBPZnhWSzdnSEtjeWFWTVJlZ283czJQT0puVk1vaV9iZ2xuTHl3bFHSAXtBVV95cUxQMXQ4dzVkUzNzelRIcTdCMklBMk93RUVSdk85TFUxVlVtMjlnZ1BSOXJyX2FPMzFndGI3dTNxZ195bmJtcU1uWWFKenNIME5pX0NrSmEyUnZNWm1BSzhuWDhjVXdFeFY3WU5TOWpNUUF0TWhkMVU2TFFuRTg?oc=5,,,aggregator,0,none
 67c62d5f5145,67c62d5f5145,2026-12-14 14:07 UTC,General Security News,SentinelOne,Google News: Optiv,N/A,Article,Optiv Wins Top Workplaces 2026 Award from the Kansas City Star,https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ19pbDJ6eXpxSVdHSy03R29VUEg5YUFwNkN5MVZVZk1kc1dmV1NmY1JYU1FVN0pZeUhWMXpyb0t4NTBDaUZhaWE5Z2JiZXdiUndUWlVoYVFYWUpGU0VVQ21oWk5DZG9OTkhWRXdLN2xaaDBGSXhRR3UzYU43ZmgycU9uX095T2REb05sbmg4NEtWYnZldExVZ1Y5cEtUTUI4MXlYaFp2bnNnZzJ6d0ctRHFIRzljNl9zS1E?oc=5,,,aggregator,0,none
 42a950172d5a,42a950172d5a,2026-12-14 14:00 UTC,Business & Industry News,SentinelOne,Cisco Newsroom,AI Security,Article,Cisco acquires startup Crimson Ray,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-acquires-startup-crimson-ray.html?source=rss,"Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk...","Cisco Systems has acquired Crimson Ray, a startup focused on artificial intelligence security, to bolster its agentic security operations within the Splunk platform, according to insights from CRN.
 

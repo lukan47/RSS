@@ -1,4 +1,67 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+2048bf74ff7c,2048bf74ff7c,2026-12-21 13:45 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security; Data Security Posture Management; Email and Collaboration Security,Article,Helping Organizations Adopt AI With Confidence,https://arcticwolf.com/resources/blog/helping-organizations-adopt-ai-with-confidence/,"The first comes from outside the organization, where attackers are using AI to move faster, scale their campaigns, and make phishing and impersonation far harder to detect","Security leaders are now being asked to manage AI on two fronts at once, and each one carries real consequences for the business.
+
+The first comes from outside the organization, where attackers are using AI to move faster, scale their campaigns, and make phishing and impersonation far harder to detect. The second is emerging from within, as employees, developers, and AI agents adopt new AI tools faster than most security teams can track or govern them.
+
+At Arctic Wolf, we’ve spent years helping organizations address the first challenge. Now we are taking an important step toward helping them solve the second.
+
+Today, we announced that we have signed a definitive agreement to acquire RAD Security, an innovator in AI usage control. RAD Security’s AgentKeeper technology is designed to help organizations discover, govern, and secure AI tools, agents, and workflows across their entire business.
+
+Building on Our Leadership in AI-Driven Security Operations
+
+Over the past several years, most of the AI conversation in security has focused on the threat from outside, and for good reason. Attackers are using automation to move faster, new vulnerabilities are being disclosed and exploited every day, and phishing and other social engineering attacks are more convincing than ever. For many organizations, that pressure falls on lean security teams that are expected to defend against these threats around the clock, often with limited resources.
+
+Helping customers stay ahead of those threats has been a driving force behind our innovation at Arctic Wolf. We built the Aurora Superintelligence Platform to help organizations move beyond traditional, reactive security approaches and to operate at the speed today’s threats demand. Today, through Aurora Exposure Management, Aurora Endpoint Security, and Aurora Managed Detection and Response (MDR), we’re helping customers identify and reduce exposure, stop endpoint threats, and detect and respond at machine speed. But as AI becomes more deeply embedded in everyday business operations, the definition of what organizations need to secure is expanding.
+
+The same technology transforming how attackers operate is also transforming how businesses work. And while organizations are eager to realize the productivity and innovation benefits of AI, many are moving forward without the visibility and controls needed to manage the risks.
+
+Protecting organizations in the AI era requires addressing both sides of that equation.
+
+AI Adoption Is Moving Faster Than Security Teams Can Keep Up
+
+Inside the business, the challenge looks different. AI applications and agents are spreading across every function, often without security teams knowing they exist. Few organizations have a consistent policy governing who can use AI and how, and even fewer have a way to enforce one. As a result, agents are taking actions without approval or oversight, and sensitive data is ending up in AI tools the business never sanctioned.
+
+The data shows how quickly (and significantly) this is becoming a business risk. A recent survey from PagerDuty found that 66% of employees use AI tools they believe aren’t approved for use. That ungoverned use is already having real consequences, with the 2026 IBM Cost of a Data Breach Report finding that 43% of organizations experienced a shadow AI incident in the past year, and 92% of those organizations lacked proper AI access controls.
+
+Why AI Usage Control Matters Now
+
+Those numbers point to a widening gap between AI adoption and AI control. Security teams need to see which AI apps and agents are running, decide what each one is allowed to do, and stop sensitive data before it reaches an unapproved AI tool. With AI tools and technologies still being so new, most security stacks were not designed with those requirements in mind, which leaves security leaders accountable for a risk they have limited means to control.
+
+Many experts suggest that much of this exposure will originate inside the organization rather than with external attackers. Gartner predicts that “Through 2027, at least 70% of unauthorized AI transactions will be caused by internal violations of enterprise policies rather than malicious attacks.”1
+
+That is why AI usage control is quickly emerging as a distinct security category. Gartner further predicts that “By 2030, more than 50% of enterprises will use dedicated AI usage control technologies to secure employee use of third-party AI service usage.”1
+
+Businesses aren’t going to stop adopting AI, nor should they. But security teams need the tools to make sure that adoption doesn’t introduce unnecessary risk. That’s the opportunity we see in RAD Security.
+
+RAD Security covers the capabilities that define AI usage control, from discovering and inventorying AI tools to controlling access, protecting sensitive data, and detecting risky AI use.
+
+Bringing AI Usage Control to Arctic Wolf Customers
+
+RAD Security developed AgentKeeper to address the security challenges created by the rapid adoption of AI applications and autonomous agents.
+
+Through this planned acquisition, we intend to integrate RAD Security’s AgentKeeper technology into the Aurora Superintelligence Platform, expanding our existing AI-powered security capabilities to help organizations secure the AI technologies they are deploying across their businesses. This will give customers a more comprehensive approach to AI security, combining protection against evolving cyber threats with the visibility and control needed to securely adopt AI.
+
+AgentKeeper brings three critical capabilities to the Aurora Superintelligence Platform:
+
+Discover: Find and monitor the AI applications, agents, prompts, MCP servers, and skills in use across browsers and workstations.
+
+Govern: Control which AI applications employees can use and which MCP servers, tools, and skills agents can access.
+
+Protect: Prevent data leaks, prompt injection attacks, and destructive tool calls before they cause harm.
+
+The Complete Package for AI-Era Resilience
+
+Security leaders shouldn’t need one vendor to defend against AI and another to secure it, because the two problems are closely connected. Our vision is to bring these capabilities together through the Aurora Superintelligence Platform, giving customers one platform and one team they can trust to protect against AI-driven threats, secure their own use of AI, and manage cyber risk across the full attack surface, from traditional infrastructure and applications to the growing set of AI tools, agents, and workflows inside the business. That vision is a natural extension of our work stopping AI-driven threats, and it reflects our commitment to helping organizations adopt AI with confidence.
+
+Welcome to the Pack, RAD Security
+
+We expect the acquisition to close in January 2027, subject to customary closing conditions and regulatory approvals, and look forward to sharing more about product availability following the close.
+
+AI is reshaping both sides of cybersecurity, and our responsibility is to help customers defend against it while adopting it securely. But realizing that potential requires trust. Organizations need confidence that they can embrace new technologies, empower their people, and deploy autonomous agents without creating unacceptable risks. That’s what makes this next chapter so exciting. By bringing RAD Security’s innovation in AI usage control together with Arctic Wolf’s expertise in security operations, we’re taking an important step toward making that confidence possible.
+
+I am proud to welcome RAD Security to the pack, and I look forward to what we will build together.
+
+Gartner, Market Overview for AI Usage Control, Ashish Suraj Bhan, Peter Firstbrook, John Watts, 20 August 2026. GARTNER is a trademark of Gartner, Inc. and/or its affiliates",first-party,1,full
 617e35ed78f0,617e35ed78f0,2026-12-17 20:26 UTC,Vulnerabilities & Patching,Arctic Wolf,Arctic Wolf Blog,Endpoint Security; Threat Intelligence,Article,Attackers Can Bypass Your Endpoint Security. They Can’t Bypass Intent.,https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/,"A New Solution Is Required to Solve BYOVD Attacks A signed driver isn’t malware, it is legitimate software doing what it was built to do, which is why allow and denylisting...","Why are vulnerable driver attacks still prevalent when they are a known challenge in cybersecurity? Because a signed driver isn’t an inherently malicious piece of software. In fact, in a BYOVD attack, the driver is doing exactly what it was built to do. The driver carries a valid signature from a vendor Windows trusts, and when a ransomware operator loads it, the operating system cooperates. That’s why ransomware operators and advanced persistent threat (APT) groups continue to lean heavily on this technique to terminate endpoint detection and response (EDR) processes, blind monitoring agents, and tamper with Windows kernel structures, even though the technique is well known in the security community.
 
 A New Solution Is Required to Solve BYOVD Attacks
@@ -1176,36 +1239,3 @@ Because the guidance comes from the security operations partner customers alread
 Legal Disclaimers
 
 This post reflects the author’s views as of the publication date and contains forward-looking statements and opinions about technology trends. Actual outcomes may differ based on attacker behavior, customer environments, and broader market and regulatory developments.",first-party,2,full
-8e1c70b7d5a3,8e1c70b7d5a3,2026-12-03 19:58 UTC,General Security News,Arctic Wolf,Arctic Wolf Blog,AI Security,Article,How SwarmView Provides Visibility into the Agentic SOC,https://arcticwolf.com/resources/blog/how-swarmview-provides-visibility-into-the-agentic-soc/,"In the Arctic Wolf® Portal, SwarmView™ shows Aurora® Managed Detection and Response (MDR) customers how the agentic security operations center (SOC) reached each conclusion","In the Arctic Wolf® Portal, SwarmView™ shows Aurora® Managed Detection and Response (MDR) customers how the agentic security operations center (SOC) reached each conclusion. Admins can see which AI agents contributed to an investigation, what each agent concluded, how confident each agent was, and when a human expert stepped in.
-
-Why Admins Need Proof, Not Just Outcomes
-
-AI plays a large role in scaling fast, reliable security operations. Triage, enrichment, and investigation run in seconds, often before an analyst gets involved. That speed helps, but it can create a trust gap. When a finding lands, admins want to understand and validate the findings. What did the system decide? Why did it decide that? Did a person review the result?
-
-Many AI security tools ask for trust without showing their work. Admins then face two poor options. They can accept the outcome on faith, or they can rebuild the investigation by hand across other tools. Neither option produces a timely, definitive answer.
-
-The problem grows with scale. An admin may oversee many automated decisions each week, and reviewing each one from raw telemetry is not practical. Admins need a way to audit the path of each decision quickly, so human attention goes to the cases that need it most.
-
-How SwarmView Shows Each Step of an Investigation
-
-SwarmView gives admins a view into the Swarm of Experts behind every decision. The Swarm Orchestrator coordinates specialized agents, and each agent handles a defined task.
-
-A row of metrics reports investigation volume and the percentage of investigations the agentic SOC resolved. A ticker shows recent activity across the organization so admins can see the latest cases.
-
-Each case in the Recent Investigations pane can be illustrated with step by step detail. The left panel highlights which agents and telemetry contributed to the analysis, any recommendation for human review, the current case status, and the initial AI triage time.
-
-The flowchart shows the path the case took. In this example, the Swarm Orchestrator first checked the customer’s historical cases to confirm that no existing pattern or precedent applied. It then enlisted the Triage Agent to prepare a case for potentially malicious behavior. The Triage Agent worked with the Process Agent to collect logs, and those logs were passed to the Investigation Agent. Using the available telemetry, the Investigation Agent confirmed malicious behavior and engaged an analyst to alert the customer.
-
-For each step, a panel on the right will reveal the duration, a confidence score, a summary, the agent actions, and the entities involved.
-
-Easy To Use for Admins
-
-Admins control how much detail they see. Turning on detail adds context to each box in the flowchart. Grouping consolidates the actions taken by the Swarm Orchestrator and the analyst in the loop, which shortens a long case into fewer steps. Arrows in the right panel advance through the flowchart one step at a time, so admins do not need to click each box to follow the sequence.
-
-The layout stays consistent across cases. The same metrics, panels, and step-level confidence scores appear in every investigation, so admins learn one view and apply it everywhere. The Overview page and the Action Center remain available for any existing workflows. SwarmView adds visibility without replacing the tools admins already use.
-
-SwarmView will reflect a variety of steps and actions based on the organization and investigation. Other examples might include agents recommending response actions, referring cases to human experts, closing cases based on customer context, and identifing false positives. Each of those decisions carries the same record of agents, conclusions, and confidence, so admins can check the reasoning on any case in the queue.
-
-See the Work for Yourself
-
-SwarmView gives Aurora MDR customers a clear record to review before they act on an AI-driven decision. Trust in AI comes from evidence, and SwarmView provides that evidence on every case. Admins can see how AI contributes to each investigation, validate the reasoning, and know when human experts step in.",first-party,1,full

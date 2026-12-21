@@ -165,27 +165,6 @@ To learn more about Microsoft Security solutions, visit our website. Bookmark th
 5IETF RFC 10024, “Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3,” August 2026.
 
 The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog.",first-party,1,full
-3fc60c588985,3fc60c588985,2026-12-18 12:53 UTC,General Security News,Microsoft Security,SecurityWeek,Data Security Posture Management; Cloud Risk Management; Email and Collaboration Security,Article,Microsoft Security Scan Triggered Major Azure Outage,https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/,"Microsoft ruled out a cyberattack in that incident, but later uncovered a phishing campaign that exploited the disruption","The major outage that hit Azure on December 13-14 was triggered by an internal security scan, Microsoft revealed on Wednesday.
-
-The problematic scan exposed a dormant bug in the Host Agent, which monitors and manages server health. Due to its failure, Azure automatically disabled affected storage servers to protect customer data.
-
-The disruption spanned multiple cloud regions and affected over two dozen services, including Key Vault, Kubernetes, DevOps, VMs, and databases. Customers experienced storage operation failures, performance degradation, and availability issues.
-
-Microsoft found no evidence that the incident involved malicious activity or unauthorized access.
-
-“Customer data durability was not at risk. The incident affected access to data, and requests retried after recovery completed successfully,” Microsoft explained in a preliminary incident report.
-
-The scan that caused issues concluded roughly one hour into the outage, with later disruption resulting from the time required to bring affected servers back online.
-
-Advertisement. Scroll to continue reading.
-
-According to the tech giant, more than 99.9% of the affected data became accessible again within roughly 11 hours. All customer impact was eliminated after approximately 18.5 hours.
-
-Microsoft has not said how many customers were impacted.
-
-The company plans on introducing new security scans in stages, including future iterations of the problematic scan. It expects to complete the rollout of a permanent software fix in April 2027.
-
-This Azure incident comes roughly one month after a major Microsoft 365 outage disrupted businesses and government agencies worldwide. Microsoft ruled out a cyberattack in that incident, but later uncovered a phishing campaign that exploited the disruption.",press,1,full
 fa32f74a9325,fa32f74a9325,2026-12-17 21:07 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Other/General,Article,How Project Hyenas found a missing reference in ksmbd,https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/,The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog,"In this article
 
 A tree becomes visible before it is ready
@@ -3056,99 +3035,6 @@ The Bitdefender GravityZone integration with Datto Autotask PSA connects custome
 Where Can We Learn More About the GravityZone–Autotask Integration?
 
 Explore the GravityZone–Autotask integration documentation to learn how to configure the integration and get started.",first-party,1,full
-414d1dcfa160,414d1dcfa160,2026-12-09 13:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Check Point Blog,Identity Security Posture Management; Data Security Posture Management; Email and Collaboration Security; Network Security,Article,Caspian Raven: Cyber Espionage Targets Central Asia’s Energy and Defense Sectors,https://blog.checkpoint.com/security/caspian-raven-cyber-espionage-targets-central-asias-energy-and-defense-sectors/,"CPR also assesses that compromised email accounts may have supported follow-on phishing, allowing attackers to distribute malicious documents through legitimate accounts that...","Check Point Research (CPR) has uncovered a cyber espionage campaign targeting energy, defense, government and aviation organizations across Central Asia and the Caucasus. Tracked as Caspian Raven, the suspected Russian state-aligned operation targeted 36 organizations and systems between April and early November 2026, with confirmed network compromises and data theft. The investigation reveals how the attackers combined phishing, stolen credentials and legitimate remote-access tools to collect sensitive communications while concealing their operations.
-
-Key Findings
-
-Check Point Research tracked Caspian Raven from April to November 2026, identifying 36 targets across energy, defense, government and aviation sectors.
-
-CPR confirmed data exfiltration in two cases in Kazakhstan, alongside compromised systems in Uzbekistan and Armenia.
-
-The attackers primarily sought access to Microsoft Exchange mailboxes, potentially exposing sensitive energy negotiations, export plans and defense communications.
-
-Caspian Raven used malicious Word documents, password spraying and legitimate tunneling tools, including Plink and Cloudflare Tunnel, to compromise networks and maintain access.
-
-CPR links Caspian Raven to TAG-110, a suspected Russian state-aligned espionage actor, based on similarities in malware behavior and targeting.
-
-Why Is Caspian Raven Targeting Central Asia’s Energy and Defense Sectors?
-
-Central Asia occupies a strategically important position in global energy markets, particularly through its oil and uranium resources. Kazakhstan is a major crude oil exporter, with most of its exports passing through Russia, while Kazakhstan and Uzbekistan together accounted for approximately 45% of global mined uranium production in 2024. This makes organizations operating in these sectors valuable intelligence targets, especially given the region’s economic and geopolitical significance.
-
-Check Point Research assesses that Caspian Raven’s primary objective was to collect sensitive email communications from Microsoft Exchange mailboxes. Correspondence between energy producers, government ministries and international buyers could reveal confidential contract negotiations, anticipated production changes or plans to redirect oil exports through routes that bypass Russia. Similar access to government and defense communications could provide insight into regional security partnerships and diplomatic developments.
-
-CPR assesses that this intelligence gathering may support Russian intelligence interests’ efforts to maintain influence in Central Asia. While researchers confirmed data exfiltration in two cases in Kazakhstan, the specific information obtained remains unknown, meaning the potential strategic value of the stolen communications reflects the assessed objectives rather than confirmed outcomes.
-
-How Did Caspian Raven Compromise Organizations and Maintain Access?
-
-Caspian Raven combined targeted phishing with credential-based attacks to gain access to victim environments. Researchers observed password spraying against internet-facing services, including Outlook Web Access servers, alongside activity targeting Fortinet FortiGate firewalls and VPN gateways.
-
-In one investigated intrusion, the attackers delivered a malicious Microsoft Word document impersonating an Uzbek government institution. Once its embedded macro was enabled, the document installed itself as a persistent Word template, allowing malicious code to execute whenever Microsoft Word started. The macro collected information about the compromised computer and contacted attacker-controlled infrastructure to retrieve further instructions.
-
-One of the campaign’s most notable characteristics was its use of legitimate software for remote access. On a compromised workstation in Uzbekistan, researchers observed Microsoft Word launching a hidden command shell that executed Plink, a legitimate SSH utility. The tool established a reverse connection to attacker-controlled infrastructure, potentially allowing the operators to interact remotely with services on the infected machine.
-
-The attackers also deployed Cloudflare Tunnel, installing its cloudflared client as a Windows service. Although the technology is normally used to provide secure access to internal applications, it can also be abused to maintain unauthorized connectivity through outbound connections. Installing the client as a service could allow that access to persist after a system restart.
-
-Researchers additionally identified internal network scanning for SMB services, suggesting that the attackers were exploring other accessible systems within compromised environments. Together, these techniques demonstrate how legitimate administration tools can be repurposed for espionage, potentially making malicious activity harder to distinguish from authorized operations.
-
-Figure 1 – Caspian Raven Connects to Targeted VPN Gateways
-
-What Information Did Caspian Raven Steal?
-
-The investigation uncovered a post-compromise tool designed to connect to Microsoft Exchange servers using stolen authentication credentials and download mailbox contents in bulk. The Python-based downloader retrieved messages from multiple folders, including Inbox, Sent, Drafts, Trash and Junk, saving them locally for subsequent review.
-
-For organizations involved in energy production, defense or government operations, access to email correspondence can expose commercially and politically sensitive information. CPR also assesses that compromised email accounts may have supported follow-on phishing, allowing attackers to distribute malicious documents through legitimate accounts that recipients would be more likely to trust.
-
-Figure 2 – Document Masquerades as Uzbekistan’s Ministry of Justice Training Institute
-
-What Was the Confirmed Impact?
-
-Between April and early November 2026, CPR identified 36 targets associated with Caspian Raven, although confirmed compromises represented a smaller subset of the observed activity.
-
-In Kazakhstan, researchers confirmed data exfiltration in two cases. In Uzbekistan, the attackers compromised three machines within a single network, where command-and-control communications were also observed. A separate investigation in Armenia confirmed one compromised computer, although data exfiltration was not established in either Uzbekistan or Armenia.
-
-These findings demonstrate that the campaign progressed beyond reconnaissance and attempted intrusion, resulting in confirmed network compromises and data theft. CPR observed no further activity after early November 2026, although this does not establish that the actor has permanently ceased operations.
-
-Who Is Behind Caspian Raven, and What Is Its Connection to Russia?
-
-Check Point Research assesses that Caspian Raven is likely a state-aligned espionage actor and associates the activity with TAG-110, a threat actor previously documented by Recorded Future.
-
-The connection is supported by similarities in malware behavior and targeting. The malicious Word document examined by CPR used persistence and command-retrieval techniques resembling previously reported TAG-110 samples, while the campaign’s focus on Kazakhstan and Uzbekistan also aligns with the group’s documented activity.
-
-TAG-110 overlaps with activity tracked by Ukraine’s national cyber incident response team, CERT-UA, as UAC-0063. CERT-UA has linked UAC-0063 to APT28, also known as Fancy Bear, with medium confidence. APT28 is a Russian espionage group associated by U.S. and UK authorities with Unit 26165 of Russia’s military intelligence service, the GRU.
-
-Additional evidence included Russian-speaking hosting infrastructure and operational activity consistent with weekday working hours in the UTC+3 time zone. Combined with the campaign’s strategic targeting, these findings support CPR’s assessment of likely state-aligned espionage, although they do not independently establish direct involvement by APT28 or the GRU.
-
-How Did Caspian Raven Conceal Its Operations Using Starlink?
-
-Caspian Raven demonstrated considerable attention to operational security, routing connections through as many as three virtual private servers before reaching targeted networks. These intermediary systems obscured the original source of the traffic and complicated efforts to trace activity back to the operators.
-
-Researchers also identified connections originating from Starlink IP addresses geolocated to Bulgaria. However, Starlink users in neighboring countries can also appear under Bulgarian IP addresses, meaning the observations do not establish the attackers’ physical location.
-
-While the multiple server hops indicate a deliberate effort to conceal the origin of connections, CPR could not confirm whether Starlink was specifically selected for that purpose. The findings nevertheless illustrate how attackers can combine legitimate connectivity services and layered infrastructure to complicate cyber espionage investigations.
-
-Did Caspian Raven Target Organizations Beyond Central Asia?
-
-Although Kazakhstan and Uzbekistan were the campaign’s primary focus, CPR identified targeting across Armenia, Georgia, Azerbaijan and Türkiye, alongside reconnaissance extending into South Asia.
-
-In Pakistan, the actor probed a VPN belonging to a power market operator. In Bangladesh, it attempted to identify valid Microsoft 365 accounts associated with a defense organization, while in Bhutan it probed a VPN used by government services. Successful access was not confirmed in these cases, but the activity aligns with the campaign’s broader interest in energy, defense and government organizations.
-
-The investigation also uncovered potentially related activity in Ukraine. In August 2026, researchers observed a server probing an IP camera in Kyiv for an authentication bypass vulnerability. The same server was subsequently linked to Caspian Raven in October, raising the possibility that the actor conducted the earlier reconnaissance. However, researchers did not confirm that the camera was compromised or that its footage was accessed.
-
-Figure 3 – Caspian Raven’s Victimology
-
-How Can Organizations Stay Protected?
-
-Caspian Raven highlights the intelligence value of organizations operating at the intersection of energy, defense and government, particularly in regions where resource supply and geopolitical interests are closely connected. The campaign’s confirmed compromises and data exfiltration demonstrate how attackers can gain access to sensitive communications while using legitimate technologies to maintain their presence and conceal their operations.
-
-For organizations, the findings reinforce the importance of protecting both endpoints and email environments, particularly against threats that exploit trusted applications and compromised credentials. Check Point provides security capabilities that address several of the techniques observed in this campaign:
-
-Check Point Endpoint Security: Provides behavioral threat prevention, detection and response capabilities to identify suspicious activity on compromised devices. During this investigation, Check Point’s Endpoint Behavioral Guard detected Microsoft Word launching a suspicious command shell, helping researchers uncover the intrusion.
-
-Check Point Email Security: Helps protect organizations against phishing, malicious attachments and account compromise, addressing key techniques used by Caspian Raven to gain initial access and potentially conduct follow-on attacks.
-
-Beyond these protections, organizations should strengthen authentication for internet-facing services, monitor unusual mailbox activity and investigate unauthorized remote-access tools or outbound connections. Combining these measures with endpoint and email security can help organizations detect suspicious behavior across different stages of an intrusion and reduce the risk of sensitive information being exposed.
-
-For the full technical analysis, read the research from Check Point Research here.",first-party,2,full
 975ed513de24,975ed513de24,2026-12-09 00:00 UTC,General Security News,Microsoft Security,Claude Blog,AI Security; Email and Collaboration Security; Compliance Management,Article,Claude Enterprise supports Microsoft Purview sensitivity labels (MIP),https://claude.com/resources/articles/microsoft-purview-sensitivity-labels,"The security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta","Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude. You can block labeled content in the Microsoft 365 connector and in Claude for Microsoft 365, check files uploaded to chats and projects in real time with inference hooks, and see labels retroactively on uploaded files in the Compliance API.
 
 The security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta.

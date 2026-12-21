@@ -1,51 +1,135 @@
-# CI Overwatch digest: 2026-12-21 09:11 PHT
+# CI Overwatch digest: 2026-12-21 22:54 PHT
 66 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
 ## Product & Roadmap (66)
-### [GitLab 19.7 adds safeguards for agent-driven software development](https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/)
-2026-12-18 · Help Net Security
-Evidence: press · 4 sources · full text
+### [Introducing global rate limiting](https://blog.cloudflare.com/global-rate-limiting/)
+2026-12-21 · Cloudflare Security · Cloudflare
+Evidence: first-party · single source · full text
 
-> GitLab has announced GitLab 19
+> This capacity also allows us to absorb huge DDoS attacks without customers noticing
 
-GitLab has announced GitLab 19.7, which delivers more than 270 new capabilities that improve how teams build, secure, and release software at agent scale. New capabilities let teams govern the skills coding agents follow, catch breaking changes before they merge, find more leaked secrets with a new detection engine, and control daily agent spend.
+Rate limiting is a core security primitive, preventing overuse of resources by any one actor and encouraging fairer usage.
 
-Agents write a growing share of enterprise code, and that speed only lasts when review, security checks, and spend limits keep pace. GitLab is the foundation for the governed software factory where organizations decide the permissions and approvals work runs under as agents do more of that work. GitLab 19.7 lets platform leaders give every team agent access with a ceiling they set. Teams can cap credits by budget, user, and day while agentic review and security checks run across the software lifecycle, in the same workflow as the code.
+Over more than 16 years, Cloudflare has built one of the largest proxy anycast networks in the world with more than 340 data centers serving more than 500 Tbps. The size of our network allows us to serve 95% of the Internet-connected population with less than 50 ms latency. This capacity also allows us to absorb huge DDoS attacks without customers noticing.
 
-Finding and removing risky agent skills with new skill analyzer
+DDoS protection natively supports coordination between data centers, but customer-defined Web Application Firewall rate limiting rules define the maximum request rate at a data center level. While the rest of Cloudflare’s model matches Region: Earth, rate limiting rules are local to each data center. When rate limiting is applied to IPs, this is not an issue because IPs tend to hit the same data center. However, when the rate limit is applied to other characteristics, such as API keys or session IDs, the lack of a global rate estimate is a problem. For example, an API key can be used globally, leaving customers to guess the appropriate request rate to enforce for each data center to protect their origins. This is often a trial-and-error process, making it difficult to set a limit that is tightly coupled to the actual origin capacity.
 
-Teams rolling out coding agents want to know that the skill files those agents follow are safe, and they need one central place to govern them. GitLab repositories give teams that place, with version control for every skill they host. Skill Analyzer, a new agentic flow in GitLab Duo Agent Platform, finds and removes malicious commands, data exfiltration, and prompt injections. Platform and AI owners govern every agent’s skills from one view and can roll out agents across many teams and projects faster without introducing risk.
+Today, we're introducing global rate limiting. The rate limits you configure now apply to your total traffic across all of our more than 340 data centers, not to each data center on its own. Counters from every location are combined into one global count, and every data center enforces against it. It builds on the infrastructure and sliding window algorithm behind our existing rate limiting.
 
-Skill Analyzer covers skills used by GitLab Duo Agent Platform and by external agents such as Claude Code, Codex, and Grok Build. It rescans on each successful default branch pipeline and shows risky skills and their projects on the AI Governance dashboard and in the vulnerability report. Skill Analyzer is now in early access for GitLab Ultimate on GitLab.com and GitLab Self-Managed.
+Global rate limiting is currently in early access as part of Advanced Rate Limiting, which lets you rate limit on characteristics beyond IP addresses. Because IP-based traffic typically hits the same data center and is largely unaffected by distributed counting issues, IP-based rules don't use global counters. Reach out to your account team to get started.
 
-Catching breaking changes before they merge with new standard code review level
+The problem with current rate limiting
 
-Teams that run AI code review on every merge request want it to catch the changes that break other code, before those changes reach production. Code Review Flow now has two levels, Standard and Lite.
+With the current rate limiting in Rulesets, requests are rate limited at the scope of data centers. When a user makes requests to an origin, the nearest data center, through anycast, handles their traffic and evaluates rate limiting rules in that local context.
 
-Standard, a new comprehensive review now in beta, catches breaking changes that affect other services before a change merges. It progressively follows a change beyond the diff into the code that calls it, the history of the affected files, and related projects. Standard reads only the projects the person who requested the review can already access. On GitLab’s own projects, Standard surfaced up to 70% more code-level findings per merge request than Lite, so teams catch more issues before a change merges. Standard runs on Claude Sonnet 5.5 by default, and top-level group owners or instance administrators can switch it to Claude Opus 5.5. GitLab bills Standard by usage during the beta.
+When rate limiting is based on IP address, requests typically hit the same data center because IP routing is geographically stable — especially over the short, minute-scale windows used for rate-limit counting. However, this isn't always the case when rate limiting rules match on characteristics like headers, or when you need to cap total requests hitting a specific path regardless of the source IP.
 
-Lite, a fast review at a flat rate per review, remains the default and fits internal tools, experiments, and other projects where teams want a second review at a predictable cost. Teams can make Standard the default for a project, group, or instance, or request a Standard review on a single merge request.
+In this scenario, requests can originate from anywhere in the world, and our current rate limit system is partitioned into our data centers, so traffic spread across multiple data centers can exceed an application’s intended global limit while remaining below the threshold at every individual data center. This can leave customer origins unprotected against highly distributed traffic, or add a configuration challenge for our customers who are left to guess what limit is appropriate.
 
-Both levels are available to Premium and Ultimate customers on GitLab.com, GitLab Self-Managed, and GitLab Dedicated, and to Free customers on GitLab.com with GitLab Credits. Lite works as it does today. To use Standard, top-level groups on GitLab.com can turn on experiment and beta features, and administrators on GitLab Self-Managed and GitLab Dedicated can turn them on in GitLab 19.7 or later.
+With each data center counting separately, protecting origin servers with strict limits was not possible. While Cloudflare operates DDoS protection for highly distributed attacks based on IP information, this doesn’t let customers apply custom limits based on their application needs globally.
 
-“Reducing risk is the problem every company has to solve as teams build, secure, and release software at agent scale,” said Manav Khurana, chief product and marketing officer, GitLab. “GitLab 19.7 gives every customer a broad range of capabilities with an emphasis on reducing that risk, from governing the skills agents use to finding more leaked secrets and capping daily spend.”
+How global rate limiting works
 
-Detecting more leaked secrets and triaging less noise with gitlab secret scanning
+Requests matching your criteria are tracked immediately at the edge data center where they enter our network. Periodically, our tiered replication infrastructure aggregates and synchronizes these tally metrics across all global locations. Each data center evaluates incoming traffic against these continuously updated global totals, ensuring that traffic arriving at geographically disparate edge locations contributes to a unified threshold. By evaluating metrics locally while syncing deltas in the background, we keep request processing latency minimal; however, because these asynchronous updates require a brief window to propagate, global metrics may experience slight latency during sharp traffic spikes.
 
-Agentic development puts credentials into code faster than teams can review them, and reviews often miss generic and encoded secrets. GitLab Secret Scanning is a new GitLab-built secret detection engine and the successor to GitLab Secrets Analyzer. The engine finds generic and encoded secrets, checks which ones still work, and rates each finding by confidence. In GitLab’s testing, the new engine found up to 180% more leaked secrets than the previous secrets analyzer, ran up to 380% faster, and reported up to 86% fewer false positives. Teams revoke exposed credentials before attackers find them and spend less time on noise.
+Global counting is asynchronous: requests are evaluated locally using the latest available counter values rather than waiting for a cross-region round trip. Counts can therefore lag behind traffic during sharp spikes, letting extra requests through before every data center sees that the global threshold has been reached. To cover that window, each data center also keeps checking the rule's threshold against its own local count, the same way rate limiting works today. If traffic in a single data center crosses the limit before the global count catches up, that data center starts enforcing right away. And if global coordination is delayed or unavailable, rules fall back to this per-data-center enforcement, so protection is never weaker than it is without global counting.
 
-Teams turn on the engine with one variable, and custom rulesets, allowlists, and excluded paths carry over. Findings appear in the same vulnerability report as other GitLab scanners. GitLab Secret Scanning is now generally available for GitLab Ultimate customers on GitLab.com, GitLab Self-Managed, and GitLab Dedicated.
+Who gets access and how to use it
 
-GitLab 19.7 also includes the following updates:
+When you create or edit a rate limiting rule, tick the Use global rate limiting checkbox in the dashboard (or drop cf.colo.id from the characteristics field via the API) to enforce it globally. Global rate limiting can be used with all fields apart from ip.src and cf.unique_visitor_id as characteristics. To learn more about which characteristics you can use, read our rate limiting rules documentation.
 
-Third-Party SBOM Ingestion to verify supply chain risk, now in beta. Teams can bring third-party CycloneDX SBOMs from any generator into the Dependency list, check them against the advisory database, and see matches in the Vulnerability report. Security teams see supply chain risk in one place and get more value from the scanners they already run.
+Global rate limiting is in early access for Advanced Rate Limiting customers. Reach out to your account team to get it enabled.
 
-GitLab for Slack, now generally available on GitLab.com, GitLab Self-Managed, and GitLab Dedicated. Teams mention @GitLab in a channel or thread, and GitLab Duo turns Slack conversations into tracked work items and agent flows under the requester’s GitLab permissions.
+How we built it
 
-Daily credit cap for every user, now available for Premium and Ultimate customers on GitLab.com. Platform leaders can set a flat daily limit on GitLab Credits for every user, on top of monthly limits, so a heavy use day cannot use up an entire month’s budget. Whichever cap a user reaches first blocks further use. On GitLab Flex, a spend control for each capability also sets how far usage can go past the credits you reserved.
+At a base level, we need to replicate a counter and its value from one server, in one data center, to another server, in another data center. Sounds simple enough, right?
 
-Automated Triage and Remediation profiles, now generally available for Ultimate customers on GitLab.com, GitLab Self-Managed, and GitLab Dedicated. Security teams can turn on automated triage and remediation agent flows across all projects at once, and now create and tune custom profiles in the UI, so they work through the vulnerability backlog faster.
+Observing the geographic distribution of counters
+
+Cloudflare has over 340 data centers, which is a lot of places to replicate values unnecessarily. We also see tens of billions of active counters globally, thanks to the cardinality of characteristics in customers’ rules. Some of these counters get incremented very frequently, others hardly at all.
+
+But we always had a feeling that we didn't need to replicate every counter to every part of the world. We could look at our sampled request analytics and ask a simple question about every counter to confirm our hypothesis: in how many data centers did we see it being read or incremented? Since we are dealing with rate limiting systems operating at Internet scale, our data is heavily sampled. We can't count every key exactly, so we computed both a pessimistic and an optimistic estimate, and both told the same story.
+
+Most of the counters never leave their home data center. About 99% of counters are only incremented from a single data center in their observed 10-minute and 12-hour windows. And the decline of the frequency distribution is steep: there are over 100 times fewer keys seen in two data centers than in one, and roughly 10 times fewer again for three.
+
+So the challenge isn't replicating tens of billions of counters everywhere. It's finding the roughly 1% that need to be replicated, and replicating them quickly and cheaply.
+
+Discovering the global counters
+
+Initially, we tried to predict which counters could become global, but predicting turned out to be the wrong approach. It only introduced edge cases where we would skip replication for a genuinely global counter, or replicate something that can't be global. It made it much harder to reason about the capacity and accuracy of such a system, and it was almost impossible to explain to customers, or to ourselves, why the system behaved a certain way. Instead, we decided to build a system that acts like a cheap global registry of all active counters and can answer one question: is this counter accessed anywhere else in the world?
+
+Our discovery service runs globally, collecting tiny fingerprints (hashes) of the counter keys. These are sent to a central top tier that collates the key hashes. When a fingerprint is reported, the discovery service notes which data center that hash came from. When the same fingerprint comes in from somewhere else, the discovery service knows the counter needs to be replicated up the hierarchy. The data center tier is the forwarder of hashes for a data center and receives the “promotions” for when keys should be replicated globally. This dramatically reduces the number of replications we need to send around the globe and directly gives us answers for how many counters are actually needed across multiple data centers. We can also use small hashes since collisions aren’t catastrophic; they just require us to replicate extra counters.
+
+Replicating the global counters
+
+Now that we have filtered down the counters to those that are needed globally, we need to send them there. Sending counters directly from one data center to more than 340 others is an unnecessary use of our network bandwidth and can lead to overload in data centers that are not equipped to handle it. Instead, we position the service as a push-based tiered model. The bottom tier runs directly in-process in our request proxy (FL2), allowing minimal overhead on requests. Periodically, it syncs delta updates and requests for values up to the next tier: the data center. This mostly aggregates values for further synchronization to the top tier: the region. From there, the region tier communicates peer-to-peer to share information.
+
+Push-based operations, coupled with the asynchronous nature of the system, avoid overloading the heterogeneous edge infrastructure with updates from other data centers. Updates are pushed up the hierarchy, and lower tiers subscribe to counters in higher tiers to get lower-volume aggregated values, applying backpressure when they can’t keep up. Keeping things asynchronous maintains functionality based on local data when individual machines fail, while providing performance where resources allow. The new system is also fully in-memory. To balance limited memory and high load, we use caching to approximate the most useful counters to keep around, based on a cache policy. This is coupled with the expiration times of each counter to inform evictions.
+
+We are continually looking at the performance of this replication system so that when we notice a counter is global, we can replicate it as fast as we reliably can to protect our customers. While counting itself doesn’t seem like a hard problem, when scaled to Cloudflare’s network globally, it introduces lots of interesting complexities.
+
+What’s next
+
+Getting to general availability means solving the problems that only show up at full scale. Rules that count on high-cardinality characteristics, like session IDs or API keys, create huge numbers of keys that the discovery service has to fingerprint, even though very few of those keys ever turn global. We also want to shrink the propagation window, so that a counter seen in several data centers is enforced globally before a traffic spike gets through. And we need to do both while keeping replication reliable across more than 340 data centers built on different hardware.
+
+Global rate limiting is currently in early access. Longer term, we plan to make it generally available for Advanced Rate Limiting and Workers. Reach out to your account team if you want to get access to Global Rate Limiting today.
+
+Acknowledgments
+
+Bringing this project to where it is today has taken almost a year of effort from multiple highly talented people. We’d particularly like to acknowledge Aditi Paul, Brad Swenson, and Peter Sutherland for being heavily involved in the early stages and building out the initial version, Harsh Saxena for providing the product insight needed to guide this large project, Malcolm Roalson for building out the discovery service during his internship, Herman Sildnes for helping us integrate with FL2, and Luis Miglietti, Laurence Welch, and Fabienne Semeria for their continued leadership, support, and belief in the project.
+
+### [Introducing OpenAI Voyager](https://openai.com/index/voyager)
+2026-12-21 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> GPT-Ada is the first that’s made us more ambitious
+
+“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”
+
+“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”
+
+“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”
+
+“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”
+
+“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
+
+### [Introducing Sysdig’s CLI Scanner MCP Mode](https://www.sysdig.com/blog/introducing-sysdigs-cli-scanner-mcp-mode)
+2026-12-21 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · single source · full text
+
+> The scanner ranks by real risk, depending on if the vulnerability is actively exploited, likely to be exploited, or blocking a policy
+
+Here’s a scenario familiar to many developers today: You’ve just scanned your image, and it failed with more than a hundred vulnerabilities. Before the container can ship, someone has to go through the scan results and decide which findings actually matter. To fix these vulnerabilities, they have to trace each one back to the Dockerfile and apply the patch, followed by a rebuild and another scan to check that the fix worked. Even if your scan takes minutes, the remediation process can drag on for weeks.
+
+More of this work now happens in AI coding tools like Claude Code, Cursor, and GitHub Copilot. Developers are already using these tools to write code and fix bugs, so it makes sense for vulnerabilities to be fixed there too. With the latest version of Sysdig’s CLI Scanner, this is now possible.
+
+Your scanner, inside your AI coding tools
+
+Sysdig’s CLI Scanner now includes an MCP Mode, so it can run as an MCP server, connecting directly to the AI coding tool a developer already uses.
+
+This changes how vulnerability remediation works for developers. Now, a developer can simply ask their AI coding tool (let’s say Claude Code) to scan an image. The scan runs through Sysdig, and Claude explains the result. This includes whether the image passes policy, where the vulnerabilities come from, and which ones to fix first. When the developer asks for a fix, Claude proposes a Dockerfile change and waits for approval. It then rebuilds the image under a new tag, scans it again, and compares the two scans to show what was fixed and whether the image now passes.
+
+Here’s what that looks like in practice. A Go-based Alpine image fails its scan because a policy rule is broken. Most of the findings trace back to three sources: the Go toolchain, the x/net module, and OpenSSL in the Alpine base. The developer can simply ask Claude to fix everything that’s fixable, and it will rewrite the Dockerfile with a newer Go builder image, a newer Alpine release, and an updated x/net. After the image is rebuilt and rescanned, it passes, with no new vulnerabilities introduced. The whole loop, from failing image to verified fix, happens in one conversation.
+
+What your developers get
+
+Bringing the CLI Scanner into your AI coding tools changes where the work happens and how your developers work with it. With this scanner, developers get:
+
+A clear starting point. Not every critical CVE is equally urgent. The scanner ranks by real risk, depending on if the vulnerability is actively exploited, likely to be exploited, or blocking a policy. Developers can use this to prioritize vulnerabilities that matter most.
+
+The exact line to fix. Fixes map to the Dockerfile line that introduced the vulnerability. Often a single base image update can clear most of the list, and the scanner tells you when that’s the case.
+
+A fix you can verify and trust. Every fix ends with a before/after report showing what was fixed, what's still open, and which policy failures are resolved. The result is confirmed by a re-scan, not by the AI's word.
+
+The same rules as your pipeline. Every scan applies your own Sysdig policies and risk acceptances, just like CI, and nothing is rebuilt until the developer approves the change.
+
+From “you have vulnerabilities” to “here’s the fix”
+
+Shift left has always been about bringing security to where the code is written. For most teams, that has meant the earliest stages of the software development lifecycle, and shift-left security has involved scanning every build and blocking what fails. Today, more software is built with AI coding agents, and these tools are where developers spend their time. With MCP mode, Sysdig becomes part of that workflow, so finding and fixing vulnerabilities happens in the same place the code does. Instead of just telling your developers what’s vulnerable, Sysdig works with them to fix the problem inside the tools they already use.
+
+Sysdig’s CLI Scanner MCP Mode is available now. If your team already uses the CLI Scanner, just update to v1.33.0 or later and connect it to your AI coding tool. Request a demo to see it in action, or learn how to set it up today.
 
 ### [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
 2026-12-18 · OpenAI Blog
@@ -265,388 +349,8 @@ Image credits: Google / Stock all / Shutterstock.com
 2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)
-2026-12-17 · Anthropic Research
-Evidence: first-party · single source · full text
-
-> Measuring the deviation Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it
-
-Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL)
-
-Authors are listed in alphabetical order.
-
-When you get a response from an AI model, you want to be confident that it was generated by the model you were promised. FlashProve, the open-source research prototype we released in November, lets a provider attach a cryptographic proof that its replies are consistent with the model it committed to in advance, without revealing information about the weights.
-
-Today, we’re releasing an update to FlashProve that brings these proofs closer to real-world use. Cryptographic proofs could help detect a compromised server that tampers with tokens or swaps the model, and limit how much data can be exfiltrated in replies. They could also help a service provider show that it is serving a particular model, which could help verify AI development pacing.
-
-These proofs are typically expensive to compute. To be broadly useful, they must be cheap enough to run on real workloads without giving up the properties that make them valuable: soundness (a false claim cannot pass, except with negligible probability), zero knowledge (the proof does not reveal secrets, such as a model's weights), and succinctness (the proof is short and quick to check).
-
-This release of FlashProve includes updates that make such proofs more practical and private, namely:
-
-Architecture hiding. A model's architecture is often as closely guarded as its weights. In the previous release of FlashProve, the model architecture was assumed to be public. In this release, we use a method that obscures the architecture: the provider publishes only a class of architectures, written in a domain-specific language, and the commitment and proofs are designed to hide which model in the class it’s using. The language combines common blocks such as attention, mixtures of experts, and state-space layers. As a proof of concept, we hid two quite different models, Llama 4 Maverick and NVIDIA's Nemotron 3 Super.
-
-Proof of safeguards. The same domain-specific language also allows specifying safeguard constraints on the inference computation, letting the provider prove that safeguards ran on the request and reply. The provider commits to both a model specification and a safeguard specification, then proves the result of an inference computation and the safeguard's result on the request and reply.
-
-We’ve also made FlashProve more efficient, brought it closer to native inference, and strengthened the formal guarantees of the executable verifiers:
-
-Improved efficiency. Proving throughput is up to 30x higher than in our previous release: up to 3,680 tokens/sec per H100 on 1k-token requests (2,900 tokens/sec with architecture hiding), up from 110 tokens/sec. We attained this speedup despite using more precise versions of the model (10- and 12-bit integers rather than 4-bit). We estimate the overhead to be 3–5x the cost of vLLM’s prefill (4–7x with architecture hiding). Verifying takes 0.3–0.6 seconds on one CPU core at 1k tokens.
-
-Longer context windows. The previous release of FlashProve proved requests of about 1k tokens. This release can prove requests of up to 8k tokens in short-context mode, or up to 256k tokens in long-context mode.
-
-Toward floating-point computations. The previous release proved a 4-bit integer version of the model. This release can commit to the original weights in bf16 (a 16-bit floating-point format). The bf16 version is a research proof of concept: we fix our own rounding rule for floating-point computation, rather than reproducing the GPU's arithmetic (so small differences remain).
-
-A formally verified fast verifier. In addition to a formally verified executable Lean verifier, we provide a fast verifier written in Rust. Using Aeneas, we formally prove that its core logic accepts only what the Lean verifier accepts (surrounding code and low-level speed optimizations are tested but carry no such guarantee). The Rust verifier also compiles to WebAssembly to run in a browser.
-
-In this post, we provide an overview of this release, report its performance and features, and outline the underlying techniques.
-
-A note on the cryptography: This release of FlashProve, like the previous one, relies only on a widely used hash function (BLAKE2b), modeled as a random oracle. The design is plausibly post-quantum, and avoids “structured” assumptions such as factoring, discrete logarithms, and lattices. The design uses the hash function only as a “black box,” so replacing it with another one would not require any protocol redesign. The protocol itself remains a research prototype, with no independent security audit.
-
-1. System overview
-
-This release of FlashProve introduces substantial efficiency improvements and features (architecture hiding, safeguards) that bring provable inference closer to practical use. Here we review the system’s setup and guarantees.
-
-Setup
-
-FlashProve is a commit-and-prove zkSNARK (zero-knowledge Succinct Non-interactive ARgument of Knowledge) for inference computations. It targets prefill, the phase of inference in which the model processes an already-known token sequence in a single parallel forward pass. By contrast, during decode, tokens are generated one at a time, each requiring its own forward pass conditioned on all preceding tokens.
-
-One way to use FlashProve is as a recomputation server. In this setup (Figure 1):
-
-The model provider commits to the secret weights of its model once.
-
-The model provider’s inference server generates replies as usual.
-
-A recomputation server, also run by the model provider, reruns the committed model over each batch of prompts and replies and produces a proof using FlashProve’s prover.
-
-A client runs FlashProve’s verifier on the proof to verify its request.
-
-This approach has two advantages. First, generation (decode) produces one token at a time, whereas recomputation (prefill) processes the prompt and the whole reply in a single pass, with far higher throughput. Second, it separates serving from proving: the inference server does not need to be modified, and it can run an optimized engine and reply without waiting for a proof. The recomputation server runs the FlashProve prover afterward, off the critical path.
-
-Guarantees
-
-A cryptographic proof shows that a reply is, on the whole, consistent with what an honest server could have plausibly sent; it does not guarantee a token-for-token match. However, in practice, an honest reply has little room to differ once the sampling seed is fixed. In earlier experiments, a server and a verifier running the same model picked the same token at over 98% of positions. When they differed, there were typically only two or three plausible alternatives. We measure that plausibility using an estimator, in our case the Divergence-From-Reference (DiFR) score (Section 3). In this setting, a cryptographic proof guarantees that the bound on this score is correct, but the score is not a perfect measure (e.g., an honest reply may score badly, and a manipulated one may score well).1
-
-Even so, this weaker guarantee is useful in two ways:
-
-It limits data exfiltration. A compromised inference server could hide data (e.g., model weights) in its choice of tokens. If only some replies pass verification, the server can convey at most the logarithm of the number of passing replies, in bits, without being flagged. Prior work uses this idea to bound exfiltration through recomputation; however, this requires trusting the recomputation server. FlashProve instead uses a cryptographic proof to establish much of that trust.
-
-It can help detect when a different model has been used. A single proof cannot be taken as a guarantee of the model used. Confidence requires proofs across many tokens and varied prompts, since a model that behaves differently will tend to drift from the committed one. This is statistical evidence that the served model behaves like the committed model. Yet close variants can still pass: in tests we served replies from a 4-bit version of the model and checked them against the committed 10-bit version; on English text, they generally passed (whereas replies from an entirely different model almost never did).
-
-2. Performance
-
-We have obtained substantial performance improvements over the previous release. We added new functionality through several protocol variants, each specialized for a different use case. Below, we describe these variants and their performance profiles.
-
-Protocol variants
-
-This release includes three main protocol variants, which differ in data format and in whether they hide architecture.
-
-Fast variant. The provider commits to model weights quantized to 10-bit integers. The architecture is public, as are some summary statistics of the weights, which are enough to fingerprint the model. This variant prioritizes performance at the cost of sharing information about the model; as such, it is more useful for proving inference of open-source models, where confidentiality of the weights is less critical.
-
-Architecture-hiding variant. The provider commits to weights quantized to 12-bit integers. The proofs hide the architecture of the model as well as the weights.
-
-bf16 variant (“exact sums”). The provider commits to the weights in bf16 (a 16-bit floating-point format) without quantizing them for a public architecture. In our prototype, we round numbers differently than GPUs do for floating-point computation. This proof of concept brings us one step closer to floating-point computation for provable inference.
-
-We discuss the effect of quantization in Section 3 and architecture hiding in Section 4.
-
-Efficiency
-
-The table below shows the prover's speed (in tokens per second per H100), batch size (how many requests share one proof), how much a client downloads once and per proof, and the verifier's time for Llama 4 Maverick. We use this model for comparison with the previous release of FlashProve; this release supports a broad class of models, as discussed in Section 4.
-
-Variant
-
-Request length
-
-Tok/sec per H100
-
-Slower than vLLM prefill
-
-Batch size
-
-One-time download
-
-Proof size
-
-Verifier time
-
-Previous release (4-bit)
-
-1k
-
-110
-
-94–170x
-
-1
-
-6.5 MB
-
-19 MB
-
-21 s
-
-Fast (10-bit)
-
-1k
-
-3,680
-
-3–5x
-
-344
-
-6 MB
-
-23 MB
-
-0.3 s
-
-128k
-
-430
-
-18–24x
-
-1
-
-11 MB
-
-47 MB
-
-0.9 s
-
-Arch. hiding (12-bit)
-
-1k
-
-2,900
-
-4–7x
-
-288
-
-7 MB
-
-24 MB
-
-0.3 s
-
-128k
-
-321
-
-24–33x
-
-1
-
-9 MB
-
-45 MB
-
-0.7 s
-
-bf16
-
-1k
-
-852
-
-12–22x
-
-104
-
-15 MB
-
-24 MB
-
-0.6 s
-
-Context windows
-
-The previous release proved requests of about 1k tokens. Longer requests cost more to prove, because attention compares each token with the ones before it. We now support two modes:
-
-Short (up to 8k tokens): Each request fits on one GPU, and many share a proof. All variants support this mode.
-
-Long (up to 256k tokens): Each request is spread over several GPUs, and a proof holds about 128k tokens. The fast variant reaches 256k, and the architecture-hiding and bf16 variants reach 128k.
-
-Figure 2 shows proving speed by request length, and Figure 3 shows the slowdown relative to vLLM's prefill. The fast variant drops from 3,680 tokens/sec at 1k to 247 tokens/sec at 256k, which is still faster than the previous release at 1k. The bf16 variant speeds up at the switch to long mode (from 374 to 534 tokens/sec) because its long mode avoids committing to every attention score.2 These long bf16 speeds are best cases: in long, multi-turn chats, the prover often falls back to a much slower method. The verifier can also see that a fallback happened, which reveals at most one bit about the weights and the texts in the batch.
-
-These numbers are relatively optimistic. Real traffic costs more, since requests are padded and chat history is proved again at each turn. On synthetic loads, the fast variant took 6–16 times vLLM's serving time for chats and 160–190 times as long for long agent sessions.
-
-Comparison with the previous release
-
-Previously, we ran the prover on one H100 rather than eight, and produced one proof per request rather than per batch. The proved statements were different, namely that the next token after the prompt was the model's greedy choice (a DiFR option existed, but only for greedy replies).
-
-We now take whole replies from vLLM, either greedy or sampled from a seed fixed in advance, and prove a bound on their DiFR score, which is weaker than an exact match (Section 3). We previously reported costs of 70 to 95 times vLLM's, at low and high load, respectively; we have since found a faster vLLM setup for high load (pipeline instead of tensor parallelism), against which the high-load figure climbs from 95 to about 170.
-
-3. Native inference vs. proved inference
-
-Our previous release, like much prior work on zero-knowledge proofs of inference [zkLLM, zkGPT], proved only integer-quantized models, whereas models in production typically run in floating point. This difference is part of a broader distinction between native inference, the computation performed by the provider's inference engine (e.g., vLLM) when it generates a reply, and proved inference, the computation that a proof certifies. Ideally, the two would coincide, but they differ both because of floating-point versus integer representations, and because of subtle nondeterminism in GPU arithmetic. Below, we discuss this gap, how it manifests in our proof system variants, and why the resulting guarantees are meaningful.
-
-Nondeterminism in inference
-
-Running the same model twice on the same request can produce slightly different logits. Floating-point addition and multiplication are not associative, so the result of a matrix product depends on the order of operations. This order is not fixed, as it varies with GPU type, number of GPUs, and batch size. The resulting differences are tiny, but they can be amplified by discrete decisions in the model. For example, in a mixture-of-experts (MoE) layer, a difference in the last bit may route a token to a different expert.
-
-A second source of discrepancy is that a server generates a reply one token at a time (decode), whereas a proof is about a single pass over the prompt and its reply (prefill). By default, an engine does not perform the same sequence of operations in the two cases.
-
-Some sources of nondeterminism can be eliminated with enough engineering effort. Recent work reports bit-exact reproducibility with small overhead, provided that the hardware and the composition of each batch are known. However, across the industry, inference is still often nondeterministic. Therefore, in this release, we treat some nondeterminism as inherent to native inference (we use an unmodified vLLM) and accept a small deviation between native and proved inference.
-
-Choosing which computation to prove
-
-Since some deviation is unavoidable, we have some freedom in which computation we prove. The choice comes down to which weights the provider commits to and how the arithmetic on those weights is defined.
-
-In this new release, the two integer variants quantize the weights to 10 bits and 12 bits, respectively, and perform computation over the integers, with scaling and rounding rules that are fixed as part of the quantization. However, quantization can change the behavior of the model. Mild quantization is usually harmless in practice (4-bit models remain trustworthy; 3-bit models do not), but a model can be built to behave well in full precision yet maliciously once quantized, even to 8 bits. At 10 and 12 bits, deviations from native inference on typical responses are mild (see Figure 4). We cannot rule out models tailored to misbehave at these precisions.
-
-Our bf16 variant avoids quantization altogether: the provider commits to the weights exactly as released. While this avoids quantization error, a different subtlety arises. "Floating-point inference" is not a single, well-defined computation, because its result depends on the order of operations and on where intermediate results are rounded, and different engines (and different GPUs) make different choices. We fix a rule: we choose to compute every sum of products exactly (over the reals) and to round the result once to the nearest bf16 number (see Section 7). The result of this rule does not depend on the order of operations, but it is not the rule that a GPU follows, since a GPU rounds after every operation. We consider this acceptable because, as discussed above, native inference will deviate from whichever rule we fix anyway.
-
-Measuring the deviation
-
-Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it. To this end, we let vLLM generate replies in bf16 and then recompute the same tokens with each variant (4-bit, 10-bit, 12-bit, our bf16 rule). At every position, we compare the two next-token distributions and record the largest difference in the probability of any token (the L∞ distance). Unlike top-token agreement, this metric takes the whole distribution into account, and errors cannot average out. We use this metric only to compare variants; a cryptographic proof bounds a related quantity, the DiFR score, which we define below.3
-
-The deviation that we measure has two sources, corresponding to the two discussions above: the nondeterminism of native inference, and our choice of weights and arithmetic. To distinguish them, the figure below shows (in grey) how much vLLM’s output differs when it recomputes its own replies on a second server, which captures the first source alone. The colored lines show our variants, which are affected by both sources.
-
-The two graphs show that the new variants are much closer to native inference than the previous release. Going from 4-bit to 10-bit weights reduces the 99.5th percentile of the deviation from 0.64 to 0.22. The remaining deviation is comparable to the nondeterminism of native inference itself, since vLLM recomputing its own replies on a second server gives 0.19 at the same percentile (on long requests, 0.16 against our 0.19). Additional precision helps little at this point, as the 10-bit, 12-bit, and bf16 variants land in nearly the same place (bf16 ties with 10-bit integers in the tail, and is 9–24% closer to float32 on typical tokens in an earlier test). These results come from a single run on a single model, and some types of text (e.g., code) can fare worse. Moreover, the grey baseline depends on the deployment, as vLLM agrees with itself more closely when a single server performs both steps.
-
-In general, a smaller deviation comes at a higher proving cost. The bf16 variant is a case in point: it is about 4.3 times slower than the fast variant, yet by the metric above it is no closer to native inference in the tail. We nevertheless include it, as a research proof of concept, for two reasons. First, the provider commits to the weights as released, so there is no intermediate quantized model whose faithfulness has to be assessed separately. Second, any proof that matches native inference exactly (see below) will have to operate on floating-point weights and prove floating-point rounding, and the techniques behind this variant do both.
-
-Guarantees of a cryptographic proof
-
-Because of the deviation between native and proved inference, we cannot require a proof to show that the reply equals the output of proved inference token by token. Instead, a proof establishes an upper bound on the DiFR score of the reply, which is an estimate of how far the reply is from the choices of proved inference. Roughly, for each token of the reply, we consider the difference between the logit of the token that proved inference would choose at that position (given the prompt and the reply so far) and the logit of the token that was sent. (For sampled replies, the logits include sampling noise derived from a seed that is fixed in advance.) The score is the sum of these differences over the reply, where each difference is capped at a fixed value. A bound of zero means that the reply is exactly the output of proved inference, whereas a larger bound allows the reply to depart from it accordingly. The provider declares a bound from a public list, the proof shows that the declared bound holds, and the client then compares the average score of a group of replies against an empirically chosen threshold.
-
-A proof confirms that the reply is close to what the committed model would produce under proved inference. However, an attacker could still steer outputs in subtle ways while remaining close to the proved inference. Closing this closeness gap would eliminate an attacker’s ability to manipulate outputs, but is left to future work. Likewise, a proof does not tell a client whether the served model was quantized: in our tests, a 4-bit version of the same model generally passed in English.
-
-Toward exact agreement
-
-The situation would change qualitatively if native inference were deterministic and proved inference matched it bit for bit. An inference proof could then assert equality, which could be checked for tokens or any other value in the computation (e.g., by comparing a hash of the model's internal state [Cankaya 2026, Arun et al. 2025]). This is particularly relevant for outputs that are not tokens, such as the safeguard probes discussed in Section 5, which compute a score from the model's activations. Although the effect of numerical noise on tokens is by now reasonably well understood, its effect on such values is not, and we expect them to be more sensitive. We leave exact agreement to future work.
-
-4. Architecture hiding
-
-The previous version of FlashProve achieved weight hiding: the verifier does not learn any information about the committed weights from a proof. We did not aim to hide the model architecture, which was public. In practice, the architecture of a closed-weight model is almost as closely guarded a secret as the weights themselves, because it reveals valuable information about how the model was developed.4 This information may allow competitors or malicious actors to train models with comparable performance at lower cost than the provider (who had to discover the architecture through costly experiments).
-
-There are further implications for AI security. With layer sizes, attackers can estimate the compute that the provider spends on each token, opening the door to timing-based side-channel methods for weight exfiltration. For these reasons, we’ve extended FlashProve to achieve architecture hiding: proofs are designed to keep the architecture secret.
-
-One approach to architecture hiding would be to prove statements of the form “the prover has committed to a Python program, and that program (when run on the given input) outputs the claimed value.” This would entail proving computations about a “universal circuit” and is roughly the approach followed by zero-knowledge virtual machines (zkVMs). This method has strong hiding properties, since the committed program could be any model (or, indeed, any Python program). However, this would incur substantial costs: since the prover has to support arbitrary programs, it cannot optimize for the computational structure we expect to see in LLMs. Therefore, we aim for a slightly weaker hiding property, hiding the model architecture within a class of possible LLM architectures.
-
-The initial setup fixes a class of architectures. The prover can then make a hiding commitment to a model chosen within this class. The class is described by the types of layers that a model may contain (e.g., attention, feed-forward, mixture of experts, and state-space) and by upper bounds on the number of layers, their width, and the number of attention heads and experts.
-
-The commitment and proofs hide the model's layers and sizes. Someone who sees only the commitment and the proofs should not be able to tell which model of the class produced them. We provide formal proofs only for the protocol (the GPU code remains unproven); these proofs do not cover the replies themselves, their scores, safeguard results or timing, which can still be used to identify the model.
-
-How we achieve architecture hiding
-
-The architecture class is specified via FlashCard, a Python-inspired domain-specific language (DSL) that mimics standard ML libraries. FlashCard lets users build larger models from a set of supported blocks. It supports transformer models built like Llama 4 Maverick, where every layer consists of attention followed by a feed-forward block or a mixture of experts. It also supports hybrids built like NVIDIA's Nemotron 3 Super, where some layers use a state-space (Mamba) layer instead of attention and the experts work in a lower dimension ("latent" experts).
-
-FlashCard allows defining a class of models, that is, a set of models with different architecture choices. The provider can commit to any model in the class, and the proof does not reveal which architecture was chosen. The class is flexible enough to be exponentially large, supporting many private choices of the model architecture.
-
-For concreteness, we describe a class containing multiple models, similar to Llama 4 Maverick and Nemotron 3 Super. The class contains 2¹⁰⁸ members, including these two models.
-
-model LlamaLike { ... private d_model <= 5632 private heads <= 512 private kv_heads <= 32 private d_ff <= 32768 private experts <= 256 private d_expert <= 8192 private depth <= 48 attn = Attention(heads = heads, kv_heads = kv_heads, head_dim = 128, ...) mlp = MLP(hidden = d_ff, ...) half = MLP(hidden = d_expert, ...) moe = MoE(experts = experts, top_k = 1, ..., expert = half, shared = half) layers = depth * [[attn, mlp | moe]] } model NemotronLike { ... } model Class = LlamaLike | NemotronLike
-
-In this example, the LlamaLike block defines a model architecture class, and each line that starts with private declares a model parameter that stays hidden. The layers line combines multiple blocks of the specified sizes: the model has depth layers, each of which is attn followed by either mlp or moe (each with its own parametrization).
-
-NemotronLike defines a second model architecture, and the last line describes a larger Class that is the union of the two architecture classes. The proofs therefore hide the model’s size, the blocks its layers use, and its kind.
-
-FlashCard contains only the blocks that our prover supports. Users can narrow the class by choosing smaller upper bounds or fewer alternatives, but they cannot introduce a new type of block. A FlashCard DSL program with nothing private describes a single public architecture (which is trivially architecture-hiding within that class, and still weight-hiding).
-
-Technique
-
-To prove statements about a class instead of a single architecture, we rely on an idea that FlashProve already used to hide which expert in the MoE layer attends to a token. The prover commits to the choice of expert as a vector of zeros and ones, and the verifier checks the chosen expert's computation as a sum over all experts, weighted by the entries of this vector.
-
-We now treat the whole architecture in this way. Together with the weights, the provider commits to binary vectors that describe the chosen model. The provider proves once (in the commit phase) that these vectors describe a model of the class. The verifier then checks the computation as if the model had the maximum number of layers and every layer contained all the allowed types at their maximum size, with each of these parts multiplied by its entry in the committed vectors. The parts that the provider's model does not have are multiplied by zero, so they do not change the output, as if the model were padded with zeros.
-
-Cost
-
-The performance impact of architecture hiding is modest. On Llama 4 Maverick, the prover handles about 21% fewer tokens per second when the architecture is hidden than when it is public, and a proof of about the same size covers about 16% fewer requests. The comparison is not exact, because the runs with a hidden architecture also used a more precise integer version of the model. Nemotron 3 Super is proved at about 80% of Maverick's speed per GPU.
-
-5. Proof of safeguards
-
-As models become more capable, the potential for misuse grows. One way to prevent misuse is by running safeguards, such as Llama Guard [IUCR23] and Constitutional Classifiers [STMW25], which flag harmful exchanges by reading prompts and responses. However, only the provider can check that a safeguard ran as claimed, and disclosing how the safeguard works makes it easier to evade. Yet it would be valuable to certify that safeguards were enforced when generating responses. For example, a government may want assurance that the model provider applied a certain safeguard; a lab whose model is served on someone else's hardware may want the same assurance from its host.
-
-This calls for proofs that show safeguards ran, without revealing their contents. Efficient proofs of inference already contain most of what we need to support this capability, and FlashCard lets us place constraints, such as safeguards, on the computation. When the provider commits to the weights, it also commits to the safeguard and fixes in advance which of its results will be revealed. The proof then shows that the committed safeguard produced the revealed results when evaluated on the committed model's run over a given prompt and response.
-
-We support two types of safeguards: probes, which apply a linear function to the model's activations [AB16, CWWP26, KEWC26] and LLM-based safeguards, which ask a model whether the exchange is harmful [IUCR23, PHHP23]. The safeguards in the repository are placeholders that demonstrate this mechanism. A proof confirms that the committed safeguard ran, but not how effective it is.
-
-Proving that safeguards were applied is increasingly feasible, whether with zero-knowledge proofs or with a lighter form of attestation. Such proofs also raise questions that we have only touched on here, including:
-
-Who should be able to see a safeguard's results?
-
-Does every request need a proof, or is a sample enough?
-
-How can others trust a hidden safeguard (e.g., by proving how it was trained)?
-
-These questions deserve a fuller treatment than this post can give them, and we would be glad to see others work on them.
-
-6. Techniques for a more efficient protocol
-
-The efficiency improvements (in prover tokens/sec and in verifier time) described in Section 2 are due in large part to improvements in the underlying cryptographic protocol. As in the prior release of FlashProve, we follow the standard paradigm of constructing an interactive oracle proof (IOP) for inference computation. We use the sumcheck protocol [LFKN92] to turn the correctness of a computation trace of inference (the record of the forward pass) into linear claims on polynomials, and we use a proximity test with linear constraints [CFW26] to check these claims.
-
-Compared to the previous release, we change several aspects of how we apply this paradigm: (1) we write the computation trace in bits; (2) for most bits of the trace, which are determined by other values, the prover commits only to short checksums; and (3) we rely on preprocessing to save online verification time. We discuss each below.
-
-(1) Replacing lookups with a longer trace of bits. In both versions of FlashProve, the trace of the forward pass is a sequence of entries, each of which is a single element of a finite field. In the previous version, an entry held an integer value of the computation (the value after a matrix product, a rounding, or a nonlinearity), and all bits were stored together in a shared field element. In the new version, an entry holds a single bit of such a value, so it is the field element 0 or 1. An integer value also consists of bits, but each bit is now an individual field element.
-
-The sumcheck protocol handles constraints that are low-degree polynomials in the entries of the trace. The previous version of FlashProve had integers as the entries of the trace. Over integers, nonlinearities like SiLU are reduced to high-degree polynomial approximations, which makes them less efficient to prove natively using sumcheck, and they were instead handled by lookups. In this version, the bits allow us to express such nonlinearities as much lower-degree polynomial approximations, improving efficiency.
-
-The tradeoff is that the trace has many more entries, with one field element for each bit rather than one for each integer value. We would be worse off if the prover committed to every entry of the trace as a field element (as is typical, and as the previous version did). However, most bits of our trace (about 93% in the variant with 10-bit integer weights) are determined by the weights and by the remaining bits of the trace, in the way that the binary digits of a number are determined by the number. This allows the prover to commit to them at a much lower cost, as we explain next.
-
-(2) Encoding less via checksums. In the previous version of FlashProve, the provider committed to the trace by encoding it over a large finite field with a Reed–Solomon code (and hashing the encoding) to pin it down before the verifier's challenges. This new release builds on the observation that encoding all of the trace is redundant, because most of its bits (binary digits of intermediate values, remainders of roundings, flags of comparisons) have a single valid value once the weights and the remaining bits are fixed. For bits that are determined in this way, the prover commits only to a short linear checksum, inspired by the batch verification protocol for unique witnesses in [RRR16]. The remaining bits, which include the output of every layer, are still encoded with a Reed–Solomon code, over a binary field in which a single element holds many bits. However, the constraints are equations between integers that we check modulo a large prime, so the prover also proves that the bits in this encoding are the bits that appear in the constraints.
-
-More specifically, we arrange the bits that are committed to by a checksum in a matrix X, with a column for each small group of values and a row for each of their bits, so that the model’s constraints on these bits can be checked column by column. Instead of encoding X, the prover computes a checksum of each row and encodes only the checksums Y = XA, where A is a fixed, sparse, randomly generated integer matrix. The checksum of a row is much shorter than the row, and since X holds only bits, the prover computes it with integer additions and no field arithmetic. The sumchecks then reduce the constraints on X to claims on a single linear combination u of its rows, with coefficients given by the verifier's challenges, and the prover sends a Reed–Solomon encoding of u. There is no encoding of X to compare u with, so the verifier checks u in two other ways.
-
-The first check uses the checksums. Taking checksums is a linear operation, so the checksum of u, namely uA, has to equal the same combination of the rows of Y.
-
-The second check uses a random sample of the columns of X. The verifier picks a small fraction of the columns, and the prover encodes these columns in the same way as the remaining bits. The prover then proves that the sampled columns satisfy the constraints of the model, and that they are consistent with u (that is, the same combination of a column’s entries gives the entry of u in that column).
-
-Surprisingly, these two checks suffice. The checksums are much shorter than X, so many different matrices have the same checksums. However, we generate A so that any two such matrices differ in many columns. Consequently, if the prover's matrix differs from the valid matrix in only a few columns, the checksums determine it, and the prover is as committed to it as it would be by an encoding of X. If it differs in many columns, then with high probability the sample contains one of them. For such a column the prover has no answer that passes the second check: the bits that it used do not satisfy the constraints, since each column has a single valid value, and the valid bits are not consistent with u.
-
-(3) Faster verification from holography. In the previous version of FlashProve, the verifier had to go over a public description of the computation being proved (the layers of the model and their sizes) for every proof. In the new version, this description also includes the checksum matrix described above, which is quite large. To make the verifier efficient, we add a preprocessing step, a standard technique known as holography [BFLS91, S19, CHMMVW20, COS20, CY24]. In this setting, an algorithm called an indexer goes over the description once and outputs a short verification key, and from then on the verifier works with the key alone.5 In each proof the prover then does the work that the verifier used to do on the description and shows, with a few additional sumchecks, that it was done correctly relative to the key. Since the sample is a fixed fraction of the columns, the verifier's running time still grows linearly with the size of the trace. The indexer is independent of the secrets (such as the weights), so a client can run it once on its own, in hours on a CPU server, and use the same generated key for all future verifications.
-
-7. Techniques for floating-point computations
-
-As discussed in Section 2, this new release includes, as a research proof of concept, a variant that works directly with the released weights in bf16, with no quantization. Recall from Section 3 that, for this variant, we chose a computation in which the order of operations does not matter: we round (to the nearest bf16 number) at a few fixed points in each layer (e.g., the output of attention), and between these points we compute sums and products over the real numbers.
-
-Since we do not round along the way, the numbers in this computation can have many more bits than those in the integer variants. For example, a product of two bf16 numbers can be as small as 2⁻²⁶⁶ and almost as large as 2²⁵⁶, so a sum of such products may need all the binary digits between these two extremes, which is more than 500 bits. With numbers of this size, two parts of the protocol that we use in the integer variants (Section 6) become too expensive: (1) the prime modulo which we check the equations of the computation, because it has to be larger than the numbers in these equations; and (2) the proof of each rounding, because the prover commits to every bit of its remainder. We change both, as explained next.
-
-(1) A random second prime. We check the equations between the values of the computation modulo a prime. For the integer variants, we picked a prime large enough that values do not wrap around, so an equation that holds modulo the prime also holds over the integers. The values of the bf16 computation become integers when we multiply them by a suitable power of two, but a prime larger than these integers would need more than 500 bits and would make the prover's arithmetic much slower. With the prime of the integer variants, these integers wrap around, and a dishonest prover, who knows this prime in advance, could commit to values that satisfy an equation modulo the prime but not over the integers. Therefore we check the equations that involve these large integers modulo a second prime of similar size, which the verifier samples at random only after the prover has committed to the values [CH24, GWHD25]. If an equation does not hold over the integers, its two sides differ by a nonzero integer, which is fixed by the committed values before the second prime is sampled. The equation still holds modulo the second prime only if this prime divides the integer, and since few primes of this size do, this happens with very small probability.
-
-(2) Batching remainders. In the integer variants, the prover commits to the bits of the remainder of every rounding, but in the bf16 computation, a remainder would have hundreds of bits. However, to prove a rounding, we do not need to know its remainder exactly, only that it lies in a known interval. It suffices for the prover to commit to its leading bits and their position. A dishonest prover could then commit to other bits, so we also have to prove that the uncommitted part of the remainder is smaller than the committed part. For a single rounding, this does not help because the uncommitted part is itself hundreds of bits long, and the prover would again have to commit to hundreds of bits to bound it. However, we do not have to bound these parts one by one: a bound on the sum of their squares, over a few thousand roundings, is also a bound on each of them. For this one bound, the prover commits to a single number of hundreds of bits for all of these roundings together, rather than one for each.
-
-8. Trusting Claude’s work
-
-FlashProve’s protocol and implementation were largely designed and written by Claude under human direction; the protocol's structure and many of its ideas come from Alessandro Chiesa, Giacomo Fenzi, and Guy Weissenberg. Our confidence is based on formal verification and testing. AI agents ran the tests and code audits below, and there has been no independent security audit.
-
-Soundness. In the random oracle model, Lean proves that if a proof is accepted, the stated score and safeguard results are true for the committed weights. We used Aeneas to translate the core of the Rust verifier into Lean and prove that it accepts only what the Lean verifier accepts. These guarantees hold only for verifier programs produced by our trusted Lean generator, which clients can rerun or take from our published list.
-
-Completeness. Lean proves that an idealized prover, written in Lean, gets valid requests accepted (except in long-context bf16, where it can refuse a batch and fall back to a slower method). The GPU prover is tested, but not proved.
-
-Zero knowledge. The Lean proofs apply to the prover’s protocol, rather than code, and prove that the idealized protocol reveals nothing about the weights, beyond information you can gain from the replies themselves. We did test that the GPU code does hide the weights, and we found no clear leaks. These tests cannot rule out very small leaks; in one of 15 checks at 128k tokens, a classifier told two models' proofs apart slightly better than chance, most likely by luck.
-
-In this new release, the headline theorems are in terms of a DiFR score instead of exact token outputs. Moreover, since we prove completeness, soundness, and zero knowledge for multiple protocol variants, we modified abstractions in the Lean statements to avoid duplicated work.
-
-The biggest trust gap in any formal verification guarantee is ensuring that the formal statements express what we want them to, which ultimately requires a careful human audit. We provide an audit tool to help (download and open in a browser).
-
-Protecting against adversarially written protocols. Even with formally verified guarantees, there can be subtle cryptographic pitfalls. Since the model is under substantial optimization pressure, the specification has to avoid “reward hacks”: loopholes that allow the model to write extremely fast code that satisfies the security properties but does not solve the intended problem. These are less likely to arise in human-written cryptography.
-
-One such risk, which we did not consider in our previous release, is that our specification requires a Lean proof that the protocol is secure in the random oracle model (ROM). Replacing a random oracle with a concrete hash function can lead to an insecure protocol, specifically through the Fiat–Shamir compilation step [Bar01, GK03, CGH04, BBHMR19, BHK26, KRS25, Fen26]. Known examples of such insecurities occur in contrived protocols, or “natural” protocols invoked on specially chosen inputs that appear difficult to obfuscate. These problems are not expected to arise in open-source, human-designed systems. Establishing useful conditions that provably avoid such problems remains an active research direction; see, for example, [KRS25] and the references therein.
-
-In principle, a coding agent may find a way to write a very fast protocol that satisfies the Lean ROM-based security properties and the completeness software tests, but whose verifier does not have real-world soundness. Because our verifier is open source, we can audit the code6 to gain some assurance that there is no such break. Without this auditability (in particular, for closed-source verifiers), AI-generated cryptographic protocols should not be trusted based only on Lean ROM-based security.
-
-9. Limitations and open problems
-
-FlashProve is a research prototype. A proof shows only that a reply is close to the committed model's, which leaves an attacker room to steer outputs (Section 3). The GPU prover's hiding is tested but not Lean-proven, replies and timing can still identify a model, and FlashCard covers only the blocks our prover supports (Section 4). The protocol, Lean statements, and code have not had an independent security audit, and conditions under which Fiat–Shamir is provably safe remain an active research direction (Section 8).
-
-Beyond these limitations, much of what would make provable inference most useful remains to be built. We would be glad to see others work on these directions.
-
-Closing the gap to native inference. Exact agreement would need deterministic inference and proofs that match it bit for bit. In the meantime, better estimators than DiFR could narrow the gap.
-
-Proofs of evaluation. Today, a reported evaluation score is typically taken on trust. Instead, one could hope to use proofs of inference to show that the committed model achieved the reported score on a committed dataset. This would tie the model that was evaluated to the one being served. Extending zero knowledge to hide even the prompt would enable keeping the dataset secret.
-
-Auditor tooling in zero knowledge. Two parties that do not trust each other can agree on an AI auditor that reads private data and reveals only its answers to agreed-upon questions. An earlier proposal relies on trusted hardware to ensure that the auditor answers correctly. Proving the auditor's run in zero knowledge could reduce that reliance while still hiding the model. Doing so in practical settings would require proving an agent's tool calls as well as its model's replies.
-
-Provable training. A commitment fixes which weights were used, but says nothing about where they came from. Proving how a model or a safeguard was trained, and on what data, would give others a reason to trust one that they cannot see. Safeguards such as probes are small, and may be the practical place to start.
-
-Proving what did not run. Proofs of inference help show what a server ran, but they do not make claims about what did not run, such as undeclared training. Proofs of useful work [BRSV17], recently for matrix multiplication [KSW25], could allow a provider to show that it expended a certain amount of compute on a useful task. Combined with methods like memory accounting, a provider could convince an auditor that it used up nearly all of its compute and memory, leaving few resources for anything else.
-
-More immediately, a valuable direction is building production systems for provable inference. FlashProve remains a research prototype, and deployment requires making decisions about how the model commitment is published, which requests are proved, which hardware runs the prover, and how and when clients check proofs.
-
 ### [Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
-2026-12-17 · Anthropic Research · Secureworks
+2026-12-17 · Anthropic News · Secureworks
 Evidence: first-party · single source · full text
 
 > For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or...
@@ -2045,6 +1749,386 @@ The Last Seen column has been replaced by the Last Active column. If data was se
 
 On the Agent Status Options table filter, instead of filtering by all agents seen in the last 30 days, you can now select Show Active Agents (those seen in the last 15 minutes) and Show Healthy Agents (those seen in the last 15 minutes to 30 days).
 
+### [Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)
+2026-12-17 · Anthropic Research
+Evidence: first-party · single source · full text
+
+> Measuring the deviation Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it
+
+Alex Allain (Anthropic), Alessandro Chiesa (EPFL, StarkWare), Miranda Christ (MIT, RESI), Rahul Dalal (Anthropic), Giacomo Fenzi (EPFL), Ben Mayer (Anthropic Fellows Program, MIT), Roy Rinberg (Anthropic), Guy Weissenberg (EPFL)
+
+Authors are listed in alphabetical order.
+
+When you get a response from an AI model, you want to be confident that it was generated by the model you were promised. FlashProve, the open-source research prototype we released in November, lets a provider attach a cryptographic proof that its replies are consistent with the model it committed to in advance, without revealing information about the weights.
+
+Today, we’re releasing an update to FlashProve that brings these proofs closer to real-world use. Cryptographic proofs could help detect a compromised server that tampers with tokens or swaps the model, and limit how much data can be exfiltrated in replies. They could also help a service provider show that it is serving a particular model, which could help verify AI development pacing.
+
+These proofs are typically expensive to compute. To be broadly useful, they must be cheap enough to run on real workloads without giving up the properties that make them valuable: soundness (a false claim cannot pass, except with negligible probability), zero knowledge (the proof does not reveal secrets, such as a model's weights), and succinctness (the proof is short and quick to check).
+
+This release of FlashProve includes updates that make such proofs more practical and private, namely:
+
+Architecture hiding. A model's architecture is often as closely guarded as its weights. In the previous release of FlashProve, the model architecture was assumed to be public. In this release, we use a method that obscures the architecture: the provider publishes only a class of architectures, written in a domain-specific language, and the commitment and proofs are designed to hide which model in the class it’s using. The language combines common blocks such as attention, mixtures of experts, and state-space layers. As a proof of concept, we hid two quite different models, Llama 4 Maverick and NVIDIA's Nemotron 3 Super.
+
+Proof of safeguards. The same domain-specific language also allows specifying safeguard constraints on the inference computation, letting the provider prove that safeguards ran on the request and reply. The provider commits to both a model specification and a safeguard specification, then proves the result of an inference computation and the safeguard's result on the request and reply.
+
+We’ve also made FlashProve more efficient, brought it closer to native inference, and strengthened the formal guarantees of the executable verifiers:
+
+Improved efficiency. Proving throughput is up to 30x higher than in our previous release: up to 3,680 tokens/sec per H100 on 1k-token requests (2,900 tokens/sec with architecture hiding), up from 110 tokens/sec. We attained this speedup despite using more precise versions of the model (10- and 12-bit integers rather than 4-bit). We estimate the overhead to be 3–5x the cost of vLLM’s prefill (4–7x with architecture hiding). Verifying takes 0.3–0.6 seconds on one CPU core at 1k tokens.
+
+Longer context windows. The previous release of FlashProve proved requests of about 1k tokens. This release can prove requests of up to 8k tokens in short-context mode, or up to 256k tokens in long-context mode.
+
+Toward floating-point computations. The previous release proved a 4-bit integer version of the model. This release can commit to the original weights in bf16 (a 16-bit floating-point format). The bf16 version is a research proof of concept: we fix our own rounding rule for floating-point computation, rather than reproducing the GPU's arithmetic (so small differences remain).
+
+A formally verified fast verifier. In addition to a formally verified executable Lean verifier, we provide a fast verifier written in Rust. Using Aeneas, we formally prove that its core logic accepts only what the Lean verifier accepts (surrounding code and low-level speed optimizations are tested but carry no such guarantee). The Rust verifier also compiles to WebAssembly to run in a browser.
+
+In this post, we provide an overview of this release, report its performance and features, and outline the underlying techniques.
+
+A note on the cryptography: This release of FlashProve, like the previous one, relies only on a widely used hash function (BLAKE2b), modeled as a random oracle. The design is plausibly post-quantum, and avoids “structured” assumptions such as factoring, discrete logarithms, and lattices. The design uses the hash function only as a “black box,” so replacing it with another one would not require any protocol redesign. The protocol itself remains a research prototype, with no independent security audit.
+
+1. System overview
+
+This release of FlashProve introduces substantial efficiency improvements and features (architecture hiding, safeguards) that bring provable inference closer to practical use. Here we review the system’s setup and guarantees.
+
+Setup
+
+FlashProve is a commit-and-prove zkSNARK (zero-knowledge Succinct Non-interactive ARgument of Knowledge) for inference computations. It targets prefill, the phase of inference in which the model processes an already-known token sequence in a single parallel forward pass. By contrast, during decode, tokens are generated one at a time, each requiring its own forward pass conditioned on all preceding tokens.
+
+One way to use FlashProve is as a recomputation server. In this setup (Figure 1):
+
+The model provider commits to the secret weights of its model once.
+
+The model provider’s inference server generates replies as usual.
+
+A recomputation server, also run by the model provider, reruns the committed model over each batch of prompts and replies and produces a proof using FlashProve’s prover.
+
+A client runs FlashProve’s verifier on the proof to verify its request.
+
+This approach has two advantages. First, generation (decode) produces one token at a time, whereas recomputation (prefill) processes the prompt and the whole reply in a single pass, with far higher throughput. Second, it separates serving from proving: the inference server does not need to be modified, and it can run an optimized engine and reply without waiting for a proof. The recomputation server runs the FlashProve prover afterward, off the critical path.
+
+Guarantees
+
+A cryptographic proof shows that a reply is, on the whole, consistent with what an honest server could have plausibly sent; it does not guarantee a token-for-token match. However, in practice, an honest reply has little room to differ once the sampling seed is fixed. In earlier experiments, a server and a verifier running the same model picked the same token at over 98% of positions. When they differed, there were typically only two or three plausible alternatives. We measure that plausibility using an estimator, in our case the Divergence-From-Reference (DiFR) score (Section 3). In this setting, a cryptographic proof guarantees that the bound on this score is correct, but the score is not a perfect measure (e.g., an honest reply may score badly, and a manipulated one may score well).1
+
+Even so, this weaker guarantee is useful in two ways:
+
+It limits data exfiltration. A compromised inference server could hide data (e.g., model weights) in its choice of tokens. If only some replies pass verification, the server can convey at most the logarithm of the number of passing replies, in bits, without being flagged. Prior work uses this idea to bound exfiltration through recomputation; however, this requires trusting the recomputation server. FlashProve instead uses a cryptographic proof to establish much of that trust.
+
+It can help detect when a different model has been used. A single proof cannot be taken as a guarantee of the model used. Confidence requires proofs across many tokens and varied prompts, since a model that behaves differently will tend to drift from the committed one. This is statistical evidence that the served model behaves like the committed model. Yet close variants can still pass: in tests we served replies from a 4-bit version of the model and checked them against the committed 10-bit version; on English text, they generally passed (whereas replies from an entirely different model almost never did).
+
+2. Performance
+
+We have obtained substantial performance improvements over the previous release. We added new functionality through several protocol variants, each specialized for a different use case. Below, we describe these variants and their performance profiles.
+
+Protocol variants
+
+This release includes three main protocol variants, which differ in data format and in whether they hide architecture.
+
+Fast variant. The provider commits to model weights quantized to 10-bit integers. The architecture is public, as are some summary statistics of the weights, which are enough to fingerprint the model. This variant prioritizes performance at the cost of sharing information about the model; as such, it is more useful for proving inference of open-source models, where confidentiality of the weights is less critical.
+
+Architecture-hiding variant. The provider commits to weights quantized to 12-bit integers. The proofs hide the architecture of the model as well as the weights.
+
+bf16 variant (“exact sums”). The provider commits to the weights in bf16 (a 16-bit floating-point format) without quantizing them for a public architecture. In our prototype, we round numbers differently than GPUs do for floating-point computation. This proof of concept brings us one step closer to floating-point computation for provable inference.
+
+We discuss the effect of quantization in Section 3 and architecture hiding in Section 4.
+
+Efficiency
+
+The table below shows the prover's speed (in tokens per second per H100), batch size (how many requests share one proof), how much a client downloads once and per proof, and the verifier's time for Llama 4 Maverick. We use this model for comparison with the previous release of FlashProve; this release supports a broad class of models, as discussed in Section 4.
+
+Variant
+
+Request length
+
+Tok/sec per H100
+
+Slower than vLLM prefill
+
+Batch size
+
+One-time download
+
+Proof size
+
+Verifier time
+
+Previous release (4-bit)
+
+1k
+
+110
+
+94–170x
+
+1
+
+6.5 MB
+
+19 MB
+
+21 s
+
+Fast (10-bit)
+
+1k
+
+3,680
+
+3–5x
+
+344
+
+6 MB
+
+23 MB
+
+0.3 s
+
+128k
+
+430
+
+18–24x
+
+1
+
+11 MB
+
+47 MB
+
+0.9 s
+
+Arch. hiding (12-bit)
+
+1k
+
+2,900
+
+4–7x
+
+288
+
+7 MB
+
+24 MB
+
+0.3 s
+
+128k
+
+321
+
+24–33x
+
+1
+
+9 MB
+
+45 MB
+
+0.7 s
+
+bf16
+
+1k
+
+852
+
+12–22x
+
+104
+
+15 MB
+
+24 MB
+
+0.6 s
+
+Context windows
+
+The previous release proved requests of about 1k tokens. Longer requests cost more to prove, because attention compares each token with the ones before it. We now support two modes:
+
+Short (up to 8k tokens): Each request fits on one GPU, and many share a proof. All variants support this mode.
+
+Long (up to 256k tokens): Each request is spread over several GPUs, and a proof holds about 128k tokens. The fast variant reaches 256k, and the architecture-hiding and bf16 variants reach 128k.
+
+Figure 2 shows proving speed by request length, and Figure 3 shows the slowdown relative to vLLM's prefill. The fast variant drops from 3,680 tokens/sec at 1k to 247 tokens/sec at 256k, which is still faster than the previous release at 1k. The bf16 variant speeds up at the switch to long mode (from 374 to 534 tokens/sec) because its long mode avoids committing to every attention score.2 These long bf16 speeds are best cases: in long, multi-turn chats, the prover often falls back to a much slower method. The verifier can also see that a fallback happened, which reveals at most one bit about the weights and the texts in the batch.
+
+These numbers are relatively optimistic. Real traffic costs more, since requests are padded and chat history is proved again at each turn. On synthetic loads, the fast variant took 6–16 times vLLM's serving time for chats and 160–190 times as long for long agent sessions.
+
+Comparison with the previous release
+
+Previously, we ran the prover on one H100 rather than eight, and produced one proof per request rather than per batch. The proved statements were different, namely that the next token after the prompt was the model's greedy choice (a DiFR option existed, but only for greedy replies).
+
+We now take whole replies from vLLM, either greedy or sampled from a seed fixed in advance, and prove a bound on their DiFR score, which is weaker than an exact match (Section 3). We previously reported costs of 70 to 95 times vLLM's, at low and high load, respectively; we have since found a faster vLLM setup for high load (pipeline instead of tensor parallelism), against which the high-load figure climbs from 95 to about 170.
+
+3. Native inference vs. proved inference
+
+Our previous release, like much prior work on zero-knowledge proofs of inference [zkLLM, zkGPT], proved only integer-quantized models, whereas models in production typically run in floating point. This difference is part of a broader distinction between native inference, the computation performed by the provider's inference engine (e.g., vLLM) when it generates a reply, and proved inference, the computation that a proof certifies. Ideally, the two would coincide, but they differ both because of floating-point versus integer representations, and because of subtle nondeterminism in GPU arithmetic. Below, we discuss this gap, how it manifests in our proof system variants, and why the resulting guarantees are meaningful.
+
+Nondeterminism in inference
+
+Running the same model twice on the same request can produce slightly different logits. Floating-point addition and multiplication are not associative, so the result of a matrix product depends on the order of operations. This order is not fixed, as it varies with GPU type, number of GPUs, and batch size. The resulting differences are tiny, but they can be amplified by discrete decisions in the model. For example, in a mixture-of-experts (MoE) layer, a difference in the last bit may route a token to a different expert.
+
+A second source of discrepancy is that a server generates a reply one token at a time (decode), whereas a proof is about a single pass over the prompt and its reply (prefill). By default, an engine does not perform the same sequence of operations in the two cases.
+
+Some sources of nondeterminism can be eliminated with enough engineering effort. Recent work reports bit-exact reproducibility with small overhead, provided that the hardware and the composition of each batch are known. However, across the industry, inference is still often nondeterministic. Therefore, in this release, we treat some nondeterminism as inherent to native inference (we use an unmodified vLLM) and accept a small deviation between native and proved inference.
+
+Choosing which computation to prove
+
+Since some deviation is unavoidable, we have some freedom in which computation we prove. The choice comes down to which weights the provider commits to and how the arithmetic on those weights is defined.
+
+In this new release, the two integer variants quantize the weights to 10 bits and 12 bits, respectively, and perform computation over the integers, with scaling and rounding rules that are fixed as part of the quantization. However, quantization can change the behavior of the model. Mild quantization is usually harmless in practice (4-bit models remain trustworthy; 3-bit models do not), but a model can be built to behave well in full precision yet maliciously once quantized, even to 8 bits. At 10 and 12 bits, deviations from native inference on typical responses are mild (see Figure 4). We cannot rule out models tailored to misbehave at these precisions.
+
+Our bf16 variant avoids quantization altogether: the provider commits to the weights exactly as released. While this avoids quantization error, a different subtlety arises. "Floating-point inference" is not a single, well-defined computation, because its result depends on the order of operations and on where intermediate results are rounded, and different engines (and different GPUs) make different choices. We fix a rule: we choose to compute every sum of products exactly (over the reals) and to round the result once to the nearest bf16 number (see Section 7). The result of this rule does not depend on the order of operations, but it is not the rule that a GPU follows, since a GPU rounds after every operation. We consider this acceptable because, as discussed above, native inference will deviate from whichever rule we fix anyway.
+
+Measuring the deviation
+
+Any deviation allowed by a proof system may be exploited by an attacker, so it is important to quantify it. To this end, we let vLLM generate replies in bf16 and then recompute the same tokens with each variant (4-bit, 10-bit, 12-bit, our bf16 rule). At every position, we compare the two next-token distributions and record the largest difference in the probability of any token (the L∞ distance). Unlike top-token agreement, this metric takes the whole distribution into account, and errors cannot average out. We use this metric only to compare variants; a cryptographic proof bounds a related quantity, the DiFR score, which we define below.3
+
+The deviation that we measure has two sources, corresponding to the two discussions above: the nondeterminism of native inference, and our choice of weights and arithmetic. To distinguish them, the figure below shows (in grey) how much vLLM’s output differs when it recomputes its own replies on a second server, which captures the first source alone. The colored lines show our variants, which are affected by both sources.
+
+The two graphs show that the new variants are much closer to native inference than the previous release. Going from 4-bit to 10-bit weights reduces the 99.5th percentile of the deviation from 0.64 to 0.22. The remaining deviation is comparable to the nondeterminism of native inference itself, since vLLM recomputing its own replies on a second server gives 0.19 at the same percentile (on long requests, 0.16 against our 0.19). Additional precision helps little at this point, as the 10-bit, 12-bit, and bf16 variants land in nearly the same place (bf16 ties with 10-bit integers in the tail, and is 9–24% closer to float32 on typical tokens in an earlier test). These results come from a single run on a single model, and some types of text (e.g., code) can fare worse. Moreover, the grey baseline depends on the deployment, as vLLM agrees with itself more closely when a single server performs both steps.
+
+In general, a smaller deviation comes at a higher proving cost. The bf16 variant is a case in point: it is about 4.3 times slower than the fast variant, yet by the metric above it is no closer to native inference in the tail. We nevertheless include it, as a research proof of concept, for two reasons. First, the provider commits to the weights as released, so there is no intermediate quantized model whose faithfulness has to be assessed separately. Second, any proof that matches native inference exactly (see below) will have to operate on floating-point weights and prove floating-point rounding, and the techniques behind this variant do both.
+
+Guarantees of a cryptographic proof
+
+Because of the deviation between native and proved inference, we cannot require a proof to show that the reply equals the output of proved inference token by token. Instead, a proof establishes an upper bound on the DiFR score of the reply, which is an estimate of how far the reply is from the choices of proved inference. Roughly, for each token of the reply, we consider the difference between the logit of the token that proved inference would choose at that position (given the prompt and the reply so far) and the logit of the token that was sent. (For sampled replies, the logits include sampling noise derived from a seed that is fixed in advance.) The score is the sum of these differences over the reply, where each difference is capped at a fixed value. A bound of zero means that the reply is exactly the output of proved inference, whereas a larger bound allows the reply to depart from it accordingly. The provider declares a bound from a public list, the proof shows that the declared bound holds, and the client then compares the average score of a group of replies against an empirically chosen threshold.
+
+A proof confirms that the reply is close to what the committed model would produce under proved inference. However, an attacker could still steer outputs in subtle ways while remaining close to the proved inference. Closing this closeness gap would eliminate an attacker’s ability to manipulate outputs, but is left to future work. Likewise, a proof does not tell a client whether the served model was quantized: in our tests, a 4-bit version of the same model generally passed in English.
+
+Toward exact agreement
+
+The situation would change qualitatively if native inference were deterministic and proved inference matched it bit for bit. An inference proof could then assert equality, which could be checked for tokens or any other value in the computation (e.g., by comparing a hash of the model's internal state [Cankaya 2026, Arun et al. 2025]). This is particularly relevant for outputs that are not tokens, such as the safeguard probes discussed in Section 5, which compute a score from the model's activations. Although the effect of numerical noise on tokens is by now reasonably well understood, its effect on such values is not, and we expect them to be more sensitive. We leave exact agreement to future work.
+
+4. Architecture hiding
+
+The previous version of FlashProve achieved weight hiding: the verifier does not learn any information about the committed weights from a proof. We did not aim to hide the model architecture, which was public. In practice, the architecture of a closed-weight model is almost as closely guarded a secret as the weights themselves, because it reveals valuable information about how the model was developed.4 This information may allow competitors or malicious actors to train models with comparable performance at lower cost than the provider (who had to discover the architecture through costly experiments).
+
+There are further implications for AI security. With layer sizes, attackers can estimate the compute that the provider spends on each token, opening the door to timing-based side-channel methods for weight exfiltration. For these reasons, we’ve extended FlashProve to achieve architecture hiding: proofs are designed to keep the architecture secret.
+
+One approach to architecture hiding would be to prove statements of the form “the prover has committed to a Python program, and that program (when run on the given input) outputs the claimed value.” This would entail proving computations about a “universal circuit” and is roughly the approach followed by zero-knowledge virtual machines (zkVMs). This method has strong hiding properties, since the committed program could be any model (or, indeed, any Python program). However, this would incur substantial costs: since the prover has to support arbitrary programs, it cannot optimize for the computational structure we expect to see in LLMs. Therefore, we aim for a slightly weaker hiding property, hiding the model architecture within a class of possible LLM architectures.
+
+The initial setup fixes a class of architectures. The prover can then make a hiding commitment to a model chosen within this class. The class is described by the types of layers that a model may contain (e.g., attention, feed-forward, mixture of experts, and state-space) and by upper bounds on the number of layers, their width, and the number of attention heads and experts.
+
+The commitment and proofs hide the model's layers and sizes. Someone who sees only the commitment and the proofs should not be able to tell which model of the class produced them. We provide formal proofs only for the protocol (the GPU code remains unproven); these proofs do not cover the replies themselves, their scores, safeguard results or timing, which can still be used to identify the model.
+
+How we achieve architecture hiding
+
+The architecture class is specified via FlashCard, a Python-inspired domain-specific language (DSL) that mimics standard ML libraries. FlashCard lets users build larger models from a set of supported blocks. It supports transformer models built like Llama 4 Maverick, where every layer consists of attention followed by a feed-forward block or a mixture of experts. It also supports hybrids built like NVIDIA's Nemotron 3 Super, where some layers use a state-space (Mamba) layer instead of attention and the experts work in a lower dimension ("latent" experts).
+
+FlashCard allows defining a class of models, that is, a set of models with different architecture choices. The provider can commit to any model in the class, and the proof does not reveal which architecture was chosen. The class is flexible enough to be exponentially large, supporting many private choices of the model architecture.
+
+For concreteness, we describe a class containing multiple models, similar to Llama 4 Maverick and Nemotron 3 Super. The class contains 2¹⁰⁸ members, including these two models.
+
+model LlamaLike { ... private d_model <= 5632 private heads <= 512 private kv_heads <= 32 private d_ff <= 32768 private experts <= 256 private d_expert <= 8192 private depth <= 48 attn = Attention(heads = heads, kv_heads = kv_heads, head_dim = 128, ...) mlp = MLP(hidden = d_ff, ...) half = MLP(hidden = d_expert, ...) moe = MoE(experts = experts, top_k = 1, ..., expert = half, shared = half) layers = depth * [[attn, mlp | moe]] } model NemotronLike { ... } model Class = LlamaLike | NemotronLike
+
+In this example, the LlamaLike block defines a model architecture class, and each line that starts with private declares a model parameter that stays hidden. The layers line combines multiple blocks of the specified sizes: the model has depth layers, each of which is attn followed by either mlp or moe (each with its own parametrization).
+
+NemotronLike defines a second model architecture, and the last line describes a larger Class that is the union of the two architecture classes. The proofs therefore hide the model’s size, the blocks its layers use, and its kind.
+
+FlashCard contains only the blocks that our prover supports. Users can narrow the class by choosing smaller upper bounds or fewer alternatives, but they cannot introduce a new type of block. A FlashCard DSL program with nothing private describes a single public architecture (which is trivially architecture-hiding within that class, and still weight-hiding).
+
+Technique
+
+To prove statements about a class instead of a single architecture, we rely on an idea that FlashProve already used to hide which expert in the MoE layer attends to a token. The prover commits to the choice of expert as a vector of zeros and ones, and the verifier checks the chosen expert's computation as a sum over all experts, weighted by the entries of this vector.
+
+We now treat the whole architecture in this way. Together with the weights, the provider commits to binary vectors that describe the chosen model. The provider proves once (in the commit phase) that these vectors describe a model of the class. The verifier then checks the computation as if the model had the maximum number of layers and every layer contained all the allowed types at their maximum size, with each of these parts multiplied by its entry in the committed vectors. The parts that the provider's model does not have are multiplied by zero, so they do not change the output, as if the model were padded with zeros.
+
+Cost
+
+The performance impact of architecture hiding is modest. On Llama 4 Maverick, the prover handles about 21% fewer tokens per second when the architecture is hidden than when it is public, and a proof of about the same size covers about 16% fewer requests. The comparison is not exact, because the runs with a hidden architecture also used a more precise integer version of the model. Nemotron 3 Super is proved at about 80% of Maverick's speed per GPU.
+
+5. Proof of safeguards
+
+As models become more capable, the potential for misuse grows. One way to prevent misuse is by running safeguards, such as Llama Guard [IUCR23] and Constitutional Classifiers [STMW25], which flag harmful exchanges by reading prompts and responses. However, only the provider can check that a safeguard ran as claimed, and disclosing how the safeguard works makes it easier to evade. Yet it would be valuable to certify that safeguards were enforced when generating responses. For example, a government may want assurance that the model provider applied a certain safeguard; a lab whose model is served on someone else's hardware may want the same assurance from its host.
+
+This calls for proofs that show safeguards ran, without revealing their contents. Efficient proofs of inference already contain most of what we need to support this capability, and FlashCard lets us place constraints, such as safeguards, on the computation. When the provider commits to the weights, it also commits to the safeguard and fixes in advance which of its results will be revealed. The proof then shows that the committed safeguard produced the revealed results when evaluated on the committed model's run over a given prompt and response.
+
+We support two types of safeguards: probes, which apply a linear function to the model's activations [AB16, CWWP26, KEWC26] and LLM-based safeguards, which ask a model whether the exchange is harmful [IUCR23, PHHP23]. The safeguards in the repository are placeholders that demonstrate this mechanism. A proof confirms that the committed safeguard ran, but not how effective it is.
+
+Proving that safeguards were applied is increasingly feasible, whether with zero-knowledge proofs or with a lighter form of attestation. Such proofs also raise questions that we have only touched on here, including:
+
+Who should be able to see a safeguard's results?
+
+Does every request need a proof, or is a sample enough?
+
+How can others trust a hidden safeguard (e.g., by proving how it was trained)?
+
+These questions deserve a fuller treatment than this post can give them, and we would be glad to see others work on them.
+
+6. Techniques for a more efficient protocol
+
+The efficiency improvements (in prover tokens/sec and in verifier time) described in Section 2 are due in large part to improvements in the underlying cryptographic protocol. As in the prior release of FlashProve, we follow the standard paradigm of constructing an interactive oracle proof (IOP) for inference computation. We use the sumcheck protocol [LFKN92] to turn the correctness of a computation trace of inference (the record of the forward pass) into linear claims on polynomials, and we use a proximity test with linear constraints [CFW26] to check these claims.
+
+Compared to the previous release, we change several aspects of how we apply this paradigm: (1) we write the computation trace in bits; (2) for most bits of the trace, which are determined by other values, the prover commits only to short checksums; and (3) we rely on preprocessing to save online verification time. We discuss each below.
+
+(1) Replacing lookups with a longer trace of bits. In both versions of FlashProve, the trace of the forward pass is a sequence of entries, each of which is a single element of a finite field. In the previous version, an entry held an integer value of the computation (the value after a matrix product, a rounding, or a nonlinearity), and all bits were stored together in a shared field element. In the new version, an entry holds a single bit of such a value, so it is the field element 0 or 1. An integer value also consists of bits, but each bit is now an individual field element.
+
+The sumcheck protocol handles constraints that are low-degree polynomials in the entries of the trace. The previous version of FlashProve had integers as the entries of the trace. Over integers, nonlinearities like SiLU are reduced to high-degree polynomial approximations, which makes them less efficient to prove natively using sumcheck, and they were instead handled by lookups. In this version, the bits allow us to express such nonlinearities as much lower-degree polynomial approximations, improving efficiency.
+
+The tradeoff is that the trace has many more entries, with one field element for each bit rather than one for each integer value. We would be worse off if the prover committed to every entry of the trace as a field element (as is typical, and as the previous version did). However, most bits of our trace (about 93% in the variant with 10-bit integer weights) are determined by the weights and by the remaining bits of the trace, in the way that the binary digits of a number are determined by the number. This allows the prover to commit to them at a much lower cost, as we explain next.
+
+(2) Encoding less via checksums. In the previous version of FlashProve, the provider committed to the trace by encoding it over a large finite field with a Reed–Solomon code (and hashing the encoding) to pin it down before the verifier's challenges. This new release builds on the observation that encoding all of the trace is redundant, because most of its bits (binary digits of intermediate values, remainders of roundings, flags of comparisons) have a single valid value once the weights and the remaining bits are fixed. For bits that are determined in this way, the prover commits only to a short linear checksum, inspired by the batch verification protocol for unique witnesses in [RRR16]. The remaining bits, which include the output of every layer, are still encoded with a Reed–Solomon code, over a binary field in which a single element holds many bits. However, the constraints are equations between integers that we check modulo a large prime, so the prover also proves that the bits in this encoding are the bits that appear in the constraints.
+
+More specifically, we arrange the bits that are committed to by a checksum in a matrix X, with a column for each small group of values and a row for each of their bits, so that the model’s constraints on these bits can be checked column by column. Instead of encoding X, the prover computes a checksum of each row and encodes only the checksums Y = XA, where A is a fixed, sparse, randomly generated integer matrix. The checksum of a row is much shorter than the row, and since X holds only bits, the prover computes it with integer additions and no field arithmetic. The sumchecks then reduce the constraints on X to claims on a single linear combination u of its rows, with coefficients given by the verifier's challenges, and the prover sends a Reed–Solomon encoding of u. There is no encoding of X to compare u with, so the verifier checks u in two other ways.
+
+The first check uses the checksums. Taking checksums is a linear operation, so the checksum of u, namely uA, has to equal the same combination of the rows of Y.
+
+The second check uses a random sample of the columns of X. The verifier picks a small fraction of the columns, and the prover encodes these columns in the same way as the remaining bits. The prover then proves that the sampled columns satisfy the constraints of the model, and that they are consistent with u (that is, the same combination of a column’s entries gives the entry of u in that column).
+
+Surprisingly, these two checks suffice. The checksums are much shorter than X, so many different matrices have the same checksums. However, we generate A so that any two such matrices differ in many columns. Consequently, if the prover's matrix differs from the valid matrix in only a few columns, the checksums determine it, and the prover is as committed to it as it would be by an encoding of X. If it differs in many columns, then with high probability the sample contains one of them. For such a column the prover has no answer that passes the second check: the bits that it used do not satisfy the constraints, since each column has a single valid value, and the valid bits are not consistent with u.
+
+(3) Faster verification from holography. In the previous version of FlashProve, the verifier had to go over a public description of the computation being proved (the layers of the model and their sizes) for every proof. In the new version, this description also includes the checksum matrix described above, which is quite large. To make the verifier efficient, we add a preprocessing step, a standard technique known as holography [BFLS91, S19, CHMMVW20, COS20, CY24]. In this setting, an algorithm called an indexer goes over the description once and outputs a short verification key, and from then on the verifier works with the key alone.5 In each proof the prover then does the work that the verifier used to do on the description and shows, with a few additional sumchecks, that it was done correctly relative to the key. Since the sample is a fixed fraction of the columns, the verifier's running time still grows linearly with the size of the trace. The indexer is independent of the secrets (such as the weights), so a client can run it once on its own, in hours on a CPU server, and use the same generated key for all future verifications.
+
+7. Techniques for floating-point computations
+
+As discussed in Section 2, this new release includes, as a research proof of concept, a variant that works directly with the released weights in bf16, with no quantization. Recall from Section 3 that, for this variant, we chose a computation in which the order of operations does not matter: we round (to the nearest bf16 number) at a few fixed points in each layer (e.g., the output of attention), and between these points we compute sums and products over the real numbers.
+
+Since we do not round along the way, the numbers in this computation can have many more bits than those in the integer variants. For example, a product of two bf16 numbers can be as small as 2⁻²⁶⁶ and almost as large as 2²⁵⁶, so a sum of such products may need all the binary digits between these two extremes, which is more than 500 bits. With numbers of this size, two parts of the protocol that we use in the integer variants (Section 6) become too expensive: (1) the prime modulo which we check the equations of the computation, because it has to be larger than the numbers in these equations; and (2) the proof of each rounding, because the prover commits to every bit of its remainder. We change both, as explained next.
+
+(1) A random second prime. We check the equations between the values of the computation modulo a prime. For the integer variants, we picked a prime large enough that values do not wrap around, so an equation that holds modulo the prime also holds over the integers. The values of the bf16 computation become integers when we multiply them by a suitable power of two, but a prime larger than these integers would need more than 500 bits and would make the prover's arithmetic much slower. With the prime of the integer variants, these integers wrap around, and a dishonest prover, who knows this prime in advance, could commit to values that satisfy an equation modulo the prime but not over the integers. Therefore we check the equations that involve these large integers modulo a second prime of similar size, which the verifier samples at random only after the prover has committed to the values [CH24, GWHD25]. If an equation does not hold over the integers, its two sides differ by a nonzero integer, which is fixed by the committed values before the second prime is sampled. The equation still holds modulo the second prime only if this prime divides the integer, and since few primes of this size do, this happens with very small probability.
+
+(2) Batching remainders. In the integer variants, the prover commits to the bits of the remainder of every rounding, but in the bf16 computation, a remainder would have hundreds of bits. However, to prove a rounding, we do not need to know its remainder exactly, only that it lies in a known interval. It suffices for the prover to commit to its leading bits and their position. A dishonest prover could then commit to other bits, so we also have to prove that the uncommitted part of the remainder is smaller than the committed part. For a single rounding, this does not help because the uncommitted part is itself hundreds of bits long, and the prover would again have to commit to hundreds of bits to bound it. However, we do not have to bound these parts one by one: a bound on the sum of their squares, over a few thousand roundings, is also a bound on each of them. For this one bound, the prover commits to a single number of hundreds of bits for all of these roundings together, rather than one for each.
+
+8. Trusting Claude’s work
+
+FlashProve’s protocol and implementation were largely designed and written by Claude under human direction; the protocol's structure and many of its ideas come from Alessandro Chiesa, Giacomo Fenzi, and Guy Weissenberg. Our confidence is based on formal verification and testing. AI agents ran the tests and code audits below, and there has been no independent security audit.
+
+Soundness. In the random oracle model, Lean proves that if a proof is accepted, the stated score and safeguard results are true for the committed weights. We used Aeneas to translate the core of the Rust verifier into Lean and prove that it accepts only what the Lean verifier accepts. These guarantees hold only for verifier programs produced by our trusted Lean generator, which clients can rerun or take from our published list.
+
+Completeness. Lean proves that an idealized prover, written in Lean, gets valid requests accepted (except in long-context bf16, where it can refuse a batch and fall back to a slower method). The GPU prover is tested, but not proved.
+
+Zero knowledge. The Lean proofs apply to the prover’s protocol, rather than code, and prove that the idealized protocol reveals nothing about the weights, beyond information you can gain from the replies themselves. We did test that the GPU code does hide the weights, and we found no clear leaks. These tests cannot rule out very small leaks; in one of 15 checks at 128k tokens, a classifier told two models' proofs apart slightly better than chance, most likely by luck.
+
+In this new release, the headline theorems are in terms of a DiFR score instead of exact token outputs. Moreover, since we prove completeness, soundness, and zero knowledge for multiple protocol variants, we modified abstractions in the Lean statements to avoid duplicated work.
+
+The biggest trust gap in any formal verification guarantee is ensuring that the formal statements express what we want them to, which ultimately requires a careful human audit. We provide an audit tool to help (download and open in a browser).
+
+Protecting against adversarially written protocols. Even with formally verified guarantees, there can be subtle cryptographic pitfalls. Since the model is under substantial optimization pressure, the specification has to avoid “reward hacks”: loopholes that allow the model to write extremely fast code that satisfies the security properties but does not solve the intended problem. These are less likely to arise in human-written cryptography.
+
+One such risk, which we did not consider in our previous release, is that our specification requires a Lean proof that the protocol is secure in the random oracle model (ROM). Replacing a random oracle with a concrete hash function can lead to an insecure protocol, specifically through the Fiat–Shamir compilation step [Bar01, GK03, CGH04, BBHMR19, BHK26, KRS25, Fen26]. Known examples of such insecurities occur in contrived protocols, or “natural” protocols invoked on specially chosen inputs that appear difficult to obfuscate. These problems are not expected to arise in open-source, human-designed systems. Establishing useful conditions that provably avoid such problems remains an active research direction; see, for example, [KRS25] and the references therein.
+
+In principle, a coding agent may find a way to write a very fast protocol that satisfies the Lean ROM-based security properties and the completeness software tests, but whose verifier does not have real-world soundness. Because our verifier is open source, we can audit the code6 to gain some assurance that there is no such break. Without this auditability (in particular, for closed-source verifiers), AI-generated cryptographic protocols should not be trusted based only on Lean ROM-based security.
+
+9. Limitations and open problems
+
+FlashProve is a research prototype. A proof shows only that a reply is close to the committed model's, which leaves an attacker room to steer outputs (Section 3). The GPU prover's hiding is tested but not Lean-proven, replies and timing can still identify a model, and FlashCard covers only the blocks our prover supports (Section 4). The protocol, Lean statements, and code have not had an independent security audit, and conditions under which Fiat–Shamir is provably safe remain an active research direction (Section 8).
+
+Beyond these limitations, much of what would make provable inference most useful remains to be built. We would be glad to see others work on these directions.
+
+Closing the gap to native inference. Exact agreement would need deterministic inference and proofs that match it bit for bit. In the meantime, better estimators than DiFR could narrow the gap.
+
+Proofs of evaluation. Today, a reported evaluation score is typically taken on trust. Instead, one could hope to use proofs of inference to show that the committed model achieved the reported score on a committed dataset. This would tie the model that was evaluated to the one being served. Extending zero knowledge to hide even the prompt would enable keeping the dataset secret.
+
+Auditor tooling in zero knowledge. Two parties that do not trust each other can agree on an AI auditor that reads private data and reveals only its answers to agreed-upon questions. An earlier proposal relies on trusted hardware to ensure that the auditor answers correctly. Proving the auditor's run in zero knowledge could reduce that reliance while still hiding the model. Doing so in practical settings would require proving an agent's tool calls as well as its model's replies.
+
+Provable training. A commitment fixes which weights were used, but says nothing about where they came from. Proving how a model or a safeguard was trained, and on what data, would give others a reason to trust one that they cannot see. Safeguards such as probes are small, and may be the practical place to start.
+
+Proving what did not run. Proofs of inference help show what a server ran, but they do not make claims about what did not run, such as undeclared training. Proofs of useful work [BRSV17], recently for matrix multiplication [KSW25], could allow a provider to show that it expended a certain amount of compute on a useful task. Combined with methods like memory accounting, a provider could convince an auditor that it used up nearly all of its compute and memory, leaving few resources for anything else.
+
+More immediately, a valuable direction is building production systems for provable inference. FlashProve remains a research prototype, and deployment requires making decisions about how the model commitment is published, which requests are proved, which hardware runs the prover, and how and when clients check proofs.
+
 ### [Kudelski Group (KUD) Adds Security IP to Axelera AI’s Titania Chiplets](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVlrRmhzVzE1UlExcEtSTXZhc2FaOEM1YzBxT2NVa25BUTNQTzdPS21XTEtHdWdQREI4WHhlbVNTaXM0UGtnZl9OcHc4SzZFVnV1QkR5M2dxUzN5dUxoSGp1eU5Hdjd0ZElDcS1USDB5NklGdm5tQ3Q4czhJSkMwanYwUWxfeGVic0FINVZzOW8wUkQzUXhlZUpld3pGUlRlSVpoel9MTmV0bUFNZE1lVzJHdUxPN0hkZEpGOXVySkxYd0tnekVHd2RB?oc=5)
 2026-12-16 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
@@ -2202,130 +2286,6 @@ Merkle Tree Certificates
 A new certificate format that makes post-quantum certificates practical on the web; browsers and certificate authorities plan support from early 2027
 
 The post Silverfort’s post-quantum readiness plan and roadmap: A letter from our CISO appeared first on Silverfort.
-
-### [Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands](https://thehackernews.com/2026/12/citizen-developer-security-why-every.html)
-2026-12-15 · The Hacker News
-Evidence: press · single source · full text
-
-> As software creation becomes a capability available to every department, credential security must become a standard part of every employee's development environment
-
-TL;DR:
-
-The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.
-
-Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from the controls built for engineers.
-
-Guardrails beat guidance when agents are unpredictable: AI hooks add deterministic checkpoints on prompts, tool calls, and output, and your existing mobile device management (MDM) tooling can push them to every laptop.
-
-Credentials power every organization. Humans, machines, workloads, and now AI agents all need to connect securely to data, services, and each other. Credentials, in the form of keys, tokens, and passwords, allow authentication and authorization for all those identities.
-
-Together they form the credential layer: the set of credentials that let code, machines, developers, and AI agents access systems, wherever those credentials live or move.
-
-GitGuardian helps secure that credential layer in three ways: detection, remediation, and prevention. This third and final article in our series covers prevention, including citizen developer security now that AI assistants bring coding to every department.
-
-As we explored in part two of this series, remediation is often the most expensive and complicated part of credential security. Safely rotating a compromised credential requires understanding which systems depend on it and often coordinating changes across multiple teams. Revoking the wrong secret, at the wrong time, can cause outages and, perhaps, system-wide failures. That complexity and fear of downtime help explain why 64% of confirmed valid secrets GitGuardian discovered in 2022 remained active in January 2026.
-
-Catching that same secret as someone attempts to hardcode it into an application, or stopping an AI from using it, can take seconds. That prevents ever needing to detect it elsewhere and makes the remediation path a lot shorter and simpler. It is the most cost-effective way to deal with secrets sprawl: never letting it start.
-
-Security teams need preventive controls to lower the rate of new secrets-related incidents while they address accumulated security debt, all in an auditable way.
-
-Traditional development has established secrets security practices
-
-Developers have been accidentally exposing credentials for as long as applications have needed to authenticate to other systems. This has shown up in many ways over the years. Hardcoded database passwords, API keys committed to Git, and credentials left in application logs are familiar problems for security teams.
-
-Organizations have invested years in secure coding training, secrets management practices, and enterprise vaults. Security teams have established preventive controls throughout the software development lifecycle, including IDE integrations, Git hooks, and CI/CD scanning.
-
-Even with these established practices, GitGuardian's State of Secrets Sprawl 2026 report identified 28.6 million new hardcoded secrets on public GitHub in 2025, a 34% annual increase. We know public figures are just the tip of the iceberg, as internal repositories have over six times as many leaked secrets in the same research.
-
-Professional developers know the fundamentals of secrets security, yet the problems persist. AI coding assistants are now rapidly expanding software development beyond the departments where those controls and educational programs exist.
-
-Citizen developer security: an entire generation learned to paste credentials
-
-For years, "citizen developers" have connected business systems using low-code and no-code platforms. Someone in marketing could connect a CRM to a reporting tool by copying an API key from one service and pasting it into a designated credential field. The platforms themselves generally handled secure credential storage. Users shared passwords, but password managers like LastPass and 1Password became standard enough that most people knew they shouldn't write down passwords in plaintext.
-
-AI coding assistants give these same employees much greater freedom to build software. Someone in finance can describe an application in natural language, supply the credentials needed to access financial data, and have a working prototype running locally within minutes.
-
-Pasting an API key into a conversation with an agent feels like a natural continuation of their previous experience. The agent may subsequently embed that value in generated code or configuration files. Debugging output and session transcripts can create further copies.
-
-One pasted API key spreading to generated code, configuration files, debugging output, and session transcripts. Place in the citizen developer section
-
-Security teams need to help developers of all backgrounds, across every department, adopt safe credential handling practices. This includes employees who have never opened a pull request.
-
-Preventing credentials from spreading across the four surfaces
-
-The GitGuardian credential layer security maturity framework describes the four main ways secrets exist across the enterprise. Each presents opportunities for preventive controls.
-
-Governed stores: The approved locations for credential storage. Secrets managers and enterprise vaults provide controlled access and support credential lifecycle management.
-
-Working surfaces: Where credentials are consumed during legitimate operations. Developer endpoints, CI/CD pipelines, and application runtimes should retrieve credentials from governed stores when needed.
-
-Spilled surfaces: Where unintended copies of credentials live within the organization. These include application logs, internal repositories, and collaboration platforms. AI agent session transcripts can also contain plaintext credentials. GitGuardian research found that approximately 28% of secrets incidents originated exclusively outside code repositories.
-
-Escaped surfaces: Locations beyond the organization's control, such as public repositories and paste sites. Credentials exposed on these surfaces should be treated as potentially compromised.
-
-A developer laptop can hold many secrets existing in multiple states simultaneously. An approved encrypted credential store can sit alongside a running application and its logs. Preventive controls should keep credentials within governed stores, allowing working surfaces to access secrets as needed. Controls need to intercept accidental spills before they spread further.
-
-Give every developer a safe way to consume credentials
-
-Employees building integrations need an approved way to store and retrieve credentials. Encrypted local credential databases such as KeePass can help eliminate plaintext password storage. Organizations using 1Password can leverage its CLI and secret references to supply credentials to applications at runtime.
-
-Cloud secrets managers can also support local development. The AWS Workload Credentials Provider, formerly the AWS Secrets Manager Agent, retrieves secrets from AWS Secrets Manager and makes them available through a local HTTP interface backed by an in-memory cache. Access to that interface requires appropriate protection.
-
-Centrally governed secrets managers should remain the preferred storage location for enterprise credentials. Developers can instruct an AI assistant to build an application using references to those secrets. Once a credential request in code goes to a vault, changing the vault path reference is straightforward as you move toward production.
-
-The bottom line is that every developer needs a practical alternative to pasting a plaintext secret anywhere, especially into an AI prompt.
-
-Put deterministic guardrails around AI workflows
-
-AI coding assistants are unpredictable, and that is the main feature. With simple prompts they can pull off very complex tasks without needing step-by-step instructions. However, this makes it highly likely they will do something unexpected with any credentials they can access. Sometimes that unexpected action is destructive or indecipherable from an attack.
-
-Agents today provide a way to put deterministic checkpoints in place. AI hooks let you enforce credential security policies consistently across every machine. Prompt submission hooks can intercept secrets before a prompt reaches the model. Pre-tool-use hooks can inspect the arguments of proposed commands and tool calls. Post-tool-use hooks can scan the resulting output and, where supported, block sensitive content from reaching the model.
-
-These checkpoints protect developers as they interact with AI assistants and can catch unintended credential exposure during autonomous operations. IDE scanning and Git hooks provide additional opportunities to prevent secrets from entering source control.
-
-Make endpoint protection standard across the enterprise
-
-Attackers know developer laptops are full of secrets, making them prime targets for supply chain attacks. Defenders need to know what is on that machine to understand the blast radius if a compromise occurs.
-
-Regularly scanning endpoints gives security teams visibility into any existing exposures. Findings also help identify where developers need better access to governed stores or additional preventive controls.
-
-Organizations can use their existing MDM infrastructure to deploy these protections consistently. GitGuardian Developer Endpoint Protection supports deployment through Jamf Pro, Iru (formerly Kandji), and Microsoft Intune. Teams can centrally install GitGuardian AI Hooks, schedule machine scanning, and inventory the AI agents and Model Context Protocol (MCP) servers in use.
-
-Security teams can start by deploying Developer Endpoint Protection across a selection of their user machines, prioritizing AI guardrails on machines where employees are actively building applications and automations. Once most teams see it in action, and the resulting discipline in leaked secrets incidents, they start rolling it out to their whole fleet.
-
-Prevention completes the credential security lifecycle
-
-Detection reveals the credential layer. Remediation addresses existing exposure. Prevention applies what organizations learn from both activities to reduce future incidents.
-
-As software creation becomes a capability available to every department, credential security must become a standard part of every employee's development environment. Consistent guardrails allow organizations to benefit from that expansion while reducing the operational cost of credential exposure.
-
-The cheapest credential incident is the one that never happens.
-
-Developers can start preventing credential exposure today by installing GitGuardian AI Hooks for free. Organizations looking to establish consistent credential security guardrails across their entire developer fleet can book a demo with GitGuardian to explore centrally managed deployment at scale using their existing MDM infrastructure.
-
-Discover your credential layer with GitGuardian
-
-FAQ
-
-Why is preventing secrets leaks cheaper than remediating them?
-
-Safely rotating a compromised credential means understanding which systems depend on it and often coordinating changes across multiple teams. Revoking the wrong secret at the wrong time can cause outages. That complexity helps explain why 64% of confirmed valid secrets GitGuardian discovered in 2022 were still active in January 2026. Stopping a secret as someone tries to hardcode it, or as an AI agent tries to use it, takes seconds.
-
-How do AI coding assistants put citizen developers at risk of leaking credentials?
-
-With an AI coding assistant, someone in finance or marketing can describe an app, paste in an API key, and have a prototype running in minutes. The agent may embed that value in generated code or configuration files, and debugging output and session transcripts can create further copies. These employees have never opened a pull request, so the training and controls built for professional developers often never reach them.
-
-What are the four surfaces where secrets exist?
-
-GitGuardian's credential layer security maturity framework describes four. Governed stores are approved locations such as secrets managers and enterprise vaults. Working surfaces are where credentials are consumed, such as developer endpoints, CI/CD pipelines, and application runtimes. Spilled surfaces hold unintended copies, such as logs, internal repositories, collaboration platforms, and AI agent session transcripts. Escaped surfaces are beyond the organization's control, such as public repositories and paste sites. GitGuardian research found that approximately 28% of secrets incidents originated exclusively outside code repositories.
-
-What are AI hooks, and how do they protect credentials?
-
-AI hooks are deterministic checkpoints in agent workflows that enforce credential security policies consistently across every machine. Prompt submission hooks can intercept secrets before a prompt reaches the model. Pre-tool-use hooks can inspect the arguments of proposed commands and tool calls. Post-tool-use hooks can scan the resulting output and, where supported, block sensitive content from reaching the model.
-
-How do you roll out credential guardrails across a developer fleet?
-
-GitGuardian Developer Endpoint Protection deploys through existing MDM infrastructure, including Jamf Pro, Iru (formerly Kandji), and Microsoft Intune. Teams can centrally install GitGuardian AI Hooks, schedule machine scanning, and inventory the AI agents and MCP servers in use. A practical start is a selection of machines where employees are actively building applications and automations. Individual developers can install GitGuardian AI Hooks for free today.
 
 ### [Programmable Flow Protection is now generally available](https://blog.cloudflare.com/programmable-flow-protection-ga/)
 2026-12-14 · Cloudflare Blog · Cloudflare
@@ -3079,10 +3039,6 @@ Get started with Cloud Workload Security
 
 Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies.
 
-### [EY announces next-gen AI-powered smart contract review tool | EY - Netherlands](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTTh6YmVWRmZCR0NQOU41dS1JemNsdmo0Z3Jmd2x2LVVJWkpMQ1IweHprRnNaSXF2MndQaTJzSUdtWERsMk5xM2lWa1cxczNmeVdzeDUyQ1NKeXVoamNZSE43X3RmMmY0eUVDcENWeDFuaWhjWU5md1BlS1pyZ0R4SEpncHRyS1p6VTlYMzgwNTZhV3BnTGRDV3RWZlFZR2Rkc2hN?oc=5)
-2026-12-10 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits](https://socket.dev/blog/npm-batch-approval?utm_medium=feed)
 2026-12-09 · Socket
 Evidence: first-party · single source · full text
@@ -3255,12 +3211,12 @@ Accenture managing director for cybersecurity in the UK, Oliver Neuberger, urged
 2026-12-09 · Google News: Optiv · Optiv
 Evidence: aggregator · aggregator only · no text
 
-### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
-2026-12-09 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
-
 ### [NCC Group Announces Chris Stone To Retire As Chair](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5)
 2026-12-09 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
+2026-12-09 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
 ### [AWS Organizations adds one-time passcode verification for accepting organization invitations](https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/)
@@ -3457,50 +3413,6 @@ Evidence: first-party · single source · full text
 
 Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds.
 
-### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
-2026-12-08 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
-
-Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
-
-When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
-
-Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
-
-What teams get done in a thread
-
-Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
-
-With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
-
-Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
-
-Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
-
-“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
-
-When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
-
-Roll it out with control and visibility
-
-Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
-
-Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
-
-Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
-
-Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
-
-Getting started
-
-Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
-
-Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
-
-Start with a busy triage or on-call channel: add Claude there and tag it on the next request.
-
 ### [Same Playbooks, Greater Scale: Introducing the Insikt Group Agent](https://www.recordedfuture.com/blog/insikt-group-agent)
 2026-12-08 · Recorded Future · Recorded Future
 Evidence: first-party · single source · full text
@@ -3618,6 +3530,50 @@ The AI framework lists cover ARTEX, CyberStrikeAI, PentAGI, and others, and new 
 Each entry carries the details that assist an analyst to decide what to do next:
 
 Figure 1: Fields in each entry of the Agentic Offensive Framework Risk Lists
+
+### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
+2026-12-08 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
+
+Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
+
+When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
+
+Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
+
+What teams get done in a thread
+
+Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
+
+With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
+
+Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
+
+Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
+
+“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
+
+When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
+
+Roll it out with control and visibility
+
+Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
+
+Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
+
+Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
+
+Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
+
+Getting started
+
+Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
+
+Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
+
+Start with a busy triage or on-call channel: add Claude there and tag it on the next request.
 
 ### [Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS](https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/)
 2026-12-07 · AWS Security Blog · Splunk
@@ -4355,6 +4311,10 @@ From there, security and IT teams can strategize a phased rollout by team or ris
 
 The Wiz Workstation Sensor is available today in Public Preview for Windows and macOS. Check out the documentation to start a rollout with your existing MDM, or request a live demo to see how Wiz protects agentic endpoints from laptop to production.
 
+### [TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026](https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026)
+2026-11-30 · Trend Micro Newsroom · TrendAI
+Evidence: first-party · single source · no text
+
 ### [Cisco Launches Security Operations Solution with AWS for the Agentic Era](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-launches-security-operations-solution-with-aws-for-the-agentic-era.html?source=rss)
 2026-11-30 · Cisco Newsroom · Cisco Security
 Evidence: first-party · single source · full text
@@ -4418,10 +4378,6 @@ About Cisco
 Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing the way organizations connect and protect in the AI era. For more than 40 years, Cisco has securely connected the world. With its industry leading AI-powered solutions and services, Cisco enables its customers, partners and communities to unlock innovation, enhance productivity and strengthen digital resilience. With purpose at its core, Cisco remains committed to creating a more connected and inclusive future for all. Discover more on The Newsroom and follow us on X at @Cisco.
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company.
-
-### [TrendAI™ Announces TrendAI™ 2027 Security Forecast at AWS re:Invent 2026](https://newsroom.trendmicro.com/2026-11-30-TrendAI-TM-Announces-TrendAI-TM-2027-Security-Forecast-at-AWS-re-Invent-2026)
-2026-11-30 · Trend Micro Newsroom · TrendAI
-Evidence: first-party · single source · no text
 
 ### [CrowdStrike Cloud Security Surpasses $1 Billion Ending ARR, Introduces New Innovations to Secure AI Across the Cloud](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-cloud-security-surpasses-1-billion-ending-arr)
 2026-11-30 · CrowdStrike IR News · CrowdStrike

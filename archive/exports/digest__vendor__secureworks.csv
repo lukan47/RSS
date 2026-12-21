@@ -1,4 +1,386 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+7e25e23546ee,7e25e23546ee,2026-12-21 11:48 UTC,General Security News,Secureworks,Security Affairs,Threat Intelligence; Attack Surface Discovery; Vulnerability Management,Article,IoT and OT Systems: Europe’s Critical Infrastructure Faces Growing Cyber Threats,https://securityaffairs.com/206106/ics-scada/iot-and-ot-systems-europes-critical-infrastructure-faces-growing-cyber-threats.html,"The Observatory’s research provides an integrated view of this challenge, linking exposed devices and vulnerabilities to threat actors, attack techniques and the measures needed...","A new study by the University of Pegaso’s Cybersecurity Observatory examines exposed industrial devices, known vulnerabilities, threat actors and the growing role of AI in attacks against cyber-physical systems.
+
+The University of Pegaso’s Cybersecurity Observatory has published a new study examining the security of IoT and Operational Technology (OT) systems across Europe and Italy. The research, titled Vulnerabilities and Threat Modeling in Cyber-Physical Systems (IoT/OT) in Europe and Italy, was authored by Pierluigi Paganini, Director of the Observatory, and Daniele Battisti, Senior IoT Expert.
+
+The study explores how the growing convergence between IT networks and operational environments is changing the threat landscape. It combines an assessment of publicly exposed devices, known vulnerabilities and threat actors with an analysis of AI-powered offensive capabilities. It also applies the MITRE ATT&CK for ICS framework to model threats and identify measures to improve industrial security and resilience.
+
+IT/OT convergence expands the attack surface
+
+Industrial facilities, energy networks, building automation systems and essential services increasingly rely on connected devices, remote management platforms and cloud services. This integration improves efficiency but also creates new entry points for attackers and increases the potential impact of cyber incidents on physical processes.
+
+The risk extends well beyond traditional industrial controllers, SCADA systems and human-machine interfaces (HMIs). Solar installations, energy storage systems, EV charging infrastructure, building management platforms and industrial refrigeration systems are also part of the expanding attack surface.
+
+The challenge is particularly relevant to Italy, where many SMEs and manufacturing and food-processing companies operate industrial equipment with long lifecycles. External maintenance providers often rely on remote connections to access these systems. Poorly secured connections can become gateways into operational networks that should otherwise remain isolated.
+
+Exposed industrial devices across Europe and Italy
+
+The Observatory conducted an empirical assessment of publicly exposed IoT and OT devices using OSINT data collected through Shodan in November 2026. Researchers used targeted searches based on manufacturers and product families. The methodology was passive and did not involve actively interacting with the identified devices.
+
+The findings show that industrial and building automation systems remain accessible from the public Internet in Italy.
+
+Among the examples, researchers identified 168 globally exposed instances associated with Tridium Niagara, a widely used building management platform. Italy ranked third, with 14 instances, behind the United States and France. The analysis also found exposure involving BACnet/IP, MySQL and CouchDB services.
+
+Another relevant case concerns Siemens SIMATIC S7 industrial controllers. The research identified approximately 2,003 devices worldwide, including around 63 in Italy, which ranked eighth among the countries observed.
+
+These findings require careful interpretation. An Internet-facing device is not necessarily vulnerable or compromised. Search engine results may include honeypots, false positives, gateways or intermediary components. The data therefore identifies potential exposure requiring further investigation, rather than confirmed security incidents.
+
+Vulnerabilities and insecure remote access
+
+The study includes a vulnerability matrix based on information from NVD, CISA, ENISA, CERT-AGID, Italy’s National Cybersecurity Agency (ACN) and manufacturers’ security advisories.
+
+Recurring weaknesses include missing authentication, default credentials, authentication flaws and command injection. These issues are particularly challenging in OT environments, where applying security patches may require carefully planned maintenance windows to avoid disrupting industrial operations.
+
+The research examines vulnerabilities affecting Danfoss refrigeration systems, SMA solar equipment, Monta EV charging infrastructure and ABB Terra AC devices. Depending on the affected product and configuration, these flaws may allow unauthorized access, command execution or changes to operational parameters.
+
+Remote maintenance connections represent another significant risk. ACN and CERT-AGID guidance highlights how misconfigurations, missing multi-factor authentication and permanently enabled remote access can expose industrial environments. A compromised service provider may consequently become a privileged entry point into multiple customer facilities.
+
+State-sponsored actors, cybercrime and sabotage
+
+The threat landscape includes state-linked groups, cybercriminal organizations and hacktivists. Their motivations and capabilities differ, but connected industrial environments can become targets for all of them.
+
+The study examines VOLTZITE, associated with pre-positioning activities and espionage, as well as Russian-linked ELECTRUM and KAMACITE, which have been connected to operations capable of disrupting industrial systems. It also covers XENOTIME, known for targeting safety instrumented systems, and CHERNOVITE, associated with the development and use of offensive capabilities against OT environments.
+
+FrostyGoop provides a clear example of the physical consequences of these attacks. In 2024, the malware targeted an energy utility in Lviv, Ukraine, exploiting the Modbus TCP protocol and disrupting heating services in more than 600 buildings.
+
+The research also examines Iranian-linked activity, including CyberAv3ngers, and hacktivist campaigns targeting public infrastructure. Cyber Army of Russia Reborn, for example, claimed to have manipulated HMIs at US water facilities. NoName057(16) has primarily conducted DDoS campaigns against European institutions, transport operators, banks and utilities.
+
+Ransomware remains another major threat to manufacturing, logistics and the food industry. Attackers do not necessarily target PLCs directly. Instead, they may compromise SCADA servers, supervisory systems and engineering workstations, disrupting process visibility and forcing organizations to suspend operations as a precaution.
+
+AI is accelerating offensive capabilities
+
+The study examines the growing use of AI in offensive operations against industrial environments. It reviews multi-agent frameworks such as ARTEX, CAIRN, CyberStrikeAI and PentAGI, which can automate several stages of cyber intrusions.
+
+One particularly significant example is exploit_agent, described by Google Threat Intelligence Group. The framework can compare application code before and after a security patch, identify the corrected vulnerability, develop an exploit and attempt to execute it with limited human intervention.
+
+This capability is especially concerning for industrial environments, where patching can take considerable time. AI-assisted vulnerability analysis and exploit development could reduce the time defenders have to deploy effective countermeasures.
+
+AI also lowers some of the technical barriers to industrial attacks. Language models and autonomous agents can help operators understand industrial protocols, analyze technical documentation and prepare offensive operations.
+
+However, AI can also strengthen industrial defense. Specialized models can analyze industrial protocol traffic, identify anomalous commands and correlate security alerts. Their effectiveness depends on representative OT data and meaningful human oversight, particularly when automated decisions could affect physical processes.
+
+From risk assessment to operational resilience
+
+The study concludes with practical recommendations to reduce exposure and improve resilience.
+
+Organizations should minimize direct Internet access to control and supervisory systems and enforce strict segmentation between IT and OT networks. Other priorities include multi-factor authentication, secure gateways for remote access, regular reviews of supplier permissions and passive monitoring of industrial network traffic.
+
+When immediate patching is not possible, virtual patching and prioritization of vulnerabilities known to be exploited can help reduce exposure.
+
+The research also places these measures within the framework of the NIS2 Directive and its Italian implementation, Legislative Decree 138/2024. OT security can no longer be treated as an isolated technical responsibility. Business governance, operational continuity, process safety and the protection of essential services increasingly depend on an organization’s ability to understand and manage the exposure of its connected systems.
+
+The Observatory’s research provides an integrated view of this challenge, linking exposed devices and vulnerabilities to threat actors, attack techniques and the measures needed to strengthen the resilience of European and Italian critical infrastructure.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, OT Systems)",press,1,full
+5d0b96715500,5d0b96715500,2026-12-21 10:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Securelist (Kaspersky),Other/General,Article,A structured approach to SIEM operations: from onboarding log sources to detecting incidents,https://securelist.com/structured-approach-to-siem-operations/122372/,"Detection logic: a set of conditions (events, sources, context) that reveal an active threat or suspicious activity","Effective monitoring in a modern SOC isn’t possible without a SIEM. This system collects telemetry, correlates events to detect threats, and centralizes logs for investigations and regulatory compliance.
+
+However, the main challenge lies in the common misconception that a SIEM is a set-it-and-forget-it tool. How effective the system is depends directly on how well it’s adapted to a specific infrastructure. Because every IT environment is dynamic and heterogeneous, tuning and evolving a SIEM never stops, and you need to plan for this at the design stage. Buying licenses and onboarding sources is only the tip of the iceberg. The real challenge is keeping the system running and making it better.
+
+In this article, we share what Kaspersky has learned from running a SIEM and how to organize the work so the system delivers real value.
+
+A short glossary:
+
+Use case: a description of a threat, the reason to look for it, and the methods for detecting it (methodologies such as the MaGMa Use Case Framework are used to structure these scenarios). One use case can involve multiple detections.
+
+Detection logic: a set of conditions (events, sources, context) that reveal an active threat or suspicious activity.
+
+Correlation rule: a SIEM technical object that implements detection logic.
+
+Alert: an automated SIEM notification of a suspected security incident, triggered by a specific detection.
+
+Security incident: a confirmed violation of information security policies or requirements, verified during initial alert analysis.
+
+Defining the task
+
+Before moving on to practice, let’s list the tasks involved in operating this system. In an ideal world, a SIEM automates and supports the relevant operational processes of a SOC:
+
+Log management
+
+Use case management
+
+Security monitoring
+
+However, our experience assessing SOC maturity shows that these processes are often either missing or not sufficiently formalized. Global SOC-CMM research confirms this (SOC Maturity Report, page 13): in most developed markets (Europe, Asia, and the Middle East), maturity levels range from 2.0 to 2.4 on a five-point scale.
+
+The most common use of a SIEM is to detect threats and generate alerts, which then go to SOC analysts for triage.
+
+Correlation rules are one way a SIEM generates alerts. These rules don’t write themselves: they have to be developed and deployed.
+
+Deployed correlation rules don’t work in isolation either. They need an event stream in which to look for signs of suspicious activity. In other words, besides configuring detection logic (correlation rules), you need to onboard event sources to the SIEM.
+
+In practice, onboarding sources and developing correlation rules form the technological foundation of SIEM operations. However, these tasks quickly raise critical questions. Leave them unanswered, and the system becomes a drain on security resources.
+
+Set and prioritize goals: which threats and attack scenarios are we trying to detect? Should we implement correlation rules for every information system in the infrastructure, or is out-of-the-box logic enough?
+
+Optimize data collection: which sources do we actually need? Should we collect every possible log just for the sake of it, or is it enough to focus on key points?
+
+Define data quality and context requirements: do events need to be enriched with infrastructure information to speed up analysis, and what’s the minimum data needed?
+
+Monitor effectiveness: how can we make sure existing rules and connected data streams are still relevant and haven’t silently stopped working as the IT environment changes?
+
+Manage results: what happens to an event after a correlation rule triggers, and how do we bridge the gap between threat detection and actual response?
+
+The security incident detection lifecycle can be represented as a diagram — see the figure below. It’s built on two closely linked elements: telemetry and detection logic. Beyond the basic configuration, all SIEM elements require ongoing work: they need to be enriched with context and checked for effectiveness, and their results need to be saved and reused.
+
+Tasks related to SIEM artifacts
+
+Without a systematic approach to these tasks, SOCs are slower to mature. Without clear effectiveness criteria and procedures, the team pulls in different directions and the whole system delivers less. Engineers onboard sources without knowing which rules analysts need. Rules are written ad hoc to put out immediate fires, and response operates separately from monitoring.
+
+To streamline SIEM management and start measuring effectiveness, you need a methodological foundation. The next section covers the principles for building this foundation and for defining requirements for data sources and correlation rules.
+
+How to bring order to SIEM operations: a step-by-step approach
+
+Step one. The foundation. What to collect and detect?
+
+This is a classic chicken-and-egg dilemma, where the processes depend on each other. To write security analytics rules, you need logs. To know which logs to collect, you need to know your security risks.
+
+Biology has a clear evolutionary answer to this riddle. In security, we recommend starting with an iterative approach. The idea is to deploy rules for relevant threats that your existing event sources can already cover.
+
+Evaluate your choice of log sources (what to collect) and analytics rules (what to detect) against two criteria:
+
+Threat relevance. This narrows your focus and ties the SIEM’s work to the threats that matter for your specific perimeter. Don’t try to configure the SIEM to track every hacking technique. Instead, focus on threats specific to your vulnerabilities, architecture, and technologies, as well as on the threat actors who are likely to target you.
+
+Technical feasibility of detection. This criterion helps you optimize the SIEM configuration. It makes sense to start with what delivers quick wins at minimal cost. Complex tasks are structured, prioritized, and moved to the backlog. These include tasks that require deploying new sources (for example, security tools), additional configuration of systems or infrastructure, or developing normalizers.
+
+Steps:
+
+Rank the relevant threats by criticality.
+
+Develop detection use cases and define possible detections.
+
+Prioritize your detections by how hard they are to implement. For example, it’s sometimes easier to replace 30 highly specific web server rules with a single rule that detects anomalous account behavior.
+
+Identify the data sources that already exist in your infrastructure and can support the detections. Select the highest-priority sources.
+
+Compile the final list of tasks for onboarding sources and developing correlation rules.
+
+This approach takes significant effort and ties threat analysis to SIEM configuration. For an example of this work, see Developing and Prioritizing a Detection Engineering Backlog Based on MITRE ATT&CK.
+
+Tip: if you don’t have a dedicated threat intelligence team to analyze threats from scratch, use baseline sets from industry standards or ready-made vendor rule packs.
+
+You can start with the following list:
+
+Authentication and account management anomalies: password brute-forcing, privilege changes, account unlocks, remote access, activity outside working hours, and so on
+
+Reconnaissance: various network scanning techniques, user enumeration, service discovery, vulnerability scanning, configuration discovery, and so on
+
+Detection by indicators of compromise: communication with a malicious resource, malware downloads, receiving or distributing a phishing URL, and so on
+
+Alerts from security tools: antivirus software, intrusion detection and prevention systems, endpoint protection systems, and so on
+
+Health status messages from security tools
+
+As for ready-made vendor sets, the correlation rule pack for Kaspersky SIEM, for example, ships with more than 700 rules covering Windows, Linux, DNS, and network infrastructure. This is an excellent starting point.
+
+How to prioritize event sources
+
+The main criterion is the volume and value of the information a source provides. In this context, sources can be divided into the following three broad groups, in descending order of priority:
+
+Widely used infrastructure components and security tools: operating systems, Active Directory, proxies, firewalls, VPNs, EDR, DLP, and other security tools. These sources provide the most information or ready-made alerts from built-in analytics.
+
+Specialized services and infrastructure environments: DNS, email, DHCP, NetFlow, and development, virtualization, and containerization tools.
+
+Application layer and business applications: databases, business applications, and the company’s internal information and IT systems.
+
+Once you’ve identified these systems and listed the sources you can onboard, prioritize them further by the following:
+
+Connection parameters: how the source transmits events, whether you can choose the transmission format, and whether the collector for the source needs to be isolated. This parameter determines the overall complexity of obtaining the data.
+
+Required source configuration: whether auditing must be configured on the source and how difficult it is to replicate these settings across the entire infrastructure.
+
+Normalization complexity: whether an out-of-the-box parser exists for the source or a custom normalizer needs to be developed, how complex this task will be, and what resources it will require.
+
+The highest-priority sources are those that provide the most useful telemetry about activity in the infrastructure and don’t require significant resources to onboard. These sources usually belong to the first group described above. At this stage, you can write this list into the deployment requirements, especially if the number of sources to onboard within the project is limited.
+
+Step 1 result: two interrelated backlogs
+
+Prioritized list of event sources, ranked by onboarding complexity – including those that still need to be deployed
+
+Prioritized list of detections – rules, algorithms, signatures, and conditions – ranked by threat criticality and implementation complexity
+
+Note: These lists are used for the initial SIEM configuration and for further evolution within the log management and detection engineering processes. You can find a description of detection engineering in Streamlining Detection Engineering in Security Operation Centers. We recommend updating these lists at least once a year.
+
+Step two. Context enrichment
+
+Without context, events and alerts are often useless. Enrichment with additional information should be performed at two levels: for the event stream and for objects in detections.
+
+Event stream enrichment
+
+Consider an example: we onboard the Windows Security event log and receive event 4688: A new process has been created. Which artifacts of this event can be enriched?
+
+The host where the event occurred: asset criticality, vulnerabilities, running services, involvement in business processes, operating system, and installed software. This helps prioritize detection and reduce false positives.
+
+The account involved in suspicious activity: membership in critical groups, administrative privileges, account owner details, and the employee’s role and job title. This helps determine the severity of the activity and the potential risk.
+
+Lookup values: information in Windows events may be encoded and not always easy to understand, but lookup tables can convert it into a human-readable form. For example, the value %%1937 in the Token Elevation Type field means that the process was launched through Run as Administrator or the user belongs to a group with administrative privileges, while %%1938 means that the process doesn’t require administrative privileges to run.
+
+The next step is to identify what data from systems across the protected infrastructure can enrich these artifacts. The most widely applicable context for an event stream includes the following:
+
+Asset information (criticality, owner, and software) comes from an inventory database, which can be integrated with the SIEM.
+
+Account information (privileges, group membership) comes from Active Directory. Kaspersky SIEM, for example, pulls it through LDAP integration.
+
+Internal DNS data (to map IP addresses to FQDNs) can be obtained through integration with a DNS server. It’s mainly used to determine a host name from its IP address. This is especially useful if the organization has a standard naming convention, because it lets you extract additional context from the names.
+
+Indicator reputation (URLs, IP addresses, and hashes) comes from threat intelligence providers. For example, Kaspersky Threat Data Feeds provides 15 data feeds that can be used to analyze SIEM events.
+
+Lookup values help clarify existing information or add more, as described above. The most common options are as follows:
+
+Geodata for events with external IP addresses
+
+System field decoding: replacing machine codes with human-readable names to make the analyst’s job easier
+
+Once we’ve compiled a list of event artifacts and identified the available enrichment options, we have a list of contextual information sources that need to be integrated with the SIEM.
+
+Important: this enrichment must be performed at collection time so that the context can be used directly in the detection logic. In practice, there are two different approaches:
+
+Event enrichment (described here): an event arrives, context is added to it automatically, and only then does the correlation rule trigger, taking the new data into account.
+
+Alert enrichment (covered below): An event arrives, the rule triggers, and an alert is created. Additional data for the analyst is then pulled into the alert.
+
+The key difference: with event enrichment, everything is automatic. With alert enrichment, the analyst often runs integrations manually, as needed, to speed up the investigation.
+
+Result of the “Event stream enrichment” stage: a list of systems for enriching the event stream (CMDB, Active Directory, DNS, and threat intelligence) that must pass context to the SIEM in real time.
+
+Enriching objects in detections (integrations for investigations)
+
+The same procedure can be applied to detections. Even if the detections haven’t been implemented yet, we can identify the main objects that appear in them and plan in advance where to get additional context when an alert fires. MITRE D3FEND (the Artifacts section) works well as a cheat sheet. Typical objects that require additional context and in-depth analysis:
+
+Account
+
+Host (file system, registry, scheduled tasks, and processes)
+
+Network connection
+
+How do we get a list of integrations from this? We take each identified object and ask: “Which external system can give us important information about the state of this object when an alert fires?” For each object, determine whether you can get extended information about its state:
+
+Open ports, to assess the attacker’s options for lateral movement.
+
+Properties of the file involved (name, path, size, extension, whether it’s signed, and whether it’s executable), to analyze interactions with suspicious objects.
+
+Status and management capabilities of security tools, to check whether security agents are disabled, so you can enable them and start a scan if needed.
+
+Extended account data (owner, working hours, vacation schedule, location, and so on), to confirm the anomaly.
+
+Vulnerabilities on the host (requesting the current list), to record attempts to exploit them.
+
+Context on threats and threat groups (from threat intelligence platforms): in addition to indicators of compromise, the SIEM can be integrated with a threat intelligence platform (TIP) to get information about threat groups, the software they use, and their techniques. This helps determine where to look next for evidence that confirms the incident.
+
+These objects and the queries to them will later be useful for developing response playbooks. For details on this approach, see Developing an Incident Response Playbook.
+
+Result of the “Enriching objects in detections” stage: a list of SIEM integrations with external systems that the SIEM or an analyst will query after the fact, once an alert has fired. Unlike ingest-time enrichment sources, which continuously supply data for the entire event stream (for example, lists of administrators), these integrations work on demand. They let an analyst get context on a specific incident object in one click. For example, an analyst can request the list of vulnerabilities for a single suspicious host, without having to load data for the entire infrastructure into the SIEM first.
+
+Step 2 result
+
+After the first two steps, we have the core of a structured approach: four interrelated lists.
+
+A prioritized list of event sources (what we collect)
+
+A prioritized list of detections (how we analyze it)
+
+A list of contextual information sources (what we use to supplement raw logs at ingestion)
+
+A list of SIEM integrations with external systems (where we go for deep context after an alert)
+
+These lists aren’t built to cover as many available sources and rules as possible. They’re based on the business’s actual threat protection needs. You can use them to plan a SIEM deployment, assess the current state of the system, or build a task list for its further development.
+
+Step three. Quality control
+
+The goal of quality control is to make sure that existing configurations stay effective as we carry out our plans, onboarding new sources and developing new detection logic.
+
+We recommend using the following methods to check the state of the system:
+
+Trigger monitoring. Collecting statistics on unique triggers of a single correlation rule. If a rule generates 20 alerts per second, its logic is most likely flawed and needs to be refined – for example, by adding exclusions.
+
+Source monitoring. A Windows source can send, say, 100 EPS (events per second) when the collector has 100 hosts behind it. In the big picture, a drop to 90 EPS can be mistaken for a normal daily fluctuation, when it may actually indicate problems with 10 hosts, such as a lost connection or an audit settings failure. What if those 10 hosts are the most critical servers? For this reason, we recommend monitoring both the total flow from the collector and the individual flows from the most critical systems.
+
+Normalization checks. This is especially important for custom (non-out-of-the-box) parsers. Onboarded sources are updated independently of the SIEM, and these updates can change the event logging schema. The new schema may not match the existing normalization rules. As a result, the event is no longer parsed into the expected data model in the SIEM, and the correlation rule simply stops triggering.
+
+Use of exclusions. Exclusions help you tune detection and reduce the number of false positives. Exclusions are set up as additional conditions in the form of static filters or dynamic active lists, where exclusions are added and removed automatically according to specified criteria.
+
+Alert suppression and emergency rule shutdown. Alert suppression blocks duplicates for matching entities: for example, 100 failed authentication attempts by one user from one IP address are collapsed into one alert. However, suppression doesn’t work during an alert storm across different entities, caused, for example, by a vulnerability scanner or a rule error affecting thousands of hosts. In this case, an emergency rule suspension is needed once a global threshold is exceeded. The suspension can be short-term or long-term. However, keep in mind that a mass attack (ransomware, for example) also affects many different entities, and an attacker can deliberately generate noise to get the detection disabled. For this reason, every such shutdown must trigger a notification to an administrator or SOC analyst.
+
+Alert triage
+
+Initial alert handling deserves separate mention. It must be built into the overall security incident detection workflow – if the SIEM is used for this purpose.
+
+Key SIEM settings at this stage are as follows:
+
+Alert lifecycle configuration. This configuration lets you assign alerts to specific employees, give alerts different statuses – at a minimum, New, In progress, and Closed – and group related alerts into a single security incident.
+
+Rule trigger notification configuration. Depending on the shift schedule, operators and analysts must be able to receive timely information about rule triggers by email, in messaging apps, or through push notifications in the IRP console. To shorten response time and meet the SLA, notifications can be duplicated across several communication channels.
+
+Step 3 result
+
+Configured SIEM health dashboards, a procedure for handling exclusions, and an approved SLA for triage.
+
+Step four. Managing results
+
+The final part of the approach is to integrate the SIEM into overall security processes. There are two main ways to do this: the SIEM as a repository of structured information, where adjacent systems request data as needed, and the SIEM as part of the security incident management process, where the system itself sends data to other platforms, such as an IRP or SOAR platform, as threats are detected.
+
+Whichever way you choose, you need to address the following:
+
+Retention policy. The policy depends on the resources available for storage, as well as regulatory and legal requirements. The longer you retain data, the better you can investigate security incidents and hunt for threats retroactively. It’s also worth considering whether the solution lets you flexibly configure retention periods for different data streams. Events from a source that sends 10,000 events per day can be kept for longer. A stream from a high-load source with 10,000 events per second should either be pre-filtered or kept for a shorter time. Avoid a one-size-fits-all retention setting. Instead, differentiate retention by stream — for example, 30 days for high-load collectors and 1 year for medium-load streams.
+
+Options for sending data to third-party systems. Decide in advance whether external systems will query the SIEM for information – for example, to retrieve additional events during an investigation – or whether periodic exports of alerts or confirmed security incidents in the required format are enough. To exchange information, you can use the SIEM API, syslog, HTTP, SNMP, or file export (XML, JSON, CSV).
+
+These settings have little effect on threat detection mechanisms. However, they need attention during deployment and operations, because they largely determine how effective the SIEM is within the overall cybersecurity program. For example, if the storage overflows and the system stops accepting new events or starts discarding the oldest ones, you may one day find there’s no data left to investigate an incident.
+
+Step 4 result
+
+An approved data retention policy that accounts for stream criticality and load, and configured integration channels with the security ecosystem (to pass SIEM results to adjacent systems).
+
+Checklist
+
+Use this checklist to apply the structured approach and stay on track while operating your SIEM.
+
+Step 1. Foundation (what to collect and detect)
+
+Identify relevant threats and prioritize them by criticality.
+
+Create a list of use cases for these threats, along with possible associated detections.
+
+Prioritize the detections by implementation complexity.
+
+Identify the sources that make these detections possible, and single out those already present in your infrastructure.
+
+Prioritize the selected sources (by connection parameters, required audit configuration, and normalization complexity).
+
+Create a final list of tasks for onboarding sources and developing correlation rules. For a quick start, you can use a ready-made rule pack for Kaspersky SIEM.
+
+Step 2. Context enrichment
+
+Analyze the events that will come from the source systems.
+
+Compile a list of event artifacts (host, account, URL, IP address, hash, and so on).
+
+Determine what additional information can be obtained for these artifacts.
+
+Identify the systems that can provide additional information about these artifacts.
+
+Compile a list of SIEM integrations to enrich the event stream, based on the systems available in your infrastructure.
+
+Do the same for the alerts you expect to generate, so that you get context after the detection logic is triggered. MITRE D3FEND can serve as a cheat sheet.
+
+Step 3. Quality control
+
+Define data flow monitoring mechanisms to check that sources are operating and normalization is correct: tracking event volume in EPS, detecting when critical hosts go offline, and catching parsing failures after updates.
+
+Set up tools to monitor and tune correlation rules and maintain detection quality: collecting trigger statistics, managing exclusions, suppressing duplicates, and enabling emergency shutdown of noisy rules.
+
+Build processes to manage the alert lifecycle during initial analysis: assigning owners and statuses, merging alerts into incidents, and configuring notifications to meet SLAs.
+
+Adopt additional practices for assessing effectiveness, such as those described in Assessing SIEM Effectiveness.
+
+Step 4. Managing results
+
+Develop a policy for retaining events and alerts in the SIEM. Take into account source criticality, the value of historical data for investigating security incidents, event stream volume, and regulatory requirements.
+
+Define scenarios for integrating the SIEM into overall cybersecurity processes. Decide where, in what format, and through which channels the system’s output should be delivered.",first-party,1,full
 9428a136aa8f,9428a136aa8f,2026-12-19 16:39 UTC,"Policy, Legal & Compliance",Secureworks,Security Affairs,Threat Intelligence,Article,Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure,https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html,The FBI said that attacks against industrial control systems can have serious consequences for public safety and critical infrastructure,"US jails Russian hacker for 100 months over Sector16 attacks on energy infrastructure and a hotel booking fraud scheme.
 
 A US federal court has sentenced Russian national Artem Vladimirovich Revenskii (31) also known as “Digit” and “Digits,” to 100 months in prison for working with a Russian government-sponsored hacking group to target energy infrastructure, including oil and gas facilities. He also took part in a fraud scheme that used stolen payment card details and identities to make hotel reservations.
@@ -77,43 +459,6 @@ There’s still more work to do, but this is the direction we need to keep pushi
 Learn more about Enterprise Frontier Safeguards (opens in new tab), now in public beta.
 
 Salesforce Ventures is an investor in Anthropic.",first-party,1,full
-c4a073dea126,74fb08080c6e,2026-12-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Fortinet Threat Research,Endpoint Security; Network Security; Cloud IPS; Vulnerability Management,Article,From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign,https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign,FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda,"Conclusion
-
-Unpatched edge hardware remains an easy foothold. A single script can install an implant designed for the correct CPU in memory-backed storage and schedule it to relaunch at every boot. Once active, it gives operators broad control over the host, while tampered pclntab metadata makes reverse engineering harder. Defenders should update or retire affected devices, keep administrative web panels off the internet, check /etc/rc.local for unexpected entries, and block the listed domains and IP addresses.
-
-Fortinet Protections
-
-The malware described in this report is detected and blocked by FortiGuard Antivirus as:
-
-ELF/VShell.A!tr ELF64/VShell.A!tr BASH/Vshell.B!tr.dldr
-
-The FortiGuard AntiVirus service engine is integrated into FortiGate, FortiMail, FortiClient, and FortiEDR. Customers running these products with up-to-date signatures are protected against the malware components described in this report.
-
-The FortiGuard Web Filtering Service blocks the C2 server.
-
-FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities:
-
-CVE-2018-14558: 49352 Tenda.AC15.AC1900.Authenticated.Remote.Command.Injection.Vulnerability CVE-2020-10987: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2023-30135: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2025-9387: 58784 DCN.DCME-720.ip_block.Command.Injection
-
-Organizations seeking to strengthen foundational security awareness may also consider completing Fortinet Certified Fundamentals (FCF) training in Cybersecurity. This module is designed to help end users learn how to identify and protect themselves from phishing attacks.
-
-The FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks infrastructure associated with this campaign by correlating malicious IP intelligence collected from Fortinet’s global sensor network, CERT collaborations, MITRE, trusted industry partners, and other intelligence sources.
-
-If you believe this or any other cybersecurity threat has impacted your organization, contact our Global FortiGuard Incident Response Team for assistance.
-
-IOCs
-
-URLs
-
-wss://snowgirl[.]zki[.]lol/ws
-
-Hosts
-
-snowgirl[.]zki[.]lol ingest[.]zki[.]lol 5[.]161[.]217[.]124
-
-Files
-
-04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd",first-party,2,full
 74fb08080c6e,74fb08080c6e,2026-12-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Fortinet Blog,Endpoint Security; Network Security; Cloud IPS; Vulnerability Management,Article,From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign,https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign,FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda,"Conclusion
 
 Unpatched edge hardware remains an easy foothold. A single script can install an implant designed for the correct CPU in memory-backed storage and schedule it to relaunch at every boot. Once active, it gives operators broad control over the host, while tampered pclntab metadata makes reverse engineering harder. Defenders should update or retire affected devices, keep administrative web panels off the internet, check /etc/rc.local for unexpected entries, and block the listed domains and IP addresses.
@@ -151,7 +496,44 @@ snowgirl[.]zki[.]lol ingest[.]zki[.]lol 5[.]161[.]217[.]124
 Files
 
 04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd",first-party,2,full
-74071a05ba87,74071a05ba87,2026-12-17 00:00 UTC,Product & Roadmap,Secureworks,Anthropic Research,AI Security,Article,Introducing Claude Conjectures,https://www.anthropic.com/conjectures,"For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or...","Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.
+c4a073dea126,74fb08080c6e,2026-12-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Fortinet Threat Research,Endpoint Security; Network Security; Cloud IPS; Vulnerability Management,Article,From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign,https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign,FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda,"Conclusion
+
+Unpatched edge hardware remains an easy foothold. A single script can install an implant designed for the correct CPU in memory-backed storage and schedule it to relaunch at every boot. Once active, it gives operators broad control over the host, while tampered pclntab metadata makes reverse engineering harder. Defenders should update or retire affected devices, keep administrative web panels off the internet, check /etc/rc.local for unexpected entries, and block the listed domains and IP addresses.
+
+Fortinet Protections
+
+The malware described in this report is detected and blocked by FortiGuard Antivirus as:
+
+ELF/VShell.A!tr ELF64/VShell.A!tr BASH/Vshell.B!tr.dldr
+
+The FortiGuard AntiVirus service engine is integrated into FortiGate, FortiMail, FortiClient, and FortiEDR. Customers running these products with up-to-date signatures are protected against the malware components described in this report.
+
+The FortiGuard Web Filtering Service blocks the C2 server.
+
+FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities:
+
+CVE-2018-14558: 49352 Tenda.AC15.AC1900.Authenticated.Remote.Command.Injection.Vulnerability CVE-2020-10987: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2023-30135: 58921 Multiple.Vendor.Devices.goform.Name.Parameter.Command.Injection.Vulnerability CVE-2025-9387: 58784 DCN.DCME-720.ip_block.Command.Injection
+
+Organizations seeking to strengthen foundational security awareness may also consider completing Fortinet Certified Fundamentals (FCF) training in Cybersecurity. This module is designed to help end users learn how to identify and protect themselves from phishing attacks.
+
+The FortiGuard IP Reputation and Anti-Botnet Security Service proactively blocks infrastructure associated with this campaign by correlating malicious IP intelligence collected from Fortinet’s global sensor network, CERT collaborations, MITRE, trusted industry partners, and other intelligence sources.
+
+If you believe this or any other cybersecurity threat has impacted your organization, contact our Global FortiGuard Incident Response Team for assistance.
+
+IOCs
+
+URLs
+
+wss://snowgirl[.]zki[.]lol/ws
+
+Hosts
+
+snowgirl[.]zki[.]lol ingest[.]zki[.]lol 5[.]161[.]217[.]124
+
+Files
+
+04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd",first-party,2,full
+74071a05ba87,74071a05ba87,2026-12-17 00:00 UTC,Product & Roadmap,Secureworks,Anthropic News,AI Security,Article,Introducing Claude Conjectures,https://www.anthropic.com/conjectures,"For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or...","Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.
 
 The catalog spans the tree of life. It includes conjectures about:
 
@@ -1101,51 +1483,6 @@ Looking Ahead
 With agency Action Officers required within 15 days and initial inventory milestones arriving in January 2027, NSPM-19 moves federal cybersecurity towards continuous, risk-prioritized operations. By investing in unified exposure visibility, contextual risk ranking, and automated remediation, agencies can quickly meet the near-term directives within the memorandum, while building a resilient foundation required to defend at machine speed.
 
 Learn more about how Wiz helps government agencies accelerate mission security at machine speed at Wiz.io/gov, and schedule a demo today.",first-party,1,full
-72860bdfee41,6086d0201667,2026-12-15 20:56 UTC,"Policy, Legal & Compliance",Secureworks,CSO Online,Endpoint Security; Threat Intelligence,Article,Akira ransomware infrastructure crippled by global law enforcement,https://www.csoonline.com/article/4261275/akira-ransomware-infrastructure-crippled-by-global-law-enforcement.html,"22 million) in crypto and fiat currencies, authorities announced on Monday","A massive 3-year law enforcement crackdown on the Akira ransomware group that involved 12 countries has seized more than 300 servers, imaged 750 servers, and recouped about $3 million in US dollars plus more than €3 million (about $3.22 million) in crypto and fiat currencies, authorities announced on Monday.
-
-Europol said that this crackdown was the first broadly coordinated action against Akira, and involved law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the United Kingdom, and the United States of America. The action was coordinated by Europol and Eurojust, with operational support from private industry partners Bitdefender, Intel 471, Group-IB, and Qintel.
-
-But consultants said this crackdown will likely at best deliver a very brief pause in ransomware activity, especially given that no members of Akira itself were arrested, only an employee of a service provider. However, there is a historical pattern that these large crackdowns do slowly reduce the monetary value of ransoms over time.
-
-Akira is one of the planet’s largest ransomware groups, and has been around since April 2023, but that origin date is misleading because it has also existed as Conti, Karakurt, Royal, TommyLeaks, and SchoolBoys Ransomware.
-
-A statement from Europol said that law enforcement has identified more than 12,000 businesses worldwide who have fallen victim to this group, and an American legal filing said that the FBI had confirmed approximately 1,830 Akira attacks in the United States and estimated ransom payments of approximately $400 million.
-
-‘The money tells the story’
-
-That dollar figure also plays into the significance of this latest law enforcement crackdown.
-
-“The money tells the story,” said Frank Dickson, principal analyst at Dickson Research. “Police seized about $3 million, against roughly $400 million paid by US victims. That is less than a penny on the dollar. When a takedown takes the servers but leaves the people, the people pick a new name and rent new servers. Sad but true.”
-
-One encouraging perspective came from Aman Mahapatra, chief strategy officer for New York City-based technology consulting firm Tribeca Softech. He argued that this crackdown may ultimately hurt global ransomware gangs by slowly reducing the amount of money they can extort.
-
-He cited reports showing that although there was a 50% increase in attacks last year, “total payments fell for a second straight year. That puts the 2025 payment rate at 28%, against 79% in 2022. The moles keep coming back, but each one gets paid less.”
-
-However, Europol noted that fewer than 20% of victims reported attacks to police, and they often omitted ransom details. That large number of victims who have kept silent helps the criminal groups and makes it more likely that more businesses will be attacked.
-
-Pay attention to warnings
-
-US authorities also reported that the FBI has provided more than a thousand notifications resulting in dozens of victims avoiding ransomware attacks. That stat suggests that law enforcement has been closely watching Akira for quite some time, giving it the opportunity to give a heads-up to so many businesses.
-
-These FBI notifications should be taken seriously by enterprise CISOs, say analysts. It is often difficult and time-consuming for a law enforcement message to get to the right people in an enterprise. And once that law enforcement message gets through to the right person, the question arises whether they even have the authority to immediately shut down whatever needs to be shut down.
-
-This ought not to be an issue, said Justin Greis, CEO of consulting firm Acceligence. “The security team, legal counsel, and business leaders should already understand who can authorize action when containment could interrupt an important service.”
-
-Added Brian Levine, a partner with consulting firm Control Risks: “When the FBI calls to say it sees an attacker in your network, pick up the phone.”
-
-Don’t dismiss impact
-
-Greis encouraged CISOs to not dismiss the impact of this crackdown on the cybercriminals. “Replacing a server may be straightforward, but rebuilding an operation while investigators are examining its infrastructure, transactions, and relationships can introduce cost and uncertainty,” he said.
-
-Levine agreed.
-
-“Knocking out more than 300 servers and domains at that scale isn’t a speed bump. Rebuilding a trusted, global criminal operation means new hosting, new communication channels, and new partners who aren’t talking to the FBI, and that takes time and money,” Levine said. “Meanwhile, every Akira affiliate now has to wonder what investigators pulled from more than 750 imaged servers.”
-
-He pointed out that while criminals encrypt their data, “in my experience as a cyber prosecutor, there is almost always useful information to be gathered in these servers that will help establish the identity and location of these threat actors. That fear is the deterrent. Every other ransomware crew watching this was just reminded that the infrastructure they rely on can become evidence against them.”
-
-That said, Levine also believes that the impact of this crackdown may be nuanced and possibly even short-lived.
-
-“CISOs shouldn’t celebrate or relax,” he said. “Akira’s affiliates will be working for someone else by Friday, using the same playbook against the same unpatched VPNs and the same accounts without MFA. A takedown in Romania doesn’t fix your remote access.”",press,2,full
 fd034df7c341,fd034df7c341,2026-12-15 06:00 UTC,General Security News,Secureworks,The CyberWire,AI Security,Podcast,The infrastructure behind the intelligence,https://thecyberwire.com/podcasts/authorized-intelligence/6/notes,"This week on Authorized Intelligence, Cal Al-Dhubaib speaks with David Linthicum, founder of Linthicum Research and former Chief Cloud Strategy Officer at Deloitte, about the...","This week on Authorized Intelligence, Cal Al-Dhubaib speaks with David Linthicum, founder of Linthicum Research and former Chief Cloud Strategy Officer at Deloitte, about the hidden costs and risks of enterprise AI adoption. They discuss the dangers of overhyped agentic AI, the dependencies organizations may not realize they have, and why security, governance, and resilience need to come before ambitious AI deployments.
 
 What You’ll Learn

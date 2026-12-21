@@ -1,4 +1,29 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+7baec69ff948,7baec69ff948,2026-12-21 08:00 UTC,General Security News,Huntress,Huntress Blog,AI Security,Article,AI Agent Governance Needs Human Oversight | Huntress,https://www.huntress.com/blog/ai-agent-governance-human-oversight,"On December 17, 2026, I joined the first informal virtual multi-stakeholder consultation in preparation for the 2027 Global Dialogue on Artificial Intelligence Governance, where...","On December 17, 2026, I joined the first informal virtual multi-stakeholder consultation in preparation for the 2027 Global Dialogue on Artificial Intelligence Governance, where I presented a written statement, ""If an AI Agent Can Act."" The consultation brought together stakeholders from across the globe to exchange perspectives on priorities for international AI governance and help inform preparations for the AI Dialogue.
+
+If an AI Agent Can Act
+
+Co-Chairs, Excellencies, and fellow stakeholders, thank you. I'm Muhammad Yahya Patel, Cybersecurity Advisor at Huntress, a managed cybersecurity company that helps small and midsized organisations defend against cyber threats.
+
+If an AI agent can act, someone must be able to stop it.
+
+Imagine a small organisation gives an AI assistant access to a shared mailbox to sort incoming requests. That could save staff hours. But what if the assistant can also send messages or reach files it doesn't need? If it starts doing something unexpected, who can see what happened, and who can stop it before it acts again?
+
+The permission problem is real. In published research, Huntress observed an AI agent with access to mail, shared files and directory information well beyond what they needed for their documented tasks. That is not evidence that every agent behaves badly. It shows why we have to look at what an agent is authorised to do, not just what we expect it to do.
+
+The inaugural Dialogue in Geneva raised the need for a human decision-maker who can override or stop an AI system. For May, I propose we turn that principle into a practical test. Bring providers, small organisations, public services and independent assessors together. Ask them to demonstrate three things using an ordinary scenario like the mailbox:
+
+Before the agent acts, can the organisation see and limit what it's allowed to do?
+
+After it acts, can the organisation tell what it did and on whose authority?
+
+If something goes wrong, can a named person pause it or remove its access without waiting for the provider?
+
+Give smaller organisations and public services from different regions a role in designing the test, not just observing it. Then publish the checks in plain language so a small buyer can use them before choosing a system. Providers should be able to demonstrate the controls; buyers should not need a specialist team to verify that they work.
+
+Human oversight isn't a name on a policy. It's the ability to see what happened and intervene in time.
+
+Thank you.",first-party,1,full
 1667e4279abe,1667e4279abe,2026-12-18 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Vulnerability Management; Threat Intelligence,Article,Rapid Response Rewind: 2026 Incident Recap | Huntress,https://www.huntress.com/blog/2026-rapid-response-rewind,This company-wide effort typically follows the following workflow: Identify the threat: Our Security Operations Center (SOC) flags a worrisome pattern internally or news spreads...,"When a zero day drops or a SOC analyst notices a widespread pattern of activity across multiple customers, Huntress stands up a ""Rapid Response."" This all-hands-on-deck effort pulls from every department in the company to ensure partners get protected, bugs get patched, and all of it gets communicated clearly. In 2026 we stood up Rapid Responses to several high-profile security incidents, including the axios npm supply chain compromise, php2shell, SCKit worm, and more.
 
 On the latest episode of Tradecraft Tuesday, Principal Threat Intelligence Incident Commander Andrew ""Spike"" Brandt and Senior Principal Security Researcher John Hammond revisited the year's most memorable incidents, shared lessons learned, and looked ahead to 2027.

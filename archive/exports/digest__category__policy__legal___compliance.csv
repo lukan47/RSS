@@ -1,4 +1,189 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+4b6b32696acd,4b6b32696acd,2026-12-21 15:27 UTC,"Policy, Legal & Compliance",,Dark Reading,Compliance Management,Article,How SelectQuote Turned Compliance Into Better Access Control,https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control,,,press,1,none
+bf08c234db05,bf08c234db05,2026-12-21 13:33 UTC,"Policy, Legal & Compliance",,Databreaches.net,Other/General,Article,Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack,https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/,"23 it had been hacked, more than seven months after it discovered the breach in March, according to U","Valérie Ouellet reports: Navigate360 was facing a court-set deadline and mounting judicial pressure when it publicly admitted on Oct. 23 it had been hacked, more than seven months after it discovered the breach in March, according to U.S. federal court filings obtained by CBC News. The Ohio-based company had been hired by Crime Stoppers programs...",press,1,excerpt
+583af631f6b3,583af631f6b3,2026-12-21 09:15 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Data Security Posture Management; Identity Security Posture Management,Article,ICO Warns of Record Year for Cyber-Related Data Breaches,https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/,"Phishing was the most common form of cyber-attack leading to the theft of personal information during the period, followed by “other cyber incidents,” ransomware and malware,...","The UK’s data protection regulator has revealed that 2026 is on track to be a record year for the compromise of personally identifiable information (PII) via cyber-attacks.
+
+The Information Commission’s Office (ICO) said on December 18 that it had recorded 3270 cyber incidents leading to breaches of personal data between January and September.
+
+This is just 49 fewer than the current annual record of 3319, which was recorded in 2023 and so will most likely be surpassed once the numbers from the final quarter of the year are made available.
+
+The watchdog said the figures include 1371 cyber incidents reported between July and September 2026, the highest quarterly total since current records began in 2019.
+
+Read more on ICO: Information Commissioner’s Office Receives 300+ Reports of Medical Snooping.
+
+Phishing was the most common form of cyber-attack leading to the theft of personal information during the period, followed by “other cyber incidents,” ransomware and malware, the ICO said.
+
+Ian Hulme, group director – regulatory assurance and cyber at the ICO, said the stats should be a “wake-up call” for British organizations and that building cyber resilience would be key going into the coming year.
+
+“Cybersecurity is not simply an IT issue. It is a leadership responsibility. People trust organizations to protect their personal information and senior leaders must understand the threat, invest in appropriate safeguards and be ready to act when an attack happens,” he added.
+
+“Too many attacks succeed because basic protections are missing or have not been maintained. While no system can be made completely risk-free, organizations can prevent many incidents and limit the damage by fixing known vulnerabilities, controlling access to systems and personal information and testing their response and recovery plans before a crisis.”
+
+ICO Tips for Protecting Personal Information
+
+The ICO recommended businesses follow best practice advice in order to improve their resilience and reduce the likelihood of damaging breaches.
+
+It included:
+
+Strong passwords, multi-factor authentication (MFA) or passkeys
+
+“Timely” security updates
+
+Effective vulnerability management
+
+Identity and access management
+
+Regular threat monitoring
+
+Clear and tested incident response plans
+
+Staff training programs to ensure employees know how to recognize and report suspicious activity
+
+Cyber Essentials certification
+
+Last week the ICO fined NHS Dumfries and Galloway after a series of serious security failings led to the compromise of data on nearly half a million people.
+
+The trust had failed to put in place adequate password security or MFA, accounts had unnecessary access rights, and insufficient monitoring left anomalous activity to continue unchecked for days.",press,1,full
+216bad21f666,216bad21f666,2026-12-21 08:37 UTC,"Policy, Legal & Compliance",,SecurityWeek,AI Security,Article,Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations,https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/,"“Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,” said Sen","Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation designed to stem the flow of advanced artificial intelligence chips to foreign adversaries.
+
+The trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session as senators wrapped up their work for the year. The House, which plans a brief session Monday, is expected to approve similar legislation.
+
+“Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,” said Sen. Elizabeth Warren of Massachusetts, the top Democrat on the Senate Banking Committee who is expected to become chair in the new year, when Democrats take control of Congress.
+
+Lawmakers had hoped to include the export controls in a sweeping defense policy bill. When that legislation faltered, they acted quickly to pass the tech package on its own. It comes amid a widening congressional investigation into the Trump administration’s handling of exports as Nvidia’s most advanced AI chips reached China despite U.S. restrictions on such exports.
+
+Skeptical of Lutnick and Nvidia, senators decide to act
+
+Commerce Secretary Howard Lutnick came under sharp criticism from senators at a Senate Banking Committee hearing Thursday as he defiantly refused to take responsibility for the flow of exported chips that lawmakers say is a national security risk. He shifted blame for any potential smuggling of chips and for oversight to other federal agencies.
+
+Nvidia CEO Jensen Huang has faced similar scrutiny in recent public and private testimony before Congress. He is a close ally of President Donald Trump and his company donated $25 million to the White House ballroom project.
+
+Advertisement. Scroll to continue reading.
+
+Huang was fired from Nvidia in November after disclosures of an affair with a Chinese business executive, Alice Huang. He was quickly reinstated atop the company after Trump intervened with Nvidia’s board of directors.
+
+Alice Huang had been an executive at Singapore-based Megaspeed, which sought large quantities of Nvidia’s chips. U.S. officials believe she was an asset for China’s intelligence service. China disputes that claim.
+
+Sen. Tom Cotton, chairman of the Senate Intelligence Committee, said: “China’s efforts to buy, smuggle, steal, and copy our cutting-edge technologies pose a direct threat to America’s national security and long-term technological advantage.”
+
+Cotton, R-Ark., said that by strengthening export enforcement, the legislation he included in the package “would ensure our most advanced chips don’t end up in the hands of America’s enemies.”
+
+Package of bills aims to tighten export controls
+
+The Export Controls Modernization Act includes three separate bills that are among those to be considered Monday in the House.
+
+Cotton’s Chip Security Act would require chips that are being exported to include location verification technologies or other ways to track the products and ensure they are not being improperly diverted.
+
+Lutnick had testified Thursday that the Commerce Department was putting in place a requirement for a GPS-like tracker on certain chips that were being exported.
+
+Warren and Sen. Jim Banks, R-Ind., had led efforts to include the AI Overwatch Act, which would tighten restrictions on the export of advanced AI chips to China and certain other countries.
+
+A third bill, the MATCH Act, would require federal agencies to work more closely with U.S. allies to ensure semiconductor manufacturing equipment and other hardware are not being exported to countries of concern.
+
+Republican and Democratic lawmakers have joined in rare bipartisan agreement over the need to better control the fast-moving U.S.-made technology that is central to the AI race.
+
+“This is why export controls matter,” said Sen. Ruben Gallego, D-Ariz., on “Fox News Sunday.” “And I think our biggest concern, Democrats and Republicans, is that we don’t believe Howard Lutnick was actually properly exerting export controls.”
+
+Banks said the hearing with Lutnick “was a further justification to do what we did late last night” by passing what the senator characterized as strong export control legislation.
+
+“It was one of the last things that happened before the Senate adjourned late last night,” Banks said on Fox News Channel’s “The Sunday Briefing.” “Congress has to do its job and act, and that’s what we did.”",press,1,full
+acf0960c6646,acf0960c6646,2026-12-21 12:57 UTC,"Policy, Legal & Compliance",,The Hacker News,Threat Intelligence; Endpoint Security,Article,FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist,https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html,"The threat actor has also been found to leverage an alternate attack chain in which the operator likely acquires ClickFix traffic from ErrTraffic, a commercial crimeware kit, to...","The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets.
+
+""TraderTraitor actors operated a fictitious company, 'CITA Lab,' to lure targets into fraudulent employment interviews and 'code review tests' that surreptitiously installed malware on victims' computers,"" the FBI said in an alert. As of October 2026, infrastructure associated with the company has been taken offline.
+
+The list of associated domains is as follows -
+
+citalab[.]com
+
+git.citalab[.]com
+
+citalab[.]net
+
+git.citalab[.]net
+
+The front company is said to have been operational since at least late July 2026, enabling North Korean hackers to conduct social engineering operations. On its Medium page, CITA Lab claimed to be founded in Singapore in April 2026. As recently as October 2026, the ""company"" published guidance on ""how to prepare for a Web3 penetration test.""
+
+CITA Lab portrayed itself as a blockchain infrastructure provider, posting multiple job listings on its website, as well as on professional networking and employment platforms to trick employees into applying for these opportunities. The sites on which the jobs were posted include LinkedIn, Job3.co, medium.com, dejob.ai, bebee.com, jooble.org, X, and Facebook.
+
+In tandem, individuals posing as CITA Lab recruiters have been found to use LinkedIn and MaiMai, a Chinese professional social networking platform, to directly approach DevOps employees at blockchain and cryptocurrency companies with fraudulent job offers.
+
+The recruitment process involves the attackers instructing targets to take a skills test or review code that requires them to clone a repository hosted on git.citalab[.]com or git.citalab[.]net.
+
+The staged repository served as a conduit for malware that enabled access to victim devices once cloned and run locally. This, in turn, allowed credential harvesting, privilege escalation, and cryptocurrency theft.
+
+""TraderTraitor actors employ several methods to enhance perceived legitimacy: Registering domains that closely resemble legitimate company websites, sending communications from domains similar to those of real companies, [and] creating collaboration platforms and inviting targets to simulate organizational infrastructure.""
+
+According to Bloomberg, CITA Lab was the company that lured a software engineer working at Binance into downloading malware during a fake job interview, ultimately paving the way for the theft of $6.3 billion from the cryptocurrency exchange in October 2026. North Korea has denied it was behind the theft.
+
+The company also sought to lend the scheme a veneer of legitimacy through its presence at the TOKEN2049 cryptocurrency conference held in Singapore weeks before the hack took place, an X post shows.
+
+Interestingly, a fake Web3 accelerator called Apex Accelerator using tactics similar to that of North Korean threat actors was also exposed around the same time for participating in the event in an attempt to ""manufacture legitimacy by appearing at widely attended conferences.""
+
+While the recruitment-themed modus operandi mirrors that of Contagious Interview, Security Alliance noted last month that these two clusters have a ""number of core differences.""
+
+First, Contagious Interview is more scatter-shot, targeting a broad swath of developers with varying specializations and experience levels. TraderTraitor is more selective, mainly focusing on backend, cloud infrastructure, and DevOps engineers, particularly those with experience using HashiCorp Terraform and related infrastructure tools.
+
+""The second difference is what happens after the repository runs,"" Security Alliance said. ""The sophistication demonstrated during the subsequent intrusion can be wildly different from the quality of the initial social engineering.""
+
+The cryptocurrency and Web3 cybersecurity non-profit has also described front companies like CITA Lab as serving a dual purpose: deceiving prospective hires and using the infrastructure to hire legitimate third-party recruiters who are used at various stages of the fake hiring process.
+
+Besides CITA Lab, some of the fictitious companies observed by Security Alliance in 2026 are listed below -
+
+bitfit[.]io
+
+oddium[.]io
+
+Contagious Interview Delivers OtterCandy
+
+The development coincides with the discovery of a new campaign that involves distributing fake job repositories containing read-only commands like ""git status"" to install malware. The take-home task activity has been attributed to Contagious Interview (aka WaterPlum) with moderate confidence.
+
+The repositories ""ship with a prepared .git folder, in which a clean filter registered in .git/config executes a shell script whenever a Git command reads the working tree,"" Security Alliance said.
+
+""That includes read-only commands such as git status and git diff, which are commonly considered safe, and which some editors and shell prompts could even run in the background. The victim doesn't have to run npm install, a build or any script from the project or execute any malicious Git hooks implementation.""
+
+The attack chain paves the way for a bootstrapper that installs three components depending on the operating system -
+
+Node.js
+
+A loader that resolves its control server from a Polygon smart contract, a technique known as EtherHiding
+
+OtterCandy, a Node.js stealer and remote access tool linked to Contagious Interview
+
+NTT Security, which first flagged the campaign late last month, has revealed that the abuse of Git clean filters to execute OtterCandy has been observed as far back as September 2026.
+
+The threat actor has also been found to leverage an alternate attack chain in which the operator likely acquires ClickFix traffic from ErrTraffic, a commercial crimeware kit, to serve the same stealer to random website visitors, expanding the targeting beyond the developers who have been chosen.
+
+The ClickFix lure, per Security Alliance, appeared on ""www.leadgg[.]com"" on December 9, 2026, and prompted visitors to copy and paste a malicious command into the macOS Terminal app. It's currently not known how the website is promoted.
+
+""At least one victim lost about $7,000 through this attack and couldn't pinpoint how they had landed on the site, although they suspect they followed a promotional post on Twitter,"" it added.
+
+The same ClickFix Cloudflare verification prompt is also designed to target Windows systems, resulting in the execution of a single-line PowerShell command via Terminal or PowerShell. The command downloads a ZIP archive, unpacks it, and establishes persistence by means of a scheduled task.
+
+Present within the ZIP file is a legitimate Notepad++ binary (""notepad++.exe"") that's used to launch a DLL that masquerades as a plugin (""plugins\ygehmwo\ygehmwo.dll"") and communicates with an external server (""licensecheckmax[.]com"") to register the infection and poll for tasks. If the server is unreachable, the DLL reads an encoded fallback address from the body of a GitHub release.
+
+""It is a native DLL where OtterCandy is a Node.js application; it uses a hard-coded domain with GitHub as a fallback where OtterCandy reads a smart contract, no domain, server, path or identifier is shared, and the code we read contains tasking and download routines but no stealing routines,"" Security Alliance said.
+
+UAT-12643: Another Suspected North Korea-Aligned Actor Emerges
+
+The disclosure also follows the emergence of a possible campaign targeting cryptocurrency holders, gaming platform account owners, and VoIP software to deliver various payloads, including -
+
+Overlord RAT
+
+A publicly-available, Python-based infostealer internally labeled ""Good Game"" that targets 23 Chromium-family and Firefox-based browser variants, as well as data associated with Discord clients, Roblox, Telegram, and cryptocurrency wallets, along with screenshots and files
+
+A compact, multi-cryptocurrency clipboard hijacker written in C++ that polls the Windows clipboard every 500 milliseconds and substitutes wallet addresses with one under the attacker's control
+
+Attributing the attacks to a financially motivated threat group called UAT-12643, Cisco Talos noted that the targeting focuses on victims in Europe, based on the use of documents with file names in English, French, Spanish, and Portuguese.
+
+The links to North Korea stem from the use of Overlord RAT, which has been previously used by a North Korean threat actor tracked by Proofpoint under the moniker UNK_DeadDrop. The Overlord RAT variant used in the campaign implements Solana blockchain transaction memos as a dead-drop resolver for command-and-control (C2) rotation, an approach that was first reported in March 2026.
+
+A modular Windows malware compiled from Go, Overlord RAT supports 35 commands that allow the threat actor to capture keystrokes, stream webcam, capture microphone and desktop audio, take screenshots, perform file system operations, enumerate and terminate processes, execute arbitrary commands and scripts, set up a reverse SOCKS proxy tunnel, and deliver additional plugins at runtime.
+
+The exact initial access vector used in the campaign has not been determined. That undetermined mechanism functions as a pathway for three different droppers, weaponized Windows shortcut (LNK), HTML Application (HTA), and XML files, to deliver and execute the malware.
+
+""Based on the lure themes and payload file names, the potential victim pool spans across multiple verticals,"" Cisco Talos researcher Chetan Raghuprasad said. ""A lure financial statement decoy PDF – launched when the Good Game stealer is executed – indicates targeting finance and accounting staff.""
+
+""The Viber trojanized installer lure targets messaging platform users, while additional payload variants of files named microsip indicate targeting VoIP softphone operators, consistent with call-center or business telephone environments. Cryptocurrency and gaming users are also targeted by both the clipboard hijacker and the infostealer.""",press,1,full
 9f5a8bd0b4c5,9f5a8bd0b4c5,2026-12-20 10:26 UTC,"Policy, Legal & Compliance",,Bleeping Computer,Threat Intelligence; Identity Security Posture Management; AI Security,Article,Hacker sentenced for Russian-backed attacks on U.S. energy sector,https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/,"One case highlighted by the DOJ was a Sector16 attack in October 2025, where the hackers manipulated SCADA settings at a natural gas facility in Ukraine, triggering a critical...","A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.
 
 Known online as “Digit,” “Digits,” and “.”, he was also involved in a hotel reservation fraud scheme.
@@ -92,7 +277,6 @@ Pierluigi Paganini
 070175a8ae59,070175a8ae59,2026-12-19 13:11 UTC,"Policy, Legal & Compliance",,Databreaches.net,Other/General,Article,Clinic owner sentenced in multimillion-dollar fraud scheme involving non-existent psychotherapy services,https://databreaches.net/2026/12/19/clinic-owner-sentenced-in-multimillion-dollar-fraud-scheme-involving-non-existent-psychotherapy-services/,HOUSTON – A 49-year-old Houston resident has been ordered to prison for submitting fraudulent Medicare claims for mental health services that were not provided,"HOUSTON – A 49-year-old Houston resident has been ordered to prison for submitting fraudulent Medicare claims for mental health services that were not provided. Dempsey Spears pleaded guilty July 10. U.S. District Judge Alfred Bennett ordered Spears to serve 60 months in federal prison to be immediately followed by two years of supervised release. At the hearing,...",press,1,excerpt
 4a57e27512ce,4a57e27512ce,2026-12-18 19:06 UTC,"Policy, Legal & Compliance",,The Register Security,Other/General,Article,"Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773,"Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000","Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.” Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000. Despite working in the same role as Casselle, Brown appears to have played a supporting role in this alleged operation. As described in the affidavit [PDF], Brown allegedly took instructions from Casselle, including sending out key forms to customers he or others had recruited and initiating security clearance applications on their behalf. Officials said they have identified at least 20 people suspected of working for him as “money bundlers,” although only three were charged this week, all of whom were US government contractors. Mohammad Usman Pirzada, 28, is a US citizen born in Pakistan who worked as a US Army contractor and had held Top Secret clearance since February 2025. Kwame Korankye Tsiboe, 29, is a US citizen born in Ghana who held Secret clearance as a US Air Force contractor. US citizen Monty Terraze Capri Fenner, 31, held Top Secret/Sensitive Compartmented Information (TS/SCI) clearance as a contractor with the National Geospatial-Intelligence Agency (NGA). Prosecutors claim all three worked as recruiters in Casselle’s scheme, taking a cut of the sales before sending the rest to Casselle. Of the three, only Fenner’s alleged receipts from buyers were disclosed, with prosecutors estimating that he took in at least $260,000. According to the affidavit, the scheme ran from at least May 2024 through September 2026 and involved selling security clearance sponsorships at varying prices. The sponsorships on offer included Secret and Top Secret clearances, the latter also available with SCI access. While the Justice Department said buyers paid up to $3,000, its own court filings detail payments of as much as $3,500. A strong social media presence Much of the evidence in the affidavit related to Fenner, who was far from shy when it came to his role as a recruiter, acting somewhat like a social media influencer to attract buyers. Fenner allegedly made various social media posts advertising his offerings, with varying degrees of opacity, mentioning the need to get clearances as well as technical certifications in order to have the best chance of securing “govtech” roles. One post shared in the court documents appeared to show a chat with a happy customer, which Fenner captioned with the words “money well spent.” In another, he boasted about his “$29,556.26 total net income this month in Gov Tech.” He also encouraged viewers to book a call with him via a link in his profile’s bio. However, social media wasn’t the only recruitment tool that the alleged schemers used. One buyer told investigators their hairdresser had referred them to Casselle, while another said they obtained his contact details from an acquaintance at the gym. The investigation began after the Justice Department’s Corporate Whistleblower Awards Program received a tip alleging that Casselle had offered to help someone obtain a security clearance in exchange for money. Court documents included images of SMS and iMessage exchanges obtained during the investigation, showing buyers discussing payments of varying amounts. Investigators identified nearly 60 buyers who paid Casselle directly. Messages and financial records revealed payments made using Apple Pay, Cash App, Navy Federal Credit Union transfers, and Zelle, with some buyers revealing the reason for their payments in the transaction references. One buyer set their reference as “Secret Clearance [their name],” while another set theirs as “for clear TS and SCI.” Investigators identified around 16,000 iMessages and records of approximately 450 calls between Casselle and Fenner, as well as some 5,149 iMessages between Casselle and Brown. In total, investigators identified more than 1,000 individuals allegedly processed for security clearances through the scheme, around 240 of whom were using those clearances in government or contracting jobs, including approximately 180 working for the Department of Defense. Other affected federal agencies include the Department of Justice, the Department of the Interior, the Treasury, the Food and Drug Administration, the Social Security Administration, and the Federal Reserve Board. The Justice Department’s press release ended with a message to anyone who paid for access to a security clearance to self-report to the FBI by January 17, 2027, if they want to be considered for a non-prosecution agreement. “These defendants put a price tag on access to America’s most sensitive, closely held, and classified information,” said US Attorney Jeanine Pirro. “When trusted insiders conspire with outsiders to offer pay-to-play access to America’s national-security clearance system, criminals profit while our national security pays the price. Security clearances are meant to be earned through trust and vetting, not sold to the highest bidder. The charges brought today by my Office and our law enforcement partners should send a message nationwide and beyond: America’s security is not for sale.” ®",press,1,full
 7d45ceac042b,7d45ceac042b,2026-12-18 16:51 UTC,"Policy, Legal & Compliance",Deloitte,Google News: Deloitte,Data Security Posture Management,Article,Deloitte faces class-action lawsuit over US payroll data breach,https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5,,,aggregator,0,none
-2fb26a462458,2fb26a462458,2026-12-18 14:00 UTC,"Policy, Legal & Compliance",,Databreaches.net,Data Security Posture Management,Article,AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs,https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/,Reuters and David Shepardson report: AT&T on Thursday agreed to a $59 million settlement with 43 state attorneys general to resolve allegations the telecom firm failed to...,"Reuters and David Shepardson report: AT&T on Thursday agreed to a $59 million settlement with 43 state attorneys general to resolve allegations the telecom firm failed to protect its customers’ personal information from two major data breaches. The states — led by Illinois, Maryland, New York and Texas — said the breaches exposed tens of...",press,1,excerpt
 5c8e0b25a9e8,5c8e0b25a9e8,2026-12-18 12:05 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Endpoint Security; Threat Intelligence,Article,North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI,https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/,"North Korean threat actor TraderTraitor operated a fictitious company to socially engineer DevOps employees of cryptocurrency firms to steal virtual currencies, the FBI has...","North Korean threat actor TraderTraitor operated a fictitious company to socially engineer DevOps employees of cryptocurrency firms to steal virtual currencies, the FBI has revealed.
 
 The agency said that TraderTraitor (aka Jade Sleet, UNC4899, Slow Pisces) listed job postings for a fake blockchain infrastructure provider called CITA Lab on a website it had set up as well as on professional networking and employment platforms, including LinkedIn.
@@ -144,33 +328,6 @@ Blockchain and crypto companies can deploy the following measures to reduce the 
 Deploy endpoint detection and response (EDR) solutions on all devices that access the company network, including employee-owned devices if permitted for company use
 
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes",press,1,full
-c2f1b668e799,c2f1b668e799,2026-12-18 10:01 UTC,"Policy, Legal & Compliance",,Help Net Security,Compliance Management; AI Security,Article,NIST wants forensic labs’ deepfake findings to stand up in court,https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/,"National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the...","The U.S. National Institute of Standards and Technology (NIST) has announced a new effort to strengthen deepfake detection in digital forensics, addressing growing concerns over the authenticity of digital evidence. Through its Guardians of Forensic Evidence initiative, the agency aims to develop an evaluation framework and best practices for identifying manipulated images, videos and audio recordings.
-
-Addressing deepfake detection challenges
-
-The project aims to help forensic examiners and law enforcement agencies improve the reliability of deepfake detection methods and ensure their findings can withstand scrutiny in court.
-
-“Our goals are to develop and share a deepfake evaluation framework and deliver best practices for the forensic sciences,” NIST’s Sahithi Adari, one of the project’s technical leads, explained.
-
-In the initial stage, NIST will gather insights from forensic examiners across the country on how they approach deepfake detection in their laboratories. The findings will inform the development of an evaluation framework consisting of a challenge kit and guidelines.
-
-Given the differences in jurisdictions, budgets, experience and equipment across forensic laboratories, the agency has issued a Request for Information (RFI) to better understand the operational challenges that AI-generated deepfakes pose to forensic examiners.
-
-The agency is inviting forensic examiners to share information about their existing tools, detection procedures, training practices and challenges by February 16, 2027.
-
-“We are assuming we know nothing about their processes and can gain insights from their experience,” Adari said. “We would like to hear from examiners about every aspect of their process. This ranges from deepfake detection handling and examiner training to the definition and prevalence of deepfakes.”
-
-Evaluating deepfake detection methods
-
-The Deepfake Challenge Kit will serve as a hands-on training tool, enabling examiners to independently validate and evaluate their detection methods.
-
-The kit will comprise a preliminary dataset containing authentic and manipulated media, a scoring package for measuring detection performance, and a technical framework document outlining validation and evaluation procedures.
-
-It will help examiners identify the limitations and operational boundaries of their detection methods and assess performance degradation under realistic forensic conditions, including when analyzing compressed videos and low-quality surveillance footage.
-
-The kit is expected to be released in 2027.
-
-The continued evolution of deepfake generation techniques requires forensic examiners to regularly reassess the effectiveness of their detection methods.",press,1,full
 ea9f402c2daf,747ae08aa600,2026-12-17 16:34 UTC,"Policy, Legal & Compliance",,The Register Security,AI Security; Vulnerability Management,Article,US Justice Department caught up in AI-powered NemesIIS hacking spree,https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290,"The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP","The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. ""The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time,"" the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: ""The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time."" Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. ""The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity,"" a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®",press,35,full
 8abf82076489,8abf82076489,2026-12-17 15:19 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,Endpoint Security,Article,Akira Ransomware Takedown: Halcyon on Why It Matters,https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5,,,aggregator,0,none
 e33995790c56,e33995790c56,2026-12-17 17:00 UTC,"Policy, Legal & Compliance",Microsoft Security,The Hacker News,AI Security,Article,Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations,https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html,""" Last month, Google announced that it would shut off access to Google Search in schools that turn off AI features for K-12 student accounts, sparking immediate backlash","Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.
@@ -486,51 +643,6 @@ Show notes
 
 Risky Bulletin: EU and UK issue fresh cyber sanctions",press,1,full
 ef563dac4538,ef563dac4538,2026-12-15 21:28 UTC,"Policy, Legal & Compliance",Kudelski Security,Google News: Kudelski Security,Threat Intelligence; Email and Collaboration Security; Endpoint Security,Article,Group-IB Threat Intelligence Supports Europol and Eurojust Coordinated Action Against Akira Ransomware in 13 Countries,https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRS0wYVJPaUowUGk4Nm9EQ2xyUTBYLUgyRGc1LXotNXM3MlQ0QWJMQjIxdDAwLTFOTXRZTUxLXzdqaFhpNjZKMlRaclNtaW5HcUg4Z0V0ajdhb0h6ejU4eHR2YVFFekl5LXhtUUtmNVlYZFNhMXR3RlZzNWpTV2J2bmtOY0w3djhmbWx5cXdMVU5qTGhwZXY1aXgzNy1FMm9XaHNvbEU3S2FWbjFNLUJXRWJHZUpSWUZDNm5WcFowQlZ2ek1MUGtBeFpLdGozWklKWkZWTnJtYlZfeE5GZVVZeGtzdnozMHVQd1lKNFJOckRjT2c?oc=5,,,aggregator,0,none
-72860bdfee41,6086d0201667,2026-12-15 20:56 UTC,"Policy, Legal & Compliance",Secureworks,CSO Online,Endpoint Security; Threat Intelligence,Article,Akira ransomware infrastructure crippled by global law enforcement,https://www.csoonline.com/article/4261275/akira-ransomware-infrastructure-crippled-by-global-law-enforcement.html,"22 million) in crypto and fiat currencies, authorities announced on Monday","A massive 3-year law enforcement crackdown on the Akira ransomware group that involved 12 countries has seized more than 300 servers, imaged 750 servers, and recouped about $3 million in US dollars plus more than €3 million (about $3.22 million) in crypto and fiat currencies, authorities announced on Monday.
-
-Europol said that this crackdown was the first broadly coordinated action against Akira, and involved law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the United Kingdom, and the United States of America. The action was coordinated by Europol and Eurojust, with operational support from private industry partners Bitdefender, Intel 471, Group-IB, and Qintel.
-
-But consultants said this crackdown will likely at best deliver a very brief pause in ransomware activity, especially given that no members of Akira itself were arrested, only an employee of a service provider. However, there is a historical pattern that these large crackdowns do slowly reduce the monetary value of ransoms over time.
-
-Akira is one of the planet’s largest ransomware groups, and has been around since April 2023, but that origin date is misleading because it has also existed as Conti, Karakurt, Royal, TommyLeaks, and SchoolBoys Ransomware.
-
-A statement from Europol said that law enforcement has identified more than 12,000 businesses worldwide who have fallen victim to this group, and an American legal filing said that the FBI had confirmed approximately 1,830 Akira attacks in the United States and estimated ransom payments of approximately $400 million.
-
-‘The money tells the story’
-
-That dollar figure also plays into the significance of this latest law enforcement crackdown.
-
-“The money tells the story,” said Frank Dickson, principal analyst at Dickson Research. “Police seized about $3 million, against roughly $400 million paid by US victims. That is less than a penny on the dollar. When a takedown takes the servers but leaves the people, the people pick a new name and rent new servers. Sad but true.”
-
-One encouraging perspective came from Aman Mahapatra, chief strategy officer for New York City-based technology consulting firm Tribeca Softech. He argued that this crackdown may ultimately hurt global ransomware gangs by slowly reducing the amount of money they can extort.
-
-He cited reports showing that although there was a 50% increase in attacks last year, “total payments fell for a second straight year. That puts the 2025 payment rate at 28%, against 79% in 2022. The moles keep coming back, but each one gets paid less.”
-
-However, Europol noted that fewer than 20% of victims reported attacks to police, and they often omitted ransom details. That large number of victims who have kept silent helps the criminal groups and makes it more likely that more businesses will be attacked.
-
-Pay attention to warnings
-
-US authorities also reported that the FBI has provided more than a thousand notifications resulting in dozens of victims avoiding ransomware attacks. That stat suggests that law enforcement has been closely watching Akira for quite some time, giving it the opportunity to give a heads-up to so many businesses.
-
-These FBI notifications should be taken seriously by enterprise CISOs, say analysts. It is often difficult and time-consuming for a law enforcement message to get to the right people in an enterprise. And once that law enforcement message gets through to the right person, the question arises whether they even have the authority to immediately shut down whatever needs to be shut down.
-
-This ought not to be an issue, said Justin Greis, CEO of consulting firm Acceligence. “The security team, legal counsel, and business leaders should already understand who can authorize action when containment could interrupt an important service.”
-
-Added Brian Levine, a partner with consulting firm Control Risks: “When the FBI calls to say it sees an attacker in your network, pick up the phone.”
-
-Don’t dismiss impact
-
-Greis encouraged CISOs to not dismiss the impact of this crackdown on the cybercriminals. “Replacing a server may be straightforward, but rebuilding an operation while investigators are examining its infrastructure, transactions, and relationships can introduce cost and uncertainty,” he said.
-
-Levine agreed.
-
-“Knocking out more than 300 servers and domains at that scale isn’t a speed bump. Rebuilding a trusted, global criminal operation means new hosting, new communication channels, and new partners who aren’t talking to the FBI, and that takes time and money,” Levine said. “Meanwhile, every Akira affiliate now has to wonder what investigators pulled from more than 750 imaged servers.”
-
-He pointed out that while criminals encrypt their data, “in my experience as a cyber prosecutor, there is almost always useful information to be gathered in these servers that will help establish the identity and location of these threat actors. That fear is the deterrent. Every other ransomware crew watching this was just reminded that the infrastructure they rely on can become evidence against them.”
-
-That said, Levine also believes that the impact of this crackdown may be nuanced and possibly even short-lived.
-
-“CISOs shouldn’t celebrate or relax,” he said. “Akira’s affiliates will be working for someone else by Friday, using the same playbook against the same unpatched VPNs and the same accounts without MFA. A takedown in Romania doesn’t fix your remote access.”",press,2,full
 ab954eeb1b9f,ab954eeb1b9f,2026-12-15 20:01 UTC,"Policy, Legal & Compliance",,Wired Security,Other/General,Article,Border Patrol Agent Charged With Murder in Alex Pretti’s Killing,https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/,"In an interview with federal investigators on June 29, Ochoa confirmed he was the officer who fired on Pretti first","In an interview with federal investigators on June 29, Ochoa confirmed he was the officer who fired on Pretti first. Court records indicate that, according to body camera footage from the scene, Pretti’s gun was removed at 9:01:12 am local time. Ochoa fired the first shot at 9:01:13. The indictment says Pretti’s firearm did not have a round in the chamber when he was shot.
 
 Pretti’s firearm was legally purchased.
@@ -1422,53 +1534,6 @@ Lessons from the monitoring examples
 For CIOs and CISOs, earlier visibility can create time to protect critical work. Combined with provider updates, Cato DEM observations help teams investigate likely causes, identify affected users and sites, and check recovery. These insights inform continuity decisions and resilience reviews within a wider risk and compliance program.
 
 The post Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies appeared first on Cato Networks.",first-party,1,full
-4ef6a88f4886,4ef6a88f4886,2026-12-11 14:30 UTC,"Policy, Legal & Compliance",,Malwarebytes Labs,Identity Security Posture Management; AI Security; Data Security Posture Management; Endpoint Security,Article,Hackers reportedly breached two Pentagon networks,https://www.malwarebytes.com/blog/ai/2026/12/hackers-reportedly-breached-two-pentagon-networks,"Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android",".kadence-column496931_50cd78-4d > .kt-inside-inner-col{padding-top:20px;padding-right:20px;padding-bottom:10px;padding-left:20px;}.kadence-column496931_50cd78-4d > .kt-inside-inner-col{column-gap:var(--global-kb-gap-sm, 1rem);}.kadence-column496931_50cd78-4d > .kt-inside-inner-col{flex-direction:column;}.kadence-column496931_50cd78-4d > .kt-inside-inner-col > .aligncenter{width:100%;}.kadence-column496931_50cd78-4d > .kt-inside-inner-col{background-color:rgba(255, 229, 229, 0.83);}.kadence-column496931_50cd78-4d > .kt-inside-inner-col:before{opacity:0.3;}.kadence-column496931_50cd78-4d{position:relative;}@media all and (max-width: 1024px){.kadence-column496931_50cd78-4d > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}@media all and (max-width: 767px){.kadence-column496931_50cd78-4d > .kt-inside-inner-col{flex-direction:column;justify-content:center;}}
-
-In this article
-
-A foreign adversary reportedly breached two US Cyber Command networks
-
-Officials suspect China-linked hackers used an AI tool called Artex to breach CIA and FBI networks
-
-If you get a message about a breach, check the organization’s official website or app
-
-A foreign adversary breached two internal networks at US Cyber Command, which oversees the Pentagon’s military operations in cyberspace, sources told NBC News. It’s unclear how much damage the attackers did or whether they accessed classified data.
-
-In a separate development, the Air Force restricted access to Platform One, its software delivery platform, after an AI company discovered Chinese-made code in some of its programs, according to Reuters. It’s the second time in two months the Air Force has restricted access to a platform. Last month, it locked down Cloud One following a breach.
-
-Sources told Nextgov/FCW that hackers targeting Cyber Command may have used a modified version of an AI tool called Artex, an open-source framework built to help defenders test their systems. Attackers have adapted it to gather information about targets, find vulnerabilities, and try to gain access.
-
-US officials told the New York Times that China-linked hackers likely used Artex to breach unclassified networks at the CIA and FBI.
-
-But Artex isn’t the only agentic offensive framework. The Cybersecurity and Infrastructure Security Agency (CISA) says it has also seen attackers use Cairn, PentAGI, HexStrike, and Cyber Strike AI.
-
-Axios reports that hackers have carried out thousands of AI-assisted attacks in recent months, far more than has been publicly disclosed. Volume is not the same as sophistication, though. The FBI says Artex leaves surprisingly obvious fingerprints on the systems it targets, making it easier to detect.
-
-“AI-assisted” also tells us little about who’s behind an attack. A bored teenager could use these tools, too.
-
-What this means for everyday users
-
-Most of us rarely notice attacks on government networks unless we feel the effects ourselves, like finding the website we use to check a benefits claim is offline. Attacks on government and infrastructure systems can mean delayed pay or benefits, outages, or stolen personal data that scammers later use for phishing.
-
-AI helps attackers move faster, but much of the advice for protecting your own accounts and devices stays the same:
-
-Stay up to date. Keep your browser, operating system, and security software up to date.
-
-Reduce internet exposure. Make an inventory of the smart devices you can access remotely and decide whether that extra functionality is worth the risk.
-
-Enable multifactor authentication or use passkeys. Start with your financial accounts, email, and social media so a stolen password alone won’t give someone access.
-
-Run real-time anti-malware software. Turn on real-time protection on devices that support it to help block malicious software.
-
-Treat unsolicited messages as suspicious. Whether a message comes by email, text, or direct message, contact the sender through an independent, known channel.
-
-If an organization tells you your account or information was affected, verify the notice through its official website or app and follow its incident-specific instructions.
-
-Something feel off? Check it before you click.
-
-Malwarebytes Scam Guard helps you analyze suspicious links, texts, and screenshots instantly.
-
-Available with Malwarebytes Premium Security for all your devices, and in the Malwarebytes app for iOS and Android.",first-party,1,full
 9886ee0581bb,9886ee0581bb,2026-12-11 13:07 UTC,"Policy, Legal & Compliance",,Krebs on Security,Endpoint Security; Mobile Security; Compliance Management,Article,"Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/,"Canada’s financial regulators charged that Xeltox/Cryptomus emerged as a frequent conduit for payments originating from Iran in the latter half of 2024, and that it failed to...","Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name “Enigmoss” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned.
 
 On October 8, the U.K. issued sanctions (PDF) against Cryptomus — previously known as Xeltox Enterprises and Certa Payments — for processing payments that benefit the Russian government and its financial institutions. The sanctions froze Cryptomus assets at U.K. banks, and barred British companies from offering it any business, virtual or otherwise.
@@ -3633,3 +3698,4 @@ Meanwhile, the Bridging Resources for Innovative Defense and Government Expertis
 Finally, the Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Technology Act (SECURE IT Act) would formally designate the Department of Homeland Security (DHS) as the Sector Risk Management Agency for the Information Technology Sector, reinforcing its role in coordinating efforts with industry to protect critical technology infrastructure.
 
 Read now: UK Cyber Monitoring Centre Sets Its Sights on US Expansion One Year After Launch",press,1,full
+856328a259e6,856328a259e6,2026-11-22 08:00 UTC,"Policy, Legal & Compliance",NCC Group,Google News: NCC Group,N/A,Article,FIOR AI Gateway Completes NCSC Cyber Resilience Assessment With No Unmet Security Claims,https://news.google.com/rss/articles/CBMixwFBVV95cUxOaC1XS21UdHlmdGE5YkZudWdOdjRDS3JjS3hGTC1pNWlkLWRYNFI5TDgwQzB1MkNVLUduY2VnVTcxUUF5LTRoeUwxYmVkaHhta3pDMFk2WHl3OWk0d1ozR3kwNms5RS1ZeDVPTnBpMjcyajREQ3ZRczlmRzJPQkhZbjZQc202QlR2LU4wTnJfY0lmMHlvUVhuNVNvRVJsWHhGbE1adkxqVVJMWWRCdE5rNDNfdnpHMHVPR0hkWWxWSERKd3otdGQ4?oc=5,,,aggregator,0,none
