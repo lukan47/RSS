@@ -1,8 +1,502 @@
-# CI Overwatch digest: 2026-12-22 06:00 PHT
-457 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-22 11:17 PHT
+460 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Attacks, Breaches & Threat Intel (457)
+## Attacks, Breaches & Threat Intel (460)
+### [Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)
+2026-12-22 · The Hacker News
+Evidence: press · single source · full text
+
+> The company has also corroborated Microsoft's assessment that the attack is automated, including ARTEX, adding there is no evidence of a zero-day vulnerability
+
+Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.
+
+The campaign is being tracked by the tech giant under the moniker Storm-3429.
+
+"The activity involved unauthorized access and use of application credentials used to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access," Microsoft said in an X post.
+
+The development comes as Ivanti has taken its cloud-hosted IT Service Management (ITSM) service offline in response to a security incident involving suspicious login activity from Hong Kong, China, and Singapore. As part of its containment process, Ivanti has stopped VPN, BIDS, and Anonymous User service as a proactive measure.
+
+"We are only aware of a handful of customers whose data may have been impacted, and we have been in contact with these customers," Ivanti said.
+
+The company has also corroborated Microsoft's assessment that the attack is automated, including ARTEX, adding there is no evidence of a zero-day vulnerability.
+
+"What makes ARTEX significant is how quickly it can connect security gaps, such as exposed passwords, API keys, or misconfigured applications, to reach sensitive data or systems," ReliaQuest noted last month, pointing out that "most users are opportunistic data-extortion groups, not ransomware groups."
+
+"While a human operator still steers the tool, AI automates the heavy lifting. This gives threat actors the speed and scale to target more organizations at once, allowing them to focus on building new exploits or negotiating with the organizations they are extorting."
+
+Ivanti is also recommending that customers immediately rotate credentials to reduce risk to their environment following reports that "credentials harvested during the attack have been used on a limited number of customers' environments."
+
+These include the following -
+
+Microsoft Exchange (OAuth client secrets, mailbox passwords)
+
+Gmail (Service-account private keys), IMAP / POP3 (incoming mailbox passwords)
+
+Microsoft Graph (Application client secrets used for email and calendar)
+
+Microsoft Teams / Workbot (Bot secrets, ITSM API keys, recipe credentials)
+
+SMTP (Outgoing mail-server passwords)
+
+ADFS / SAML (Certificate private keys, PFX passwords)
+
+Authentication principals (Account passwords, temporary authentication passwords)
+
+LDAP / Active Directory (Directory bind-account passwords)
+
+Microsoft Entra ID (Application client secrets, OAuth client secrets)
+
+OIDC / SSO (Identity-provider OAuth client secrets)
+
+Azure DevOps / Jira (Authentication tokens)
+
+GitHub (ITSM integration API keys)
+
+SAP (Integration passwords, service-account passwords, API keys)
+
+Salesforce (Account passwords, security tokens, ITSM API keys)
+
+DSM (ITSM API keys, client authentication keys, integration passwords)
+
+Ivanti Automation / EPM (Service-account passwords, API keys, client secrets)
+
+Ivanti Neurons / Bots / Patch (Application registration client secrets)
+
+Rapid7 InsightVM (API keys / credentials)
+
+CMDB / Database imports (Database passwords, connection-string credentials, connectors)
+
+FTP / SFTP (File-transfer account passwords)
+
+Agentic AI (Bot secrets, REST API keys)
+
+Custom AI / Translation (Third-party AI provider API keys)
+
+Custom integrations / Global constants (Stored passwords, API keys, tokens, and secrets)
+
+REST / SOAP / Webhooks (API keys, bearer tokens, service-account passwords)
+
+Workflow / Quick Actions (Embedded API keys, bearer tokens, authentication passwords)
+
+Remote Host / WinRM (Remote Windows account passwords)
+
+Voice / IPCM / VoIP (SIP passwords, trunk passwords, web-service passwords)
+
+Wi-Fi / MDI (Stored Wi-Fi passwords)
+
+Trusted Agent (Activation keys, SignalR API keys, LDAP passwords, signing private keys)
+
+"If you need to sequence the work, start with Email & collaboration and Identity & access management," Ivanti said. "These categories are recommended as the first rotations, followed by the remaining categories in the order listed."
+
+Microsoft said the use of an agentic offensive framework (AOF) to automate the activity underscores how threat actors can combine compromised application credentials with AI-enabled tooling to speed up reconnaissance and access to organizational resources without requiring interactive user sign-ins.
+
+The Windows maker is urging organizations to carry out the following steps -
+
+Review service principal sign-ins for unusual activity, especially when originating from network ranges normally not used by Ivanti applications or from the IP addresses attributed to the activity.
+
+Investigate unauthorized credential additions to applications.
+
+Rotate potentially exposed secrets.
+
+"These actions can help identify and contain threats that exploit trusted third-party integrations," it said.
+
+### [ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants](https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html)
+2026-12-22 · The Hacker News
+Evidence: press · single source · full text
+
+> In one of the tenants, the attacker has also been found to take over the app owner's password-only identity and add six new secrets across three apps
+
+Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of "unauthorized abuse" of customer application secrets.
+
+"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity," Click said in an alert.
+
+"We are treating this matter as a high priority and are working to restore services as soon as it is safe and appropriate to do so."
+
+Out of an abundance of caution, the company is asking customers to perform the following actions -
+
+Online customers: Remove the client secret (password) associated with the Click application registration in Microsoft Entra ID. Do not create or enter a replacement secret into Click until further notice.
+
+On-premises customers: Change the service account password associated with the Click application.
+
+The development comes as Huntress said it observed a threat actor engaging in a "pattern of unauthorized abuse of ClickDimensions customer application secrets" across multiple organizations.
+
+The managed security provider said it detected this unauthorized abuse across 18 Microsoft 365 or Google Workspace tenants monitored by it.
+
+"Apps use these secrets to prove their identity to Microsoft Entra ID; therefore, if attackers obtain a secret they can authenticate as the Service Principal and get tokens with whatever permissions the app has been granted," Huntress added.
+
+Across the impacted tenants, it observed the secret being used to obtain tokens for Dataverse, Azure Resource Manager, and Microsoft Graph. In one of the tenants, the attacker has also been found to take over the app owner's password-only identity and add six new secrets across three apps.
+
+Huntress has since revoked the secrets on behalf of those affected customers where the activity has been detected. The following indicators have been identified as associated with the secret abuse -
+
+IP addresses
+
+38.179.74[.]0/24
+
+149.126.93[.]0/24
+
+154.64.155[.]0/24
+
+User-Agent strings
+
+Python-urllib/3.12
+
+python-requests/2.34.2
+
+"If you're impacted, review the affected app's sign-in activity for unrecognized accounts, permissions, or secrets; and make sure to secure the app owner account and review its access (including MFA)," Huntress said.
+
+### [Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter](https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089)
+2026-12-22 · The Register Security
+Evidence: press · single source · full text
+
+> Van der Stap allegedly hired a thug named “Alex” to kill Austin Larsen, a prominent security researcher who tracked ShinyHunters and associated threat group The Com for Google’s...
+
+A US grand jury indictment unsealed on Monday names two alleged ShinyHunters members, 23-year-old Adel Zohair El Mainy and 27-year-old Rafael Lenoir. The two men, both French nationals, were arrested in France in 2025 and face prosecution. Also on Monday, another suspected ShinyHunter – one of the cybercrime gang’s alleged leaders, Pepijn van der Stap – appeared in a Dutch court where prosecutors reportedly named two intended victims of an alleged murder-for-hire plot that Van der Stap is accused of masterminding. Van der Stap allegedly hired a thug named “Alex” to kill Austin Larsen, a prominent security researcher who tracked ShinyHunters and associated threat group The Com for Google’s threat intelligence team. Wired first reported that Larsen was one of the two targeted individuals. The other alleged target was identified by Dutch news outlet RTL as “Adel E,” a French former member of ShinyHunters, who appears to be El Mainy. Larsen, who was first made aware of the murder plot against him in September, told The Register: “I am proud of my work tracking and disrupting cybercriminal groups and helping impacted organizations respond to their intrusions. Even after facing repeated threats and harassment from these groups over the years, the allegations in this case represent a serious escalation, and I am grateful to the FBI and Dutch authorities for their work.” Van der Stap, according to RTL, said the murder orders were “not meant to be taken seriously.” A ShinyHunters spokesperson previously told The Register, “we don't attack human beings.” According to the indictment, El Mainy and Lenoir were key members of ShinyHunters between 2020 and 2021, during which time they and other criminals victimized more than 60 companies in the US and abroad, stealing data and demanding ransom payments. In June 2023, the two men allegedly established BreachForums v2 as ShinyHunters’ primary data leak site and an online marketplace where other crooks could buy and sell stolen access credentials and hacking services. “El Mainy also profited by selling stolen data himself to forum members who reached out to him through the forum,” the court documents allege. “For example, in or about January 2024, El Mainy sold a database containing data that he had hacked from a telecommunications company that contained more than 70 million customer records, including the customers’ Social Security Numbers, dates of birth, and other PII to a member of BreachForums v2 for $10,000.” While the court documents don't name the victimized telecom firm, the date and 70 million customer record count match up with the massive AT&T breach, which has been attributed to ShinyHunters. By 2023, El Mainy had allegedly begun using the name ShinyHunters for his own cybercrime activities and extorting victim companies by demanding ransom payments in exchange for promising to destroy stolen data. In some cases, those promises were false, according to the court documents. “Not only did El Mainy lie to companies to obtain ransom payments, he also stole from other hackers by lying about the amount of ransom payments and keeping more than his agreed-upon share,” Acting US Attorney Neil Floyd for the Western District of Washington said in a statement, echoing allegations in the indictment. In one case, the crook allegedly demanded $300,000 to delete a foreign restaurant chain’s data. The victim paid him about $200,000, the court documents claim, adding that El Mainy did not delete the files. El Mainy apparently told his co-conspirators that he only received about $100,000 from the victim. After promising the other crims he would pay them 65 percent of the extortion money, he allegedly kept $135,000 of the payment instead of $70,000. El Mainy has been in French custody since his arrest in June 2025. Lenoir has been in French custody since his arrest in September 2025. If convicted in the US, the two men face lengthy sentences. The conspiracy charges carry a maximum penalty of 10 years in prison, and the conspiracy to commit wire fraud charge carries a maximum penalty of 27 years. Aggravated identity theft carries a mandatory penalty of two years in prison to run consecutively to any other sentence imposed, and wire fraud carries a maximum penalty of 20 years. In addition to El Mainy and Lenoir, at least three other alleged ShinyHunters members, including Van der Stap, have been arrested, and the FBI previously said law enforcement has arrested “multiple” suspects following the high-profile FBI hack in September. ®
+
+### [Yazio data breach exposes personal data of 26.5 million users](https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/)
+2026-12-21 · Bleeping Computer
+Evidence: press · single source · full text
+
+> The platform first disclosed the incident on December 2, explaining that the compromise occurred on November 15 and was discovered three days later
+
+Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users.
+
+The platform first disclosed the incident on December 2, explaining that the compromise occurred on November 15 and was discovered three days later.
+
+Yazio GmbH is a German health and fitness software company that creates the same-name nutrition tracker app available in over 150 countries, with over 50 million downloads on Google Play alone.
+
+Late last week, more details emerged about the incident as Yazio submitted notification samples to affected users in California and Texas.
+
+According to the letters, potentially compromised information for at least 26.5 million users may include the following data types:
+
+Full names
+
+Email addresses
+
+Dates of birth
+
+Weight, height, and dietary goals
+
+Subscription and invoice information
+
+City and postal code
+
+Data associated with connected services such as Polar
+
+Yazio says passwords, full credit card numbers, and bank account numbers were not compromised, and no user data was modified or deleted.
+
+The company says it has blocked unauthorized access, replaced compromised credentials and keys, revoked Polar integration tokens, and notified the relevant data protection authorities.
+
+It has also implemented additional security measures, improved system monitoring, and contracted external cybersecurity experts to help with remediation.
+
+While Yazio says it has found no evidence that the exposed data was published online or misused, it warned potentially impacted users to remain vigilant against unsolicited communications.
+
+The exposed information could be used in convincing phishing and fraud attempts, with malicious messages referencing genuine transaction or invoicing details.
+
+Users who receive suspicious communications are requested to forward them to help@yazio.com.
+
+Yazio said it would notify all affected users via email in the coming days. However, users who use the app without an account or have deleted their account may be unreachable.
+
+Right now, there is no recommendation to reset passwords; however, those using Polar integrations should reconnect them to re-synchronize.
+
+The company did not specify exactly how it was breached or identify the threat actors.
+
+BleepingComputer has contacted Yazio for more details about the incident, and we will update this post once we hear back.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Hackers steal data of 1.6 million SBC Medical Group customers
+
+Konami breach impacts up to 2.24 million accounts dating back to 2003
+
+Quest Diagnostics breach exposes health data of 2.45 million patients
+
+Luxury watchmaker OMEGA discloses data breach impacting customers
+
+Hostelworld data breach exposes guest bookings, contact details
+
+### [Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks](https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/)
+2026-12-21 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
+
+> Alongside unprecedented critical vulnerability disclosure density, defenders are simultaneously faced with more patches and accompanying exploits than ever
+
+With contributions from Jack Anderson, Corey Berman, and Rheana Gray.
+
+Introduction
+
+Agentic offensive frameworks (AOFs), or AI-enabled attack frameworks, have overwhelmed defenders, incident response teams and threat hunters, empowering threat actors of all skill levels to execute a broadside of breaches against firms around the world. By compounding attacker capability through speed, endurance and scale, AOFs enable a constant attack stream. Alongside unprecedented critical vulnerability disclosure density, defenders are simultaneously faced with more patches and accompanying exploits than ever. AI-enabled threat activity removes many of the friction points that once hindered human threat actors – skill barriers, the need for patience and physical limitations of the human body. With AOFs, threat actors can execute attacks and maneuver at will before a SOC alert can even be observed, let alone triaged.
+
+Unit 42 has evaluated AOF attack trends from September 2026 to distill observed behavioral patterns into actionable guidance for defenders. We aim here to compare the most common frameworks observed, note how their behavioral nuances may impact telemetry hunting and detection, and provide actionable recommendations to intercept agentic threats.
+
+We anticipate a new normal paced by AI-powered attacks and vulnerability discovery. This shift requires not only AI-enabled defenses to address the challenge of the day, but thorough review of fundamental security principles to elevate defensive baselines as we look toward the future of cybersecurity.
+
+Agentic Offensive Frameworks: What We Know
+
+An AOF, or AI-enabled attack platform, uses AI agents to plan, execute and adapt multi-stage offensive operations, such as reconnaissance, vulnerability discovery, exploitation and data theft, with limited human intervention. Attack steps are distributed and coordinated between agents for simultaneous execution.
+
+AOFs developed in parallel efforts from research institutions and open-source penetration testing projects. The earliest iterations we’ve identified come from an academic proof-of-concept first published in 2023; two years later, PentAGI emerged as the first public, packaged autonomous framework. In 2025, the levy broke: actors deployed HexStrike AI, CyberStrike AI, and other frameworks, weaponizing the agentic attacker against critical vulnerabilities to enable cyber crime and nation-state espionage for the first time. ARTEX, now most prominent among AOFs, became the platform of choice on GitHub within 10 weeks of its publication in July of 2026. Unit 42 currently tracks 38 unique AOF platforms. ARTEX and its variants are most prominent in both detectable instances on the internet and attributed attack volume.
+
+From October–December 2026 (Figure 1), Cortex Xpanse global scans indicate a 113% increase in detectable AOF platforms across the internet. Over Oct. 1–16, scans averaged 4,000 AOF detections per day, more than doubling to approximately 8,300 from Dec. 1–16 as shown in Figures 1 and 2. This means AI-enabled platforms, for now, remain detectable, but they have rapidly supplanted frameworks like Sliver, Cobalt Strike and others as the attack platform of choice.
+
+ARTEX and its variants, CyberStrikeAI, and PentAGI were the top three AOF platforms observed by Unit 42 from October–December 2026. These were followed distantly by HexStrikeAI and the new Pojun AI Pentest Framework as measured by attributed breaches and online prevalence.
+
+The degree to which attacks are automated, the decision reasoning methods employed and execution patterns may be distinct for any given AOF platform, as shown in Table 1.
+
+AOF Platform
+
+Characteristics
+
+ARTEX (and forks)
+
+Hierarchical agents, parallel execution, shared knowledge graph, evolving variants, centralized planning
+
+HexStrike AI
+
+Model context protocol (MCP)-based orchestration connects LLMs to 150+ offensive tools
+
+PentAGI
+
+Specialized agents, persistent memory, containerized execution
+
+CyberStrikeAI
+
+Built-in C2, web shell management, batch operations
+
+CAIRN
+
+Goal-driven Observe, Orient, Decide, Act (OODA) reasoning, shared fact-intent blackboard and dynamically assigned workers
+
+Table 1. Top AOF platforms and their characteristics.
+
+The unique characteristics of AOF platforms have immediate consequences for the defender. Each platform may perform similar actions with distinct detection fingerprints. This means defenders may need to understand the shared intrusion behaviors and architectural differences to adequately detect these fingerprints in available telemetry, as described in Table 2.
+
+AOF Traits
+
+Defender Implications
+
+Concurrent Activity Across Systems
+
+Coordinate and automate containment to disrupt parallel attack paths. Assume multiple attacker footholds, initial access points.
+
+rstuvwxTool Chaining
+
+Correlate sequential tool activity, multiple failed attempts, changing access vectors. Hunt for transitions from service discovery to vulnerability-specific probing and exploitation.
+
+Iterative Execution
+
+Prepare for compressed attack timelines and simultaneous execution of parallel efforts with limited human intervention.
+
+Post-Exploitation Infrastructure
+
+Existing exploit, credential abuse, data exfiltration, endpoint and network detections remain relevant.
+
+Objective Expansion
+
+Don’t assume that all attacks are fully autonomous or exhibit a consistent execution cadence.
+
+Table 2. Shared AOF characteristics and their implications.
+
+Initiated by human direction and tasking, AOFs begin an initial discovery phase based on victim information provided.
+
+The human threat actor may enumerate an intended victim list and provide previously collected vulnerability and asset intelligence on the target network. Throughout the execution chain, an AOF will adapt and iterate as it discovers new information in a recursive reasoning pattern shared across platforms. A human actor may provide exploitation skill files or note explicitly what exploits or tools the agents should use, but this is not required for successful compromise.
+
+Figure 3 captures these overlapping traits in the agentic attack lifecycle.
+
+At each phase, but particularly once the task appears complete, the AOF will summarize its actions on objectives. It will also summarize the access obtained and assess activity against the initial human-provided prompt to evaluate success.
+
+Unit 42 assesses that this new AI-powered landscape will shift constantly as new platforms emerge, models mature and attackers master how to use AI-enabled frameworks.
+
+Actions for Defenders
+
+Each phase of an agentic attack provides defenders opportunities for detection and mitigation. The iterative problem solving patterns exhibited by AOFs offer detectable behavioral patterns that may facilitate early detection of automated attack chains. We break this into five key, overlapping defensive strategies: deny access opportunity, detect agentic adaptation, block the progression of agents through the enterprise, automate agentic disruption, and alert on the trademark features of automated attack behaviors.
+
+The strongest outcomes for detection and prevention of AOF attacks are predicated on overlapping, automated security controls that work at each network layer, from the security perimeter to the endpoint.
+
+1. Deny Opportunity
+
+Agentic frameworks collapse vulnerability discovery and exploitation, often executing against simultaneous, parallel attack vectors. Prevention against initial access begins at the exposed network perimeter, but requires automated mitigation solutions to match the pace of AI-enabled attackers. Defenders should take the following steps:
+
+Sanitize the attack surface. Maintain a continuously validated external inventory with assigned owners, removing forgotten legacy systems, test sites and peripheral portals. Put internal consoles, management interfaces and APIs behind zero-trust access brokers such as Prisma Access, virtual private networks (VPNs) or mutual Transport Layer Security (TLS) rather than exposing them to the public internet.
+
+Keep secrets hidden and short-lived. Enforce pre-commit checks and push protections to block secrets from reaching repositories. Continuously scan code history, build logs, and container images across the code-to-cloud pipeline. Replace static API keys and client secrets with short-lived, workload-bound credentials (e.g., managed identities, OpenID Connect (OIDC) federation) stored in audited vaults.
+
+Harden web applications and APIs. For nearly 1 in 10 campaigns tracked by Unit 42, AOFs like ARTEX accomplished initial access via vulnerable web applications. Deploy web roots as read-only. Block script execution in upload directories. Enforce blocking-mode web application firewalls (WAF) with per-token rate limits. Suppress verbose error messages that agents use to self-correct.
+
+Protect and modernize authentication. Mandate phishing-resistant multi-factor authentication (MFA) such as hardware keys or passkeys for all administrators and remote access paths. Retire legacy authentication. Apply conditional access policies to workload identities and service principals, restricting them to expected network origins.
+
+Patch at exploit speed. Models diff patches to weaponize flaws within hours of disclosure. Enforce a 24-hour virtual patch/isolation service-level agreement (SLA) — leveraging Next-Generation Firewall (NGFW) threat prevention signatures to shield unpatched services — and a 72-hour full patch SLA for internet-facing vulnerabilities, while retiring unsupported end-of-life software.
+
+Secure third-party dependencies and AI tooling. Strictly scope vendor and multi-tenant app permissions. Treat AI coding assistant configuration files in repositories as code-execution surfaces.
+
+Eliminate anonymous Lightweight Directory Access Protocol (LDAP) binding. Disable null binds entirely (e.g., set the seventh character of dsHeuristics to 0 in Active Directory). Enforce least-privilege LDAP access control lists (ACLs). Regularly audit and scan directory servers.
+
+Block guest account RDP access. Deny RDP connections for guest accounts by default. Require documented ITSM ticket exceptions for any legitimate use case.
+
+2. Detect Adaptation
+
+Adaptive exploitation at speed is the hallmark of agentic execution. To identify these behaviors in time to address inbound threats, defenders can take the following steps:
+
+Hunt on behavioral tempo over static indicators. Framework names, user agents and source IPs rotate constantly, as attackers often relay traffic to obfuscate source addresses and the attack framework. Build detections in an AI-driven security operations center (SOC) platform around durable agentic behaviors:
+
+High-velocity request bursts
+
+Rapid retry loops with slight parameter variations after errors
+
+Compressed stage transitions (reconnaissance to privilege escalation in minutes).
+
+Monitor control-plane and data-plane velocity. Ingest and baseline cloud control-plane, data-plane and non-interactive workload identity logs in a tamper-proof security information and event management (SIEM). Alert on sub-second capability checks, dry-run permission sweeps, mass directory enumerations and sudden bulk storage reads.
+
+Use long lookback windows to connect pauses. Agentic operations often pair frantic bursts with hours or days-long pauses to evade threshold alerts. Maintain at least 90 days of identity and directory logs and correlate separate bursts using shared sessions, tokens or naming patterns.
+
+Deploy high-confidence deception. Plant honeytokens (fake credentials in code/configurations, decoy API keys) and hidden administrative decoy endpoints using Cortex XDR deception capabilities. Because legitimate users never touch them, any interaction provides an immediate, zero-false-positive signal while wasting the agent's compute budget.
+
+Watch for security tool tampering and billing spikes. Alert on attempts to query or disable endpoint detect and response (EDR) processes, as well as sudden cloud compute or large language model (LLM) API quota spikes indicative of resource hijacking.
+
+Expand endpoint, Active Directory (AD) and cloud telemetry.
+
+Enable PowerShell Module (4103), Script Block (4104) and EngineVersion (400, for downgrade detection) logging. Enable Active Directory Certificate Services (AD CS) auditing (Object Access/Audit Certificate Services).
+
+Ingest Microsoft Purview logs (MailItemsAccessed, SharePoint/OneDrive file and sharing activity, governance, sensitivity labels, eDiscovery, and quarantine releases) into your SIEM.
+
+Detect password spraying and credential attacks.
+
+Alert on more than two Palo Alto Networks NGFW SMB User Password Brute Force Attempt events per user within 1–2 hours.
+
+Alternatively, use Windows Event ID 4625 (Logon Type 3) targeting over 10 unique accounts from one IP within an hour (plus a greater than 100 attempts per 24-hour rule for "low and slow" sprays).
+
+Hunt for Kerberoasting and Authentication Server Response (AS-REP) roasting.
+
+Watch for Windows security logs showing a single device requesting weak, easily crackable (RC4) tickets — often with unusual request flags — for four or more user-backed service accounts within 12 hours, a hallmark of Kerberoasting (Event ID 4769).
+
+Flag PowerShell commands that scan Active Directory for user accounts, permission settings or accounts configured to skip pre-authentication.
+
+Alert if an account is modified to turn off Kerberos pre-authentication (Event ID 4738), or if login and service ticket requests combine weak encryption with no pre-authentication, indicating active AS-REP roasting (correlated Event IDs 4768 and 4769).
+
+Monitor for pass-the-hash, overpass-the-hash and NT LAN Manager (NTLM) relays. Correlate target-host Event IDs 4624 (Type 3, NTLM or Kerberos) and 4672 within one minute and source-host 4624 (Type 9, Seclogo) with 4672 on the subject account. Alert on identical NTLM CHALLENGE strings across sessions to catch PetitPotam relay attacks.
+
+Alert on AD CS misuse indicators. Monitor for Event IDs:
+
+4887 (Non-null Subject Alternative Name (SAN) mismatching the Requester)
+
+4899 (Template updates adding risky Extended Key Usages (EKUs) like Any Purpose, Client Auth, PKINIT, Smart Card or SubCA)
+
+5145 (Relative target name containing cert via Certipy)
+
+4768 (Populated Certificate Thumbprint on non-machine accounts
+
+KDC Event ID 39 (Certificate Subject/User mismatches).
+
+Catch internal recon and lateral movement. Alert on:
+
+BloodHound/SharpHound (5145 hitting srvsvc, lsarpc and samr from one source/port in less than 1 minute, excluding managed, traditional or user-backed service accounts
+
+SMB share enumeration (5140 hitting more than 30 unique destinations in five minutes, or admin shares C$, ADMIN$, IPC$)
+
+Windows Remote Management (WinRM) sessions (6, 91, 169 correlated with PowerShell 4103/4104)
+
+Classic recon commands (net localgroup administrators, nltest /dclist, nslookup -type=any _ldap._tcp.dc., net group "domain admins" /domain).
+
+Monitor anomalous LDAP queries. Where anonymous binds cannot be immediately disabled, alert on rare LDAP enumeration, AD CS/Active Directory Federation Services (AD FS)/pre-auth discovery via LDAP and LDAP queries from unsigned processes.
+
+Detect local persistence and rogue admin logons. Establish redundant SIEM alerts for local account creation (4720), local group additions (4732), guest account tampering (net user / net localgroup commands) and any Domain Admin logon (4624/4625) to non-domain controller workstations.
+
+3. Block Progression
+
+AOFs accelerate lateral movement. Poor segmentation, a lack of east-west monitoring, or insecure identity and access infrastructure can give agentic attackers the keys to the network. Unit 42 recommends the following mitigation strategies based on real world observations:
+
+Enforce strict network and tier segmentation. Isolate internet-facing DMZ hosts from Active Directory, identity providers, virtualization management and backup infrastructure using zero trust NGFW segmentation policies. Block east-west directory and administrative protocols (LDAP, Kerberos, SMB, RDP, SSH) from exposed servers.
+
+Lock down server egress. Deny outbound internet traffic from servers by default, allowing only required destinations. Use Advanced URL Filtering and DNS Security to block and alert on connections to unapproved webhook capture services, tunneling platforms, public file-sharing sites and external AI APIs.
+
+Enforce least privilege and just-in-time (JIT) access. Eliminate standing administrator roles outside of monitored break-glass accounts. Restrict dangerous cloud permissions (e.g., iam:PassRole). Harden cloud instance metadata services (IMDSv2) while limiting attached role permissions. Strip OS-command execution rights from database accounts.
+
+Harden Active Directory and certificate infrastructure.
+
+Mitigate rapid domain escalation with Cortex XDR Identity Threat Detection and Response (ITDR).
+
+Convert service accounts to Group Managed Service Accounts (gMSAs).
+
+Restrict DCSync replication rights.
+
+Enforce SMB/LDAP signing.
+
+Remove unnecessary subject-name flags on certificate templates.
+
+Throttle built-in business functions. Agents weaponize legitimate application features in place of malware. Place strict rate limits, recipient caps and step-up approvals on bulk email/notification systems, account creation flows and password resets.
+
+Isolate the recovery path. Maintain immutable, offline backups in a separate administrative tenant with delete protection enabled, ensuring attackers cannot destroy recovery options during lateral movement.ILMP
+
+Remediate AD CS misconfigurations. Immediately audit and fix vulnerable certificate templates (such as ESC1, ESC2 and ESC8) using tools like Locksmith to assess operational impact and automate remediation.
+
+Zero out the Machine Account Quota. Set ms-DS-MachineAccountQuota to 0 and remove all non-Administrator accounts from the Add workstations to domain user right to prevent low-privilege users from joining rogue machines.
+
+Lock down PowerShell execution. Uninstall deprecated versions (like PowerShell v2) to block downgrade attacks. Enforce AllSigned execution policies. Enable ConstrainedLanguage mode. Restrict PowerShell access to authorized user groups via AppLocker or Windows Defender Application Control (WDAC).
+
+4. Automate Disruption
+
+To meet mitigation parity, automated attackers require automated defenses. Procedures should facilitate rapid, reversible containment that allows defenders to stop an active threat with minimal service disruption. The following steps preserve forensics while also restricting agentic progression through the enterprise:
+
+Pre-approve rapid containment. When an agent compromises a domain in under three hours, waiting for committee approval guarantees failure. Obtain executive sign-off in advance so SOC analysts and automated playbooks in Cortex XSOAR or Cortex AgentiX can immediately isolate hosts, suspend vendor integrations and freeze account resets.
+
+Act on identity and sessions. Agents effortlessly rotate proxies and VPNs when blocked at the perimeter. Pair automated NGFW IP address blocks with immediate identity disablement and full session/refresh-token revocation via identity-provider integrations.
+
+Account for revocation propagation delays. Disabling an account does not immediately kill active access tokens (which can linger for 60–90 minutes in cloud environments). Enable continuous access evaluation (CAE), revoke refresh tokens simultaneously and rotate token-signing keys where necessary.
+
+Enforce guardrails on automated responses. Restrict automated containment to reversible, high-confidence actions (host isolation, token revocation, rate limiting) rather than destructive deletion.
+
+Evict and rotate in coordinated waves. During incident response, avoid piecemeal cleanup that gives the agent time to adapt. Execute credential revocations, host rebuilds (never clean web servers in place) and secret rotations in synchronized waves, rotating secrets based on potential reach rather than proven use.
+
+Enforce IT service management (ITSM)-backed fail-close workflows. Establish SOC/AD interface agreements requiring ITSM tickets for Domain Admin logons to non-Domain Controllers, local account creations (4720) and local group changes (4732). Automatically disable or contain any activity lacking a matching ticket.
+
+Automate containment for high-fidelity identity alerts. Trigger immediate XSIAM/XSOAR containment playbooks on successful pass-the-hash alerts (using an agentic workflow to inspect 4672 privileges and choose the response) and enforce fail-close containment on any guest account modifications.
+
+5. Alert on Automation
+
+As agents, for now, achieve exploitation through iterative reasoning, monitoring for indications of automated processing flags AOF activity early. Unit 42 recommends:
+
+Note conversational reasoning and structured comments. Flag scripts and command-line executions in Cortex XDR telemetry containing bracketed section headers (designed for LLM output parsing), overly descriptive multi-language comments or explicit reasoning notes left inside code.
+
+Hunt for high-volume tailored encoded payloads. Alert on single sessions generating dozens of unique, short-lived Base64-encoded payloads or single-use scripts (often 40 to over 100 per session) rather than traditional compiled malware.
+
+Monitor for sequential and Incrementing Naming Artifacts. Hunt for automated naming conventions across file creations, user accounts, passwords and test emails (e.g., probe1, probe2 or sequential object-ID lookups on APIs).
+
+Detect tool-family and protocol anomalies. Monitor for rapid switching across multiple distinct User-Agent families from a single source within a one-minute window, alongside sudden spikes in malformed HTTP/API requests and high 4xx/5xx error rates as the agent probes for weaknesses./
+
+Deploy redundant, layered living-off-the-land (LotL) detections. Because AI agents execute known LotL techniques rapidly and actively attempt to disable EDR, pair endpoint detections with redundant network (NGFW) and Windows event-log alerts so containment triggers even if host telemetry is degraded.
+
+Conclusion
+
+AOFs are not simply a replacement for conventional attack platforms like Sliver and Cobalt Strike. They mark a structural shift in the mechanics of intrusion.
+
+The cybersecurity community initially sounded the alarm to prepare for AI-accelerated offense. Now, with global detections more than doubling between October and December 2026 and 38 distinct platforms already tracked — led by ARTEX, CyberStrikeAI and PentAGI —the time for preparation has passed. Today, we are actively defending against attackers enabled by AI.
+
+Still, meeting this surge does not mean chasing every new fork or fleeting indicator. By enabling attackers to bypass human limits of speed and patience, AOFs simply exploit familiar gaps in security hygiene faster. This keeps the durable advantage for defenders rooted in fundamentals:
+
+Shrinking the attack surface
+
+Hunting behavioral tempo over static signatures
+
+Closing LotL pathways
+
+Attacker velocity also demands defensive decisions before an alert ever fires. When agents can compromise a domain in under three hours, waiting for humans to decide when to escalate is no longer viable.
+
+Organizations that match automated attacks with decisive, automated defense will do more than weather today’s surge. They will raise the cost of compromise for whatever emerges next.
+
+Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+### [1Password Breach Illustrates the Dangers of Fake Interviews](https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews)
+2026-12-21 · Dark Reading · 1Password
+Evidence: press · single source · no text
+
 ### [Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6](https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks)
 2026-12-21 · Tenable Blog · Tenable
 Evidence: first-party · single source · full text
@@ -3695,14 +4189,6 @@ Evidence: press · 2 sources · excerpt only
 
 Sergiu Gatlan reports: Deloitte, one of the world’s largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. The company sent breach notification letters to affected employees on Friday, saying that it detected the breach on September 21 and that the stolen data has...
 
-### [AI Attack Tools are Making Margin Calls on Tech Debt](https://databreaches.net/2026/12/19/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
-2026-12-19 · Databreaches.net
-Evidence: press · 2 sources · excerpt only
-
-> Brian Krebs reports: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America...
-
-Brian Krebs reports: The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them...
-
 ### [Never-before-seen cyberweapon used in US water system attacks](https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848)
 2026-12-19 · The Register Security
 Evidence: press · 2 sources · full text
@@ -4438,76 +4924,6 @@ South Korea’s power giant KEPCO confirms data breach impacting 1.5 million
 France blames Iranian hackers for supermarket attacks that sparked fires
 
 FBI, CISA warn of cyberattacks targeting refrigeration systems
-
-### [Side-channel attack could leak 1Password vault data to any site](https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/)
-2026-12-18 · Bleeping Computer · 1Password
-Evidence: press · single source · full text
-
-> According to the researcher, the attack could retrieve names, identity labels, the first and last four digits of saved payment cards, and email addresses in 15-30 seconds
-
-A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked.
-
-The information could be inferred through a side-channel attack that measures the height of the autofill menu while guessing characters saved in the vault.
-
-In October, Oren Yomtov, a researcher at offensive security platform Terra, reported to 1Password through the HackerOne bug bounty platform that the extension for Chromium-based browsers leaked users' names, email addresses, and the first and last four digits of saved credit cards.
-
-"1Password fixed leaking the card digits in version 8.12.48.25, and the names in version 8.12.50.20, but email addresses still leak on default settings," the researcher says.
-
-Inferring data
-
-Yomtov explains that while webpages cannot directly access the content of 1Password's autofill menu because it is protected by a closed shadow DOM, they can still measure the menu's height as the extension filters suggestions based on user input.
-
-By programmatically entering characters into form fields and observing changes in the menu's height, a malicious webpage could reconstruct sensitive information one character at a time.
-
-"The page writes a guess and checks if the menu is still there. If the menu is gone, nothing you saved contains that guess, and the page drops it," Yomtov explains.
-
-"If the menu is still there, something you saved does, and the page adds one more character and tries again," the researcher clarified.
-
-According to the researcher, the attack could retrieve names, identity labels, the first and last four digits of saved payment cards, and email addresses in 15-30 seconds.
-
-Yomtov’s approach was based on Marek Tóth’s techniques presented last year at the DEF CON 33 hacker conference.
-
-1Password’s fix
-
-At the beginning of the month, 1Password released version 8.12.48.25 for its web browser extension, addressing the payment card data exposure.
-
-On December 15, version 8.12.50.20 fixed the name exposure and introduced an optional setting to disable email and username matching in autofill suggestions.
-
-Yomtov says that email addresses are still exposed in the latest 1Password version, as the extension retains the menu's dynamic filtering behavior and enables email and username suggestions by default.
-
-The researcher created a web page to demonstrate the leak with everything running locally in the browser, without sending anything to a third party.
-
-BleepingComputer tested the page with the 1Password extension on Google Chrome and Microsoft Edge, but no data was leaked while the vault was open.
-
-In our testing, no data was leaked from the open 1Password vault storing up to 10 logins, and with all options active under the Autofill & Save → Suggestions menu.
-
-It is unclear why our tests failed. However, while running them, we observed the 1Leak demo page reporting that 1Password had stopped responding, followed by a 25-second pause before the brute-force activity resumed.
-
-At the time we ended the test, Terra's 1Leak demo page showed 26 data recovery attempts on Microsoft Edge and 12 on Google Chrome.
-
-For users who want to eliminate the possibility of this attack, the researcher recommends turning off the option to show emails and usernames in autofill suggestions.
-
-BleepingComputer has reached out to the 1Password team for comment on Yomtov’s findings, but we have not received a response yet.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-1Password customer data stolen after employee GitHub account breach
-
-1Password links November security breach to fake job interview
-
-pCloud confirms hackers accessed encrypted password vaults
-
-pCloud confirms password manager hack after suspicious login alerts
-
-York University breach exposed personal information dating to 2007
 
 ### [Hostelworld admits breach after guests are hit by WhatsApp booking scam](https://www.bitdefender.com/en-us/blog/hotforsecurity/hostelworld-breach-whatsapp-booking-scam)
 2026-12-18 · Graham Cluley
@@ -7101,6 +7517,80 @@ References SANS Institute - FOR578: Cyber Threat Intelligence Curriculum & GIAC 
 
 (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.
 
+### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
+2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · single source · full text
+
+> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
+
+I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
+
+My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
+
+What a coding agent really does
+
+Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
+
+If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
+
+The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
+
+Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
+
+Mistake or hijacking?
+
+If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
+
+Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
+
+Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
+
+Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
+
+A layered view of the agentic deployment
+
+If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
+
+Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
+
+When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
+
+The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
+
+The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
+
+First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
+
+Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
+
+The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
+
+Outside the agent's loop
+
+Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
+
+The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
+
+It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
+
+It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
+
+It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
+
+The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
+
+Controls that hold up when the agent is wrong
+
+A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
+
+That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
+
+My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
+
+Get the complete kit for defending AI
+
+Seven free resources, all yours.
+
 ### [How to Build a Threat Actor Profile for Your Organization](https://www.recordedfuture.com/blog/threat-actor-profiling-guide-recorded-future)
 2026-12-18 · Recorded Future · Recorded Future
 Evidence: first-party · single source · full text
@@ -7396,80 +7886,6 @@ In all four findings, the credential store did what it promised, and the credent
 The same risk applies anywhere a system holds credentials on someone else’s behalf. Those credentials are only as safe as the most permissive thing the system will do with them when asked.
 
 Trust boundaries in modern data and AI infrastructure. This research follows trusted systems as they make one dangerous mistake: acting on untrusted input with more authority than the caller has.
-
-### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
-2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · single source · full text
-
-> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
-
-I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
-
-My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
-
-What a coding agent really does
-
-Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
-
-If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
-
-The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
-
-Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
-
-Mistake or hijacking?
-
-If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
-
-Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
-
-Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
-
-Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
-
-A layered view of the agentic deployment
-
-If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
-
-Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
-
-When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
-
-The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
-
-The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
-
-First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
-
-Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
-
-The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
-
-Outside the agent's loop
-
-Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
-
-The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
-
-It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
-
-It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
-
-It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
-
-The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
-
-Controls that hold up when the agent is wrong
-
-A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
-
-That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
-
-My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
-
-Get the complete kit for defending AI
-
-Seven free resources, all yours.
 
 ### [Abbott Suffers 14M+ Data Breach & Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall)
 2026-12-17 · Dark Reading
@@ -8735,8 +9151,8 @@ Aikido Security advised pausing automatic Redis upgrades and staying on releases
 
 Redis was also moving signature generation into AWS Key Management Service, which it said "keeps the private signing keys out of GitHub Actions."
 
-### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
-2026-12-17 · Fortinet Blog · Secureworks
+### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
+2026-12-17 · Fortinet Threat Research · Secureworks
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda
@@ -8779,8 +9195,8 @@ Files
 
 04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd
 
-### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
-2026-12-17 · Fortinet Threat Research · Secureworks
+### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
+2026-12-17 · Fortinet Blog · Secureworks
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda
@@ -11571,28 +11987,6 @@ It's unclear who is behind the newly discovered attacks, and if they are financi
 
 "Behind that sat a C2 that releases payloads only to hosts it approves, re-keys every download and locks the implant to one machine. When the loader was blocked, the operator rebuilt it and tried again, three builds in nine days"
 
-### [Alert: Scammers Continue to Target Holiday Shoppers](https://blog.knowbe4.com/alert-scammers-continue-to-target-holiday-shoppers)
-2026-12-16 · KnowBe4 Blog
-Evidence: first-party · single source · full text
-
-> With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue
-
-With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue.
-
-“During Black Friday, we documented a network of at least 1,640 fraudulent brand outlets across 13 IP addresses at a Canadian hosting provider,” the researchers write. “Most used page titles in the pattern ‘Brand | Black Friday 70% Off.’ The network has since started adopting Christmas branding. One of the first examples impersonates artificial Christmas tree retailer Balsam Hill with ‘70% OFF Christmas Trees & Holiday Decor.’ A second Balsam Hill clone appeared on another address in the network on November 25, and a third was seen on Cloudflare in mid-November. A Villeroy & Boch ‘Christmas Decorations Outlet,’ registered on September 16, follows the same approach.”
-
-The scammers are persistent and quickly set up new sites to replace ones that are taken down. LevelBlue says this behavior will continue throughout the holiday season.
-
-“The impersonated brands are premium and seasonal, which makes a 70% discount look plausible,” the researchers write. “None of the identified domains are associated with legitimate brands. Visitors risk receiving nothing or counterfeit goods, and card details entered at checkout can be reused for fraud. Multiple clones of the same retailer appearing within weeks show the economics: when a site is reported or taken down, the operator registers a replacement and redeploys the same storefront. Expect the same infrastructure to be adapted again for last-minute gifts and January sales.”
-
-The researchers note that social engineering attacks that target employees’ personal lives can lead to breaches that affect their employers.
-
-“This is not only a consumer problem: employees shop, book travel, and download games on corporate laptops and phones, so a lure that works on a work device or through a work identity becomes the organization's incident,” LevelBlue says.
-
-KnowBe4 empowers your workforce to make smarter security decisions every day. Over 70,000 organizations worldwide trust the KnowBe4 Platform to strengthen their security culture and reduce workforce risk.
-
-LevelBlue has the story: https://www.levelblue.com/blogs/spiderlabs-blog/same-scams-new-wrapping-as-holiday-fraud-returns-for-2026
-
 ### [Attacker Rigged Bex Log Redactor to Leak Cloud Secrets](https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/)
 2026-12-16 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -11626,6 +12020,28 @@ StepSecurity said forks and pull request builds should not leak secrets since th
 Socket advised removing the malicious code first because rotating credentials while it remained would just print the new ones into the next scheduled job's logs. Rotation should then start with the secret-store keys before moving on to SSH keys, cloud tokens and the rest.
 
 StepSecurity's broader advice was to "treat logs of public repositories as public output."
+
+### [Alert: Scammers Continue to Target Holiday Shoppers](https://blog.knowbe4.com/alert-scammers-continue-to-target-holiday-shoppers)
+2026-12-16 · KnowBe4 Blog
+Evidence: first-party · single source · full text
+
+> With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue
+
+With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue.
+
+“During Black Friday, we documented a network of at least 1,640 fraudulent brand outlets across 13 IP addresses at a Canadian hosting provider,” the researchers write. “Most used page titles in the pattern ‘Brand | Black Friday 70% Off.’ The network has since started adopting Christmas branding. One of the first examples impersonates artificial Christmas tree retailer Balsam Hill with ‘70% OFF Christmas Trees & Holiday Decor.’ A second Balsam Hill clone appeared on another address in the network on November 25, and a third was seen on Cloudflare in mid-November. A Villeroy & Boch ‘Christmas Decorations Outlet,’ registered on September 16, follows the same approach.”
+
+The scammers are persistent and quickly set up new sites to replace ones that are taken down. LevelBlue says this behavior will continue throughout the holiday season.
+
+“The impersonated brands are premium and seasonal, which makes a 70% discount look plausible,” the researchers write. “None of the identified domains are associated with legitimate brands. Visitors risk receiving nothing or counterfeit goods, and card details entered at checkout can be reused for fraud. Multiple clones of the same retailer appearing within weeks show the economics: when a site is reported or taken down, the operator registers a replacement and redeploys the same storefront. Expect the same infrastructure to be adapted again for last-minute gifts and January sales.”
+
+The researchers note that social engineering attacks that target employees’ personal lives can lead to breaches that affect their employers.
+
+“This is not only a consumer problem: employees shop, book travel, and download games on corporate laptops and phones, so a lure that works on a work device or through a work identity becomes the organization's incident,” LevelBlue says.
+
+KnowBe4 empowers your workforce to make smarter security decisions every day. Over 70,000 organizations worldwide trust the KnowBe4 Platform to strengthen their security culture and reduce workforce risk.
+
+LevelBlue has the story: https://www.levelblue.com/blogs/spiderlabs-blog/same-scams-new-wrapping-as-holiday-fraud-returns-for-2026
 
 ### [Sextortion Is Targeting Our Kids. Here's What Teens Want Us to Know](https://blog.knowbe4.com/sextortion-targeting-kids-teens-parents)
 2026-12-16 · KnowBe4 Blog
@@ -11780,6 +12196,34 @@ The researchers warned that these credentials could provide access to infrastruc
 A third attempt used Bex’s GitHub App identity, bec-co[bot], to push dedicated secret-dumping workflows to short-lived branches. Prabhu wrote of eight associated commits with no corresponding workflow executions, suggesting the attempt failed.
 
 Both firms recommended removing the malicious code, disabling affected workflows until the repository is clean, and rotating all credentials accessible to the compromised CI pipelines. Neither firm established the initial method used to obtain access to the maintainer’s GitHub account or confirmed subsequent misuse of the exposed credentials.
+
+### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
+2026-12-16 · SentinelLabs · SentinelOne
+Evidence: first-party · single source · full text
+
+> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
+
+In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
+
+A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
+
+Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
+
+Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
+
+The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
+
+This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
+
+About the Author
+
+Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
+
+About LABScon
+
+This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
+
+Keep up with all the latest on LABScon here.
 
 ### [You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers](https://blog.cloudflare.com/oidc-workers-bindings/)
 2026-12-16 · Cloudflare Blog · Cloudflare
@@ -11942,34 +12386,6 @@ Get started
 The federated_credentials and oidc_tokens bindings are in open beta. The Cloudflare developer docs include step-by-step guides for configuring each provider — AWS IAM, Google Cloud, Anthropic, and OpenAI — with trust policy examples and SDK setup. Start with the federated credentials documentation to begin connecting to external services without static credentials.
 
 We’d love to hear which providers you want us to add built-in support for next. Tell us on X, and follow @cloudflaredev. We want to do everything possible to let developers building on Cloudflare replace the need for static API keys.
-
-### [LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI](https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/)
-2026-12-16 · SentinelLabs · SentinelOne
-Evidence: first-party · single source · full text
-
-> Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach...
-
-In this LABScon 26 presentation, Dreadnode's Martin Wendiggensen asks what the AI threat to defenders realistically looks like. Lab announcements and benchmarks, he argues, measure what a model could do at its best, and treating that potential as the expected threat skews defenders' threat models.
-
-A threat actor running campaigns for volume has reasons to avoid frontier models altogether, since lab guardrails degrade the output and lab threat intelligence teams are watching. The more economical choice is the least capable open-weights model that still gets the job done.
-
-Using speed, scale and proliferation as his lens, Martin and his Dreadnode colleagues used leading open-weights models, including DeepSeek and Kimi, to drive agentic attackers against a simulated Windows enterprise network. He looks at which of the environment's vulnerabilities the models exploit and what their activity looks like from the defender's side.
-
-Martin then turns to how a threat actor might adapt, first by modifying the agent and then by retraining the model itself with reinforcement learning, and what each approach costs in preparation and expertise.
-
-The talk closes on defence as Martin describes pitting attacking and defending models against each other in the same environment. With the ground truth from each side used to score the other, the simulation offers a way to produce hard-to-come-by blue team training data. Dreadnode has open-sourced the environment as DreadGOAD, a fork of the Game of Active Directory (GOAD) lab, alongside the Ares agent platform.
-
-This talk speaks to red and blue teamers, defenders preparing for AI-driven intrusions, and researchers tracking the proliferation of AI offensive capability. Interested viewers will come away with a clearer picture of what open-weights attackers do on an enterprise network, and the tools to test that against their own.
-
-About the Author
-
-Martin Wendiggensen is an AI Research Scientist at Dreadnode and PhD candidate at Johns Hopkins AIST. His research focuses on how AI is shifting the Cybersecurity Offensive-Defensive Balance. He has conducted research at NATO as well as the University of Mannheim and specialized in leveraging High Performance Computing for applied research on AI capabilities at Hopkins. Currently, he is a visiting researcher at ETH Zurich and writes a twice-monthly column explaining the technology of AI to a general audience for one of Europe’s largest newspapers.
-
-About LABScon
-
-This presentation was featured live at LABScon 2026, an immersive 3-day conference bringing together the world’s top cybersecurity minds, hosted by SentinelOne’s research arm, SentinelLABS.
-
-Keep up with all the latest on LABScon here.
 
 ### [UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas](https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/)
 2026-12-16 · Infosecurity Magazine
@@ -12819,34 +13235,6 @@ Downloading a Python-based second stage
 
 F874AA1036DFE0CF6D9968E11943B012 https[:]//eozlys11waso3oz.m.pipedream.net 07B9E2B8BE3BD690683EF0647C3B2034 https[:]//tog.re/shuuush 024165B73797E5231A8802BB3CB96175 http[:]//xj39k2update.pythonanywhere.com/a08d2hd8a2ha8dha22h8a0dda0dja02nmdai 46D511A60A1877E1A26684338CF6A3D1 https[:]//pastebin.com/raw/sVvZph7V
 
-### [New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data](https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html)
-2026-12-16 · The Hacker News
-Evidence: press · 3 sources · full text
-
-> There are no signs of potential exploitation that would enable the attackers to circumvent the UEFI Secure Boot feature on the compromised systems
-
-A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.
-
-According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The incident took place in late March 2026. The Slovak cybersecurity company is tracking the activity under the name Rusty Boots.
-
-"While we could not attribute this activity to any known APT group and despite the fact that we do not typically see Iran-aligned groups targeting pre-OS boot stages, the form and function of the wiper and targeting do align with the malware development capabilities of Iran-aligned groups," ESET researcher Martin Smolár said in a report shared with The Hacker News.
-
-"Moreover, the imagery and word choice in the Hebrew messages left for the victims suggest that the operation might have been motivated, at least in part, by ideological hostility rather than a sole objective of causing disruption."
-
-The exact initial access vector used to deliver the wiper is unclear, and it's also unknown how the malware was executed on the host, as it's not signed and would be blocked by UEFI Secure Boot, a mechanism that should be enabled by default on systems shipped with Windows 10 or Windows 11.
-
-There are no signs of potential exploitation that would enable the attackers to circumvent the UEFI Secure Boot feature on the compromised systems.
-
-That having said, the end goal of the malware is straightforward in that it rewrites all block devices on the system with random data generated using the RDRAND CPU instruction. If the CPU does not support the instruction, the malware does not wipe the data.
-
-The wiper is delivered alongside a Rust installer, whose main purpose is to determine the firmware type (UEFI or legacy BIOS) and then deploy the final wiper component. On legacy BIOS machines, it attempts to rewrite the physical disk accessed through "\\.\PhysicalDrive0" with zeros and rewrites the Master Boot Record (MBR) with code that causes the device to display the following message after reboot:
-
-Unfortunately, we have destroyed your system. You cannot do anything unless reinstalling your system!
-
-On UEFI systems, the RandReaper binary embedded within the installer is deployed on the host. Regardless of whether the wiper is successfully deployed, the installer drops an image and sets it as a desktop wallpaper. The image contains Hebrew text that translates to "We do not intend to kill you. Entry to the place is forbidden until further notice."
-
-"RandReaper shows that targeting the UEFI boot process does not necessarily require an advanced threat actor or tooling," Smolár said. "Its implementation flaws and the fact that the Rusty Boots operators did not even test the installer properly point to a relatively unsophisticated operation, yet one that might still have achieved its destructive objective under the right circumstances."
-
 ### [Closing the Deal: How Threat Actors Are Targeting the Real Estate and Rental and Leasing Sector](https://cofense.com/blog/closing-the-deal-how-threat-actors-are-targeting-the-real-estate-and-rental-and-leasing-sector)
 2026-12-16 · Cofense Blog
 Evidence: first-party · single source · full text
@@ -13008,102 +13396,6 @@ Several months of non-stop tech outages, global patch emergencies, breaches and 
 There is another lesson to take from all of this uncertainty: the importance of not putting all of your eggs into one basket. Take stock of and reduce your single points of failure, whether it has to do with technology, your finances, or something else that could immediately put you in a bind if it were suddenly unavailable.
 
 Some of the world’s top financial experts are urging the same. Both Australia and New Zealand have been hit by a wave of banking outages and cyber incidents this month. Last week, New Zealand’s Reserve Bank reportedly took its website offline as a precaution against an unspecified “potential cybersecurity exploit.” According to 1news.co.nz, the Reserve Bank apologized for any inconvenience, and actually encouraged New Zealanders to consider opening accounts with a second banking provider to help minimize the impact of future disruptions.
-
-### [Approve one MFA prompt, and attackers could own your Microsoft 365 account in seconds](https://www.csoonline.com/article/4261451/approve-one-mfa-prompt-and-attackers-could-own-your-microsoft-365-account-in-seconds.html)
-2026-12-16 · CSO Online
-Evidence: press · single source · full text
-
-> The victim’s browser goes to the legitimate sign-in first, and Microsoft itself then redirects the browser to the attacker’s site
-
-Eighteen seconds is all it can take for a new phishing kit to turn a Microsoft 365 login into an attacker-controlled account, and one that can survive a password reset to boot.
-
-The new adversary-in-the-middle (AitM) phishing kit, dubbed “Hostile Harbor” by security company Huntress, lures victims with messages from trusted contacts, opens a Microsoft sign-in app, and quickly enables business email compromise.
-
-Huntress reports that it has already been tied to more than 2,890 successful logins across 286 identities in 265 organizations.
-
-“Eighteen seconds — that can be all Hostile Harbor needs to turn one approved MFA prompt into a lasting foothold in a Microsoft 365 account,” noted Frank Dickson of Dickson Research.
-
-How Hostile Harbor works
-
-AitM, as the name suggests, is an attack in which adversaries position themselves between networked devices to intercept sessions. This tactic means attackers retain access to the account via multi-factor authentication (MFA), even if passwords are reset or sessions are revoked. But while most AitM kits hand the stolen session to a human operator, Hostile Harbor can script the takeover itself, Huntress explained.
-
-In this attack flow, the victim approves the MFA prompt and the kit registers its own authenticator. This occurs in as little as 18 seconds after the first sign-in. “The stolen session can be replayed elsewhere just as fast,” Huntress analysts Andrea Hatcher and Grant Wilsey explained in a blog post. Eighteen seconds was the quickest time they observed; 3.5 minutes was the median.
-
-The email lure often comes from a trusted contact that has already been compromised, Huntress said. Such trusted sites have included SendGrid (the most common), Smartsheet and Moxie forms, OneDrive links, Oracle Cloud, Google redirects, Google Apps Script pages showing a fake DocuSign “payment claim,” and a compromised news site with a fake “Verify you are human” page.
-
-Messages have included subjects like “Fw: Employee Handbook & Policy Updates” and “shared with you” notices, as well as claims to be HR updates, invoices, or e-signature requests.
-
-Adversaries use trusted-site redirectors or link straight to a legitimate Microsoft sign-in service to steer victims to their phishing infrastructure. Victims click embedded links within the socially engineered emails, but no second click is required.
-
-In the Microsoft example, which the Huntress analysts say is the most difficult one to spot, the link in the lure points to Microsoft’s sign-in service. When the “Sign in with Microsoft” request fails, Microsoft still sends the browser back to the app’s redirect URI, providing an error code so the app can handle it.
-
-Hostile Harbor is abusing the way the OAuth 2.0 standard is designed to work, Huntress explained. The victim’s browser goes to the legitimate sign-in first, and Microsoft itself then redirects the browser to the attacker’s site. The victim sees none of this; they merely know that they clicked a link that loaded a document-themed page.
-
-“This can be thought of as a letter posted with a deliberately bad delivery address and the attacker’s address written in the ‘return to sender’ corner,” Hatcher and Wilsey explained. “The post office does exactly what it is supposed to do with undeliverable mail, and the letter arrives at the attacker’s door carrying a genuine postmark.”
-
-Lure apps like these are popular among attackers, Huntress noted, because they are registered in a tenant the operator controls, rather than in the victim’s organization. They are also multitenant, telling Microsoft to accept sign-in requests from users in any organization, pointed at an operator-controlled page, and effectively empty. They do not request access to the victim’s data, and the victim never sees a consent screen or grants anything.
-
-Compounding all this, location-based detections don’t pick up on anything unusual because of where the kit’s PHP-based landing page sits. It is located behind Cloudflare Turnstile and anti-analysis checks, and relays each password through a residential proxy in the victim’s own city.
-
-To Microsoft, “the password appears to come from down the street,” Dickson explained.
-
-The good news is that phishing-resistant MFA stops the relay, the Huntress researchers pointed out. But if an account has been compromised, security teams should revoke its sessions, remove the attacker’s authenticator, and reset the password.
-
-Stay vigilant in the age of automated attacks
-
-Hostile Harbor automates the account takeover, not just the phish, Dickson noted. Kits that relay a login and grab the session are not new, he pointed out, but this one keeps going, carrying out its mission before any human could reasonably react.
-
-“One approved prompt gives the attacker the mailbox, and that mailbox can send the next lure to people who trust the victim,” he said.
-
-‘Check the link before you click’ fails when the link is real, he noted, and resetting only the password is “like canceling a stolen credit card after the thief has been added to the account.”
-
-But Hostile Harbor’s disguise slips at the MFA step: The password comes from a home address near the victim, but the MFA step comes from a data center. “One login should not come from two places,” Dickson said.
-
-He advised security teams to look for a new authenticator added within minutes of a data center sign-in, especially one named “NO_DEVICE.” This is an easy security information and event management (SIEM) rule to create. Also, watch for a single data center address completing MFA for several employees in one day, as well as for inbox rules named with nothing but periods, as these can conceal mail from the victim.
-
-Enterprises should also search email for Microsoft sign-in links that contain “prompt=none,” because legitimate applications rarely send those, Dickson advised. Do not lean on IP blocklists, as the home addresses rotate, and the phishing domains do too.
-
-“Push prompts, text codes, and authenticator app codes are no longer enough,” he said; all of those can be relayed. Passkeys, FIDO2 security keys, and Windows Hello for Business, on the other hand, are tied to the real Microsoft domain, so a fake page has nothing to pass along.
-
-Furthermore, teams should protect the device enrollment step as carefully as the login, Dickson noted. For instance, Conditional Access requires a managed device, a trusted location, or a Temporary Access Pass (TAP) before anyone can add an authenticator. Require managed devices for Microsoft 365 where possible, and limit which outside applications users can approve.
-
-Ultimately, he said, “When an account can be taken over in seconds, the only safe login is one the attacker cannot relay.”
-
-### [AI-assisted attack poisons German engine software to hit hundreds of orgs](https://www.csoonline.com/article/4261426/ai-assisted-attack-poisons-german-engine-software-to-hit-hundreds-of-orgs.html)
-2026-12-16 · CSO Online
-Evidence: press · single source · full text
-
-> MDR company Field Effect detected the malware on customer endpoints and reported the attack on Dec
-
-Diagnostic software for DEUTZ AG industrial engines had its update mechanism hijacked earlier this month to deliver credential-stealing malware to more than 1,000 devices across hundreds of organizations. The attackers likely used an agentic offensive framework (AOF) derived from ARTEX to rapidly adapt their malicious scripts and target a variety of credentials.
-
-The rogue updates for DEUTZ’s SerDia software were first distributed on Dec. 2 as probes, with the credential-stealing components being delivered in the early hours of Dec. 3 in rapid succession, Microsoft researchers revealed in an analysis this week. MDR company Field Effect detected the malware on customer endpoints and reported the attack on Dec. 4, but was still investigating the source.
-
-SerDia runs on Windows devices that technicians use to diagnose DEUTZ engines, which power machinery used in construction, agriculture, materials handling, rail, power generation, and defense. The malware’s collection scripts harvest credentials from various locations, including browsers, the Windows Credential Manager, SSH keys, DEUTZ configuration files, remote-access tools, VPN clients, and development tools. Those credentials could enable lateral movement from a compromised diagnostic laptop to systems on the company’s network and cloud infrastructure.
-
-“This campaign marks a notable progression in agentic attacks, with threat actors using an AOF to turn the breach of a single software update channel into large-scale credential theft using iteratively authored and executed scripts,” the Microsoft researchers wrote.
-
-Malicious updates through compromised server
-
-SerDia’s updater periodically checks for updates from a domain called deutz-diagnose[.]de, which is separate from serdia.deutz[.]com, the company’s main website for the software. According to Microsoft’s analysis, attackers breached only the server hosting the updates and not DEUTZ’s main website or systems.
-
-The updater started pulling malicious VBS and PowerShell scripts, a launcher, a shortcut, and DLLs to devices, placing them in the all-users Startup folder and in the Group Policy startup scripts folder so they would run at every user login.
-
-Collected files were staged in folders under C:\ProgramData\zz9911probe\ and were configured to be uploaded to the same compromised server. Even after antivirus products quarantined the scripts, the updater delivered them again, Field Effect observed.
-
-The incident echoes recent attacks on update mechanisms, including abuse of a signed Notepad++ updater to sideload credential-stealing malware and another supply chain incident detected by security firm Blackpoint Cyber late last month that involved a business application used in the automotive industry.
-
-Microsoft’s assessment that an agentic framework was used in the attack rests on artifacts the attackers left behind. The number 9911 appears in the staging folder, the script names, and the collector path, and such numbers are how AI frameworks typically label sub-goals or “intents” their agents work through. The task descriptors “probe” and “beacon” are also present in file and folder names.
-
-But the strongest signal is the speed with which different versions of the malicious collection scripts were generated, with seven variants iterated through and delivered within a one hour and 43 minute window. Passive DNS logs also captured the number 9977, suggesting the agents’ intent counter kept increasing.
-
-Based on these elements, the Microsoft researchers believe the attack framework used was possibly a derivative of ARTEX, an open-source agentic framework that was adopted by many attackers in recent months. The zz##### filename pattern is consistent with artifacts from other breaches where ARTEX was used.
-
-Assume credentials were compromised
-
-Organizations that run SerDia should identify affected endpoints and contain the malicious code execution. The rogue components need to be removed from every location, including the all-users Startup folder, the malware’s temporary staging directory, and the Group Policy scripts path, before reinstalling or updating the diagnostic software.
-
-All credentials stored on devices that received payloads should be rotated and active session tokens should be revoked. Security teams should also check network logs for POST requests to the collection script running on the compromised server and should rebuild affected endpoints with a clean version of the software.
 
 ### [Cybersecurity’s Pandemic Moment: The Growing Strain on Incident Response Capacity](https://www.sophos.com/en-us/blog/cybersecurity-s-pandemic-moment-the-growing-strain-on-incident-response-capacity)
 2026-12-16 · Sophos Blogs · Sophos
@@ -13609,7 +13901,7 @@ Microsoft: Critical ASP.NET/IIS vulnerabilities, exploitation, mitigation and De
 
 Datadog Security Labs: NemesIIS exploitation and detection
 
-### [Booz Allen, IRS Hit With Another Suit Over Littlejohn Tax Leak](https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFVQd2huTTZvMnlNMFNUVHlsMXBTc1NQYTF2VDVrc0dwS2FKTGI3Q2lQVU1odGVoblZHcVFjX0pPQUtGVzcwVDhycVZNMzA1WDB1WXFYdjRVSmQ4enJ2OFJfQWVPTEQ5QTg0UnFzcTk5Y09sNHpFNWtsYng1a3BhVFhOOW5HbmNBbUpkWEM4R3FXbGlydFdDczFHMExUUkdnTEs4QnlWNFlFQ1ps?oc=5)
+### [Booz Allen, IRS Hit With Another Suit Over Littlejohn Tax Leak](https://news.google.com/rss/articles/CBMiogFBVV95cUxNREdMVDA2S1JrVTRvd0NaRXR0RFFhX1dnZkM4RGZHY0JNTzNEdjRzWGtNQ0x1cWdHaGRzTTlWTlJIYnBrY2F6RDNrSW5qazh1V3dubVFaVjJua09oemRLdzZPSzNQaXJ6WmRqTFlod1Y3cWxSaFNqeDRvUmFKOWdhNy1DMFVCVFZHUGhRYmJueDlpaEJ0MXFfenF0eGlNMDZ3RUE?oc=5)
 2026-12-15 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
@@ -18941,6 +19233,10 @@ Review the HTTP.sys error logs as well as the site logs. Requests rejected by pa
 
 Search logs for the request and file indicators listed in “Appendix A”
 
+### [AI-Powered Hackers Target 100 Companies in a Month as Cybercrime Industrializes](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVXVzMzVyOUtwY29qTGZ5aVh4WnRsZVpweldVZE51RC1wZFFoSXVMa24tMGJld3Y0U0g2MERWVzdEWWRURDcxa05sNFpObzZDczlsRUVtVjFKYnMyUVE3d2NHbmVFUzZKV1I1dmlGd0lzajk4T0JqUjVlOXZZUWJBcVNRcnFHeG5s?oc=5)
+2026-12-14 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
 ### [A week in security (December 7 – December 13)](https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2)
 2026-12-14 · Malwarebytes Labs
 Evidence: first-party · single source · full text
@@ -21287,13 +21583,13 @@ Evidence: aggregator · single source · no text
 2026-12-11 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
-### [Deloitte US Payroll Data Hacked in September Cyber Incident](https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0Z6V3hpY0o0aHNQRDFueWZZNm5WelQ3U0szZ1NUdVRlcUE5VEFQcy1NNzNzZGF0ZFQ0QURaaFU2YmNPcDExYWdTMUExSmIyM3JqWjhUeHZyNXBtNHJhbUpfazl3UXd6R0lOdmo2TnJycEtMOWkwWUg3VktMN0xtU3FSVVpULUotSEJPQnVhSExGWWRBaHB1RFVoclhQUFJCczVGbm5GY1J3UEhmYUNz?oc=5)
-2026-12-11 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
 ### [Deloitte says US employee payroll data affected by cybersecurity incident By Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXlzQ2d1RmRodENKVEx1ZXJ5UV9ma3YybDhCTlVGVG9WYkh2RTBuRWk2MnREbTNvelVEYTg4WExQQTRsNVh4d1BFYW91UDFyci10UW12S3NKZ3FMaURwbmI1SEFydm5mSEpsRlJMcXdtUFJqY09HYlhOMUdZN0VCQ1JNem5nVDRmbElyQzN6Vjk3TVFEMlpTa21WNTRrS0NDU1J6Y0pYYWlZeTNyZC01MlhabF83NXZMbk96NDZGbkNldm5CYW1ib0N3?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
+
+### [Deloitte US Payroll Data Hacked in September Cyber Incident](https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0Z6V3hpY0o0aHNQRDFueWZZNm5WelQ3U0szZ1NUdVRlcUE5VEFQcy1NNzNzZGF0ZFQ0QURaaFU2YmNPcDExYWdTMUExSmIyM3JqWjhUeHZyNXBtNHJhbUpfazl3UXd6R0lOdmo2TnJycEtMOWkwWUg3VktMN0xtU3FSVVpULUotSEJPQnVhSExGWWRBaHB1RFVoclhQUFJCczVGbm5GY1J3UEhmYUNz?oc=5)
+2026-12-11 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [Deloitte says US employee payroll data affected by cybersecurity incident](https://news.google.com/rss/articles/CBMixAFBVV95cUxPYUxxZmlPcUJvQzNqVHQ2cnZ3TTI4Wktqd1B3Skt3S09pY09fTURzUllERXEzQldYRUdMX0QtVG85d3pWQW5uYVVNNU55OGNFOTVvakRQWjIwd1pEQmNMcUdCbzgwR3hGdHZLX0pZVU9KeFh6TjRZTUlQaUlmQ3A0VTR6bjRCY2pTS3F5ZFhUZzdyVFYwVnpoU0MtTEpEOEhXOWhzblFpMmlKWTdFTzJ3NEh1bUJZVjFiXzBLZ2g4V1ZBQ2dQ?oc=5)
 2026-12-11 · Google News: Deloitte · Deloitte
@@ -21667,6 +21963,10 @@ Dear diary: how OpenAI’s Computer History feature works, and why it’s risky
 
 Attacks on Gemini: the possibilities are endless
 
+### [Symantec Says Emperador Ransomware Used Credentials to Target Two Affiliated Firms · cyber.hendryadrian.com](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9VbzdDeHpTSmtJZGZ2cXJvbElxaTBrSkhGY2ppaTBFc2FFbmZoejlYMDJnY3JESHdYS2ZJ?oc=5)
+2026-12-10 · Google News: Trellix · Broadcom / Symantec
+Evidence: aggregator · aggregator only · no text
+
 ### [Planning for the holidays, and your next cybersecurity event](https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/)
 2026-12-10 · Talos Intelligence · Cisco Security
 Evidence: first-party · single source · full text
@@ -21835,8 +22135,8 @@ To explore all 10 failure modes and the GSF-Risk Framework, read the full Zero T
 
 The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appeared first on Check Point Research.
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Blog · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Threat Research · Fortinet
 Evidence: first-party · 3 sources · full text
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
@@ -21893,8 +22193,8 @@ DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Threat Research · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Blog · Fortinet
 Evidence: first-party · 3 sources · full text
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
@@ -24606,10 +24906,6 @@ Dragos found that Turntag was built in Python and based on an open-source code l
 “It shows how low the barrier to entry has become for adversaries to start attacking critical infrastructure at scale,” says Jay Deen, the Dragos security researcher who authored the report.
 
 Despite its wide targeting and what one US government advisory called “operational disruption and financial loss” in several cases, it's not clear if the cyberattack campaign that used Turntag had more than superficial effects against most of its intended victims. An analysis of the attacks on US water utilities by the Center for Strategic and International Studies found that most of the attacks had minimal consequences, though in some cases the hackers did manage to lock operators out of remotely controlling equipment. One plant, Dragos writes in its report, was also taken fully offline, and a Georgia water utility did experience a loss of water pressure that created a risk of contamination resulting in a “boil water” warning sent to the utility's customers.
-
-### [Booz Allen Hamilton (BAH) Finds Six Models Can Autonomously Attack Networks](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNTZpTjNLQjAzQXVyMTlGb1NLQkg0cjZUVG9XeEFTZGNFQ1lsVWlHbS1SQnpTeTNBTHJfb3Y4OEkweGk0WWlKSVFsRzFJcWtYdmpjeGhfS1p3eHBUdjNmMkpqQ2J4cGtyQlBpUnZZazlVWmlUSVNnWjhMZzVGZHZVdE44WGRGNXhnZGpPa0o0UkRSeDJ2VFhzWWZQNE9wZld2NmloUldjQk1KR0JRM3RWT3dLSnhzUUdBRS1GdFQyR1ZwWHJYeWNXZERTTnBWM3Rf?oc=5)
-2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter](https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/)
 2026-12-09 · Wired Security
@@ -42219,6 +42515,10 @@ Try these new capabilities on your deployment, or start a free trial. To learn m
 
 ### [Dragos: Industrial Ransomware Attacks Rise 11% Led by Qilin](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjk2b2JibTVjYjc1X3RIU0RuT0diTEd4Z0o3czRqTDlfNFJwMS1IU0lvM2MzZ3YzaWUzZGV4T3I2SkRKNkZZaFNoeXpvYkFqZHRQbkh5VHo1ZTlSWlVndG9kLVNTRThDS0VUelJKYW5Vcnl0TTBzTlRNTW9ld1FfLW5TVkl2OWpZSUNDU0tnOVI?oc=5)
 2026-11-23 · Google News: WWT · Dragos
+Evidence: aggregator · aggregator only · no text
+
+### [Group takes Tinubu campaign to nine LGAs in Kogi East](https://news.google.com/rss/articles/CBMiigFBVV95cUxOLVZETVpha2pWSW8xeGdPUUJ4VkdFcUV1T0k0Qy01S0lMTnhIUXI2Z3FpZGZZSC02aTgxN0xSdE44RGdfcVdscjZIZkRnYTJoWU5WaDU0TEhqX01abEs5SjNxa0tKb3NKZWE4RVZqT0YwSUw1NnZNTWwwaG8xRGQtc2x3UnVyTE12X0HSAY8BQVVfeXFMTVp4Y1IyN1hWWG1CUUZzWkVQbnoybm4xTjdmYUlGSDBteXpCdlJoRmtNNFlnR2s5LU0zUnJmR19ZQjBzTW81TFQweXctdDhVNG9VVVhTQ2JDbno4WjV0VURZLXFUSlVTMVY4QWFSVnd5Vm1uVE4tbFMyZkdsYlVKdWUycXo1eDJxajBMZEJuRXM?oc=5)
+2026-11-23 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
 ### [Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies](https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/)

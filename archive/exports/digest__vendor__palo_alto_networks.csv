@@ -1,4 +1,267 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+9a8363927156,9a8363927156,2026-12-21 22:15 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security; Threat Intelligence; Vulnerability Management,Article,Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks,https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/,"Alongside unprecedented critical vulnerability disclosure density, defenders are simultaneously faced with more patches and accompanying exploits than ever","With contributions from Jack Anderson, Corey Berman, and Rheana Gray.
+
+Introduction
+
+Agentic offensive frameworks (AOFs), or AI-enabled attack frameworks, have overwhelmed defenders, incident response teams and threat hunters, empowering threat actors of all skill levels to execute a broadside of breaches against firms around the world. By compounding attacker capability through speed, endurance and scale, AOFs enable a constant attack stream. Alongside unprecedented critical vulnerability disclosure density, defenders are simultaneously faced with more patches and accompanying exploits than ever. AI-enabled threat activity removes many of the friction points that once hindered human threat actors – skill barriers, the need for patience and physical limitations of the human body. With AOFs, threat actors can execute attacks and maneuver at will before a SOC alert can even be observed, let alone triaged.
+
+Unit 42 has evaluated AOF attack trends from September 2026 to distill observed behavioral patterns into actionable guidance for defenders. We aim here to compare the most common frameworks observed, note how their behavioral nuances may impact telemetry hunting and detection, and provide actionable recommendations to intercept agentic threats.
+
+We anticipate a new normal paced by AI-powered attacks and vulnerability discovery. This shift requires not only AI-enabled defenses to address the challenge of the day, but thorough review of fundamental security principles to elevate defensive baselines as we look toward the future of cybersecurity.
+
+Agentic Offensive Frameworks: What We Know
+
+An AOF, or AI-enabled attack platform, uses AI agents to plan, execute and adapt multi-stage offensive operations, such as reconnaissance, vulnerability discovery, exploitation and data theft, with limited human intervention. Attack steps are distributed and coordinated between agents for simultaneous execution.
+
+AOFs developed in parallel efforts from research institutions and open-source penetration testing projects. The earliest iterations we’ve identified come from an academic proof-of-concept first published in 2023; two years later, PentAGI emerged as the first public, packaged autonomous framework. In 2025, the levy broke: actors deployed HexStrike AI, CyberStrike AI, and other frameworks, weaponizing the agentic attacker against critical vulnerabilities to enable cyber crime and nation-state espionage for the first time. ARTEX, now most prominent among AOFs, became the platform of choice on GitHub within 10 weeks of its publication in July of 2026. Unit 42 currently tracks 38 unique AOF platforms. ARTEX and its variants are most prominent in both detectable instances on the internet and attributed attack volume.
+
+From October–December 2026 (Figure 1), Cortex Xpanse global scans indicate a 113% increase in detectable AOF platforms across the internet. Over Oct. 1–16, scans averaged 4,000 AOF detections per day, more than doubling to approximately 8,300 from Dec. 1–16 as shown in Figures 1 and 2. This means AI-enabled platforms, for now, remain detectable, but they have rapidly supplanted frameworks like Sliver, Cobalt Strike and others as the attack platform of choice.
+
+ARTEX and its variants, CyberStrikeAI, and PentAGI were the top three AOF platforms observed by Unit 42 from October–December 2026. These were followed distantly by HexStrikeAI and the new Pojun AI Pentest Framework as measured by attributed breaches and online prevalence.
+
+The degree to which attacks are automated, the decision reasoning methods employed and execution patterns may be distinct for any given AOF platform, as shown in Table 1.
+
+AOF Platform
+
+Characteristics
+
+ARTEX (and forks)
+
+Hierarchical agents, parallel execution, shared knowledge graph, evolving variants, centralized planning
+
+HexStrike AI
+
+Model context protocol (MCP)-based orchestration connects LLMs to 150+ offensive tools
+
+PentAGI
+
+Specialized agents, persistent memory, containerized execution
+
+CyberStrikeAI
+
+Built-in C2, web shell management, batch operations
+
+CAIRN
+
+Goal-driven Observe, Orient, Decide, Act (OODA) reasoning, shared fact-intent blackboard and dynamically assigned workers
+
+Table 1. Top AOF platforms and their characteristics.
+
+The unique characteristics of AOF platforms have immediate consequences for the defender. Each platform may perform similar actions with distinct detection fingerprints. This means defenders may need to understand the shared intrusion behaviors and architectural differences to adequately detect these fingerprints in available telemetry, as described in Table 2.
+
+AOF Traits
+
+Defender Implications
+
+Concurrent Activity Across Systems
+
+Coordinate and automate containment to disrupt parallel attack paths. Assume multiple attacker footholds, initial access points.
+
+rstuvwxTool Chaining
+
+Correlate sequential tool activity, multiple failed attempts, changing access vectors. Hunt for transitions from service discovery to vulnerability-specific probing and exploitation.
+
+Iterative Execution
+
+Prepare for compressed attack timelines and simultaneous execution of parallel efforts with limited human intervention.
+
+Post-Exploitation Infrastructure
+
+Existing exploit, credential abuse, data exfiltration, endpoint and network detections remain relevant.
+
+Objective Expansion
+
+Don’t assume that all attacks are fully autonomous or exhibit a consistent execution cadence.
+
+Table 2. Shared AOF characteristics and their implications.
+
+Initiated by human direction and tasking, AOFs begin an initial discovery phase based on victim information provided.
+
+The human threat actor may enumerate an intended victim list and provide previously collected vulnerability and asset intelligence on the target network. Throughout the execution chain, an AOF will adapt and iterate as it discovers new information in a recursive reasoning pattern shared across platforms. A human actor may provide exploitation skill files or note explicitly what exploits or tools the agents should use, but this is not required for successful compromise.
+
+Figure 3 captures these overlapping traits in the agentic attack lifecycle.
+
+At each phase, but particularly once the task appears complete, the AOF will summarize its actions on objectives. It will also summarize the access obtained and assess activity against the initial human-provided prompt to evaluate success.
+
+Unit 42 assesses that this new AI-powered landscape will shift constantly as new platforms emerge, models mature and attackers master how to use AI-enabled frameworks.
+
+Actions for Defenders
+
+Each phase of an agentic attack provides defenders opportunities for detection and mitigation. The iterative problem solving patterns exhibited by AOFs offer detectable behavioral patterns that may facilitate early detection of automated attack chains. We break this into five key, overlapping defensive strategies: deny access opportunity, detect agentic adaptation, block the progression of agents through the enterprise, automate agentic disruption, and alert on the trademark features of automated attack behaviors.
+
+The strongest outcomes for detection and prevention of AOF attacks are predicated on overlapping, automated security controls that work at each network layer, from the security perimeter to the endpoint.
+
+1. Deny Opportunity
+
+Agentic frameworks collapse vulnerability discovery and exploitation, often executing against simultaneous, parallel attack vectors. Prevention against initial access begins at the exposed network perimeter, but requires automated mitigation solutions to match the pace of AI-enabled attackers. Defenders should take the following steps:
+
+Sanitize the attack surface. Maintain a continuously validated external inventory with assigned owners, removing forgotten legacy systems, test sites and peripheral portals. Put internal consoles, management interfaces and APIs behind zero-trust access brokers such as Prisma Access, virtual private networks (VPNs) or mutual Transport Layer Security (TLS) rather than exposing them to the public internet.
+
+Keep secrets hidden and short-lived. Enforce pre-commit checks and push protections to block secrets from reaching repositories. Continuously scan code history, build logs, and container images across the code-to-cloud pipeline. Replace static API keys and client secrets with short-lived, workload-bound credentials (e.g., managed identities, OpenID Connect (OIDC) federation) stored in audited vaults.
+
+Harden web applications and APIs. For nearly 1 in 10 campaigns tracked by Unit 42, AOFs like ARTEX accomplished initial access via vulnerable web applications. Deploy web roots as read-only. Block script execution in upload directories. Enforce blocking-mode web application firewalls (WAF) with per-token rate limits. Suppress verbose error messages that agents use to self-correct.
+
+Protect and modernize authentication. Mandate phishing-resistant multi-factor authentication (MFA) such as hardware keys or passkeys for all administrators and remote access paths. Retire legacy authentication. Apply conditional access policies to workload identities and service principals, restricting them to expected network origins.
+
+Patch at exploit speed. Models diff patches to weaponize flaws within hours of disclosure. Enforce a 24-hour virtual patch/isolation service-level agreement (SLA) — leveraging Next-Generation Firewall (NGFW) threat prevention signatures to shield unpatched services — and a 72-hour full patch SLA for internet-facing vulnerabilities, while retiring unsupported end-of-life software.
+
+Secure third-party dependencies and AI tooling. Strictly scope vendor and multi-tenant app permissions. Treat AI coding assistant configuration files in repositories as code-execution surfaces.
+
+Eliminate anonymous Lightweight Directory Access Protocol (LDAP) binding. Disable null binds entirely (e.g., set the seventh character of dsHeuristics to 0 in Active Directory). Enforce least-privilege LDAP access control lists (ACLs). Regularly audit and scan directory servers.
+
+Block guest account RDP access. Deny RDP connections for guest accounts by default. Require documented ITSM ticket exceptions for any legitimate use case.
+
+2. Detect Adaptation
+
+Adaptive exploitation at speed is the hallmark of agentic execution. To identify these behaviors in time to address inbound threats, defenders can take the following steps:
+
+Hunt on behavioral tempo over static indicators. Framework names, user agents and source IPs rotate constantly, as attackers often relay traffic to obfuscate source addresses and the attack framework. Build detections in an AI-driven security operations center (SOC) platform around durable agentic behaviors:
+
+High-velocity request bursts
+
+Rapid retry loops with slight parameter variations after errors
+
+Compressed stage transitions (reconnaissance to privilege escalation in minutes).
+
+Monitor control-plane and data-plane velocity. Ingest and baseline cloud control-plane, data-plane and non-interactive workload identity logs in a tamper-proof security information and event management (SIEM). Alert on sub-second capability checks, dry-run permission sweeps, mass directory enumerations and sudden bulk storage reads.
+
+Use long lookback windows to connect pauses. Agentic operations often pair frantic bursts with hours or days-long pauses to evade threshold alerts. Maintain at least 90 days of identity and directory logs and correlate separate bursts using shared sessions, tokens or naming patterns.
+
+Deploy high-confidence deception. Plant honeytokens (fake credentials in code/configurations, decoy API keys) and hidden administrative decoy endpoints using Cortex XDR deception capabilities. Because legitimate users never touch them, any interaction provides an immediate, zero-false-positive signal while wasting the agent's compute budget.
+
+Watch for security tool tampering and billing spikes. Alert on attempts to query or disable endpoint detect and response (EDR) processes, as well as sudden cloud compute or large language model (LLM) API quota spikes indicative of resource hijacking.
+
+Expand endpoint, Active Directory (AD) and cloud telemetry.
+
+Enable PowerShell Module (4103), Script Block (4104) and EngineVersion (400, for downgrade detection) logging. Enable Active Directory Certificate Services (AD CS) auditing (Object Access/Audit Certificate Services).
+
+Ingest Microsoft Purview logs (MailItemsAccessed, SharePoint/OneDrive file and sharing activity, governance, sensitivity labels, eDiscovery, and quarantine releases) into your SIEM.
+
+Detect password spraying and credential attacks.
+
+Alert on more than two Palo Alto Networks NGFW SMB User Password Brute Force Attempt events per user within 1–2 hours.
+
+Alternatively, use Windows Event ID 4625 (Logon Type 3) targeting over 10 unique accounts from one IP within an hour (plus a greater than 100 attempts per 24-hour rule for ""low and slow"" sprays).
+
+Hunt for Kerberoasting and Authentication Server Response (AS-REP) roasting.
+
+Watch for Windows security logs showing a single device requesting weak, easily crackable (RC4) tickets — often with unusual request flags — for four or more user-backed service accounts within 12 hours, a hallmark of Kerberoasting (Event ID 4769).
+
+Flag PowerShell commands that scan Active Directory for user accounts, permission settings or accounts configured to skip pre-authentication.
+
+Alert if an account is modified to turn off Kerberos pre-authentication (Event ID 4738), or if login and service ticket requests combine weak encryption with no pre-authentication, indicating active AS-REP roasting (correlated Event IDs 4768 and 4769).
+
+Monitor for pass-the-hash, overpass-the-hash and NT LAN Manager (NTLM) relays. Correlate target-host Event IDs 4624 (Type 3, NTLM or Kerberos) and 4672 within one minute and source-host 4624 (Type 9, Seclogo) with 4672 on the subject account. Alert on identical NTLM CHALLENGE strings across sessions to catch PetitPotam relay attacks.
+
+Alert on AD CS misuse indicators. Monitor for Event IDs:
+
+4887 (Non-null Subject Alternative Name (SAN) mismatching the Requester)
+
+4899 (Template updates adding risky Extended Key Usages (EKUs) like Any Purpose, Client Auth, PKINIT, Smart Card or SubCA)
+
+5145 (Relative target name containing cert via Certipy)
+
+4768 (Populated Certificate Thumbprint on non-machine accounts
+
+KDC Event ID 39 (Certificate Subject/User mismatches).
+
+Catch internal recon and lateral movement. Alert on:
+
+BloodHound/SharpHound (5145 hitting srvsvc, lsarpc and samr from one source/port in less than 1 minute, excluding managed, traditional or user-backed service accounts
+
+SMB share enumeration (5140 hitting more than 30 unique destinations in five minutes, or admin shares C$, ADMIN$, IPC$)
+
+Windows Remote Management (WinRM) sessions (6, 91, 169 correlated with PowerShell 4103/4104)
+
+Classic recon commands (net localgroup administrators, nltest /dclist, nslookup -type=any _ldap._tcp.dc., net group ""domain admins"" /domain).
+
+Monitor anomalous LDAP queries. Where anonymous binds cannot be immediately disabled, alert on rare LDAP enumeration, AD CS/Active Directory Federation Services (AD FS)/pre-auth discovery via LDAP and LDAP queries from unsigned processes.
+
+Detect local persistence and rogue admin logons. Establish redundant SIEM alerts for local account creation (4720), local group additions (4732), guest account tampering (net user / net localgroup commands) and any Domain Admin logon (4624/4625) to non-domain controller workstations.
+
+3. Block Progression
+
+AOFs accelerate lateral movement. Poor segmentation, a lack of east-west monitoring, or insecure identity and access infrastructure can give agentic attackers the keys to the network. Unit 42 recommends the following mitigation strategies based on real world observations:
+
+Enforce strict network and tier segmentation. Isolate internet-facing DMZ hosts from Active Directory, identity providers, virtualization management and backup infrastructure using zero trust NGFW segmentation policies. Block east-west directory and administrative protocols (LDAP, Kerberos, SMB, RDP, SSH) from exposed servers.
+
+Lock down server egress. Deny outbound internet traffic from servers by default, allowing only required destinations. Use Advanced URL Filtering and DNS Security to block and alert on connections to unapproved webhook capture services, tunneling platforms, public file-sharing sites and external AI APIs.
+
+Enforce least privilege and just-in-time (JIT) access. Eliminate standing administrator roles outside of monitored break-glass accounts. Restrict dangerous cloud permissions (e.g., iam:PassRole). Harden cloud instance metadata services (IMDSv2) while limiting attached role permissions. Strip OS-command execution rights from database accounts.
+
+Harden Active Directory and certificate infrastructure.
+
+Mitigate rapid domain escalation with Cortex XDR Identity Threat Detection and Response (ITDR).
+
+Convert service accounts to Group Managed Service Accounts (gMSAs).
+
+Restrict DCSync replication rights.
+
+Enforce SMB/LDAP signing.
+
+Remove unnecessary subject-name flags on certificate templates.
+
+Throttle built-in business functions. Agents weaponize legitimate application features in place of malware. Place strict rate limits, recipient caps and step-up approvals on bulk email/notification systems, account creation flows and password resets.
+
+Isolate the recovery path. Maintain immutable, offline backups in a separate administrative tenant with delete protection enabled, ensuring attackers cannot destroy recovery options during lateral movement.ILMP
+
+Remediate AD CS misconfigurations. Immediately audit and fix vulnerable certificate templates (such as ESC1, ESC2 and ESC8) using tools like Locksmith to assess operational impact and automate remediation.
+
+Zero out the Machine Account Quota. Set ms-DS-MachineAccountQuota to 0 and remove all non-Administrator accounts from the Add workstations to domain user right to prevent low-privilege users from joining rogue machines.
+
+Lock down PowerShell execution. Uninstall deprecated versions (like PowerShell v2) to block downgrade attacks. Enforce AllSigned execution policies. Enable ConstrainedLanguage mode. Restrict PowerShell access to authorized user groups via AppLocker or Windows Defender Application Control (WDAC).
+
+4. Automate Disruption
+
+To meet mitigation parity, automated attackers require automated defenses. Procedures should facilitate rapid, reversible containment that allows defenders to stop an active threat with minimal service disruption. The following steps preserve forensics while also restricting agentic progression through the enterprise:
+
+Pre-approve rapid containment. When an agent compromises a domain in under three hours, waiting for committee approval guarantees failure. Obtain executive sign-off in advance so SOC analysts and automated playbooks in Cortex XSOAR or Cortex AgentiX can immediately isolate hosts, suspend vendor integrations and freeze account resets.
+
+Act on identity and sessions. Agents effortlessly rotate proxies and VPNs when blocked at the perimeter. Pair automated NGFW IP address blocks with immediate identity disablement and full session/refresh-token revocation via identity-provider integrations.
+
+Account for revocation propagation delays. Disabling an account does not immediately kill active access tokens (which can linger for 60–90 minutes in cloud environments). Enable continuous access evaluation (CAE), revoke refresh tokens simultaneously and rotate token-signing keys where necessary.
+
+Enforce guardrails on automated responses. Restrict automated containment to reversible, high-confidence actions (host isolation, token revocation, rate limiting) rather than destructive deletion.
+
+Evict and rotate in coordinated waves. During incident response, avoid piecemeal cleanup that gives the agent time to adapt. Execute credential revocations, host rebuilds (never clean web servers in place) and secret rotations in synchronized waves, rotating secrets based on potential reach rather than proven use.
+
+Enforce IT service management (ITSM)-backed fail-close workflows. Establish SOC/AD interface agreements requiring ITSM tickets for Domain Admin logons to non-Domain Controllers, local account creations (4720) and local group changes (4732). Automatically disable or contain any activity lacking a matching ticket.
+
+Automate containment for high-fidelity identity alerts. Trigger immediate XSIAM/XSOAR containment playbooks on successful pass-the-hash alerts (using an agentic workflow to inspect 4672 privileges and choose the response) and enforce fail-close containment on any guest account modifications.
+
+5. Alert on Automation
+
+As agents, for now, achieve exploitation through iterative reasoning, monitoring for indications of automated processing flags AOF activity early. Unit 42 recommends:
+
+Note conversational reasoning and structured comments. Flag scripts and command-line executions in Cortex XDR telemetry containing bracketed section headers (designed for LLM output parsing), overly descriptive multi-language comments or explicit reasoning notes left inside code.
+
+Hunt for high-volume tailored encoded payloads. Alert on single sessions generating dozens of unique, short-lived Base64-encoded payloads or single-use scripts (often 40 to over 100 per session) rather than traditional compiled malware.
+
+Monitor for sequential and Incrementing Naming Artifacts. Hunt for automated naming conventions across file creations, user accounts, passwords and test emails (e.g., probe1, probe2 or sequential object-ID lookups on APIs).
+
+Detect tool-family and protocol anomalies. Monitor for rapid switching across multiple distinct User-Agent families from a single source within a one-minute window, alongside sudden spikes in malformed HTTP/API requests and high 4xx/5xx error rates as the agent probes for weaknesses./
+
+Deploy redundant, layered living-off-the-land (LotL) detections. Because AI agents execute known LotL techniques rapidly and actively attempt to disable EDR, pair endpoint detections with redundant network (NGFW) and Windows event-log alerts so containment triggers even if host telemetry is degraded.
+
+Conclusion
+
+AOFs are not simply a replacement for conventional attack platforms like Sliver and Cobalt Strike. They mark a structural shift in the mechanics of intrusion.
+
+The cybersecurity community initially sounded the alarm to prepare for AI-accelerated offense. Now, with global detections more than doubling between October and December 2026 and 38 distinct platforms already tracked — led by ARTEX, CyberStrikeAI and PentAGI —the time for preparation has passed. Today, we are actively defending against attackers enabled by AI.
+
+Still, meeting this surge does not mean chasing every new fork or fleeting indicator. By enabling attackers to bypass human limits of speed and patience, AOFs simply exploit familiar gaps in security hygiene faster. This keeps the durable advantage for defenders rooted in fundamentals:
+
+Shrinking the attack surface
+
+Hunting behavioral tempo over static signatures
+
+Closing LotL pathways
+
+Attacker velocity also demands defensive decisions before an alert ever fires. When agents can compromise a domain in under three hours, waiting for humans to decide when to escalate is no longer viable.
+
+Organizations that match automated attacks with decisive, automated defense will do more than weather today’s surge. They will raise the cost of compromise for whatever emerges next.
+
+Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.",first-party,1,full
 4b6e79f2974c,4b6e79f2974c,2026-12-18 15:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Identity Security Posture Management; Data Security Posture Management; Cloud Risk Management; Endpoint Security,Article,The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement,https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/,"With ransom demands routinely reaching into the millions, some attackers such as The Com perform extortion-only operations to monetize stolen data without the additional...","Executive Summary
 
 Throughout 2026, Unit 42 researchers tracked a surge in identity-centric extortion operations across six criminal activity clusters affiliated with an online criminal ecosystem known as The Com. These clusters targeted global organizations across various sectors. Here, we examine two real-world intrusion case studies where attackers hijacked legitimate enterprise identities to move laterally across cloud and SaaS environments in order to exfiltrate sensitive data at scale for multimillion-dollar extortion demands. With just one compromised enterprise identity, cybercriminals can leverage trusted permissions and cloud applications to move across corporate environments undetected, blending seamlessly into everyday user behavior.
@@ -2902,415 +3165,4 @@ The cybersecurity basics still matter. The tools we have relied on as defenders 
 If there’s one thing to take away from this, it is that Mean Time to Detect and Mean Time to Respond (MTTD and MTTR) are still king. But if we want to win these battles, detection and response times must drop to minutes, not hours.
 
 To safeguard your organization against the unprecedented speed and adaptability of AI-driven threats, now is the time to evaluate your defense strategy. Ensure your enterprise is equipped with advanced detection and response capabilities, deploy robust security technologies across your endpoints, network, cloud and identity environments, and continuously refine their configurations to eliminate coverage gaps. Take action today to empower your security operation with the real-time visibility, automated response, and contextual intelligence needed to stay ahead of next-generation adversaries.",first-party,1,full
-83254fae6ee8,a3d815e35bcf,2026-11-24 23:00 UTC,Vulnerabilities & Patching,Palo Alto Networks,Palo Alto Unit 42,Server & Workload Protection; Vulnerability Management,Article,NGINX HTTP/2 Use-After-Free: CVE-2026-123633,https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/,"Related Unit 42 Topics HTTP, DNS, Threat Detection Background While researching NGINX, I independently found the HTTP/2 connection-state defect now tracked as CVE-2026-123633","Executive Summary
-
-CVE-2026-123633 is a use-after-free vulnerability in NGINX HTTP/2 that may let an unauthenticated attacker cause a denial of service. In the CVE record, F5 says code execution may be possible when address space layout randomization (ASLR) is disabled or bypassed.
-
-CVE-2026-123633 affects NGINX servers that accept HTTP/2 client connections and proxy requests to a backend when free worker connections run low. A fragmented request can leave an active connection marked reusable. Under connection pressure, NGINX can close that connection and free memory the active request still uses.
-
-F5's CVE record scores the issue 9.2 Critical under CVSS 4.0. The NGINX security advisories page labels the issue medium and lists versions 1.19.7 through 1.30.6 and 1.31.0 through 1.31.8 as affected. F5 credits memN0ps (Palo Alto Networks Unit 42) among the reporters.
-
-NGINX 1.30.7 on the stable branch and 1.31.9 on the mainline branch contain the fix. F5 also lists affected NGINX Plus releases.
-
-Administrators should review HTTP/2 reverse-proxy exposure and upgrade to a fixed NGINX release or a vendor package containing the CVE-2026-123633 fix.
-
-Palo Alto Networks customers are better protected from the threats discussed above through the following products and services:
-
-Cortex XDR and XSIAM
-
-Cortex Agentic Endpoint Security
-
-Organizations can access tailored adversary intelligence, direct analyst consultations, and specialized exposure tracking through Unit 42 Threat Intel Services and its Deep and Dark Web Service.
-
-If you think you might have been compromised or have an urgent matter, contact the Unit 42 Incident Response team.
-
-Related Unit 42 Topics
-
-HTTP, DNS, Threat Detection
-
-Background
-
-While researching NGINX, I independently found the HTTP/2 connection-state defect now tracked as CVE-2026-123633.
-
-An unauthenticated client can send a fragmented HTTP/2 request that leaves an active connection marked as reusable. When the server resolves a hostname during the request and free connection slots run low, NGINX can reclaim that connection mid-request and free memory its DNS resolver is still using.
-
-I reproduced the use-after-free with AddressSanitizer (ASan) on builds of unmodified NGINX 1.31.7 and 1.31.8 source. The NGINX security advisories page lists 1.19.7 through 1.30.6 and 1.31.0 through 1.31.8 as affected and 1.30.7 and 1.31.9 as fixed releases.
-
-I reported the HTTP/2 use-after-free privately to F5. F5's CVE record scores it 9.2 Critical under CVSS 4.0 and 8.1 High under CVSS 3.1. The NGINX security advisories page labels it Medium.
-
-In my ASan test on a Debian guest, ASan stopped NGINX at the first read from freed DNS lookup memory.
-
-The resolver path in my test stems from the HTTP/2 connection bug tracked as CVE-2026-123633. CVE-2026-123634 is a separate DNS resolver vulnerability fixed in the same release.
-
-I also found a memory disclosure vulnerability that leaked a libc pointer. I used the address to calculate the libc base and work around ASLR when chaining the disclosure with CVE-2026-123633. I reported this additional bug to F5 as a separate issue. From an attacker VM, I achieved pre-authentication remote code execution on a target VM as the non-root NGINX worker. The chain required a non-default NGINX configuration, and some attempts did not open a shell.
-
-F5 assessed the memory disclosure as a behavior limited to a non-typical configuration and has not assigned it a CVE at the time of writing, so I am leaving out its details and the exploit steps.
-
-How the Connection State Defect Works
-
-NGINX marks a connection reusable when it can close that connection under pressure. Stream creation should clear the reusable mark once a request starts, but ngx_http_v2_create_stream() leaves it set in affected releases.
-
-When a client sends only part of an HTTP/2 HEADERS frame header, ngx_http_v2_handle_connection() marks the connection reusable and returns early. The code below shows that decision:
-
-ngx_reusable_connection(c, 1); if (h2c->state.incomplete) { return; }
-
-1
-
-2
-
-3
-
-4
-
-5
-
-ngx_reusable_connection(c, 1);
-
-if (h2c->state.incomplete) {
-
-return;
-
-}
-
-The reusable mark lets NGINX reclaim connections stalled on partial frames before they exhaust the worker's slots.
-
-The client then sends the remaining header bytes. ngx_http_v2_create_stream() builds a live stream and increments the active stream counter, but returns with the reusable mark still set:
-
-h2c->processing++; if (h2c->connection->read->timer_set) { ngx_del_timer(h2c->connection->read); } return stream;
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-h2c->processing++;
-
-if (h2c->connection->read->timer_set) {
-
-ngx_del_timer(h2c->connection->read);
-
-}
-
-return stream;
-
-NGINX now has a live request on a connection that its cleanup logic still considers reusable.
-
-The 1.30.7 and 1.31.9 fixes clear the reusable mark at stream creation with ngx_reusable_connection(h2c->connection, 0). Figure 1 shows the sequence in affected releases:
-
-A partial frame header marks the connection reusable
-
-NGINX creates a stream with the mark still set
-
-A later socket allocation drains the live connection
-
-Reaching the Resolver Use-After-Free
-
-The stale reusable mark lets NGINX reclaim a live connection when it needs a free slot. In my test, a request-time DNS lookup opened a new socket and triggered the drain.
-
-My test used an HTTP/2 proxy route with a variable upstream. The variable evaluated to a hostname that was neither a literal IP address nor a configured upstream group, so NGINX looked it up during the request. The lookup also had to open a new resolver UDP socket.
-
-The worker opens a new UDP socket only if it has none for the selected nameserver. Cached answers and in-flight lookups also skip the socket-allocation drain I tested.
-
-Opening the DNS socket needs a connection slot, so ngx_get_connection() runs a drain check first. ngx_drain_connections() acts once free slots fall to one sixteenth of worker_connections or below while at least one reusable connection exists. The drain function then selects entries from the tail of the reusable queue, sets each connection's close flag, and calls its read handler:
-
-c->close = 1; c->read->handler(c->read);
-
-1
-
-2
-
-c->close = 1;
-
-c->read->handler(c->read);
-
-My test client closed its socket with zero linger after completing the frame, leaving NGINX with an active request on a reset connection. When connection pressure triggered the drain, the HTTP/2 read handler tried to send GOAWAY on that socket.
-
-A successful write would have left the request running, but the write failed with Connection reset by peer, so NGINX finalized the connection and request. The ASan free stack passes through ngx_http_upstream_check_broken_connection().
-
-Request cleanup reaches ngx_resolve_name_done(), which frees the resolver state while the original lookup still holds a pointer to it.
-
-In ngx_resolve_name_locked(), the DNS send runs before timeout setup. The send can drain the connection and free ctx. When the send returns, timeout setup uses the stale pointer, as the code below shows:
-
-if (ngx_resolver_send_query(r, rn) != NGX_OK) { /* immediately retry once on failure */ rn->last_connection++; if (rn->last_connection == r->connections.nelts) { rn->last_connection = 0; } (void) ngx_resolver_send_query(r, rn); } if (ngx_resolver_set_timeout(r, ctx) != NGX_OK) { goto failed; }
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-10
-
-11
-
-12
-
-13
-
-14
-
-15
-
-if (ngx_resolver_send_query(r, rn) != NGX_OK) {
-
-/* immediately retry once on failure */
-
-rn->last_connection++;
-
-if (rn->last_connection == r->connections.nelts) {
-
-rn->last_connection = 0;
-
-}
-
-(void) ngx_resolver_send_query(r, rn);
-
-}
-
-if (ngx_resolver_set_timeout(r, ctx) != NGX_OK) {
-
-goto failed;
-
-}
-
-If the drain freed ctx, ngx_resolver_set_timeout() reads from it:
-
-if (ctx->event || ctx->timeout == 0) { return NGX_OK; }
-
-1
-
-2
-
-3
-
-if (ctx->event || ctx->timeout == 0) {
-
-return NGX_OK;
-
-}
-
-ASan reported that NGINX read memory from a freed DNS lookup context. The free path ran through ngx_drain_connections(), ngx_http_v2_finalize_connection(), ngx_http_upstream_finalize_request() and ngx_resolve_name_done(). Source review showed that, if execution continues past the reported read, ngx_resolver_set_timeout() can also write ctx->event and ctx->ident through that stale pointer.
-
-In the run where ASan reported the read, I split the 9-byte HEADERS frame header after 5 bytes. For the control, I sent the full frame header first and then the HPACK block. NGINX sent a DNS query and kept running. Figure 2 follows the calls from socket allocation to the use-after-free.
-
-Test Setup and Limits
-
-I ran the ASan test in an isolated Debian 13 guest. NGINX was built from official 1.31.7 and 1.31.8 source with Clang 19.1.7, HTTP/2, ASan and UndefinedBehaviorSanitizer. I sent the HTTP/2 requests over the guest's loopback interface.
-
-For the 1.31.8 run, I set worker_connections to 16 and opened 13 filler connections that NGINX had not marked reusable. Table 1 shows the sanitizer results alongside the released-source review.
-
-Test
-
-Builds
-
-Result
-
-ASan
-
-1.31.7, 1.31.8 (tested before the HTTP/2 fix)
-
-Read from freed resolver state during request-time DNS setup
-
-Source review
-
-Released NGINX 1.30.7 and 1.31.9 source
-
-Clears the reusable mark when NGINX creates an HTTP/2 stream
-
-Table 1. HTTP/2 use-after-free tests and source review.
-
-Tested Conditions
-
-Table 2 lists the conditions I used in the 1.31.8 ASan test.
-
-Tested Path
-
-Key Conditions
-
-Resolver socket
-
-Split HEADERS frame header, worker_connections set to 16, 13 filler connections, a variable upstream hostname, a new resolver UDP socket and an abortive client close
-
-Table 2. Conditions used in the 1.31.8 ASan test.
-
-Limits
-
-A source build includes the HTTP/2 module only when configured with --with-http_v2_module. Distribution packages commonly enable it.
-
-The ASan evidence in this article comes from builds of 1.31.7 and 1.31.8 over loopback. The 1.31.8 test configuration set worker_connections to 16 instead of the documented default of 512, and ran NGINX with master_process off. The sanitizer aborted that single process. The public fix commit also names upstream connection setup as a drain trigger.
-
-Two-VM Demonstration
-
-The two-VM demonstration combined CVE-2026-123633 with the separate memory disclosure mentioned in the Background section. The target ran NGINX 1.31.8 with a root master and a www-data worker under a non-default configuration. Figure 3 records the running processes, version, loaded configuration path and listener.
-
-The first attempt from the attacker VM recovered a libc address but did not open a shell; the second opened an interactive shell as www-data. The shell's hostname, IP address and boot ID match the target screenshot. Figure 4 previews the accompanying recording, which shows the same session with waiting periods sped up.
-
-Video 1 shows the session:
-
-Video 1. Demonstration of the attacker VM session and the interactive shell opened on the target.
-
-Detection and Hunting
-
-In the ASan test, NGINX logged a connection-drain warning before the sanitizer aborted the process. The warning can also appear under ordinary connection pressure, while a worker exit can have unrelated causes. A release build may keep running after reading freed memory. Table 3 lists investigation leads for HTTP/2 reverse proxies.
-
-Signal
-
-What I Saw in Testing
-
-What to Check
-
-Unexpected NGINX process exit
-
-ASan aborted the single-process NGINX test after NGINX read freed memory.
-
-Investigate unexpected worker exits in production near HTTP/2 requests and connection pressure. A worker exit on its own is weak evidence of exploitation.
-
-Connection pressure with request-time DNS
-
-NGINX logged ""16 worker_connections are not enough, reusing connections"" at warn level during the ASan test.
-
-Correlate the warning with resolver traffic and connection pressure on routes that resolve at request time. The warning and DNS traffic can also occur under ordinary load.
-
-Table 3. Signals to use in detection and hunting.
-
-The warning in Table 3 is logged at most once per second per worker, so one line can cover several drain calls. Because NGINX defaults to the error log level (which omits warnings), configure error_log at the warn level (or a level that captures more detail, such as notice or info), then correlate the warning with traffic and worker state.
-
-Exposure Review
-
-CVE-2026-123633 describes a use-after-free in HTTP/2 reverse proxies that are running low on worker connections. The path I reproduced used a variable proxy_pass hostname, a configured resolver and a new UDP socket. F5's CVE description covers a broader set of HTTP/2 reverse proxies.
-
-Check the running configuration. A master process can select another file with -c, so check its command line before assuming that the packaged path is the live one. The command nginx -T prints the on-disk configuration, which can still differ from what the running workers loaded.
-
-I only tested proxy_pass. Operators should also review variable targets in:
-
-grpc_pass
-
-fastcgi_pass
-
-uwsgi_pass
-
-scgi_pass
-
-For a matching route, check the running build and how close the worker gets to its connection limit. I tested one DNS socket route, but upstream connection setup also allocates through ngx_get_connection(), so static upstream routes still need review.
-
-Mitigations
-
-NGINX 1.30.7 and 1.31.9 fix the HTTP/2 issue. No workaround is listed in the CVE-2026-123633 record. If an upgrade must wait, the following changes could reduce exposure:
-
-Where the service allows it, disable HTTP/2 on exposed listeners. Check every relevant listen ... http2 parameter and, on NGINX 1.25.1 or later, any http2 on; setting in the http or server context. Either setting can keep HTTP/2 enabled. Disabling HTTP/2 can break gRPC clients and may increase connection use if other traffic falls back to HTTP/1.1. If HTTP/2 stays enabled on other listeners, the extra HTTP/1.1 connections can push the same worker closer to its worker_connections limit.
-
-Raising worker_connections gives the worker more headroom under the same traffic, but an attacker can still exhaust the extra slots and the connection-state bug remains.
-
-Test each change before deployment. After upgrading, confirm the running worker uses a binary containing the CVE-2026-123633 fix. A configuration reload (nginx -s reload) keeps the old binary running in memory, so perform a full restart or live binary upgrade.
-
-Conclusion
-
-The defect starts when an HTTP/2 connection stays marked reusable after a request begins. In my test, opening a DNS socket under connection pressure drained that live connection and freed resolver state that the request still used. ASan reported that NGINX read memory after it had been freed.
-
-Defenders should identify affected HTTP/2 reverse proxies, look for worker exits around connection pressure, and install a fixed NGINX release or vendor backport. My resolver test shows one way to reach the use-after-free. F5's description covers HTTP/2 reverse proxies more broadly.
-
-Palo Alto Networks Protection and Mitigation
-
-Palo Alto Networks customers are better protected from the threats discussed above through the following products:
-
-Cortex XDR and XSIAM are designed to detect and block post-exploitation activity, including server and process exploitation, by leveraging Behavioral Threat Protection, machine learning-driven Local Analysis, and cloud-based malware inspection to prevent the execution of both known and unknown threats.
-
-Cortex Agentic Endpoint Security is designed to help discover every AI artifact and AI agent's activity across the agentic endpoint, assess its risk, enforce prevention and runtime controls and remediate violations.
-
-Organizations can access tailored adversary intelligence, direct analyst consultations, and specialized exposure tracking through Unit 42 Threat Intel Services and its Deep and Dark Web Service.
-
-If you think you may have been compromised or have an urgent matter, get in touch with the Unit 42 Incident Response team or call:
-
-North America: Toll Free: +1 (866) 486-4842 (866.4.UNIT42)
-
-UK: +44.20.3743.3660
-
-Europe and Middle East: +31.20.299.3130
-
-Asia: +65.6983.8730
-
-Japan: +81.50.1790.0200
-
-Australia: +61.2.4062.7950
-
-India: 000 800 050 45107
-
-South Korea: +82.080.467.8774
-
-Palo Alto Networks has shared these findings with our fellow Cyber Threat Alliance (CTA) members. CTA members use this intelligence to rapidly deploy protections to their customers and to systematically disrupt malicious cyber actors. Learn more about the Cyber Threat Alliance.
-
-Disclosure Timeline
-
-Date
-
-Event
-
-Oct. 16, 2026
-
-HTTP/2 reusable connection defect documented
-
-Oct. 16, 2026
-
-Resolver use-after-free reproduced with ASan; sending all nine frame-header bytes first left NGINX running
-
-Nov. 1, 2026
-
-Use-after-free reported privately to F5 through its coordinated disclosure process
-
-Nov. 18, 2026
-
-NGINX 1.30.7 and 1.31.9 released with the HTTP/2 fix
-
-Nov. 18, 2026
-
-F5 published CVE-2026-123633 for the HTTP/2 issue
-
-F5 credits memN0ps (Palo Alto Networks Unit 42) alongside Albert Ebb of Metnir (metnir.com), Nir Ohfeld at Wiz Research, Xint.io, Hrithik Ram (hmm_hmm), and Zenneth (randomguy6407) in the CVE-2026-123633 record. Research dates in the timeline come from my notes; release dates come from the NGINX changelog.
-
-Vendor impact statement for CVE-2026-123633: F5 says the HTTP/2 use-after-free may cause a denial of service on an affected NGINX system when connection slots run low. F5 also says code execution may be possible if ASLR is disabled or bypassed. The CVE-2026-123633 record has the full vendor description.
-
-Indicators of Compromise
-
-This research produced no confirmed indicators of compromise. Treat the items below as leads for investigating CVE-2026-123633 alongside the running build and HTTP/2 traffic.
-
-Unexpected shell processes running as the NGINX worker account when investigating suspected code execution
-
-Unexpected NGINX process termination near HTTP/2 traffic and connection pressure
-
-Connection-drain warnings containing ""worker_connections are not enough, reusing connections""; check the running worker_connections value when interpreting them
-
-Additional Resources
-
-NGINX security advisories
-
-NGINX security policy, which routes reports to F5
-
-Report a vulnerability to F5
-
-proxy_pass and request-time resolution
-
-NGINX command line switches
-
-F5 advisory for CVE-2026-123633",first-party,37,full
 7f253e3b6c09,7f253e3b6c09,2026-11-24 08:00 UTC,General Security News,Palo Alto Networks,Google News: Accenture,N/A,Article,Accenture vs. Palo Alto Networks: Which Tech Stock Is a Better Buy for 2027?,https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWNKZ2JleE1tUlZCcHlGYlZwMGNuaENKVVdMRDBKRXFkdDN3V2p0SjNNMFRxU2tuUkphRlZmWUJFbDg1UEhuTlVKNVhCXzRpYnd4VGtORzBBUjNQbEcxbVFvRTBSb2pHMXgta2hTeFBaVk1SeWRjekhZZFVBS3JsOEZYUk9rSGxUd2RYck5VVm5MN29tXzc3a0dTUXJyeFdWcGNud2RVa29Ram54WERVUHUxZXhZXzFKbXliUFJ3LV9NVDc4?oc=5,,,aggregator,0,none

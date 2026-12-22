@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T22:04:23.202131+00:00",
+ "generated": "2026-12-22T03:23:00.516623+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -2589,6 +2589,27 @@
      "link": "https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/",
      "source": "Infosecurity Magazine",
      "date": "2026-12-21T10:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Hebbia",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "OpenAI Blog"
+   ],
+   "first": "2026-12-21",
+   "last": "2026-12-21",
+   "articles": [
+    {
+     "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+     "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+     "source": "OpenAI Blog",
+     "date": "2026-12-21T00:00:00+00:00"
     }
    ]
   },

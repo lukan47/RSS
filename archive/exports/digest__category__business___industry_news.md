@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-22 06:00 PHT
-55 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-22 11:17 PHT
+56 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (55)
+## Business & Industry News (56)
 ### [A new model for space sovereignty.](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/737/notes)
 2026-12-20 · The CyberWire
 Evidence: press · single source · full text
@@ -467,6 +467,10 @@ Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group shares sink as revenues fall, dividend cut looms](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnFRdTRhckZGMVpNSkNjb1ZfMlZ4OHVjMGVoc2c5SURiV1VCbzhzVnBZTG5TQnFjTm1kZTZOdnFxWkc0Z2FNM2FFVTlvNXIwbXVVeGZaQ1Z6Q092cUxOczRRaTVCQ3JWLVdtTXE2X2k5ZkdJbGx5ZzN4ajdycGJHdnJ6ZXIzZ1ktOXhBdjdnUkk0TENBZWhJQkVyeGZINjN5OXFSNHVlb1Y?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture Survey: 73% Travel leaders see AI as more beneficial to revenue growth than cost reduction](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjFRTVdldFJDYkJ6dXRZT3JSLTB3NUFudzh1NUNkczBVRXJ1bEdycXpPeTF0cXVXU3VZbXMtam9ONEJlNGs2OVF5TWhRWkNnX05oN0NYbXNDQTBKNmJUXzZtSGdyZjJOV1lFc0tELVNXRVVhQng0Z250T01TMVNadTV3ZHBxUEVIVlBMUWhMSGh5TFBKNHQ0VWNmRXdnTnlNMHlydHRPdXhwQVNZV2tocHltR0tvcXp4TXdHcmpUVEU2OXNjTzY3bjZqdEVmZ1hjSlZvZ19QSFJMQQ?oc=5)
+2026-12-10 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-market-shaper-inaugural-gartnerr-emerging)

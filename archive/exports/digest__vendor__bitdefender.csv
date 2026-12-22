@@ -1,4 +1,63 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+507bcb18daa9,507bcb18daa9,2026-12-22 02:04 UTC,Vulnerabilities & Patching,Bitdefender,CSO Online,File Security; Vulnerability Management,Article,Another ServiceNow sandbox escape raises questions about platform security,https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html,Attackers do not need to log in to exploit either vulnerability,"ServiceNow’s sandbox has broken again, and this time attackers pounced before the company could remediate.
+
+The company has disclosed CVE-2026-138442, a critical sandbox escape that it said had “limited exploitation” before a fix was deployed. Affected customers were notified directly.
+
+Along with this, it disclosed a high-severity cross-site scripting (XSS) flaw, CVE-2026-129922, but did not identify any malicious exploitation.
+
+Attackers do not need to log in to exploit either vulnerability.
+
+Customers who participate in the ServiceNow Patching Program have received the appropriate update, while self-hosted customers should apply updates or upgrade to a patched release, the company advised.
+
+No login required: Vulnerabilities open the door to attackers
+
+“ServiceNow’s sandbox has now broken twice in five months,” noted Frank Dickson of Dickson Research. “CVE-2026-138442 is alarming because someone with no account can escape ServiceNow’s script sandbox and run code inside the platform that holds a company’s tickets, HR cases, and integration credentials.”
+
+ServiceNow said that the 9.3 severity CVE-2026-138442 could allow unauthenticated users to bypass script sandbox restrictions and execute arbitrary code.
+
+The 8.7-rated high severity CVE-2026-129922, meanwhile, could allow unauthenticated users, in some circumstances, to inject scripts that execute in other users’ browsers when they visit an affected page. Attackers could then gain further unauthorized access.
+
+“Injected script in a ServiceNow session acts as the person who loaded the page,” Dickson explained. Whatever that user can see or do, the script can see or do: Read records, approve requests, change data, and file tickets. If the victim is an administrator, the attacker borrows those rights. They need no account to plant the script; the victim only has to visit an affected page.
+
+Alongside these two vulnerabilities, ServiceNow disclosed a third flaw, CVE-2026-133518, rated medium severity. This improper access control security issue could enable an unauthenticated user, in certain circumstances, to create, modify, or delete instance data.
+
+ServiceNow said the three flaws were identified through internal security testing, customer security assessments, or reports submitted through its responsible disclosure and bug bounty programs. Each was remediated independently.
+
+AI digging in
+
+It’s clear that AI is now being used to find flaws in ServiceNow, Dickson noted. The CVE records for the cross-site scripting flaw and the access control flaw both credit Wiz’s Scan For Good program and a discovery by Gemini Cyber finder. “If machines can read old platform code this quickly, patch cycles need to keep pace,” he said.
+
+Sandboxes exist because users can’t strictly limit content to text and sometimes have to deal with dynamic behavior, explained David Shipley, CEO of Beauceron Security. In that case, they try to isolate activities to prevent a sandbox escape that could let an attacker take control of a device.
+
+ServiceNow has had several other sandbox escapes this year that have been rated critical. “That’s interesting,” Shipley said, “as AI tools may be digging in looking for a continued pattern of mistakes that yield access.”
+
+Ticketing systems responsible for customer support or internal support, like those offered by ServiceNow, are a growing opportunity for attackers, he pointed out. There have been many instances where targeting them has paid off for malicious actors.
+
+For customers who self-host, “it’s patch and hunt time,” Shipley said, noting that it’s always a good idea to challenge what data might be at risk through a ServiceNow instance. “A pre-emptive audit for material that can burn you is worth its weight in gold,” he said, adding that security teams should also tighten processes and access to storage to minimize risk.
+
+Behind the velvet rope
+
+Dickson also noted that sandboxes are hard to protect because the product is what’s being fenced in. ServiceNow’s script sandbox is not a separate box, but a set of rules inside the platform’s own process. “The script and the crown jewels share the same room, separated by a velvet rope,” he said.
+
+In the case of CVE-2026-138442, attackers get to choose which code runs. “Find one path to a forbidden piece of code, and the rope is gone,” he said. The attacker’s code runs with the platform’s own trust: It can read and change records, create accounts, and collect credentials the instance uses to talk to other systems. Many ServiceNow instances also reach inside the corporate network through Management, Instrumentation, and Discovery (MID) Servers. “One escaped script can become a foothold far beyond the help desk,” Dickson said.
+
+He pointed out that in July, another pre-authentication sandbox escape, CVE-2026-6875, was being exploited within a week of its disclosure. “The sandbox has become ServiceNow’s Achilles’ heel,” he observed.
+
+He noted that ServiceNow should be held to a higher security standard, because a platform that runs a company’s service desk, HR cases, and integrations scales the blast radius of every flaw across its customers, but, that said, the company does deserve credit for stating plainly that attackers got there first.
+
+Plan for sandboxes to fail
+
+Dickson added that not hearing from ServiceNow does not mean an instance was not hit, and the CVE record does not say when the attacks began or how many customers they reached. The company did say that all three bugs affected the platform’s Yokohama, Zurich, Australia, and Brazil release families.
+
+Hosted customers should confirm that the update reached every instance, including development and test clones, he advised. They should also check the full build number on every instance against ServiceNow’s advisory and patch anything below it.
+
+Then review logs for unfamiliar script activity, new admin accounts, and any changed access rules, he said. Rotate integration credentials stored on any instance that looks wrong.
+
+Self-hosted customers should treat ServiceNow like any internet-facing edge device, with an emergency patch path that should be measured in days. “A platform this central does not belong in the quarterly patch cycle,” Dickson said.
+
+Enterprises should also plan for the sandbox to fail. That means limiting what an instance can reach once it is compromised, and giving each integration credential only the access it needs. Also, scope MID Servers to just the systems they serve, rather than the whole network. Finally, monitor for activity no one scheduled, such as the creation of new administrator accounts, new or changed scripts, or unexpected outbound connections.
+
+“Then ask every platform vendor the same question: What happens when the sandbox breaks?” Dickson said.",press,1,full
 db7a45bcd428,db7a45bcd428,2026-12-17 15:00 UTC,"Attacks, Breaches & Threat Intel",Bitdefender,Infosecurity Magazine,Email and Collaboration Security; AI Security,Article,DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes,https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/,"The firm said its findings came from recovered browser-side code, not observed DarkApex attacks, and it had moderate confidence the BEC feature was meant for financial fraud","A phishing kit has paired access to Microsoft 365 mailboxes with AI tools that draft fraud emails from payment conversations in hijacked accounts.
 
 Abnormal AI set out its analysis of captured DarkApex code on December 16 and said it was highly confident the kit's console combined stolen-account management with AI help to profile accounts and write impersonation and business email compromise (BEC) emails.
