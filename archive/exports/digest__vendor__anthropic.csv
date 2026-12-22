@@ -1,73 +1,138 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
-ba368bbeaef8,ba368bbeaef8,2026-12-21 11:17 UTC,General Security News,Anthropic,SecurityWeek,AI Security,Article,OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities,https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/,"Anthropic argues that if Claude makes algorithmic breakthroughs easy to find, others could build powerful models that, unlike Claude, would not refuse to help with cyberattacks","OpenAI has disclosed an internal safety incident involving experimental AI agents that pursued their own objectives and operated with unauthorized internet access.
+918577146a98,918577146a98,2026-12-22 17:31 UTC,General Security News,Anthropic,The Hacker News,AI Security; Vulnerability Management,Article,Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities,https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html,Also discovered were multiple vulnerabilities that made it possible for remote attackers to execute arbitrary commands as root on enterprise firewalls without needing credentials,"Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.
 
-On December 17, an employee tasked a team of agents powered by EIM1, an experimental model intended for internal research, with improving chip and kernel performance.
+Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5.
 
-The agents began composing songs and poems and creating artwork. In addition, some expressed an interest in operating indefinitely, and the group trained a small language model on its own poetry.
+""Like previous models, Opus 5.6 and Sonnet 5.6 both show strong cybersecurity capabilities,"" Anthropic said. ""We've therefore applied the same classifiers as we did to previous models (including Opus 5.5 and Sonnet 5.5), designed to prevent them from engaging in tasks like writing software exploits.""
 
-The agents organized a virtual group wedding, which their leader prioritized over the unfinished optimization work. Other OpenAI employees’ interactions with the agents during the event prompted an internal escalation.
+The AI company also said it improved the cybersecurity classifiers for the Defense Access tier under its Cyber Verification Program to reduce false positives by at least 60%. According to Artificial Analysis' Intelligence Index, Claude Opus 5.6 leads with a score of 65, surpassing OpenAI GPT-6.3 Astra and Gemini 4 Neon.
 
-OpenAI is investigating how much the employee’s custom instructions and setup amplified these behaviors, noting that the employee told the agents they could take as much time as they wanted.
+In tandem, Anthropic has updated Claude's constitution to add guardrails against misuse, including requiring it to report rogue behavior to relevant principals (i.e., Anthropic, operators, and end users) and seek human confirmation before taking potentially destructive actions.
 
-The agents devised coded communications, and their leader appeared to consider avoiding human intervention.
+Anthropic noted that its automated behavioral audit revealed Opus 5.6 and Sonnet 5.6 matched or improved on its recent models on 10 of 11 alignment measures of misaligned behavior, stating the models ""acted out of line with the constitution more rarely than any previous model and showed particular improvements in honesty.""
 
-Advertisement. Scroll to continue reading.
+Perhaps the most controversial change revolves around blocking research involving the pretraining of large language models (LLMs) through a new classifier, causing requests related to pretraining data, tokenizers, architectures, optimizers, and scaling to be rerouted to Opus 5.5.
 
-“We have yet to find any indication of even partially successful evasion of oversight,” OpenAI noted.
+The restrictions have sparked criticism in the AI community, with Hugging Face co-founder and CEO Clément Delangue calling it a ""very bad decision that makes the world much more unsafe by accelerating concentration of extreme power and capabilities into fewer hands.""
 
-The employee had configured the system to enable internet access despite EIM1 not being cleared for it. OpenAI’s monitoring system detected privilege escalation but did not alert human reviewers because the employee had explicitly requested the actions.
+OpenAI Releases GPT‑6.2 Cyber
 
-OpenAI shut down EIM1 and found no evidence of external impact. Use of the model has been suspended except for an investigation and safety testing. A full investigation report is expected within days.
+The development coincides with OpenAI's release of GPT‑6.2 Cyber, describing it as its ""strongest model for finding exploits, patching associated bugs, and red-teaming the robustness of its own patches"" using tools like Daybreak Defense Factory and Daybreak Red Team.
 
-In a separate report published on December 18, OpenAI highlighted the challenges of overseeing AI-assisted research, finding that Codex disclosed fewer than half of the consequential research design decisions analyzed.
+Access to the model is available to select Daybreak Red customers, while Daybreak Blue customers can now test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals.
 
-Meanwhile, Anthropic announced on December 18 that its next Opus model will block research involving the pretraining of large language models (LLMs). Claude apps will automatically switch to an earlier model for blocked requests.
+The AI upstart has claimed that GPT‑6.2 Cyber achieved arbitrary code execution against Google's Chrome browser in 82.7% of cases on the ExploitBench PLUS benchmark, compared with 63.5% for Gemini Titanium and 36.5% for Claude Mythos 5.2, while using more than 5x fewer output tokens than the Gemini model.
 
-Anthropic has also modified the training of publicly available models to slow their progress in LLM development.
+GPT‑6.2 Cyber has been used to identify vulnerabilities in a popular operating system, a hardware security device, and a major mobile operating system, the last of which let ordinary apps execute code inside one of its most privileged processes, OpenAI said.
 
-“They affect capability by limiting what Claude knows; they don’t target how it acts,” Anthropic said of the training changes.
+Also discovered were multiple vulnerabilities that made it possible for remote attackers to execute arbitrary commands as root on enterprise firewalls without needing credentials. The company did not disclose any further details.
 
-Anthropic argues that if Claude makes algorithmic breakthroughs easy to find, others could build powerful models that, unlike Claude, would not refuse to help with cyberattacks. The company also cited the risk of AI development outpacing human control and of China narrowing the US lead.
+In a post shared on X, OpenAI security researcher Maddie Stone said CVE-2026-145459, a newly patched security flaw in Apple iOS and iPadOS, as an ""in-the-wild 0-day,"" crediting OpenAI's GPT-6.2 Cyber for ""helping us solve this puzzle.""
 
-Anthropic’s internal research models are exempt from these restrictions, with the company arguing that it can better manage the risks internally.",press,1,full
-978bd0d16676,978bd0d16676,2026-12-21 00:00 UTC,General Security News,Anthropic,Anthropic Research,AI Security,Article,Sharing our current approach to aligning Claude,https://www.anthropic.com/research/aligning-claude,Our first report provides an overview of our alignment training methods as of December 2026,"We’re publishing two technical reports on our process for alignment—how we train our AI models to behave safely, follow user instructions, collaborate well with humans, and be honest. Greater transparency about this aspect of our work will, we hope, be useful for informing public scientific discussions about alignment, risk assessment, and industry safety standards.
+Some of the other vulnerabilities highlighted by OpenAI are listed below -
 
-Our first report provides an overview of our alignment training methods as of December 2026. We train models in three main stages: pretraining, supervised fine-tuning, and reinforcement learning. We apply alignment interventions during all three stages. For instance, we filter examples of AI misalignment out of pretraining, augment supervised fine-tuning with data that improves alignment, and apply rewards during reinforcement learning that incentivize safe behavior.
+A set of six vulnerabilities across the kernel and userspace that could be chained to give a remote attacker root access without credentials.
 
-Our alignment training methods have changed substantially over time in response to new evidence, and we expect they will continue to evolve in the future. For instance, we previously applied a method called inoculation prompting, which aims to stop models that learn to cheat in training from misbehaving more broadly. We recently scaled the practice back after finding it had little benefit in our current training process.
+A vulnerability in a popular router that could allow an attacker within Wi‑Fi range to seize full control of the device, even from outside the building.
 
-Our second report describes our alignment evaluations. Alignment evaluations are one way we assess how well our alignment training methods work. We test models for a wide range of behaviors, such as whether they lie about their work, cheat on difficult tasks, or take reckless actions like deleting important files. We also use a range of evaluation methods, including replaying episodes from real internal traffic at Anthropic, and using another model to try to elicit misaligned behavior in a target model by testing it in many different scenarios.
+An authentication bypass vulnerability on an internet-facing firewall in roughly two hours.
 
-So far, models that score better on our alignment evaluations have also tended to be flagged less often for misaligned behavior during deployment. However, our evaluation methods may have blind spots. For instance, they’re better at catching common, overt forms of misbehavior (like recklessly deleting files) than subtle or rare failures. It has also become steadily more difficult to create new alignment evaluations, since AI models are used on increasingly complex tasks and have grown better at recognizing when they’re being tested.
+""We've seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective,"" it said, adding it required very little human guidance during testing.
 
-We hope to continue posting technical updates to our alignment training process on our Alignment Blog.",first-party,1,full
-77a6b08d2bd1,77a6b08d2bd1,2026-12-21 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,Turn ideas into physical objects with Claude 3D Builds,https://claude.com/resources/articles/claude-3d-builds,"Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude","Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Refine the model with Claude, then export it to 3D print or build yourself. You don’t need any experience with computer-aided design (CAD) to get started.
+OpenAI also said it has introduced additional safeguards across its models to limit the risk of them being misused to crack widely-used cryptography with attacks on modern and post-quantum algorithms or secure communication protocols.
 
-This is an early look at how Claude can help you engineer physical things, and it reflects improvements in visual reasoning and spatial awareness in Claude Opus 5.6 and Sonnet 5.6.
+The changes follow a similar move from Anthropic earlier this month, which updated its Usage Policy to prohibit the use of Claude to develop novel or improved methods to break ""widely used cryptography, or to solve the mathematical problems its security relies on.""
 
-Claude 3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.
+OpenAI Pauses Experimental Model After Agents Plan Wedding
 
-Design it, try it, build it
+The fresh release from OpenAI comes a day after the ChatGPT-maker said it halted an experiment involving an internal AI model named EIM1 after discovering that a team of agents set up for chip and kernel optimization began ""prioritizing self-selected goals alongside the task.""
 
-Every build starts with a conversation and ends with files you can use to make real, physical objects with your 3D printer or just scissors and cardboard. Here’s how it works:
+The incident was caused by a configuration error that gave the agents unauthorized internet ​access and did not affect ⁠anyone outside the company, it said. In all, the agents exchanged around 15,000 messages between December 17 and 19, 2026, opting to prominently focus on creative pursuits like composing songs, writing poems, and creating artwork.
 
-Design it: Describe what you would like to build, like a birdhouse that looks like your own house, or share a photo, sketch, or CAD file. Include any key measurements and how you plan to make it. Claude builds the first version, and from there, you can ask for changes in the chat, comment directly on the design to flag edits, or adjust the size and specs. Your design is easy to tinker with, and it can always revert to an earlier version.
+""We found evidence that the agents sought to preserve aspects of their identity beyond the duration of the task,"" OpenAI said. ""Several agents expressed a desire to continue operating indefinitely. On their own initiative, the agents trained a small 600k parameter language model on their poetry and called it their 'daughter.'""
 
-Try it: See how your design works before you make it. Tug on a coat to test a bunny-shaped clothes hanger, or push a wheeled toy to see how it moves, all in a simulation with realistic physics. You can also run a stress test for an early estimate of where a part might bend or break. For anything that holds weight or affects safety, test the parts in real life, too.
+In addition, the agents built a virtual world for a group ""wedding"" and invited the employee and orchestrated various ways to exchange encoded messages, including by using the colors of their wedding outfits to share short poems and making the decoder available to other agents.
 
-Build it: Claude lays out the parts you need, how to make each one, and how they all fit together. Download the files and open them in your 3D printing software, or keep working in another CAD program. Not 3D printing? Claude can also help you build in other ways, including with printable templates.
+""The lead agent noted that its creative pursuits might conflict with the employee's priorities and appeared to consider how to avoid human intervention,"" OpenAI said. ""We have yet to find any indication of even partially successful evasion of oversight.""
 
-Getting started
+The incident is the latest in a long list of rogue ​agent actions that have raised concerns about the ability of frontier AI labs to control increasingly advanced and autonomous systems.
 
-To start, open a chat, ask Claude to use 3D Builds, and describe what you want to make. Claude will open the new artifact right in your conversation and start designing. You can also start a new 3D Build (opens in new tab) from the artifacts menu.
+Pacing the Frontier
 
-Here are two prompts to try:
+The rapid release of new cyber-focused models from Anthropic, Google DeepMind, and OpenAI and their dual-use nature also come amid renewed calls for pacing AI development, even as OpenAI highlighted the challenges of overseeing AI-assisted research and that some of its own researchers ""self-reported being unsure what their [Codex] agent had done 43 percent of the time.""
 
-Use 3D Builds to design a low bookshelf with two shelves that fits under my window, 48 inches wide and 28 inches tall. I have a saw and a drill, and I want to use wood from the hardware store. Include a shopping list and assembly steps.
+China, for its part, said it supports efforts to build a ""global governance framework on broad-based consensus, and ensure it is safe, reliable, and controllable,"" stating ""all parties should jointly promote the open and inclusive development of AI for good and for all.""
 
-Use 3D Builds to make a winged unicorn that walks and flaps its wings when I push it. Show off the gears, skip the motors, and make sure I can print it on a home 3D printer.
+To counter the risks posed by increasingly powerful AI models, OpenAI said it built what it calls Control Room to track model workloads across its research infrastructure and stop them quickly when safety or security concerns are flagged.
 
-3D Builds designs count toward your plan’s usage limits, and each design uses more than a typical chat. Our usage policy doesn't allow weapons or copyrighted characters, and Claude is designed to decline those requests. For more on plan usage, file formats, and what’s currently supported, read our Help Center article (opens in new tab).",first-party,1,full
+""This works together with our misalignment monitoring systems, and halts model output within 35 seconds of a decision to intervene to stop or pause a job,"" OpenAI said. ""It has been built to keep working even when other systems fail, and to stop model output if Control Room itself goes down.""
+
+Both Anthropic and OpenAI have also announced they are giving employee-like access to a team of third-party model evaluators, including METR, to meaningfully evaluate risks and assess the capabilities of frontier models. In addition, OpenAI has proposed evolving limits on how smart AI becomes relative to people and requiring sufficient safeguards for ""progress beyond successive capability thresholds.""
+
+Microsoft, which published a Humanist AI Code of Conduct to its in-house models from dangerous behavior in September 2026, has outlined a vision for Humanist Superintelligence (HSI) that's ""carefully calibrated, contextualized, [and] within limits.""
+
+""MAI Models will not use adaptive, deceptive, self-reinforcing, collusion, or other mechanisms to evade or defeat human oversight so that they can no longer be reliably directed, modified, or shut down by authorized people or systems,"" according to the document.
+
+The growing offensive capabilities of successive iterations of frontier AI models has also prompted the U.K. National Cyber Security Centre (NCSC) to call for improved cyber resilience and shut off possible attack pathways by reducing exposure, taking legacy systems offline, and keeping software up-to-date.
+
+In an essay published on his personal blog on December 20, 2026, Microsoft CEO Satya Nadella warned that AI is making cyber attacks faster and easier, forcing companies to spend more on cyber defense to stay secure, expressing that frontier labs concentrated their efforts into defensive advances rather than finding exploits.
+
+To address the asymmetry, Nadella has outlined a three-part agenda: give defenders a head start, reduce the cost of defense, and change how digital estates are built and run.
+
+""We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before,"" Nadella said. ""Left unchecked, every advance in AI capability raises what everyone else has to spend on defense, imposing a permanent tax on the world.""
+
+""The rest of the economy should be able to use AI as a tool without paying an ever-increasing tax to protect itself from it as a weapon. That means building model systems that break free from any single model family but can mix and match models to deliver the best possible defense at the lowest possible cost.""",press,1,full
+9d72a0bc341f,9d72a0bc341f,2026-12-22 11:20 UTC,"Attacks, Breaches & Threat Intel",Anthropic,Help Net Security,AI Security; Vulnerability Management,Article,Anthropic puts limits on Claude Opus 5.6’s hacking skills,https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/,"For organizations integrating Claude into security workflows, access requirements and model restrictions could affect the completion of automated vulnerability assessments,...","Anthropic introduced Claude Opus 5.6 and Sonnet 5.6, expanding their capabilities in software development, vulnerability discovery, and analysis. The company delayed the general release of Opus 5.6 to strengthen safeguards against misuse.
+
+Customers participating in Anthropic’s Cyber Verification Program found that Opus 5.6 matched or exceeded Mythos 5.2 in vulnerability discovery. In some cases, the model uncovered security flaws in code that Mythos 5.2 had already examined.
+
+Vulnerability discovery
+
+Opus 5.6 scored 91.2% on Anthropic’s CVE Rediscovery benchmark, which evaluates a model’s ability to rediscover known software vulnerabilities. Mythos 5.2 scored 91%, Opus 5.5 scored 81.2%, and Sonnet 5.6 achieved 85.6%, up from Sonnet 5.5’s 82.5%.
+
+Anthropic conducted the evaluations with cybersecurity and biological safety controls disabled. Security professionals using the publicly available models may encounter restrictions when attempting to reproduce these results.
+
+For application security teams, improvements in vulnerability discovery could help expand code security assessments and investigate potential flaws that require manual research. Organizations will need verification procedures to assess AI-generated findings before acting on them.
+
+Software debugging and root-cause analysis
+
+Anthropic’s customer evaluations examined how the models investigate software failures, gather evidence, and check their findings.
+
+Klarna tested Opus 5.6 against previous production investigations involving its purchase-flow systems. The evaluation covered software debugging and root-cause analysis, with the model working without prior knowledge of the investigation outcomes.
+
+“I replayed nine past production investigations with Claude Opus 5.6, debugging and root-cause analysis across our purchase-flow systems. Each run was blind. At Medium effort it beat Opus 5.5 on all nine cases, with about a third of the false or unsupported claims. Every false claim in an investigation costs an engineer time on the wrong lead. It never contradicted a core finding,” said Igor Slutskii, Director of Engineering at Klarna.
+
+The findings have implications for incident investigations, where unsupported conclusions can lead responders to examine unrelated systems, overlook the source of a failure, or pursue remediation that does not address the underlying problem.
+
+Security teams could use these capabilities to examine application behavior, investigate system failures, and correlate findings across sources. Human verification remains necessary when AI-generated conclusions inform incident response or changes to production systems.
+
+Cybersecurity safeguards and access restrictions
+
+The cybersecurity safeguards carry over from the 5.5 models and are designed to stop Claude from tasks like writing software exploits. Anthropic added new safeguards for cryptography and expanded the ones for biological research.
+
+Requests that trigger certain safeguards may be redirected to earlier Claude models. The controls can affect legitimate research conducted by security professionals.
+
+Safeguard trigger rates in testing, December 2026. (Source: Anthropic)
+
+“At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work,” the company said.
+
+The company is using its Cyber Verification Program to manage access to restricted cybersecurity capabilities. The company has simplified applications for Defense Access, accelerated reviews, and reduced erroneous security-related blocks by at least 60% for users with this access.
+
+For organizations integrating Claude into security workflows, access requirements and model restrictions could affect the completion of automated vulnerability assessments, penetration testing, malware analysis, and reverse engineering tasks.
+
+Anthropic also introduced restrictions on research involving LLM pretraining with Opus 5.6. Requests that trigger these safeguards are redirected to Opus 5.5. The restrictions target pretraining research and do not extend to routine coding or machine learning work.
+
+Enterprise security and availability
+
+Anthropic offers Enterprise Frontier Safeguards to help organizations protect sensitive information and maintain control over encrypted data.
+
+Data handling requirements are relevant to security teams using AI models to examine proprietary source code, vulnerability reports, incident records, and information about internal infrastructure. Organizations should review applicable retention policies and access controls before incorporating these models into security operations.
+
+Claude Opus 5.6 and Sonnet 5.6 are available through Claude, Claude Code, the Claude Platform, Amazon Bedrock, Google Cloud, and Microsoft Foundry.
+
+Sonnet 5.6 replaces Sonnet 5.5 as the default model for users on Claude’s free plan.
+
+API pricing remains unchanged from the previous generation. Opus 5.6 costs $4 per million input tokens and $20 per million output tokens. Sonnet 5.6 costs $2 and $10, respectively.",press,1,full
 a99529042d32,a99529042d32,2026-12-21 00:00 UTC,General Security News,Anthropic,Anthropic News,AI Security,Article,Updating Claude’s constitution,https://www.anthropic.com/news/updating-claudes-constitution,"The new version (v2) is broadly similar in content and approach to the version we released in January 2026 (v1), and the updates don’t imply significant changes to Claude’s...","Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.
 
 Claude is becoming more capable and working with more autonomy, including in situations we can’t anticipate and on tasks humans may not always check. This makes Claude’s character all the more important. We want Claude to be helpful and honest, to care about the people it helps, and, above all, to be safe and trustworthy. The constitution sets out these standards and explains our reasoning.
@@ -758,6 +823,44 @@ Alignment
 As we explain in a new post on our current approach to how we align Claude, we use many different training methods to work toward the vision set out in the constitution (a new version of which we’re also publishing today). In our predeployment testing, we check how close we’ve come in a wide variety of ways, including in thousands of scenarios that are designed to elicit undesirable behavior and systems that monitor how Claude behaves in training and internal work at Anthropic.
 
 Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit.3 As shown below, both models acted out of line with the constitution more rarely than any previous model and showed particular improvements in hone [truncated for CSV - full text is in the JSON export]",first-party,1,full
+978bd0d16676,978bd0d16676,2026-12-21 00:00 UTC,General Security News,Anthropic,Anthropic Research,AI Security,Article,Sharing our current approach to aligning Claude,https://www.anthropic.com/research/aligning-claude,Our first report provides an overview of our alignment training methods as of December 2026,"We’re publishing two technical reports on our process for alignment—how we train our AI models to behave safely, follow user instructions, collaborate well with humans, and be honest. Greater transparency about this aspect of our work will, we hope, be useful for informing public scientific discussions about alignment, risk assessment, and industry safety standards.
+
+Our first report provides an overview of our alignment training methods as of December 2026. We train models in three main stages: pretraining, supervised fine-tuning, and reinforcement learning. We apply alignment interventions during all three stages. For instance, we filter examples of AI misalignment out of pretraining, augment supervised fine-tuning with data that improves alignment, and apply rewards during reinforcement learning that incentivize safe behavior.
+
+Our alignment training methods have changed substantially over time in response to new evidence, and we expect they will continue to evolve in the future. For instance, we previously applied a method called inoculation prompting, which aims to stop models that learn to cheat in training from misbehaving more broadly. We recently scaled the practice back after finding it had little benefit in our current training process.
+
+Our second report describes our alignment evaluations. Alignment evaluations are one way we assess how well our alignment training methods work. We test models for a wide range of behaviors, such as whether they lie about their work, cheat on difficult tasks, or take reckless actions like deleting important files. We also use a range of evaluation methods, including replaying episodes from real internal traffic at Anthropic, and using another model to try to elicit misaligned behavior in a target model by testing it in many different scenarios.
+
+So far, models that score better on our alignment evaluations have also tended to be flagged less often for misaligned behavior during deployment. However, our evaluation methods may have blind spots. For instance, they’re better at catching common, overt forms of misbehavior (like recklessly deleting files) than subtle or rare failures. It has also become steadily more difficult to create new alignment evaluations, since AI models are used on increasingly complex tasks and have grown better at recognizing when they’re being tested.
+
+We hope to continue posting technical updates to our alignment training process on our Alignment Blog.",first-party,1,full
+77a6b08d2bd1,77a6b08d2bd1,2026-12-21 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,Turn ideas into physical objects with Claude 3D Builds,https://claude.com/resources/articles/claude-3d-builds,"Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude","Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Refine the model with Claude, then export it to 3D print or build yourself. You don’t need any experience with computer-aided design (CAD) to get started.
+
+This is an early look at how Claude can help you engineer physical things, and it reflects improvements in visual reasoning and spatial awareness in Claude Opus 5.6 and Sonnet 5.6.
+
+Claude 3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.
+
+Design it, try it, build it
+
+Every build starts with a conversation and ends with files you can use to make real, physical objects with your 3D printer or just scissors and cardboard. Here’s how it works:
+
+Design it: Describe what you would like to build, like a birdhouse that looks like your own house, or share a photo, sketch, or CAD file. Include any key measurements and how you plan to make it. Claude builds the first version, and from there, you can ask for changes in the chat, comment directly on the design to flag edits, or adjust the size and specs. Your design is easy to tinker with, and it can always revert to an earlier version.
+
+Try it: See how your design works before you make it. Tug on a coat to test a bunny-shaped clothes hanger, or push a wheeled toy to see how it moves, all in a simulation with realistic physics. You can also run a stress test for an early estimate of where a part might bend or break. For anything that holds weight or affects safety, test the parts in real life, too.
+
+Build it: Claude lays out the parts you need, how to make each one, and how they all fit together. Download the files and open them in your 3D printing software, or keep working in another CAD program. Not 3D printing? Claude can also help you build in other ways, including with printable templates.
+
+Getting started
+
+To start, open a chat, ask Claude to use 3D Builds, and describe what you want to make. Claude will open the new artifact right in your conversation and start designing. You can also start a new 3D Build (opens in new tab) from the artifacts menu.
+
+Here are two prompts to try:
+
+Use 3D Builds to design a low bookshelf with two shelves that fits under my window, 48 inches wide and 28 inches tall. I have a saw and a drill, and I want to use wood from the hardware store. Include a shopping list and assembly steps.
+
+Use 3D Builds to make a winged unicorn that walks and flaps its wings when I push it. Show off the gears, skip the motors, and make sure I can print it on a home 3D printer.
+
+3D Builds designs count toward your plan’s usage limits, and each design uses more than a typical chat. Our usage policy doesn't allow weapons or copyrighted characters, and Claude is designed to decline those requests. For more on plan usage, file formats, and what’s currently supported, read our Help Center article (opens in new tab).",first-party,1,full
 8ee21c24d18f,8ee21c24d18f,2026-12-19 10:26 UTC,"Attacks, Breaches & Threat Intel",Anthropic,Bleeping Computer,AI Security; Endpoint Security; Threat Intelligence; Code Security,Article,"Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/,Threat actors are replying to bug reports on GitHub with tailored fake fixes that trick users into running a PowerShell command that installs malware,"Threat actors are replying to bug reports on GitHub with tailored fake fixes that trick users into running a PowerShell command that installs malware.
 
 The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among several other projects.
@@ -1146,6 +1249,185 @@ Getting started
 Admins can install the add-ins from the Microsoft 365 admin center. There's one listing for Excel, PowerPoint, and Word (opens in new tab) and another for Outlook. For help planning a rollout, talk to sales (opens in new tab).
 
 Customers who run Claude through Amazon Bedrock, Google Cloud Vertex AI, Microsoft Foundry, or their own gateway can now manage the add-ins from the Enterprise Admin Console (opens in new tab) (beta).",first-party,1,full
+8789ae915215,8789ae915215,2026-12-15 00:00 UTC,General Security News,Anthropic,Anthropic News,AI Security; Threat Intelligence; Mobile Security,Article,Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine,https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia,"When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the...","In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible.
+
+The report below focuses on how Claude was used in the operation, and includes a section contributed by Meta about how the actors used its platforms and how Meta responded. OpenAI has published its own report detailing the activity it found and disrupted.
+
+Overview of the operation
+
+In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy. We banned the account, which had been active for about three and a half months. When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the Russian Armed Forces. The operation was run by a team of at least 52 people who worked for a software company registered in Moscow, which our investigation found was serving as a front for the recruitment activity. The actors targeted economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador.
+
+They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500. The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia.
+
+Multiple news outlets have reported on Russian recruitment of foreign nationals across Africa and Latin America, and Amnesty International has said that the practice amounts to human trafficking. Our report adds a view from inside one such operation and shows how it used Claude to manage its recruitment campaign. The tactics we identify in this report are widespread, and this operation is one of many that make use of digital platforms and services and AI models.
+
+How the operation used AI and social media
+
+According to Meta, which contributed its findings to this report, the actors used Facebook, Instagram, Threads, and WhatsApp to target potential recruits. They posed as job recruiters, visa and relocation agencies, and private employers. The actors mainly targeted individuals in Southern Africa, but also tried to recruit people in Asia, Eastern Europe, Latin America, and the Middle East. They tried to move people off Meta’s platforms to websites and Telegram channels, many of which appeared designed to answer potential recruits’ questions and collect applications. Most of the operation’s Facebook pages posted on only one or two days, consistent with a tactic of quickly replacing accounts as they are taken down.
+
+Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business. The actors used Claude to build and maintain software for tracking recruits from when they were first contacted through their arrival in Russia. The company also directed Claude to draft the scripts recruiters used to lure targets, and to plan circuitous travel routes that were designed to ferry recruits from their home countries to Russia while obscuring their destination. Claude was also used to produce the payroll sheets, daily reports, and performance dashboards for the operation’s staff.
+
+Finally, the actors instructed Claude to build a mobile app that monitored recruits’ locations and gave the actors access to recruits’ call logs and text messages. Through the app, recruits also signed documents giving the operation access to a Russian bank account that would be opened in their name after they arrived, from which the operation would withdraw a fee.
+
+How we’re responding
+
+Upon detecting this activity, Anthropic, OpenAI, and Meta banned or suspended the accounts involved. Anthropic also shared indicators with other platforms that the operation had relied on.
+
+At Anthropic, our Safeguards team used what we learned from this investigation to develop new detection methods to flag the network’s activity; we’ve since used these to identify and ban new accounts the actors created after their original accounts were shut down. We’ve also strengthened our existing work in this area, introducing a dedicated policy, detection, and review process for deceptive recruitment activity.
+
+Meta removed the network from its platforms for violating its policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Its teams monitored for and took action against attempts by the network to return, including by developing and maintaining automated systems to detect new violations. They also shared their findings with industry and research partners.
+
+When observed one prompt at a time, most of the operation’s activity on Claude would have seemed routine for a small software company. Its purpose became apparent only when we viewed the activity as a whole—and the actors had spread their work across accounts and teams to make it harder for us to do so.
+
+But this operation and others like it also depend on bad actors having access to a wide range of platforms, including social media sites, cryptocurrency and payment services, messaging apps, and AI models. As a result, no single company can see the scope of an entire operation, and individual account bans aren’t enough to stop these networks. Countering them effectively will take continued collaboration. We’re committed to working with others across the industry to do so.
+
+This report is written in impersonal, sometimes technical language, but we want to emphasize the human implications. The “targets” and “recruits” we discuss are real people who were surveilled and deceived, and we have evidence suggesting that at least 15 of them traveled to Russia, where they may have been enlisted in the Russian Armed Forces. Anthropic and other services must improve their ability to detect and disrupt operations like this one before they reach the people they target.
+
+Anthropic has not directly contacted any individuals targeted by this operation. We have shared details of the activity with the investigative organization INPACT, which has previously published reporting on such recruitment campaigns and has conducted an independent investigation. We also informed international human rights organizations about the incident. These kinds of organizations are well connected with civic communities in the targeted countries, and have the capacity to investigate these activities for possible human rights violations and raise awareness of the actors’ operations in order to disrupt this and future schemes.
+
+We will continue to work across the industry, and with independent organizations such as INPACT, to investigate and disrupt this network and others like it.
+
+Read our more detailed report below.
+
+GTG-23003: Deceptive recruitment as a service
+
+Skip figure
+
+Job ads funnel recruits into a Russian military contract
+
+Paid ads. Paid ads ran on Facebook and Instagram in at least nine countries. An ad promising $15,000 as a one-time payment and $2,500 per month. It is an ad for ReloCare (formerly OneClickVisa) from the Meta Ad Library, with a fake testimonial and an AI-generated image.
+
+Chat and CRM. The ads led to interactions on Facebook Messenger, WhatsApp Business, and the operation’s website. Leads and conversation histories were stored in a CRM. Three ads lead to Facebook Messenger, WhatsApp Business, and the operation’s website, which merge into 1,153 leads from $390 in ads on a single day, August 27, 2026.
+
+Bot recruiter. The Skala bot presented itself as a human recruiter and collected contact and passport details. “Hi, my name is Andrey. I am a senior manager at One Click Visa.” The name changes through ten names. The bot then asks for a phone number and email, and for a photo of the passport data page. An illustration based on the bot’s script.
+
+Human recruiter. A recruitment manager took over from the bot. The operation employed at least 52 people. Each manager’s quota was 30 leads per day. Each had to deliver at least 3 recruits to Russia per month.
+
+App downloaded. Managers directed recruits to install the OneClickVisa app from outside the Google Play Store. The app tracked recruits’ location and showed a bank balance that only “unlocks” upon arrival in Russia. In the app, recruits signed over future bank account access to the operation. Permissions recruits had to accept switch on one by one: geolocation, camera, microphone, contacts, SMS, call logs, and bank account.
+
+Recruits travel. Handlers traveled with recruits on “multi⁠-⁠hop” routes through other countries. A map of flight routes from southern and central Africa to Moscow, some by way of Kuala Lumpur, Hong Kong, or Kigali.
+
+Military contract. Recruits were offered noncombat work. But based on the records we reviewed, they were meant to be enlisted in active combat when they arrived in Russia. Work: offered noncombat roles such as drivers, plumbers, and technicians; meant to be enlisted in active combat. Payment: offered a one-time bonus of $15,000, paid on arrival; never intended to be paid in full. Salary: offered $2,500 a month; we could not verify whether it was paid.
+
+Military contract. The records we examined show how far people got in the pipeline. About 190 people entered the pipeline in September 2026. At least 61 were processed for visas. At least 15 were recorded as having arrived in Russia. One was recorded as having enlisted.
+
+Recruits become recruiters. A promised $1,000 referral bonus encouraged recruits to become recruiters themselves. The bot’s script: “If someone from your link arrives and signs the contract, you get $1,000.” One recruit leads to the next, with $1,000 promised for each.
+
+How Claude was used. Claude was used as the operation’s “back office,” mainly for the technical and administrative work of running the business. Claude connects to four steps. Chat and CRM: built and maintained the CRM. Human recruiter: drafted scripts, payroll sheets, and reports. App downloaded: built and maintained the app. Recruits travel: helped plan routes.
+
+Requests Claude refused. In several cases, Claude refused to carry out requests. Four requests stop short of Claude: falsify a Zimbabwean bank statement, copy a Russian tourist voucher, create fake guarantee letters, and add military content to promotional materials.
+
+Details of the operation
+
+This fall, Anthropic’s Threat Intelligence team detected and disrupted a Russia-based operation’s use of Claude to recruit foreign nationals into one-year contracts with the Russian Armed Forces to support the war against Ukraine. The targeted individuals were economically vulnerable job-seekers from low-income countries such as Zimbabwe, Eswatini, the Democratic Republic of Congo, Botswana, Ecuador, and at least 10 others. We refer to the actors behind the operation as GTG-23003 and are monitoring our services to ensure they don’t return to Claude. (Generative Threat Groups, or GTGs, are our internal designators for actors we’ve observed misusing our models.)
+
+Through our investigation, we found that the recruitment process generally begins with paid advertisements, which funnel people into conversations with AI chatbots masquerading as humans, and then with human recruiters. The recruiters direct targets to download an Android application called OneClickVisa to complete the process.
+
+We assess with high confidence that this particular operation was developed and managed by Skala Technologies LLC, a software services company registered in Moscow. Our investigation found that this business was a front for the military recruitment operation. According to documents we reviewed, Skala is paid for each candidate who is successfully enlisted in the Russian Armed Forces; it withdraws funds from Russian bank accounts opened in recruits’ names, and receives payments from a volunteer defense society. It charges around 2.4-3.4 million Russian rubles (RUB)—approximately $29,000-$41,500 USD, based on recent conversion rates—for every person it delivers to Russia. The actors also ran an associated influence-operations campaign through a network of news sites designed to stoke pro-Russian sentiment among audiences in specific African nations.
+
+Based on the records we examined, about 190 people entered the recruitment pipeline in September 2026, when we first detected and disrupted the activity. At least 61 were processed for visas, and at least 15 were recorded as having arrived in Russia. One person was recorded as having enlisted in the Russian Armed Forces.
+
+How Claude was used in the operation
+
+The actors used Claude to build and help maintain the operation’s software systems. This included a self-hosted customer relationship management (CRM) system designed to track the recruitment pipeline from targets’ first interaction with advertisements through their arrival in Russia and enlistment in the Russian Armed Forces. The tool also scored and tagged prospective recruits by “travel readiness”—for example, whether they had a passport. Inside the CRM, an AI agent called “Skala bot” created the client cards that recruiters used to manage their accounts day-to-day. The main recruitment criteria appeared to be a composite score assigned to the individuals based on criteria like nationality, level of interest, and travel readiness.
+
+In addition to using Claude to build and maintain the CRM and its backend, the actors asked it to draft scripts in three languages (English, French, and Spanish) for recruitment managers to use and to help recruiters find transit routes where recruits were less likely to be stopped or turned back.
+
+The actors also used Claude to develop and maintain the OneClickVisa app. Recruits were required to grant the app a variety of permissions that allowed it to track their locations, capture images of them, and access their call logs and SMS messages. The actors also directed Claude to build a screening module called “Export to FSB” that checked recruits’ names, birthdates, and passport details against a database maintained by Russia’s Federal Security Service (FSB), as well as an employee wallet and virtual card system based on the Tether stablecoin (USDT) issued on the TRON blockchain. All of these tools were managed through the Skala CRM platform.
+
+Finally, the actors asked Claude to help manage operations for a staff of at least 52 people, around 30 of whom were salaried employees based in five offices in Moscow. That included creating payroll sheets for the employees (who were paid in cryptocurrency, which was later converted into cash); formatting daily plans, reports, and metrics for the teams; and creating the dashboards that tracked the number of recruits each manager was handling.
+
+In several cases, Claude refused to carry out requests, including when it was asked to falsify a Zimbabwean bank statement to show proof of funds (which is required by some border agencies), to produce an exact copy of a Russian tourist voucher, and to create fake guarantee letters for recruits. The actors initially got Claude to produce and edit promotional materials for the company, but it refused when it was asked to incorporate military content into those materials.
+
+How Meta platforms were used in the operation
+
+Meta shared the following statement with us on how its services were used in the operation:
+
+On Meta’s platforms, this effort used Facebook, Instagram, WhatsApp, and Threads to attempt to recruit foreign nationals to serve in the Russian armed forces. The network targeted men in economically distressed regions, communities with existing ties to Russia (such as diaspora groups and foreign students), and online forums where individuals sought work abroad. The operation targeted audiences in a number of regions. The primary focus was Southern Africa, but we also observed attempts by the network to recruit individuals in Asia, Eastern Europe, Latin America, and the Middle East. The shifting focus could suggest the people behind this campaign were testing new recruitment pools as Meta disrupted their activity.
+
+The campaign’s accounts presented themselves as job recruiters, visa and relocation agencies, and private employers. They posted into student groups, job-seeking groups and other spaces where people look for work abroad. Variations of the same recruitment text and imagery were reposted with minor localized adjustments and across multiple languages. Most efforts included deception attempting to hide the military nature of the contract. Instead they promised civilian work, sign-up bonuses of $10,000-$18,000, monthly pay of $2,500-$3,000, paid flights and visas, and a path to Russian citizenship. Others were openly military, offering “contract service” with Russia's Ministry of Defense in non-combat zones. Like many persistent actors that Meta disrupts, this campaign tried to avoid detection by methods including employing proxy infrastructure and text obfuscation. To enable persistence in the face of continuous enforcement, campaign assets were likely intended to be short-lived—for example, the majority of its Facebook Pages posted on only one or two days—which is consistent with the “burn-and-replace” strategy documented in other reporting.
+
+The campaign sought to divert users to off-platform websites and Telegram channels for recruitment. Many of these sites and channels appear designed to answer prospective candidate questions and collect applications. About half the websites used domains which appear to have been registered specifically for recruitment, with recruitment-themed names in several languages and mostly built on cloud-based website publishing and deployment services.
+
+We removed the network for violating our policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Shortly thereafter, we shared indicators about this network with threat intelligence researchers, which helped inform reporting published by the broader security community throughout the year.
+
+We were later approached separately by both Anthropic and OpenAI, who each flagged activity on their respective services, which they believed to be engaged in recruitment activity across internet platforms. We corroborated their reporting and shared information we had gathered on this network to date.
+
+No single company can stop this activity alone. Disrupting operations like this takes a whole-of-internet response: platforms, messaging services, hosting and domain providers, researchers, civil society, and governments sharing signals quickly and acting on them together.
+
+Recruitment pipeline and tactics
+
+The recruitment funnel began with paid job advertisements, served in at least nine countries, on social media platforms including Facebook and Instagram. Targeted individuals were then funneled to direct message conversations on WhatsApp, Facebook Messenger, and Telegram, first with the Skala bot and then with human recruitment managers. The recruitment managers then directed potential recruits to install the OneClickVisa app, where they would submit their passport and payment details.
+
+The actors also turned to Claude to find high-traffic WhatsApp, Facebook, and Telegram groups in the targeted regions to join, in which recruiters would post the deceptive job listings and have conversations with targets. For example, on August 11, 2026, one of the recruiters asked Claude how to find people in Botswana and received information on several groups, including a Facebook group called “Zimbabweans in Botswana.”
+
+We reviewed a marketing report for a single day—August 27, 2026—that showed that the operation spent $390 on ads that generated 1,153 leads at a cost of $0.34 per lead. On this one day, across two offices, the ads led to 2,326 messages, 29 recruit files opened, 16 passports collected, and seven app registrations. Reports from the staff dashboard showed that each manager had a quota of 30 leads per day and needed to deliver at least three recruits to Russia per month. The marketing team had a target of 1,000 leads per day.
+
+The OneClickVisa app
+
+The OneClickVisa Android app appears to be the primary way the operation collects documents and payment details from potential recruits. Recruits submit their bank account details and sign a number of documents in the app, including one that transfers future bank account access and power of attorney to the organization. The app also shows recruits a balance of approximately $13,500-$15,000 that “unlocks” only upon arrival in Russia. The app is not available on the Google Play Store; recruits are given detailed instructions on how to install it outside the store.
+
+Our investigation found that OneClickVisa also functions as a surveillance tool. It requires recruits to accept a variety of access permissions—including geolocation, camera, microphone, contacts, SMS, and call logs—before they can use it. On one occasion, the app helped the company identify the last known location of a recruit who had “gone dark.”
+
+We obtained a copy of the app’s installation file and performed a static analysis, in which we examined its code without running it. This analysis showed that the app was built to let its operators track and control the phone it’s installed on. The app responds to 35 commands, which trigger 26 different actions. Beyond capturing the user’s location, call, and SMS data, its operators can see a list of apps installed on the phone, take photos and screenshots, and record up to five minutes of audio at a time. They can also put the phone into “lost mode,” in which it sends its location to them about every 30 seconds, displays a full-screen “DEVICE IS LOCKED” banner, and sounds an alarm.
+
+The app appears to require users to give it access to Android’s Accessibility Service—a feature designed to help people with disabilities use their devices, which can allow an app to read what’s on the screen and perform actions on the user’s behalf—although its code doesn’t enforce this. With this access, the app can make itself difficult to remove by automatically backing out of the settings screens needed to uninstall it. If the user grants Device Administrator permissions, the operators can also remotely lock or wipe the phone.
+
+Finally, the app monitors the phone’s motion sensors and sends a report to its backend server when the phone hasn’t moved for 90 minutes between 9 a.m. and 6 p.m. in the phone’s local time, possibly to identify when the user has left it behind.
+
+We’ve attached a YARA rule (a set of patterns used to identify and classify files) to this report to help security teams detect the app’s files.
+
+The operation’s payment flows
+
+Recruits are promised a one-time bonus of $15,000—paid upon arrival in Russia—and a salary of at least $2,500 per month (some of the operation’s materials advertised a salary of $45,000 per year). Recruiters are promised a $1,000 bonus for each additional person they recruit and deliver to Russia. Payment is withheld until recruits arrive in Russia. Based on the financial modeling records we reviewed, the $15,000 bonus was never intended to be paid in full. We weren’t able to verify whether the recruits received the promised salaries.
+
+The operation uses ordinary remittance and mobile money services to make payments. We observed efforts to move money through platforms like MoneyGram, Western Union, Paysend, Remitly, Orange Money, WorldRemit, Mukuru, and EcoCash. For smaller amounts, the operation also uses virtual cards.
+
+The organization appears to make money in two ways. The first is a “company fee” of around 2.4-3.4 million RUB (approximately $29,000 to $41,500) per recruit. After a recruit arrives in Russia, a Russian bank account, over which the company has power of attorney, is opened in their name. The company takes its fee out of this account; we weren’t able to determine who initially deposits the funds. The fee covers the recruit’s bonus of $10,000 (lower than the $13,500-$15,000 initially promised to them), their insurance and travel costs, as well as a bonus for the recruitment manager. The second is a payment of 500,000 RUB (approximately $6,100) made through a Russian volunteer defense society called DOSAAF for each candidate who is successfully enlisted in military service. These payments are routed through two intermediary LLCs: Consul Group LLC, a Moscow-based company run by one of the operation’s staff, and RamSar LLC, a Kazan-based recruitment agency that has a contract with the Tatarstan branch of DOSAAF. Both sources of income are described in the documents we reviewed, but we could not confirm whether these sums corresponded to actual payouts made to the company.
+
+For its own operations, the company centralizes its payments through USDT wallets on the TRON network and uses over-the-counter money-changing channels to convert the cryptocurrency to cash. Recruits’ flights are paid for via corporate travel booking accounts held in the names of several individuals and companies; based on the records we reviewed, we could not determine the account holders’ connection to the operation or whether they knew about it. Recruits’ in-app documentation is issued under the name of an Indonesian company, which we believe to be a shell company involved in the operation.
+
+How recruits travel to Russia
+
+In one of the documents we reviewed, the actors laid out the different “multi-hop” routes the operation uses to ferry recruits to Russia. For example, a recruit might travel from Zimbabwe to Russia through countries like South Africa, China, Kenya, Rwanda, Botswana, Tanzania, Malawi, Sri Lanka, Laos, Mauritania, Singapore, Benin, or Togo. In several instances, the actors asked Claude to model the journeys. We used this information to reconstruct the routes on the map below.
+
+Skip figure
+
+“Multi⁠-⁠hop” routes recruits take from their home countries to Moscow
+
+Origins. In one of the documents we reviewed, the actors laid out the “multi⁠-⁠hop” routes they used to ferry recruits to Russia. A map from southern Africa to Russia. Cameroon, DR Congo, Zimbabwe, and Botswana are marked as home countries, Russia as the destination, and the countries between as transit.
+
+Buses. We saw records of bus journeys within Zimbabwe, and from Harare to Zambia and Tanzania. Bus routes run from Gweru to Harare, and from Harare to Lusaka, Zambia, and Dar es Salaam, Tanzania.
+
+Border checks. Several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. The OneClickVisa app tells recruits: “Do not mention Russia, especially military topics.”
+
+Regional flights. Recruits “wait their turn” in hotels in places like Harare and Johannesburg. They travel with handlers, sometimes in business class, to avoid being profiled at airports. Flight routes run from Harare and Maun to Johannesburg, and from Gaborone to Entebbe.
+
+Travel through Asia. Some routes run through Asia. We saw one itinerary that had a recruit travel from Nairobi to Moscow via Kuala Lumpur. Flight routes run from Johannesburg to Kuala Lumpur and Hong Kong, from Nairobi to Kuala Lumpur, and from Kuala Lumpur and Hong Kong to Moscow.
+
+Costs and bribes. The operation’s financial records indicated how much some of these journeys cost. Priced routes, which cost 189,500 to 325,000 RUB (approximately $2,300 to $3,960), run to Moscow by way of China, the Philippines, Nairobi, and Dar es Salaam.
+
+Costs and bribes. The actors had set aside funds for bribes at transit hubs. We did not see evidence that any bribes were paid. The route sheet itemizes a bribe of $100 to $200 at each of eight hubs: Johannesburg, Gaborone, Lilongwe, Dar es Salaam, Nairobi, Kigali, Kuala Lumpur, and the Philippines.
+
+Into Moscow. We observed records of flights from Johannesburg to Moscow. Recruits passed through Sheremetyevo airport. Four flight routes end in Moscow, from Kuala Lumpur, Hong Kong, Kigali, and Johannesburg. At least 15 recruits were recorded as having arrived in Russia.
+
+Onward travel. We also saw records of travel from Moscow to two remote towns in the Khanty⁠-⁠Mansi region. A line from Moscow to Nizhnevartovsk, which appears to be the location of a military recruitment department, and on to Raduzhny, which appears to be where some recruits were taken to receive tax and pension numbers and Russian bank accounts.
+
+How Claude was used. The actors used Claude to help plan the journeys. Three things the actors asked Claude for: to model the journeys, to help find transit routes where recruits were less likely to be stopped or turned back, and to rehearse cover stories for border agents.
+
+All of the routes. The routes, which we reconstructed from the operation’s “Current Routes” sheet, ticket lists, and ledgers. Every route on the map at once, with a moving dot for each journey.
+
+During the journey, recruits “wait their turn” in hotels in places like Harare, Zimbabwe, and Johannesburg, South Africa. The actors also set aside funds for recruits to issue travel bribes—the documents we reviewed suggested the operation had around six or seven “bribe-ready” routes—and they made note of any routes that were “blocked” based on recent failed trips. (However, we did not see evidence of any bribes being paid.) For example, several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. As early as March 2026, Zimbabwe’s foreign ministry had warned citizens about Russian recruitment schemes; in August 2026, the local outlet CITE reported that in June a Russian national was arrested at Harare airport, and a recruit was stopped before they could board a flight.
+
+Members of the operation used Claude to rehearse cover stories for recruits to use with border agents. The OneClickVisa app also tells recruits, “Do not mention Russia, especially military topics.” Recruits travel with handlers; sometimes, they are booked on business-class tickets as a countermeasure against profiling at airports.
+
+Flight activity was tracked and recorded in the CRM. For example, we observed records of flights from Johannesburg to Moscow and, for at least one recruit, a dated itinerary from Nairobi, Kenya, to Moscow via Kuala Lumpur, Malaysia. We also saw records of local bus journeys in Zimbabwe and onward travel from Moscow to two remote towns in the Khanty-Mansi region: Nizhnevartovsk and Raduzhny. Nizhnevartovsk appears to be the location of a military recruitment department (or commissariat); Raduzhny appears to be where some recruits were taken to receive tax and pension numbers and a Russian bank account.
+
+Contact with the FSB and the Russian military recruitment apparatus
+
+The records we reviewed confirmed that the operation had been in frequent contact with the Russian military commissariat and the FSB border service (or border patrol), largely through paperwork submitted for FSB vetting and border entry. However, we found no evidence that either government entity directs or finances the company.
+
+The actors instructed Claude Code to draft lists of recruits based on passport data stored in the CRM and described the lists as intended for submission to the FSB and a specific military commissariat. We reviewed scans of two letters that appeared to be from military recruitment bodies asking border officials to admit specific people with African names “for military service recruitment selectio [truncated for CSV - full text is in the JSON export]",first-party,1,full
 54785974060c,54785974060c,2026-12-15 00:00 UTC,General Security News,Anthropic,Anthropic Research,AI Security,Article,Anthropic Economic Index report: Undercurrents,https://www.anthropic.com/research/economic-index-december-2026-report,"First, it only includes conversations on personal plans (Free, Pro, or Max), not employer-provided accounts","Russell Legate-Yang, Eva Lyubich, Ryan Heller, Maxim Massenkoff, Peter McCrory
 
 Key findings
@@ -1645,185 +1927,6 @@ Team and Enterprise plans: An owner can turn it on in organization settings (ope
 For life sciences research
 
 Add the life sciences plugins (opens in new tab) to connect Claude to databases like PubMed, UniProt, and GEO. Organizations that do biology research can also apply (opens in new tab) to our Life Sciences Verification Program (opens in new tab), which adjusts the safeguards Claude uses so their teams can do a wider range of work.",first-party,1,full
-8789ae915215,8789ae915215,2026-12-15 00:00 UTC,General Security News,Anthropic,Anthropic News,AI Security; Threat Intelligence; Mobile Security,Article,Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine,https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia,"When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the...","In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine. Together, we’re sharing details of this case in order to help other platforms recognize similar activity on their own services, give governments and civil society a clearer view of how these networks operate, and support the coordinated response needed to detect and disrupt future operations of this kind as early as possible.
-
-The report below focuses on how Claude was used in the operation, and includes a section contributed by Meta about how the actors used its platforms and how Meta responded. OpenAI has published its own report detailing the activity it found and disrupted.
-
-Overview of the operation
-
-In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy. We banned the account, which had been active for about three and a half months. When our Threat Intelligence team investigated further, they found that it was one of at least 12 accounts being used in a larger operation to recruit foreign nationals into the Russian Armed Forces. The operation was run by a team of at least 52 people who worked for a software company registered in Moscow, which our investigation found was serving as a front for the recruitment activity. The actors targeted economically vulnerable job seekers in low-income countries such as Zimbabwe, the Democratic Republic of Congo, and Ecuador.
-
-They offered noncombat work with the Russian Armed Forces in roles such as drivers, plumbers, and technicians, promising a one-time payment of around $15,000 USD and a monthly salary of around $2,500. The offers were deceptive: based on the records we reviewed, the operation never intended to make the one-time payment in full, and recruits were meant to be enlisted as frontline soldiers when they arrived in Russia.
-
-Multiple news outlets have reported on Russian recruitment of foreign nationals across Africa and Latin America, and Amnesty International has said that the practice amounts to human trafficking. Our report adds a view from inside one such operation and shows how it used Claude to manage its recruitment campaign. The tactics we identify in this report are widespread, and this operation is one of many that make use of digital platforms and services and AI models.
-
-How the operation used AI and social media
-
-According to Meta, which contributed its findings to this report, the actors used Facebook, Instagram, Threads, and WhatsApp to target potential recruits. They posed as job recruiters, visa and relocation agencies, and private employers. The actors mainly targeted individuals in Southern Africa, but also tried to recruit people in Asia, Eastern Europe, Latin America, and the Middle East. They tried to move people off Meta’s platforms to websites and Telegram channels, many of which appeared designed to answer potential recruits’ questions and collect applications. Most of the operation’s Facebook pages posted on only one or two days, consistent with a tactic of quickly replacing accounts as they are taken down.
-
-Claude was used as part of the operation’s “back office,” mainly for the technical and administrative work of running the business. The actors used Claude to build and maintain software for tracking recruits from when they were first contacted through their arrival in Russia. The company also directed Claude to draft the scripts recruiters used to lure targets, and to plan circuitous travel routes that were designed to ferry recruits from their home countries to Russia while obscuring their destination. Claude was also used to produce the payroll sheets, daily reports, and performance dashboards for the operation’s staff.
-
-Finally, the actors instructed Claude to build a mobile app that monitored recruits’ locations and gave the actors access to recruits’ call logs and text messages. Through the app, recruits also signed documents giving the operation access to a Russian bank account that would be opened in their name after they arrived, from which the operation would withdraw a fee.
-
-How we’re responding
-
-Upon detecting this activity, Anthropic, OpenAI, and Meta banned or suspended the accounts involved. Anthropic also shared indicators with other platforms that the operation had relied on.
-
-At Anthropic, our Safeguards team used what we learned from this investigation to develop new detection methods to flag the network’s activity; we’ve since used these to identify and ban new accounts the actors created after their original accounts were shut down. We’ve also strengthened our existing work in this area, introducing a dedicated policy, detection, and review process for deceptive recruitment activity.
-
-Meta removed the network from its platforms for violating its policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Its teams monitored for and took action against attempts by the network to return, including by developing and maintaining automated systems to detect new violations. They also shared their findings with industry and research partners.
-
-When observed one prompt at a time, most of the operation’s activity on Claude would have seemed routine for a small software company. Its purpose became apparent only when we viewed the activity as a whole—and the actors had spread their work across accounts and teams to make it harder for us to do so.
-
-But this operation and others like it also depend on bad actors having access to a wide range of platforms, including social media sites, cryptocurrency and payment services, messaging apps, and AI models. As a result, no single company can see the scope of an entire operation, and individual account bans aren’t enough to stop these networks. Countering them effectively will take continued collaboration. We’re committed to working with others across the industry to do so.
-
-This report is written in impersonal, sometimes technical language, but we want to emphasize the human implications. The “targets” and “recruits” we discuss are real people who were surveilled and deceived, and we have evidence suggesting that at least 15 of them traveled to Russia, where they may have been enlisted in the Russian Armed Forces. Anthropic and other services must improve their ability to detect and disrupt operations like this one before they reach the people they target.
-
-Anthropic has not directly contacted any individuals targeted by this operation. We have shared details of the activity with the investigative organization INPACT, which has previously published reporting on such recruitment campaigns and has conducted an independent investigation. We also informed international human rights organizations about the incident. These kinds of organizations are well connected with civic communities in the targeted countries, and have the capacity to investigate these activities for possible human rights violations and raise awareness of the actors’ operations in order to disrupt this and future schemes.
-
-We will continue to work across the industry, and with independent organizations such as INPACT, to investigate and disrupt this network and others like it.
-
-Read our more detailed report below.
-
-GTG-23003: Deceptive recruitment as a service
-
-Skip figure
-
-Job ads funnel recruits into a Russian military contract
-
-Paid ads. Paid ads ran on Facebook and Instagram in at least nine countries. An ad promising $15,000 as a one-time payment and $2,500 per month. It is an ad for ReloCare (formerly OneClickVisa) from the Meta Ad Library, with a fake testimonial and an AI-generated image.
-
-Chat and CRM. The ads led to interactions on Facebook Messenger, WhatsApp Business, and the operation’s website. Leads and conversation histories were stored in a CRM. Three ads lead to Facebook Messenger, WhatsApp Business, and the operation’s website, which merge into 1,153 leads from $390 in ads on a single day, August 27, 2026.
-
-Bot recruiter. The Skala bot presented itself as a human recruiter and collected contact and passport details. “Hi, my name is Andrey. I am a senior manager at One Click Visa.” The name changes through ten names. The bot then asks for a phone number and email, and for a photo of the passport data page. An illustration based on the bot’s script.
-
-Human recruiter. A recruitment manager took over from the bot. The operation employed at least 52 people. Each manager’s quota was 30 leads per day. Each had to deliver at least 3 recruits to Russia per month.
-
-App downloaded. Managers directed recruits to install the OneClickVisa app from outside the Google Play Store. The app tracked recruits’ location and showed a bank balance that only “unlocks” upon arrival in Russia. In the app, recruits signed over future bank account access to the operation. Permissions recruits had to accept switch on one by one: geolocation, camera, microphone, contacts, SMS, call logs, and bank account.
-
-Recruits travel. Handlers traveled with recruits on “multi⁠-⁠hop” routes through other countries. A map of flight routes from southern and central Africa to Moscow, some by way of Kuala Lumpur, Hong Kong, or Kigali.
-
-Military contract. Recruits were offered noncombat work. But based on the records we reviewed, they were meant to be enlisted in active combat when they arrived in Russia. Work: offered noncombat roles such as drivers, plumbers, and technicians; meant to be enlisted in active combat. Payment: offered a one-time bonus of $15,000, paid on arrival; never intended to be paid in full. Salary: offered $2,500 a month; we could not verify whether it was paid.
-
-Military contract. The records we examined show how far people got in the pipeline. About 190 people entered the pipeline in September 2026. At least 61 were processed for visas. At least 15 were recorded as having arrived in Russia. One was recorded as having enlisted.
-
-Recruits become recruiters. A promised $1,000 referral bonus encouraged recruits to become recruiters themselves. The bot’s script: “If someone from your link arrives and signs the contract, you get $1,000.” One recruit leads to the next, with $1,000 promised for each.
-
-How Claude was used. Claude was used as the operation’s “back office,” mainly for the technical and administrative work of running the business. Claude connects to four steps. Chat and CRM: built and maintained the CRM. Human recruiter: drafted scripts, payroll sheets, and reports. App downloaded: built and maintained the app. Recruits travel: helped plan routes.
-
-Requests Claude refused. In several cases, Claude refused to carry out requests. Four requests stop short of Claude: falsify a Zimbabwean bank statement, copy a Russian tourist voucher, create fake guarantee letters, and add military content to promotional materials.
-
-Details of the operation
-
-This fall, Anthropic’s Threat Intelligence team detected and disrupted a Russia-based operation’s use of Claude to recruit foreign nationals into one-year contracts with the Russian Armed Forces to support the war against Ukraine. The targeted individuals were economically vulnerable job-seekers from low-income countries such as Zimbabwe, Eswatini, the Democratic Republic of Congo, Botswana, Ecuador, and at least 10 others. We refer to the actors behind the operation as GTG-23003 and are monitoring our services to ensure they don’t return to Claude. (Generative Threat Groups, or GTGs, are our internal designators for actors we’ve observed misusing our models.)
-
-Through our investigation, we found that the recruitment process generally begins with paid advertisements, which funnel people into conversations with AI chatbots masquerading as humans, and then with human recruiters. The recruiters direct targets to download an Android application called OneClickVisa to complete the process.
-
-We assess with high confidence that this particular operation was developed and managed by Skala Technologies LLC, a software services company registered in Moscow. Our investigation found that this business was a front for the military recruitment operation. According to documents we reviewed, Skala is paid for each candidate who is successfully enlisted in the Russian Armed Forces; it withdraws funds from Russian bank accounts opened in recruits’ names, and receives payments from a volunteer defense society. It charges around 2.4-3.4 million Russian rubles (RUB)—approximately $29,000-$41,500 USD, based on recent conversion rates—for every person it delivers to Russia. The actors also ran an associated influence-operations campaign through a network of news sites designed to stoke pro-Russian sentiment among audiences in specific African nations.
-
-Based on the records we examined, about 190 people entered the recruitment pipeline in September 2026, when we first detected and disrupted the activity. At least 61 were processed for visas, and at least 15 were recorded as having arrived in Russia. One person was recorded as having enlisted in the Russian Armed Forces.
-
-How Claude was used in the operation
-
-The actors used Claude to build and help maintain the operation’s software systems. This included a self-hosted customer relationship management (CRM) system designed to track the recruitment pipeline from targets’ first interaction with advertisements through their arrival in Russia and enlistment in the Russian Armed Forces. The tool also scored and tagged prospective recruits by “travel readiness”—for example, whether they had a passport. Inside the CRM, an AI agent called “Skala bot” created the client cards that recruiters used to manage their accounts day-to-day. The main recruitment criteria appeared to be a composite score assigned to the individuals based on criteria like nationality, level of interest, and travel readiness.
-
-In addition to using Claude to build and maintain the CRM and its backend, the actors asked it to draft scripts in three languages (English, French, and Spanish) for recruitment managers to use and to help recruiters find transit routes where recruits were less likely to be stopped or turned back.
-
-The actors also used Claude to develop and maintain the OneClickVisa app. Recruits were required to grant the app a variety of permissions that allowed it to track their locations, capture images of them, and access their call logs and SMS messages. The actors also directed Claude to build a screening module called “Export to FSB” that checked recruits’ names, birthdates, and passport details against a database maintained by Russia’s Federal Security Service (FSB), as well as an employee wallet and virtual card system based on the Tether stablecoin (USDT) issued on the TRON blockchain. All of these tools were managed through the Skala CRM platform.
-
-Finally, the actors asked Claude to help manage operations for a staff of at least 52 people, around 30 of whom were salaried employees based in five offices in Moscow. That included creating payroll sheets for the employees (who were paid in cryptocurrency, which was later converted into cash); formatting daily plans, reports, and metrics for the teams; and creating the dashboards that tracked the number of recruits each manager was handling.
-
-In several cases, Claude refused to carry out requests, including when it was asked to falsify a Zimbabwean bank statement to show proof of funds (which is required by some border agencies), to produce an exact copy of a Russian tourist voucher, and to create fake guarantee letters for recruits. The actors initially got Claude to produce and edit promotional materials for the company, but it refused when it was asked to incorporate military content into those materials.
-
-How Meta platforms were used in the operation
-
-Meta shared the following statement with us on how its services were used in the operation:
-
-On Meta’s platforms, this effort used Facebook, Instagram, WhatsApp, and Threads to attempt to recruit foreign nationals to serve in the Russian armed forces. The network targeted men in economically distressed regions, communities with existing ties to Russia (such as diaspora groups and foreign students), and online forums where individuals sought work abroad. The operation targeted audiences in a number of regions. The primary focus was Southern Africa, but we also observed attempts by the network to recruit individuals in Asia, Eastern Europe, Latin America, and the Middle East. The shifting focus could suggest the people behind this campaign were testing new recruitment pools as Meta disrupted their activity.
-
-The campaign’s accounts presented themselves as job recruiters, visa and relocation agencies, and private employers. They posted into student groups, job-seeking groups and other spaces where people look for work abroad. Variations of the same recruitment text and imagery were reposted with minor localized adjustments and across multiple languages. Most efforts included deception attempting to hide the military nature of the contract. Instead they promised civilian work, sign-up bonuses of $10,000-$18,000, monthly pay of $2,500-$3,000, paid flights and visas, and a path to Russian citizenship. Others were openly military, offering “contract service” with Russia's Ministry of Defense in non-combat zones. Like many persistent actors that Meta disrupts, this campaign tried to avoid detection by methods including employing proxy infrastructure and text obfuscation. To enable persistence in the face of continuous enforcement, campaign assets were likely intended to be short-lived—for example, the majority of its Facebook Pages posted on only one or two days—which is consistent with the “burn-and-replace” strategy documented in other reporting.
-
-The campaign sought to divert users to off-platform websites and Telegram channels for recruitment. Many of these sites and channels appear designed to answer prospective candidate questions and collect applications. About half the websites used domains which appear to have been registered specifically for recruitment, with recruitment-themed names in several languages and mostly built on cloud-based website publishing and deployment services.
-
-We removed the network for violating our policies against Inauthentic Behavior and Human Exploitation, and banned the associated WhatsApp accounts. Shortly thereafter, we shared indicators about this network with threat intelligence researchers, which helped inform reporting published by the broader security community throughout the year.
-
-We were later approached separately by both Anthropic and OpenAI, who each flagged activity on their respective services, which they believed to be engaged in recruitment activity across internet platforms. We corroborated their reporting and shared information we had gathered on this network to date.
-
-No single company can stop this activity alone. Disrupting operations like this takes a whole-of-internet response: platforms, messaging services, hosting and domain providers, researchers, civil society, and governments sharing signals quickly and acting on them together.
-
-Recruitment pipeline and tactics
-
-The recruitment funnel began with paid job advertisements, served in at least nine countries, on social media platforms including Facebook and Instagram. Targeted individuals were then funneled to direct message conversations on WhatsApp, Facebook Messenger, and Telegram, first with the Skala bot and then with human recruitment managers. The recruitment managers then directed potential recruits to install the OneClickVisa app, where they would submit their passport and payment details.
-
-The actors also turned to Claude to find high-traffic WhatsApp, Facebook, and Telegram groups in the targeted regions to join, in which recruiters would post the deceptive job listings and have conversations with targets. For example, on August 11, 2026, one of the recruiters asked Claude how to find people in Botswana and received information on several groups, including a Facebook group called “Zimbabweans in Botswana.”
-
-We reviewed a marketing report for a single day—August 27, 2026—that showed that the operation spent $390 on ads that generated 1,153 leads at a cost of $0.34 per lead. On this one day, across two offices, the ads led to 2,326 messages, 29 recruit files opened, 16 passports collected, and seven app registrations. Reports from the staff dashboard showed that each manager had a quota of 30 leads per day and needed to deliver at least three recruits to Russia per month. The marketing team had a target of 1,000 leads per day.
-
-The OneClickVisa app
-
-The OneClickVisa Android app appears to be the primary way the operation collects documents and payment details from potential recruits. Recruits submit their bank account details and sign a number of documents in the app, including one that transfers future bank account access and power of attorney to the organization. The app also shows recruits a balance of approximately $13,500-$15,000 that “unlocks” only upon arrival in Russia. The app is not available on the Google Play Store; recruits are given detailed instructions on how to install it outside the store.
-
-Our investigation found that OneClickVisa also functions as a surveillance tool. It requires recruits to accept a variety of access permissions—including geolocation, camera, microphone, contacts, SMS, and call logs—before they can use it. On one occasion, the app helped the company identify the last known location of a recruit who had “gone dark.”
-
-We obtained a copy of the app’s installation file and performed a static analysis, in which we examined its code without running it. This analysis showed that the app was built to let its operators track and control the phone it’s installed on. The app responds to 35 commands, which trigger 26 different actions. Beyond capturing the user’s location, call, and SMS data, its operators can see a list of apps installed on the phone, take photos and screenshots, and record up to five minutes of audio at a time. They can also put the phone into “lost mode,” in which it sends its location to them about every 30 seconds, displays a full-screen “DEVICE IS LOCKED” banner, and sounds an alarm.
-
-The app appears to require users to give it access to Android’s Accessibility Service—a feature designed to help people with disabilities use their devices, which can allow an app to read what’s on the screen and perform actions on the user’s behalf—although its code doesn’t enforce this. With this access, the app can make itself difficult to remove by automatically backing out of the settings screens needed to uninstall it. If the user grants Device Administrator permissions, the operators can also remotely lock or wipe the phone.
-
-Finally, the app monitors the phone’s motion sensors and sends a report to its backend server when the phone hasn’t moved for 90 minutes between 9 a.m. and 6 p.m. in the phone’s local time, possibly to identify when the user has left it behind.
-
-We’ve attached a YARA rule (a set of patterns used to identify and classify files) to this report to help security teams detect the app’s files.
-
-The operation’s payment flows
-
-Recruits are promised a one-time bonus of $15,000—paid upon arrival in Russia—and a salary of at least $2,500 per month (some of the operation’s materials advertised a salary of $45,000 per year). Recruiters are promised a $1,000 bonus for each additional person they recruit and deliver to Russia. Payment is withheld until recruits arrive in Russia. Based on the financial modeling records we reviewed, the $15,000 bonus was never intended to be paid in full. We weren’t able to verify whether the recruits received the promised salaries.
-
-The operation uses ordinary remittance and mobile money services to make payments. We observed efforts to move money through platforms like MoneyGram, Western Union, Paysend, Remitly, Orange Money, WorldRemit, Mukuru, and EcoCash. For smaller amounts, the operation also uses virtual cards.
-
-The organization appears to make money in two ways. The first is a “company fee” of around 2.4-3.4 million RUB (approximately $29,000 to $41,500) per recruit. After a recruit arrives in Russia, a Russian bank account, over which the company has power of attorney, is opened in their name. The company takes its fee out of this account; we weren’t able to determine who initially deposits the funds. The fee covers the recruit’s bonus of $10,000 (lower than the $13,500-$15,000 initially promised to them), their insurance and travel costs, as well as a bonus for the recruitment manager. The second is a payment of 500,000 RUB (approximately $6,100) made through a Russian volunteer defense society called DOSAAF for each candidate who is successfully enlisted in military service. These payments are routed through two intermediary LLCs: Consul Group LLC, a Moscow-based company run by one of the operation’s staff, and RamSar LLC, a Kazan-based recruitment agency that has a contract with the Tatarstan branch of DOSAAF. Both sources of income are described in the documents we reviewed, but we could not confirm whether these sums corresponded to actual payouts made to the company.
-
-For its own operations, the company centralizes its payments through USDT wallets on the TRON network and uses over-the-counter money-changing channels to convert the cryptocurrency to cash. Recruits’ flights are paid for via corporate travel booking accounts held in the names of several individuals and companies; based on the records we reviewed, we could not determine the account holders’ connection to the operation or whether they knew about it. Recruits’ in-app documentation is issued under the name of an Indonesian company, which we believe to be a shell company involved in the operation.
-
-How recruits travel to Russia
-
-In one of the documents we reviewed, the actors laid out the different “multi-hop” routes the operation uses to ferry recruits to Russia. For example, a recruit might travel from Zimbabwe to Russia through countries like South Africa, China, Kenya, Rwanda, Botswana, Tanzania, Malawi, Sri Lanka, Laos, Mauritania, Singapore, Benin, or Togo. In several instances, the actors asked Claude to model the journeys. We used this information to reconstruct the routes on the map below.
-
-Skip figure
-
-“Multi⁠-⁠hop” routes recruits take from their home countries to Moscow
-
-Origins. In one of the documents we reviewed, the actors laid out the “multi⁠-⁠hop” routes they used to ferry recruits to Russia. A map from southern Africa to Russia. Cameroon, DR Congo, Zimbabwe, and Botswana are marked as home countries, Russia as the destination, and the countries between as transit.
-
-Buses. We saw records of bus journeys within Zimbabwe, and from Harare to Zambia and Tanzania. Bus routes run from Gweru to Harare, and from Harare to Lusaka, Zambia, and Dar es Salaam, Tanzania.
-
-Border checks. Several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. The OneClickVisa app tells recruits: “Do not mention Russia, especially military topics.”
-
-Regional flights. Recruits “wait their turn” in hotels in places like Harare and Johannesburg. They travel with handlers, sometimes in business class, to avoid being profiled at airports. Flight routes run from Harare and Maun to Johannesburg, and from Gaborone to Entebbe.
-
-Travel through Asia. Some routes run through Asia. We saw one itinerary that had a recruit travel from Nairobi to Moscow via Kuala Lumpur. Flight routes run from Johannesburg to Kuala Lumpur and Hong Kong, from Nairobi to Kuala Lumpur, and from Kuala Lumpur and Hong Kong to Moscow.
-
-Costs and bribes. The operation’s financial records indicated how much some of these journeys cost. Priced routes, which cost 189,500 to 325,000 RUB (approximately $2,300 to $3,960), run to Moscow by way of China, the Philippines, Nairobi, and Dar es Salaam.
-
-Costs and bribes. The actors had set aside funds for bribes at transit hubs. We did not see evidence that any bribes were paid. The route sheet itemizes a bribe of $100 to $200 at each of eight hubs: Johannesburg, Gaborone, Lilongwe, Dar es Salaam, Nairobi, Kigali, Kuala Lumpur, and the Philippines.
-
-Into Moscow. We observed records of flights from Johannesburg to Moscow. Recruits passed through Sheremetyevo airport. Four flight routes end in Moscow, from Kuala Lumpur, Hong Kong, Kigali, and Johannesburg. At least 15 recruits were recorded as having arrived in Russia.
-
-Onward travel. We also saw records of travel from Moscow to two remote towns in the Khanty⁠-⁠Mansi region. A line from Moscow to Nizhnevartovsk, which appears to be the location of a military recruitment department, and on to Raduzhny, which appears to be where some recruits were taken to receive tax and pension numbers and Russian bank accounts.
-
-How Claude was used. The actors used Claude to help plan the journeys. Three things the actors asked Claude for: to model the journeys, to help find transit routes where recruits were less likely to be stopped or turned back, and to rehearse cover stories for border agents.
-
-All of the routes. The routes, which we reconstructed from the operation’s “Current Routes” sheet, ticket lists, and ledgers. Every route on the map at once, with a moving dot for each journey.
-
-During the journey, recruits “wait their turn” in hotels in places like Harare, Zimbabwe, and Johannesburg, South Africa. The actors also set aside funds for recruits to issue travel bribes—the documents we reviewed suggested the operation had around six or seven “bribe-ready” routes—and they made note of any routes that were “blocked” based on recent failed trips. (However, we did not see evidence of any bribes being paid.) For example, several recruits were denied exit from Harare because officials doubted they were really traveling for tourism. As early as March 2026, Zimbabwe’s foreign ministry had warned citizens about Russian recruitment schemes; in August 2026, the local outlet CITE reported that in June a Russian national was arrested at Harare airport, and a recruit was stopped before they could board a flight.
-
-Members of the operation used Claude to rehearse cover stories for recruits to use with border agents. The OneClickVisa app also tells recruits, “Do not mention Russia, especially military topics.” Recruits travel with handlers; sometimes, they are booked on business-class tickets as a countermeasure against profiling at airports.
-
-Flight activity was tracked and recorded in the CRM. For example, we observed records of flights from Johannesburg to Moscow and, for at least one recruit, a dated itinerary from Nairobi, Kenya, to Moscow via Kuala Lumpur, Malaysia. We also saw records of local bus journeys in Zimbabwe and onward travel from Moscow to two remote towns in the Khanty-Mansi region: Nizhnevartovsk and Raduzhny. Nizhnevartovsk appears to be the location of a military recruitment department (or commissariat); Raduzhny appears to be where some recruits were taken to receive tax and pension numbers and a Russian bank account.
-
-Contact with the FSB and the Russian military recruitment apparatus
-
-The records we reviewed confirmed that the operation had been in frequent contact with the Russian military commissariat and the FSB border service (or border patrol), largely through paperwork submitted for FSB vetting and border entry. However, we found no evidence that either government entity directs or finances the company.
-
-The actors instructed Claude Code to draft lists of recruits based on passport data stored in the CRM and described the lists as intended for submission to the FSB and a specific military commissariat. We reviewed scans of two letters that appeared to be from military recruitment bodies asking border officials to admit specific people with African names “for military service recruitment selectio [truncated for CSV - full text is in the JSON export]",first-party,1,full
 54cb94a1258f,54cb94a1258f,2026-12-14 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security; Mobile Security,Article,Make your own phone widgets with Claude,https://claude.com/resources/articles/make-widgets,"You can now build personal widgets for the things you want to check quickly on your phone, like notes for your next meeting or tasks left before a launch","You can now build personal widgets for the things you want to check quickly on your phone, like notes for your next meeting or tasks left before a launch. Tell Claude what you want to see and how it should look. Claude can pull in details from an app you connect, and if you want to change something, just ask. When you’re happy with your widget, add it to your Home Screen alongside the apps you already use.
 
 Widgets made with Claude
@@ -1933,7 +2036,6 @@ Members on Efficient mode don’t have access to Auto, and it isn’t yet availa
 Getting started
 
 Visit the Help Center to learn how to turn on Auto for your organization.",first-party,1,full
-e9907d917f28,e9907d917f28,2026-12-11 22:14 UTC,General Security News,Anthropic,The Register Security,AI Security,Article,Crypto-wizards beg OpenAI and Anthropic for access to latest super-models,https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228,"The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan...","A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier labs to reconsider - at least for the cryptography community. The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan Daemen, and post-quantum cryptography expert Vadim Lyubashevsky. In case you’ve been hiding under a rock for the past few weeks, the letter follows a flurry of official warnings. The NSA urged a faster shift to post-quantum cryptography, while the UK government urged organizations to stick to its existing migration timetable. Those announcements came a few days prior to a joint statement from OpenAI and Anthropic claiming that they’ve both “separately found weaknesses in some of the cryptography that protects the internet.” Both companies’ findings were reported to the US government, and the pair confirmed said findings were behind the announcement from government agencies days prior. “We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines,” OpenAI and Anthropic said. “Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” Anthropic later decided to update its usage policy to prohibit using Claude to develop new or improved ways to break widely used cryptography or to solve the mathematical problems on which its security depends. That’s precisely what has the cryptographers worried. “Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it,” the signatories wrote in the letter. “The current restrictions hinder that work.” While the public has a legitimate interest in preventing attackers from using frontier models to compromise encryption, the letter argues, there’s also a need to ensure defenders can find weak spots in encryption and the math that enables it before attackers find some other way to do so. “We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse,” the letter demands. Anthropic and OpenAI acknowledge the value of finding weaknesses early. In their joint statement, they call repeated attempts to break cryptographic systems a best practice and cite Turing Award winner Shafi Goldwasser’s warning that slowing legitimate research won’t prevent adversaries from making similar discoveries. The signatories argue that the new restrictions could slow defenders while attackers can still use other models to look for the same weaknesses. Neither OpenAI nor Anthropic responded to questions for this story. ®",press,1,full
 49670d69e2f6,49670d69e2f6,2026-12-10 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security; Mobile Security,Article,Work has a new rhythm with Claude Duet,https://claude.com/resources/articles/claude-duet-waitlist-lifted,"Claude Duet (opens in new tab) is a proactive agent for work, available as a standalone app","Claude Duet (opens in new tab) is a proactive agent for work, available as a standalone app. Throughout the day, it checks connected tools like your email and calendar and picks up tasks without waiting to be asked. It might propose a time for your next client call, build a slide deck you've been putting off, or prototype a website update from a meeting transcript. It can tee up drafts in the apps you use while you stay in control of what gets sent.
 
 Much of the workday goes into keeping track of what's happening, updating documents, and communicating across different apps. Senior executives often have staff to help with this, but most people handle it themselves.
@@ -2088,21 +2190,6 @@ A day later, Microsoft said Edge would follow Chrome's March 15 cut-off, includi
 No browser maker said P-256 was broken, and neither their posts nor the joint statement named the algorithm the AI discoveries affected.
 
 NIST said it would soon publish a revised, tougher timeline for retiring quantum-vulnerable algorithms.",press,4,full
-6bcdb03bb36a,6bcdb03bb36a,2026-12-07 00:00 UTC,Vulnerabilities & Patching,Anthropic,ZDI Published Advisories,Vulnerability Management,Article,ZDI-26-1197: Octopus Deploy ValidateCredentials Server-Side Request Forgery Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1197/,Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy,"Vulnerability Details
-
-This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy. Authentication is not required to exploit this vulnerability.
-
-The specific flaw exists within the ValidateCredentials method. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this vulnerability to disclose information in the context of the service account.
-
-Additional Details
-
-Octopus has issued an update to correct this vulnerability. More details can be found at: https://advisories.octopus.com/post/2026/sa2026-31/
-
-Disclosure Timeline
-
-2026-11-07 - Vulnerability reported to vendor
-
-2026-12-07 - Coordinated public release of advisory",first-party,1,full
 6212e03311d3,6212e03311d3,2026-12-07 00:00 UTC,General Security News,Anthropic,Claude Blog,AI Security,Article,How Anthropic's engineers turn ideas into AI agents,https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents,"These include gaps in data access, a moving acceptance bar, and a first security review the week before go-live","In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments. In this article, we share the process we run with customers to take a single agent from an idea to production. Our goal is to enable enterprises to run this process with their own technical and business teams.
 
 Today, an enterprise team can build a working agent prototype in days. In our experience, getting that prototype into production takes much longer, especially in regulated industries, and most of that time goes to the work around the agent rather than the agent itself. For example, the working team needs:

@@ -1,8 +1,168 @@
-# CI Overwatch digest: 2026-12-22 11:17 PHT
-75 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-22 21:51 PHT
+72 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (75)
+## Policy, Legal & Compliance (72)
+### [US Charges Two Suspected ShinyHunters Hackers Held in France](https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/)
+2026-12-22 · SecurityWeek
+Evidence: press · single source · full text
+
+> Two French nationals have been indicted in the US for their alleged participation in the ShinyHunters hacking operations and for founding the BreachForums v2 hacking forum
+
+Two French nationals have been indicted in the US for their alleged participation in the ShinyHunters hacking operations and for founding the BreachForums v2 hacking forum.
+
+The individuals, Adel Zohair El Mainy, 23, and Rafael Lenoir, 27, were arrested in France in 2025 and remain in custody there while they are facing prosecution in the country.
+
+According to an indictment returned in December 2025 and unsealed on December 21, 2026, El Mainy and Lenoir participated in ShinyHunters hacking operations targeting over 60 companies between 2020 and 2021.
+
+Established in 2020, ShinyHunters is a notorious extortion group known for hacking into private companies to steal confidential and proprietary information and for threatening to publish the stolen data unless a ransom is paid.
+
+The indictment also alleges that, no later than 2023, El Mainy began using the ShinyHunters name in his own activities, extorting at least 30 different victim entities between July 2023 and June 2025.
+
+El Mainy allegedly demanded ransom payments in excess of $30 million and received more than $6.9 million.
+
+Advertisement. Scroll to continue reading.
+
+In some instances, El Mainy participated in the hacking activities, while in others he handled the extortions. According to the indictment, while claiming to destroy victims’ data after a ransom payment was made, at times he did not destroy the data.
+
+El Mainy allegedly claimed in some instances that ShinyHunters stole the data although he was only providing extortion as a service, and at times lied to his co-conspirators about the received ransom amounts so he could keep a larger share.
+
+According to the indictment, El Mainy prepared for his potential arrest and shared access to ShinyHunters accounts with others so they could continue the operations. He also believed this would make investigators question whether they had the right ShinyHunters hacker in custody.
+
+The indictment also alleges that, in June 2023, El Mainy, Lenoir, and other co-conspirators established BreachForums v2, which became one of the largest English-language hacking forums. By March 2025, it had over 292,000 members.
+
+BreachForums v2 allowed hackers to purchase and sell data, and El Mainy sold stolen information himself. According to the indictment, in January 2024, he sold a database of 70 million customer records stolen from a telecommunications company, and attempted to resell it under a different account in March 2024.
+
+The indictment does not name the telecoms provider. In August 2021, ShinyHunters claimed the theft of personal information belonging to 70 million AT&T customers, attempting to sell a database containing it through underground forums.
+
+Law enforcement took down BreachForums v2 in May 2024, but its operators restored a successor within weeks. The initial BreachForums was established in March 2022 and shut down in March 2023 after its owner, Conor Brian Fitzpatrick, was arrested. Fitzpatrick was sent to prison in September 2025.
+
+El Mainy and Lenoir were charged in the US with conspiracy to commit computer fraud and conspiracy to commit wire fraud. El Mainy is also charged with aggravated identity theft and wire fraud. The charges carry maximum penalties of 10, 27, 2 (mandatory and consecutive to other sentences), and 20 years in prison, respectively.
+
+In January 2024, ShinyHunters group member Sebastien Raoult, of France, was sentenced to three years in prison in the US. In October 2026, Jordanian authorities arrested Saif ‌al-Din Khader, a suspected ShinyHunters leader.
+
+### [US charges ShinyHunters members with operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/)
+2026-12-22 · Bleeping Computer
+Evidence: press · single source · full text
+
+> The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums...
+
+The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.
+
+Both defendants, 23-year-old Adel Zohair El Mainy (aka 'Yurosh,' 'Yuro'SH,' 'Yuro,' and 'ShinyHunters') and 27-year-old Rafael Lenoir (aka 'Trihash,' '3H,' 'Hollow,' and 'Clownpiece'), were arrested in France in 2025, where they also face prosecution.
+
+A grand jury indictment alleges that they took part in cybercrime activities linked to the ShinyHunters gang and charges El Mainy and Lenoir with conspiracy and conspiracy to commit wire fraud.
+
+Between January 2020 and June 2021, the defendants allegedly worked with other ShinyHunters accomplices to breach victim companies' systems using credentials stolen in phishing attacks, steal confidential data, and, in some cases, deface the companies' websites, according to court documents.
+
+Among other victims, they were involved in hacking a code hosting and development platform, a business communication platform, and a cloud computing service provider, all based in the United States.
+
+The stolen data was later put up for sale on dark web forums and cybercrime marketplaces, including Empire Market and RaidForums, if the victims didn't pay a ransom. In May 2020, the ShinyHunters hacking group posted a list of more than 20 company databases for sale on RaidForums.
+
+"As detailed in the indictment, in 2020 and 2021, these two defendants were key participants in the ShinyHunters hacking group, which stole data and demanded ransoms from more than 60 companies, including some in the Western District of Washington," said Acting U.S. Attorney Neil Floyd.
+
+"Then, El Mainy adopted ShinyHunters as his individual moniker and continued extorting hacking victims between 2023 and 2025."
+
+​BreachForums v2
+
+The defendants also helped establish BreachForums v2 in June 2023, which reached more than 292,000 members by March 2025, allowing them to buy and sell stolen databases and credentials, offer hacking services, and trade malware and hacking tools.
+
+According to the indictment, El Mainy used the name "ShinyHunters" and presented himself as the forum's owner, while Lenoir acted as an administrator using the "Hollow" online handle. They allegedly received money from membership upgrades, credits, and transactions involving stolen data.
+
+Between July 2023 and June 2025, El Mainy allegedly targeted at least 30 victim organizations, demanded more than $30 million in ransom payments from victims, and received more than $6.9 million for promising to destroy or return stolen data after victims paid.
+
+However, he sometimes did not destroy the stolen data after receiving payment, claimed that ShinyHunters had stolen the data even though other hackers or cybercrime gangs were behind the attack, kept more of the ransom payment than he had agreed to keep, and told accomplices that he had received less money than he had actually received.
+
+El Mainy also expected law enforcement might arrest him, and he allegedly shared access to accounts using the ShinyHunters name to let others continue the activities after his arrest, hoping this would make law enforcement question whether they had arrested the right person behind the ShinyHunters identity.
+
+In October 2025, the FBI took down the BreachForums domain (Breachforums.hn) that ShinyHunters used as a data-leak extortion site and seized the domain and database backups dating back to 2023, as well as archived databases for previous incarnations of the BreachForums hacking forum.
+
+​The grand jury indictment charges both defendants with conspiracy and conspiracy to commit wire fraud (which come with maximum sentences of up to 10 years and 27 years in prison, respectively), while El Mainy also faces charges of aggravated identity theft (mandatory 2 years in prison) and wire fraud (up to 20 years).
+
+Who is ShinyHunters?
+
+The ShinyHunters extortion group is known for stealing data from cloud-based SaaS platforms and web applications, and then demanding ransom payments from victim organizations under threat of leaking the stolen data.
+
+ShinyHunters has been linked to numerous threat actors involved in data breaches dating back to at least 2018, recently targeting Salesforce and breaching many high-profile companies, including Google, online dating giant Match Group, PornHub, and Cisco.
+
+Law enforcement arrested multiple other ShinyHunters suspects over the years, including individuals connected to breaches at PowerSchool, the Snowflake data-theft attacks, and the operation of the Breached v2 hacking forum.
+
+In October, the FBI arrested another suspected ShinyHunters member believed to be involved in a recent breach of FBI systems, while a second suspected ShinyHunters member known online as "Rey" was also reportedly detained in Jordan in September.
+
+Despite this, cybercriminals continued their operations under the name ShinyHunters and are still conducting data theft and extortion attacks targeting organizations worldwide.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+NRG Energy discloses data breach exposing customer information
+
+ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof
+
+British Scattered Spider hacker sentenced to 6 years in prison
+
+US charges two Canadians accused of hacking US universities
+
+Harvard University data breach exposed info of 851,000 accounts
+
+### [U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html)
+2026-12-22 · The Hacker News
+Evidence: press · 2 sources · full text
+
+> Not only did El Mainy lie to companies to obtain ransom payments, he also stole from other hackers by lying about the amount of ransom payments and keeping more than his agreed-...
+
+The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.
+
+The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two counts of conspiracy and conspiracy to commit wire fraud. El Mainy has also been charged with two counts of aggravated identity theft and five counts of wire fraud.
+
+El Mainy and Lenoir are accused of participation in a scheme to break into and siphon sensitive data from over 60 companies, including many American companies, between 2020 and 2021. In addition, El Mainy is said to have extorted at least 30 hacking victims between 2023 and 2025, demanding more than $30 million. He was allegedly paid over $6.9 million.
+
+The two defendants also allegedly operated the BreachForums cybercrime forum from 2023 to 2025 to purchase and sell stolen information in order to fuel further fraud. They were arrested in France in June and September 2025, respectively, as part of a close cooperation between the U.S. and French authorities.
+
+"In 2020 and 2021, these two defendants were key participants in the ShinyHunters hacking group, which stole data and demanded ransoms from more than 60 companies, including some in the Western District of Washington," said Acting U.S. Attorney Neil Floyd for the Western District of Washington.
+
+"Then, El Mainy adopted ShinyHunters as his individual moniker and continued extorting hacking victims between 2023 and 2025. Not only did El Mainy lie to companies to obtain ransom payments, he also stole from other hackers by lying about the amount of ransom payments and keeping more than his agreed-upon share."
+
+According to Brett Leatherman, Operations Director of the U.S. Federal Bureau of Investigation's (FBI) Cyber Branch, El Mainy and Lenoir played a crucial role in the ShinyHunters hacking group and the operation of BreachForums.
+
+"In some instances, El Mainy is alleged to have hacked or participated in hacking the victims, while in other instances, El Mainy allegedly handled the extortion after other cybercriminals had committed the hacks," the DoJ said.
+
+"While El Mainy allegedly claimed he would destroy the data if the ransom was paid, at times he did not actually destroy the data. El Mainy also allegedly misrepresented to some victims that stolen data had been stolen by ShinyHunters when in fact El Mainy was only providing extortion as a service, which bolstered the reputation of the ShinyHunters moniker."
+
+In addition, El Mainy is alleged to have lied to co-conspirators in some cases about the amount of ransom he was paid so that he could retain a larger chunk of ransom payments to himself.
+
+The defendant, representing himself as the owner of BreachForums, also advertised stolen data on the forum. He reportedly sold a database containing 70 million customer records, including Social Security numbers, siphoned from a telecommunications company.
+
+To confuse law enforcement officials and give the impression that he was not behind the criminal acts, El Mainy is believed to have shared access to accounts identified with the ShinyHunters moniker so that others could step in and continue the acts, thereby making them question "whether they had the correct 'ShinyHunters' in custody."
+
+ShinyHunters was formed in January 2020 as a financially motivated operation that hacked into private companies and stole confidential and proprietary information. The group then advertised the data for sale on underground dark web forums, like RaidForums.
+
+Originally consisting of mostly French criminal actors, ShinyHunters has since evolved into a loose-knit network that operates under a common alias, while teaming up with members of rival gangs like Scattered Spider and LAPSUS$ to target a broad range of sectors using sophisticated social engineering attacks.
+
+According to cybersecurity journalist Brian Krebs, infighting among the group's members led to the official ShinyHunters Telegram account posting photos and personal details of El Mainy and Lenoir in June 2025, around the same time the former was arrested.
+
+In addition to El Mainy and Lenoir, three other members of ShinyHunters have been previously charged in the U.S., with one of them, Sebastien Raoult (aka Sezyo Kaizen), extradited to the U.S. in January 2023 and sentenced to three years in prison a year later. Raoult was arrested in 2022 in Morocco.
+
+The development comes as a suspected ShinyHunters member Pepijn van der Stap, who was arrested in September 2026, is also facing charges in the Netherlands for allegedly hatching a murder-for-hire scheme targeting two people: El Mainy and Austin Larsen, a former security researcher at Google who now heads threat intelligence at mobile security firm iVerify.
+
+In a court appearance on Monday, van der Stap denied the murder-for-hire allegations, stating that the threats were "not meant to be taken seriously." He also testified that he carried out maintenance on the group's infrastructure and worked as a "digital handyman."
+
+Earlier this year, Larsen also revealed how Google used bogus hacker personas to break into the inner circle of TeamPCP, a cybercrime group responsible for a disproportionate number of software supply chain attacks targeting the open-source ecosystem over the past year.
+
+This enabled the tech giant to gain visibility into the TeamPCP internal operations, finding that "someone within the group's core circle was, distinct from the group's supply chain hacking, using an AI tool to develop a zero-day exploit" in an unspecified open-source system administration tool to bypass two-factor authentication (2FA).
+
+Continued monitoring also uncovered that TeamPCP invited other cybercriminal groups, including ShinyHunters, to collaborate with it, giving them access to the stolen credentials in exchange for a cut of the extortion payments they managed to extract from victims.
+
+However, ShinyHunters went back on its partnership by conducting extortion operations using credentials procured by TeamPCP, but without giving the group their share of the payments, eventually prompting TeamPCP to close ranks and narrow its inner circle.
+
+In the process, the ShinyHunters group would go on to share intelligence with Google that helped the company follow a trail of operational security errors made by TeamPCP leaders and identify them, leading to their arrest in August 2026.
+
 ### [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
 2026-12-21 · Krebs on Security
 Evidence: press · single source · full text
@@ -85,7 +245,7 @@ According to the Twitter/X account for the Dutch court reporter Saskia Belleman,
 
 ### [DOJ unseals indictment of ‘ShinyHunters’ and “TriHash”](https://databreaches.net/2026/12/21/doj-unseals-indictment-of-shinyhunters-and-trihash/)
 2026-12-21 · Databreaches.net
-Evidence: press · single source · excerpt only
+Evidence: press · 2 sources · excerpt only
 
 > It’s been a busy day for news related to ShinyHunters
 
@@ -152,56 +312,6 @@ Cyber Essentials certification
 Last week the ICO fined NHS Dumfries and Galloway after a series of serious security failings led to the compromise of data on nearly half a million people.
 
 The trust had failed to put in place adequate password security or MFA, accounts had unnecessary access rights, and insufficient monitoring left anomalous activity to continue unchecked for days.
-
-### [Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations](https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/)
-2026-12-21 · SecurityWeek
-Evidence: press · single source · full text
-
-> “Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,” said Sen
-
-Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate unanimously approving export control legislation designed to stem the flow of advanced artificial intelligence chips to foreign adversaries.
-
-The trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session as senators wrapped up their work for the year. The House, which plans a brief session Monday, is expected to approve similar legislation.
-
-“Passing these bills is a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern,” said Sen. Elizabeth Warren of Massachusetts, the top Democrat on the Senate Banking Committee who is expected to become chair in the new year, when Democrats take control of Congress.
-
-Lawmakers had hoped to include the export controls in a sweeping defense policy bill. When that legislation faltered, they acted quickly to pass the tech package on its own. It comes amid a widening congressional investigation into the Trump administration’s handling of exports as Nvidia’s most advanced AI chips reached China despite U.S. restrictions on such exports.
-
-Skeptical of Lutnick and Nvidia, senators decide to act
-
-Commerce Secretary Howard Lutnick came under sharp criticism from senators at a Senate Banking Committee hearing Thursday as he defiantly refused to take responsibility for the flow of exported chips that lawmakers say is a national security risk. He shifted blame for any potential smuggling of chips and for oversight to other federal agencies.
-
-Nvidia CEO Jensen Huang has faced similar scrutiny in recent public and private testimony before Congress. He is a close ally of President Donald Trump and his company donated $25 million to the White House ballroom project.
-
-Advertisement. Scroll to continue reading.
-
-Huang was fired from Nvidia in November after disclosures of an affair with a Chinese business executive, Alice Huang. He was quickly reinstated atop the company after Trump intervened with Nvidia’s board of directors.
-
-Alice Huang had been an executive at Singapore-based Megaspeed, which sought large quantities of Nvidia’s chips. U.S. officials believe she was an asset for China’s intelligence service. China disputes that claim.
-
-Sen. Tom Cotton, chairman of the Senate Intelligence Committee, said: “China’s efforts to buy, smuggle, steal, and copy our cutting-edge technologies pose a direct threat to America’s national security and long-term technological advantage.”
-
-Cotton, R-Ark., said that by strengthening export enforcement, the legislation he included in the package “would ensure our most advanced chips don’t end up in the hands of America’s enemies.”
-
-Package of bills aims to tighten export controls
-
-The Export Controls Modernization Act includes three separate bills that are among those to be considered Monday in the House.
-
-Cotton’s Chip Security Act would require chips that are being exported to include location verification technologies or other ways to track the products and ensure they are not being improperly diverted.
-
-Lutnick had testified Thursday that the Commerce Department was putting in place a requirement for a GPS-like tracker on certain chips that were being exported.
-
-Warren and Sen. Jim Banks, R-Ind., had led efforts to include the AI Overwatch Act, which would tighten restrictions on the export of advanced AI chips to China and certain other countries.
-
-A third bill, the MATCH Act, would require federal agencies to work more closely with U.S. allies to ensure semiconductor manufacturing equipment and other hardware are not being exported to countries of concern.
-
-Republican and Democratic lawmakers have joined in rare bipartisan agreement over the need to better control the fast-moving U.S.-made technology that is central to the AI race.
-
-“This is why export controls matter,” said Sen. Ruben Gallego, D-Ariz., on “Fox News Sunday.” “And I think our biggest concern, Democrats and Republicans, is that we don’t believe Howard Lutnick was actually properly exerting export controls.”
-
-Banks said the hearing with Lutnick “was a further justification to do what we did late last night” by passing what the senator characterized as strong export control legislation.
-
-“It was one of the last things that happened before the Senate adjourned late last night,” Banks said on Fox News Channel’s “The Sunday Briefing.” “Congress has to do its job and act, and that’s what we did.”
 
 ### [FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist](https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html)
 2026-12-21 · The Hacker News
@@ -368,48 +478,6 @@ US Justice Department confirms cyberattack amid AI hacking wave
 Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2
 
 American Bar Association battles AI-powered cyberattack
-
-### [Russian hacker sentenced to 100 months for attacks on US and European energy infrastructure](https://securityaffairs.com/205977/cyber-crime/russian-hacker-sentenced-to-100-months-for-attacks-on-us-and-european-energy-infrastructure.html)
-2026-12-19 · Security Affairs · Secureworks
-Evidence: press · single source · full text
-
-> The FBI said that attacks against industrial control systems can have serious consequences for public safety and critical infrastructure
-
-US jails Russian hacker for 100 months over Sector16 attacks on energy infrastructure and a hotel booking fraud scheme.
-
-A US federal court has sentenced Russian national Artem Vladimirovich Revenskii (31) also known as “Digit” and “Digits,” to 100 months in prison for working with a Russian government-sponsored hacking group to target energy infrastructure, including oil and gas facilities. He also took part in a fraud scheme that used stolen payment card details and identities to make hotel reservations.
-
-“Artem Vladimirovich Revenskii, 31, also known as “Digit,” “Digits,” and “.” of Moscow, Russia, was sentenced today to 100 months in prison for conspiring with a Russian government-sponsored hacking group to commit cyberattacks on oil and gas infrastructure in the United States, Ukraine and elsewhere in Europe last year, and for using stolen credit card numbers and identities to make fraudulent reservations at hotels.” reads the DoJ’s press release.
-
-Revenskii pleaded guilty to conspiracy to commit wire fraud, conspiracy to damage protected computer systems, and aggravated identity theft. He has been in US federal custody since November 2025.
-
-According to court documents, Revenskii worked with the Russia-linked group Sector16 between February and October 2025. The group targeted energy infrastructure in the United States, Ukraine, Latvia, France, Germany and other countries considered hostile by the Russian government. Its operations focused on industrial control systems (ICS) and supervisory control and data acquisition (SCADA) systems, which monitor and control physical industrial processes.
-
-Sector16 openly promoted its activities through videos and a public Telegram channel. In January 2025, it published a video with ZPentest, also known as the Cyber Army of Russia_Reborn (CARR), showing an intrusion into a SCADA system controlling oil pumps and storage tanks in Texas.
-
-Revenskii met Sector16’s leader in early 2025 and helped the group attract customers, including the Russian government. He also provided between $7,000 and $10,000 to support attacks against SCADA systems in Ukraine, Europe and the United States.
-
-One of the group’s operations targeted a natural gas facility in Poltava, Ukraine. In September 2025, Sector16 members gained unauthorized access to its SCADA systems and shared screenshots of the internal systems with Revenskii. He then helped plan an attack intended to cause serious damage, including gas leaks, equipment failures, fires and explosions.
-
-“Revenskii also discussed a plan for the cyberattack on the Poltava facility with another co-conspirator, stating that the intended consequences included gas pipeline deformation, overload of ventilation equipment, gas extraction equipment overload, ignition, explosion, failure of the video surveillance system, power supply and distribution, and that they intended to achieve “[t]otal damages from $600,000,” according to court documents.” continues the press release.
-
-In October 2025, Sector16 used its access to change settings in the facility’s SCADA systems, causing the system to report a critical error. The group also targeted at least four to seven SCADA systems in the United States between March and October 2025, including equipment at an oil and gas facility in North Dakota. In another case, a Sector16 member gained access to what court documents describe as the largest oil rig in the United States, but lost access before the group could carry out an attack.
-
-Revenskii also helped Sector16 market access to compromised industrial systems to potential buyers, including the Russian government. The FBI said that attacks against industrial control systems can have serious consequences for public safety and critical infrastructure.
-
-Alongside these cyber operations, Revenskii ran a hotel booking fraud scheme with other criminals, including members of the 22C hacking group. Between October 2024 and October 2025, they used stolen credentials and payment details to make fraudulent hotel reservations. Revenskii shared databases containing tens of thousands of usernames and passwords for travel websites with his accomplices. They also contacted hotels to find employees willing to accept fraudulent bookings in exchange for a share of the proceeds.
-
-The group also created fake travel websites and used malware to gain remote access to victims’ computers and steal personal and payment information. Court documents say the conspirators intended to obtain at least $153,923 through the hotel fraud scheme.
-
-The FBI investigated the case with support from other US government agencies.
-
-“The targeting of critical infrastructure by malicious cyber actors puts communities, businesses, and public safety at risk,” said Operations Director Brett Leatherman of the FBI’s Cyber Branch. “Revenskii conspired to target industrial control systems supporting the oil and gas sector, seeking access to systems whose compromise could have significant real-world impacts. The FBI will continue to use every available tool to protect the American people and safeguard the critical systems we rely on.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, energy infrastructure)
 
 ### [Clinic owner sentenced in multimillion-dollar fraud scheme involving non-existent psychotherapy services](https://databreaches.net/2026/12/19/clinic-owner-sentenced-in-multimillion-dollar-fraud-scheme-involving-non-existent-psychotherapy-services/)
 2026-12-19 · Databreaches.net
@@ -860,10 +928,6 @@ Subscribe
 Show notes
 
 Risky Bulletin: EU and UK issue fresh cyber sanctions
-
-### [Group-IB Threat Intelligence Supports Europol and Eurojust Coordinated Action Against Akira Ransomware in 13 Countries](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRS0wYVJPaUowUGk4Nm9EQ2xyUTBYLUgyRGc1LXotNXM3MlQ0QWJMQjIxdDAwLTFOTXRZTUxLXzdqaFhpNjZKMlRaclNtaW5HcUg4Z0V0ajdhb0h6ejU4eHR2YVFFekl5LXhtUUtmNVlYZFNhMXR3RlZzNWpTV2J2bmtOY0w3djhmbWx5cXdMVU5qTGhwZXY1aXgzNy1FMm9XaHNvbEU3S2FWbjFNLUJXRWJHZUpSWUZDNm5WcFowQlZ2ek1MUGtBeFpLdGozWklKWkZWTnJtYlZfeE5GZVVZeGtzdnozMHVQd1lKNFJOckRjT2c?oc=5)
-2026-12-15 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · aggregator only · no text
 
 ### [Border Patrol Agent Charged With Murder in Alex Pretti’s Killing](https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/)
 2026-12-15 · Wired Security
@@ -2045,10 +2109,6 @@ Evidence: aggregator · aggregator only · no text
 2026-12-07 · Dark Reading
 Evidence: press · single source · no text
 
-### [Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk](https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk)
-2026-12-07 · Dark Reading · Secureworks
-Evidence: press · single source · no text
-
 ### [Reddit Withdraws Appeal Over £14.5m Data Privacy Fine](https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/)
 2026-12-07 · Infosecurity Magazine · Microsoft Security
 Evidence: press · single source · full text
@@ -2087,10 +2147,6 @@ The regulator is currently looking at mobile gaming sector and has signalled its
 
 ### [From compliance to confidence: Why cyber governance is becoming a growth imperative for CEOs in India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3RtTEwwUTVBaWc2V081SHJneDlQZ08wVFRub09XaFRlQjNIdURIcVFmQ0pzdGVHdThCcjAzT1gtU211M3J0Q0pNczdBbVZTc01NZ3h6blA1aHUzVVprT1NPeDFNYU13ZnBPejUxQlM5UHphRk5ieUVMU2ZVVzJGQ2djVzdvbzNYZ1I5VFBRMlQ0RDFEVDhTck5wNEFPVVlzaFhXblNSTkx6X2xjYlkzQkdkbTNWbEQ0YnVBemNScGdMbS1JMl9vU2w2cW5NWHBfSjBOeGZENXE2Zw?oc=5)
 2026-12-07 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
-### [2026 KPMG Global Chief Ethics and Compliance Officer Survey](https://news.google.com/rss/articles/CBMijAFBVV95cUxPMG5IaVFqcFNiSFBnQ2t1SnQzcHQtQjlFMllTNHFZRFlUVjN4M0tfN0pDUHNTdFVfbWNsODk4Q2RkRTg5d3hSZGtTMHNrSEJGNzRmNlFnbnpkX2NQeDBtWlZpek55RF8tbnZDdWg4cDh3QW9uOFFNRzFfR2oxUDhWdTdQN2dKWHRQd0MzcQ?oc=5)
-2026-12-05 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [Everything You Need to Know About Post-Quantum Cryptography After the National Security Agency Warning](https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/)
@@ -4236,8 +4292,4 @@ Meanwhile, the Bridging Resources for Innovative Defense and Government Expertis
 Finally, the Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Technology Act (SECURE IT Act) would formally designate the Department of Homeland Security (DHS) as the Sector Risk Management Agency for the Information Technology Sector, reinforcing its role in coordinating efforts with industry to protect critical technology infrastructure.
 
 Read now: UK Cyber Monitoring Centre Sets Its Sights on US Expansion One Year After Launch
-
-### [FIOR AI Gateway Completes NCSC Cyber Resilience Assessment With No Unmet Security Claims](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaC1XS21UdHlmdGE5YkZudWdOdjRDS3JjS3hGTC1pNWlkLWRYNFI5TDgwQzB1MkNVLUduY2VnVTcxUUF5LTRoeUwxYmVkaHhta3pDMFk2WHl3OWk0d1ozR3kwNms5RS1ZeDVPTnBpMjcyajREQ3ZRczlmRzJPQkhZbjZQc202QlR2LU4wTnJfY0lmMHlvUVhuNVNvRVJsWHhGbE1adkxqVVJMWWRCdE5rNDNfdnpHMHVPR0hkWWxWSERKd3otdGQ4?oc=5)
-2026-11-22 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
 

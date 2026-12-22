@@ -1,4 +1,279 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+7d7180225783,747ae08aa600,2026-12-22 10:22 UTC,"Attacks, Breaches & Threat Intel",Qualys,Qualys Blog,Threat and Exposure Management; Vulnerability Management; Data Security Posture Management,Article,Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction,https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis,Emerging Critical Vulnerabilities and Exploitation Trends Understanding NemesIIS (CVE-2026-142748) NemesIIS (CVE-2026-142748) is a critical code injection vulnerability (CVSS...,"Executive Summary
+
+Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian industries, including retail, hospitality, healthcare, financial services, logistics, technology, and government, highlighting the breadth of cyber exposure across sectors. Amid the wave, a critical Microsoft flaw caused the patch window to collapse. NemesIIS (CVE-2026-142748, CVSS 9.8) allows a single unauthenticated HTTP request to execute code on IIS servers hosting classic ASP.NET. Microsoft patched it on December 8. Attackers exploited it within a day, and ASD’s ACSC confirmed Australian victims on December 10.
+
+This blog covers what happened, how to fix NemesIIS, and how to manage exposures quickly enough to keep up with the next wave.
+
+Australian Cyber Incidents and NemesIIS: At a Glance
+
+The following figures highlight the scale of publicly disclosed cyber incidents across Australia, the extent of observed NemesIIS exploitation, the severity of the vulnerability, and the time between patch availability and observed exploitation.
+
+Metric
+
+Figure
+
+Source
+
+Australian organizations disclosing incidents, first ten days of December
+
+25+
+
+Public company disclosures and Australian media reports
+
+NemesIIS (CVE-2026-142748) severity
+
+CVSS 9.8
+
+Qualys Threat Research
+
+Servers hit by NemesIIS exploitation worldwide, Dec 10
+
+3,247 across 2,945 organizations
+
+Dark Reading
+
+ASD’s ACSC alerts on IIS flaws in two days
+
+3
+
+iTWire
+
+For security teams, NemesIIS comes down to three questions: who is exposed, what to do, and how to detect it
+
+Australian Cyber Incidents: What Public Disclosures Reveal
+
+Publicly disclosed incidents during this period spanned multiple industries, with retail and hospitality taking the hardest hits. Between November 16 and December 13, 2026, we verified 16 incidents from public company disclosures and Australian media reports: nine in retail and hospitality, three across financial services, logistics, and technology, two in health and aged care, and two in government. Total disclosures in the period exceed 25; these counts cover only the incidents we could verify.
+
+The chart below summarizes verified incidents by sector, along with the entry points that organizations have disclosed so far.
+
+How Attackers Gained Initial Access
+
+Third-party providers: Several organizations traced exposed customer data to suppliers and service providers.
+
+Social engineering and phishing: Staff were tricked into granting access. ASD’s ACSC also warned that fake IT support calls over Microsoft Teams have resulted in data theft in under ten minutes.
+
+Exploited vulnerabilities: In multiple cases, attackers gained access via customer-facing websites and systems.
+
+Tampered checkout pages: At least one online retailer warned that card details entered at checkout over the past ten days may have been captured.
+
+Sources: public company disclosures and Australian media reports, November 16 to December 13, 2026; ASD’s ACSC.
+
+Emerging Critical Vulnerabilities and Exploitation Trends
+
+Understanding NemesIIS (CVE-2026-142748)
+
+NemesIIS (CVE-2026-142748) is a critical code injection vulnerability (CVSS score: 9.8) in the ASP.NET runtime compilation pipeline of Microsoft .NET Framework. The vulnerability allows an unauthenticated attacker to remotely execute arbitrary code on a vulnerable IIS server through a specially crafted HTTP request. Searchlight Cyber and OpenAI reported the vulnerability to Microsoft on December 2, 2026. Microsoft released a security update on December 8 as part of its December 2026 Patch Tuesday release.
+
+Understanding iis2bleed and CVE-2026-105519
+
+Alongside NemesIIS, two additional vulnerabilities affecting Microsoft IIS environments were disclosed in December 2026:
+
+iis2bleed (CVE-2026-145705, CVSS 7.5): An out-of-bounds read in Windows HTTP.sys that can expose web.config contents, including ASP.NET machine keys, on servers with HTTP/2 or HTTP/3 enabled. No exploitation had been reported as of December 10.
+
+CVE-2026-105519 (CVSS 8.1): An IIS path flaw that can bypass access restrictions on apps using ASP.NET Forms authentication. It is actively exploited, and Microsoft shipped an out-of-band fix on December 10.
+
+Addressing NemesIIS requires the applicable .NET Framework security update, whereas iis2bleed and CVE-2026-105519 require the applicable Windows security updates.
+
+Why NemesIIS Poses a Risk to Business-Critical Systems
+
+The impact of NemesIIS extends beyond traditional web applications. Enterprise services such as Microsoft Exchange Server, SharePoint Server, Windows Server Update Services (WSUS), and Remote Desktop Web Access (RD Web Access) may also be vulnerable if they rely on affected ASP.NET and .NET Framework deployments.
+
+Observed post-exploitation activities include attempts to obtain ASP.NET machine keys, deploying web shells, and stealing credentials. These activities can enable persistent access and create opportunities for lateral movement.
+
+Compromised machine keys can remain a security risk even after the underlying vulnerability has been patched. If a server was exposed before you applied the update, treat its machine keys as compromised: rotate them and investigate the server for web shells and other signs of persistence. The remediation and post-patch actions below explain how.
+
+Assessing Your Exposure
+
+Component
+
+Affected when
+
+Classic ASP.NET on .NET Framework 3.5 and 4.6.2 to 4.8.1
+
+Hosted on IIS without the December 8 .NET update
+
+Windows Server 2016, 2019, 2022, and 2025
+
+IIS with ASP.NET enabled and updates missing
+
+Windows Server 2012 and 2012 R2
+
+Affected, with no fix listed
+
+Windows HTTP.sys
+
+HTTP/2 or HTTP/3 enabled without the December Windows update
+
+ASP.NET Core, .NET Core, .NET 5 and later
+
+Not affected by NemesIIS
+
+Key Considerations
+
+The December 8, 2026, .NET Framework security update addresses NemesIIS but does not remediate CVE-2026-105519. Organizations must also apply the applicable out-of-band Windows security update released on December 10, 2026. Windows Server 2012 and 2012 R2 are no longer supported and do not receive security updates for NemesIIS. Organizations should isolate affected systems or decommission them.
+
+From Patch Availability to Active Exploitation
+
+Microsoft released a security update for NemesIIS on December 8, 2026, six days after the vulnerability was privately reported. Exploitation was observed by December 9, just one day after the patch was released. CISA added the flaw to its Known Exploited Vulnerabilities catalog the same day, and ASD’s ACSC confirmed exploitation of Australian organizations on December 10.
+
+This compressed timeline underscores the need to quickly identify exposed assets, prioritize internet-facing systems, and accelerate remediation rather than relying solely on scheduled patch cycles.
+
+Sources: Qualys Threat Research, Dark Reading, BleepingComputer, iTWire.
+
+NemesIIS: Remediation and Post-Patch Actions
+
+Applying the security update addresses the vulnerability but does not remediate an existing compromise. Observed post-exploitation activities include attempts to obtain ASP.NET machine keys, which the security update does not automatically replace.
+
+Organizations should therefore adopt a comprehensive remediation approach that includes deploying patches, rotating keys, investigating for evidence of compromise, and isolating systems that cannot be patched.
+
+The following steps outline the recommended remediation and post-patch actions.
+
+Identify every affected server, including hosts with the IIS role enabled but no hosted sites.
+
+Preserve evidence, such as IIS logs and w3wp.exe activity, before restarting.
+
+Apply both layers of updates: the .NET Framework update and the Windows cumulative and out-of-band updates and then restart.
+
+After patching, rotate ASP.NET machine keys on every server that was exposed before the update; in a web farm, rotate them on all nodes at once.
+
+Look for new .aspx files in web roots, machineKey searches, and unexpected outbound connections from w3wp.exe.
+
+Contain systems that can’t be patched: isolate them, restrict access to known IP ranges, or disable classic ASP.NET.
+
+Sources: Qualys Threat Research, Dark Reading.
+
+From Exposure Management to Continuous Risk Reduction
+
+The rapid exploitation of NemesIIS highlights the importance of connecting asset discovery, vulnerability assessment, exploitability validation, risk prioritization, remediation, and continuous monitoring. Fragmented workflows and disconnected data sources can introduce delays between the identification of exposures and the action taken to reduce risk.
+
+The diagram below shows how these six stages work as one continuous risk operation: each stage feeds the next, and new assets and new CVEs flow straight back into discovery.
+
+Stage
+
+The question it answers
+
+Qualys capability
+
+Discover
+
+What do we run, and what faces the internet?
+
+CSAM, EASM
+
+Assess
+
+Where are the flaws, on hosts and in web apps?
+
+VMDR, TotalAppSec
+
+Validate
+
+Can an attacker actually exploit it here?
+
+TruConfirm
+
+Prioritize
+
+What do we fix first?
+
+ETM
+
+Remediate
+
+How do we close it, or contain it if we can’t patch?
+
+TruRisk Eliminate
+
+Monitor
+
+Is anyone already inside, through a server or an identity?
+
+EDR, FIM, ETM Identity
+
+The Qualys Enterprise TruRisk Platform enables continuous risk operations through unified asset and exposure visibility, a consistent risk scoring model, and integrated remediation capabilities. Qualys made NemesIIS detections available to customers on December 9, 2026, the same day active exploitation was confirmed.
+
+Detection QIDs
+
+QID
+
+Title
+
+CVE
+
+Product
+
+92532
+
+Microsoft .NET Framework Update for December 2026 (NemesIIS)
+
+CVE-2026-142748
+
+VMDR
+
+92535
+
+Microsoft Internet Information Services Remote Code Execution Vulnerability (OOB)
+
+CVE-2026-105519
+
+VMDR
+
+533834
+
+Microsoft .NET Framework Remote Code Execution Vulnerability (NemesIIS)
+
+CVE-2026-142748
+
+TotalAppSec
+
+For patch KBs and QQL queries, see the Qualys TRU NemesIIS remediation guide.
+
+Your 72-Hour Action Plan for Security Teams
+
+Use this three-phase plan to move from detection to containment, remediation, and hardening within 72 hours.
+
+Closing the Gap Between Exposure and Risk Reduction
+
+The cyber incidents reported across Australia between November 16 and December 13, 2026, highlight the many sources of enterprise cyber risk, from vulnerable infrastructure and third-party dependencies to social engineering.
+
+Although exposure management cannot prevent every cyberattack, it can help organizations identify and reduce exposures attackers could exploit.
+
+Security teams should prioritize continuous asset visibility, validate exploitability where possible, address business-critical exposures, and verify that remediation is effective. When immediate patching isn’t feasible, appropriate compensating controls can help reduce risk.
+
+Moving from periodic assessments to continuous risk operations can help organizations respond to emerging threats and close the gap between identifying exposures and reducing risk.
+
+The next wave won’t wait for your patch cycle. Accelerate risk reduction with Qualys Enterprise TruRisk Management and see every asset, exposure, and fix in one view
+
+Schedule a Demo
+
+Frequently Asked Questions (FAQs)
+
+Which industries were affected by Australia’s November–December 2026 cyber incidents?
+
+Publicly disclosed cyber incidents from November 16 to December 13, 2026, affected multiple industries, including retail, hospitality, healthcare, aged care, financial services, logistics, technology, and government.
+
+What is NemesIIS (CVE-2026-142748)?
+
+CVE-2026-142748, nicknamed NemesIIS, is a critical (CVSS 9.8) code injection vulnerability in Microsoft .NET Framework. Microsoft released a security update on December 8, 2026, and active exploitation was confirmed on December 9, 2026.
+
+Was NemesIIS linked to the reported Australian cyber incidents?
+
+ASD’s ACSC confirmed active exploitation of NemesIIS against Australian organizations. However, the public disclosures reviewed for this blog do not establish a direct connection between the vulnerability and the specific incidents discussed.
+
+Does patching NemesIIS remove an existing compromise?
+
+No. Applying the security update addresses the vulnerability but does not eliminate an existing compromise or invalidate compromised ASP.NET machine keys. Organizations should rotate affected machine keys and investigate vulnerable systems for evidence of compromise.
+
+How does Qualys help detect and assess NemesIIS exposure?
+
+Qualys provides complementary assessment and validation capabilities:
+
+Qualys VMDR: Detects the missing .NET Framework security update through QID 92532.
+
+Qualys TotalAppSec: Identifies vulnerable ASP.NET web applications through application-layer testing using QID 533834.
+
+Qualys TruConfirm: Validates the exploitability of NemesIIS on eligible systems, helping security teams prioritize remediation.",first-party,35,full
 cd997bbe83ac,cd997bbe83ac,2026-12-18 08:25 UTC,General Security News,Qualys,Qualys Blog,Server & Workload Protection; Vulnerability Management; Data Security Posture Management,Article,PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection,https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection,"That makes data theft, web defacement, and malware hosting the likely outcomes, and it gives attackers a foothold for moving further into the network","Executive Summary
 
 PHP shipped security releases for every supported branch on December 17, 2026. The new versions are 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1, and each one fixes the same 15 CVEs. PHP rated five of them Critical. Two are use-after-free bugs in the Apache module (mod_php). The others are a SQL injection in mysqlnd escaping, a command injection in shell escaping, and memory corruption in the OPcache JIT.
@@ -3092,284 +3367,3 @@ During the webcast, we’ll cover this month’s high-impact vulnerabilities, in
 Join the webinar
 
 This Month in Vulnerabilities & Patches",first-party,1,full
-ddcca3747bc4,ddcca3747bc4,2026-12-07 20:40 UTC,General Security News,Qualys,Qualys Blog,AI Security,Article,The Pre-Quantum Review: Seven Questions to Answer Before You Migrate,https://blog.qualys.com/qualys-insights/2026/12/07/the-pre-quantum-review-seven-questions-to-answer-before-you-migrate,"The two threats run on different clocks, and the difference between them decides what you migrate first","Post-quantum migration will take years. But you can start planning today with the evidence already in your security tools.
-
-Most post-quantum conversations start with the algorithms: which one, which key size, which vendor supports it. That is the second half of the work. The first half is knowing what you have, and very few organizations do.
-
-The last two big cryptographic changes, retiring SHA-1 and retiring old TLS versions, each took the industry about a decade. The delay was rarely the new cryptography. It was finding the old cryptography and working out what would break when it was switched off.
-
-So before a migration plan, run a review. Here are the seven questions it should answer, the most common mistakes we see, and what a good first 90 days looks like.
-
-Join us on December 17 for additional insights on preparing for Post-quantum.
-
-Register Today
-
-Why this is now a leadership issue
-
-In 2026, post-quantum cryptography stopped being a research topic and became a governance one. A June executive order and OMB memo M-26-15 gave U.S. federal agencies firm dates: quantum-safe key exchange by the end of 2030 and signatures by the end of 2031, both resting on “a dynamic, continuously updated inventory of all cryptographic assets.” NIST finalized its transition plan in October. On December 2, the NSA told national security system owners to “immediately accelerate.” The next day NIST said it will publish a faster retirement timeline for RSA and elliptic curves, and Chrome set the first hard date of all: from March 15, 2027, it will stop trusting certificates issued under CA keys on the P-256 curve, about a quarter of the certificates it trusts today. Microsoft Edge follows on the same date. Several of the largest cloud and internet providers have pulled their own targets forward to 2029, and one has since moved to 2027. For boards, the question is no longer whether quantum computing matters, but whether exposure is shrinking on schedule.
-
-Two clocks, two priorities
-
-A capable quantum computer would break today’s public-key cryptography in two ways: it could read data that was encrypted years earlier, and it could forge the signatures that prove software, devices, and websites are genuine. The day that becomes possible is often called Q-Day. The two threats run on different clocks, and the difference between them decides what you migrate first.
-
-The harvest clock. Traffic protected by today’s key exchange can be recorded now and decrypted once a capable quantum computer exists. Nothing has to be broken today, only stored. If your data must stay secret for 10 years, this clock is already running. Quantum-safe key exchange, available today, protects everything recorded from now on, but not what has already been captured.
-
-The forgery clock. Signatures on certificates, software updates, firmware, and tokens can be forged once that computer exists, not before. This clock starts later, but what it protects, such as roots of trust and firmware signing keys, is the slowest to change.
-
-So key exchange on systems carrying long-lived secrets comes first. Signatures come next, starting with whatever is hardest to replace. Treat them as two migrations and report them separately, never under one “quantum-safe” label.
-
-Nobody can date Q-Day, and no plan should depend on one. What keeps falling is the cost: in 2019, researchers estimated breaking RSA-2048 would take about 20 million noisy qubits; in May 2025, one of the same authors at Google put it under one million. Every revision shrinks the margin for data that must stay secret for a decade.
-
-What the AI cryptography news changes
-
-In the space of a week, AI added a new pressure to both clocks. On November 30, Anthropic published research, discovered by an internal Claude model, describing a quantum algorithm that attacks the structured lattices behind ML-KEM and ML-DSA asymptotically faster than known methods. It does not break either standard: its authors and the Cryptography Incident Review Group both describe its cost as “galactic,” and the group recommended continuing the transition. On December 5, Anthropic and OpenAI said their unreleased models had separately found weaknesses in some of the cryptography that protects the internet today. The findings do not affect NIST’s post-quantum standards, which rely on different mathematics, and both companies plan to move their own systems to post-quantum cryptography in the first half of 2027.
-
-The lesson is not that post-quantum cryptography failed. It is that cryptanalysis no longer waits for quantum hardware. That changes three things:
-
-Migration is the defense, not the risk. The weaknesses were found in cryptography in use today, not in the new standards.
-
-No single algorithm should be a single point of failure. Hybrid key exchange, which pairs schemes built on different mathematics, and systems that can swap one scheme for another are now the baseline.
-
-Speed of change beats choice of algorithm. The organizations that respond fastest to the next finding will be those that already know where every algorithm is used.
-
-What regulators ask for first
-
-The mandates differ in wording and force, but they agree on the first move: an inventory, then a plan.
-
-Who
-
-Date
-
-What is due
-
-US federal civilian agencies
-
-End 2030 / end 2031
-
-Quantum-safe key exchange, then signatures, on high-value systems
-
-US national security systems (CNSA 2.0)
-
-2027 / 2030 to 2033
-
-New purchases quantum-safe; exclusive use by product category
-
-NIST IR 8547
-
-2030 / 2035
-
-RSA and elliptic curves deprecated, then disallowed (faster timeline announced December 3; new dates pending)
-
-Chrome and Edge root programs
-
-March 15, 2027
-
-Certificates whose chain includes a root or intermediate CA on a P-256 key are no longer trusted
-
-Saudi Central Bank (SAMA)
-
-Dec 31, 2026, then Mar 31, 2027
-
-Cryptographic inventory, then a quantum risk assessment
-
-EU coordinated roadmap
-
-End 2026 / 2030 / 2035
-
-National roadmaps and first inventories; high-risk use cases; the rest
-
-UK NCSC
-
-2028 / 2031 / 2035
-
-Discovery and plan; highest-priority systems; completion
-
-India (National Quantum Mission roadmap)
-
-Dec 2027 to Dec 2029
-
-Critical infrastructure: inventory, priority systems, full adoption (targets, not yet law)
-
-Singapore (CSA)
-
-End 2031 / 2035
-
-Critical infrastructure owners complete migration; other organizations follow
-
-Australia (ASD)
-
-End 2030
-
-Stop using traditional asymmetric cryptography
-
-PCI DSS 4.0 (requirement 12.3.3)
-
-In force since March 2025
-
-Document and review cipher suites and protocols in use at least every 12 months
-
-Dates are as published at the time of writing and vary in legal force; confirm the ones that apply to you. The pattern holds: inventory first, by 2028 at the latest, high-risk systems around 2030, everything by 2035. Expect these to tighten: NIST has said a faster timeline is coming, and regulators in Germany and Italy have said their dates may come forward.
-
-The seven questions of a pre-quantum review
-
-1. Where is our cryptography?
-
-A useful inventory covers five surfaces: data in transit (TLS, SSH, VPN), data at rest (storage, databases, and the keys that wrap them), trust (certificates, signing keys, tokens), the libraries and runtimes that implement it all, and the hardware and firmware underneath. A list of certificates covers part of one.
-
-Those surfaces span every environment you run. In a hybrid cloud, a single transaction can cross a cloud load balancer, a container, and an on-premises database, with its keys held in a cloud key management service, and each hop can use different cryptography. Map the whole path, not just the parts you manage. Where a cloud provider controls the settings, ask what its services support today.
-
-Two rules keep the inventory honest. Record where each fact came from, because a configured setting, a stored certificate, and an observed connection are different kinds of evidence. And treat a gap as unknown, never as a pass.
-
-2. Which data has to stay secret the longest?
-
-This turns an inventory into a priority list. Ask data owners one question: if this traffic were readable in 2035, would it matter? Health records, financial histories, identity data, designs, and government material usually do. Systems carrying them go first, whatever their vulnerability score says.
-
-3. What will each server accept?
-
-A server that negotiates TLS 1.3 with hybrid quantum-safe key exchange can still accept TLS 1.0, and the attacker chooses which. Reviews that record only the best case overstate readiness. Record every protocol version, key exchange group, and cipher each service accepts. Likewise, encryption enabled is not quantum-safe: TLS 1.3 makes post-quantum key exchange possible, but does not prove it is in use.
-
-4. Can the software and hardware actually do it?
-
-Check which software handles each asset’s encryption: the operating system, a runtime such as Java, a bundled library, or device firmware. One server can have several. One library can also sit inside many products, so a single weakness can reach all of them at once. As AI speeds up the search for those weaknesses, organizations may have less time to respond. Then sort every asset into three groups:
-
-Ready. Supported and switched on. Nothing more to do.
-
-A setting away. Supported but off. A configuration change, done in days.
-
-Upgrade or replace. The software or device cannot do it.
-
-Work the second group for quick wins, but plan the third first: upgrades and replacements need testing, budget, and procurement, and they are what make organizations miss deadlines. Meanwhile, stop the third group from growing: a build-pipeline check can fail any new image or release that ships outdated or non-quantum-capable crypto libraries, and code scanning finds weak algorithms written into the application itself.
-
-Hardware belongs here too. The NSA’s December 2 guidance urges checking that equipment has the capacity for future algorithm updates, and prioritizing quantum-resistant firmware signatures and hardware roots of trust, which can be impossible to change after purchase. Ask the same of anything you buy with a ten-year life, and put three questions to every supplier: which versions support standardized post-quantum cryptography today, what is on by default, and how you can verify what is actually in use.
-
-5. What breaks if we change it?
-
-This is where real projects stall. Quantum-safe key exchange needs TLS 1.3, so old versions have to go, and nobody is sure which internal application, partner connection, or monthly batch job still depends on them. Answer with evidence, not guesswork: record which protocol each client uses over a full month, fix the ones still on old versions, then make the change with a tested way to roll it back.
-
-6. Are our certificates and keys ready for a swap?
-
-Public certificate authorities do not yet issue quantum-safe certificates, so you cannot buy readiness here. You can make replacement fast. Public certificate lifetimes will fall to 47 days by 2029, which forces automated renewal anyway. One date arrives sooner. From March 15, 2027, Chrome and Edge will reject any certificate whose chain includes a P-256 CA key, whatever key your own certificate uses. Most affected certificates expire before then and will move at renewal, but check pinned intermediates, hand-built chain bundles, and any certificate valid past that date. An automated estate is one renewal cycle from quantum-safe certificates once they arrive. A manual one is years away.
-
-Stored data needs the same look. AES-256 is not the weak point; the key that wraps the data key can be. Where that key is RSA or elliptic curve, as in some database encryption, imported keys and public-key-encrypted backups, anyone who copies the data and its wrapped key can unlock it later. Re-wrap the data key with a symmetric or quantum-safe key. The data needs no re-encryption, though copies taken before the change stay exposed.
-
-7. Which mandates apply, and what evidence will they want?
-
-List each mandate that applies to you, what it requires, and the evidence you will need to show you have met it. Increasingly, that is a cryptographic bill of materials (CBOM): a structured, exportable record of algorithms, protocols, certificates, keys, and libraries, and where each is used. Build it once, in a standard format, and use the same record to answer every mandate instead of keeping a separate spreadsheet for each. And keep it live: a point-in-time spreadsheet is stale the next time a standard or a vendor’s support changes.
-
-Five things teams get wrong
-
-Treating it as a certificate project. Certificates are the most visible cryptography and, apart from one browser deadline in March 2027, the part you can do least about today. The urgent exposure is key exchange.
-
-Asking a yes-or-no question. “Is it quantum-safe?” will be “no” for almost every asset for years. A server with quantum-safe key exchange that still accepts old protocols gets the same “no” as one that has done nothing. Grade each asset from A+ to F instead, so progress and the next step are visible.
-
-Counting stop-gaps as migration. A proxy in front of a legacy application, a quantum-safe edge, or separately delivered keys can protect traffic while you plan. Use them, but they do not change the asset, and regulators do not count them as migrated.
-
-Waiting for the standards. NIST finalized the core standards in 2024, and hybrid key exchange is on by default in major browsers and current TLS libraries. For key exchange, there is nothing left to wait for.
-
-Pausing for every headline. When AI-assisted cryptanalysis made headlines in late 2026, the ONCD, NSA, and CISA said recent advances did not present an immediate and widespread threat, and the same day the NSA urged an immediate move to post-quantum cryptography. The answer to changing guidance is crypto agility: an inventory and a plan you can re-run, not a one-time project.
-
-What good looks like in 90 days
-
-Do not wait 90 days to show progress. On December 4, Qualys joined dozens of organizations in a Cloud Security Alliance joint statement urging an accelerated transition, starting with one critical service within the next 30 days: map where it encrypts, establishes trust, and signs; name an owner for each dependency, including suppliers; and set a date to test the migration. That pilot becomes the template for the rest.
-
-Days 1 to 30: see it. One inventory across the five surfaces, built from the scanners, agents, certificate inventory, and cloud connectors you already run. Data owners have named the systems carrying long-lived secrets.
-
-Days 31 to 60: grade it. Every asset is graded, with the reason, so you know how many are a setting away, an upgrade away, or due for replacement. Client evidence is being collected for the first protocol changes.
-
-Days 61 to 90: plan it. A plan ranked by data lifetime and exposure, a first CBOM, mandate evidence mapped, PQC questions added to procurement, and a crypto check agreed for the build pipeline. The first low-risk configuration changes are done and verified.
-
-None of this needs a new sensor in most environments. It needs a new question asked of data you already collect.
-
-What to tell your board
-
-A board does not need the cipher list. It needs three answers, kept current:
-
-Exposure. How much long-lived sensitive data still crosses quantum-vulnerable key exchange, and where.
-
-Progress. How many assets sit at each grade, and what moved since the last report.
-
-Obligations. Which mandates and contracts apply, their dates, and the evidence ready for each.
-
-If those answers come from one live source, the program is under control. If someone rebuilds them by hand before every meeting, it is not.
-
-How Qualys can help
-
-The foundation is the hard part, and you can build it now
-
-Only some of the seven questions are about cryptography. The rest are problems security teams have fought for years: one inventory of every asset, knowing which systems matter most and who owns them, and tracking a fix through to done. A post-quantum program that has to build all that first will spend its first year on plumbing.
-
-This is the work Qualys Enterprise TruRisk Management (ETM) already does. ETM brings assets and findings from Qualys sensors and your other security tools into one inventory, adds business context and ownership, ranks by risk, and drives remediation. The same sensors already collect the cryptographic facts a review needs: the protocols, key exchange, and ciphers each service accepts; certificates and where they are installed; software, libraries, and runtimes; cloud keys and storage settings.
-
-The first step toward post-quantum readiness is not a new cryptography tool. It is that foundation, across on-premises, cloud, containers, and applications.
-
-What Qualys already answers today
-
-Qualys already answers much of the review from data you collect today. Post-quantum key-exchange detection (QID 38994) runs on the network scans you already use, across hosts, web applications, and your external attack surface, and the rest of the platform supplies the inventory, business context, and remediation around it.
-
-Question
-
-What Qualys answers today
-
-1. Where is our cryptography?
-
-Certificates and where they are installed (Certificate View); TLS versions and ciphers across hosts, web applications, and the external attack surface (VMDR, TotalAppSec (or WAS), EASM); software and library versions (CSAM); TLS settings on cloud services (TotalCloud)
-
-2. Which data must stay secret longest?
-
-Business context, criticality and ownership on every asset (ETM)
-
-3. What will each server accept?
-
-Post-quantum key-exchange support per server, including partial support behind load balancers (QID 38994 on VMDR, Certificate View, TotalAppSec (or WAS), and EASM scans); old TLS and weak cipher detections (VMDR)
-
-4. Can the software and hardware do it?
-
-End-of-life and end-of-support dates (CSAM); a PQC Asset Readiness view in five states, from Quantum-Safe Ready to Legacy TLS (Certificate View)
-
-5. What breaks if we change it?
-
-Configuration changes and upgrades applied and verified (Patch Management, TruRisk Eliminate)
-
-6. Are certificates and keys ready for a swap?
-
-Signature algorithm, key size, chain and expiry for every certificate (Certificate View)
-
-7. Which mandates apply?
-
-Reporting across assets, owners and business units (ETM)
-
-Today’s detection covers key exchange – the urgent exposure. Signatures, keys at rest, controls, and the readiness grade come next.
-
-What comes next: an intelligence layer for PQC
-
-Today’s data tells you what is there. The next step is knowing what it means. That a server runs a given library version is a fact. Whether that version can do quantum-safe key exchange, what the fix is, and which mandate cares is intelligence. ETM PQC will add that intelligence to ETM through TruLens, our knowledge base and enrichment engine. It will add four things:
-
-TruLens for PQC. The Qualys Threat Research Unit will maintain a reference of what is and is not quantum-safe across protocols, ciphers, libraries, runtimes, operating systems, cloud services, and vendors, along with changes in standards and mandates. It will include end-of-life dates, because a product its vendor no longer updates will never become quantum-safe. You will be able to look up any version, mandate, or fix, or have TruLens attach that knowledge to your assets automatically.
-
-Coverage from code to runtime. The same checks will extend across cloud services, workloads, containers, and code, with monitoring of live traffic to verify which TLS and cryptography each connection actually uses, not just what a server is configured to offer.
-
-Controls and a readiness grade. Enriched findings will be tested against controls, and each asset graded from A+ to F, so you can report progress long before anything is fully quantum-safe.
-
-Evidence you can hand over. Compliance reporting by mandate and a CBOM export.
-
-Customers already on ETM have the inventory, context, and workflow it relies on in place.
-
-See it for your environment
-
-If you already run Qualys, much of your first inventory may already be in your scan data. Your Technical Account Manager can walk you through what it shows today: which servers support post-quantum key exchange, which still accept old TLS versions, and where your certificates are installed. To start, speak to your Technical Account Manager (TAM).
-
-Start with the inventory. Every regulator does.
-
-FAQs
-
-Did AI break post-quantum encryption?No. On November 30, Anthropic published four research papers describing a theoretical quantum attack on the math behind ML-KEM and ML-DSA. The papers themselves say it is not practical against the standardized parameters, and independent reviewers, including the UK NCSC, agree. The NIST post-quantum standards have not changed.
-
-Is RSA or elliptic-curve cryptography broken? No practical break has been publicly demonstrated. The NSA says discoveries disclosed by AI companies affect the security of some cryptographic systems in use today, without naming algorithms. A joint US government statement says they “do not present an immediate and widespread threat.” The UK NCSC’s chief technology officer has called the finding behind the warning “new” and “valid”. RSA and elliptic curves were already scheduled for retirement; treat this as a reason to move sooner.
-
-Do we know when a quantum computer will break RSA? No, and that hasn’t changed. Published estimates of the quantum resources needed have come down in recent years, and Google has set 2029 as the target for its own migration.
-
-Is my HTTPS already post-quantum? Possibly, between a modern browser and a large CDN. It takes both ends: your own servers, APIs, and service-to-service traffic often still use classical key exchange. Test what each live host actually negotiates; don’t rely on the configuration.
-
-Do I need to replace my certificates because of Chrome and Edge?Only if a CA in the chain uses a P-256 key and the certificate is still valid on March 15, 2027. Your own key type does not matter. Check the chain your servers actually send, and ask your CA or platform when it will switch its default.
-
-Do I need to act if I don’t sell to government? Yes. Traffic recorded today can be decrypted later. The NSA advisory applies only to US national security systems, but these dates reach everyone else through contracts, customer security reviews and audits, and regulators in the EU, UK and Saudi Arabia have set their own.",first-party,1,full

@@ -1,4 +1,355 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+dc56938fbe7f,dc56938fbe7f,2026-12-22 00:00 UTC,"Attacks, Breaches & Threat Intel",Sophos,Sophos Blogs,Identity Security Posture Management; Zero Trust Secure Access; Compliance Management; Email and Collaboration Security,Article,"How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks",https://www.sophos.com/en-us/blog/how-zero-trust-mfa-conditional-access-and-itdr-stop-identity-attacks,"Identity threat detection and response (ITDR) ITDR adds the detection layer that prevention controls lack: it watches identity systems for attacks and weaknesses, and responds...","This article is part of an ongoing series from Sophos frontline security operations specialists, sharing the expertise they use to strengthen our industry-leading Managed Detection and Response (MDR) service and defend customers against evolving AI-era threats.
+
+Why the perimeter failed
+
+Traditional security assumed that anything inside the corporate network could be trusted. That assumption broke down as work moved to cloud services, personal devices, remote locations and third-party partners. Once an attacker steals a single credential, a perimeter model lets them move freely. Zero trust, as described in NIST SP 800-207, starts from the opposite premise: no user, device or network location is trusted by default. Every access request is authenticated, authorized and evaluated against current context before it is granted, and access is limited to the specific resource needed. Three principles anchor the model: verify explicitly, grant least privilege, and assume breach. The sections that follow cover the three controls that make those principles enforceable in daily operations: strong MFA, conditional access and ITDR. Identity is the focus because attackers now log in far more often than they break in.
+
+Advantages of a zero-trust model
+
+Zero trust reduces the damage a single compromised account or device can cause, while giving security teams better visibility and giving users more flexible access.
+
+Smaller blast radius. Least-privilege access and micro-segmentation stop an intruder who lands on one system from reaching the rest. Lateral movement, the step that turns a minor incident into a breach, becomes much harder.
+
+Protection for a distributed workforce. Access decisions depend on identity, device health and context rather than network location, so the same policy covers the office, home, and cloud-hosted applications.
+
+Stronger defense against credential theft. Stolen passwords are not enough on their own, because the device, risk level and location are also checked at each request.
+
+Better visibility and detection. Because every request is evaluated and logged, teams get a continuous record of who accessed what, from where, and under which conditions. That data speeds up investigation and anomaly detection.
+
+Easier compliance. Granular access controls and audit trails map well to frameworks such as NIST, ISO 27001, HIPAA and PCI DSS.
+
+Safer cloud and partner access. Contractors, vendors and SaaS applications can be given narrow, time-limited access without extending network trust.
+
+Better user experience over time. Risk-based decisions let low-risk, healthy-device sign-ins pass smoothly and reserve friction for unusual activity.
+
+The most secure MFA: phishing-resistant authentication
+
+The strongest MFA available today is phishing-resistant, public-key authentication based on FIDO2/WebAuthn, delivered through hardware security keys or device-bound passkeys. Not all MFA is equal, and the differences matter.
+
+Method
+
+Phishing resistance
+
+Typical weakness
+
+SMS or voice codes
+
+Low
+
+SIM swapping, interception
+
+Email codes
+
+Low
+
+Relies on a possibly compromised mailbox
+
+Authenticator app one-time codes (TOTP)
+
+Low to moderate
+
+Codes can be relayed by a fake login page
+
+Push approval
+
+Moderate
+
+MFA fatigue and prompt-bombing; number matching helps
+
+Smart card or certificate (PIV/CAC)
+
+High
+
+Heavy infrastructure and lifecycle cost
+
+FIDO2 hardware security key
+
+Highest
+
+Loss and replacement logistics
+
+Passkey bound to a managed device
+
+High
+
+Depends on device security and sync policy
+
+Why FIDO2 is stronger. During sign-in, the key signs a challenge that is cryptographically tied to the real website's domain. A look-alike phishing site cannot obtain a valid response, and no shared secret or one-time code exists to steal or replay. Adversary-in-the-middle phishing kits, which defeat codes and many push prompts, fail against it.
+
+Practical guidance.
+
+Require hardware security keys, or device-bound passkeys on managed devices, for administrators and other high-risk roles first.
+
+Register at least two authenticators per person so that a lost key does not lock someone out.
+
+Disable weaker fallback methods once rollout is complete; an attacker will target the weakest method that still works.
+
+Pair authentication with device trust, since a strong login on a compromised device still carries risk.
+
+Strong authentication proves who is signing in, but it does not say whether a given sign-in should be allowed. That decision is made by conditional access.
+
+Conditional access policies
+
+Conditional access is the policy engine that makes zero trust operational: it evaluates signals about each sign-in and decides whether to allow, challenge or block it.
+
+A policy follows an if-then pattern. If a user in a given group accesses a given application under certain conditions, then require a specific control.
+
+Signal (the if)
+
+Examples
+
+User and role
+
+Administrator, finance staff, contractor, guest
+
+Device state
+
+Managed, compliant, encrypted, patched, jailbroken
+
+Location and network
+
+Trusted country, anonymizing proxy, impossible travel
+
+Application sensitivity
+
+Payroll system versus a company wiki
+
+Real-time risk
+
+Leaked credentials, unusual sign-in behavior, malware activity
+
+Decision (the then)
+
+Examples
+
+Allow
+
+Low-risk sign-in from a compliant device
+
+Require stronger authentication
+
+Phishing-resistant MFA for admins or risky sessions
+
+Limit the session
+
+Read-only access, no downloads, shorter session lifetime
+
+Require a compliant device or password reset
+
+Remediate before access continues
+
+Block
+
+Legacy protocols, high-risk sign-ins, disallowed regions
+
+Typical baseline policies. Require phishing-resistant MFA for all administrators; block legacy authentication; require compliant devices for sensitive applications; step up authentication when sign-in risk is elevated; and limit or block access from unmanaged devices.
+
+Why it matters. Static rules treat every login alike. Conditional access scales the strength of the challenge to the level of risk, which strengthens security where it counts and avoids needless friction where it does not.
+
+Prevention controls such as MFA and conditional access will still miss some attacks, and their policies can drift or contain gaps. Identity threat detection and response covers that remaining risk.
+
+Identity threat detection and response (ITDR)
+
+ITDR adds the detection layer that prevention controls lack: it watches identity systems for attacks and weaknesses, and responds when something slips through. Zero trust, MFA and conditional access decide who gets in; ITDR checks whether those decisions are being abused or undermined.
+
+Typical ITDR capabilities include continuous assessment of identity posture and misconfigurations, monitoring for compromised credentials, detection of suspicious identity behavior such as unusual privilege changes or token abuse, and automated response such as disabling an account or revoking sessions. For example, Sophos ITDR is offered for Sophos XDR and Sophos MDR customers, and combines identity-risk monitoring with dark web credential scanning.
+
+How the four layers work together
+
+No single control stops every identity attack. Each layer covers a gap in the others, so an attacker must defeat all of them in sequence rather than just one.
+
+Attack stage
+
+Common technique
+
+Layer that stops or limits it
+
+Obtain credentials
+
+Phishing, password spraying, credential stuffing, leaked passwords
+
+Phishing-resistant MFA makes stolen passwords and relayed codes useless; ITDR flags exposed credentials so they can be reset early
+
+Bypass MFA
+
+Adversary-in-the-middle phishing, MFA fatigue, SIM swapping, help-desk social engineering
+
+FIDO2 keys and passkeys resist relay; removing weak fallbacks and hardening recovery closes the side doors
+
+Use a stolen session or token
+
+Session hijacking, token theft from a compromised device
+
+Conditional access requires a compliant device, short session lifetimes and re-evaluation on risk; ITDR detects anomalous token use
+
+Escalate privileges
+
+Over-privileged accounts, misconfigured groups, new admin roles
+
+Zero trust least privilege and just-in-time access limit what exists to abuse; ITDR alerts on risky permission changes and misconfigurations
+
+Move laterally
+
+Reusing credentials across systems
+
+Micro-segmentation and per-request verification confine the attacker; ITDR spots unusual access patterns
+
+Persist or exfiltrate
+
+New credentials, hidden mailbox rules, bulk downloads
+
+Conditional access session limits; ITDR automated response disables the account and revokes sessions
+
+Three feedback loops make the combination stronger than the sum of its parts:
+
+Detection tightens prevention. When ITDR spots a risky user or leaked credential, that risk signal can drive conditional access to demand stronger authentication, restrict the session or block access.
+
+Prevention reduces noise. Phishing-resistant MFA and least privilege remove entire classes of attack, so ITDR alerts that remain are fewer and more meaningful.
+
+Posture assessment shrinks the attack surface. ITDR finds stale accounts, excessive privileges and weak configurations that zero trust policy then corrects, including the gaps in conditional access coverage itself.
+
+The result is defense in depth for identity. Phishing-resistant MFA makes credential attacks much harder, conditional access limits what a stolen session can do, zero trust confines any intruder to a small slice of the environment, and ITDR shortens the time between compromise and containment.
+
+Benefits of using the four layers together
+
+Used together, the layers deliver benefits that none of them provide alone. No combination eliminates risk, but the overall likelihood and impact of a successful identity attack fall substantially.
+
+Fewer successful attacks. Phishing-resistant MFA removes the most common routes in, such as phishing, password reuse and code relay, so far fewer attempts reach the later stages.
+
+No single point of failure. If one control is bypassed, misconfigured or unavailable, another still stands in the attacker’s path. An attacker must defeat authentication, policy, segmentation and monitoring in sequence.
+
+Smaller damage when something does fail. Least privilege, segmentation and short, risk-evaluated sessions limit what a compromised account can reach, so incidents stay contained.
+
+Faster detection and response. ITDR and automated actions such as disabling an account or revoking sessions shorten the time an attacker stays undetected, which is often what determines the cost of a breach.
+
+Adaptive security with less friction. Because risk signals drive conditional access, low-risk users pass smoothly while risky sessions face stronger challenges or are blocked.
+
+Continuous improvement. Detection findings, such as stale accounts, excessive privileges and policy gaps, feed back into zero trust policy, so the environment becomes harder to attack over time.
+
+Better evidence for audits and investigations. Every access decision and identity event is recorded and can be traced, which supports compliance and incident response.
+
+Metrics that support the layered approach
+
+Published studies and industry reports back each layer with measurable results, though none test all four layers together. The figures below come from different studies, so treat them as supporting evidence rather than one combined forecast.
+
+Layer
+
+Metric
+
+Source
+
+Identity as the target
+
+Stolen credentials were the initial access vector in 22% of breaches in the 2025 Verizon report, and 54% of ransomware victims had credentials in infostealer logs
+
+Verizon, SpyCloud
+
+MFA
+
+MFA cut the risk of account compromise by 99.22% overall and 98.56% when credentials had leaked
+
+Microsoft Research
+
+MFA
+
+More than 99.9% of compromised Microsoft accounts did not use MFA
+
+Microsoft
+
+Phishing-resistant MFA
+
+Google reported no confirmed account takeovers among 85,000+ employees after requiring physical security keys; a two-year study found one-time codes failed about 3% of the time versus 0% for keys
+
+Krebs on Security, TechTarget
+
+Conditional access
+
+Challenging suspicious sign-ins cut Microsoft account hacking by more than 80%
+
+Microsoft
+
+Conditional access and identity protection
+
+A commissioned Forrester study found a 30% reduction in identity-related risk exposure for a composite organization
+
+Microsoft and Forrester
+
+Zero trust, MFA and conditional access
+
+A commissioned Forrester study reported a 25% to 35% improvement in mean time to respond
+
+Forrester
+
+Detection and response
+
+Breaches that took longer than 200 days to contain cost $1.14 million more on average; the average lifecycle was 241 days
+
+IBM report coverage
+
+Detection and response
+
+Organizations that detected a breach internally saved $900,000 compared with those told by the attacker
+
+Help Net Security
+
+Detection and response
+
+Extensive use of AI and automation in security saved $1.9 million per breach and shortened the lifecycle by 80 days
+
+IBM
+
+How to read these figures. Several come from vendor-commissioned or single-company data, such as Microsoft’s own tenants, Google’s workforce and Forrester composite models, so results will vary. The IBM figures cover automation and detection in general, not ITDR specifically. Credential abuse is also shifting: Infosecurity Magazine reports that the 2026 Verizon report found vulnerability exploitation overtaking it as the top initial access vector, with credential abuse at 13%, partly because pretexting was counted separately. Credentials remain a major route, so identity controls matter, but they should sit alongside patching and other defenses.
+
+Taken together, the data points the same way for each layer. MFA, and phishing-resistant MFA in particular, removes most credential attacks. Risk-based conditional access further reduces successful compromises. Faster detection and containment lowers the cost of those that remain.
+
+Deploying all four layers is demanding, however. The next section describes the obstacles organizations meet and how to overcome them.
+
+Obstacles to deployment
+
+The main obstacles are rarely the technology itself; they are legacy systems, incomplete asset and identity inventories, user resistance, cost, and organizational habits.
+
+1. Legacy systems and protocols. Older applications, on-premises servers and operational technology often cannot use modern authentication. They may rely on basic authentication, NTLM or shared service accounts, which conditional access cannot evaluate well. Mitigations include placing legacy apps behind an identity-aware proxy, wrapping them with a modern gateway, replacing them on a funded schedule, and isolating what cannot be changed.
+
+2. Poor visibility into assets and identities. You cannot write least-privilege policy for resources you have not inventoried. Many organizations have stale accounts, orphaned service accounts, shadow IT and unmanaged devices. A realistic first phase is discovery: users, devices, applications, data flows and who needs access to what.
+
+3. Identity-system sprawl. Multiple directories, inconsistent group structures and unclear ownership make consistent policy hard. Consolidating on a single authoritative identity provider, with clean role definitions, is usually a prerequisite.
+
+4. User resistance and friction. People dislike extra prompts, and enrolling hardware keys is a change in habit. Poorly tuned policies cause lockouts and help-desk surges, which erode executive support. Clear communication, staged rollout, pilot groups and good self-service enrollment reduce the pain.
+
+5. Account recovery as the weak link. If a lost key can be bypassed by a phone call to the help desk or an SMS reset, attackers will use that route. Recovery needs strong identity proofing, such as verified in-person or video checks, manager approval for high-risk roles, and spare authenticators issued in advance.
+
+6. Device diversity and unmanaged devices. Device-compliance checks require device management. Bring-your-own-device programs, contractors and shared kiosks complicate this. Options include app-level protection, browser-isolated sessions and limited access for unmanaged devices.
+
+7. Cost and resourcing. Hardware keys, device-management and identity licenses, integration work and training all cost money, and zero trust competes with other priorities. Costs are easier to justify when tied to reduced breach and fraud risk, and when the rollout starts with the highest-risk users and systems.
+
+8. Policy complexity and risk of lockout. Overlapping or conflicting conditional access rules can accidentally block everyone, including administrators. Use report-only or audit modes first, maintain tested emergency (break-glass) accounts excluded from policies and protected by strong controls, and review policies under change control.
+
+9. Skills and organizational culture. Zero trust crosses identity, network, endpoint, application and data teams that often work separately. Without an executive sponsor, shared ownership and clear metrics, it stalls as a collection of disconnected projects.
+
+10. Third-party and partner access. External users and vendors may not support your authentication standards. Federation, guest identities with scoped access, and contractual security requirements help.
+
+11. Alert fatigue and unclear response ownership. ITDR is only useful if someone acts on its findings. Without tuned detections and agreed playbooks, teams drown in alerts or hesitate to disable accounts. Define who responds, which actions can be automated safely, and consider a managed detection service if in-house coverage is thin.
+
+A practical rollout and conclusion
+
+A phased rollout that starts with the highest-risk identities and builds outward is the most reliable path, and it can show security gains within months rather than years.
+
+Discover and baseline. Inventory identities, devices, applications and data; consolidate on one identity provider; turn on logging.
+
+Protect privileged access first. Enforce phishing-resistant MFA for administrators and executives, and set up tested break-glass accounts.
+
+Block the obvious. Disable legacy authentication and apply baseline conditional access policies in report-only mode, then enforce them.
+
+Add device trust. Enroll devices in management and require compliance for sensitive applications.
+
+Expand to all users. Roll out passkeys or security keys in waves, harden account recovery, and retire weaker authentication methods.
+
+Segment and monitor. Apply least-privilege and micro-segmentation to critical systems, deploy ITDR to monitor identity systems and automate response, and tune conditional access policies using sign-in and risk data.
+
+Measure and iterate. Track phishing-resistant MFA coverage, blocked legacy sign-ins, mean time to detect and help-desk lockout rates.
+
+Zero trust is a journey, not a product. Phishing-resistant MFA closes the most common door attackers use, conditional access ensures every request is judged on current risk rather than past trust, zero trust architecture limits the reach of any intruder, and ITDR catches and contains what the other layers miss. The obstacles are real, but each can be managed with inventory, staged enforcement, strong recovery processes, tuned monitoring and executive backing. Organizations that start with their most privileged accounts see risk fall quickly and build momentum for the broader program.",first-party,1,full
 4cb3a47872f5,747ae08aa600,2026-12-18 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Server & Workload Protection; Threat Intelligence; Vulnerability Management; Identity Security Posture Management,Article,The NemesIIS case that wasn’t: how a hands-on intruder hid among the exploiters,https://www.sophos.com/en-us/blog/the-nemesiis-case-that-wasnt,"Most NemesIIS (CVE-2026-142748) activity Sophos Managed Detection and Response (MDR) has handled since disclosure has followed a familiar pattern: an exploited IIS server, some...","Most NemesIIS (CVE-2026-142748) activity Sophos Managed Detection and Response (MDR) has handled since disclosure has followed a familiar pattern: an exploited IIS server, some reconnaissance, perhaps a cryptominer, and in a few cases ransomware.
 
 This incident initially looked like more of the same. But a closer look at the IIS logs revealed two separate sets of threat activity targeting the same servers in the same week. First, a hands-on intruder attempted NemesIIS exploitation without success, then gained access through a compromised domain account and SQL injection against a custom web application. The next morning, NemesIIS exploiters using at least four different exploit tools began running code on two web servers but stopped at reconnaissance.
@@ -1229,126 +1580,6 @@ Troj/XML-DG
 .sorry DeviceHealth scheduled task task.xml (Incident 2)
 
 CryptoGuard intervened against the .sorry encryption on both Incident 2 servers.",first-party,1,full
-34dfc0bee2b8,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management; Attack Surface Discovery,Article,NemesIIS (CVE-2026-142748) – Sophos Managed Risk Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-managed-risk-guidance,Open the latest external vulnerability and attack surface management reports in Report History,"Please refer to the guidance below for Sophos Managed Risk. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-Scans now detect NemesIIS. Tenable has released plugins to detect the CVE on Windows systems.
-
-Find exposed servers. Open the latest external vulnerability and attack surface management reports in Report History. Look for internet-facing IIS hosts, including servers nobody had on the asset list.
-
-Check scan scope. Confirm that all your organization's domains and external IP addresses are in scope, or exposed servers won't appear in the reports. See Managed Risk setup.
-
-Request an on-demand scan. Submit a Managed Risk case in Fusion or move your weekly scheduled external scan to an earlier date.",first-party,35,full
-48b4adde542c,48b4adde542c,2026-12-11 00:00 UTC,General Security News,Sophos,Sophos Blogs,Server & Workload Protection; Vulnerability Management; Endpoint Security; File Security,Article,NemesIIS - Check your servers with Sophos AI Threat Hunter,https://www.sophos.com/en-us/blog/nemesiis-check-your-servers-with-sophos-ai-threat-hunter,"Distinguish confirmed IIS application-pool code execution, attempted exploitation, ordinary compilation, and unavailable evidence","Before you start Whatever the check finds, do these first to protect your servers:
-
-Install the three December Microsoft updates on every IIS server, then restart:
-
-the 8 December .NET Framework update
-
-the 8 December Windows cumulative update
-
-the 10 December out-of-band update
-
-This includes internal servers, servers without Sophos protection, and servers running Exchange, SharePoint, WSUS, RD Web Access or Citrix portals. Check patch status in Windows Update, not with Sophos AI.
-
-Rotate your ASP.NET machine keys, including auto-generated keys, and invalidate existing sessions. Patching alone does not lock out an attacker who has already stolen a key.
-
-If you can't patch straight away, use temporary protections such as WAF rules or disabling legacy path handling in web.config. These reduce risk but do not replace patching.
-
-What you need
-
-An Admin or Super Admin role in Sophos Central
-
-An XDR, MDR Essentials or MDR Complete licence
-
-The Sophos agent / sensor on your IIS servers
-
-How to run the check
-
-Sign in to Sophos Central and select the Sophos AI button in the top-right corner.
-
-Select Security Assistant. If an earlier chat opens, select New. The check must start in a fresh chat.
-
-Choose Threat Hunter.
-
-Copy Prompt 1 below, paste it into the message box exactly as written, and select Send. The assistant searches all your devices, which can take a few minutes.
-
-If Prompt 1 finds any candidate hosts, paste Prompt 2 into the same chat and select Send. This investigates those hosts in more detail. If Prompt 1 finds nothing, you can stop here.
-
-Prompt 1: search all devices
-
-Perform a read-only tenant-wide hunt for NemesIIS/CVE-2026-142748 activity since 1 December 2026. Do not take response actions. Identify IIS worker processes that launch shells, discovery tools, scripting engines, download tools, ASP.NET compilers, or ordinary Windows programs such as notepad.exe with no arguments. Also look for files in C:\Windows\System32 named like svchost.<5 random characters>.exe. Include NEMESIIS/NEMESIS, RCE, set /a, and echo CVE-OK markers, and new .txt, .out, .err, or .cmd files in C:\Windows\Temp. For each candidate, reconstruct the process lineage and correlate ASP.NET temporary-file creation and compilation activity. Treat a new burst of vbc.exe or csc.exe compiles under an application pool as possible exploitation, even without other commands. Distinguish confirmed IIS application-pool code execution, attempted exploitation, ordinary compilation, and unavailable evidence. Return candidate hosts, exact commands, identities, timestamps, and process-correlation IDs for focused investigation
-
-Prompt 2: investigate what was found (If target host is still online)
-
-Continue using only the candidate hosts, time windows, and process-correlation IDs established in your previous answer; do not repeat tenant discovery. Investigate those IIS workers and their descendants for the preceding HTTP request and source, compiler-input/output relationships, configuration or credential access, machine-key access, downloads, network destinations, dropped files or web shells, and persistence. Do not treat failed, host-wide, or process-mismatched results as negative evidence. Conclude whether successful code execution is confirmed and whether CVE-2026-142748 attribution is confirmed, supported, or unproven. Report severity, containment recommendations, and explicit telemetry limitations.
-
-Reading your results
-
-A result is a lead to review, not proof of compromise. Legitimate software can also appear, such as compilers that come with installed applications.
-
-Prompt 1 sorts what it finds into four categories:
-
-Confirmed code execution: commands ran through your web server. Treat the server as exploited.
-
-Attempted exploitation: someone tried, but it's not clear it worked. Patch, rotate keys and run Prompt 2.
-
-Ordinary compilation: usually normal ASP.NET activity. A sudden burst of compiles from an application pool that doesn't normally compile can be exploitation, so review it.
-
-Unavailable evidence: there isn't enough data to tell. This is not a clean result.
-
-Prompt 2 says whether the activity can be linked to NemesIIS:
-
-Confirmed or supported: act on it now.
-
-Unproven: the activity was suspicious but couldn't be tied to NemesIIS. Still follow the steps below for what was found.
-
-Note: Results are best achieved if host is still online.
-
-Prompt 2 also lists telemetry limitations. Read these, because they tell you what the check couldn't see.
-
-No results does not mean a server is clean:
-
-The check only covers devices running the Sophos agent, and only the period it searched.
-
-Some activity leaves no trace on the endpoint, such as a stolen machine key used later from somewhere else.
-
-The assistant may suggest next steps based on what it found. The wording can vary from run to run, so use this post as your checklist.
-
-Sophos AI can make mistakes, so check what it reports before you act on it.
-
-The assistant only searches. It doesn't change anything on your servers.
-
-What to do with your results
-
-If the check found nothing Complete the steps in ""Before you start"" and keep monitoring.
-
-If the check found commands run by the web server For example, w3wp.exe running cmd.exe, whoami or systeminfo, with no other files or downloads.
-
-Treat the server as exploited
-
-The ASP.NET machineKey and the auto-generated keys. This is mandatory, not optional, if you found a read. A stolen key allows ViewState re-entry after patching.
-
-Rotate every secret stored on it:
-
-connection strings, API keys and passwords in web.config, appsettings.json, machine.config and applicationHost.config
-
-app pool and service account passwords
-
-Block w3wp.exe from starting command shells through your Sophos policy, once you've confirmed your applications don't need it.
-
-If the check found more than commands For example, new .aspx files, downloaded executables, new services or scheduled tasks, or tools reading passwords or keys.
-
-Contain: isolate the server in Sophos Central, or remove it from your load balancer. Isolating a public web server takes its sites offline until you release it.
-
-Preserve evidence: copy any web shell pages, the Temporary ASP.NET Files folder, any C:\Windows\Temp\o_*.txt files and your IIS logs.
-
-Remove access: delete the web shells, then recycle the affected application pools.
-
-Block: block any download or command-and-control IP addresses the check found, at your firewall and proxy.
-
-Rotate everything: machine keys, all the secrets listed above, and any credentials the attacker may have seen.
-
-Tell us: reply on your MDR case with what you found and what you've done.",first-party,1,full
 0d30b90de93f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Network Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance,"Turn it on globally first: if the global setting is off, per-server settings have no effect","Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
 
 Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
@@ -1366,3 +1597,12 @@ Protect Network Traffic ->
 Prevent malicious network traffic with packet inspection (IPS).
 
 Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.",first-party,35,full
+6adf051e3d8d,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos MDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance,"We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer","Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
+
+We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
+
+Help us act faster. Set your response mode to Authorize and deploy agents everywhere you can, so we can see more and contain threats sooner.
+
+Act on every recommendation we send.
+
+If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.",first-party,35,full

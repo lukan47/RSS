@@ -315,7 +315,7 @@ How can Orca help?
 
 Orca enables customers to quickly identify assets running vulnerable Oracle Database versions and understand their exposure in context, including internet accessibility, runtime reachability, and asset criticality. That lets teams prioritize remediation based on real risk rather than CVSS alone.
 
-Orca’s platform highlights affected assets directly in the news view, helping security teams focus on the most critical remediation paths first.",first-party,5,full
+Orca’s platform highlights affected assets directly in the news view, helping security teams focus on the most critical remediation paths first.",first-party,6,full
 982a8b5a3847,982a8b5a3847,2026-12-15 17:04 UTC,Vulnerabilities & Patching,Orca Security,Orca Security Blog,Cloud Risk Management; Attack Surface Discovery; Vulnerability Management,Article,NSPM-19: What the 30-Day Inventory Deadline Means for Federal Cloud Security,https://orca.security/resources/blog/nspm-19-what-the-30-day-inventory-deadline-means-for-federal-cloud-security/,"Section 4 launches an interagency process to update incident response playbooks for SI-enabled threats, and Section 5 directs agencies to protect good-faith vulnerability...","Key takeaways
 
 On December 11, 2026, the President signed NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence,” directing federal civilian agencies to use AI (which the memo calls “Super Intelligence,” or SI) to find and close cyber gaps.

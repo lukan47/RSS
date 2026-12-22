@@ -1,4 +1,127 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+b31158f98373,b31158f98373,2026-12-22 12:54 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,AI Security; Vulnerability Management,Article,People on the Loop: Defending in the Age of Offensive AI,https://www.guidepointsecurity.com/blog/people-on-the-loop-offensive-ai/,"It turned out to be capable enough at finding and exploiting software vulnerabilities that the company withheld it from public release, granting access only through a defensive...","People on the Loop: Defending in the Age of Offensive AI
+
+December 22, 2026
+
+GuidePoint Security
+
+By Lior Div, CEO and Co-Founder, 7AI
+
+BLOG
+
+5 min.
+
+TL;DR – Anthropic built a model so capable at finding vulnerabilities that it held it back from public release, a clear sign that offensive artificial intelligence (AI) has arrived. The strongest response puts AI on the repetitive work and keeps people on the loop: supervising, setting direction and owning the decisions that matter. Done well, AI agents absorb the toil and security teams gain time for the work that calls for human expertise: hunting, reasoning and judging.
+
+In April, Anthropic did something almost no AI company had done in years: it built a model and decided not to release it. Weeks later, it released its two most capable models yet and within days, the government forced both offline.
+
+Claude Mythos is Anthropic’s most advanced frontier model. It turned out to be capable enough at finding and exploiting software vulnerabilities that the company withheld it from public release, granting access only through a defensive program called Project Glasswing — which recently expanded to roughly 150 more organizations across critical infrastructure.
+
+In June, the U.S. Commerce Department forced Fable 5 and Mythos 5 offline and it later lifted the restrictions. The order cut off foreign-national access, which forced Anthropic to pull both models for every customer. Officials didn’t publicly confirm the reason; Anthropic said it believed the trigger was a technique for getting past the public model’s safeguards to the offensive cyber capabilities underneath.
+
+You can debate the rollout. The signal underneath it is harder to argue with: offensive AI is no longer hypothetical. The right response is to put AI to work for the defenders, with people firmly on the loop.
+
+What the Mythos Preview Actually Signals
+
+Beyond the headlines, the message for defenders is straightforward. AI can now do serious offensive security work and that capability won’t stay contained to one carefully governed program.
+
+Anthropic framed Glasswing as a way to give defenders a durable advantage in an AI-driven era. The more useful question for your team is whether you’re using AI on defense as seriously as adversaries will use it on offense.
+
+Attackers Won’t Wait for a Safety Review
+
+Even with Anthropic’s restraint, capability spreads. And attackers were already using AI well before Mythos.
+
+They use it to write cleaner phishing lures at scale, accelerate reconnaissance, iterate on malware and clone voices and faces convincingly enough to fool a finance team. The result is familiar attacks arriving faster and in greater volume.
+
+For a defender, the felt experience is simple: more, faster and harder to dismiss at a glance.
+
+Getting Ahead Means Keeping People on the Loop
+
+When the volume climbs, the instinct is to automate everything. That instinct is half right. Defenders need to move at machine speed, but speed without judgment is just a faster way to take the wrong action at scale.
+
+It helps to be precise about where people sit:
+
+In the loop: a human approves every step. Safe, but it doesn’t scale.
+
+Out of the loop: the system acts alone. Fast, but blind to context and accountability.
+
+On the loop: AI does the work while a human supervises, sets direction and owns the decisions that matter.
+
+That middle ground, on the loop, is where defenders actually get ahead.
+
+The same framework applies whether your security operations center (SOC) runs in-house, with a managed services partner or a blend of both. Wherever the work happens, the goal holds: AI carries the volume and people keep clear visibility into what the agents did and why.
+
+What “On the Loop” Looks Like in a Real SOC
+
+In practice, the dividing line is toil versus judgment. AI agents are well-suited to the repetitive, high-volume work that exhausts analysts: triaging and enriching alerts, running first-pass investigations and gathering context, tuning and testing detections and carrying the legwork of a threat hunt.
+
+People stay on the parts that need a person: weighing ambiguous signals, reading business context, deciding what’s worth acting on and owning the response when the stakes are real. Agents stay consistent at 3:00 am. People keep ownership of the decisions that carry weight.
+
+The Real Payoff: People Doing Human Work
+
+Done well, AI gives analysts their attention back.
+
+When agents absorb the repetitive load, the team spends less time clearing a queue and more on the work that actually requires a person: hunting, reasoning and sharpening the program. That shows up where it counts: faster investigations, shorter response times and judgment aimed at the decisions that matter most instead of the ones a machine could have handled.
+
+How to Put Your People on the Loop
+
+You don’t need a frontier model or a full platform overhaul to start. A few practical moves:
+
+Separate toil from judgment. List the tasks your team repeats every day. Those are your automation candidates.
+
+Start where volume is high and risk is low. Alert triage and enrichment are good first steps. Irreversible actions are not.
+
+Keep humans on escalation and decisions. Define which calls always route to a person and make it explicit.
+
+Instrument for oversight. A supervisor needs clear visibility into what the agents did and why.
+
+Measure reclaimed time alongside closed tickets. The goal is higher-value work, so track it alongside throughput.
+
+Whether you run detection and response in-house or with a partner, the same questions apply: which tasks are automated, where do people make the call and how clearly can the team see what the agents did and why?
+
+The Window Is Open. Walk Through It Deliberately.
+
+Mythos didn’t change the trajectory of AI in security so much as make it impossible to ignore. The teams that thrive against AI-equipped adversaries will be the ones that put AI to work and free their people to do what only people can do.
+
+To see what “on the loop” looks like in your SOC, talk to your GuidePoint Security team about piloting AI agents on your highest-volume, lowest-risk workflows, starting with alert triage.
+
+Learn more about how 7AI, the foundational AI security company, approaches agentic security operations at 7ai.com.
+
+Categories:
+
+Partner Perspective
+
+About the Contributor
+
+Lior Div
+
+CEO and Co-Founder
+
+7AI
+
+Related Resources
+
+View All >
+
+On-Demand Webinar
+
+No Hype, Just Evidence: AI’s Acceleration of the Threat Landscape
+
+October 28, 2026
+
+Watch Now
+
+Datasheet
+
+Artificial Intelligence at GuidePoint Security
+
+July 27, 2026
+
+Download
+
+SERVICE
+
+Artificial Intelligence (AI) Security Services",first-party,1,full
 d199e5993a87,d199e5993a87,2026-12-21 18:23 UTC,General Security News,GuidePoint Security,GuidePoint Security Blog,AI Security; Vulnerability Management; Identity Security Posture Management; Threat Intelligence,Article,Agentic Offensive Frameworks: What Security Teams Can Do Today,https://www.guidepointsecurity.com/blog/agentic-offensive-frameworks/,"When an exploit for a relevant vulnerability becomes available, test affected systems promptly rather than waiting for the next scheduled assessment","Agentic Offensive Frameworks: What Security Teams Can Do Today
 
 December 21, 2026

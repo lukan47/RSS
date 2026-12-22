@@ -1,4 +1,173 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+f16cea703b21,f16cea703b21,2026-12-22 02:00 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Threat Intelligence,Article,Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX,https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/,"Accelerate investigation, remediation, and recovery Reduce time between detection and investigation: New automatic triggers for the Triage alert and Investigate attack playbooks...","Agentic offensive frameworks (AOFs) such as ARTEX are changing the speed, scale, and sophistication of cyberattacks. By using AI agents to automate portions of complex attack workflows and adapt their approaches, these frameworks can lower the technical barriers to executing attacks and help threat actors pursue multiple objectives simultaneously at unprecedented pace.
+
+Last week we shared insight into a specific ARTEX attack pattern and guidance for customers. This week, we share new insights into ARTEX-related activity and highlight how new capabilities in Microsoft Perception, alongside existing protections in Microsoft Defender, can help security teams identify exploitable weaknesses, uncover evidence of compromise, and take targeted action to address attacker persistence at machine speed.
+
+What we’re seeing
+
+Microsoft Threat Intelligence continues to observe both nation-state actors and cybercriminals using ARTEX and other AOFs to accelerate malicious activity. While these actors vary in technical sophistication, AOFs enable attackers to operate at greater scale, and can lower the barrier to entry for less-sophisticated threat actors.
+
+Between October 1, 2026, and December 21, 2026, analysis of internet-facing infrastructure identified 12,551 publicly accessible hosts potentially associated with ARTEX and its variants across 71 countries. These observations reflect the geographic distribution of potentially ARTEX-related hosting infrastructure, not the number of attacks, affected organizations, or the geographic origin of threat actors.
+
+Figure 1. Geographic distribution of observed ARTEX-related hosting infrastructure, October 1, 2026 through December 21, 2026. Source: Microsoft Threat Intelligence.
+
+Microsoft has also observed threat actors using AOFs to rapidly adapt their operations. In a software supply chain attack investigated in early December, Microsoft observed actors repeatedly revise and redistribute credential-collection scripts over a short period. The attack affected a large number of devices across many organizations. Microsoft assesses that an AOF may have been used in the operation, possibly a derivative of ARTEX.
+
+While these frameworks can enable more complex attacks, the underlying techniques are often familiar to defenders. Repeated execution and adaptation can generate observable patterns of activity that help security teams detect and investigate potential compromise, even as individual indicators of compromise (IOCs) change. Microsoft’s existing protections can help customers respond to this activity through attack disruption in certain supported scenarios. As threat actors accelerate their operations, security teams need to quickly answer three critical questions: Am I exposed? Have I been compromised? How do I eradicate the attacker and keep them out?
+
+New capabilities to strengthen defenses against AI-powered attacks
+
+Starting December 22, 2026, we’re expanding Microsoft Perception with new playbooks, agents, and automation capabilities in preview to help security teams strengthen defenses against ARTEX and other AI-powered attacks. Here’s what’s new at a glance, with detailed guidance on putting these capabilities to work below.
+
+Reduce exposure and strengthen defenses
+
+Validate and address exploitable web application weaknesses: Two new playbooks, Run web pen test and Protect web app, use the Web App Pen Test Agent to connect AI-powered pen testing with targeted risk reduction to help reduce opportunities for initial access.
+
+Proactively hunt for threats and disrupt active attacks
+
+Determine organizational impact: The new Hunt for a threat playbook and Threat Hunting Agent uncover evidence of ARTEX-related activity by connecting threat intelligence with organizational security telemetry.
+
+Accelerate investigation, remediation, and recovery
+
+Reduce time between detection and investigation: New automatic triggers for the Triage alert and Investigate attack playbooks initiate workflows as supported alerts and incidents emerge.
+
+Accelerate incident remediation and reduce risk of reintrusion: The new Remediate incident playbook and Incident Remediation Agent help accelerate targeted, evidence-backed remediation, starting with service principal compromise.
+
+Eligible Microsoft 365 E7 and E5 customers new to Perception can put these capabilities to work through the Perception trial, subject to eligibility and offer terms.
+
+Putting new capabilities to work against AI-powered attacks
+
+1. Validate and address exploitable web application weaknesses
+
+Microsoft has observed attackers using ARTEX and other agentic offensive frameworks to target vulnerabilities in certain ASP.NET and IIS deployments. For security teams, identifying vulnerable applications is only the first step. Understanding whether weaknesses are exploitable in deployed applications and which protective actions to prioritize is critical to reducing opportunities for initial access.
+
+Two playbooks in Microsoft Perception help security teams validate and address these risks through AI-powered penetration testing:
+
+Run web pen test: Identify and validate potentially exploitable vulnerabilities in authorized live web applications. The Web App Pen Test Agent provides evidence-backed findings, severity assessments, and remediation recommendations, helping security teams distinguish potential weaknesses from demonstrated exploitability. Teams can also use findings from codename MDASH to assess whether suspected code weaknesses are exploitable in deployed applications.
+
+Protect web app: Coordinate the Web App Pen Test Agent and Web App Risk Reduction Agent to translate validated vulnerabilities into targeted remediation plans. The playbook recommends targeted mitigations and longer-term remediation, such as approval-based execution of supported Azure Front Door Web Application Firewall (WAF) policy changes that can be executed upon customer approval to help protect applications while underlying vulnerabilities are addressed.
+
+Security teams define authorized testing boundaries and retain visibility into activity and approval over remediation actions.
+
+For organizations facing threats like ARTEX, connecting exploitability validation with targeted risk reduction can help prioritize the application weaknesses that present demonstrated risk and reduce opportunities for attackers to gain initial access.
+
+Figure 2. The Protect web app playbook in Microsoft Perception coordinates AI-powered penetration testing and prioritized remediation recommendations to help security teams identify and address exploitable web application vulnerabilities.
+
+2. Determine organizational impact
+
+Attackers using agentic offensive frameworks can rapidly adapt their infrastructure, tools, and IOCs. Hunting for known indicators alone may miss related malicious activity. Security teams also need to investigate the underlying patterns of attacker behavior to determine whether their organization has been impacted.
+
+The new Hunt for a threat playbook coordinates the Threat Intelligence Agent and the new Threat Hunting Agent to help turn threat intelligence into an evidence-backed assessment of organizational impact.
+
+Starting with a threat intelligence article on ARTEX, the Threat Intelligence Agent identifies relevant threat actors, IOCs, and tactics, techniques, and procedures (TTPs). The Threat Hunting Agent translates this intelligence into targeted hunts across the organization’s available security telemetry, correlating findings to identify activity consistent with the campaign.
+
+Consider Storm-3358, a financially motivated threat cluster using ARTEX to target financial-sector organizations. Rather than searching only for known malicious IP addresses, the playbook investigates behaviors across multiple stages of the campaign, including reconnaissance, exploitation of internet-facing applications, credential attacks, and potential data exfiltration. This can help security teams identify activity consistent with the campaign even when attackers rotate their infrastructure.
+
+The playbook delivers an impact assessment that distinguishes between four outcomes:
+
+Impacted: Evidence indicates that the organization has been impacted by the threat.
+
+Suspected: Observed activity suggests potential impact that warrants further investigation.
+
+No evidence of impact: Available telemetry does not reveal evidence of impact
+
+Insufficient information: Available evidence or telemetry is insufficient to determine impact.
+
+Security teams also receive a campaign match score, actionable findings, supporting hunting queries, confidence rationale, and identified telemetry gaps. This can provide visibility into how closely observed activity aligns with the ARTEX-related campaign and where further investigation is needed.
+
+Each agent is designed to operate under its own identity with least-privilege permissions, reports its progress, and maintain a record of its activity for review. Analysts can reproduce hunting queries, validate findings, and extend investigations using the supporting evidence.
+
+With this assessment and connecting global threat context with organizational telemetry, security teams can move from awareness of ARTEX-related activity to understanding its potential impact on their own environment, focusing investigation and response efforts on the available evidence.
+
+Figure 3. The Hunt for a threat playbook in Microsoft Perception coordinates threat intelligence and targeted threat hunting to help security teams uncover evidence of ARTEX-related activity and assess organizational impact.
+
+3. Reduce time between detection and investigation
+
+As attackers use frameworks like ARTEX to accelerate and adapt their operations, delays between detection and investigation create opportunities for further compromise. Security teams need to rapidly assess suspicious activity, establish how far an attack has progressed, and determine which response actions to prioritize.
+
+Automatic triggers in Microsoft Perception help reduce these delays by initiating triage and investigation workflows as supported alerts and incidents emerge:
+
+Triage alert: Automatically assess suspicious activity, such as alerts associated with ASP.NET and IIS vulnerability exploitation. The Triage Agent provides evidence-backed conclusions, identifies potential false positives, and helps responders prioritize activity that warrants further investigation.
+
+Investigate attack: Automatically initiate incident investigations based on configured automation rules. For incidents involving potential ARTEX-related activity, the Attack Investigation Agent can correlate evidence across available security signals, to help reconstruct the attack timeline, identify affected assets, assesses the scope of compromise, and recommend response action for analyst review.
+
+Security teams can configure automation to align with their operational requirements while maintaining visibility into agent activity and investigation findings.
+
+By helping reduce the time between detection and investigation, security teams can work to keep pace with AI-powered attacks, understand the extent of compromise, and focus analyst expertise on critical containment and remediation decisions.
+
+Figure 4. Automatic triggers for the Investigate attack playbook in Microsoft Perception help security teams reduce the time between detection and investigation by automatically initiating workflows as new incidents emerge.
+
+4. Accelerate incident remediation and reduce risk of reintrusion
+
+Uncovering evidence of ARTEX-related activity and establishing the scope of compromise are critical steps in response. However, containing an attack does not necessarily eliminate an attacker’s access. Compromised credentials, unauthorized permissions, role assignments, and malicious application registrations can provide persistent footholds that enable attackers to regain access.
+
+The new Remediate incident playbook, powered by the new Incident Remediation Agent, extends this security workflow from investigation to targeted remediation, starting with service principal compromise. If an investigation into an ARTEX-enabled attack reveals compromised service principals, security teams need to address unauthorized access to applications and organizational resources without unnecessarily disrupting legitimate business operations.
+
+Starting with the incident in Microsoft Defender, the playbook helps security teams:
+
+Analyze compromise: Examine incident evidence associated with compromised service principals to inform remediation.
+
+Prioritize remediation: Translate findings into targeted, evidence-backed recommendations to address compromised application identities.
+
+Accelerate response: Prepare supported remediation actions for execution upon approval, helping reduce the time between identifying compromise and taking action.
+
+Security teams retain control over changes to their environment while the agent automates the time-intensive work of analyzing incident evidence and developing targeted remediation recommendations.
+
+Together, the new Hunt for a threat and Remediate incident playbooks help security teams move from determining whether ARTEX has impacted their organization to investigating and addressing confirmed compromise. Combined with proactive security testing and automated investigation, these capabilities can help defenders reduce opportunities for initial access, accelerate response, and reduce the risk of reintrusion.
+
+Figure 5. The Remediate incident playbook in Microsoft Perception helps security teams address ARTEX-related service principal compromise through targeted, evidence-backed remediation recommendations to help address attacker persistence and reduce the risk of reintrusion.
+
+What customers should do and how Microsoft Perception and Defender can help
+
+Defending against ARTEX and other agentic offensive frameworks calls for security teams to continuously work to reduce exploitable weaknesses, hunt for evidence of compromise, disrupt active attacks, and address persistent attacker access.
+
+The recommendations below bring together the new capabilities introduced above with existing Microsoft Perception playbooks and Microsoft Defender protections, organized as a single workflow from exposure to recovery. For detailed protection and mitigation guidance, refer to our December 11, 2026 blog.
+
+1. Reduce exposure and strengthen defenses
+
+Turn threat intelligence into protection: Run the Protect against a threat playbook using ARTEX threat intelligence to assess exposure, develop targeted detections, and prioritize protective actions.
+
+Prioritize remediation based on risk: Run the Plan for posture remediation playbook to prioritize vulnerabilities and other exposures targeted by threats like ARTEX across cloud and on-premises assets.
+
+Uncover potential paths to compromise: Run the Identify attack paths and Assess identity risks playbooks to identify how attackers could reach critical assets following initial compromise. Investigate risky identities with Microsoft Entra.
+
+Validate and reduce web application risk: Run the Run web pen test and Protect web app playbooks to validate exploitable weaknesses in internet-facing applications and prioritize protective actions.
+
+Protect vulnerable assets before patches are applied: Run the Reduce exposure risk playbook to identify vulnerable assets and prioritize patching alongside targeted protections through vulnerability shielding.
+
+2. Proactively hunt for threats and disrupt active attacks
+
+Determine organizational impact: Run the new Hunt for a threat playbook, using threat intelligence on ARTEX or other emerging threats to help identify potential IOCs and campaign-specific attacker behaviors.
+
+Disrupt attacks in progress: Ensure Microsoft Defender’s built-in attack disruption capability is on by default to automatically detect and contain active attacks through targeted containment actions on affected assets.
+
+3. Accelerate investigation, remediation, and recovery
+
+Prioritize threats requiring attention: Run the Triage alert playbook to assess alerts associated with ARTEX and ASP.NET and IIS vulnerability exploitation, help identify potential false positives, and help focus responders on credible threats.
+
+Determine the scope of compromise: Run Investigate attack playbook to help reconstruct attack timelines, identify affected assets, and guide response.
+
+Reduce time between detection and investigation: Configure automatic triggers for the Triage alert and Investigate attack playbooks to initiate workflows as supported alerts and incidents emerge.
+
+Remediate compromise and reduce risk of reintrusion: Run the new Remediate incident playbook, to help accelerate targeted, evidence-backed remediation, starting with service principal compromise.
+
+Take action to defend against AI-powered attacks
+
+Apply patches and mitigations. Apply security updates as soon as possible, prioritizing actively exploited vulnerabilities and implementing recommended mitigations where immediate patching is not possible.
+
+Strengthen fundamentals to mitigate future risk. Modernize authentication, improve app and account hygiene, and manage and secure endpoints. Guidance for each of these areas and actions you can take is available at https://aka.ms/securenow.
+
+Act on the latest threat intelligence. Stay informed of emerging threats and translate intelligence into targeted protection, detection, and response actions.
+
+Put agentic security to work with Microsoft Perception. Use ready-to-use playbooks with coordinated agents to strengthen defenses against AI-powered attacks, directly within Microsoft Defender. Eligible Microsoft 365 E7 and E5 commercial customers new to Perception can get a 30-day trial with up to USD $6,000 in usage when they sign up by January 31, 2027.* Activate the trial today.
+
+Agentic offensive frameworks like ARTEX have changed how fast attackers can move, but not the fundamentals of what they need to succeed. They still need a way in, often leave patterns behind, and still depend on access that defenders can disrupt. That is where security teams can focus their defense. Pairing global threat intelligence with agents that test, hunt, investigate, and remediate alongside analysts helps close the gap between knowing about a threat and acting on it.
+
+We’ll keep sharing what we learn about ARTEX and the broader agentic threat landscape as it evolves, to help defenders stay a step ahead.
+
+*Qualifying customers can activate their trial through MCA-E, Enterprise Agreement, CSP, and Web Direct channels. The 30-day trial period begins when you set up Perception under the trial offer. If usage exceeds $6,000 USD during the 30-day trial period, the additional usage will be charged to your selected pay-as-you-go or AI Flex plan at the applicable rates. After the 30-day trial period ends, all additional usage will be charged to your selected plan at the applicable rates. Sign up requires security administrator access to the Microsoft Defender portal, and URBAC enabled.
+
+The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog.",first-party,1,full
 21cc26e5a5d9,b83c5592b87a,2026-12-21 16:48 UTC,General Security News,Microsoft Security,Microsoft Security Blog,AI Security; Threat Intelligence,Article,Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks,https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/,"First released as an open-source, AI-powered penetration testing platform, CyberStrikeAI has been used by threat actors in malicious operations since early 2026","In this article
 
 Why organizational leaders should care
@@ -1852,7 +2021,7 @@ C:\Windows\SysWOW64\GroupPolicy\Machine\Scripts\Startup\
 Observed payload placement; check contents and policy registration
 
 zz_$COMPUTERNAME_ [truncated for CSV - full text is in the JSON export]",first-party,1,full
-92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Blog,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
+92f2af4cc061,92f2af4cc061,2026-12-14 17:16 UTC,General Security News,Microsoft Security,Cloudflare Security,Compliance Management; Data Security Posture Management; Vulnerability Management; AI Security,Article,Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements,https://blog.cloudflare.com/terms-and-privacy-policy-update/,"Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our...","Both the Internet and the practice of cybersecurity are undergoing a massive shift. AI is rapidly changing the speed and scale of malicious activity online, shrinking the time between discovery and exploit of vulnerabilities. The urgent nature of these threats requires that solutions to detect, thwart, and respond to the threats evolve just as quickly, and that those solutions be easily and quickly accessible. Cloudflare is built for this new era of the Internet: We have the infrastructure, critical threat and security detection, and easily accessible mitigation tools to help our customers face these new challenges.
 
 Our legal terms should reflect this new era and the way our customers increasingly use our services. So today we are publishing updates to our Enterprise Subscription Agreement (ESA), Self-Serve Subscription Agreement (SSA), and Privacy Policy to help us more clearly describe how we handle data, including to support our customers with solutions that react to threats in real time. For customers on our standard terms, the updates will take effect on January 15, 2027.
 
@@ -3072,129 +3241,6 @@ Start by ensuring logs are collected from all relevant systems, especially ident
 Then rehearse: give an agent the logs from a past incident and see how long it takes to produce a timeline that your responders agree with. Confirm during a rehearsal that your model will do the work, because safeguards meant to stop attackers can sometimes block the analysis of real attack data. Work with us to get Defense Access in Claude, or your provider’s equivalent, before an incident occurs.
 
 We’d like to hear what you’ve tried in your organization, and what has and hasn’t worked, and where you still need support. Reach out to your account team to provide feedback, or send an email to cyber-defenders@anthropic.com.",first-party,1,full
-95fd5c304e3b,95fd5c304e3b,2026-12-10 20:37 UTC,General Security News,Microsoft Security,Microsoft Security Blog,Threat Intelligence,Article,From first alert to verified outcome: How to operationalize Microsoft Perception,https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424,"It coordinates the Threat Intelligence, Recon, Detection Authoring, and Posture Prioritization agents to assess relevance, find attack paths, propose detections, and rank fixes","Microsoft Perception is our multi-agent security system that coordinates red, blue, and green team agents to help detect, investigate, and remediate threats at machine speed while keeping humans in control.
-
-In a matter of weeks, ARTEX went from an open-source GitHub project to a working attack tool used by cybercriminals. In our recent ARTEX analysis, Perception turned a single threat report into exposure checks, detections, and prioritized fixes.
-
-As attackers accelerate, security teams need to keep pace. But adopting agentic security is about more than turning on new technology. It means finding where agents add the most value, building them into everyday operations, and measuring the impact.
-
-Microsoft Perception changes how that work gets done. Instead of coordinating individual tasks across agents and tools, your team sets the security objective. Specialized agents and ready-to-use playbooks then help discover, understand, and mitigate threats and exposure. Your team keeps control of critical decisions.
-
-Figure 1. Your team sets the objective and approves actions. Specialized agents share context and build on each other’s findings.
-
-Today, we’re introducing the Microsoft Perception Operations Guide, a practical framework to help security teams move from initial adoption to measurable security outcomes. In this blog, we’ll walk through five key steps for putting Perception to work:
-
-Establish operational readiness.
-
-Start with high-value SOC scenarios.
-
-Expand into proactive protection.
-
-Validate adoption in the first week.
-
-Measure impact and scale adoption.
-
-Step 1: Establish operational readiness
-
-Before you run your first playbook, complete the following readiness checks and assign a clear owner to each:
-
-Availability, licensing, and data: Platform administrators confirm the getting-started requirements and agent prerequisites outlined in the Microsoft Perception documentation.
-
-Permissions and access: Administrators configure agent access and ensure analysts have the required permissions to run playbooks and review sessions.
-
-Next, establish clear ownership for reviewing findings, approving actions, executing changes, and verifying outcomes. Align on how your team will measure success as you bring Perception into everyday security operations.
-
-Step 2: Start with high-value SOC scenarios
-
-Start in your SOC with alert triage and attack investigation. Figure 2 shows the playbooks for each starting point and the teams that use them.
-
-Figure 2. Three starting points for Perception. Most teams start with their alerts, then add threat-led and exposure-led work.
-
-Automate alert triage. Let Perception triage alerts across supported workloads and alert types. The Triage alert playbook runs the Triage Agent automatically on your alert queue, or you can run it manually on any supported alert. The agent records its reasoning, closes false positives, and leaves true positives open for investigation. Analysts sample verdicts and teaches the agent where needed. The SOC manager tracks coverage and verdict quality.
-
-Accelerate attack investigation. Use the Investigate attack playbook Investigate attack playbook to investigate incidents across a broader range of scenarios, including those beyond current triage coverage. Decide which incidents it covers and who starts each session. The Attack Investigation Agent reconstructs the full attack story, including Classification, Confidence level, timeline, affected entities, scope, and impact, and recommends next steps. Analysts or incident responders review the evidence and decide how to respond. Approved actions go to owners, who track them through to verified completion.
-
-Step 3: Expand into proactive protection
-
-Once triage and investigation are part of daily SOC work, bring in your threat intelligence, detection, and exposure teams.
-
-Turn threat intelligence into detections. Run Extract threat intelligence on a relevant threat article to assess its relevance and get hunting queries and defensive recommendations. Run Detect emerging threats playbook to get detection proposals tailored to your environment. Detection engineers review and test each proposed rule, check its expected alert volume, and save the rules they approve.
-
-Protect against a specific threat. When a threat needs a broader assessment, run Protect against a threat playbook, as in the ARTEX analysis. It coordinates the Threat Intelligence, Recon, Detection Authoring, and Posture Prioritization agents to assess relevance, find attack paths, propose detections, and rank fixes. Intelligence analysts review the threat assessment, exposure and identity teams validate the findings. Detection engineers review the detections, and service owners carry out approved fixes and verify the result.
-
-Reduce exposure continuously. Beyond specific threats, run Identify attack paths, Assess identity risks, and Plan for posture remediation to find and rank exposure across your environment. These playbooks produce findings and ranked recommendations. They don’t exploit vulnerabilities or change your environment. Exposure teams validate the findings and route accepted priorities to service owners.
-
-Step 4: Validate adoption in the first week
-
-Use the first week to check setup, establish operational routines, and find gaps. These milestones below provide a recommended adoption cadence, with actual timing dependent on your environment.
-
-When
-
-What to do
-
-Day one
-
-Enable supported coverage and verify access. Review Triage alert output, and confirm an Investigate attack session is tied to the intended incident. If automation is on, confirm a qualifying event starts the expected playbook. Record exceptions.
-
-Each shift
-
-Analysts review a sample of agent output, correct dispositions, and route failures and consequential findings to their owners.
-
-During week one
-
-Run a relevant threat article through a threat playbook and review the detection proposals with your detection engineers.
-
-End of week
-
-Review coverage, verdict quality, time to decision, consumption, accepted actions, and exception recovery before you expand.
-
-By the end of the week, supported coverage is running, analysts use reviewed outputs, and follow-up actions have owners and due dates. Consequential actions close only with verification evidence.
-
-Step 5: Measure impact and scale adoption
-
-Suggested measures beyond the number of playbooks run:
-
-Area
-
-What to track
-
-Coverage
-
-Share of supported alerts and incidents processed, and remaining gaps.
-
-Quality
-
-Verdict accuracy, analyst corrections, and exception rates.
-
-Efficiency
-
-Analyst time saved, investigation duration, and time to decision.
-
-Security outcomes
-
-Validated detections, completed response actions, and verified exposure reduction.
-
-Consumption and ROI
-
-Agent consumption, cost per outcome, and operational savings.
-
-Use the Perception cost management guidance to estimate costs, set budgets, configure notifications, and establish an ongoing review routine. To forecast consumption for your alert and incident volume, use the Perception cost estimator Then compare the cost of agent work with the same work done manually. Direct savings are only part of the value. Factor in faster security decisions and the ability to shift analyst capacity toward higher-value investigations and proactive protection.
-
-Use these results to decide where to expand coverage and automation, which playbooks to add, and which teams to bring in. Review outcomes regularly with your SOC, threat intelligence, detection engineering, and exposure teams. Over time, findings from one workflow set the next objective, and protection becomes continuous.
-
-Put Microsoft Perception to work today
-
-The opportunity with agentic security goes beyond accelerating individual tasks. It’s about moving toward a security operation where teams can keep pace with emerging threats, act on findings faster, and dedicate more of their expertise to proactive defense.
-
-Start with the scenarios that deliver the most value today, measure the impact, and build from there. As adoption grows, Microsoft Perception helps connect security work across teams, turning individual findings into coordinated defense while keeping humans in control.
-
-Put Perception to work: Explore the Microsoft Perception Operations Guide for practical guidance on operational readiness, playbook selection, adoption, and measurement.
-
-Discover what’s possible: Learn more about Microsoft Perception.
-
-Stay connected: Follow the Microsoft Perception Community for the latest updates.
-
-The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on Microsoft Security Blog.",first-party,1,full
 8ceb5e0049cb,8ceb5e0049cb,2026-12-10 14:00 UTC,General Security News,Microsoft Security,OpenAI Blog,Other/General,Article,Honoring human rights defenders,https://openai.com/index/honoring-human-rights-defenders,"Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach","Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach. AI can help them review material from afar, translate across languages, find patterns and leads they might otherwise miss, and organize evidence to hold power accountable. That AI-assisted work can help defenders document abuses and get reliable information to journalists, lawyers, and public authorities more quickly, while leaving more time for the human work of building trust, expertly assessing the credibility of evidence, talking to more sources, and strategizing for maximum impact.",first-party,1,full
 ca210edd3a5e,ca210edd3a5e,2026-12-10 12:00 UTC,General Security News,Microsoft Security,OpenAI Blog,Other/General,Article,Additional privacy information for Australian users,https://openai.com/policies/au-privacy-information,"Whether to take an enforcement action on your account, including where we detect fraud, misuse or breaches of our Terms of Use or Usage Policies; Whether to flag potentially...","Whether to take an enforcement action on your account, including where we detect fraud, misuse or breaches of our Terms of Use or Usage Policies;
 
@@ -4687,6 +4733,7 @@ Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock 
 
 Learn more about Anthropic’s solutions for government or read the AWS announcement.",first-party,1,full
 93665472388a,6b25c3fa1352,2026-11-25 03:13 UTC,Business & Industry News,Microsoft Security,Google News: EY,N/A,Article,Global Private Equity Operating Partner and Value Creation Study,https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5,,,aggregator,0,none
+f3bca8864304,48adb9549063,2026-11-24 14:27 UTC,Business & Industry News,Microsoft Security,Google News: EY,N/A,Article,Addressing Private Equity Priority-to-value Gaps,https://news.google.com/rss/articles/CBMixwFBVV95cUxNTXBJci1XNnhXeUtsMEdZelMxcmxSbzVIS3VRbHYwd0RnaHhJOWd0VGZjLWdTOXF5VjBvN1M1OGNhTFpEOFpFLXBkejBWOHZ4Zm1lV2I1bjd1V1MweDVTU2g3ZFFrREtHQzZ2MTdkNGsyb3ZGZGRLd1FnR2J1MFdMeWpLNmJmcS1HdUQ1eXllWDZpaktfVjVXaGpoNkw0UkpZMDBMblhBTm1UbnFLRnpnVmx6OTNLT2pSajRaa1hKQkxmVnNialZ3?oc=5,,,aggregator,0,none
 fd8b504ab131,fd8b504ab131,2026-11-23 00:00 UTC,General Security News,Microsoft Security,Vectra AI Blog,AI Security; Threat Intelligence,Article,Five AI Risks in Plain Sight. Are Defenders Ready? by Jesse Kimbrel,https://www.vectra.ai/blog/five-ai-risks-in-plain-sight-are-defenders-ready,"” ARTEX was also mentioned in the “AI-powered hacking agent” article above and in Forbes where the article explained how, “Attackers are utilizing ARTEX to automate...","It’s no surprise that frontier AI models in enterprise environments pose cybersecurity risks, and now we can go straight to the source to identify them. We’re now seeing a trend where frontier AI companies are stating risk factors in financial filings. In fact, within the last few weeks Anthropic included a detailed “risk factor” section in its recent S-1 filing, while Apple’s annual 10-K financial filing stated how “artificial intelligence agents and other technologies can take actions autonomously, including interacting with internal or external systems that in some cases they may not be authorized to access, executing or altering code, sending communications, and completing transactions.”
 
 The obvious question to ask may be: why are companies at the forefront of the frontier AI race pointing out risks with their own technology? However, that doesn’t necessarily tell us how those risks will actually be addressed by the people who deal with them each day. Let’s take a look at five risk examples cited in Anthropic’s S-1, see if they’ve already surfaced in incidents or research demonstrations, and the questions defenders can ask about their own environments.
