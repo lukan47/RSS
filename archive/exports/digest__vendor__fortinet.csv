@@ -1,4 +1,47 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+75caa4771d23,75caa4771d23,2026-12-22 16:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,AI Security; Identity Security Posture Management; Threat and Exposure Management; Attack Surface Discovery,Article,ARTEX and the Rise of Autonomous AI Attack Campaigns,https://feeds.fortinet.com/~/977437949/0/fortinet/blogs~ARTEX-and-the-Rise-of-Autonomous-AI-Attack-Campaigns,Use a continuous threat exposure management (CTEM) solution such as FortiRecon to identify your external attack surface and reduce risk by putting internal resources behind a...,"Two details illustrate what machine speed means in practice. Storm-0940’s password spray from October 10 to 14 produced more than 151,000 failed sign-ins across 327 accounts at 8 organizations, peaking at nearly 2,900 failures per minute. In some tenants, it progressed from targeting to privileged cloud access in under three hours.
+
+VAPOR PANDA’s agents were equally resourceful. At a Greek government entity, they used unrotated keys from a 2022 directory export to forge an administrator token and access mailboxes. The human operator also instructed the agents to identify Windows machines without an EDR sensor, so follow-up work focused on unprotected hosts.
+
+The Bigger Picture: Autonomous AI Agents in Attack Campaigns
+
+ARTEX is just one of many tools, but it is the most visible, marking a shift in how attackers operate. Attackers are optimizing their operations in the same way enterprises have, delegating the menial, tedious tasks of brute-forcing and initial access intrusion to AI agents while humans focus on strategy.
+
+The operating model is the same in every case. A human sets the objective and provides initial access, often via a web shell. The agent then conducts reconnaissance, credential harvesting, privilege escalation, and lateral movement, and reports back in a structured format. The human then selects the next goal, such as payment systems or persistence.
+
+What changes is velocity and adaptability:
+
+Speed: The Federal Bureau of Investigation (FBI) says agent-driven attacks run “significantly faster than human-enabled activity.” Its November alert on ARTEX records intrusions that went from initial targeting to privileged access in under three hours: faster than a human attacker and faster than most defenders can respond.
+
+Adaptation: The FBI lists the telltale signs of an agent at work: rapid, incremental changes after a failed request, immediate use of newly discovered credentials, and compressed bursts of activity from sub-agents working in parallel. This can help, as it is a fingerprint of an AI attack.
+
+Evasion: The Cybersecurity and Infrastructure Security Agency (CISA) has responded to numerous incidents involving these frameworks across U.S. federal agencies, state and local governments, and critical infrastructure. It advises defenders to watch for high-volume bursts of activity, disabled security tools, and unusual outbound traffic to external services.
+
+Scale, not new techniques: CISA stresses that these frameworks “do not change the tactics, techniques, and procedures” attackers use; they increase the number of organizations targeted and the variety of attack paths. The UK National Cyber Security Centre (NCSC) reaches the same conclusion: AI’s greatest impact is “the acceleration and scaling of existing tactics, techniques and procedures,” with human operators still essential to direct the work.
+
+There is one opening for defenders. Today’s agents rely on high-volume trial-and-error, which leaves loud traces in logs: bursts of failed logins, API enumeration, and rotating user agents. Agent-written scripts also carry tells, such as “===[Title]===” section delimiters and overly verbose, chain-of-thought comments. However, we expect this noise to fade as tools mature, and China-nexus adversaries are expected to continue adopting frameworks over the next 12 months. The window to catch them on noise is closing.
+
+What De et.com/ fenders Should Do Now
+
+Because none of the techniques in use are new, the advice to protect against these attacks is not new either: Minimize your attack surface, patch your systems, and harden your credentials. This remains the critical mantra as ARTEX wins with weak credentials and speed.
+
+Minimize your attack surface. As we regularly point out, you can’t attack what you can’t see. Use a continuous threat exposure management (CTEM) solution such as FortiRecon to identify your external attack surface and reduce risk by putting internal resources behind a secure access service edge (SASE), such as FortiSASE. VPN/ZTNA, or privilege access management (PAM) solutions, including FortiPAM.
+
+Lock down third-party app trust. Inventory OAuth apps and service principals, prune third-party access, and restrict user consent.
+
+Make authentication resistant to spraying. Enforce phishing-resistant multi-factor authentication (MFA) and conditional access, rate-limit logins, enforce SAML signature validation, and require IMDSv2 in AWS.
+
+Patch and harden what faces the internet. Expect continuous scanning. Remove default credentials, add authentication to exposed APIs, and suppress verbose error messages that help agents correct failed attempts.
+
+Watch for machine-speed patterns. Alert on high-volume authentication failures, API enumeration, IP and user-agent rotation, new app credentials, consent grants, and role assignments. Retain Entra ID sign-in and audit logs, Microsoft Graph activity, and SIEM data.
+
+Hunt for ARTEX fingerprints. Reported markers include command lines containing “artx” or “artex”, artx-prefixed cloud roles, “art18-” comments, and the C:\ProgramData\artx5v\ directory. Also look for user agents such as norma/0.4 and ReconProbe/1.0. Treat these as leads: Renamed forks will not carry them.
+
+Ensure endpoint detection and response (EDR) is enabled on every host and monitor for activity. Agents first look for unprotected machines, so protect all exposed servers first, then protect non-internet-facing systems to guard against lateral movement.
+
+Rehearse response in hours, not days. Decide in advance who can revoke tokens, disable apps, and isolate systems. Afterward, rotate all accessible credentials and hunt for new app credentials, web shells, and scheduled tasks.
+
+Fortinet customers have coverage across this attack chain, as set out in the FortiGuard Threat Signal:",first-party,1,full
 87ad00f839b3,87ad00f839b3,2026-12-21 16:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,AI Security; Vulnerability Management; Threat Intelligence,Article,How AI Is Accelerating Cyberattacks,https://feeds.fortinet.com/~/977383694/0/fortinet/blogs~How-AI-Is-Accelerating-Cyberattacks,"This capability can transform isolated intrusions into faster, coordinated campaigns spanning multiple attack vectors, compressing the time available for detection and response","For years, defenders have faced an asymmetric challenge: securing every entry point across a sprawling enterprise network while attackers need only one opening. AI is intensifying that imbalance by helping adversaries accelerate research, automate tasks, and scale operations. For CISOs and security operations center (SOC) managers, keeping pace requires defenses that combine timely prevention with behavioral detection and coordinated response.
 
 The Acceleration of Vulnerability Discovery
@@ -367,7 +410,7 @@ A phishing attempt illustrates how these services work together. DNS filtering c
 The NGFW Service Bundle also provides post-transfer sandboxing, analyzing suspicious files after they’re transferred to help identify previously unknown malware. Antispam, video filtering, and malicious certificate detection help address other risks in email and web traffic. The bundle also includes 24x7 FortiCare Premium support.
 
 Bundling these services lets teams manage multiple protections through their existing firewall policies. For example, they can filter employee traffic with web and DNS controls while using intrusion prevention to help protect the applications employees depend on.",first-party,1,full
-55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
@@ -418,7 +461,7 @@ EXE
 DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b",first-party,3,full
-d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
@@ -550,95 +593,6 @@ The Fortinet Training Institute offers training and certification pathways desig
 Download the Fortinet 2026 Cybersecurity Skills Gap Report to explore the trends shaping the cybersecurity workforce.
 
 Need more guidance on building cybersecurity skills? Explore Fortinet Training Institute programs and certification pathways to learn how Fortinet is helping organizations close the cyber skills gap through accessible training, upskilling, reskilling, and workforce development.",first-party,1,full
-20250c18523a,20250c18523a,2026-12-08 14:00 UTC,General Security News,Fortinet,Fortinet Blog,Network Security; Server & Workload Protection; Endpoint Security; Identity Security Posture Management,Article,Your First 90 Days of Post-Quantum Cryptography Readiness,https://feeds.fortinet.com/~/976198856/0/fortinet/blogs~Your-First-Days-of-PostQuantum-Cryptography-Readiness,"Hybrid key exchange, strong parameters, and crypto agility provide a foundation for adapting as standards and threats evolve","Fortinet gives security teams visibility into where quantum-safe protocols are in use, where classical cryptography is still the only protection, and how adoption changes over time.
-
-FortiNDR is vendor agnostic. It monitors network traffic from any device type and identifies which devices, endpoints, and applications negotiate quantum-safe protocols and which still use only classical cryptography.
-
-FortiSASE traffic logs show whether web and application sessions use quantum-safe protocols, extending that visibility to remote users and SaaS.
-
-FortiAnalyzer reports unsafe algorithm use and the adoption of quantum-safe algorithms over time, providing leadership with metrics to track progress.
-
-Protect each hop
-
-Touchpoint
-
-Quantum-safe target
-
-Endpoints
-
-FortiEndpoint builds quantum-safe ZTNA tunnels with hybrid X25519MLKEM768 key exchange plus quantum-safe IPsec VPN
-
-Device keys
-
-Device identity and certificates re-issued on ML-DSA
-
-SD-WAN edge
-
-FortiGate terminates SD-WAN IPsec VPNs with ML-KEM key exchange and ML-DSA authentication
-
-Data center HSM and PKI
-
-HSM supporting ML-KEM, ML-DSA and SLH-DSA for keys and signing; FortiGate, FortiADC, and FortiWeb terminate or upgrade TLS for data center apps
-
-DCI, DR and hybrid cloud
-
-FortiGate IPsec to DR sites and AWS/GCP with ML-KEM and ML-DSA; AES-256 hardware acceleration keeps large elephant flows fast
-
-Management plane
-
-FortiManager, as the source of truth for FortiGate, audits SD-WAN and data center configurations so SSH, HTTPS management, syslog, and TACACS+ are quantum safe, not just IPsec
-
-For a prescriptive look, our latest FortiGuard Labs Threat Signal report on the NSA Post-Quantum Cryptography Advisory details where each Fortinet product could help achieve these goals.
-
-Why performance holds up
-
-ML-KEM and ML-DSA only change how keys are agreed upon and how peers authenticate. The bulk data still runs over AES-256, which NSA's CNSA 2.0 suite already treats as quantum-resistant. The FortiGate hardware acceleration of AES-256 still applies, so high-volume data center interconnect and DR replication traffic stays fast after the switch to PQC key exchange.
-
-CIRG advises choosing the highest security level each application supports. Where an application can accommodate the additional size and processing cost, consider stronger parameter sets than the X25519MLKEM768 baseline.
-
-Preparing for the Transition with Fortinet
-
-PQC readiness starts with visibility and a phased migration plan. Fortinet helps organizations inventory cryptographic use, measure exposure, and prioritize protection for high-value communications. Hybrid key exchange, strong parameters, and crypto agility provide a foundation for adapting as standards and threats evolve. A practical next step is to establish a baseline, identify priority links, and track progress through the 90-day readiness plan.
-
-Next steps:
-
-Baseline quantum readiness with FortiManager and FortiNDR, including firmware and configuration gaps
-
-Enable quantum-safe IPsec on SD-WAN, DCI, and DR links first
-
-Extend PQC to ZTNA, remote access, and the management plane (TLS, SSH, Syslog, HA communications)
-
-Report progress to leadership with FortiAnalyzer metrics
-
-See Quantum-Safe FortiOS in Action
-
-Watch FortiOS establish hybrid key exchanges, inspect encrypted traffic, and authenticate TLS sessions with post-quantum certificates.
-
-Video
-
-What it shows
-
-What's New in FOS 7.6.4 Part 2: Quantum Ready!
-
-FortiOS 7.6.4 enhancements that protect networks against future quantum threats, covering cryptographic readiness and performance
-
-Native TLS 1.3 SSL Hybrid Key Exchange Support with SSL Deep Inspection in Flow Mode in FortiOS 8.0
-
-FortiGate inspecting TLS 1.3 traffic that uses hybrid PQC key exchange such as X25519MLKEM768, without breaking access to PQC-enabled sites
-
-FortiOS 8.0.1 Post-Quantum TLS Authentication Support with ML-DSA
-
-Using ML-DSA certificates for post-quantum TLS authentication
-
-Sources
-
-NSA: NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems
-
-CIRG: Initial Assessment of Anthropic's Findings on Lattice Cryptography
-
-Fortinet: From Awareness to Action: Helping Organizations Prepare for Post-Quantum Cryptography
-
-FortiOS 8.0.2 Administration Guide: Post-Quantum Cryptography for IPsec key exchange",first-party,1,full
 8c51f5c42365,8c51f5c42365,2026-12-02 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Other/General,Article,Fortinet and Crime Stoppers International Expand Partnership to Help Keep Students Safe Online Worldwide,https://investor.fortinet.com/news-releases/news-release-details/fortinet-and-crime-stoppers-international-expand-partnership,Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and...,"Collaboration brings together Crime Stoppers International’s global crime prevention mission and the Fortinet Training Institute’s free cybersecurity education for primary and secondary schools worldwide SUNNYVALE, Calif., Dec. 02, 2026 (GLOBE NEWSWIRE) -- News Summary Fortinet ® (NASDAQ: FTNT), a",first-party,1,excerpt
 2d5dde80d18e,2d5dde80d18e,2026-11-30 09:00 UTC,Business & Industry News,Fortinet,Fortinet IR News,Cloud Risk Management; AI Security,Article,Fortinet Advances AI and Cloud Security at AWS re:Invent 2026,https://investor.fortinet.com/news-releases/news-release-details/fortinet-advances-ai-and-cloud-security-aws-reinvent-2026,"New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif","New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking",first-party,1,excerpt
 bb99afc1453e,aaf123dbc47b,2026-11-24 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Vulnerability Management; Identity Security Posture Management; Data Security Posture Management,Article,"Fake Delivery Notices, Stolen Logins, and Malicious Domains Threaten Holiday Shoppers",https://feeds.fortinet.com/~/973907930/0/fortinet/blog/threat-research~Fake-Delivery-Notices-Stolen-Logins-and-Malicious-Domains-Threaten-Holiday-Shoppers,"Attackers Can Target the Real Checkout, Too FortiGuard Labs also found underground listings offering access to existing online stores","A Missed Delivery May Lead to a Fake Payment Page

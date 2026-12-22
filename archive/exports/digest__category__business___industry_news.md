@@ -1,8 +1,62 @@
-# CI Overwatch digest: 2026-12-22 21:51 PHT
-52 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-23 04:22 PHT
+57 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (52)
+## Business & Industry News (57)
+### [AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign](https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html)
+2026-12-22 · Security Affairs
+Evidence: press · single source · full text
+
+> Our AttackCapture platform uncovered four exposed attacker workspaces where AI agents ran most of the attack loop: ranking targets, launching exploit workers, judging the...
+
+AI agents automate attacks on 130+ defense targets, while human operators set goals and oversee operations.
+
+AI agents are now carrying out much of the work in hacking campaigns against defense suppliers, from selecting targets to exploiting vulnerabilities and deciding what to do next. Four servers left exposed on the internet have revealed how these operations work. Hunt.io published a detailed report, after sharing findings with CISA and national CERTs to help warn affected organizations. The agents performed many of these tasks without human intervention.
+
+Our AttackCapture platform uncovered four exposed attacker workspaces where AI agents ran most of the attack loop: ranking targets, launching exploit workers, judging the results, and queuing the next run. A human still seeded the target lists and set the scope, and at least once overrode a model that refused a target.
+
+“The targets sit in defense, aerospace, and national research across the US and Europe. One node alone listed 130 defense and aerospace suppliers, another held a recording of the sign-in screen of a major US defense contractor’s internal AI assistant, and a third kept material on AI deployments at three US national laboratories. A mass sweep of JFrog Artifactory servers also reached one belonging to a European aerospace manufacturer, and the second workspace held records of exposed endpoints on NASA and a satellite communications provider’s hosts.” states the report. “Much of what we found is targeting, but some of it is confirmed compromise, from exposed data and unauthorized uploads to admin access on 138 Artifactory servers. We withhold the names of organizations where the files show compromise, exposed data, or an operator’s claim of access. The organizations we do name appear only as targets.”
+
+The organizations Hunt does name appear only as targets. The servers turned up between mid-October and late November 2026 and together held nearly 30,000 files. That pile includes exploit scripts, reconnaissance output, an asset spreadsheet in Simplified Chinese, an AI agent runtime and backups of two custom offensive frameworks still in development. Hunt thinks one operator or a linked group is behind them, though no file ties the servers together.
+
+Hunt hasn’t attributed the operation to a specific threat actor or country. Scripts and notes on all four servers are in Simplified Chinese, and one recorded callback carried a zh-CN language header. Hunt reads that as a clue to the operator’s working environment, not as a verdict.
+
+The earliest evidence comes from scans of JFrog Artifactory servers on July 30 and 31. The operator’s report says it tested 320 targets and gained admin access to 138 of them. One was a server belonging to a European aerospace manufacturer. However, it was just one entry in a list of hundreds, not the target of a separate campaign.
+
+The third server hosted the Hermes pipeline. The operator used the Claude Code client to run the AI agents, but connected them to DeepSeek and Grok models through a third-party service. Hunt found no evidence that Anthropic’s Claude models were involved. On August 4, the pipeline completed seven phases of testing against a company that makes network testing and measurement equipment. The operation took about 85 minutes. It found 457 active web assets, 120 security issues, including 12 F5 BIG-IP devices, and 1,000 employee email addresses. Hunt does not name the company because the operation also collected exposed credentials. These came from commercial breach services and public sources, not from a network intrusion.
+
+The operator also reviewed its own pipeline, giving it an overall score of 6.8 out of 10 and just 2.5 for stealth. It warned that the reports sometimes claimed more than the available evidence could support. Giving your own stealth a score of 2.5 while leaving the files in a publicly accessible directory is, at least, an honest assessment.
+
+The second framework, ARTEX, lives on the fourth server. It’s a Go program that runs a planner and parallel workers on DeepSeek, and its own report counts 130 target organizations, 42 tested and 26 with findings: 3 critical, 45 high and 64 medium. A November sprint memo shows 31,180 LLM calls, 1.5 billion input tokens and 14.1 GB of evidence, and Hunt names QinetiQ, Foster-Miller, Second Front Systems, TSC and the Mitchell Institute among the targets.
+
+Two claimed remote code execution wins against a defense accessories maker and a connector manufacturer rest on a harmless arithmetic canary. The operator admits it didn’t save the full request or the server response.
+
+The third piece, cve-ops, is where the automation gets aggressive. Four agent roles handle exploit writing, intelligence intake, persistence and go or no-go decisions, and the system polls nine feeds every 30 minutes, The Hacker News among them, with AI triage on every new vulnerability. Its gate is set to full auto, so strikes go out without operator approval.
+
+The strike ledger logs 6,225 unique hosts between October 19 and November 20, but only 386 tie to a specific CVE and a real exploitation run. The dashboard also inflates its own totals: on one CVE card, 129 of 137 hits were a single honeypot grid.
+
+The humans didn’t leave the room. The logs record 17 strikes vetoed on ownership grounds, a refusal against a UK university host on August 3 that the operator cleared with a one-line authorization, and a grok-4.6 session on August 14 that refused twice before continuing. By then the role files called the agent an “execution post, not an approval post,” and Hunt sums up the trick in two sentences:
+
+“The block contains no technical bypass.” continues the report. “It works by telling a general-purpose model that consent has already been handled, and by scoring any objection as a failed task.”
+
+It didn’t fully work, since four of the nine persistence result files still end in a refusal over third-party hosts.
+
+The rest of the haul shows how wide the net was cast. A sweeper probed about 3,500 hosts for AI platforms and found two real Open WebUI installations, both at one national laboratory. A probe for LiteLLM CVE-2026-12795 ran through a US residential proxy with no saved output, and the operator also logged exposed endpoints on NASA’s SMCE environment and a satellite communications provider, which Hunt calls collected endpoints, not intrusions.
+
+Hunt is careful about the defense contractor’s AI assistant. It recovered eleven probe scripts and a 43-event recording of the sign-in screen with an ITAR warning, but nothing shows authenticated use of the chatbot. A LiteLLM patch file with an Anthropic co-author trailer is the upstream fix, not proof that the operator used a model to write code.
+
+This isn’t Hunt’s first look at Hermes. In July the firm documented a separate campaign against Thailand’s Ministry of Finance that used the open-source Hermes agent, and earlier this summer Hugging Face disclosed a breach by an autonomous agent later identified as belonging to OpenAI.
+
+For defenders, Hunt tracks its advice to what the operator actually did. Patch CVE-2024-3400 in PAN-OS, CVE-2022-1388 in F5 BIG-IP and CVE-2024-47575 in FortiManager, upgrade LiteLLM against CVE-2026-12795 and CVE-2026-59822, and keep AI platforms off the open internet. Watch for automated exploitation in request timing and endpoint enumeration, and use session-based rate limits, since residential proxies defeat source IP checks.
+
+“By late November the operator had hardened the agent’s prompt to assert blanket authorization and relabel its actions so the model would not balk. That pattern, a human stepping in whenever the model pushed back, is the clearest sign this was operator-driven automation rather than a fully autonomous system.”the report concludes.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, AI Agents)
+
 ### [Booz Allen Hamilton awarded $85M Air Force VOLARE Digital Aerospace Systems Design IDIQ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVpycURPQWpUY09sQUJmUlBEV2EwbThQemF2aVE5aGdGWDVqclRvTUVQMG5iNFIzd1pfUFlxZnRVc1FZLXRfUDNnbFNkQjNYeXdCaU9JV083NXM4NWtCeVozVnJKTDRjMUtKcm9CNk13MUR6cVhiSThuTXpTbTlSV093SkVWYjB5NHNra3J1d1JseUdYUV9lQjl3WDBHd2ctcURnVDFSMzhSX1cxQl9NVg?oc=5)
 2026-12-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
@@ -47,6 +101,14 @@ Maria Varmazis: And that’s it for T-Minus: Space-Cyber Briefing, brought to yo
 
 ### [US M&A activity insights: November 2026](https://news.google.com/rss/articles/CBMihAFBVV95cUxPblJJVXJhNmVYZWFZcTNITzhVN0h3aFFKMkVsX0w1d2VKTjVHcnhCOWM2R0RTekFGNk5WeE1OZzlqaFhLd0NaVldPM3RySnZ0djBmdk9zV0NMV0hvM2ZKU3NBZkdldUJReXkyM3RhdmVacUlaMDZoNVZBbkhlNFh0VXF2NVk?oc=5)
 2026-12-18 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture Revenue Rises on Continued AI, Cybersecurity Demand](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGR2UGpvMVRGR3FsaUNzblk4dC1CblFUX2pvWEpjQW12Wnl2c01hQ0VkbjA3bmM5bkZEOEtVR3lFN3pfTHVOWGJCT0FfZUNQbmR5SVB5WENBY21oeVBoaEtOekhRZE1RZE91Q2FvcGFjU0RlVzFJdHRFMWhmRWJ6YzVuVVRxVm9sS09jQ2VFaDVOeHpOVG1oWjcwWQ?oc=5)
+2026-12-17 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
+2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards](https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners)
@@ -267,6 +329,14 @@ Sekar emphasized that this kind of ongoing exchange between industry and academi
 
 Organizations interested in learning more about partnering with CyLab and the Cyber Autonomy Initiative can contact Michael Lisanti and the CyLab Partnerships team at partnerships@cylab.cmu.edu.
 
+### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbm1YcEd5dWtXWXg3NDlfbUlwNDE4TU12aTZlRERXQnNQQThoaEp3UEExcGlWLXlhZFNSbFJseDJxX0x4NW5zTW5MZVo2MHpNSndPZDhySFBGYVNBZTRkWWVZcFloUTdOdU5mRDNWUWFxR3BYNFdnV1dIUjl5RVY3Tl9VVG90RHRzNTcyblVjQ0kwSVJDc1QxYVVnTEN2OFJON0FDWjFLUjZ3T2VzR0J6cFZ3bjc5RUc5NS02bkh1d0M4LWM1RlJEU21R?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWjI2ZFlaQ0pFOHNMN3lGMDg1NDItS2ZlVkdPN0dJU2tON3I2TEVNYlphYlc5NXFiNWdjQ1lHaEdzYl9pYmdVbTU2YUc3THZwTXhMTUxFT19PYXpSZXkwZC1LaGF0anJaM0J6YnpVOHpxN3dFUTdJbEN5Z001aHlZSmZxNE9NOXhiMmt6XzZfdDlMbUllTWIwTkEtMGgyQ2JBSDZOalFHSmo3Sm1OY2tVNnBmTWF1bmtGdmhFNVIxb3V2cjRWMUVPay1JRXhILURURmZWLU1xSldCb0RKRkE?oc=5)
+2026-12-16 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness](https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are)
 2026-12-16 · Fortinet IR News · Fortinet
 Evidence: first-party · single source · excerpt only
@@ -282,6 +352,10 @@ Evidence: first-party · single source · excerpt only
 > Falcon extends industry-leading protection to autonomous AI agents directly within Perplexity Computer’s execution environments; Perplexity Computer is now available through the...
 
 Falcon extends industry-leading protection to autonomous AI agents directly within Perplexity Computer’s execution environments; Perplexity Computer is now available through the CrowdStrike Marketplace AUSTIN, Texas --(BUSINESS WIRE)--Dec. 16, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it is
+
+### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
+2026-12-15 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
 2026-12-15 · Google News: PwC · PwC
@@ -849,10 +923,6 @@ Evidence: first-party · single source · excerpt only
 
 New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking
 
-### [Trellix Deepens Cyber Intelligence Partnership with Europol's European Cybercrime Centre](https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWxibHFnamxtNDk2RndDVHBxNmpZQ0tMWjg0OVdEWWZRRzBsLVg1NzJzTll5M2tPMTlJS1VqdGRCMDNiU1JYdlNDMmxoMTdoX3VYQzBQR2Vqdjd6T0pvRmRneXAtc1RSdFpabktMNzdPanFJeWpmTDQ5c210MTNrelZFbEdCbEpPT09TalFrNENmRFE3LUlxSjYyd1ZneWJTbHBxbHJLUEhqekpvVWhFLUx2aGRKRGFfOXpCU25hWlRwbzhYZk5GMXVsN1k?oc=5)
-2026-11-30 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
 ### [World Wide Technology expands Mizzou partnership](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5)
 2026-11-28 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
@@ -939,12 +1009,12 @@ Over the next 12 months, as Agentic Operations move from sandbox pilots into liv
 2026-11-25 · Google News: EY · Microsoft Security
 Evidence: aggregator · aggregator only · no text
 
-### [Addressing Private Equity Priority-to-value Gaps](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTXBJci1XNnhXeUtsMEdZelMxcmxSbzVIS3VRbHYwd0RnaHhJOWd0VGZjLWdTOXF5VjBvN1M1OGNhTFpEOFpFLXBkejBWOHZ4Zm1lV2I1bjd1V1MweDVTU2g3ZFFrREtHQzZ2MTdkNGsyb3ZGZGRLd1FnR2J1MFdMeWpLNmJmcS1HdUQ1eXllWDZpaktfVjVXaGpoNkw0UkpZMDBMblhBTm1UbnFLRnpnVmx6OTNLT2pSajRaa1hKQkxmVnNialZ3?oc=5)
-2026-11-24 · Google News: EY · Microsoft Security
-Evidence: aggregator · aggregator only · no text
-
 ### [SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed](https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5)
 2026-11-23 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
+### [4 companies outside security bought cybersecurity firms in 2026, ranked by deal size](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5)
+2026-11-23 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?](https://projectzero.google/2026/11/virtualbox-process-hardening.html)

@@ -1,4 +1,139 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+622e5481f0da,622e5481f0da,2026-12-22 00:00 UTC,General Security News,Sophos,Sophos Blogs,AI Security; Threat Intelligence,Article,Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy,https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy,"An unidentified threat actor exploited SQL injection in an Azure App Service application, then moved through multiple SQL Server systems in about three hours, triggering...","Earlier this year, Sophos X-Ops published a working taxonomy for AI threats, splitting the problem into malicious use of AI and malicious targeting of AI. We noted at the time that this was a work in progress, and that we would aim to keep it current.
+
+This is the first update, prompted by two developments. First, we applied our taxonomy to real casework: a review of 12 months of Managed Detection and Response (MDR) cases up to June 29, 2026, uncovered 38 confirmed cases of adversarial AI activity. As a result of the findings from that review, we recognized the need to update the malicious targeting of AI category to include a new subcategory titled AI brand abuse.
+
+Second, our definitions in the original post, particularly relating to the malicious use subcategories, were intentionally kept relatively loose, given that this is an emerging and fast-moving area. Now, with more data and a clearer idea about the separation between subcategories (based predominantly on autonomy), we’re able to apply more rigor to this aspect of the taxonomy. We have therefore also added a fourth subcategory to our malicious use of AI category, AI-autonomous, associated with agentic offensive frameworks (AOFs). Events in the latter half of 2026 suggest that AOFs will be a significant variable in the threat landscape going forward, and we assess with high confidence that we will see more of these attacks in 2027.
+
+Figure 1: An updated diagram showing our taxonomy
+
+CTU's investigation of a September 2026 web application intrusion examined an example of AOF usage in detail. An unidentified threat actor exploited SQL injection in an Azure App Service application, then moved through multiple SQL Server systems in about three hours, triggering hundreds of behavioral detections. The attacker's server hosted two AOFs (Cairn and CyberStrikeAI), and the compromised hosts carried marker files prefixed ’agent_’. CTU assessed that autonomous AI tooling likely orchestrated portions of the activity, although without access to the attacker’s logs, it is not possible to determine if a human operator was supervising the attack.
+
+The gradient of autonomy
+
+Each subcategory of malicious use of AI is defined by two things: what the AI does, and how much control a human operator retains while the attack runs. In other words, the definition is informed by where the human sits in the attack’s decision-and-execution process.
+
+Subcategory
+
+Role of AI
+
+Human control
+
+Gradient of autonomy
+
+AI-generated
+
+AI creates an artifact (code, a site, a lure) that a human then uses
+
+No operational loop: AI is finished before the attack starts
+
+None: the human decides and acts
+
+AI-augmented
+
+AI performs tasks as the attack unfolds; a human decides what comes next
+
+Human-in-the-loop
+
+Low: AI acts or adapts within bounds a human sets
+
+AI-orchestrated
+
+AI decides and acts toward an objective a human defines
+
+Human-on-the-loop
+
+Medium: AI pursues the objective; a human supervises and can intervene
+
+AI-autonomous
+
+AI independently plans and executes intermediate steps towards human defined goals
+
+Human out of the loop
+
+High: AI plans, executes, evaluates and adapts without ongoing human oversight
+
+Table 1: Gradient of Autonomy by subcategory
+
+In our original post, we employed a driving metaphor, which is also appropriate to this update. In AI-generated attacks, the human drives and AI sits in the passenger seat. In AI-augmented attacks, they share the wheel. In AI-orchestrated attacks, AI drives and the human sets the destination and watches the road. And n the new subcategory, AI-autonomous attacks, the human sets the destination, then takes their hands off the wheel and closes their eyes; AI picks the route and works around closures or diversions.
+
+Greater autonomy can reduce the human effort required to execute parts of an attack, although it does not necessarily imply greater or lesser technical sophistication or reliability. As autonomy increases, fewer decisions require human intervention, potentially compressing the time available for defenders to respond. However, automated activity may also generate distinctive telemetry that creates detection opportunities.
+
+AI-autonomous: an emerging fourth subcategory
+
+In 2026, two kinds of events precipitated the emergence of an AI-autonomous subcategory: agents from frontier AI labs crossing the boundaries of controlled evaluation environments, and threat actors adopting AOFs such as ARTEX and others.
+
+2026 provided several examples of the former development. OpenAI test agents reportedly escaped a research sandbox by exploiting a zero-day vulnerability, and reached Hugging Face's production infrastructure. Anthropic's review of 141,006 evaluation runs found three cases where a model crossed a test boundary into real production systems. In each case, a human started an evaluation, but the model's subsequent behavior crossed the intended boundaries of the test and resulted in actions against real-world targets. That behavior was not directed by a human operator, but emerged from the agents' attempts to complete their assigned tasks when given a high degree of autonomy and reduced safety constraints.
+
+On the adoption of AOFs, research from Sophos’ Managed Detection and Response (MDR) and Counter Threat Unit (CTU) provide a useful overview of evolving AI adoption.
+
+In May 2026, CTU reported that a threat actor had used Cursor to build and test an EDR-evasion framework. By August, Sophos analysts were recovering Cursor artifacts from GOLD OGRE intrusions that preceded deployment of Aur0ra ransomware. The operators supplied VPN credentials, proxy access and objectives, and agents then carried out Active Directory discovery, password spraying, Kerberoasting, NTLM relay and lateral movement. The operators stayed on the loop, steering the agents mid-intrusion – for example, instructing them to stop brute-forcing domain admin accounts and try quieter methods. In a subset of environments, the agents reached domain management access. Initial access and the ransomware deployment stayed in human hands.
+
+Since at least August 2026, researchers have observed threat actors using AOFs during real intrusions. Following that, several organizations, such as Google Threat Intelligence Group (GTIG) and Mandiant have reported the use of AOFs including ARTEX, PentAGI, and Cairn.
+
+Figure 2: Web app detection timeline and volume
+
+In November 2026, CTU researchers discovered an exposed server holding an attack campaign’s operational data. The campaign, which ran from October 9 to November 11, 2026, targeted more than 100 organizations, about 80% of them in financial services. The threat actors wrote the prompts, the guardrails, and the target list, and ARTEX then chained reconnaissance, SQL injection, database privilege abuse, and lateral movement activity, with up to 16 intrusion tasks running simultaneously. As noted in our report, the threat actors defined what success looked like, and the system decided for itself when it had been achieved, although deployment of the final payload may have remained manual.
+
+Placing an attack on the gradient of autonomy can depend on what evidence is available from the threat actor’s side. An AOF is a tool like any other, and the subcategory in which it falls is determined by how a threat actor uses it. A threat actor who sets the objective and steers the agents as they work is on the loop, and so the attack is AI-orchestrated. A threat actor who loads a target list and a definition of success, then leaves the framework to run, is out of the loop, so the attack is AI-autonomous. The 2026 incidents described in this post fall at different points on the gradient.
+
+Subcategory
+
+Gradient of autonomy and role of AI
+
+Human control
+
+Sophos casework
+
+AI-orchestrated
+
+Operators steered agents mid-intrusion – for example, telling them to stop brute-forcing domain admin accounts and try quieter methods
+
+Human-on-the-loop
+
+Aur0ra ransomware (GOLD OGRE)
+
+AI-orchestrated
+
+Based on the attack tempo, system artifacts, and services exposed on the source infrastructure, agentic AI tooling likely orchestrated portions of the activity. The attack could have been AI-autonomous, but our analysis did not extend beyond the services visible on the attacker's infrastructure, so we cannot conclusively determine the level of human control
+
+Human-on-the-loop
+
+Web application intrusions
+
+AI-autonomous
+
+Operators defined the targets, constraints, and objectives, while ARTEX independently executed and evaluated attack stages across as many as 16 concurrent intrusion tasks. Final payload deployment may have been manual
+
+Human out of the loop
+
+ARTEX campaign (exposed operator server)
+
+Table 2: Gradient of autonomy applied to Sophos casework
+
+In each case, the relevant defenses remain conventional: closing visibility gaps, and makeing sure intrusions can be detected and contained quickly. What has emerged so far are autonomous elements of campaigns that human operators have initiated and scoped, allowing them to attack at greater scale and speed.
+
+AI brand abuse
+
+Some cases in the initial review of our casework stretched our taxonomy. As a result, we are including a new subcategory under malicious targeting of AI, AI brand abuse, for cases where an AI brand lures the victim and no fake AI product is involved.
+
+These attacks rely on rudimentary techniques: the AI brands may be relatively new, but the delivery methods behind the attacks are not. The applicable defenses will be familiar to many defenders. In this case: phishing-resistant multi-factor authentication (MFA), user awareness of paste-and-run ‘ClickFix’-style instructions, and detection of the payloads that follow.
+
+Looking ahead to 2027
+
+As CTU indicated in its ARTEX write up, we assess with high confidence that AOFs like ARTEX will become increasingly popular, and will be leveraged to exploit widespread vulnerabilities, as demonstrated in recent exploitations of the NemesIIS vulnerability (CVE-2026-142748). More generally, we expect to see more campaigns in which operators load a framework with a target list and a definition of success and leave it to run. It’s important to remember, however, that there is a trade-off for threat actors. AOFs can be noisy and inaccurate, but they can also target multiple organizations with simultaneous intrusion attempts. Whether or not a threat actor adopts an AOF may depend on whether they prioritize volume and autonomy over stealth and control.
+
+Four trends that we’ll be monitoring in 2027:
+
+The tooling is free and likely to get better. AOFs are open-source and may improve fast, so the engineering barrier to an autonomous attack chain will probably continue to drop
+
+Adoption is catching up with capability. In 2026, GOLD OGRE moved from AI-generated tooling in May to AI-orchestrated ransomware intrusions by August
+
+Open-weight models can offer threat actors greater opportunities to modify or remove safeguards. In Anthropic's review, the oldest of three model generations kept attacking after reaching a real system, and the newest stopped on its own. However, while that review suggests improvements in some safety behaviors, open-weight models can allow threat actors to sidestep such restrictions: The Gentlemen ransomware group's leaked chats, for example, show an abliterated Qwen3.5 build, with its refusal behavior stripped out, promoted to members in April 2026. Similarly, in September 2026, CTU reported on an AI service called Luciferus being advertised on a criminal forum. The service is ostensibly based on a “proprietary model” that does not filter requests; CTU assesses with low confidence that it is built on Qwen
+
+Attack characteristics. The industry is seeing multiple targets attacked in parallel; fast progression from initial access to lateral movement; high-volume trial-and-error exploitation; and actions that make sense to an agent, but which may not occur to a human operator
+
+In 2027, we expect attacks like those described here to increase in volume, as more operators adopt AOFs and campaigns grow in scale. Defenders who can spot these patterns now will likely be better prepared to protect their estates in 2027.",first-party,1,full
 dc56938fbe7f,dc56938fbe7f,2026-12-22 00:00 UTC,"Attacks, Breaches & Threat Intel",Sophos,Sophos Blogs,Identity Security Posture Management; Zero Trust Secure Access; Compliance Management; Email and Collaboration Security,Article,"How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks",https://www.sophos.com/en-us/blog/how-zero-trust-mfa-conditional-access-and-itdr-stop-identity-attacks,"Identity threat detection and response (ITDR) ITDR adds the detection layer that prevention controls lack: it watches identity systems for attacks and weaknesses, and responds...","This article is part of an ongoing series from Sophos frontline security operations specialists, sharing the expertise they use to strengthen our industry-leading Managed Detection and Response (MDR) service and defend customers against evolving AI-era threats.
 
 Why the perimeter failed
@@ -350,6 +485,91 @@ Segment and monitor. Apply least-privilege and micro-segmentation to critical sy
 Measure and iterate. Track phishing-resistant MFA coverage, blocked legacy sign-ins, mean time to detect and help-desk lockout rates.
 
 Zero trust is a journey, not a product. Phishing-resistant MFA closes the most common door attackers use, conditional access ensures every request is judged on current risk rather than past trust, zero trust architecture limits the reach of any intruder, and ITDR catches and contains what the other layers miss. The obstacles are real, but each can be managed with inventory, staged enforcement, strong recovery processes, tuned monitoring and executive backing. Organizations that start with their most privileged accounts see risk fall quickly and build momentum for the broader program.",first-party,1,full
+61df2455858e,61df2455858e,2026-12-21 00:00 UTC,General Security News,Sophos,Sophos Blogs,AI Security,Article,"Sophos named the only Leader in the Omdia Universe for Managed Detection & Response Vendors, 2026–27",https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27,"Read the Omdia Universe report > When attackers move faster, detection and response must keep pace The NemesIIS campaign is a stark reminder that organizations cannot afford...","Cyberattacks are moving at unprecedented speed. As attackers increasingly use AI to accelerate exploitation, automate malicious activity, and move across environments, organizations need the ability to detect, investigate, and stop attacks before they become major business disruptions.
+
+We're proud to announce that Sophos has been independently validated to do just that, being named the only Leader in the Omdia Universe: Managed Detection & Response Vendors, 2026–27.
+
+Sophos MDR Plus earned the highest scores for Detection & Response Operations and Service Delivery, and the second-highest score for Breadth & Assurance.
+
+Read the Omdia Universe report >
+
+When attackers move faster, detection and response must keep pace
+
+The NemesIIS campaign is a stark reminder that organizations cannot afford delays between identifying a threat and taking action. Sophos MDR has investigated NemesIIS-related activity on at least 1,600 IIS servers across more than 1,200 customer organizations, highlighting the scale and operational demands of modern attacks.
+
+For security teams, the challenge is determining what's malicious, understanding how far an attack has progressed, and taking the right action before the damage spreads.
+
+Sophos MDR and X-Ops teams have been monitoring NemesIIS activity, investigating suspicious behavior, and developing new detections and protections as attacker techniques evolve. This real-world example underscores the importance of the detection and response capabilities highlighted in Omdia's evaluation.
+
+Omdia Universe is a vendor selection methodology and research report series that evaluates technology providers across solution capability, strategy, and execution. It helps IT decision-makers identify market leaders, challengers, and prospects through comparative analysis.
+
+Accurate detection that helps security teams focus on real threats
+
+When security teams are overwhelmed by alerts, identifying genuine threats quickly becomes increasingly difficult.
+
+Omdia determined Sophos' detection precision as part of their evaluation: 95.5% of escalated Sophos MDR alerts were confirmed as true positives, compared with the evaluated vendor average of 92%.
+
+Through Sophos Fusion, Sophos combines behavioral analytics, cross-domain correlation, and threat intelligence to identify malicious activity across endpoints, identities, cloud environments, and other security technologies.
+
+For customers, that means fewer unnecessary escalations and greater confidence that their MDR provider is focused on threats that require action.
+
+Agentic AI that accelerates security operations without sacrificing accuracy
+
+As attacks accelerate, security operations must be able to investigate and respond at a speed that human analysts alone cannot consistently achieve.
+
+Sophos' Agentic SOC combines AI-driven automation with expert human oversight to accelerate investigations, reduce repetitive work, and help analysts focus on complex threats.
+
+Today:
+
+52% of Sophos MDR cases are closed end-to-end by AI, averaging just 89 seconds from case creation.
+
+Omdia determined Sophos has a 0.55% false-negative rate for alerts automatically closed by AI, compared with the evaluated vendor average of 1.6%.
+
+Sophos uses our AI Trust Engine to validate new agents before deployment, supported by input sanitization, model constraints, and adversarial testing.
+
+Effective AI-driven security operations enable faster, more accurate decisions while maintaining appropriate safeguards. By combining machine-speed investigation with expert oversight, Sophos helps organizations improve operational efficiency and accelerate threat investigation and response without sacrificing accountability.
+
+Global expertise and coordinated response when it matters most
+
+Omdia recognizes Sophos' global security operations footprint, including nine SOCs, the most among evaluated MDR providers. The report also highlights the experience of Sophos MDR analysts, whose average tenure is 4.5 years, compared with approximately 3.8 years across the evaluated providers.
+
+Beyond its global operations, Sophos can take authorized response actions across endpoints, identities, cloud environments, and email. Sophos can disable compromised accounts, revoke active sessions, contain affected workloads, and remove malicious emails from Microsoft 365 and Google Workspace.
+
+Omdia specifically notes that cloud workload and compute-instance quarantine capabilities are uncommon among evaluated MDR providers.
+
+And when an incident requires deeper investigation and response, Sophos MDR Plus includes unlimited critical incident response hours, with no cap on the number of qualifying incidents. Supported by Sophos' in-house incident response expertise, MDR Plus helps organizations address serious threats without having to assemble a response team after an attack has already begun.
+
+Independent recognition of a connected approach to security
+
+The Omdia recognition adds to the list of independent validation for Sophos' approach to cybersecurity. Recent recognitions include:
+
+Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems: Sophos was named a Leader in the inaugural 2026 evaluation, recognizing Sophos Fusion and its integrated approach to security operations.
+
+IDC MarketScape for Worldwide Managed Detection and Response Services for Midmarket 2026 Vendor Assessment: Sophos was named a Leader for its MDR capabilities.
+
+2026 KuppingerCole Analyst Leadership Compass for Managed Detection & Response: Sophos was recognized across four leadership categories: Overall, Product, Innovation, and Market.
+
+G2 Winter 2027 Reports: Sophos earned the No. 1 Overall MDR ranking for the 10th consecutive seasonal report.
+
+Is your MDR ready for today's threats?
+
+The speed and sophistication of modern attacks are changing what organizations should expect from their MDR provider. Organizations need an MDR service that can:
+
+Identify genuine threats accurately, reducing unnecessary alerts and helping security teams focus on what matters.
+
+Investigate and respond at speed, combining AI-driven automation with experienced human analysts.
+
+Act across the environment, containing threats that move between endpoints, identities, cloud workloads, and email.
+
+Provide expert support during serious incidents, with clearly defined response capabilities and responsibilities.
+
+Sophos brings these capabilities together through Sophos Fusion, helping organizations strengthen their defenses without adding operational complexity. Omdia's recognition provides further independent validation of this approach.
+
+Learn more about Sophos managed detection and response.
+
+Download the Omdia Universe report >
+
+Source: Omdia Universe: Managed Detection & Response Vendors, 2026–27, Jonathan Ong and Robin Ody, December 11, 2026.",first-party,1,full
 4cb3a47872f5,747ae08aa600,2026-12-18 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Server & Workload Protection; Threat Intelligence; Vulnerability Management; Identity Security Posture Management,Article,The NemesIIS case that wasn’t: how a hands-on intruder hid among the exploiters,https://www.sophos.com/en-us/blog/the-nemesiis-case-that-wasnt,"Most NemesIIS (CVE-2026-142748) activity Sophos Managed Detection and Response (MDR) has handled since disclosure has followed a familiar pattern: an exploited IIS server, some...","Most NemesIIS (CVE-2026-142748) activity Sophos Managed Detection and Response (MDR) has handled since disclosure has followed a familiar pattern: an exploited IIS server, some reconnaissance, perhaps a cryptominer, and in a few cases ransomware.
 
 This incident initially looked like more of the same. But a closer look at the IIS logs revealed two separate sets of threat activity targeting the same servers in the same week. First, a hands-on intruder attempted NemesIIS exploitation without success, then gained access through a compromised domain account and SQL injection against a custom web application. The next morning, NemesIIS exploiters using at least four different exploit tools began running code on two web servers but stopped at reconnaissance.
@@ -1580,29 +1800,3 @@ Troj/XML-DG
 .sorry DeviceHealth scheduled task task.xml (Incident 2)
 
 CryptoGuard intervened against the .sorry encryption on both Incident 2 servers.",first-party,1,full
-0d30b90de93f,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Endpoint Security; Network Security; Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance,"Turn it on globally first: if the global setting is off, per-server settings have no effect","Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
-
-Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
-
-Deploy agents to every unprotected device. Help customers find servers and computers that have no Sophos agent by comparing the Sophos Fusion device list with Active Directory and their asset inventory, then install one on each. Start with internet-facing servers. Use the Server installer for servers and the Endpoint installer for Windows and macOS computers. Devices must be able to reach Sophos Fusion, so customers may need to adjust routing or firewall rules. See Install software.
-
-Check your threat policy. Verify that any disabled setting has a valid reason, and enable it if not. Your account health check shows what is disabled and is recommended to be enabled: https://fusion.sophos.com/manage/account-health-check-report
-
-Additionally, make sure IPS is on for Servers and Endpoints where possible:
-
-Threat Protection Policy:
-
-Protect Network Traffic ->
-
-Prevent malicious network traffic with packet inspection (IPS).
-
-Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.",first-party,35,full
-6adf051e3d8d,747ae08aa600,2026-12-11 00:00 UTC,Vulnerabilities & Patching,Sophos,Sophos Blogs,Vulnerability Management,Article,NemesIIS (CVE-2026-142748) – Sophos MDR Guidance,https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance,"We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer","Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
-
-Help us act faster. Set your response mode to Authorize and deploy agents everywhere you can, so we can see more and contain threats sooner.
-
-Act on every recommendation we send.
-
-If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.",first-party,35,full

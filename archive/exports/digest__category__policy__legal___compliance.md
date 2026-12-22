@@ -1,8 +1,32 @@
-# CI Overwatch digest: 2026-12-22 21:51 PHT
-72 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-23 04:22 PHT
+68 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (72)
+## Policy, Legal & Compliance (68)
+### [Archetyp dark web drug market founder sentenced to nine years in prison](https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/)
+2026-12-22 · Help Net Security
+Evidence: press · 2 sources · full text
+
+> The founder of a dark web drug market that took more than two million orders in under three years has been sentenced to nine years in prison in Germany and ordered to give up...
+
+The founder of a dark web drug market that took more than two million orders in under three years has been sentenced to nine years in prison in Germany and ordered to give up about €176 million in criminal proceeds. The site, Archetyp Market, was shut down by police in June 2025.
+
+“Archetyp Market operated for over five years, facilitating the sale of illicit drugs, including cocaine, heroin, crystal methamphetamine and fentanyl. At the time of its shutdown, the platform had more than 600 000 registered customer accounts and approximately 17 000 listings from over 3 000 vendors,” said Eurojust.
+
+A Frankfurt court sentenced him on December 17, and the judgment is not final, Eurojust noted.
+
+The founder ran the market with help from several moderators and maintained the infrastructure vendors relied on. Commissions and vendor fees earned him about €20 million.
+
+According to Eurojust, customers paid about €330 million for some 6.9 tonnes of drugs between November 2022 and June 2025.
+
+Financial investigations and digital evidence helped police identify the people behind the site and find its servers. Raids followed from June 11 to 13, 2025, with about 300 officers working in five countries. The founder was arrested in Spain, seven other people were detained, and assets worth €7.8 million were seized.
+
+Eurojust hosted meetings between prosecutors from Germany, the Netherlands, Spain, Sweden and Romania. It coordinated their European Investigation Orders, the requests EU countries use to gather evidence from one another. Europol helped coordinate the case, and the United States supported it.
+
+The evidence has since led to action against people who sold and bought drugs on Archetyp, and more investigations are under way.
+
+“The judgment demonstrates the importance of international judicial cooperation in combating crime on the dark web, not only in dismantling illicit online marketplaces but also in identifying and bringing those responsible to justice and recovering criminal proceeds,” Eurojust stated.
+
 ### [US Charges Two Suspected ShinyHunters Hackers Held in France](https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/)
 2026-12-22 · SecurityWeek
 Evidence: press · single source · full text
@@ -417,76 +441,6 @@ The exact initial access vector used in the campaign has not been determined. Th
 
 "The Viber trojanized installer lure targets messaging platform users, while additional payload variants of files named microsip indicate targeting VoIP softphone operators, consistent with call-center or business telephone environments. Cryptocurrency and gaming users are also targeted by both the clipboard hijacker and the infostealer."
 
-### [Hacker sentenced for Russian-backed attacks on U.S. energy sector](https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/)
-2026-12-20 · Bleeping Computer
-Evidence: press · single source · full text
-
-> One case highlighted by the DOJ was a Sector16 attack in October 2025, where the hackers manipulated SCADA settings at a natural gas facility in Ukraine, triggering a critical...
-
-A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States.
-
-Known online as “Digit,” “Digits,” and “.”, he was also involved in a hotel reservation fraud scheme.
-
-According to the press release, between February and October 2025, Artem Vladimirovich Revenskii worked closely with Sector16, a hacking group backed by the Russian government that targets oil and gas infrastructure in the U.S. and various European countries.
-
-The attacks primarily targeted industrial control systems (ICS) and supervisory control and data acquisition (SCADA) systems.
-
-According to the U.S. Department of Justice (DoJ), Revenskii met the Sector16 group leader in early 2025 and later agreed to fund their attacks and help commercialize the hacking activities.
-
-Revenskii proposed an aggressive pitch for Sector16 to present to prospective customers, highlighting the group’s ability to cause fires, explosions, and even loss of life at targeted facilities.
-
-One case highlighted by the DOJ was a Sector16 attack in October 2025, where the hackers manipulated SCADA settings at a natural gas facility in Ukraine, triggering a critical system error.
-
-The attackers aimed to cause at least $600,000 in damage to the facility, although it remains unclear how much of that objective they achieved.
-
-In the U.S., Sector16 compromised between four and seven SCADA systems, including those at an oil and gas facility in North Dakota.
-
-Hotel reservation fraud
-
-Between October 2024 and October 2025, Revenskii collaborated with various accomplices, including members of the 22C hacking group, to make fraudulent hotel reservations using stolen credentials and payment information.
-
-He obtained and distributed a spreadsheet containing tens of thousands of credentials for travel booking websites, supporting the operation.
-
-“A co-conspirator attempted to use the usernames and passwords to log in to victims’ accounts to see if the victims’ payment information was saved there,” U.S. DOJ says.
-
-“If they were, Revenskii’s accomplices would use that information to fraudulently book hotel rooms. If the username-and-password combination did not work, one co-conspirator used brute force methods such as guessing common passwords.”
-
-Once the bookings were made, hotel employees who were bribed to participate in the scheme would send the proceeds to Revenskii and his co-conspirators.
-
-In parallel, Revenskii created fake travel websites that infected visitors with malware, giving him access to victims’ computers and, by extension, their personal and financial information.
-
-U.S. authorities say the financial goal of the hotel fraud was around $150,000.
-
-Revenskii has been in federal custody since November 2025 and pleaded guilty this year on May 14 to counts of conspiracy to commit wire fraud, conspiracy to intentionally damage a protected computer without authorization, aggravated identity theft.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Polish energy giants hit by cyberattacks disrupting gas station sales
-
-FTC seeks $1 billion Google settlement over children’s Gemini privacy
-
-US Justice Department confirms cyberattack amid AI hacking wave
-
-Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2
-
-American Bar Association battles AI-powered cyberattack
-
-### [Clinic owner sentenced in multimillion-dollar fraud scheme involving non-existent psychotherapy services](https://databreaches.net/2026/12/19/clinic-owner-sentenced-in-multimillion-dollar-fraud-scheme-involving-non-existent-psychotherapy-services/)
-2026-12-19 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> HOUSTON – A 49-year-old Houston resident has been ordered to prison for submitting fraudulent Medicare claims for mental health services that were not provided
-
-HOUSTON – A 49-year-old Houston resident has been ordered to prison for submitting fraudulent Medicare claims for mental health services that were not provided. Dempsey Spears pleaded guilty July 10. U.S. District Judge Alfred Bennett ordered Spears to serve 60 months in federal prison to be immediately followed by two years of supervised release. At the hearing,...
-
 ### [Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop](https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773)
 2026-12-18 · The Register Security
 Evidence: press · single source · full text
@@ -564,10 +518,6 @@ Evidence: press · 35 sources · full text
 > The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP
 
 The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®
-
-### [Akira Ransomware Takedown: Halcyon on Why It Matters](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5)
-2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html)
 2026-12-17 · The Hacker News · Microsoft Security
@@ -2105,10 +2055,6 @@ Learn more about how Huntress helps you achieve and maintain CMMC compliance.
 2026-12-09 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
-### [FBI: Artex Won't Wait for Human-Speed Containment Measures](https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures)
-2026-12-07 · Dark Reading
-Evidence: press · single source · no text
-
 ### [Reddit Withdraws Appeal Over £14.5m Data Privacy Fine](https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/)
 2026-12-07 · Infosecurity Magazine · Microsoft Security
 Evidence: press · single source · full text
@@ -2570,126 +2516,6 @@ Continue with Support. Use the Support portal to add logs, screenshots or diagno
 Aqua Assist can create new cases. To check the status of an existing case, share additional diagnostic information or communicate directly with our Support team, continue through the Support portal.
 
 For urgent production incidents, service outages or Severity 1 issues, continue to contact Support directly through the established support and escalation process.
-
-### [How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means](https://cyble.com/blog/aof-cisa-alert/)
-2026-12-04 · Cyble
-Evidence: first-party · single source · full text
-
-> Exploitation-aware vulnerability intelligence: prioritization based on what is being actively exploited, not only on severity scores
-
-Agentic offensive frameworks (AOFs) are AI-driven attack toolkits that let threat actors automate intrusions at machine speed. In an alert dated November 30, CISA said it has responded to numerous AOF-linked incidents across U.S. federal agencies, state and local governments, and critical infrastructure. CISA's advice is to tighten the fundamentals. What are they? Reduce exposure, detect automated activity, and rehearse incident response.
-
-CISOs, SOC teams, and CTI teams at U.S. enterprises and public sector organizations should read this for an explainer on what CISA found and to turn the recommendations into concrete, actionable steps.
-
-What are agentic offensive frameworks (AOFs)?
-
-Agentic offensive frameworks are attack platforms where a large language model directs AI agents through the stages of an intrusion. Those stages run from reconnaissance through exploitation to data theft. CISA named five frameworks in active use: ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI.
-
-ARTEX has drawn the most scrutiny. The FBI's Flash report FLASH-20261113-001, issued November 13, describes ARTEX as an open-source, LLM-driven agentic platform built for penetration testing and since weaponized by threat actors. The developer made the original repository unavailable on October 8. ARTEX still circulates through community forks, localized variations, archived copies, and a commercial version, ARTEX PRO. Google Threat Intelligence Group (GTIG) and Mandiant report seeing ARTEX, PentAGI, Cairn, and similar frameworks in incident response engagements since late August.
-
-The FBI also reports that researchers found more than 1,600 publicly exposed ARTEX consoles as of early November. The FBI says total deployments are likely much higher.
-
-Which U.S. organizations has CISA seen targeted by AOFs?
-
-CISA says that, as of November, it has observed and responded to numerous AOF incidents across three groups. These are Federal Civilian Executive Branch (FCEB) agencies; state, local, tribal, and territorial (SLTT) governments; and critical infrastructure organizations. The Canadian Centre for Cyber Security contributed to the CISA alert.
-
-The FBI's ARTEX Flash points to where these tools tend to land first. It names organizations running internet-exposed applications, cloud infrastructure, and partner or supplier systems. The FBI adds that ARTEX is especially good at finding peripheral systems that get less security attention than flagship applications.
-
-Do agentic offensive frameworks use new attack techniques?
-
-No. CISA states that AOFs do not change the tactics, techniques, and procedures (TTPs) threat actors use or the vulnerabilities they target. What AOFs change is speed and scale: attackers can hit more organizations and try more attack paths at the same time.
-
-The FBI reports that some ARTEX-driven intrusions went from initial targeting to privileged access in under three hours. For defenders, an unpatched appliance or an exposed access key is no longer a slow-burning risk. Automated tooling can find and use it within a single working day.
-
-How can organizations reduce their exposure to AI-driven attacks?
-
-Cut down what an AOF can reach. CISA's exposure priorities are fewer internet-facing assets, risk-based patching, phishing-resistant MFA, least privilege, and network segmentation.
-
-Limit internet-facing assets. Every exposed service is something an automated scanner will probe. Where an asset must stay public, add compensating controls. CISA's Internet Exposure Reduction Guidance covers the details.
-
-Patch by risk. Apply security updates promptly, starting with the highest-risk vulnerabilities. If a patch can't go in yet, remove the asset or add compensating controls. CISA's Binding Operational Directive (BOD) 26-04 and its implementation guidance set out a framework for prioritizing fixes.
-
-Adopt phishing-resistant MFA. Retire legacy authentication methods that bypass modern protections.
-
-Enforce least privilege. Accounts, roles, and processes should hold only the permissions they need. Public-facing appliances and service principals should reach only the internal resources their function requires.
-
-Segment the network. Physical or logical boundaries limit how far a single compromise can spread.
-
-How should SOC teams detect AOF-enabled intrusions?
-
-Tune detection for machine-speed activity. CISA recommends centralized, tamper-protected logging, alerts on bursts of activity and disabled security tools, and closer review of unusual outbound traffic.
-
-Centralize and protect logs. Send security and operational logs to a separate SIEM that defenders monitor. Protect it from tampering so an attacker can't erase the trail.
-
-Alert on automation patterns. High-volume bursts of activity and security tools that are suddenly disabled both fit AOF-enabled compromise. The FBI notes that ARTEX generates high volumes of forensically noisy traffic that may trigger alerts. Google and Mandiant observed individual execution bursts lasting about 2 to 25 seconds, so the detections that trigger containment need to be chosen in advance.
-
-Baseline outbound traffic. AOFs may connect to external services while exploiting systems or exfiltrating data. Investigate outbound connections that don't match a system's normal behavior.
-
-What should an incident response plan for AOF attacks include?
-
-An AOF response plan needs scenario playbooks, named owners with pre-approved containment authority, and rehearsed forensic collection. CISA lists four scenarios to plan for: public-facing exploitation, identity compromise, API authorization abuse, and exposed secrets or credentials.
-
-Write and exercise AOF playbooks. Build a playbook for each of the four scenarios and run them as regular exercises.
-
-Name system owners. Designate authorized users who can carry out pre-approved, tested containment actions without waiting for sign-off.
-
-Rehearse forensic collection. Confirm teams can quickly preserve evidence across major enterprise platforms. Test the process for collecting support bundles, disk images, files, and memory captures.
-
-How does threat intelligence help defend against agentic attacks?
-
-Threat intelligence shrinks the gap between an exposure appearing and a defender acting on it. When automated attacks can reach privileged access in hours, that gap decides the outcome.
-
-When evaluating a threat intelligence platform against AOF-driven risk, security teams should check four capabilities:
-
-External attack surface visibility: a continuously updated view of internet-facing assets, including forgotten and supplier-connected systems.
-
-Leaked credential and secret monitoring: alerts when credentials, API keys, or tokens surface on the dark web or in public code. Exposed secrets are one of CISA's four AOF scenarios.
-
-Exploitation-aware vulnerability intelligence: prioritization based on what is being actively exploited, not only on severity scores.
-
-Tracking of offensive tooling and threat actors: current intelligence on frameworks such as ARTEX and the groups using them.
-
-Cyble Vision is Cyble's flagship AI-native threat intelligence and digital risk protection platform. It monitors the surface, deep, and dark web for threat actors, campaigns, exposed credentials, compromised infrastructure, and emerging vulnerabilities, and maps that activity to an organization's attack surface.
-
-Next step: Find out which of your internet-facing assets and exposed credentials an automated attacker would find first. Request a free External Threat Assessment or book a personalized demo.
-
-Frequently asked questions
-
-Is ARTEX still available to threat actors?
-
-Yes. According to the FBI, ARTEX's developer made the original repository unavailable on October 8. The framework still spreads through community forks, archived copies, localized variations, and the commercial ARTEX PRO.
-
-Are agentic offensive frameworks only used by nation-state hackers?
-
-No. Microsoft reports that Storm-3358, a financially motivated group it describes as Cambodia-based, began using ARTEX against financial organizations in October 2026. Microsoft also cautions that many unrelated actors use the framework, so ARTEX activity alone does not identify who is behind an attack.
-
-Does defense-in-depth still work against AI-driven attacks?
-
-Yes. CISA says defense-in-depth matters even more against AOFs, because they reuse known TTPs at greater speed and scale. Layered controls slow automated attackers down and create more chances to detect them.
-
-What should a CISO do first after CISA's AOF alert?
-
-Start with exposure, the first action area in CISA's alert. Inventory internet-facing assets, then patch or isolate the highest-risk ones. Confirm that remote access uses phishing-resistant MFA.
-
-Sources
-
-CISA, Defending Against Malicious Use of Agentic Offensive Frameworks, November 30, 2026. The alert also links to CISA's Internet Exposure Reduction Guidance, BOD 26-04, and partner advisories from the FBI, Canadian Centre for Cyber Security, and NCSC-UK.
-
-FBI FLASH-20261113-001, Threat Overview of ARTEX Autonomous Penetration Testing Framework, November 13, 2026
-
-BleepingComputer, FBI warns ARTEX AI hacking tool is powering global cyberattacks, November 15, 2026
-
-SecureWorld, FBI ARTEX Alert: AI Attacks Are Logging in, Not Breaking In, November 17, 2026
-
-Let's Data Science, Microsoft Reports Storm-3358 Using ARTEX Against Financial Sector, summarizing Microsoft Threat Intelligence, ARTEX abuse expands as cybercriminals target financial sector, November 6, 2026
-
-Stingrai, ARTEX and Agentic Offensive Frameworks: What Google Observed, November 13, 2026, summarizing GTIG and Mandiant, ARTEX and Friends: Enter Agentic Offensive Frameworks, October 30, 2026
-
-GBHackers, ARTEX execution-burst findings from Google's reporting
-
-Disclaimer: This article is for general information only and is not security, legal, or compliance advice. It summarizes public advisories and research from CISA, the FBI, Google, Mandiant, Microsoft, and others, accurate as of their publication dates in October and November 2026. The tools and threat actors named are described for defensive awareness only. Threat activity and official guidance change quickly, so check the original advisories and consult your own security team before acting. Third-party names and trademarks belong to their owners.
-
-The post How Can Security Teams Defend Against Agentic Offensive Frameworks? What CISA’s November 2026 Alert Means appeared first on Cyble.
 
 ### [ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program](https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/)
 2026-12-04 · Infosecurity Magazine

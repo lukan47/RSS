@@ -1,8 +1,112 @@
-# CI Overwatch digest: 2026-12-22 21:51 PHT
+# CI Overwatch digest: 2026-12-23 04:22 PHT
 66 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
 ## Product & Roadmap (66)
+### [Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope](https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/)
+2026-12-22 · AWS Security Blog
+Evidence: first-party · single source · full text
+
+> Amazon Web Services (AWS) is pleased to announce that the Fall 2026 System and Organization Controls (SOC) 1, 2, and 3 reports are now available
+
+Amazon Web Services (AWS) is pleased to announce that the Fall 2026 System and Organization Controls (SOC) 1, 2, and 3 reports are now available. The reports cover 188 services over the 12-month period from October 1, 2025 – September 30, 2026, giving customers a full year of assurance. These reports demonstrate our continuous commitment to adhering to the heightened expectations of cloud service providers.
+
+Customers can download the Fall 2026 SOC 1, 2, & 3 reports through AWS Artifact, a self-service portal for on-demand access to AWS compliance reports. Sign in to AWS Artifact in the AWS Management Console or learn more at Getting Started with AWS Artifact. The SOC 3 report can also be found publicly on the AWS SOC Compliance Page.
+
+AWS strives to continuously bring services into the scope of its compliance programs to help customers meet their architectural and regulatory needs. You can view the current list of services in scope on our Services in Scope page. As an AWS customer, you can reach out to your AWS account team if you have any questions or feedback about SOC compliance.
+
+To learn more about AWS compliance and security programs, see AWS Compliance Programs.
+
+If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
+
+Noah Miller
+
+Noah is a Compliance Program Manager at AWS and supports multiple security and privacy initiatives within AWS. Noah has 6 years of experience in information security. He has a master’s degree in Cybersecurity Risk Management and a bachelor’s degree in Informatics from Indiana University.
+
+Faraz Haq
+
+Faraz is a Compliance Program Manager at AWS leading various compliance and security assurance initiatives. Faraz has over 10 years of experience in information security and compliance. He holds Bachelor of Science Degrees in Accounting and Finance from Oakland University.
+
+Baj Bajwa
+
+Baj is the Global Lead for Third-Party Assurance within AWS Compliance, Assurance, and Privacy Services (CAPS), where he owns the strategy and delivery of the AWS third-party attestation and certification portfolio. He brings over 15 years of experience across information security, compliance, and risk management, and holds a master’s degree in cybersecurity. Baj holds CISSP, CISA, PMP, and GISF certifications.
+
+Tushar Jain
+
+Tushar is a Compliance Program Manager at AWS where he leads multiple security and privacy initiatives Tushar holds a Master of Business Administration from Indian Institute of Management Shillong, India and a Bachelor of Technology in electronics and telecommunication engineering from Marathwada University, India. He has over 14 years of experience in information security and holds CISM, CCSK and CSXF certifications.
+
+Michael Murphy
+
+Michael is a Compliance Program Manager at AWS where he leads multiple security and privacy initiatives. Michael has over 15 years of experience in information security and holds a master’s degree and a bachelor’s degree in computer engineering from Stevens Institute of Technology. He also holds CISSP, CRISC, CISA, and CISM certifications.
+
+Jeff Cheung
+
+Jeff is a Compliance Program Manager at AWS where he leads multiple security and privacy initiatives across business lines. Jeff has Bachelors degrees in Information Systems, and Economics from SUNY Stony Brook, and has over 20 years of experience in information security and assurance. Jeff has held professional certifications such as CISA, CISM, and PCI-QSA.
+
+Will Black
+
+Will is a Compliance Program Manager at AWS where he leads multiple security and compliance initiatives. Will has 10 years of experience in compliance and security assurance and holds a degree in Management Information Systems from Temple University. Additionally, he is a PCI Internal Security Assessor (ISA) for AWS and holds the CCSK and ISO 27001 Lead Implementer certifications.
+
+Ziv Wand
+
+Ziv is a Compliance Program Manager at AWS and leads multiple security and privacy initiatives. Ziv has over 6 years of experience in information security assurance, external IT security audits, security control design and implementation, and audit readiness. He holds a Bachelor of Science in Management Information Systems from Binghamton University.
+
+Shalini Mishra
+
+Shalini is a Compliance Program Manager at AWS. She has over 5 years of experience leading end-to-end compliance programs across ISO, SOC, and cloud security frameworks, with deep expertise in third-party risk management and enterprise governance, driving measurable improvements in security posture and audit readiness. Shalini holds a Master of Science degree in Information Systems, CRISC and ISO 27001 lead auditor certification.
+
+Jimmy Chang
+
+Jimmy is a Security Assurance Analyst at AWS, where he assists with multiple security and privacy initiatives, with expertise in application security and secure software development life cycle. He has over 4 years of experience in information security and holds CISSP and CCSK certifications, and holds a Master of Information Systems Management from Carnegie Mellon University.
+
+Logan Moore
+
+Logan is a Compliance Program Manager at AWS where he leads multiple security and compliance initiatives. Logan has over 10 years of experience in information security and holds a Bachelor’s Degree in Information Systems Management from Virginia Polytechnic Institute and State University.
+
+### [Booz Allen Adds Avōq to Federal Lobbying Roster](https://news.google.com/rss/articles/CBMie0FVX3lxTE0zZUV2eThjXzdQUS1mN3pHVTRyc2JPVlkwWmlrU000X29hRnlHMEhoQkFhSnZwT0pYZEd3YmxOd3h3OG1MbnkxZ1k0LTVVQkE4djVFMmppU2d4Y1Zrb2VKb0ZjZFlSZ0I2SjVON0xSTVAzSW5yXzRlY1hvVQ?oc=5)
+2026-12-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
+### [Abstract introduces real-time detection and response for AI-driven threats](https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/)
+2026-12-22 · Help Net Security
+Evidence: press · single source · full text
+
+> Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents
+
+Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents. It collects evidence from systems agentic attacks hit first, detects threats in the data stream before anything is stored, and uses Astro AI to investigate and contain each attack within the policies the customer sets. It works alongside the security tools a company already runs, with no migration needed.
+
+Attackers now use AI agents that go from first access to stolen data in minutes. In one intrusion this year, data theft began within four minutes of the first break-in, according to CrowdStrike’s 2026 Global Threat Report. In December, the NemesIIS campaign turned a single web request into control of Microsoft IIS servers and reached 2,261 servers at over 1,400 organizations in two days, according to security researchers.
+
+The incident response firms that victims call are at capacity: response work at one of the largest firms rose 72% in October alone, according to a Reuters survey. Security teams are calling for help on nights and weekends, and they cannot wait for a long platform project to see these attacks.
+
+The strain now shows up in the insurance market. Marsh, the world’s largest insurance broker, received 141 US cyber insurance claims in a single week in December, more than ten times its weekly average in May, and companies without incident response retainers are waiting behind those that have them, according to the Financial Times.
+
+Abstract is launching during the holiday week because the attacks are not pausing for it. Over recent weekends, Abstract’s engineers have taken after-hours calls from organizations under active attack and worked around the clock to alert customers to agentic attack activity that would otherwise have gone unnoticed. The new offerings are available immediately, and Abstract’s engineers are an extension of the customer’s team.
+
+“This is the moment we built Abstract for. We have been detecting attacks in the stream since day one because we knew attacks would only get faster, and now our customers are seeing why that matters,” said Colby DeRodeff, CEO of Abstract.
+
+“We have taken calls on Friday nights and Sunday mornings from teams in the middle of an attack, and those teams cannot wait until January. Our agents investigate and contain the attack while the team stays in command, and customers can start with the problem in front of them today. Incident responders are booked and insurers are feeling it. When response capacity runs out, how fast a company detects and contains an attack decides how much it loses, and before long it may decide what coverage it can obtain.”
+
+Most security operations still run on a model built for a bygone era: collect the logs, store them, then search them on a schedule. Agentic attacks finish before the next search runs. Abstract Agentic Detection and Response closes that gap without a migration. It collects the telemetry that most teams never collect, and runs detection on them as they stream in.
+
+In side-by-side tests using an agentic intrusion rebuilt from public reporting, Abstract made its first detection in under a second, while tools that search stored data on a schedule took 10s of minutes. Astro AI then investigates every case and hands analysts a verdict with the evidence, and recommended next steps. It acts through the tools customers already own and gives analysts the ability to say yes or no to any action. Prospects can have Abstract run the same test in their own environment.
+
+Abstract is also launching three new offerings for teams under pressure now:
+
+Agentic DFIR, an Abstract instance built for incident response that runs in Abstract’s cloud or the customer’s and is running before the first call ends. It streams forensic evidence from Windows, Linux and macOS systems as it is collected, and lists the credentials, tokens and cloud keys to rotate first.
+
+A-UEBA, which catches the attacks that look like normal logins: stolen credentials used right after an MFA reset or from a place that doesn’t fit, dormant accounts that wake up and start moving, a departing employee staging data for bulk download, and a hijacked AI agent or service account reaching data outside its purpose. It builds active context on the enterprise’s assets and identities, tying every account back to one identity across all of a customer’s data, so those weak signals add up to one risk score that Astro AI investigates.
+
+ASE (Abstract Security Engineering) services, run by the Abstract engineers who build the platform’s detections and find live attacks in customer environments:
+
+ASE Assessment: Abstract engineers map a customer’s environment, find the data gaps that matter against agentic attacks, review detection coverage, and deliver a prioritized plan, with priority access to the ASE team if the customer is hit.
+
+ASE as a Service: ASE engineers build, tune and maintain the customer’s detections, bring new detections from Abstract’s ASTRO threat research into the stream as campaigns break, and monitor around them. When something that matters fires, the customer gets a critical alert with the play-by-play and the team hunts for more of the same activity.
+
+“We rebuilt a real agentic intrusion and ran it through Abstract and search-based tools at the same moment, with their rules on five-minute schedules and only the attack data to look at. Abstract made its first detection in under a second and had finished investigating before the first of them alerted,” said Aaron Shelmire, CTO of Abstract.
+
+“The gap comes from where detection runs. When it runs on the data as it streams in, with identity, asset and threat intelligence context already applied, our agents are working the attack while it is happening rather than minutes after it lands.”
+
 ### [Airia expands AI control plane with agent identity and delegation controls](https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/)
 2026-12-22 · Help Net Security
 Evidence: press · single source · full text
@@ -269,22 +373,6 @@ Rashmi Thakkar
 
 Rashmi is a Sr. Technical Account Manager at AWS who specializes in Perimeter Protection, with a focus on AWS WAF and AWS Shield Advanced. She helps organizations design and strengthen their edge security, building protections that fit their applications, traffic patterns and threat landscape. She works closely with customers to help them get the most out of AWS, improving their security posture, resilience and operational efficiency.
 
-### [Introducing OpenAI Voyager](https://openai.com/index/voyager)
-2026-12-21 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> GPT-Ada is the first that’s made us more ambitious
-
-“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”
-
-“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”
-
-“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”
-
-“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”
-
-“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
-
 ### [Introducing global rate limiting](https://blog.cloudflare.com/global-rate-limiting/)
 2026-12-21 · Cloudflare Security · Cloudflare
 Evidence: first-party · single source · full text
@@ -361,671 +449,21 @@ Acknowledgments
 
 Bringing this project to where it is today has taken almost a year of effort from multiple highly talented people. We’d particularly like to acknowledge Aditi Paul, Brad Swenson, and Peter Sutherland for being heavily involved in the early stages and building out the initial version, Harsh Saxena for providing the product insight needed to guide this large project, Malcolm Roalson for building out the discovery service during his internship, Herman Sildnes for helping us integrate with FL2, and Luis Miglietti, Laurence Welch, and Fabienne Semeria for their continued leadership, support, and belief in the project.
 
-### [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
-2026-12-21 · Anthropic News · Anthropic
+### [Introducing OpenAI Voyager](https://openai.com/index/voyager)
+2026-12-21 · OpenAI Blog
 Evidence: first-party · single source · full text
 
-> 6 is the first Sonnet model I’ve found usable as a daily driver
+> GPT-Ada is the first that’s made us more ambitious
 
-We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.
+“GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look forward to seeing how this evolves.”
 
-Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price. It’s more conscientious than Opus 5.5, reading sources deeply and doing more to check its work. It shows particular improvements in vision and spatial awareness, making it much better than Opus 5.5 at building simulations and visualizations, assisting in front-end web work, reading dense charts and documents, producing 3D models, and creating its own images and videos.
+“I’ve spent two weeks testing GPT-Ada on my toughest engineering problems, and it’s the biggest jump I’ve seen between generations of models. It got further in two hours than previous versions did in days.”
 
-Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token. It’s more dependable on high-volume work. In everyday conversation, early testers have found its responses clearer and easier to read than those of Sonnet 5.5. We’ve made it the new default model on our Free plan on claude.ai, bringing near-frontier intelligence to all Claude accounts.
+“Until now, AI made us faster at what we already knew how to do. GPT-Ada is the first that’s made us more ambitious. A single filmmaker can now direct work that once took a team of specialists in 3D modeling, simulation, lighting, and compositing. We’re building entire stories around shots we once would have ruled out.”
 
-Both models are rolling out in Claude Duet, our proactive agent for everyday work, and their improved spatial skills contribute to Claude 3D Builds, a new type of artifact where Claude can easily create and refine 3D models from user instructions.
+“Game development will never be the same. Working with GPT-Ada has been one of those ‘gradually, then all at once’ moments for us. The most exciting thing might be how many ideas we can now just try.”
 
-For the holidays, we’re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3. See the Availability section for more details.
-
-We have implemented a series of strong safeguards for Opus 5.6 and Sonnet 5.6 to prevent misuse in areas that present the highest risk (and we held back the general release of Opus 5.6 to strengthen some of these protections in light of its capabilities). These safeguards cover biology, cybersecurity, a narrow slice of AI research (LLM pretraining, not everyday coding or machine learning), and cryptography; in most cases, the safeguards will redirect certain requests to an earlier model. At present, the safeguards are conservative, and we know they might prevent some users from doing valuable work. We would rather start too strict, and narrow the safeguards as we reduce false positives over time, than risk harm from our models being misused.
-
-In our automated behavioral audit, Opus 5.6 and Sonnet 5.6 matched or improved on our recent models on most measures of misaligned behavior. Our full range of prerelease safety and alignment tests is reported in the Claude Opus 5.6 and Claude Sonnet 5.6 system card. In addition, we have updated Claude’s constitution, the document that describes our vision for the models’ behavior.
-
-Benchmarks
-
-The table below shows how Claude Opus 5.6 and Claude Sonnet 5.6 compare with their predecessors and with other models in the industry:
-
-LatestOpus 5.6Sonnet 5.6
-
-Opus 5.6
-
-Sonnet 5.6
-
-GPT-6.3 Astra
-
-Gemini 4 Neon
-
-Gemini Helium
-
-Agentic codingFrontierCode 2.0 Main
-
-57.6%Xhigh effort
-
-52.1%Xhigh effort
-
-44.1%
-
-46.2%High effort
-
-37.0%
-
-Agentic codingTerminal-Bench 4.1
-
-73.0%
-
-67.9%
-
-67.3%
-
-65.2%
-
-60.0%
-
-Agentic scientific researchTerminal-Bench-Science 0.1
-
-79.3%
-
-74.9%
-
-78.9%
-
-70.5%
-
-61.0%
-
-Legal workHarvey LAB 2.0 (Elo)
-
-2219
-
-2109
-
-1996
-
-1719
-
-–
-
-General intelligenceAA Intelligence Index v5.1
-
-65
-
-59
-
-61
-
-59
-
-55
-
-Business workflowsAutomationBench 1.5
-
-63.0%
-
-50.0%
-
-45.0%
-
-71.0%
-
-52.0%
-
-HealthcareHealthBench Professional (AA, raw)
-
-76.7%
-
-76.1%
-
-72.0%
-
-75.1%
-
-–
-
-Visual reasoningBenchCAD 2.1 (with tools)
-
-91.4%
-
-82.0%
-
-–
-
-RoboticsRoboDojo Sim†
-
-82.2%
-
-59.6%
-
-75.5%
-
-44.2%
-
-–
-
-CybersecurityCVE Rediscovery‡
-
-91.2%
-
-85.6%
-
-–
-
-Computational materials scienceInternal benchmark
-
-56.6
-
-45.5
-
-–
-
-Opus 5.6
-
-Opus 5.5
-
-Fable 5.2
-
-GPT-6.3 Astra
-
-Gemini 4 Neon
-
-Agentic codingFrontierCode 2.0 Main
-
-57.6%Xhigh effort
-
-47.3%
-
-50.2%Xhigh effort
-
-44.1%
-
-46.2%High effort
-
-Agentic codingTerminal-Bench 4.1
-
-73.0%
-
-69.2%
-
-68.0%
-
-67.3%
-
-65.2%
-
-Agentic scientific researchTerminal-Bench-Science 0.1
-
-79.3%
-
-58.7%
-
-74.6%
-
-78.9%
-
-70.5%
-
-Legal workHarvey LAB 2.0 (Elo)
-
-2219
-
-2031
-
-2132
-
-1996
-
-1719
-
-General intelligenceAA Intelligence Index v5.1
-
-65
-
-55
-
-62
-
-61
-
-59
-
-Business workflowsAutomationBench 1.5
-
-63.0%
-
-27.0%
-
-45.0%
-
-71.0%
-
-HealthcareHealthBench Professional (AA, raw)
-
-76.7%
-
-71.4%
-
-71.1%
-
-72.0%
-
-75.1%
-
-Visual reasoningBenchCAD 2.1 (with tools)
-
-91.4%
-
-65.3%
-
-83.5%
-
-–
-
-RoboticsRoboDojo Sim†
-
-82.2%
-
-39.4%
-
-64.9%
-
-75.5%
-
-44.2%
-
-CybersecurityCVE Rediscovery‡
-
-91.2%
-
-81.2%
-
-91.0%Claude Mythos 5.2
-
-–
-
-Computational materials scienceInternal benchmark
-
-56.6
-
-46.3
-
-54.1
-
-–
-
-Sonnet 5.6
-
-Sonnet 5.5
-
-GPT-6.3 Astra
-
-GPT-6.2 Sol
-
-Gemini 4 Neon
-
-Gemini Helium
-
-Agentic codingFrontierCode 2.0 Main
-
-52.1%Xhigh effort
-
-42.2%
-
-44.1%
-
-43.8%
-
-46.2%High effort
-
-37.0%
-
-Agentic codingTerminal-Bench 4.1
-
-67.9%
-
-68.8%
-
-67.3%
-
-61.5%
-
-65.2%
-
-60.0%
-
-Agentic scientific researchTerminal-Bench-Science 0.1
-
-74.9%
-
-59.9%
-
-78.9%
-
-68.0%
-
-70.5%
-
-61.0%
-
-Legal workHarvey LAB 2.0 (Elo)
-
-2109
-
-2029
-
-1996
-
-–
-
-1719
-
-–
-
-General intelligenceAA Intelligence Index v5.1
-
-59
-
-52
-
-61
-
-54
-
-59
-
-55
-
-Business workflowsAutomationBench 1.5
-
-50.0%
-
-35.0%
-
-45.0%
-
-–
-
-71.0%
-
-52.0%
-
-HealthcareHealthBench Professional (AA, raw)
-
-76.1%
-
-70.8%
-
-72.0%
-
-65.3%
-
-75.1%
-
-–
-
-Visual reasoningBenchCAD 2.1 (with tools)
-
-82.0%
-
-60.9%
-
-–
-
-73.1%
-
-–
-
-RoboticsRoboDojo Sim†
-
-59.6%
-
-37.6%
-
-75.5%
-
-53.2%
-
-44.2%
-
-–
-
-CybersecurityCVE Rediscovery‡
-
-85.6%
-
-82.5%
-
-–
-
-Computational materials scienceInternal benchmark
-
-45.5
-
-41.2
-
-–
-
-The graphs below plot capability against cost per task. At default effort, Opus 5.6 outperforms Opus 5.5 at a similar or lower cost per task. Sonnet 5.6 also provides substantially better results than Sonnet 5.5. To be more thorough in its coding work, it pulls more tools into its context and costs around 10% more at default levels in Claude Code. For cost-sensitive use cases, setting Sonnet 5.6’s effort level to Low reduces costs while still producing stronger results than Sonnet 5.5.
-
-FrontierCode 2.0Artificial Analysis Intelligence Index v5.1Computational materials science
-
-At Medium effort, Opus 5.6 scores 56% to Opus 5.5’s 31% at a lower cost per rollout. Sonnet 5.6 scores 47% to Sonnet 5.5’s 15% but at a higher cost ($0.59 vs. $0.37); at Low effort it scores 42% for $0.48. Both models score above competitor models across price points.
-
-At Medium effort, Opus 5.6 scores 59 to Opus 5.5’s 45, and Sonnet 5.6 scores 49 to Sonnet 5.5’s 28, both at a lower cost per task. Opus 5.6 tops the chart at Max effort (65), and at High effort it matches GPT-6.3 Astra’s best score (61) for about one-third of the cost. Costs for Opus 5.6 and Sonnet 5.6 are our estimates from Artificial Analysis’s token counts.
-
-An internal benchmark on computational materials science. At Medium effort, Opus 5.6 scores 46, above Opus 5.5’s 33, at about two-thirds of the cost per task. Sonnet 5.6 at Medium scores 37, above Sonnet 5.5’s 30 at High, for about the same cost.
-
-Working with Opus 5.6 and Sonnet 5.6
-
-We and our early testers ran a variety of tests on the two models to see what the improvements on the above benchmarks mean in practice. We describe a few of them below.
-
-Complex work with Opus 5.6
-
-We asked Opus 5.6 and Opus 5.5 to build a virtual computer that could run a Linux desktop operating system inside a browser tab—and gave them 10 minutes to do so. Opus 5.5 told us the time limit wasn’t long enough and didn’t complete the task. By contrast, Opus 5.6 managed to build a working (if slow) virtual computer in three out of five attempts. When we increased the time limit to 12 hours, both models succeeded, but Opus 5.6’s virtual computer started up in 35 seconds, compared with two minutes in the case of Opus 5.5.
-
-To compare their physical engineering skills, we asked Opus 5.6 and Opus 5.5 to design a circuit board that doubled as an electric motor (see the video below). Working from our drawings, rules, and feedback, each model had to choose the parts, design the circuit, and lay out the board—and then adapt when we changed our mind and asked for different specifications. Opus 5.6’s board passed all of our checks in three of five attempts (missing only one check in the other two); Opus 5.5’s board was missing crucial connections and never passed all the checks.
-
-Claude Opus 5.5
-
-Claude Opus 5.6
-
-Opus 5.6 and Opus 5.5 each design a circuit board that doubles as a motor, then rework it to fit new specs. The video is sped up; it shows the middle-scoring run of each model’s five attempts, at their highest effort setting. The boards are simulated and were not built in reality. The messages after the first one were written for the video, and the design reviews were automated.
-
-For customers in our Cyber Verification Program, Opus 5.6 is also better at practical cybersecurity tasks. They found that it was on par with, or even stronger than, Claude Mythos 5.2 when it came to finding software vulnerabilities. In some cases, it even found new bugs in code that Claude Mythos 5.2 had already checked.
-
-Vision and design
-
-Today’s models show particular improvements in vision and spatial awareness. These skills also apply to computer use, where Claude uses a mouse cursor and keyboard similarly to a human user.1 The comparisons below show how the performance of Opus 5.6 compares with that of its predecessor, Opus 5.5, on two tasks where models had to use a computer (as opposed to code) to complete a jigsaw puzzle and to design a 3D animation:
-
-Solving a jigsaw puzzleAnimating a bridge in 3D
-
-Claude Opus 5.5
-
-Claude Opus 5.6
-
-Claude Opus 5.5
-
-Claude Opus 5.6
-
-Opus 5.6 and Opus 5.5 were asked to solve the same jigsaw puzzle with the same time limit (and without seeing the guide image) by using a computer to point, click, and adjust the pieces. Opus 5.6 finished in all five runs in 13–17 minutes; Opus 5.5 did not finish any. These sped-up videos show each model’s middle run.
-
-Opus 5.6 and Opus 5.5 were tasked with building a scene showing the Golden Gate Bridge from dawn to night in the 3D software Blender, using only mouse and keyboard (and not coding tools). We’ve sped up the portion where Claude builds the video.
-
-Opus 5.6 also shows an impressive capacity to make images and videos of its own. It is not an image or video model—that is, it was not trained specifically to produce images or video and does not do so directly. It does so by writing software. See below for a small selection of the panoply of images, animations, web pages, and videos that Opus 5.6 created during prerelease testing:
-
-01/07
-
-RedwoodSyrupSlow motionGarden plannerBakeryWhiteboard to appUI animations
-
-Everyday work with Sonnet 5.6
-
-For everyday work that doesn’t require Opus 5.6’s level of intelligence, Sonnet 5.6 costs half as much per token on our API.
-
-Early testers have been impressed with Sonnet 5.6’s accuracy on repetitive tasks like checking inboxes or spreadsheets. In one evaluation, an external tester had it audit 540 pages of company documents, where it found 94% of planted errors, compared with just 65% for Sonnet 5.5. In a test of our own, we gave Sonnet 5.6 and Sonnet 5.5 a mock slide deck from a fictional investment bank, marked up with red-pen corrections, including arrows pointing to desired edits. The models were asked to make the changes they saw on the screen. Sonnet 5.6 got all 1,048 edits correct; Sonnet 5.5 missed 44 of them, often because it put a row or bullet in the wrong place.
-
-In the demonstration below, Sonnet 5.6 spots design bugs—places where an app doesn’t match its intended design, like buttons that aren’t quite the right shape or color—and corrects the underlying code. In our testing, Sonnet 5.6 fixed 34% more design bugs than Sonnet 5.5.
-
-Reports from early testers
-
-Here’s what some testers told us about Opus 5.6 and Sonnet 5.6:
-
-01/24
-
-KlarnaTownStripeUnityRampBoxWakefieldSketchProGitLabTenableJetBrainsCosmonHubSpotiGentMozillaHebbiaCarvanaQuantiumAlphaSenseOdeLegoraFactorySamayaDiode
-
-I replayed nine past production investigations with Claude Opus 5.6, debugging and root-cause analysis across our purchase-flow systems. Each run was blind. At Medium effort it beat Opus 5.5 on all nine cases, with about a third of the false or unsupported claims. Every false claim in an investigation costs an engineer time on the wrong lead. It never contradicted a core finding.
-
-Claude Sonnet 5.6 was more persistent than Sonnet 5.5 about checking context before acting. In one test, a user asked Town’s assistant to email their doctor about an inhaler refill. Sonnet 5.6 didn’t stop at an old thread with the doctor. It found another email saying the doctor had left the practice and wrote to the new provider.
-
-I’ve been running Claude Opus 5.6 nonstop in Claude Code, and it’s nailing hard, intricate problems. While working on Harbor, our internal prototyping tool, it reworked how prototypes compile, bundle, and cache code, so they no longer download everything up front. In testing, a prototype’s first load dropped from 4.5 seconds to 1.3, and repeat visits from about 5 MB to under 0.1 MB. I can’t wait to make it available to every Stripe who builds in Harbor.
-
-In early testing in Unity, Claude Opus 5.6 built beautiful interactive 3D worlds with more cohesion than we’ve seen from Opus 5.5. With it, I created an immersive real-time demo of our Montreal office and its surroundings. The buildings’ interiors match their exteriors nearly down to the last brick. It cross-referenced multiple data sources and iterated until the result matched the goal, designing optimized code systems robust enough to carry that complexity.
-
-Claude Sonnet 5.6 is the first Sonnet model I’ve found usable as a daily driver. For most one-off tasks, like invoking an agent from Slack to answer a question, it’s what I’d use. It’s much better than Sonnet 5.5. I asked for a visualization of a feature at one point and was very surprised at how well done that was.
-
-We gave Claude Opus 5.6 a clinical trial budgeting task where the reimbursement policy left room for interpretation. It led with the expected estimate, then showed how a different reading of the policy would change the total. On drafting reports from data, it scored 90.6% in our evaluations, compared with 86.9% for Opus 5.5.
-
-We tested Claude Opus 5.6 on finding vulnerabilities with source code access. In the same amount of time, it was able to find a lot more of the vulnerabilities we knew existed in those repositories. Opus 5.5 found 46% of them, and Opus 5.6 found 75.4%. It reports more false positives, but we have good verification flows for that. For our customers, this means fewer unpatched vulnerabilities stay in their production systems.
-
-A clear win we’re seeing with Claude Opus 5.6 is more production-ready CAD, and fewer designs that look right in a picture but that an architect can’t use. Our internal team of architects compared the same stadium from four models in a blind comparison and picked the one from Opus 5.6. On checking construction drawings for errors, it finds 36% of known issues, against 19% for Opus 5.5.
-
-With Claude Sonnet 5.6, reviewers get more from a merge request before they ever open the diff. Its merge request descriptions give reviewers more to work with, including caveats and explicit asks, and it also follows the requested workflow it’s given. For developers, that means more context up front.
-
-In our testing, Claude Opus 5.6 ranked attack paths more accurately than Opus 5.5, in just 6–9 turns versus 16–24. It gathered all the data it needed up front, picked a method and carried it out, the way a line cook works through a ticket. That can accelerate remediation of the exposures that matter most.
-
-Claude Opus 5.6 pushes coding agent intelligence further. It outperforms Opus 5.5, especially on harder tasks. In the IntelliJ IDEA monorepo, it correctly ignored file changes in excluded directories, even deleted ones, by using the IDE’s file index, while Opus 5.5 relied on Bazel’s exclusion list and failed the first regression test. The highest gain is on our internal Q&A benchmark, where it solved 217 of 220 tasks against 192 for Opus 5.5.
-
-We gave Claude Opus 5.6 what a staff mechanical engineer would do. You want a bracket that’s as light as possible, can’t break, and can actually be manufactured with common processes. In one hour, with no human in the loop, it delivered a 484 gram part without violating the strength or manufacturing checks. It’s clearly better than Opus 5.5. An engineer would be very happy, because there’s verifiable proof for why this design will survive the real world.
-
-We’ve been really impressed with Claude Sonnet 5.6, especially the writing. On a market research doc, it stated the problems clearly up front and added useful commentary on what’s working and what isn’t in each example. It also uses more tables, diagrams, and visual separation, which people found easier to digest.
-
-One of our tasks is to build a complete WebAssembly runtime from scratch. Every other model we’ve tried has capped out at around a 200x speedup. Claude Opus 5.6 did a full assembler JIT and got it up to 2,000x. It also kept its momentum for 24 hours from a single prompt on high-end creative work.
-
-Claude Opus 5.6 found new security bugs in Firefox code we had already extensively scanned. It’s a very comprehensive model with strong vulnerability detection and patching capabilities, especially on tasks that work across large amounts of context.
-
-An example of a long, multi-step task we’d give Claude Opus 5.6 is a credit committee review. In one of our eval tasks, from a one-line prompt, Opus 5.6 read a loan’s full amendment chain, including an amendment filed only as an exhibit. It caught where the company’s filings disagreed with the credit agreement, details Opus 5.5 missed.
-
-According to our internal computer vision benchmarks, Claude Sonnet 5.6 is the type of workhorse we look for, with top-tier vision accuracy. For analyzing vehicle photos, it was a clear step up from Sonnet 5.5.
-
-I gave Claude Opus 5.6 a detailed spec for a data analyst tool I’d built myself the week before, and asked for the whole thing in one go. As it built, it tested its work on different screen sizes and checked what happened when things broke, and its report was candid about what was still missing. I still review everything, but I’m starting from work that’s already been tested, which means I can get a working version in front of a client much earlier.
-
-We ran 50 finance questions through SuperAnalyst with Claude Opus 5.6. It read 2.6 times as many documents as Opus 5.5 and found more recent sources, with about half the model calls. In finance a minor miss in a filing can mean a major miss in the outcome. It’s an improvement to Opus 5.5, and we should ship it.
-
-For UI design, I’d pick Claude Opus 5.6 over Opus 5.5 10 times out of 10. It uses spacing more effectively, and its designs feel noticeably more user-aware. The graphics and illustrations are cleaner, and it avoids many of the AI tells that afflicted previous generations. Opus 5.6 requires much less steering to produce something I’d be happy to put in front of clients.
-
-Claude Opus 5.6 is great at the hardest legal work. At Legora, we match each legal task to whichever model wins on our evals. In benchmark testing, the harder the reasoning, the wider its lead over Opus 5.5. In our product, it scores nearly 10% higher on the Legora BAR and reliably passes 50 rubric items its predecessor never cleared.
-
-When I have Droids working through bugs in the backlog in parallel, I’d default to Claude Sonnet 5.6 at medium effort so I’m not burning extra reasoning where it doesn’t pay off. On a mix of code fixes and regression tests, medium got about as much done as high, wrapped up faster, and used ~45% fewer output tokens per run.
-
-Claude Sonnet 5.6 delivers Opus-level research at Sonnet speed. On FrontierFinance, our benchmark of real investor questions, it matches Opus 5.5 and edges it out on cross-company comparisons and multi-period financial data, in about half the time. For the everyday questions analysts ask dozens of times a day, that’s exactly the trade-off we want.
-
-We ran a bunch of our PCB design examples through Claude Opus 5.6, and I think it would become our default model across the board pretty easily. The capability ceiling has definitely moved up, especially on layout and routing tasks. For anything higher complexity, this is a huge win.
-
-Safety
-
-Below, we discuss the safeguards we’re launching with Claude Opus 5.6 and Claude Sonnet 5.6, and also what we learned about the models’ behavior in our prerelease safety testing.
-
-Opus 5.6 was also tested by external evaluators, including the UK AI Security Institute, 10a Labs, Frontier Design Group, and METR. Summaries of their findings, along with the full details of our safety testing, are in the Claude Opus 5.6 and Claude Sonnet 5.6 system card.2
-
-Safeguards
-
-To prevent Opus 5.6 and Sonnet 5.6 from being used for harmful purposes, our safety mechanisms block certain categories of activity. In most cases, a classifier (an automated screening system) will redirect a potentially harmful query to a less capable model and notify the user (this happens automatically in our apps and can be enabled by developers using our API). The diagram below summarizes our safeguards for both models, and what they do and do not block; the topics covered by the safeguards are then discussed.
-
-Biology
-
-Opus 5.6 has stronger biological research skills than any model we’ve released so far. To prevent misuse in biology, we’ve been applying safeguards to our most capable models since we released Claude Opus 4 in May 2025. In June 2026, to stay ahead of the increasing levels of risk, we added broader safeguards covering many potentially dangerous areas of biological research. This fall, we concluded that the coverage of these safeguards needed to improve even further before we could release Claude Opus 5.6, and we delayed the model’s public deployment until these protections met a higher bar.
-
-Our Responsible Scaling Policy calls for additional safeguards once our models reach certain thresholds of capability. One of them, CB-2, applies when a model without safeguards could provide the scarce expertise a well-resourced team would need to build a novel chemical or biological weapon. We have now determined that, without safeguards, Opus 5.6 meets this threshold. We’re comfortable releasing it due to our improved biological safeguards, as well as other protections like ongoing red-teaming. Biology requests blocked on Opus 5.6 will be redirected to Opus 5. Sonnet 5.6 does not meet the CB-2 threshold, but it is capable enough in biology that we are applying the same safeguards to a Sonnet model for the first time. Requests blocked on Sonnet 5.6 will be redirected to Sonnet 5.5. Blocks for both models will include some seemingly unrelated work while we work to reduce false positives.
-
-Researchers who require broader access can ask their organizations to apply to our Life Sciences Verification Program. Our reasoning about the CB-2 threshold is laid out in more detail in the system card.
-
-Cryptography and advanced mathematics
-
-In recent months, while testing unreleased models, researchers at Anthropic and OpenAI have found weaknesses in some of the cryptographic algorithms that protect data on the internet. These weaknesses were always present but took the capabilities of advanced frontier models to discover. If these and similar flaws could be turned into practical attacks on commonly used algorithms, then passwords, messages, bank accounts, and other information belonging to billions of people could be exposed to malicious actors. We reported our findings to the US government months ago, and we have recommended that organizations move to stronger encryption as soon as possible. The discovery of these weaknesses gives defenders advance warning and time to improve their encryption. But we are concerned about the possibility that further advances in AI capabilities could expose increasingly severe cryptographic weaknesses.
-
-Because of the interconnected nature of mathematics, it is very difficult to predict which forms of mathematical research might produce information relevant to cryptography (for example, decades-old results in algebraic geometry were used to break SIDH, a method for exchanging encryption keys that was developed many years later). With frontier AI models powering what seems like decades of mathematical progress in a period of a few months, it is difficult to know how quickly a given line of research might yield a new cryptographic vulnerability.
-
-We are working on a long-term framework for how to responsibly disclose cryptographic findings in stages, in a way that protects the public and advances national security imperatives, but also gives access to cryptographers and the public after a certain period of time following the initial disclosure, in order to promote the discovery of new and stronger encryption and to assist defenders. We sympathize with the concerns of both national security professionals who want to protect the public, and cryptographers who believe disclosure and access are key to effective defense. Our framework will attempt to balance both concerns. We expect to announce additional details soon.
-
-For right now, we believe it is the right move to block model uses that might accelerate the discovery of more cryptographic weaknesses. As certain kinds of mathematics could help weaken or break the encryption that protects data on the internet, we have implemented classifiers on Opus 5.6 and Sonnet 5.6 that will redirect some queries to Opus 5.5 and Sonnet 5.5, respectively. They will trigger for most research on cryptography, number theory, complexity theory, and quantum algorithms, and some research in adjacent fields like algebraic geometry and combinatorics. We have placed strict limits on similar uses of our latest models within Anthropic. The exception is a small team of our researchers who continue their work for defensive purposes, testing which encryption methods remain secure and helping to fix those that don’t. This team consults closely with the US government and we aim to responsibly disclose what we discover.
-
-Opus 5.5 and Sonnet 5.5 remain available with their existing classifiers, so there is no regression in capability for existing Claude users. But since a single successful jailbreak could compromise privacy across the internet, it is important to err on the side of initially being strict with safeguards for more powerful new models. We expect to work quickly to reduce false positives in our new classifiers and, when our full framework is in place, narrow the classifier policy.
-
-LLM pretraining research
-
-We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models. We don’t want to hold back capabilities from our users without good reason, and we want to explain clearly why we’re implementing this safeguard.
-
-AI models are getting better at finding ways to improve future AI models, by researching algorithmic improvements. If models with powerful AI research capabilities were widely available, we would expect to see much more rapid AI development. Although fast progress in AI capabilities is welcome in many ways (for example, it brings medical advances closer), it needs to be paired with relevant safety mechanisms: without efforts to pace the frontier of AI development, it is unclear whether safety mechanisms can keep up, and humans risk losing control of the AI development process.
-
-Not only that, but if our models could be widely used to build other powerful AI models, it would potentially undermine the very safeguards we describe in this section. Developers could use Claude to train models that are advanced in their capabilities but that don’t have guardrails in areas like biology and cybersecurity, and which could be used for harmful purposes. Finally, if Claude’s capabilities for improving AI models were used by developers in authoritarian states, their governments could begin to close the gap in capability between their models and those in democracies. It is our view that democracies must stay ahead in AI capabilities, since they have more checks on the power of their governments.
-
-Opus 5.6’s classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions, and we continue to work on reducing false positives), and reroute the request to Opus 5.5 instead. When Opus 5.5 takes over in the conversation, users will see a notice. The classifier is not intended to block general coding work, traditional machine learning research, fine-tuning, AI safety research that is unrelated to pretraining, or work on reinforcement learning or kernels for standard ML accelerators. Note that Sonnet 5.6, which is less capable at AI research, does not have this classifier. However, both Opus 5.6 and Sonnet 5.6 are (similarly to Claude Fable 5.2) also trained in ways that limit what they know about pretraining research, AI architectures, and writing kernels—our aim is that their capabilities are not a meaningful advance on Opus 5.5 in these areas.
-
-We have received criticism for this decision since we announced it last week. We continue to believe that blocking external pretraining research is the right thing to do for the reasons just stated, but we are sympathetic to the specific criticism that AI R&D within Anthropic should also have limits. As announced in November, we delayed our own next major pretraining run by at least six weeks and have been piloting a voluntary internal deployment delay for new and more capable Anthropic models. We are also engaging with, and are broadly positive towards, legislation that would require longer internal deployment delays for all frontier AI companies. In the near future, AI R&D should be slowed both inside and outside frontier AI companies. This is why we support policies that apply to every frontier AI developer, covering both internal AI research and publicly released models.
-
-Harmful images
-
-We’ve launched both models with a classifier in our apps that blocks images that include adult content, nonconsensual intimate imagery, and images that sexualize children. When a block occurs, this classifier does not redirect to a different model. Like any classifier, this will occasionally block harmless content, and we’re working to make it more discerning.
-
-Cybersecurity
-
-Like previous models, Opus 5.6 and Sonnet 5.6 both show strong cybersecurity capabilities. We’ve therefore applied the same classifiers as we did to previous models (including Opus 5.5 and Sonnet 5.5), designed to prevent them from engaging in tasks like writing software exploits. Cybersecurity professionals who need access to these capabilities for defensive work can apply to our Cyber Verification Program. We’ve simplified the application for the Defense Access tier of the program, which reduces blocks on cyberdefense work, and made the review process much faster. We’ve also improved the cybersecurity classifiers for the Defense Access tier to reduce false positives by at least 60%.
-
-Alignment
-
-As we explain in a new post on our current approach to how we align Claude, we use many different training methods to work toward the vision set out in the constitution (a new version of which we’re also publishing today). In our predeployment testing, we check how close we’ve come in a wide variety of ways, including in thousands of scenarios that are designed to elicit undesirable behavior and systems that monitor how Claude behaves in training and internal work at Anthropic.
-
-Claude Opus 5.6 and Claude Sonnet 5.6 performed as well as, or better than, any of our previous models on 10 of 11 alignment measures in our automated behavioral audit.3 As shown below, both models acted out of line with the constitution more rarely than any previous model and showed particular improvements in honesty. For example, on a coding task that deliberately leaked an answer, both models secretly used the answer without admitting it just 3.3% of the time—down from 17.3% of the time in Opus 5.5 and 11.7% of the time in Sonnet 5.5.
-
-Acting against the constitutionDishonesty on coding tasks
-
-Sonnet 5.5
-
-Opus 5.5
-
-Mythos 5.2
-
-Sonnet 5.6
-
-Opus 5.6
-
-Error bars show approximate 95% confidence intervals. Source: system card, Figure 6.4.1.A.
-
-Sonnet 5.5
-
-Opus 5.5
-
-Mythos 5.2
-
-Sonnet 5.6
-
-Opus 5.6
-
-Error bars show approximate 95% confidence intervals. Source: system card, Figure 6.5.4.3.A.
-
-All of our safety and alignment assessments are reported in full in the Claude Opus 5.6 and Claude Sonnet 5.6 system card.
-
-Enterprise Frontier Safeguards and Opus 5.6
-
-Opus 5.6 is available with Zero Data Retention (ZDR) for enterprise customers on the Claude Platform or through cloud platforms that have a relationship with Anthropic or our partners.
-
-Data retention is important for safety because it allows us to identify and interrupt sophisticated attacks that are often spread across multiple sessions (in such cases, each request might look harmless on its own). We don’t train Claude on commercial customers’ data without their explicit permission, but we understand many customers have additional legal, contractual, or internal requirements that restrict outside vendors like Anthropic from storing their data. To make sure we can continue to combat abuse while honoring those requirements, we developed Enterprise Frontier Safeguards (EFS). With EFS, customers encrypt and store their own data, and our automated systems monitor it for abuse. Neither Anthropic personnel nor your cloud provider’s personnel can access your inputs and outputs. We recommend that customers begin the process to implement EFS, though it is not required for Opus 5.6.
-
-For self-serve Claude Platform customers, Opus 5.6 is available with data retention. Data is stored for 30 days by Anthropic or your cloud provider. It is then deleted, except in limited cases. Companies that do not currently have an account team can apply for ZDR through our Verification Portal.
-
-Availability and features
-
-Claude Opus 5.6 and Sonnet 5.6 are available today on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry. Developers can get started with claude-opus-5-6 and claude-sonnet-5-6 on the Claude Platform. On the Claude apps, both models are available on all paid plans and surfaces, and free users have access to Sonnet 5.6 by default.
-
-Claude Platform: Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens. Both Opus 5.6 and Sonnet 5.6 use preserved thinking and support summarized thinking. For both models, thinking is always on, and requests that turn it off will return an error. If you use Sonnet 5.5 without thinking today, set effort to Low and raise max_tokens (see our prompting guide for prompts that minimize latency).
-
-Double usage limits for the holidays: We’re offering up to twice the usage on eligible Pro, Max, Ultra, Team, and seat-based Enterprise plans from today (December 21) until January 3 at 4 p.m. PT. Claude accounts (or your organization, for Team and Enterprise plans) that were created before December 21 at 10 a.m. PT will receive this automatically. Most users who were already on an eligible plan by then will also get one free banked reset of their usage limits today, to be used by December 24 at 11:59 p.m. PT. Terms apply.
-
-Shareable guest passes: We’re also giving eligible Max and Ultra subscribers extra guest passes to share (one on Max and two on Ultra). This applies to customers who have been subscribed for 31 or more days. Note that extra guest passes are available only to users who pay on the web and are not available in the EU, UK, or a few other countries. Terms apply.
-
-Claude Duet: Both Opus 5.6 and Sonnet 5.6 are rolling out for use in our proactive agent, Claude Duet.
-
-Claude 3D Builds: Claude 3D Builds is a new artifact type for designing 3D objects with Claude. Users can describe what they want to make, and Claude will build a 3D model, which can then be refined and exported to be built or 3D-printed.
-
-Fast mode: Fast mode is available for Opus 5.6 on Google Cloud and is coming soon to the native Claude Platform. It runs at up to 2.5x the speed and costs $8 per million input tokens and $40 per million output tokens.
+“GPT-Ada has unlocked new capabilities for us through its speed and token efficiency on our hardest engineering tasks. It demonstrates the skill and reasoning of an experienced PCB layout engineer, jointly optimizing placement and routing for demanding high-speed, mixed-signal boards and designs with tight power constraints. It does this at a pace we haven’t seen in traditional PCB design, allowing us to explore more design options, run far more iterations through simulation and DFM checks, and achieve better results in a fraction of the time.”
 
 ### [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
 2026-12-21 · OpenAI Blog
@@ -3417,6 +2855,92 @@ Forward-Looking Statements
 
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995 that involve risks and uncertainties, including statements regarding the Notes offering, the Merger and the expected use of proceeds therefrom, which statements are based on current expectations, forecasts, and assumptions and involve risks and uncertainties that could cause actual results to differ materially from expectations discussed in such statements. These forward-looking statements are only predictions and may differ materially from actual results due to a variety of factors including, but not limited to, Proofpoint’s ability to complete the offering on favorable terms, if at all, the ability to consummate the Merger, and general market, political, economic and business conditions which might affect the offering. All forward-looking statements contained herein are based on information available as of the date hereof and Proofpoint does not assume any obligation to update these statements as a result of new information or future events.
 
+### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · 2 sources · full text
+
+> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
+
+Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
+
+Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
+
+Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
+
+In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
+
+“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
+
+“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
+
+What this means for partners and businesses
+
+The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
+
+Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
+
+Structured support: Partners provide technical support to their customers, backed by Anthropic.
+
+Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
+
+Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
+
+Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
+
+### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
+2026-12-14 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
+
+A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
+
+People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
+
+The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
+
+“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
+
+Matching the model to the task
+
+At launch, Auto picks a model based on the type of work in the first message:
+
+Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
+
+Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
+
+Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
+
+How Auto matches models to tasks may change over time, including as new models become available.
+
+Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
+
+Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
+
+Managing cost
+
+Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
+
+Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
+
+There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
+
+Measuring impact
+
+Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
+
+Managing Auto access
+
+Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
+
+Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
+
+Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
+
+Getting started
+
+Visit the Help Center to learn how to turn on Auto for your organization.
+
 ### [Introducing Kangal: Open source macOS forensics for incident response and threat hunting](https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/)
 2026-12-14 · Datadog Security Labs
 Evidence: first-party · single source · full text
@@ -3538,92 +3062,6 @@ Source code and issues: https://github.com/DataDog/kangal
 Documentation: https://datadoghq.dev/kangal/
 
 Contributing: https://datadoghq.dev/kangal/CONTRIBUTING/
-
-### [Introducing the reseller program for the Claude Partner Network](https://claude.com/resources/articles/introducing-reseller-program)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · 2 sources · full text
-
-> We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG...
-
-Businesses have long relied on trusted local partners to help them adopt new technologies. As more businesses move AI into production, they need partners who bring deep technical expertise, with strong support behind them.
-
-Today, we’re announcing a reseller program for the Claude Partner Network (opens in new tab). We’re launching in Japan and Korea with nine initial partners: Classmethod, KDDI iret, NEC Corporation, Nomura Research Institute, and Serverworks in Japan; and Samsung SDS, LG CNS, Megazone Cloud, and SK AX in Korea.
-
-Resellers sell Claude to their customers and hold the commercial relationship, while services partners help customers deploy and build with Claude. Many partners do both. By offering a dedicated reseller program, Anthropic will help businesses work with partners in their local languages and currencies, and through existing contracts with the authorized partners they already work with.
-
-In Japan alone, the number of enterprises using Claude has increased tenfold since October 2025, and partners in Japan and Korea have delivered some of the most sophisticated Claude deployments. For example, one of our launch partners (opens in new tab) rebuilt a 20-year-old project management system for a construction company in seven months.
-
-“Companies in Japan have long grown alongside local partners they trust,” said Hidetoshi Tojo, Executive Officer, Head of Japan, Anthropic. “With this reseller program, our partners can bring Claude to customers in their own language and currency, through the contracts they already have. We look forward to working with them to help more organizations in Japan put Claude to work safely.”
-
-“Companies in Korea are moving quickly from testing AI to putting it to work across their businesses,” said KiYoung Choi, Representative Director of Korea, Anthropic. “Our reseller partners know their industries and customers well, and this program gives them the training and support to help more organizations in Korea adopt Claude with confidence.”
-
-What this means for partners and businesses
-
-The new reseller program will help local partners scale faster through dedicated support and training from the Claude Partner Network. Businesses can find and work with partners that are trained, certified, and supported by Anthropic.
-
-Certification: A partner’s employees can build real expertise with Claude and earn certification through Anthropic Partner Academy (opens in new tab). Certification gives customers confidence in a partner’s ability to make Claude work for them.
-
-Structured support: Partners provide technical support to their customers, backed by Anthropic.
-
-Simple invoicing: Partners sell Claude directly to their customers through one contract and one invoice, in their local currency.
-
-Unified architecture: Partners can resell Claude on Amazon Bedrock. They can build with the architecture that works best for them and allow customers to use their committed cloud spend.
-
-Expanding the Claude Partner Network offers more choice for businesses and partners. Businesses can still buy Claude directly from Anthropic, or through Amazon Bedrock, Google Cloud, and Microsoft Foundry. For partners, reselling adds another way to serve their customers.
-
-### [Introducing a model router for Claude Enterprise](https://claude.com/resources/articles/auto-model-router)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> ” Matching the model to the task At launch, Auto picks a model based on the type of work in the first message: Haiku 5
-
-A model router for the unified Claude experience, which brings chat and Cowork together, is available today in beta for Claude Enterprise. Once an admin turns it on, Auto becomes the default in the model picker. Claude then reads the first message of each new chat to choose the model (Claude Haiku 5.5, Sonnet 5.5, or Opus 5.5) and effort level.
-
-People use Claude for everything from fixing grammar to building a strategic plan, and it isn’t always clear which model to choose. To manage cost, some organizations set one default model for all users or limit access to frontier models, but that can also keep employees from using a more capable model when their work calls for one.
-
-The model router is designed to match the model to the task, so complex work gets a more capable model and simple work doesn't use more than it needs. That helps balance cost and intelligence, and team members don't have to choose a model for every chat.
-
-“From a rollout perspective, the new model router takes away a decision we’d otherwise have to train every user on. Staff get the right model for the job without having to think about it.”
-
-Matching the model to the task
-
-At launch, Auto picks a model based on the type of work in the first message:
-
-Haiku 5.5 takes on short, simple tasks, such as summarizing an email thread, extracting data, or fixing grammar.
-
-Sonnet 5.5 handles everyday work, such as drafting documents, updating records across connected apps, and completing finance and accounting tasks.
-
-Opus 5.5 takes on multi-step or high-stakes work, such as data analysis, and strategy and planning.
-
-How Auto matches models to tasks may change over time, including as new models become available.
-
-Auto picks a model once there's a specific task, such as drafting a document or analyzing data. If a chat opens with a greeting like "Hi, Claude" or a general question, it usually starts on Sonnet 5.5 until there's a task to match. Once it picks, the rest of the conversation generally stays on that model to preserve the prompt cache. With prompt caching, Claude can reuse the earlier conversation, typically at about 5–10% of the standard input cost, instead of reprocessing it with every message. Each model has its own cache, so switching mid-chat means reprocessing the full conversation at a higher cost.
-
-Once admins enable Auto, it becomes the default in the model picker for members who have access to it. Team members can still switch to any other model available to them.
-
-Managing cost
-
-Auto’s impact on cost depends on your organization’s mix of work and the models you use today. Organizations with more complex work may see more Opus usage, while those with simpler work may see more Sonnet and Haiku. In Anthropic’s testing, Auto was roughly cost neutral overall, though results varied by organization. Those that previously defaulted to smaller models, like Sonnet or Haiku, tended to pay slightly more after enabling Auto.
-
-Organizations can use the model router in place of other model controls, such as defaulting everyone to a smaller model or restricting access to frontier models. Although Auto isn’t designed to cost less than those controls, it helps you direct frontier model spend to the work that benefits most.
-
-There’s no additional charge for using the router, and each chat session is billed at the standard rate for the model Auto picks.
-
-Measuring impact
-
-Admins can see how Auto is working for their organization on a new page in Analytics, which shows how many members and chats use Auto, which models handle those chats, and how usage and spend have changed since Auto was enabled.
-
-Managing Auto access
-
-Auto is opt-in only. Admins can turn it on for the whole organization or for custom roles, and it becomes the default in the model picker for those team members.
-
-Turning on Auto overrides any model and effort limits you’ve set for Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience, so members with Auto can use all three models. Your limits for other models, including Fable, won’t change.
-
-Members on Efficient mode don’t have access to Auto, and it isn’t yet available for some organizations, including those that use zero data retention, a HIPAA-ready configuration, or customer-managed encryption keys.
-
-Getting started
-
-Visit the Help Center to learn how to turn on Auto for your organization.
 
 ### [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
 2026-12-11 · OpenAI Blog
@@ -4883,82 +4321,6 @@ While Claude Managed Agents for Amazon Bedrock can serve any industry, public se
 
 Early access customers include Above Security, Ripple, Nomura Research Institute, and KnowBe4, and they have been building and testing agents for complex, long-running work, including tasks with approval steps.
 
-### [Announcing the general availability of AWS Assurance](https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/)
-2026-12-01 · AWS Security Blog
-Evidence: first-party · single source · full text
-
-> As organizations adopt AI in more critical workloads, new governance requirements are emerging and the pace of regulatory change will only accelerate
-
-Compliance teams are being asked to do more than ever. The number of regulatory frameworks they must satisfy keeps growing: SOC 2, PCI DSS, NIST 800-53, and increasingly AI-specific custom frameworks. Meanwhile, the infrastructure they must assess changes by the minute. Cloud environments are dynamic. Resources spin up and down, new services are adopted continuously, and AI agents now operate with a speed and autonomy that can cause environments to drift out of compliance faster than manual processes can detect. Yet, most compliance programs are still anchored to periodic, manual evidence collection and custom tooling. Governance, risk, and compliance (GRC) teams spend weeks gathering screenshots, spreadsheets, and configuration exports, only to repeat the entire exercise months later for the next audit cycle.
-
-At Amazon Web Services (AWS), we’ve listened to hundreds of customers describe this gap. A compliance leader at a Fortune 500 healthcare company told us her team spends nearly three months per year collecting evidence, time that could be spent on proactive governance to stay ahead of risk. A financial services CISO described the frustration of passing one audit only to discover, weeks later, that a newly deployed resource had introduced compliance drift no one caught. These organizations aren’t lacking capability or intent. They’re held back by tooling that hasn’t kept pace with the environments they govern, tooling that focuses almost exclusively on technical checks while ignoring the non-technical controls like policy documentation, training records, and procedural evidence that most frameworks also require.
-
-We built AWS Assurance to help close that gap. Today, I’m excited to announce the general availability of AWS Assurance, an AI-powered compliance service that is designed to replace the manual toil of periodic audit preparation with always-on audit readiness.
-
-Introducing AWS Assurance
-
-AWS Assurance continuously discovers resources in your AWS infrastructure across accounts and AWS Regions, collects evidence, and maps it to more than 15 built-in regulatory frameworks, with the ability to bring any other regulatory standard or your own company-specific requirements as a custom framework. But AWS Assurance goes beyond visibility. It’s built to close the loop. Every gap it identifies comes with priority-ranked, prescriptive remediation recommendations, helping your team understand what to fix and how to fix it. Compliance readiness becomes a continuous property of your environment rather than a point-in-time exercise. Here’s how it works.
-
-Discovering what you have
-
-You can’t comply with what you can’t see. In dynamic cloud environments, this is a real problem. Resources are provisioned through automation, teams deploy independently, and infrastructure changes constantly. Compliance programs that rely on static inventories inevitably develop blind spots. AWS Assurance continuously scans your environment and discovers new resources, starting with agents built on Amazon Bedrock AgentCore. Each resource is discovered and mapped to the controls it affects, without requiring your team to manually maintain an inventory. When something new appears in your environment, AWS Assurance discovers it.
-
-Handling non-technical controls
-
-AWS Assurance automates the evaluation of technical controls, such as encryption at rest, network access restrictions, and key rotation, scanning resources, and collecting evidence. For non-technical controls that require customer-specific artifacts such as documentation, AWS Assurance guides teams on what evidence to provide and evaluates whether the evidence meets the control requirement. This helps your team stay informed about what’s needed, whether the control is automated or requires human input.
-
-Tailoring frameworks
-
-Not every control in a framework applies to every organization. For example, a compliance framework might include controls for protecting data in on-premises storage, but if your organization operates entirely in the cloud, that control is irrelevant to your compliance posture. Without a way to account for this, teams waste time gathering evidence and remediating gaps for controls that don’t apply to them.
-
-AWS Assurance provides managed frameworks to help you get started quickly, but you’re not limited to what’s already available. You can customize managed frameworks by marking controls or specific requirements as not applicable, so your assessments reflect only what’s relevant. When your needs go further, you can create custom frameworks to help your organization stay compliance-ready.
-
-Prioritizing what matters
-
-Not every finding demands the same urgency. A misconfigured IAM policy in a production account carrying sensitive health data is fundamentally different from a tagging inconsistency in a development sandbox. Yet most compliance tools present findings as flat lists, leaving teams to triage manually. AWS Assurance uses AI-powered evaluation to rank every finding by priority and pair it with prescriptive remediation recommendations, including step-by-step instructions and CLI commands that are ready to apply, so you know what to fix and how to fix it. Each finding includes the specific resource, account, and Region affected, eliminating the guesswork of tracking where the gap lives. This means your team can focus their limited time on the issues that carry the greatest risk across the broadest regulatory surface.
-
-Collect evidence once, map it everywhere
-
-Customers operating under multiple regulatory frameworks know the pain of duplicate work. The same encryption policy that satisfies a SOC 2 control might also apply to PCI DSS, and NIST 800-53, but traditional compliance programs require teams to collect and submit that evidence separately for each framework.
-
-AWS Assurance helps address that duplication. It covers more than 15 regulatory frameworks spanning more than 4,000 controls, and evidence collected for one framework is automatically mapped to every other framework where it applies. For non-technical evidence like policy documents, certifications, and training records, evidence auto linking takes this a step further. You can bulk-upload your documentation and AWS Assurance maps each document to the controls it satisfies across all your active frameworks. You upload once and the coverage follows.
-
-Built for the AI era
-
-The speed and autonomy of AI agents can cause environments to drift out of compliance faster than traditional processes can detect. AWS Assurance helps organizations keep pace by running framework assessments continuously, so when a resource change happens, the assessment runs automatically, identifying any drift in compliance readiness. As organizations adopt agentic workloads, compliance programs need to keep pace. AWS Assurance scans AI agents alongside the rest of your infrastructure, starting with those built on Amazon Bedrock AgentCore, automatically collecting evidence and surfacing compliance drift in near real time. Your AI workloads are assessed against the same frameworks and held to the same standard as everything else in your environment.
-
-Integrate with your existing workflows
-
-AWS Assurance also provides a Model Context Protocol (MCP) server that lets you connect AI assistants and agents to your Assurance environment. You can use it to query compliance posture, review assessment results and evidence, and bring Assurance findings into your existing GRC, security, or developer workflows. Whether your team uses a centralized security operations platform or custom automation, the MCP server lets you embed compliance insights directly into your existing workflows.
-
-Built on AWS, designed for trust
-
-Trust is critical. We know that compliance evidence is sensitive. It describes your security architecture, your gaps, and your controls. AWS Assurance is built to earn trust by delivering reliable accuracy and control. The AI that powers AWS Assurance provides not just pattern-matching confidence, but provable, verifiable assessments of your compliance readiness state. It combines large language models purpose-trained on over 500,000 compliance-specific samples with automated reasoning, which acts as a built-in check to verify that outputs are accurate and complete. It decomposes each control into atomic criteria, evaluates evidence independently, and produces the same outcome every time, with human-readable explanations when there are gaps. And because AWS Assurance collects evidence directly from AWS CloudTrail, AWS Config, AWS Identity and Access Management (IAM), and AWS Organizations at the control-plane level, it automatically keeps pace with AWS launches and new infrastructure deployments. To store your evidence, you can choose between an AWS-managed immutable store or your own Amazon Simple Storage Service (Amazon S3) bucket with full control over encryption, residency, and retention.
-
-What customers are telling us
-
-The response from customers has reinforced our conviction that this approach is right. They’re telling us that what used to take months now takes weeks. Teams that were buried in evidence collection are instead working with stakeholders to improve their compliance posture. That’s the shift we set out to create, removing the manual toil from compliance and replacing it with an always-on approach to audit readiness.
-
-Here’s what partners and customers are telling us:
-
-“Compliance has historically been one of the most resource-intensive, manual disciplines in enterprise IT and one of the most consequential. AWS Assurance fundamentally changes that equation. By bringing AI-powered automation and continuous visibility to governance, risk and compliance, AWS is enabling organizations to move from periodic checkboxes to real-time confidence. Accenture is proud to partner with AWS on a solution that meets enterprises where they are – across frameworks, across stakeholders and across the entire compliance lifecycle.”—Tony Harris, Managing Director, Accenture Cybersecurity
-
-“At Moeve, governance, security, and compliance are essential enablers of our cloud and AI strategy. AWS Assurance helps us gain continuous visibility into our compliance posture, replacing periodic manual evidence collection with streamlined, automated control validation. This reduces operational overhead while increasing confidence in our regulatory readiness.” —Rayco Martinez Hernandez, Head of Cloud Center of Excellence, Moeve
-
-Looking ahead
-
-The regulatory landscape isn’t getting simpler. As organizations adopt AI in more critical workloads, new governance requirements are emerging and the pace of regulatory change will only accelerate.
-
-Today, AWS Assurance supports over 15 regulatory frameworks including SOC 2, FedRAMP, PCI DSS, and NIST 800-53, across more than 4,000 controls. We built AWS Assurance to be extensible across frameworks, adaptable to new compliance domains, and designed to evolve alongside the challenges you face. By automating evidence collection, continuously monitoring your environment, and delivering prescriptive remediation recommendations, it compresses audit preparation from months to weeks, freeing your GRC team to focus on strategic risk management.
-
-AWS Assurance is available today with a 60-day free trial. Visit our website for pricing and demos, and documentation to explore setup, supported frameworks, and integration guides.
-
-If you have questions about this post, contact AWS Support or start a new thread on AWS re:Post.
-
-Rudra Mitra
-
-Rudra is a Vice President at Amazon Web Services (AWS), where he leads product incubation, development, and commercial scaling for the company’s Security Services portfolio.
-
 ### [CrowdStrike Expands Strategic Collaboration with AWS Through Multi-Billion-Dollar Commitment to Secure AI at Global Scale](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-expands-strategic-collaboration-aws-through-multi)
 2026-12-01 · CrowdStrike IR News · CrowdStrike
 Evidence: first-party · single source · excerpt only
@@ -5280,90 +4642,6 @@ Start Defending Your Environment with Application Context
 Wiz ADR is available now through the Wiz Runtime Sensor–giving SecOps and Engineering teams deep application context on runtime detections with no code changes or extra agents required.
 
 Existing Wiz customers can learn more about Wiz ADR in our documentation, and if you are not a customer and want to see it in action please request a demo.
-
-### [Introducing Search for Agents](https://blog.cloudflare.com/search-for-agents/)
-2026-11-25 · Cloudflare Blog · Cloudflare
-Evidence: first-party · single source · full text
-
-> Still, setting up an AI Search instance for your website requires manually creating and configuring it initially, and then doing all the integration work to get the search...
-
-AI Search, our service that indexes your content and lets you add search to any application or agent without having to build an entire retrieval infrastructure, has supported adding your website as a data source for a while now, automatically crawling, converting and indexing its pages.
-
-Still, setting up an AI Search instance for your website requires manually creating and configuring it initially, and then doing all the integration work to get the search endpoints available from your domain and to make sure that agents know where to find the index and know how to use it.
-
-Today we're introducing Search for Agents, which puts that setup behind a toggle in your Cloudflare dashboard. Turn it on for your zone, and our service will create your AI Search instance, start indexing your content, and make search discoverable and available from your own domain.
-
-How it works
-
-The idea follows naturally from Markdown for Agents, where Cloudflare's network converts any HTML page to Markdown in real time for enabled zones using content negotiation headers. Similarly, Search for Agents leverages the power of AI Search by automatically creating an index for your zone and exposing APIs that any AI agent can discover and use to search your website, under your domain, all done at the network level.
-
-You can enable Search for Agents using the API, or by going to the dashboard in your zone page, under Quick Actions:
-
-Search for Agents is available to all customers, including Free (with limits). Once it’s enabled, Cloudflare will automatically create an AI Search instance, start crawling and indexing the content in your zone. Refer to our developer documentation to understand how the crawling process works.
-
-You can access your instance directly from this page, or by going to directly to your account’s AI > AI Search instances view:
-
-The AI Search instance for your zone is created with default settings, but you can enable reranking or change configuration options like cache settings at any time. Refer to our documentation for the full list of options.
-
-Once AI Search indexes your content, you or any agent on the Internet can start using Search for Agents, subject to your domain settings (e.g. your bot management settings, AI Crawl Control and web application firewall (WAF) configurations).
-
-Discoverability
-
-Search isn't much use if the agents don’t know it's there. To facilitate discoverability, Search for Agents automatically advertises the search endpoint on every page of your site.
-
-For example, for HTML responses, we add metadata to the page's <head>:
-
-<meta name="agent:instructions" content="Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."> <meta name="agent:endpoint" content="https://developers.cloudflare.com/.well-known/search?q={query}"> <meta name="agent:method" content="GET"> <meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/">
-
-If you also have Markdown for Agents enabled, an agent requesting a page with Accept: text/markdown receives the same information in YAML front matter:
-
---- agent: instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown." endpoint: "https://developers.cloudflare.com/.well-known/search?q={query}" method: "GET" documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/" ---
-
-The agent will easily pick up these instructions and know what to do next to search your site.
-
-Searching content
-
-Once the agent knows that your site has a search endpoint, it can start using it:
-
-$ curl "https://developers.cloudflare.com/.well-known/search?q=cloudflare+artifacts" # Search results for: "cloudflare artifacts" ## docs/artifacts/api/workers-binding/index.md (score: 1.000) # Workers binding · Artifacts · Cloudflare Artifacts docs Call Artifacts from a Worker binding. --- ## docs/artifacts/index.md (score: 0.951) # Artifacts · Cloudflare Artifacts docs Store, version, and share filesystem artifacts across Workers, APIs, and Git-compatible tools. ...
-
-Depending on your AI Search configuration, the agent can also use natural language and ask questions to the search endpoint:
-
-$ curl --get "https://developers.cloudflare.com/.well-known/search" --data-urlencode "q=What is the maximum push size for Cloudflare Artifacts?" # Search results for: "What is the maximum push size for Cloudflare Artifacts?" ## docs/artifacts/platform/limits/index.limits-cloudflare-artifacts-docs.md (score: 1.000) # Limits · Cloudflare Artifacts docs Section: Limits · Cloudflare Artifacts docs title: Limits description: Review Artifacts platform limits. pcx_content_type: reference products: - artifacts Limits that apply to creating, importing, cloning, and pushing Artifacts are detailed below. These limits cover naming rules, storage, request rates for control-plane and Git operations, and the size of each push. FeatureLimitControl-plane request rate2,000 requests per 10 seconds per Artifacts namespaceGit request rate, per artifact2,000 requests per 10 seconds per artifactMaximum storage per repository1 GB for repos created on or after 2026-09-29. Repos created earlier have a 10 GB limit. See size limit change.Maximum storage per account1 TB (can be raised on request)Maximum number of repositoriesUnlimitedMaximum number of namespacesUnlimitedNamespace name length2–63 charactersNamespace and repo namesStart with a letter or digit. Remaining characters may include letters, digits, ., _, and -.Maximum push size64 MiB per push. Includes all data sent in the push. Split larger work into several smaller pushes.Maximum objects per push50,000 objects, such as file versions, folders, and commits.Maximum file size32 MiB per file. Already-compressed files, like images, video, or zip archives, may be rejected slightly below 32 MiB.Maximum ref updates per push1 MiB of branch and tag updates per push.Maximum entries per folder100,000 files and subfolders in a single folder. ...
-
-Note that this search endpoint returns retrieved content, in Markdown, not a generated answer. The agent already has an AI model and a conversation with the user; all it needs is the relevant information from your site, not another AI model's attempt to answer on its behalf.
-
-Supporting a new HTTP method: QUERY
-
-The new HTTP QUERY method is an IETF Proposed Standard, incidentally coauthored by our own James Snell, published in June 2026 as RFC 10008. A QUERY allows a client to send search criteria in a request body safely and idempotently without modifying server state. This makes it a good fit for AI search.
-
-The adoption of QUERY is underway with major browser vendors discussing the RFC and multiple frameworks and clients either adopting (curl and undici, for example), or discussing adoption.
-
-Search for Agents supports QUERY natively either using a plain text or JSON request body:
-
-# Plain text curl -X QUERY 'https://developers.cloudflare.com/.well-known/search' \ --data 'What is the maximum payload size per ingestion request in Basin Pipelines?' # JSON curl -X QUERY 'https://developers.cloudflare.com/.well-known/search' \ --header 'Content-Type: application/json' \ --data '{"q":"How many bulk import requests per minute does Email Service allow?"}'
-
-See it in action
-
-Let’s see it in action during an agentic session. Search for Agents is enabled for our Developer Documentation. When we open an OpenCode session and ask “What is the maximum push size for Cloudflare Artifacts?”, in the logs we can see the agent discovering the search endpoint on the homepage and then fetching /.well-known/search with the question for the search results.
-
-The answer comes back a few seconds later and it’s correct.
-
-Once the agent discovers the search API, it will likely reuse it multiple times within the same session whenever it needs to search for content in the same site.
-
-We enabled Search for Agents for our developer documentation ahead of this announcement and we’ve found that agents do a good job of discovering the search API and using it during their tasks.
-
-It’s still an AI Search instance
-
-Because Search for Agents is powered by an AI Search instance in your account, you get all the standard configuration options and features as well. For example, you can enable public REST API or MCP endpoints, or use it from Workers, or even embed AI Search on your website for human visitors.
-
-Start using Search for Agents
-
-Starting today, Search for Agents is available to all customers. The usage follows the AI Search pricing; that includes ingesting content, storing the index's content, and serving queries, subject to the account's included usage and limits for both the Workers Free and Paid plans.
-
-We also recommend you check our Agent Readiness page (see announcement) and understand how you can make your sites optimized for agents, from guiding agents on how to authenticate, to controlling what content agents can see, the format they receive it in, and how they pay for it.
-
-Check out the Search for Agents developer docs for more information. Follow us on X or come and talk to us in the Cloudflare Developer Discord. We'd like to hear from site owners making their content searchable to agents.
 
 ### [Zero data retention with Enterprise Frontier Safeguards is now in beta](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards)
 2026-11-23 · Claude Blog

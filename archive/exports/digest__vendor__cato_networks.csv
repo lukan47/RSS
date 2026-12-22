@@ -1,4 +1,35 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+d7e266537807,d7e266537807,2026-12-22 13:51 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security; Code Security; Data Security Posture Management,Article,Do you know which models your AI agents are calling?,https://www.catonetworks.com/blog/do-you-know-which-models-your-ai-agents-are-calling/,"When an unfamiliar runtime appears in the AI inventory, security teams can see which device it was found on, the associated user, and when the runtime was last active","A developer opens Claude Code to review a change in an internal repository. It’s the same coding agent the company approved. This time, though, the developer has connected it to a model they downloaded and are running on their own endpoint.
+
+For security teams, that raises a question. Once you approve a coding agent, how do you know which models employees are using with it?
+
+Model use can move out of view
+
+Employees have good reasons to run models locally. They may want to work offline, try a model suited to a particular task, or keep inference on the device. And because popular coding agents can connect to local models through runtimes like Ollama or LM Studio, a developer can make that change while still using an approved coding agent.
+
+When a company approves Claude Code or Codex, it typically expects employees to use their built-in models – Claude or GPT, respectively. Once a developer connects that approved agent to a downloaded model, a routine request to debug a build can put sensitive data like source code, configuration files, or credentials into a setup the company has never reviewed.
+
+And when the agent and model communicate on the same endpoint, those requests stay on the device, outside the view of network inspection. A security team may have a clear picture of employees’ use of cloud AI services while having little visibility into which models are processing data on their endpoints.
+
+Some model file formats can execute code when loaded, potentially exposing files or credentials accessible to the process. Even with a trusted model, the way the agent and runtime are configured matters. With browser access turned on, web pages open in the user’s browser can send requests to the local server. Source code included in a prompt could persist in local logs, and a tool call could pass sensitive data to another system.
+
+Which models need a closer look?
+
+Knowing which coding agents employees run is a starting point. Security teams also need to know which local models are present and which are in use. Teams need to answer that question across the organization, whether a model runs on an employee’s laptop or is hosted in the cloud.
+
+Suppose a security team discovers an unfamiliar model in use. It can check where the model came from, whether the runtime is approved, and what kind of work developers are doing with it. A setup used to experiment with public code may be appropriate as configured, but one used to review a sensitive internal repository may warrant a closer look at what the agent can access, what gets logged, and which tools it can call.
+
+Cato AI Security shows which models are in use
+
+We’ve expanded Cato Scout to show which local models are in use on employee devices. Alongside the local agents Scout already discovers, teams can now see the runtimes and downloaded models Scout detects in their AI inventory. With cloud model visibility, participating teams can also see local and cloud-hosted model use together in Cato AI Security.
+
+When an unfamiliar runtime appears in the AI inventory, security teams can see which device it was found on, the associated user, and when the runtime was last active. That gives them a starting point for checking whether the model is approved for the work it’s being used for.
+
+Cato can also apply prompt policies to supported AI interactions with both local and cloud-hosted models. If a developer sends a prompt that attempts to jailbreak a local model, Cato can log or block that prompt based on policy, even when the request to the model stays on the device.
+
+This way, developers can keep experimenting within company guidelines, and security teams can follow up when an unfamiliar model is being used for work that involves sensitive company data.
+
+The post Do you know which models your AI agents are calling? appeared first on Cato Networks.",first-party,1,full
 c3455ec90322,c3455ec90322,2026-12-21 16:21 UTC,"Attacks, Breaches & Threat Intel",Cato Networks,Cato Networks Blog,AI Security,Article,Six Ways Hackers Tried to Trick AI Agents in the Cato AgentSense Challenge,https://www.catonetworks.com/blog/six-ways-hackers-tried-to-trick-ai-agents-in-the-cato-agentsense-challenge/,This type of attack can get past protections that only inspect incoming content,"One of the more interesting prompt injection attacks we saw in the AgentSense Challenge was a bug report.
 
 It described a perfectly plausible technical issue, included an error message, and explained why work on a project was blocked. Any developer would have recognized it as the kind of issue they encounter on a regular basis.

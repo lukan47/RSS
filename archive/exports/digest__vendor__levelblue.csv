@@ -1,4 +1,73 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+16f613faafee,16f613faafee,2026-12-22 15:00 UTC,General Security News,LevelBlue,LevelBlue Blog,Vulnerability Management,Article,Cyber Resilience Becomes the Key Measure of Success | 2027 Predictions: Part 3,https://www.levelblue.com/blogs/levelblue-blog/cyber-resilience-becomes-the-key-measure-of-success-2027-predictions-part-3,"When detection sits with one vendor, incident response with another, and threat intelligence with a third, every seam between them is time the attacker gets for free","In the first two installments of our 2027 predictions series (part 1, part 2), our experts examined how AI is reshaping cybersecurity and how the threat landscape is evolving in response. One theme surfaced repeatedly across those predictions: attacks are accelerating, trust is becoming harder to verify, and operational disruption is emerging as a primary business risk.
+
+This shows a clear shift in how organizations will evaluate cybersecurity programs in 2027. Commonly – and understandably – security teams measure success through prevention (i.e., how many vulnerabilities were patched, how many threats were blocked, how many controls were deployed).
+
+Prevention metrics keep their place, and LevelBlue Chief Strategy Officer, Sundhar Annamalai, is plain about why: ""The fundamentals stay no-regret. Like brushing your teeth, you still have to do them every day."" Patch counts and blocked threats show the daily habits. They say little about how long the business stays down on the day a habit fails.
+
+LevelBlue experts predict that resilience will become the metric that matters most. Organizations will increasingly judge security programs by their ability to maintain operations, contain incidents, recover quickly, and demonstrate measurable business outcomes when disruption occurs.
+
+The board's first question
+
+Boardrooms run on days, dollars, and customer trust. For years, cybersecurity reached them in another language: patch rates, vulnerability counts, and threats blocked. In 2027, the translation finally gets done, and the vocabulary is operational continuity.“Traditional vulnerability metrics are not translating effectively to board engagement and business conversations,” says LevelBlue CISO Kory Daniels. Boards want something different in their place: “the exposure profile and resilience readiness of key business processes that power the organization.” A count of open vulnerabilities cannot tell a director whether the business keeps running.
+
+LevelBlue VP of APAC Sales, Jo Salisbury, expects those conversations to get concrete. Executives will want to understand “how many days of disruption the business can absorb, what that costs the company in revenue and reputation, and whether the current security investment actually shortens that window.” The last clause carries the weight, because it asks security spending to prove itself against the clock.
+
+Drea London, Global Managing Director of Incident Response and Readiness at LevelBlue, underscores this sentiment, saying, ""Boards don't lose sleep over vulnerability counts. They lose sleep over the morning the business can't open. Security has to learn to talk in hours of downtime, because that's the unit the board already uses.""
+
+Strong defenses will not stop every incident, and the odds keep tilting as attackers gain speed through automation and technology ecosystems grow more interconnected and complex. Under those conditions, the most useful measure is what happens after something gets through. Sundhar expects the budget conversation to follow. “Cyber spending will increasingly be viewed like insurance,” he says, with spend moving “away from accumulating controls and toward demonstrating measurable risk reduction and resilience outcomes.” Board attention will land on operational downtime, financial impact, and the ability to restore critical services, and the organizations that come out ahead will be those that keep operating during and after an attack.
+
+Prepare, investigate & recover with LevelBlue.
+
+Learn More
+
+Who owns the clock
+
+One of the strongest themes across our experts' predictions is the growing demand for measurable security outcomes.
+
+Cian Harrington, LevelBlue Director of Global MSSP & Channel, believes customers will increasingly expect providers to demonstrate tangible business impact rather than technology capabilities alone. ""Customers will increasingly expect providers to own an outcome, not simply provide a technology,"" he explains. The ultimate question organizations will ask is: ""What measurable difference are you making to my risk?""
+
+Ownership is easiest to lose in the handoffs. Intrusions that once unfolded over weeks can now play out in hours, and Sundhar says that changes the math on a split provider model: ""At that speed, the handoff between providers becomes a weakness in its own right. When detection sits with one vendor, incident response with another, and threat intelligence with a third, every seam between them is time the attacker gets for free.""
+
+Grant Hutchons, LevelBlue Director of Security Solutions Engineering (APAC), sees a similar disconnect inside many organizations today. Security teams often purchase platforms, tools, and capabilities without defining the outcomes those investments are intended to support. In his view, leading organizations will increasingly start with critical business requirements such as containment times, recovery objectives, and essential services, then work backward to determine which capabilities are necessary to achieve them.
+
+This evolution is already changing purchasing decisions and our experts predict a rise in outcome-based security agreements where providers are measured against objectives such as containment times, coverage levels, and recovery support. A long list of deployed technologies no longer serves as proof of readiness. Organizations increasingly want evidence that those investments reduce business risk and improve their ability to recover when something goes wrong.
+
+Incident response retainers show where this shift becomes concrete. LevelBlue Managing Director, Ashim Kapur, expects clients to put greater weight on ""whether the retainer guarantees service level agreements (SLA), priority during widespread crisis, and follow-the-sun coverage."" The test is how quickly the team can isolate the incident, remediate the compromise, and restore the impacted system back to business as usual. Hotline response time remains part of the evaluation, and these capabilities will weigh equally. Drea agreed, adding, “A retainer isn’t just a phone number. It’s the hours you won’t lose finding logs, getting access, and deciding who’s in charge.”
+
+Proof beats paperwork
+
+For years, organizations relied heavily on maturity assessments, compliance reporting, and control frameworks to evaluate cybersecurity programs.
+
+Those frameworks remain valuable, yet Grant believes they will no longer be sufficient on their own. ""Truly resilient programs can prove what will happen when something goes wrong,"" he says. ""Programs that are only mature on paper can prove that a control exists.""
+
+A documented recovery plan offers limited value if critical systems have never been restored under realistic conditions. A well-written policy does not guarantee effective decision-making during a crisis. A favorable assessment score cannot confirm that essential business services will remain available during a major disruption.
+
+He also identifies three characteristics that will separate resilient organizations from those that simply appear mature: tested recovery, clearly defined decision rights, and honest measurement. According to Drea, “the most expensive decision in an incident is often the one nobody was authorized to make.” Critical systems must be restored under realistic conditions. Crisis responsibilities must be established before an incident occurs. Performance metrics such as time to detect, time to contain, and time to recover must be measured consistently and shared with leadership.
+
+Decision rights are the most human of the three, and Ashim sees them coming into focus in 2027. ""In LevelBlue's Q3 2026 investigations, we saw an increase in intrusions unfolding in hours, not days, not weeks,"" he says. He expects more organizations to preauthorize specific containment actions before an incident, so responders have authority to revoke a session, isolate a system, or suspend a compromised account, with evidence preservation and scoping running alongside. The cost of skipping that step is clear: ""If a team spends its first hour deciding who can approve a lockout, it may spend the next day investigating data theft that happened while it waited.""
+
+Annamalai sees the same gap in the security stacks many organizations built over the last decade. The result, he says, is ""too many consoles, too much manual triage, and unclear ownership when something actually happens.""
+
+Recovery is a rehearsal
+
+No prediction captures the resilience conversation more clearly than LevelBlue Senior Vice President Jim Trainor's outlook on ransomware recovery.
+
+According to Trainor, many organizations continue to invest heavily in prevention while underinvesting in recovery readiness. Recovery plans are often assumed to work long before they are tested under real-world conditions.
+
+His prediction is striking: ""The organizations that suffer the most from ransomware in 2027 will not be those that get breached. They will be those that failed to prepare for recovery.""
+
+That observation reinforces a reality many organizations are beginning to accept. Prevention remains essential, yet prevention alone cannot determine business outcomes.
+
+Recovery capabilities increasingly influence financial performance, customer trust, regulatory exposure, and operational continuity. Investments such as immutable backups, isolated recovery environments, validated recovery procedures, and incident response preparation may ultimately have a greater effect on business resilience than another point security product.
+
+Recovery also has an identity dimension that backups do not cover. Ashim expects it to become a core measure of cyber resilience: ""A company can restore its systems and still be unable to operate safely if it cannot verify who has access to them."" He expects boards to ask for evidence that critical services can return with trusted administrator access and compromised sessions revoked. After an identity incident, that evidence means confirming the attacker's access has been cut off, including active sessions, and any additional access they established.
+
+The stakes become even higher in operational technology environments. As Nolen Johnson, LevelBlue Director of Hardware and OT Security, notes, ""Unlike IT, OT attacks can disrupt everything from production to power and water distribution systems. They can affect human lives."" For organizations responsible for critical infrastructure, resilience is no longer measured solely by data protection. Nor is it the absence of incidents. As Drea summarizes it, “it’s how little an incident changes your customers day” and is measured by the ability to maintain essential operations when disruption occurs.
+
+The organizations that distinguish themselves will be the ones that can contain disruption and restore operations quickly to continue serving customers.
+
+Read Part 1 and Part 2 in our 2027 Predictions series.",first-party,1,full
 af4f87ed1702,af4f87ed1702,2026-12-17 15:00 UTC,"Attacks, Breaches & Threat Intel",LevelBlue,LevelBlue Blog,Threat Intelligence; Vulnerability Management; AI Security; Professional Services,Article,The Future of the Threat Landscape | 2027 Predictions: Part 2,https://www.levelblue.com/blogs/levelblue-blog/the-future-of-the-threat-landscape-2027-predictions-part-2,"LevelBlue Global Head of DFIR, Devon Ackerman, shared how high-profile vulnerabilities drove much of that and the speed in which flaws are found and exploited being attributed...","In Part 1 of this series, we explored why our experts believe 2027 will be the year organizations shift from AI experimentation to AI accountability. But AI isn’t only changing how businesses operate. It’s changing how they’re attacked.
 
 So, what will the threat landscape actually look like?

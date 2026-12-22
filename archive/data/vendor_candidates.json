@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T13:55:31.012866+00:00",
+ "generated": "2026-12-22T20:26:29.074043+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -232,6 +232,35 @@
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GZTlOZTB1ZVN2MkNxOGdpV1JaZldyRmc1d1M1elNRdVppR0pPdHYySEVjTzJNY2tsVGNSSWU1VTdKb092RTlsQTdYX2RVOWZ3YmVRMGo2UTU?oc=5",
      "source": "Google News: WWT",
      "date": "2026-12-01T10:37:42+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Abstract",
+   "score": 4,
+   "signals": [
+    "funding",
+    "product news"
+   ],
+   "count": 2,
+   "sources": [
+    "Help Net Security",
+    "SecurityWeek"
+   ],
+   "first": "2026-07-23",
+   "last": "2026-12-22",
+   "articles": [
+    {
+     "title": "Abstract introduces real-time detection and response for AI-driven threats",
+     "link": "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/",
+     "source": "Help Net Security",
+     "date": "2026-12-22T14:34:10+00:00"
+    },
+    {
+     "title": "Abstract Raises $25 Million to Expand Composable Security Operations Platform",
+     "link": "https://www.securityweek.com/abstract-raises-25-million-to-expand-composable-security-operations-platform/",
+     "source": "SecurityWeek",
+     "date": "2026-07-23T13:54:00+00:00"
     }
    ]
   },
@@ -1401,27 +1430,6 @@
    ]
   },
   {
-   "name": "Abstract",
-   "score": 3,
-   "signals": [
-    "funding"
-   ],
-   "count": 1,
-   "sources": [
-    "SecurityWeek"
-   ],
-   "first": "2026-07-23",
-   "last": "2026-07-23",
-   "articles": [
-    {
-     "title": "Abstract Raises $25 Million to Expand Composable Security Operations Platform",
-     "link": "https://www.securityweek.com/abstract-raises-25-million-to-expand-composable-security-operations-platform/",
-     "source": "SecurityWeek",
-     "date": "2026-07-23T13:54:00+00:00"
-    }
-   ]
-  },
-  {
    "name": "StrongestLayer",
    "score": 3,
    "signals": [
@@ -2526,6 +2534,27 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Zero-Click RCE Chain",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "2026-12-22",
+   "last": "2026-12-22",
+   "articles": [
+    {
+     "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+     "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+     "source": "Dark Reading",
+     "date": "2026-12-22T19:22:06+00:00"
     }
    ]
   },

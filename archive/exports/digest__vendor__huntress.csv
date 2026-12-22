@@ -1,4 +1,69 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+77bb4352138e,77bb4352138e,2026-12-22 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Other/General,Article,Where Cybercrime Scam Money Goes: From Fake Ads to Spy Ring,https://www.huntress.com/blog/declassified-apac-follow-the-money,The bargain is only the first stop The phony projector ad is just one of countless scams floating around the internet,"Imagine shopping online for an important kid in your life and stumbling upon a video advertising 5D holographic projection technology, the kind that's supposed to make a room feel like an AI-driven immersive experience. That's exactly what Jai Minton's dad was doing when he found a video that seemed to be from Australian retailer JB Hi-Fi, announcing a mega sale on the technology. Come down to the store or pick one up online at a discount, it said.
+
+A sale at a retailer he knew and trusted meant it had to be real. Before ordering this epic gift for his grandson, he phoned his local JB Hi-Fi to ask whether they stocked it. The staff had never heard of it. He told them they must have seen the video, and they told him it sounded like a scam.
+
+That phone call ended the scam before any money moved. Most shoppers never make that call.
+
+The bargain is only the first stop
+
+The phony projector ad is just one of countless scams floating around the internet. Counterfeit memory cards advertise a terabyte of storage but hold only a fraction of it, then start corrupting files once that fraction fills up. Fake delivery texts show up in the weeks before Christmas, when everyone's expecting a parcel, so the clickable links to ""track your package"" feel legit.
+
+These scams are common across Australia and New Zealand. The Australian Bureau of Statistics Personal Fraud Survey 2024 to 2025 found that more than 300,000 Australians were hit by a buying or selling scam. Around the same time, about one in seven Australians, roughly 3.2 million people, experienced personal fraud of some kind, from card fraud to scams to identity theft. Every online purchase hands over a card number, an address and an email, and criminals now target the databases that store them. Buy from a legitimate retailer that gets breached and the result is the same: your details end up with a criminal.
+
+Yet Scamwatch received only 21,255 online shopping scam reports between January and October 2025, according to the Australian Competition and Consumer Commission (ACCC) and the National Anti-Scam Centre (NASC). The losses from scams are often small enough that most people absorb them and move on.
+
+A $30 puppy and 250 storefronts
+
+Mastercard's anti-scam team found out how large that gap gets when they ordered a robotic puppy called Wuffy. The ads showed a hyper-realistic dog with AI-powered behaviour, normally $100 but marked down to $30 for a limited time. The site looked polished, support emails arrived promptly, and checkout offered upsells for a second pup.
+
+The dog that showed up was a run-of-the-mill battery-operated toy with no AI behaviour at all.
+
+Then the investigators looked at the data. The payment record named a company headquartered in Lithuania, while the website listed a US address. They found 250 other storefronts with the same owner, selling things like hearing aids and portable heaters, with nearly identical code. Every product carried a 4.7-star rating and a 70% discount that never ended. A 4.7 sits just below the 5.0 that would look suspicious for being too perfect.
+
+Mastercard tied $50 million in transactions to merchant IDs from the investigation and said the full scale was likely larger. The acquiring bank terminated the merchant, and similar sites keep appearing. When one store racks up too many disputes, the operators shut it down and shift sales to another.
+
+Where the dollar goes next
+
+The criminals behind a site like that have the same problem as a ransomware crew: turning what they collect into money they can spend. Ransomware is where it gets dramatic. A US financial firm, CNA Financial, reportedly paid $40 million, and no mainstream exchange will take that much traceable crypto without asking questions.
+
+The UK's National Crime Agency (NCA) followed that money in Operation Destabilise. Authorities allege it led to Ekaterina Zhdanova, a Russian socialite who began her career running concierge services for wealthy Russians. According to the NCA, she tried to move the funds through Garantex, a sanctioned Russian exchange, which only made the crypto harder to place. She then allegedly found a buyer in UK drug gangs, who were sitting on bulky cash they couldn't easily spend or send abroad. They gave her cash, and she gave them crypto.
+
+Now she had piles of cash to move out of the UK, reportedly through businesses like an East London scaffolding firm. After Russia invaded Ukraine, the network also served people whose money was frozen and who wanted funds in the UK for property and school fees.
+
+The trail ended somewhere stranger. Police raided a guest house in Great Yarmouth and found Dmitry Rusev, a Bulgarian national whose rooms were packed with surveillance equipment, including a Minions toy with a camera hidden inside. He was running a spy ring on behalf of the Russian government that tracked Ukrainians, anti-Putin journalists and troop movements. Six people were convicted. The NCA says Zhdanova sat at the centre of the funding, and she's currently in custody in Paris awaiting trial.
+
+Hiding behind someone else's home connection
+
+Criminals also need a believable place to operate from. Malware like GhostSocks can turn an infected computer into a residential proxy. A threat actor can come from that person's home IP address and route traffic through their connection to carry out their cybercrime operations.
+
+North Korea's fake tech workers follow the same logic. They're employed by companies around the world that don't realise the wages are being funnelled back to the North Korean regime. Those paychecks have to be collected and laundered, just like the money trail in Operation Destabilise. Huntress found one of these workers in an Australian healthcare environment.
+
+The SOC's POV
+
+The first hour of a business email compromise is the one that counts. A Huntress SOC analyst can see a suspicious mailbox rule or a changed invoice, but only the business knows whether a payment is real. So the analyst asks where the money is going. If nobody asks, the transfer goes through.
+
+What you can do now
+
+A few habits give you a head start:
+
+Turn on multifactor authentication for your business email.
+
+If someone asks to change bank details, call a contact you already know.
+
+Keep the transaction details, so authorities can follow the money if something goes wrong.
+
+Know the organizations you need in a crisis. In Australia, that's the Australian Signals Directorate's Australian Cyber Security Centre (ASD ACSC), Scamwatch and IDCARE. In New Zealand, it's the National Cyber Security Centre (NCSC).
+
+The same pause helps outside the office. If a text asks you to sign in, open the retailer's site directly. If an offer uses a familiar brand, confirm it through a channel you already trust.
+
+Friction adds up to wreck cybercriminals
+
+Clues add up when they're shared. Banks in AUSTRAC's Fintel Alliance exchanged intelligence that exposed a $62 million ATM laundering syndicate in Melbourne. Suspicious transfers from Sydney to the Philippines started an investigation that uncovered a child exploitation case. Each one began with someone who saw a small piece and passed it on.
+
+Everyone can play a part in slowing down cybercrime. Every stopped payment adds friction, and every shared clue makes it slower, riskier, and less profitable for cybercriminals.
+
+Watch Follow the Money: How Your Stolen Data is Banking the Black Market (APAC Session) to learn how your stolen data moves through the cybercrime underground economy.",first-party,1,full
 60124b87d4b5,60124b87d4b5,2026-12-21 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Threat Intelligence; AI Security; Identity Security Posture Management,Article,How Cybercrime Became 2026’s Business of the Year,https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year,"Affiliates carry out attacks without creating every capability themselves, and dark web marketplaces connect the pieces so a cybercriminal can buy whatever they're missing","Every year, the spotlight lands on the businesses that seem to define the future. In 2026, much of it pointed to AI. In the shadows, another ""industry"" was following a familiar playbook by finding demand and reaching more customers at lower cost.
 
 This ""industry's"" customer base was entirely criminal, and its revenue was stolen from the businesses and people it targeted. By the end of 2026, organized cybercrime was growing the way most CEOs only dream of. By the numbers, it had earned the title of Business of the Year. It's a title no legitimate company would want, since every incoming dollar is illicit.

