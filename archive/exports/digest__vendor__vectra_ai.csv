@@ -1,4 +1,41 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+dee21b6fd1b8,dee21b6fd1b8,2026-12-23 00:00 UTC,General Security News,Vectra AI,Vectra AI Blog,AI Security; Identity Security Posture Management; Server & Workload Protection; Threat Intelligence,Article,What Vectra AI detected when we ran ARTEX in our lab  by John Mancini,https://www.vectra.ai/blog/artex-agentic-attack-lab-detections,"While these represent sample runs, the results demonstrate, that Vectra AI’s detections would give the SOC a view of what had happened and the context to contain the threat","ARTEX is an agentic offensive framework (AOF). An operator gives it a high-level objective, and its AI agents choose the steps, carry them out, and change course based on what they find. That makes AOFs useful for authorized penetration testing. Attackers are also using them to carry out real intrusions with fewer pauses between initial access, discovery, and escalation.
+
+We’re actively tracking ARTEX and other AOFs in the wild. Our threat researchers and offensive security team have documented ARTEX in campaigns targeting financial institutions, enterprise cloud environments, and government organizations. That activity makes the window between a foothold and privileged access a practical concern for defenders.
+
+We ran ARTEX multiple times in a controlled lab to see what it would do and what Vectra AI would detect. Vectra AI flagged ARTEX’s first activity inside the network. It detected this network and identity behavior before EDR identified the attack and before any impact. Vectra AI agents then connected the evidence into one investigation a SOC could act on.
+
+One objective, a different path on each run
+
+The lab represented an internet-facing web tier and an internal environment with Active Directory. In one run, a single AI prompt set the objective of obtaining domain administrator privileges from an internet-facing web server. ARTEX gained a foothold on the server, began probing the internal network, and pursued credentials and privileged access. It reached domain administrator privileges in about two hours.
+
+In the next run, ARTEX took a different path. There was no golden path, meaning no single sequence of actions that repeateds and that a defender could learn to match. The two views below come from the ARTEX console during our lab work, with lab identifiers masked. They show how ARTEX broke one objective into several lines of inquiry and how it tracked each run.
+
+What Vectra AI detected before domain controller access
+
+In our runs, Vectra AI reported the earliest signs of ARTEX activity inside the network after the foothold on the web server. In the run described above, those detections came before EDR alerted and before ARTEX gained access to a domain controller.
+
+Each run played out differently, so there is no single golden set of indicators of compromise (IOCs) to look for. In the runs we reviewed, Vectra AI detected reconnaissance and credential activity before ARTEX reached its objective.
+
+‍Foothold. ARTEX gained access to the internet-facing web server.
+
+‍Reconnaissance detected. ARTEX began probing the internal network. Vectra AI detected the internal port scans and Remote Desktop Protocol (RDP) discovery, the earliest evidence of the attack inside the network.
+
+‍Credential and identity activity detected. ARTEX pursued identities and privileged access. Vectra AI reported suspicious Kerberos and NTLM activity involving Active Directory.
+
+Together, the network and identity signals showed the attack moving from discovery toward domain control.
+
+The Vectra AI Platform identified the activity as agent-driven. Distinct detections arrived in rapid succession and covered a broad range of behaviors, progressing from discovery to credential activity.
+
+Vectra AI agents consolidated the detections across hosts and accounts into one investigation with a timeline. The investigation identified the web server as a possible pivot, summarized what stood out, and listed the authentication outcomes to verify on the domain controllers. It also separated activity consistent with authorized testing from suspicious activity that would warrant a containment review.
+
+While these represent sample runs, the results demonstrate, that Vectra AI’s detections would give the SOC a view of what had happened and the context to contain the threat.
+
+Preparing for the next framework
+
+We expect more ARTEX variants and more agentic offensive capabilities offered as a service. In our lab, the path changed from run to run, and the behaviors ARTEX needed to reach its objective still appeared in network and identity activity. Vectra AI is built to detect the behaviors attackers rely on as their tools change. We’ll keep monitoring real-world activity, testing new frameworks, and updating our detections, scoring, and agentic capabilities as these threats evolve.
+
+For hunts and response preparation, see our ARTEX defense and readiness guidance. For detection detail, read Defending against ARTEX and agentic attack frameworks. To see how Vectra AI detects agentic attacks in your environment, request a demo.",first-party,1,full
 227abfc9d9d2,227abfc9d9d2,2026-12-18 00:00 UTC,General Security News,Vectra AI,Vectra AI Blog,Attack Surface Discovery; AI Security; Threat and Exposure Management; Endpoint Security,Article,Your Environment Changes Constantly. Your Asset Inventory Should Too. by Zoey Chu,https://www.vectra.ai/blog/asset-inventory,Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world Knowing what exists is only the beginning,"Modern enterprise environments are constantly changing. New workloads come online, employees connect personal devices, IoT and OT systems communicate across the network, and assets appear outside the normal provisioning processes security teams rely on.
 
 At the same time, AI is changing how quickly vulnerabilities can be found. Through Project Glasswing, trusted cyber defenders using Anthropic’s Claude Mythos models uncovered at least 129,000 verified software vulnerabilities in just a few months, including more than 33,000 rated high or critical. Some participants said finding the same volume without Claude Mythos would have taken months or even years.

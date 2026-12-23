@@ -208,7 +208,7 @@ Your cat pics are at risk: the threat posed by the new SparkKitty Trojan
 
 ClickFix on macOS: how Apple users are being scammed
 
-Banshee: A stealer targeting macOS users",first-party,3,full
+Banshee: A stealer targeting macOS users",first-party,4,full
 c4157e960744,c4157e960744,2026-12-18 17:37 UTC,General Security News,Kaspersky,Kaspersky Blog,Identity Security Posture Management; Data Security Posture Management; Mobile Security,Article,What to do if you forgot your password | Kaspersky official blog,https://www.kaspersky.com/blog/what-to-do-if-you-forgot-password/58918/,Try to recall not only the password you’ve forgotten but also its possible variations,"Picture this: you go to a website, enter your login credentials and… get an “Incorrect password” message. You try again. And again. You try to remember what password you might have used a few years ago and run through your favorite combinations – but nothing works.
 
 Sound familiar? In this article, we look at what you can do if you’ve forgotten your password – and how to make sure you never have to memorize passwords again.
@@ -2470,23 +2470,6 @@ Vladislav Tushkanov, Group Manager at the Kaspersky AI Technology Research Cente
 What large businesses should prepare for in 2027
 
 In the coming year, companies will need to focus on integrating security solutions, developing their security teams, and controlling AI use. To learn more about these and other corporate cybersecurity trends, read the full report: Five cybersecurity trends shaping enterprises in 2027.",first-party,1,full
-fb6f36675917,fb6f36675917,2026-12-08 07:05 UTC,"Attacks, Breaches & Threat Intel",Kaspersky,Securelist (Kaspersky),Other/General,Article,Kaspersky Security Bulletin 2026. Statistics,https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/,"All statistics in this report come from Kaspersky Security Network (KSN), a global cloud service that receives anonymized information from components in our security solutions...","All statistics in this report come from Kaspersky Security Network (KSN), a global cloud service that receives anonymized information from components in our security solutions voluntarily provided by Kaspersky users. Millions of Kaspersky users around the globe assist us in collecting information about malicious activity. The statistics in this report cover the period from November 2025 through October 2026.
-
-During the reporting period:
-
-The number of attacks involving malicious and unwanted software disguised as AI tools tripled compared to the same period last year
-
-Exploit detections increased by 15% globally
-
-Exploit detections surged in APAC: up 35% compared to the previous reporting period
-
-Backdoor detections grew 14% globally and increased in all regions
-
-4% of Kaspersky users encountered web threats
-
-5% of Kaspersky users encountered on-device threats, including those distributed via removable media, such as USB drives, CDs, etc., and those delivered in non-open form
-
-To find more useful statistics, as well as security recommendations for users and for business, view the full report.",first-party,1,full
 71f7222080a2,71f7222080a2,2026-12-07 15:46 UTC,Vulnerabilities & Patching,Kaspersky,Kaspersky Blog,AI Security; Vulnerability Management,Article,Vulnerabilities in P-256 elliptic curve encryption,https://www.kaspersky.com/blog/ai-cryptanalysis-p256-2026/58863/,The more urgent threat is a classical attack on current algorithms — to which post-quantum algorithms are immune — while an attack on post-quantum algorithms is of only...,"Over the past week, even people who don’t follow IT news very closely have learned that conventional encryption is under threat. All major media outlets — including, for example, The New York Times — have reported on this. As a result, the price of Bitcoin plummeted below $45,000 (from nearly $60,000) in just a few days, and the NSA, an independent group of cryptographers, Google, Mozilla, Cloudflare, OpenAI, and Anthropic have all issued statements.
 
 The problem with these statements is that most of them are both vague and lack factual support. It’s not easy to understand from them what’s happened, how dangerous it might be, or (most importantly) what to do about it.

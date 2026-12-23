@@ -744,6 +744,43 @@ SHA256: fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f MD5: 20
 SHA256: 9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f MD5: 38de5b216c33833af710e88f7f64fc98 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f Example Filename: SECOH-QAD.exe Detection Name: W32.9896A6FCB9-95.SBX.TG
 
 SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: tweet_LandscapeThreat_md5_f1fe671bcefd4630e5ed8b87c9283534.xlsm.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG",first-party,1,full
+965c0210e1ee,965c0210e1ee,2026-12-17 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Compliance Management,Article,"From the Antarctic Peninsula, a call to global action",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html?source=rss,"The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong","Can’t forget the sixth sense.
+
+Yes! Obviously, we’re awed by the surroundings, the beauty, and the sheer remoteness of it all, and yet there is a heaviness and intensity to the delicate nature of the ecosystem. Even the slightest changes in temperature, ocean chemistry, or human activity can trigger major ripple effects across the continent and the rest of the planet. The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong. He has spent decades studying sea-level rise and the changing climate. And his research moves beyond data and science to action, working with governments and businesses around the world to enlighten leaders on the environmental impacts of a changing climate and just how urgent they really are.
+
+I’m sure the conversations are enlightening.
+
+The people are what really set this apart from most trips. Each day, we eat three meals together and interact with different people each time. Then we get into these little Zodiac boats to go ashore. We get into amazing conversations. Again, I feel very honored to be here.
+
+Speaking of everyone carrying forth with a mission after the expedition, five years ago, you founded Cisco’s Engineering Sustainability Office.
+
+Essentially, we wanted to give customers a way to transform their power distribution with Cisco's own IP and technology. So, first we set up a platform around energy measurement, energy telemetry, and energy-management metrics. We set five key energy metrics that have been standardized across Cisco's entire portfolio. That provides credibility and trust in data backed by regulation and compliance. So that gave us the foundation. Now we're in the process of creating new solutions to help solve problems that the whole world is looking at right now, around more efficient, safe, and cheaper power distribution.
+
+That dovetails into Fault Managed Power (FMP), which you are spearheading, and a wider initiative — and film — called A Better Way.
+
+Yes, we’ll be talking about this in a documentary we are producing. And FMP is one of the innovation heroes of the story. Our engineering team continued to build on Cisco's portfolio of Power over Ethernet (PoE) with Fault managed Power (FMP), which is touch-safe power. This eliminates the need for multiple AC/DC conversions and distributed UPS (uninterruptible power supply) systems. We've been partnering with Panduit to offer FMP switches while we continue to work on industry standards and regulations. FMP has the potential to provide business benefits like enhanced efficiency, reduced material use, and simplified installation. Reducing energy usage in buildings, campuses, and data centers could have long-reaching impact.
+
+So, what started as essentially a smart-building solution is expanding to data centers, which are somewhat controversial at the moment.
+
+We know there are concerns and challenges. What we are focusing on are the innovations to help address those challenges. And that is the purpose of filming a documentary that brings awareness of the data and science to understand Antarctica’s critical importance to the regulation of our planet — and an opportunity to highlight specific solutions that represent a better way of doing things. If we can take those better ways and share them across different industries, across different geographies, we can help enable the adoption of smaller, more distributed data centers that are net neutral or regenerative in nature.
+
+Getting the word out is not always easy.
+
+It feels like we are building at breakneck speed these days, but the problem is we're not able to scale new innovations and solutions fast enough. And there is an awareness problem; people don’t always know that there is a better way. A better way to design, build and operate, whether that is a building retrofit or an entirely new data center that uses energy more efficiently without water, for example. It’s possible.
+
+As you say, this has been a life-changing, inspiring trip. But quite sobering. What gives you hope?
+
+What gives me hope? It’s seeing how big enterprises like NTT DATA and Cisco are rolling up their sleeves to act, invest, and execute against ambitious goals. It’s seeing how small start-ups, scientists, academia, and just well-intended individuals know that by acting together, we can not only create ripples, but waves of change. When I think about Cisco and the work we do with investments, circular design in our products, as well as our end-to-end portfolio to drive greater energy management and efficiency, I’m hopeful. And I look forward to continue working with my colleagues and other stakeholders to innovate a better way forward that is safer, more secure, and less impactful on the planet.
+
+I’m stating the obvious, but it’s going to take a team effort.
+
+We can build a better future, but only if we all work together to address complex challenges. One of the personal themes I took away from my experience is simply, “Leave comfort, choose courage.” In other words, leave the comfort of the status quo. And choose the courage to move forward to be better, do better, and find a better way.
+
+Learn more about how Cisco has evolved its sustainability strategy:
+
+Building the infrastructure for a digital society: An update on our sustainability strategy
+
+See how AI infrastructure is shaping our world",first-party,1,full
 2a617b6ef7f6,2a617b6ef7f6,2026-12-17 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,What Do ASIC Engineers Do at Cisco?,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/what-do-asic-engineers-do-at-cisco.html?source=rss,I help make sure the design passes the right criteria before the final package is sent to the foundry,"Natalie Kelly, Talent Marketing Manager.
 
 As AI changes what customers need from their networks, Cisco engineers are solving problems that reach across the company: How do we move more data while using less power? How do we build networks that can adapt as AI changes customer needs? And how do we make the pieces, from silicon to software, work better together?
@@ -799,43 +836,6 @@ Building a Global Tech Career at Home in Costa Rica
 The Ripple Effect: How Mentorship Transforms Lives
 
 Why I Sleep Out for Covenant House",first-party,1,full
-965c0210e1ee,965c0210e1ee,2026-12-17 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Compliance Management,Article,"From the Antarctic Peninsula, a call to global action",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html?source=rss,"The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong","Can’t forget the sixth sense.
-
-Yes! Obviously, we’re awed by the surroundings, the beauty, and the sheer remoteness of it all, and yet there is a heaviness and intensity to the delicate nature of the ecosystem. Even the slightest changes in temperature, ocean chemistry, or human activity can trigger major ripple effects across the continent and the rest of the planet. The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong. He has spent decades studying sea-level rise and the changing climate. And his research moves beyond data and science to action, working with governments and businesses around the world to enlighten leaders on the environmental impacts of a changing climate and just how urgent they really are.
-
-I’m sure the conversations are enlightening.
-
-The people are what really set this apart from most trips. Each day, we eat three meals together and interact with different people each time. Then we get into these little Zodiac boats to go ashore. We get into amazing conversations. Again, I feel very honored to be here.
-
-Speaking of everyone carrying forth with a mission after the expedition, five years ago, you founded Cisco’s Engineering Sustainability Office.
-
-Essentially, we wanted to give customers a way to transform their power distribution with Cisco's own IP and technology. So, first we set up a platform around energy measurement, energy telemetry, and energy-management metrics. We set five key energy metrics that have been standardized across Cisco's entire portfolio. That provides credibility and trust in data backed by regulation and compliance. So that gave us the foundation. Now we're in the process of creating new solutions to help solve problems that the whole world is looking at right now, around more efficient, safe, and cheaper power distribution.
-
-That dovetails into Fault Managed Power (FMP), which you are spearheading, and a wider initiative — and film — called A Better Way.
-
-Yes, we’ll be talking about this in a documentary we are producing. And FMP is one of the innovation heroes of the story. Our engineering team continued to build on Cisco's portfolio of Power over Ethernet (PoE) with Fault managed Power (FMP), which is touch-safe power. This eliminates the need for multiple AC/DC conversions and distributed UPS (uninterruptible power supply) systems. We've been partnering with Panduit to offer FMP switches while we continue to work on industry standards and regulations. FMP has the potential to provide business benefits like enhanced efficiency, reduced material use, and simplified installation. Reducing energy usage in buildings, campuses, and data centers could have long-reaching impact.
-
-So, what started as essentially a smart-building solution is expanding to data centers, which are somewhat controversial at the moment.
-
-We know there are concerns and challenges. What we are focusing on are the innovations to help address those challenges. And that is the purpose of filming a documentary that brings awareness of the data and science to understand Antarctica’s critical importance to the regulation of our planet — and an opportunity to highlight specific solutions that represent a better way of doing things. If we can take those better ways and share them across different industries, across different geographies, we can help enable the adoption of smaller, more distributed data centers that are net neutral or regenerative in nature.
-
-Getting the word out is not always easy.
-
-It feels like we are building at breakneck speed these days, but the problem is we're not able to scale new innovations and solutions fast enough. And there is an awareness problem; people don’t always know that there is a better way. A better way to design, build and operate, whether that is a building retrofit or an entirely new data center that uses energy more efficiently without water, for example. It’s possible.
-
-As you say, this has been a life-changing, inspiring trip. But quite sobering. What gives you hope?
-
-What gives me hope? It’s seeing how big enterprises like NTT DATA and Cisco are rolling up their sleeves to act, invest, and execute against ambitious goals. It’s seeing how small start-ups, scientists, academia, and just well-intended individuals know that by acting together, we can not only create ripples, but waves of change. When I think about Cisco and the work we do with investments, circular design in our products, as well as our end-to-end portfolio to drive greater energy management and efficiency, I’m hopeful. And I look forward to continue working with my colleagues and other stakeholders to innovate a better way forward that is safer, more secure, and less impactful on the planet.
-
-I’m stating the obvious, but it’s going to take a team effort.
-
-We can build a better future, but only if we all work together to address complex challenges. One of the personal themes I took away from my experience is simply, “Leave comfort, choose courage.” In other words, leave the comfort of the status quo. And choose the courage to move forward to be better, do better, and find a better way.
-
-Learn more about how Cisco has evolved its sustainability strategy:
-
-Building the infrastructure for a digital society: An update on our sustainability strategy
-
-See how AI infrastructure is shaping our world",first-party,1,full
 c69f8a178a6a,c69f8a178a6a,2026-12-16 11:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,Threat Intelligence,Article,Bridging PR and cyber research with Blake Thompson Heuer,https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/,What does it take to manage public relations for one of the world's most trusted threat intelligence teams,"What does it take to manage public relations for one of the world's most trusted threat intelligence teams? In this episode of Humans of Talos, Blake Thompson Heuer shares his journey from journalism to the heart of the security industry, the challenges of translating technical info for non-practitioners, and why trust is the most important currency in the digital age.Whether you're a researcher looking to amplify your work or a PR pro aiming to better support your technical team, this episode gives practical advice on how to build a stronger, more effective partnership to help keep the internet safe.
 
 Amy Ciminnisi: Let's get started by learning a bit about your career trajectory. How did you get to where you are now? Cybersecurity PR is pretty niche.
@@ -1111,8 +1111,6 @@ Snort2: 67595, 67594, 67593
 Snort3: 301788, 301787, 301786, 67594, 67593
 
 Splunk customers can refer to Splunk’s ES Content Updates (ESCU) pre-packaged security content for detections against high-profile vulnerabilities. Existing detections from Splunk cover suspicious indicators and post-exploitation scenarios such as arbitrary command execution or processes and web or application servers spawning shells.",first-party,35,full
-885ce21a3216,885ce21a3216,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco is a 2026 Inc. Best in Business,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss,,,first-party,1,none
-cc659c38d0a0,cc659c38d0a0,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Liz named an Inc. Business Leader,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss,,,first-party,1,none
 daeab84eec6d,daeab84eec6d,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,Stellar talent and a world-class network at the Brooklyn Paramount,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/stellar-talent-and-a-world-class-network-at-the-brooklyn-paramount.html?source=rss,"In the Brooklyn Paramount, that meant rethinking the entire technology foundation","The Brooklyn Paramount was rocking last month, as Sting ran through a rousing mix of Police hits and solo gems. But it takes more than an 18-time Grammy winner and spellbound fans to make a spectacular night of entertainment.
 
 In the Brooklyn Paramount, that meant rethinking the entire technology foundation. And doing it with respect for a 1928 venue so iconic that even Sting expressed awe as he gazed up at the soaring eight-story high-ceiling and dazzling Art Deco décor — from a stage that once welcomed his own heroes, including Ella Fitzgerald, Miles Davis, and Buddy Holly.
@@ -1156,6 +1154,8 @@ It all comes down to a partnership that continues to expand, encompassing venues
 As Sting and his stellar band tore through hit after hit — including “Message in a Bottle,” “Every Breath You Take,” “An Englishman in New York,” and “Fields of Gold” — it seemed as if the entire crowd was recording videos at once.
 
 Invisible to all, the network made it possible.",first-party,1,full
+885ce21a3216,885ce21a3216,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco is a 2026 Inc. Best in Business,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss,,,first-party,1,none
+cc659c38d0a0,cc659c38d0a0,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Liz named an Inc. Business Leader,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss,,,first-party,1,none
 aa5304368e24,aa5304368e24,2026-12-08 21:47 UTC,Vulnerabilities & Patching,Cisco Security,Talos Intelligence,Vulnerability Management; Server & Workload Protection,Article,Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities,https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/,"Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as...","Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as ""critical.""
 
 Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.

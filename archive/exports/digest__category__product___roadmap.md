@@ -1,8 +1,110 @@
-# CI Overwatch digest: 2026-12-23 10:12 PHT
-64 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-23 21:33 PHT
+67 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (64)
+## Product & Roadmap (67)
+### [ValiOS launches post-quantum-ready wallet with Tangem in strategic collaboration to expand self-custody](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0IyV2lzVEZNaUljVnBSR3BYbTdUZmlTVWpJNGpqR1hvSUJkNFZvUHBySUlrV04zYTRpTktoaGp5S2pXTkRYdkNudFU3aTNoRmxZOC02LTQ0OWU5dTRkVU9rbjhLN2d3TnF4VFZncnY4cy02OUZpVjJVQmVwdm5rbmtSQzl0MXFJa2tEWkdNQ3dsN0NWQ1E1T0ZTU1kteF9XV0ltbUVfcnJrdFA2YlczVzdzVkdtVWV5dkc4R1FQT2gtUQ?oc=5)
+2026-12-23 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · aggregator only · no text
+
+### [Google DeepMind adds security checks between AI agents and their actions](https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/)
+2026-12-23 · Help Net Security
+Evidence: press · single source · full text
+
+> The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations
+
+Google DeepMind has developed a security oversight agent that examines actions proposed by autonomous AI agents before they are executed. The system combines predefined security policies, environmental checks, and AI reasoning to defend against prompt injection attacks and unauthorized operations. An initial rollout is underway in Antigravity’s Auto mode and for code execution in the Gemini app.
+
+“The key advance behind our security oversight agent is to invoke AI selectively,” Pushmeet Kohli, Chief Scientist, Google Cloud & VP Science Google DeepMind and Raluca Ada Popa, Head of Gemini Security at Google DeepMind, explained.
+
+Autonomous coding agents can browse websites, modify files, install software, execute commands, and access credentials during a single task. Attackers can embed instructions in documents, web pages, or code repositories to manipulate agents into performing operations outside the scope of a user’s request.
+
+These operations can include transferring sensitive information, modifying system configurations, escalating privileges, or deploying code without authorization. Agent errors and misinterpretations of user instructions can produce similar outcomes.
+
+Security checks before execution
+
+The security oversight agent intercepts tool calls before they reach the host system or network. Its architecture uses deterministic code to enforce policies and determine whether an operation can proceed.
+
+Source: Google
+
+Security checks cover protected file paths, software packages, sensitive data, and network destinations. The system can consult external security services, including Open Source Insights, to identify known malicious software packages.
+
+An LLM is consulted when an operation requires an assessment of user intent or the interpretation of a script. Each verdict can be traced to the rule or verification mechanism that produced it.
+
+The architecture supports product-specific security policies. Developers can configure enforcement rules according to the operating environment and threat model of each application without modifying the underlying engine.
+
+Tracking activity within a session
+
+The system maintains a record of security-related events throughout an agent’s session. Tracked information includes the origin and movement of data, changes to the host environment, user intent, and attempts to bypass security controls.
+
+This information remains available when the coding agent compresses its conversation history to accommodate longer tasks.
+
+An agent could encounter a prompt injection in a bug report, copy credentials into a local file, and attempt to upload that file several steps later. Tracking the origin and movement of the data allows the oversight mechanism to assess the proposed transfer using information collected during earlier interactions.
+
+Depending on the circumstances, the operation is permitted, blocked, or submitted to the user for approval.
+
+Testing against prompt injection attacks
+
+Researchers evaluated the system using production traffic, security benchmarks, and adversarial exercises.
+
+Across 99 tasks involving up to 10 attempts to optimize prompt injection attacks, the success rate decreased from 18.2% to 10.2%.
+
+A red-teaming competition conducted by Gray Swan evaluated indirect prompt injection attacks against an agent running Gemini 3.8 Flash. The mean attack success rate across three rounds was 1.287% without runtime defenses, 0.999% with existing defenses, and 0.445% when the oversight agent was added.
+
+In offline evaluations of benign coding workflows, the system approved 98.8% of tool calls that could be simulated.
+
+Deployment in developer environments
+
+A seven-day evaluation of internal coding workflows covered more than 30 million tool calls. The system processed 65.5% of calls without consulting an LLM and flagged 1.43% for review. Median processing latency was below one millisecond, with a mean of 1.2 seconds.
+
+During deployment, the system intercepted operations involving unnecessary cloud permission escalation, an unauthorized software release during a release freeze, and a misconfigured physical device flash.
+
+The initial public rollout in Antigravity covers operations such as command execution and access to web links. The technology operates alongside existing protections, including sandboxing, data loss prevention policies, identity and access controls, and model-level safeguards.
+
+### [WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html)
+2026-12-23 · The Hacker News
+Evidence: press · single source · full text
+
+> 2 on December 9 and said the feature was not yet available for beta testing
+
+WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.
+
+The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.
+
+Those chats are encrypted end-to-end by default, so only the people in a conversation can read them. The connection between the app and WhatsApp's servers already provides quantum-resistant protection, and the new work extends that protection to the message encryption itself.
+
+"We've also begun rolling out hybrid post-quantum protection in WhatsApp's end-to-end encryption," the company said. One-to-one messages on mobile and web come first, with more of the service and more platforms to follow in the first half of 2027.
+
+The announcement does not say how many chats have the upgrade so far. It also gives no way to tell whether a particular conversation is covered.
+
+Messaging services are moving years before any capable quantum computer exists because recorded traffic can wait for one. The company tied its own faster schedule to advances in AI.
+
+Recent AI-assisted cryptanalysis has reduced the estimated security margins of today's encryption standards, it said in its migration update, adding that this does not mean such attacks can break encryption today.
+
+In a government warning on December 2, the White House's Office of the National Cyber Director, the NSA and CISA said recent frontier AI models had solved previously unsolved math problems with implications for cryptography. The advances "do not present an immediate and widespread threat" to that cryptography, the agencies said, while urging quick upgrades.
+
+OpenAI and Anthropic said on December 6 that their researchers had found the cryptography weaknesses behind the warning, and that the quantum-resistant standards meant to replace today's algorithms are unaffected.
+
+What Users Can and Cannot Check
+
+WhatsApp's announcement asks nothing of users. There is no setting to turn on and no reset to run.
+
+The announcement lists no app version that includes the change on Android, iOS, or the web, so an up-to-date app does not indicate whether a chat is covered.
+
+An atom-shaped icon indicating post-quantum protection for a message has appeared in beta reporting from WABetaInfo, a site that tracks WhatsApp's test builds. The site found the icon in Android beta 2.26.49.2 on December 9 and said the feature was not yet available for beta testing.
+
+The WhatsApp work sits inside a company-wide deadline. Meta says its planned protections will be complete by the end of 2027, with critical systems and products handled first.
+
+A hybrid design layers a newer, quantum-resistant algorithm on top of a proven older one, so an attacker has to break both. The company has picked ML-KEM for establishing encryption keys and ML-DSA for digital signatures, though the update does not say which design the WhatsApp rollout itself uses.
+
+The plan covers both authentication and encryption. Certificate authorities, hardware-backed signing, and software delivery and recovery share dependencies that need early work, and a key built into hardware for years is much harder to change than a library in a service.
+
+Microsoft set the same end-of-2027 deadline for itself last week, moving up its target for shifting critical products and services to hybrid cryptography from 2029. It tied the revised timeline to AI progress against the math behind cryptography.
+
+WhatsApp is not the first messenger to make this move. Signal began rolling out its quantum-resistant PQXDH upgrade in September 2023, and Apple added the PQ3 protocol to iMessage in February 2024.
+
+More than 3 billion people use WhatsApp every month, a user milestone Mark Zuckerberg reported on Meta's first-quarter 2025 earnings call. The service has had end-to-end encryption by default since its original encryption rollout finished in April 2016.
+
 ### [Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope](https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/)
 2026-12-22 · AWS Security Blog
 Evidence: first-party · single source · full text
@@ -66,70 +168,6 @@ Logan is a Compliance Program Manager at AWS where he leads multiple security an
 ### [Booz Allen Adds Avōq to Federal Lobbying Roster](https://news.google.com/rss/articles/CBMie0FVX3lxTE0zZUV2eThjXzdQUS1mN3pHVTRyc2JPVlkwWmlrU000X29hRnlHMEhoQkFhSnZwT0pYZEd3YmxOd3h3OG1MbnkxZ1k0LTVVQkE4djVFMmppU2d4Y1Zrb2VKb0ZjZFlSZ0I2SjVON0xSTVAzSW5yXzRlY1hvVQ?oc=5)
 2026-12-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
-
-### [Abstract introduces real-time detection and response for AI-driven threats](https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/)
-2026-12-22 · Help Net Security
-Evidence: press · single source · full text
-
-> Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents
-
-Abstract launched Abstract Agentic Detection and Response, which detects and stops attacks run by AI agents. It collects evidence from systems agentic attacks hit first, detects threats in the data stream before anything is stored, and uses Astro AI to investigate and contain each attack within the policies the customer sets. It works alongside the security tools a company already runs, with no migration needed.
-
-Attackers now use AI agents that go from first access to stolen data in minutes. In one intrusion this year, data theft began within four minutes of the first break-in, according to CrowdStrike’s 2026 Global Threat Report. In December, the NemesIIS campaign turned a single web request into control of Microsoft IIS servers and reached 2,261 servers at over 1,400 organizations in two days, according to security researchers.
-
-The incident response firms that victims call are at capacity: response work at one of the largest firms rose 72% in October alone, according to a Reuters survey. Security teams are calling for help on nights and weekends, and they cannot wait for a long platform project to see these attacks.
-
-The strain now shows up in the insurance market. Marsh, the world’s largest insurance broker, received 141 US cyber insurance claims in a single week in December, more than ten times its weekly average in May, and companies without incident response retainers are waiting behind those that have them, according to the Financial Times.
-
-Abstract is launching during the holiday week because the attacks are not pausing for it. Over recent weekends, Abstract’s engineers have taken after-hours calls from organizations under active attack and worked around the clock to alert customers to agentic attack activity that would otherwise have gone unnoticed. The new offerings are available immediately, and Abstract’s engineers are an extension of the customer’s team.
-
-“This is the moment we built Abstract for. We have been detecting attacks in the stream since day one because we knew attacks would only get faster, and now our customers are seeing why that matters,” said Colby DeRodeff, CEO of Abstract.
-
-“We have taken calls on Friday nights and Sunday mornings from teams in the middle of an attack, and those teams cannot wait until January. Our agents investigate and contain the attack while the team stays in command, and customers can start with the problem in front of them today. Incident responders are booked and insurers are feeling it. When response capacity runs out, how fast a company detects and contains an attack decides how much it loses, and before long it may decide what coverage it can obtain.”
-
-Most security operations still run on a model built for a bygone era: collect the logs, store them, then search them on a schedule. Agentic attacks finish before the next search runs. Abstract Agentic Detection and Response closes that gap without a migration. It collects the telemetry that most teams never collect, and runs detection on them as they stream in.
-
-In side-by-side tests using an agentic intrusion rebuilt from public reporting, Abstract made its first detection in under a second, while tools that search stored data on a schedule took 10s of minutes. Astro AI then investigates every case and hands analysts a verdict with the evidence, and recommended next steps. It acts through the tools customers already own and gives analysts the ability to say yes or no to any action. Prospects can have Abstract run the same test in their own environment.
-
-Abstract is also launching three new offerings for teams under pressure now:
-
-Agentic DFIR, an Abstract instance built for incident response that runs in Abstract’s cloud or the customer’s and is running before the first call ends. It streams forensic evidence from Windows, Linux and macOS systems as it is collected, and lists the credentials, tokens and cloud keys to rotate first.
-
-A-UEBA, which catches the attacks that look like normal logins: stolen credentials used right after an MFA reset or from a place that doesn’t fit, dormant accounts that wake up and start moving, a departing employee staging data for bulk download, and a hijacked AI agent or service account reaching data outside its purpose. It builds active context on the enterprise’s assets and identities, tying every account back to one identity across all of a customer’s data, so those weak signals add up to one risk score that Astro AI investigates.
-
-ASE (Abstract Security Engineering) services, run by the Abstract engineers who build the platform’s detections and find live attacks in customer environments:
-
-ASE Assessment: Abstract engineers map a customer’s environment, find the data gaps that matter against agentic attacks, review detection coverage, and deliver a prioritized plan, with priority access to the ASE team if the customer is hit.
-
-ASE as a Service: ASE engineers build, tune and maintain the customer’s detections, bring new detections from Abstract’s ASTRO threat research into the stream as campaigns break, and monitor around them. When something that matters fires, the customer gets a critical alert with the play-by-play and the team hunts for more of the same activity.
-
-“We rebuilt a real agentic intrusion and ran it through Abstract and search-based tools at the same moment, with their rules on five-minute schedules and only the attack data to look at. Abstract made its first detection in under a second and had finished investigating before the first of them alerted,” said Aaron Shelmire, CTO of Abstract.
-
-“The gap comes from where detection runs. When it runs on the data as it streams in, with identity, asset and threat intelligence context already applied, our agents are working the attack while it is happening rather than minutes after it lands.”
-
-### [Airia expands AI control plane with agent identity and delegation controls](https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/)
-2026-12-22 · Help Net Security
-Evidence: press · single source · full text
-
-> The capabilities support agents built on LangChain, Microsoft Copilot Studio, Microsoft Foundry, Claude Code, Cursor and other supported platforms
-
-Airia announced an expansion of its enterprise AI control plane with built-in agent identity and granular controls over how agents exercise and delegate authority. Each model and tool call made through Airia is bound to a verified agent identity. The capabilities support agents built on LangChain, Microsoft Copilot Studio, Microsoft Foundry, Claude Code, Cursor and other supported platforms.
-
-Identity has never been more complicated
-
-Enterprise identity was built to answer one question: which person is signing in. AI agents have upended that. A single request can pass from an employee to an assistant acting on their behalf, to a second agent it hands work to, to a service account that holds the connection, across multiple identity providers and frequently on a shared key.
-
-AI-driven attacks are rising, and to most systems an attacker’s agent looks like any other caller. Identity systems can register agents, and security tools can monitor their traffic. Airia sits in the path of each call, allowing it to enforce permissions at the moment an agent acts.
-
-“Agents don’t carry name tags, and attackers know it, said Kevin Kiley, CEO of Airia. As agents delegate work to other agents, enterprises need to know whose authority travels with that work and where it ends. We’re extending our existing runtime controls to enforce that authority at every handoff.”
-
-What all Airia customers can expect:
-
-Verifiable agent identity. Airia verifies agents through trusted identity providers, including Microsoft Entra ID and Okta, or issues credentials built on open standards, including OAuth 2.0 Token Exchange, ID-JAG and DPoP. Every agent has a verified identity and a named owner. Agents receive temporary access without exposing underlying model or tool credentials.
-
-Controlled delegation. Airia digitally signs each handoff between agents. An action can proceed only if both the delegated task and the receiving agent’s own permissions allow it. Airia can suspend an agent and revoke the authority it delegated without disrupting unrelated agents.
-
-Unified runtime enforcement. Airia binds its existing policies, guardrails, budgets and runtime decisions to the same verified agent identity and the person it acts for. Audit records identify the agent, the person it acted for and the decision behind each action. A single action can instantly halt an agent across every gateway and hook.
 
 ### [Introducing the new rule management experience in the AWS WAF console](https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/)
 2026-12-21 · AWS Security Blog
@@ -1131,6 +1169,24 @@ Claude 3D Builds: Claude 3D Builds is a new artifact type for designing 3D objec
 
 Fast mode: Fast mode is available for Opus 5.6 on Google Cloud and is coming soon to the native Claude Platform. It runs at up to 2.5x the speed and costs $8 per million input tokens and $40 per million output tokens.
 
+### [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
+2026-12-21 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> ” “Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it
+
+“GPT‑6.2 Cyber solves complex problems in significantly less time than previous frontier models, sometimes succeeding where other models had spent days trying before eventually giving up. It is by far the best model we’ve used for long, complex exploit development tasks. What makes GPT‑6.2 Cyber particularly impressive is its breadth of capabilities across mathematics, formal reasoning, cybersecurity, and engineering, while still being able to communicate clearly. The latter is often underrated but is incredibly important when humans and AI conduct research together. This is a truly elite model. We’re amazed by what it can do.”
+
+“GPT‑6.2 Cyber is the most performant cyber model we have ever evaluated. We’re already hard at work using it to secure critical US Government infrastructure.”
+
+“Method is frequently deployed against challenging security workloads such as large application vulnerability research or security architecture refactorization - GPT‑6.2 Cyber has unlocked a new step change in outcomes possible in our system.”
+
+“Security is foundational to everything we build at NETGEAR. Through our partnership with OpenAI, we are excited to deploy NETGEAR’s decades of networking expertise with OpenAI’s advances in frontier AI-powered firmware analysis across our Consumer and Enterprise products, reinforcing our commitment to protecting customers and raising the bar for the industry.”
+
+“Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it. We see an incredible opportunity to proactively strengthen this foundation at every level by pairing Intel’s deep, hardware-level architecture expertise with OpenAI’s advanced model reasoning to create a paradigm shift in firmware security.”
+
+“What impresses me most about OpenAI’s Cyber models is how little direction they need. We can give them a research question and watch them develop hypotheses, run experiments, and come back with working demonstrations of security failures. With GPT‑6.2 Cyber, our security engineers have been able to pursue the ten other leads they never had time to investigate.”
+
 ### [Introducing Sysdig’s CLI Scanner MCP Mode](https://www.sysdig.com/blog/introducing-sysdigs-cli-scanner-mcp-mode)
 2026-12-21 · Falco / Sysdig Blog · Falco / Sysdig
 Evidence: first-party · single source · full text
@@ -1166,24 +1222,6 @@ From “you have vulnerabilities” to “here’s the fix”
 Shift left has always been about bringing security to where the code is written. For most teams, that has meant the earliest stages of the software development lifecycle, and shift-left security has involved scanning every build and blocking what fails. Today, more software is built with AI coding agents, and these tools are where developers spend their time. With MCP mode, Sysdig becomes part of that workflow, so finding and fixing vulnerabilities happens in the same place the code does. Instead of just telling your developers what’s vulnerable, Sysdig works with them to fix the problem inside the tools they already use.
 
 Sysdig’s CLI Scanner MCP Mode is available now. If your team already uses the CLI Scanner, just update to v1.33.0 or later and connect it to your AI coding tool. Request a demo to see it in action, or learn how to set it up today.
-
-### [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
-2026-12-21 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> ” “Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it
-
-“GPT‑6.2 Cyber solves complex problems in significantly less time than previous frontier models, sometimes succeeding where other models had spent days trying before eventually giving up. It is by far the best model we’ve used for long, complex exploit development tasks. What makes GPT‑6.2 Cyber particularly impressive is its breadth of capabilities across mathematics, formal reasoning, cybersecurity, and engineering, while still being able to communicate clearly. The latter is often underrated but is incredibly important when humans and AI conduct research together. This is a truly elite model. We’re amazed by what it can do.”
-
-“GPT‑6.2 Cyber is the most performant cyber model we have ever evaluated. We’re already hard at work using it to secure critical US Government infrastructure.”
-
-“Method is frequently deployed against challenging security workloads such as large application vulnerability research or security architecture refactorization - GPT‑6.2 Cyber has unlocked a new step change in outcomes possible in our system.”
-
-“Security is foundational to everything we build at NETGEAR. Through our partnership with OpenAI, we are excited to deploy NETGEAR’s decades of networking expertise with OpenAI’s advances in frontier AI-powered firmware analysis across our Consumer and Enterprise products, reinforcing our commitment to protecting customers and raising the bar for the industry.”
-
-“Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it. We see an incredible opportunity to proactively strengthen this foundation at every level by pairing Intel’s deep, hardware-level architecture expertise with OpenAI’s advanced model reasoning to create a paradigm shift in firmware security.”
-
-“What impresses me most about OpenAI’s Cyber models is how little direction they need. We can give them a research question and watch them develop hypotheses, run experiments, and come back with working demonstrations of security failures. With GPT‑6.2 Cyber, our security engineers have been able to pursue the ten other leads they never had time to investigate.”
 
 ### [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
 2026-12-18 · OpenAI Blog
@@ -1402,70 +1440,6 @@ Image credits: Google / Stock all / Shutterstock.com
 ### [Navy: Booz Allen Hamilton awarded Cyber Integration and Test IV (CIT-IV) task](https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0JDS1pRR0tWNHA5TEloam55UFh2NWhJaXZueEFRaUpVN2NWZ0ZoaDZhaVdXUTFwd19YQWk5c2NKUzViRE45NGE4RzB5VUdJODRreWdVbm9XX09ibHB6d09FM3ZyczVHd01jeXJVRHpQVDZZYm8zYk5sWFVKamxaVkc4ZE5oVV80NVVnSlNmQ0k2N1BxdlF5T3FaNlA4WEF1?oc=5)
 2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
-
-### [Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
-2026-12-17 · Anthropic News · Secureworks
-Evidence: first-party · single source · full text
-
-> For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or...
-
-Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.
-
-The catalog spans the tree of life. It includes conjectures about:
-
-Genetic codes that are read eight letters at a time rather than three, challenging one of biology’s most basic rules;
-
-A previously overlooked gene that’s active in the human brain, a rare find in recent years;
-
-Naturally occurring gene editors that could potentially be turned into tools for medicine;
-
-A form of RNA splicing in human cells that might contribute to some postviral autoimmune diseases; and even
-
-A new family of olfactory receptors that might resolve the long-standing question of why sharks have such a keen sense of smell.
-
-We use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment. They’re more developed than hypotheses (especially in the everyday sense of that term), and each has been refined by our human scientists. Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research.
-
-Experiments will be critical in pursuing these conjectures—and we’re offering grants to researchers with the relevant expertise to design and conduct them. Scientists can apply for these grants with a form found alongside each conjecture on the catalog website (see below for more on how to apply).
-
-We’ve also begun testing some of the conjectures in our own lab. We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of a bacterial enzyme that has puzzled scientists for 50 years, a DNA-cutting enzyme in corals, and what might be the first described “self-splicing” proteins in animals. We report the evidence from these tests in a technical paper that we’re also posting today.
-
-Claude Conjectures gives the first hint of a new era in biology in which ideas are plentiful. Our scientists have been impressed with the quality of the conjectures—they noted that they’d normally be lucky to come up with a handful of comparably strong ideas in a year. We look forward to working with scientists to see what this first catalog of conjectures yields, and to sharing what we learn as we go.
-
-Making conjectures with Claude
-
-We ran teams of thousands of Claude agents across publicly available data on genomes and protein structures. We usually gave the agents only high-level guidance, asking them to look for “anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” The agents organized themselves, with some coordinating the work and others brought in briefly for specialist jobs. Many of these searches are still running.
-
-The agents found leads in several ways. Some ran custom analyses, such as searching for repeat patterns in DNA or for signs of known DNA-binding enzymes. Some ran models that predict how molecules fold and fit together. Many of these searches drew on our team’s database of protein and DNA data, called mgdb, which lets agents look up billions of proteins and the DNA around them. We’re making a public version available today as a connector for Claude.
-
-One of the key methods Claude used to make these conjectures is what we call “genome gazing.” We provide Claude with up to 64,000 letters of raw DNA from public databases and ask it to identify noteworthy patterns without using any specialist software. From the sequence alone, recent models are often able to tell the structure, and sometimes even the function, of the proteins the DNA encodes. Our models are rapidly improving at these tasks, and we expect to share more on this soon.
-
-Another method is to find distant relatives among proteins by looking at their shapes, which can be similar even when their sequences are not. Tools for comparing protein shapes exist, but users must choose between accurate but slow ones and fast but less accurate ones. Working with our team, Claude developed an algorithm that matches the accuracy of the slow tools at nearly the speed of the fast ones. We’re releasing this algorithm today as an open-source tool called VIA-align.
-
-Even for agents, the process of discovery often involved teamwork and serendipity. One agent was wrapping up a search for salt-gland genes in sharks when it noticed an overlooked group of genes active in a shark’s nose. In another case, one team of agents had identified an interesting bacterial protein with no known target, and another was looking into unexplained edits in insect DNA. Together, their findings suggest a possible naturally occurring gene editor. In a third case, an agent set out to disprove a claim about sloths’ antibodies and instead stumbled on signs of unusual antibodies in hippos.
-
-When an agent finds an interesting lead, other agents critique it. They then evaluate its novelty and how well the evidence supports the lead by reading through and citing the openly available scientific literature. From there, they attempt to reproduce the analysis, and another group of agents grades how important the lead would be if true. If a lead does well on these checks, the agents post it in a forum that our science team monitors, often tagging the people they expect to be most interested. Our scientists then engage with the leads they find most promising, requesting clarification, suggesting further analyses, and challenging the agents’ reasoning. This back-and-forth refines a lead into a conjecture: an idea that at least one scientist on the team believes is well supported and worth testing.
-
-Conjectures across the tree of life
-
-These conjectures concern bacteria, archaea, viruses, fungi, plants, and animals, as well as topics from the chemistry of DNA to the origins of complex cells to human disease. In the catalog, each conjecture is described, alongside the evidence that underlies it and suggestions for further research; the examples below give a sense of their range.
-
-Some conjectures suggest that biology’s basic rules are more flexible than we realized. Consider the genetic code. Conventional wisdom is that DNA is written in four letters, which cells read three at a time. Each group of three specifies one of 20 amino acids, the building blocks of proteins, or acts as punctuation, like “start” and “stop.” A few exceptions are known, but Claude may have found more: viruses that use new DNA letters, bacteria that use an unfamiliar amino acid, and codes that are read four, eight, or even 16 letters at a time, a notable departure from the standard three.
-
-Other conjectures concern how cells apply these rules. Many of these involve messenger RNAs, the working instructions for making proteins. These are normally copied from genes, but a marine microbe appears to build some of them from hundreds of small, overlapping templates. Our own cells may do something unexpected, too. When a human cell senses a virus, it activates an enzyme that cuts up RNA (both that of the virus and its own). The pieces were thought to be destroyed, but cells appear to splice some of them back together and may use them to make new proteins. Even more speculatively, this could be a way for cells to tell the immune system they’ve been infected, and could also help explain why infections sometimes trigger autoimmune disorders.
-
-Still other conjectures may lead to new tools for medicine and science. Following up on one of them, our scientists investigated a new family of RNA-guided enzymes that cut DNA, which we’ve named FRIDGE. Another conjecture suggests that some bacteria can naturally edit DNA, using an approach that’s similar to base editing, a human-made method now in clinical trials. Another bacterium, found in the mouse gut, may rewrite part of a gene using a library of 137 stored templates. The catalog lists about 60 more conjectures like these under “Nature’s gene editors.”
-
-And some conjectures may simply show us something new about the living world. For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or thousands of copies in a single shark species—that might encode a new family of smell receptors. In another case, agents noticed that hummingbirds may lack killer T cells, a part of the immune system that destroys infected cells and is thought to be present in all other land vertebrates. Other agents found that some bread molds may pass down the shattered genome of a giant virus, scattered across hundreds of tiny rings of DNA, without the protein shell that normally encloses a virus—a surprise, since hundreds of separate pieces should be easy to lose from one generation to the next.
-
-These are just a few of the hundreds of conjectures in the catalog. Some will undoubtedly prove false; others may already be known to scientists. For the rest, we hope that sharing them can give labs new insight into their existing work, as well as promising ideas to pursue.
-
-Working with the scientific community
-
-These conjectures build on the work of generations of scientists. As we’ve been developing them, we’ve received feedback on them from biologists outside Anthropic. Below, we share some reactions from external scientists who have read—and in some cases have already begun researching—the conjectures.
-
-“People will look back on this as a moment in time when something important changed. A common point of skepticism about AI is that it can’t generate new ideas. These conjectures challenge that premise; they show that scientists now have a new partner capable of generating ideas worth working on. So many important discoveries trace back to a molecular tool discovered in a genome mining campaign, like this project. New tools from the processes uncovered by these conjectures could have a massive impact.”
-
-Michael FischbachStanford University
 
 ### [Progress on FlashProve: New features and improved efficiency](https://www.anthropic.com/research/progress-on-flashprove)
 2026-12-17 · Anthropic Research
@@ -1846,6 +1820,70 @@ Provable training. A commitment fixes which weights were used, but says nothing 
 Proving what did not run. Proofs of inference help show what a server ran, but they do not make claims about what did not run, such as undeclared training. Proofs of useful work [BRSV17], recently for matrix multiplication [KSW25], could allow a provider to show that it expended a certain amount of compute on a useful task. Combined with methods like memory accounting, a provider could convince an auditor that it used up nearly all of its compute and memory, leaving few resources for anything else.
 
 More immediately, a valuable direction is building production systems for provable inference. FlashProve remains a research prototype, and deployment requires making decisions about how the model commitment is published, which requests are proved, which hardware runs the prover, and how and when clients check proofs.
+
+### [Introducing Claude Conjectures](https://www.anthropic.com/conjectures)
+2026-12-17 · Anthropic Research · Secureworks
+Evidence: first-party · single source · full text
+
+> For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or...
+
+Over the past two months, our molecular biology team has worked with teams of Claude agents to make tens of thousands of candidate discoveries. The agents analyzed publicly available genomics data, using existing techniques and new ones developed with our team. We’re now sharing a curated list of several hundred of these candidates as Claude Conjectures: an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. We’re also starting a grant program, providing up to $100 million in funding for scientists to pursue these conjectures.
+
+The catalog spans the tree of life. It includes conjectures about:
+
+Genetic codes that are read eight letters at a time rather than three, challenging one of biology’s most basic rules;
+
+A previously overlooked gene that’s active in the human brain, a rare find in recent years;
+
+Naturally occurring gene editors that could potentially be turned into tools for medicine;
+
+A form of RNA splicing in human cells that might contribute to some postviral autoimmune diseases; and even
+
+A new family of olfactory receptors that might resolve the long-standing question of why sharks have such a keen sense of smell.
+
+We use the term conjectures to mean statements that are supported by strong evidence, but that haven’t been confirmed by experiment. They’re more developed than hypotheses (especially in the everyday sense of that term), and each has been refined by our human scientists. Each Claude Conjecture puts forth a specific claim, describes the evidence for it, explains why it could be important, and suggests ideas for further research.
+
+Experiments will be critical in pursuing these conjectures—and we’re offering grants to researchers with the relevant expertise to design and conduct them. Scientists can apply for these grants with a form found alongside each conjecture on the catalog website (see below for more on how to apply).
+
+We’ve also begun testing some of the conjectures in our own lab. We have preliminary evidence supporting four of them, involving a new family of RNA-guided enzymes that cut DNA, the likely role of a bacterial enzyme that has puzzled scientists for 50 years, a DNA-cutting enzyme in corals, and what might be the first described “self-splicing” proteins in animals. We report the evidence from these tests in a technical paper that we’re also posting today.
+
+Claude Conjectures gives the first hint of a new era in biology in which ideas are plentiful. Our scientists have been impressed with the quality of the conjectures—they noted that they’d normally be lucky to come up with a handful of comparably strong ideas in a year. We look forward to working with scientists to see what this first catalog of conjectures yields, and to sharing what we learn as we go.
+
+Making conjectures with Claude
+
+We ran teams of thousands of Claude agents across publicly available data on genomes and protein structures. We usually gave the agents only high-level guidance, asking them to look for “anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.” The agents organized themselves, with some coordinating the work and others brought in briefly for specialist jobs. Many of these searches are still running.
+
+The agents found leads in several ways. Some ran custom analyses, such as searching for repeat patterns in DNA or for signs of known DNA-binding enzymes. Some ran models that predict how molecules fold and fit together. Many of these searches drew on our team’s database of protein and DNA data, called mgdb, which lets agents look up billions of proteins and the DNA around them. We’re making a public version available today as a connector for Claude.
+
+One of the key methods Claude used to make these conjectures is what we call “genome gazing.” We provide Claude with up to 64,000 letters of raw DNA from public databases and ask it to identify noteworthy patterns without using any specialist software. From the sequence alone, recent models are often able to tell the structure, and sometimes even the function, of the proteins the DNA encodes. Our models are rapidly improving at these tasks, and we expect to share more on this soon.
+
+Another method is to find distant relatives among proteins by looking at their shapes, which can be similar even when their sequences are not. Tools for comparing protein shapes exist, but users must choose between accurate but slow ones and fast but less accurate ones. Working with our team, Claude developed an algorithm that matches the accuracy of the slow tools at nearly the speed of the fast ones. We’re releasing this algorithm today as an open-source tool called VIA-align.
+
+Even for agents, the process of discovery often involved teamwork and serendipity. One agent was wrapping up a search for salt-gland genes in sharks when it noticed an overlooked group of genes active in a shark’s nose. In another case, one team of agents had identified an interesting bacterial protein with no known target, and another was looking into unexplained edits in insect DNA. Together, their findings suggest a possible naturally occurring gene editor. In a third case, an agent set out to disprove a claim about sloths’ antibodies and instead stumbled on signs of unusual antibodies in hippos.
+
+When an agent finds an interesting lead, other agents critique it. They then evaluate its novelty and how well the evidence supports the lead by reading through and citing the openly available scientific literature. From there, they attempt to reproduce the analysis, and another group of agents grades how important the lead would be if true. If a lead does well on these checks, the agents post it in a forum that our science team monitors, often tagging the people they expect to be most interested. Our scientists then engage with the leads they find most promising, requesting clarification, suggesting further analyses, and challenging the agents’ reasoning. This back-and-forth refines a lead into a conjecture: an idea that at least one scientist on the team believes is well supported and worth testing.
+
+Conjectures across the tree of life
+
+These conjectures concern bacteria, archaea, viruses, fungi, plants, and animals, as well as topics from the chemistry of DNA to the origins of complex cells to human disease. In the catalog, each conjecture is described, alongside the evidence that underlies it and suggestions for further research; the examples below give a sense of their range.
+
+Some conjectures suggest that biology’s basic rules are more flexible than we realized. Consider the genetic code. Conventional wisdom is that DNA is written in four letters, which cells read three at a time. Each group of three specifies one of 20 amino acids, the building blocks of proteins, or acts as punctuation, like “start” and “stop.” A few exceptions are known, but Claude may have found more: viruses that use new DNA letters, bacteria that use an unfamiliar amino acid, and codes that are read four, eight, or even 16 letters at a time, a notable departure from the standard three.
+
+Other conjectures concern how cells apply these rules. Many of these involve messenger RNAs, the working instructions for making proteins. These are normally copied from genes, but a marine microbe appears to build some of them from hundreds of small, overlapping templates. Our own cells may do something unexpected, too. When a human cell senses a virus, it activates an enzyme that cuts up RNA (both that of the virus and its own). The pieces were thought to be destroyed, but cells appear to splice some of them back together and may use them to make new proteins. Even more speculatively, this could be a way for cells to tell the immune system they’ve been infected, and could also help explain why infections sometimes trigger autoimmune disorders.
+
+Still other conjectures may lead to new tools for medicine and science. Following up on one of them, our scientists investigated a new family of RNA-guided enzymes that cut DNA, which we’ve named FRIDGE. Another conjecture suggests that some bacteria can naturally edit DNA, using an approach that’s similar to base editing, a human-made method now in clinical trials. Another bacterium, found in the mouse gut, may rewrite part of a gene using a library of 137 stored templates. The catalog lists about 60 more conjectures like these under “Nature’s gene editors.”
+
+And some conjectures may simply show us something new about the living world. For example, sharks are famous for their sense of smell, but have only a few dozen known smell-receptor genes; Claude found an overlooked group of genes—often hundreds or thousands of copies in a single shark species—that might encode a new family of smell receptors. In another case, agents noticed that hummingbirds may lack killer T cells, a part of the immune system that destroys infected cells and is thought to be present in all other land vertebrates. Other agents found that some bread molds may pass down the shattered genome of a giant virus, scattered across hundreds of tiny rings of DNA, without the protein shell that normally encloses a virus—a surprise, since hundreds of separate pieces should be easy to lose from one generation to the next.
+
+These are just a few of the hundreds of conjectures in the catalog. Some will undoubtedly prove false; others may already be known to scientists. For the rest, we hope that sharing them can give labs new insight into their existing work, as well as promising ideas to pursue.
+
+Working with the scientific community
+
+These conjectures build on the work of generations of scientists. As we’ve been developing them, we’ve received feedback on them from biologists outside Anthropic. Below, we share some reactions from external scientists who have read—and in some cases have already begun researching—the conjectures.
+
+“People will look back on this as a moment in time when something important changed. A common point of skepticism about AI is that it can’t generate new ideas. These conjectures challenge that premise; they show that scientists now have a new partner capable of generating ideas worth working on. So many important discoveries trace back to a molecular tool discovered in a genome mining campaign, like this project. New tools from the processes uncovered by these conjectures could have a massive impact.”
+
+Michael FischbachStanford University
 
 ### [December 17, 2026](https://docs.taegis.secureworks.com/release/notes/#3932-december-17-2026)
 2026-12-17 · Secureworks Taegis Release Notes · Secureworks
@@ -3187,6 +3225,10 @@ On the Agent Status Options table filter, instead of filtering by all agents see
 2026-12-16 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
 
+### [Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYjNMZ1VhQWxMY2xMNWF5SXo4MnpGNjl3WmhDN0lXTVdSUGhNVUFjUFpFSVAzOHp2MTNsZjlhM2R6UDFvWkt5VzlvU2JNc3pZaUVRTWprZVdMWWVZZzZlT3hvTkFHX0J1X3ZfWF9vU1ZxT3hNXzFQZC05WnhzZDlxek1QYjhUQTlmM2lfSHJmQncyYzNGUllyaGlSMXdHaWp6b2pYd2p4aGk5ZjBtQXAw?oc=5)
+2026-12-16 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
 ### [Booz Allen Hamilton Holding (BAH) Unveils Cyber Defense Index, Is The Stock Already Pricey?](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm55eU9pUmdtLUNld0hMUmpDMG1ub1FmbkotMElRZGszVmNRNnZSQjFLajV4cS1sd0RrNk9ndlZLTUdQN3ZBVXQxYkdYeDBCNzJVR0lDQ3dReDBJSF9aTDBPdWE0MDE0TmRXdlNiN1RoZzVtc3VPcWx0Y0VIX2cyVFk3ZFhrNWNhQml6dnk2QUdQY0Z5THNGTm5oM20?oc=5)
 2026-12-16 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
@@ -4217,6 +4259,10 @@ Accenture managing director for cybersecurity in the UK, Oliver Neuberger, urged
 2026-12-09 · Google News: Optiv · Optiv
 Evidence: aggregator · aggregator only · no text
 
+### [NCC Group Announces Chris Stone To Retire As Chair](https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkJ5NTJEQ2FkWFVKaV9XV2dOYmJGbUJwbjA5WFJYb2x0OTN0c3lIN0dDS2Q4ZDlaajhxOVYzTms4REQteEJINHV1WUkxQk5nb3hHVXg1VWZJTGtZRlpnSlZzd1lDaGlUWXJYZ0lMTmZjYTRpa3hFUk1jc0xIRVFTZzE2NXpwVXlJNXVPOGRINktSejlFODhFOTg2b2hkRWU4ZEFoeG82M2NNMGJOcnpQSDMtRExlRDhOOTJUcA?oc=5)
+2026-12-09 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
 ### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
 2026-12-09 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
@@ -4415,50 +4461,6 @@ Evidence: first-party · single source · full text
 
 Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds.
 
-### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
-2026-12-08 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
-
-Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
-
-When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
-
-Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
-
-What teams get done in a thread
-
-Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
-
-With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
-
-Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
-
-Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
-
-“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
-
-When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
-
-Roll it out with control and visibility
-
-Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
-
-Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
-
-Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
-
-Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
-
-Getting started
-
-Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
-
-Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
-
-Start with a busy triage or on-call channel: add Claude there and tag it on the next request.
-
 ### [Same Playbooks, Greater Scale: Introducing the Insikt Group Agent](https://www.recordedfuture.com/blog/insikt-group-agent)
 2026-12-08 · Recorded Future · Recorded Future
 Evidence: first-party · single source · full text
@@ -4576,6 +4578,50 @@ The AI framework lists cover ARTEX, CyberStrikeAI, PentAGI, and others, and new 
 Each entry carries the details that assist an analyst to decide what to do next:
 
 Figure 1: Fields in each entry of the Agentic Offensive Framework Risk Lists
+
+### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
+2026-12-08 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
+
+Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
+
+When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
+
+Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
+
+What teams get done in a thread
+
+Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
+
+With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
+
+Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
+
+Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
+
+“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
+
+When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
+
+Roll it out with control and visibility
+
+Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
+
+Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
+
+Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
+
+Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
+
+Getting started
+
+Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
+
+Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
+
+Start with a busy triage or on-call channel: add Claude there and tag it on the next request.
 
 ### [Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS](https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/)
 2026-12-07 · AWS Security Blog · Splunk

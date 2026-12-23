@@ -1,8 +1,82 @@
-# CI Overwatch digest: 2026-12-23 10:12 PHT
-71 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-23 21:33 PHT
+66 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (71)
+## Policy, Legal & Compliance (66)
+### [Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack](https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/)
+2026-12-23 · Databreaches.net
+Evidence: press · single source · excerpt only
+
+> From the office of Kansas Governor Laura Kelly: Post Date:12/21/2026 11:03 AM TOPEKA – On Monday, December 21, Governor Laura Kelly proclaimed a state of disaster emergency...
+
+From the office of Kansas Governor Laura Kelly: Post Date:12/21/2026 11:03 AM TOPEKA – On Monday, December 21, Governor Laura Kelly proclaimed a state of disaster emergency declaration and issued an executive order in response to the recent AI-driven cyberattack on the Kansas Department of Labor (KDOL). The state of disaster and executive order suspends...
+
+### [Man pleads guilty to laundering crypto stolen in $190 million heist](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/)
+2026-12-23 · Bleeping Computer
+Evidence: press · single source · full text
+
+> On 1 August 2022, a swarm of attackers exploited a critical security vulnerability in the Replica smart contract of the Nomad Bridge cross-chain communication system, draining...
+
+A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.
+
+49-year-old Alexander Gurevich was arrested in May 2025 at Ben Gurion Airport in Tel Aviv while boarding a flight from Israel to Russia, according to court documents.
+
+On 1 August 2022, a swarm of attackers exploited a critical security vulnerability in the Replica smart contract of the Nomad Bridge cross-chain communication system, draining more than $190 million in ETH, USDC, WBTC, and ERC-20 tokens.
+
+The Replica contract was designed to verify message proofs before releasing funds, but an incorrect configuration caused it to accept messages with a correct root hash without checking the related proof, letting attackers submit messages with invalid proofs and cause the contract to release funds.
+
+Blockchain intelligence platform TRM Labs said the vulnerability was very easy to exploit, allowing anyone, including people with no hacking skills or deep blockchain knowledge (including experienced North Korean actors), to join in.
+
+While Gurevich is not believed to have discovered the flaw or developed the exploit code itself, he played a central role in the attack and was identified using information provided by TRM Labs, which also investigated the attack.
+
+Prosecutors said he exploited the Nomad bridge flaw, withdrew about $2.89 million in digital tokens, and tried to conceal the funds' origin by converting them between multiple cryptocurrencies.
+
+As part of the laundering process, Gurevich used OTC brokers, non-custodial exchanges, and offshore bank accounts tied to opaque or fake legal entities, and also converted some of the stolen cryptocurrency to fiat through providers that didn't follow Know Your Customer (KYC) standards.
+
+Israeli news outlets also reported that on August 4, 2022, days after the attack, Gurevich reached out to Nomad Bridge's Chief Technology Officer and admitted he had been probing the platform for security weaknesses, apologizing for the trouble and demanding a $500,000 reward for identifying the vulnerability exploited in the attack.
+
+"On or about Aug. 1, 2022, Gurevich executed four non-authenticated transactions to transfer a total of 103 WBTC (Wrapped Bitcoin) and 300 WETH (Wrapped Ether) from Nomad’s virtual currency address to a virtual currency address controlled by Gurevich. The estimated value of this virtual currency was approximately $2,894,390 at the time of the transactions," the Department of Justice said in a Tuesday press release.
+
+"Shortly after he stole this virtual currency, Gurevich conducted a number of financial transactions to convert the virtual currency to other types of virtual currency, including Bitcoin, and continued to transfer the funds to multiple virtual currency addresses in order to conceal and disguise the nature, location, source, ownership, and control of the proceeds of his unlawful activity."
+
+Gurevich has pleaded guilty to three counts of money laundering related to his exploitation of Nomad Bridge and is scheduled to be sentenced in March 2027, when he faces a maximum penalty of 20 years in prison for each count.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+British Scattered Spider hacker sentenced to 6 years in prison
+
+Trezor confirms crypto-stealing implants in three wallets, releases fix
+
+FBI agent stole $2.5 million in crypto from hackers under investigation
+
+Binance says fake job interview led to $6.3 billion crypto heist
+
+Trezor warns of suspected crypto-theft implant in hardware wallet
+
+### [Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place](https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/)
+2026-12-23 · Wired Security
+Evidence: press · single source · full text
+
+> However, at the same time as these technologies help attackers like Russia, Iran, and North Korea, they’re also helping defenders spot vulnerabilities first, he adds
+
+Michal is also more generally wary of letting Russian citizens into EU states as covert attacks appear to have escalated across Europe. “I can see there's this kind of understanding of what Russia is, less romantic ideas about Russians. A couple of years ago, I remember we had colleagues inside Europe that still treated Russians as if they were, like, nice guys in furry hats, but not many have this kind of attitude anymore.”
+
+Having already restricted the number of Russian diplomatic staff in the country and tightened customs controls, Estonia closed its land border crossings with Russia earlier this month after alleging state-sponsored sabotage. Estonian leadership accused Russia of being behind an arson attack in August on Milrem Robotics, which supplies unmanned ground vehicles to Ukraine, as well as another more recent attempted arson attack on a drone manufacturer.
+
+“They are attacking at a hybrid level,” Michal says. “You can see more and more of these kinds of attacks.”
+
+Other countries across Europe have accused Russia of similar actions seemingly designed to sow instability and damage European aid to Ukraine. Russia has been blamed for a drone that carried an explosive device close to Ukrainian cargo planes at Leipzig/Halle Airport in eastern Germany in August. In November, Denmark accused Russian intelligence services of plotting to assassinate a Ukrainian-American near Copenhagen. Last week, the UK said the Russian state was behind a June cyberattack on its energy sector—similar to one carried out in Poland late last year.
+
+On this front, especially, governments are bracing for an onslaught as artificial intelligence enables attackers to find vulnerabilities more easily. “With new technologies, with AI coming, I would say probably the attackers have new capabilities that have to be fended off each time, so we have to be alert all the time,” Michal says. However, at the same time as these technologies help attackers like Russia, Iran, and North Korea, they’re also helping defenders spot vulnerabilities first, he adds.
+
 ### [Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve](https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/)
 2026-12-23 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -13,7 +87,7 @@ Theodore J. Kobus III of BakerHostetler Law writes: What we are experiencing cur
 
 ### [Alleged ShinyHunters Members, BreachForums Founders Indicted](https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted)
 2026-12-22 · Dark Reading
-Evidence: press · 3 sources · no text
+Evidence: press · 4 sources · no text
 
 ### [Archetyp dark web drug market founder sentenced to nine years in prison](https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/)
 2026-12-22 · Help Net Security
@@ -39,47 +113,9 @@ The evidence has since led to action against people who sold and bought drugs on
 
 “The judgment demonstrates the importance of international judicial cooperation in combating crime on the dark web, not only in dismantling illicit online marketplaces but also in identifying and bringing those responsible to justice and recovering criminal proceeds,” Eurojust stated.
 
-### [US Charges Two Suspected ShinyHunters Hackers Held in France](https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/)
-2026-12-22 · SecurityWeek
-Evidence: press · single source · full text
-
-> Two French nationals have been indicted in the US for their alleged participation in the ShinyHunters hacking operations and for founding the BreachForums v2 hacking forum
-
-Two French nationals have been indicted in the US for their alleged participation in the ShinyHunters hacking operations and for founding the BreachForums v2 hacking forum.
-
-The individuals, Adel Zohair El Mainy, 23, and Rafael Lenoir, 27, were arrested in France in 2025 and remain in custody there while they are facing prosecution in the country.
-
-According to an indictment returned in December 2025 and unsealed on December 21, 2026, El Mainy and Lenoir participated in ShinyHunters hacking operations targeting over 60 companies between 2020 and 2021.
-
-Established in 2020, ShinyHunters is a notorious extortion group known for hacking into private companies to steal confidential and proprietary information and for threatening to publish the stolen data unless a ransom is paid.
-
-The indictment also alleges that, no later than 2023, El Mainy began using the ShinyHunters name in his own activities, extorting at least 30 different victim entities between July 2023 and June 2025.
-
-El Mainy allegedly demanded ransom payments in excess of $30 million and received more than $6.9 million.
-
-Advertisement. Scroll to continue reading.
-
-In some instances, El Mainy participated in the hacking activities, while in others he handled the extortions. According to the indictment, while claiming to destroy victims’ data after a ransom payment was made, at times he did not destroy the data.
-
-El Mainy allegedly claimed in some instances that ShinyHunters stole the data although he was only providing extortion as a service, and at times lied to his co-conspirators about the received ransom amounts so he could keep a larger share.
-
-According to the indictment, El Mainy prepared for his potential arrest and shared access to ShinyHunters accounts with others so they could continue the operations. He also believed this would make investigators question whether they had the right ShinyHunters hacker in custody.
-
-The indictment also alleges that, in June 2023, El Mainy, Lenoir, and other co-conspirators established BreachForums v2, which became one of the largest English-language hacking forums. By March 2025, it had over 292,000 members.
-
-BreachForums v2 allowed hackers to purchase and sell data, and El Mainy sold stolen information himself. According to the indictment, in January 2024, he sold a database of 70 million customer records stolen from a telecommunications company, and attempted to resell it under a different account in March 2024.
-
-The indictment does not name the telecoms provider. In August 2021, ShinyHunters claimed the theft of personal information belonging to 70 million AT&T customers, attempting to sell a database containing it through underground forums.
-
-Law enforcement took down BreachForums v2 in May 2024, but its operators restored a successor within weeks. The initial BreachForums was established in March 2022 and shut down in March 2023 after its owner, Conor Brian Fitzpatrick, was arrested. Fitzpatrick was sent to prison in September 2025.
-
-El Mainy and Lenoir were charged in the US with conspiracy to commit computer fraud and conspiracy to commit wire fraud. El Mainy is also charged with aggravated identity theft and wire fraud. The charges carry maximum penalties of 10, 27, 2 (mandatory and consecutive to other sentences), and 20 years in prison, respectively.
-
-In January 2024, ShinyHunters group member Sebastien Raoult, of France, was sentenced to three years in prison in the US. In October 2026, Jordanian authorities arrested Saif ‌al-Din Khader, a suspected ShinyHunters leader.
-
 ### [US charges ShinyHunters members with operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/)
 2026-12-22 · Bleeping Computer
-Evidence: press · 3 sources · full text
+Evidence: press · 4 sources · full text
 
 > The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums...
 
@@ -201,7 +237,7 @@ In the process, the ShinyHunters group would go on to share intelligence with Go
 
 ### [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
 2026-12-21 · Krebs on Security
-Evidence: press · 3 sources · full text
+Evidence: press · 4 sources · full text
 
 > First emerging in 2020, ShinyHunters has taken credit for hundreds of data breaches that followed a tried-and-true playbook: Gain access to protected databases and threaten to...
 
@@ -279,25 +315,9 @@ Both Bildstein and Ahmadi escaped prosecution in the United States, but Raoult w
 
 According to the Twitter/X account for the Dutch court reporter Saskia Belleman, the court today opted to keep van der Stap in custody pending his trial.
 
-### [DOJ unseals indictment of ‘ShinyHunters’ and “TriHash”](https://databreaches.net/2026/12/21/doj-unseals-indictment-of-shinyhunters-and-trihash/)
-2026-12-21 · Databreaches.net
-Evidence: press · 2 sources · excerpt only
-
-> It’s been a busy day for news related to ShinyHunters
-
-It’s been a busy day for news related to ShinyHunters. The following is a press release from the DOJ, which just unsealed a second superseding indictment against Adel el Mainey and Rafael Lenoir that they have been sitting on since December 2025: A grand jury indictment unsealed today in U.S. District Court for the Western...
-
 ### [How SelectQuote Turned Compliance Into Better Access Control](https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control)
 2026-12-21 · Dark Reading
 Evidence: press · single source · no text
-
-### [Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack](https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/)
-2026-12-21 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> 23 it had been hacked, more than seven months after it discovered the breach in March, according to U
-
-Valérie Ouellet reports: Navigate360 was facing a court-set deadline and mounting judicial pressure when it publicly admitted on Oct. 23 it had been hacked, more than seven months after it discovered the breach in March, according to U.S. federal court filings obtained by CBC News. The Ohio-based company had been hired by Crime Stoppers programs...
 
 ### [ICO Warns of Record Year for Cyber-Related Data Breaches](https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/)
 2026-12-21 · Infosecurity Magazine
@@ -462,7 +482,7 @@ Evidence: press · single source · full text
 Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.” Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000. Despite working in the same role as Casselle, Brown appears to have played a supporting role in this alleged operation. As described in the affidavit [PDF], Brown allegedly took instructions from Casselle, including sending out key forms to customers he or others had recruited and initiating security clearance applications on their behalf. Officials said they have identified at least 20 people suspected of working for him as “money bundlers,” although only three were charged this week, all of whom were US government contractors. Mohammad Usman Pirzada, 28, is a US citizen born in Pakistan who worked as a US Army contractor and had held Top Secret clearance since February 2025. Kwame Korankye Tsiboe, 29, is a US citizen born in Ghana who held Secret clearance as a US Air Force contractor. US citizen Monty Terraze Capri Fenner, 31, held Top Secret/Sensitive Compartmented Information (TS/SCI) clearance as a contractor with the National Geospatial-Intelligence Agency (NGA). Prosecutors claim all three worked as recruiters in Casselle’s scheme, taking a cut of the sales before sending the rest to Casselle. Of the three, only Fenner’s alleged receipts from buyers were disclosed, with prosecutors estimating that he took in at least $260,000. According to the affidavit, the scheme ran from at least May 2024 through September 2026 and involved selling security clearance sponsorships at varying prices. The sponsorships on offer included Secret and Top Secret clearances, the latter also available with SCI access. While the Justice Department said buyers paid up to $3,000, its own court filings detail payments of as much as $3,500. A strong social media presence Much of the evidence in the affidavit related to Fenner, who was far from shy when it came to his role as a recruiter, acting somewhat like a social media influencer to attract buyers. Fenner allegedly made various social media posts advertising his offerings, with varying degrees of opacity, mentioning the need to get clearances as well as technical certifications in order to have the best chance of securing “govtech” roles. One post shared in the court documents appeared to show a chat with a happy customer, which Fenner captioned with the words “money well spent.” In another, he boasted about his “$29,556.26 total net income this month in Gov Tech.” He also encouraged viewers to book a call with him via a link in his profile’s bio. However, social media wasn’t the only recruitment tool that the alleged schemers used. One buyer told investigators their hairdresser had referred them to Casselle, while another said they obtained his contact details from an acquaintance at the gym. The investigation began after the Justice Department’s Corporate Whistleblower Awards Program received a tip alleging that Casselle had offered to help someone obtain a security clearance in exchange for money. Court documents included images of SMS and iMessage exchanges obtained during the investigation, showing buyers discussing payments of varying amounts. Investigators identified nearly 60 buyers who paid Casselle directly. Messages and financial records revealed payments made using Apple Pay, Cash App, Navy Federal Credit Union transfers, and Zelle, with some buyers revealing the reason for their payments in the transaction references. One buyer set their reference as “Secret Clearance [their name],” while another set theirs as “for clear TS and SCI.” Investigators identified around 16,000 iMessages and records of approximately 450 calls between Casselle and Fenner, as well as some 5,149 iMessages between Casselle and Brown. In total, investigators identified more than 1,000 individuals allegedly processed for security clearances through the scheme, around 240 of whom were using those clearances in government or contracting jobs, including approximately 180 working for the Department of Defense. Other affected federal agencies include the Department of Justice, the Department of the Interior, the Treasury, the Food and Drug Administration, the Social Security Administration, and the Federal Reserve Board. The Justice Department’s press release ended with a message to anyone who paid for access to a security clearance to self-report to the FBI by January 17, 2027, if they want to be considered for a non-prosecution agreement. “These defendants put a price tag on access to America’s most sensitive, closely held, and classified information,” said US Attorney Jeanine Pirro. “When trusted insiders conspire with outsiders to offer pay-to-play access to America’s national-security clearance system, criminals profit while our national security pays the price. Security clearances are meant to be earned through trust and vetting, not sold to the highest bidder. The charges brought today by my Office and our law enforcement partners should send a message nationwide and beyond: America’s security is not for sale.” ®
 
 ### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
-2026-12-18 · Google News: Deloitte · Deloitte
+2026-12-18 · Google News: PwC · Deloitte
 Evidence: aggregator · aggregator only · no text
 
 ### [North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI](https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/)
@@ -531,54 +551,6 @@ Evidence: press · 35 sources · full text
 
 The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®
 
-### [Akira Ransomware Takedown: Halcyon on Why It Matters](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5)
-2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
-### [Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html)
-2026-12-17 · The Hacker News · Microsoft Security
-Evidence: press · 2 sources · full text
-
-> " Last month, Google announced that it would shut off access to Google Search in schools that turn off AI features for K-12 student accounts, sparking immediate backlash
-
-Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.
-
-The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling its AI (aka super intelligence or SI)-powered Gemini chatbot and search services by default without any clear notification or parental consent.
-
-"Google pushed its new and highly sensitive SI-powered chatbot onto children without obtaining their parents' consent and then embedded an SI-feature into Google search without giving parents the option to use search free from SI," said Christopher Mufarrige, director of the FTC's Bureau of Consumer Protection. "Parents, not technology companies, get to decide when and how their children interact with powerful new technologies."
-
-The FTC alleged that Google "deceptively and unfairly integrated" Gemini-powered chatbot features into Google Search for children under the age of 13 without giving parents the ability to turn them off.
-
-It also accused the tech giant of pushing the same version of its Gemini chatbot it deployed to teens without including any additional safeguards, adding that it ignored warnings from employees and went back on its own plan to offer Gemini to young users only after developing a version that was trained to provide responses suitable for those users and after obtaining consent from parents.
-
-The company failed to clearly communicate to parents that its Gemini chatbot would be enabled by default for users under the age of 13 during the Google account signup process.
-
-"Instead, Google included a few oblique references to Gemini and 'generative AI' among the list of services children would have access to, which were buried behind 'show more' buttons that users had to click on to see," the FTC said. "The only notice Google provided to parents who had already created accounts for their children was an email that never explicitly indicated the service would be turned on by default."
-
-The complaint also pointed out that the company's internal testing of the version of Gemini it was offering to children under 13 would allow them to look up and get information about topics like vaping and sexual encounters.
-
-Furthermore, it said Google made a deliberate decision to remove parents from the decision-making process by turning Gemini on by default and offered no way for parents or schools to disable AI mode integration in search results.
-
-"These practices not only violated the COPPA Rule but also the FTC Act by deceiving parents that they could control their children's use of Gemini," the FTC said. "Google violated the FTC Act by failing to disclose that Gemini had not been tailored for children and their developmental needs and by requiring children using Google Search to interact with a Gemini-powered chatbot that parents and schools cannot disable."
-
-Besides the $1 billion penalty for violating the COPPA rule, Google has been ordered to provide a version of its search service that does not include the AI mode to users under the age of 13 and requires it to delete any personal information that was collected from those users through Gemini unless it has obtained parental permissions to retain that information or the deletion of such information is managed by schools.
-
-It also requires Google to make available a control for parents and schools that provides a "Google Search Web mode" without any Gemini-powered chat services.
-
-In response to the settlement, Google said it "heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students" and is planning to roll out a setting that allows K-12 school administrators across the world to choose a version of Search that does not have AI Overviews, AI Mode, or Lens.
-
-Parents also have access to the setting for their kids' accounts through Family Link. It confirmed Gemini will be off by default for schools.
-
-"We continue to believe that responsibly designed, student-appropriate AI features in Search can have a positive impact on students' learning," Chris Phillips, vice president and manager for Education, said. "But the choice to enable these features will belong to schools, with controls to choose the right Search experience for student groups they’ve defined, such as grade level."
-
-Last month, Google announced that it would shut off access to Google Search in schools that turn off AI features for K-12 student accounts, sparking immediate backlash.
-
-Senator Bernie Sanders called the move "extortion" and New York City Mayor Zohran Mamdani said "no corporation should have the power to dictate how we teach our children." Rohit Chopra, California Secretary of Business and Consumer Services, said that "Big Tech giants shouldn't be able to strong-arm schools, and they shouldn't use kids as subjects in their experiments."
-
-Parul Koul, a software engineer at Google and president of the Alphabet Workers Union, called the settlement a "step in the right direction," stating Google's "recklessness has caused needless reputational and business harm."
-
-Google's management "consistently insulted the technical expertise of its own workers by dismissing their concerns with the claim that 'search and AI are deeply integrated,' implying that an AI-free search option was impossible," Koul was quoted as saying to the Associated Press. "This was known by workers to be a baseless claim, and it is disappointing to have seen management suggest otherwise to both workers and the public."
-
 ### [ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft](https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/)
 2026-12-17 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -630,64 +602,6 @@ David Doodson, interim head of investigations at the ICO, urged health, educatio
 “Behind every piece of information stolen in this attack is a person who trusted the NHS to keep their details safe. For many, that included deeply sensitive information about their physical and mental health, which they would never expect to see exposed online,” he argued.
 
 “This attack shows why basic cybersecurity measures cannot be treated as optional. We recognise that organizations will continue to face determined cyber-attacks, but they must make themselves a harder target.”
-
-### [Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools](https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html)
-2026-12-17 · The Hacker News
-Evidence: press · single source · full text
-
-> "It’s the first serious vulnerability in an extremely popular system in the age of agentic attacks
-
-Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.
-
-Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired.
-
-"The incident that occurred impacted a legacy system that was being decommissioned," a department spokesperson said in an emailed statement yesterday. "It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time."
-
-The intrusion was found by Eyal Sela, research lead at Gambit Security, an Israeli cybersecurity firm, after the hackers left their own logs on a server running ARTEX, a tool that uses multiple AI models to carry out cyberattacks.
-
-The firm declined to name the victim, but a source with knowledge of the attacks told Forbes that the target was the department's alert system, run by its Office of the Chief Information Officer, and that the logs indicated stolen data on federal law enforcement personnel.
-
-The attackers copied files, including from the system's databases, on December 10 and used AI to study the system's weaknesses and identify other possible targets, according to the report's findings, reviewed by Politico. "We believe the data includes phone numbers as well as textual communication," the firm said in the report.
-
-The leaked records showed that the attackers accessed databases that appeared to contain the data, and the severity of the attack is unclear. The researchers alerted the department late last week, and the system's server, hosted on Amazon's GovCloud, was offline as of December 13, according to the first report, from Forbes.
-
-The department has not yet said whether any files have been confirmed to have been taken, how many people are affected, or whether any alerts were missed while the system was offline. Its spokesperson did not answer further questions from Reuters, which carried the emailed statement.
-
-Another group of hackers put the same alert system on a target list but did not attack it, security company SOCRadar told Forbes, adding that, in the activity it tracks, it has seen no successful breach of any departmental system.
-
-Wider Attacks on Government Microsoft Servers
-
-The intrusion occurred during a wave of attacks on servers running Microsoft's Internet Information Services (IIS) web software and classic ASP.NET, exploiting a critical flaw called NemesIIS.
-
-The flaw, CVE-2026-142748, allows an attacker to run code on such a server with a single web request and no login, and patches were released with its disclosure on December 8.
-
-Attacks were recorded the next day, CISA added the flaw to the US exploited-flaws catalog on December 9 with an entry noting known ransomware use, and mass exploitation followed within days.
-
-"It's very bad," Sela said of the flaw. "It’s the first serious vulnerability in an extremely popular system in the age of agentic attacks."
-
-Gambit said the attackers who reached the alert system exploited a flaw in a widely used Microsoft platform, and the department said in an initial statement that it was assessing the impact of the Microsoft vulnerability and moving immediately to fix it. The exact flaw used in the intrusion has not been publicly identified.
-
-Microsoft said its analysts directly observed ARTEX in many of the NemesIIS attacks, and in earlier ARTEX attacks last week the tool's agents searched compromised servers for ASP.NET machine keys and database credentials.
-
-"The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity, increasing the need for layered, automated defenses alongside timely patching," company spokesperson Ben Hope said.
-
-Attackers left working web shells, scripts that keep remote access, on 81 US government servers between December 9 and 10, in under 13 hours, according to exposed operator records that security company Infrawatch found on the attacker's own staging server.
-
-The firm believes a Chinese-speaking actor used ARTEX to run the intrusions. The counts are the operator's own records, and the report does not name the Justice Department.
-
-Reuters reported earlier this week that around 80 government agencies, including NASA, the Department of Energy and the US Patent Office, were hit in the same wave, a count of organizations rather than servers. No public account so far names the attacker behind the alert-system intrusion or ties it to those records.
-
-Governments elsewhere have confirmed break-ins of their own. In Luxembourg, an attacker used NemesIIS on the evening of December 9 to break into an internet-facing server at the social security inspectorate, then reached other government servers and one on the state IT network, according to the government's crisis-unit statement. The affected servers were isolated and reinstalled.
-
-Austria's Interior Ministry said yesterday that an AI-generated attack affected part of the network of its state protection and intelligence service, but that the separate networks for classified material and international exchange were unaffected. Which data on unclassified systems was accessed is still under investigation, and the ministry's statement names no flaw or attacker.
-
-San Diego Superior Court said the flaw temporarily disrupted some public services earlier this week, while court calendars kept running and no compromise of sensitive data had been confirmed, according to its court notice.
-
-Trend Micro said earlier this week that data leaked from one of its IIS servers via NemesIIS exposed partner portal names, email addresses, usernames, and passwords, according to its incident notice. It reset the affected passwords and said it had seen no unauthorized logins with the leaked data so far.
-
-Microsoft's technical guidance for the attacks is to install the December 8 .NET Framework update and the December 10 Windows and IIS update, which fixes a second exploited flaw, then reboot the server once.
-
-Restarting IIS or recycling application pools is not enough. Patching alone does not remove access gained with stolen machine keys, which should be replaced where compromise is suspected, and temporary controls such as firewall rules do not replace the updates.
 
 ### [France Widens Cybersecurity Rules to More Than 15,000 Organizations as Resilience Bill Clears Parliament](https://cyble.com/blog/france-national-assembly-cybersecurity-bill/)
 2026-12-17 · Cyble
@@ -2110,406 +2024,6 @@ The regulator is currently looking at mobile gaming sector and has signalled its
 ### [From compliance to confidence: Why cyber governance is becoming a growth imperative for CEOs in India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3RtTEwwUTVBaWc2V081SHJneDlQZ08wVFRub09XaFRlQjNIdURIcVFmQ0pzdGVHdThCcjAzT1gtU211M3J0Q0pNczdBbVZTc01NZ3h6blA1aHUzVVprT1NPeDFNYU13ZnBPejUxQlM5UHphRk5ieUVMU2ZVVzJGQ2djVzdvbzNYZ1I5VFBRMlQ0RDFEVDhTck5wNEFPVVlzaFhXblNSTkx6X2xjYlkzQkdkbTNWbEQ0YnVBemNScGdMbS1JMl9vU2w2cW5NWHBfSjBOeGZENXE2Zw?oc=5)
 2026-12-07 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
-
-### [Everything You Need to Know About Post-Quantum Cryptography After the National Security Agency Warning](https://cyble.com/blog/post-quantum-cryptography-after-the-nsa-warning/)
-2026-12-04 · Cyble
-Evidence: first-party · single source · full text
-
-> It protects against future quantum attackers and against undiscovered flaws in the newer math, which is why browsers, CDNs and cloud providers adopted it first
-
-On Dec. 2, 2026, the NSA told the people who run US national security systems to "immediately accelerate" their move to post-quantum cryptography, according to its press release. The stated reason was not a quantum computer. US frontier AI companies had privately disclosed discoveries that, in the government's joint statement, "impact the security of some cryptography currently in use."
-
-Is encryption broken? No, not in the sense most headlines imply. The NSA, CISA and the White House's Office of the National Cyber Director said the advances "do not present an immediate and widespread threat." Nobody has published a working attack, and the agencies have not said which algorithm is affected.
-
-But the NSA's advisory carries a clue in its fine print, and cryptographer Filippo Valsorda reads it as a sign that the elliptic curves protecting most of today's key exchanges and signatures, P-256 and X25519 among them, may be weaker than anyone assumed. That makes this the week to find where those curves live in your own systems, turn on hybrid post-quantum key exchange where you can, and warn your users about the scams already riding the panic. Below, we separate what's confirmed from what isn't, then map where you're exposed and what to do next.
-
-Post-quantum cryptography, explained
-
-What is post-quantum cryptography?
-
-Post-quantum cryptography (PQC) is a family of public-key algorithms built to stay secure against attackers with large quantum computers, while running on the classical hardware and networks organizations already use. It is software, not physics. PQC replaces the math behind key exchange and digital signatures, so it can reach browsers, VPNs, servers, HSMs and identity systems through normal updates.
-
-PQC is not the same as quantum key distribution (QKD), which uses quantum physics and dedicated hardware to share keys. The NSA and the UK's NCSC both favor PQC over QKD for protecting government systems.
-
-Why quantum computers threaten today's encryption
-
-Nearly every secure connection relies on public-key cryptography: RSA, elliptic-curve Diffie-Hellman (ECDH) and signature schemes such as ECDSA and EdDSA. Their security rests on two math problems, factoring large numbers and computing discrete logarithms, that classical computers cannot solve in any practical time.
-
-In 1994, mathematician Peter Shor showed that a large enough quantum computer could solve both problems efficiently. A machine that can run Shor's algorithm at scale, often called a cryptographically relevant quantum computer (CRQC), would break RSA and elliptic-curve cryptography outright. None exists today, but the estimated size keeps falling. In May 2025, Google researcher Craig Gidney estimated that RSA-2048 could be factored in under a week with fewer than one million noisy qubits, down from roughly 20 million in a 2019 estimate he co-authored.
-
-Symmetric encryption and hash functions are far less exposed. Grover's algorithm offers only a quadratic speedup against them, so AES-256 and SHA-384 remain strong. The urgent work is on the public-key side.
-
-Harvest now, decrypt later
-
-Attackers do not need a quantum computer today to cause damage later. In a harvest now, decrypt later attack, they record encrypted traffic now and store it until a CRQC can unlock it. Any data that must stay confidential for years, such as health records, intellectual property, financial data and government communications, is already exposed if it travels over quantum-vulnerable key exchange.
-
-Mosca's theorem is a simple way to frame the timing. If the years your data must stay secret, plus the years your migration will take, add up to more than the years until a CRQC arrives, you are already late. That is why key exchange gets fixed first. Signatures matter too, but a forged signature only becomes possible once the quantum computer exists, so they can follow.
-
-The new standards: ML-KEM, ML-DSA and SLH-DSA
-
-NIST published its first three post-quantum standards in August 2024, after an eight-year public competition, and has since chosen backups. Two of the first three rely on lattice math. The third relies only on hash functions, a deliberately conservative choice in case lattices ever fall.
-
-Standard
-
-Algorithm
-
-What it does
-
-Built on
-
-FIPS 203
-
-ML-KEM
-
-Key exchange, replacing ECDH and RSA key transport
-
-Module lattices
-
-FIPS 204
-
-ML-DSA
-
-Digital signatures, replacing RSA, ECDSA and EdDSA
-
-Module lattices
-
-FIPS 205
-
-SLH-DSA
-
-Digital signatures, a conservative backup to ML-DSA
-
-Hash functions
-
-FIPS 206 (in development)
-
-FN-DSA
-
-Compact digital signatures
-
-NTRU lattices
-
-HQC (final standard expected 2027)
-
-HQC
-
-Backup key exchange to ML-KEM
-
-Error-correcting codes
-
-SP 800-208
-
-LMS and XMSS
-
-Firmware and code signing
-
-Hash functions (stateful)
-
-The trade-off is size. An ML-KEM-768 public key is 1,184 bytes, against 32 bytes for X25519, and an ML-DSA-65 signature is 3,309 bytes, against about 64 bytes for ECDSA P-256. Constrained devices, certificate chains and protocols with tight packet limits need testing before rollout.
-
-On Oct. 27, 2026, NIST finalized its transition plan, NIST IR 8547. It deprecates quantum-vulnerable public-key algorithms, including RSA, ECDSA, EdDSA and ECDH, after 2030 regardless of key size, and disallows them after 2035.
-
-Hybrid key exchange and crypto-agility
-
-Most early deployments are hybrid. A hybrid key exchange such as X25519MLKEM768 combines a classical algorithm with ML-KEM, so a connection stays secure as long as either one holds. It protects against future quantum attackers and against undiscovered flaws in the newer math, which is why browsers, CDNs and cloud providers adopted it first.
-
-Crypto-agility is the other lesson. Algorithm guidance can change quickly, as this week showed. Systems that hardcode a single algorithm will be expensive to fix twice, while systems that can swap algorithms through configuration will not.
-
-Two stories, one panic
-
-Much of this week's coverage merged two separate events. Pulling them apart is the first step to deciding what to do.
-
-Story one: Anthropic's lattice papers (Nov. 30). Anthropic published four theoretical papers describing a quantum attack on the structured lattice math behind ML-KEM and ML-DSA, NIST's main post-quantum standards. The UK's NCSC called it "significant theoretical work" that "does not represent a threat" to the standardized and deployed algorithms, and said the resources needed to make it practical are "enormous." CASRAI's write-up of the Cryptography Incident Review Group, a 21-member panel, describes the attack's runtime as "galactic" and says Anthropic found no improvement in classical attacks. It still counts ML-KEM and ML-DSA among the strongest public-key algorithms available, though the result lowered its long-term confidence in structured lattices.
-
-Story two: the undisclosed finding (Dec. 2). The joint government statement refers to something else: discoveries AI companies disclosed privately, affecting cryptography in use today. SecureWorld reported that NCSC chief technology officer Ollie Whitehouse told reporters, "There has been a discovery, and that discovery is new, and that discovery is valid," and that the risk isn't immediate. SecureWorld says the NCSC confirmed the finding without describing it. The NCSC's own written statement of Dec. 1 covers only Anthropic's papers, so the quote may not refer to the undisclosed finding.
-
-The first story is about the new post-quantum algorithms, and it's theoretical. Valsorda's reading is that the second is about the old algorithms, and it's the reason for the urgency. The fix for both is the same: move to post-quantum key exchange and signatures, and build systems that can swap algorithms again.
-
-Eight companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, signed a joint statement urging migration to NIST's post-quantum standards "as soon as possible."
-
-What the NSA's fine print suggests
-
-The NSA's advisory, "Immediate Actions to Push Toward Post-Quantum" (PP-26-4956), never names the affected algorithm. Its inventory guidance is more revealing. As SecureWorld reports it, the advisory tells operators to find:
-
-DSA
-
-elliptic curves other than P-384 or P-521
-
-EdDSA
-
-deprecated Diffie-Hellman groups
-
-pairing-based cryptography
-
-The Cloud Security Alliance's note quotes the curve item as applying to ECDH and ECDSA, so check the advisory text itself for the exact scope. RSA isn't on the list. Valsorda reads the exclusion as covering P-256, X25519 and Ed25519, which between them carry a large share of the internet's key exchanges and signatures.
-
-Valsorda said 256-bit elliptic curves are "likely broken or significantly weaker than we thought," SecureWorld reported. Because the finding came from AI labs and the advisory mentions no progress in quantum hardware, he infers a classical attack, one that runs on ordinary computers. He also notes that he wrote quickly and that the NSA hasn't confirmed his interpretation.
-
-Mozilla isn't waiting for confirmation. In a Dec. 3 post, it said it understands there has been "a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem," and that it has not been told what was found. It calls such a capability an "immediate but narrow threat" to high-value targets, and says one widely deployed system could now be within reach of well-resourced state actors. Firefox will keep preferring hybrid post-quantum key exchange, X25519MLKEM768, and where that isn't available will now promote P-384 ahead of X25519 and P-256.
-
-The honest status is that the 256-bit-curve theory is an expert reading of indirect evidence, not a confirmed break. But acting on it costs little, because the steps it calls for are the same ones the post-quantum migration requires anyway.
-
-The panic is already a phishing lure
-
-Attackers don't need a cryptographic break to profit from one. They need people who are worried and in a hurry, and this week supplied plenty.
-
-Bitcoin and Ethereum sign transactions with secp256k1, another 256-bit elliptic curve. Bitcoin fell as much as 14% to about $51,000, a two-year low, on Dec. 3, CBS News reported, citing CoinDesk data. Exchanges moved to get ahead of fraud. Binance's Dec. 3 post says it will never ask users to move funds to a "quantum-safe wallet," click a link to "upgrade your encryption" or share a seed phrase or API keys, and calls such requests "fake migration scams." Circle said it will not request private keys or seed phrases.
-
-The same playbook could be pointed at enterprises: fake vendor notices about "mandatory post-quantum certificate updates," lookalike portals asking IT staff to reissue keys, and emails that borrow the NSA's name.
-
-Three defenses help:
-
-Tell users and staff plainly that no legitimate migration asks for a seed phrase, private key or password. Real post-quantum upgrades arrive through software updates and vendor change processes.
-
-Watch for lookalike domains and pages built around your brand and the news, such as "quantum-safe" plus your company name, and get them taken down early.
-
-Route any "urgent" crypto-update request through your normal change process, however official the sender looks.
-
-Where 256-bit curves hide in an enterprise
-
-With the headlines sorted, the practical question is exposure. Most organizations use these curves in far more places than their TLS settings. A useful inventory goes beyond the website.
-
-Where it lives
-
-Typical 256-bit curve
-
-Better now
-
-Destination
-
-Public websites, APIs, CDNs
-
-X25519 or P-256 key exchange
-
-Hybrid X25519MLKEM768
-
-Post-quantum key exchange by default
-
-Internal services and service mesh
-
-P-256 or X25519, often hardcoded
-
-Hybrid where libraries support it; P-384 fallback
-
-Hybrid or pure ML-KEM
-
-Site-to-site and remote-access VPNs
-
-ECDH on P-256 or Curve25519
-
-Vendor post-quantum or hybrid modes
-
-ML-KEM; ML-KEM-1024 for CNSA 2.0
-
-SSH
-
-Ed25519 host and user keys, Curve25519 key exchange
-
-Post-quantum hybrid key exchange where your SSH version offers it
-
-Post-quantum key exchange and signatures
-
-Certificates and PKI
-
-ECDSA P-256; Chrome will distrust P-256 CA keys from March 15, 2027
-
-Check chains for P-256 CA keys; P-384 or RSA-3072 for private roots (CSA's suggestion)
-
-ML-DSA as CAs and browsers adopt it
-
-Code and firmware signing
-
-ECDSA P-256, Ed25519
-
-Plan replacements now
-
-LMS/XMSS or ML-DSA
-
-Identity: SAML, OIDC, JWTs, FIDO
-
-ES256 (P-256), EdDSA
-
-Inventory by token type and issuer
-
-ML-DSA as identity providers add it
-
-Payments, HSMs, smart cards
-
-Vendor-specific ECC
-
-Ask vendors for dates
-
-Vendor post-quantum roadmap
-
-Three points matter for planning.
-
-Key exchange and signatures need separate plans. Hybrid key exchange, which combines a classical curve with ML-KEM, is already widespread: Mozilla says 52% of Firefox-initiated TLS handshakes are protected. Signatures and certificates are harder. Mozilla is considering moving away from P-256 in the Web PKI, and Chrome plans to stop trusting CA keys that use ECDSA P-256 from March 15, 2027.
-
-Firmware and hardware are the long pole. The NSA warns that firmware signatures and hardware roots of trust "may be difficult to update throughout a device's operational lifetime". Equipment bought today without post-quantum support may need replacing early.
-
-P-384 and RSA-3072 are stopgaps, not the destination. Valsorda thinks RSA and P-384 may work as temporary fallbacks, and Mozilla already promotes P-384 ahead of X25519 and P-256. Neither resists a quantum computer.
-
-What to do this week, and what's due next
-
-This week
-
-Turn on hybrid post-quantum key exchange wherever you terminate TLS. X25519MLKEM768 is the common hybrid. Start with VPNs, internal APIs and services that carry data needing to stay confidential for years.
-
-Set stronger classical fallbacks. Where hybrid isn't available, prefer P-384 over P-256 and X25519, as Firefox now does.
-
-Start the inventory against the NSA's list. Search configs, code and certificate stores for DSA, EdDSA, P-256, Curve25519, old Diffie-Hellman groups and pairing-based crypto. Record where each is used and what it protects. Check certificate chains for P-256 CA keys before March 15.
-
-Ask vendors for dates. For each product, ask when it will support post-quantum key exchange and signatures, and which hardware will need replacing.
-
-Warn staff and customers about migration scams. Use the three defenses covered above.
-
-The deadlines
-
-Several policy deadlines were already close before this week, and Chrome has added one of its own.
-
-Date
-
-What's due
-
-Who it binds
-
-About Dec. 19, 2026
-
-Proposed FAR rule requiring federal contractors to comply with NIST's post-quantum standards by Dec. 31, 2030 (EO 14412)
-
-US federal contractors
-
-Dec. 31, 2026
-
-Cryptographic inventory procedures (SAMA quantum circular)
-
-Banks, finance and payment companies supervised by SAMA
-
-Jan. 1, 2027
-
-New national security system purchases must be CNSA 2.0 compliant: ML-KEM-1024, ML-DSA-87, AES-256, SHA-384/512
-
-US national security systems and their vendors
-
-March 15, 2027
-
-Chrome starts distrusting CA keys that use ECDSA P-256; sites see a full-page warning
-
-Sites with a P-256 CA key anywhere in the chain
-
-About March 19, 2027
-
-CISA guidance on a cryptographic bill of materials, due 270 days after EO 14412 (date calculated, not stated in the order)
-
-CISA, for federal use
-
-March 31, 2027
-
-Enterprise quantum risk assessment (SAMA)
-
-SAMA-supervised institutions
-
-Dec. 31, 2030
-
-Post-quantum key establishment for federal high-value assets and high-impact systems (EO 14412)
-
-US federal agencies
-
-Dec. 31, 2031
-
-Post-quantum digital signatures for the same systems
-
-US federal agencies
-
-The UK's NCSC timeline asks organizations to have goals, discovery and an initial migration plan by 2028, to finish their highest-priority migration work by 2031 and to complete migration by 2035. Even if you're not bound by any of these dates, your customers or suppliers probably are, and they'll start asking.
-
-Beyond this week: a PQC migration roadmap
-
-The steps above buy time. A durable PQC program usually runs through six stages:
-
-Discover: Build a cryptographic inventory, often called a cryptographic bill of materials (CBOM), covering protocols, libraries, certificates, keys, HSMs and third-party services.
-
-Prioritize: Rank systems by how long their data must stay secret, how exposed they are and how hard they are to change. Long-lived data and internet-facing key exchange come first.
-
-Pilot: Turn on hybrid key exchange on a few high-value paths and measure handshake size, latency and compatibility with load balancers, firewalls and other middleboxes.
-
-Buy for it: Add PQC and crypto-agility requirements to RFPs and renewals, and ask every vendor for a dated roadmap.
-
-Move PKI and signatures: Plan certificate, code-signing and identity changes as ML-DSA support arrives in CAs, browsers and identity providers.
-
-Govern: Name an owner, track progress against the NIST, NCSC and sector deadlines above, and report it to the board like any other risk program.
-
-Frequently asked questions
-
-Is encryption broken after the NSA warning?
-
-No published attack breaks encryption in use today. The NSA, CISA and the White House cyber office say AI companies disclosed discoveries affecting "some" cryptography but that the advances "do not present an immediate and widespread threat." The algorithm involved hasn't been named.
-
-What did the NSA say about post-quantum cryptography?
-
-On Dec. 2, 2026, the NSA advised owners, operators and vendors of national security systems to immediately accelerate their move to post-quantum cryptography under CNSA 2.0. Its advisory, PP-26-4956, tells them to inventory cryptography across TLS, IPsec, SSH, PKI and code signing, to buy CNSA 2.0-compliant products, and to deal with firmware signatures and hardware roots of trust first, since those may be hard to update.
-
-Did AI break RSA?
-
-There's no evidence of that. As SecureWorld reports the advisory, RSA isn't among the algorithms it tells operators to flag, and Valsorda reads RSA as acceptable for now as an interim measure. He thinks 256-bit elliptic curves are the more likely concern, though the NSA hasn't confirmed that.
-
-Is X25519 or P-256 still safe to use?
-
-Nobody has published an attack on either. Chrome's announcement says no practical attack on P-256 exists. But the NSA's inventory list covers elliptic curves other than P-384 and P-521, and Mozilla now promotes P-384 over X25519 and P-256 when hybrid post-quantum key exchange isn't available. The safest current choice for key exchange is hybrid X25519MLKEM768, which stays secure as long as either of its two parts holds.
-
-What is X25519MLKEM768?
-
-X25519MLKEM768 is a hybrid key exchange for TLS 1.3 that combines the classical X25519 curve with ML-KEM-768, NIST's post-quantum key encapsulation standard. Mozilla says 52% of Firefox-initiated TLS handshakes are already protected.
-
-Did Anthropic break post-quantum cryptography?
-
-No. Anthropic published a theoretical quantum attack on the lattice math behind ML-KEM and ML-DSA, but the NCSC says it does not threaten the standardized algorithms and needs "enormous" resources to make practical. It's a separate story from the undisclosed finding the NSA acted on.
-
-What is CNSA 2.0, and when is it required?
-
-CNSA 2.0 is the NSA's algorithm suite for national security systems: ML-KEM-1024, ML-DSA-87, AES-256 and SHA-384/512, with LMS and XMSS for firmware signing. New national security system purchases must support it from Jan. 1, 2027, per Encryption Consulting.
-
-Is Bitcoin safe after the NSA warning?
-
-No public evidence has emerged that the cryptography protecting Bitcoin and other major blockchains has been broken, Binance says. Its post-quantum post says there is "no action required on your Binance account today," and that users should ignore anyone asking them to move funds to a "quantum-safe wallet" or to share a seed phrase.
-
-What is post-quantum cryptography?
-
-Post-quantum cryptography is a set of public-key algorithms, standardized by NIST as ML-KEM, ML-DSA and SLH-DSA, that resist attacks from large quantum computers and run on today's classical hardware. It replaces RSA and elliptic-curve cryptography for key exchange and digital signatures.
-
-What does harvest now, decrypt later mean?
-
-Attackers record encrypted data today and decrypt it once a quantum computer is available. Data that must stay secret for years is already exposed if it is protected by quantum-vulnerable key exchange, which is why key exchange is the first priority.
-
-Is AES-256 quantum-safe?
-
-Yes. Quantum attacks on symmetric encryption offer only a quadratic speedup, so AES-256 remains strong. The risk is concentrated in public-key algorithms such as RSA and elliptic curves.
-
-When will RSA and elliptic-curve cryptography be phased out?
-
-NIST's final transition plan, IR 8547, deprecates quantum-vulnerable public-key algorithms after 2030 and disallows them after 2035. CNSA 2.0 and US federal deadlines arrive sooner for national security and federal systems.
-
-Plan the migration, but watch the edges now
-
-The post-quantum migration will take years, and this week compressed the planning window. The fraud that follows the news works on a much shorter clock: days, sometimes hours.
-
-Cyble Brand Intelligence & Protection watches for lookalike domains, cloned pages, fake social profiles and malicious ads that use your brand, including the "quantum-safe upgrade" variety appearing now, and moves to take them down. Cyble's threat intelligence tracks vulnerability exploitation and dark web chatter, which can show early whether any of this week's findings start turning into real attacks.
-
-Schedule a meeting to plan your next steps
-
-Talk to Cyble's team about where you stand and what to prioritize first. We'll cover:
-
-01 Your exposure Where quantum-vulnerable crypto likely sits across your domains, VPNs, APIs and vendors.
-
-02 Your score How the PQC Risk Score would rank your assets, business units and vendors for the board.
-
-03 Your roadmap Guide you through the xext steps mapped to the NSA, UK and Australian timelines that apply to you.
-
-Schedule a meeting with Cyble
-
-Disclaimer: The data and content written in this blog is based on on open web information available. Analysts and researchers are advised to confirm once again from original sources.
-
-The post Post-Quantum Cryptography After the NSA Warning appeared first on Cyble.
 
 ### [How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?](https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/)
 2026-12-04 · Aqua Security Blog · Aqua Security
@@ -4100,38 +3614,4 @@ Interested in testing?
 If you're a partner or customer interested in taking part in Phase 1 testing, let your Huntress account manager know. We welcome your feedback as we work through this in stages.
 
 For the complete scope and latest details, please refer to the official EU Data Hosting statement (if anything in this post differs from that statement, the statement takes precedence).
-
-### [US Lawmakers Propose CISA Board to Review Major Cyber Incidents](https://www.infosecurity-magazine.com/news/us-lawmakers-bill-cisa-review/)
-2026-11-23 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> It would also set out criteria for selecting incidents for review, require a majority vote to launch investigations and provide for regular congressional oversight
-
-The US Cybersecurity and Infrastructure Security Agency (CISA) could soon be empowered with new authority to investigate and review major cyber incidents affecting national security.
-
-Representatives Morgan Luttrell (R-TX) and Ritchie Torres (D-NY) introduced a new bill on November 18 that seeks to establish a National Cyber and AI Investigations Board (NCAI Board) within CISA.
-
-This new board would examine significant cyber incidents affecting US organizations, identify root causes and recommend measures to prevent similar incidents from happening in the future.
-
-The proposed bill, provisionally called the Reviewing Origins, Outcomes, and Threats from Cyber and Artificial Intelligence to Understand Security Events Act (ROOT CAUSE Act), specifies that the NCAI Board would have no regulatory or enforcement authority, and its reviews would not assign civil or criminal liability.
-
-The legislation would establish governance rules covering board membership, conflicts of interest, access to information and the protection of sensitive material. It would also set out criteria for selecting incidents for review, require a majority vote to launch investigations and provide for regular congressional oversight.
-
-Commenting on the legislation introduced through House Homeland Security Republicans, Rep. Luttrell described cyber as “the next phase in the evolution of warfare.”
-
-“As our adversaries become increasingly sophisticated in this space, it is more critical than ever that we take action,” he added.
-
-Read more: New UK Cyber Monitoring Centre Introduces 'Richter Scale' for Cyber-Attacks
-
-Republican Congressmen Introduce Three Additional AI and Cybersecurity Bills
-
-The proposed ROOT CAUSE Act was among four new bills proposed by Republican representatives of the US Committee on Homeland Security on November 18.
-
-The Improving Nonhuman-Agent Security, Identification, Governance, Handling and Traceability Act (AI INSIGHT Act) would establish a framework for securing AI agents operating on US federal networks, requiring agencies to identify, monitor and control their access to systems and data.
-
-Meanwhile, the Bridging Resources for Innovative Defense and Government Expertise in Artificial Intelligence Act (BRIDGE AI Act) would create a CISA pilot program to recruit AI and emerging technology specialists from the private sector, academia and research institutions to strengthen the agency's technical capabilities.
-
-Finally, the Sector Engagement for Cybersecurity through Unified Responsibility and Expertise in Information Technology Act (SECURE IT Act) would formally designate the Department of Homeland Security (DHS) as the Sector Risk Management Agency for the Information Technology Sector, reinforcing its role in coordinating efforts with industry to protect critical technology infrastructure.
-
-Read now: UK Cyber Monitoring Centre Sets Its Sights on US Expansion One Year After Launch
 

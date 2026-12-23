@@ -1,4 +1,274 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+87bba6292e5d,87bba6292e5d,2026-12-22 21:00 UTC,General Security News,Huntress,Huntress Blog,Identity Security Posture Management,Article,Global Kerberos SPN in Server 2028: krbdsvc Explained,https://www.huntress.com/blog/global-kerberos-spn-krbdsvc,"This is not my first run at Windows feature flags, and the first one did not go well","A LinkedIn post by Jinish Kunjilikkattil ruined my evening, in the best possible way. They had pulled apart a Windows Server 2028 preview build and surfaced something I could not find any Microsoft documentation for: the Global Kerberos Service Principal Name (SPN), a new Kerberos principal named KrbGlobal held by a service account named krbdsvc. I am Kerberos obsessed, so I did the only reasonable thing a person can do at that hour, which was spin up a 2028 domain controller in an isolated lab and go looking for myself.
+
+krbdsvc is a delegated managed service account (dMSA), created automatically on the well known RID 505, holding a principal called KrbGlobal that owns the domain name for every DC at once. With the feature on, a request for a ticket to the domain name is canonicalized to KrbGlobal and comes back as a real AES256 service ticket. Without it, the same request resolves to nothing and the connection falls back to NTLM. Microsoft has spent years retiring NTLM and a Kerberos path for the domain name fits that direction, but I will leave the intent to them.
+
+The whole feature ships ""dark"" in the preview builds, meaning that the code is present, but a Windows feature flag holds it off until someone turns it on. So I turned it on. The first thing it did was take my Key Distribution Center (KDC) offline, with no crash and no error event that I could find.
+
+This is not my first run at Windows feature flags, and the first one did not go well. A while back I wrote up a post on Kerberos feature flags and sent it to Yarden Shafir and Jonathan Johnson for a read. Both tore it up, kindly and completely 😀. Jonathan pushed on the Windows internals and the detection framing. Yarden's verdict was that the research underneath was solid but the post itself was all over the place, the kind of writing that reads like it was assembled rather than argued. Start from a Kerberos problem, she said, or from a detection hypothesis, and let the flags come in as the answer, not the premise. That note is the reason this post is about a new Kerberos account instead of a list of feature IDs.
+
+The technique has not changed. I still walk every Windows Implementation Library (WIL) feature in a new build, pull the opaque id straight out of the Dynamic Link Library (DLL), and resolve it to the registry key that controls the behavior. What changed is where that work sits in the story. So here is the thread the rest of the post follows: what the flag turns on, what to check before you arm the feature, how krbdsvc is shaped like KRBTGT and can be forged, and how to detect the feature being enabled and used.
+
+How it works
+
+Ask a KDC without this feature for a ticket to cifs/contoso.com and it answers KDC_ERR_S_PRINCIPAL_UNKNOWN. No account owns the domain name, so the connection falls back to NTLM.
+
+With the feature armed, the KDC recognizes that the name is the domain itself, applies RFC 6806 name canonicalization, rewrites the target to KrbGlobal, and returns a real service ticket encrypted under krbdsvc's key with the sname KrbGlobal/contoso.com at AES256. From the client's point of view the domain name now has an owner, so Negotiate has no reason to fall back to NTLM.
+
+In the DLL the path is short. I_GetTGSTicket hands off to KdcIsGlobalKerberosSpn, which spots the domain name target. KdcValidateGlobalKerberosSpnPolicy checks the functional level, the registry value and the WIL flag. KdcTryGlobalKerberosSpn does the rewrite, and the account behind the name is resolved by KdcGetKerbGlobalAccountInfo through KdcBuildKrbGlobalAccountSid down to krbdsvc's keys. The single call site sits inside the KDC's name normalization worker, reached only on the fallback branch after a normal SPN lookup fails, which is why a name that already has an owner is never touched.
+
+You can watch how the rewrite depends on one bit. A service ticket request only triggers the canonicalization when the client sets the canonicalize KDC option, which native Windows always does and stock tooling often does not. Request cifs/gks.test without that bit and the KDC still answers KDC_ERR_S_PRINCIPAL_UNKNOWN, the same response that drove the NTLM fallback for years. Set the bit and the same request comes back as KrbGlobal/GKS.TEST in AES256. The feature does not change what the domain name resolves to; it changes what the KDC is willing to hand back.
+
+The DLL also carries a read-only domain controller path: a log string and code that canonicalize the target to KrbGlobal/<RODC>, which would scope the result to that read-only domain controller (RODC) rather than the whole domain. I have not stood up an RODC to confirm the behavior, so take that as read from the code, not from the wire. Either way the ticket is encrypted under a single account's key, shared by every writable DC by design.
+
+Pulling the Flag Out of the DLL
+
+Two gates have to line up: functional level 11, which a fresh 2028 forest already has, and a Windows feature flag that ships off.
+
+The KDC also reads a registry value, EnableGlobalKerberosSpnSupport, from HKLM\SYSTEM\CurrentControlSet\Control\Lsa\Kerberos\Parameters. I did not need to set that value. With only the flag on, the KDC came up and klist get cifs/gks.test returned a ticket for KrbGlobal/GKS.TEST. When I set the value to 0 and rebooted, the same request failed with 0xC000018B, even with the flag still on. Normal tickets still worked, and the feature came back after I deleted the value and rebooted. On these builds, the value is an off switch.
+
+The KDC lives in kdcsvc.dll, and the Global Kerberos SPN is a WIL feature named Feature_GlobalSPNFeature. The public symbols carry the name but not the number, because the ID is a constant compiled into the code. One direct way to recover the ID is to read the immediate that the per-feature accessor loads into ECX right before it asks the WIL runtime whether the feature is on:
+
+Figure 1: The Feature_GlobalSPNFeature accessor in kdcsvc.dll: mov ecx, 0x039DDF81 loads the feature ID (60678017) immediately before WilApi_GetFeatureEnabledState, which recovers a number the PDB omits.
+
+That immediate is 60678017 (0x039DDF81), and the same value sits in the feature descriptor at Feature_GlobalSPNFeature__descriptor + 0x8 as a cross-check. I pulled this one by hand in radare2 first, then confirmed and widened the search with my own tool, wil_features_v4.py, which walks every GetCurrentFeatureEnabledState accessor in the symbols and reads each ID straight out of the code.
+
+That turns one flag into a map. The 2028 KDC carries 22 of these features, and the Global Kerberos SPN is only one of them. The others include a family retiring NTLM, with a late-fallback flag, dMSA support inside the KDC, crypto modernization, three new Kerberos auditing flags, and a handful of servicing fixes that are still one flag away from off. Read top to bottom, those names show where Kerberos is going and what the security operation center (SOC) is about to gain in visibility.
+
+The flag has no supported toggle, so in the lab I flipped it with ViVeTool, using the id I pulled out of the DLL:
+
+# The feature flag, off by default .\ViVeTool.exe /enable /id:60678017 # The KDC lives in lsass and caches the flag, so reboot Restart-Computer -Force
+
+The registry does not use that ID directly. Windows stores an obfuscated form, so 60678017 becomes 64078991 under HKLM\SYSTEM\CurrentControlSet\Control\FeatureManagement\Overrides\8. On my armed DC, that key exists with EnabledState = 2, which means enabled. None of the 4,727 feature subkeys on that DC is named 60678017.
+
+A warning before you turn it on
+
+In my first labs, arming the feature took the KDC down. The service showed as started, but no Kerberos request worked and there was no error event. In a later test on a fresh forest with a new KDS root key, krbdsvc was not created, the KDC stayed up and only the domain name request failed. On my main lab DC, krbdsvc appeared about four and a half minutes after the root key passed its 10-hour wait, and the KDC works.
+
+The code shows how this can happen. At startup, an armed KDC asks for krbdsvc's keys. If the call returns 0xC00002A1 (STATUS_DS_NO_ATTRIBUTE_OR_VALUE), the KDC never signals that it is ready. Those keys derive from the KDS root key. When I backdated the root key in the lab, the KDC came up clean. I have not pinned down the exact trigger.
+
+If you test this feature, use an isolated lab, take a snapshot first, and make sure the KDS root key is effective before you arm the flag.
+
+Is it krbtgt?
+
+A secret shared by every domain controller in the domain is the defining shape of KRBTGT, and krbdsvc has exactly that shape. That is the instinct worth chasing, and it is also where the resemblance stops. KRBTGT's key encrypts ticket-granting tickets, the master credential for the whole domain. krbdsvc's key encrypts service tickets for exactly one principal, the domain name. One is the keys to the kingdom, the other is the keys to a single door.
+
+Trait
+
+krbtgt
+
+krbdsvc / KrbGlobal
+
+Its key encrypts
+
+TGTs, the master credential
+
+Service tickets for one SPN: cifs/<domain> / KrbGlobal/<domain>
+
+Forging it gives
+
+A golden ticket: any user, any service
+
+A silver ticket: one service principal
+
+Shared across all DCs
+
+Yes
+
+Yes, by design; KDS derived
+
+Rotation
+
+Manual, admin-initiated; Unless following my guidance 😀
+
+Every 30 Days
+
+Key storage
+
+Static stored hash
+
+dMSA; KDS-derived
+
+Reach
+
+Domain wide
+
+cifs/<domain> on one DC is all I tested
+
+So it is KRBTGT shaped but silver-ticket-powered. The shape is still worth taking seriously, because a domain-wide shared secret that owns the domain name is a forging target even if a smaller one than KRBTGT. What that forging actually buys is the next section.
+
+What forging it gets you
+
+In my lab, a forged ticket opened the C$ share on a domain controller. No KDC issued that ticket.
+
+Getting the key is the Golden dMSA move, not a new one. Adi Malyanker published that work at Semperis, and it builds on the earlier Golden GMSA research by Yuval Gordon. krbdsvc's Kerberos keys derive from the KDS root key, so with the root key material, whether from the ntds.dit, from LDAP, or by DCSync, you can compute the account's AES256 key offline. Michael Grafnetter's Get-ADDBServiceAccount does exactly that, keyed by the account's managed password ID.
+
+The one thing the lab added: the key has to be the current one. krbdsvc is a dMSA and its managed password rotates every 30 days, so a key computed from a stale database or the wrong interval comes out looking correct and then gets turned away on the wire. My first forge used a stale key and the DC rejected it; recomputing against the live managed password interval produced the key the DC actually honors.
+
+With the current key in hand, forging is an ordinary silver ticket. I added a globalspn command to Rubeus that wraps the existing silver path: it builds a service ticket under krbdsvc's key with a Domain Admin PAC, and it sets the sname to KrbGlobal/<domain>, not cifs/<domain>. That distinction matters. In my lab, a legitimate client did not get a cifs/<domain> ticket; the KDC hands back the canonicalized KrbGlobal/<domain>, so that is the name the domain controller expects to decrypt under krbdsvc's key. Forge cifs/<domain> instead and the DC tries its own machine account key, which cannot decrypt a ticket sealed with krbdsvc's, so the request fails.
+
+Figure 2A: Starting from an empty ticket cache, Rubeus builds the silver ticket: A PAC for Administrator (RID 500) in the Domain Admins and related groups, signed and encrypted with krbdsvc's AES256 key, targeting the KrbGlobal principal for gks.test. Every value here is attacker-supplied, and the domain controller is never asked. Keys redacted.
+
+I signed the PAC with krbdsvc's key in both places and did not use the KRBTGT key. The DC still accepted the ticket. That matches how silver tickets work: the ticket goes straight to the service, and the service checks the server signature, which uses the account's own key. The KRBTGT signatures are for the KDC to check, and this path never sends a request to the KDC.
+
+The normal Windows cache path did not use my imported ticket in this test. The client asks for cifs/<domain>, the name the domain controller accepts is KrbGlobal/<domain>, so the cached ticket never lined up. So I had Rubeus present the forged ticket on the wire itself: the same globalspn command, with a present option, opens a raw SMB2 session to a target DC, wraps the forged ticket in the session setup, and reads what comes back. No Impacket, no Windows redirector, just the forged ticket on the wire.
+
+Against an armed 2028 DC the session setup returned STATUS_SUCCESS with a session ID. The domain controller had accepted a forged ticket that named Administrator. With SMB signing and a tree connect added, the same run opened C$ and listed the root of the domain controller's system drive.
+
+Figure 2B: Rubeus presents the forged ticket to the domain controller over its own SMB2 stack, sending the sname KrbGlobal/gks.test verbatim. The DC selects krbdsvc's key, decrypts the ticket, and returns SESSION_SETUP STATUS_SUCCESS. A per-message-signed TREE_CONNECT then reads the controller's C$ share, 19 entries deep.
+
+Figure 2C: The cached ticket after the fact: a single entry for Administrator to KrbGlobal/gks.test, AES256, forwardable and renewable, with a 10-hour lifetime. The ticket was forged locally and imported, so the domain controller holds no 4769 that would explain its existence. Note the server name, KrbGlobal/gks.test and not cifs/gks.test, which is why the normal Windows cache path did not use my ticket.
+
+Reading the KDS root key already takes Domain Admin level access, so an attacker gains persistence here and no new privilege. The 30-day rotation does not lock the attacker out, because each new password derives from the same root key.
+
+Detection
+
+Where success auditing for Kerberos service ticket operations is enabled, the KDC writes a 4769 with the service name krbdsvc$. This tells you that a KDC issued a ticket through the feature. It does not tell you that someone forged one. The account is new in Server 2028, so record which clients request it now, in case the feature ships on by default and the event becomes common.
+
+Figure 3: A client reaching the domain name produces a 4769 service-ticket event with ServiceName krbdsvc$, the account that owns KrbGlobal. That account did not exist before Server 2028, so its appearance as a Kerberos service name is the canonicalization in action and the simplest baseline for the feature. Password redacted.
+
+On this preview build, the 4769 for krbdsvc$ shows a garbled client address, encryption type and status. All 89 krbdsvc$ events on my DC had the problem, and none of the roughly 500 events for other services did. Two extra bytes before the service SID push the later fields out of place. The service name is still correct, so match on that.
+
+For anyone pulling Event Tracing for Windows (ETW), there is richer telemetry on a dedicated provider, Microsoft.Windows.Security.Kdc (GUID F2C3D846-1D17-5388-62FA-3839E9C67C80, keyword 0x400000000000). That GUID is the one I pulled from kdcsvc.dll, and it also appears in jpazureid's aad_device_diagnostic script, listed in its KDC trace block alongside the core KDC provider, which independently confirms the provider. Two events carry the feature.
+
+KdcGlobalSpnRequest fires on every canonicalization attempt, emitted from KdcTryGlobalKerberosSpn, and carries Success, IsRodc, and KerbError.
+
+KdcGlobalSpnFeatureState fires at policy load, emitted from KerbGetKdcRegParams, and carries an EnableSource that records why the feature is on, whether from the registry value, the 2028 functional level default, or the WIL flag.
+
+Captured live, a domain name canonicalization and a KDC startup decoded to:
+
+KdcGlobalSpnRequest Success=1 IsRodc=0 KerbError=0 KdcGlobalSpnFeatureState EnableSource=1
+
+EnableSource was 1 with the feature on, and 0 after I set the registry value to 0. I am not mapping 1 to one of those sources yet.
+
+Figure 4: The KDC's own TraceLogging provider, Microsoft.Windows.Security.Kdc, decoded from the raw ETW payload against the field schema in kdcsvc.dll, since the events ship with no public manifest. KdcGlobalSpnRequest records each canonicalization with Success, IsRodc, and KerbError; KdcGlobalSpnFeatureState records at policy load why the feature is on through EnableSource.
+
+Conclusion
+
+The Global Kerberos SPN is a quiet new account, and my hope with this post is to make it a little louder for security awareness in case it ships on by default. Nothing here is a vulnerability; forging krbdsvc's ticket needs its KDS-derived key, which is already Domain Admin territory. These are preview builds, so details can change before release. This is a first look at a brand-new, krbtgt-shaped account, and I would expect more to surface as the feature matures.
+
+What defenders can act on today is concrete: krbdsvc$ is a new 4769 ServiceName to baseline, and the KDC carries two dedicated TraceLogging events of its own, so watch for those and keep reading the feature flags on every new build.
+
+Make sure that you have an effective KDS root key before you arm the feature. Add krbdsvc$ to your 4769 baseline. Protect the KDS root key, because anyone who has it can compute the krbdsvc key.
+
+Bonus: Can an attacker disable a Feature Flag through the registry?
+
+Yes, with privilege. I tested this on the Global Kerberos SPN flag. With the feature working, I used reg add to set EnabledState = 1 under Overrides\8\64078991 and rebooted. RtlQueryFeatureConfiguration(60678017) returned enabledState=1 (Disabled) for both boot and runtime, and the request for cifs/gks.test failed with 0xC000018B. Normal tickets still worked. Setting the value back to 2 and rebooting brought the feature back.
+
+The query takes the plain id from the DLL, but the registry subkey is the obfuscated form, so translate the id before you go looking. Watch Overrides\*\<obfuscated id> for the ids you care about. EnabledState = 2 means enabled and 1 means disabled, so a 1 on a security gate is a mitigation being turned off.
+
+One precise caveat, because it is an easy place to overclaim. The registry describes overrides, not defaults: an unconfigured feature has no key at all, so a missing key means ""default,"" not ""off."" Reading the store answers ""has someone overridden this?""; only behavior answers ""is the fix running?""
+
+Detection guidance
+
+A flag flip changes no patch state and no file on disk, so the usual checks stay quiet. What it does touch is the feature-configuration store, so that is the surface to watch.
+
+Audit writes to the Overrides key. Use a SACL with Event 4657, or Sysmon Event 13, on ...\FeatureManagement\Overrides\*. Add Sysmon Event 12 to catch the subkey a first-time override creates. Cover the policy path as well, ...\Policies\Microsoft\FeatureManagement\Overrides, where overrides are stored as values. On a DC, legitimate writers are essentially Windows Update and servicing, so any other writer is worth investigating.
+
+Watch for the Global Kerberos SPN. The key for this feature is 64078991 under any layer, and EnabledState = 2 means someone turned the feature on. The rule below also covers EnableGlobalKerberosSpnSupport. Setting that value to 0 and rebooting turns the feature off, even with the flag on.
+
+Correlate the logon path. UAC filters the interactive token, so tampering usually arrives through a scheduled task (Event 4698) or a network, batch or service logon (Event 4624, types 3, 4 or 5) followed by a write to the key.
+
+Baseline. Query RtlQueryFeatureConfiguration for the security-relevant ids across the fleet, so any deviation shows up as a diff.
+
+Minimal Sysmon rule:
+
+<RuleGroup name=""WIL feature override"" groupRelation=""or""> <RegistryEvent onmatch=""include""> <TargetObject condition=""contains"">\Control\FeatureManagement\Overrides\</TargetObject> <TargetObject condition=""contains"">\Policies\Microsoft\FeatureManagement\Overrides</TargetObject> <TargetObject condition=""contains"">\Control\Lsa\Kerberos\Parameters\EnableGlobalKerberosSpnSupport</TargetObject> </RegistryEvent> </RuleGroup>
+
+I tested this rule on a lab DC. A write to each of the three paths produced an Event 13, and a write to an unrelated key did not.
+
+Limits
+
+This is post-compromise. Disabling a gate through the registry takes write access to that key, which normally means local admin or SYSTEM on the host. It would be quiet defense evasion that re-arms behavior a fix had closed, not an entry point or privilege escalation. On my DC, Server Operators also inherit write access to that key. I did not test flipping a flag from that group.
+
+Results are scoped to the build tested. The Global Kerberos SPN findings come from Windows Server 2028 preview builds 29706 and 29716. Defaults and which flags are still gated can change between builds, so verify on your own.
+
+Expect noise from servicing. Windows Update and ReconcileFeatures legitimately write and reset overrides. Baseline before alerting, and weight alerts by the ids you care about.
+
+One last point: A security fix that is still gated could be switched off this way, given local admin or SYSTEM, while the patch keeps reading as installed. It is a narrow case, not every fix and not every host. So for the mitigations you actually depend on, it is worth knowing whether each is enabled on the host right now, not only whether the patch is installed. Patched is not the same as enabled.
+
+Thank you
+
+Thank you to Yarden Shafir and Jonathan Johnson for the honest feedback on my first feature flag post, which shaped how I wrote this one. Thank you to Jinish Kunjilikkattil for the LinkedIn post that started this research. Thank you also to Adi Malyanker, Yuval Gordon, and Michael Grafnetter for the managed service account work that the forging section builds on, and to jpazureid for the script that helped me confirm the ETW provider.
+
+And thanks to Susannah Matt for her help reviewing, formatting, and publishing this post.",first-party,1,full
+c6689253c741,c6689253c741,2026-12-22 18:00 UTC,General Security News,Huntress,Huntress Blog,Email and Collaboration Security; Zero Trust Secure Access,Article,Adversary Infrastructure New Huntress ITDR Feature,https://www.huntress.com/blog/itdr-adversary-infrastructure,It stopped 305 attack attempts at the door,"It started with a fire drill
+
+In March, our SOC watched a phishing-as-a-service operation turn Railway, a developer cloud platform with a spotless IP reputation, into a token-harvesting engine. Device code phishing lures hit 344 organizations across five countries in under three weeks. Microsoft had no reason to score those logins as risky. That was the whole point.
+
+So we did something we'd never done before. We hand-built a Conditional Access policy blocking Railway's IP ranges, validated it against 14 days of fleet traffic, and pushed it to every eligible Managed ITDR tenant. It stopped 305 attack attempts at the door. Zero legitimate logins were affected.
+
+Then the attackers moved to new infrastructure. They always do.
+
+That's the problem we built Adversary Infrastructure to solve. It's the newest capability in Huntress Managed ITDR, and it turns that one-time emergency response into continuous protection. When one tenant gets hit, every tenant gets the block. We call it herd immunity for identity.
+
+Attackers are renting clean infrastructure and scaling with AI
+
+The Railway campaign told us something about how identity attacks work now. Across 344 victims, we found no two identical phishing lures. Each one was tailored enough to slip past email filtering. That kind of variety at that kind of volume means automation or AI is writing the lures. The group behind it, EvilTokens, sells a storefront with AI workflows for bypassing filters, personalizing pretexts, and hunting inboxes for wire fraud targets. It even has a 24/7 support desk.
+
+The infrastructure side has changed too. Attackers don't need to buy bulletproof hosting anymore. They rent clean, cheap, trusted cloud space, stand up a token relay in minutes, and tear it down when it's burned. Developer platforms, VDI tunnels, and AiTM relays all look legitimate to Microsoft's risk scoring until someone proves otherwise.
+
+The scale is hard to overstate. In a single 14-day window, 5,086 distinct attacker IP addresses hit the Huntress fleet. Partners can't curate blocklists at that pace. Nobody can, by hand.
+
+What Adversary Infrastructure is
+
+Adversary Infrastructure blocks attackers at the Microsoft 365 sign-in, before they ever get a session.
+
+Figure 1: Adversary Infrastructure in the Huntress Platform
+
+When the Huntress SOC confirms the hosting, relay, or proxy infrastructure behind a compromise in one tenant, we turn it into a blocking Conditional Access policy in every eligible, opted-in tenant. Attacks from that infrastructure fail at sign-in instead of becoming incidents you have to clean up.
+
+It's precision blocking, sourced from real attacks we've already investigated across the 17M+ identities we protect. Only the IP ranges that are bad, nothing else. Huntress maintains it end to end. There's no blocklist for you to curate, no policy for you to write, no threat feed for you to consume. And it's included in Managed ITDR for Microsoft 365 at no extra cost.
+
+How it works
+
+The whole loop runs from one confirmed incident to fleet-wide blocking, often the same day.
+
+The SOC confirms a compromise with a real incident in a real tenant, with the hosting, relay, or proxy addresses behind it.
+
+Detection engineers validate the infrastructure. It has to be datacenter or hosting space, scoped tightly to the evidence, with zero legitimate logins anywhere across the fleet and confirmed reports from at least two unrelated partners. A second engineer reviews every nomination. If real users log in from an address, it doesn't ship.
+
+Huntress deploys the block. New campaigns go to our own canary tenants first. Then one blocking policy with one named location per campaign - each labeled [HUNTRESS] - roll out to every eligible, opted-in tenant.
+
+Figure 2: Conditional Access policies by campaign in Adversary Infrastructure
+
+The next attack fails at sign-in. No token is issued. The attack never becomes an incident.
+
+You get the receipt. Every block produces a Low severity incident report naming the targeted identity, source, and campaign, and the credential the attacker tried to use gets rotated.
+
+We check every tenant daily, repair drift, and update ranges as attackers rotate. We never touch policies you authored. Tenants that can't run Conditional Access still get the same detections and incident reports, just after the sign-in instead of before.
+
+Two campaigns that brought you Adversary Infrastructure
+
+Every campaign we've turned into fleet-wide protection started as somebody's very bad day. Here are two.
+
+LSHIY LLC: 81 million login attempts from one IPv6 range. Three months after Railway, our SOC spotted a password spray replaying validated credentials through ROPC, a legacy auth flow that skips the MFA prompt entirely. It compromised 78 accounts across 64 organizations. Here's the part that stung: 55 of those accounts had active Conditional Access policies requiring MFA. The policies looked right. They just didn't cover the flow the attacker used. LSHIY is now a live Adversary Infrastructure campaign. The next tenant that range touches blocks it at sign-in, whether or not its MFA policy has a gap.
+
+1337 Services GmbH: ten weeks of token replay. Between July and September, an attacker captured sessions through AiTM relays and replayed the stolen tokens from a German hosting provider's 193.26.115[.]0/24 IP range. We responded at 79 organizations: 497 successful sign-ins against more than 200,000 failed attempts. The operator rotated through six addresses in that range, one after another, with quiet periods between phases. A block written for one address did nothing against the next. Microsoft flagged them individually. Range-level blocking, maintained by Huntress and updated as the attacker moves, is built for exactly this pattern.
+
+In both cases, the first tenants hit paid the price of cleanup: rogue devices, wiped MFA methods, hidden inbox rules, a payroll email sent to an outside CPA. With Adversary Infrastructure, the next tenant never gets that far.
+
+Where Managed ISPM fits
+
+If you're wondering why Conditional Access blocks live in ITDR when Managed ISPM already manages Conditional Access, here's the clean answer.
+
+ISPM is posture. It deploys broad, durable controls that close whole classes of attack: block device code flow, restrict legacy auth and ROPC, require MFA for all apps. These controls aren't aimed at any one adversary. They're the baseline, and they stay in place. Every policy runs in Learning Mode for 14 days first, so nothing breaks.
+
+Adversary Infrastructure is response. It's narrowly scoped to the exact IP ranges behind incidents the SOC has already reported. It changes as campaigns rotate. Every block fires an incident report. Blocking device code flow is an ISPM policy. Going after Railway is an ITDR policy. Both are Conditional Access, doing different jobs.
+
+They're also better together. ISPM built the plumbing and the expertise to deploy Conditional Access across thousands of tenants without locking anyone out. That's what let us turn the Railway response into a product at all. Posture closes the door. Response catches whoever's still trying the handle.
+
+Already using Managed ITDR? Turn Adversary Infrastructure on to unlock this new protection
+
+Adversary Infrastructure is live in Managed ITDR for Microsoft 365 starting today, November 5.
+
+Existing ITDR partners are opted out by default and can turn it on from the ITDR settings page. Partners onboarding from today forward are opted in by default. Eligible tenants need Entra ID P1 or P2 (Business Premium, or E3 with P1, and up), Security Defaults off, and a healthy, fully onboarded tenant in Huntress.
+
+You must be opted in to be protected, and every tenant you opt in strengthens the herd.
+
+Want the full story? Join me, Rich Mozeleski, and Matt Anderson on November 19 for the livestream Herd Immunity for Microsoft 365: How We Stop Attacks at Sign-In. We'll walk through the campaigns, the nomination gate, and what's coming next.
+
+Ready to try out Adversary Infrastructure in Managed ITDR? Start your free, 14-day trial of Managed ITDR today.",first-party,1,full
 77bb4352138e,77bb4352138e,2026-12-22 08:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Other/General,Article,Where Cybercrime Scam Money Goes: From Fake Ads to Spy Ring,https://www.huntress.com/blog/declassified-apac-follow-the-money,The bargain is only the first stop The phony projector ad is just one of countless scams floating around the internet,"Imagine shopping online for an important kid in your life and stumbling upon a video advertising 5D holographic projection technology, the kind that's supposed to make a room feel like an AI-driven immersive experience. That's exactly what Jai Minton's dad was doing when he found a video that seemed to be from Australian retailer JB Hi-Fi, announcing a mega sale on the technology. Come down to the store or pick one up online at a discount, it said.
 
 A sale at a retailer he knew and trusted meant it had to be real. Before ordering this epic gift for his grandson, he phoned his local JB Hi-Fi to ask whether they stocked it. The staff had never heard of it. He told them they must have seen the video, and they told him it sounded like a scam.
@@ -4630,36 +4900,3 @@ Interested in testing?
 If you're a partner or customer interested in taking part in Phase 1 testing, let your Huntress account manager know. We welcome your feedback as we work through this in stages.
 
 For the complete scope and latest details, please refer to the official EU Data Hosting statement (if anything in this post differs from that statement, the statement takes precedence).",first-party,1,full
-bb76389af105,bb76389af105,2026-11-23 08:00 UTC,General Security News,Huntress,Huntress Blog,Network Security,Article,Why Resilience Has to Come First,https://www.huntress.com/blog/why-resilience-has-to-come-first,"Whether the disruption is a cyberattack or a technology failure, a business is only as resilient as its recovery plan","Acknowledgments: Special thanks to Bryson Byrd and Muhammad Yahya Patel for their contributions to this write-up.
-
-Microsoft Outlook went down, US flights were grounded, and Chase banking customers reported problems accessing their accounts, all within a week. Even the National Security Agency's classified network, NSANet, was disrupted. Outages are dominating the headlines, and speculation is running wild. Tinfoil hats are having a moment.
-
-Whether the disruption is a cyberattack or a technology failure, a business is only as resilient as its recovery plan. Here's what the outages show and what every business leader should be prioritizing.
-
-The rush to find a culprit
-
-When something this big breaks, people want a culprit. Bryson Byrd, Cybersecurity Advisor at Huntress, told The New York Times, in its coverage of the National Security Agency network disruption, that ""you don't need a cyberattack to bring operations to a halt."" He's also seen how quickly people label an outage a cyberattack or an AI failure before anyone has the details, which means decisions get made on conjecture.
-
-What Microsoft, the FAA, and Chase say happened
-
-Each organization pointed to a failure inside its own technology. A Microsoft executive said the outage, which began on November 12 and, according to ABC News, stretched across two workdays, stemmed from several problems piling up, including a hidden software flaw and reduced server capacity as demand rose. The FAA said its legacy equipment became unstable when data flooded its network, which disrupted communications and radar feeds. Chase cited a software bug in on-premises hardware systems and said customers kept access to their funds. The causes were different, but the problem for customers was the same.
-
-Recovery isn't always a priority, but it should be
-
-Muhammad Yahya Patel, Cybersecurity Advisor at Huntress, says spend has gone into preventing and detecting incidents, and far less into how the business keeps running when one gets through. The clearest sign is what happens when you ask leadership what the business does during an incident. You rarely get an answer that is both consistent across the room and detailed. Inconsistent answers show there's no shared plan, he says. Vague answers show nobody has practiced it. In a well-prepared organization, leaders can walk through the playbook without hesitation and know where the documentation is.
-
-The business still has to keep running and recover, regardless of what caused the disruption. The test is whether its recovery plan has kept up with the systems it covers. A plan written only for cyberattacks leaves a gap, because a vendor outage like Microsoft's has no attacker to respond to.
-
-Downtime is a business decision
-
-Resilience is ongoing work that the board and executives own. It can't land on IT alone. Everyone should know their role in the recovery plan. An alternative system only helps if the business can switch to it.
-
-Start by listing the services and technologies the business can't operate without. For each one, work out what downtime would cost in minutes, hours, days, and weeks. Then decide, service by service, whether to pay for an alternative to keep it running or accept that the business can go without it for a while. Accepting downtime is a legitimate decision. Discovering that you made it by default in the middle of an outage is the failure.
-
-Where the plan is stored is part of the plan. If it's in SharePoint and an outage takes down Microsoft 365 or the network, you don't have a plan, so keep a copy offline. If a core service depends on one provider, decide how long you can go without it. Then check whether that provider has promised to restore it that fast. Any alternative has to be tested before it's needed, and every organization needs, at a minimum, a way to reach customers and partners outside its main systems.
-
-Make recovery the priority
-
-Ask your leadership team what the business does when systems go down. Compare the answers. If they differ, bring the group together to agree on the services the business can't function without. That list is where you start working out what downtime costs and which providers each service depends on.
-
-The next outage may have a different cause, but customers will ask the same thing: can you keep running? The answer should be ready before they ask.",first-party,1,full

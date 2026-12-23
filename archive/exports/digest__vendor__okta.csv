@@ -1,4 +1,171 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+b5db7281c904,b5db7281c904,2026-12-23 00:00 UTC,"Attacks, Breaches & Threat Intel",Okta,Okta Blog,AI Security; Attack Surface Discovery; Identity Security Posture Management; Threat Intelligence,Article,Shrinking your attack surface for the agentic era,https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/,"Challenging existing threat models One of the most pressing challenges agentic frameworks pose is the ability to exploit exposed secrets, misconfigurations, or vulnerabilities...","Executive Summary
+
+Agentic Offensive Frameworks (AOFs) such as ARTEX and Cairn pose a fundamentally different challenge to security teams. Agent swarms provide attackers the ability to act upon the discovery of a stolen secret or a vulnerable component at unprecedented speed and scale.
+
+These tools give even the least capable threat actor the means to achieve compromise. In the hands of the most capable state-aligned and cybercrime actors, they provide the means to disrupt the operations of any organization reliant on digital services.
+
+As defenders, if we don’t change our threat model, these tools will degrade trust in the digital services our societies rely on.
+
+This blog post summarizes changes Okta is making to its core IDaaS product to address agentic attacks.
+
+Challenging existing threat models
+
+One of the most pressing challenges agentic frameworks pose is the ability to exploit exposed secrets, misconfigurations, or vulnerabilities faster than security teams can detect and respond.
+
+Okta has already invested in numerous methods of detecting agentic attacks across both of our core platforms. A subset of practical detections for customers are provided at the end of this article.
+
+Our analysis of successful AOF attacks suggests that there are limits to what detection and response can achieve at machine scale against a non-deterministic, persistent adversary.
+
+Every organization needs to now openly challenge its existing threat models and assumptions, address accumulated security debt, and shift to a protective posture that reduces its total attack surface and promotes system resilience.
+
+Okta’s role in attack surface reduction
+
+Okta Threat Intelligence has observed numerous AOF-directed attacks in which agents armed with valid secrets/tokens were able to disrupt an organization's operations.
+
+In most cases, the agents executed on known misconfigurations or risky practices already flagged for customers using Okta Threat Exposure Analyzer (TEA) and detectable using our catalog of customer security detections.
+
+We have observed numerous opportunities to forcibly reduce the attack surface of customer Okta environments. As a result, we have made the following changes to keep our customers safe:
+
+Change
+
+Previous threat model assumption
+
+Agentic Offensive Framework context
+
+Okta is gradually disabling the Okta Classic authentication endpoint (/api/v1/authn*) in Okta Identity Engine orgs Administrators can disable this legacy Classic endpoint in OIE directly with a new early access feature at their discretion. We recommend that all customers verify that no integrations are hitting the /api/v1/authn* endpoint and remediate any issues before disabling it.
+
+The classic authentication endpoint remained accessible in OIE orgs for backwards compatibility so customers could migrate to OIE without rewriting existing integrations. The assumption was that there was minimal risk to maintaining this endpoint, given that sign-ins still required valid credentials. If customers no longer needed it, they could rate-limit the endpoint to zero.
+
+Okta Threat Intelligence has observed agent skills developed for offensive security operations that target the classic sign-in endpoint, as it does not support app sign-in policies in which device context is evaluated at sign-in.
+
+Okta has disabled the ability to read client secrets after an OIDC app integration is created. Client secrets are only shown once upon creation and can’t be retrieved afterwards.
+
+If you use infrastructure-as-code or have any automation or scripts that read client secrets, it is recommended to store the secret in your organization’s approved secrets manager.
+
+Reading a client secret requires a highly privileged role - the existing threat model held that if an account with this role were compromised, the threat actor would be able to take far more destructive actions than reading an app secret.
+
+Okta Threat Intelligence has observed attacks by agentic offensive frameworks in which lateral movement was accelerated by a compromised administrator account reading app secrets. The compromise of a large number of client secrets slows recovery for affected organizations.
+
+Okta plans to release scoped SSWS API tokens in Q2 2027. Admins will be able to limit a token to specific permissions rather than inheriting the full permissions of the user account that created it.
+
+Until then, it is strongly recommended moving API integrations to OAuth 2.0 service apps and applying IP allowlisting to any remaining SSWS tokens.
+
+Okta launched API service integrations using short-lived OAuth 2.0 tokens in 2022 as an alternative to SSWS tokens. Customers still using long-lived SSWS API tokens were given the option of allowlisting the IP range from which these tokens could be used in February 2024.
+
+Okta Threat Intelligence has observed threat actors targeting privileged accounts during attacks and abusing any API tokens associated with those accounts to further their goals. In all observed incidents, the customer had not applied IP allowlisting to the token.
+
+We will publish a change log below in anticipation of adding more ways to reduce the attack surface over the coming weeks and months.
+
+Appendix: Detections relevant to AOF activity
+
+Control
+
+Use case
+
+System Log event
+
+Constrain the issue and use of OAuth tokens by client
+
+AOFs frequently attempt to access and replay tokens discovered during an intrusion. Requests made using those tokens will originate from attacker infrastructure. Okta customers can constrain the use of short-lived tokens issued by Okta for machine-to-machine flows to an authorized client by selecting DPoP (demonstrating proof of possession) at app creation.
+
+Once a token is DPoP-protected, service provider apps can more easily detect potential abuse.
+
+The following catch-all query identifies DPoP failures observed on the IdP side:
+
+eventType sw ""app.oauth2"" AND outcome.result eq ""FAILURE"" AND outcome.reason co ""dpop""
+
+Constrain the issue and use of OAuth tokens by IP
+
+AOFs frequently attempt to access and replay tokens discovered during an intrusion. Requests made using those tokens will originate from attacker infrastructure. Okta administrators can constrain the IP address or range from which an short-lived OAuth token can be issued or used.
+
+Once a token is DPoP-protected, service provider apps can more easily detect potential abuse. The following IdP-side query detects when a token is requested from outside of an allowlisted IP range.
+
+eventType eq ""system.oauth2.token.request_outside_allowed_range""
+
+Constrain the use of SSWS tokens by IP
+
+Okta administrators can constrain the IP address or range from which a long-lived, static (SSWS) token can be used.
+
+The following query detects when a request for Okta management API resources using an SSWS token originates from outside of an allowlisted IP range.
+
+eventType eq ""system.api_token.request_outside_allowed_range""
+
+Detect and prevent suspicious sign-up events (fraudulent account registration)
+
+AOFs frequently create new accounts using disposable email services to perform web application security tests from an authenticated account.
+
+For Okta Identity Protection:
+
+eventType eq ""user.lifecycle.create"" AND securityContext.email.isDisposableDomain eq true
+
+Alternatively, build your own detection using our published indicators and the Okta Security Detection Catalog
+
+Enroll users in strong authenticators such as Okta FastPass, passkeys or smart cards and enforce phishing resistance in policy
+
+AOF attacks often begin with previously compromised credentials. In other cases, AOFs will use credential stuffing, password spray and other brute force techniques to access an account. An account that can only be accessed using a phishing resistant method of authentication is impervious to these credential-based attacks.
+
+AOFs with privileged access will attempt to read client secrets of apps for persistence.
+
+Okta FastPass can identify requests to sign-in that fail origin challenges:
+
+eventType eq ""user.authentication.auth_via_mfa"" AND outcome.result eq ""FAILURE"" AND outcome.reason eq ""FastPass declined phishing attempt""
+
+Okta also takes preventative steps in-line when users sign-in via known malicious infrastructure:
+
+eventType eq ""security.threat.ioc.detect""
+
+Okta ITDR (Permiso) and Identity Threat Protection can also alert on changes in session context in downstream applications.
+
+Detect and respond to anomalous OAuth client secret read events
+
+AOFs with privileged access will attempt to read client secrets of apps for persistence.
+
+eventType eq ""app.oauth2.client.read_client_secret""
+
+Detect and respond to anomalous access patterns and high failure rates.
+
+AOFs with access to a user account often attempt to access apps that are not assigned to the user. AOFs are also capable of accessing apps at a frequency improbable for a human user.
+
+Okta ITDR (formerly Permiso) includes a rich set of detections for anomalous access patterns in both identity providers and in downstream apps.
+
+Attempts to access an application not assigned to a user:
+
+eventType eq ""app.generic.unauth_app_access_attempt""
+
+Attempts to authorize an application that is not assigned to a user:
+
+eventType eq ""app.oauth2.authorize"" AND outcome.result eq ""FAILURE"" AND outcome.reason eq ""user_not_assigned""
+
+Okta’s security detection catalog also lists suggested queries for repeated app access failures and apps accessed at high frequency.
+
+Detect and respond to reconnaissance related to app integrations
+
+AOFs routinely test OAuth integration for common configuration weaknesses.
+
+Determine which authentication method the integration uses,
+
+Attempt to send invalid tokens to the token endpoint,
+
+Determine whether the app integration allowlists a redirect_uri,
+
+Attempts to check whether PKCE challenges are enforced
+
+A client attempts to authenticate using the wrong method (client secret vs JWT etc):
+
+eventType eq ""app.oauth2.token.grant"" AND outcome.result eq ""FAILURE"" AND outcome.reason eq ""invalid_token_endpoint_auth_method""
+
+A client attempts to authenticate using an invalid authorization code:
+
+eventType eq ""app.oauth2.token.grant"" AND outcome.result eq ""FAILURE"" AND outcome.reason eq ""invalid_authorization_code""
+
+The redirect_uri (callback url) in a request was not allowlisted in the app configuration:
+
+eventType eq ""app.oauth2.authorize"" AND outcome.result eq ""FAILURE"" AND outcome.reason sw ""illegal redirect_uri""
+
+An authorization request is missing a required PKCE code challenge:
+
+eventType eq ""app.oauth2.authorize"" AND outcome.result eq ""FAILURE"" AND outcome.reason eq ""pkce_missing_challenge""",first-party,1,full
 f5c467c3467d,f5c467c3467d,2026-12-21 14:00 UTC,"Attacks, Breaches & Threat Intel",Okta,Okta Blog,Identity Security Posture Management; Threat Intelligence,Article,State-aligned ARTEX operator targets chipmakers and newsmakers,https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/,"Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large...","Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this cluster is likely aligned with the interests of the People’s Republic of China (PRC). For this full post, go to the Okta Threat Intelligence blog.",first-party,1,full
 8b21538c5001,8b21538c5001,2026-12-17 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management,Article,Node.js 26.x Security Update (CVE-2026-143945),https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/,"js project published a security advisory addressing CVE-2026-143945, a critical memory corruption vulnerability in JSON","What happened?
 
@@ -10,7 +177,7 @@ Our teams are actively investigating to assess any potential impact across the O
 
 We will continue to provide updates as available.
 
-Last Update: December 17, 2026 at 07:01 PM PST",first-party,4,full
+Last Update: December 17, 2026 at 07:01 PM PST",first-party,5,full
 a61c08e01c95,6b10d6ec0951,2026-12-17 00:00 UTC,Vulnerabilities & Patching,Okta,Okta Blog,Vulnerability Management; Identity Security Posture Management,Article,Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930,https://sec.okta.com/articles/2026/12/linux-kernel-dirty wrap-security-update-cve-2026-145930/,9) addressing a local privilege escalation flaw in the kernel’s TLS (kTLS) module that allows an unprivileged local user to overwrite the page cache of read-only files and gain...,"What happened?
 
 On December 16, 2026, the Linux kernel project published CVE-2026-145930 (coined “Dirty Wrap”), alongside stable kernel security updates (Linux 6.1.195, 6.6.165, 6.12.122, 6.18.68, and 7.3.9) addressing a local privilege escalation flaw in the kernel’s TLS (kTLS) module that allows an unprivileged local user to overwrite the page cache of read-only files and gain root access.

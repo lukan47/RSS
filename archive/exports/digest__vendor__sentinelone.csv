@@ -1,4 +1,57 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+e2c5110f65e7,e2c5110f65e7,2026-12-23 13:00 UTC,General Security News,SentinelOne,KnowBe4 Blog,Email and Collaboration Security; Identity Security Posture Management; Data Security Posture Management; Network Security,Article,"New Year, New Security Habits: Start the Year Cyber Safe",https://blog.knowbe4.com/new-year-security-habits-cyber-safe,"As the threat landscape has evolved significantly, scammers increasingly leverage artificial intelligence to craft sophisticated messages, replicate voices and generate...","As the threat landscape has evolved significantly, scammers increasingly leverage artificial intelligence to craft sophisticated messages, replicate voices and generate convincing synthetic videos, rendering traditional indicators like spelling errors obsolete.
+
+According to KnowBe4's Phishing Threat Trends Report, AI was involved in 86% of phishing attacks in the first half of 2026, while 86% of workers report that deepfake technology has made distinguishing authentic content exceptionally difficult, leaving 64% concerned about falling victim to a deepfake scam.
+
+The good news: you don't need to become a security expert to stay ahead. A few small habits, most of them taking five minutes or less, will make you a much harder target for scammers this year.
+
+Do today:
+
+These five steps close the biggest gaps first.
+
+Set up passkeys as your primary sign-in method for your email, and keep multi-factor authentication (MFA) as a backupYour email account is the master key: anyone who controls it can reset the password on almost everything else. Use an authenticator app rather than text messages for your MFA backup whenever possible.
+
+Lock down your bank, payment, and shopping accounts with passkeys, or at least MFA Check your account settings under “login security” or “two-step verification” and turn them on now to stop thieves from draining your money.
+
+Agree on a family safe wordVoice cloning means a call that sounds like a family member may not be real. Pick a word or phrase that only your family knows and use it whenever someone asks for money or sensitive information urgently.
+
+Switch on automatic updatesDo this on your phone, laptop, and the apps you use most. Updates quietly fix the security holes criminals rely on.
+
+Adopt the ""pause and verify"" ruleIf a call, text or message creates urgency and asks for money, codes or passwords, stop. Hang up and contact the person or company using a number you already trust, not the one in the message.
+
+Do this week:
+
+Spread these across the week so they never feel like a chore.
+
+Set up a password managerInstall one, create a strong master password and let it generate unique passwords for you. Add your most important accounts first and a few more each day.
+
+Check whether your details have been in a data breachSearch your email addresses on a breach-notification site such as Have I Been Pwned, then change the passwords for anything that shows up.
+
+Enable the use of a Passkey whenever possibleMany major services now let you sign in with your fingerprint, face, or device PIN instead of a password. Passkeys are much harder for scammers to steal.
+
+Treat unexpected invites like unexpected emailsCalendar invitation phishing rose 49% in the first half of this year compared to the previous time period. If you don't recognize the sender or are not expecting the invitation, check before you accept or click the link.
+
+Check your privacy settings on one social accountLimit who can see your birthday, phone number, location, and friends list. The more a scammer knows about you, the more convincing their story.
+
+Think before you paste into an AI chatbotAvoid sharing financial details, passwords, health information, or anything about work. Check whether your chatbot lets you turn off chat history or training on your data and if so, do it.
+
+Do this month
+
+These steps take a little longer to get started, but they pay off all year.
+
+Back up your photos and important filesTurn on automatic cloud backup and keep a second copy on an external drive. If ransomware or a lost phone strikes, you won't lose what matters most.
+
+Close accounts and delete apps you no longer useEvery forgotten account is a possible breach waiting to happen. Start with old shopping, gaming, and social accounts.
+
+Lock down your home Wi-FiChange the default router password, use WPA3 or WPA2 encryption and install any router updates.
+
+Update your account recovery detailsMake sure the backup phone number and email on your key accounts are ones you still control. Out-of-date recovery details are a common way for attackers to take over accounts.
+
+Help someone you loveSet up MFA or a password manager for a parent or grandparent, or share your safe-word rule with a teenager. Security is easier when everyone around you is protected too.
+
+If something goes wrong
+
+We all make mistakes from time to time, but taking prompt action can make all the difference in staying safe. Should you accidentally click a suspicious link or share sensitive details, simply update your passwords right away, reach out to your financial institution if money might be involved, and don't hesitate to inform someone you trust, as reporting an incident early helps mitigate damage and protects those around you.",first-party,1,full
 64ada571f1d0,64ada571f1d0,2026-12-21 16:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Infosecurity Magazine,Data Security Posture Management; Identity Security Posture Management; Mobile Security,Article,Eurostar Warns Travelers of Scams After Supplier App Incident,https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/,Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys,"Eurostar has confirmed a security incident linked to a supplier app and warned passengers to watch for scam messages about their journeys.
 
 The incident took place on December 17, and Eurostar disclosed it in a December 19 statement on its press site. The high-speed rail operator said customers' payment details, passport information and passwords had not been compromised.
@@ -328,7 +381,6 @@ The sc query ntds check tells the operator whether the web server is itself a do
 We also saw a relay-style channel. The first command prints NEMESIIS-HIT, fetches boot.ps1.txt from /c2.ashx?op=getbuild with an X-C2-Key header and runs it with -Parent and -Src arguments naming the server it came from. The same path was served from many addresses, which suggests compromised hosts serve the next hop, though we have not recovered the script to confirm it.
 
 A PowerShell implant that calls itself BackHole Beacon v2 disables AMSI, speaks raw HTTP over TcpClient with an XOR routine and carries its own SOCKS5 listener. Its server is the IP that hosts the AnyDesk installer above. One operator also tested an HttpListener on hxxp://+:80/Temporary_Listen_Addresses/, a default HTTP.sys reservation any user can bind, which would let the application pool identity se [truncated for CSV - full text is in the JSON export]",first-party,1,full
-2c0c70320221,c4020d571070,2026-12-18 07:40 UTC,General Security News,SentinelOne,Google News: SonicWall,Network Security,Article,Best Firewall Solutions for Startups: Top 10 Ranked & Compared (2027),https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDlEdWNsWExZeENOam9rZURhV1VHbm1fbVpBQW43MzRHWTJRdW1JNlhDRU0wRU9GX05vTjU4YU5WNDJVc1N4WTh1eGtCTklQeF9QU2hwUEl6eU5MQmc1anBJQ2FmOWVnWTRnV1FVV0hRbExESlhkUTNCN3FsWGg2bUl6UGdQYWZjdmdtQXNJdUvSAZYBQVVfeXFMTVl5S2NNOXR2c09maWNtSXliZFRRVE1PMWNqU3JOc2tUUk5kRmRzNnpSa0VZNE9TTnA0VUpSaU1XOGJFd3ptQmMxWkVOZTl0QnNYVkNzUWRfc3FicHh5czExSWJ4N2ZwQW1kX2lFeWpCM0pIcHJPT2FLQ05vbzl5em40UkFBaDE2bTM5ZlcwMm5XY3gxQllB?oc=5,,,aggregator,0,none
 46a14c5af4df,46a14c5af4df,2026-12-18 00:00 UTC,General Security News,SentinelOne,Claude Blog,AI Security; Server & Workload Protection; Network Security,Article,Seven security projects for defenders to start now,https://claude.com/resources/articles/seven-security-projects-defenders-start-now,VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published,"In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away to find and close security gaps. Most of them are within a security team's reach in days or weeks. Now we’re sharing the work that requires more investment.
 
 These projects take time and budget, and many need buy-in from teams beyond security. None of them are new ideas, but what has changed is how much time defenders have when something goes wrong. In our September threat intelligence report (opens in new tab), we described a compromise that went from one stolen developer token to full administrative control of a cloud environment in roughly three hours.
@@ -1136,7 +1188,7 @@ Behind the scenes at a Washington Capitals game, a Cisco partnership ensures a d
 From first serve to match point: Inside the technology powering the Cincinnati Open
 
 How a massive digital transformation is turning the Lindner Family Tennis Center into a year-round, hyper-connected destination.",first-party,1,full
-67c62d5f5145,67c62d5f5145,2026-12-14 14:07 UTC,General Security News,SentinelOne,Google News: Optiv,N/A,Article,Optiv Wins Top Workplaces 2026 Award from the Kansas City Star,https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ19pbDJ6eXpxSVdHSy03R29VUEg5YUFwNkN5MVZVZk1kc1dmV1NmY1JYU1FVN0pZeUhWMXpyb0t4NTBDaUZhaWE5Z2JiZXdiUndUWlVoYVFYWUpGU0VVQ21oWk5DZG9OTkhWRXdLN2xaaDBGSXhRR3UzYU43ZmgycU9uX095T2REb05sbmg4NEtWYnZldExVZ1Y5cEtUTUI4MXlYaFp2bnNnZzJ6d0ctRHFIRzljNl9zS1E?oc=5,,,aggregator,0,none
+bfc43e755621,67c62d5f5145,2026-12-14 14:07 UTC,General Security News,SentinelOne,Google News: Optiv,N/A,Article,Optiv Wins Top Workplaces 2026 Award from the Kansas City Star,https://news.google.com/rss/articles/CBMilgFBVV95cUxORHpORGRHTGRkR1JRLWJqTFNtcFZHazR0cDZkblI3ald2cVBmU0xMZ080NWtkMEc2Q2dsZU9SNkFVVktveTUyQ2NPZTZCcy1PcXV5Nl9fczNqNFVUMC02R2NLdnFnR2tNdFdBeUdkVHZVVVE2eGRoRVJJREZWdU5JRUtVSHJTSEQ4OExueTF5Q3poT1l3akE?oc=5,,,aggregator,0,none
 42a950172d5a,42a950172d5a,2026-12-14 14:00 UTC,Business & Industry News,SentinelOne,Cisco Newsroom,AI Security,Article,Cisco acquires startup Crimson Ray,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-acquires-startup-crimson-ray.html?source=rss,"Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk...","Cisco Systems has acquired Crimson Ray, a startup focused on artificial intelligence security, to bolster its agentic security operations within the Splunk platform, according to insights from CRN.
 
 The acquisition, announced by Kamal Hathi, senior vice president and general manager of the Splunk business unit, marks Cisco's fourth deal of 2026. Crimson Ray, founded six months ago by engineering veterans from companies including Google and Microsoft, developed an AI harness designed to unify disconnected security systems. This technology creates a reasoning layer that helps security teams reduce decision-making time.
@@ -2546,6 +2598,7 @@ Agentic CBOM toolkit on GitHub
 Point the Agentic CBOM toolkit at one of your container images to see the reachable crypto tree, then run a compromise drill to find which paths need a config change and which need an upgrade.
 
 Try the Agentic CBOM toolkit on GitHub",first-party,1,full
+d3975f261fe9,d3975f261fe9,2026-12-04 00:52 UTC,General Security News,SentinelOne,Google News: WWT,N/A,Article,"In 1984, A FedEx Salesman Borrowed $2,000 From His Father To Start A Business. Today, He's Worth $12.3 Billion",https://news.google.com/rss/articles/CBMilgFBVV95cUxPcjNLZVdrQm9PZ0lyTGtVZHNpa29TNXNCQUpRRU9FTUFUQi12cXRqUEdiNlVMNmpCaXdYTklHNTNNZHdJMWVISGEzZFFUQnptRERaTWJjUjYya1BWVTVLSE9Cd3l1aGZFQWpHakhqUHVxb2RCUDE4UnNZdlRadkdKd19mcExmVjB1VThYUzh4M2VBaFUtNkE?oc=5,,,aggregator,0,none
 7cf9255f49ba,7cf9255f49ba,2026-12-03 22:38 UTC,"Policy, Legal & Compliance",SentinelOne,SentinelOne Blog,Endpoint Security; AI Security,Article,Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption,https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/,An outside panel of cryptographers found the attack far too costly to threaten those standards and recommended continuing the transition,"Executive Summary
 
 On December 2, 2026, the NSA advised users of National Security Systems to immediately accelerate their move to post-quantum cryptography (PQC). The agency cites recent discoveries by frontier AI developers that affect the security of some cryptography in use, alongside the existing threat from quantum computing. It also states that adversaries are already collecting encrypted data to decrypt once they can. The advisory, Immediate Actions to Push Toward Post-Quantum (PP-26-4956), provides six steps organizations need to implement right away.
