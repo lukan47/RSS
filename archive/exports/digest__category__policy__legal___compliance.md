@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-23 21:33 PHT
-66 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-24 03:54 PHT
+62 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (66)
+## Policy, Legal & Compliance (62)
 ### [Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack](https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/)
 2026-12-23 · Databreaches.net
 Evidence: press · single source · excerpt only
@@ -87,7 +87,7 @@ Theodore J. Kobus III of BakerHostetler Law writes: What we are experiencing cur
 
 ### [Alleged ShinyHunters Members, BreachForums Founders Indicted](https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted)
 2026-12-22 · Dark Reading
-Evidence: press · 4 sources · no text
+Evidence: press · 3 sources · no text
 
 ### [Archetyp dark web drug market founder sentenced to nine years in prison](https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/)
 2026-12-22 · Help Net Security
@@ -112,76 +112,6 @@ Eurojust hosted meetings between prosecutors from Germany, the Netherlands, Spai
 The evidence has since led to action against people who sold and bought drugs on Archetyp, and more investigations are under way.
 
 “The judgment demonstrates the importance of international judicial cooperation in combating crime on the dark web, not only in dismantling illicit online marketplaces but also in identifying and bringing those responsible to justice and recovering criminal proceeds,” Eurojust stated.
-
-### [US charges ShinyHunters members with operating BreachForums hacker forum](https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/)
-2026-12-22 · Bleeping Computer
-Evidence: press · 4 sources · full text
-
-> The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums...
-
-The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum.
-
-Both defendants, 23-year-old Adel Zohair El Mainy (aka 'Yurosh,' 'Yuro'SH,' 'Yuro,' and 'ShinyHunters') and 27-year-old Rafael Lenoir (aka 'Trihash,' '3H,' 'Hollow,' and 'Clownpiece'), were arrested in France in 2025, where they also face prosecution.
-
-A grand jury indictment alleges that they took part in cybercrime activities linked to the ShinyHunters gang and charges El Mainy and Lenoir with conspiracy and conspiracy to commit wire fraud.
-
-Between January 2020 and June 2021, the defendants allegedly worked with other ShinyHunters accomplices to breach victim companies' systems using credentials stolen in phishing attacks, steal confidential data, and, in some cases, deface the companies' websites, according to court documents.
-
-Among other victims, they were involved in hacking a code hosting and development platform, a business communication platform, and a cloud computing service provider, all based in the United States.
-
-The stolen data was later put up for sale on dark web forums and cybercrime marketplaces, including Empire Market and RaidForums, if the victims didn't pay a ransom. In May 2020, the ShinyHunters hacking group posted a list of more than 20 company databases for sale on RaidForums.
-
-"As detailed in the indictment, in 2020 and 2021, these two defendants were key participants in the ShinyHunters hacking group, which stole data and demanded ransoms from more than 60 companies, including some in the Western District of Washington," said Acting U.S. Attorney Neil Floyd.
-
-"Then, El Mainy adopted ShinyHunters as his individual moniker and continued extorting hacking victims between 2023 and 2025."
-
-​BreachForums v2
-
-The defendants also helped establish BreachForums v2 in June 2023, which reached more than 292,000 members by March 2025, allowing them to buy and sell stolen databases and credentials, offer hacking services, and trade malware and hacking tools.
-
-According to the indictment, El Mainy used the name "ShinyHunters" and presented himself as the forum's owner, while Lenoir acted as an administrator using the "Hollow" online handle. They allegedly received money from membership upgrades, credits, and transactions involving stolen data.
-
-Between July 2023 and June 2025, El Mainy allegedly targeted at least 30 victim organizations, demanded more than $30 million in ransom payments from victims, and received more than $6.9 million for promising to destroy or return stolen data after victims paid.
-
-However, he sometimes did not destroy the stolen data after receiving payment, claimed that ShinyHunters had stolen the data even though other hackers or cybercrime gangs were behind the attack, kept more of the ransom payment than he had agreed to keep, and told accomplices that he had received less money than he had actually received.
-
-El Mainy also expected law enforcement might arrest him, and he allegedly shared access to accounts using the ShinyHunters name to let others continue the activities after his arrest, hoping this would make law enforcement question whether they had arrested the right person behind the ShinyHunters identity.
-
-In October 2025, the FBI took down the BreachForums domain (Breachforums.hn) that ShinyHunters used as a data-leak extortion site and seized the domain and database backups dating back to 2023, as well as archived databases for previous incarnations of the BreachForums hacking forum.
-
-​The grand jury indictment charges both defendants with conspiracy and conspiracy to commit wire fraud (which come with maximum sentences of up to 10 years and 27 years in prison, respectively), while El Mainy also faces charges of aggravated identity theft (mandatory 2 years in prison) and wire fraud (up to 20 years).
-
-Who is ShinyHunters?
-
-The ShinyHunters extortion group is known for stealing data from cloud-based SaaS platforms and web applications, and then demanding ransom payments from victim organizations under threat of leaking the stolen data.
-
-ShinyHunters has been linked to numerous threat actors involved in data breaches dating back to at least 2018, recently targeting Salesforce and breaching many high-profile companies, including Google, online dating giant Match Group, PornHub, and Cisco.
-
-Law enforcement arrested multiple other ShinyHunters suspects over the years, including individuals connected to breaches at PowerSchool, the Snowflake data-theft attacks, and the operation of the Breached v2 hacking forum.
-
-In October, the FBI arrested another suspected ShinyHunters member believed to be involved in a recent breach of FBI systems, while a second suspected ShinyHunters member known online as "Rey" was also reportedly detained in Jordan in September.
-
-Despite this, cybercriminals continued their operations under the name ShinyHunters and are still conducting data theft and extortion attacks targeting organizations worldwide.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-NRG Energy discloses data breach exposing customer information
-
-ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof
-
-British Scattered Spider hacker sentenced to 6 years in prison
-
-US charges two Canadians accused of hacking US universities
-
-Harvard University data breach exposed info of 851,000 accounts
 
 ### [U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies](https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html)
 2026-12-22 · The Hacker News
@@ -237,7 +167,7 @@ In the process, the ShinyHunters group would go on to share intelligence with Go
 
 ### [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/)
 2026-12-21 · Krebs on Security
-Evidence: press · 4 sources · full text
+Evidence: press · single source · full text
 
 > First emerging in 2020, ShinyHunters has taken credit for hundreds of data breaches that followed a tried-and-true playbook: Gain access to protected databases and threaten to...
 
@@ -473,14 +403,6 @@ The exact initial access vector used in the campaign has not been determined. Th
 
 "The Viber trojanized installer lure targets messaging platform users, while additional payload variants of files named microsip indicate targeting VoIP softphone operators, consistent with call-center or business telephone environments. Cryptocurrency and gaming users are also targeted by both the clipboard hijacker and the infostealer."
 
-### [Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop](https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773)
-2026-12-18 · The Register Security
-Evidence: press · single source · full text
-
-> Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000
-
-Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.” Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000. Despite working in the same role as Casselle, Brown appears to have played a supporting role in this alleged operation. As described in the affidavit [PDF], Brown allegedly took instructions from Casselle, including sending out key forms to customers he or others had recruited and initiating security clearance applications on their behalf. Officials said they have identified at least 20 people suspected of working for him as “money bundlers,” although only three were charged this week, all of whom were US government contractors. Mohammad Usman Pirzada, 28, is a US citizen born in Pakistan who worked as a US Army contractor and had held Top Secret clearance since February 2025. Kwame Korankye Tsiboe, 29, is a US citizen born in Ghana who held Secret clearance as a US Air Force contractor. US citizen Monty Terraze Capri Fenner, 31, held Top Secret/Sensitive Compartmented Information (TS/SCI) clearance as a contractor with the National Geospatial-Intelligence Agency (NGA). Prosecutors claim all three worked as recruiters in Casselle’s scheme, taking a cut of the sales before sending the rest to Casselle. Of the three, only Fenner’s alleged receipts from buyers were disclosed, with prosecutors estimating that he took in at least $260,000. According to the affidavit, the scheme ran from at least May 2024 through September 2026 and involved selling security clearance sponsorships at varying prices. The sponsorships on offer included Secret and Top Secret clearances, the latter also available with SCI access. While the Justice Department said buyers paid up to $3,000, its own court filings detail payments of as much as $3,500. A strong social media presence Much of the evidence in the affidavit related to Fenner, who was far from shy when it came to his role as a recruiter, acting somewhat like a social media influencer to attract buyers. Fenner allegedly made various social media posts advertising his offerings, with varying degrees of opacity, mentioning the need to get clearances as well as technical certifications in order to have the best chance of securing “govtech” roles. One post shared in the court documents appeared to show a chat with a happy customer, which Fenner captioned with the words “money well spent.” In another, he boasted about his “$29,556.26 total net income this month in Gov Tech.” He also encouraged viewers to book a call with him via a link in his profile’s bio. However, social media wasn’t the only recruitment tool that the alleged schemers used. One buyer told investigators their hairdresser had referred them to Casselle, while another said they obtained his contact details from an acquaintance at the gym. The investigation began after the Justice Department’s Corporate Whistleblower Awards Program received a tip alleging that Casselle had offered to help someone obtain a security clearance in exchange for money. Court documents included images of SMS and iMessage exchanges obtained during the investigation, showing buyers discussing payments of varying amounts. Investigators identified nearly 60 buyers who paid Casselle directly. Messages and financial records revealed payments made using Apple Pay, Cash App, Navy Federal Credit Union transfers, and Zelle, with some buyers revealing the reason for their payments in the transaction references. One buyer set their reference as “Secret Clearance [their name],” while another set theirs as “for clear TS and SCI.” Investigators identified around 16,000 iMessages and records of approximately 450 calls between Casselle and Fenner, as well as some 5,149 iMessages between Casselle and Brown. In total, investigators identified more than 1,000 individuals allegedly processed for security clearances through the scheme, around 240 of whom were using those clearances in government or contracting jobs, including approximately 180 working for the Department of Defense. Other affected federal agencies include the Department of Justice, the Department of the Interior, the Treasury, the Food and Drug Administration, the Social Security Administration, and the Federal Reserve Board. The Justice Department’s press release ended with a message to anyone who paid for access to a security clearance to self-report to the FBI by January 17, 2027, if they want to be considered for a non-prosecution agreement. “These defendants put a price tag on access to America’s most sensitive, closely held, and classified information,” said US Attorney Jeanine Pirro. “When trusted insiders conspire with outsiders to offer pay-to-play access to America’s national-security clearance system, criminals profit while our national security pays the price. Security clearances are meant to be earned through trust and vetting, not sold to the highest bidder. The charges brought today by my Office and our law enforcement partners should send a message nationwide and beyond: America’s security is not for sale.” ®
-
 ### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
 2026-12-18 · Google News: PwC · Deloitte
 Evidence: aggregator · aggregator only · no text
@@ -542,14 +464,6 @@ Blockchain and crypto companies can deploy the following measures to reduce the 
 Deploy endpoint detection and response (EDR) solutions on all devices that access the company network, including employee-owned devices if permitted for company use
 
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes
-
-### [US Justice Department caught up in AI-powered NemesIIS hacking spree](https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290)
-2026-12-17 · The Register Security
-Evidence: press · 35 sources · full text
-
-> The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP
-
-The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®
 
 ### [ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft](https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/)
 2026-12-17 · Infosecurity Magazine
@@ -3574,44 +3488,4 @@ The NCSC's existing services have developed strong standards, trusted market rel
 As a result, the NCSC is exploring how it can modernise the way its external services are designed, delivered and developed. We want to create an operating model that enables NCSC services to achieve greater impact, reach more organisations, respond more quickly to changing threats and technology, and make better use of the capabilities that exist across the cyber security industry.
 
 CORNERSTONE is a multi-year project to develop a more scalable relationship between the NCSC and industry, with each focusing on where it can add most value. Our ambition for CORNERSTONE is not simply to outsource services currently run by the NCSC; we want to make our services more impactful, accessible and adaptable. This will allow the NCSC to focus on those areas where it brings unique insight as the national technical authority for cyber security.
-
-### [Huntress EU Data Hosting: What Phase 1 Means](https://www.huntress.com/blog/eu-data-hosting)
-2026-11-23 · Huntress Blog · Huntress
-Evidence: first-party · single source · full text
-
-> A first step: ingesting product data in the EU We've already kicked off our EU data hosting initiative, and we're halfway through Phase 1, which will continue through the end of...
-
-For some organizations, EU data hosting is a requirement before they can choose a security partner. For others, it may not be required, but is strongly desired. Huntress has gained a significant number of partners and customers in Europe over the last three years, and we're incredibly grateful for their feedback on data hosting and how we can tailor our platform for their unique needs.
-
-We're now actively working toward EU data hosting. But getting there will take time. It requires significant changes to how our platform is built and operated, so we'll move in phases and share more as the work progresses.
-
-Our official EU Data Hosting statement lays out our official plans and serves as the source of truth as they evolve, but this post will cover the basics.
-
-A first step: ingesting product data in the EU
-
-We've already kicked off our EU data hosting initiative, and we're halfway through Phase 1, which will continue through the end of 2026. Here's what that means practically: for newly created accounts that select EU hosting, raw product data collected by supported Huntress products, along with backups, will be ingested and stored in a data center in Frankfurt, Germany. The products in scope are EDR, ESPM, SIEM, ITDR for Microsoft 365, and ISPM for Microsoft 365.
-
-It's important to understand what this first step does and doesn't mean. Phase 1 brings ingestion and storage of raw product data into the EU, but not all processing. Huntress detection and investigation systems will continue to operate in the United States. Data needed for analysis—personal data such as usernames, email addresses, IP addresses, and hostnames—will be transferred to the US for processing. The results of that analysis—including detections (alerts), incident reports, and forensic evidence—will also remain in the US, along with account and billing data.
-
-Phase 1 plan for Huntress EU data hosting
-
-EU hosting will be selected at the account level, so all organizations within an account will use the same region. Existing customers who want EU hosting will need to create a second account. Data already stored in the US won't be moved to the EU during Phase 1.
-
-The bottom line is that Phase 1 brings raw product data and backups into EU storage, while detection and investigation processing and their results remain in the US. We understand this still isn't ideal, which is why we're not stopping here.
-
-What comes next
-
-In Phase 2, we plan to move more of the work itself into the EU. Telemetry and forensic data, along with analysis results such as detections and investigations, would be processed and stored there. Some information would still remain in the US, including certain identifiers used to track and manage detections, as well as account, billing, and contact information. We're also evaluating options for migrating existing customers' historical data.
-
-Phase 2 plan for Huntress EU data hosting
-
-After Phase 2, we'll assess whether even more customer product and personal data should be brought into the EU. That longer-term work is less certain, and we'll define it as we make progress. We aren't committing to timelines for Phase 2 or beyond yet. We'll share more as plans develop.
-
-It's important to note that Huntress will continue to operate a global Security Operations Center (SOC). Authorized team members outside the EU may access EU-hosted data when needed to support customers, respond to incidents, and help maintain the security and availability of our services.
-
-Interested in testing?
-
-If you're a partner or customer interested in taking part in Phase 1 testing, let your Huntress account manager know. We welcome your feedback as we work through this in stages.
-
-For the complete scope and latest details, please refer to the official EU Data Hosting statement (if anything in this post differs from that statement, the statement takes precedence).
 

@@ -1,4 +1,173 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+4063aa0e2902,4063aa0e2902,2026-12-23 09:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Data Security Posture Management; Attack Path Prediction; Cloud Risk Management,Article,Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway,https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway,The critical impact only emerged when they were connected into an exploitable attack path,"Tenable Research uncovered a chain of vulnerabilities in GCP’s API management platform, Apigee, that could have allowed an attacker with routine API proxy-deployment permissions to escape the runtime sandbox, take over a victim’s entire Apigee organization, and ultimately read sensitive data belonging to other GCP customers through shared Google production infrastructure.
+
+Key takeaways
+
+Toxic combinations can create critical exposures. Tenable Research uncovered multiple vulnerabilities in GCP’s Apigee, each stemming from a seemingly minor issue. The critical impact only emerged when they were connected into an exploitable attack path. Our research findings show the importance of exposure management: Reducing real cloud risk requires seeing the full picture and understanding how attackers could chain together everyday entitlements.
+
+Agentic AI lowers the bar to initial exploitation. Tenable’s AI agent identified and exploited an Apigee sandbox escape, while Tenable researchers uncovered the broader privilege-escalation and cross-tenant impact. As AI accelerates vulnerability discovery and makes initial footholds easier to find, relying on reactive patching or a single layer of defense is no longer viable. Defense-in-depth is essential to contain the blast radius.
+
+No customer action is required, but a broader lesson remains. GCP has already remediated all reported vulnerabilities on the backend, so Apigee users do not need to take any action to patch or mitigate this specific chain. Even so, organizations can proactively limit their exposure by continuously mapping implicit identity paths, enforcing least privilege on high-impact services like API gateways, and disrupting potential attack chains early.
+
+What is Apigee and what does it do?
+
+Apigee is Google Cloud Platform’s API management platform, sitting between applications and the backend services they call. Organizations can use it to authenticate requests, control traffic, transform data, and monitor API usage. Developers can configure these behaviors through API proxies, which can include custom code running inside a restricted runtime VM.
+
+API gateways process application traffic, enforce authentication policies, and connect public interfaces to internal services. To do that, they need access to sensitive configurations, credentials, and backend infrastructure. This power and connectivity make them a very attractive target for attackers, which is why Tenable Research decided to look more deeply into it.
+
+Same-tenant privilege escalation: A common vulnerability type in GCP
+
+Tenable’s research into Apigee began with one of the most common types of cloud vulnerabilities in GCP: a same-tenant privilege escalation vulnerability.
+
+In GCP, permissions are, for the most part, intended to act as strict control boundaries. A user with permissions to one service should normally not have meaningful access to or control over another service’s resources. This contrasts with AWS, for instance, where certain privilege escalation paths are considered “working as intended” and have been researched extensively.
+
+Due to that strict security design choice, a very common source of issues is GCP’s service agents (also known as Per-Project, Per-Product Service Accounts, or P4SA). These are Google-managed, built-in identities in customers’ cloud environments intended for orchestration and management of cross-service communication and background tasks.
+
+When a service depends on other services, the service agent for that service will usually have permissions on those dependencies. This can lead to problems when a malicious user with permissions scoped to one service abuses the service agent’s permissions to escalate their privileges and control another service. We created a helpful tool called AgentMap that maps these privilege escalation paths for each service. AgentMap is free and open source.
+
+AgentMap: Tenable’s open-source tool for mapping GCP Service Agent permissions
+
+Since Apigee allows users to run code as part of API proxies, we decided to test which identity the code runs as and created a malicious API proxy that queries the IMDS for the current identity and returns its email and token.
+
+The result was a token for the Apigee Core Service Agent (service-PROJECT_NUMBER@gcp-sa-apigee.iam.gserviceaccount.com). This service agent has significant permissions in another Apigee sub-service, named API Hub. A malicious user with permissions to deploy an API Proxy but no access to any API Hub resources could therefore use this path to gain access to the service agent’s permissions and control resources they have no permission to. This is a very simple, straightforward, and relatively low-impact same-tenant privilege-escalation vulnerability. We wanted to see if the risk ran deeper.
+
+Why Apigee Hybrid’s container images are useful for AI vulnerability research
+
+While looking into Apigee, we learned that the service has multiple deployment variants: a fully managed, cloud-native version (previously known as Apigee X) and a semi-self-managed version called Apigee Hybrid.
+
+Apigee Hybrid provides customers with access to some of Apigee’s core infrastructure for self-hosting as container images. Agentic AI is very effective at finding vulnerabilities when code is available or can be reverse-engineered, so we used the code available to us from Apigee Hybrid’s container images to leverage its code-research capabilities and find security issues.
+
+Apigee runs proxy JavaScript inside a sandbox enforced by a Java SecurityManager that blocks filesystem access, environment variable reads, and process execution. We suspected that an escape found in Apigee Hybrid might also work in the managed service, so we gave our AI agent a single goal: find a way out.
+
+The agent found a path through Apigee’s cache. When storing Java objects, Apigee serializes them into bytes and later reconstructs them through deserialization. That reconstruction happened in trusted runtime code, outside the JavaScript sandbox, without filtering which classes could be loaded. By crafting an object that chained together existing library methods during deserialization (a technique known as a gadget chain), the agent could trigger operations our script was forbidden to perform, including starting a process.
+
+The result was command execution with the runtime process’s permissions, beyond the sandbox restrictions placed on our proxy’s JavaScript. As we hypothesized, this sandbox escape, originally discovered using Apigee Hybrid’s code, also worked in the cloud version of Apigee, resulting in a reverse shell from Apigee’s runtime container.
+
+From a foothold to a stronghold
+
+After basic reconnaissance of the container we ended up in after escaping the sandbox, we realized we were in Apigee’s runtime environment. Our assumption that Apigee Hybrid and cloud-native Apigee shared the same architecture was confirmed by the sandbox escape, so we assumed the same would be true for the other backend services that support Apigee. Google has documented detailed architecture details and diagrams for Apigee Hybrid, so there was a blueprint for our recon.
+
+Apigee Hybrid network diagram from GCP’s documentation. We are running in the Runtime container, within the Runtime plane. (Source: Google Cloud Platform)
+
+We started running some controlled network scans from our foothold to identify other services in our environment’s runtime plane and assess the impact we could have on them. As we were running our recon, we got the following message from Google:
+
+Kudos to the detections team for catching on so quickly to what we were doing. Thankfully, once we explained to Google that it was all part of our research, they gave us the go-ahead to resume the research without deprovisioning our project.
+
+How isolation works in cloud Apigee
+
+In cloud Apigee, isolation is implemented at several layers:
+
+Each GCP project is mapped to an Apigee Organization, which is the top-level container for Apigee and serves as the ultimate boundary for billing, users, and overall configuration.
+
+Within an organization, there can be several Apigee Environments, which are runtime software environments where the API proxies are deployed.
+
+Users can also define Apigee Spaces within an organization, which are logical identity and access management (IAM) boundaries used to control access to different environments and resources. However, most of this isolation is implemented at the API level. In the actual runtime plane, these lines blur.
+
+Using our access to the Runtime container, we gained direct access to and control over several backend services in the runtime plane. While some services had protections such as credentials, encryption, or middleware, in our testing we found that each could be bypassed using hard-coded credentials, keys, or direct IP access. Here is a list of some of the services and the impact of their compromise:
+
+Component
+
+Role
+
+Impact
+
+Synchronizer
+
+Fetches configuration data about an API environment from the management plane to the runtime plane.
+
+Access to runtime contracts and the application data encryption key for the environment. Exposed deployment configuration and keys used by runtime data stores, across spaces.
+
+Cassandra
+
+Acts as a runtime datastore, providing Apigee with local persistent storage for KMS, OAuth, KVMs, and runtime caching.
+
+Read/write access to organization-scoped data across environments. Allowed direct modification of protected KVM entries for environments in the whole organization, across spaces.
+
+Redis
+
+Provides distributed, cluster-level rate limiting for the runtime plane.
+
+Direct access bypassed the Envoy command filter that restricts which commands are reachable through the intended proxy route. The Redis container was also running on an outdated, vulnerable version.
+
+Kubernetes service network
+
+Reachability of internal services, including metrics
+
+Supplied discovery information and additional services to investigate
+
+Several of the backend services’ responsibilities were scoped to the entire organization, completely bypassing the isolation that environments and spaces are intended to provide. With this understanding and control of the backend infrastructure, we essentially proved that a user with permissions to deploy an API proxy in a specific environment and space can maliciously take over the entire Apigee organization. This impact is more significant than our previous privilege escalation discovery, but it was still a same-tenant issue. Again, we wondered if the risk was more widespread.
+
+Service agents all along
+
+Our previous findings revealed these containers were running within a tenant project — a dedicated per-customer project used by Google to isolate resources for different customers in fully managed services. These projects are interesting research targets because they bring us closer to Google-managed infrastructure that customers normally can’t access.
+
+Our earlier findings on the same-tenant PE vulnerability focused on the IAM permissions the service agent has in the customer’s project. But what permissions does the service agent have on the tenant project? Turns out that the service agent has several interesting permissions in the tenant project, but two stood out: Google Cloud Storage (GCS) and BigQuery.
+
+The GCS permissions allowed us to determine that all configurations for the API proxies deployed with Apigee were stored as ZIP archives in buckets within the tenant project, each named with a unique Universally Unique Identifier (UUID). Those ZIP files could contain secrets, private configurations, or other sensitive data. However, when testing with two accounts, the service agent for tenant A unsurprisingly had no permission to read from tenant B's bucket.
+
+We then shifted our focus to BigQuery, where the service agent had extensive permissions. The tenant project had a notable BigQuery dataset and table: analytics_[org_name].api_fact, which is a dedicated dataset for our organization used for Apigee’s analytics. By checking the job history in INFORMATION_SCHEMA.JOBS_BY_PROJECT, we found some queries being run periodically on the api_fact table by the following interesting identity: edge-uap@system.gserviceaccount.com.
+
+You may notice that this is not a normal service account or even a service agent. Its system.gserviceaccount.com email identifies it as a Google production infrastructure service account: powerful identities used by Google across all customers. This one is dedicated to Apigee’s Unified Analytics Platform (UAP). This special service account is not specific to our project, meaning that if it can query our datasets, it probably has permission to query other customers’ datasets as well.
+
+Checking the tenant project query history in another Apigee environment, we confirmed this suspicion, as the same service account was running queries there as well. We have no access to the service account directly, and we can’t control its queries, but there is one thing that our Apigee service agent can control: the table that is being queried: api_fact. So we created a table with some dummy data, deleted the api_fact table, and replaced it with a view referencing our test table.
+
+The next time edge-uap queried our dataset, BigQuery followed the view and returned the data from our dummy table, meaning we now had a confused deputy finding on the extremely powerful Google infrastructure service account.
+
+Creating a view in BigQuery requires permissions on the dataset the view points to. BigQuery tests the creator’s permissions to that dataset during creation, and the caller’s permissions at query time. That means that even though we could theoretically point edge-uap at unexpected datasets, we were still limited to datasets we already had access to.
+
+There is, however, one exception to this creation-time check: external tables. BigQuery allows you to create external tables from external data, such as a CSV or Parquet file in GCS. Permissions for external GCS tables are tested only at query time, not at creation time.
+
+As we mentioned before, API proxies deployed with Apigee were stored as ZIP archives in buckets within the tenant project. So, hoping that edge-uap had GCS permissions too, we pointed it to an Apigee bucket for another tenant we control, and the query successfully read the files in the bucket.
+
+We now had a proven cross-tenant confused deputy impact: reading files from other customers’ Apigee buckets. But there was another issue: external tables are meant to be formats that can be converted into tables, such as CSV or Parquet, but the API proxies in the Apigee buckets were all ZIP files, so the query would raise a parser error when trying to read them.
+
+Exfiltrating binary data using BigQuery
+
+We wondered if there was a way to get binary ZIP files through BigQuery’s CSV parser. After tweaking BigQuery’s external table options, including using Latin-1 encoding, preserving control characters, and disabling quote parsing, we could query the files without parser errors. But the output was still corrupted: the parser treated \r and \n bytes as row boundaries and silently converted five distinct byte values into spaces. We had most of the data, but some positions had several possible original values.
+
+To recover those bytes, we developed a script that used ZIP’s structure as a guide. Each file in a ZIP is stored separately, either uncompressed or compressed, along with its size and a CRC32 checksum of its original contents. Those checksums let us test candidate replacements for the ambiguous bytes and verify that we have recovered the contents correctly.
+
+For uncompressed entries, the script tried candidate bytes, checking each against the stored CRC32 checksum until a match was found. For compressed entries, it decompressed them incrementally, discarding combinations that caused errors or produced implausible output, and then checked the surviving results against the expected size and checksum.
+
+In practice, this worked better than we expected. Apigee proxy bundles are mostly plaintext (XML, JS, JSON, etc.), and plain ASCII text is unambiguous to begin with, because the problematic bytes never appear, so every space really is a space and every newline is \n. For genuinely binary content such as JARs or compiled code, the checksum still resolves the ambiguity where possible, and, failing that, the script produces a best-effort archive that remains readable and extractable.
+
+We now had a way to extract sensitive proxy contents across tenants with zero victim interaction. There was still one issue, though: we needed the target bucket’s name, and it contained a UUID we did not know.
+
+The all-powerful deputy
+
+We needed a way to exploit this confused deputy using a bucket with a predictable name. That’s when we came across a blog by the talented researcher Omer Amiad titled “Gateway to Heaven,” explaining how he discovered powerful vulnerabilities in Apigee that led him to a shared infrastructure bucket named apigee-uap-deployment-prod.
+
+That bucket name made us very hopeful: uap was the same platform our edge-uap confused deputy service account was responsible for. We didn’t know any of the file names inside, but the same external-table trick that read a known object could also enumerate a bucket. We pointed an external table at a wildcard URI (gs://apigee-uap-deployment-prod/*) and returned _FILE_NAME (BigQuery’s pseudo-column for the source object), so every file in the bucket came back to us as a row. Our deputy had permission to access this bucket too, and we were able to list all the files in it.
+
+The listing and the files inside showed the full impact of this vulnerability. It contained thousands of files, including a registry of every customer using Apigee, with organization names, environments, and customer types; production binaries belonging to Google; and configuration data from other customers. We had reached the shared Google production infrastructure and, through it, access to data about the entire Apigee customer base.
+
+That was where we stopped. Once we confirmed that the bucket contained other customers’ data, we ended the research, did not retain any of it per Google’s rules of engagement, and immediately reported the finding.
+
+Lessons for CISOs and security teams from the Apigee attack chain
+
+Even though Google Cloud has already remediated these vulnerabilities on the backend, the Apigee attack chain helps illustrate how modern cloud breaches unfold. For CISOs and security teams, the most important lesson is that critical risk rarely stems from a single misconfiguration, which highlights the importance of exposure management.
+
+As our findings show, routine API proxy-deployment permissions only became dangerous when chained with an overprivileged service agent, a sandbox escape, and a confused deputy. Traditional vulnerability management, which triages isolated alerts in silos, often misses these toxic combinations. To reduce cloud exposure risk, you need to map how everyday entitlements, managed identities, and backend services can be combined into exploitable attack paths.
+
+At the same time, security leaders must adjust security processes and strategy to account for the speed of AI-assisted discovery. The fact that an AI agent independently uncovered the sandbox escape, and that another researcher had already reported the same bug, shows how much simpler it’s become for attackers to gain initial entry. When exploitation follows exposure discovery so quickly, organizations can’t depend on reactive patching. Organizations must invest in defense-in-depth, combining strict runtime segmentation, internal service hardening, and behavioral detection to contain the blast radius.
+
+Finally, teams should treat API gateways and their underlying service agents as Tier-0 infrastructure. By continuously auditing implicit identity paths and enforcing strict least privilege on who can deploy executable configurations, security leaders can disrupt attack chains early.
+
+Aftermath
+
+We reported all the issues to Google, and they promptly acknowledged and fixed them. Ironically, the only bug that was found solely with AI — the sandbox escape — ended up being a duplicate of another researcher’s submission.
+
+It seems we were not the only ones who had the idea of using access to Apigee’s source code to research it with AI. In fact, in 2026, Apigee seems to have become an extremely popular target for researchers. In July, Google lowered Apigee’s impact tier from IT2 to IT3, which usually indicates it has received many vulnerability reports on that product. Additionally, excluding container OS updates, about 20% of all GCP security bulletins in 2026 to date were related to Apigee.
+
+In the AI era, the barrier to entry has been lowered, and access to vulnerability research has increased dramatically. As researchers looking to help security teams, it’s increasingly important to use the right AI tooling, along with personal knowledge and intuition. We believe that AI is not here to replace researchers; rather, it is an instrumental tool that can serve as a force multiplier for discovering and fixing more complex vulnerabilities than ever before, for the benefit of cyber defenders.
+
+Learn more
+
+Tenable Advisory ID: TRA-2026-53; Google Cloud Platform (GCP) Apigee Cross-Tenant Data Exfiltration via Confused Deputy
+
+Tenable Advisory ID: TRA-2026-59: GCP Apigee PE to Service Agent with API Proxy
+
+Tenable Advisory ID: TRA-2026-67: GCP Apigee Space and Environment Isolation Bypass Using Internal Services",first-party,1,full
 2c8284e78c5c,2c8284e78c5c,2026-12-21 15:07 UTC,"Attacks, Breaches & Threat Intel",Tenable,Tenable Blog,AI Security; Attack Path Prediction; Vulnerability Management; Threat and Exposure Management,Article,Frontier AI keeps getting better at prioritizing attack paths: What Tenable learned testing Anthropic's Claude Opus 5.6,https://www.tenable.com/blog/tenable-tests-anthropic-claude-opus-5-6-attack-path-analysis-benchmarks,6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits,"In Tenable Research’s testing with Red Team Access in Anthropic’s Cyber Verification Program, Claude Opus 5.6 outperformed four previous Anthropic models at ranking critical attack paths and validating exploits. However, Tenable Research also identified blind spots, missed findings, and new crypto safeguards that still require human oversight.
 
 Key takeaways
@@ -1442,7 +1611,7 @@ NSPM-12 (June 12, 2026)
 CISA BOD 26-04, “Prioritizing Security Updates Based on Risk”
 
 CISA Known Exploited Vulnerabilities Catalog",first-party,1,full
-2410e8421c55,747ae08aa600,2026-12-10 19:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Endpoint Security; Server & Workload Protection,Article,CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band,https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched,CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain...,"CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely.
+2410e8421c55,747ae08aa600,2026-12-10 19:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management; Endpoint Security; Server & Workload Protection,Article,CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band,https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched,CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain...,"CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely.
 
 Key Takeaways
 
@@ -4711,1673 +4880,6 @@ High
 7.5 / 6.7
 
 CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-SQL Injection
-
-CVE-2026-131898
-
-Medium
-
-6.5 / 5.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-Authentication Bypass
-
-CVE-2026-131893
-
-High
-
-8.8 / 8.3
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:R
-
-SQL Injection
-
-CVE-2026-131894
-
-Medium
-
-6.5 / 5.6
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:R
-
-SQL Injection
-
-CVE-2026-131895
-
-High
-
-7.7 / 6.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-SQL Injection
-
-CVE-2026-131896
-
-High
-
-7.7 / 6.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-Command Injection
-
-CVE-2026-131897
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-SQL Injection
-
-CVE-2026-131888
-
-Critical
-
-9.9 / 8.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-Command Injection
-
-CVE-2026-131889
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-Incorrect Authorization
-
-CVE-2026-131890
-
-Medium
-
-6.5 / 6.2
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:P/RL:X/RC:C
-
-Stored SQL Injection
-
-CVE-2026-131891
-
-High
-
-7.7 / 6.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-Improper Access Control
-
-CVE-2026-131892
-
-High
-
-7.7 / 6.9
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L/E:P/RL:O/RC:C
-
-SQL Injection
-
-CVE-2026-131878
-
-High
-
-7.7 / 6.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-Improper Link Resolution
-
-CVE-2026-131879
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H/E:P/RL:O/RC:C
-
-Incorrect Authorization
-
-CVE-2026-131880
-
-Medium
-
-5.4 / 4.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L/E:P/RL:O/RC:C
-
-Missing Authorization
-
-CVE-2026-131881
-
-Medium
-
-6.5 / 5.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-Improper Access Control
-
-CVE-2026-131882
-
-Medium
-
-6.5 / 5.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-Insufficient Session Expiration
-
-CVE-2026-131883
-
-High
-
-7.4 / 6.7
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-XML External Entity (XXE)
-
-CVE-2026-131884
-
-Medium
-
-5.4 / 4.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:L/E:P/RL:O/RC:C
-
-Improper Access Control
-
-CVE-2026-131885
-
-Low
-
-2.7 / 2.5
-
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N/E:P/RL:O/RC:C
-
-Log Injection
-
-CVE-2026-131886
-
-Medium
-
-5.0 / 4.3
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:N/E:P/RL:O/RC:R
-
-Improper Access Control
-
-CVE-2026-131887
-
-Low
-
-3.8 / 3.4
-
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C",first-party,1,full
-7fcde6672483,0cac61888f2f,2026-11-23 14:06 UTC,Vulnerabilities & Patching,Tenable,Tenable Product Security Advisories,Vulnerability Management; Server & Workload Protection,Article,"[R2] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2",https://www.tenable.com/security/tns-2026-41,"Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2) were found to contain vulnerabilities, and updated versions have been made...","[R1] Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.7.1, 1.8.2, 1.9.2 Arnie Cabral Mon, 11/23/2026 - 09:06
-
-Tenable Enclave Security leverages third-party software to help provide underlying functionality. Several of the third-party components (simpleSAMLphp, libcurl, OpenSSL, Apache HTTP Server, libssh2) were found to contain vulnerabilities, and updated versions have been made available by the providers.
-
-Out of caution and in line with best practice, Tenable has opted to upgrade these components to address the potential impact of the issues. This patch updates simpleSAMLphp to version 2.4.11, libcurl to version 8.23.0, OpenSSL to version 3.5.9, libssh2 to version 1.11.1, and Apache HTTP Server to version 2.4.69 to address the identified vulnerabilities.
-
-Additionally, several vulnerabilities have been identified, reported to Tenable and resolved. Please see below for more information.
-
-Component
-
-CVE ID
-
-Severity
-
-CVSSv3 Base/Temporal
-
-CVSSv3 Vector
-
-SimpleSAMLphp
-
-CVE-2026-32600
-
-High
-
-8.2 / 7.4
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N/E:P/RL:O/RC:C
-
-SimpleSAMLphp
-
-CVE-2026-49283
-
-High
-
-8.7 / 7.8
-
-CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-SimpleSAMLphp
-
-CVE-2026-49289
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-SimpleSAMLphp
-
-CVE-2026-49284
-
-High
-
-7.1 / 6.4
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-11856
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-9079
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-8925
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-19931
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-10536
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-86414
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-8927
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-18924
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-11564
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-8926
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-8924
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-94265
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-92388
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-87866
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-87861
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-86413
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-86411
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-82209
-
-High
-
-8.2 / 7.4
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-8286
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-92392
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-107929
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-107928
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-92389
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-92387
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-92386
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-87865
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-87864
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-87863
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-87862
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-86412
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-86410
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-86409
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-80229
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-80230
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-80231
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-80255
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-82208
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-12064
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-11586
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-11352
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-9546
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-9545
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-8932
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-94266
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-92391
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-86415
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-13608
-
-High
-
-7.4 / 6.7
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-9547
-
-High
-
-7.4 / 6.7
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-9080
-
-High
-
-7.3 / 6.6
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L/E:P/RL:O/RC:C
-
-libcurl
-
-CVE-2026-8458
-
-Medium
-
-6.5 / 5.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2025-15467
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-31789
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-63073
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-34182
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-75803
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-84782
-
-High
-
-8.2 / 7.4
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-28387
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-45447
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-7383
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2025-69420
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2025-69421
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-31790
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-28388
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-28389
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-28390
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-34183
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-42764
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-45445
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-9076
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-34180
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-18798
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-63072
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-63076
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-14456
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-14457
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-54874
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-63075
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-54873
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-72897
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-84784
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2025-69419
-
-High
-
-7.4 / 6.7
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-34181
-
-High
-
-7.4 / 6.7
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-2673
-
-Medium
-
-6.5 / 5.9
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2025-11187
-
-Medium
-
-6.1 / 5.5
-
-CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2025-15468
-
-Medium
-
-5.9 / 5.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2025-66199
-
-Medium
-
-5.9 / 5.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-42766
-
-Medium
-
-5.9 / 5.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-42767
-
-Medium
-
-5.9 / 5.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-63074
-
-Medium
-
-5.9 / 5.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2025-15469
-
-Medium
-
-5.5 / 5.0
-
-CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-22795
-
-Medium
-
-5.5 / 5.0
-
-CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-22796
-
-Medium
-
-5.3 / 4.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-42769
-
-Medium
-
-5.3 / 4.8
-
-CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-35189
-
-Medium
-
-5.3 / 4.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-42772
-
-Medium
-
-5.3 / 4.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-75804
-
-Medium
-
-5.3 / 4.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-75805
-
-Medium
-
-5.3 / 4.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-75806
-
-Medium
-
-5.3 / 4.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-45446
-
-Medium
-
-4.8 / 4.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2025-68160
-
-Medium
-
-4.7 / 4.2
-
-CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2025-69418
-
-Medium
-
-4.0 / 3.6
-
-CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-42768
-
-Low
-
-3.7 / 3.4
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-42770
-
-Low
-
-3.7 / 3.4
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-35191
-
-Low
-
-3.7 / 3.4
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-54872
-
-Low
-
-3.7 / 3.4
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-54875
-
-Low
-
-3.7 / 3.4
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N/E:P/RL:O/RC:C
-
-OpenSSL
-
-CVE-2026-77696
-
-Low
-
-3.7 / 3.4
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-29167
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-44631
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-57941
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-56154
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-59797
-
-Critical
-
-9.8 / 8.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-42535
-
-Critical
-
-9.1 / 8.2
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-93546
-
-High
-
-8.8 / 7.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-73636
-
-High
-
-8.1 / 7.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-34355
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-49975
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-34356
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-42536
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-59685
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-63292
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-46729
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-47360
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-48005
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-56153
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-63045
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-63686
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-63718
-
-High
-
-7.5 / 6.7
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-44186
-
-High
-
-7.3 / 6.6
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-44185
-
-High
-
-7.3 / 6.6
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-48913
-
-High
-
-7.3 / 6.6
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-73637
-
-High
-
-7.3 / 6.6
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-43951
-
-Medium
-
-6.5 / 5.9
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-29170
-
-Medium
-
-6.1 / 5.5
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-44119
-
-Medium
-
-5.5 / 5.0
-
-CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-58415
-
-Medium
-
-5.3 / 4.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-79768
-
-Medium
-
-5.3 / 4.8
-
-CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-42528
-
-Medium
-
-4.3 / 3.9
-
-CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L/E:P/RL:O/RC:C
-
-Apache HTTP Server
-
-CVE-2026-42356
-
-Low
-
-3.7 / 3.4
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N/E:P/RL:O/RC:C
-
-libssh2
-
-CVE-2023-48795
-
-Medium
-
-5.9 / 5.3
-
-CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:H/A:N/E:P/RL:O/RC:C
 
 SQL Injection
 

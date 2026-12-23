@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-23 21:33 PHT
+# CI Overwatch digest: 2026-12-24 03:54 PHT
 67 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -412,7 +412,7 @@ Rashmi Thakkar
 Rashmi is a Sr. Technical Account Manager at AWS who specializes in Perimeter Protection, with a focus on AWS WAF and AWS Shield Advanced. She helps organizations design and strengthen their edge security, building protections that fit their applications, traffic patterns and threat landscape. She works closely with customers to help them get the most out of AWS, improving their security posture, resilience and operational efficiency.
 
 ### [Introducing global rate limiting](https://blog.cloudflare.com/global-rate-limiting/)
-2026-12-21 · Cloudflare Security · Cloudflare
+2026-12-21 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > This capacity also allows us to absorb huge DDoS attacks without customers noticing
@@ -1236,10 +1236,6 @@ Evidence: first-party · single source · full text
 “We gave Aidan, our AI employee, a virtual clicker to coordinate live browser actions while leading a call. What impressed us about GPT‑Live‑1.2 was how naturally it timed those actions to the conversation, clicking at the right moment without breaking flow. In our early tests, Aidan got that timing right 94% of the time, a significant leap from what we saw with GPT‑Live‑1.1.”
 
 “Our customers talk to Mike, noon’s voice shopping assistant, the way they’d talk to a person - in their own language and changing their minds mid-sentence. In our tests, GPT‑Live‑1.2 was faster, handled interruptions and corrections cleanly, and was noticeably more accurate with Arabic numbers across dialects, so customers get exactly what they asked for.”
-
-### [Group-IB Launches Cyber Readiness Platform that Turns Tabletop Exercises into A Scalable Service Line for MSSPs](https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcVNSbVdfU1N3aFVndDRMWThKRkxwMkJPdGlQNDhFNnptcWVsVEZDV1hBd3NyYl96cGtIZlNRMDBQSWdUblhYZjY0ZjBNUGJ1dG5QY2k4SXFKX1lHYU1FMjJEUU95b1ZMMmFLemJNcGc3LWhwNlJGcFQ3V3h5cmUtelRYTjFaVGNSeTVKMzdqWnZfTkcySHJfcHhVMmFkbXY3M0RrWkQ3NmpjVFJPNXRMNTB6UFJ0MU8wMGF0Q1p3OHR0Smx1N0QxblViTDlfWUN2cW51bjBRY2M2Y3NRY2hNQXRRRlQzanFTVHc?oc=5)
-2026-12-17 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · aggregator only · no text
 
 ### [Introducing the Socket Shield Partner Program](https://socket.dev/blog/socket-shield-partner-program?utm_medium=feed)
 2026-12-17 · Socket
@@ -4461,6 +4457,50 @@ Evidence: first-party · single source · full text
 
 Millennium, a global alternative investment firm, is deepening its collaboration with OpenAI through a multiyear agreement to expand access to ChatGPT, Codex and OpenAI expertise. The agreement arrives amid accelerating adoption of OpenAI models like GPT‑6 Astra and GPT‑6.2 Sol among financial institutions, banks, and hedge funds.
 
+### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
+2026-12-08 · Claude Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
+
+Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
+
+When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
+
+Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
+
+What teams get done in a thread
+
+Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
+
+With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
+
+Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
+
+Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
+
+“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
+
+When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
+
+Roll it out with control and visibility
+
+Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
+
+Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
+
+Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
+
+Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
+
+Getting started
+
+Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
+
+Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
+
+Start with a busy triage or on-call channel: add Claude there and tag it on the next request.
+
 ### [Same Playbooks, Greater Scale: Introducing the Insikt Group Agent](https://www.recordedfuture.com/blog/insikt-group-agent)
 2026-12-08 · Recorded Future · Recorded Future
 Evidence: first-party · single source · full text
@@ -4578,50 +4618,6 @@ The AI framework lists cover ARTEX, CyberStrikeAI, PentAGI, and others, and new 
 Each entry carries the details that assist an analyst to decide what to do next:
 
 Figure 1: Fields in each entry of the Agentic Offensive Framework Risk Lists
-
-### [Claude Tag is now generally available in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack)
-2026-12-08 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats
-
-Claude Tag is now generally available in Slack, so you can tag @Claude in a thread and hand it work where your team already chats.
-
-When you invite Claude to a channel, it can understand conversations and threads, so it can jump in or take on work without needing anyone to explain the larger context. Claude participates like another member of the team and adapts as new messages come in, so your team can steer it together or it can pick up where somebody left off.
-
-Today, more than 20,000 organizations in over 100 countries use Claude Tag each week, and they have new capabilities and admin controls we've added since its initial beta (opens in new tab) release in June. Users can let Claude use their personal connectors (opens in new tab) for their own requests and add it to group DMs. Admins can now turn Claude Tag on in Slack Connect channels (opens in new tab). On Enterprise, admins also get delegated administration and the Claude Tag API (opens in new tab), in beta, to manage Claude Tag and its access.
-
-What teams get done in a thread
-
-Claude decides when to step in based on the channel's recent messages, its memory, and the instructions your team gives it. It keeps notes for each channel that members can correct, so over time it builds up context on how your team works and draws on it to decide whether to join in untagged (opens in new tab). To turn that off, set the channel to Only when @-mentioned.
-
-With specific instructions, given simply by talking to it, Claude can take on more behaviors and roles unique to your organization. An engineering team with GitHub connected can report a bug and get a draft pull request back (opens in new tab). With a warehouse like Snowflake connected, anyone in the channel can ask a data question in plain language and get a query and a chart (opens in new tab), the way our own teams do.
-
-Many teams have set up Claude to be their first responders for triaging and investigating on-call alerts, bug reports, and support requests. About four in five of its incident investigations start without anyone tagging it.
-
-Once you set it up to watch your alerts (opens in new tab), Claude can investigate with the tools you’ve connected, and when it picks up an alert it typically replies in under a minute.
-
-“Our teams are using Claude Tag to move from a production alert in Slack to investigation, a pull request, human review, and ultimately resolution,” said Alex Devkar, SVP of Engineering and Analytics at Carvana. Alert volume in its retail science channel dropped 56% (opens in new tab) as Claude helped teams address recurring root causes rather than clear the same alerts over and over.
-
-When roughly 44 tests on one of our own new services at Anthropic stopped running, Claude traced it to a feature flag (opens in new tab) turned on that morning and confirmed the error rate was back to baseline once the team reverted it.
-
-Roll it out with control and visibility
-
-Claude starts with no access of its own to your external systems, and admins choose which channels share each connector they add. The first credential saved for a service on the connectors tab applies across all of Slack. Each member can also connect their own accounts, like a calendar, drive, or a CRM, so Claude can do more for them. Claude can be set up to work in channels under its own service accounts (opens in new tab) that show in each tool's audit log, and anything it does with a member's own connectors is recorded under that member's name.
-
-Anthropic-hosted channel sessions run in a sandbox, and the credentials admins add aren't placed in it. By default, Claude can search public channels it isn't in. An Owner can limit that search access, and search doesn't include private channels.
-
-Anyone in the paired workspace can tag Claude until an Owner limits it (opens in new tab), and it stays off in guest and Slack Connect channels until an admin turns it on. A permission checker in channels can also flag or stop an action Claude is about to take.
-
-Adding Claude to Slack has no per-seat charge, and work in channels and group DMs bills by usage under spend limits (opens in new tab) where available. One-to-one DMs from a connected account bill to that person's seat, outside those limits.
-
-Getting started
-
-Claude Tag is available on Team and Enterprise plans. An Owner sets up Claude Tag and turns it on (opens in new tab) by pairing your workspace and setting a spend limit. Team plans buy usage credits first.
-
-Claude Tag isn't available to organizations with zero data retention, customer-managed encryption keys, or the HIPAA configuration for Claude Code and Cowork, and it doesn't support data residency. It isn't covered by the BAA, so it's only for work that doesn't involve protected health information. The Help Center (opens in new tab) and security and data docs (opens in new tab) cover the details.
-
-Start with a busy triage or on-call channel: add Claude there and tag it on the next request.
 
 ### [Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS](https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/)
 2026-12-07 · AWS Security Blog · Splunk
@@ -4988,6 +4984,10 @@ Take a Message scam detection has expanded to India (in English and Hindi), Japa
 Image credits: Eza_Nanda / Peace-loving / Shutterstock.com
 
 Read now: Google Introduces New AI-Powered Scam Detection Features for Android
+
+### [Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTEsyY2FvMGlYRGx1WXg0cjFiM212Uk00V2FxNkJWWnZOX0RGTjc1Znc4RENUNjBSY2V4ZzdOVHJEZFNiUmFQOXJ1RVZqeU5YRWFGN2pWazBCWEhmS2ZLU3ZSMlUyWHA0eU9YN2JFSEJBb3dqdFhHeElyaGtjajNxZGpRbTNnbDVzZFlINncyMUdMMWJHX1Y2RWxiRkRJWnJQekZPWkFpaFpta19uVkZfUFppS3o3UGhITHRDVUxxTQ?oc=5)
+2026-12-02 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
 
 ### [Claude Managed Agents for Amazon Bedrock is now available in public preview](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)
 2026-12-02 · Claude Blog · Anthropic

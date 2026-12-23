@@ -1,4 +1,41 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+023492b4d12c,023492b4d12c,2026-12-23 04:00 UTC,Business & Industry News,Snyk,Snyk Blog,AI Security; Vulnerability Management,Article,Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab,https://snyk.io/blog/snyk-partners-with-cmu-cylab/,"Snyk joins CyLab's Cyber Autonomy Initiative at Carnegie Mellon University as a strategic partner and founding sponsor, bringing the software side of autonomous security, and...","Snyk joins CyLab's Cyber Autonomy Initiative at Carnegie Mellon University as a strategic partner and founding sponsor, bringing the software side of autonomous security, and the offensive agents that attack it, to CMU's research.
+
+AI has made finding vulnerabilities extremely cheap. Proving which ones an attacker can exploit, and fixing them, is still what’s slow and expensive. Carnegie Mellon’s CyLab made that case in September, in The Case for a Federated National Agentic Cyber Range. That very month, CyLab researchers ran the latest open-weight models on multi-host cyber ranges, with no provider-enforced guardrails, and found them “already extremely capable at executing real, multi-stage network attacks.” Those attackers will go after the software AI is shipping, and that software is being written faster than anyone can test it.
+
+Snyk is joining Carnegie Mellon University's CyLab Security and Privacy Institute as a strategic partner and founding sponsor of the CyLab Cyber Autonomy Initiative. Co-directed by CMU faculty members Lujo Bauer and Vyas Sekar, the initiative is building the scientific foundations for autonomous cybersecurity systems that can detect, evaluate, and defend against threats at machine speed.
+
+For Snyk, this is a direct investment in closing the widening gap between how fast AI builds and attacks software and how fast security teams can respond. Snyk brings the software side of that research: the code AI writes, the coding agents that write it, and the AI applications, and agents, that come out at the other end. It also brings offensive agents that attack running applications every day.
+
+The AI that writes the code shouldn’t be the one that checks it. Autonomous defense needs the same independent check, measured against attackers as capable as the real ones. And then, merely bolting a language model onto legacy security tooling will not hold up when attackers operate autonomously.
+
+As Manoj Nair, CTO and Chief Innovation Officer at Snyk, put it, ""How do you really drive safety and innovation together? You need to achieve some breakthroughs, not layers and layers of things that don't work at AI speed."" Sekar, the Tan Family Professor of Electrical and Computer Engineering at CMU, shares that view: ""Achieving cyber autonomy requires more than simply applying AI to existing security tools. We need to fundamentally rethink how we design, evaluate, and deploy defenses that can operate at machine speed.""
+
+Snyk's Role on the Technical Advisory Board
+
+As a founding sponsor, Snyk holds two primary technical liaison seats on the Cyber Autonomy Initiative's Technical Advisory Board. Early board sessions focus on setting research priorities and reviewing the initiative's first faculty research RFP alongside Bauer and Sekar, with the first round of funded projects slated for early 2027. Representing Snyk on the board are two leaders from Snyk R&D: Nuno Loureiro, VP, Incubation Engineering, and Maximilian Baader, Staff Research Engineer.
+
+Loureiro brings both deep offensive security engineering and direct Carnegie Mellon roots to the table. Before joining Snyk through its 2024 acquisition of Probely, he co-founded and led Probely alongside fellow CMU Portugal Program alumnus Tiago Mendo, participating in the CyLab Venture Network as a startup partner. At Snyk, his work focuses on offensive security and incubation engineering, including Evo Continuous Offensive Security, where autonomous attack agents stress-test running applications and chain flaws into proven exploit paths.
+
+Baader leads AI security research at Snyk, developing methods to secure AI agents and evaluate the security of AI-generated software. He earned his PhD and completed postdoctoral research at ETH Zurich, with published work across NeurIPS, ICML, ICLR, and PLDI covering attacks and defenses for large language models, interpretability, and provable robustness. At Snyk's AI Security Summit in San Francisco in October, Baader moderated Sekar's research panel on autonomous attack capabilities and security risks, a conversation that helped spark this collaboration.
+
+What This Means for Snyk Research and Customers
+
+The Cyber Autonomy Initiative organizes its work around four connected areas: foundational AI and agentic capabilities for autonomous offense and defense, human-AI collaboration so operators can debug and trust autonomous systems, systems infrastructure for sandboxing and verification, and the open-source CyberAutonomy Arena. That arena evaluates complete autonomous attackers against complete autonomous defenders across realistic networked environments rather than static files that saturate quickly.
+
+Snyk's job in that loop is to ground academic research in production reality, by bringing that question to the application layer. Evo Continuous Offensive Security sends autonomous agents to test running applications and APIs from the outside in, chaining vulnerabilities into proven exploit paths. When those agents find an LLM, Agent Red Teaming takes over and tests the AI app itself.
+
+Securing software and AI-powered applications for more than 4,800 global customers gives Snyk firsthand visibility into how autonomous agents fail in enterprise environments, from insecure generated code to agents inadvertently exposing sensitive internal data. As Bauer, Professor of Electrical and Computer Engineering and Software and Societal Systems at CMU, noted, ""By working with companies like Snyk, we can better understand the real-world problems security teams and their customers are facing and use this understanding to direct our research.""
+
+For Snyk customers, that tight loop between frontier research and product engineering directly strengthens the Snyk AI Security Platform and Evo, Snyk's agent-security platform layer, built on the core tenet that the AI that writes the code shouldn't be the one that checks it. Securing AI-driven software requires independent, deterministic validation underneath AI systems and continuous adversarial testing that keeps pace with real attacker capability.
+
+Keeping that foundational research open matters just as much. ""We believe research and innovation in AI security must remain open and accessible, rather than concentrated within a handful of powerful organizations,"" Nair said. Partnering with Carnegie Mellon CyLab ensures autonomous defense systems are built in the open, tested against real attack chains, and put into the hands of the teams defending production software.
+
+SEE EVO IN ACTION
+
+Secure AI adoption at scale with Evo
+
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.",first-party,1,full
 9d70a7ea5560,9d70a7ea5560,2026-12-22 04:00 UTC,Vulnerabilities & Patching,Snyk,Snyk Blog,Vulnerability Management; Server & Workload Protection,Article,NemesIIS Changed the Patch-to-Worm Clock - Snyk API & Web Detects It Today,https://snyk.io/blog/nemesiis-changed-patch-to-worm-clock-snyk-api-web/,What happened next is a preview of how fast AI-accelerated vulnerability research and exploitation are collapsing the window defenders used to count on,"Snyk API & Web now detects NemesIIS (CVE-2026-142748) on your web targets from the outside. If you scan with a built-in profile there’s nothing new to set up. Run a new scan today to get exploit-verified proof of which classic ASP.NET servers are actually exposed, then re-scan after you patch and reboot to confirm the fix took effect.
 
 Seven days from patch to worm

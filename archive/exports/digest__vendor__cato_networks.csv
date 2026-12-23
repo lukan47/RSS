@@ -1,4 +1,89 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+fdcbc3223b66,fdcbc3223b66,2026-12-23 14:26 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security,Article,"Stop the action, not the agent: AI agent security for CIOs and CISOs in 2027",https://www.catonetworks.com/blog/stop-the-action-not-the-agent-ai-agent-security-for-cios-cisos-2027/,"One of its three attack routes reused the technique behind EchoLeak, the zero-click flaw Cato AI Labs found in the same assistant in 2025, and it still worked after the EchoLeak...","Where we see 2027’s AI agent incidents starting, and how to get ahead of them.
+
+Many AI security incidents in 2027 are likely to start with AI agents: the agents on employees’ desktops and the agents organizations build into their business systems.
+
+Desktop agents work across an employee’s files, email, and apps. Custom agents are agents that organizations build into their business systems. Each one acts with the access it’s been given and reads content from outside the organization.
+
+An email that appears to come from a known supplier reaches the finance team. An attacker sent it, and both the email and its attached invoice hide instructions in white text on a white background. The team doesn’t see them, but an AI agent reads them as it would any other text.
+
+On the employee’s endpoint. A finance analyst asks a desktop agent to list the invoices that need a second look. The hidden instruction tells the agent to send the team’s payment records to an outside address. The agent builds the list and then sends the records without the analyst asking for them.
+
+Inside the finance system. The same invoice reaches the payments agent the finance team built. The text hidden in it tells the agent to switch the supplier’s bank details to the attacker’s account before paying. With no second approval for bank changes, the agent makes the changes and pays.
+
+Figure 1. One fake supplier email, two agents (illustrative).
+
+The attacker didn’t need to break into either system, because an AI agent can’t reliably tell the instructions it was given from instructions hidden in what it reads.
+
+Cato AI Labs has shown hidden instructions taking over an AI assistant in practice. Its ReLeak research found that a single email was enough to cause a widely used workplace AI assistant to send company data outside the organization. One of its three attack routes reused the technique behind EchoLeak, the zero-click flaw Cato AI Labs found in the same assistant in 2025, and it still worked after the EchoLeak fix. The same weakness affects other agents that read external content.
+
+Why blocking the agent backfires
+
+Organizations adopt agents for the time they save. Blocking an agent outright stops the attack, but it also stops the work the agent was doing, and the business loses the time it was meant to save. Approval prompts fail too. After dozens of routine approvals, employees often stop reading them or switch them off, and the risky one slips through. Alert fatigue also pushes employees toward workarounds that security can’t see.
+
+What CIOs and CISOs should do now
+
+The better approach is to let the agent keep working and stop only the action that goes wrong, so the business keeps the time agents save.
+
+Give every agent workflow to two owners. The business lead answers for the result. The security lead decides which actions get stopped.
+
+Know which agents are running and what they can reach. New agents appear quickly, and their access drifts as employees add MCP servers and skills. The security lead owns the inventory: each agent, the MCP servers (connectors to tools and data) it uses, the skills (packaged instructions) it uses, and the systems it can reach. Give each agent only the access required for its task.
+
+Judge each action by where it came from. Did the action come from the agent’s task, or from content it was only meant to read? Building the invoice list was part of the task. Sending the payment records or changing bank details came from the hidden text in the email, and that’s the step to stop.
+
+Figure 2. Stopping only the risky action lets the rest of the work finish.
+
+Test every control against six questions before rolling it out more widely. Start in monitor mode, where the control logs what it would stop without blocking it. Then both owners answer these questions on one live workflow, and the control moves to block once the answers hold up.
+
+Measure
+
+The question
+
+Unsafe actions
+
+In a test with planted instructions, were the risky actions stopped?
+
+Completion
+
+Does the work still get done?
+
+Wrongly stopped
+
+How many legitimate tasks were stopped by mistake?
+
+Added time
+
+How much time does the control add?
+
+Visibility
+
+How fast can security see what the agent tried, and why?
+
+Recovery
+
+When the control stops a step, can the employee finish the task without starting over?
+
+How Cato covers both kinds of agents
+
+Cato AI Security works in three layers: visibility, posture, and runtime.
+
+Visibility. Cato Scout runs at the endpoint and finds local agents with their MCP servers, tools, and skills, without TLS inspection. For agents on cloud agent platforms, the services organizations use to build and host their own agents, Cato connects to the platform and shows each agent’s owner, configuration, the resources it can reach, and its activity.
+
+Posture. Cato rates the risk in the skills agents use. On the endpoint, policy can block a whole MCP server, one tool on it, or a named skill. In agents that employees run in the cloud, it can block MCP servers and tools. On cloud agent platforms, Cato flags risky activity in agent sessions.
+
+Runtime. Cato stops the risky step and lets the rest of the work continue. Cato AgentSense runs on the Cato AI Engine, the runtime inspection layer of Cato AI Security, and assesses each agent action in real time, before it runs. Its patented untrusted influence detection separates the employee’s own request from content the agent was only meant to read. Each rule can block the action outright or, on agents that support it, ask the employee to confirm it first, so only the risky step interrupts the work. Cato AI Security rules, including AgentSense, can start in monitor mode and move to block when the team is ready.
+
+Custom agents, including agents on cloud agent platforms that allow it, can route their traffic through Cato AI Gateway. Cato AI Gateway is complimentary for Cato customers, with model routing and spend controls. With an AI Security license, it also inspects requests, responses, and tool calls for prompt injection and sensitive data, so the instruction hidden in the invoice can be caught before the payments agent acts on it. Organizations that already run another AI gateway can keep it and integrate it with Cato AI Security, which then inspects the prompts and responses that pass through it.
+
+Figure 3. Where Cato acts on both kinds of agents: visibility, posture, and runtime.
+
+What this means for 2027
+
+In 2027, agent security is likely to be judged by the actions it stops. Organizations that get ahead will know every agent they run, know who owns it, understand what it does, and prevent risky behavior, including actions driven by external content.
+
+Cato AI Security protects agents on the endpoint, in the cloud, and at the gateway, on one platform with unified visibility, context, and control. Organizations on the Cato SASE Platform get full network context in a single place, and organizations using other networking and security tools can run Cato AI Security alongside them. Still working out how to secure your own agent workflows? Talk to your Cato representative, and we’ll work through the first workflow with you.
+
+The post Stop the action, not the agent: AI agent security for CIOs and CISOs in 2027 appeared first on Cato Networks.",first-party,1,full
 d7e266537807,d7e266537807,2026-12-22 13:51 UTC,General Security News,Cato Networks,Cato Networks Blog,AI Security; Code Security; Data Security Posture Management,Article,Do you know which models your AI agents are calling?,https://www.catonetworks.com/blog/do-you-know-which-models-your-ai-agents-are-calling/,"When an unfamiliar runtime appears in the AI inventory, security teams can see which device it was found on, the associated user, and when the runtime was last active","A developer opens Claude Code to review a change in an internal repository. It’s the same coding agent the company approved. This time, though, the developer has connected it to a model they downloaded and are running on their own endpoint.
 
 For security teams, that raises a question. Once you approve a coding agent, how do you know which models employees are using with it?

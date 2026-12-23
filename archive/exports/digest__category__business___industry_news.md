@@ -1,8 +1,102 @@
-# CI Overwatch digest: 2026-12-23 21:33 PHT
-58 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-24 03:54 PHT
+61 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (58)
+## Business & Industry News (61)
+### [Booz Allen to Host Conference Call to Discuss Third Quarter Fiscal 2027 Results on Friday, January 29, 2027](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQnZKZVR6QUZmeWpYNXpzNy1TbTh6aFZpaVNXN3ZKY3BLVXhKYUFFa0swTjQwN1ljVkJtWGVyalJUb2d4SU0yX2xEWXNoNmV5R2dkZG4wZUd4WWVEZTZXcU8tSGIwRDk3c3BiN1BZa3BIQkMyaC0zTGZVNHN2djVSSjREdm5weXZTVWpoYjk1MDhmWC1wOFZWVkw1aXkyNjFUTG55WG83RUtWZDR6S0M1RWxnZTlObXNzT1FOWDhtd184ZGZCNGdGdUdSNmhfVVBPcFNkSEk4cjNCbkttYkpRWWV6VTBPSVNSbGJJVEhQbmg1OU5q?oc=5)
+2026-12-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
+### [Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic)
+2026-12-23 · Palo Alto IR News · Palo Alto Networks
+Evidence: first-party · single source · excerpt only
+
+> Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed
+
+Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed. SANTA CLARA, Calif., Dec. 23, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra
+
+### [AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe](https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/)
+2026-12-23 · SecurityWeek
+Evidence: press · single source · full text
+
+> While these point to a Chinese-speaking threat actor, the company has not attributed the attacks to a specific hacking group
+
+More than 130 organizations in the aerospace and defense sectors in the US and Europe were targeted in an AI-assisted campaign, Hunt.io reports.
+
+Between October and November, the cybersecurity firm identified four servers containing roughly 30,000 files that exposed the entire operation. It involved agents executing most of the workflows, and a human seeding the target lists and setting the scope.
+
+The attackers used four nodes with distinct operational roles, including a Hermes pipeline, the Artex framework (the largest of the four), a server for probing AI assistants, and a node for intelligence aggregation.
+
+Hunt.io says the infrastructure points to closely related activity, likely deployed by one operator or a linked group for reconnaissance, automated exploitation, and compromised data collection. The company shared its findings with CISA and the relevant national CERTs before publishing.
+
+On one workspace, Hunt.io found a census script referencing major aerospace/defense organizations, including Collins Aerospace, RTX, Raytheon, and UTC. A note on the server said no packets were sent to any target.
+
+On the intelligence node, the cybersecurity firm discovered a spreadsheet containing web URLs and non-web port entries, mostly associated with US government research bodies.
+
+Advertisement. Scroll to continue reading.
+
+The exposed data also pointed to the AI agents testing around 320 JFrog Artifactory servers and gaining administrative access to 138 of them. They also recorded command execution on dozens of instances, including one belonging to a European aerospace manufacturer.
+
+The Hermes AI pipeline enumerated 457 assets at a network test and measurement company. It also recorded 120 scanner results and the harvesting of 1,000 employee email addresses from public sources.
+
+Data on the Artex node revealed 130 target organizations, including 42 tested and 26 with findings. Hunt.io first observed the framework’s use on November 26.
+
+The node contained 22,950 items (files and directories) totaling 4.39 GB, and two claimed remote code execution (RCE) events involving PHP canary tests with a benign arithmetic result.
+
+“Targets included major defense primes, component suppliers, weapons manufacturers, and strategic policy institutions, with additional targets prioritized for follow-up,” the company notes.
+
+According to Hunt.io, the attackers ran Hermes on DeepSeek and Grok model backends and Artex on DeepSeek side-by-side against aerospace and defense targets.
+
+“We recovered eleven scripts aimed at a major US defense contractor’s internal AI assistant and a recording of its sign-in screen. The recording shows the application before authentication. It contains no evidence of access to chatbot conversations,” the company says.
+
+The attackers also identified and probed AI platforms at three US national laboratories. They discovered two exposed Open WebUI instances at one, while two other hits, including a password manager at a second laboratory, were scanner false positives.
+
+On all four nodes, Hunt.io found Chinese-language materials embedded in operational files, including automation scripts, internal documentation, and intelligence products. While these point to a Chinese-speaking threat actor, the company has not attributed the attacks to a specific hacking group.
+
+### [Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab](https://snyk.io/blog/snyk-partners-with-cmu-cylab/)
+2026-12-23 · Snyk Blog · Snyk
+Evidence: first-party · single source · full text
+
+> Snyk joins CyLab's Cyber Autonomy Initiative at Carnegie Mellon University as a strategic partner and founding sponsor, bringing the software side of autonomous security, and...
+
+Snyk joins CyLab's Cyber Autonomy Initiative at Carnegie Mellon University as a strategic partner and founding sponsor, bringing the software side of autonomous security, and the offensive agents that attack it, to CMU's research.
+
+AI has made finding vulnerabilities extremely cheap. Proving which ones an attacker can exploit, and fixing them, is still what’s slow and expensive. Carnegie Mellon’s CyLab made that case in September, in The Case for a Federated National Agentic Cyber Range. That very month, CyLab researchers ran the latest open-weight models on multi-host cyber ranges, with no provider-enforced guardrails, and found them “already extremely capable at executing real, multi-stage network attacks.” Those attackers will go after the software AI is shipping, and that software is being written faster than anyone can test it.
+
+Snyk is joining Carnegie Mellon University's CyLab Security and Privacy Institute as a strategic partner and founding sponsor of the CyLab Cyber Autonomy Initiative. Co-directed by CMU faculty members Lujo Bauer and Vyas Sekar, the initiative is building the scientific foundations for autonomous cybersecurity systems that can detect, evaluate, and defend against threats at machine speed.
+
+For Snyk, this is a direct investment in closing the widening gap between how fast AI builds and attacks software and how fast security teams can respond. Snyk brings the software side of that research: the code AI writes, the coding agents that write it, and the AI applications, and agents, that come out at the other end. It also brings offensive agents that attack running applications every day.
+
+The AI that writes the code shouldn’t be the one that checks it. Autonomous defense needs the same independent check, measured against attackers as capable as the real ones. And then, merely bolting a language model onto legacy security tooling will not hold up when attackers operate autonomously.
+
+As Manoj Nair, CTO and Chief Innovation Officer at Snyk, put it, "How do you really drive safety and innovation together? You need to achieve some breakthroughs, not layers and layers of things that don't work at AI speed." Sekar, the Tan Family Professor of Electrical and Computer Engineering at CMU, shares that view: "Achieving cyber autonomy requires more than simply applying AI to existing security tools. We need to fundamentally rethink how we design, evaluate, and deploy defenses that can operate at machine speed."
+
+Snyk's Role on the Technical Advisory Board
+
+As a founding sponsor, Snyk holds two primary technical liaison seats on the Cyber Autonomy Initiative's Technical Advisory Board. Early board sessions focus on setting research priorities and reviewing the initiative's first faculty research RFP alongside Bauer and Sekar, with the first round of funded projects slated for early 2027. Representing Snyk on the board are two leaders from Snyk R&D: Nuno Loureiro, VP, Incubation Engineering, and Maximilian Baader, Staff Research Engineer.
+
+Loureiro brings both deep offensive security engineering and direct Carnegie Mellon roots to the table. Before joining Snyk through its 2024 acquisition of Probely, he co-founded and led Probely alongside fellow CMU Portugal Program alumnus Tiago Mendo, participating in the CyLab Venture Network as a startup partner. At Snyk, his work focuses on offensive security and incubation engineering, including Evo Continuous Offensive Security, where autonomous attack agents stress-test running applications and chain flaws into proven exploit paths.
+
+Baader leads AI security research at Snyk, developing methods to secure AI agents and evaluate the security of AI-generated software. He earned his PhD and completed postdoctoral research at ETH Zurich, with published work across NeurIPS, ICML, ICLR, and PLDI covering attacks and defenses for large language models, interpretability, and provable robustness. At Snyk's AI Security Summit in San Francisco in October, Baader moderated Sekar's research panel on autonomous attack capabilities and security risks, a conversation that helped spark this collaboration.
+
+What This Means for Snyk Research and Customers
+
+The Cyber Autonomy Initiative organizes its work around four connected areas: foundational AI and agentic capabilities for autonomous offense and defense, human-AI collaboration so operators can debug and trust autonomous systems, systems infrastructure for sandboxing and verification, and the open-source CyberAutonomy Arena. That arena evaluates complete autonomous attackers against complete autonomous defenders across realistic networked environments rather than static files that saturate quickly.
+
+Snyk's job in that loop is to ground academic research in production reality, by bringing that question to the application layer. Evo Continuous Offensive Security sends autonomous agents to test running applications and APIs from the outside in, chaining vulnerabilities into proven exploit paths. When those agents find an LLM, Agent Red Teaming takes over and tests the AI app itself.
+
+Securing software and AI-powered applications for more than 4,800 global customers gives Snyk firsthand visibility into how autonomous agents fail in enterprise environments, from insecure generated code to agents inadvertently exposing sensitive internal data. As Bauer, Professor of Electrical and Computer Engineering and Software and Societal Systems at CMU, noted, "By working with companies like Snyk, we can better understand the real-world problems security teams and their customers are facing and use this understanding to direct our research."
+
+For Snyk customers, that tight loop between frontier research and product engineering directly strengthens the Snyk AI Security Platform and Evo, Snyk's agent-security platform layer, built on the core tenet that the AI that writes the code shouldn't be the one that checks it. Securing AI-driven software requires independent, deterministic validation underneath AI systems and continuous adversarial testing that keeps pace with real attacker capability.
+
+Keeping that foundational research open matters just as much. "We believe research and innovation in AI security must remain open and accessible, rather than concentrated within a handful of powerful organizations," Nair said. Partnering with Carnegie Mellon CyLab ensures autonomous defense systems are built in the open, tested against real attack chains, and put into the hands of the teams defending production software.
+
+SEE EVO IN ACTION
+
+Secure AI adoption at scale with Evo
+
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.
+
 ### [Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/)
 2026-12-23 · Microsoft Security Blog · Bitdefender
 Evidence: first-party · single source · full text
@@ -867,10 +961,6 @@ Falcon extends industry-leading protection to autonomous AI agents directly with
 
 ### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Bitsight Appoints Beth Cartier as Chief Information Security Officer](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG5wRElDWGxpQWtiX001bTN2ZktJRjZLNnZJZTREZHFzRm8xYU5qV3N6LTZ2c2tub291d3U1aTFkWlpoZGtaX2RiQ2djSWw5MklrdV9ENVhhdlR2WVhlSkRrT2ZQZG1WRmVkYUZuNDY2eXBUeHB3T1NQd1hzaUlwenR6X29pZE8zRTBkQm1PQjJJMXZWZW1yZnpIS2EtN3dQN1g1MUxxR2pkYjg?oc=5)
-2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzlROGttTndPOGplNW5NQXlqLU53VC1UbGJVVi1rQTQ5Q3FPbldtMWxMcFdDMlRSRWZjYWRQYzA2RkZqOXNwWVhDTnE2Umg2dFJwcXlzNzMtazBPYldrZTdVb0lYUEZxWFlpNjY3dUFIMHkxTi0xR1AyY1VGOHBWRk5xVzMxVmFt?oc=5)
