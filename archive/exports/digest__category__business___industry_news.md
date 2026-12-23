@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-23 04:22 PHT
-57 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-23 10:12 PHT
+59 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (57)
+## Business & Industry News (59)
 ### [AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign](https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html)
 2026-12-22 · Security Affairs
 Evidence: press · single source · full text
@@ -527,6 +527,10 @@ Evidence: aggregator · aggregator only · no text
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
+### [Accenture Survey: 73% Travel leaders see AI as more beneficial to revenue growth than cost reduction](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjFRTVdldFJDYkJ6dXRZT3JSLTB3NUFudzh1NUNkczBVRXJ1bEdycXpPeTF0cXVXU3VZbXMtam9ONEJlNGs2OVF5TWhRWkNnX05oN0NYbXNDQTBKNmJUXzZtSGdyZjJOV1lFc0tELVNXRVVhQng0Z250T01TMVNadTV3ZHBxUEVIVlBMUWhMSGh5TFBKNHQ0VWNmRXdnTnlNMHlydHRPdXhwQVNZV2tocHltR0tvcXp4TXdHcmpUVEU2OXNjTzY3bjZqdEVmZ1hjSlZvZ19QSFJMQQ?oc=5)
+2026-12-10 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-market-shaper-inaugural-gartnerr-emerging)
 2026-12-09 · CrowdStrike IR News · CrowdStrike
 Evidence: first-party · 2 sources · excerpt only
@@ -923,6 +927,10 @@ Evidence: first-party · single source · excerpt only
 
 New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking
 
+### [Trellix Deepens Cyber Intelligence Partnership with Europol's European Cybercrime Centre](https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWxibHFnamxtNDk2RndDVHBxNmpZQ0tMWjg0OVdEWWZRRzBsLVg1NzJzTll5M2tPMTlJS1VqdGRCMDNiU1JYdlNDMmxoMTdoX3VYQzBQR2Vqdjd6T0pvRmRneXAtc1RSdFpabktMNzdPanFJeWpmTDQ5c210MTNrelZFbEdCbEpPT09TalFrNENmRFE3LUlxSjYyd1ZneWJTbHBxbHJLUEhqekpvVWhFLUx2aGRKRGFfOXpCU25hWlRwbzhYZk5GMXVsN1k?oc=5)
+2026-11-30 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
+
 ### [World Wide Technology expands Mizzou partnership](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5)
 2026-11-28 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
@@ -1009,12 +1017,12 @@ Over the next 12 months, as Agentic Operations move from sandbox pilots into liv
 2026-11-25 · Google News: EY · Microsoft Security
 Evidence: aggregator · aggregator only · no text
 
-### [SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed](https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5)
-2026-11-23 · Google News: WWT · WWT
+### [Addressing Private Equity Priority-to-value Gaps](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTXBJci1XNnhXeUtsMEdZelMxcmxSbzVIS3VRbHYwd0RnaHhJOWd0VGZjLWdTOXF5VjBvN1M1OGNhTFpEOFpFLXBkejBWOHZ4Zm1lV2I1bjd1V1MweDVTU2g3ZFFrREtHQzZ2MTdkNGsyb3ZGZGRLd1FnR2J1MFdMeWpLNmJmcS1HdUQ1eXllWDZpaktfVjVXaGpoNkw0UkpZMDBMblhBTm1UbnFLRnpnVmx6OTNLT2pSajRaa1hKQkxmVnNialZ3?oc=5)
+2026-11-24 · Google News: EY · Microsoft Security
 Evidence: aggregator · aggregator only · no text
 
-### [4 companies outside security bought cybersecurity firms in 2026, ranked by deal size](https://news.google.com/rss/articles/CBMif0FVX3lxTE5SYldVWTdpWC1xWlc5MFJETUJpVFhtRnBKdHNOa1pnWF96aEw5d1VGUDBpLXNEUy1iN0hPczZhaU81YnVCUElfTDJyeUFQNFZWbXZkbS1DcmI5bko1SjNvYU5zb25fTGRYb2VabHhHTmx0bS10U0Y1N3ZjR1RYQWc?oc=5)
-2026-11-23 · Google News: Accenture · Accenture
+### [SFCTECH: Revenue and profit increased year over year as WWT led segment results and the IPO closed](https://news.google.com/rss/articles/CBMijAJBVV95cUxPazhKejJBMXdEbTNXSGx6V1pmR2Z2eThmQnBNLXlMcWpyR3ZPMjl2c2tSOV9xOHIxY2xQbzFGUnJjTHBmUzh2c2hRS0tzTG1BWmxFZWc5ak9QOTR2WXYxWTVKd0RPTTdwa3ZSRFBvT0oyMkkzNXFXa2lJMWFobTVnMF9Ga2lMbl91QzV3RFhQQVMxWDZpRGtXMWVEd2dST1daTXotcGRXeVI3dC1BenlCUWFGd3F4Y1hLWXdwNko3RjUyN1pQemxiUHN4Zld5MlBPYURWT1JKSnBlNVVIWE9SUjFnQXZ0Vlp3a2VqdFV1YWpmYmxOdXdOQkotYUxqNTBMZDFPRFduc18xLXU4?oc=5)
+2026-11-23 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
 ### [VirtualBox Process Hardening on Windows 2026 Edition: What’s a Single Bit Between Friends?](https://projectzero.google/2026/11/virtualbox-process-hardening.html)

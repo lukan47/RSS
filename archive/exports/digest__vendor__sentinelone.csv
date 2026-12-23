@@ -22,51 +22,6 @@ It also told them to avoid links and attachments in messages that looked suspici
 ""Protecting our customers' personal data remains a top priority,"" the company said.
 
 Image credit: Sergii Figurnyi / Shutterstock.com",press,1,full
-cbfb4e383134,cbfb4e383134,2026-12-21 06:38 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Bleeping Computer,Data Security Posture Management,Article,European railway operator Eurostar discloses data breach,https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/,"In a press release shared on Saturday, Eurostar said the attackers accessed customers' data after hacking an unnamed supplier app on Thursday","Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers.
-
-The company operates a fleet of 51 high-speed trains that carried 20 million passengers last year between 20 European destinations across Germany, Belgium, France, the Netherlands and the United Kingdom.
-
-In a press release shared on Saturday, Eurostar said the attackers accessed customers' data after hacking an unnamed supplier app on Thursday.
-
-While Eurostar didn't share how many customers were affected by the data breach, it said that no customer financial information, credentials, or travel documents were compromised in the attack.
-
-""We are aware of a data security incident involving a Eurostar supplier app on 17 December. Importantly, no customer payment, passport, or password information has been compromised,"" the railroad operator said. ""We took immediate action to contain the incident and launched an investigation with our cybersecurity team. All impacted clients have been informed. Protecting our customers' personal data remains a top priority.""
-
-A Eurostar spokesperson told BleepingComputer that ""all impacted clients have been informed"" when asked for more details about the hack, but couldn't share the total number of affected customers or what information was stolen because of an ongoing investigation.
-
-Eurostar also asked affected customers to remain vigilant against potential phishing attacks and scams, advising them to report any suspicious requests.
-
-""We advise customers to be cautious about unexpected emails, text messages or calls referring to their Eurostar journey or asking to confirm payment, passwords or personal details,"" the company said.
-
-""Do not follow links or open attachments in suspicious messages. If you need to check a booking, go directly to the official Eurostar website or app rather than using a link in an unexpected message. If you believe you have responded to a fraudulent request, contact their bank or relevant service provider promptly and report the message through the usual channels.""
-
-No extortion gang or ransomware operation has claimed responsibility for the attack, and Eurostar has yet to attribute the breach.
-
-This is the second cybersecurity incident affecting a major European travel company since the start of the year, with Eurail (a Netherlands-based European train travel company that sells passes for multi-country train travel across Europe) also disclosing a data breach in April.
-
-As Eurail revealed at the time, the attackers stole the personal information of over 300,000 individuals, including their names and passport numbers, after hacking into its network on December 26, 2025.
-
-The European Commission also warned in a separate alert that financial information, passport photocopies, and health information) may have been exposed for travelers who received a pass through DiscoverEU supplier Eurail.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-1Password links November security breach to fake job interview
-
-NRG Energy discloses data breach exposing customer information
-
-easyDNS data breach exposes customer personal info, AWS keys
-
-European Commission confirms data theft in EU Academy breach
-
-McDonald's Japan data breach exposes customer location information",press,1,full
 69d724126b0b,69d724126b0b,2026-12-18 18:06 UTC,General Security News,SentinelOne,SentinelOne Blog,Threat Intelligence; Identity Security Posture Management; Email and Collaboration Security; Endpoint Security,Article,"The Good, the Bad and the Ugly in Cybersecurity - Week 51 (2026)",https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-51-8/,The Ugly | AI-Driven Threat Actors Breach DoJ Alert System Amid NemesIIS Wave The Justice Department is investigating a cyberattack on a legacy emergency communications system...,"The Good | Police Disrupt Akira Ransomware & ARTEX Falters Inside the Network
 
 International law enforcement have banded together to disrupt the Akira ransomware gang, seizing more than 300 servers and domains across 25 countries. “Operation Dystopia” was led by Europol and Eurojust and gathered authorities from 13 countries alongside private partners.
@@ -2094,6 +2049,7 @@ Chinmaee Parulekar
 
 Chinmaee is a Compliance Program Manager at AWS. She has 6 years of experience in information security. Chinmaee holds a Master of Science degree in Management Information Systems and professional certifications such as CISA, HITRUST CCSF.",first-party,1,full
 ea2fcdf81683,804fc76485cf,2026-12-08 08:00 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Google News: BCG Platinion,AI Security,Article,"To Make AI Agents Work in Supply Chains, Start with Decisions",https://news.google.com/rss/articles/CBMiekFVX3lxTE4wb0NHN0dvYVZKbk9QeDFVeVM4SkhvN1JGaExqVEdiX2pveFlDVWF2cmlueC02WGNESnVuSXE2aHNfRFN5b2tOUkxPYUNjT1hpWDZ4ajVndmNVR0lKdUJsZG9UZWlPZFlLVTBVNUZnczMwekZoSDBZNWhn?oc=5,,,aggregator,0,none
+eaed37e317dd,8e517314db9f,2026-12-08 08:00 UTC,General Security News,SentinelOne,Google News: Trellix,Endpoint Security,Article,XDR Platforms for Startups: 10 Leading Options in 2027,https://news.google.com/rss/articles/CBMijAFBVV95cUxQWE9PNFdPUmVlM2dJbTAtNlQzOUxKZlBPTlVLN2x4czdxWlE4ODBkMTZNSVotVWY4UDR0emNNUk5rQThxTi1hcmxxbDJxbjgwVWhkNFRvT0F3bXZOaTRlMUh1NXE2Ti05b3drcUV3Mkd3WElBVFJEYUJ6RFpHSWltaFBtRi1QcXZOSnlDNdIBkgFBVV95cUxPS0tSMXZ5TVdNSjkzdGUxSjh2N3NEbUxpOFJRdG5tdmRreGZBLS03TWpoV1JZVHFOaS03WkhxbVM3ajctbk02TmxMSk5ITkVkREZYWkFkWVpyNmxkclMwZndpX1EtUlU5ZG02YlotLVRtdFVRaV85Z0tEZ09PY3JBb044UEJFVlc0VUlxRm1KYUFaZw?oc=5,,,aggregator,0,none
 5097d4dc0a59,5097d4dc0a59,2026-12-07 15:30 UTC,"Attacks, Breaches & Threat Intel",SentinelOne,Elastic Security Labs,Identity Security Posture Management; Code Security,Article,30 new rules for GitHub attacks that start with a stolen identity,https://www.elastic.co/security-labs/blog/github-threat-detection-identity-tokens-cicd,"Elastic Security Labs provides publicly available research on emerging threats, with an analysis of strategic, operational, and tactical adversary objectives, and then...","Elastic Security now ships 50 production GitHub threat detection rules; 30 of them are new, and eight of the new rules are at high severity. The rules cover what attackers actually use in GitHub: identities and tokens first, and then OAuth apps, Secure Shell (SSH) and deploy keys, self-hosted runners, branch protections, and Actions run history. A compromised account opens paths into continuous integration (CI) infrastructure and production systems, and the audit trail is already sitting in your logs. Most rules read audit events from the GitHub integration, and every query is public in the detection-rules repository. In this post, we include an Elasticsearch Query Language (ES|QL) query that groups the quiet alerts into one investigation. (See Hunt across GitHub alerts with ES|QL.)
 
 GitHub detection rule coverage mapped to MITRE ATT&CK
@@ -3940,36 +3896,3 @@ Right.
 CARL MILLER
 
 So we do have some criminal provisions in place. They're not used very often, and there's a very, very high bar because you've got to prove that they knew what they were doing all the way through. So unless you're receiving FSB receipts from someone, it's quite, quite hard to know sometimes who you're working for. And you're right, by the way. So OpenAI spotted one bit of it, open source researchers  [truncated for CSV - full text is in the JSON export]",press,1,full
-63dc3d6513be,63dc3d6513be,2026-11-23 12:31 UTC,General Security News,SentinelOne,Risky Business News,Endpoint Security,Podcast,Risky Bulletin: Security products start moving out of the Windows kernel,https://risky.biz/RBNEWS637/,"Risky Bulletin Podcast November 23, 2026 Risky Bulletin: Security products start moving out of the Windows kernel Presented by Catalin Cimpanu News Editor Claire Aird Newsreader...","Risky Bulletin Podcast
-
-November 23, 2026
-
-Risky Bulletin: Security products start moving out of the Windows kernel
-
-Presented by
-
-Catalin Cimpanu
-
-News Editor
-
-Claire Aird
-
-Newsreader
-
-Security products start moving out of the Windows kernel, the FBI gets hacked again, the US Department of Agriculture also gets popped, and Austrian, Bulgarian, and Portuguese governments get owned too!
-
-Your browser does not support the audio element.
-
-Risky Bulletin: Security products start moving out of the Windows kernel
-
-0:00 / 11:24
-
-Subscribe
-
-Brought to you by Ent AI
-
-Protect the people, secure the system.
-
-Show notes
-
-Risky Bulletin: Security products start moving out of the Windows kernel",press,1,full

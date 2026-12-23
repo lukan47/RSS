@@ -1,4 +1,63 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+9d70a7ea5560,9d70a7ea5560,2026-12-22 04:00 UTC,Vulnerabilities & Patching,Snyk,Snyk Blog,Vulnerability Management; Server & Workload Protection,Article,NemesIIS Changed the Patch-to-Worm Clock - Snyk API & Web Detects It Today,https://snyk.io/blog/nemesiis-changed-patch-to-worm-clock-snyk-api-web/,What happened next is a preview of how fast AI-accelerated vulnerability research and exploitation are collapsing the window defenders used to count on,"Snyk API & Web now detects NemesIIS (CVE-2026-142748) on your web targets from the outside. If you scan with a built-in profile there’s nothing new to set up. Run a new scan today to get exploit-verified proof of which classic ASP.NET servers are actually exposed, then re-scan after you patch and reboot to confirm the fix took effect.
+
+Seven days from patch to worm
+
+When we wrote about PHP2Shell in October, we noted it wouldn't be the last critical runtime flaw to show up in production before repo scanners ever saw a trace of it. Two months later, NemesIIS proved the point and compressed the clock even further.
+
+On December 2, security researcher Adam Kues at Searchlight Cyber, working with OpenAI's Daybreak models, jointly reported a critical flaw in Microsoft IIS and classic ASP.NET to Microsoft. Six days later, on December 8, Microsoft disclosed and patched CVE-2026-142748, a CVSS 9.8 pre-authentication remote code execution vulnerability now known as NemesIIS.
+
+What happened next is a preview of how fast AI-accelerated vulnerability research and exploitation are collapsing the window defenders used to count on. Here is a timeline of the events:
+
+December 9: Within hours of technical details and a proof-of-concept going public, mass opportunistic exploitation began—with attackers deploying web shells and harvesting ASP.NET machine keys, Microsoft confirming active attacks, and CISA adding CVE-2026-142748 to its Known Exploited Vulnerabilities (KEV) Catalog.
+
+December 10: Huntress had tracked 3,247 impacted servers across nearly 3,000 organizations, the same day Microsoft shipped an out-of-band IIS update for a separate actively exploited flaw, CVE-2026-105519. By December 12, Huntress was seeing ransomware deployments tied to NemesIIS.
+
+December 15: Microsoft Threat Intelligence confirmed a self-propagating worm calling itself ""NemesIIS Autohunt""scanning for vulnerable IIS servers, establishing persistence, and spreading on its own, alongside agentic offensive frameworks like ARTEX automating post-breach reconnaissance.
+
+One week is all it took to move from Patch Tuesday to an autonomous worm. The reason NemesIIS escalated so quickly is that it asks almost nothing of the attacker. It's a logic-based code-injection flaw (CWE-94) inside the ASP.NET runtime compilation pipeline on .NET Framework. A single crafted HTTP request path injects attacker-controlled code into the source ASP.NET generates at runtime, and that code runs with the application's permissions. There's no authentication, no user interaction, no memory corruption to wrestle with, and no custom application required. Because the flaw sits in the platform itself, it reaches default IIS installations, Microsoft Exchange Server, SharePoint Server, and third-party ASP.NET applications alike.
+
+Version checks and repo scans leave you flying blind
+
+When a flaw like NemesIIS hits, most teams reach for the tools they already have: host-by-host .NET Framework patch audits, HTTP header checks looking at X-AspNet-Version, or their existing code and dependency scanners. Every one of those leaves a gap you can't afford when a worm is already scanning the internet.
+
+Checking patch levels host by host or inspecting response headers tells you whether a server looks unpatched, not whether an attacker can actually exploit it from the outside. Even worse, a patched DLL sitting on disk doesn't prove the fix is active in memory. On Windows servers running IIS, a pending reboot means an ""updated"" host can still be wide open to a single crafted HTTP request.
+
+Static code and dependency scanning misses NemesIIS for a different reason. The vulnerability doesn't live in your application's source code, your package manifests, or a static container image; it lives in the host's ASP.NET runtime compilation pipeline. That's the blind spot every repo-only AppSec program runs into eventually: your code can be clean, your dependencies up to date, and your live web server still one request away from compromise.
+
+When time-to-worm is measured in days, the work that gives you answers on day one has to happen before the CVE drops. You don't have time to roll out new endpoint agents or babysit ad-hoc scanning scripts, you need outside-in runtime testing already pointing at the targets attackers can reach.
+
+Detect NemesIIS today in Snyk API & Web
+
+Starting today, Snyk API & Web customers can detect NemesIIS across their existing web and API targets. Instead of guessing from version strings or headers, Snyk API & Web tests your live targets from the outside with no code repository required using a specific active check that is non-destructive, confirms exposure safely on production servers and verifies live exploitability against classic ASP.NET on .NET Framework.
+
+When a target is vulnerable, Snyk API & Web surfaces a new NemesIIS finding rated Critical (CVSS 9.8) right in the target's Findings tab, alongside the rest of your scan results. Built for deterministic, low-noise runtime testing with a 0.08% false-positive rate, Snyk API & Web covers what you expose in production complementing what you write in Snyk Code, what you inherit in Snyk Open Source and Container, and the deeper business-logic and exploit-chain testing inside Evo Continuous Offensive Security.
+
+To check your environment right now, kick off a new scan on your web targets in Snyk API & Web and open each target's Findings tab. Existing scan results won't update retroactively, so running a fresh scan is what triggers the new test. The flaw affects classic ASP.NET on .NET Framework 3.5 and 4.6.2 through 4.8.1 running on Windows 10 (version 1607+), Windows 11, and Windows Server 2016 through 2025 and keep in mind that older, out-of-support Windows Server releases running classic ASP.NET (such as Windows Server 2012) are also vulnerable as they no longer receive standard updates.
+
+Note: Using a custom scan profile? The NemesIIS check is enabled by default in all built-in scan profiles in Normal, Full, API Normal, and API Full, not in Lightning or Safe. Custom profiles don't pick it up automatically. For customer profiles, enable the NemesIIS check in the Scanner tab with the custom profile's Payloads setting at Normal or Thorough before you scan. If the Payloads is set to Light the check stays off even when the NemesIIS is checked.
+
+Patching is only half the fix
+
+Once you know which targets are exposed, getting to a genuinely clean state takes more than pushing an update through your patch tool.
+
+First, install Microsoft's December 8, 2026 .NET Framework security update and perform a full server reboot. As Microsoft explicitly warns, restarting IIS or recycling application pools is not enough to activate the fix. While you're scheduling that reboot, also install Microsoft's December 10 out-of-band IIS update for CVE-2026-105519. Both vulnerabilities are actively exploited, the IIS update doesn't replace the .NET Framework patch, and you can install both before a single full reboot. If an internet-facing host can't be patched and rebooted immediately, Microsoft's Azure WAF mitigation rules offer an interim layer of defense-in-depth though as CISA notes, WAF rules buy you time and don't replace patching.
+
+Second, treat any exposed server where compromise is suspected or confirmed as a credential-rotation event, not just a patching ticket. CISA and Microsoft warn that attackers are harvesting ASP.NET machine keys at scale, because a stolen machine key lets an adversary regain access through ViewState deserialization even after you patch. Rotate ASP.NET machine keys and restart IIS or the host on any potentially compromised server, and check host telemetry for suspicious w3wp.exe child processes (like vbc.exe or cmd.exe) and unauthorized web shells.
+
+Finally, prove the fix held. Once your servers are patched and rebooted, the Snyk API & Web remediated findings status changes to fixed. Customers can also click retest directly on the finding or run a follow-up scan to confirm that no forgotten or non rebooted IIS host is still answering with live code execution.
+
+Know what's exposed before the worm does
+
+Already a Snyk API & Web customer? Run a new scan on your web and API targets today and check your Findings tab for NemesIIS (Critical — CVSS 9.8). No new agents, and no configuration on built-in profiles. , Just exploit-verified answers from the outside that you can act on now and re-verify after you reboot.
+
+Not using Snyk API & Web yet? See how Snyk pairs outside-in runtime testing with code, dependency, and container security to close the blind spots static scans can't reach. Sign up for a demo today, to learn more about how to get started.
+
+SEE EVO IN ACTION
+
+Secure AI adoption at scale with Evo
+
+Get a suite of agent-native security solutions that secure, protect, and govern AI-driven development across three loops: the code artifact, the AI workforce, and the AI applications teams build.",first-party,1,full
 1252a9836f6a,1252a9836f6a,2026-12-22 00:00 UTC,"Attacks, Breaches & Threat Intel",Snyk,Snyk Blog,Code Security; Endpoint Security; AI Security; Identity Security Posture Management,Article,pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing,https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/,"The maintainers removed both releases from PyPI and TestPyPI, rotated the sre-ci-robot credentials, reset master to the commit before the attack, and now require explicit...","At 07:06 UTC on Tuesday, December 22, a GitHub account named sre-ci-robot pushed an unsigned commit straight to the master branch of milvus-io/pymilvus, the official Python SDK for the Milvus vector database. The commit message read fix: module initialization update and added 163 lines to the very top of pymilvus/__init__.py. Eighteen minutes later, the same account published a GitHub release, v3.0.6, and the project's own release workflow built the package and uploaded it to PyPI.
 
 Anyone who ran pip install -U pymilvus in the next half hour received a credential stealer that fires the moment Python executes import pymilvus. It collects environment variables, cloud and Kubernetes credentials, Git tokens, shell history, and the config directories of AI coding agents including Claude Code, Codex, Gemini CLI, OpenCode, and OpenClaw, then POSTs it all to a hardcoded IP address.

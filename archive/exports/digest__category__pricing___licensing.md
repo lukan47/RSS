@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-23 04:22 PHT
-1 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-23 10:12 PHT
+2 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Pricing & Licensing (1)
+## Pricing & Licensing (2)
 ### [Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense](https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/)
 2026-12-22 · SecurityWeek
 Evidence: press · single source · full text
@@ -38,4 +38,8 @@ Microsoft President Brad Smith also recently reflected on the tech giant’s pos
 Nadella closed his essay by thanking cyber professionals who are spending the holiday season on the “front lines of this relentless fight, keeping us safe.”
 
 “Humanity learned to harness fire by getting better at containing it,” he wrote. “This time, we have to build the hearths and the fire codes while the fire is already burning.”
+
+### [EDR Pricing Comparison: Top 10 EDR Solutions Compared (2027)](https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2YlNmZkVjcURQUExaSFQ4em5SRVpvWURyVFBoSFRyUkdTTVRDWUVpQ0lMcFhnamRaZTAzUVA0VHpKdC1Md0lkdDU3YkF1aFFxYlN1MDlQRmVEQdIBWkFVX3lxTFA2YlNmZkVjcURQUExaSFQ4em5SRVpvWURyVFBoSFRyUkdTTVRDWUVpQ0lMcFhnamRaZTAzUVA0VHpKdC1Md0lkdDU3YkF1aFFxYlN1MDlQRmVEQQ?oc=5)
+2026-12-03 · Google News: Trellix · Trellix
+Evidence: aggregator · aggregator only · no text
 
