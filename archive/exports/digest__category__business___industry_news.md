@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-24 10:29 PHT
+# CI Overwatch digest: 2026-12-24 21:40 PHT
 60 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
@@ -709,10 +709,6 @@ Derek Huerta: Thanks for having me. [ Music ]
 
 Maria Varmazis: And that’s it for T-Minus: Space-Cyber Briefing, brought to you by N2K CyberWire. If you like what you heard today, you will also enjoy our newsletter: Signals and Space. You’ll get research and notes pulled together by our producer Ethan Cook and me, along with this week’s top space cyber news stories. Subscribe by visiting thecyberwire.com/newsletters. We would love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing cybersecurity landscape. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes or send an email to space@n2k.com. We’re proud that N2K CyberWire is part of the daily routine of the most influential leaders and operators in the public and private sector, from the Fortune 500, many of the world’s preeminent intelligence and law enforcement agencies. N2K helps cybersecurity professionals grow, learn, and stay informed. As the nexus for discovery and connection, we bring you the people, the technology, and the ideas shaping the future of secure innovation. Learn how at n2k.com. Just a quick publishing note for you now. We here at N2K do take a publishing break over the holiday season. We’ll be publishing encore episodes for you on the 27th of December and January 3. And when we return, we’ll have new content for you on January 10. Thank you for listening to T-minus. I am your host, Maria Varmazis. The show is produced by Ethan Cook and Liz Stokes. We are mixed by Elliott Peltzman and Tré Hester, with original music by Elliott Peltzman. Our executive producer is Jennifer Eiben, with content strategy by Ma’ayan Plaut. Peter Kilpe is our publisher. See you next week.
 
-### [Accenture Revenue Rises on Continued AI, Cybersecurity Demand](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGR2UGpvMVRGR3FsaUNzblk4dC1CblFUX2pvWEpjQW12Wnl2c01hQ0VkbjA3bmM5bkZEOEtVR3lFN3pfTHVOWGJCT0FfZUNQbmR5SVB5WENBY21oeVBoaEtOekhRZE1RZE91Q2FvcGFjU0RlVzFJdHRFMWhmRWJ6YzVuVVRxVm9sS09jQ2VFaDVOeHpOVG1oWjcwWQ?oc=5)
-2026-12-17 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
 2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -876,6 +872,10 @@ Read how the Agentic Cyber Awards work
 Join the CyberAgents Exchange Discord
 
 Browse the CyberAgents Exchange
+
+### [Accenture Revenue Rises on Continued AI, Cybersecurity Demand](https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGR2UGpvMVRGR3FsaUNzblk4dC1CblFUX2pvWEpjQW12Wnl2c01hQ0VkbjA3bmM5bkZEOEtVR3lFN3pfTHVOWGJCT0FfZUNQbmR5SVB5WENBY21oeVBoaEtOekhRZE1RZE91Q2FvcGFjU0RlVzFJdHRFMWhmRWJ6YzVuVVRxVm9sS09jQ2VFaDVOeHpOVG1oWjcwWQ?oc=5)
+2026-12-17 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-clutch-security-discover-and-secure)
 2026-12-17 · Palo Alto IR News · Palo Alto Networks

@@ -1,4 +1,4 @@
-# CI Overwatch digest: 2026-12-24 10:29 PHT
+# CI Overwatch digest: 2026-12-24 21:40 PHT
 1 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 

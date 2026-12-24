@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T02:33:27.502586+00:00",
+ "generated": "2026-12-24T13:44:24.769358+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -38,6 +38,41 @@
      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNSWRjdi1LV09FOWlkMXpqSWZOMDNpRHJud3ZtcmZYYXB1cXNQTWxHSmhwOF9wTzgyZVdWcVYtMmp4Q0pSYnAzUUx2aEdJaG9LbEVyUldTZmNuRldQM3hidkZ0MUU5cUJmelhaR0Y3ZW9aY216bVZsaU9mbm1zSnZGNVFIZElhamdGaWRjQzhBX1lQX1FpekRxRk9QeTJLUXRmcnBmNHJsSk5ublVESVlzTEN1S0s2cjhjcUU4TVFVc0JkZGJyYU16M3RrSU1LSHVXS1RKX2RsU1E0eGRNYU0tZEU0U0pIQkR4M21uM2xUUTV6M1RhYlVYY3BzangwVzNNelQtd2draDd1cG9jVXl4dEFid3pvRzlTMWpPMWJIVTlzTDl3S04tcjVOSUlmSm9ONi1IVEFDQlAyV2NiSG1pVzdGYzl0bDNXZU45RQ?oc=5",
      "source": "Google News: Accenture",
      "date": "2026-12-15T16:16:04+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Terra Security",
+   "score": 6,
+   "signals": [
+    "acquired"
+   ],
+   "count": 3,
+   "sources": [
+    "CSO Online",
+    "Palo Alto IR News",
+    "SecurityWeek"
+   ],
+   "first": "2026-12-23",
+   "last": "2026-12-24",
+   "articles": [
+    {
+     "title": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
+     "link": "https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html",
+     "source": "CSO Online",
+     "date": "2026-12-24T10:45:53+00:00"
+    },
+    {
+     "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+     "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+     "source": "SecurityWeek",
+     "date": "2026-12-24T08:59:53+00:00"
+    },
+    {
+     "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+     "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic",
+     "source": "Palo Alto IR News",
+     "date": "2026-12-23T09:00:00-05:00"
     }
    ]
   },
@@ -532,6 +567,39 @@
      "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-announces-intent-acquire-koi-secure-agentic",
      "source": "Palo Alto IR News",
      "date": "2026-02-17T13:14:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "ValiOS",
+   "score": 3,
+   "signals": [
+    "product news"
+   ],
+   "count": 3,
+   "sources": [
+    "Google News: Kudelski Security"
+   ],
+   "first": "2026-12-23",
+   "last": "2026-12-24",
+   "articles": [
+    {
+     "title": "ValiOS and Tangem launch self-custody kit",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSkFtWHlBYzlJM0JoUk15MTJmd2xsaFNlbURIeE1nZUJpTHNwY0ZSZC1fbHdkRnB2VXpYX0V0NWExNXhCTEdOd3FuaWRjYzNabm5EQW1LM2xrN3hKUHJxQmdIbi1XMmhDbklvMVpRYVlQeUdyRlItRjU2WWtQMWQxUmk3bHoxQnluUnZ1blF1MEZGMmoxSzVsN0tSbkk3UlZUR3ZhRmNja3BjdmMwbUoxOWVwb3k?oc=5",
+     "source": "Google News: Kudelski Security",
+     "date": "2026-12-24T08:58:50+00:00"
+    },
+    {
+     "title": "ValiOS and Tangem Launch Post-Quantum Hardware Wallet for DAO Community",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkxmbnZYOWlnd09yaURGeFpqMHNEUXZwbTlKUnpQVS1fbFVXZHJUekh2OXFqOE1IckhSQ0FfaldTR3NWUkphTGg3V3BWYXhzUmZXeEdPaV95UlZ1cjlzUTBqbTJUejctN1B6cXh3Y1NhUlRyNVlhenh0LU54dEhZRExNYzJCVzctYXJqeUx1emhOTkcxQW5faFNaUWlEM0hGcFI1SQ?oc=5",
+     "source": "Google News: Kudelski Security",
+     "date": "2026-12-23T15:33:48+00:00"
+    },
+    {
+     "title": "ValiOS launches post-quantum-ready wallet with Tangem in strategic collaboration to expand self-custody",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0IyV2lzVEZNaUljVnBSR3BYbTdUZmlTVWpJNGpqR1hvSUJkNFZvUHBySUlrV04zYTRpTktoaGp5S2pXTkRYdkNudFU3aTNoRmxZOC02LTQ0OWU5dTRkVU9rbjhLN2d3TnF4VFZncnY4cy02OUZpVjJVQmVwdm5rbmtSQzl0MXFJa2tEWkdNQ3dsN0NWQ1E1T0ZTU1kteF9XV0ltbUVfcnJrdFA2YlczVzdzVkdtVWV5dkc4R1FQT2gtUQ?oc=5",
+     "source": "Google News: Kudelski Security",
+     "date": "2026-12-23T11:41:06+00:00"
     }
    ]
   },
@@ -1741,54 +1809,6 @@
      "link": "https://www.securityweek.com/exaforce-raises-125-million-for-agentic-soc-platform/",
      "source": "SecurityWeek",
      "date": "2026-05-12T17:23:00+00:00"
-    }
-   ]
-  },
-  {
-   "name": "ValiOS",
-   "score": 2,
-   "signals": [
-    "product news"
-   ],
-   "count": 2,
-   "sources": [
-    "Google News: Kudelski Security"
-   ],
-   "first": "2026-12-23",
-   "last": "2026-12-23",
-   "articles": [
-    {
-     "title": "ValiOS and Tangem Launch Post-Quantum Hardware Wallet for DAO Community",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkxmbnZYOWlnd09yaURGeFpqMHNEUXZwbTlKUnpQVS1fbFVXZHJUekh2OXFqOE1IckhSQ0FfaldTR3NWUkphTGg3V3BWYXhzUmZXeEdPaV95UlZ1cjlzUTBqbTJUejctN1B6cXh3Y1NhUlRyNVlhenh0LU54dEhZRExNYzJCVzctYXJqeUx1emhOTkcxQW5faFNaUWlEM0hGcFI1SQ?oc=5",
-     "source": "Google News: Kudelski Security",
-     "date": "2026-12-23T15:33:48+00:00"
-    },
-    {
-     "title": "ValiOS launches post-quantum-ready wallet with Tangem in strategic collaboration to expand self-custody",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0IyV2lzVEZNaUljVnBSR3BYbTdUZmlTVWpJNGpqR1hvSUJkNFZvUHBySUlrV04zYTRpTktoaGp5S2pXTkRYdkNudFU3aTNoRmxZOC02LTQ0OWU5dTRkVU9rbjhLN2d3TnF4VFZncnY4cy02OUZpVjJVQmVwdm5rbmtSQzl0MXFJa2tEWkdNQ3dsN0NWQ1E1T0ZTU1kteF9XV0ltbUVfcnJrdFA2YlczVzdzVkdtVWV5dkc4R1FQT2gtUQ?oc=5",
-     "source": "Google News: Kudelski Security",
-     "date": "2026-12-23T11:41:06+00:00"
-    }
-   ]
-  },
-  {
-   "name": "Terra Security",
-   "score": 2,
-   "signals": [
-    "acquired"
-   ],
-   "count": 1,
-   "sources": [
-    "Palo Alto IR News"
-   ],
-   "first": "2026-12-23",
-   "last": "2026-12-23",
-   "articles": [
-    {
-     "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
-     "link": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic",
-     "source": "Palo Alto IR News",
-     "date": "2026-12-23T09:00:00-05:00"
     }
    ]
   },

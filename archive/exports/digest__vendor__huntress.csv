@@ -1,4 +1,79 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+38dc5f6d1a64,38dc5f6d1a64,2026-12-23 14:00 UTC,"Attacks, Breaches & Threat Intel",Huntress,Huntress Blog,Network Security,Article,When the Plan Becomes Real: An MSP's Incident Response Playbook,https://www.huntress.com/blog/an-msp-incident-response-playbook,"Attackers know that offices run lean around the holidays and long weekends, which makes this stretch of the year a smart moment to dust off your plan","Most MSPs have an incident response plan somewhere, in a binder or a shared folder. Far fewer have put it to work at 2 a.m., when an alert lands and a client's business hangs on the next few decisions.
+
+The gap between having a plan and running one is where most damage gets done. Attackers know that offices run lean around the holidays and long weekends, which makes this stretch of the year a smart moment to dust off your plan. The same logic applies whenever your team is out of the office.
+
+Here's what a real incident response looks like, from the first alert through the long tail that follows, plus the best practices that can make the difference for your clients.
+
+The first hours: contain, then call counsel
+
+I recently moderated a panel with three incident response specialists who see these situations every day: Anton Ovrutsky, who manages the tactical response team at Huntress; Spencer Pollock, a cybersecurity and privacy attorney at McDonald Hopkins who has worked about 1,200 incidents; and Sean Finch, managing director at Cipher, who spent about fourteen years in the cyber insurance market.
+
+We walked through a recent case that shows how those first hours go.
+
+An attacker logged in through a VPN appliance, moved over RDP to a file server, and pushed six years of PDFs, Excel sheets, and QuickBooks files to an AWS S3 bucket. Huntress isolated the environment, which kept the damage from spreading.
+
+Isolation answers the urgent question and leaves plenty of others. As Anton explained, tactical responders hunt for the front door so you can plug it and get back to business, and they often arrive mid-intrusion, working backward from whatever telemetry exists.
+
+Here, nobody could say whether MFA protected the compromised account or how the attacker climbed to higher privileges, because the VPN and Windows logs were missing. Exfiltration follows the same pattern. A running process shows an attempt, and answering what left takes deeper forensics that may still come back fuzzy.
+
+When your security vendor flags hands-on-keyboard activity, the clock starts, and the alert usually signals something serious. Open your incident response plan right then. From there, set your expectations accordingly: early on in an incident, you'll know less than your client wants you to know.
+
+Mistakes that cost you under pressure
+
+Our panelists see these three mistakes a lot when responding to incidents, and each one comes from good intentions. Stress peaks in the first hours, and a well-meant move can do real damage, so treat this list as habits to avoid.
+
+Playing hero. Spencer often gets the call days after an MSP received a warning. By then, the MSP has started cleaning up and running its own forensic investigation. His advice: ""Don't start trying to be the hero."" As Spencer explained, your investigation isn't privileged, so it's discoverable if the client gets sued, and forensics rarely sits inside a master services agreement or statement of work, which leaves your liability exposed.
+
+Withholding details. Sean sees clients and MSPs hold information back strategically. The forensics team finds it anyway, and the delay stretches restoration and adds cost. Tell counsel and the forensics firm everything up front.
+
+Speculating out loud. When a client demands to know what was taken, guessing about what was impacted or exfiltrated can hurt them later. A strong answer sounds like this: ""We want to get you to the right people to find out, and to protect you."" Your technicians are helpers by nature, so write that line into your communication plan and rehearse it.
+
+Best practices to write into your plan
+
+The best incident response plans get written before the alert fires, using lessons from real intrusions. Anton's takeaways from the case double as a checklist worth building into your own incident response plan.
+
+Ship edge device logs to a SIEM. Anton shared that upwards of 90% of the cases Huntress sees begin with a VPN intrusion, and small appliances like SonicWall and Fortinet overwrite their local logs fast under a brute-force storm. VPN logs from smaller organizations run modest in volume, so the cost stays low.
+
+Audit MFA exceptions. Fail-open settings let logins through when the MFA service crashes, executives and VIPs often get skipped, and forgotten guest accounts linger on appliances for a year.
+
+Segment network and access. Once attackers land, they move freely, and file shares tend to hold certificates, keys, and passwords. Anton borrowed an old saying here: ""Defenders think in lists, and attackers think in graphs."" An HR workstation looks harmless until you notice a vulnerability scanner's service account authenticated to it and a local admin can lift those credentials.
+
+Deploy your security tooling everywhere. The more of your stack runs on every host, the earlier detection can fire. Go find the forgotten PC in the basement.
+
+Decide how aggressive automated remediation gets. For a rogue RMM, quick removal usually serves you well. Regulated clients may need artifacts preserved, so set this per client before an incident.
+
+How a breach coach runs the response
+
+A breach coach is an attorney who leads the response. If the incident hits your client, the coach represents your client, and if it hits your shop, the coach represents you.
+
+Reporting the incident to counsel puts the privilege wall up immediately. Counsel brings in a forensic firm, which holds a scoping call and drafts a statement of work. Counsel reviews it, the client signs off, the insurer reviews it when coverage exists, and then the kickoff call happens.
+
+That order matters. Because counsel hires those experts in anticipation of litigation, their work falls under privilege, so discovery requests for communications between counsel and the forensic team can't pry that material loose.
+
+Counsel also keeps you compliant with state and federal notification laws and contractual obligations, guides your communications, and routes the claim to your insurer. Specialists know the insurance panels, the adjuster approvals, and the policy limits, though they stay out of coverage disputes between you and your carrier.
+
+Language matters here too. Every breach starts as an incident, and only some incidents become breaches. A legal breach requires confirmed unauthorized access to or acquisition of personally identifiable information, and that status triggers notification clocks, so counsel keeps the word ""incident"" in play until the facts confirm a breach. As Spencer puts it:
+
+""All breaches start as an incident, not all incidents become a breach.""
+
+What to expect in the aftermath
+
+Forensics and restoration typically wrap up within a couple of months, and that's when the forensic firm steps away. Counsel stays through everything that follows, from regulatory inquiries to, in the worst case, class action litigation, which runs longest. Plan for that to take time.
+
+Expect some questions to stay open, especially where logs are missing. Missing evidence also makes the work costlier and more complex. Sean says an attacker deleting or corrupting your systems typically doesn't void coverage, since that scenario is what the policy exists for.
+
+Expect your contracts and your communications to get a close look too, because counsel will want to know whether your MSA covers the liability side of what happened.
+
+Build your bench before the alert fires
+
+Fill in your plan with names and phone numbers now. You need a breach coach, a forensics partner, and an understanding of your own insurance. Choose specialists who live in this world every day, because a general-practice attorney down the street will struggle with notification law and insurer panels.
+
+Huntress partners get a free one-hour consultation with McDonald Hopkins when our team recommends making that call, and any firm you line up should be just as quick to respond.
+
+Settle roles ahead of time too: who dials counsel, who talks to the client, and who holds back on root cause until the facts are in. Then pressure-test the technical side. Check that your VPN logs have a home, audit MFA exceptions, and ask which accounts can reach which file shares. A tabletop exercise will tell you more about your readiness than another read of the binder.
+
+The MSPs I see handle incidents best are the ones who did this homework before they needed it. Watch the full replay to hear Anton, Spencer, and Sean walk through the case in their own words.",first-party,1,full
 87bba6292e5d,87bba6292e5d,2026-12-22 21:00 UTC,General Security News,Huntress,Huntress Blog,Identity Security Posture Management,Article,Global Kerberos SPN in Server 2028: krbdsvc Explained,https://www.huntress.com/blog/global-kerberos-spn-krbdsvc,"This is not my first run at Windows feature flags, and the first one did not go well","A LinkedIn post by Jinish Kunjilikkattil ruined my evening, in the best possible way. They had pulled apart a Windows Server 2028 preview build and surfaced something I could not find any Microsoft documentation for: the Global Kerberos Service Principal Name (SPN), a new Kerberos principal named KrbGlobal held by a service account named krbdsvc. I am Kerberos obsessed, so I did the only reasonable thing a person can do at that hour, which was spin up a 2028 domain controller in an isolated lab and go looking for myself.
 
 krbdsvc is a delegated managed service account (dMSA), created automatically on the well known RID 505, holding a principal called KrbGlobal that owns the domain name for every DC at once. With the feature on, a request for a ticket to the domain name is canonicalized to KrbGlobal and comes back as a real AES256 service ticket. Without it, the same request resolves to nothing and the connection falls back to NTLM. Microsoft has spent years retiring NTLM and a Kerberos path for the domain name fits that direction, but I will leave the intent to them.

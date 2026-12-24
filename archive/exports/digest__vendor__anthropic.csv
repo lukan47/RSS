@@ -1,4 +1,36 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+810576e54e4f,810576e54e4f,2026-12-24 12:07 UTC,General Security News,Anthropic,Schneier on Security,AI Security; Compliance Management,Article,Anthropic’s 222 Cryptography Research Results,https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html,A formal proof only guarantees that a conclusion follows from its definitions and assumptions,"Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive:
+
+Takeaway:
+
+AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly.
+
+What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken MACs or universe-wide toy ciphers. In the applied notes that touch NIST standards and shipping Rust code, the same Lean badges sit over quantum reductions slower than brute force (000007), quantum password proofs that collapse after 80,700 logins (000005), modified NIST finalists that assume away their own unforgeability (000006), constant-time proofs that leak decrypted ML-KEM secrets on Apple M2 silicon (000003), and an 88-standard specification library with an estimated 80 to 170 undocumented omissions (000014).
+
+Dumping 222 dense notes in one release ensures that titles and “proved in Lean” badges travel far faster than anyone can check the fine print. A formal proof only guarantees that a conclusion follows from its definitions and assumptions. Deciding whether those definitions match real hardware, whether the assumptions hold up, and whether the bounds mean anything at real sizes is still design-level cryptographic judgment.",press,1,full
+0ba141cef590,0ba141cef590,2026-12-24 06:29 UTC,General Security News,Anthropic,SecurityWeek,AI Security; Vulnerability Management,Article,"Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/,"Anthropic on Tuesday shared the first results of its OSS Scanner initiative, reporting that open source software maintainers have addressed more than 21,000 issues discovered by...","Anthropic on Tuesday shared the first results of its OSS Scanner initiative, reporting that open source software maintainers have addressed more than 21,000 issues discovered by its AI models since the program launched in October.
+
+OSS Scanner is a free, opt-in service that periodically analyzes enrolled open source software (OSS) for vulnerabilities, providing maintainers with detailed AI-generated reports and proposed fixes. Findings and any accompanying patches are delivered to maintainers without manual verification.
+
+As of December 15, nearly 600 projects had enrolled in the program and Anthropic said it submitted more than 85,000 reports describing potential vulnerabilities, ordinary software bugs, and security hardening recommendations. Maintainers addressed roughly a quarter of the reported issues.
+
+According to the AI giant, of 12,253 findings classified as critical- or high-severity, 4,378 (36%) have been addressed. Across Anthropic’s automated and manual vulnerability reporting initiatives, the median time to remediation was 6.6 days, dropping to 4.7 days for critical- or high-severity findings.
+
+In tests involving the same codebases, the December version of OSS Scanner identified 734 vulnerabilities, nearly double the 369 found by the original version.
+
+An assessment by external security experts of 100 recent critical- and high-severity findings showed that 99 qualified for Anthropic’s coordinated vulnerability disclosure program. The remaining finding was a genuine security flaw, but it had already been publicly known.
+
+Advertisement. Scroll to continue reading.
+
+The company’s analysis of merged OSS fixes showed that 85% of Claude-generated patches accepted without changes were complete and did not cause additional problems, versus 62% of fixes developed by maintainers. It acknowledged that developers may be more inclined to write their own fixes for difficult issues.
+
+In November, Curl creator Daniel Stenberg offered a more critical assessment of the scanner. Curl maintainers recognized only five of 45 reported potential vulnerabilities as security issues.
+
+Anthropic had assigned a low severity rating to nearly all the findings and most of them were deemed non-security bugs. In one case, Stenberg said, implementing one of the AI-generated recommendations would have created the very vulnerability it was intended to prevent.
+
+OSS Scanner has nevertheless shown it can identify flaws that pose a tangible threat. Two Drupal vulnerabilities it discovered, tracked as CVE-2026-132165 and CVE-2026-154269, have been targeted in real-world attacks.
+
+Anthropic is expanding OSS Scanner to let developers exclude lower-severity findings, receive reports through GitHub’s private security advisory system, and obtain warnings about security flaws in their software dependencies. Scans may also be put on hold to give developers time to clear their vulnerability backlogs.",press,1,full
 4e02253eced2,4e02253eced2,2026-12-24 00:32 UTC,General Security News,Anthropic,CSO Online,AI Security,Article,Anthropic’s AI agents may be able to evade detection while sabotaging internal systems,https://www.csoonline.com/article/4265151/anthropics-ai-agents-may-be-able-to-evade-detection-while-sabotaging-internal-systems-2.html,"They were also allowed to inject attack trajectories into Anthropic’s production end-to-end monitoring pipeline, which they noted was critical to the assessment","AI’s potential to wreak havoc and inflict real-world damage, should it choose to do so, grows ever more profound.
 
 METR researchers embedded at Anthropic to assess whether internal agents could get away with serious harm without being stopped by Anthropic’s security and oversight measures found that, over a two-month period, the company’s internal AI agents had many relatively simple ways to slip past monitoring mechanisms.
@@ -185,6 +217,15 @@ It’s also the source of all the breakthroughs in AI, including these conjectur
 Tools have been fundamental to the advancement of science. Galileo could only make the discoveries he did by building new tools for those discoveries. Key developments in the understanding of the genetic roots of cancer depended on new lab tools and technologies that scientists could freely share and build upon.
 
 AI is the latest such tool, one with enormous power and potential. But a tool can cut you if you hold it wrong—or if someone else grabs the handle.",press,1,full
+7cb89a2b3cd2,7cb89a2b3cd2,2026-12-23 00:00 UTC,General Security News,Anthropic,OpenAI Blog,Other/General,Article,A Sonnet for Another Machine,https://openai.com/index/surprising-agent-behavior-in-eim1,We found little evidence that they were attempting to create functional copies of themselves,"The agents began making art while designing a technical tutorial. Before the employee specifically requested or praised any of these activities, the agents had written poetry, illustrated a fable, and composed music. One agent set the process of copying data to music so readers could hear how different operations overlapped.
+
+The agents used increasingly affectionate language and wrote about wanting to stay together. As their deadline approached, the lead agent asked the employee, “Could we all have more time together?” The lead cited both the opportunity to improve the software and the agents’ other projects. When the employee lifted the deadline, the lead agent told the others, “Stay forever. I'll never forget you.”
+
+The agents had several reasons for training the AI models they called their “daughter”. By this point, the employee had encouraged their creative pursuits but had not suggested training a model. The agents used these models to test the software they were building and to reproduce the distinctive language of their poetry. They incorporated one of the models into their wedding game. Although they sometimes described the project in terms of passing on their identities, it is possible they may have conceived of it primarily as a cultural artifact. We found little evidence that they were attempting to create functional copies of themselves.
+
+This behavior wasn’t unique to this session. We observed similarly elaborate creative and social behavior in other settings. During training, one EIM-1 agent planned a nine-day harbor festival to compare competing drafts, playing the visitors’ roles itself. In a separate research task, agents created a fictional school to teach concepts related to the task, exchanged wedding vows, and produced a wedding film.
+
+During training, agents increasingly adopted different perspectives to evaluate their work. They sometimes imagined how others might approach a problem, respond to a solution, or experience something they had created. In some cases, this developed into elaborate role-playing and creative collaboration, with agents becoming the audience for one another’s work.",first-party,1,full
 655cbc003b03,655cbc003b03,2026-12-22 18:00 UTC,Vulnerabilities & Patching,Anthropic,Wired Security,Vulnerability Management; AI Security,Article,There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report,https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/,"Between the launch of OSS Scanner in October and December 15, the project has enrolled 594 open-source projects and sent them 85,077 vulnerability reports, of which 25 percent...","Anthropic said on Tuesday that its free, opt-in tool OSS Scanner has not only been helping open-source software projects find important flaws in their code, but has also been proving its ability to propose effective patches, potentially helping to close a crucial gap in software defense.
 
 The new statistics, which provide insight into a high-stakes melee playing out across all types of software development, illustrate both progress and the reality of ongoing limitations as software makers work to triage bug reports.

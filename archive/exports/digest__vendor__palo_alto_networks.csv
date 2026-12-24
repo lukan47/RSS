@@ -1,4 +1,68 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+252527d184a1,252527d184a1,2026-12-24 10:45 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,CSO Online,AI Security; Vulnerability Management,Article,Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex,https://www.csoonline.com/article/4265164/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex.html,"Palo Alto Networks plans to acquire Terra Security, whose AI agents continuously attack an organization’s own live systems to show which vulnerabilities can be exploited, in a...","Palo Alto Networks plans to acquire Terra Security, whose AI agents continuously attack an organization’s own live systems to show which vulnerabilities can be exploited, in a deal that would bring offensive testing into its Cortex security operations platform.
+
+The acquisition is intended “to unite AI-powered offense and defense in one platform,” the company said in a statement. While the company did not disclose financial terms, reports valued the deal at $550 million.
+
+The deal would also make Palo Alto Networks the supplier of both the defenses and the tool that tests them.
+
+The company presented the acquisition as a response to attackers’ adoption of agentic frameworks such as ARTEX, which it said can find and chain vulnerabilities in minutes.
+
+“And yet, in a fight that now moves at machine speed, most defenders still rely on static, noisy scanners or annual point-in-time pentesting performed at human speed,” the statement said.
+
+The transaction is expected to close in the company’s fiscal third quarter of 2027, which runs from February through April, subject to customary closing conditions.
+
+Testing in production
+
+Terra combines exposure validation, continuous penetration testing and red teaming across web, API, AI, cloud, identity and network surfaces, according to the statement.
+
+Palo Alto Networks said the product is built to run safely in production, with “multi-layer guardrails, a tenant-wide kill switch, and full auditability.” Penetration testers can use a desktop workstation to direct and supervise the agents before any risky step is executed, it added.
+
+In a March blog post, Terra co-founder and CEO Shahar Peled described a “human-on-the-loop” model, in which agents work independently within limits people set and a human expert approves intrusive attacks.
+
+Sanchit Vir Gogia, chief analyst at Greyhound Research, drew a similar line. “An AI agent can look round production alone, and needs a person before it leaves a mark,” he said. Approval should be mandatory for anything that changes or extracts data, risks an outage or ships a fix, he said.
+
+Even scanning should begin on a test copy, Gogia said, pointing to this month’s Azure outage, which Microsoft traced to a security scan of its own that set off a dormant software bug.
+
+Blocked is not fixed
+
+Terra also “deploys virtual patches to block attacks until fixed, and retests to confirm exposures are closed,” the statement said.
+
+Gogia said those patches give repair teams breathing space but do not shorten the queue for permanent fixes. “Delay begins when a blocked flaw is counted as a finished one,” he said.
+
+Palo Alto Networks’ own guide to virtual patching cautions that the practice “can accumulate remediation debt.” Gogia advised CISOs to report open, blocked and fixed flaws separately and give each virtual patch a removal date.
+
+Continuous testing can take over the routine part of an annual penetration test, he said, but a qualified person must still answer for the result.
+
+What customers should ask
+
+Terra is already available with Unit 42’s Continuous Frontier AI Defense service, and will be integrated natively into Cortex after the deal closes, the company said. Organizations will also be able to deploy it as a stand-alone product or have Unit 42 manage it.
+
+Buying both from one supplier does not remove the need for outside testing, according to Gogia. “A vendor’s own tester can make a company’s defenses better, but somebody else should say how good they are,” he said.
+
+Customers that use rival defenses should seek written assurance that Terra will work equally well against them, he said, along with the right to export every finding and to leave if either changes.
+
+They should also check who pays if a test goes wrong. Damages for either side top out at 12 months of fees under Terra’s published terms. “A year’s fees can look small beside a day without a payments system,” Gogia said.
+
+The purchase adds to a run of deals. Palo Alto Networks agreed in November to buy Applied Compute for $4.5 billion, and rival CrowdStrike announced plans that month to acquire AI security testing company Dreadnode. The spree has raised questions about platform consolidation and vendor lock-in. Gogia advised CISOs to add a change-of-ownership clause to every testing contract at the next renewal, and to keep one tester that none of their defense suppliers owns.",press,1,full
+d7ca17fffe09,d7ca17fffe09,2026-12-24 08:59 UTC,General Security News,Palo Alto Networks,SecurityWeek,AI Security,Article,Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal,https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/,"The platform uses AI agents to simulate attacks, determining which weaknesses can be exploited and how exploits can be combined","Palo Alto Networks on Wednesday announced plans to acquire Israeli cybersecurity startup Terra Security to bolster its AI-powered offensive security capabilities.
+
+Financial terms have not been disclosed, but Israeli business publications Globes and Calcalist put the acquisition price at approximately $500 million and $550 million, respectively.
+
+Founded in 2024 by Shahar Peled (CEO) and Gal Malachi (CTO), Terra has raised $38 million. Its investors include Felicis, Dell Technologies Capital, SYN Ventures, and Underscore VC.
+
+Terra’s platform combines continuous penetration testing and red teaming with AI-driven validation of security weaknesses. Its technology covers networks, cloud infrastructure, identity systems, web applications, APIs, and AI systems.
+
+The platform uses AI agents to simulate attacks, determining which weaknesses can be exploited and how exploits can be combined. It can also apply virtual patches to prevent exploitation while permanent fixes are developed.
+
+Terra’s platform includes safeguards for production environments and lets security specialists supervise the agents before potentially risky actions are carried out.
+
+Advertisement. Scroll to continue reading.
+
+Terra’s technology is already available through Unit 42 and will be integrated into Palo Alto Networks’ Cortex security operations platform. The transaction is expected to close in the third quarter of fiscal year 2027.
+
+Less than a week ago, Palo Alto Networks announced plans to acquire AI agent identity security firm Clutch Security, reportedly for $500 million. In November, it unveiled a $4.5 billion deal to buy AI infrastructure company Applied Compute.
+
+The cybersecurity giant has completed several other acquisitions this year, including those of CyberArk, Chronosphere, Koi, Embrace, and Console.",press,1,full
 82566a72df7f,82566a72df7f,2026-12-23 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; AI Security; Vulnerability Management; Endpoint Security,Article,2026 Wrapped: Unit 42 Insights Edition,https://unit42.paloaltonetworks.com/2026-insights-wrapped/,The attacker did not rely on novel zero-day exploits or elite tradecraft,"Introduction
 
 2026 was a defining year for cybersecurity. AI-driven operations accelerated, identity-based attacks intensified and threats expanded across multiple attack surfaces. Due to these trends, security teams faced an increasingly complex threat landscape and workload.
@@ -2982,4 +3046,3 @@ Unit 42 Threat Intel Services is designed to provide organizations with tailored
 Idira Privileged Access Management (PAM) can help unify privileged access across human, machine and agentic identities to secure cloud access across multi-cloud environments.
 
 Prisma SASE can help reduce exposure by placing edge infrastructure and applications behind it rather than directly on the internet.",first-party,1,full
-7f253e3b6c09,7f253e3b6c09,2026-11-24 08:00 UTC,General Security News,Palo Alto Networks,Google News: Accenture,N/A,Article,Accenture vs. Palo Alto Networks: Which Tech Stock Is a Better Buy for 2027?,https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWNKZ2JleE1tUlZCcHlGYlZwMGNuaENKVVdMRDBKRXFkdDN3V2p0SjNNMFRxU2tuUkphRlZmWUJFbDg1UEhuTlVKNVhCXzRpYnd4VGtORzBBUjNQbEcxbVFvRTBSb2pHMXgta2hTeFBaVk1SeWRjekhZZFVBS3JsOEZYUk9rSGxUd2RYck5VVm5MN29tXzc3a0dTUXJyeFdWcGNud2RVa29Ram54WERVUHUxZXhZXzFKbXliUFJ3LV9NVDc4?oc=5,,,aggregator,0,none
