@@ -1,4 +1,99 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+820277b49475,820277b49475,2026-12-24 16:00 UTC,"Policy, Legal & Compliance",Qualys,Qualys Blog,Compliance Management; Identity Security Posture Management,Article,Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit,https://blog.qualys.com/product-tech/2026/12/24/strengthening-uk-telecommunications-security-compliance-with-qualys-policy-audit,"Improving threat detection, traffic analysis, and overall service resilience","Key Takeaways
+
+The Code has been updated. Version 1.1 of the UK Telecommunications Security Code of Practice was issued on July 14, 2026.
+
+Deadlines are close. Several groups of measures are due by March 31, 2027, with new v1.1 measures following from 2028 to 2029.
+
+Penalties are significant. Fines can reach 10% of relevant turnover, with daily penalties of up to £100,000 for continuing breaches.
+
+Qualys Policy Audit supports technical compliance. It maps configuration checks to the Code, shows what passes or fails, and helps teams prioritize fixes.
+
+Telecommunications networks carry everything from financial transactions to public services and critical national infrastructure. As those networks become more interconnected and software-driven, protecting them against cyberattacks is essential to keeping services online and data secure. To support this, the UK government established legal security duties under the Telecommunications (Security) Act 2021 and the Electronic Communications (Security Measures) Regulations 2022. On July 14, 2026, the Department for Science, Innovation and Technology (DSIT) released Version 1.1 of the supporting Telecommunications Security Code of Practice, updating its guidance to address new threats and reinforce a risk-based approach. The update introduces and strengthens security guidance across key areas, including network automation, application programming interface (API) security, service account management, and privileged access workstations (PAWs).
+
+Understanding the Telecommunications Security Code of Practice (v1.1)
+
+The Code gives public telecommunications providers practical guidance on how to meet their legal security obligations. It covers network architecture, access management, signaling security, third-party suppliers, monitoring, and operational resilience. Ofcom (the UK’s communications regulator) is responsible for monitoring and enforcing compliance with the underlying statutory security duties and regulatory requirements.
+
+Expectations scale across three tiers based on a provider’s relevant turnover:
+
+Tier 1. Large providers with relevant turnover of £1 billion or more.
+
+Tier 2. Medium-sized providers with relevant turnover of £50 million to under £1 billion.
+
+Tier 3. Smaller providers below £50 million, who are not expected to follow the Code’s measures but may adopt them where appropriate.
+
+For Tier 1 and Tier 2 providers, some deadlines have already passed. More measures are due by March 31, 2027, and the new v1.1 measures are due between March 31, 2028, and December 31, 2029.
+
+Regulatory Enforcement and Financial Penalties
+
+Non-compliance carries severe financial consequences. Under Ofcom’s enforcement framework, fines can reach 10% of a provider’s relevant turnover, alongside daily penalties of up to £100,000 for continuing contraventions. A separate limit of up to £10 million, or £50,000 per day for continuing failures, applies when a provider doesn’t give Ofcom required information or explain why it hasn’t followed the Code. For telecom operators, maintaining strong security controls and proving compliance continuously are critical to avoiding regulatory action.
+
+Key Security Areas Covered by the Code
+
+Rather than focusing on isolated devices, the Code covers several interconnected areas:
+
+Management Plane Security. Locking down the control channels, administration interfaces, and privileged accounts used to configure and run the network.
+
+Signaling Plane Security. Protecting the core messaging protocols that set up, route, and manage calls and data sessions against malicious interference.
+
+Third-Party Supplier Security. Managing risks tied to external vendors and third-party network access.
+
+Supporting Business Processes. Strengthening identity management, threat intelligence, and day-to-day security operations.
+
+Customer Premises Equipment (CPE). Securing hardware installed at a subscriber’s location, such as routers, modems, and set-top boxes, to protect wider network integrity.
+
+Virtualization and Network Oversight. Hardening virtualized infrastructure, software-defined network functions, and supporting systems.
+
+Monitoring, Analysis, and National Resilience. Improving threat detection, traffic analysis, and overall service resilience.
+
+The Compliance Challenge: Turning Policy into Technical Validation
+
+Telecom environments span a complex mix of legacy network gear, operating systems, databases, virtualization platforms, and management consoles. Translating regulatory rules into measurable technical checks, keeping configurations consistent, and gathering audit evidence across that stack quickly overwhelm manual workflows. As infrastructure changes daily, security teams need an automated, scalable way to catch configuration drift (unauthorized or accidental changes to system settings over time) and close compliance gaps before they become audit failures.
+
+Operationalizing Compliance with Qualys Policy Audit
+
+Qualys Policy Audit bridges the gap between regulatory guidance and technical validation. Backed by more than 1,400 pre-built policies and 27,500 technical controls across over 500 technologies (spanning network and security devices, operating systems, databases, virtualization platforms, and cloud workloads), Policy Audit validates system configurations directly against the technical hardening requirements of the Telecommunications Security Code of Practice (Version 1.1). These checks cover the measures that can be verified through system configuration. Process-based requirements, such as supplier governance and business processes, need to be evidenced separately.
+
+Instead of leaving teams to build compliance crosswalks manually, Policy Audit maps established industry benchmarks and advisories, such as Center for Internet Security (CIS) Benchmarks and Cybersecurity and Infrastructure Security Agency (CISA) advisories, directly to the Code’s technical guidance measures. A single data collection also cross-maps evidence across more than 110 global mandates, including ISO 27001, National Institute of Standards and Technology (NIST) frameworks, and the Digital Operational Resilience Act (DORA), eliminating duplicate scans when telecom teams must prove alignment with overlapping regulations.
+
+The Qualys Policy Audit Mandate Report tracks compliance posture across the Code’s technical guidance measures, breaking down pass and fail results by requirement.
+
+The Mandate Report brings your technical compliance posture into one place. Rather than sifting through raw scan outputs, security teams can immediately see where configurations pass or fail against specific framework requirements. With the Qualys Detection Score (QDS) and TruRisk, teams can rank failing controls by actual business impact, asset exposure, and threat context rather than treating every alert equally. When gaps appear, Audit Fix and built-in IT service management (ITSM) integrations (such as ServiceNow) help teams push validated remediation scripts and route tickets directly to asset owners.
+
+The Audit Readiness Report brings the audit readiness score, audit gaps, and affected assets into a structured summary for internal stakeholders and regulatory reviews.
+
+The Audit Readiness Report organizes your security posture against the Code into an executive-ready summary. It lays out key findings, compliance metrics, and prioritized remediation steps so teams know exactly what to fix first and can present clear, defensible evidence to auditors.
+
+Building Resilient Telecom Infrastructure with Qualys
+
+Sustaining compliance with the Telecommunications Security Code of Practice takes more than point-in-time scans. It requires continuous visibility, consistent control validation, and fast remediation. Powered by the Qualys Enterprise TruRisk Platform, Qualys Policy Audit helps telecom providers eliminate manual compliance bottlenecks, stay audit-ready, and keep critical networks resilient.
+
+Ready to see where your audit readiness stands? Start your free Qualys Policy Audit trial today.
+
+Start Your Free Trial
+
+Frequently Asked Questions (FAQs)
+
+What is the UK Telecommunications Security Code of Practice?
+
+It is government guidance that explains how public telecom providers can meet their legal security duties under the Telecommunications (Security) Act 2021 and the Electronic Communications (Security Measures) Regulations 2022. The current version, 1.1, was issued on July 14, 2026.
+
+Is the Code of Practice legally binding?
+
+The Code is guidance, but the security duties behind it are law. Providers can meet those duties in other ways, though Ofcom can ask them to explain why they aren’t following the Code.
+
+Who does the Code apply to?
+
+Its measures apply to Tier 1 providers (relevant turnover of £1 billion or more) and Tier 2 providers (£50 million to under £1 billion). Tier 3 providers aren’t expected to follow the measures but must still meet their legal security duties.
+
+What are the upcoming deadlines?
+
+Several groups of measures are due by March 31, 2027. The new measures added in version 1.1 are due in stages: March 31, 2028; December 31, 2028; and December 31, 2029.
+
+How does Qualys Policy Audit help with the Code?
+
+Qualys Policy Audit helps telecommunications providers assess alignment with the Code by automating the assessment of applicable technical measures, identifying compliance gaps, simplifying evidence collection, and strengthening audit readiness through centralized compliance reporting.",first-party,1,full
 7d7180225783,747ae08aa600,2026-12-22 10:22 UTC,"Attacks, Breaches & Threat Intel",Qualys,Qualys Blog,Threat and Exposure Management; Vulnerability Management; Data Security Posture Management,Article,Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction,https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis,Emerging Critical Vulnerabilities and Exploitation Trends Understanding NemesIIS (CVE-2026-142748) NemesIIS (CVE-2026-142748) is a critical code injection vulnerability (CVSS...,"Executive Summary
 
 Between November 22 and December 11, 2026, reports of cyber incidents emerged across multiple Australian industries, including retail, hospitality, healthcare, financial services, logistics, technology, and government, highlighting the breadth of cyber exposure across sectors. Amid the wave, a critical Microsoft flaw caused the patch window to collapse. NemesIIS (CVE-2026-142748, CVSS 9.8) allows a single unauthenticated HTTP request to execute code on IIS servers hosting classic ASP.NET. Microsoft patched it on December 8. Attackers exploited it within a day, and ASD’s ACSC confirmed Australian victims on December 10.
@@ -2592,778 +2687,3 @@ CERT-EU: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys
 NHS England Digital: cyber alert CC-4911 (NemesIIS)
 
 Qualys: Microsoft Patch Tuesday, December 2026 Security Update Review",first-party,35,full
-586d45993c7f,586d45993c7f,2026-12-08 20:25 UTC,Vulnerabilities & Patching,Qualys,Qualys Blog,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,"Microsoft and Adobe Patch Tuesday, December 2026 Security Update Review",https://blog.qualys.com/vulnerabilities-threat-research/2026/12/08/microsoft-patch-tuesday-december-2026-security-update-review,An attacker who successfully exploited this vulnerability could escalate from write privileges on a synced on-premises Entra account to administrator privileges in the Entra...,"As organizations prepare to wrap up the year, Microsoft’s December 2026 Patch Tuesday serves as a reminder that attackers do not take holidays. This month’s release addresses a broad range of security vulnerabilities, including high-severity flaws that could enable remote code execution, privilege escalation, and credential compromise.
-
-Microsoft Patch Tuesday for December 2026
-
-A review of Microsoft’s 2026 Patch Tuesday releases reveals a significant increase in the number of vulnerabilities addressed throughout the year. This trend reflects both the evolving threat landscape and increased scrutiny from security researchers.
-
-The graph below highlights a notable increase in the volume of CVEs addressed by Microsoft during 2026.
-
-In this month’s updates, Microsoft addressed 1329 vulnerabilities, including 108 critical and 1220 important-severity vulnerabilities. In the updates, Microsoft has not addressed any vulnerabilities impacting Microsoft Edge (Chromium-based).
-
-In this month’s updates, Microsoft has addressed two vulnerabilities exploited in the wild. Microsoft also updated two publicly known vulnerabilities in this month’s updates.
-
-InstaScan detects within 8 minutes of disclosure, and before Google search was surfacing any results on the CVEs.
-
-Find out more about InstaScan
-
-This month’s release includes fixes for several vulnerabilities that could potentially enable remote code execution, privilege escalation, or denial-of-service attacks. As always, timely patch deployment is crucial to reduce exposure and ensure systems remain resilient against exploitation attempts.
-
-The December 2026 Microsoft vulnerabilities are classified as follows:
-
-Zero-day Vulnerabilities Patched in December Patch Tuesday Edition
-
-CVE-2026-139934: Azure API Management Elevation of Privilege Vulnerability
-
-Incorrect authorization flaw in Azure API Management may allow an unauthenticated attacker to elevate privileges over a network.
-
-CVE-2026-145693: Microsoft Exchange Server Spoofing Vulnerability
-
-A cross-site scripting flaw in Microsoft Exchange Server may allow an unauthenticated attacker to perform network spoofing.
-
-CVE-2026-20961: Microsoft Entra Connect Elevation of Privilege Vulnerability
-
-An incorrect authorization in Microsoft Entra Connect Sync may allow an authenticated attacker to elevate privileges over a network. An attacker who successfully exploited this vulnerability could escalate from write privileges on a synced on-premises Entra account to administrator privileges in the Entra cloud tenant.
-
-CVE-2026-135312: Windows Narrator Elevation of Privilege Vulnerability
-
-An authentication bypass using an alternate path or channel in Windows Narrator may allow an unauthenticated attacker to elevate privileges with a physical attack. An unauthenticated attacker with physical access to an affected device could use Windows Narrator from the lock screen to bypass sign-in restrictions and run code in the context of the account.
-
-Critical Severity Vulnerabilities Patched in December Patch Tuesday Edition
-
-CVE
-
-Title
-
-Description
-
-CVE-2026-142748
-
-.NET Framework Remote Code Execution Vulnerability
-
-A code injection flaw in .NET Framework may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-133300
-
-Azure Center for SAP Solutions Remote Code Execution Vulnerability
-
-An incorrect authorization flaw in Azure Center for SAP Solutions may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-69515
-
-Azure Portal Elevation of Privilege Vulnerability
-
-An improper input validation flaw in Azure Portal may allow an authenticated attacker to elevate privileges over a network.
-
-CVE-2026-142731
-
-DirectX Elevation of Privilege Vulnerability
-
-A use-after-free flaw in Windows DirectX may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-129192
-
-Line Printer Daemon Service (LPD) Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in the Line Printer Daemon Service may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-118743
-
-Microsoft Copilot Elevation of Privilege Vulnerability
-
-A server-side request forgery flaw in Microsoft Copilot may allow an authenticated attacker to elevate privileges over a network.
-
-CVE-2026-135332
-
-Microsoft Defender Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Microsoft Defender may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-131664, CVE-2026-128173
-
-Microsoft Exchange Online Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Microsoft Exchange Online may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-132572, CVE-2026-132575, CVE-2026-118158
-
-Microsoft Exchange Server Remote Code Execution Vulnerability
-
-A use-after-free flaw in Microsoft Exchange Server may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-132569
-
-Microsoft Exchange Server Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Microsoft Exchange Server may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-128283
-
-Microsoft Graphics Component Remote Code Execution Vulnerability
-
-An integer overflow or wraparound flaw in Microsoft Graphics Component may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-45477
-
-Microsoft Identity Manager (MIM) Remote Code Execution Vulnerability
-
-A deserialization of untrusted data in Microsoft Identity Manager (MIM) may allow an authenticated attacker to execute code over a network.
-
-CVE-2026-145700
-
-Microsoft Intune Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Microsoft Intune may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-135352, CVE-2026-139922
-
-Microsoft QUIC Remote Code Execution Vulnerability
-
-A use-after-free flaw in Microsoft QUIC may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-122205, CVE-2026-142730
-
-Microsoft Windows Codecs Library Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Microsoft Windows Codecs Library may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-124096
-
-Microsoft Windows Search Component Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Microsoft Windows Search Component may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-122273, CVE-2026-122213
-
-Windows App Client for Windows Desktop Remote Code Execution Vulnerability
-
-A use-after-free flaw in Windows Remote Desktop may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-122208
-
-Windows App Client for Windows Desktop Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Windows Remote Desktop may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-129196
-
-Windows App Client for Windows Desktop Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Remote Desktop Client may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-129200
-
-Windows CNG Key Isolation Service Elevation of Privilege Vulnerability
-
-An untrusted pointer dereference flaw in Windows CNG Key Isolation Service may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-129198
-
-Windows Connected User Experiences and Telemetry Elevation of Privilege Vulnerability
-
-A use-after-free flaw in Windows Connected User Experiences and Telemetry may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-122215
-
-Windows Cryptographic Services Remote Code Execution Vulnerability
-
-A double free flaw in Windows Cryptographic Services may allow an authenticated attacker to execute code locally.
-
-CVE-2026-122206, CVE-2026-142747
-
-Windows DNS Remote Code Execution Vulnerability
-
-A use-after-free flaw in Windows DNS may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-125604
-
-Windows DNS Server Remote Code Execution Vulnerability
-
-A race condition flaw in DNS Server may allow an authenticated attacker to execute code over a network.
-
-CVE-2026-122219
-
-Windows GDI+ Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Windows GDI+ may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-141670, CVE-2026-141666
-
-Windows Imaging Component Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Windows Imaging Component may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-126515
-
-Windows Imaging Component Remote Code Execution Vulnerability
-
-A use-after-free flaw in Windows Imaging Component may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-132566
-
-Windows Kerberos Remote Code Execution Vulnerability
-
-An out-of-bounds write flaw in Windows Kerberos may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-122202
-
-Windows Local Security Authority (LSA) Remote Code Execution Vulnerability
-
-A use-after-free flaw in Windows Local Security Authority (LSA) may allow an authenticated attacker to execute code over a network.
-
-CVE-2026-130298
-
-Windows Network Address Translation (NAT) Elevation of Privilege Vulnerability
-
-A use-after-free flaw in Windows Network Address Translation (NAT) may allow an authenticated attacker to elevate privileges over an adjacent network.
-
-CVE-2026-135353
-
-Windows OLE Remote Code Execution Vulnerability
-
-An out-of-bounds write flaw in Windows OLE may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-122199, CVE-2026-125602
-
-Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability
-
-A remote code execution flaw in Windows Routing and Remote Access Service (RRAS) may allow attacker to gain an unauthenticated access to victim’s machine.
-
-CVE-2026-145328
-
-Windows Secure Kernel Mode Elevation of Privilege Vulnerability
-
-A heap-based buffer overflow flaw in Windows Secure Kernel Mode may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-128287
-
-Windows SymCrypt Elevation of Privilege Vulnerability
-
-A heap-based buffer overflow flaw in Windows SymCrypt may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-130297
-
-Windows TCP/IP Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Windows TCP/IP may allow an authenticated attacker to execute code locally.
-
-CVE-2026-141671
-
-Windows Text Shaping Remote Code Execution Vulnerability
-
-An integer overflow or wraparound flaw in Windows Text Shaping may allow an unauthenticated attacker to execute code over a network.
-
-Microsoft Office Critical Vulnerabilities
-
-CVE
-
-Product
-
-Title
-
-Description
-
-CVE-2026-133375, CVE-2026-130210, CVE-2026-122940, CVE-2026-130146, CVE-2026-129208
-
-Excel
-
-Microsoft Office Excel Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-129212, CVE-2026-129209
-
-Excel
-
-Microsoft Office Excel Remote Code Execution Vulnerability
-
-A use-after-free flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-130217
-
-Excel
-
-Microsoft Office Excel Remote Code Execution Vulnerability
-
-A use-after-free flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code locally.
-
-CVE-2026-130198
-
-Excel
-
-Microsoft Office Excel Remote Code Execution Vulnerability
-
-An untrusted pointer dereference flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-129210
-
-Excel
-
-Microsoft Office Excel Remote Code Execution Vulnerability
-
-An out-of-bounds read flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-130183
-
-Excel
-
-Microsoft Office Excel Remote Code Execution Vulnerability
-
-A null pointer dereference flaw in Microsoft Office Excel may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-130095, CVE-2026-130098
-
-Visio
-
-Microsoft Office Visio Remote Code Execution Vulnerability
-
-A use-after-free flaw in Microsoft Office Visio may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-130134
-
-Visio
-
-Microsoft Office Visio Remote Code Execution Vulnerability
-
-An incorrect type conversion or cast flaw in Microsoft Office Visio may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-129213
-
-Visio
-
-Microsoft Office Visio Remote Code Execution Vulnerability
-
-An out-of-bounds read flaw in Microsoft Office Visio may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-122804
-
-Visio
-
-Microsoft Office Visio Remote Code Execution Vulnerability
-
-A stack-based buffer overflow flaw in Microsoft Office Visio may allow an unauthenticated attacker to execute code locally.
-
-CVE-2026-141661
-
-Visio
-
-Microsoft Office Visio Remote Code Execution Vulnerability
-
-An out-of-bounds write flaw in Microsoft Office Visio may allow an authenticated attacker to execute code over a network.
-
-CVE-2026-136562, CVE-2026-136561
-
-SharePoint
-
-Microsoft Office SharePoint Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Microsoft Office SharePoint may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-130196
-
-SharePoint
-
-Microsoft Office SharePoint Remote Code Execution Vulnerability
-
-A deserialization of untrusted data in Microsoft Office SharePoint may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-130228
-
-PowerPoint
-
-Microsoft Office PowerPoint Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Microsoft Office PowerPoint may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-130143
-
-PowerPoint
-
-Microsoft PowerPoint Remote Code Execution Vulnerability
-
-A use-after-free flaw in Microsoft Office PowerPoint may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-130273
-
-Outlook
-
-Microsoft Office Outlook Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Microsoft Office Outlook may allow an unauthenticated attacker to execute code over a network.
-
-Windows Hyper-V Critical Vulnerabilities
-
-CVE
-
-Title
-
-Description
-
-CVE-2026-144372, CVE-2026-118284, CVE-2026-122212, CVE-2026-122203, CVE-2026-122218, CVE-2026-128282, CVE-2026-126520, CVE-2026-125609, CVE-2026-116709, CVE-2026-119973, CVE-2026-116711
-
-Windows Hyper-V Remote Code Execution Vulnerability
-
-A use-after-free flaw in Windows Hyper-V may allow an authenticated attacker to execute code locally.
-
-CVE-2026-122272, CVE-2026-126507
-
-Windows Hyper-V Remote Code Execution Vulnerability
-
-A race condition flaw in Windows Hyper-V may allow an authenticated attacker to execute code locally.
-
-CVE-2026-122214, CVE-2026-122200
-
-Windows Hyper-V Remote Code Execution Vulnerability
-
-A heap-based buffer overflow flaw in Windows Hyper-V may allow an authenticated attacker to execute code locally.
-
-CVE-2026-122277
-
-Windows Hyper-V Remote Code Execution Vulnerability
-
-A use-after-free flaw in Windows Hyper-V may allow an unauthenticated attacker to execute code over a network.
-
-CVE-2026-122209
-
-Windows Hyper-V Remote Code Execution Vulnerability
-
-Release of an invalid pointer or reference in Windows Hyper-V may allow an authenticated attacker to execute code locally.
-
-CVE-2026-125605
-
-Windows Hyper-V Remote Code Execution Vulnerability
-
-An off-by-one error in Windows Hyper-V may allow an authenticated attacker to execute code locally.
-
-CVE-2026-129197
-
-Windows Hyper-V Remote Code Execution Vulnerability
-
-Successful exploitation of this vulnerability requires an attacker to win a race condition.
-
-CVE-2026-118121, CVE-2026-122201, CVE-2026-129199, CVE-2026-128272, CVE-2026-125610, CVE-2026-126517, CVE-2026-125611, CVE-2026-125601, CVE-2026-145330, CVE-2026-135327
-
-Windows Hyper-V Elevation of Privilege Vulnerability
-
-A use-after-free flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-144369, CVE-2026-144368
-
-Windows Hyper-V Elevation of Privilege Vulnerability
-
-A use-after-free flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges over a network.
-
-CVE-2026-144371
-
-Windows Hyper-V Elevation of Privilege Vulnerability
-
-A use-after-free flaw in Windows Hyper-V may allow an unauthenticated attacker to elevate privileges over a network.
-
-CVE-2026-144367
-
-Windows Hyper-V Elevation of Privilege Vulnerability
-
-A heap-based buffer overflow flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-122275
-
-Windows Hyper-V Elevation of Privilege Vulnerability
-
-A heap-based buffer overflow flaw in Windows Hyper-V may allow an unauthenticated attacker to elevate privileges over a network.
-
-CVE-2026-122216
-
-Windows Hyper-V Elevation of Privilege Vulnerability
-
-A race condition flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-122217
-
-Windows Hyper-V Elevation of Privilege Vulnerability
-
-An improper authentication flaw in Windows Hyper-V may allow an unauthenticated attacker to elevate privileges over a network.
-
-CVE-2026-116713
-
-Windows Hyper-V Elevation of Privilege Vulnerability
-
-A null pointer dereference flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-118281
-
-Windows Hyper-V Elevation of Privilege Vulnerability
-
-An improper handling of length parameter inconsistency flaw in Windows Hyper-V may allow an authenticated attacker to elevate privileges locally.
-
-Other Microsoft Vulnerability Highlights
-
-CVE
-
-Title
-
-Description
-
-CVE-2026-125524
-
-Microsoft OneDrive Elevation of Privilege Vulnerability
-
-A link following flaw in Microsoft OneDrive may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-122920
-
-Windows Kernel Elevation of Privilege Vulnerability
-
-A use-after-free flaw in the Windows Kernel may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-136582
-
-Windows Installer Elevation of Privilege Vulnerability
-
-An improper access control flaw in Windows Installer may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-122916
-
-Windows Narrator Elevation of Privilege Vulnerability
-
-An untrusted pointer dereference flaw in Windows Narrator may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-122904
-
-HTTP.sys Information Disclosure Vulnerability
-
-Exposure of sensitive system information to an unauthenticated attacker control sphere in Windows HTTP.sys may allow an authenticated attacker to disclose information locally.
-
-CVE-2026-122849
-
-Windows Kernel Elevation of Privilege Vulnerability
-
-A use-after-free flaw in the Windows Kernel may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-122819
-
-Servicing Stack Updates Elevation of Privilege Vulnerability
-
-A link following flaw in Servicing Stack Updates may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-122514
-
-Windows Kernel Elevation of Privilege Vulnerability
-
-An untrusted pointer dereference flaw in Windows Kernel may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-122284
-
-Windows Update Stack Elevation of Privilege Vulnerability
-
-A heap-based buffer overflow flaw in Windows Update Stack may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-137217
-
-Servicing Stack Updates Elevation of Privilege Vulnerability
-
-A link following flaw in Servicing Stack Updates may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-128000
-
-Windows Kernel Elevation of Privilege Vulnerability
-
-A race condition flaw in Windows Kernel may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-128276
-
-Servicing Stack Updates Elevation of Privilege Vulnerability
-
-A heap-based buffer overflow flaw in Servicing Stack Updates may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-125557
-
-Windows Installer Elevation of Privilege Vulnerability
-
-A heap-based buffer overflow flaw in Windows Installer may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-127956
-
-Windows TCP/IP Elevation of Privilege Vulnerability
-
-A use-after-free flaw in Windows TCP/IP may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-130243
-
-Microsoft Authenticator Elevation of Privilege Vulnerability
-
-An authentication bypass by spoofing in Microsoft Authenticator may allow an unauthenticated attacker to elevate privileges locally.
-
-CVE-2026-127936
-
-Windows NTFS Elevation of Privilege Vulnerability
-
-An untrusted pointer dereference flaw in Windows NTFS may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-125152
-
-Windows CoreShell Elevation of Privilege Vulnerability
-
-A use-after-free flaw in Windows CoreShell may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-125494
-
-Windows AppX Deployment Service Elevation of Privilege Vulnerability
-
-An out-of-bounds write flaw in Windows AppX Deployment Service may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-125526
-
-Windows Shell Elevation of Privilege Vulnerability
-
-A link following flaw in Windows Shell may allow an authenticated attacker to elevate privileges locally.
-
-CVE-2026-144365
-
-Windows Hyper-V Information Disclosure Vulnerability
-
-Use of uninitialized resource in Windows Hyper-V may allow an authenticated attacker to disclose information over a network.
-
-CVE-2026-144366
-
-Windows Hyper-V Information Disclosure Vulnerability
-
-A use-after-free flaw in Windows Hyper-V may allow an authenticated attacker to disclose information over a network.
-
-CVE-2026-145321
-
-Windows WinHTTP Spoofing Vulnerability
-
-Insufficiently protected credentials in Windows WinHTTP may allow an unauthenticated attacker to perform spoofing over an adjacent network.
-
-Microsoft Release Summary
-
-This month’s security updates cover the following Microsoft product families:
-
-Product Family
-
-Vulnerabilities Addressed
-
-Distinct Updates
-
-Type of Update
-
-Azure
-
-13
-
-6
-
-Individual
-
-Defender
-
-2
-
-3
-
-Cumulative
-
-Developer Tools
-
-78
-
-35
-
-Cumulative
-
-Exchange Server
-
-16
-
-1
-
-Cumulative
-
-Office
-
-220
-
-16
-
-Cumulative (except 2016)
-
-Office 2016
-
-1
-
-Individual
-
-Other
-
-41
-
-26
-
-Individual
-
-SharePoint Server
-
-43
-
-2
-
-Cumulative
-
-SQL Server
-
-104
-
-9
-
-Cumulative
-
-Windows
-
-811
-
-37
-
-Cumulative
-
-Total
-
-1329
-
-EVALUATE Vendor-Suggested Mitigation with Policy Audit (PA)
-
-With Qualys Policy Audit’s Out-of-the-Box Mitigation or Compensatory Controls, which reduce the risk of a vulnerability being exploited because the remediation (fix/patch) cannot be done now, these security controls are not recommended by any industry standards, such as CIS or DISA-STIG.
-
-Qualys Policy Audit team releases these exclusive controls based on Vendor-suggested Mitigation/Workaround.
-
-Mitigation refers to a setting, common configuration, or general best practice that exists in a default state and could reduce the severity of a vulnerability’s exploitation.
-
-A workaround is a method, sometimes used temporarily, for achieving a task or goal when the usual or planned method isn’t working. Information technology often uses a workaround to overcome hardware, programming, or communication problems. Once a problem is fixed, a workaround is usually abandoned.
-
-The following Qualys Policy Audit Control IDs (CIDs) and System Defined Controls (SDC) have been updated to support Microsoft-recommended mitigation(s) for this Patch Tuesday:
-
-CVE-2026-128304: Windows Fax and Scan Service Remote Code Execution Vulnerability
-
-This vulnerability has a CVSS:3.1 8.1 / 7.1
-
-Policy Audit Control IDs (CIDs):
-
-14916 Status of Windows Services
-
-1161 Status of the ‘Fax’ service
-
-The following QQL will return a posture assessment for the CIDs for this Patch Tuesday:
-
-control.id: [14916,1161]
-
-The next Patch Tuesday is scheduled for January 8, and we will provide details and patch analysis then. Until next Patch Tuesday, stay safe and secure. Be sure to subscribe to the ‘This Month in Vulnerabilities and Patches’ webinar.’
-
-Qualys Monthly Webinar Series
-
-The Qualys Research team hosts a monthly webinar series to help customers close Patch Tuesday exposures faster, safely. Each session shows how Qualys VMDR and InstaScan (part of ETM) work with TruRisk Eliminate on one agent to take you from detection to autonomous remediation.
-
-During the webcast, we’ll cover this month’s high-impact vulnerabilities, including those in this month’s Patch Tuesday alert. We’ll show you how to detect affected assets within minutes of disclosure, mitigate when there’s no patch yet, and roll out fixes in controlled waves with Agent Sara without putting production at risk.
-
-Join the webinar
-
-This Month in Vulnerabilities & Patches",first-party,1,full

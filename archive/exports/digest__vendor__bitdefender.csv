@@ -1245,7 +1245,6 @@ A request path over about 260 characters with runs of three or more dots between
 URL-encoded Unicode quote characters (%E2%80%9C, %E2%80%9D, %EF%BC%82) and line separators (%E2%80%A8, %E2%80%A9) in the path.
 
 Requests that reference WinSxS ASPX files through the URL. The WinSxS directory name varies by build, so expect several attempts with different directory names from the same source.",first-party,35,full
-9cc5fcbd70c7,9cc5fcbd70c7,2026-12-09 15:41 UTC,Vulnerabilities & Patching,Bitdefender,Dark Reading,AI Security; File Security,Article,Linux Bug Enables Sandbox Escape in Claude Cowork,https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork,,,press,1,none
 137a99ace5de,137a99ace5de,2026-12-07 00:00 UTC,Vulnerabilities & Patching,Bitdefender,ZDI Published Advisories,Vulnerability Management; File Security; Identity Security Posture Management,Article,ZDI-26-1200: InfiniFlow RAGFlow Sandbox Executor Manager Missing Authentication Remote Code Execution Vulnerability,http://www.zerodayinitiative.com/advisories/ZDI-26-1200/,Vulnerability Details This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow,"Vulnerability Details
 
 This vulnerability allows remote attackers to execute arbitrary code on affected installations of InfiniFlow RAGFlow. Authentication is not required to exploit this vulnerability.

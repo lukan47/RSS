@@ -2088,24 +2088,3 @@ VM computer names
 app registration names
 
 Note: for denied calls, the names survive in error messages.",first-party,1,full
-95b4668ae886,95b4668ae886,2026-11-24 18:36 UTC,"Policy, Legal & Compliance",Wiz,Wiz Blog,Compliance Management; Vulnerability Management,Article,“Do Good Security” and Other Lessons from Wiz’s FedRAMP VDR & VER Event,https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways,Wiz recently hosted an event focused around FedRAMP’s new Vulnerability Detection and Response (VDR) and Vulnerability Evaluation and Reporting (VER) requirements,"Wiz recently hosted an event focused around FedRAMP’s new Vulnerability Detection and Response (VDR) and Vulnerability Evaluation and Reporting (VER) requirements. This event, entitled “The Final Countdown: Supporting FedRAMP VDR & VER Requirements,” brought together industry leaders responsible for maintaining FedRAMP Cloud Service Offerings. With the initial implementation deadline for VDR & VER approaching on December 7th, the event provided a forum to clarify the government's expectations and help cloud service providers navigate the transition from outdated compliance models to modern, continuous security practices.
-
-The centerpiece of the event was an in-depth policy panel featuring subject matter experts from the U.S. Government and leadership from the Cloud Service Providers Advisory Board (CSPAB) alongside Wiz's Head of Government Affairs.
-
-During the discussion, it was emphasized that the core goal of the new policies—often collectively referred to as ""VaDER""—is to empower organizations to proactively secure their systems, rather than checking legacy compliance boxes. The panel addressed industry anxieties surrounding compliance timelines, agency reception, and interpretation of the new rules. Following the panel, the event also featured a brief overview and demonstration of the minimal viable product (MVP) capabilities Wiz has introduced to directly support these new VDR requirements, culminating in a Q&A session with industry experts around their operational experiences and lessons learned.
-
-4 Key Takeaways from the Event
-
-Prioritize Real Security Over Compliance: The core philosophy behind the VDR and VER policies is to simply ""do good security"". Rather than relying on outdated vulnerability scanning, FedRAMP’s VDR & VER requirements focus effective vulnerability detection and response around true risk to agency and customer data.
-
-Embrace the Flexibility: FedRAMP is intentionally avoiding rigid, opinionated guidance on specific tools or methods. This empowers Cloud Service Providers (CSPs) to implement security measures that best fit their unique technical environments, risks, and modern engineering standards.
-
-Pragmatic Deadline Expectations: Panelists discussed details around the upcoming timelines, and discussed how FedRAMP certifications will not be abruptly pulled immediately following the December 7th deadline, provided companies are making a sincere effort to adapt. CSPs will be asked to submit a progress report in December and can utilize corrective action plans for items that require the extended March grace period.
-
-Lead the Way with Agencies: Agency customers may not fully know what to expect from the new reporting formats. CSPs have a unique opportunity to proactively work with their agencies by providing clean, human-readable monthly activity reports that demonstrate the effectiveness of their modern security programs.
-
-Missed the event? Recordings are available
-
-Interested in seeing recordings from the event? Head over to our event summary page to watch the on-demand recordings, hear from government and industry leaders, and see the new Wiz capabilities designed to help your organization accelerate its VDR & VER readiness.
-
-Disclaimer: This content is provided for informational purposes only, does not constitute legal or regulatory advice or imply endorsement by the U.S. Government, FedRAMP, or any third-party organization, and actual compliance outcomes vary by customer environment under a shared responsibility model. Recordings are available for event registrants and other technical practitioners responsible for FedRAMP CSOs who may have missed the registration deadline.",first-party,1,full

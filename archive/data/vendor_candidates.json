@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:44:24.769358+00:00",
+ "generated": "2026-12-24T19:59:18.109985+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -2602,6 +2602,48 @@
      "link": "https://blogs.microsoft.com/blog/2026/01/05/microsoft-announces-acquisition-of-osmos-to-accelerate-autonomous-data-engineering-in-fabric/",
      "source": "Microsoft Official Blog",
      "date": "2026-01-05T17:00:01+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Liminal R&D Arm",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Google News: Kudelski Security"
+   ],
+   "first": "2026-12-24",
+   "last": "2026-12-24",
+   "articles": [
+    {
+     "title": "Liminal's R&D Arm Launches Hashen Protocol With Proprietary MPC",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGpVb0FpekhxSWdBY3BsSUpiMlZxZG5LenVabVdOTWZfelJJQkRvaGs1YTBPMGkwamJfQjFwOU90ZTBVSkNSMF9wbjhUYzJ1WDJiYUdiVW8tWkthRDdUczItbk5pU3VyRUZZUDFwVTNJOWpJRU5zdFJzWkdlVW5HUURhdC1YQUJ5eVF3NXJ4dTNUWWJQdDRKejd1NTZWWkVrVC1oYlNwV3g?oc=5",
+     "source": "Google News: Kudelski Security",
+     "date": "2026-12-24T16:01:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Healthcare",
+   "score": 1,
+   "signals": [
+    "product news"
+   ],
+   "count": 1,
+   "sources": [
+    "Dark Reading"
+   ],
+   "first": "2026-12-23",
+   "last": "2026-12-23",
+   "articles": [
+    {
+     "title": "Healthcare Gets New AI-Focused Playbooks",
+     "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+     "source": "Dark Reading",
+     "date": "2026-12-23T18:49:38+00:00"
     }
    ]
   },

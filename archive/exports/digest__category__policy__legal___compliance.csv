@@ -1,4 +1,99 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+820277b49475,820277b49475,2026-12-24 16:00 UTC,"Policy, Legal & Compliance",Qualys,Qualys Blog,Compliance Management; Identity Security Posture Management,Article,Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit,https://blog.qualys.com/product-tech/2026/12/24/strengthening-uk-telecommunications-security-compliance-with-qualys-policy-audit,"Improving threat detection, traffic analysis, and overall service resilience","Key Takeaways
+
+The Code has been updated. Version 1.1 of the UK Telecommunications Security Code of Practice was issued on July 14, 2026.
+
+Deadlines are close. Several groups of measures are due by March 31, 2027, with new v1.1 measures following from 2028 to 2029.
+
+Penalties are significant. Fines can reach 10% of relevant turnover, with daily penalties of up to £100,000 for continuing breaches.
+
+Qualys Policy Audit supports technical compliance. It maps configuration checks to the Code, shows what passes or fails, and helps teams prioritize fixes.
+
+Telecommunications networks carry everything from financial transactions to public services and critical national infrastructure. As those networks become more interconnected and software-driven, protecting them against cyberattacks is essential to keeping services online and data secure. To support this, the UK government established legal security duties under the Telecommunications (Security) Act 2021 and the Electronic Communications (Security Measures) Regulations 2022. On July 14, 2026, the Department for Science, Innovation and Technology (DSIT) released Version 1.1 of the supporting Telecommunications Security Code of Practice, updating its guidance to address new threats and reinforce a risk-based approach. The update introduces and strengthens security guidance across key areas, including network automation, application programming interface (API) security, service account management, and privileged access workstations (PAWs).
+
+Understanding the Telecommunications Security Code of Practice (v1.1)
+
+The Code gives public telecommunications providers practical guidance on how to meet their legal security obligations. It covers network architecture, access management, signaling security, third-party suppliers, monitoring, and operational resilience. Ofcom (the UK’s communications regulator) is responsible for monitoring and enforcing compliance with the underlying statutory security duties and regulatory requirements.
+
+Expectations scale across three tiers based on a provider’s relevant turnover:
+
+Tier 1. Large providers with relevant turnover of £1 billion or more.
+
+Tier 2. Medium-sized providers with relevant turnover of £50 million to under £1 billion.
+
+Tier 3. Smaller providers below £50 million, who are not expected to follow the Code’s measures but may adopt them where appropriate.
+
+For Tier 1 and Tier 2 providers, some deadlines have already passed. More measures are due by March 31, 2027, and the new v1.1 measures are due between March 31, 2028, and December 31, 2029.
+
+Regulatory Enforcement and Financial Penalties
+
+Non-compliance carries severe financial consequences. Under Ofcom’s enforcement framework, fines can reach 10% of a provider’s relevant turnover, alongside daily penalties of up to £100,000 for continuing contraventions. A separate limit of up to £10 million, or £50,000 per day for continuing failures, applies when a provider doesn’t give Ofcom required information or explain why it hasn’t followed the Code. For telecom operators, maintaining strong security controls and proving compliance continuously are critical to avoiding regulatory action.
+
+Key Security Areas Covered by the Code
+
+Rather than focusing on isolated devices, the Code covers several interconnected areas:
+
+Management Plane Security. Locking down the control channels, administration interfaces, and privileged accounts used to configure and run the network.
+
+Signaling Plane Security. Protecting the core messaging protocols that set up, route, and manage calls and data sessions against malicious interference.
+
+Third-Party Supplier Security. Managing risks tied to external vendors and third-party network access.
+
+Supporting Business Processes. Strengthening identity management, threat intelligence, and day-to-day security operations.
+
+Customer Premises Equipment (CPE). Securing hardware installed at a subscriber’s location, such as routers, modems, and set-top boxes, to protect wider network integrity.
+
+Virtualization and Network Oversight. Hardening virtualized infrastructure, software-defined network functions, and supporting systems.
+
+Monitoring, Analysis, and National Resilience. Improving threat detection, traffic analysis, and overall service resilience.
+
+The Compliance Challenge: Turning Policy into Technical Validation
+
+Telecom environments span a complex mix of legacy network gear, operating systems, databases, virtualization platforms, and management consoles. Translating regulatory rules into measurable technical checks, keeping configurations consistent, and gathering audit evidence across that stack quickly overwhelm manual workflows. As infrastructure changes daily, security teams need an automated, scalable way to catch configuration drift (unauthorized or accidental changes to system settings over time) and close compliance gaps before they become audit failures.
+
+Operationalizing Compliance with Qualys Policy Audit
+
+Qualys Policy Audit bridges the gap between regulatory guidance and technical validation. Backed by more than 1,400 pre-built policies and 27,500 technical controls across over 500 technologies (spanning network and security devices, operating systems, databases, virtualization platforms, and cloud workloads), Policy Audit validates system configurations directly against the technical hardening requirements of the Telecommunications Security Code of Practice (Version 1.1). These checks cover the measures that can be verified through system configuration. Process-based requirements, such as supplier governance and business processes, need to be evidenced separately.
+
+Instead of leaving teams to build compliance crosswalks manually, Policy Audit maps established industry benchmarks and advisories, such as Center for Internet Security (CIS) Benchmarks and Cybersecurity and Infrastructure Security Agency (CISA) advisories, directly to the Code’s technical guidance measures. A single data collection also cross-maps evidence across more than 110 global mandates, including ISO 27001, National Institute of Standards and Technology (NIST) frameworks, and the Digital Operational Resilience Act (DORA), eliminating duplicate scans when telecom teams must prove alignment with overlapping regulations.
+
+The Qualys Policy Audit Mandate Report tracks compliance posture across the Code’s technical guidance measures, breaking down pass and fail results by requirement.
+
+The Mandate Report brings your technical compliance posture into one place. Rather than sifting through raw scan outputs, security teams can immediately see where configurations pass or fail against specific framework requirements. With the Qualys Detection Score (QDS) and TruRisk, teams can rank failing controls by actual business impact, asset exposure, and threat context rather than treating every alert equally. When gaps appear, Audit Fix and built-in IT service management (ITSM) integrations (such as ServiceNow) help teams push validated remediation scripts and route tickets directly to asset owners.
+
+The Audit Readiness Report brings the audit readiness score, audit gaps, and affected assets into a structured summary for internal stakeholders and regulatory reviews.
+
+The Audit Readiness Report organizes your security posture against the Code into an executive-ready summary. It lays out key findings, compliance metrics, and prioritized remediation steps so teams know exactly what to fix first and can present clear, defensible evidence to auditors.
+
+Building Resilient Telecom Infrastructure with Qualys
+
+Sustaining compliance with the Telecommunications Security Code of Practice takes more than point-in-time scans. It requires continuous visibility, consistent control validation, and fast remediation. Powered by the Qualys Enterprise TruRisk Platform, Qualys Policy Audit helps telecom providers eliminate manual compliance bottlenecks, stay audit-ready, and keep critical networks resilient.
+
+Ready to see where your audit readiness stands? Start your free Qualys Policy Audit trial today.
+
+Start Your Free Trial
+
+Frequently Asked Questions (FAQs)
+
+What is the UK Telecommunications Security Code of Practice?
+
+It is government guidance that explains how public telecom providers can meet their legal security duties under the Telecommunications (Security) Act 2021 and the Electronic Communications (Security Measures) Regulations 2022. The current version, 1.1, was issued on July 14, 2026.
+
+Is the Code of Practice legally binding?
+
+The Code is guidance, but the security duties behind it are law. Providers can meet those duties in other ways, though Ofcom can ask them to explain why they aren’t following the Code.
+
+Who does the Code apply to?
+
+Its measures apply to Tier 1 providers (relevant turnover of £1 billion or more) and Tier 2 providers (£50 million to under £1 billion). Tier 3 providers aren’t expected to follow the measures but must still meet their legal security duties.
+
+What are the upcoming deadlines?
+
+Several groups of measures are due by March 31, 2027. The new measures added in version 1.1 are due in stages: March 31, 2028; December 31, 2028; and December 31, 2029.
+
+How does Qualys Policy Audit help with the Code?
+
+Qualys Policy Audit helps telecommunications providers assess alignment with the Code by automating the assessment of applicable technical measures, identifying compliance gaps, simplifying evidence collection, and strengthening audit readiness through centralized compliance reporting.",first-party,1,full
 073b54c1e437,073b54c1e437,2026-12-24 10:30 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Email and Collaboration Security,Article,HAECHI VII Operation Yields $142m in Seized Assets,https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m/,"However, these figures only relate to crimes reported to the FBI","A global policing operation designed to crack down on cyber-enabled financial fraud has led to the identification of thousands of suspects and the seizure of $142m in assets, according to Interpol.
 
 The policing group said its five-month long HAECHI VII operation brought together law enforcement agencies from 48 jurisdictions between July and November 2026.
@@ -84,7 +179,6 @@ Having already restricted the number of Russian diplomatic staff in the country 
 Other countries across Europe have accused Russia of similar actions seemingly designed to sow instability and damage European aid to Ukraine. Russia has been blamed for a drone that carried an explosive device close to Ukrainian cargo planes at Leipzig/Halle Airport in eastern Germany in August. In November, Denmark accused Russian intelligence services of plotting to assassinate a Ukrainian-American near Copenhagen. Last week, the UK said the Russian state was behind a June cyberattack on its energy sector—similar to one carried out in Poland late last year.
 
 On this front, especially, governments are bracing for an onslaught as artificial intelligence enables attackers to find vulnerabilities more easily. “With new technologies, with AI coming, I would say probably the attackers have new capabilities that have to be fended off each time, so we have to be alert all the time,” Michal says. However, at the same time as these technologies help attackers like Russia, Iran, and North Korea, they’re also helping defenders spot vulnerabilities first, he adds.",press,1,full
-c74a0b14b64d,c74a0b14b64d,2026-12-23 00:27 UTC,"Policy, Legal & Compliance",,Databreaches.net,Compliance Management; Data Security Posture Management,Article,Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve,https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/,"Organizations are struggling to secure experienced legal counsel, forensic investigators and other critical resources","Theodore J. Kobus III of BakerHostetler Law writes: What we are experiencing currently is fundamentally changing the incident response landscape. Organizations are struggling to secure experienced legal counsel, forensic investigators and other critical resources. As organizations rethink how they respond to cybersecurity incidents, regulators must also reconsider their expectations. For years, organizations have been encouraged...",press,1,excerpt
 05fddf69310f,9667f3a5dd7a,2026-12-22 22:27 UTC,"Policy, Legal & Compliance",,Dark Reading,N/A,Article,"Alleged ShinyHunters Members, BreachForums Founders Indicted",https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted,,,press,3,none
 7ac815f1549d,8985afe74b06,2026-12-22 13:03 UTC,"Policy, Legal & Compliance",,The Hacker News,Threat Intelligence; Data Security Posture Management,Article,U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies,https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html,"Not only did El Mainy lie to companies to obtain ransom payments, he also stole from other hackers by lying about the amount of ransom payments and keeping more than his agreed-...","The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group.
 
@@ -397,6 +491,7 @@ Blockchain and crypto companies can deploy the following measures to reduce the 
 Deploy endpoint detection and response (EDR) solutions on all devices that access the company network, including employee-owned devices if permitted for company use
 
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes",press,1,full
+c6b1b85bc7ef,c6b1b85bc7ef,2026-12-17 16:32 UTC,"Policy, Legal & Compliance",KPMG,Google News: KPMG,Compliance Management,Article,Evolving model risk management: From regulatory compliance to enterprise-wide strategic governance,https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdW5Zd3RJZ2tLSU1UU1JSQ0R3V000U0o0Rm94Ujk0eHpiZVNFbVdpaWI1UDlwWVVXRGFiOHMybXNEVWszdUZpdWpOWk9xMTUyd0I1Y1JPWTdiMzJYb1NSd0tJbE1GdDM0c1dXSV9ibzJNU0JFZWpYYXdneTZFaUg5WWFmMXI5c1hIWU10cFhGbTJUX0RmVDVBWEI3bHVXSmo4ODY3NzE4WTNRVE5XQTVxeV85UFdKVWdHNkV0ajBYZkdNRmt2QUJ6WE1fVGVXQ0hxTlozWFpac1ZpZw?oc=5,,,aggregator,0,none
 8abf82076489,8abf82076489,2026-12-17 15:19 UTC,"Policy, Legal & Compliance",Booz Allen Hamilton,Google News: Booz Allen Hamilton,Endpoint Security,Article,Akira Ransomware Takedown: Halcyon on Why It Matters,https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5,,,aggregator,0,none
 1b870eeda77b,1b870eeda77b,2026-12-17 08:23 UTC,"Policy, Legal & Compliance",,Infosecurity Magazine,Data Security Posture Management; Identity Security Posture Management; Threat Intelligence; Network Security,Article,ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft,https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/,"The first occurred on February 19 that year, when NHSDG was told by the National Crime Agency (NCA) that its network was under attack","The UK’s data protection regulator has fined a Scottish NHS Trust £102,900 after serious security failings led to the theft of data on nearly half a million patients and staff.
 
@@ -3080,24 +3175,3 @@ In the meantime, foundational cybersecurity and hygiene should be the priority.
 That means putting in place the controls recommended by Cyber Essentials, and following zero trust principles such as identify verification, least privilege, and an “assume breach"" mentality.
 
 Critical infrastructure providers in particular should consult the NCSC’s Cyber Assessment Framework (CAF) to improve resilience, it added.",press,1,full
-95b4668ae886,95b4668ae886,2026-11-24 18:36 UTC,"Policy, Legal & Compliance",Wiz,Wiz Blog,Compliance Management; Vulnerability Management,Article,“Do Good Security” and Other Lessons from Wiz’s FedRAMP VDR & VER Event,https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways,Wiz recently hosted an event focused around FedRAMP’s new Vulnerability Detection and Response (VDR) and Vulnerability Evaluation and Reporting (VER) requirements,"Wiz recently hosted an event focused around FedRAMP’s new Vulnerability Detection and Response (VDR) and Vulnerability Evaluation and Reporting (VER) requirements. This event, entitled “The Final Countdown: Supporting FedRAMP VDR & VER Requirements,” brought together industry leaders responsible for maintaining FedRAMP Cloud Service Offerings. With the initial implementation deadline for VDR & VER approaching on December 7th, the event provided a forum to clarify the government's expectations and help cloud service providers navigate the transition from outdated compliance models to modern, continuous security practices.
-
-The centerpiece of the event was an in-depth policy panel featuring subject matter experts from the U.S. Government and leadership from the Cloud Service Providers Advisory Board (CSPAB) alongside Wiz's Head of Government Affairs.
-
-During the discussion, it was emphasized that the core goal of the new policies—often collectively referred to as ""VaDER""—is to empower organizations to proactively secure their systems, rather than checking legacy compliance boxes. The panel addressed industry anxieties surrounding compliance timelines, agency reception, and interpretation of the new rules. Following the panel, the event also featured a brief overview and demonstration of the minimal viable product (MVP) capabilities Wiz has introduced to directly support these new VDR requirements, culminating in a Q&A session with industry experts around their operational experiences and lessons learned.
-
-4 Key Takeaways from the Event
-
-Prioritize Real Security Over Compliance: The core philosophy behind the VDR and VER policies is to simply ""do good security"". Rather than relying on outdated vulnerability scanning, FedRAMP’s VDR & VER requirements focus effective vulnerability detection and response around true risk to agency and customer data.
-
-Embrace the Flexibility: FedRAMP is intentionally avoiding rigid, opinionated guidance on specific tools or methods. This empowers Cloud Service Providers (CSPs) to implement security measures that best fit their unique technical environments, risks, and modern engineering standards.
-
-Pragmatic Deadline Expectations: Panelists discussed details around the upcoming timelines, and discussed how FedRAMP certifications will not be abruptly pulled immediately following the December 7th deadline, provided companies are making a sincere effort to adapt. CSPs will be asked to submit a progress report in December and can utilize corrective action plans for items that require the extended March grace period.
-
-Lead the Way with Agencies: Agency customers may not fully know what to expect from the new reporting formats. CSPs have a unique opportunity to proactively work with their agencies by providing clean, human-readable monthly activity reports that demonstrate the effectiveness of their modern security programs.
-
-Missed the event? Recordings are available
-
-Interested in seeing recordings from the event? Head over to our event summary page to watch the on-demand recordings, hear from government and industry leaders, and see the new Wiz capabilities designed to help your organization accelerate its VDR & VER readiness.
-
-Disclaimer: This content is provided for informational purposes only, does not constitute legal or regulatory advice or imply endorsement by the U.S. Government, FedRAMP, or any third-party organization, and actual compliance outcomes vary by customer environment under a shared responsibility model. Recordings are available for event registrants and other technical practitioners responsible for FedRAMP CSOs who may have missed the registration deadline.",first-party,1,full
