@@ -1,4 +1,91 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
+82566a72df7f,82566a72df7f,2026-12-23 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; AI Security; Vulnerability Management; Endpoint Security,Article,2026 Wrapped: Unit 42 Insights Edition,https://unit42.paloaltonetworks.com/2026-insights-wrapped/,The attacker did not rely on novel zero-day exploits or elite tradecraft,"Introduction
+
+2026 was a defining year for cybersecurity. AI-driven operations accelerated, identity-based attacks intensified and threats expanded across multiple attack surfaces. Due to these trends, security teams faced an increasingly complex threat landscape and workload.
+
+Throughout the year, Unit 42 has observed these shifts. As we reflect on 2026 and look ahead to the coming year, we present the 2026 Insights Wrapped.
+
+Today we revisit some of the most impactful Insights blogs published by Unit 42 over the past year. The following five publications resonated with our audiences, and we’ll explore why. Each post offers different ways security teams can prepare for the new year ahead.
+
+The Year at a Glance: Unit 42 Insights
+
+The theme of the year was machine-speed intrusions. Our most popular discussions focused on AI, supply chain, identity and ransomware. Let’s now look at the top five posts that were most popular with our readers.
+
+Top 5 Insights Posts
+
+No. 1: An AI Assisted Cyberattack: Inside a Unit 42 Investigation
+
+Our readers jumped at the chance to read about a Unit 42 ransom investigation where an attacker, using frontier AI, breached an enterprise network in just 10 hours.
+
+The attacker did not rely on novel zero-day exploits or elite tradecraft. Instead, they used multiple agents to execute more than 50 MITRE ATT&CK techniques to drastically speed up the attack chain. The intrusion ultimately resulted in an 80-page technical report documenting dozens of security findings and evidence of exploitation across the victim’s environment.
+
+The investigation clearly outlines how attackers are using AI and, most crucially, how defenders can defend against these attacks’ speed. This defense includes employing automation, AI governance, behavioral loop detection and more.
+
+No. 2: ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know
+
+ARTEX attacks have been discussed at length in the security community, and it makes sense that an overview for defenders about this red-teaming tool would take the number 2 spot. ARTEX is an open-source, multi-agent AI penetration testing framework first released in mid-2026, and our Insights blog maps out the broader ecosystem it is a part of and how adversaries are co-opting them.
+
+These free, LLM-driven platforms significantly lower the technical barrier to entry. Attackers can use ARTEX to evaluate responses, adapt when something fails and keep pursuing their objective. They can target the identity workflows and APIs that organizations expose to the internet, and then use the associated credentials and trust relationships to reach the cloud.
+
+We outline this new ecosystem, and we lay out the implications for defenders to recognize and mitigate an AI-driven operator. ARTEX operators change the pace and persistence of their attacks, and our recommendations help analysts to speed up.
+
+No. 3: Fracturing Software Security With Frontier AI Models
+
+Unit 42 got hands on with frontier AI models and then shared the findings. We examine how frontier AI models now have the ability to function as a full-spectrum security researcher with the model’s level of autonomous reasoning.
+
+This capability introduces new impacts to AI-enabled attack paths. It also compresses patching windows down to N-hours from N-days. While we understand this compression introduces a volatile period at present, we make it clear that it is just a transition period as defenders adapt to AI-enabled threats. We look to a future where AI models are used to identify and fix bugs faster than attackers can exploit them.
+
+Watch our consulting and threat intelligence SVP Sam Rubin and CISO Marc Benoit discuss frontier AI models and what teams can do now to avoid business disruption.
+
+No. 4: No Manners Here: The Ruthless Rise of the Gentlemen Ransomware
+
+The Gentlemen is a ransomware-as-a-service (RaaS) group that has expanded its operations throughout 2026. After transitioning to a RaaS model in September 2025, the group scaled rapidly by offering affiliates an unusually high 90% payout.
+
+The group’s custom tooling enables the actors to spread their encryptors across different infrastructure and operating systems. The Gentlemen have established themselves as a formidable threat to enterprise organizations.
+
+To defend against this group, Unit 42 recommends:
+
+Patching actively exploited vulnerabilities
+
+Maintaining visibility into internet-facing systems and third-party dependencies
+
+Deploying phishing-resistant multi-factor authentication (MFA)
+
+Rotating and auditing credentials
+
+No.5: When “Hi, This Is IT” Comes Through Microsoft Teams
+
+Threat actors are increasingly misusing Microsoft Teams to impersonate IT help desk staff and execute chat-based social engineering. Because employees are primarily trained to recognize phishing emails, receiving a routine-looking support message inside a trusted collaboration platform lowers suspicion and increases the likelihood of compromise.
+
+Adversaries exploit default external federation settings to send chat invitations from outside tenants, ultimately targeting enterprise identity systems. While end users can certainly receive increased training on the different types of phishing, defenders should shift the burden away from them. Unit 42 recommends a combination of training staff on real-world scenarios (i.e., what a legitimate IT support message from your organization looks like) and IT teams applying strict configuration and identity controls.
+
+Looking Ahead
+
+Across the top Insights blogs of 2026, one clear pattern emerges: Attackers are rarely inventing novel techniques to compromise organizations. Instead, they are using autonomous AI agents, open-source frameworks, lucrative models and trusted platforms to execute proven techniques faster, more effectively and at greater scale.
+
+Even with this evolution, security fundamentals remain as relevant as ever. A majority of the intrusions Unit 42 observed succeeded because of unpatched vulnerabilities, fragmented security tools, inefficient identity controls and visibility gaps across supply chains. Rather than adopting entirely new security models to match the speed and volume of modern attacks, organizations must focus on strengthening their existing security foundations and maintaining strict operational hygiene to get ahead.
+
+Human response times cannot keep pace with machine-speed intrusions. We encourage security teams to operate under the assumption that attackers are leveraging AI across the entire attack lifecycle to overcome existing limitations, accelerate execution and continuously probe for weaknesses in enterprise defenses.
+
+Attackers only need a single opening to gain a foothold. While identity, supply chain, ransomware, malware and other threats will undoubtedly persist into 2027, the year ahead is about closing those gaps proactively. By pairing automated defense with established security fundamentals, security teams can deny adversaries the opportunity to find an opening in the first place.
+
+Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+Additional Resources
+
+Global Incident Response Report 2026 – Unit 42
+
+Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions – Unit 42
+
+An AI Assisted Cyber Attack: Inside a Unit 42 Investigation – Unit 42
+
+ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know – Unit 42
+
+Fracturing Software Security With Frontier AI Models – Unit 42
+
+No Manners Here: The Ruthless Rise of The Gentlemen Ransomware – Unit 42
+
+When “Hi, This Is IT” Comes Through Microsoft Teams – Unit 42",first-party,1,full
 4e6a30dc4a97,4e6a30dc4a97,2026-12-23 09:00 UTC,Business & Industry News,Palo Alto Networks,Palo Alto IR News,AI Security,Article,"Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic,"Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed","Organizations will be able to continuously identify exposures, reveal real-world risk and remediate attack paths at machine speed. SANTA CLARA, Calif., Dec. 23, 2026 /PRNewswire/ -- Palo Alto Networks (NASDAQ: PANW), the global AI cybersecurity leader, today announced its intent to acquire Terra",first-party,1,excerpt
 63b7c13cee56,63b7c13cee56,2026-12-22 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Network Security,Article,"A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/,"9, 2026, found 51 that returned the correct parent NSEC record, which shows potential attack vectors for attackers to exploit","With contributions from Zilin Shen, Imtiaz Karim, Elisa Bertino and Zhou Li.
 
@@ -2895,433 +2982,4 @@ Unit 42 Threat Intel Services is designed to provide organizations with tailored
 Idira Privileged Access Management (PAM) can help unify privileged access across human, machine and agentic identities to secure cloud access across multi-cloud environments.
 
 Prisma SASE can help reduce exposure by placing edge infrastructure and applications behind it rather than directly on the internet.",first-party,1,full
-03c0bc6b1054,03c0bc6b1054,2026-11-30 22:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Threat Intelligence; Identity Security Posture Management; Attack Surface Discovery,Article,The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting,https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/,"Our research, conducted as part of our OT Threat Research Lab in partnership with Siemens ProductCERT, shows the group’s evolution from highly visible human-machine interface...","Executive Summary
-
-We identified and analyzed a sustained campaign by a group we have identified as TGR-STA-1128 (aka CyberAv3ngers, Storm-0784). This group targeted internet-exposed industrial control systems (ICS) for water, wastewater and energy organizations in the U.S. and the UK.
-
-Our research, conducted as part of our OT Threat Research Lab in partnership with Siemens ProductCERT, shows the group’s evolution from highly visible human-machine interface (HMI) defacement to manipulation of safety controls. Actors rely on programmable logic controllers (PLCs) and other endpoints being internet-facing. When these devices are internet-facing, it enables unintended actors to manipulate control logic, alarms and other operational functions.
-
-We provide new visibility into the actor’s infrastructure and their capability evolution over the course of 18 months, including pre-positioned infrastructure and expansion across multiple industrial technologies. Given the targeting of critical infrastructure and the actor’s geopolitical associations, this evolution raises concerns about potential cyber-physical impacts.
-
-Organizations can mitigate this risk by:
-
-Adopting a defense-in-depth strategy, which includes eliminating direct internet exposure of operational technology (OT) assets
-
-Securing remote access with multi-factor authentication (MFA)
-
-Implementing vendor-recommended security controls and configurations, including Common Industrial Protocol (CIP) security where supported, to help protect industrial communications and restrict unauthorized access
-
-Monitoring for the infrastructure and indicators detailed in this research
-
-Enforcing zero trust microsegmentation using device ID
-
-Deploying network-layer virtual patching for legacy PLCs and human-machine interfaces (HMIs)
-
-Palo Alto Networks customers can enhance their defenses for the threats discussed above through the following products and services:
-
-Advanced URL Filtering and Advanced DNS Security
-
-Idira Privileged Access Management (PAM)
-
-Idira Identity and Access Management (IAM)
-
-Device Security
-
-Organizations can access tailored adversary intelligence, direct analyst consultations, and specialized exposure tracking through Unit 42 Threat Intel Services and its Deep and Dark Web Service.
-
-If you think you might have been compromised or have an urgent matter, contact the Unit 42 Incident Response team.
-
-Related Unit 42 Topics
-
-Industrial Control System (ICS), SCADA
-
-Technical Analysis
-
-We observed an OT intrusion campaign by TGR-STA-1128 targeting internet-exposed (T0883) ICS in critical infrastructure in the U.S. water and wastewater systems and the UK energy sector. This campaign involved hands-on-keyboard interference with the control and safety logic that governs physical processes.
-
-The attack pattern is notable because it relied only on PLCs being internet-facing. The actor identified internet-exposed PLCs. Threat actors often misuse, take advantage of or subvert internet-facing products for malicious purposes. This does not imply that the legitimate product is flawed.
-
-The attacker then leverages the network misconfiguration that left the PLCs open to the internet to complete their actions on objectives. Once connected, the actor could:
-
-Extract device project files
-
-Modify and delete the project logic, including add-on instructions (AOIs)
-
-Manipulate the values presented on HMI as well as supervisory control and data acquisition (SCADA) displays
-
-Unlike earlier TGR-STA-1128 operations, recent threat activity marks a significant escalation from late-2023 opportunistic attacks that posted splash-screen defacements of OT systems with an ideological message. The actor now employs a methodical, multi-vendor campaign targeting internet-exposed devices across major manufacturers.
-
-According to the CISA advisory CSA AA26-097A, the actors also modified and rewrote underlying control and safety logic. This degraded the alarm mechanisms and induced a loss of view and control, which poses serious physical safety consequences.
-
-An automated Cortex Xpanse analysis of one host documented a deliberate, staged assembly of ICS protocol capability over roughly 11 weeks. This included opening ports associated with commercially available engineering workstation, operational protocols and software, as well as more generic OT protocols, e.g. OPC-UA on the TGR-STA-1128-controlled virtual private server (VPS). After this, the host went dark within days of the corresponding CISA advisory.
-
-The infrastructure analysis that follows is the product of Palo Alto Networks research. We drew the operational impact described above from CISA reporting, Palo Alto Networks telemetry and other open-source intelligence.
-
-Current Scope of TGR-STA-1128 Infrastructure
-
-TGR-STA-1128 relies on a consistent set of servers leased from European VPS providers to stage and operate this campaign. We have identified a recurring provider footprint spanning several autonomous systems:
-
-BelCloud (AS44901)
-
-Ultahost (AS214036)
-
-MivoCloud (AS39798)
-
-CDNEXT/Datacamp (AS212238)
-
-WorldStream (AS49981)
-
-M247 (AS9009)
-
-The repeated, independent reuse of these same hosting operators across separate sighting waves is a strong indicator of a single, coordinated actor. It gives defenders a clear focus for network-level monitoring.
-
-This infrastructure reflects deliberate, long-term pre-positioning rather than opportunistic activity. Within the BelCloud 88.80.150[.]0/24 block, the host 88.80.150[.]200 had been under the actor's control since January 2024, more than two years before the associated public advisory.
-
-Our certificate analysis independently places actor activity on this block as early as February 2024. At least one node, 185.225.17[.]225 (MivoCloud), remains active as of late September and is tied to targeting port 44818.
-
-Multi-Vendor Capability Evolution over 18 Months
-
-TGR-STA-1128 transitioned from a single-vendor footprint into multi-vendor industrial control system tooling over the 18-month period of February 2025–August 2026. The attacks connected to exposed PLCs, likely via standard engineering workstation software suites rather than custom malware.
-
-Our analysis identified over 65 hosts across 11 distinct ports associated with:
-
-Commercially available engineering workstation software
-
-Licensing services
-
-Administrative interfaces
-
-Industrial communication protocols
-
-These services were observed within the threat actor's infrastructure and could enable connections to exposed OT devices using legitimate industrial communication protocols. Such connections could resemble authorized engineering activity and potentially allow the threat actor to interact with or manipulate OT devices.
-
-A standardized middleware layer underpins this industrial surface. Across 17 hosts, Microsoft Message Queuing (MSMQ) listeners operated on port 1801 alongside RPC helper ports (2103, 2105, 2107). Additionally, 15 hosts exposed a .NET Remoting endpoint on port 8082.
-
-Scope of the Infrastructure and Deployment Clusters
-
-TGR-STA-1128 activity reveals a structured, multi-tier infrastructure footprint across servers leased from European VPS providers. Figure 1 shows a representation of that infrastructure.
-
-Deployment Cluster 1 (UltaHost / LayerSwitch - AS214036, NL)
-
-This cluster housed an active commercial engineering workstation environment for 13 months, occupying at least nine IP addresses in a /24 subnet (185.82.73[.]0 – .255):
-
-Host naming and queues: Eight hosts broadcast DESKTOP-BOE5MUC across RDP TLS certificates, NetBIOS tables and CIP identity responses. Static MSMQ queue telemetry on TCP port 1801 was identical across 185.82.73[.]164, .167, .168, .170 and .171
-
-Synchronized fleet changes: Centralized administration was demonstrated by aligned port shifts (e.g., shifting RDP from TCP ports 3389–43589 across eight hosts simultaneously in August 2025)
-
-EtherNet/IP profiles: Six hosts returned full CIP identity records (Capability 32) identifying as hardware from a specific vendor.
-
-The Bridge Host (185.82.73[.]175)
-
-Positioned within Cluster 1, 185.82.73[.]175 served as the bridge linking Clusters 1 and 2. While decommissioning concurrently with Cluster 1 in March 2026, it served the WIN-UIFT12B70G4 certificate on TCP port 3389 and hosted a vendor-specific banner on TCP port 54756.
-
-RDP lock-screen captures from March 2026 revealed the following text:
-
-Пользователь Удаленный вход с WIN-H1H07MIVESP Пароль Отмена Windows 7 Максимальная
-
-This translates to: User — Remote logon from WIN-H1H07MIVESP — Password — Cancel. Windows 7 Ultimate.
-
-This lock screen text leaked the operator's local workstation identifier (WIN-H1H07MIVESP), OS version and Russian-language interface.
-
-Deployment Cluster 2 (WorldStream - AS49981, NL and BelCloud - AS44901, BG)
-
-This cluster was deployed across WorldStream (March–May 2026) and BelCloud (July 2026), operating as eight identical instances of a cloned virtual machine image:
-
-All eight nodes exhibited:
-
-Identical SMB machine names (WIN-UIFT12B70G4)
-
-Byte-matching MSMQ queue responses
-
-An IIS 7.5 welcome page (ETag ""787714d04d95d51:0"")
-
-Russian ASP.NET error pages on port 8082
-
-Shared RDP private key files (6641e154... in WorldStream; 8a4dda1f... in BelCloud)
-
-Node .108 served as an active sandbox, undergoing multiple host renames (DESKTOP-0JM8BAV, DESKTOP-T7AM4UD), certificate rotations and temporary OPC-UA deployments (TCP port 4840).
-
-Dedicated Engineering Workstation (141.11.164[.]153 - CDNEXT, CH)
-
-This standalone host (WIN-BB892MB2CEH) represented a complete industrial workbench. Between March and July 2026, attackers deployed four vendor ecosystems sequentially, at one-month intervals:
-
-March 2026: OPC Foundation Discovery Server (TCP port 4840)
-
-April 2026: Commercially available engineering workstation administrator console (TCP port 8888) and ISO-TSAP (TCP port 102)
-
-May 2026: EtherNet/IP stack with full CIP identity (TCP port 44818) and a third party licensing software (TCP port 22350)
-
-June 2026: Commercially available SCADA gateway (TCP port 8088)
-
-Disposable OT Nodes
-
-Four short-lived Windows Server 2022 instances operated across Germany, Romania and Moldova. They maintained a minimal footprint including:
-
-Web Services for Devices (TCP port 5357)
-
-A non-standard 4-byte responder on port 3060 (*#)
-
-.NET Remoting
-
-Ephemeral EtherNet/IP listeners
-
-Geographic Analysis
-
-The operational footprint of TGR-STA-1128 exhibits a distinct structural duality, including a behind-the-scenes staging layer and an outbound attack layer. The adversary uses leased European VPS hosting to stage operations while directing multi-protocol scanning, enumeration and interference. They run this against critical infrastructure, government and academic networks in North America, Europe and the Asia-Pacific region.
-
-Infrastructure Staging Regions (Operator Hosting)
-
-The threat actor strictly leverages European bulletproof and commercial VPS hosting providers to build and manage its operational infrastructure:
-
-The Netherlands (AS214036 / AS49981): This serves as the primary long-term command-and-control hub, hosting Cluster 1 (185.82.73[.]0/24) for 13 months and Cluster 2 Phase A (175.110.121[.]0/24)
-
-Bulgaria (AS44901): This hosts Cluster 2 Phase B (88.80.150[.]0/24), maintaining hosts under actor control since early 2024
-
-Switzerland (AS212238): This houses the multi-vendor engineering workstation (141.11.164[.]153)
-
-Germany, Romania, Moldova (AS9009 / AS39798): This hosts short-lived disposable OT nodes used for staging and probing without risking core assets
-
-Temporal Analysis
-
-Analyzing TGR-STA-1128’s activity across the 18 months between January 2025 and August 2026 illustrates a structured lifecycle:
-
-Phase 1: Cluster 1 fleet deployment and infrastructure foundation
-
-Phase 2: Administrative alignment and coordinated fleet changes
-
-Phase 3: Master image rebuild and bridge system staging
-
-Phase 4: Multi-vendor engineering workstation expansion
-
-Phase 5: Cluster 2 rollout, active CIP exploitation and decommissioning
-
-Phase 6: Likely decommissioning
-
-Figure 2 below illustrates the activities within six phases.
-
-Phase 1: Cluster 1 Fleet Deployment and Infrastructure Foundation
-
-January–June 2025
-
-Attackers brought Cluster 1 (185.82.73[.]0/24) online across four distinct waves in the Netherlands. Initial nodes focused on commercially available engineering workstation on TCP port 44818.
-
-Phase 2: Administrative Alignment and Coordinated Fleet Changes
-
-August–November 2025
-
-Aug. 18–20, 2025: Centralized operator shifts RDP from standard port 3389 to non-standard TCP 43589 across eight hosts simultaneously
-
-Nov. 24, 2025: Synchronized single-day scan targeting 16 global organizations (4,423 connections) distributed randomly across nine source IPs
-
-Phase 3: Master Image Rebuild and Bridge System Staging
-
-December 2025–February 2026
-
-Dec. 6–17, 2025: Fleetwide OS rebuild across Cluster 1, generating nine fresh self-signed RDP TLS certificates under DESKTOP-BOE5MUC
-
-Feb. 6, 2026: Bridge host 185.82.73[.]175 begins serving the WIN-UIFT12B70G4 certificate — five months prior to its rollout in Bulgaria
-
-Phase 4: Multi-Vendor Engineering Workstation Expansion
-
-March–July 2026
-
-The actor built out a dedicated workstation on 141.11.164[.]153, introducing a new vendor ecosystem monthly:
-
-March 2026: OPC-UA Discovery Server (TCP port 4840)
-
-April 2026: Commercially available engineering workstation administrator services (TCP port 8888) and data transport (port 102)
-
-May 2026: Commercially available engineering workstation over EtherNet/IP (TCP port 44818) and third-party licensing software
-
-June 2026: Commercially available SCADA gateway (TCP port 8088)
-
-Phase 5: Cluster 2 Rollout, Active CIP Exploitation and Decommissioning
-
-March–July 2026
-
-March–May 2026: Cluster 2 Phase A deploys in the Netherlands. Staging node .108 undergoes testing with OPC-UA.
-
-March 8–17, 2026: Confirmed SendRRData CIP protocol transactions target U.S. state government and academic OT networks.
-
-July 4–24, 2026: Cluster 2 Phase B emerges at BelCloud (Bulgaria) using pre-fabricated key 8a4dda1f....
-
-Phase 6: Likely Decommissioning
-
-July 2026
-
-July 24, 2026: Engineering workstation closes all administration ports and goes dark, marking the end of the observed infrastructure cycle
-
-Current Scope of the Scanning on Port 44818
-
-Cortex Xpanse telemetry shows the actor tooled for this specific commercially available engineering workstation and OT protocols across two hosts operating in parallel:
-
-141.11.164[.]153: EtherNet/IP active from May 2–July 23, 2026, one stage of a phased, 11-week ICS capability buildup on this host that also included proprietary protocols available on TCP port 102, OPC-UA and a deployed proprietary SCADA gateway
-
-185.225.17[.]225: EtherNet/IP active from June 6–July 3, 2026, overlapping the first host and still live as of this publication
-
-The overlap between these hosts indicates a sustained, parallel effort to reach devices on port 44818. The presence of a configured SCADA gateway on 141.11.164[.]153 shows the actor was equipped to communicate with controllers as well as manipulate the HMI and supervisory layer above them.
-
-Figure 3 below shows a flow chart of the attack chain.
-
-Reconnaissance and Active CIP Probing Operations
-
-Telemetry confirms TGR-STA-1128 executed wide-scale network scanning and active CIP protocol transactions against real-world infrastructure:
-
-Coordinated multi-source scanning (Nov. 24, 2025): All nine Cluster 1 hosts issued 4,423 outbound probes across 2,268 distinct ports targeting 16 organizations. Target verticals included U.S. state and local government, healthcare and higher education. Attackers distributed work randomly across all source IP addresses to evade threshold-based port-scan alerts.
-
-Confirmed application-layer CIP transactions: Host 185.82.73[.]164 engaged in confirmed CIP protocol interactions:
-
-cip-ethernet-ip-list-identity: Discovery probes querying device hardware, vendor ID and firmware
-
-cip-ethernet-ip-send-rr-data: Encapsulated request/reply transactions delivering explicit CIP service payloads
-
-On Oct. 4, 2025, the same host probed port 9600 alongside port 44818, demonstrating active multi-protocol discovery
-
-A Durable Detection Anchor
-
-The most resilient indicator in this campaign was a self-signed TLS certificate bearing the subject CN=WIN-UIFT12B70G4, served over RDP (TCP port 3389). We confirmed that only 11 such certificates existed across the entire internet.
-
-Each of the actor's hosts regenerated its own copy of this certificate, producing an identical subject name but a unique fingerprint per host. This reveals a shared Windows build image redeployed across the actor's rotating VPS estate. A second self-signed certificate, CN=DESKTOP-BOE5MUC, exhibited the same pattern.
-
-Because the actor's hosts are short-lived and rotate quickly, previously identified certificate-bearing servers are already offline. Defenders should therefore use this indicator as a standing certificate-transparency watch rather than a one-time scan. An alert on any newly appearing WIN-UIFT12B70G4 certificate will surface a freshly provisioned actor host during the narrow window before it is rotated out.
-
-Conclusion
-
-Over the 18-month analysis period, TGR-STA-1128 transitioned from focusing on internet-exposed products from a single vendor to expanding to focus on internet-facing products from multiple vendors. This group's systematic capability expansion demonstrates a strategic effort to target critical infrastructure regardless of the underlying vendor ecosystem. Their operational strategy includes automated disk-image cloning, pre-positioning replacement VPS clusters months in advance and misusing legitimate vendor software to bypass traditional endpoint security.
-
-This transition to a multi-vendor, persistent threat model signals that defenders can no longer rely on perimeter-based defenses or single-vendor awareness. The adversary’s strategy of pre-positioning infrastructure (leasing VPS clusters months in advance) and cloning master disk images demonstrates a level of operational discipline that mirrors state-backed intelligence operations.
-
-For critical infrastructure owners, the threat is no longer just the immediate act of disruption. It is the silent, ongoing existence of this pre-positioned access, waiting for attackers to activate it when the next flashpoint occurs.
-
-We recommend that organizations operating OT environments take immediate steps to reduce their internet attack surface:
-
-Eliminate internet exposure: Remove PLCs, HMIs and engineering workstations from public internet routing. Use out-of-band management with strict MFA controls
-
-Operationalize artifact detection: Implement network monitoring for the following:
-
-Non-standard RDP ports
-
-Russian-language ASP.NET fault responses on port 8082
-
-Certificate transparency watches for CN=WIN-UIFT12B70G4 and CN=DESKTOP-BOE5MUC
-
-Organizations are also encouraged to report suspected malicious activity to relevant cybersecurity authorities.
-
-Siemens has provided the following statement:
-
-This research and the CISA Alert AA26-231A issued on the matter reflect threat actors employing new techniques to exploit potential misconfigurations or insecure operations that Siemens identified recently in SSB-104599. Siemens will provide updates around this issue to potentially affected customers through our ProductCERT team. At this point in time, we have not identified increased attack levels or unknown vulnerabilities in Siemens ICS products.
-
-Siemens recommends that customers follow the Siemens' Operational Security Guidelines [PDF].
-
-Siemens provides cybersecurity assistance to customers through its Industrial Cybersecurity offerings.
-
-Palo Alto Networks customers can enhance their defenses for the threats discussed above through the following products:
-
-Advanced URL Filtering and Advanced DNS Security identify known domains and URLs associated with this activity as malicious.
-
-Idira Privileged Access Management (PAM) can help unify privileged access across human, machine and agentic identities to secure cloud access across multi-cloud environments. Building on proven PAM, it is designed to deliver centralized secrets management alongside modern controls like Just-in-Time access and Zero Standing Privileges. This enforces consistent least-privilege security across on-premises, cloud and SaaS targets.
-
-Idira Identity and Access Management (IAM) can help enable secure, unified access across human, machine and AI identities, balancing granular control with a seamless user experience. Powered by SSO, phishing-resistant MFA, passwordless login and enterprise password management, Idira IAM extends intelligent privilege controls and session security across the broader workforce to meet the security demands of today and tomorrow.
-
-Device Security is designed to proactively protect the specialized device attack surface of operational environments, providing deep visibility into industrial protocols, actionable risk insights, and adaptive security enforcement across all OT and IoT assets.
-
-Organizations can access tailored adversary intelligence, direct analyst consultations, and specialized exposure tracking through Unit 42 Threat Intel Services and its Deep and Dark Web Service.
-
-If you think you may have been compromised or have an urgent matter, get in touch with the Unit 42 Incident Response team or call:
-
-North America: Toll Free: +1 (866) 486-4842 (866.4.UNIT42)
-
-UK: +44.20.3743.3660
-
-Europe and Middle East: +31.20.299.3130
-
-Asia: +65.6983.8730
-
-Japan: +81.50.1790.0200
-
-Australia: +61.2.4062.7950
-
-India: 000 800 050 45107
-
-South Korea: +82.080.467.8774
-
-Palo Alto Networks has shared these findings with our fellow Cyber Threat Alliance (CTA) members. CTA members use this intelligence to rapidly deploy protections to their customers and to systematically disrupt malicious cyber actors. Learn more about the Cyber Threat Alliance.
-
-Indicators of Compromise
-
-Network Indicators (IP Addresses)
-
-Deployment Cluster 1: UltaHost/LayerSwitch (AS214036, NL)
-
-185.82.73[.]161 - Engineering Workstation EtherNet/IP node
-
-185.82.73[.]162 - MSMQ / .NET Remoting node
-
-185.82.73[.]164 - Active CIP probing node
-
-185.82.73[.]165 - Engineering Workstation EtherNet/IP node
-
-185.82.73[.]167 - Engineering Workstation EtherNet/IP node
-
-185.82.73[.]168 - Engineering Workstation EtherNet/IP node
-
-185.82.73[.]170 - Engineering Workstation Enterprise Desktop node
-
-185.82.73[.]171 - Engineering Workstation EtherNet/IP node
-
-185.82.73[.]175 - Bridge node to Cluster 2
-
-Deployment Cluster 2A: WorldStream (AS49981, NL)
-
-175.110.121[.]39 - Cloned image node
-
-175.110.121[.]41 - Cloned image node
-
-175.110.121[.]42 - Cloned image node
-
-175.110.121[.]107 - Cluster node
-
-175.110.121[.]108 - Sandbox node (OPC-UA / Renames)
-
-Deployment Cluster 2B: BelCloud/Redcluster (AS44901, BG)
-
-88.80.150[.]199 - Cloned image node (TCP port 57321)
-
-88.80.150[.]200 - Cloned image node (Active since January 2024)
-
-88.80.150[.]202 - Cloned image node
-
-Engineering Workstation and Active Threat Infrastructure
-
-141.11.164[.]153 - Dedicated Engineering Workstation (CDNEXT AS212238, CH)
-
-185.225.17[.]225 - Active EtherNet/IP targeting host
-
-Disposable OT Nodes
-
-193.187.148[.]113 - M247 (DE) OT scanning node
-
-194.5.212[.]153 - M247 (DE) OT scanning node
-
-135.136.1[.]133 - M247 (RO) OT scanning node
-
-5.252.179[.]25 - MivoCloud (MD) OT scanning node
-
-Host and Certificate Artifacts
-
-RDP Certificate SHA-256 (Cluster 2 - WorldStream): 6641e154aeabb9bd9a19ac385a90233c177541635f8c1d873365f434c580d4aa
-
-RDP Certificate SHA-256 (Cluster 2 - BelCloud): 8a4dda1f502269be2d2c21ad97fdbe732a8bb17936c04eb75ed680c553178529
-
-Windows computer name: DESKTOP-BOE5MUC (Cluster 1 RDP/CIP product name)
-
-Windows computer name: WIN-UIFT12B70G4 (Cluster 2 SMB target name/RDP CN)
-
-Windows computer name: WIN-BB892MB2CEH (engineering workstation CIP/OPC-UA/Ignition title)
-
-Operator local workstation: WIN-H1H07MIVESP (leaked via RDP lock screen)
-
-Additional Resources
-
-Intelligence-Driven Active Defense Report 2026 - Palo Alto Networks",first-party,1,full
 7f253e3b6c09,7f253e3b6c09,2026-11-24 08:00 UTC,General Security News,Palo Alto Networks,Google News: Accenture,N/A,Article,Accenture vs. Palo Alto Networks: Which Tech Stock Is a Better Buy for 2027?,https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWNKZ2JleE1tUlZCcHlGYlZwMGNuaENKVVdMRDBKRXFkdDN3V2p0SjNNMFRxU2tuUkphRlZmWUJFbDg1UEhuTlVKNVhCXzRpYnd4VGtORzBBUjNQbEcxbVFvRTBSb2pHMXgta2hTeFBaVk1SeWRjekhZZFVBS3JsOEZYUk9rSGxUd2RYck5VVm5MN29tXzc3a0dTUXJyeFdWcGNud2RVa29Ram54WERVUHUxZXhZXzFKbXliUFJ3LV9NVDc4?oc=5,,,aggregator,0,none

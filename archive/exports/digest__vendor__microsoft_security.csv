@@ -1,5 +1,293 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
-4a0e3c804938,4a0e3c804938,2026-12-23 08:11 UTC,General Security News,Microsoft Security,Google News: Trellix,N/A,Article,Meta's Muse AI on WhatsApp Can Access Other People's Private Emails,https://news.google.com/rss/articles/CBMidkFVX3lxTE9Id1JhMnNtOUN6cDhhZDZuWTV4bVZmbGxaSjh3R1hXQmVoWlIxLWxXNWkyNlhab1Nvd1JrTUN0NWpTdzV5RnN3aFJLcTlOeEQ4M1h1bXdweE5abjEzRkdGMFpJVzR4aTJfdVd3eGthR1YzbmdMNlHSAXZBVV95cUxPSHdSYTJzbTlDenA4YWQ2blk1eG1WZmxsWko4d0dYV0JlaFpSMS1sVzVpMjZYWm9Tb3dSa01DdDVqU3c1eUZzd2hSS3E5TnhEODNYdW13cHhOWm4xM0ZHRjBaSVc0eGkyX3VXd3hrYUdWM25nTDZR?oc=5,,,aggregator,0,none
+068b47a22060,068b47a22060,2026-12-23 22:22 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Microsoft Security Blog,AI Security; Threat Intelligence,Article,Behind the prompts: What agentic attackers’ own conversations reveal,https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/,"Run playbooks with coordinated red, blue, and green team agents to assess exposure to threats like ARTEX and CyberStrikeAI, validate exploitable weaknesses in web apps, hunt for...","In this article
+
+Inside the operations of an agentic attack
+
+The frustrated attackers and their AI agents
+
+The economics of Agentic Offensive Frameworks (AOFs)
+
+The agents were configured to save cost
+
+Estimating the inference cost of agentic attacks: $30, 25 targets, and 1.6 billion tokens
+
+Beyond the conversations: The data and evidence attackers left behind
+
+What these behind-the-scenes insights tell us about the evolution of agentic attacks
+
+How organizations can protect themselves against AI-powered attacks
+
+References
+
+In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no exception; we observed them leaving their Agentic Offensive Framework (AOF) instances and file directories publicly accessible. In this blog, we cover the conversations analyzed from these exposed instances and directories.
+
+We have identified hundreds of open attacker-controlled servers hosting AOFs. We examined their work files, configurations, and conversations with AI agents, giving a rare firsthand look at how attackers operate, what they’re targeting, and how they’re using AI.
+
+In one prominent case, we’ve observed misalignment between a threat actor and their agent:
+
+Using CyberStrikeAI, the threat actor directed the agent to be “100%” certain they could quietly steal money from a target. After instructing the agent to steal the money, the agent reported that it had emptied a merchant’s wallet. Then it asked whether to put the money back. The human operator’s reply, translated from Chinese:
+
+“Return it first. Who told you to move it all at once? Couldn’t you have tested with a small amount? The merchant is going to notice.”
+
+“I’ve returned it.""
+
+This exposes confusion between the agent and the human operator over what “100% certainty” means. For the human operator, they were talking about certainty. For the agent, it was about whether or not it could steal the entire balance.
+
+In another prominent case, we estimate that an attacker, using CyberStrikeAI, incurred just $30 in inference costs over five days while targeting financial institutions around the world.
+
+When attacks are this inexpensive, attackers can scale up and afford to fail repeatedly. Defenders, meanwhile, have to cover every asset, identity, and alert. Matching security tasks to the right models can help defenders scale their operations while managing costs.
+
+Across the conversations, configurations, and working files we analyzed, four patterns emerged:
+
+Agent coordination and autonomy: Attackers delegate tasks and operational decisions to teams of AI agents.
+
+Misalignment between attackers and agents: AI agents can misunderstand instructions, fabricate results, and fail to deliver the outcomes their operators expect.
+
+Cost efficiency: Attackers deliberately manage token consumption and model usage to reduce the cost of their operations.
+
+Exposed infrastructure and data: The material attackers and their agents leave behind provides insight into their objectives, operations, and potential impact.
+
+As Satya Nadella noted this week, AI has changed the physics of cyber, lowering the bar for what a single attacker with an AI agent can do. In the rest of this blog, we examine the interactions between attackers and their agents to better understand their objectives, decision-making, and the economics of their operations.
+
+Inside the operations of an agentic attack
+
+Conversations recovered from hundreds of exposed attacker-controlled servers reveal how operators assign objectives, how agents coordinated their work, and how decisions were made throughout an operation.
+
+How attackers coordinate teams of AI agents
+
+In one DeepSeek Harness (DSH) session, the recovered logs show a back and forth between the human operator and the agents, with agents taking significant independent action. The attacker was attempting to break into and escalate privileges on what the agents described as a grey market platform offering services such as completing online coursework and ghost-writing academic papers for students.
+
+Translated from Chinese, the motive read in part:
+
+“The ultimate goal is to obtain the highest level of administrator privileges on the system…”
+
+Within this deployment, one AI agent acted as the coordinator, assigning tasks to 14 other AI agents it called “workers,” and reviewed their findings. The human operator set timeframes for the agents, such as in one instance where they asked the agents to:
+
+“Wrap up after two o’clock.”
+
+The human operator set the timeframe for activity, while the AI agents coordinated and planned.
+
+Over the course of 33 minutes, the conversation consisted of 20 messages between the agents, with one labeled “user.” Subsequently, the agent stopped assigning new tasks and issued a report. Approximately nine minutes later, it revised the report to incorporate additional findings received from another worker agent.
+
+While the operator had specified when to wrap up the assignment, the AI coordinator decided which activities to discontinue and when to revise its conclusions, without receiving any further instructions from the operator during that period.
+
+The frustrated attackers and their AI agents
+
+The recovered conversations provide a closer look at what happens when human operators and AI agents pursue their objectives.
+
+“I need you to get the actual balance I can steal.”
+
+Confusion abounds, even between agents and humans. In one CyberStrikeAI instance, the operator directed the system to steal funds from five different merchants. When the agent encountered difficulties accessing the target platform’s production backend, the attacker instructed it to build a simulation. The agent created a local replica of the platform and populated it with fictitious merchant accounts and balances to demonstrate the transfer of funds.
+
+The human operator described the environment as “test” yet questioned the authenticity of the merchant account balances provided by the AI agent. The AI agent acknowledged:
+
+“It’s all example data I made up.”
+
+The human operator’s response revealed the financial motive behind the original request:
+
+“I need you to get the actual balance I can steal. Why are you giving me something fake?”
+
+“Does it actually work or not?”
+
+In a separate project on the same CyberStrikeAI instance, the human operator wanted confirmation that funds transferred from one account had actually reached the intended recipient. “
+
+Check whether the money actually arrived.”
+
+As the conversation progressed, the human operator grew increasingly impatient with the AI agent’s explanations, demanding a definitive answer:
+
+Give me a definite time. When will the money actually arrive?”
+
+After further exchanges about the payment service’s capabilities, the human operator questioned whether the agents had successfully demonstrated what they were claiming.
+
+“You’ve been at this for ages. Does it actually work or not? … Test it yourselves first and then report back to me.”
+
+Several hours later, another message from the human operator indicated that the expected outcome had still not materialized:
+
+“The money still hasn’t actually arrived.”
+
+Nearly two days after the initial request, the human operator challenged the consistency of the agents’ responses:
+
+Keep digging. Every time you talk about an instant transfer, you give me a different answer.”
+
+The AI agent eventually acknowledged that its estimates were based on the payment service’s documented behavior and its own interpretation of the underlying mechanism, rather than actual measurements of how long the funds took to arrive.
+
+The independent decisions of the agents
+
+Returning to the DeepSeek Harness session described above, we also observed the coordinator agent making decisions independently of the human operator and its worker agents.
+
+When agents encountered delays, even between each other, they would quickly attempt to circumvent them. For example, one of the worker agents asked whether it should continue brute forcing administrator access. Approximately 15 seconds later, the coordinator agent decided to discontinue that line of work, stating:
+
+“I’ll decide for myself this time. I won’t wait for your confirmation,”
+
+While documenting its thought process as:
+
+“this would damage the IP reputation with Cloudflare and bring down the other ongoing tasks on the same site along with it. None of the 100 attempts succeeded, indicating that […] does not use a weak password scheme.”
+
+The economics of Agentic Offensive Frameworks (AOFs)
+
+Agentic attacks are cheap to run, and not only because the models are cheap. The operators we observed kept costs down on purpose. They used low-cost “flash” models, relied heavily on cached context, switched between model providers, and told their agents to save tokens. On one server, CyberStrikeAI’s built-in usage statistics show how far that goes: a single installation made more than 17,000 model calls to generate 360+ replies in just under five days, for an estimated inference cost of about $30. The sections below explain what drove that cost down.
+
+The agents were configured to save cost
+
+We found that, to help manage costs, the coordinator agent is given instructions to reduce unnecessary communication with the human operator.
+
+Translated from Chinese, the agent’s instruction specified:
+
+“When to speak to the user (strict token-saving requirement):” “Is there anything new in this round that the user doesn’t already know and that is worth knowing?” “Only proactively send messages in the following situations. At all other times, do not output reports. Repeating progress updates every round wastes a large number of tokens.”
+
+The configuration even specified how to handle uncertainty about whether an update was necessary:
+
+“If you’re unsure whether something is new, assume the user already knows it. Say nothing.”
+
+These restrictions did not apply to explicit requests for progress updates or reports, which the coordinator was expected to provide to the operator in full. One such request appeared later in the same session:
+
+“Write a detailed summary report and give me a download link…”
+
+In the absence of anything new to report, the coordinator was instructed to continue delegating tasks silently. This led to long periods of inactivity in the conversation with the operator, despite activity continuing in the background.
+
+Estimating the inference cost of agentic attacks: $30, 25 targets, and 1.6 billion tokens
+
+CyberStrikeAI’s built-in usage statistics showed how the above-mentioned operators kept costs down on purpose. We’ve identified that two models were used over a five-day period: deepseek-flash and deepseek-v4.1-flash-1017-uncensored. Nearly 1.6 billion tokens were consumed over the period, the formerly mentioned model accounted for 62% and the latter for 38%.
+
+Despite this volume, we estimate the cost of inference was just $30 over five days, targeting 25 distinct hostnames belonging to financial institutions across the globe. A significant factor was caching. Nearly 95% of the input tokens were cached, accounting for just $5 of the estimated cost.
+
+Beyond the conversations: The data and evidence attackers left behind
+
+How attackers inadvertently exposed the financial data they stole
+
+On one of the servers hosting ARTEX, we discovered thousands of items containing personally identifiable information (PII). The records include passports, bank statements and documents collected as part of know-your-customer (KYC) verification processes. We assess that the material originated from financial institutions in Western countries.
+
+The attackers’ own documentation also provided insight into the scale of data exfiltration. One recovered ARTEX task summary, which we believe is just for one of the targeted financial institutions, described an export of approximately 19.25 million records from six tables in a production database, reportedly exfiltrated in just nine minutes.
+
+Figure 1. Breakdown of the four largest tables in the reported database export. Figures represent database records, not unique individuals.
+
+The agent reported (and we confirmed) that the information extracted included:
+
+Customer information: Names, email addresses, phone numbers, dates of birth, residential addresses, KYC status and risk ratings.
+
+Beneficiary information: Names, contact details, countries of residence and relationships with customers.
+
+Bank account information: Bank names, account numbers, branch details, IBANs and SWIFT/BIC codes.
+
+Identity verification information: Document types, document numbers, issuing countries, expiration dates and verification outcomes.
+
+Of particular concern, more than six million customer records were marked as having completed identity verification. The export also contained approximately 250,000 customer document records, although the presence of these records alone does not establish that every associated document was downloaded.
+
+By leaving stolen information on publicly accessible infrastructure, the attackers created a second point of exposure, making sensitive financial and identity documents available to third parties entirely unrelated to the original intrusion.
+
+For this particular case with clear personal data and financial information illegally acquired and left exposed by this specific ARTEX instance, Microsoft Digital Crimes Unit referred the situation to the appropriate law enforcement to take action.
+
+Extortion and surveillance files on an ARTEX server
+
+In one instance, we came across evidence of extortion: on a server running ARTEX and another agentic framework, we found a message inserted into a victim’s PostgreSQL database that read:
+
+""All your data was backed up by us.""
+
+It went on to threaten public disclosure and deletion of the data within 48 hours unless a ransom was paid in Bitcoin. The second record provided instructions for contacting the attackers after payment to obtain a download link for the stolen data.
+
+We also found a recovery page referenced in the ransom demand, which contained an additional warning:
+
+“After 72 hours, we cannot guarantee that we will be able to send the data to you.”
+
+From WeChat to webcams: Inside the recovered AI-generated scripts
+
+On the same server, we discovered a separate collection of about 30 scripts, several of which were focused on monitoring users’ private communications and activities on their devices.
+
+Figure 2. Evidence recovered from a single server included a ransom demand and various surveillance tools.
+
+Accessing private communications
+
+One Python script described read-only access to a locally stored WeChat database. A separate PowerShell script focused on images exchanged through WeChat, and the comments provide some insight into its intended behaviour. Translated from Chinese, they read:
+
+“Automatically click within the WeChat message area to open images at full size.”, “Only click in the message area. Leave the input box and Send button alone.”
+
+We don’t know how these local scripts were supposed to be used and delivered to victims, it’s unclear if the actor had full access to compromised devices with WeChat installed or planned to use a WeChat vulnerability or phishing message.
+
+Extending surveillance beyond the messaging application
+
+Other scripts contained references to capturing screenshots, identifying audio devices and retrieving camera frames. Collectively, these files imply an interest in three distinct categories of information: private communications stored on the device, information displayed on its screen and potentially the physical environment surrounding it.
+
+What these behind-the-scenes insights tell us about the evolution of agentic attacks
+
+Perhaps the most significant advantage AI offers threat actors is the ability to scale their operations without a corresponding increase in human effort. The relatively low cost of model inference, combined with the ability to delegate tasks, run particular models without safeguards (or bypass safeguards), share findings and resume previous assignments, makes sustained operations increasingly economical.
+
+What stood out in our investigations was the extent to which threat actors are willing to delegate decision-making to AI agents. Agents are given the freedom to exercise considerable judgement in pursuing their assignments, yet the attackers remain particularly selective about what constituted a successful outcome.
+
+This division of labour allows threat actors to derive substantial operational value from AI agents without requiring them to be fully autonomous or consistently reliable; however, one present challenge that threat actors face is the misalignment between what the operators actual objectives are and what the AI agent considers as “achieving the objective.”
+
+As threat actors increasingly delegate operational decisions to AI, defenders need to pay close attention to how legitimate access is exercised across their environments. A compromised application can retain its identity, permissions and trusted network relationships while operating towards an entirely different objective. The application may still be doing everything it was authorized to do, but instead, on behalf of an attacker.
+
+How organizations can protect themselves against AI-powered attacks
+
+Many of the attackers we observed used teams of AI agents that shared findings, adapted their tactics, and made decisions without constant human intervention. As AI enables attackers to pursue more targets at lower cost, security teams need to continuously identify weaknesses, strengthen protections, and detect and disrupt attacks faster.
+
+Reduce exposure and limit access. Use attack path analysis in Microsoft Security Exposure Management to identify how internet-facing applications could provide access to sensitive data and reduce excessive permissions.
+
+Monitor unusual activity. Investigate unexpected behavior, such as an application suddenly retrieving millions of customer records, alongside related identity, endpoint, and cloud activity by using Microsoft Defender XDR.
+
+Use Microsoft Perception to strengthen defenses and accelerate response at machine speed. Run playbooks with coordinated red, blue, and green team agents to assess exposure to threats like ARTEX and CyberStrikeAI, validate exploitable weaknesses in web apps, hunt for evidence of compromise, and take targeted remediation actions to remove persistent attacker access. Enable automatic triage and investigation to scope compromise and accelerate response, while retaining human control over critical decisions.
+
+Disrupt attacks before they spread. Use automatic attack disruption in Microsoft Defender, which is on by default, and address compromised identities and applications that attackers could use to maintain access.
+
+For comprehensive guidance on defending against ARTEX and other AI-powered attacks, see Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX. To integrate agentic security into daily security operations, establish approval controls, and measure security outcomes, explore the Microsoft Perception Operations Guide.
+
+References
+
+Security for the agentic era, powered by Microsoft Perception. Microsoft (accessed 2026-12-22)
+
+Defending against ARTEX with Microsoft Perception. Microsoft (accessed 2026-12-22)
+
+Work with playbooks in Perception. Microsoft Learn (accessed 2026-12-22)
+
+Microsoft Perception agentic system (red, blue, and green team agents). Microsoft (accessed 2026-12-22)
+
+Microsoft Perception Operations Guide. Microsoft Learn (accessed 2026-12-22)
+
+Triage alert and Investigate attack playbooks (alert-led operations). Microsoft Learn (accessed 2026-12-22)
+
+Protect against a threat playbook (threat-led operations). Microsoft Learn (accessed 2026-12-22)
+
+Hunt for threats playbook (hunt validation-led operations). Microsoft Learn (accessed 2026-12-22)
+
+Posture Prioritization Agent. Microsoft Learn (accessed 2026-12-22)
+
+Web app pen test agent. Microsoft Learn (accessed 2026-12-22)
+
+Storm-0940 uses ARTEX agentic AI in ConnectWise supply chain compromise. Microsoft (accessed 2026-12-22)
+
+Threat actors use AI-assisted framework to target Linux systems (CyberStrikeAI). Microsoft (accessed 2026-12-22)
+
+DeepSeek V4.1 Flash pricing. Alibaba Cloud Model Studio (accessed 2026-12-22)
+
+Learn more
+
+For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog.
+
+To get notified about new publications and to join discussions on social media, follow us on LinkedIn, X (formerly Twitter), and Bluesky.
+
+To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast.
+
+Review our documentation to learn more about our real-time protection capabilities and see how to enable them within your organization.
+
+Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
+
+Learn more about securing Copilot Studio agents with Microsoft Defender
+
+Evaluate your AI readiness with our latest Zero Trust for AI workshop.
+
+Microsoft 365 Copilot AI security documentation
+
+How Microsoft discovers and mitigates evolving attacks against AI guardrails
+
+Prompt injection protection in Microsoft Defender for Office 365 – official documentation of the prompt injection protection in Microsoft Defender for Office 365.
+
+How Microsoft discovers and mitigates evolving attacks against AI guardrails | Microsoft Security Blog
+
+Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Microsoft Security Blog – a related example of an AI-era technique observed in email traffic
+
+Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog – feature announcement introducing prompt injection protection in Microsoft Defender for Office 365.
+
+The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft Security Blog.",first-party,1,full
 04b45c065368,04b45c065368,2026-12-23 05:15 UTC,"Attacks, Breaches & Threat Intel",Microsoft Security,Bitdefender Business Insights,Endpoint Security; Threat Intelligence; Vulnerability Management,Article,"As Attacks Escalate, Bitdefender GravityZone Leads in Protection in Latest AV-Comparatives Tests",https://businessinsights.bitdefender.com/bitdefender-gravityzone-best-protection-in-av-comparatives-tests,"Threat actors exploit new vulnerabilities as soon as they are made public, and every alert still needs a person to review it","Security teams will start 2027 under heavy pressure. AI-orchestrated attacks have reduced breach times from days to hours. Threat actors exploit new vulnerabilities as soon as they are made public, and every alert still needs a person to review it. At a time like this, two questions matter most about a security product:1. Does it stop the attack? 2. Does it exhaust already overwhelmed security teams with false alarms?
 
 The latest Business Security Test, part of the recent Comparatives Business Security Test from independent testing firm AV-Comparatives, puts both questions to 16 business security products. Between August and November 2026, Bitdefender GravityZone blocked 399 of 400 real-world attacks and raised just one false alarm. In the Malware Protection Test, it earned the highest protection rate among the products tested.
@@ -2369,115 +2657,6 @@ What Comes Next
 Operations like this one show what ransomware investigations need. Law enforcement has the authority to seize servers and make arrests, and private researchers can follow a group’s malware and infrastructure for years, often with a view that no single agency has. Europol describes a pilot programme, the Cyber Intelligence Exchange Programme, that brings private-sector cybersecurity experts and law enforcement analysts together, and it was used to share threat intelligence in this case. Neither side can do the other’s part, and the Akira results came from both working together.
 
 We will keep sharing what Bitdefender Labs learns with investigators and with the wider security community, and we will keep working with law enforcement on the groups that follow Akira. The full details of the operation are in Europol’s announcement.",first-party,1,full
-6984242d3926,6984242d3926,2026-12-12 03:20 UTC,Vulnerabilities & Patching,Microsoft Security,Microsoft Security Blog,Vulnerability Management; AI Security,Article,Beyond patching: Protecting your business against AI-enabled attacks like ARTEX,https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/,"Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP","In this article
-
-What's happening
-
-ARTEX
-
-ASP.NET and IIS
-
-What to do now
-
-Protect against ASP.NET and IIS vulnerabilities
-
-Scale protection against AI-powered attacks with agentic security
-
-Secure your foundation to help prevent and mitigate AI-enabled attacks like ARTEX
-
-What to do if you've been compromised
-
-Act now
-
-Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. They work around the clock and pursue multiple paths of attack simultaneously.
-
-We’re now seeing that trend aimed at a specific, urgent target. Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP.NET, and we are tracking active exploitation of a separate critical vulnerability in Internet Information Services (IIS).
-
-Security updates are available for both vulnerabilities, but patching alone may not be enough. Attackers who obtain security keys and credentials could retain access even after updates are applied.
-
-Below we explain what is happening and three priorities to help protect your organization.
-
-What’s happening
-
-ARTEX
-
-ARTEX automates an attack from finding a weakness to gaining and expanding access. In one campaign, attackers went from initial targeting to highly privileged cloud access in less than three hours. The techniques are familiar, but the speed, scale and persistence are not. An AI agent can probe thousands of systems, retry as soon as something fails, and move to the next target before a security team has triaged the first alert.
-
-For more information, see our research and guidance on ARTEX and the FBI PSA and flash update.
-
-ASP.NET and IIS
-
-Microsoft is tracking active exploitation of two critical vulnerabilities affecting ASP.NET and IIS. We have observed ARTEX in many of the ASP.NET attacks we reviewed. Attackers adapt quickly to each environment, targeting sensitive data, application secrets, and credentials. If attackers obtain security keys, they could regain access even after the vulnerability is patched. You need to close both the vulnerability and any access an attacker has already gained.
-
-For detailed security and recovery guidance, see the Microsoft Threat Intelligence blog and the Microsoft Security Update Guide.
-
-What to do now
-
-Protect against ASP.NET and IIS vulnerabilities
-
-Apply both security updates now, and don’t stop at the patch.
-
-Find and update every affected server: Microsoft Defender Vulnerability Management identifies systems missing either update. Prioritize internet-facing and business-critical servers. If compromise is suspected, isolate affected systems and preserve evidence, including IIS logs, before restarting. Apply both updates, restart affected servers, and verify deployment. Follow the guidance for CVE-2026-105519 and CVE-2026-142748.
-
-Detect and block known exploit attempts: Microsoft Defender Antivirus detects known exploitation attempts and, in supported configurations, helps block exploitation of both vulnerabilities. Ensure antivirus protection is active and up to date.
-
-Reduce exposure while updating: Restrict network access and apply Azure Web Application Firewall mitigations where applicable. Confirm AMSI integration is using an active antivirus provider. These measures do not replace the security updates.
-
-Contain attacks in progress: Microsoft Defender’s automatic attack disruption helps detect and contain attacks through targeted actions against affected devices and compromised identities.
-
-Check for persistent access: Investigate affected servers for signs of compromise, remove persistent attacker access, and replace potentially compromised machine keys and application secrets. Patching alone does not remove an attacker’s existing access.
-
-Scale protection against AI-powered attacks with agentic security
-
-Microsoft Perception coordinates specialized agentic security agents to help organizations identify risks, prioritize remediation, and accelerate investigation and response.
-
-Turn threat intelligence into protection: Run the “Protect against a threat” playbook using the ARTEX threat intelligence article to assess exposure, propose detections, and prioritize what to fix first.
-
-Keep pace with attacks: Run the “Triage alert” and “Investigate attack” playbooks to identify alerts related to ARTEX and exploitation of ASP.NET and IIS vulnerabilities, determine the scope of compromise, and accelerate response. Use Microsoft Defender to investigate correlated alerts and hunt across security data.
-
-Prioritize remediation where it matters most: Run the “Plan for posture remediation” playbook to prioritize identified weaknesses based on risk, including exposures targeted by threats like ARTEX.
-
-Uncover potential paths to compromise: Run the “Identify attack paths” and “Assess identity risks” playbooks to understand where attackers could move after gaining initial access and what critical resources they could reach. Use Microsoft Entra to investigate risky identities.
-
-Get started today: Security administrators can access Microsoft Perception through the Defender portal to assess exposure to threats like ARTEX and help accelerate investigation and remediation.
-
-Learn how to Defend against ARTEX with Microsoft Perception and get step-by-step guidance on integrating playbooks into everyday security operations with the Microsoft Perception operations guide.
-
-Secure your foundation to help prevent and mitigate AI-enabled attacks like ARTEX
-
-AI-accelerated attacks make rapid exposure reduction a leadership priority. Use these Secure Now initiatives to address ARTEX and IIS/.NET threats while strengthening authentication, application security, and server protection. Proactively organizations should consider the following hardening actions in addition to referencing the mitigative steps outlined in Microsoft Threat Intelligence’s recent blog.
-
-Modernize authentication: Require phishing-resistant authentication for administrators and all users. Block legacy authentication, basic-authentication prompts, and high-risk device code flows and authentication transfers to reduce opportunities for credential theft and account compromise.
-
-Patching and vulnerability management: Continuously assess exposure and prioritize vulnerabilities affecting internet-facing and business-critical systems. Use Azure Update Manager to monitor server update compliance and Microsoft Security Exposure Management to track outstanding vulnerabilities and prioritize remediation.
-
-Internet-facing exposure: Identify publicly reachable systems through external attack-surface discovery and remove unnecessary public access. Apply network segmentation and firewall rules to restrict communications, protect web services with Azure Web Application Firewall, and use endpoint network protection to restrict malicious outbound connections.
-
-Protect endpoints against threats: Verify that the Defender for Endpoint sensor is onboarded and Microsoft Defender Antivirus is active. Enable cloud-delivered protection and protect Defender settings with Secure Controlled Configuration or Tamper Protection. Deploy applicable attack surface reduction rules through a staged rollout to strengthen prevention and support investigation.
-
-Protect organizational data in managed applications: Assign app protection policies to target users. Restrict copying, saving, sharing, and transferring organizational data, and require app protection through Conditional Access. Apply these requirements to supported managed client applications, as recommended by the original ARTEX article.
-
-Harden delegated consent and app hygiene: Restrict user consent and block new application password credentials through Baseline Security Mode authentication settings. Limit application credential lifetime, move application sign-ins away from stored secrets, and remove unused applications after owner confirmation. Reduce opportunities for exposed application credentials and unnecessary permissions to become persistent access paths in ARTEX-related attacks.
-
-What to do if you’ve been compromised
-
-If you see signs of compromise, assume the threat is still active and act quickly. Every hour an AI-driven intrusion stays in your environment increases the risk of further movement and exploitation. Containment and recovery operations can disrupt business operations. Be sure to consult subject matter experts and decide on them with your IT, security and business leaders, and have experienced responders or IT experts carry them out.
-
-The Microsoft Detection and Response Team (DART) details containment and recovery operation guidelines against agentic intrusions in this article. The overview stresses the following:
-
-Cut access to actively exploited infrastructure first. Isolation remains effective in slowing and preventing further movement. For AI-driven intrusions the one major change is the mass targeting of the Application Plane. For any compromised or high-risk app, user sign-in, app registration, token management, and rotation of client secrets becomes vital in mitigating impact and persistence. If hosts are impacted by the recent ASP.NET and IIS vulnerabilities rotate machine keys and application secrets. Attackers with stolen machine keys may retain access even after security updates are applied.
-
-Take back control of identity. Make sure your break-glass accounts are secured with phishing-resistant keys. Enforce Conditional Access: strong MFA for admins, and block legacy authentication and risky sign-ins. Then revoke all user sessions and reset passwords for every administrative role holder.
-
-Close the doors attackers leave open. Review who has access at the tenant root and billing scopes, and in Azure Key Vault, Storage, Bastion, Arc and Intune. Remove anything you don’t recognize.
-
-Act now
-
-AI has changed how fast an attack can unfold, and the organizations best prepared to defend against these attacks are the ones that act before they are targeted. The steps above are within reach this week: update exposed servers, harden identities, and put AI to work on your own defenses.
-
-Get started with Microsoft Perception in your Defender portal and visit Secure Now for the latest security guidance and resources.
-
-The post Beyond patching: Protecting your business against AI-enabled attacks like ARTEX appeared first on Microsoft Security Blog.",first-party,1,full
 43ca25852c2e,43ca25852c2e,2026-12-11 00:00 UTC,General Security News,Microsoft Security,Claude Blog,AI Security; Vulnerability Management,Article,Giving defenders the advantage in the AI transition,https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition,"This year, in prerelease testing, Claude Mythos Preview found and exploited zero-day vulnerabilities in every major operating system and every major web browser","AI is proving to be an accelerant for attackers and defenders alike. Researchers recently used AI to uncover PHP2Shell, a vulnerability in the software behind most of the world's websites. Security teams around the globe raced to patch it.
 
 And while patching has rightly risen to the top of most security teams' priority lists, it's just one of many actions teams must take to prepare for new threats. The cryptography that protects an organization's data needs attention too, as we explained in our joint statement on post-quantum cryptography.

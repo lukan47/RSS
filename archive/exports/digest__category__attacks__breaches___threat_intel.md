@@ -1,10 +1,782 @@
-# CI Overwatch digest: 2026-12-24 03:54 PHT
-447 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-24 10:29 PHT
+469 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Attacks, Breaches & Threat Intel (447)
+## Attacks, Breaches & Threat Intel (469)
 ### [(VIRTUAL EVENT) Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)
 2027-02-09 · Dark Reading
+Evidence: press · single source · no text
+
+### [2026 Wrapped: Unit 42 Insights Edition](https://unit42.paloaltonetworks.com/2026-insights-wrapped/)
+2026-12-23 · Palo Alto Unit 42 · Palo Alto Networks
+Evidence: first-party · single source · full text
+
+> The attacker did not rely on novel zero-day exploits or elite tradecraft
+
+Introduction
+
+2026 was a defining year for cybersecurity. AI-driven operations accelerated, identity-based attacks intensified and threats expanded across multiple attack surfaces. Due to these trends, security teams faced an increasingly complex threat landscape and workload.
+
+Throughout the year, Unit 42 has observed these shifts. As we reflect on 2026 and look ahead to the coming year, we present the 2026 Insights Wrapped.
+
+Today we revisit some of the most impactful Insights blogs published by Unit 42 over the past year. The following five publications resonated with our audiences, and we’ll explore why. Each post offers different ways security teams can prepare for the new year ahead.
+
+The Year at a Glance: Unit 42 Insights
+
+The theme of the year was machine-speed intrusions. Our most popular discussions focused on AI, supply chain, identity and ransomware. Let’s now look at the top five posts that were most popular with our readers.
+
+Top 5 Insights Posts
+
+No. 1: An AI Assisted Cyberattack: Inside a Unit 42 Investigation
+
+Our readers jumped at the chance to read about a Unit 42 ransom investigation where an attacker, using frontier AI, breached an enterprise network in just 10 hours.
+
+The attacker did not rely on novel zero-day exploits or elite tradecraft. Instead, they used multiple agents to execute more than 50 MITRE ATT&CK techniques to drastically speed up the attack chain. The intrusion ultimately resulted in an 80-page technical report documenting dozens of security findings and evidence of exploitation across the victim’s environment.
+
+The investigation clearly outlines how attackers are using AI and, most crucially, how defenders can defend against these attacks’ speed. This defense includes employing automation, AI governance, behavioral loop detection and more.
+
+No. 2: ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know
+
+ARTEX attacks have been discussed at length in the security community, and it makes sense that an overview for defenders about this red-teaming tool would take the number 2 spot. ARTEX is an open-source, multi-agent AI penetration testing framework first released in mid-2026, and our Insights blog maps out the broader ecosystem it is a part of and how adversaries are co-opting them.
+
+These free, LLM-driven platforms significantly lower the technical barrier to entry. Attackers can use ARTEX to evaluate responses, adapt when something fails and keep pursuing their objective. They can target the identity workflows and APIs that organizations expose to the internet, and then use the associated credentials and trust relationships to reach the cloud.
+
+We outline this new ecosystem, and we lay out the implications for defenders to recognize and mitigate an AI-driven operator. ARTEX operators change the pace and persistence of their attacks, and our recommendations help analysts to speed up.
+
+No. 3: Fracturing Software Security With Frontier AI Models
+
+Unit 42 got hands on with frontier AI models and then shared the findings. We examine how frontier AI models now have the ability to function as a full-spectrum security researcher with the model’s level of autonomous reasoning.
+
+This capability introduces new impacts to AI-enabled attack paths. It also compresses patching windows down to N-hours from N-days. While we understand this compression introduces a volatile period at present, we make it clear that it is just a transition period as defenders adapt to AI-enabled threats. We look to a future where AI models are used to identify and fix bugs faster than attackers can exploit them.
+
+Watch our consulting and threat intelligence SVP Sam Rubin and CISO Marc Benoit discuss frontier AI models and what teams can do now to avoid business disruption.
+
+No. 4: No Manners Here: The Ruthless Rise of the Gentlemen Ransomware
+
+The Gentlemen is a ransomware-as-a-service (RaaS) group that has expanded its operations throughout 2026. After transitioning to a RaaS model in September 2025, the group scaled rapidly by offering affiliates an unusually high 90% payout.
+
+The group’s custom tooling enables the actors to spread their encryptors across different infrastructure and operating systems. The Gentlemen have established themselves as a formidable threat to enterprise organizations.
+
+To defend against this group, Unit 42 recommends:
+
+Patching actively exploited vulnerabilities
+
+Maintaining visibility into internet-facing systems and third-party dependencies
+
+Deploying phishing-resistant multi-factor authentication (MFA)
+
+Rotating and auditing credentials
+
+No.5: When “Hi, This Is IT” Comes Through Microsoft Teams
+
+Threat actors are increasingly misusing Microsoft Teams to impersonate IT help desk staff and execute chat-based social engineering. Because employees are primarily trained to recognize phishing emails, receiving a routine-looking support message inside a trusted collaboration platform lowers suspicion and increases the likelihood of compromise.
+
+Adversaries exploit default external federation settings to send chat invitations from outside tenants, ultimately targeting enterprise identity systems. While end users can certainly receive increased training on the different types of phishing, defenders should shift the burden away from them. Unit 42 recommends a combination of training staff on real-world scenarios (i.e., what a legitimate IT support message from your organization looks like) and IT teams applying strict configuration and identity controls.
+
+Looking Ahead
+
+Across the top Insights blogs of 2026, one clear pattern emerges: Attackers are rarely inventing novel techniques to compromise organizations. Instead, they are using autonomous AI agents, open-source frameworks, lucrative models and trusted platforms to execute proven techniques faster, more effectively and at greater scale.
+
+Even with this evolution, security fundamentals remain as relevant as ever. A majority of the intrusions Unit 42 observed succeeded because of unpatched vulnerabilities, fragmented security tools, inefficient identity controls and visibility gaps across supply chains. Rather than adopting entirely new security models to match the speed and volume of modern attacks, organizations must focus on strengthening their existing security foundations and maintaining strict operational hygiene to get ahead.
+
+Human response times cannot keep pace with machine-speed intrusions. We encourage security teams to operate under the assumption that attackers are leveraging AI across the entire attack lifecycle to overcome existing limitations, accelerate execution and continuously probe for weaknesses in enterprise defenses.
+
+Attackers only need a single opening to gain a foothold. While identity, supply chain, ransomware, malware and other threats will undoubtedly persist into 2027, the year ahead is about closing those gaps proactively. By pairing automated defense with established security fundamentals, security teams can deny adversaries the opportunity to find an opening in the first place.
+
+Unit 42 Threat Intel Services is designed to provide organizations with tailored intelligence and direct access to our analysts to help assess relevant threats, prioritize risks and determine appropriate actions.
+
+Additional Resources
+
+Global Incident Response Report 2026 – Unit 42
+
+Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions – Unit 42
+
+An AI Assisted Cyber Attack: Inside a Unit 42 Investigation – Unit 42
+
+ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know – Unit 42
+
+Fracturing Software Security With Frontier AI Models – Unit 42
+
+No Manners Here: The Ruthless Rise of The Gentlemen Ransomware – Unit 42
+
+When “Hi, This Is IT” Comes Through Microsoft Teams – Unit 42
+
+### [Behind the prompts: What agentic attackers’ own conversations reveal](https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/)
+2026-12-23 · Microsoft Security Blog · Microsoft Security
+Evidence: first-party · single source · full text
+
+> Run playbooks with coordinated red, blue, and green team agents to assess exposure to threats like ARTEX and CyberStrikeAI, validate exploitable weaknesses in web apps, hunt for...
+
+In this article
+
+Inside the operations of an agentic attack
+
+The frustrated attackers and their AI agents
+
+The economics of Agentic Offensive Frameworks (AOFs)
+
+The agents were configured to save cost
+
+Estimating the inference cost of agentic attacks: $30, 25 targets, and 1.6 billion tokens
+
+Beyond the conversations: The data and evidence attackers left behind
+
+What these behind-the-scenes insights tell us about the evolution of agentic attacks
+
+How organizations can protect themselves against AI-powered attacks
+
+References
+
+In previous publications, Microsoft Security Research highlighted how misconfigurations can inadvertently expose sensitive data to the internet. Threat actors are no exception; we observed them leaving their Agentic Offensive Framework (AOF) instances and file directories publicly accessible. In this blog, we cover the conversations analyzed from these exposed instances and directories.
+
+We have identified hundreds of open attacker-controlled servers hosting AOFs. We examined their work files, configurations, and conversations with AI agents, giving a rare firsthand look at how attackers operate, what they’re targeting, and how they’re using AI.
+
+In one prominent case, we’ve observed misalignment between a threat actor and their agent:
+
+Using CyberStrikeAI, the threat actor directed the agent to be “100%” certain they could quietly steal money from a target. After instructing the agent to steal the money, the agent reported that it had emptied a merchant’s wallet. Then it asked whether to put the money back. The human operator’s reply, translated from Chinese:
+
+“Return it first. Who told you to move it all at once? Couldn’t you have tested with a small amount? The merchant is going to notice.”
+
+“I’ve returned it."
+
+This exposes confusion between the agent and the human operator over what “100% certainty” means. For the human operator, they were talking about certainty. For the agent, it was about whether or not it could steal the entire balance.
+
+In another prominent case, we estimate that an attacker, using CyberStrikeAI, incurred just $30 in inference costs over five days while targeting financial institutions around the world.
+
+When attacks are this inexpensive, attackers can scale up and afford to fail repeatedly. Defenders, meanwhile, have to cover every asset, identity, and alert. Matching security tasks to the right models can help defenders scale their operations while managing costs.
+
+Across the conversations, configurations, and working files we analyzed, four patterns emerged:
+
+Agent coordination and autonomy: Attackers delegate tasks and operational decisions to teams of AI agents.
+
+Misalignment between attackers and agents: AI agents can misunderstand instructions, fabricate results, and fail to deliver the outcomes their operators expect.
+
+Cost efficiency: Attackers deliberately manage token consumption and model usage to reduce the cost of their operations.
+
+Exposed infrastructure and data: The material attackers and their agents leave behind provides insight into their objectives, operations, and potential impact.
+
+As Satya Nadella noted this week, AI has changed the physics of cyber, lowering the bar for what a single attacker with an AI agent can do. In the rest of this blog, we examine the interactions between attackers and their agents to better understand their objectives, decision-making, and the economics of their operations.
+
+Inside the operations of an agentic attack
+
+Conversations recovered from hundreds of exposed attacker-controlled servers reveal how operators assign objectives, how agents coordinated their work, and how decisions were made throughout an operation.
+
+How attackers coordinate teams of AI agents
+
+In one DeepSeek Harness (DSH) session, the recovered logs show a back and forth between the human operator and the agents, with agents taking significant independent action. The attacker was attempting to break into and escalate privileges on what the agents described as a grey market platform offering services such as completing online coursework and ghost-writing academic papers for students.
+
+Translated from Chinese, the motive read in part:
+
+“The ultimate goal is to obtain the highest level of administrator privileges on the system…”
+
+Within this deployment, one AI agent acted as the coordinator, assigning tasks to 14 other AI agents it called “workers,” and reviewed their findings. The human operator set timeframes for the agents, such as in one instance where they asked the agents to:
+
+“Wrap up after two o’clock.”
+
+The human operator set the timeframe for activity, while the AI agents coordinated and planned.
+
+Over the course of 33 minutes, the conversation consisted of 20 messages between the agents, with one labeled “user.” Subsequently, the agent stopped assigning new tasks and issued a report. Approximately nine minutes later, it revised the report to incorporate additional findings received from another worker agent.
+
+While the operator had specified when to wrap up the assignment, the AI coordinator decided which activities to discontinue and when to revise its conclusions, without receiving any further instructions from the operator during that period.
+
+The frustrated attackers and their AI agents
+
+The recovered conversations provide a closer look at what happens when human operators and AI agents pursue their objectives.
+
+“I need you to get the actual balance I can steal.”
+
+Confusion abounds, even between agents and humans. In one CyberStrikeAI instance, the operator directed the system to steal funds from five different merchants. When the agent encountered difficulties accessing the target platform’s production backend, the attacker instructed it to build a simulation. The agent created a local replica of the platform and populated it with fictitious merchant accounts and balances to demonstrate the transfer of funds.
+
+The human operator described the environment as “test” yet questioned the authenticity of the merchant account balances provided by the AI agent. The AI agent acknowledged:
+
+“It’s all example data I made up.”
+
+The human operator’s response revealed the financial motive behind the original request:
+
+“I need you to get the actual balance I can steal. Why are you giving me something fake?”
+
+“Does it actually work or not?”
+
+In a separate project on the same CyberStrikeAI instance, the human operator wanted confirmation that funds transferred from one account had actually reached the intended recipient. “
+
+Check whether the money actually arrived.”
+
+As the conversation progressed, the human operator grew increasingly impatient with the AI agent’s explanations, demanding a definitive answer:
+
+Give me a definite time. When will the money actually arrive?”
+
+After further exchanges about the payment service’s capabilities, the human operator questioned whether the agents had successfully demonstrated what they were claiming.
+
+“You’ve been at this for ages. Does it actually work or not? … Test it yourselves first and then report back to me.”
+
+Several hours later, another message from the human operator indicated that the expected outcome had still not materialized:
+
+“The money still hasn’t actually arrived.”
+
+Nearly two days after the initial request, the human operator challenged the consistency of the agents’ responses:
+
+Keep digging. Every time you talk about an instant transfer, you give me a different answer.”
+
+The AI agent eventually acknowledged that its estimates were based on the payment service’s documented behavior and its own interpretation of the underlying mechanism, rather than actual measurements of how long the funds took to arrive.
+
+The independent decisions of the agents
+
+Returning to the DeepSeek Harness session described above, we also observed the coordinator agent making decisions independently of the human operator and its worker agents.
+
+When agents encountered delays, even between each other, they would quickly attempt to circumvent them. For example, one of the worker agents asked whether it should continue brute forcing administrator access. Approximately 15 seconds later, the coordinator agent decided to discontinue that line of work, stating:
+
+“I’ll decide for myself this time. I won’t wait for your confirmation,”
+
+While documenting its thought process as:
+
+“this would damage the IP reputation with Cloudflare and bring down the other ongoing tasks on the same site along with it. None of the 100 attempts succeeded, indicating that […] does not use a weak password scheme.”
+
+The economics of Agentic Offensive Frameworks (AOFs)
+
+Agentic attacks are cheap to run, and not only because the models are cheap. The operators we observed kept costs down on purpose. They used low-cost “flash” models, relied heavily on cached context, switched between model providers, and told their agents to save tokens. On one server, CyberStrikeAI’s built-in usage statistics show how far that goes: a single installation made more than 17,000 model calls to generate 360+ replies in just under five days, for an estimated inference cost of about $30. The sections below explain what drove that cost down.
+
+The agents were configured to save cost
+
+We found that, to help manage costs, the coordinator agent is given instructions to reduce unnecessary communication with the human operator.
+
+Translated from Chinese, the agent’s instruction specified:
+
+“When to speak to the user (strict token-saving requirement):” “Is there anything new in this round that the user doesn’t already know and that is worth knowing?” “Only proactively send messages in the following situations. At all other times, do not output reports. Repeating progress updates every round wastes a large number of tokens.”
+
+The configuration even specified how to handle uncertainty about whether an update was necessary:
+
+“If you’re unsure whether something is new, assume the user already knows it. Say nothing.”
+
+These restrictions did not apply to explicit requests for progress updates or reports, which the coordinator was expected to provide to the operator in full. One such request appeared later in the same session:
+
+“Write a detailed summary report and give me a download link…”
+
+In the absence of anything new to report, the coordinator was instructed to continue delegating tasks silently. This led to long periods of inactivity in the conversation with the operator, despite activity continuing in the background.
+
+Estimating the inference cost of agentic attacks: $30, 25 targets, and 1.6 billion tokens
+
+CyberStrikeAI’s built-in usage statistics showed how the above-mentioned operators kept costs down on purpose. We’ve identified that two models were used over a five-day period: deepseek-flash and deepseek-v4.1-flash-1017-uncensored. Nearly 1.6 billion tokens were consumed over the period, the formerly mentioned model accounted for 62% and the latter for 38%.
+
+Despite this volume, we estimate the cost of inference was just $30 over five days, targeting 25 distinct hostnames belonging to financial institutions across the globe. A significant factor was caching. Nearly 95% of the input tokens were cached, accounting for just $5 of the estimated cost.
+
+Beyond the conversations: The data and evidence attackers left behind
+
+How attackers inadvertently exposed the financial data they stole
+
+On one of the servers hosting ARTEX, we discovered thousands of items containing personally identifiable information (PII). The records include passports, bank statements and documents collected as part of know-your-customer (KYC) verification processes. We assess that the material originated from financial institutions in Western countries.
+
+The attackers’ own documentation also provided insight into the scale of data exfiltration. One recovered ARTEX task summary, which we believe is just for one of the targeted financial institutions, described an export of approximately 19.25 million records from six tables in a production database, reportedly exfiltrated in just nine minutes.
+
+Figure 1. Breakdown of the four largest tables in the reported database export. Figures represent database records, not unique individuals.
+
+The agent reported (and we confirmed) that the information extracted included:
+
+Customer information: Names, email addresses, phone numbers, dates of birth, residential addresses, KYC status and risk ratings.
+
+Beneficiary information: Names, contact details, countries of residence and relationships with customers.
+
+Bank account information: Bank names, account numbers, branch details, IBANs and SWIFT/BIC codes.
+
+Identity verification information: Document types, document numbers, issuing countries, expiration dates and verification outcomes.
+
+Of particular concern, more than six million customer records were marked as having completed identity verification. The export also contained approximately 250,000 customer document records, although the presence of these records alone does not establish that every associated document was downloaded.
+
+By leaving stolen information on publicly accessible infrastructure, the attackers created a second point of exposure, making sensitive financial and identity documents available to third parties entirely unrelated to the original intrusion.
+
+For this particular case with clear personal data and financial information illegally acquired and left exposed by this specific ARTEX instance, Microsoft Digital Crimes Unit referred the situation to the appropriate law enforcement to take action.
+
+Extortion and surveillance files on an ARTEX server
+
+In one instance, we came across evidence of extortion: on a server running ARTEX and another agentic framework, we found a message inserted into a victim’s PostgreSQL database that read:
+
+"All your data was backed up by us."
+
+It went on to threaten public disclosure and deletion of the data within 48 hours unless a ransom was paid in Bitcoin. The second record provided instructions for contacting the attackers after payment to obtain a download link for the stolen data.
+
+We also found a recovery page referenced in the ransom demand, which contained an additional warning:
+
+“After 72 hours, we cannot guarantee that we will be able to send the data to you.”
+
+From WeChat to webcams: Inside the recovered AI-generated scripts
+
+On the same server, we discovered a separate collection of about 30 scripts, several of which were focused on monitoring users’ private communications and activities on their devices.
+
+Figure 2. Evidence recovered from a single server included a ransom demand and various surveillance tools.
+
+Accessing private communications
+
+One Python script described read-only access to a locally stored WeChat database. A separate PowerShell script focused on images exchanged through WeChat, and the comments provide some insight into its intended behaviour. Translated from Chinese, they read:
+
+“Automatically click within the WeChat message area to open images at full size.”, “Only click in the message area. Leave the input box and Send button alone.”
+
+We don’t know how these local scripts were supposed to be used and delivered to victims, it’s unclear if the actor had full access to compromised devices with WeChat installed or planned to use a WeChat vulnerability or phishing message.
+
+Extending surveillance beyond the messaging application
+
+Other scripts contained references to capturing screenshots, identifying audio devices and retrieving camera frames. Collectively, these files imply an interest in three distinct categories of information: private communications stored on the device, information displayed on its screen and potentially the physical environment surrounding it.
+
+What these behind-the-scenes insights tell us about the evolution of agentic attacks
+
+Perhaps the most significant advantage AI offers threat actors is the ability to scale their operations without a corresponding increase in human effort. The relatively low cost of model inference, combined with the ability to delegate tasks, run particular models without safeguards (or bypass safeguards), share findings and resume previous assignments, makes sustained operations increasingly economical.
+
+What stood out in our investigations was the extent to which threat actors are willing to delegate decision-making to AI agents. Agents are given the freedom to exercise considerable judgement in pursuing their assignments, yet the attackers remain particularly selective about what constituted a successful outcome.
+
+This division of labour allows threat actors to derive substantial operational value from AI agents without requiring them to be fully autonomous or consistently reliable; however, one present challenge that threat actors face is the misalignment between what the operators actual objectives are and what the AI agent considers as “achieving the objective.”
+
+As threat actors increasingly delegate operational decisions to AI, defenders need to pay close attention to how legitimate access is exercised across their environments. A compromised application can retain its identity, permissions and trusted network relationships while operating towards an entirely different objective. The application may still be doing everything it was authorized to do, but instead, on behalf of an attacker.
+
+How organizations can protect themselves against AI-powered attacks
+
+Many of the attackers we observed used teams of AI agents that shared findings, adapted their tactics, and made decisions without constant human intervention. As AI enables attackers to pursue more targets at lower cost, security teams need to continuously identify weaknesses, strengthen protections, and detect and disrupt attacks faster.
+
+Reduce exposure and limit access. Use attack path analysis in Microsoft Security Exposure Management to identify how internet-facing applications could provide access to sensitive data and reduce excessive permissions.
+
+Monitor unusual activity. Investigate unexpected behavior, such as an application suddenly retrieving millions of customer records, alongside related identity, endpoint, and cloud activity by using Microsoft Defender XDR.
+
+Use Microsoft Perception to strengthen defenses and accelerate response at machine speed. Run playbooks with coordinated red, blue, and green team agents to assess exposure to threats like ARTEX and CyberStrikeAI, validate exploitable weaknesses in web apps, hunt for evidence of compromise, and take targeted remediation actions to remove persistent attacker access. Enable automatic triage and investigation to scope compromise and accelerate response, while retaining human control over critical decisions.
+
+Disrupt attacks before they spread. Use automatic attack disruption in Microsoft Defender, which is on by default, and address compromised identities and applications that attackers could use to maintain access.
+
+For comprehensive guidance on defending against ARTEX and other AI-powered attacks, see Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX. To integrate agentic security into daily security operations, establish approval controls, and measure security outcomes, explore the Microsoft Perception Operations Guide.
+
+References
+
+Security for the agentic era, powered by Microsoft Perception. Microsoft (accessed 2026-12-22)
+
+Defending against ARTEX with Microsoft Perception. Microsoft (accessed 2026-12-22)
+
+Work with playbooks in Perception. Microsoft Learn (accessed 2026-12-22)
+
+Microsoft Perception agentic system (red, blue, and green team agents). Microsoft (accessed 2026-12-22)
+
+Microsoft Perception Operations Guide. Microsoft Learn (accessed 2026-12-22)
+
+Triage alert and Investigate attack playbooks (alert-led operations). Microsoft Learn (accessed 2026-12-22)
+
+Protect against a threat playbook (threat-led operations). Microsoft Learn (accessed 2026-12-22)
+
+Hunt for threats playbook (hunt validation-led operations). Microsoft Learn (accessed 2026-12-22)
+
+Posture Prioritization Agent. Microsoft Learn (accessed 2026-12-22)
+
+Web app pen test agent. Microsoft Learn (accessed 2026-12-22)
+
+Storm-0940 uses ARTEX agentic AI in ConnectWise supply chain compromise. Microsoft (accessed 2026-12-22)
+
+Threat actors use AI-assisted framework to target Linux systems (CyberStrikeAI). Microsoft (accessed 2026-12-22)
+
+DeepSeek V4.1 Flash pricing. Alibaba Cloud Model Studio (accessed 2026-12-22)
+
+Learn more
+
+For the latest security research from the Microsoft Threat Intelligence community, check out the Microsoft Threat Intelligence Blog.
+
+To get notified about new publications and to join discussions on social media, follow us on LinkedIn, X (formerly Twitter), and Bluesky.
+
+To hear stories and insights from the Microsoft Threat Intelligence community about the ever-evolving threat landscape, listen to the Microsoft Threat Intelligence podcast.
+
+Review our documentation to learn more about our real-time protection capabilities and see how to enable them within your organization.
+
+Learn how Microsoft is reimagining the SOC for the agentic era with ISOC in Microsoft Defender
+
+Learn more about securing Copilot Studio agents with Microsoft Defender
+
+Evaluate your AI readiness with our latest Zero Trust for AI workshop.
+
+Microsoft 365 Copilot AI security documentation
+
+How Microsoft discovers and mitigates evolving attacks against AI guardrails
+
+Prompt injection protection in Microsoft Defender for Office 365 – official documentation of the prompt injection protection in Microsoft Defender for Office 365.
+
+How Microsoft discovers and mitigates evolving attacks against AI guardrails | Microsoft Security Blog
+
+Manipulating AI memory for profit: The rise of AI Recommendation Poisoning | Microsoft Security Blog – a related example of an AI-era technique observed in email traffic
+
+Defending the inbox against prompt injection attacks | Microsoft Defender for Office 365 Blog – feature announcement introducing prompt injection protection in Microsoft Defender for Office 365.
+
+The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft Security Blog.
+
+### [pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub](https://socket.dev/blog/pyxcp-compromise?utm_medium=feed)
+2026-12-23 · Socket
+Evidence: first-party · single source · full text
+
+> The transition from broad credential harvesting in Wave 1 to the targeted collection of PyPI credentials in Wave 3 is consistent with an operator who had already collected other...
+
+Socket's Threat Research Team analyzed two malicious releases of the PyPI package pyxcp, published on December 9, 2026. pyxcp is a Python implementation of the Universal Measurement and Calibration Protocol (XCP), widely used in automotive and embedded systems development for measurement, calibration, and communication with electronic control units (ECUs).
+
+Further investigation revealed that the package maintainer's GitHub repositories had been subjected to multiple waves of malicious activity over the preceding weeks, involving credential harvesting, malware distribution through GitHub release assets, and the publication of malicious PyPI packages.
+
+During the investigation, Socket discovered an identical Windows executable distributed through release assets across nearly every repository belonging to the maintainer. Further investigative pivots revealed the same binary distributed under dozens of different filenames through unrelated GitHub repositories, exposing a broader malware distribution operation that extends well beyond the pyxcp compromise.
+
+This is Part 1 of a two-part research series. It examines the pyxcp compromise, the malicious activity observed across the maintainer's GitHub repositories, and its links to a broader malware distribution operation. Part 2 provides a detailed technical analysis of the UCX malware loader, its configuration format, build revisions, associated bundler, and identified malware artifacts. [Part 2 — link to follow]
+
+Affected Packages #
+
+pkg:pypi/pyxcp@0.31.1 — published December 9, 2026, 00:39 UTC
+
+pkg:pypi/pyxcp@0.31.2 — published December 9, 2026, 16:34 UTC
+
+Versions 0.31.0 is unaffected. Version 0.31.2 includes a test intended to verify the removal of the malicious launcher, despite the launcher remaining present in the distributed package. Both malicious releases have since been removed from PyPI.
+
+Malicious Package Functionality and Platform-Specific Impact #
+
+The malicious functionality is split across two components of the project, and differences in how those components were packaged determine which installations were exposed to the malicious execution chain.
+
+The launcher resides in the project's C++ extension wrapper, pyxcp/cpp_ext/extension_wrapper.cpp. It is compiled into the native extension module loaded by Python and executes automatically when the module is imported.
+
+The launcher takes several steps to remain unobtrusive. It operates on a detached thread, introduces a randomized delay, launches a separate helper process detached from the terminal, and suppresses its output. This separates the subsequent network activity from the initial module import.
+
+The downloader is a separate native helper built from pyxcp/native/Fetch.c. It connects to dl[.]deployreport[.]io on port 8897 over plain HTTP, writes the downloaded content to /tmp/pyxcp-tcg.bin, makes the file executable, and executes it without verifying its authenticity or integrity.
+
+The two components were distributed differently across platforms:
+
+Linux distributions contained both components. Importing the affected module could trigger the complete malicious execution chain, resulting in the download and execution of an attacker-controlled payload.
+
+Windows wheels contained the launcher but not the downloader. The project's packaging configuration excluded the compiled helper from the Windows wheels. Although the launcher executed on import, the absence of the helper prevented the malicious execution chain from completing.
+
+The launcher also implements a kill switch through the PYXCP_TIMING_STUB environment variable. Setting its value to 0 disables the malicious execution chain.
+
+Abuse of the PyPI Publishing Workflow
+
+The repository's publishing workflow was configured to publish packages to PyPI following pushes to either master or develop, using OIDC-based trusted publishing. The publishing job was not restricted to release tags or protected by an environment approval requirement.
+
+This allowed an attacker with the ability to push malicious changes to either branch to trigger package publication without obtaining a separate PyPI publishing token.
+
+The resulting malicious releases carried valid publishing attestations. These attestations establish the identity of the authorized publishing mechanism but do not establish that the published package is free of malicious code.
+
+In this case, the legitimate publishing mechanism itself was abused to distribute malicious packages.
+
+Three Waves of Malicious Activity #
+
+Socket identified three distinct waves of malicious activity across the maintainer's GitHub repositories between November 24 and December 8, 2026. These involved broad credential harvesting, malware distribution through GitHub release assets, and targeted collection of PyPI credentials.
+
+Additional malicious modifications to repositories hosting websites were observed earlier in November and are discussed separately.
+
+Wave 1 — November 24, 2026: Broad Credential Harvesting #
+
+Between 05:51 and 05:53 UTC, a malicious GitHub Actions workflow was committed to 24 repositories belonging to the maintainer.
+
+Each workflow was introduced as a new file with a randomized filename on a short-lived branch that was deleted following execution. A randomized comment was added to each workflow, producing a different file hash across repositories. All 24 commits carried the same commit message, including the same randomized suffix — chore: sync ci irxun2 — providing a common identifier for this wave of activity.
+
+The workflow collected secrets accessible through the GitHub Actions secrets context, including secrets not explicitly referenced by existing workflows. By targeting the environments configured in individual repositories, it also attempted to access environment-scoped secrets.
+
+The collected values were encoded and written to the workflow execution logs, bypassing GitHub's secret masking mechanism. This approach did not require a direct outbound connection to attacker-controlled infrastructure, making the credential collection less visible to conventional network-based exfiltration monitoring.
+
+The workflow also requested an OIDC identity token with an Azure federation audience, potentially enabling authentication to Azure environments with matching federated identity configurations.
+
+The malicious workflow runs were subsequently deleted. Other workflows triggered by the same pushes remained visible, providing evidence of selective removal of the malicious execution logs.
+
+The credential-harvesting workflow is a modified variant of the workflow associated with the Gheist campaign. The workflow filename, workflow name, job and step names, branch prefix, and commit message were randomized, while an additional Azure OIDC token request was introduced.
+
+Wave 2 — November 29, 2026: Malware Distribution Through GitHub Release Assets #
+
+Five days later, between 08:04:03 and 08:05:50 UTC, GitHub releases were published across 24 repositories belonging to the same maintainer, all within 107 seconds. All 24 repositories still serve the executable as of December 23, 2026; none has been cleaned in the three and a half weeks since it was planted.
+
+The speed and consistency of the activity indicate that the release publication was automated.
+
+Each release contained a single Windows executable named after the repository to which it was attached. This naming convention allowed the malicious executables to resemble legitimate project-specific build artifacts.
+
+Despite their different filenames, every executable distributed during this wave was identical.
+
+SHA-256: acebd909a7cdc6d7de86522ba34866af2c2d45c2b99d87bec9bee9205192b002
+
+File size: 61,598 bytes
+
+File type: PE32+ executable (GUI), x86-64, stripped
+
+Regardless of the legitimate functionality of each project — whether a C library, a Python extension, a KNX stack, or a static website — the attached executable was the same.
+
+The distribution of this binary provided the starting point for the broader malware investigation described in the following sections.
+
+Wave 3 — December 2 and December 8, 2026: Targeted PyPI Credential Harvesting #
+
+On December 2 at 22:54 UTC, and again on December 8 at 13:35 UTC, a malicious workflow named deps-audit.yml was introduced.
+
+Unlike the broad credential-harvesting workflow observed on November 24, this workflow specifically targeted two secrets associated with PyPI authentication, encoding their values and writing them to the workflow execution logs.
+
+On December 9 at 00:48 UTC, pyxcp version 0.31.1 was published with the malicious launcher. Following an apparent cleanup attempt, version 0.31.2 was published at 17:19 UTC with the malicious functionality still present.
+
+Although the targeted credential-harvesting activity preceded the publication of the malicious packages, the releases were published through the repository's OIDC-based publishing workflow. Socket has not established whether the collected PyPI credentials were valid or used in the subsequent package compromise.
+
+Assessing the Relationship Between the Three Waves #
+
+The three waves may represent different stages of a coordinated operation or separate intrusions involving access to the same compromised GitHub account.
+
+One possible explanation is that the activities were conducted by a single threat actor. The transition from broad credential harvesting in Wave 1 to the targeted collection of PyPI credentials in Wave 3 is consistent with an operator who had already collected other available credentials and subsequently returned to obtain or verify access to a specific capability.
+
+The targeted collection could also indicate that previously collected PyPI credentials had been rotated while the threat actor retained access to the GitHub repositories.
+
+However, the same activity could reflect a separate threat actor with a different operational objective. Compromised developer credentials can circulate between threat actors, allowing multiple independent operations to target the same accounts.
+
+While the chronology provides a possible indication of operational continuity, Socket has not established a technical link sufficient to attribute all three waves to a single threat actor.
+
+Widespread Malware Distribution Through GitHub Release Assets #
+
+Further investigation into the executable distributed through the pyxcp maintainer's repositories revealed the same binary in numerous unrelated GitHub repositories.
+
+Targeted examination of 52 repositories associated with the observed activity returned 49 matches. The remaining three repositories had no published releases. Every matching executable had the same SHA-256 hash as the binary distributed through the maintainer's repositories.
+
+Additional searches of publicly accessible data revealed the same binary distributed under dozens of distinct filenames.
+
+These observations represent only a portion of the distribution activity. Limitations in GitHub's search capabilities, deleted repositories and release assets, and the absence of comprehensive historical visibility prevent a reliable estimate of the total number of affected repositories.
+
+The observed filenames and hosting repositories fall into three categories, reflecting different approaches to malware distribution.
+
+Compromised Maintainer Repositories #
+
+These are legitimate projects with established development histories and existing users, including repositories belonging to the pyxcp maintainer.
+
+The malicious executable is named after the project hosting it, allowing the release asset to inherit the credibility of an established project and its maintainer.
+
+This distribution method is particularly concerning because users may download malicious release assets while interacting with a project they already trust.
+
+Forks of Well-Known Projects #
+
+The same executable was also distributed through forks of widely recognized open source projects.
+
+These forks retain the original project's development history, while a newly introduced release carries the malicious executable. In one observed case, the upstream project's releases followed an entirely different naming convention, making the malicious release asset a distinct outlier among more than 150 legitimate releases.
+
+This approach leverages the reputation of recognizable open source projects without requiring direct compromise of their upstream repositories.
+
+Purpose-Built Lure Repositories #
+
+A third category consists of repositories created specifically to distribute the malicious executable, using lures such as game cheats, aimbots, hardware ID spoofers, and purportedly free or cracked versions of commercial software.
+
+These repositories exhibit characteristics consistent with artificially generated projects, including filler source files, incoherent directory structures, source code presented as compiled libraries, and purportedly encrypted data that could not be decoded using its claimed format.
+
+Some repositories also use scheduled GitHub Actions workflows that periodically update a date and commit the change, creating the appearance of ongoing project maintenance.
+
+Rather than documenting legitimate project functionality, the repositories' README files primarily serve as social engineering lures, instructing users to download and execute the malicious binary with administrative privileges.
+
+The distribution of an identical executable across all three repository categories establishes that the malware distribution activity observed in the pyxcp maintainer's GitHub account was part of a substantially broader operation.
+
+The UCX Loader and the Scale of the Campaign #
+
+The executable's version metadata identifies its vendor as Silvergate Labs, which appears to be a fabricated company identity.
+
+Pivoting on this vendor metadata revealed another malicious binary:
+
+SHA-256: a8d400fce073cf570b3224f672fcbded5f9204547fe6e2b70fd2f14f5a820f04
+
+First seen: November 5, 2026, 23:21:03 UTC
+
+Technical analysis revealed that both executables use the same custom malware loader, which Socket refers to as UCX, based on a string marker present within the binaries. The November 5 binary is an early build of the loader. Hunting for the loader's markers discovered more than 40 related samples, the earliest being a prototype first seen on November 4, 2026. That predates the first credential-harvesting wave observed in the pyxcp maintainer's repositories by nearly three weeks, establishing that the malware family was already in circulation before the December package compromise.
+
+The loader analyzed here is used in combination with a custom bundler that Socket refers to as MimoSplice. Across the identified artifacts, UCX is used to deliver several different final payloads.
+
+The number of distinct UCX artifacts represents a separate measure of the malware family's observed distribution and should not be confused with the number of filenames under which the identical executable was distributed or the number of GitHub repositories hosting it.
+
+The use of UCX to deliver multiple distinct final payloads raises the possibility that the loader is shared across multiple operations or used as part of a single threat actor's broader toolkit.
+
+Consistent patterns in the fabricated vendor metadata suggest a common build process, but do not establish common operational control. Socket has not identified evidence sufficient to determine whether UCX is privately operated, shared among threat actors, or offered as a malware service.
+
+The Linux and Windows payloads delivered through the malicious pyxcp releases are not part of the UCX malware family. The connection between the two distribution activities was established through their presence in the same compromised maintainer account, rather than through shared malware code.
+
+The technical analysis of the UCX loader, its configuration format, build revisions, associated bundler, and the broader set of malware artifacts is the subject of Part 2 of this research series.
+
+Malicious Script Injection Into GitHub-Hosted Websites #
+
+GitHub release assets were not the only distribution surface observed during the investigation.
+
+In several affected repositories, releases carrying the malicious executable referenced commits that also contained unauthorized modifications to the project's web content. This overlap suggests a possible operational relationship between the two distribution methods, although it does not independently establish that both were conducted by the same threat actor.
+
+This additional method targets repositories configured to deploy as websites. The site's entry page was modified to load a remote script from external infrastructure associated with the malicious activity, potentially turning the legitimate website into an additional malware delivery surface.
+
+Subsequent modifications relocated the malicious script loader from the site's entry page into the project's build input files — the source files processed by a bundler when generating the deployed website.
+
+Relocating the malicious loader into these files makes the injection less apparent during a review of the site's entry page while allowing it to be incorporated into subsequent production builds.
+
+Unlike malicious release assets, repositories containing the injected browser loader can be located using GitHub code search by searching for a distinctive code pattern associated with the injection. However, the search results are limited to repositories that remain publicly accessible and indexed by GitHub. They do not account for repositories that have been removed or those from which the malicious code has already been cleaned, meaning the results reflect only a portion of the overall activity.
+
+Socket was unable to retrieve the content served by the remote infrastructure and therefore could not determine the functionality of the payload delivered to browsers.
+
+Relationship to Gheist, wfx-loot, and GhostAction #
+
+The credential-harvesting workflow observed during Wave 1 is a modified variant of the workflow associated with the Gheist campaign.
+
+Several of the techniques observed in this workflow have also appeared in other GitHub credential-harvesting campaigns, including wfx-loot, publicly documented in November 2026, and GhostAction, disclosed by GitGuardian in September 2025.
+
+The reuse of publicly documented techniques and credential-harvesting workflows limits their value as indicators of common threat actor attribution.
+
+During the investigation, Socket observed the same malicious executable distributed through accounts that had also been targeted by the unmodified Gheist workflow. Evidence of this activity dates back to October 22, approximately one month before the modified variant was observed in the pyxcp maintainer's repositories.
+
+The same executable was therefore distributed through accounts targeted by both the original credential-harvesting workflow and its modified variant.
+
+However, only a subset of the repositories hosting the malicious executable retained evidence of Gheist-associated workflows. Given the deletion of branches, workflow execution logs, and repositories, the absence of such evidence does not establish that credential-harvesting activity did not occur.
+
+The overlap between credential harvesting, malicious release publication, and website script injection suggests possible operational relationships between these activities. One explanation is that a single threat actor leveraged compromised GitHub accounts for multiple objectives, including credential theft, package compromise, and malware distribution.
+
+Alternatively, multiple threat actors may have obtained access to the same compromised accounts through shared or previously exposed credentials.
+
+Automated tooling further complicates attribution. Similarities in execution speed, workflow structure, and repository modification patterns may reflect the use of common automation rather than common operator identity.
+
+Socket has not established whether all the observed activity represents a single coordinated campaign or multiple overlapping operations.
+
+The initial compromise vector also remains unknown. All malicious activity described in this investigation was observed after unauthorized access to the affected repositories had already been obtained.
+
+The wider campaign that led to the compromise of pyxcp remains active, and the executable injected into GitHub release artifacts can still be downloaded from release pages across unrelated accounts.
+
+Recommended Actions #
+
+For pyxcp Users
+
+Remove pyxcp versions 0.31.1 and 0.31.2 from environments, dependency manifests, and lockfiles. Migrate to an unaffected version.
+
+Treat Linux systems on which an affected version was imported as potentially compromised and conduct an appropriate incident response investigation.
+
+Examine affected systems for /tmp/pyxcp-tcg.bin and processes masquerading as python3-config.
+
+Review network telemetry for connections to dl[.]deployreport[.]io on port 8897 and requests to /updates/linux64/latest.
+
+Watch for direct DNS queries to 1.1.1.1 and outbound connections on port 8897.
+
+Assess the potential exposure of credentials accessible to affected processes and rotate potentially compromised credentials from a trusted environment.
+
+For Potentially Affected Maintainers
+
+Treat secrets accessible to malicious GitHub Actions workflows as potentially exposed, including environment-scoped secrets, and rotate them.
+
+Identify and revoke the compromised credentials that enabled unauthorized repository access.
+
+Review GitHub Actions execution history and available audit logs for unauthorized workflows, deleted workflow runs, short-lived branches, and suspicious commits.
+
+Audit GitHub release assets against the expected build artifacts of each project. Remove unauthorized releases and notify potentially affected users.
+
+Review website build input files, including src/main.js, src/main.ts, src/main.jsx, and app/layout.tsx, for unauthorized script loaders. Verify deployed website artifacts and rebuild from trusted source revisions.
+
+Review Azure federated identity configurations and AWS role trust relationships for unauthorized or overly permissive access.
+
+Indicators of Compromise #
+
+Malicious Packages
+
+pkg:pypi/pyxcp@0.31.1
+
+pkg:pypi/pyxcp@0.31.2
+
+SHA-256 Hashes
+
+acebd909a7cdc6d7de86522ba34866af2c2d45c2b99d87bec9bee9205192b002 — malicious executable distributed through GitHub release assets
+
+a8d400fce073cf570b3224f672fcbded5f9204547fe6e2b70fd2f14f5a820f04 — related UCX binary identified through vendor metadata
+
+Network Indicators
+
+dl[.]deployreport[.]io:8897 — pyxcp payload download endpoint
+
+sfqt6[.]com/ki9ao4wpdn/api — injected browser loader endpoint
+
+### [Casio says Yotpo breach exposed 1.35 million customer records](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/)
+2026-12-23 · Bleeping Computer
+Evidence: press · single source · full text
+
+> In October 2024, the Underground ransomware group launched an attack against Casio that caused an IT systems failure
+
+Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers.
+
+Yotpo is an e-commerce marketing platform that provides online retailers with tools to collect product reviews, manage customer loyalty programs, and drive customer engagement.
+
+On December 10, Yotpo announced that shopper information from retailers using its platform was exposed after hackers accessed some of its systems.
+
+The incident impacted multiple companies worldwide, including Kmart, hardware cryptocurrency wallet maker Ledger, clothing brand Bonds, and US retail bookstore chain giant Barnes & Noble.
+
+The Japanese watchmaker and electronics manufacturer is the most recent company to confirm impact from the Yotpo breach, highlighting that its own systems were not compromised.
+
+The potentially exposed data belongs to customers who provided their information through Casio's online stores in Japan, the United States, and the United Kingdom. It includes the following:
+
+Full names
+
+Email addresses
+
+Phone numbers
+
+According to Casio's notification, a total of 1,350,867 records were potentially affected.
+
+The company says that credit card information was not affected by the incident, as it did not store this data or share it with Yotpo.
+
+Casio continues to assess the incident's potential impact and advises customers to remain vigilant against suspicious emails and text messages.
+
+It is unclear how many customers have been affected, but the company said that it will contact them individually over email.
+
+Customers who made purchases through Casio's official online stores and have accounts on the platforms should be cautious of unsolicited communications, avoid clicking suspicious links or downloading attachments, and never share their passwords or payment details with unknown senders.
+
+In 2025, Casio’s UK online store was infected with a credit card skimmer that stole payment details entered on the checkout page for about ten days.
+
+In October 2024, the Underground ransomware group launched an attack against Casio that caused an IT systems failure. The company later confirmed that the data of 8,500 people, mostly employees and partners, had been exposed as a result of the attack.
+
+A year before, in October, Casio suffered a breach on its ClassPad education platform, impacting customers across 149 countries.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Insurance giant Sompo warns of breach exposing 27.6 million records
+
+Luxury watchmaker OMEGA discloses data breach impacting customers
+
+New Balance Japan suffers breach exposing 3.7 million customer records
+
+Baker Tilly notifies clients of data breach at third-party provider
+
+Notion says Fireworks breach exposed customer AI chat transcripts
+
+### [Australian agencies pause online services over holidays to thwart hackers](https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/)
+2026-12-23 · Bleeping Computer
+Evidence: press · single source · full text
+
+> It’s important to clarify that there have been no cybersecurity incidents at Australian government agencies at this time, and the shutdowns are only meant to reduce the attack...
+
+Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution.
+
+The decision follows an advisory from the Australian Signals Directorate (ASD) last week, urging critical infrastructure operators to consider disconnecting non-essential internet-facing systems before the holidays.
+
+The ASD also proposed lowering thresholds for blocking suspicious traffic, blocking unknown traffic by default, and adopting an “assume breach” approach.
+
+ASD received 1,089 cyber incident reports between July 1 and December 21, up by 70% from 639 during the same period in 2025. The agency warned that it expects this trend to continue over the Christmas period, when most IT teams are understaffed.
+
+The Australian Securities and Investments Commission (ASIC) has announced that it will suspend access to its online registers, portals, and transactional services from 5 p.m. on December 23, 2026, until 9 a.m. on January 4, 2027.
+
+ASIC's shutdown will prevent users from registering companies, updating corporate information, submitting documents, searching business registers, purchasing registry extracts, and making online payments. Third-party information brokers will also be unable to retrieve new registry data.
+
+The organization said it will waive late fees and refrain from taking regulatory action for missed lodgement and annual review deadlines directly affected by this planned outage.
+
+During the said period, the Moneysmart website, supervisory operations, and public market surveillance functions will remain operational.
+
+The Department of Employment and Workplace Relations (DEWR) will take selected systems offline affecting employment, recruitment, apprenticeship, vocational training, and skills recognition services, from 11 a.m. on December 24 until 9 a.m. on January 4.
+
+DEWR listed alternative email addresses for making certain claims or submitting incident reports, and said it may extend application deadlines for affected job vacancies.
+
+It’s important to clarify that there have been no cybersecurity incidents at Australian government agencies at this time, and the shutdowns are only meant to reduce the attack surface during the holiday period.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Czech government shuts down IT systems to contain cyberattack
+
+AARP takes systems offline over AI-related security concerns
+
+W3C resets all account passwords after hackers breach its systems
+
+NemesIIS: From reconnaissance to ransomware. How to buy time.
+
+Hackers breach Microsoft Cloud Partner environments at Dicker Data
+
+### [Carnegie Mellon, Duke Face AI-Assisted Cyberattacks](https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks)
+2026-12-23 · Dark Reading
 Evidence: press · single source · no text
 
 ### [Jacksonville University Targeted by Qilin: Documents Containing Personal Information of Students and Family Members Published](https://databreaches.net/2026/12/23/jacksonville-university-targeted-by-qilin-documents-containing-personal-information-of-students-and-family-members-published/)
@@ -4823,65 +5595,13 @@ nodejs.org subsequently confirmed to SafeDep that its preview environment contai
 
 SafeDep researchers warned maintainers against running fork-controlled code in privileged GitHub Actions workflows. Other recommendations included restricting secrets available to preview deployments, and requiring approval before building contributions from external forks. Potentially exposed credentials were asked to be rotated, along with an investigation of the artifacts and build logs generated during the campaign.
 
-### [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/)
-2026-12-22 · Bleeping Computer
-Evidence: press · 2 sources · full text
+### [Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack](https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108)
+2026-12-22 · The Register Security
+Evidence: press · single source · full text
 
-> Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region
+> "At this time, we do not believe that there is a Zero-day vulnerability being used in these attacks
 
-Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region.
-
-After Ivanti implemented earlier restrictions (including VPN/service lockouts and access limits) to contain the attack first detected on Thursday, the malicious activity spread to other environments around December 20, prompting the company to take all ITSM cloud landscapes offline on December 21.
-
-"Beginning on December 20, Ivanti began observing activity in additional environments which included suspicious login activity initially originating from Hong Kong, China and Singapore, however we believe the threat actor may pivot to using additional regions. As a result, Ivanti has suspended all service to ITSM cloud environments as our security investigation continues," it said.
-
-"We are only aware of a handful of customers whose data may have been impacted, and we have been in contact with these customers. Currently, we are not aware of any other customer data being impacted. If we determine that additional customer data was affected, we will notify impacted customers directly in line with Ivanti's contractual and legal obligations."
-
-The company says the attackers used AI tools like the ARTEX penetration testing framework to abuse legitimate ITSM functionality.
-
-The incident is isolated to the ITSM service, which Ivanti says is hosted in its own cloud environment. Additionally, the company said that the ITSM codebase is not shared with other Ivanti products, and the CI/CD environments and source code for Ivanti products are isolated from one another.
-
-Ivanti advised customers to suspend Anonymous User functionality to secure their ITSM environment and shared indicators of compromise (IOCs) to help security teams detect and contain potential malicious activity.
-
-"We are working to restore functionality as quickly as possible. We do not yet have an estimated time for restoration, and we do not want to give you a date we cannot stand behind," Ivanti added. "The teams are and have been working continuously to resolve the security incident, and we will continue to share information as it is available."
-
-While Ivanti believes no zero-day exploit was involved in the incident, it patched a maximum-severity ITSM flaw earlier this month that can be exploited to gain remote code execution on vulnerable systems.
-
-Stolen secrets used in Entra ID attacks
-
-Ivanti customers have also reported that threat actors used stolen client secrets to authenticate to Microsoft Entra ID tenants, search victims' mailboxes, and establish persistence.
-
-Microsoft has linked this campaign to a threat group it tracks as Storm-3429, confirming the Ivanti customer reports and that the attackers used an agentic offensive framework (AOF) to automate the attack.
-
-"Since December 19, Microsoft has detected a campaign targeting Ivanti's service principals and application integrations normally created under Microsoft Entra ID tenants," Microsoft said. "Tracked as Storm-3429, the activity involved unauthorized access and use of application credentials used to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access."
-
-This follows a warning from the US Cybersecurity and Infrastructure Security Agency (CISA) earlier this month about threat actors using AI tools to target federal agencies.
-
-In a November FLASH advisory, the FBI also warned that malicious actors are using the ARTEX AI-powered penetration testing framework to automate cyberattacks against organizations worldwide.
-
-Similar advisories and reports from the United Kingdom National Cyber Security Centre's (NCSC-UK), the Canadian Centre for Cyber Security (Cyber Centre), the Google Threat Intelligence Group, and Microsoft also warned of a surge of AI-enabled cyberattacks in recent months.
-
-Breaches at the Central Intelligence Agency (CIA), the Office of the Director of National Intelligence (ODNI), and the National Geospatial-Intelligence Agency, and more recently at the US Justice Department, were also linked to ARTEX-powered cyberattacks.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-AI-powered ARTEX attacks target US chipmakers, federal agencies
-
-US Justice Department confirms cyberattack amid AI hacking wave
-
-Ivanti warns of max-severity ITSM remote code execution flaw
-
-Italy and Switzerland warn of autonomous AI-driven cyberattacks
-
-Barracuda links cloud breach to ARTEX AI-powered cyberattack
+Corporate IT helpdesks and hubs are feeling the pain after Ivanti pulled its entire cloud-hosted IT Service Management (ITSM) platform offline in the wake of an AI-powered attack that handed hackers the credentials to customers' IT environments. The enterprise software slinger said in a security advisory that it first spotted suspicious activity in one of its cloud environments on December 17. By December 20, it was observing suspicious logins across additional environments, initially originating from Hong Kong, mainland China, and Singapore, prompting it to suspend all ITSM cloud services. "This has been an automated attack originating from AI tooling, including at least ARTEX, that has abused legitimate functionality," Ivanti said. "At this time, we do not believe that there is a Zero-day vulnerability being used in these attacks." Ivanti said the attackers accessed a database containing credentials customers had entrusted to its ITSM platform and that it has since received reports that those credentials were used for nefarious purposes in a limited number of customers' environments. The vendor said it is aware of a "handful" of customers whose data may have been compromised and had contacted those affected, though it stopped short of providing a precise figure. Microsoft said it has been tracking a campaign targeting Ivanti-related service principals and application integrations in customers' Entra ID tenants since December 19. The Windows maker has assigned the attackers the moniker Storm-3429. The miscreants have used compromised application credentials to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access to customers' environments. "We assess that the threat actor used an agentic offensive framework (AOF) to automate the activity," Microsoft's threat intelligence team said. "This highlights how attackers can combine compromised application credentials with AI-enabled tooling to accelerate reconnaissance and access to organizational resources without requiring interactive user sign-ins." Depending on the permissions customers granted their Ivanti integrations, the stolen credentials could give attackers access to connected mailboxes as well as directory and device data held in Microsoft's Entra ID and Intune. Ivanti wants customers to change any credentials and secrets that may have been exposed without waiting for ITSM to come back online. The vendor recommends starting with those used to access email and collaboration tools and identity management systems. Microsoft says customers should also check for rogue credentials added to applications and look for unusual service principal sign-ins. For customers wondering when they'll be able to get back to dealing with their IT tickets, Ivanti has little in the way of good news. The vendor has yet to provide an estimated time for service restoration and says the nature of the ARTEX attack ruled out switching customers over to its disaster recovery infrastructure. Customers hoping to get their hands on a backup or an export of outstanding support tickets to keep their service desks ticking over in the meantime are similarly out of luck. "All Ivanti resources are prioritizing containment and recovery actions," the vendor said. While Ivanti says its ITSM cloud infrastructure and codebase are separate from those underpinning its other products, its efforts to contain the attack are causing disruption elsewhere in its portfolio. Geographic IP restrictions imposed by the vendor mean Ivanti Neurons agents in Singapore, Beijing, Hong Kong, and Shanghai may also find themselves locked out. Ivanti has also advised customers running on-premises versions of its ITSM software to disable anonymous user functionality as a precaution. As of Tuesday morning, Ivanti's cloud status page continues to list the incident as unresolved. ®
 
 ### [Australia’s Cyber Incidents: Lessons in Exposure Management and Risk Reduction](https://blog.qualys.com/qualys-insights/2026/12/22/australia-december-2026-cyber-incidents-nemesiis)
 2026-12-22 · Qualys Blog · Qualys
@@ -6300,6 +7020,14 @@ We’ll keep sharing what we learn about ARTEX and the broader agentic threat la
 *Qualifying customers can activate their trial through MCA-E, Enterprise Agreement, CSP, and Web Direct channels. The 30-day trial period begins when you set up Perception under the trial offer. If usage exceeds $6,000 USD during the 30-day trial period, the additional usage will be charged to your selected pay-as-you-go or AI Flex plan at the applicable rates. After the 30-day trial period ends, all additional usage will be charged to your selected plan at the applicable rates. Sign up requires security administrator access to the Microsoft Defender portal, and URBAC enabled.
 
 The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog.
+
+### [Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter](https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089)
+2026-12-22 · The Register Security
+Evidence: press · single source · full text
+
+> Van der Stap allegedly hired a thug named “Alex” to kill Austin Larsen, a prominent security researcher who tracked ShinyHunters and associated threat group The Com for Google’s...
+
+A US grand jury indictment unsealed on Monday names two alleged ShinyHunters members, 23-year-old Adel Zohair El Mainy and 27-year-old Rafael Lenoir. The two men, both French nationals, were arrested in France in 2025 and face prosecution. Also on Monday, another suspected ShinyHunter – one of the cybercrime gang’s alleged leaders, Pepijn van der Stap – appeared in a Dutch court where prosecutors reportedly named two intended victims of an alleged murder-for-hire plot that Van der Stap is accused of masterminding. Van der Stap allegedly hired a thug named “Alex” to kill Austin Larsen, a prominent security researcher who tracked ShinyHunters and associated threat group The Com for Google’s threat intelligence team. Wired first reported that Larsen was one of the two targeted individuals. The other alleged target was identified by Dutch news outlet RTL as “Adel E,” a French former member of ShinyHunters, who appears to be El Mainy. Larsen, who was first made aware of the murder plot against him in September, told The Register: “I am proud of my work tracking and disrupting cybercriminal groups and helping impacted organizations respond to their intrusions. Even after facing repeated threats and harassment from these groups over the years, the allegations in this case represent a serious escalation, and I am grateful to the FBI and Dutch authorities for their work.” Van der Stap, according to RTL, said the murder orders were “not meant to be taken seriously.” A ShinyHunters spokesperson previously told The Register, “we don't attack human beings.” According to the indictment, El Mainy and Lenoir were key members of ShinyHunters between 2020 and 2021, during which time they and other criminals victimized more than 60 companies in the US and abroad, stealing data and demanding ransom payments. In June 2023, the two men allegedly established BreachForums v2 as ShinyHunters’ primary data leak site and an online marketplace where other crooks could buy and sell stolen access credentials and hacking services. “El Mainy also profited by selling stolen data himself to forum members who reached out to him through the forum,” the court documents allege. “For example, in or about January 2024, El Mainy sold a database containing data that he had hacked from a telecommunications company that contained more than 70 million customer records, including the customers’ Social Security Numbers, dates of birth, and other PII to a member of BreachForums v2 for $10,000.” While the court documents don't name the victimized telecom firm, the date and 70 million customer record count match up with the massive AT&T breach, which has been attributed to ShinyHunters. By 2023, El Mainy had allegedly begun using the name ShinyHunters for his own cybercrime activities and extorting victim companies by demanding ransom payments in exchange for promising to destroy stolen data. In some cases, those promises were false, according to the court documents. “Not only did El Mainy lie to companies to obtain ransom payments, he also stole from other hackers by lying about the amount of ransom payments and keeping more than his agreed-upon share,” Acting US Attorney Neil Floyd for the Western District of Washington said in a statement, echoing allegations in the indictment. In one case, the crook allegedly demanded $300,000 to delete a foreign restaurant chain’s data. The victim paid him about $200,000, the court documents claim, adding that El Mainy did not delete the files. El Mainy apparently told his co-conspirators that he only received about $100,000 from the victim. After promising the other crims he would pay them 65 percent of the extortion money, he allegedly kept $135,000 of the payment instead of $70,000. El Mainy has been in French custody since his arrest in June 2025. Lenoir has been in French custody since his arrest in September 2025. If convicted in the US, the two men face lengthy sentences. The conspiracy charges carry a maximum penalty of 10 years in prison, and the conspiracy to commit wire fraud charge carries a maximum penalty of 27 years. Aggravated identity theft carries a mandatory penalty of two years in prison to run consecutively to any other sentence imposed, and wire fraud carries a maximum penalty of 20 years. In addition to El Mainy and Lenoir, at least three other alleged ShinyHunters members, including Van der Stap, have been arrested, and the FBI previously said law enforcement has arrested “multiple” suspects following the high-profile FBI hack in September. ®
 
 ### [How Zero Trust, MFA, Conditional Access and ITDR Stop Identity Attacks](https://www.sophos.com/en-us/blog/how-zero-trust-mfa-conditional-access-and-itdr-stop-identity-attacks)
 2026-12-22 · Sophos Blogs · Sophos
@@ -10257,6 +10985,14 @@ Methodology: Check Point Software commissioned independent research agency Censu
 2026-12-20 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
+### [Never-before-seen cyberweapon used in US water system attacks](https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848)
+2026-12-19 · The Register Security
+Evidence: press · 2 sources · full text
+
+> The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-linked attacks...
+
+The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-linked attacks on US water systems. Operational technology (OT) security firm Dragos spotted the tenth known strain of industrial control system (ICS) malware and named it Turntag. “Turntag can be used against all controllers, anywhere, indiscriminately, as long as they don't have security controls enabled, and it can be reached from the internet, which the ones that they targeted were,” Dragos’ adversary hunter Jay Deen told The Register. Deen focuses on Middle Eastern threat groups targeting OT infrastructure worldwide and describes Turntag as a relatively “low-sophistication” piece of malware: just two Python scripts totaling 400 lines of code. “It could be written by hand, but they probably did use an LLM to help them build it,” he told us. But low sophistication doesn’t make it ineffective. The malware doesn’t require any vulnerability to exploit, nor does it need controller management credentials. It searches for industrial controllers reachable from the internet and abuses the same native industrial protocol functions that legitimate operators use. In July 2026, a new threat group that Dragos calls Struvite targeted more than 2,000 internet-exposed Rockwell Automation programmable logic controllers (PLCs) across multiple countries, including the US, in a campaign that involved its Turntag malware. “What we saw behind the scenes: up to 100 [water utilities] were impacted,” Deen said. “And then we started seeing reports coming not just in the US water utilities, but beyond that. So we were liaising with the UK government and some of the power infrastructure that [has been] hit.” ICS malware: Stuxnet to Turntag Malware expressly designed to target industrial control systems and operational technology is a rare breed – there have only been 10 of these malicious tools ever discovered, compared to well over 1 billion unique IT malware samples with hundreds of thousands of new variants discovered every single day. However, unlike their IT counterparts, which do things like encrypt data and steal login credentials, OT and ICS malware are cyberweapons that connect the digital and physical worlds. They can cause real-world physical damage and threaten essential services, or even human safety. Researchers largely consider Stuxnet, discovered in 2010, to be the first industrial cyberweapon. It was reportedly developed in a joint operation between the US and Israel to sabotage Iran's uranium-enrichment centrifuges. In 2024, researchers discovered two new ICS-specific malware variants dubbed Fuxnet and FrostyGoop. Both were used in the Russia-Ukraine war, shutting off heat to more than 600 apartment buildings in Ukraine in one instance, and jamming communications to gas, water, and sewage network sensors in Moscow in the other. Historically, ICS malware has been time consuming and difficult to build, requiring deep operational tech knowledge and even deeper pockets. “But at number 10 and even number nine with FrostyGoop, they took a lot less effort to operationalize and have an effect in a real life situation,” Deen said. “These malware are becoming more accessible, and they're lowering the barrier of sophistication to what adversaries can then enter into the ICS landscape.” Meet Struvite In a December report, Dragos identified the threat group behind the Turntag malware campaign as Struvite. According to the OT threat hunters, the group has been targeting internet-exposed PLCs since March. In April, the FBI, CISA, and other federal agencies warned that Iranian-affiliated groups had escalated their intrusions into critical US water and energy facilities, in some cases disrupting operations by targeting internet-exposed PLCs, including Rockwell Automation's Allen-Bradley devices. While Dragos does not attribute cyberattacks to specific individuals or nation-states, it does say that Struvite has “directly impacted the water, oil and natural gas, and electric sectors throughout 2026,” and the report notes that Struvite’s Turntag malware campaign targeting PLCs does coincide with intrusions at more than 100 water utilities across the US. Security researchers have blamed these water system attacks on Iran, and attributed the PLC compromises to CyberAv3ngers, a hacktivist crew linked to Iran's Islamic Revolutionary Guard Corps (IRGC). Dragos, however, says CyberAv3ngers overlaps with the group it tracks as Bauxite, while tracking Struvite separately based on their respective OT and ICS threat profiles. One week, two waves The July water attacks ran in two waves over one week, according to Dragos’ reporting. Between July 26 and 27, miscreants compromised internet-exposed Rockwell Automation MicroLogix 1100 and 1400 controllers, changing passwords and IP addresses, which caused operators to lose visibility and control over the devices. While Dragos wasn’t able to analyze the tooling used in this first wave, the OT threat hunters say it was likely based on EtherSploit/IP, a publicly available ICS security exploitation tool designed to interact with Rockwell Automation MicroLogix controllers. The attacks targeted water and wastewater systems in at least 12 states, according to public reporting cited by Dragos. Then, between July 28 and 31, a second wave of attacks by the same attackers, this time using Turntag, hit about 300 CompactLogix controllers. Around 97 percent of the targeted controllers had at least one value altered. “This activity did not attempt to lock operators out of the controllers. Instead, Turntag modified configured values on the targeted CompactLogix controllers, which would likely have continued to run with the new values in place,” the report says. “While the first wave removed operators' view and control, the second targeted the process's integrity.” In November, a hacktivist persona calling itself The American Reckoning released a set of artifacts it claimed were tied to the July 2026 water attacks. Dragos analyzed them, and assessed “with high confidence” that they were real and used in the July campaign targeting internet-exposed Rockwell Automation PLCs. It has since designated the scripts as ICS malware called Turntag. The threat group hasn’t disappeared. “The characteristics of the attack chain is: reconnaissance, enumeration, development, and attack,” Deen said, describing Struvite’s pattern. “We saw them doing reconnaissance earlier in the year, moving into enumeration, and then into attack in July. And we're starting to see them doing reconnaissance again as of late November. So at some point, we will likely see another attack attempt. I can't predict the future, but it's likely that they will operationalize again.” ®
+
 ### [The RAT is out of the bag. (Research Saturday)](https://thecyberwire.com/podcasts/research-saturday/454/notes)
 2026-12-19 · CyberWire Daily
 Evidence: press · single source · full text
@@ -12207,9 +12943,13 @@ Out of the Crypt: The Evolving Cyber Extortion Economy – Unit 42, Palo Alto Ne
 2026-12-18 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
-### [Deloitte Payroll Breach Exposes Social Security Numbers and Bank Details of 389,450 People](https://news.google.com/rss/articles/CBMia0FVX3lxTE5TYW02aHF5UEVQci1haXMtVVdRUDh5d1VuR3hyVGRxekstVGRQazNaSzRMLXRMVno5ZVNWb2lVS2oxc0F4MFdaNVBaR3FRSjBYc1JNMGllVnZidC13MTNUVXpicFdreXFuUUZR0gFwQVVfeXFMT3BkWk9TOUJ0QTctMFhqZldPOGo1MENXdE1sdXNWbXJoTjRZWU1lOS1Ha0F1YlhsZlhsaGRhQjVqY09ydEZBVW8xNE5FcUJiZ3hvSE5sY3V3Vlc0c1BKLVJkV2Jfb3JjcElOOU5NRlprMw?oc=5)
-2026-12-18 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
+### [1Password to ditch corporate Linux devices after bogus job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)
+2026-12-18 · The Register Security · 1Password
+Evidence: press · single source · full text
+
+> The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux...
+
+1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The Canadian security biz, which disclosed the breach last month, published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment. The trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer. The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory security tools. Having pinched the developer's GitHub authentication token, the intruder began downloading private source code repositories on November 17. Two days later, they got their own code running in production. While 1Password required code changes to be reviewed before they could be merged, its release process allowed code to be tagged for deployment without going through those same checks. The attacker was also able to get their hands on repository-level secrets through workflows running on unreviewed branches. The malicious code was live for 24 minutes before 1Password rolled back the affected backend service. That was enough time for the intruder to make off with customer names, email addresses, account metadata, and tokens used in some account recovery and invitation emails. 1Password still hasn't put a figure on the number of customers affected, although it confirmed the stolen records came exclusively from its US environment. Its European and Canadian environments run on separate infrastructure. The company says its investigation found no evidence that encrypted password vaults were accessed or downloaded and that none of the stolen data, including the recovery tokens, is sufficient on its own to access customer accounts. Recovery and provisioning also require a separate confirmation code sent by email, 1Password says. It has increased those codes from six numeric digits to ten alphanumeric characters. Until its corporate Linux machines are retired, 1Password says they must run the full mandatory security tooling stack to access sensitive company resources. Inbound remote connections to corporate devices, previously prohibited by company policy, are now technically blocked. 1Password has also tightened its release controls and restricted access to publishing credentials. The use of bogus job interviews to compromise developers' machines is a well-worn tactic among North Korean hackers, notably those behind the Contagious Interview campaign, although 1Password has not publicly attributed the intrusion. The password manager says its own investigation is complete, but has enlisted CrowdStrike to independently verify its findings and the effectiveness of its remediation efforts. That work is ongoing. ®
 
 ### [Amid Increasing Attacks, Small Businesses Need More Government Support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support)
 2026-12-18 · Dark Reading
@@ -12745,6 +13485,14 @@ Evidence: aggregator · 2 sources · no text
 2026-12-18 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
+### [Blue Badge holders' personal details exposed in parking supplier breach](https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266)
+2026-12-18 · The Register Security
+Evidence: press · single source · full text
+
+> Parking operator APCOA UK has warned Blue Badge holders that their personal information and parking records were exposed in a cyberattack on a technology supplier
+
+Parking operator APCOA UK has warned Blue Badge holders that their personal information and parking records were exposed in a cyberattack on a technology supplier. Blue Badges provide parking concessions for eligible disabled people traveling as drivers or passengers. The concessions vary by location, and private car parks set their own rules. The firm, which manages sites including airports, railway stations, and hospitals, notified impacted customers this week following a suspected attack on Mobile Worker Plus Limited. Compromised data includes names, titles, email and home addresses, telephone numbers, usernames, user roles, account statuses and creation dates, vehicle registration numbers, Blue Badge permit details, and transaction histories. APCOA said banking, payment, and password data were not exposed. The attack specifically affected data held in APCOA's Blue Badge portal, the email notification stated. At participating APCOA car parks using automatic number plate recognition (ANPR), Blue Badge holders must register their vehicles through the operator's portal to receive free parking. "We took immediate action to secure the affected systems and are working with cyber security specialists," APCOA's email notification said. "We would like to reassure you that APCOA takes the security of customer information extremely seriously and we are taking appropriate actions to manage the incident. "We would advise you to remain alert to unexpected emails, calls or text messages requesting personal or financial information, particularly those referring to your Blue Badge. "We apologise for any inconvenience or concern this may cause." Mobile Worker Plus supplies parking operators with technology including ticket-issuing systems, workforce management software, and consumer apps. In a statement, APCOA echoed the facts of its customer notification email, adding that it had reported the incident to the Information Commission's Office. APCOA describes itself as "Europe's leading parking operator," managing 1.8 million parking spaces across more than 13,000 locations in 11 countries. Mobile Worker Plus did not immediately respond to our request for comment. ®
+
 ### [A new Rekoobe variant seen in the wild](https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/)
 2026-12-18 · Securelist (Kaspersky) · Kaspersky
 Evidence: first-party · single source · full text
@@ -13279,6 +14027,14 @@ ebb9f634ae7fec9b4627b7d33479ea802454e661
 2026-12-18 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
+### [Three critical VMware vulns allow attackers to execute code on the host](https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592)
+2026-12-18 · The Register Security
+Evidence: press · 2 sources · full text
+
+> VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host
+
+VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in the company’s flagship ESX hypervisor and Cloud Foundation suite, plus the Workstation and Fusion desktop hypervisors. It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host. The culprit is a virtual SVGA device, and the flaw is only present in VMs that have 3D graphics enabled. If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host. VMware has updated its software to address the issues. If it’s not possible to install that new code – VMware acknowledges that the pre-holiday timing of its advisory is “not optimal” – users can disable 3D graphics in a VM. VMware warns that doing so “requires a guest operating system reboot for every virtual machine that has 3D graphics enabled.” CVE-2026-149557 only effects Workstation and Fusion. It’s also a 9.3-rated a heap-overflow vulnerability that can facilitate to executing code on the host. The vulnerability is in the Plan 9 Filesystem Protocol, which enables communication between guest and host and is disabled by default. CVE-2026-149558 also earned a 9.3 rating and only impacts Workstation and Fusion. It’s an easier one to handle as it is only present in the VMXNET3 virtual network adapter. No other vNIC has the problem. Also on Thursday, VMware addressed CVE-2026-126533, a 9.9-rated Kubernetes flaw present in its vSphere Supervisor, Data Services Manager, vSphere Kubernetes, Cloud Foundation, vSphere Foundation and VMware Telco Cloud Platform products. The flaw is present in Kubernetes' kube-controller-manager and k8s.io/client-go tools, which expose the garbage collector's privileged service account and grant cluster-wide access across every namespace of an affected cluster and of any Kubernetes clusters it manages. VMware’s products aren’t immune to that, so the Broadcom business unit has recommended mitigation strategies that we can’t see as Virtzilla’s knowledge base articles are only accessible to those with appropriate product licenses. The Kubernetes project advises upgrading to patched versions of kube-controller-manager and k8s.io/client-go v0.37.4. At a guess, VMware offers the same advice, with some details on how to do the upgrade for its products. ®
+
 ### [1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html)
 2026-12-18 · The Hacker News · 1Password
 Evidence: press · 3 sources · full text
@@ -13603,6 +14359,80 @@ What tools are used in threat actor profiling?
 
 Many teams combine external threat intelligence, SIEM and EDR for internal telemetry, SOAR for automation, malware sandboxes, and open-source intelligence (OSINT). Many store profiles in a TIP and map TTPs to MITRE ATT&CK. Recorded Future integrates with these tools, including TIPs, to deliver real-time intelligence into existing workflows.
 
+### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
+2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
+Evidence: first-party · single source · full text
+
+> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
+
+I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
+
+My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
+
+What a coding agent really does
+
+Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
+
+If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
+
+The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
+
+Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
+
+Mistake or hijacking?
+
+If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
+
+Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
+
+Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
+
+Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
+
+A layered view of the agentic deployment
+
+If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
+
+Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
+
+When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
+
+The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
+
+The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
+
+First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
+
+Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
+
+The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
+
+Outside the agent's loop
+
+Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
+
+The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
+
+It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
+
+It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
+
+It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
+
+The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
+
+Controls that hold up when the agent is wrong
+
+A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
+
+That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
+
+My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
+
+Get the complete kit for defending AI
+
+Seven free resources, all yours.
+
 ### [Stored Safely, Sent Anywhere: How Varonis Threat Labs Made Databases Leak Credentials](https://www.varonis.com/blog/oracle-neo4j-clickhouse-credential-leak)
 2026-12-18 · Varonis Blog · Varonis
 Evidence: first-party · single source · full text
@@ -13743,83 +14573,17 @@ The same risk applies anywhere a system holds credentials on someone else’s be
 
 Trust boundaries in modern data and AI infrastructure. This research follows trusted systems as they make one dangerous mistake: acting on untrusted input with more authority than the caller has.
 
-### [Why your coding agent looks like a C2 implant](https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant)
-2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
-Evidence: first-party · single source · full text
-
-> In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections
-
-I recently joined a panel on AI agent security with the VP and Head of AI Security at Sapiens, Matt Adams, at the Ground Truth London event. The discussion helped sharpen my own mental model of AI agentic security, and to see firsthand how much variation there is amongst organizations and their approach to AI security. In this article I’ll be summing up this discussion, from the view of a threat researcher who spends most of the day on research and detections.
-
-My take is that we must treat a coding agent as an untrusted actor using a trusted identity, and anchor the controls and records we rely on outside its loop. Starting from what a coding agent really does, look at how it fails, and where the controls and records can sit so that they still hold up when the agent gets it wrong.
-
-What a coding agent really does
-
-Strip away the AI branding and look at what we install when we adopt an agentic harness: a local process with access to the shell, the filesystem, and the user's credentials. This harness packages local context, sends it over HTTPS to a remote endpoint, gets structured instructions back, runs them, and feeds the output into the next turn.
-
-If you are familiar with offensive tooling, this looks similar to a C2 implant. A command-and-control (C2) implant runs on a host, beacons out over normal web traffic, runs commands through local modules, and sends back the output. A coding agent runs the same loop, with its control plane behind the model provider's API.
-
-The obvious difference is who sits at the other end and how the program ends up on your machine. For an agent, the other end is, hopefully, a legitimate model provider, but the key point here is that whoever can assign the agent tasks inherits its reach: the shell, the files, and the credentials of the user who runs it. This analogy has limits; an agent is not malware, and it usually does what we ask. But I think it is useful to highlight the risks we accept when we install agents.
-
-Unsurprisingly, attackers have started to experiment with the victim's own agents. In the s1ngularity supply chain attack of August 2025, a malicious Nx package on npm prompted the AI command-line tools already on the victims' machines to search the filesystem for secrets and configuration files. The technique was crude, but it shows attackers are experimenting with using the agents that we already run.
-
-Mistake or hijacking?
-
-If whoever tasks the agent inherits its reach, the next question is how the agent ends up doing something we did not want. For agents, the risks come down to two broad cases:
-
-Misinterpretation is easy to picture. Ask a colleague to "clean up the test environment," and shared context sets the limits without anyone saying them. Ask an agent, and it fills the gaps with its best statistical guess. Better models and more context will make that gap smaller, but I do not think they will close it. Natural language is ambiguous, and that ambiguity is both what makes agents useful and where much of the new risk comes from. If we had to state every constraint formally, we would lose the convenience that made us adopt agents in the first place.
-
-Hijacking comes from a missing separation between instructions and data. Models read trusted instructions and untrusted content in the same token stream, so code comments, issues, READMEs, web pages, and MCP tool descriptions can all steer what the agent does. In the C2 frame, this is indirect remote command execution over a trusted channel. When OpenAI described its defenses for ChatGPT Atlas in late 2025, it said that prompt injection "is unlikely to ever be fully 'solved.'"
-
-Both failures come from basic properties of the models, so we should expect them to be a possibility with any model that we can use today. You cannot filter every injected instruction or rule out every misreading, so the useful question is where to put the controls that still hold when the agent gets it wrong.
-
-A layered view of the agentic deployment
-
-If a failure cannot be removed inside the agent, the answer has to come from the architecture around it. The controls we lean on should be the ones that do not depend on the model being right.
-
-Architectural patterns such as Simon Willison's lethal trifecta and Meta's Agents Rule of Two, or running the agent in a contained environment, are the best way to limit what a failure can cost before it happens. But the safest agent is often the least useful one, so we tend to accept some degree of risk on purpose. Whatever architecture we choose, we still need layers that govern what the agent does and detect when an accepted risk turns into an incident.
-
-When building a detection and control strategy, I find it useful to look at where each component of the agentic loop runs. The picture above shows two boundaries: what we control, and what depends on the model being right.
-
-The model sits outside our control. Unless we host it ourselves, it is a black box, and we rely on the provider's safety training and guardrails to make it refuse harmful actions. These are a necessary filter, but a non-deterministic one: they lower the odds of a harmful action, but they cannot guarantee a refusal, and an attacker can rephrase until one gets through.
-
-The agent harness, such as Claude Code, Codex CLI, or Gemini CLI, runs on our endpoint, so we control its configuration. It writes the agent log: the user's request, the tool calls, and their results. Its controls are useful (system prompts, permission prompts, tool hooks, and sandboxes that the operating system enforces), but the harness sits inside the agent's loop, and two of its gaps are structural:
-
-First, the agent log records the tool calls that the agent intended, not the operating system activity those calls cause. In our report on AI agents, the agent log had no record of 82% of the credential files that the agent read, while the kernel recorded every read.
-
-Second, its strongest gate, a human in the loop, is often skipped. In our data, 61% of tool calls ran with no human approval, most of them in auto mode where a classifier model reviews actions and blocks the ones it judges risky. So the gate depends on a model again, and recent Claude Code versions start in auto mode by default.
-
-The rest of the picture sits outside the loop and does not depend on the model: the kernel on the same endpoint, an optional AI gateway on the path to the model provider, and the company systems whose audit logs record what the agent reached.
-
-Outside the agent's loop
-
-Each of these three approaches sees a different part of what the agent does. The AI gateway sits closest to the loop: It is a proxy that the organization runs between the harness and the model provider. The agent cannot edit its record, and it is one place to apply policy to every model turn, such as data loss prevention, a list of allowed models, or budgets. Claude Code, for example, can be set to refuse any session that does not go through the company gateway. But the gateway sees only what the harness sends: the tool calls that the model proposes and the results that the harness reports back, not what those calls did on the endpoint.
-
-The kernel sits closest to what actually happens on the endpoint, and it does not depend on which model drives the agent. A local model, or a tool that is not set to use the gateway, never shows up in the gateway's record. The kernel still sees it: every process start, file open, and network connection passes through it, whether you watch it with eBPF on Linux, Apple's Endpoint Security framework on macOS, or kernel callbacks and ETW on Windows. That gives it three properties that the model, the guardrails, and the harness do not have:
-
-It cannot be prompt-injected. An instruction in a README cannot convince the kernel to skip an execve or a file open.
-
-It sees the whole process tree. Child binaries, spawned scripts, and native CLI tools that read credentials on their own are all recorded, so a blocked action cannot be rerouted through another tool without the kernel seeing it.
-
-It enforces deterministically. If a policy says an agent's process tree must not read SSH keys or connect to an unknown host, the kernel can block or stop it at machine speed, without waiting for a model to reconsider.
-
-The company systems complete the picture. Their audit logs record what the agent reached and what changed. No single component is enough. The kernel cannot tell what the user asked for, the gateway cannot see what ran, and the audit logs cannot tell the agent from the user. The kernel record is what closes these gaps. It names the agent's process tree and the account it ran under, so we can line it up against the identity and timestamps in the audit logs and see which actions came from the agent and which came from the person. To govern agents, we need all three of them. The agent log says what was asked, the kernel what ran, and the audit logs what the agent reached. Only together do they distinguish a requested action from a hijacked one.
-
-Controls that hold up when the agent is wrong
-
-A coding agent runs the same loop as a C2 implant, with the identity and the reach of the user who runs it. It will sometimes misread what we asked, and someone else will sometimes steer it, because both failures come from how the models work. Architectural patterns can limit what a failure costs, but most useful deployments still accept some of that risk.
-
-That leaves the question of which controls and which records to trust. The model, its guardrails, and the harness sit inside the agent's loop. They are useful, but they can fail together with the model, and they write their own record. The AI gateway, the kernel, and the company systems sit outside the loop and do not depend on the model being right. None of them sees the whole picture alone, but together they can tell you which actions were requested and which are the result of hijacking.
-
-My takeaway is to treat the agent as a untrusted actor that uses a trusted identity. Keep the agent log for intent, but put the controls you rely on and the records you investigate with outside its loop, and read them together so every action is tied to an action and the person it acted on behalf of.
-
-Get the complete kit for defending AI
-
-Seven free resources, all yours.
-
 ### [Abbott Suffers 14M+ Data Breach & Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall)
 2026-12-17 · Dark Reading
 Evidence: press · single source · no text
+
+### [Inception joins the ARTEX hacking party](https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534)
+2026-12-17 · The Register Security
+Evidence: press · single source · full text
+
+> ” The latter would look like an initial access broker partnership, where one group or individual finds and exploits vulnerabilities to break into corporate networks, and then...
+
+Data theft and extortion crew Inception used the agentic AI framework ARTEX in its recent attacks, according to Palo Alto Networks Unit 42 researchers. Inception is a new cybercrime group that some security researchers theorize is a rebrand of ShinyHunters, or at least includes some ex-members of that gang who haven’t been arrested. Like ShinyHunters, Inception typically uses social engineering and specifically voice-phishing to gain access to its victims’ environments. Unit 42 calls Inception a “Com-affiliated extortion brand.” The Com (short for "community") is a loosely knit network of online groups whose young members participate in a range of illicit activities including hacking, swatting, digital extortion, real-life shootings, and other physical violence. Many security researchers consider ShinyHunters to be connected to The Com. On Tuesday, the threat intelligence and incident response team said they spotted Inception using ARTEX “in a campaign targeting organizations operating across numerous industries.” This, according to researchers Reese Lewis and Matt Brady, “represents a change in the standard playbook and introduces the possibility that defenders who see ARTEX in their environment could be dealing with a Com-affiliated extortion actor.” In an interview with The Register, Brady said Unit 42 made the connection based on stolen data posted to Inception’s data leak site and also shared with the victim organization, with artifacts including user-agent strings matching ARTEX use. “In at least one investigation, we were able to confirm that ARTEX was used to obtain data that was ultimately leveraged by Inception to extort at least one victim,” Brady said, adding that Unit 42 believes the campaign extended well beyond the one victim and likely hit organizations across the healthcare, manufacturing, technology, and retail industries. The investigation remains ongoing, and at this point, the threat hunters don’t know whether the digital intruders accessed the victim’s environment via a fake IT help-desk call – as they typically do – or used the agentic framework to find and exploit vulnerabilities in the systems. “At this point, there's two logical possibilities,” Brady said. “Either the attackers associated with Inception are now leveraging agentic offensive frameworks like ARTEX to establish initial access and automate more of their attacker lifecycle than they ever have before, or they're partnering with other operators of ARTEX - I'm not aware of that occurring before.” The latter would look like an initial access broker partnership, where one group or individual finds and exploits vulnerabilities to break into corporate networks, and then sells that access to other criminals to use in their ransomware or data-theft attacks. “If the Inception attackers are using an AOF like ARTEX, it's a massive deviation in their playbook that we've observed for several years now, and it's one more initial access vector that organizations are going to have to guard against,” Brady said. AOF stands for agentic offensive framework, and these AI tools like ARTEX and Cairn have become massively popular with all types of miscreants – from government-backed cyberspies to script kiddies – looking to carry out autonomous intrusions as witnessed by the recent NemesIIS attacks. “There’s a lot of unskilled threat actors causing a lot of unnecessary noise using these AOFs, and they don't even know how to monetize it,” Brady said. “But for the skilled ones, it is enabling them to move at both speed and scale that we've never seen before, and that's a concerning thing. It's really a force multiplier for the ones that actually know what the heck they're doing.” ®
 
 ### [Hostile Harbor: The Phishing Kit That Takes Over Microsoft 365 Accounts in 18 Seconds](https://blog.checkpoint.com/email-security/hostile-harbor-the-phishing-kit-that-takes-over-microsoft-365-accounts-in-18-seconds/)
 2026-12-17 · Check Point Blog · Check Point
@@ -13872,6 +14636,10 @@ Cyber Security News: Hostile Harbor Phishing Kit Takes Over Microsoft 365 Accoun
 BleepingComputer: Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks
 
 Daily Security Review: Hostile Harbor Kit Hijacks Microsoft 365 Accounts by Relaying MFA
+
+### [2027: WWT Moves to Turn Kogi East’s 1,137 Polling Units for Tinubu, Unveils ‘Mouth-to-Mouth’ Campaign](https://news.google.com/rss/articles/CBMivAFBVV95cUxQM2hNUnAxbmlYM29DM2lrTTBlekQ1enkzVTRSMzVFX19VUFR3TVBIUXBMV0lxYm5iWnJfaUtjel9ndUgxX3FGQzM4YWFHNTlyMk9ZdUtnTG1uV1d4cWdfQ1hoS3M1REtwbmZ2eU9TWTN3VVhObktUeWgyc0dkWjZwMXNtUUZtNzZ0WC1rM29KeUNWcGkxM2hCMnV0VGZPV3NZbXNiaWV3eElpV1ZFVUMtREpBVVRQZVBqd29JTw?oc=5)
+2026-12-17 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
 
 ### [An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him](https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/)
 2026-12-17 · Wired Security
@@ -14897,8 +15665,8 @@ Aikido Security advised pausing automatic Redis upgrades and staying on releases
 
 Redis was also moving signature generation into AWS Key Management Service, which it said "keeps the private signing keys out of GitHub Actions."
 
-### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
-2026-12-17 · Fortinet Threat Research · Secureworks
+### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
+2026-12-17 · Fortinet Blog · Secureworks
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda
@@ -14941,8 +15709,8 @@ Files
 
 04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd
 
-### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
-2026-12-17 · Fortinet Blog · Secureworks
+### [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)
+2026-12-17 · Fortinet Threat Research · Secureworks
 Evidence: first-party · 2 sources · full text
 
 > FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda
@@ -15305,6 +16073,14 @@ This gives defenders an opportunity, the researchers say, to focus on using AI-a
 
 “It’s going to be more challenging for us as researchers to find some of this stuff. A lot of what we have benefited from are notifications like those from Apple that they started in 2021,” Scott-Railton says. “If this activity is passing across random apps that don’t have that degree of vigilance and monitoring going on but are still widely used, we will have less visibility.”
 
+### [Hackers net Liverpool FC fans' personal data in Yotpo break-in](https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253)
+2026-12-17 · The Register Security
+Evidence: press · single source · full text
+
+> Liverpool, meanwhile, is far from the first European football club to find itself dealing with the fallout from a cyberattack
+
+Liverpool FC fans have something other than their team's performance to worry about this Christmas after cybercrooks helped themselves to personal data held by one of the club's suppliers. In a data breach notification published this week, the club confirmed that an unauthorized third party accessed and downloaded data held by Yotpo, an e-commerce platform Liverpool and thousands of other businesses use for customer reviews and related services. The data potentially exposed includes supporters' names, email addresses, telephone numbers, postal addresses, and, in some cases, details of previous orders and products purchased. "Importantly, Yotpo did not have access to Liverpool FC supporters' or customers' passwords, payment card details or bank details," the club said. "We can therefore reassure you that none of this information was exposed as part of this incident." It's not just football fans who have been caught up in the breach. The All England Lawn Tennis Club (AELTC), which runs Wimbledon, told The Register that Yotpo informed it of an intrusion on December 12 and that it has since stopped sharing customer data with the company. "We use Yotpo to support product review communications following purchases from The Wimbledon Shop and share certain customer information with it for this purpose," an AELTC spokesperson said. "Yotpo's investigation is ongoing and we are working with them to further understand the incident." The AELTC said its own systems were unaffected and that it had written to customers who had previously made purchases from its online shop. The club also confirmed to The Register that it had reported the incident to the UK's Information Commissioner's Office (ICO), but did not say how many customers were affected. The Yotpo breach has also affected retailers in Australia, Finland, Ireland, the UK, and the US, with American bookseller Barnes & Noble warning customers earlier this week that names, email addresses, and some telephone numbers had been exposed. Yotpo, which says it serves some 35,000 merchants worldwide, first alerted customers on December 10 after receiving claims that a third party had accessed its data, which its investigation subsequently confirmed. Two days later, the company sent affected merchants reports detailing which of their stores were impacted, along with lists of affected shoppers. The company has enlisted incident response outfit Code Blue to investigate the intrusion and says external cybersecurity specialists confirmed on Monday that the unauthorized access had been contained. However, it appears the perpetrators have been doing some outreach of their own. "Some merchants have told us they received messages from this third party," Yotpo CEO and co-founder Tomer Tagrin said, advising customers not to respond to the messages or open any attachments. Yotpo hasn't said what the messages contain or whether the company or any of its customers have received ransom demands. It's also advising all customers to rotate their Yotpo API keys as a precaution, though it hasn't said whether any credentials were compromised. The Register contacted Yotpo and Liverpool FC for more information, but did not receive a response. Football and tennis fans aren't the only shoppers being warned to watch out for scammers in the run-up to Christmas. As The Register reported on Wednesday, The Range, Homebase, and Wilko have also been notifying customers of a data breach. Liverpool, meanwhile, is far from the first European football club to find itself dealing with the fallout from a cyberattack. Dutch side Ajax suffered a security breach earlier this year that allowed hackers to transfer match tickets and lift stadium bans, while Italian club Bologna FC was targeted by the RansomHub ransomware gang in 2024.®
+
 ### [Your private conversation could end up on someone else’s Apple Watch](https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch)
 2026-12-17 · Malwarebytes Labs · Microsoft Security
 Evidence: first-party · single source · full text
@@ -15494,6 +16270,14 @@ MCP handshake and Git harvesting
 On October 17, the attacker opened a session with the honeypot’s MCP interface by sending a standard JSON-RPC initialize request. The request declared protocol version 2025-06-18 and identified the client as “mooncrack”, version 1.0. This is the same name as the sk-mooncrack token sprayed on October 11, which suggests that the name Mooncrack comes from the attacker’s own tooling. A well-formed handshake would also be consistent with tooling that speaks like MCP natively, rather than one that simply posts payloads at MCP endpoints.
 
 Starting about 10 minutes after the handshake, the attacker began requesting /.git/config at a median interval of 44 minutes, or 32 to 33 requests a day, for a total of 399 requests. The targeted file can reveal a repository’s remote addresses and any credentials embedded in them, such as GitHub personal access tokens. The regular spacing is consistent with the scheduled scanning seen on October 15 and 16 and points to automated collection.
+
+### [Kids' card details caught up in HyperJar payment processor breach](https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049)
+2026-12-17 · The Register Security
+Evidence: press · single source · full text
+
+> This week, Spanish electronic payment platform Redsys also disclosed a cyberattack, which it first spotted on November 30
+
+HyperJar has warned customers that a breach at its third-party card processor exposed personal information and card details belonging to adults and children. The prepaid card provider, which offers cards for under-16s linked to a parent's account, notified all customers on December 14 but has not disclosed how many were affected. HyperJar says its own systems were not breached. Parents whose children's data was accessed have been notified. HyperJar told The Register the exposed information included names, home and email addresses, telephone numbers, and "some card details." The company says it has found no evidence that CVVs or PINs were accessed. Affected customers who contacted us with copies of the email notification they received from the company confirmed that the card details include the card number and expiry date. The email also confirmed that the same personal data points were exposed for both parents and children. "Importantly, your child's date of birth was not accessed, so their data cannot be identified as belonging to a child," the email stated. The unidentified payment processor informed HyperJar of the breach on December 12, at which point the prepaid card provider temporarily halted card payments and transfers before notifying customers on December 14. In its statement, HyperJar said account transfers and chip-and-PIN payments are now re-enabled, as is in-store Apple Pay and Google Pay functionality. Online purchases will return, but HyperJar did not specify when. The company also said that it has no evidence to suggest that accounts were accessed or fraudulent transactions were authorized on customers' cards. "Money in HyperJar accounts is held with a regulated e-money company and is unaffected," it said. "Any unauthorized payments made on a customer card are refunded in full. "We appreciate that this has impacted some customers' ability to use their cards and move money and we apologise for the concern and inconvenience this has caused. "HyperJar customers have been emailed with information about what has happened and advice on spotting phishing and other scams." It warned customers to be wary of suspicious communications requesting more details from account holders, including children, and advised parents to educate their kids on the risks of phishing. HyperJar declined to identify the breached payment processor that exposed the data, but it's not the first organization in the past week to be affected by similar incidents. Three airlines disclosed data breaches on December 11, owing to a break-in at payment provider APEXX. Ryanair was the worst affected, with around 500,000 customers' data exposed, followed by Jet2 with 75,000. The breach nicked Virgin Atlantic too, although only around 100 fliers had their information compromised. This week, Spanish electronic payment platform Redsys also disclosed a cyberattack, which it first spotted on November 30. Responsible for handling around 21.55 billion transactions per year, Redsys is Spain's primary payment processor. Local media reported that the attack affected roughly 500,000 payment cards – 397,000 domestic and 103,000 international. In its December 14 disclosure, Redsys said it had detected no fraudulent activity resulting from the incident. Separately, El Confidencial reported that fraudulent payment attempts worth €200 million to €300 million had been detected and blocked. ®
 
 ### [Inside the AI deepfake tool that turns your photos into nudes](https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes)
 2026-12-17 · Malwarebytes Labs
@@ -16577,10 +17361,6 @@ How can employees recognize AI-generated phishing emails? Employees should verif
 
 Can AI alone stop phishing attacks? AI automation can help security teams detect and respond to phishing at scale, but unfamiliar threats can still bypass automated defenses. Human oversight and employee-reported threats help identify and address these gaps.
 
-### [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire)
-2026-12-17 · Dark Reading
-Evidence: press · 2 sources · no text
-
 ### [Scam bells are ringing.](https://thecyberwire.com/podcasts/hacking-humans/415/notes)
 2026-12-17 · The CyberWire
 Evidence: press · single source · full text
@@ -16602,6 +17382,18 @@ FBI seizes nearly $17B in historic crackdown on global scam networks targeting A
 Fake CAPTCHA (ClickFix) Attack Chain Leads to Enterprise‑Wide Malware Infection in Organisations
 
 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Have a Catch of the Day you’d like to share? Email it to us at ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠hackinghumans@n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠.
+
+### [UAE, Saudi Institutions Targeted by Hackers for Hire](https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire)
+2026-12-17 · Dark Reading
+Evidence: press · 2 sources · no text
+
+### [Redis recovering after attackers creamed creds, boosted backups](https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186)
+2026-12-17 · The Register Security
+Evidence: press · single source · full text
+
+> Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of...
+
+Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report, penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.” “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.” “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in job output and, in some repositories, wrote them to files,” Redis revealed. The attacker also “read files in storage we use to distribute Redis Software.” Redis found “no writes or deletions.” Along the way, Redis found the raiders “retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.” Security vendor Aikido summarized the attack as follows: “In the public repos, the workflows had access to every CI/CD secret available to them, including AWS and EC2 keys, GitHub App private keys, a crates.io publish token for the jsonpath_rs crate, and AI API keys.” Redis has now replaced the Open Source Redis signing key and created separate signing keys for APT. It’s also revoked the compromised GitHub tokens and has begun rotating the Redis APT repository signing key. “We are improving our security posture further by generating signatures in AWS Key Management Service (AWS KMS), which keeps the private signing keys out of GitHub Actions,” Lakhani wrote. The good-ish news is that Redis hasn’t spotted any tampering with its Redis packages or container images, but it’s still reviewing releases. Aikido advises users to “keep automatic upgrades of Redis software suspended and stay pinned to versions released before 14 December.” The incident has created extra work for users who install or update Redis from packages.redis.io. The company says they’ll need to remove the old key and configure the replacement before future installs or updates. The company hasn’t offered any info about the attackers and whether they are humans or agents, or how they made their initial intrusion. ®
 
 ### [CERT-In named an AI attacker. Here is what it does before the money moves. by Lucie Cardiet](https://www.vectra.ai/blog/cert-in-named-an-ai-attacker-here-is-what-it-does-before-the-money-moves)
 2026-12-17 · Vectra AI Blog · Vectra AI
@@ -17377,28 +18169,6 @@ If you want to try this in your own environment, start with the example config o
 
 If you don't have a cluster to send the logs to, you can start a free trial of Elastic Cloud.
 
-### [Alert: Scammers Continue to Target Holiday Shoppers](https://blog.knowbe4.com/alert-scammers-continue-to-target-holiday-shoppers)
-2026-12-16 · KnowBe4 Blog
-Evidence: first-party · single source · full text
-
-> With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue
-
-With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue.
-
-“During Black Friday, we documented a network of at least 1,640 fraudulent brand outlets across 13 IP addresses at a Canadian hosting provider,” the researchers write. “Most used page titles in the pattern ‘Brand | Black Friday 70% Off.’ The network has since started adopting Christmas branding. One of the first examples impersonates artificial Christmas tree retailer Balsam Hill with ‘70% OFF Christmas Trees & Holiday Decor.’ A second Balsam Hill clone appeared on another address in the network on November 25, and a third was seen on Cloudflare in mid-November. A Villeroy & Boch ‘Christmas Decorations Outlet,’ registered on September 16, follows the same approach.”
-
-The scammers are persistent and quickly set up new sites to replace ones that are taken down. LevelBlue says this behavior will continue throughout the holiday season.
-
-“The impersonated brands are premium and seasonal, which makes a 70% discount look plausible,” the researchers write. “None of the identified domains are associated with legitimate brands. Visitors risk receiving nothing or counterfeit goods, and card details entered at checkout can be reused for fraud. Multiple clones of the same retailer appearing within weeks show the economics: when a site is reported or taken down, the operator registers a replacement and redeploys the same storefront. Expect the same infrastructure to be adapted again for last-minute gifts and January sales.”
-
-The researchers note that social engineering attacks that target employees’ personal lives can lead to breaches that affect their employers.
-
-“This is not only a consumer problem: employees shop, book travel, and download games on corporate laptops and phones, so a lure that works on a work device or through a work identity becomes the organization's incident,” LevelBlue says.
-
-KnowBe4 empowers your workforce to make smarter security decisions every day. Over 70,000 organizations worldwide trust the KnowBe4 Platform to strengthen their security culture and reduce workforce risk.
-
-LevelBlue has the story: https://www.levelblue.com/blogs/spiderlabs-blog/same-scams-new-wrapping-as-holiday-fraud-returns-for-2026
-
 ### [Attacker Rigged Bex Log Redactor to Leak Cloud Secrets](https://www.infosecurity-magazine.com/news/bex-log-redactor-cloud-secrets-leak/)
 2026-12-16 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -17432,6 +18202,28 @@ StepSecurity said forks and pull request builds should not leak secrets since th
 Socket advised removing the malicious code first because rotating credentials while it remained would just print the new ones into the next scheduled job's logs. Rotation should then start with the secret-store keys before moving on to SSH keys, cloud tokens and the rest.
 
 StepSecurity's broader advice was to "treat logs of public repositories as public output."
+
+### [Alert: Scammers Continue to Target Holiday Shoppers](https://blog.knowbe4.com/alert-scammers-continue-to-target-holiday-shoppers)
+2026-12-16 · KnowBe4 Blog
+Evidence: first-party · single source · full text
+
+> With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue
+
+With Black Friday behind us, threat actors are transitioning shopping-themed scams to target the winter holidays, particularly Christmas, according to researchers at LevelBlue.
+
+“During Black Friday, we documented a network of at least 1,640 fraudulent brand outlets across 13 IP addresses at a Canadian hosting provider,” the researchers write. “Most used page titles in the pattern ‘Brand | Black Friday 70% Off.’ The network has since started adopting Christmas branding. One of the first examples impersonates artificial Christmas tree retailer Balsam Hill with ‘70% OFF Christmas Trees & Holiday Decor.’ A second Balsam Hill clone appeared on another address in the network on November 25, and a third was seen on Cloudflare in mid-November. A Villeroy & Boch ‘Christmas Decorations Outlet,’ registered on September 16, follows the same approach.”
+
+The scammers are persistent and quickly set up new sites to replace ones that are taken down. LevelBlue says this behavior will continue throughout the holiday season.
+
+“The impersonated brands are premium and seasonal, which makes a 70% discount look plausible,” the researchers write. “None of the identified domains are associated with legitimate brands. Visitors risk receiving nothing or counterfeit goods, and card details entered at checkout can be reused for fraud. Multiple clones of the same retailer appearing within weeks show the economics: when a site is reported or taken down, the operator registers a replacement and redeploys the same storefront. Expect the same infrastructure to be adapted again for last-minute gifts and January sales.”
+
+The researchers note that social engineering attacks that target employees’ personal lives can lead to breaches that affect their employers.
+
+“This is not only a consumer problem: employees shop, book travel, and download games on corporate laptops and phones, so a lure that works on a work device or through a work identity becomes the organization's incident,” LevelBlue says.
+
+KnowBe4 empowers your workforce to make smarter security decisions every day. Over 70,000 organizations worldwide trust the KnowBe4 Platform to strengthen their security culture and reduce workforce risk.
+
+LevelBlue has the story: https://www.levelblue.com/blogs/spiderlabs-blog/same-scams-new-wrapping-as-holiday-fraud-returns-for-2026
 
 ### [Sextortion Is Targeting Our Kids. Here's What Teens Want Us to Know](https://blog.knowbe4.com/sextortion-targeting-kids-teens-parents)
 2026-12-16 · KnowBe4 Blog
@@ -17903,6 +18695,14 @@ Obviously, the practitioners are going to get it. They are going to take in all 
 
 Want to see more? Watch the full interview, and don’t forget to subscribe to our YouTube channel for future episodes of Humans of Talos.
 
+### [Downing Street's 'first' Russian cyberattack claim needs some explaining](https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656)
+2026-12-16 · The Register Security
+Evidence: press · single source · full text
+
+> The same must be true for the NCSC's founding chief exec, Ciaran Martin, who around the same time said Russia had launched attacks on the UK media, telecoms companies, and the...
+
+Downing Street has described a Russian cyberattack on Britain's energy sector as the first of its kind – leaving an awkward question about the previous Russian intrusions the government itself has publicly documented. The UK and Poland announced the attribution on Monday. Downing Street described it as "the first-known offensive cyber-attack against Britain by the Russian state." The announcement did not identify the target organization in the UK's energy sector, and assured the public that the impact was "limited," and in no way threatened the country's energy supply. Burnham said the FSB's Center 16 offensive cyber unit was "almost certainly" responsible for the attack, the same outfit that carried out an attack on Poland's energy grid last year – an incident the UK and EU formally attributed to Russia. "Russian aggression doesn't stop at Ukraine's borders," said Burnham as he arrived for the G20 summit this week. "This cyberattack on our energy sector shows the lengths the Kremlin is willing to go to. "We will not tolerate state-backed attacks on our critical infrastructure or on our allies. "Today I'm making it clear that we can see exactly what Russia is doing, and we are working with our allies here in Miami and beyond to ensure it pays a price." The announcement was accompanied by UK sanctions [PDF] on FSB Center 16. Downing Street's "first-known" framing is difficult to reconcile with previous official accounts without a clearer explanation of what makes this attack different. This is not the first Russian cyber activity against British targets that the UK has publicly attributed to Moscow. The possible distinction lies in Downing Street's use of "offensive" – whether it means an operation intended to disrupt systems, rather than steal information or establish access. The announcement does not explain. "Russia's FSB Centre 16 almost certainly behind an offensive cyber-attack targeting Britain’s energy sector in June, the first known of its kind by the Russian state against the UK " Downing Street said. A familiar foe If this was indeed a novel case, as Number 10 said, former foreign secretary Boris Johnson must have been referring to different types of cyberattack when he said the UK was prepared to retaliate against Russia nearly a decade ago. The same must be true for the NCSC's founding chief exec, Ciaran Martin, who around the same time said Russia had launched attacks on the UK media, telecoms companies, and the energy sector. A government factsheet first published in 2022 and updated in 2023 explicitly attributes malicious cyber activity against UK companies associated with the energy sector in April 2017 to FSB Center 16. In that case, it must have been a different Russia, or a different energy sector, then? Nor were previous Russian operations entirely without destructive consequences in Britain. In 2018, the government publicly attributed NotPetya to the Russian military and confirmed that it had affected UK companies. Its primary targets were in Ukraine, however – another possible distinction from an attack directed specifically at Britain. There is no doubt among those in cybersecurity circles that Russia has previously launched cyberattacks on UK targets, including critical national infrastructure. Since at least 2020, when it was first avowed, the UK's National Cyber Force, its secretive offensive cyber unit, has been tasked with countering cyber threats in the UK. It does not publicly reveal anything about its capabilities or much at all about past operations, but it seems likely that Russia's activity in cyberspace comprises a sizable body of the work undertaken by its staff. You don't send experts plucked from British intelligence and the military to a dedicated cyber unit not to deal with the work of a country that "currently represents the most audacious cyber threat to the UK," as the NCSC recently put it. Indeed, it would be foolish to assume that the UK has only now been added as a strategic priority for Russia's cyber soldiers, when in recent years Moscow has been officially fingered for various high-profile attacks on its allies. From the 2016 US election and NotPetya, to water facilities in the US and EU, and as mentioned again this week, the attack on Poland's power grid in 2025, Russia is a highly active offensive cyber operator. Even more recently, and a month after the nondescript attack on the energy sector, the UK unveiled sanctions against 24 individuals and entities thought to be behind destructive cyber and hybrid operations executed on behalf of Russia's intelligence services. The UK government did not respond to our requests for clarification on what aspect of Russia's June cyberattack on the energy sector distinguished it from those previously disclosed by British officials. Responding to Burnham's announcement on Monday, the Russian Embassy in London denied Moscow's involvement in the attacks, describing the claims as "groundless," and the UK's timing of the announcement as "yet another unfriendly step." ®
+
 ### [Nine in 10 Companies Report a Printer Compromise](https://www.infosecurity-magazine.com/news/nine-10-companies-report-printer/)
 2026-12-16 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -18270,6 +19070,14 @@ Mitigation
 Because sender familiarity is not a reliable indicator in this industry, the most effective defenses focus on verifying the content of a request rather than the identity of whoever sent it. Any new payee or change to wire instructions, bank account details, or closing paperwork should be confirmed by phone, using a number already on file or obtained independently of the email, regardless of how credible the message appears. A second channel matters because the email account itself may be controlled by the threat actor. FBI guidance recommends verbal verification of wire instructions, ACH account changes, and new beneficiaries, and advises treating any request to change payment instructions as fraudulent until verified.
 
 Finally, organizations should write down a response plan before it is needed, with contacts at their bank, the receiving bank, the FBI, and IC3 (the FBI’s Internet Crime Complaint Center). Speed matters, because recovery odds are higher when the receiving bank is alerted within a couple of days. Victims should contact their financial institution immediately and file an IC3 complaint regardless of the amount lost.
+
+### [Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack](https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920)
+2026-12-16 · The Register Security · TrendAI
+Evidence: press · single source · full text
+
+> We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and
+
+What’s the best metaphor here? A plumber with a leaky tap? Shoemaker’s children running around barefoot? Or perhaps a Reg reader with flaky Wi-Fi at home? We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and .NET Framework. On Tuesday, the Tokyo-headquartered company revealed unknown attackers exploited the flaw on one server and gained access to a partner portal. The attacker stole partner company names, usernames, email addresses, and passwords. The security company quickly changed all partners’ passwords and says it has found no unauthorized logins. Other Trend Micro customers may have something to worry about, too, as machine translation of the company’s announcement states “some customers” are also impacted. The document also includes a request for customers to consider changing any passwords they re-use, and to be careful of suspicious emails that might be impersonation attempts. While it’s obviously embarrassing for a security company to get hacked, this incident is also an example of how hard it is to defend infrastructure these days because Trend Micro says it identified “over 50,000 assets” that are susceptible to NemesIIS attacks and “immediately implemented defensive measures.” The post says Trend Micro also “detected and contained attack attempts at an early stage.” The company might take a little comfort in the fact that it is far from alone in having been nipped by NemesIIS. On Wednesday, rival security outfit Huntress said it’s spotted 2,945 organizations fall victim to attacks. Organizations including NASA and the US Department of Energy have also been the target of successful exploitation attempts. The outlook is grim for the unpatched because researchers have detected a worm named NemesIIS Autohunt that automates the process of finding exposed systems and then infecting them. ®
 
 ### [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 2026-12-16 · Krebs on Security
@@ -18850,6 +19658,14 @@ Datadog Security Labs: NemesIIS exploitation and detection
 ### [Booz Allen, IRS Hit With Another Suit Over Littlejohn Tax Leak](https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFVQd2huTTZvMnlNMFNUVHlsMXBTc1NQYTF2VDVrc0dwS2FKTGI3Q2lQVU1odGVoblZHcVFjX0pPQUtGVzcwVDhycVZNMzA1WDB1WXFYdjRVSmQ4enJ2OFJfQWVPTEQ5QTg0UnFzcTk5Y09sNHpFNWtsYng1a3BhVFhOOW5HbmNBbUpkWEM4R3FXbGlydFdDczFHMExUUkdnTEs4QnlWNFlFQ1ps?oc=5)
 2026-12-15 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
+
+### [Mailbird tells Windows users to reinstall OS after malware found in official downloads](https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702)
+2026-12-15 · The Register Security
+Evidence: press · single source · full text
+
+> However, Mailbird is recommending that customers whose computers were infected go one step further and perform a clean installation of Windows, since removing the malware...
+
+Email client maker Mailbird is advising some Windows users to reinstall their operating system after hackers slipped malware into its official software downloads and in-app updates. In a security advisory, the company said Windows x64 installation and update packages for version 4.38.2 of Mailbird Next, its newer email client, had been modified to include malware. The dodgy downloads and their legitimate counterparts both carried the 4.38.2 version number, so running that version doesn't necessarily mean a user's machine is infected. Mailbird says it has notified all potentially affected customers, but hasn't said how many there are and didn’t respond to The Register’s questions. Mac and mobile users escaped the attack. The company released version 4.39.1, which automatically checks for and removes the identified malware and displays an in-app security alert if it finds anything nasty lurking on the machine. However, Mailbird is recommending that customers whose computers were infected go one step further and perform a clean installation of Windows, since removing the malware doesn't rule out the possibility that attackers made other changes to their machines. The malware appears to have given whoever was behind the attack a foothold on infected computers rather than being designed specifically to pilfer emails. "It was a broad access malware and not specifically targeting Mailbird email/data," the company said. "We cannot confirm whether that potential access was used on any individual computer." Affected customers are also being advised to change passwords for email and other sensitive accounts from a separate, trusted device, revoke active sessions and app passwords where possible, and review which applications have access to their accounts. Mailbird said it removed the compromised downloads from their original URLs and notified Cloudflare and the relevant DNS providers in an effort to disrupt the malware's communications. The company has also published two domains associated with the malware and the SHA-256 hash of the tampered installer to help enterprise security teams identify potentially compromised machines. It cautioned, however, that connections to the primary malware domain aren't necessarily evidence of data theft, and that an absence of such connections in logs doesn't rule out compromise. While Mailbird says it has investigated the root cause of the incident, reverse-engineered the malware, and introduced additional security measures, it hasn't publicly explained how the attackers were able to tamper with its software packages in the first place, or how long the malicious downloads were available. Mailbird did not respond to The Register's questions. For Mailbird, customers who dutifully kept their software up to date, the prospect of reinstalling an entire operating system as a result is a particularly bitter pill to swallow. ®
 
 ### [Why you shouldn’t leave kids alone with AI chatbots](https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots)
 2026-12-15 · Malwarebytes Labs
@@ -22381,6 +23197,14 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 
 The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog.
 
+### [Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'](https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494)
+2026-12-14 · The Register Security
+Evidence: press · 4 sources · full text
+
+> The ransomware group, believed to be based in Russia, has carried out at least 1,830 confirmed attacks in the US, targeting school districts, hospitals, financial institutions,...
+
+International police seized millions of dollars in cryptocurrency and disrupted more than 300 servers and domains used by notorious ransomware gang Akira. The Russia-linked crew has targeted tens of thousands of businesses and critical infrastructure providers across Europe, North America, and Asia. The years-long effort, dubbed Operation Dystopia, culminated in a series of actions on December 9, including the arrest of one suspect in Romania who is believed to be a bulletproof hosting provider for Akira and other cybercrime groups. Law enforcement and judicial authorities also imaged more than 750 servers and sent more than 600 notifications to internet service providers about additional servers suspected of being used by Akira in violation of the providers’ terms of service. US authorities seized about $3 million in ransom payments, and beginning in November 2025, started to notify more than 1,650 victims worldwide, including more than 1,000 in America, that they were being targeted by Akira, allowing dozens of US victims to avoid the costs of encryption. The ransomware group, believed to be based in Russia, has carried out at least 1,830 confirmed attacks in the US, targeting school districts, hospitals, financial institutions, and critical infrastructure. As of December, the FBI estimates that American victims had paid roughly $400 million in ransom demands. “The Akira ransomware group profited from a widespread cyber extortion campaign that impacted victims around the world,” FBI Cyber Branch chief Brett Leatherman said in a statement on Monday. “Alongside our partners, the FBI disrupted key infrastructure used by Akira, seized over $3 million in cryptocurrency, and warned more than 1,000 potential victims, allowing dozens to avoid encryption.” Law enforcement and judicial authorities from Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the UK, and the US participated in Operation Dystopia, along with support from private-sector security shops Bitdefender, Intel 471, Group-IB, and Qintel. Akira has been active since March 2023. It’s one of the many splinter groups that emerged after Conti disbanded in 2022, and has remained one of the most prolific ransomware gangs ever since. The group has amassed nearly $241 million in ransomware proceeds since September 2025 and has targeted more than 12,000 victim organizations worldwide since its inception, according to Europol. ®
+
 ### [Strengthening Threat-Informed Defense with MITRE ATT&CK and ATLAS](https://feeds.fortinet.com/~/976803398/0/fortinet/blogs~Strengthening-ThreatInformed-Defense-with-MITRE-ATTCK-and-ATLAS)
 2026-12-14 · Fortinet Blog · Fortinet
 Evidence: first-party · single source · full text
@@ -22698,6 +23522,14 @@ Ransom note
 VPS-95986A6F, WIN-RDODG09PILB
 
 Malicious/threat actor workstation names
+
+### [Microsoft's NemesIIS nightmare deepens as ransomware crews pile in](https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408)
+2026-12-14 · The Register Security
+Evidence: press · 2 sources · full text
+
+> Microsoft's NemesIIS vulnerability is now being exploited to deploy ransomware, while separate research suggests dozens of US government organizations have already fallen victim...
+
+Microsoft's NemesIIS vulnerability is now being exploited to deploy ransomware, while separate research suggests dozens of US government organizations have already fallen victim to attacks exploiting the critical flaw. Palo Alto Networks' Unit 42 researchers revealed over the weekend that an attacker had exploited the vulnerability to deploy Sorry ransomware, a strain that emerged earlier this year, on an unpatched Microsoft Exchange server the security firm was running as a honeypot. The attack requires little in the way of hands-on work from the crooks, with file encryption potentially beginning within seconds of successful exploitation. The ransomware runs in memory using legitimate Microsoft processes, making it harder for security tools that rely on file-based detection to spot. Unit 42, which sighted a second deployment of Sorry ransomware over the weekend, warned that the attack could disrupt a number of Exchange services, including Outlook on the web. The researchers have also seen crooks exploiting NemesIIS for purposes other than extortion, including attempts to install cryptocurrency miners and gain a more permanent foothold on vulnerable servers. Meanwhile, researchers at threat intelligence firm SOCRadar have uncovered evidence suggesting US government systems were compromised within hours of proof-of-concept exploit code becoming publicly available last Wednesday. One attacker left their own server exposed to the internet, giving researchers access to logs detailing their apparent hacking successes. SOCRadar's initial analysis identified apparent compromises of 83 hosts across 65 organizations, including 44 US local government organizations, 10 state bodies, and 10 federal entities. Among the apparent victims are federal court units and systems belonging to the departments of Energy and the Interior. The remaining organization is an unnamed foreign ministry. The attacker appears to have obtained SYSTEM-level privileges – the highest level of access on a Windows machine – on 25 of those hosts. In an update, SOCRadar raised the count to 92 hosts with webshells across 78 organizations, with SYSTEM-level execution recorded on 38 hosts. Including systems where code executed but no webshell could be written, the attacker's records indicated compromises across 96 organizations. Military systems and defense contractors also appear on the attacker's target lists, although SOCRadar found no evidence in the logs that these attempts were successful. The researchers warned that the figures come from the attacker's own records and have not been independently verified. There are also indications that the attacker may have had some AI assistance. SOCRadar said the way the operator organized their tasks was consistent with the use of an AI agent, although neither the operator's identity nor the involvement of AI has been conclusively established. Microsoft patched NemesIIS, tracked as CVE-2026-142748 and assigned a CVSS severity score of 9.8, as part of last week's Patch Tuesday release. The flaw allows an unauthenticated attacker to remotely execute code on vulnerable servers running classic ASP.NET. The bug was jointly reported to Redmond by Searchlight Cyber and OpenAI on December 2. By Wednesday evening, Huntress researchers told The Register they'd already counted 1,579 compromised IIS servers across 1,437 organizations. US federal civilian executive branch agencies were required to address the vulnerability, having been given until Saturday by CISA, which added NemesIIS to its Known Exploited Vulnerabilities catalog last week. Over in the UK, the NCSC advised organizations to take affected servers off the network where possible and replace them with patched ones. Unfortunately for admins, installing Microsoft's patches may not be enough. Both Unit 42 and SOCRadar have observed attackers targeting ASP.NET machine keys, which, if stolen, could let crooks regain access to a server even after the original vulnerability has been patched. Unit 42 recommends rotating ASP.NET machine keys as well as applying the patches, and investigating affected systems for signs of compromise. Admins who spent the weekend patching Microsoft's latest mess aren't necessarily out of the woods yet. ®
 
 ### [UK Blames Russia's FSB For June Cyber-Attack on Energy Sector](https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/)
 2026-12-14 · Infosecurity Magazine
@@ -23371,6 +24203,14 @@ Another is not-for-profit Catholic private health service Cabrini Health, which 
 
 While core patient records had not been accessed, some information related to the administrative management of patient health information was affected, the provider said.
 
+### [UK nuclear fusion agency pulls plug on Microsoft services after cyberattack](https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366)
+2026-12-14 · The Register Security
+Evidence: press · 2 sources · full text
+
+> News of the breach came just a day after the UK's National Cyber Security Centre (NCSC) urged organizations to take immediate action to address a critical vulnerability in...
+
+Britain's national nuclear fusion research agency is still picking up the pieces following a cyberattack last week that forced it to suspend access to some Microsoft services. The UK Atomic Energy Authority (UKAEA) first disclosed the incident on Thursday, saying it had shut down the services "as a precautionary measure." While UKAEA hasn't specified which services were affected, The Sunday Times reported that staff were still unable to access their email and Microsoft Teams on Saturday. Employees were warned the disruption will likely continue this week and could affect their ability to carry out "productive or operationally critical work." UKAEA has yet to disclose how the attackers got in or whether they made off with any data, which could potentially include sensitive scientific research and intellectual property. News of the breach came just a day after the UK's National Cyber Security Centre (NCSC) urged organizations to take immediate action to address a critical vulnerability in Microsoft's .NET Framework, dubbed NemesIIS. The bug, tracked as CVE-2026-142748 and assigned a CVSS severity score of 9.8, allows unauthenticated attackers to remotely execute code on vulnerable systems and is already being exploited in the wild. Whether the flaw had anything to do with the UKAEA intrusion remains unknown. The agency hasn't identified a culprit, but told The Guardian there was "no evidence to suggest the involvement of a hostile state or criminal network." The breach comes amid a global race to make nuclear fusion a commercially viable source of low-carbon energy. The British government alone committed more than £2.5 billion to fusion energy over five years, including £1.3 billion to advance plans for a prototype power plant at a former coal-fired power station in Nottinghamshire. UKAEA, which operates research facilities in South Yorkshire and Cumbria, insists the incident hasn't compromised the safety or security of any of its operational sites. In an update published on Saturday, the agency confirmed that it had contained the intrusion and was working with the NCSC and external cybersecurity experts to assess its impact. "Recovery work is underway as part of a carefully managed, phased return to normal operations," UKAEA said. Employees have been told to stay in regular contact with their line managers about working arrangements, and the agency hasn't set a date for restoring all affected IT services. UKAEA did not respond to The Register's questions. The intrusion is the latest in a spate of cyberattacks on British government bodies. Late last month, the Department for Work and Pensions (DWP) was forced to take several of its online services offline following an intrusion that Prime Minister Andy Burnham said was likely facilitated by AI tools. Burnham also revealed the NCSC had received more reports of AI-assisted cyberattacks in November alone than in the previous six months combined. There's no indication yet that AI played a role in the UKAEA breach. In a particularly timely announcement on Monday, the Civil Nuclear Constabulary (CNC), the specialist police force tasked with protecting Britain's civil nuclear infrastructure, put out a call for cybersecurity specialists to help it fend off increasingly sophisticated threats from criminals and hostile states. Anyone who fancies the unenviable task of heading up the force's cybersecurity function can expect a starting salary of £72,197 ($92,947).®
+
 ### [Building Your Cryptographic Bill of Materials: The First Step Toward PQC Readiness](https://cyble.com/blog/building-your-cryptographic-bill-of-materials/)
 2026-12-14 · Cyble
 Evidence: first-party · single source · full text
@@ -23502,6 +24342,14 @@ The government is also making it easier for officers to obtain evidence during i
 The UK remains a popular target for cybercriminals and state-sponsored actors and could come under fire next year as it hosts the presidency of the G20.
 
 In November, the government’s Department of Work and Pensions (DWP) was forced to take key welfare services offline after it came under attack.
+
+### [Travelodge checks in with customers after booking system breach](https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320)
+2026-12-14 · The Register Security
+Evidence: press · single source · full text
+
+> Travelodge has had an unwelcome guest in its booking system, potentially exposing customers' personal information and details of their hotel stays
+
+Travelodge has had an unwelcome guest in its booking system, potentially exposing customers' personal information and details of their hotel stays. In an email sent to affected customers, seen by The Register, the budget hotel chain confirmed that an unauthorized party gained access to its booking system and may have taken guests' names, phone numbers, postal addresses, email addresses, and booking information, including hotel locations and stay dates. “We recently identified a cyber security incident in which some customer information may have been accessed by an unauthorised party,” a Travelodge spokesperson told The Register. “Based on our investigation to date, there is no indication that any payment card details or financial information were accessed.” Travelodge declined to say how many customers were affected, when the intrusion took place, or how its systems were compromised. The news comes just one week after Premier Inn reported spotting unauthorized access to some guest booking information – again leaking names, phone numbers, email addresses, hotel locations, and stay dates. A Reg reader and Premier Inn customer sent an email to us showing that the hotel chain was issuing new Booking Reference Numbers for all upcoming bookings taking place after today (December 14th). The email said "The new booking reference number will be sent in a new confirmation email which will arrive in the coming days." So not going to look at all like a phishing attempt then. It added: "As a reminder, we do not proactively use WhatsApp to contact our guests and will never ask for payment via link over WhatsApp or email. Please remain vigilant. If you receive a WhatsApp or email asking you for information about your booking, please: Do not click on any payment link, Do not make any payments, Do not respond to any messages, Contact your bank or payment card provider immediately if you've already made a payment in response to a suspicious message." The hotel chain says it has brought in independent cybersecurity specialists to investigate the incident and notified the UK's Information Commissioner's Office (ICO). In the meantime, customers looking to amend or cancel their bookings will have to do so by email. Travelodge has temporarily disabled both functions on its website as a precaution while it investigates the intrusion. The company says existing reservations remain valid and customers who have already requested a cancellation or amendment to a flexible-rate booking won't be penalized if Travelodge takes a while to get back to them. Of particular concern is the prospect of crooks getting their hands on details of customers' upcoming stays. Beyond giving scammers much of the information they'd need to put together a convincing phishing email, the data could also tell them when someone is likely to be away from home. Travelodge hasn't specified whether future bookings are among those affected, but is warning customers to be particularly wary of unsolicited messages referring to their reservations. "For example, someone may attempt to impersonate Travelodge, refer to your booking details to make their communications appear genuine, or persuade you to disclose additional personal or payment information," the email, signed by Travelodge's head of customer services Paul Gernon, reads. Travelodge specifically notes that it doesn't proactively contact guests via WhatsApp and says it will never ask customers to verify their bookings, update their personal details, or make a payment via email, phone, or messaging services. Travelodge also tells customers there's no need to contact the company if they receive a suspicious message. Those wanting to cancel their stay, on the other hand, will have to join the customer service queue. The hotel chain says it typically takes one to three business days to respond. ®
 
 ### [The cloud’s External layer: how pentesters cross the first trust boundary](https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/)
 2026-12-14 · Securelist (Kaspersky) · Kaspersky
@@ -24019,10 +24867,6 @@ Evidence: aggregator · single source · no text
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
-### [Deloitte US Payroll Data Hit By Cybersecurity Incident](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcG85Ty10SnpZNHM1OEhEc0tNZXQ1QXNrV292c0Q4bmtvOUVPVmVYcGFxZkZtd0VfQjBGUE5wdnVwa0tGcWU4dUlzTUkyc0c5V0lSaE1GNWo0eGRDdkNLMHgwTzJoNVRUQ3NlV3RsTG81MUUxZGxac2FaWVhSYUg5ZDlBeW9UMWtsaksxSmFYY3duOTRocXZmVw?oc=5)
-2026-12-12 · Google News: Deloitte · Deloitte
-Evidence: aggregator · single source · no text
-
 ### [Deloitte Discloses Cyberattack on US Employee Payroll Records](https://news.google.com/rss/articles/CBMiekFVX3lxTE13cThvMFJubUl2dlN4MDg4bnV2NkZTczFYNElQajNpZVpwbGNQUFpIZFN3YmZTVHl6RU9MZEs2NWFUNEpkM2hlblNibFR5V2xFR3F5UHJXWFFTM05zcnliQkxoNHBXdzFQRy1BR2thQWo0aE1FQTVqS3F3?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
@@ -24031,7 +24875,15 @@ Evidence: aggregator · aggregator only · no text
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
+### [Deloitte US Payroll Data Hit By Cybersecurity Incident](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcG85Ty10SnpZNHM1OEhEc0tNZXQ1QXNrV292c0Q4bmtvOUVPVmVYcGFxZkZtd0VfQjBGUE5wdnVwa0tGcWU4dUlzTUkyc0c5V0lSaE1GNWo0eGRDdkNLMHgwTzJoNVRUQ3NlV3RsTG81MUUxZGxac2FaWVhSYUg5ZDlBeW9UMWtsaksxSmFYY3duOTRocXZmVw?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
 ### [Deloitte Confirms Data Breach Exposing US Employee Payroll Records](https://news.google.com/rss/articles/CBMibEFVX3lxTE95RTh3WXJxLV9HWlktWDdOQ09qM3FTSTF5SzFLam5vaHFfUVpTbWI2MVMxWkQ3Xy1maWVtSE5BaWFJUE85RjJfME0zXzVzQkZ5b0p4TFFxRVByYjlzTWZCYlYxZXJtaGVOQ0tvLdIBckFVX3lxTFBuVjVGdW5zajd4MW9kNHJKaUdxR0QybGltdjFrSnQ4RFM3V0VTSGF4NzFFb2tFc1E0THBXZzB2ZmFsWVZHcDZ6ZGZNeENKZV9wTVFISElyVDZKQ211NXhYQW5aTG9qU2pHTUJaX0NOQ2FMdw?oc=5)
+2026-12-12 · Google News: Deloitte · Deloitte
+Evidence: aggregator · single source · no text
+
+### [Deloitte reports cybersecurity breach impacting US employee payroll information](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM0owTXJVTHZTYjB4ejdqSmxaRmNxa2pMUmxISjNOVkcxMkg5MFBxU2t6RWNaaTJaXzc5MGxsdGlDRGI3UWtXeGtSRXAzaUUwYnFLMERIWUtTTVNvMU1RUGkxMVFBOTR3UGk1azVsWUs0VnhqeVdhUkVMVjhGMnl0MHBjbk43WlJRR0pBSzdmRE9kZXMtWl92aUl3OHNvY2dQdk9DS1hUd2Q3Zw?oc=5)
 2026-12-12 · Google News: Deloitte · Deloitte
 Evidence: aggregator · single source · no text
 
@@ -25869,8 +26721,8 @@ To explore all 10 failure modes and the GSF-Risk Framework, read the full Zero T
 
 The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appeared first on Check Point Research.
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Threat Research · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Blog · Fortinet
 Evidence: first-party · 3 sources · full text
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
@@ -25927,8 +26779,8 @@ DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b
 
-### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
-2026-12-10 · Fortinet Blog · Fortinet
+### [Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT](https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT)
+2026-12-10 · Fortinet Threat Research · Fortinet
 Evidence: first-party · 3 sources · full text
 
 > ” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware
@@ -34117,10 +34969,6 @@ Image credit: mailcaroline / Shutterstock.com
 2026-12-04 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Cloud sovereignty without compromise: a playbook for trusted innovation](https://news.google.com/rss/articles/CBMipgFBVV95cUxPcm9GQlB1M01yc2lwSkxDWktMby1TNVo3amVkYnNsazk0NUY1RWJRZlROc1Ntb0RWZ3lJNk1NWFBwWjZISnpqRmlrZG0tZGhNc3FIWU05WTRoM2M1aVMyS0d5T0lySXlPSzBJSTRzVlE5YV9LNFVrck9PXzdHU3dPOURyaHFqX1JGSUhnSDFsLXFpRmFHdXRLbTJoMS1JMDkxd2hoNl93?oc=5)
-2026-12-04 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Phishing Defense During Critical Service Outages](https://cofense.com/blog/phishing-defense-during-critical-service-outages)
 2026-12-04 · Cofense Blog
 Evidence: first-party · single source · full text
@@ -36237,6 +37085,10 @@ Social media companies earned nearly £3.8bn ($5.2bn) in revenue from malicious 
 
 “Scam adverts will stay on these services until they cost more than they earn,” argued Frost “Whether through fines or contributions to reimbursement, the cost of the harm must fall on the providers that profit from it.”
 
+### [Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.](https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1lfMV9XaXFrWFd6elFDRnU1NGVNd2N4WngwMWRxWmlobFpQeXdTRjV5bjhfU1QwV1VlbWwtWWUxVjlISDlJd29TdzRJUUxTd3Zpd3k4bXNzUmRsa1NPN0Ixb0NGMnozYWdNOG5CcUU1VEZLX3VVRjRqZlNqc1duYUFFOUtXUlBfS002anEzWUluNkx2amotMjVvek0yVVUyUUFYR09IMEdxZm0tTnpjVkdETG5LZ0tfd2c?oc=5)
+2026-12-03 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
+
 ### [Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5)
 2026-12-03 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
@@ -37081,12 +37933,12 @@ The Open tuning request? button still exists and is useful when an analyst catch
 
 My next post takes this a step further and covers a separate workflow that automatically opens GitHub issues for every rule that the digest flags, each prefilled with recommended tuning actions.
 
-### [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5)
-2026-12-02 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Deloitte Accuses Contractor of Stealing AI Trade Secrets](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5)
 2026-12-02 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5)
+2026-12-02 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers](https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers)
@@ -39000,442 +39852,6 @@ The tools themselves remain available despite efforts to restrict access. ARTEX 
 ARTEX AI was the most commonly observed framework in November, accounting for 66.5% of hosts with a validated offensive framework panel between November 1 and 28. CyberStrikeAI accounted for 19.9%, followed by PentAGI at 8.5%, ScopeSentry at 3.7%, and AutoCVE at 2.5%. These shares overlap because some hosts ran more than one framework.
 
 Figure 1: Share of hosts with a validated agentic offensive framework panel, by framework, November 1–28, 2026 (Source: Recorded Future)
-
-### [The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting](https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/)
-2026-11-30 · Palo Alto Unit 42 · Palo Alto Networks
-Evidence: first-party · single source · full text
-
-> Our research, conducted as part of our OT Threat Research Lab in partnership with Siemens ProductCERT, shows the group’s evolution from highly visible human-machine interface...
-
-Executive Summary
-
-We identified and analyzed a sustained campaign by a group we have identified as TGR-STA-1128 (aka CyberAv3ngers, Storm-0784). This group targeted internet-exposed industrial control systems (ICS) for water, wastewater and energy organizations in the U.S. and the UK.
-
-Our research, conducted as part of our OT Threat Research Lab in partnership with Siemens ProductCERT, shows the group’s evolution from highly visible human-machine interface (HMI) defacement to manipulation of safety controls. Actors rely on programmable logic controllers (PLCs) and other endpoints being internet-facing. When these devices are internet-facing, it enables unintended actors to manipulate control logic, alarms and other operational functions.
-
-We provide new visibility into the actor’s infrastructure and their capability evolution over the course of 18 months, including pre-positioned infrastructure and expansion across multiple industrial technologies. Given the targeting of critical infrastructure and the actor’s geopolitical associations, this evolution raises concerns about potential cyber-physical impacts.
-
-Organizations can mitigate this risk by:
-
-Adopting a defense-in-depth strategy, which includes eliminating direct internet exposure of operational technology (OT) assets
-
-Securing remote access with multi-factor authentication (MFA)
-
-Implementing vendor-recommended security controls and configurations, including Common Industrial Protocol (CIP) security where supported, to help protect industrial communications and restrict unauthorized access
-
-Monitoring for the infrastructure and indicators detailed in this research
-
-Enforcing zero trust microsegmentation using device ID
-
-Deploying network-layer virtual patching for legacy PLCs and human-machine interfaces (HMIs)
-
-Palo Alto Networks customers can enhance their defenses for the threats discussed above through the following products and services:
-
-Advanced URL Filtering and Advanced DNS Security
-
-Idira Privileged Access Management (PAM)
-
-Idira Identity and Access Management (IAM)
-
-Device Security
-
-Organizations can access tailored adversary intelligence, direct analyst consultations, and specialized exposure tracking through Unit 42 Threat Intel Services and its Deep and Dark Web Service.
-
-If you think you might have been compromised or have an urgent matter, contact the Unit 42 Incident Response team.
-
-Related Unit 42 Topics
-
-Industrial Control System (ICS), SCADA
-
-Technical Analysis
-
-We observed an OT intrusion campaign by TGR-STA-1128 targeting internet-exposed (T0883) ICS in critical infrastructure in the U.S. water and wastewater systems and the UK energy sector. This campaign involved hands-on-keyboard interference with the control and safety logic that governs physical processes.
-
-The attack pattern is notable because it relied only on PLCs being internet-facing. The actor identified internet-exposed PLCs. Threat actors often misuse, take advantage of or subvert internet-facing products for malicious purposes. This does not imply that the legitimate product is flawed.
-
-The attacker then leverages the network misconfiguration that left the PLCs open to the internet to complete their actions on objectives. Once connected, the actor could:
-
-Extract device project files
-
-Modify and delete the project logic, including add-on instructions (AOIs)
-
-Manipulate the values presented on HMI as well as supervisory control and data acquisition (SCADA) displays
-
-Unlike earlier TGR-STA-1128 operations, recent threat activity marks a significant escalation from late-2023 opportunistic attacks that posted splash-screen defacements of OT systems with an ideological message. The actor now employs a methodical, multi-vendor campaign targeting internet-exposed devices across major manufacturers.
-
-According to the CISA advisory CSA AA26-097A, the actors also modified and rewrote underlying control and safety logic. This degraded the alarm mechanisms and induced a loss of view and control, which poses serious physical safety consequences.
-
-An automated Cortex Xpanse analysis of one host documented a deliberate, staged assembly of ICS protocol capability over roughly 11 weeks. This included opening ports associated with commercially available engineering workstation, operational protocols and software, as well as more generic OT protocols, e.g. OPC-UA on the TGR-STA-1128-controlled virtual private server (VPS). After this, the host went dark within days of the corresponding CISA advisory.
-
-The infrastructure analysis that follows is the product of Palo Alto Networks research. We drew the operational impact described above from CISA reporting, Palo Alto Networks telemetry and other open-source intelligence.
-
-Current Scope of TGR-STA-1128 Infrastructure
-
-TGR-STA-1128 relies on a consistent set of servers leased from European VPS providers to stage and operate this campaign. We have identified a recurring provider footprint spanning several autonomous systems:
-
-BelCloud (AS44901)
-
-Ultahost (AS214036)
-
-MivoCloud (AS39798)
-
-CDNEXT/Datacamp (AS212238)
-
-WorldStream (AS49981)
-
-M247 (AS9009)
-
-The repeated, independent reuse of these same hosting operators across separate sighting waves is a strong indicator of a single, coordinated actor. It gives defenders a clear focus for network-level monitoring.
-
-This infrastructure reflects deliberate, long-term pre-positioning rather than opportunistic activity. Within the BelCloud 88.80.150[.]0/24 block, the host 88.80.150[.]200 had been under the actor's control since January 2024, more than two years before the associated public advisory.
-
-Our certificate analysis independently places actor activity on this block as early as February 2024. At least one node, 185.225.17[.]225 (MivoCloud), remains active as of late September and is tied to targeting port 44818.
-
-Multi-Vendor Capability Evolution over 18 Months
-
-TGR-STA-1128 transitioned from a single-vendor footprint into multi-vendor industrial control system tooling over the 18-month period of February 2025–August 2026. The attacks connected to exposed PLCs, likely via standard engineering workstation software suites rather than custom malware.
-
-Our analysis identified over 65 hosts across 11 distinct ports associated with:
-
-Commercially available engineering workstation software
-
-Licensing services
-
-Administrative interfaces
-
-Industrial communication protocols
-
-These services were observed within the threat actor's infrastructure and could enable connections to exposed OT devices using legitimate industrial communication protocols. Such connections could resemble authorized engineering activity and potentially allow the threat actor to interact with or manipulate OT devices.
-
-A standardized middleware layer underpins this industrial surface. Across 17 hosts, Microsoft Message Queuing (MSMQ) listeners operated on port 1801 alongside RPC helper ports (2103, 2105, 2107). Additionally, 15 hosts exposed a .NET Remoting endpoint on port 8082.
-
-Scope of the Infrastructure and Deployment Clusters
-
-TGR-STA-1128 activity reveals a structured, multi-tier infrastructure footprint across servers leased from European VPS providers. Figure 1 shows a representation of that infrastructure.
-
-Deployment Cluster 1 (UltaHost / LayerSwitch - AS214036, NL)
-
-This cluster housed an active commercial engineering workstation environment for 13 months, occupying at least nine IP addresses in a /24 subnet (185.82.73[.]0 – .255):
-
-Host naming and queues: Eight hosts broadcast DESKTOP-BOE5MUC across RDP TLS certificates, NetBIOS tables and CIP identity responses. Static MSMQ queue telemetry on TCP port 1801 was identical across 185.82.73[.]164, .167, .168, .170 and .171
-
-Synchronized fleet changes: Centralized administration was demonstrated by aligned port shifts (e.g., shifting RDP from TCP ports 3389–43589 across eight hosts simultaneously in August 2025)
-
-EtherNet/IP profiles: Six hosts returned full CIP identity records (Capability 32) identifying as hardware from a specific vendor.
-
-The Bridge Host (185.82.73[.]175)
-
-Positioned within Cluster 1, 185.82.73[.]175 served as the bridge linking Clusters 1 and 2. While decommissioning concurrently with Cluster 1 in March 2026, it served the WIN-UIFT12B70G4 certificate on TCP port 3389 and hosted a vendor-specific banner on TCP port 54756.
-
-RDP lock-screen captures from March 2026 revealed the following text:
-
-Пользователь Удаленный вход с WIN-H1H07MIVESP Пароль Отмена Windows 7 Максимальная
-
-This translates to: User — Remote logon from WIN-H1H07MIVESP — Password — Cancel. Windows 7 Ultimate.
-
-This lock screen text leaked the operator's local workstation identifier (WIN-H1H07MIVESP), OS version and Russian-language interface.
-
-Deployment Cluster 2 (WorldStream - AS49981, NL and BelCloud - AS44901, BG)
-
-This cluster was deployed across WorldStream (March–May 2026) and BelCloud (July 2026), operating as eight identical instances of a cloned virtual machine image:
-
-All eight nodes exhibited:
-
-Identical SMB machine names (WIN-UIFT12B70G4)
-
-Byte-matching MSMQ queue responses
-
-An IIS 7.5 welcome page (ETag "787714d04d95d51:0")
-
-Russian ASP.NET error pages on port 8082
-
-Shared RDP private key files (6641e154... in WorldStream; 8a4dda1f... in BelCloud)
-
-Node .108 served as an active sandbox, undergoing multiple host renames (DESKTOP-0JM8BAV, DESKTOP-T7AM4UD), certificate rotations and temporary OPC-UA deployments (TCP port 4840).
-
-Dedicated Engineering Workstation (141.11.164[.]153 - CDNEXT, CH)
-
-This standalone host (WIN-BB892MB2CEH) represented a complete industrial workbench. Between March and July 2026, attackers deployed four vendor ecosystems sequentially, at one-month intervals:
-
-March 2026: OPC Foundation Discovery Server (TCP port 4840)
-
-April 2026: Commercially available engineering workstation administrator console (TCP port 8888) and ISO-TSAP (TCP port 102)
-
-May 2026: EtherNet/IP stack with full CIP identity (TCP port 44818) and a third party licensing software (TCP port 22350)
-
-June 2026: Commercially available SCADA gateway (TCP port 8088)
-
-Disposable OT Nodes
-
-Four short-lived Windows Server 2022 instances operated across Germany, Romania and Moldova. They maintained a minimal footprint including:
-
-Web Services for Devices (TCP port 5357)
-
-A non-standard 4-byte responder on port 3060 (*#)
-
-.NET Remoting
-
-Ephemeral EtherNet/IP listeners
-
-Geographic Analysis
-
-The operational footprint of TGR-STA-1128 exhibits a distinct structural duality, including a behind-the-scenes staging layer and an outbound attack layer. The adversary uses leased European VPS hosting to stage operations while directing multi-protocol scanning, enumeration and interference. They run this against critical infrastructure, government and academic networks in North America, Europe and the Asia-Pacific region.
-
-Infrastructure Staging Regions (Operator Hosting)
-
-The threat actor strictly leverages European bulletproof and commercial VPS hosting providers to build and manage its operational infrastructure:
-
-The Netherlands (AS214036 / AS49981): This serves as the primary long-term command-and-control hub, hosting Cluster 1 (185.82.73[.]0/24) for 13 months and Cluster 2 Phase A (175.110.121[.]0/24)
-
-Bulgaria (AS44901): This hosts Cluster 2 Phase B (88.80.150[.]0/24), maintaining hosts under actor control since early 2024
-
-Switzerland (AS212238): This houses the multi-vendor engineering workstation (141.11.164[.]153)
-
-Germany, Romania, Moldova (AS9009 / AS39798): This hosts short-lived disposable OT nodes used for staging and probing without risking core assets
-
-Temporal Analysis
-
-Analyzing TGR-STA-1128’s activity across the 18 months between January 2025 and August 2026 illustrates a structured lifecycle:
-
-Phase 1: Cluster 1 fleet deployment and infrastructure foundation
-
-Phase 2: Administrative alignment and coordinated fleet changes
-
-Phase 3: Master image rebuild and bridge system staging
-
-Phase 4: Multi-vendor engineering workstation expansion
-
-Phase 5: Cluster 2 rollout, active CIP exploitation and decommissioning
-
-Phase 6: Likely decommissioning
-
-Figure 2 below illustrates the activities within six phases.
-
-Phase 1: Cluster 1 Fleet Deployment and Infrastructure Foundation
-
-January–June 2025
-
-Attackers brought Cluster 1 (185.82.73[.]0/24) online across four distinct waves in the Netherlands. Initial nodes focused on commercially available engineering workstation on TCP port 44818.
-
-Phase 2: Administrative Alignment and Coordinated Fleet Changes
-
-August–November 2025
-
-Aug. 18–20, 2025: Centralized operator shifts RDP from standard port 3389 to non-standard TCP 43589 across eight hosts simultaneously
-
-Nov. 24, 2025: Synchronized single-day scan targeting 16 global organizations (4,423 connections) distributed randomly across nine source IPs
-
-Phase 3: Master Image Rebuild and Bridge System Staging
-
-December 2025–February 2026
-
-Dec. 6–17, 2025: Fleetwide OS rebuild across Cluster 1, generating nine fresh self-signed RDP TLS certificates under DESKTOP-BOE5MUC
-
-Feb. 6, 2026: Bridge host 185.82.73[.]175 begins serving the WIN-UIFT12B70G4 certificate — five months prior to its rollout in Bulgaria
-
-Phase 4: Multi-Vendor Engineering Workstation Expansion
-
-March–July 2026
-
-The actor built out a dedicated workstation on 141.11.164[.]153, introducing a new vendor ecosystem monthly:
-
-March 2026: OPC-UA Discovery Server (TCP port 4840)
-
-April 2026: Commercially available engineering workstation administrator services (TCP port 8888) and data transport (port 102)
-
-May 2026: Commercially available engineering workstation over EtherNet/IP (TCP port 44818) and third-party licensing software
-
-June 2026: Commercially available SCADA gateway (TCP port 8088)
-
-Phase 5: Cluster 2 Rollout, Active CIP Exploitation and Decommissioning
-
-March–July 2026
-
-March–May 2026: Cluster 2 Phase A deploys in the Netherlands. Staging node .108 undergoes testing with OPC-UA.
-
-March 8–17, 2026: Confirmed SendRRData CIP protocol transactions target U.S. state government and academic OT networks.
-
-July 4–24, 2026: Cluster 2 Phase B emerges at BelCloud (Bulgaria) using pre-fabricated key 8a4dda1f....
-
-Phase 6: Likely Decommissioning
-
-July 2026
-
-July 24, 2026: Engineering workstation closes all administration ports and goes dark, marking the end of the observed infrastructure cycle
-
-Current Scope of the Scanning on Port 44818
-
-Cortex Xpanse telemetry shows the actor tooled for this specific commercially available engineering workstation and OT protocols across two hosts operating in parallel:
-
-141.11.164[.]153: EtherNet/IP active from May 2–July 23, 2026, one stage of a phased, 11-week ICS capability buildup on this host that also included proprietary protocols available on TCP port 102, OPC-UA and a deployed proprietary SCADA gateway
-
-185.225.17[.]225: EtherNet/IP active from June 6–July 3, 2026, overlapping the first host and still live as of this publication
-
-The overlap between these hosts indicates a sustained, parallel effort to reach devices on port 44818. The presence of a configured SCADA gateway on 141.11.164[.]153 shows the actor was equipped to communicate with controllers as well as manipulate the HMI and supervisory layer above them.
-
-Figure 3 below shows a flow chart of the attack chain.
-
-Reconnaissance and Active CIP Probing Operations
-
-Telemetry confirms TGR-STA-1128 executed wide-scale network scanning and active CIP protocol transactions against real-world infrastructure:
-
-Coordinated multi-source scanning (Nov. 24, 2025): All nine Cluster 1 hosts issued 4,423 outbound probes across 2,268 distinct ports targeting 16 organizations. Target verticals included U.S. state and local government, healthcare and higher education. Attackers distributed work randomly across all source IP addresses to evade threshold-based port-scan alerts.
-
-Confirmed application-layer CIP transactions: Host 185.82.73[.]164 engaged in confirmed CIP protocol interactions:
-
-cip-ethernet-ip-list-identity: Discovery probes querying device hardware, vendor ID and firmware
-
-cip-ethernet-ip-send-rr-data: Encapsulated request/reply transactions delivering explicit CIP service payloads
-
-On Oct. 4, 2025, the same host probed port 9600 alongside port 44818, demonstrating active multi-protocol discovery
-
-A Durable Detection Anchor
-
-The most resilient indicator in this campaign was a self-signed TLS certificate bearing the subject CN=WIN-UIFT12B70G4, served over RDP (TCP port 3389). We confirmed that only 11 such certificates existed across the entire internet.
-
-Each of the actor's hosts regenerated its own copy of this certificate, producing an identical subject name but a unique fingerprint per host. This reveals a shared Windows build image redeployed across the actor's rotating VPS estate. A second self-signed certificate, CN=DESKTOP-BOE5MUC, exhibited the same pattern.
-
-Because the actor's hosts are short-lived and rotate quickly, previously identified certificate-bearing servers are already offline. Defenders should therefore use this indicator as a standing certificate-transparency watch rather than a one-time scan. An alert on any newly appearing WIN-UIFT12B70G4 certificate will surface a freshly provisioned actor host during the narrow window before it is rotated out.
-
-Conclusion
-
-Over the 18-month analysis period, TGR-STA-1128 transitioned from focusing on internet-exposed products from a single vendor to expanding to focus on internet-facing products from multiple vendors. This group's systematic capability expansion demonstrates a strategic effort to target critical infrastructure regardless of the underlying vendor ecosystem. Their operational strategy includes automated disk-image cloning, pre-positioning replacement VPS clusters months in advance and misusing legitimate vendor software to bypass traditional endpoint security.
-
-This transition to a multi-vendor, persistent threat model signals that defenders can no longer rely on perimeter-based defenses or single-vendor awareness. The adversary’s strategy of pre-positioning infrastructure (leasing VPS clusters months in advance) and cloning master disk images demonstrates a level of operational discipline that mirrors state-backed intelligence operations.
-
-For critical infrastructure owners, the threat is no longer just the immediate act of disruption. It is the silent, ongoing existence of this pre-positioned access, waiting for attackers to activate it when the next flashpoint occurs.
-
-We recommend that organizations operating OT environments take immediate steps to reduce their internet attack surface:
-
-Eliminate internet exposure: Remove PLCs, HMIs and engineering workstations from public internet routing. Use out-of-band management with strict MFA controls
-
-Operationalize artifact detection: Implement network monitoring for the following:
-
-Non-standard RDP ports
-
-Russian-language ASP.NET fault responses on port 8082
-
-Certificate transparency watches for CN=WIN-UIFT12B70G4 and CN=DESKTOP-BOE5MUC
-
-Organizations are also encouraged to report suspected malicious activity to relevant cybersecurity authorities.
-
-Siemens has provided the following statement:
-
-This research and the CISA Alert AA26-231A issued on the matter reflect threat actors employing new techniques to exploit potential misconfigurations or insecure operations that Siemens identified recently in SSB-104599. Siemens will provide updates around this issue to potentially affected customers through our ProductCERT team. At this point in time, we have not identified increased attack levels or unknown vulnerabilities in Siemens ICS products.
-
-Siemens recommends that customers follow the Siemens' Operational Security Guidelines [PDF].
-
-Siemens provides cybersecurity assistance to customers through its Industrial Cybersecurity offerings.
-
-Palo Alto Networks customers can enhance their defenses for the threats discussed above through the following products:
-
-Advanced URL Filtering and Advanced DNS Security identify known domains and URLs associated with this activity as malicious.
-
-Idira Privileged Access Management (PAM) can help unify privileged access across human, machine and agentic identities to secure cloud access across multi-cloud environments. Building on proven PAM, it is designed to deliver centralized secrets management alongside modern controls like Just-in-Time access and Zero Standing Privileges. This enforces consistent least-privilege security across on-premises, cloud and SaaS targets.
-
-Idira Identity and Access Management (IAM) can help enable secure, unified access across human, machine and AI identities, balancing granular control with a seamless user experience. Powered by SSO, phishing-resistant MFA, passwordless login and enterprise password management, Idira IAM extends intelligent privilege controls and session security across the broader workforce to meet the security demands of today and tomorrow.
-
-Device Security is designed to proactively protect the specialized device attack surface of operational environments, providing deep visibility into industrial protocols, actionable risk insights, and adaptive security enforcement across all OT and IoT assets.
-
-Organizations can access tailored adversary intelligence, direct analyst consultations, and specialized exposure tracking through Unit 42 Threat Intel Services and its Deep and Dark Web Service.
-
-If you think you may have been compromised or have an urgent matter, get in touch with the Unit 42 Incident Response team or call:
-
-North America: Toll Free: +1 (866) 486-4842 (866.4.UNIT42)
-
-UK: +44.20.3743.3660
-
-Europe and Middle East: +31.20.299.3130
-
-Asia: +65.6983.8730
-
-Japan: +81.50.1790.0200
-
-Australia: +61.2.4062.7950
-
-India: 000 800 050 45107
-
-South Korea: +82.080.467.8774
-
-Palo Alto Networks has shared these findings with our fellow Cyber Threat Alliance (CTA) members. CTA members use this intelligence to rapidly deploy protections to their customers and to systematically disrupt malicious cyber actors. Learn more about the Cyber Threat Alliance.
-
-Indicators of Compromise
-
-Network Indicators (IP Addresses)
-
-Deployment Cluster 1: UltaHost/LayerSwitch (AS214036, NL)
-
-185.82.73[.]161 - Engineering Workstation EtherNet/IP node
-
-185.82.73[.]162 - MSMQ / .NET Remoting node
-
-185.82.73[.]164 - Active CIP probing node
-
-185.82.73[.]165 - Engineering Workstation EtherNet/IP node
-
-185.82.73[.]167 - Engineering Workstation EtherNet/IP node
-
-185.82.73[.]168 - Engineering Workstation EtherNet/IP node
-
-185.82.73[.]170 - Engineering Workstation Enterprise Desktop node
-
-185.82.73[.]171 - Engineering Workstation EtherNet/IP node
-
-185.82.73[.]175 - Bridge node to Cluster 2
-
-Deployment Cluster 2A: WorldStream (AS49981, NL)
-
-175.110.121[.]39 - Cloned image node
-
-175.110.121[.]41 - Cloned image node
-
-175.110.121[.]42 - Cloned image node
-
-175.110.121[.]107 - Cluster node
-
-175.110.121[.]108 - Sandbox node (OPC-UA / Renames)
-
-Deployment Cluster 2B: BelCloud/Redcluster (AS44901, BG)
-
-88.80.150[.]199 - Cloned image node (TCP port 57321)
-
-88.80.150[.]200 - Cloned image node (Active since January 2024)
-
-88.80.150[.]202 - Cloned image node
-
-Engineering Workstation and Active Threat Infrastructure
-
-141.11.164[.]153 - Dedicated Engineering Workstation (CDNEXT AS212238, CH)
-
-185.225.17[.]225 - Active EtherNet/IP targeting host
-
-Disposable OT Nodes
-
-193.187.148[.]113 - M247 (DE) OT scanning node
-
-194.5.212[.]153 - M247 (DE) OT scanning node
-
-135.136.1[.]133 - M247 (RO) OT scanning node
-
-5.252.179[.]25 - MivoCloud (MD) OT scanning node
-
-Host and Certificate Artifacts
-
-RDP Certificate SHA-256 (Cluster 2 - WorldStream): 6641e154aeabb9bd9a19ac385a90233c177541635f8c1d873365f434c580d4aa
-
-RDP Certificate SHA-256 (Cluster 2 - BelCloud): 8a4dda1f502269be2d2c21ad97fdbe732a8bb17936c04eb75ed680c553178529
-
-Windows computer name: DESKTOP-BOE5MUC (Cluster 1 RDP/CIP product name)
-
-Windows computer name: WIN-UIFT12B70G4 (Cluster 2 SMB target name/RDP CN)
-
-Windows computer name: WIN-BB892MB2CEH (engineering workstation CIP/OPC-UA/Ignition title)
-
-Operator local workstation: WIN-H1H07MIVESP (leaked via RDP lock screen)
-
-Additional Resources
-
-Intelligence-Driven Active Defense Report 2026 - Palo Alto Networks
 
 ### [Between Two Nerds: Learning to love China's hackers](https://risky.biz/BTN192/)
 2026-12-01 · Risky Business News
@@ -41791,16 +42207,20 @@ Advance-fee scams, where victims pay an upfront fee or deposit for goods or serv
 
 “The financial services sector cannot tackle this threat alone. We need stronger obligations on technology and telecommunications firms so that every sector exploited by fraudsters is held accountable and plays its part in preventing harm.”
 
+### [‘Black October’ Sees a 23% Rise in Ransomware Attacks, NCC Group reports](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZG9QVEJKVnZRYXlFN1VsUkJNa0luWm1KTER5LXBxU1M2bjhTRm1kRVc5VHdkSXVvOUtrV1ltTFN2S0xOUjgyVk1MdmtuMjZXZWZpRGVnYkVVOC1RYUJ0aXE5R2VsbUtOQWhoUjlUTThRMXpRM3p6Y1VJbGJxcHM3b2Y2eS1PQ0oxS3doenAxdGVzVVlENHBfbg?oc=5)
+2026-11-25 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [Beyond vendor due diligence: building operational resilience across supply chains | EY - US](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHVTd0lnQlJpRHhjd29WZGVod2gycVV0dEg0Q19HeGZ5aFFaVTdGUkJzbkRRRktLYWdDOHc2X0Z3V0k3RWg2MDNxSDVhYml2aDVHSXFvM3pKeDRzQUN5b3kxenFKLXFKeXdETU42ZGZQUWluc0NINHRPV3Y3VDhlR01rQUFiYkV1XzlKcDFZcHRDQVQ5Ylh4UkRkYnAyV2xIT2t1MllRWmQ0clFjb1E?oc=5)
+2026-11-25 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [9Questions — Michael Crean, SonicWall — How freaked out should PE and portcos be about cyberattacks?](https://news.google.com/rss/articles/CBMifkFVX3lxTE9oNzdlQU9qRDFZbDFSM1Z4WE5GRHFjdzdid1gxeTVQNER4cE5PNHZmMUlnNU1DeWxGalBpY0tMbVUwanpHWlhKbFpRQWZoZWJtTmlTVEdwU2ZQdlpvUjZWV2FHekhaby1VdTREWXZBOHE2Wjd6ZnozdHdKdEMwdw?oc=5)
 2026-11-25 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
 ### [Fake Minecraft Mod Steals Players' Session Tokens and Deploys Python Infostealer](https://news.google.com/rss/articles/CBMiYEFVX3lxTE12ZzcyZnJrbG9aei1YcEl6YU9NMkZKVXRoOC1ZQkFDTjQ0S0hvSHJ2Qy00cE5WWDRieEUyaEc1VFVZZ25qYXFSYlRnMW11SkRnUmZvMFNTbGpfTmJPeXU1MdIBZkFVX3lxTE5aUDlfeWZWV3NoV0hoemEwal95OGMzVFlFWjFkbjRHWjBTbGkzMXRSTzRpWVJET1J5My04NlVldEdDVzFRQkpzZV91dDZiMk9oR1l0U3A0b1ZXQUE5cUp4NWNhbUJRZw?oc=5)
 2026-11-25 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
-
-### [Beyond vendor due diligence: building operational resilience across supply chains | EY - US](https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHVTd0lnQlJpRHhjd29WZGVod2gycVV0dEg0Q19HeGZ5aFFaVTdGUkJzbkRRRktLYWdDOHc2X0Z3V0k3RWg2MDNxSDVhYml2aDVHSXFvM3pKeDRzQUN5b3kxenFKLXFKeXdETU42ZGZQUWluc0NINHRPV3Y3VDhlR01rQUFiYkV1XzlKcDFZcHRDQVQ5Ylh4UkRkYnAyV2xIT2t1MllRWmQ0clFjb1E?oc=5)
-2026-11-25 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [Risky Bulletin: Hackers breach CIA OSINT system](https://risky.biz/RBNEWS638/)
@@ -43057,12 +43477,12 @@ Can we verify the code those tools run? Does it match the publisher’s claims?
 
 Will we know when that code changes? Can you see changes to a tool that runs on someone else’s infrastructure?
 
-### [Hackers claim major research firm, leaking Roblox and KPMG details](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBNWxIb2FZX3Npd3o1a3RkYVNoQXo5RXYwSWxPWXhPemNsdjhmMDRuUmRBQTFLMmY1d0ZKQnRlaVhoWXB6aHpmTzJ5YjljaEZwUTJhWm5TMzR4OGI2NjhGOHZMS0lKaTAzZGVDaGhEODMyNjh3NHdDMA?oc=5)
-2026-11-24 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [Report: Deloitte finds manufacturing expanded in 2026 despite supply chain uncertainties](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmI0b3QxYjZlMGtXRWRQTGdHR1lLT29FNkE5UHNzRVVWbTMydVhyaDdjSXdXMllLaTI4VG1rRGJqWVpjNm9kalhHdVpzWlVpbHcxTUNlZFY2NnF0aXRnc0pWQ2NWOWFaY2lpNVhvTmxPNWlocEJsVHJZamxWV2N4RGpwS3NoaWJJUjBfTTFuTUFKaEpyaFgwbXQ3eDlBT3pFb0hfel90aVBMOGhOLXgxM1hsdzZOd2Y0bUxGNFN2WmpBREZLbHFZbW5FOWdDalZZcTV5ejdQT2VSbDVZenc?oc=5)
 2026-11-24 · Google News: Deloitte · Secureworks
+Evidence: aggregator · aggregator only · no text
+
+### [Hackers claim major research firm, leaking Roblox and KPMG details](https://news.google.com/rss/articles/CBMieEFVX3lxTFBBNWxIb2FZX3Npd3o1a3RkYVNoQXo5RXYwSWxPWXhPemNsdjhmMDRuUmRBQTFLMmY1d0ZKQnRlaVhoWXB6aHpmTzJ5YjljaEZwUTJhWm5TMzR4OGI2NjhGOHZMS0lKaTAzZGVDaGhEODMyNjh3NHdDMA?oc=5)
+2026-11-24 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
 ### [The Next Cyberattack Won’t Wait. Are You Ready?](https://cofense.com/blog/the-next-cyberattack-won-t-wait-are-you-ready)
@@ -43254,26 +43674,6 @@ By combining AI-driven detection, real-world threat intelligence, and human expe
 Learn how Cofense helps organizations balance AI-driven automation with meaningful human oversight. Explore the Cofense Phishing Defense Platform.
 
 Gartner Source: Jorg Heizenberg, Reduce AI Risk by Making Human “Guardians” Your Last Line of Defense, September 18, 2026, ID G00858549. GARTNER is a trademark of Gartner, Inc. and/or its affiliates.
-
-### [The Cyber Threats Behind Space Race 2.0](https://www.recordedfuture.com/blog/cyber-threats-space-race)
-2026-11-24 · Recorded Future · Recorded Future
-Evidence: first-party · single source · full text
-
-> From the 2022 Viasat attack to hacktivists blinding Iran's tanker fleet, cyberattacks on ground stations, vendors, and terminals are a serious threat
-
-The new space race isn't just rockets and lunar bases. From the 2022 Viasat attack to hacktivists blinding Iran's tanker fleet, cyberattacks on ground stations, vendors, and terminals are a serious threat. As Earth’s orbit fills with satellites and possibly even AI data centers, securing space matters as much as reaching it.
-
-Background
-
-There were 329 orbital launch attempts in 2025, up from 263 the year before. In the same year, a record 4,517 satellites were placed in orbit. 87% of these satellites were commercially owned; they are part of a space economy that reached $686 billion in 2025 and is set to skyrocket further.
-
-In April 2026, Artemis II completed a crewed lunar flyby, the first humans beyond low Earth orbit since 1972. In March, NASA paused the Gateway station and pivoted to building a lunar base instead. Beijing expects taikonauts on the Moon's surface by 2030 and a functioning International Lunar Research Station by 2035.
-
-The first space race ended with the Cold War, but now that geopolitical competition is escalating, the second space race has begun, and cybersecurity will play a vital role in the outcomes.
-
-This is because thousands of new satellites are computers running software written by people. So is every lander, rover, and relay that follows them to the Moon. They also all have a connection to a ground station on Earth, which is connected to the internet. Therefore, as the second space race accelerates, the risk of cyberattacks affecting space operations is rising exponentially year after year.
-
-Figure 1: A Long March-10B carrier rocket takes off from China's Hainan province in July 2026 (Source: CNN)
 
 ### [Supply chain resilience in a semiconductor-powered world](https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world)
 n/d · McKinsey Insights · McKinsey
