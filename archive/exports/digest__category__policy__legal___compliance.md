@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-25 03:55 PHT
-62 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-25 10:28 PHT
+61 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (62)
+## Policy, Legal & Compliance (61)
 ### [Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit](https://blog.qualys.com/product-tech/2026/12/24/strengthening-uk-telecommunications-security-compliance-with-qualys-policy-audit)
 2026-12-24 · Qualys Blog · Qualys
 Evidence: first-party · single source · full text
@@ -576,10 +576,6 @@ Blockchain and crypto companies can deploy the following measures to reduce the 
 Deploy endpoint detection and response (EDR) solutions on all devices that access the company network, including employee-owned devices if permitted for company use
 
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes
-
-### [Evolving model risk management: From regulatory compliance to enterprise-wide strategic governance](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdW5Zd3RJZ2tLSU1UU1JSQ0R3V000U0o0Rm94Ujk0eHpiZVNFbVdpaWI1UDlwWVVXRGFiOHMybXNEVWszdUZpdWpOWk9xMTUyd0I1Y1JPWTdiMzJYb1NSd0tJbE1GdDM0c1dXSV9ibzJNU0JFZWpYYXdneTZFaUg5WWFmMXI5c1hIWU10cFhGbTJUX0RmVDVBWEI3bHVXSmo4ODY3NzE4WTNRVE5XQTVxeV85UFdKVWdHNkV0ajBYZkdNRmt2QUJ6WE1fVGVXQ0hxTlozWFpac1ZpZw?oc=5)
-2026-12-17 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
 
 ### [Akira Ransomware Takedown: Halcyon on Why It Matters](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5)
 2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton

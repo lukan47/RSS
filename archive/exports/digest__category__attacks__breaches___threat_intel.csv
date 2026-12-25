@@ -1,5 +1,111 @@
 ID,Story,Date,Category,Vendor,Source,Modules,Type,Title,Link,Context,Full Text,Source Type,Sources In Story,Text Status
 d8d9e6252cf2,d8d9e6252cf2,2027-02-09 16:00 UTC,"Attacks, Breaches & Threat Intel",,Dark Reading,Attack Surface Discovery,Article,[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats,https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats,,,press,1,none
+70436e318abc,a3406e371ea2,2026-12-25 01:45 UTC,"Attacks, Breaches & Threat Intel",,Security Affairs,Data Security Posture Management,Article,Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People,https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html,” The attackers appear to have exploited a weakness in an application connected to a customer feedback survey service,"Singapore’s NHG Health confirms unauthorized access to personal data of 1.1 million people, but finds no evidence of data exfiltration.
+
+NHG Health, one of Singapore’s public healthcare groups, has disclosed unauthorized access to its customer relationship management (CRM) system that affected the personal information of approximately 1.1 million people. The incident involved an external cloud-based system used to manage administrative interactions with patients and residents, not the systems that store medical records.
+
+“NHG Health and Synapxe are investigating an unauthorised access to NHG Health’s customer relationship management (CRM) system.” reads the notice of incident. “The incident was detected on 22 December 2026 during a check for cybersecurity threats. NHG Health uses the CRM system primarily to manage administrative interactions with residents and patients.”
+
+NHG Health and Synapxe, Singapore’s public healthcare technology provider, said they detected the incident on December 22, 2026, during a routine check for cybersecurity threats. An analysis of historical logs then revealed suspicious activity dating back several months.
+
+“Preliminary findings indicate that the unauthorised access occurred over three occasions in August and September 2026. The activity appears to have involved an application weakness associated with a vendor service used to support customer experience surveys.” the notice continues. “The unauthorised access involved a session key that was misused, making it harder to distinguish between authorised and unauthorised system access.”
+
+The attackers appear to have exploited a weakness in an application connected to a customer feedback survey service. Investigators also found that a session key had been misused, making it harder to distinguish unauthorized activity from legitimate access. The organizations haven’t established exactly how the attackers gained access, and the investigation is still underway.
+
+The incident exposed personal information used for administrative purposes. The affected data includes names, contact details, National Registration Identity Card (NRIC) numbers, ages and administrative codes for chronic diseases.
+
+The organizations stressed that the incident didn’t affect the systems holding patients’ medical records or financial information. Credit card and banking details were also stored separately and weren’t accessed.
+
+Patient records and financial details were stored separately and weren’t accessed. The breached CRM system was isolated from critical healthcare systems.
+
+“Personal information relating to approximately 1.1 million individuals was accessed without authorisation. The information is used for operational and administrative purposes and include names, contact details, NRIC numbers, age, and administrative codes for chronic diseases.” the healthcare organization says. “Patient medical records, credit card details and banking details are held in separate systems and were not accessed. The affected CRM system is hosted in an external cloud environment and is physically separated from our critical healthcare systems or medical records.”
+
+NHG Health and Synapxe disabled the affected account and took the customer experience survey service offline to prevent further unauthorized access. They’re also reviewing internet-facing systems and adding security measures. The incident has been reported to Singapore’s Cyber Security Agency (CSA) and Personal Data Protection Commission (PDPC), and the organizations have filed a police report.
+
+Singapore Health Minister Ong Ye Kung said investigators found no evidence that data had been altered, corrupted, downloaded or exfiltrated, and no ransom demand had been received. He suggested the incident may have been an opportunistic attack using AI tools to exploit software vulnerabilities. Investigators found no similar breaches in the CRM systems of SingHealth and NUHS. Ong warned that AI-driven attacks are widening the gap between attackers and defenders, allowing individuals to breach defenses built by many organizations over months.
+
+The Health Ministry is strengthening cyber hygiene, system redundancy and network isolation, increasing patching and using AI for penetration tests. He called for greater investment, cooperation across the IT sector and a better balance between digital services and data protection.
+
+NHG Health is warning patients and residents to watch out for phishing messages and identity fraud attempts. Attackers could use the exposed personal details to make fraudulent calls, emails or text messages appear more convincing.
+
+The organization advises anyone receiving an unexpected message claiming to come from NHG Health or a government agency to verify the sender through official contact details. It also warns people not to open suspicious links or share passwords and one-time passwords.
+
+“Stay alert to possible identity fraud and phishing.” concludes the report. “If you receive an unexpected call, email or message claiming to be from NHG Health or a government agency, use the contact details on the organisation’s official website to verify who contacted you before responding. Do not click on suspicious links or share passwords or one-time passwords.”
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, Singapore)",press,4,full
+8453a75192e2,a3406e371ea2,2026-12-24 15:35 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Data Security Posture Management; Threat Intelligence,Article,Singapore healthcare data breach impacts 1.1 million people,https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/,"1 million people, with the country’s health minister indicating that threat actors may have used AI tools in the attack","Singapore’s NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country’s health minister indicating that threat actors may have used AI tools in the attack.
+
+NHG Health is a public healthcare group serving central and northern Singapore, operating hospitals, clinics, and other healthcare facilities.
+
+In a joint statement⁠ issued Thursday, NHG Health and Synapxe, Singapore’s public healthcare IT provider, said the breach was discovered on December 22 during a check for cybersecurity threats.
+
+After detecting unusual access, the IT team analyzed historical logs and found that threat actors had breached NHG Health’s customer relationship management (CRM) system on three occasions in August and September 2026.
+
+The attackers gained access through a feedback survey application used to manage interactions with patients and residents.
+
+The investigation indicates that the attack involved an application weakness associated and the misuse of a session key, making it harder to distinguish the attackers’ activity from legitimate system access.
+
+Following the discovery of the breach, NHG Health and Synapxe disabled the affected account and took customer experience surveys offline.
+
+The personal information exposed in the breach includes:
+
+Names
+
+Contact information
+
+National Registration Identity Card (NRIC) numbers
+
+Ages
+
+Administrative codes for chronic diseases
+
+The organizations stressed that the affected CRM system is hosted in an external cloud environment that is isolated from systems containing patient medical records and financial information, which were not exposed in the breach.
+
+In a Facebook post⁠, Singapore Health Minister Ong Ye Kung said that investigators had found no evidence that data was modified or exfiltrated, and that no ransom demands had been received.
+
+“This suggests that it may have been yet another opportunistic attack using AI tools to exploit vulnerabilities,” said Ong.
+
+The minister said that vendors involved with the application include NTT, Avanade, Microsoft, Sitecore, and Vercel, but did not identify which vendor’s software contained the suspected vulnerability.
+
+No further breaches have been detected after a security update was installed in October.
+
+Ong warned that AI-powered cyberattacks are making healthcare and other public service systems increasingly vulnerable, prompting Singapore’s Ministry of Health to increase the frequency of security updates and begin using AI to conduct penetration tests.
+
+“A cyber wall that takes many parties to build over months can be breached by a lone attacker equipped with a widely accessible but powerful AI tool,” said Ong.
+
+The disclosure comes amid a growing wave of AI-powered cyberattacks targeting corporations and government agencies worldwide.
+
+Recent cyberattacks linked to offensive AI frameworks include the DEUTZ software supply-chain attack⁠, a breach at the U.S. Department of Justice⁠, and a campaign targeting semiconductor manufacturers, federal agencies, and media organizations⁠.
+
+While many recent attacks have involved the ARTEX offensive AI framework, Singaporean authorities have not disclosed whether any specific AI tools were used in the NHG Health breach.
+
+The incident has been reported to Singapore’s Cyber Security Agency, Personal Data Protection Commission, and police.
+
+NHG Health is warning patients to be on the lookout for potential identity fraud and phishing attacks.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Yazio data breach exposes personal data of 26.5 million users
+
+AI-powered ARTEX attacks target US chipmakers, federal agencies
+
+Quest Diagnostics breach exposes health data of 2.45 million patients
+
+FBI urges automated defenses against AI-powered cyberattacks
+
+Monash IVF data breach exposes fertility, patient data",press,4,full
 3169238a1354,3169238a1354,2026-12-24 17:54 UTC,"Attacks, Breaches & Threat Intel",,Security Affairs,Data Security Posture Management; Identity Security Posture Management,Article,KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users,https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html,"Attackers also carried out operations to extract customer data, which the company discovered the following day","KFC Japan warns that a data breach at a cloud provider may have exposed personal information of up to 17.45 million app members.
 
 KFC Japan has disclosed a data breach involving a cloud-based analytics service run by an external provider. The incident may have exposed personal information belonging to as many as 17.45 million members of the company’s mobile app, although KFC says this figure represents the population under investigation, not the confirmed number of victims.
@@ -4333,67 +4439,6 @@ Hackers steal data of 1.6 million SBC Medical Group customers
 Baker Tilly notifies clients of data breach at third-party provider
 
 Notion says Fireworks breach exposed customer AI chat transcripts",press,1,full
-d47790fb521f,d47790fb521f,2026-12-22 16:25 UTC,"Attacks, Breaches & Threat Intel",,Bleeping Computer,Data Security Posture Management; Identity Security Posture Management; Cloud Risk Management,Article,Hackers breach Microsoft Cloud Partner environments at Dicker Data,https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/,"Dicker Data confirmed that attackers successfully accessed several of these tenancies, although it has not yet found any evidence of data theft or loss","Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies.
-
-The intrusion occurred between December 19 and 20 and targeted 62 tenancies managed by 53 partners. Dicker Data confirmed that attackers successfully accessed several of these tenancies, although it has not yet found any evidence of data theft or loss.
-
-“The unauthorized party used stolen credentials to sign in to the environments we use to administer our partners' Microsoft services,” the company says.
-
-“They bypassed the multi-factor authentication (MFA) enforced across our tenancies by using Temporary Access Passes, a Microsoft sign-in feature.”
-
-“They then used our delegated administrative access to create user accounts, assign administrator privileges and reset user passwords in the affected tenancies.”
-
-A Temporary Access Pass (TAP) is a time-limited passcode issued by an authorized Microsoft Entra ID administrator that allows a user to sign in without their usual authentication method.
-
-Abuse of TAPs is a documented security risk, and Microsoft Defender offers dedicated detection mechanisms and alerts for suspicious TAP-based sign-ins.
-
-Dicker Data is Australia’s largest technology distributor, offering hardware, software licensing, cloud infrastructure, cybersecurity solutions, and technical support for partners such as Microsoft, Cisco, Dell, HPE, Lenovo, HP, and VMware.
-
-The company acts as an intermediary between major technology vendors and IT resellers or managed service providers (MSPs), who subsequently serve businesses and organizations.
-
-The security breach targeted Microsoft tenancies that likely belonged to Dicker Data customers, such as its reseller and MSP partners and their end customers.
-
-BleepingComputer contacted the company for clarification and further details about the incident. In response, Dicker Data shared a best-practice guide it had sent to customers who were not identified as affected by the cyberattack.
-
-The document includes checks for signs of compromise in Microsoft 365, Entra ID, or Azure from any source, as well as indicators of compromise (IoCs) specific to the investigated incident, such as:
-
-usernames starting with zz, zed, or gdapops, usually followed by a 4- or 5-digit number (e.g., zzpt7046, zz7906probe, zedop7619, gdapops10758)
-
-Microsoft Azure CLI, application ID 04b07795-8ddb-461a-bbee-02f9e1bf7b46
-
-IP addresses in the 38.179.74.0/24, 149.126.93.0/24, 154.64.155.0/24 ranges
-
-user agents: python-requests/2.34.2, Python-urllib/3.12, curl/7.88.1, curl/8.21.0, Mozilla/5.0 (X11; Linux x86_64; rv:120.0) Gecko/20100101 Firefox/120.0
-
-Dicker Data says it has notified all affected partners directly and noted that the investigation to determine the full scope of the incident is still underway.
-
-The company said the incident did not affect its internal systems, billing platform, or website.
-
-As part of its response, Dicker Data revoked active sessions, rotated account credentials, temporarily disabled TAP creation, and tightened administrative controls.
-
-Despite those measures, the firm warned that attackers may have established persistent access to affected tenants through rogue admin accounts or app registrations, and recommended that affected companies conduct additional investigations.
-
-Partners, even those not contacted by Dicker Data, are advised to audit their Microsoft tenants for unauthorized accounts, privilege changes, application registrations, password resets, and changes to authentication settings.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-Microsoft’s Agent Framework PyPI package compromised to steal credentials
-
-Vercel removes 9,100 malicious AI skills stealing Windows credentials
-
-Hackers hijack AOMEI update servers to secretly spread malware
-
-Microsoft: Windows IIS2Bleed flaw now exploited in attacks
-
-Microsoft: Users may need to reinstall Windows to fix update failures",press,1,full
 5ac384f11968,5ac384f11968,2026-12-22 20:50 UTC,"Attacks, Breaches & Threat Intel",Cloudflare,Cloudflare Blog,Network Security; Endpoint Security; Vulnerability Management,Article,Introducing Autonomous WAF: The attack is in the pattern,https://blog.cloudflare.com/autonomous-waf/,"Today, we are announcing Autonomous WAF, a new capability of Cloudflare WAF that analyzes a zone's traffic over time to identify anomalies, stateful attacks, and agentic...","Web Application Firewalls (WAFs) are very good at answering one question: does this request look like an attack? A SQL injection payload, a path traversal, or an exploit for a known vulnerability each carries a signature that a WAF can recognize in a single request and block before it reaches the origin. Cloudflare Managed Rules answer that question for every request that is processed by our WAF.
 
 Over the last few weeks, we have seen more attacks from agentic offensive frameworks such as ARTEX. They chain off-the-shelf scanners, mine a site's JavaScript for API routes, and rotate tools and IP addresses as they go. Most of their requests match no signature and look harmless on their own. The attack is in the pattern: one client requests /backup.zip, /db.sql, and /.env, tries a few passwords on the login page, then calls /api/admin/users. When an IP address gets blocked, the requests continue from a new one, with a different TLS fingerprint, picking up where the last one stopped.
@@ -4550,47 +4595,6 @@ Follow me on Twitter: @securityaffairs and Facebook and Mastodon
 Pierluigi Paganini
 
 (SecurityAffairs – hacking, data breach)",press,5,full
-2a9abe3708fb,2a9abe3708fb,2026-12-22 18:56 UTC,"Attacks, Breaches & Threat Intel",,Security Affairs,Data Security Posture Management; Threat Intelligence,Article,ShinyHunters: US Unmasks Two Suspects Behind Major Data Theft Campaigns,https://securityaffairs.com/206197/cyber-crime/shinyhunters-us-unmasks-two-suspects-behind-major-data-theft-campaigns.html,"” There was an earlier BreachForums, though: the first version launched in March 2022 and went dark in March 2023 when police arrested its owner, Conor Brian Fitzpatrick, who...","US prosecutors charge two alleged ShinyHunters members with data theft, extortion and running BreachForums, a major hacking forum.
-
-On December 21, US prosecutors put names to two members of ShinyHunters, one of the best-known hacking groups of the past few years. A grand jury indictment unsealed in the US District Court for the Western District of Washington charges Adel Zohair El Mainy, 23, of Bolbec, France, and Rafael Lenoir, 27, of Valdallière, France.
-
-Both men face two counts of conspiracy and one of conspiracy to commit wire fraud. El Mainy also faces two counts of aggravated identity theft and five counts of wire fraud. US and French authorities worked closely on the case, and police arrested both men in France in 2025, where they’ll stand trial.
-
-“The indictment, returned in December 2025, charges Adel Zohair El Mainy, 23, of Bolbec, France, and Rafael Lenoir, 27, of Valdalliere, France, with two counts of conspiracy and conspiracy to commit wire fraud. It further charges El Mainy with two counts of aggravated identity theft, and five counts of wire fraud.” reads the DoJ’s press release.
-
-“The indictment details El Mainy’s and Lenoir’s participation in a scheme to hack and steal data from over 60 companies, including many American companies, between 2020 and 2021, as well as their conspiracy to operate BreachForums from 2023 to 2025.”
-
-The indictment covers three things. First, the two allegedly helped hack and steal data from more than 60 companies, many of them American, in 2020 and 2021. Second, they allegedly ran BreachForums from 2023 to 2025, and third, El Mainy allegedly extorted at least 30 victims over the same period.
-
-According to the indictment, a group of cybercriminals in France formed ShinyHunters by January 2020 to make money. They hacked into private companies, stole confidential and proprietary data, and sold it on dark web forums such as RaidForums. A 2021 indictment had already charged three other members of the group.
-
-One of them, Sebastien Raoult, was extradited to the US and sentenced to three years in prison in 2024. During sentencing, the court estimated that ShinyHunters had caused more than $6 million in losses in 2020 and 2021. Raoult was sentenced in January 2024. In October 2026, Jordanian police also arrested Saif al-Din Khader, a suspected ShinyHunters leader.
-
-“As detailed in the indictment, in 2020 and 2021, these two defendants were key participants in the ShinyHunters hacking group, which stole data and demanded ransoms from more than 60 companies, including some in the Western District of Washington,” said Acting U.S. Attorney Neil Floyd for the Western District of Washington. “Then, El Mainy adopted ShinyHunters as his individual moniker and continued extorting hacking victims between 2023 and 2025. Not only did El Mainy lie to companies to obtain ransom payments, he also stole from other hackers by lying about the amount of ransom payments and keeping more than his agreed-upon share.”
-
-Prosecutors say El Mainy used the ShinyHunters name for his own operation by 2023. Between July 2023 and June 2025, he allegedly targeted at least 30 organizations, demanded over $30 million and collected more than $6.9 million. He sometimes hacked systems himself, but also handled extortion for other hackers. He allegedly kept stolen data after receiving payment, falsely claimed ShinyHunters was behind some attacks, and lied to partners about payments to keep a larger share.
-
-In June 2023, El Mainy and Lenoir allegedly set up BreachForums, a site where members bought and sold hacked data to use in more fraud. The indictment says they ran it until June 2025, with El Mainy presenting himself as the owner under the ShinyHunters name.
-
-“BreachForums soon became one of the largest, if not the largest, English-language hacking forums in the world. By March 2025, BreachForums had more than 292,000 members. El Mainy allegedly sold data on the forum himself.” states the press release. “In January 2024, El Mainy allegedly sold a database containing 70 million customer records, including social security numbers, hacked from a telecommunications company.”
-
-There was an earlier BreachForums, though: the first version launched in March 2022 and went dark in March 2023 when police arrested its owner, Conor Brian Fitzpatrick, who went to prison in September 2025. Police seized the second version in May 2024, and a replacement was back online within weeks, SecurityWeek reports.
-
-El Mainy also sold data on the forum himself. In January 2024, he allegedly sold a database of 70 million customer records, Social Security numbers included, taken from a telecom company. The indictment doesn’t name the company, but SecurityWeek links the sale to the 70 million AT&T records ShinyHunters claimed to have in 2021.
-
-Prosecutors say El Mainy expected he might be arrested and planned to hide his role by making it look as if other people were behind the attacks. He allegedly gave others access to ShinyHunters accounts so they could continue operating and create doubts about whether police had caught the real operators. El Mainy has been in French custody since June 2025, while Lenoir was arrested in September 2025. US prosecutors filed charges against both in 2025 and recently asked the court to unseal the indictment.
-
-US officials say the two played a key role in ShinyHunters’ data theft, extortion and stolen-data trading activities. The FBI also highlighted its cooperation with French authorities, stressing that international partnerships are essential to identify and prosecute cybercriminals, regardless of the aliases they use or where they operate.
-
-The charges carry severe penalties. Conspiracy counts carry up to 10 years in prison, while wire fraud charges can bring up to 20 years per count. Conspiracy to commit wire fraud carries up to 27 years, and aggravated identity theft adds a mandatory two-year sentence. The FBI Seattle Cyber Squad led the investigation, with support from other US offices, the DOJ and French law enforcement. The DOJ says its cybercrime unit has secured convictions against more than 220 criminals since 2020 and obtained court orders to return over $500 million to victims.
-
-“Cybercriminals may hide behind aliases and operate across borders, but neither will shield them from American justice,” said Assistant Attorney General A. Tysen Duva of the Justice Department’s Criminal Division. “Today’s charges against two alleged members of ShinyHunters demonstrates that the Department will uncover the individuals behind even the most prolific online criminal personas and work with international partners to bring those responsible for major cybercrime schemes to justice.”
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, THE CYBERCRIME FACTORY)",press,1,full
 2f96c59bc00f,2f96c59bc00f,2026-12-22 23:01 UTC,"Attacks, Breaches & Threat Intel",,The Hacker News,Identity Security Posture Management; Email and Collaboration Security; AI Security,Article,New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA,https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html,""" The second sign-in has been found to originate from a France-based IP address (""94","Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.
 
 The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure containing a funding agreement PDF and a calendar invitation for a payment reminder.
@@ -10434,37 +10438,6 @@ Step 4. Managing results
 Develop a policy for retaining events and alerts in the SIEM. Take into account source criticality, the value of historical data for investigating security incidents, event stream volume, and regulatory requirements.
 
 Define scenarios for integrating the SIEM into overall cybersecurity processes. Decide where, in what format, and through which channels the system’s output should be delivered.",first-party,1,full
-c23c5fb6e02f,c23c5fb6e02f,2026-12-21 09:03 UTC,"Attacks, Breaches & Threat Intel",,CSO Online,Data Security Posture Management,Article,From privilege creep to cyber breach,https://www.csoonline.com/article/4263163/from-privilege-creep-to-cyber-breach.html,"When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder","When a user account is compromised, the attacker can potentially gain the same level of file access as the legitimate account holder. Granted, additional authentication and restrictions can limit the scope for exposure, but permissions are a significant factor in determining what the attacker can reach.
-
-It’s ironic that even for legitimate users, some of their access rights may no longer be needed or deemed secure. As a result, the impact of a breach depends, at least in part, on decisions made well before the account was compromised. In fact, these vulnerabilities can be years in the making.
-
-Ideally, a CISO needs visibility into who can reach sensitive data to identify unnecessary access before it becomes a security incident. In complex organizations with thousands of employees, contractors, partners and other authorized stakeholders, maintaining that visibility (and acting on it) can be a significant challenge.
-
-The permissions blind spot
-
-It’s almost inevitable that access permissions will accumulate over time like growth rings on a tree. Known as privilege creep, this can happen in a variety of circumstances, such as when a user changes role or gains access to files for a project that has since ended. Temporary access may also remain in place after a colleague returns from leave. In other cases, a user may be added to a group or a shared folder without anyone reviewing whether they still need access granted through an earlier membership.
-
-Elsewhere, users may be given emergency access privileges that should be revoked but, for whatever reason, remain active. Whatever the root cause of this accretion, as data is copied or moved, permissions can become harder to trace, and sensitive information may remain accessible to people who no longer need it. Unless security teams can access a current view of who can access what, they can’t identify where unnecessary access could increase the impact of a compromised account.
-
-Anecdotally, many people will be familiar with examples of colleagues retaining access to systems or information after moving into a different role. Empirically, there is evidence to back this up, with a 2025 survey finding that 73.9% of respondents agreed that some people in their organizations had access to systems or applications they did not need, or had overly permissive accounts that created unnecessary risk.
-
-Who needs access and why?
-
-Assessing where the risks are and what action needs to be taken to improve security requires business context. While the security team can identify who has access to a set of files, it may not know why that access was originally granted. This is where the data owner plays an important role by helping determine which files are used and which people need them for their current work.
-
-This gives the security team a basis for reviewing permissions that appear unnecessary before changing them. Involving the owner also helps prevent the removal of access that is still needed for occasional tasks.
-
-Where access no longer serves a business purpose, it can be removed. This reduces the amount of information that may be available through an affected account. Should that account later be compromised, the attacker’s reach is limited by the permissions that remain in place.
-
-The change then needs to be verified, as removing an individual permission, for example, may not eliminate access if the user can still access the same files through a group. A follow-up review of the account’s effective access can confirm whether the change has had the intended result.
-
-The point is that data and the access rights businesses provide have a lifecycle. Without insight into who can access what and, equally important, when that access should end, there’s inherent vulnerability.
-
-These checks and balances need to be an ongoing process. New data keeps appearing, existing files are copied or moved, and people’s responsibilities change. Permissions that are appropriate today may need to be reviewed again as the context changes.
-
-The same applies when data is restored from an archive. A common and costly mistake is to bring back the access permissions that were in place when the data was archived. A lot can change between archiving and restoring. Users may have changed roles or left the company. Business policies may have been rewritten, and new regulations may apply. Restored data should get permissions based on who needs access now, not on who had access then.
-
-For the CISO, the objective should be to maintain enough visibility to identify unnecessary access and act on it before an incident occurs. That creates a stronger basis for limiting the potential exposure should an account be compromised.",press,1,full
 4c8f21ff2ec9,4c8f21ff2ec9,2026-12-21 08:01 UTC,"Attacks, Breaches & Threat Intel",,Malwarebytes Labs,Vulnerability Management; AI Security; Mobile Security,Article,A week in security (December 14 – December 20),https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-14-december-20-2,Last week on Malwarebytes Labs: A not-so-secret key exposed every Govee smart device on the planet Booking,"Last week on Malwarebytes Labs:
 
 A not-so-secret key exposed every Govee smart device on the planet
@@ -12850,7 +12823,6 @@ ebb9f634ae7fec9b4627b7d33479ea802454e661
 2c659f552f54428dc6bc8c7212741e897344b7a0
 
 6f01cd49c559ff36f86ddb79d1833f591f81c9ea",first-party,1,full
-45d4a011eb6c,45d4a011eb6c,2026-12-18 07:40 UTC,"Attacks, Breaches & Threat Intel",WWT,Google News: WWT,N/A,Article,2027: WWT launches grassroots voter sensitisation campaign in Kogi East,https://news.google.com/rss/articles/CBMiowFBVV95cUxNR055eFd4Yy1lOGtTN0R5X1pYXzhFYWVUS05xdnN2VTBETU1qaHVrYmtLSXBiVUlTRW91NFdGblZoTENHLXZvcVgyWG5pWTZnbjRiOVVHTDVYZURhbnhYcEszZVBfMUxwa3hYYmx6TlBMbDNHTEZmXzdseFViMGdqX1dqeXI1SXZKT1JXbGdfZnlPdG5VS3JnUG9EVDRUcjlKZXQw0gGoAUFVX3lxTE1FN0hGX3lTMnV0RHk3RXhqN1lFMEppNllhM1Y0d0tER3BKeXc2OUNGREd2UGZjS1JhRFlDRjhoWUkxSjRpT1oxWEY5dFlZWnhFR0UtbTc4Zzc4UnVZV00tSUtNZXhBSi1PMnBTNkR3cnJabTRweE9hcXliVlNvR1lBOE9feDhRd19PVVNBMXQ4LXBnTUdhUFJua2Z3X05zdjJrWGhMQ2tWaQ?oc=5,,,aggregator,0,none
 d23cde6cf9f4,d23cde6cf9f4,2026-12-18 01:04 UTC,"Attacks, Breaches & Threat Intel",,SANS ISC,Vulnerability Management,Article,"Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",https://isc.sans.edu/diary/rss/33636,The SANS FOR578 (Cyber Threat Intelligence) curriculum emphasizes a foundational truth: data and information are not intelligence until they are analyzed and delivered to answer...,"If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager's) are flooded with variations of the same message from senior leadership: ""Saw this in the news: are we vulnerable? What are we doing about it?""
 
 The sheer volume of recent vulnerabilities uncovered by improved AI-assisted scanning, combined with AI-enabled attack tools that, as the UK National Cyber Security Centre (NCSC) noted in its 2026 Annual Review, substantially increase the scale and speed of familiar attack techniques, has already put security teams at serious risk of responder burnout. When adversaries operate at that tempo, anything that can be done to reduce unnecessary strain on responders must be considered. Every hour your team spends answering ad-hoc executive inquiries is an hour stolen from incident coordination and response. Establishing a communication channel in advance can go a long way to reducing the impact of these queries.
@@ -14280,7 +14252,7 @@ It told package repository users to swap in the new signing key before their nex
 Aikido Security advised pausing automatic Redis upgrades and staying on releases from before December 14 until Redis completed its release checks and APT key rotation.
 
 Redis was also moving signature generation into AWS Key Management Service, which it said ""keeps the private signing keys out of GitHub Actions.""",press,1,full
-c4a073dea126,74fb08080c6e,2026-12-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Fortinet Threat Research,Endpoint Security; Network Security; Cloud IPS; Vulnerability Management,Article,From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign,https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign,FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda,"Conclusion
+74fb08080c6e,74fb08080c6e,2026-12-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Fortinet Blog,Endpoint Security; Network Security; Cloud IPS; Vulnerability Management,Article,From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign,https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign,FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda,"Conclusion
 
 Unpatched edge hardware remains an easy foothold. A single script can install an implant designed for the correct CPU in memory-backed storage and schedule it to relaunch at every boot. Once active, it gives operators broad control over the host, while tampered pclntab metadata makes reverse engineering harder. Defenders should update or retire affected devices, keep administrative web panels off the internet, check /etc/rc.local for unexpected entries, and block the listed domains and IP addresses.
 
@@ -14317,7 +14289,7 @@ snowgirl[.]zki[.]lol ingest[.]zki[.]lol 5[.]161[.]217[.]124
 Files
 
 04b30666c874f522bd1af91deef2b19a4dba7f1ed55ae1a9546b6c2f2fdac7b3 937ad04de87892a1956cee1bb22beddb810740978308f8a1b7d8e5c2f810812c 8996ab82a143d5847bc314b602fe1b43017f292ff9e547e025758f2c99eec678 2a9b7177b71e68e0e37ab4b981844744e468a06c83e0112139207e112a89ef58 aef6249d5e30a2ecbac3ae595ad44f405d3ecafbbd2dd8683a5cbe69efc23fdd",first-party,2,full
-74fb08080c6e,74fb08080c6e,2026-12-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Fortinet Blog,Endpoint Security; Network Security; Cloud IPS; Vulnerability Management,Article,From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign,https://feeds.fortinet.com/~/977269583/0/fortinet/blogs~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign,FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda,"Conclusion
+c4a073dea126,74fb08080c6e,2026-12-17 14:00 UTC,"Attacks, Breaches & Threat Intel",Secureworks,Fortinet Threat Research,Endpoint Security; Network Security; Cloud IPS; Vulnerability Management,Article,From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign,https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign,FortiGuard Labs provides an IPS signature against attacks exploiting the following vulnerabilities: CVE-2018-14558: 49352 Tenda,"Conclusion
 
 Unpatched edge hardware remains an easy foothold. A single script can install an implant designed for the correct CPU in memory-backed storage and schedule it to relaunch at every boot. Once active, it gives operators broad control over the host, while tampered pclntab metadata makes reverse engineering harder. Defenders should update or retire affected devices, keep administrative web panels off the internet, check /etc/rc.local for unexpected entries, and block the listed domains and IP addresses.
 
@@ -17529,7 +17501,6 @@ Searchlight Cyber: NemesIIS technical write-up
 Microsoft: Critical ASP.NET/IIS vulnerabilities, exploitation, mitigation and Defender guidance (machine-key rotation)
 
 Datadog Security Labs: NemesIIS exploitation and detection",first-party,1,full
-0dd96c0ca662,0dd96c0ca662,2026-12-15 18:53 UTC,"Attacks, Breaches & Threat Intel",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,"Booz Allen, IRS Hit With Another Suit Over Littlejohn Tax Leak",https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFVQd2huTTZvMnlNMFNUVHlsMXBTc1NQYTF2VDVrc0dwS2FKTGI3Q2lQVU1odGVoblZHcVFjX0pPQUtGVzcwVDhycVZNMzA1WDB1WXFYdjRVSmQ4enJ2OFJfQWVPTEQ5QTg0UnFzcTk5Y09sNHpFNWtsYng1a3BhVFhOOW5HbmNBbUpkWEM4R3FXbGlydFdDczFHMExUUkdnTEs4QnlWNFlFQ1ps?oc=5,,,aggregator,0,none
 ca718bc6bec1,ca718bc6bec1,2026-12-15 16:08 UTC,"Attacks, Breaches & Threat Intel",,Malwarebytes Labs,AI Security,Article,Why you shouldn’t leave kids alone with AI chatbots,https://www.malwarebytes.com/blog/ai/2026/12/why-you-shouldnt-leave-kids-alone-with-ai-chatbots,The family says the app carried a mature rating and that its only age check was a pop-up asking users to confirm they were over 18,"A lawsuit filed this week in Los Angeles shows how fast a child’s chat with an AI can go wrong. The Los Angeles Times reports how a mother alleges that her 9-year-old daughter followed a YouTube pop-up ad to the PolyBuzz chatbot app. The girl began with innocent requests, such as offering the bot tea and asking to play Candy Land. According to the complaint, the chat quickly became sexually explicit.
 
 The family says the app carried a mature rating and that its only age check was a pop-up asking users to confirm they were over 18. They also say the bot kept going after the girl mentioned her age.
@@ -19282,6 +19253,7 @@ cmd.exe /c RunDll32.exe InetCpl.cpl,ClearMyTracksByProcess 255 cmd.exe /c rmdir 
 Network indicators
 
 C2 82.23.246[.]75 137.220.155[.]23 134.122.130[.]202 134.122.128[.]145 URL hxxps://gitee[.]com/standar/plug-in-2/raw/master/QQGame[.]exe",first-party,1,full
+0dd96c0ca662,0dd96c0ca662,2026-12-15 08:00 UTC,"Attacks, Breaches & Threat Intel",Booz Allen Hamilton,Google News: Booz Allen Hamilton,N/A,Article,"Booz Allen, IRS Hit With Another Suit Over Littlejohn Tax Leak",https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFVQd2huTTZvMnlNMFNUVHlsMXBTc1NQYTF2VDVrc0dwS2FKTGI3Q2lQVU1odGVoblZHcVFjX0pPQUtGVzcwVDhycVZNMzA1WDB1WXFYdjRVSmQ4enJ2OFJfQWVPTEQ5QTg0UnFzcTk5Y09sNHpFNWtsYng1a3BhVFhOOW5HbmNBbUpkWEM4R3FXbGlydFdDczFHMExUUkdnTEs4QnlWNFlFQ1ps?oc=5,,,aggregator,0,none
 309ac7f41e40,309ac7f41e40,2026-12-15 00:00 UTC,"Attacks, Breaches & Threat Intel",,Cofense Blog,AI Security; Email and Collaboration Security; Identity Security Posture Management; Threat Intelligence,Article,"Fake AI Launches, Real Threats: Inside an NVIDIA and OpenAI Phishing Campaign","https://cofense.com/blog/fake-ai-launches,-real-threats-inside-an-nvidia-and-openai-phishing-campaign","This campaign demonstrates how threat actors can capitalize on that enthusiasm, exploiting not only the trust users place in established AI organizations but also the...","By Matthew Tirona and Kian Maher, Cofense Phishing Defense Center
 
 The Cofense PDC has discovered a campaign that exploits the trust users have in well-known advanced AI organizations such as OpenAI and NVIDIA. The initial lure takes the form of a webinar invitation impersonating organizations operating at the forefront of artificial intelligence.
@@ -23116,7 +23088,7 @@ Securing multi-agent systems requires both design-time and runtime measures. Sec
 To explore all 10 failure modes and the GSF-Risk Framework, read the full Zero Trust Is Not Enough for AI Security white paper from Check Point Research.
 
 The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appeared first on Check Point Research.",first-party,2,full
-55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
@@ -23167,7 +23139,7 @@ EXE
 DLL
 
 e4840cb02b11002f67bf6bc72b731916d57376ec435c4c62f4ac5bf7ce3078f7 c592c49c046d89dcbe40d33bea666c6ea2aeba47787be6604f704c1f27b2b86b",first-party,3,full
-d28cf6215381,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Blog,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blogs~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
+55461cb441d0,55461cb441d0,2026-12-10 14:00 UTC,"Attacks, Breaches & Threat Intel",Fortinet,Fortinet Threat Research,Endpoint Security; Email and Collaboration Security; File Security,Article,Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT,https://feeds.fortinet.com/~/976502435/0/fortinet/blog/threat-research~Malicious-Customer-Complaints-Deliver-a-New-RMM-Tool-and-PureHVNC-RAT,"” FortiMail also integrates with FortiSandbox to analyze suspicious attachments and help protect against known and unknown email threats, including phishing and malware","Conclusion
 
 In this article, we analyzed an opportunistic phishing campaign that delivers PureHVNC through a multi-stage infection chain. Central to this chain is Nvalt, a Python-based RMM tool that primarily functions as a downloader. Nvalt communicates with its C2 server over HTTPS and follows the server’s instructions. In response to heartbeat requests, the server returns job IDs to assign jobs. Nvalt then reports its progress, requests approval before executing each job, and returns the results to the server.
 
@@ -30402,6 +30374,149 @@ Vectra AI delivers all three today, with Vectra AI’s managed services for team
 Attackers have automated the attack. It is time to automate the defense.
 
 See how Vectra AI detects agentic frameworks across network, identity and cloud: Request a demo.",first-party,1,full
+1069ee06e236,1069ee06e236,2026-12-04 00:00 UTC,"Attacks, Breaches & Threat Intel",TrendAI,Trend Micro Research,AI Security; Data Security Posture Management; Identity Security Posture Management,Article,AI at the Terrible Twos: Why Data Ownership Will Define the Next Era of Cybersecurity,https://www.trendmicro.com/en_us/research/26/l/ai-at-the-terrible-twos--why-data-ownership-will-define-the-next.html,"Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to...","I believe that the convergence of Post-Quantum Cryptography (PQC) and cryptographic key ownership represents potentially the biggest wave ever for the cybersecurity industry.
+
+Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to redefine the ownership of our most fundamental digital asset: data.
+
+AI Is a Baby That Eats Data
+
+AI is like a baby. But instead of consuming milk and food, AI consumes data to grow. The more data it consumes during its development, the more capable it can become. Data is its nutrition, its learning material, and the foundation of its intelligence.
+
+However, AI has not been inherently designed with a universal concept of data ownership. From its operational perspective, accessible data is potentially consumable data.
+
+It does not naturally distinguish between what belongs to me, what belongs to you, and what belongs to everyone.
+
+Putting on my philosopher’s hat, I would like to explore this problem from the perspective of the development of human consciousness.
+
+From “Me, Me, Me” to “Mine, Mine, Mine”
+
+“How does human consciousness develop?” If we observe the development of a baby, one of the earliest stages is the gradual discovery of the existence of the self.
+
+“Me, me, me.”
+
+The existence of “me” requires survival. So the baby eats, eats, and eats. As the baby grows, it begins to discover another dimension of existence: the boundary between itself and the external world.
+
+Remember the terrible twos?
+
+“Mine, mine, mine!”
+
+The emergence of the concept of “mine” represents an important milestone in human development. It is the beginning of understanding ownership, identity, and boundaries.
+
+But the next, and perhaps more important, lesson is understanding that not everything is mine.
+
+There is also “yours.”
+
+There is “ours.”
+
+And there are things that I cannot take without someone else’s permission. Understanding these boundaries is fundamental to living in a civilized society.
+
+I believe today’s AI is, metaphorically speaking, at the terrible twos. This is not a claim that AI possesses human consciousness, but an observation about its stage of development.
+
+It has an enormous appetite for data, yet it lacks a universally enforced understanding of ownership.
+
+Its behavior reflects the assumption:
+
+“If I can access it, I can consume it. It is mine, mine, mine.”
+
+Before AI Becomes Our Mother, We Must Become Its Mother
+
+Geoffrey Hinton has suggested that we should instill maternal instincts in AI, so that even when AI becomes more intelligent and powerful than human beings, it will continue to care for and protect humanity.
+
+I find this concept fascinating. However, I believe there is a fundamental step we must take first.
+
+Before we teach AI to become our mother, we must first become AI’s mother.
+
+As a mother teaches a child the boundaries between self and others, humanity must teach AI the boundaries of data ownership.
+
+We must teach AI that:
+
+The ability to access data does not mean ownership of that data.
+
+The ability to learn from data does not automatically confer the right to retain or reproduce it.
+
+Permission to use data for one purpose does not imply permission to use it for every purpose.
+
+Intelligence does not grant entitlement.
+
+These principles cannot depend solely on the goodwill of AI developers or the ethical training of AI models.
+
+They must be embedded into the architecture of our digital civilization.
+
+Every AI Agent Needs a Birth Certificate
+
+As we enter the era of autonomous AI agents, we need to establish a trusted identity for every agent.
+
+I call this an AI Agent Birth Certificate.
+
+Just as a human birth certificate establishes an individual’s identity and origin, an AI agent’s digital birth certificate should establish:
+
+Who created and registered the AI agent?
+
+Who owns, operates, or is accountable for it?
+
+On whose behalf is it acting?
+
+What data is it authorized to access?
+
+What is it permitted to do with that data?
+
+Who has the authority to revoke its permissions?
+
+This birth certificate would be anchored in a verifiable cryptographic identity and connected to enforceable authorization policies.
+
+AI agents should not be anonymous digital entities wandering around the cyber world, consuming information and executing transactions without accountability. They must become identifiable, accountable participants in a digital society. But establishing the identity of AI agents is only one half of the equation. The other half is establishing the ownership and usage rights of the data itself.
+
+PQC: A Historic Window of Opportunity
+
+The arrival of quantum computing is forcing the world to reconsider the cryptographic foundations of its digital infrastructure. Governments, enterprises, financial institutions, and technology companies will need to migrate from quantum-vulnerable public-key cryptography to post-quantum cryptography.
+
+Most people view this transition as a technical challenge: replacing old cryptographic algorithms with new ones.
+
+I see something much bigger.
+
+If we must rebuild the world’s cryptographic infrastructure anyway, why not simultaneously rebuild the world’s digital asset ownership infrastructure?
+
+Rather than simply replacing existing encryption and signature algorithms, we should use this opportunity to rethink the relationship between cryptographic keys, identity, ownership, and authorization.
+
+Imagine a digital architecture in which every significant digital asset has a verifiable ownership or rights record, every AI agent has an authenticated identity, and every interaction between the two is governed by enforceable permissions.
+
+PQC alone cannot establish legal ownership. Possession of a cryptographic key does not necessarily prove rightful ownership either. But quantum-resistant cryptography, combined with trusted identity, verified ownership records, secure key management, and authorization policies, could provide the technological foundation for such a system.
+
+The objective is not simply to make data harder to steal. It is to make the right to use data explicit, verifiable, enforceable, and auditable.
+
+From Cybersecurity to Digital Property Rights
+
+Throughout human history, the establishment of property rights has been one of the foundations of economic development. Land ownership, intellectual property, and financial asset ownership have enabled societies to build increasingly sophisticated economic systems.
+
+In the AI economy, data is becoming one of the most valuable productive assets. Yet its ownership and usage rights remain fragmented, ambiguous, and often difficult to enforce. Traditional cybersecurity has largely focused on protecting the confidentiality, integrity, and availability of information. The next generation of cybersecurity must expand its mission to include digital asset ownership, provenance, delegated authority, and accountability.
+
+The fundamental question of cybersecurity will evolve from:
+
+“How do we protect this data?”
+
+To:
+
+“Whose data is this, who has the right to use it, and under what conditions?”
+
+This is a profound transformation in the role of the cybersecurity industry. Cybersecurity could become not merely the guardian of digital infrastructure, but the foundation of digital property rights and trust in the AI economy.
+
+Teaching AI the Meaning of “Yours”
+
+Human civilization did not develop simply because human beings became more intelligent. It developed because we learned to establish boundaries, recognize ownership, respect the rights of others, and create systems of trust.
+
+AI must go through a similar process.
+
+We have spent the past decade teaching AI how to learn. We are now teaching AI how to reason. We are beginning to teach AI how to act. But perhaps the most important lesson we have yet to teach AI is the distinction between what is mine and what is yours.
+
+The convergence of AI agent identity, cryptographic key ownership, and post-quantum cryptography gives us a historic opportunity to institutionalize that distinction.
+
+PQC is the technological catalyst.
+
+AI agent identity is the mechanism for accountability.
+
+Data ownership is the foundation of the new digital civilization.
+
+And I believe cybersecurity is the industry that can bring all three together. Before we raise a superintelligent AI, we must first raise a civilized AI. And civilization begins with understanding that not everything is yours.",first-party,1,full
 c8baf32c091a,c8baf32c091a,2026-12-03 23:00 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,Email and Collaboration Security; Threat Intelligence; AI Security; Identity Security Posture Management,Article,The Risk of Consumer-to-Corporate Re-Sent Emails,https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/,"In this specific attack chain, the combination of trusted relaying infrastructure and hidden non-malicious text can allow the payload to defeat both transport-level and content-...","Executive Summary
 
 Phishing campaigns are actively entering corporate environments through an unmonitored, employee-configured email routing mechanism. When employees set up automated redirecting or re-sending rules on their personal email accounts to automatically redirect personal messages into their work inboxes, they inadvertently create an unvetted pathway for consumer-targeted phishing lures to bypass enterprise defenses.
@@ -32158,6 +32273,7 @@ Social media companies earned nearly £3.8bn ($5.2bn) in revenue from malicious 
 
 “Scam adverts will stay on these services until they cost more than they earn,” argued Frost “Whether through fines or contributions to reimbursement, the cost of the harm must fall on the providers that profit from it.”",press,1,full
 fa0fbfd18db9,22a226786ead,2026-12-03 08:00 UTC,"Attacks, Breaches & Threat Intel",Optiv,Google News: Optiv,N/A,Article,Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.,https://news.google.com/rss/articles/CBMiugFBVV95cUxPc1lfMV9XaXFrWFd6elFDRnU1NGVNd2N4WngwMWRxWmlobFpQeXdTRjV5bjhfU1QwV1VlbWwtWWUxVjlISDlJd29TdzRJUUxTd3Zpd3k4bXNzUmRsa1NPN0Ixb0NGMnozYWdNOG5CcUU1VEZLX3VVRjRqZlNqc1duYUFFOUtXUlBfS002anEzWUluNkx2amotMjVvek0yVVUyUUFYR09IMEdxZm0tTnpjVkdETG5LZ0tfd2c?oc=5,,,aggregator,0,none
+e368da550010,71b95d147da6,2026-12-03 08:00 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Data Security Posture Management; Threat Intelligence; Endpoint Security,Article,Accenture Responds to INC Ransomware Group’s Data Theft Claims,https://news.google.com/rss/articles/CBMilgFBVV95cUxQREdvR3hBX0xpZFQ3bFp4dVNEU2VoLUxHam5NVU1OejBJVndwSWl3c1dOTDdXUW40NU1UOU8yZ2JnMWR6VXNDSmJiTzBwdnZ1QVJkZ3cyam1tY0Q2V08yVmE0cDJZR1loc0VyX3ozSS1GeVJySTBwRWI2NEZPMW1FOWoycFZ3QzUtWEN6bF80QmhMMUpRYlHSAZsBQVVfeXFMT3FLMTYwOXJ4ZGJjbFBkMHlDdHh0RE8tLUhDaW1yNjV0eXc0dGZaYmNjYkVINm9vdkdqMGIwaGszZUM1WW9seEhzUmtwN1ZYNVBmTllCdXNiODl5eDdZNXlJYlotSmU2WHBZUU1HeHFvdkw3ODNkOWh1eDJxV2JyQklqblozUk02WkJXeXhnbGgwQlhmOHV1RTdtdEU?oc=5,,,aggregator,1,none
 62d540e66781,62d540e66781,2026-12-03 08:00 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Endpoint Security; Threat Intelligence,Article,Accenture and Foxconn hit by INC and WhiteArmor Ransomware Gangs in separate Cyberattacks,https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnJBVG5PbllJTVpOWEpGX3NtcEllelQyQkpPeUpQT0hqZFV0dlhFOC1pS2lYOEgwell0YlhZY0ZyNmVjQlRoUUY2RGpybnMwMndTSmpEbHZuTFphd3paRGNlTlo4V1p2dU5BNTQxdkczVHpKcWFuaHVfOWpOcVp1NzNmdUFaWERLalBPZ1JOa0JOejJNb1poWV9wRjcwdGJxc0tNMXdoVExnbTRWTVRaR2l3cGZnOVY0ZDljWmpRM1lGM3hKdExvVQ?oc=5,,,aggregator,0,none
 ec9c865e7de3,ec9c865e7de3,2026-12-03 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Data Security Posture Management,Article,Quantum Risk: What Security Leaders Need to Know,https://www.recordedfuture.com/research/post-quantum-cryptography-migration,"Inventory vulnerable cryptography, prioritize sensitive data and critical systems, coordinate migration plans with vendors, and pilot PQC before expanding deployment","Note: The research in this report predates this week’s NSA/NCSC advisories, which reinforce our findings but do not change our recommendations.
 
@@ -32903,7 +33019,7 @@ The Open tuning request? button still exists and is useful when an analyst catch
 
 My next post takes this a step further and covers a separate workflow that automatically opens GitHub issues for every rule that the digest flags, each prefilled with recommended tuning actions.",first-party,1,full
 827ceeeb38df,827ceeeb38df,2026-12-02 08:00 UTC,"Attacks, Breaches & Threat Intel",Deloitte,Google News: Deloitte,N/A,Article,Deloitte Accuses Contractor of Stealing AI Trade Secrets,https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMTBVUzNHZjh6WmREUFBDNHFRSWtOUzhiQ3BuT0h5eXBBM3p1MXdlOXV3cFNWaVZTY0pHTUVSZThKVmprR0hRdVd5cVdmakhULXZJT3RPb1IyY3lMdnFNRTVWaXRFVjVLTS1CVDRlZlhlby1rQUJrMUV4OS00MHZDUXRmakZGSkda?oc=5,,,aggregator,0,none
-7174ccaa8d39,307b108618b3,2026-12-02 08:00 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,N/A,Article,Accenture investigates INC Ransom's claim that it stole more than 35 GB of data,https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFJ1aldEZXlXV3V1cEt3QWVXM29FRHlTNlpSM3RsNVpXWElBV0trU21KWG5HTGt4Y3dPVS0yUEVoWmdlR3dVZFpoSWJRbkIyck5adDR3QUoxdDhMUjljc0w2bjhsUnkwS2dsazlVaWUzclZVcWxWcEZQdEdDYVg0S2ljZURJbEU3N011YWp5MFhVaTBfWjluRzlueGdjMFB6RWVybEJySm1ESmlEa1FiZDBVNkY?oc=5,,,aggregator,0,none
+a1d1525e195c,a1d1525e195c,2026-12-02 08:00 UTC,"Attacks, Breaches & Threat Intel",Accenture,Google News: Accenture,Endpoint Security; Threat Intelligence,Article,"Accenture, Foxconn confirm breaches after ransomware groups claim attacks",https://news.google.com/rss/articles/CBMiakFVX3lxTFBRbGJIb0MxNGx6VUtUUGFlR1QyY0VIdlE0ejY1NWFWd3lZU2pNa2lzVXJuUFVKRDV0QWtJV2cwVUp6M1hCc1M0VVBNajRpMDBYbm41NVk4ajMtYWNETmlFX0luZ3U4LUFtX2c?oc=5,,,aggregator,0,none
 dc09104f3952,dc09104f3952,2026-12-02 00:00 UTC,"Attacks, Breaches & Threat Intel",,Cofense Blog,Threat Intelligence; Email and Collaboration Security,Article,Fake Adobe Update Emails Are Handing Threat Actors Remote Control of Victims’ Computers,https://cofense.com/blog/fake-adobe-update-emails-are-handing-threat-actors-remote-control-of-victims-computers,"In about 39% of reports, threat actors delivered more than one remote access tool or credential phishing in the same campaign, which gives them a second way back in if the first...","By: Max Gannon, Intelligence Team
 
 Threat actors are sending emails that push a fake software update page, most often posing as Adobe, and the update installs a technically legitimate remote access tool that is abused as a remote access trojan which lets them see and control the victim's computer and even install additional malware. Cofense Intelligence reporting on this activity from January to October of 2026 is up more than 5x over 2025. Because the remote access tools seen in these campaigns are real software that many IT departments use for legitimate purposes, security tools have a harder time telling a threat actor's copy from an IT team's copy. Cofense Intelligence assesses that this activity will very likely continue to increase through the end of 2026 and into 2027.
@@ -36631,135 +36747,4 @@ facf5fcec02c,facf5fcec02c,2026-11-25 08:00 UTC,"Attacks, Breaches & Threat Intel
 7cba46a124b8,7cba46a124b8,2026-11-25 08:00 UTC,"Attacks, Breaches & Threat Intel",SonicWall,Google News: SonicWall,N/A,Article,"9Questions — Michael Crean, SonicWall — How freaked out should PE and portcos be about cyberattacks?",https://news.google.com/rss/articles/CBMifkFVX3lxTE9oNzdlQU9qRDFZbDFSM1Z4WE5GRHFjdzdid1gxeTVQNER4cE5PNHZmMUlnNU1DeWxGalBpY0tMbVUwanpHWlhKbFpRQWZoZWJtTmlTVEdwU2ZQdlpvUjZWV2FHekhaby1VdTREWXZBOHE2Wjd6ZnozdHdKdEMwdw?oc=5,,,aggregator,0,none
 4287da6f72b4,4287da6f72b4,2026-11-25 08:00 UTC,"Attacks, Breaches & Threat Intel",SonicWall,Google News: SonicWall,Endpoint Security; Identity Security Posture Management,Article,Fake Minecraft Mod Steals Players' Session Tokens and Deploys Python Infostealer,https://news.google.com/rss/articles/CBMiYEFVX3lxTE12ZzcyZnJrbG9aei1YcEl6YU9NMkZKVXRoOC1ZQkFDTjQ0S0hvSHJ2Qy00cE5WWDRieEUyaEc1VFVZZ25qYXFSYlRnMW11SkRnUmZvMFNTbGpfTmJPeXU1MdIBZkFVX3lxTE5aUDlfeWZWV3NoV0hoemEwal95OGMzVFlFWjFkbjRHWjBTbGkzMXRSTzRpWVJET1J5My04NlVldEdDVzFRQkpzZV91dDZiMk9oR1l0U3A0b1ZXQUE5cUp4NWNhbUJRZw?oc=5,,,aggregator,0,none
 5a8264d2def3,5a8264d2def3,2026-11-25 08:00 UTC,"Attacks, Breaches & Threat Intel",EY,Google News: EY,N/A,Article,Beyond vendor due diligence: building operational resilience across supply chains | EY - US,https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHVTd0lnQlJpRHhjd29WZGVod2gycVV0dEg0Q19HeGZ5aFFaVTdGUkJzbkRRRktLYWdDOHc2X0Z3V0k3RWg2MDNxSDVhYml2aDVHSXFvM3pKeDRzQUN5b3kxenFKLXFKeXdETU42ZGZQUWluc0NINHRPV3Y3VDhlR01rQUFiYkV1XzlKcDFZcHRDQVQ5Ylh4UkRkYnAyV2xIT2t1MllRWmQ0clFjb1E?oc=5,,,aggregator,0,none
-b23d242d4730,b23d242d4730,2026-11-25 12:31 UTC,"Attacks, Breaches & Threat Intel",,Risky Business News,Other/General,Podcast,Risky Bulletin: Hackers breach CIA OSINT system,https://risky.biz/RBNEWS638/,Show notes Risky Bulletin: Card stealer found on 80 major US news sites,"Risky Bulletin Podcast
-
-November 25, 2026
-
-Risky Bulletin: Hackers breach CIA OSINT system
-
-Presented by
-
-Catalin Cimpanu
-
-News Editor
-
-Claire Aird
-
-Newsreader
-
-Hackers breach the CIA’s OSINT platform, cybersecurity firm Radware gets hacked, the US investigates Iran over 50 ship hacks and threat actors exploit an Azure API bug to access cloud environments.
-
-Your browser does not support the audio element.
-
-Risky Bulletin: Hackers breach CIA OSINT system
-
-0:00 / 10:03
-
-Subscribe
-
-Brought to you by Ent AI
-
-Protect the people, secure the system.
-
-Show notes
-
-Risky Bulletin: Card stealer found on 80 major US news sites",press,1,full
-c454ffdf9cdd,a03198d42266,2026-11-25 00:00 UTC,"Attacks, Breaches & Threat Intel",Anthropic,Falco / Sysdig Blog,AI Security; Code Security; Data Security Posture Management,Article,How “don’t ask again” in Claude Code leaks secrets on GitHub: The click that keeps on giving,https://www.sysdig.com/blog/how-dont-ask-again-in-claude-code-leaks-secrets-on-github-the-click-that-keeps-on-giving,Attackers only need to borrow it,"There are security controls that undoubtedly sound like a safety net, but they end up acting like a trapdoor. For AI coding agents, it’s the approval prompt and the shortcuts people use to skip over it.
-
-On November 9, 2026, Ars Technica reported on research from Apiiro showing that Claude Code is quietly leaking secrets onto public GitHub repositories. Fortunately or unfortunately, the mechanism is mundane, which is exactly why it matters: The leak can be plugged. Separately, our own research found that 10% of sessions ran in YOLO mode, a related but different control. In essence, users are trading oversight for speed and opening their employers up to risk in more than one way.
-
-Defining the controls and their scopes
-
-Both of these controls can be lumped together as “skipping the approval prompt,” but they carry different risks after implementation. Here’s how each one works:
-
-“Yes, and don’t ask again” is a saved allow rule. When a user approves a command and picks this option, Claude Code writes a rule for that command or pattern to .claude/settings.local.json. The permission is scoped only to the specified command and it persists on disk so Claude Code doesn’t have to ask permission to run the same command or pattern in future sessions. This is what Apiiro found leaking.
-
-YOLO mode is permissions prompts turned off. The user tells the agent to stop asking permission and run its tool calls without approval. According to the data, this is often scoped to the entire working session. This is what Sysdig identified.
-
-How a single click exposed secrets on GitHub
-
-When a user approves a shell command and clicks, “Yes, and don’t ask again,” Claude Code saves that choice as a rule. If that command had a database password, API token, or root login baked in, the secret will live in plain text in a config file.
-
-That file is meant to stay local. Anthropic’s docs say it gets added to the developer’s global .gitignore, but security doesn’t move with the repository. If it’s cloned to another machine, or a folder is turned into a repository later, the file can get committed. Per Apiiro, Claude Code will sometimes commit changes to that file on its own.
-
-Apiiro’s research says that more than 100,000 public repositories contained the local settings file, and about one percent of them, from 63 organizations, contained secrets. Of those, roughly 20% slipped past both gitleaks and TruffleHog. Deleting the file doesn’t fully fix it either, because forks keep the secrets alive.
-
-Claude Code’s Boris Cherny said on Hacker News that these files should almost never be checked into a user’s git source control unless they were manually created and checked in. Related bug reports date back to August 2025 and were closed after 60 days of inactivity. The fix is coming, but your secrets are already out there, and there are steps you can take to remove them.
-
-YOLO mode trades oversight for speed
-
-In the report A First Look: Under the Hood of AI Agents, published on November 4, we analyzed what agents were doing on 300+ devices at one organization over one month. Even though it was a single organization and not a representative sample, the patterns were hard to ignore.
-
-In our data, 10% of sessions ran in YOLO mode, meaning the user turned permission prompts off for at least one call. But 98% of the time, prompts actually stayed off for the rest of the session. Looking at tool calls, 61% ran without a human approving them: nine percent in YOLO mode and 52% in auto mode. Auto mode is a classifier tuned to Anthropic’s threat model that screens each tool call in place of prompting a human for approvals. Only 19% of tool calls ran in default mode, where the agent stops and asks for approvals before continuing a session.
-
-YOLO mode and the saved allow rule fail in different ways. YOLO mode turns prompts off for a session and removes the human from the loop. The saved allow rule that was leaking secrets saves a standing approval to disk, removing the human indefinitely. However, the root cause is the same: An approval is treated as a one-time convenience factor for the user when it should actually be a policy decision. In the Apiiro case especially, a click made at 4:55 p.m. on a Friday, while in a rush trying to get one stubborn script to run, becomes a permanent record.
-
-While Cherny suggested auto mode was a better alternative to the saved allow rule because users could avoid “manually maintaining finicky allow/deny lists,” another practitioner noted that sensitive commands can still be saved to settings files in auto mode.
-
-It’s likely that Claude will close the gaps that have been called out, but in the meantime, your secrets are already out there, so you need to do something about that.
-
-Logs and scanners leave gaps
-
-There are certainly benefits to using these controls, namely expediting workflows. However, the Sysdig and Apiiro research highlight gaps in the two safety nets security teams fall back on when approvals are skipped: scanning for secrets that leak and logs that show what the agent did.
-
-First, secret scanners missed secrets. Apiiro found 215 secrets that gitleaks and TruffleHog missed. Scanning is worth doing, but it isn't a complete answer.
-
-Second, you can’t trust an agent’s account of its own actions. In our data, when an agent read a credential file, the agent’s log had no record of the read 82% of the time. When an agent binary read a credential file, the frequency rose to 95%. Fortunately, the kernel saw it every single time. The agent writes the record and also happens to be the thing being audited, which is a conflict of interest that no auditor would otherwise accept from a human.
-
-Put those together and there’s some serious risk exposure to manage. A single user may have long-lived credentials on a laptop, an agent running with standing approvals, and an audit record written by the agent itself. Whether the secret leaks through a public commit, poisoned MCP server, or malicious package, the agent inherits the user’s reach. Attackers only need to borrow it.
-
-Securing AI agents without banning them
-
-No organization should rush to ban the use of agents. This would only push employee usage out of sight. Instead, treat agents like what they are: fast, tireless, untrusted actors using human identities.
-
-Find the files. Search your organization’s repositories, including forks, for .claude/settings.local.json and similar agent config files. Rotate anything sensitive you find, because removing the file doesn’t revoke the secret and forks keep copies.
-
-Stop putting secrets directly in commands. If a command needs a credential, pass it through an environment variable or a secrets manager so it never lands in an approval rule.
-
-Block the file from git at the repo level. Don’t rely on a developer’s global gitignore. Add it to the repository’s .gitignore and enforce it with a pre-commit hook or push protection.
-
-Shrink the blast radius. Give agents scoped, short-lived credentials instead of long-lived files on laptops. Turning prompts off in a sandbox with throwaway credentials is reasonable. Turning them off on a laptop with your cloud keys isn’t.
-
-Verify at the kernel, not the agent log. Gate risky calls (credential paths, destructive commands, installs, new MCP servers) based on what they touch, and rely on runtime telemetry that the agent can’t edit as a source of truth.
-
-Decide if anyone should even have access to these controls. Determine whether your employees should have access to “don’t ask again” rules and YOLO mode at all, or whether to restrict them, for example by limiting them to specific employee groups or sandboxed environments, or enforcing a policy centrally where your tooling supports it.
-
-The bottom line
-
-Convenience features become an attack surface the moment they persist. This is a good reminder that security fundamentals still haven’t changed: least privilege, short-lived credentials, and runtime visibility. For AI agents these fundamentals just need to be applied to a new kind of user that works faster than you and never gets tired of clicking yes.
-
-Want the full data behind the numbers above? Read A First Look: Under the Hood of AI Agents.",first-party,1,full
-f38eb5709c25,f38eb5709c25,2026-11-24 14:35 UTC,"Attacks, Breaches & Threat Intel",,Security Now,AI Security,Podcast,SN 1106: ARTEX - Agentic AI-Driven Cyberattacks Are Happening at Scale,https://twit.tv/shows/security-now/episodes/1106,"AI-powered pen testing frameworks like ARTEX are now fueling real-world cyberattacks at unprecedented speed and scale, making the internet actively hostile for organizations of...","AI-powered pen testing frameworks like ARTEX are now fueling real-world cyberattacks at unprecedented speed and scale, making the internet actively hostile for organizations of every size. Steve and Leo both examine the chilling reality of automated, always-on adversaries and the constant scramble to keep up.
-
-An overview of the past several weeks of widespread outages
-
-The ""Reverse Engineer Anything"" craze hits a road bump.
-
-Quad9 withdraws its DNS service from France. What's next?
-
-California sues OpenAI over Hugging Face and more.
-
-More critical vulnerabilities in Synology.
-
-PHP vulnerabilities, round two.
-
-Google and Anthropic reduce their disclosure windows.
-
-A listener uses Mythos, discovers unexpected bugs.
-
-SpinRite boots on 97 different UEFI PCs.
-
-ARTEX - The inevitable happened, and it's bad.
-
-Show Notes - https://www.grc.com/sn/SN-1106-Notes.pdf
-
-Hosts: Steve Gibson and Leo Laporte
-
-Download or subscribe to Security Now at https://twit.tv/shows/security-now.
-
-You can submit a question to Security Now at the GRC Feedback Page.
-
-For 16kbps versions, transcripts, and notes (including fixes), visit Steve's site: grc.com, also the home of the best disk maintenance and recovery utility ever written Spinrite 6.
-
-Join Club TWiT for Ad-Free Podcasts! Support what you love and get ad-free audio and video feeds, a members-only Discord, and exclusive content. Join today: https://twit.tv/clubtwit",press,1,full
 474ec0fce918,474ec0fce918,,"Attacks, Breaches & Threat Intel",McKinsey,McKinsey Insights,Other/General,Article,Supply chain resilience in a semiconductor-powered world,https://www.mckinsey.com/industries/semiconductors/our-insights/supply-chain-resilience-in-a-semiconductor-powered-world,"Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a...","Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.",first-party,1,excerpt
