@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-25 10:28 PHT
-61 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-25 21:30 PHT
+52 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (61)
+## Policy, Legal & Compliance (52)
 ### [Strengthening UK Telecommunications Security Compliance with Qualys Policy Audit](https://blog.qualys.com/product-tech/2026/12/24/strengthening-uk-telecommunications-security-compliance-with-qualys-policy-audit)
 2026-12-24 · Qualys Blog · Qualys
 Evidence: first-party · single source · full text
@@ -142,10 +142,6 @@ These are all big money-makers for scammers. According to the most recent FBI fi
 Coordinated police action across borders is vital to recover the proceeds of fraud, noted Tomonobu Kaya, Director of the Interpol’s Financial Crime and Anti-Corruption Centre.
 
 “Interpol’s secure channels and tools enable authorities to quickly stop fraudulent transfers and follow criminal assets across borders,” he added. “With the General Assembly's endorsement of the Silver Notice as a permanent capability, member countries now have another powerful means of tracing illicit funds.”
-
-### [NIS2: From implementation to supervisor readiness](https://news.google.com/rss/articles/CBMikgFBVV95cUxNODd6Ni1ySFN3dVR2dEVfRXNzX0M0YlVuekduNkFpc2l0Sl8zelZyd0RfdmoxTzFRb1RSNENnOXZ5OVBmeGZ6SEc0WmxIeDVudDlJN0NFWkJtNE9pWFJvOWlmMlI3VDlPSWQ5a1NfNXRNNTVYeV9Wa21NWGNPUlRXYnExbk1YR0JqbEJOU0gwZWY1dw?oc=5)
-2026-12-23 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
 
 ### [Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack](https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/)
 2026-12-23 · Databreaches.net
@@ -515,10 +511,6 @@ The exact initial access vector used in the campaign has not been determined. Th
 
 "The Viber trojanized installer lure targets messaging platform users, while additional payload variants of files named microsip indicate targeting VoIP softphone operators, consistent with call-center or business telephone environments. Cryptocurrency and gaming users are also targeted by both the clipboard hijacker and the infostealer."
 
-### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
-2026-12-18 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
 ### [North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI](https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/)
 2026-12-18 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -576,10 +568,6 @@ Blockchain and crypto companies can deploy the following measures to reduce the 
 Deploy endpoint detection and response (EDR) solutions on all devices that access the company network, including employee-owned devices if permitted for company use
 
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes
-
-### [Akira Ransomware Takedown: Halcyon on Why It Matters](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5)
-2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft](https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/)
 2026-12-17 · Infosecurity Magazine
@@ -798,10 +786,6 @@ Exposure management for federal agencies
 Tenable FedRAMP portfolio
 
 Tenable One on the FedRAMP Marketplace
-
-### [SI in financial reporting: SEC staff statement](https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGlHRUVtZm1HSGQwcFl1Yk1ueTdVU2VKVlBRaFlJZGU4TFhWMDRKZHdZME82a2lpejFlQTNGcC1OYk8zcUhJd3hMZkY1QXNMajliQjV4SUFWbDdsdVRia2YwTEVhZ1NlelpXNjNFMEU2WHFXcDBpeVBrMGp6cXFKZmhReDJESTZlaU83MjRDNUxKckpBTVRiNF9ub2xyTlJYNl9xemFFZUFac3NYdHl3?oc=5)
-2026-12-16 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
 
 ### [Risky Bulletin: EU and UK issue fresh cyber sanctions](https://risky.biz/RBNEWS647/)
 2026-12-16 · Risky Business News
@@ -1405,196 +1389,6 @@ Point the Agentic CBOM toolkit at one of your container images to see the reacha
 
 Try the Agentic CBOM toolkit on GitHub
 
-### [White House memo NSPM-19 urges fed agencies to use SI to inventory assets: Learn about the requirements, deadlines, and how Tenable can help](https://www.tenable.com/blog/nspm-19-federal-cybersecurity-requirements-deadlines-tenable-one-exposure-management)
-2026-12-14 · Tenable Blog · Tenable
-Evidence: first-party · single source · full text
-
-> Go deeper with credentialed scanning, use Vulnerability Priority Rating (VPR) to forecast which vulnerabilities are most likely to be exploited, and use CISA’s Known Exploited...
-
-The White House has given federal civilian agencies until Jan. 10 to inventory internet-facing IT and OT systems. Find out how Tenable One can help federal civilian agencies comply with NSPM-19’s deadlines.
-
-Key takeaways
-
-NSPM-19 directs federal civilian agencies to use super intelligence (SI), the federal government’s term for AI, to inventory, assess, and reduce exposure across internet-facing IT and operational technology (OT) systems.
-
-Agencies must name an Action Officer by Dec. 26 and build a dynamically maintained inventory of internet-facing systems by Jan. 10.
-
-The inventory drives all other NSPM-19 requirements, including risk assessments, remediation, removal of unnecessary internet exposure, and the retirement of end-of-life systems.
-
-Tenable One is designed to give agencies the continuous visibility and risk-based prioritization the memo calls for across IT, OT, cloud, and classified or air-gapped environments.
-
-On Dec. 11, 2026, President Trump signed National Security Presidential Memorandum 19 (NSPM-19), “Strengthening American Cybersecurity in the Era of Super Intelligence.” The memorandum builds on Executive Order 14409, which was published in June 2026 and directed the Cybersecurity and Infrastructure Security Agency (CISA) to expand SI-enabled cyber defense and stand up an SI cybersecurity clearinghouse. EO 14409 set the direction, and NSPM-19 adds dates for some of the federal actions behind it, from a 30-day inventory of internet-facing systems to retiring end-of-life systems within 12 months.
-
-The core message is that aging federal systems are increasingly vulnerable, and agencies need to know which ones are exposed to the internet to comprehensively reduce risk. That makes asset visibility the first requirement, and the one on which all subsequent ones depend.
-
-At a high level, NSPM-19 asks federal civilian agencies to do three things: find every internet-facing IT and OT system, assess the risk of each one, and reduce exposure by fixing what they can, removing unnecessary internet exposure, and retiring end-of-life systems.
-
-How Tenable maps to NSPM-19 requirements
-
-NSPM-19 asks agencies to find what assets are exposed, assess the risk, and act on a fixed schedule. That is the type of work the Tenable One Exposure Management Platform has been designed to do: unify visibility across IT, OT, and cloud, then prioritize the most critical exposures. Here is how Tenable capabilities map to the memo’s requirements.
-
-NSPM-19 requirement
-
-Tenable capabilities
-
-Section 2(a)(i), 30 days (Jan. 10, 2027): Inventory internet-facing IT and OT systems, using automated discovery.
-
-Map internet-facing assets, including ones an agency may not know it has, and discover IT, OT, and cloud assets through network-based and agent-based scanning, all in the Tenable One platform.
-
-Section 2(a)(v), 60 days (Feb. 9, 2027): Identify high-impact systems within the inventory.
-
-Add mission context with Asset Criticality Rating (ACR) in Tenable One so agencies can rank assets and focus on high-impact systems.
-
-Sections 2(a)(vi) and 2(a)(vii), 60 days (Feb. 9, 2027): Assess high-impact systems, run deeper scans, and rank findings by risk in context.
-
-Go deeper with credentialed scanning, use Vulnerability Priority Rating (VPR) to forecast which vulnerabilities are most likely to be exploited, and use CISA’s Known Exploited Vulnerabilities (KEV) catalog to inform prioritization, all in Tenable One.
-
-Section 2(a)(ii), 90 days (March 11, 2027): Assess every inventoried system, remediate or document controls, and remove internet exposure that is not operationally necessary.
-
-Use attack surface management and SI-driven attack path analysis in Tenable One to show how an attacker could chain exposures to reach critical systems, so agencies can remove unnecessary internet exposure where it matters most. Rank what to fix first with VPR and ACR, and automate multi-step remediation workflows with Tenable Hexa AI, the agentic engine of Tenable One.
-
-Section 2(a)(viii), 180 days (June 9, 2027): Extend vulnerability analysis to non-high-impact systems.
-
-Extend the analysis beyond high-impact systems with continuous scanning across IT, OT, and cloud in Tenable One.
-
-Section 2(a)(iii), 12 months (Dec. 11, 2027): Remove or replace outdated and end-of-life systems.
-
-Identify unsupported software and operating systems in Tenable One, with exposure and risk context to help agencies sequence replacements.
-
-Sections 2(a)(iv) and 2(a)(ix): Deliver written summaries of coverage, gaps, findings, and corrective actions.
-
-Track scan coverage, remediation status, and assets with active known exploited vulnerabilities in dashboards and reports, including a BOD 26-04 dashboard.
-
-Section 2(b): Protect inventories and assessments as controlled unclassified or classified information.
-
-Run assessments inside classified and air-gapped boundaries, keep assessment data inside the agency’s own environment with on-premises management, and assess cloud environments at higher impact levels, with Tenable One Cloud Exposure available at FedRAMP High and IL5.
-
-Section 3(d), 90 days (March 11, 2027): Plan to replace or secure through a zero trust architecture the systems that patching can’t protect.
-
-Using Tenable One, identify unsupported and unpatchable systems and add risk context, so agencies can decide which to replace and which to contain.
-
-Section 2: Use SI models and SI-enabled tools.
-
-Inventory SI tools and libraries and apply usage policies in Tenable One as agencies adopt SI, and automate remediation workflows with Tenable Hexa AI, the agentic engine of Tenable One.
-
-Together, these capabilities bring discovery, risk assessment, prioritization, and reporting into one exposure management workflow on Tenable One.
-
-Why Tenable for NSPM-19: One exposure view, deployed where agencies need it
-
-Here are three Tenable One capabilities that can help agencies the most in complying with NSPM-19’s IT, OT and SI requirements:
-
-Tenable One brings visibility across IT, OT, and cloud in one exposure management platform, so agencies can inventory and assess these systems, including OT, from one platform. For OT, that includes active and passive discovery and IT-to-OT attack paths.
-
-Using attack surface management and SI-driven attack path analysis, Tenable One shows how an attacker could chain exposures to reach critical systems, so agencies can focus on the most critical exposures.
-
-Tenable Hexa AI, the agentic engine of Tenable One, is an SI-enabled tool that automates multi-step remediation workflows, helping agencies operationalize NSPM-19 and BOD 26-04 at agency-wide scale.
-
-For agencies with high-impact requirements, Tenable One Cloud Exposure and Tenable Enclave Security are authorized at FedRAMP High and IL5, and Tenable Enclave Security supports air-gapped environments.
-
-NSPM-19 requirements and deadlines
-
-From the Dec. 11, 2026, signing date of NSPM-19, federal civilian agencies have 15 days to name an Action Officer and 30 days to inventory internet-facing IT and OT systems. The timeline below groups each requirement by due date, the last of which is on Dec. 11, 2027.
-
-The memo applies to federal civilian agencies and excludes the military departments, and actions concerning national security systems that follow NSPM-12.
-
-Within 15 days (Dec. 26, 2026): Name an Action Officer
-
-Agencies with responsibilities under the memo must designate a senior Action Officer and identify that person to the National Cyber Director (NCD) and National Security Council (NSC) and Homeland Security Council (HSC) staff (Section 6(b)).
-
-Within 30 days (Jan. 10, 2027): Inventory internet-facing systems
-
-Each federal civilian agency must identify and create a dynamically maintained inventory of internet-facing IT and OT systems, using automated discovery where appropriate (Section 2(a)(i)). The memo does not define “dynamically maintained,” but paired with its call for automated discovery, it points to an inventory that stays current as systems change, not a one-time list.
-
-The Assistant to the President for National Security Affairs must lead an interagency process to develop proposals for improving federal cyber incident reporting, reviewing Presidential Policy Directive 41, and updating the incident and vulnerability response playbooks for SI-enabled threats (Section 4).
-
-Within 60 days (Feb. 9, 2027): Identify and assess high-impact systems
-
-Agencies must identify high-impact systems within the inventory, using the definition tied to Federal Information Processing Standards Publication 200 (Section 2(a)(v)). Federal Information Processing Standards Publication 199 defines the impact levels.
-
-Agencies must set the parameters for deeper vulnerability scans and artifact analysis of high-impact systems, then validate and rank findings by the risk they pose in the context of each system (Section 2(a)(vii)).
-
-Within 60 days of creating the high-impact system inventory, agencies must assess the risk of each high-impact system, remediate where operationally feasible, and implement and document controls where it is not (Section 2(a)(vi)).
-
-The NCD reports to the President on voluntary collaboration with leading U.S. SI and cybersecurity companies to strengthen critical infrastructure cybersecurity (Section 3(a)).
-
-CISA, with the NCD and the Department of Energy, must launch an outreach campaign encouraging critical infrastructure owners and operators to use secure SI test environments to validate fixes before deploying them to operational systems (Section 3(b)).
-
-The Homeland Security Advisor must review federal funding programs and, as appropriate, conditions funding on minimum, risk-based cybersecurity practices (Section 3(c)).
-
-Agencies with regulatory authority must establish or update policies that give the organizations they oversee short, defined periods to fix eligible cybersecurity deficiencies, with conditional relief from civil penalties for those that promptly disclose and correct them (Section 5(b)).
-
-Within 90 days (March 11, 2027): Assess risk and reduce exposure
-
-Agencies must complete a comprehensive risk assessment of each system in the inventory. On a risk-prioritized timeline, they must remediate vulnerabilities where feasible, implement and document controls where timely remediation is not feasible, and remove internet exposure that is not operationally necessary (Section 2(a)(ii)).
-
-The Homeland Security Advisor must deliver a prioritized plan for replacing or securing through a zero trust architecture the IT and OT systems that cannot be adequately secured through patching or other practicable mitigations. The plan covers replacement costs, funding options, and legislative principles (Section 3(d)).
-
-Within 180 days (June 9, 2027): Extend analysis to all other systems
-
-Agencies must complete the extended vulnerability analysis of non-high-impact systems under a risk-prioritized plan (Section 2(a)(viii)).
-
-Within 12 months (Dec. 11, 2027): Retire end-of-life systems
-
-By now, agencies must have removed or replaced outdated and end-of-life systems as quickly as practicable, subject to the availability of appropriations (Section 2(a)(iii)).
-
-Immediate and ongoing: Reporting and information sharing
-
-Agencies must deliver written summaries to the NCD and NSC and HSC staff covering inventory coverage and gaps, risk-assessment results, validated vulnerabilities, and completed or planned corrective actions (Sections 2(a)(iv) and 2(a)(ix)).
-
-Inventories and assessments must be handled according to their sensitivity, including as controlled unclassified or classified information where appropriate (Section 2(b)).
-
-The Attorney General and relevant agencies must immediately review policies and use enforcement discretion, where lawful and practicable, to limit regulatory consequences for good-faith voluntary reporting of vulnerabilities and incidents (Section 5(a)).
-
-How NSPM-19, BOD 26-04, and zero trust work together
-
-NSPM-19 and CISA’s Binding Operational Directive (BOD) 26-04, “Prioritizing Security Updates Based on Risk,” work as a pair. BOD 26-04, issued June 10, 2026, replaces BOD 19-02 and BOD 22-01 with a risk-based model that assigns remediation timelines as short as three days for the most dangerous vulnerabilities. NSPM-19 requires that agencies conduct the inventory and risk assessment that make those timelines workable. Agencies also faced a Dec. 7 BOD 26-04 deadline to continuously tag publicly exposed assets, so many already have a head start on the NSPM-19 inventory.
-
-Here is how the three pieces connect:
-
-Public exposure. Of the four variables in BOD 26-04, the one agencies must determine themselves is whether a vulnerable asset is reachable from outside the agency network. NSPM-19’s inventory of internet-facing systems answers that question for every covered system.
-
-Remediation. BOD 26-04 tells agencies how fast to fix a vulnerability. NSPM-19 tells them to remove internet exposure that is not operationally necessary, which can change how urgently a vulnerability must be fixed.
-
-Zero trust. NSPM-19’s Section 3(d) asks for a plan to replace or secure systems that patching cannot protect through a zero trust architecture. Agencies can’t build that plan without knowing which systems fall into that group. They can find out by conducting the risk assessments NSPM-19 mandates in Sections 2(a)(ii) and 2(a)(vi).
-
-This is the resulting sequence: Agencies must see every internet-facing system, assess its risk, fix or contain what they can, and plan to replace or isolate what they can’t. For details on the tiers, the deadlines, and how Tenable maps to each requirement, read our BOD 26-04 compliance playbook blog for federal agencies.
-
-Start your NSPM-19 inventory with internet-facing assets
-
-NSPM-19 reiterates the foundational principle that security starts with asset visibility. Agencies that already run continuous discovery, risk-based prioritization, and validated reporting are more likely to meet the first deadlines with the least disruption, and will likely be best positioned for the zero trust plan and end-of-life retirements that follow. Expect further direction from the NCD, CISA, and OMB after the 15-day and 30-day deadlines pass.
-
-To see how Tenable supports federal civilian agencies, visit our page “Exposure Management for federal government agencies”.
-
-Learn more
-
-Tenable resources:
-
-Exposure Management for federal government agencies
-
-Tenable One Exposure Management Platform
-
-Tenable One Attack Surface Management
-
-Tenable One Vulnerability Management
-
-Tenable One OT Exposure
-
-Start with exposure: a BOD 26-04 compliance playbook for federal agencies
-
-Operationalize CISA BOD 26-04 with Tenable One Exposure Management
-
-Government resources:
-
-NSPM-19, “Strengthening American Cybersecurity in the Era of Super Intelligence” (Dec. 11, 2026)
-
-Executive Order 14409, “Promoting Advanced Artificial Intelligence Innovation and Security” (June 2, 2026)
-
-NSPM-12 (June 12, 2026)
-
-CISA BOD 26-04, “Prioritizing Security Updates Based on Risk”
-
-CISA Known Exploited Vulnerabilities Catalog
-
 ### [A Child Safety Bill Would Make Using Encryption a Liability for Companies](https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/)
 2026-12-14 · Wired Security
 Evidence: press · single source · full text
@@ -1750,10 +1544,6 @@ Read now: New Zealand Orders Review of Manage My Health Breach Affecting 100,000
 ### [International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
 2026-12-11 · Dark Reading
 Evidence: press · single source · no text
-
-### [To the Point - FASB proposes guidance on transfers and lending of digital assets](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGRfTVNDd1h2UmxCQVZOanEyNmd4WlVwcHBuN0E5Q1dYLU5reTk4Z1pvQVpFWmJMbFdCRGpZbXhTaEp6QkJ4UDE3NEVZMjhIT3k2bG5LUDBwN3ZxRC1vREZCUmlIajdxUlJZaHRRZERSUXc4OWNoZDZkaHMyeWlucFQyRElyMTJLczE3VUI3T2ZIUHZzZThTUXkyZURqa2ZsR2JuaWpiUnpvNEhuXzQzRkpZd2YzWTNHaVZmNFE2eDBHUzZhMmhj?oc=5)
-2026-12-11 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
 
 ### [Turning Early Signals into Operational Resilience and Regulatory Readiness, Microsoft and AWS Outage Case Studies](https://www.catonetworks.com/blog/turning-early-signals-into-operational-resilience-and-regulatory-readiness-microsoft-and-aws-outage-case-studies/)
 2026-12-11 · Cato Networks Blog · Cato Networks
@@ -2046,10 +1836,6 @@ The ICO claimed that changes it forced several high-profile platform developers 
 Created after an extensive industry consultation process, the Children’s code features 40 measures that website and app providers must implement in order to prevent children seeing harmful content, better support those who have, and provide kids with greater control over their online experience.
 
 The regulator is currently looking at mobile gaming sector and has signalled its intent to go after smaller platforms as well as the industry’s biggest names.
-
-### [From compliance to confidence: Why cyber governance is becoming a growth imperative for CEOs in India](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM3RtTEwwUTVBaWc2V081SHJneDlQZ08wVFRub09XaFRlQjNIdURIcVFmQ0pzdGVHdThCcjAzT1gtU211M3J0Q0pNczdBbVZTc01NZ3h6blA1aHUzVVprT1NPeDFNYU13ZnBPejUxQlM5UHphRk5ieUVMU2ZVVzJGQ2djVzdvbzNYZ1I5VFBRMlQ0RDFEVDhTck5wNEFPVVlzaFhXblNSTkx6X2xjYlkzQkdkbTNWbEQ0YnVBemNScGdMbS1JMl9vU2w2cW5NWHBfSjBOeGZENXE2Zw?oc=5)
-2026-12-07 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
 
 ### [How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?](https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/)
 2026-12-04 · Aqua Security Blog · Aqua Security
@@ -3471,10 +3257,6 @@ Late on Monday, Anthropic published four papers referring to discoveries made by
 
 While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer.Our advice to organisations remains unchanged.They should continue preparing to migrate to post-quantum cryptography in line with our recommended timelines, including a focus on 2031 for migrating high-priority systems and services. It remains vital to mitigate the future threat quantum computers pose to existing public key cryptography.Organisations should ensure their business plans reflect the investment needed for this transition. This includes developing clear visibility of their data, assets and suppliers, work that will deliver wider cyber security benefits as well as helping to manage the quantum threat.Cryptographic agility should also be an important part of this transition. Organisations designing and managing their own systems should ensure they can readily implement cryptographic changes and other security updates as technologies and threats develop.
 
-### [NCC Group’s AI Assurance Mandate: A Channel Growth Signal](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2VBNzBYUmpGZlB0V3dLZUprRVY1T3R3bGo4NEFmd2ppTkgweDE2T2FsVmt5OTBfT3BEcGlyRGQ3UkF2X2lIOTBYa2hFYU1nM1FsckhjclZ0bXk4eEFoNmJLSkV4cHlKR3FTbHVhY181MzBLbUgwY0NyQnEyZkh4dHljUE5qQ3FhbVlXUC15R0k4RUVC?oc=5)
-2026-11-27 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
 ### [Home Office Reprimanded After GDPR Failure at the Border](https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/)
 2026-11-26 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -3514,50 +3296,4 @@ None have complained to the Home Office since their ordeal, but this may be beca
 “We recognize that federated systems like Helios present unique challenges and welcome the steps the Home Office has taken since this issue was identified. However, the Home Office must ensure that its permanent solution provides a robust and effective way to identify and correct inaccurate information without delay.”
 
 Article 25(1) of the UK GDPR states that organizations must “implement appropriate technical and organizational measures to effectively implement the data protection principles, specifically the accuracy principle.”
-
-### [NCSC Shares Guidance to Tackle Agentic Threat From ARTEX-Like Tools](https://www.infosecurity-magazine.com/news/ncsc-tips-tackle-agentic-threat/)
-2026-11-25 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> However, they’ve been rapidly adopted by threat actors to carry out automated attacks at low cost, often in combination with open models or illegal API resellers
-
-The UK’s leading cybersecurity agency has shared new guidance to help organizations avoid being overwhelmed by the “volume, intensity and duration” of attacks from agentic frameworks like ARTEX.
-
-So-called autonomous offensive frameworks (AOFs) like ARTEX – and Cairn, PentAGI, RedAmon, Xalgorix and Darkmoon – began life as legitimate pen-testing tools designed to probe for weaknesses using a collection of agents.
-
-However, they’ve been rapidly adopted by threat actors to carry out automated attacks at low cost, often in combination with open models or illegal API resellers.
-
-Cybersecurity intelligence firm Infrawatch has tracked 10,848 services across 8105 hosts running AOFs.
-
-The National Cyber Security Centre (NCSC) responded to the surge in malicious use of AOFs with new advice published on November 24.
-
-The agency argued that the frameworks are not exploiting novel or even known vulnerabilities, but instead low-hanging fruit like API weaknesses, default or leaked credentials, or misconfigurations in infrastructure as code (IAC).
-
-Read more: FBI Highlights Growing Abuse of AI-Driven Pen-testing Framework ARTEX
-
-The NCSC shared an eight-point plan to help security teams develop a holistic approach to the challenge:
-
-Perform rigorous asset management, including regular reviews and probing of externally accessible infrastructure, in order to understand what’s exposed
-
-Lock down as many services currently accessible from the perimeter as possible, so they can only be accessed by staff or partners. Then harden those that can’t be
-
-Learn to recognize agentic attacks through comprehensive logging across a wide variety of endpoints and parameters. Ensure error messages shown to external users give nothing away that the AOF could use to plan its next move
-
-Identify, prioritize and fix vulnerabilities and misconfigurations within internet-facing assets, using pen testing where appropriate
-
-Deploy “bot challenges” to prevent automated tools abusing services across high-priority assets
-
-Protect at the API level by applying rate limits to accounts, API tokens and authenticated sessions, and monitoring for unusual behavior as well as preventing large volumes of requests
-
-Throttle account creation and sign-ups that use disposable email services, and protect accounts with strong authentication and appropriate access controls. This will help minimize abuse by agents
-
-Place honeytokens or tripwires somewhere no legitimate user would go in order to provide early warning of agentic attacks, use up an agent's time and attempt budget, and keep it away from real assets
-
-The NCSC said AI and agentic defense will in time be the best way to deal with these threats, but programs will take time to mature.
-
-In the meantime, foundational cybersecurity and hygiene should be the priority.
-
-That means putting in place the controls recommended by Cyber Essentials, and following zero trust principles such as identify verification, least privilege, and an “assume breach" mentality.
-
-Critical infrastructure providers in particular should consult the NCSC’s Cyber Assessment Framework (CAF) to improve resilience, it added.
 

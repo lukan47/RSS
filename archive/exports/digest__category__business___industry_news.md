@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-25 10:28 PHT
-55 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-25 21:30 PHT
+37 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (55)
+## Business & Industry News (37)
 ### [Melbourne Dental Clinic patients warned after two former staff steal private data](https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/)
 2026-12-24 · Databreaches.net · Microsoft Security
 Evidence: press · single source · excerpt only
@@ -10,14 +10,6 @@ Evidence: press · single source · excerpt only
 > Patients of the university’s Melbourne Dental Clinic in Carlton were notified on Wednesday night of a breach, but the clinic claimed a recent wave of cyber attacks were not to...
 
 Kate Stephenson reports: Melbourne Dental Clinic patients have been left blindsided after their patient data was secretly stolen in an internal data breach. Patients of the university’s Melbourne Dental Clinic in Carlton were notified on Wednesday night of a breach, but the clinic claimed a recent wave of cyber attacks were not to blame. “The...
-
-### [The cheapest and priciest cybersecurity stocks of 2026 - Fiscal.ai](https://news.google.com/rss/articles/CBMixgFBVV95cUxNbmU1RG9DSXJ1VDFzQzlUVmRZRDFYbF9rOE9Wc3c2MHhKTV9oUk96dnlmemdFYk1LUkFVaVZZRkpqaU1TU0k0Vzg0RTBaUHg5RmlYaEpVNGc0YlFOZmVuRW02T0w1OVNjVDdOYnh0LWNHaGF6ZjZYcmQ1aTkwZTd1VGt2dlpOOTFGaS1GbjVqeHFOVG9rZGhaMl81a3BBaGxTME1QdG1UNlRMNS1SbXBkOVBWaC1HU1NNejY5eWhoZXpGUkVxV3c?oc=5)
-2026-12-23 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [Booz Allen to Host Conference Call to Discuss Third Quarter Fiscal 2027 Results on Friday, January 29, 2027](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQnZKZVR6QUZmeWpYNXpzNy1TbTh6aFZpaVNXN3ZKY3BLVXhKYUFFa0swTjQwN1ljVkJtWGVyalJUb2d4SU0yX2xEWXNoNmV5R2dkZG4wZUd4WWVEZTZXcU8tSGIwRDk3c3BiN1BZa3BIQkMyaC0zTGZVNHN2djVSSjREdm5weXZTVWpoYjk1MDhmWC1wOFZWVkw1aXkyNjFUTG55WG83RUtWZDR6S0M1RWxnZTlObXNzT1FOWDhtd184ZGZCNGdGdUdSNmhfVVBPcFNkSEk4cjNCbkttYkpRWWV6VTBPSVNSbGJJVEhQbmg1OU5q?oc=5)
-2026-12-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders](https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic)
 2026-12-23 · Palo Alto IR News · Palo Alto Networks
@@ -621,10 +613,6 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 
 The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog.
 
-### [Booz Allen Hamilton awarded $85M Air Force VOLARE Digital Aerospace Systems Design IDIQ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVpycURPQWpUY09sQUJmUlBEV2EwbThQemF2aVE5aGdGWDVqclRvTUVQMG5iNFIzd1pfUFlxZnRVc1FZLXRfUDNnbFNkQjNYeXdCaU9JV083NXM4NWtCeVozVnJKTDRjMUtKcm9CNk13MUR6cVhiSThuTXpTbTlSV093SkVWYjB5NHNra3J1d1JseUdYUV9lQjl3WDBHd2ctcURnVDFSMzhSX1cxQl9NVg?oc=5)
-2026-12-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
-
 ### [A new model for space sovereignty.](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/737/notes)
 2026-12-20 · The CyberWire
 Evidence: press · single source · full text
@@ -662,10 +650,6 @@ Maria Varmazis: Well, Derek, it’s been a joy speaking with you, and thank you 
 Derek Huerta: Thanks for having me. [ Music ]
 
 Maria Varmazis: And that’s it for T-Minus: Space-Cyber Briefing, brought to you by N2K CyberWire. If you like what you heard today, you will also enjoy our newsletter: Signals and Space. You’ll get research and notes pulled together by our producer Ethan Cook and me, along with this week’s top space cyber news stories. Subscribe by visiting thecyberwire.com/newsletters. We would love to know what you think of this podcast. Your feedback ensures we deliver the insights that keep you a step ahead in the rapidly changing cybersecurity landscape. If you like the show, please share a rating and review in your podcast app. Please also fill out the survey in the show notes or send an email to space@n2k.com. We’re proud that N2K CyberWire is part of the daily routine of the most influential leaders and operators in the public and private sector, from the Fortune 500, many of the world’s preeminent intelligence and law enforcement agencies. N2K helps cybersecurity professionals grow, learn, and stay informed. As the nexus for discovery and connection, we bring you the people, the technology, and the ideas shaping the future of secure innovation. Learn how at n2k.com. Just a quick publishing note for you now. We here at N2K do take a publishing break over the holiday season. We’ll be publishing encore episodes for you on the 27th of December and January 3. And when we return, we’ll have new content for you on January 10. Thank you for listening to T-minus. I am your host, Maria Varmazis. The show is produced by Ethan Cook and Liz Stokes. We are mixed by Elliott Peltzman and Tré Hester, with original music by Elliott Peltzman. Our executive producer is Jennifer Eiben, with content strategy by Ma’ayan Plaut. Peter Kilpe is our publisher. See you next week.
-
-### [Accenture (ACN) Completes Tokyo Cybersecurity Acquisition](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNjlPVFRQT2RGeTJEWjUxa3lBVkp5YVdFVEZCRWZYRGV1cWRiUXZvdWNRTjItMFpXbzJNRXJUelRQQnpsaUFUZVBCSjRWVVFMM1R1SWpJakcwemV5ajFzZVlpUXpnNkhwWnhGOVFFLV90Qk5MZ0h2Z3I4alh2SmgxVl9CYVh0TGNyTkRmX2ZTN1BHOE5DZ3FfOWdscElwVk1fb00xeFJhaWp5cEE?oc=5)
-2026-12-17 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
 
 ### [Supercharge your security program with open-source agentic AI: Meet the winners of the 2026 Agentic Cyber Awards](https://www.tenable.com/blog/meet-the-2026-agentic-cyber-award-winners)
 2026-12-17 · Tenable Blog · Tenable
@@ -885,14 +869,6 @@ Sekar emphasized that this kind of ongoing exchange between industry and academi
 
 Organizations interested in learning more about partnering with CyLab and the Cyber Autonomy Initiative can contact Michael Lisanti and the CyLab Partnerships team at partnerships@cylab.cmu.edu.
 
-### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMiygFBVV95cUxPbm1YcEd5dWtXWXg3NDlfbUlwNDE4TU12aTZlRERXQnNQQThoaEp3UEExcGlWLXlhZFNSbFJseDJxX0x4NW5zTW5MZVo2MHpNSndPZDhySFBGYVNBZTRkWWVZcFloUTdOdU5mRDNWUWFxR3BYNFdnV1dIUjl5RVY3Tl9VVG90RHRzNTcyblVjQ0kwSVJDc1QxYVVnTEN2OFJON0FDWjFLUjZ3T2VzR0J6cFZ3bjc5RUc5NS02bkh1d0M4LWM1RlJEU21R?oc=5)
-2026-12-16 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture Makes a $667 Million Cybersecurity Move in Japan — Now All Eyes Are on Earnings](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWjI2ZFlaQ0pFOHNMN3lGMDg1NDItS2ZlVkdPN0dJU2tON3I2TEVNYlphYlc5NXFiNWdjQ1lHaEdzYl9pYmdVbTU2YUc3THZwTXhMTUxFT19PYXpSZXkwZC1LaGF0anJaM0J6YnpVOHpxN3dFUTdJbEN5Z001aHlZSmZxNE9NOXhiMmt6XzZfdDlMbUllTWIwTkEtMGgyQ2JBSDZOalFHSmo3Sm1OY2tVNnBmTWF1bmtGdmhFNVIxb3V2cjRWMUVPay1JRXhILURURmZWLU1xSldCb0RKRkE?oc=5)
-2026-12-16 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Fortinet 2026 Security Awareness Report Reveals AI Threats Are Rising Faster Than Workforce Readiness](https://investor.fortinet.com/news-releases/news-release-details/fortinet-2026-security-awareness-report-reveals-ai-threats-are)
 2026-12-16 · Fortinet IR News · Fortinet
 Evidence: first-party · single source · excerpt only
@@ -908,14 +884,6 @@ Evidence: first-party · single source · excerpt only
 > Falcon extends industry-leading protection to autonomous AI agents directly within Perplexity Computer’s execution environments; Perplexity Computer is now available through the...
 
 Falcon extends industry-leading protection to autonomous AI agents directly within Perplexity Computer’s execution environments; Perplexity Computer is now available through the CrowdStrike Marketplace AUSTIN, Texas --(BUSINESS WIRE)--Dec. 16, 2026-- CrowdStrike (NASDAQ: CRWD) today announced it is
-
-### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
-2026-12-15 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzlROGttTndPOGplNW5NQXlqLU53VC1UbGJVVi1rQTQ5Q3FPbldtMWxMcFdDMlRSRWZjYWRQYzA2RkZqOXNwWVhDTnE2Umg2dFJwcXlzNzMtazBPYldrZTdVb0lYUEZxWFlpNjY3dUFIMHkxTi0xR1AyY1VGOHBWRk5xVzMxVmFt?oc=5)
-2026-12-14 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
 
 ### [AI hacking agents can be derailed by a game of Tetris, researchers find](https://www.bitdefender.com/en-us/blog/hotforsecurity/ai-hacking-agents-derailed-game-tetris)
 2026-12-14 · Graham Cluley
@@ -976,6 +944,26 @@ The acquisition, announced by Kamal Hathi, senior vice president and general man
 By integrating Crimson Ray with Cisco’s extensive network, cloud and identity telemetry, the company aims to improve human-governed agentic operations. Financial terms were not disclosed. This move follows a series of strategic acquisitions by Cisco this year, including Galileo Technologies, Astrix Security and WideField Security, all intended to strengthen its AI, security and observability portfolios. These investments reflect a broader industry push to address security risks associated with AI agents and complex enterprise environments.
 
 Cisco continues to prioritize the integration of intelligent, governed workflows to support the world’s largest security operations, leveraging the data gravity of the Splunk platform to provide comprehensive threat detection and identity governance.
+
+### [The queens of code. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/736/notes)
+2026-12-13 · CyberWire Daily
+Evidence: press · single source · full text
+
+> In the Queens of Code, the stories of dozens of influential but often overlooked women are brought to light, highlighting their contributions to the development of modern...
+
+In the Queens of Code, the stories of dozens of influential but often overlooked women are brought to light, highlighting their contributions to the development of modern computing, cybersecurity, and networking.
+
+Host Maria Varmazis sits down with Eileen Buckholtz, a former NSA computer scientists and author, to discuss her new book Queens of Code. They discuss the stories of the women who worked during the early days of computing to develop the practices, systems, and tools that support modern everyday technologies.
+
+Key Sources:
+
+Queens of Code: Inspiring True Stories from NSA’s Computing Women
+
+Like what you heard? Be sure to subscribe to our free Signals and Space Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, our Sunday newsletter covering the intersection of cybersecurity and space. Subscribe at: ⁠⁠⁠⁠⁠⁠⁠⁠https://thecyberwire.com/newsletters/signals-and-space⁠⁠⁠⁠⁠⁠⁠⁠
+
+Is there a topic or person you’d like to hear on our show? You can send your questions and feedback to ⁠⁠⁠⁠⁠⁠⁠⁠space@n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. You can also fill our our audience survey: ⁠⁠⁠⁠⁠⁠⁠⁠https://www.surveymonkey.com/r/NJYCN2P ⁠⁠⁠⁠⁠⁠⁠⁠
+
+T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠⁠⁠⁠N2K⁠⁠⁠⁠⁠⁠⁠⁠ is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at ⁠⁠⁠⁠⁠⁠⁠⁠n2k.com⁠⁠⁠⁠⁠⁠⁠⁠.
 
 ### [AI Adoption Contributes to Cybersecurity Job Cuts, ISC2 Finds](https://www.infosecurity-magazine.com/news/ai-cybersecurity-job-cuts-isc2/)
 2026-12-11 · Infosecurity Magazine
@@ -1039,26 +1027,6 @@ Less than half (47%) said they have questioned whether the data behind AI output
 
 Commenting on the findings, Scott Beale, CEO at ISC2, said: “Organizations of every kind are still trying to figure out the best ways to adopt, deploy, govern and secure AI. Cybersecurity professionals sit at a unique spot of knowing both the potential and risk this technology offers.”
 
-### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMinwFBVV95cUxNVDBVam5OM19UM3k2THdIRFhzcDhIeHRrWWdZVWw0RmFrbmNoSl9HckhZc0ZpdE9aQzJiOGVKcTB5TmpiNzVtQTkzQ1gtbUhfbWd0SjhXNzBsWExfRE5uYjRqa2FMcHJlbUxQaUZKczBqcFlzdU94VkgzYm8ydEd2MjF4U2t1S2lRaVZpSl9QOEM1S1VpS0J5cEFSb1N3djQ?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [NCC Group sees cybersecurity revenue growth and cyber EBITDA boost in FY26](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHNVQXlsbk1DWkMwRWZjSnNUeVk1bnR6cThIMGhjQ1VSMVAzTXFTeGZRZjkzOXNKRXd3d1Y0SVZGcllBUzN3UnZETnBUS3JIVTZiWXRnZ2tQUEU0VzJMVUtBdlQzSTNaUVdveDg1TEFoNVd2T0V5MzZVV1BuSzE1dDBsZmlNV2ZablZFTndjWFZyVUxY?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [NCC Group plc 2026 Q4 - Results - Earnings Call Presentation (NCCGF) 2026-12-10](https://news.google.com/rss/articles/CBMingFBVV95cUxQYkN5SWxLa0hKV0FVSXJBNnduRzZydUgxRGdiWTlHYm5jbXVoak90b3hhR2xwWU9SMFhwLURJbnNISGFmM3FPWEQyM1V2M0tOWExTNkhTeDFTM2RueE5adDZReVpJR0t2d3pGR3k2dl9yNjU4ZXlEZlNUSnNlTjM3U3FocU03S1kxSGRjME91U0laRlU4SzEtSWtiMWlUUQ?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [NCC Group H2 Earnings Call Highlights](https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEttdmtrdzRveUNybEZKTmZaUUwwdnFrMGlWYjltaEN1QWpreUJNUGtsTDhaQmc3QXVjRmdBZEZSSUoydi00UUVJVHkzM2VMNjVvblZVeUdUZm5TcnBRcTM4cDUwNGk5OERTZURMakk5VThDVW5KeUpEV001N2hxcmI0eEgyXzZReUgwTXFGLWlCc1UtcHc?oc=5)
-2026-12-10 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture Survey: 73% Travel leaders see AI as more beneficial to revenue growth than cost reduction](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQjFRTVdldFJDYkJ6dXRZT3JSLTB3NUFudzh1NUNkczBVRXJ1bEdycXpPeTF0cXVXU3VZbXMtam9ONEJlNGs2OVF5TWhRWkNnX05oN0NYbXNDQTBKNmJUXzZtSGdyZjJOV1lFc0tELVNXRVVhQng0Z250T01TMVNadTV3ZHBxUEVIVlBMUWhMSGh5TFBKNHQ0VWNmRXdnTnlNMHlydHRPdXhwQVNZV2tocHltR0tvcXp4TXdHcmpUVEU2OXNjTzY3bjZqdEVmZ1hjSlZvZ19QSFJMQQ?oc=5)
-2026-12-10 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-named-market-shaper-inaugural-gartnerr-emerging)
 2026-12-09 · CrowdStrike IR News · CrowdStrike
 Evidence: first-party · 2 sources · excerpt only
@@ -1066,10 +1034,6 @@ Evidence: first-party · 2 sources · excerpt only
 > We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver...
 
 We believe CrowdStrike is the only pure-play cybersecurity company in the upper-right quadrant of the report; we combine frontline services with the Falcon platform to deliver stronger AI security and safety outcomes AUSTIN, Texas --(BUSINESS WIRE)--Dec.
-
-### [TerraFlow Energy partners with Dell, Nvidia, WWT, and DG Matrix to pilot flow battery power and modular data center infrastructure for AI](https://news.google.com/rss/articles/CBMiigJBVV95cUxQX181cDZjcFhTUVVkaGtrOHlHUEhGcVlfLWJ5NlJIc29UN2xlUDBJbHBTdUJkU0ZzcXNGbHdkNzJqZ1l4NmZWVkxjeXlUQXBPQkJiajctZEpGU0toQXZINnpWRUt6bTZER3JjZVpEem1DSXRWeHRwWWxzTGZCUFp6ZHE0eGNlSl96b3FNVk1PUFpBRGhuazFjV2xvUGRjREdIc2k2c201LUZLRWlSVnZUQnVpMlcxQWpraFotbUdQakYxVGlSbzB6WS1MYXhKc3BiUDd3d1lqVkdqYjVmYmFPbGdYNmNDQkVQclI1Y3FNVmduSm1QcUtHM2lRU1Q1NFJURnVjeUhkTzUyZw?oc=5)
-2026-12-09 · Google News: WWT · Secureworks
-Evidence: aggregator · aggregator only · no text
 
 ### [Fortinet to Host OT Security Deep Dive Webcast for Investors](https://investor.fortinet.com/news-releases/news-release-details/fortinet-host-ot-security-deep-dive-webcast-investors)
 2026-12-08 · Fortinet IR News · Fortinet
@@ -1127,6 +1091,22 @@ Recent research: Hidden in the Weights: Supply Chain Risk from Backdoored LoRA M
 
 Additional research: When AI Guardrails Expose Vulnerabilities
 
+### [Data centers in space. (T-Minus: Space-Cyber Briefing)](https://thecyberwire.com/podcasts/tminus-space-cyber-briefing/735/notes)
+2026-12-06 · CyberWire Daily
+Evidence: press · single source · full text
+
+> However, what was once though of as at least several years away could now see prototypes being set to launch by the end of 2027
+
+As AI continues to grow more powerful, demand for innovate space-based solutions could become a reality sooner than expected.
+
+Host Maria Varmazis sits down with Dave Bittner and Brandon Karpf to discuss the push to move data centers into space. However, what was once though of as at least several years away could now see prototypes being set to launch by the end of 2027.
+
+Like what you heard? Be sure to subscribe to our free Signals and Space Briefing⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠, our Sunday newsletter covering the intersection of cybersecurity and space. Subscribe at: ⁠⁠⁠⁠⁠⁠⁠https://thecyberwire.com/newsletters/signals-and-space⁠⁠⁠⁠⁠⁠⁠
+
+Is there a topic or person you’d like to hear on our show? You can send your questions and feedback to ⁠⁠⁠⁠⁠⁠⁠space@n2k.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠. You can also fill our our audience survey: ⁠⁠⁠⁠⁠⁠⁠https://www.surveymonkey.com/r/NJYCN2P ⁠⁠⁠⁠⁠⁠⁠
+
+T-Minus: Space-Cyber Briefing is a production of N2K CyberWire. ⁠⁠⁠⁠⁠⁠⁠N2K⁠⁠⁠⁠⁠⁠⁠ is your nexus for discovery and connection for people, technology, and ideas shaping the future of secure innovation. Learn how at ⁠⁠⁠⁠⁠⁠⁠n2k.com⁠⁠⁠⁠⁠⁠⁠.
+
 ### [Should you worry about AI cracking the encryption on your bank account? Here’s what to know.](https://www.guidepointsecurity.com/newsroom/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know/)
 2026-12-04 · GuidePoint Security Newsroom · GuidePoint Security
 Evidence: first-party · single source · full text
@@ -1146,10 +1126,6 @@ Consider the current way encryption algorithms work: Encryption algorithms are d
 But with artificial intelligence now able to work relentlessly discover weaknesses and eventually pick the locks apart, “the game is changing,” Keener said, and encryption algorithms need to evolve.
 
 Read More HERE.
-
-### [PwC partners with agentic cybersecurity provider Armadin](https://news.google.com/rss/articles/CBMingFBVV95cUxOTHlGaFFzZmIzQ3dSbjdoZkNYZUFVT1RzVnNxeVozbjlTMnU4UVA0ZEZDdzNxWDRyMC14dXhUaTVqUGxlZFJhejFrV1FSMmpFNjhRcVlxT3NLb3BqYXQ2TGdjRXJnV21qMl9aNWRuVlpqRmF4ZVY1X1NQVE5nMGNkNWVfV3BnREt6R0VteDcxZ056Z1E5X3E0R1cydFI2Zw?oc=5)
-2026-12-04 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
 
 ### [IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today](https://newsroom.ibm.com/2026-12-03-ibm-ceo-urges-immediate-action-on-post-quantum-security,-points-to-technology-and-expertise-available-today)
 2026-12-03 · IBM Newsroom · IBM Security
@@ -1375,10 +1351,6 @@ Evidence: first-party · single source · excerpt only
 
 Expanded integration brings Falcon Guardian's AI Kill Switch to OpenShell, giving defenders the power to stop rogue agents where they execute AUSTIN, Texas & WASHINGTON --(BUSINESS WIRE)--Dec. 1, 2026-- NVIDIA GTC 2026-- CrowdStrike (NASDAQ: CRWD) today announced an expanded collaboration with
 
-### [Softchoice CEO To Exit WWT To ‘Begin A New Chapter’ After Successful Mega-Merger](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUERSTUJzZzFkS1RqczZpT3JsNnFxN0libWZlOVdmejh5c1pEY3hQZGRveUkyTFVtX3VnNk1yQUxoTTJySXhVRkZjN2xMTkJVZnJMbW5tSjFBNEJ6aURBZmVkd0JvcGw2NzJQc05tRV92U1FWVHRjZVNBNWJ1dEoxOGpQZWNJb3VJSDhSeGJxdjNPblRnaW9jLTJVTHM5Z0ZmNTFHU0dMZndNLUc4RzdTREFDSHdremhmUlpWc2J3?oc=5)
-2026-12-01 · Google News: WWT · WWT
-Evidence: aggregator · aggregator only · no text
-
 ### [Snyk Named a Leader in the 2026 Gartner® Magic Quadrant™ for Application Security Testing (AST)](https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/)
 2026-12-01 · Snyk Blog · Snyk
 Evidence: first-party · 10 sources · full text
@@ -1435,14 +1407,6 @@ Evidence: first-party · single source · excerpt only
 
 New cloud-delivered AI security, application threat detection, and native AWS connectivity protect AI adoption and simplify secure access SUNNYVALE, Calif., Nov. 30, 2026 (GLOBE NEWSWIRE) -- Fortinet ® (NASDAQ: FTNT), the global cybersecurity leader driving the convergence of IT and OT networking
 
-### [Trellix Deepens Cyber Intelligence Partnership with Europol's European Cybercrime Centre](https://news.google.com/rss/articles/CBMizAFBVV95cUxPLWxibHFnamxtNDk2RndDVHBxNmpZQ0tMWjg0OVdEWWZRRzBsLVg1NzJzTll5M2tPMTlJS1VqdGRCMDNiU1JYdlNDMmxoMTdoX3VYQzBQR2Vqdjd6T0pvRmRneXAtc1RSdFpabktMNzdPanFJeWpmTDQ5c210MTNrelZFbEdCbEpPT09TalFrNENmRFE3LUlxSjYyd1ZneWJTbHBxbHJLUEhqekpvVWhFLUx2aGRKRGFfOXpCU25hWlRwbzhYZk5GMXVsN1k?oc=5)
-2026-11-30 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
-### [World Wide Technology expands Mizzou partnership](https://news.google.com/rss/articles/CBMijwFBVV95cUxPRHZRWmUzUjJvTm1xZktZRmpwN3IwSUU4d2ZISWQ2TWxEMnJXZVByVzFVMnRQLWk0QzNCSm50elJScE5UTGY2RFZSeTZ1d3RYdFQ3ek8yQ2JRRzN3M2VDbkxEak42RGZuTjZVeXAwMnNER1NNRklnM20wdTRhekZBSjhQem55ZlMwTzRHc001cw?oc=5)
-2026-11-28 · Google News: WWT · WWT
-Evidence: aggregator · aggregator only · no text
-
 ### [Google Cloud Requires AI Agents to Access Workspace Through Approved Methods](https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/)
 2026-11-26 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -1470,58 +1434,4 @@ Besides these two new mandated entry points for AI agents, Google Cloud has also
 This extra layer of protection verifies agent identities against Google’s Agent Registry, enforces identity and access management (IAM) policies and default-deny outbound rules and screens requests with Model Armor, Google Cloud’s own guardrail layer against adversarial attacks, including prompt injection, sensitive data leaks and harmful content.
 
 Image credits: Julia Perova / Vladimka production / Shutterstock.com
-
-### [From vision to reality: agentic AI at Cisco Live Melbourne](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/from-vision-to-reality-agentic-ai-at-cisco-live-melbourne.html?source=rss)
-2026-11-25 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · full text
-
-> Attendees saw real-time threat detection and autonomous response operating across the Cisco Live network
-
-To learn more about the event, its interactive experiences, and what’s coming next in the fast-changing technology space, we spoke with Nairi Adamian, Cisco’s director of solutions engineering for APJC. Drawing on her 25 years of engineering and leadership experience at Cisco, she also shared her perspective on network transformation and empowering engineers in the agentic AI era.
-
-Thank you, Nairi, and congratulations on a successful Cisco Live Melbourne. What stood out as a key highlight this year?
-
-Thank you, Kevin! Last year, on the same stage, we talked about our vision around platform convergence and unifying network operations. This year, we brought that vision completely to life. In the World of Solutions, customers didn’t just look at slides — they had real, conversational interactions with autonomous AI agents managing the Cisco Live network. Customers could actually have a conversation with the NOC AI agent. They could ask it just about any question about how the Cisco Live network was running in that moment. Experiencing that level of interactive autonomy firsthand generated tremendous excitement.
-
-Those customers, or potential customers, got a deep look into the Network Operations Center (NOC).
-
-The NOC is truly the heartbeat of Cisco Live, and hosting it right inside the Cisco Stand was a major focal point. Attendees got to see live network dashboards powered by Splunk and talk directly with our engineering experts about what it takes to deploy, manage, and secure a network. New this year, visitors could engage directly with our NOC AI Agent to query real-time performance stats and explore the exact equipment powering their event experience. Furthermore, on our daily behind-the-scenes tours in collaboration with Endace, customers experienced a live Agentic SOC powered by Splunk Enterprise Security and Cisco Cloud Control — watching us detect, correlate, and autonomously respond to active threats across live conference traffic in real time. It was a powerful, real-world demonstration of AgenticOps in action.
-
-Sounds like all that resonated with the customers.
-
-Yes, while Cisco Cloud Control is currently available in the U.S., it’s coming to APJC in 2027. So, the APJC customers are looking forward to having it here—and they were especially excited to see it in action.
-
-What are some advantages customers say they are looking forward to from Cloud Control?
-
-In talking with customers, a number of key advantages from Cloud Control came up. The first is around operational simplicity. Our customers want to move beyond science-project AI experimentation to trusted, policy-governed outcomes that eliminate operational silos. With Cisco Cloud Control, customers gain a unified platform powering AgenticOps. That enables intelligent automation and simplified network operations across their entire infrastructure.
-
-Security and resilience are major concerns for them.
-
-Yes, teams today are managing highly complex, multi-vendor hybrid and IT/OT environments. In fact, a recent Cisco study revealed that while 83% of organizations plan to deploy AI agents within the next 12 months, only 13% consider their infrastructure truly AI-ready. That readiness gap is where our engineers focus. We help customers architect, identify, and secure autonomous agents within their environments.
-
-Splunk Enterprise Security was well represented in the World of Solutions.
-
-Yes, that was showcased inside our agentic Security Operations Center (SOC). Attendees saw real-time threat detection and autonomous response operating across the Cisco Live network. Through Splunk’s industry-leading telemetry, security teams could watch malicious traffic get identified, isolated, and neutralized as it happened.
-
-At Cisco Live Melbourne, APJC customers saw just how comprehensive Cisco solutions are.
-
-Our customers are looking for a trusted partner who can deliver networks that are both AI-ready and inherently cyber-resilient. Our approach comes down to three core commitments:
-
-First, operational simplicity. With Cisco Cloud Control and AgenticOps, we eliminate operational silos so teams can move from AI experimentation to trusted, closed-loop outcomes.
-
-Second, security fused into the network. Security can’t be an afterthought; it’s built directly into the fabric with Cisco Live Protect and quantum-safe encryption.
-
-And third, AI-ready infrastructure, built on Cisco Silicon One and next-gen Catalyst hardware to handle massive AI data concurrency. Layer Splunk across that entire footprint, and customers get end-to-end visibility they simply can’t get anywhere else. That is why Cisco stands alone in this transformation."
-
-You’ve been an engineer with Cisco for more than 25 years. You’ve seen a lot of change in that time. What else excites you about the future?
-
-What excites me most over the next 12 months is that engineers are going to have an unprecedented level of technical capability, right at their fingertips — and what they will be able to deliver, at a speed that is simply unimaginable today, is going to redefine our entire industry.
-
-Think about the traditional engineering lifecycle. I started my career as a TAC engineer, so I know this firsthand. We spent hours manually configuring equipment, troubleshooting issues, and working through complex problems. Sometimes we'd make a configuration mistake, and when a customer's network was down, we'd be waiting hours for them to email us the logs so we could even start troubleshooting. Researching complex interoperability across multi-vendor environments, digging through thousands of log lines, and validating compliance architectures could take days or even weeks of manual effort. I've lived that reality, and that's what makes the change we're seeing today so significant.
-
-Over the next 12 months, as Agentic Operations move from sandbox pilots into live production, engineers will spend far less time on that manual effort. Autonomous agents will handle telemetry aggregation, diagnostics, and baseline verification in seconds, freeing engineers to focus on what really matters: solving complex problems, applying engineering judgment and delivering better outcomes for customers.
-
-### [Global Private Equity Operating Partner and Value Creation Study](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nc3JjY3g2MUhLaGRURXhJUktCcTQ1MHh4amhheFgzMmxzNHBXSE81UllZSUc3WGxQYTF5WkJwWl9CX3ZuOWxZdFBHY1U2aFpqVzkybW9B?oc=5)
-2026-11-25 · Google News: EY · Microsoft Security
-Evidence: aggregator · aggregator only · no text
 
