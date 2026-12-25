@@ -28,6 +28,13 @@ import json as json_lib
 from html.parser import HTMLParser
 from textwrap import shorten
 
+try:  # dashboard widgets (deals, events, private triage). Without these files the dashboard keeps its article list.
+    import ci_board
+    import ci_private
+except Exception as _board_exc:
+    ci_board = ci_private = None
+    print(f"  [WARN] dashboard widgets unavailable: {_board_exc}", file=sys.stderr)
+
 FEEDS = [
     # ── General security news ────────────────────────────────────────────
     ("Krebs on Security",       "https://krebsonsecurity.com/feed/"),
@@ -3040,7 +3047,7 @@ def _build_dropdown() -> str:
 
 
 def build_html(articles: list[dict], label: str, history: list[dict] | None = None, trending: list[dict] | None = None,
-               watchlist: dict | None = None, movers: list[dict] | None = None) -> str:
+               watchlist: dict | None = None, movers: list[dict] | None = None, board: dict | None = None) -> str:
     buckets  = bucket_articles(articles)
     columns  = []
     dropdown = _build_dropdown()
@@ -3119,6 +3126,44 @@ def build_html(articles: list[dict], label: str, history: list[dict] | None = No
                   + ";window.CI_NO_VENDOR=" + json.dumps(NO_VENDOR)
                   + ";window.CI_TABLE_COLUMNS=" + json.dumps(list(TABLE_COLUMNS))
                   + ";window.CI_STORIES=" + json.dumps({st["id"]: st["members"] for st in (trending or [])}).replace("</", "<\\/") + ";")
+    # The article list (old layout) is kept as a fallback: it is used only if the widget board cannot be built.
+    legacy_main = f"""{trending_html}
+{movers_html}
+<div class="filterbar">
+  <div class="topbar-right">
+    {dropdown}
+    <div class="export-buttons">
+      {watch_btn}
+      <button type="button" id="group-toggle" class="export-btn explorer-link" aria-pressed="true" title="Show one card per story in each row, with a +N related badge">Group same topic: on</button>
+      <a href="{REPORT_URL}archive/exports/digest.json" download="digest.json" class="export-btn export-json" title="Download all as JSON">⬇ JSON</a>
+      <a href="{REPORT_URL}archive/exports/digest.csv" download="digest.csv" class="export-btn export-csv" title="Download all as CSV">⬇ CSV</a>
+      <a href="{REPORT_URL}archive/exports/digest.md" download="digest.md" class="export-btn export-md" title="Download all as Markdown: one short line per article, ready to paste into an LLM">⬇ MD</a>
+      <select id="category-export-select" class="export-btn" style="padding: 5px 10px; font-size: 0.75rem; cursor: pointer;">
+        <option value="">⬇ By group</option>
+      </select>
+    </div>
+    <div class="search-bar">
+      <input type="text" id="search-input" placeholder="Search articles..." class="search-input">
+      <button class="search-clear" id="search-clear" title="Clear search" style="display:none;">✕</button>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+  <div class="grid view-category">
+    {"".join(columns)}
+  </div>
+</div>
+"""
+    main_html, board_css, board_js_block = legacy_main, "", ""
+    if board is not None and ci_board is not None:
+        try:
+            rendered = ci_board.render(
+                board, trending_html=trending_html, movers_html=movers_html, explorer_url=EXPLORER_URL, report_url=REPORT_URL,
+                sources_url=SOURCES_URL, export_groups=ci_board.export_groups_from(buckets, bucket_articles(articles, "vendor")))
+            main_html, board_css, board_js_block = rendered["html"], rendered["css"], rendered["js"]
+        except Exception as exc:
+            print(f"  [WARN] dashboard widgets could not be rendered, showing the article list instead: {exc}", file=sys.stderr)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -3312,6 +3357,7 @@ def build_html(articles: list[dict], label: str, history: list[dict] | None = No
   {MODAL_CSS}
   {DASH_EXTRA_CSS}
   {DASH_VIEW_CSS}
+  {board_css}
   .card-modules {{
     font-size: 0.7rem;
     color: var(--th-7d8299-x);
@@ -3420,36 +3466,11 @@ def build_html(articles: list[dict], label: str, history: list[dict] | None = No
   </div>
 </div>
 
-{trending_html}
-{movers_html}
-<div class="filterbar">
-  <div class="topbar-right">
-    {dropdown}
-    <div class="export-buttons">
-      {watch_btn}
-      <button type="button" id="group-toggle" class="export-btn explorer-link" aria-pressed="true" title="Show one card per story in each row, with a +N related badge">Group same topic: on</button>
-      <a href="{REPORT_URL}archive/exports/digest.json" download="digest.json" class="export-btn export-json" title="Download all as JSON">⬇ JSON</a>
-      <a href="{REPORT_URL}archive/exports/digest.csv" download="digest.csv" class="export-btn export-csv" title="Download all as CSV">⬇ CSV</a>
-      <a href="{REPORT_URL}archive/exports/digest.md" download="digest.md" class="export-btn export-md" title="Download all as Markdown: one short line per article, ready to paste into an LLM">⬇ MD</a>
-      <select id="category-export-select" class="export-btn" style="padding: 5px 10px; font-size: 0.75rem; cursor: pointer;">
-        <option value="">⬇ By group</option>
-      </select>
-    </div>
-    <div class="search-bar">
-      <input type="text" id="search-input" placeholder="Search articles..." class="search-input">
-      <button class="search-clear" id="search-clear" title="Clear search" style="display:none;">✕</button>
-    </div>
-  </div>
-</div>
-
-<div class="content">
-  <div class="grid view-category">
-    {"".join(columns)}
-  </div>
-</div>
+{main_html}
 
 <footer>Updated three times daily · about 6 AM, 2 PM &amp; 10 PM PHT · lukan47/RSS</footer>
 {MODAL_HTML}
+{board_js_block}
 <script>
 {MODAL_JS}
 {dash_modal_js}
@@ -4609,6 +4630,17 @@ def main() -> None:
     with open(MOVERS_FILE, "w", encoding="utf-8") as f:
         json.dump(movers, f, ensure_ascii=False, indent=1)
     print(f"  Movers vs baseline: {len(movers)}", file=sys.stderr)
+
+    # â”€â”€ Dashboard widgets: deals, events, source health, private triage counts (VM only) â”€â”€
+    board = None
+    if ci_board is not None:
+        try:
+            board = ci_board.collect(
+                entries=entries, recent=recent, window_days=LOOKBACK_HOURS // 24, vendors=VENDORS, article_id_fn=article_id,
+                text_quality_fn=text_quality, load_cache_fn=load_fulltext_cache, fetch_feed=fetch_feed, data_dir=DATA_DIR,
+                source_health_file=SOURCE_HEALTH_FILE, events_seed="events_seed.json")
+        except Exception as exc:
+            print(f"  [WARN] dashboard widgets unavailable this run: {exc}", file=sys.stderr)
     print(f"  Article store: {len(master)} article(s) -> {ARTICLES_FILE}", file=sys.stderr)
 
     # ── Export latest acquisition and top announcements to GitHub Actions env ───────────────────
@@ -4664,7 +4696,7 @@ def main() -> None:
     os.makedirs(ARCHIVE_DIR, exist_ok=True)
     arch_path = os.path.join(ARCHIVE_DIR, arch_name)
     with open(arch_path, "w", encoding="utf-8") as f:
-        f.write(build_html(recent, label, trending=trending, watchlist=wl, movers=movers))
+        f.write(build_html(recent, label, trending=trending, watchlist=wl, movers=movers, board=board))
     print(f"Archive saved: {arch_path}", file=sys.stderr)
 
     # ── Load history from archive dir (includes the file just written) ────
@@ -4675,7 +4707,7 @@ def main() -> None:
 
     # ── Save index.html ───────────────────────────────────────────────────
     with open(REPORT_FILE, "w", encoding="utf-8") as f:
-        f.write(build_html(recent, label, trending=trending, watchlist=wl, movers=movers))
+        f.write(build_html(recent, label, trending=trending, watchlist=wl, movers=movers, board=board))
     print(f"Done. Published: {REPORT_URL}", file=sys.stderr)
 
     # ── Export digest as JSON for programmatic access ────────────────────
@@ -4719,6 +4751,19 @@ def main() -> None:
             f.write(export_digest_md(items, label, with_summary=True, with_text=True))
         md_groups += 1
     print(f"Markdown exports created: digest.md + {md_groups} categories", file=sys.stderr)
+
+    # â”€â”€ Guard: private triage names must never appear in a public file â”€â”€
+    if ci_private is not None:
+        public_files = [REPORT_FILE, arch_path, os.path.join(EXPORT_DIR, "digest.json"), os.path.join(EXPORT_DIR, "digest.csv"),
+                        os.path.join(EXPORT_DIR, "digest.md"), os.path.join(DATA_DIR, "deals.json"), (board or {}).get("events_db", "")]
+        leaks, notes = ci_private.guard_public_outputs(public_files, db_path=ci_private.configured_path())
+        for n in notes:
+            print("  [WARN] " + n, file=sys.stderr)
+        if leaks:
+            for n in leaks:
+                print("  [ERROR] " + n, file=sys.stderr)
+            print("  Private triage data reached a public file. Do not commit or publish the files above.", file=sys.stderr)
+            sys.exit(2)
 
 
 def retry_text() -> None:
