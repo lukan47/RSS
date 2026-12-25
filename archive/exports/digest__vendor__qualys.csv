@@ -368,7 +368,7 @@ Qualys VMDR: Detects the missing .NET Framework security update through QID 9253
 
 Qualys TotalAppSec: Identifies vulnerable ASP.NET web applications through application-layer testing using QID 533834.
 
-Qualys TruConfirm: Validates the exploitability of NemesIIS on eligible systems, helping security teams prioritize remediation.",first-party,35,full
+Qualys TruConfirm: Validates the exploitability of NemesIIS on eligible systems, helping security teams prioritize remediation.",first-party,36,full
 cd997bbe83ac,cd997bbe83ac,2026-12-18 08:25 UTC,General Security News,Qualys,Qualys Blog,Server & Workload Protection; Vulnerability Management; Data Security Posture Management,Article,PHP December 2026 Security Release: Root Cause Analysis and Qualys Detection,https://blog.qualys.com/product-tech/2026/12/18/php-december-2026-security-release-root-cause-analysis-and-qualys-detection,"That makes data theft, web defacement, and malware hosting the likely outcomes, and it gives attackers a foothold for moving further into the network","Executive Summary
 
 PHP shipped security releases for every supported branch on December 17, 2026. The new versions are 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1, and each one fixes the same 15 CVEs. PHP rated five of them Critical. Two are use-after-free bugs in the Apache module (mod_php). The others are a SQL injection in mysqlnd escaping, a command injection in shell escaping, and memory corruption in the OPcache JIT.
@@ -2686,4 +2686,4 @@ CERT-EU: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys
 
 NHS England Digital: cyber alert CC-4911 (NemesIIS)
 
-Qualys: Microsoft Patch Tuesday, December 2026 Security Update Review",first-party,35,full
+Qualys: Microsoft Patch Tuesday, December 2026 Security Update Review",first-party,36,full

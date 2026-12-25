@@ -1156,7 +1156,7 @@ Arithmetic operation to display to the Threat actor command execution (e.g. set 
 
 kaquanhao.oss-cn-hongkong[.]aliyuncs[.]com
 
-Download host used to deliver NukeRAT, an open-source Red Team C2 framework, in multiple incidents.",first-party,35,full
+Download host used to deliver NukeRAT, an open-source Red Team C2 framework, in multiple incidents.",first-party,36,full
 907b7ccfe61a,907b7ccfe61a,2026-12-15 14:00 UTC,General Security News,Huntress,Huntress Blog,Endpoint Security; Identity Security Posture Management; Server & Workload Protection,Article,A TerminalFix Lure to Hands-on-Keyboard Intrusion,https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion,"Both are sent to the malware operator's server in the very first request, telling the attacker whether the host is part of an Active Directory environment (and if so, the...","Background
 
 Threat actors continue to find success in ClickFix attacks (and ClickFix variants) as a social engineering method to kickstart their attacks. In a recent incident, attackers used a TerminalFix lure – a prominent ClickFix variant that involves the use of Windows Terminal or PowerShell rather than the Windows Run dialog – as the initial foothold. This attack led to a hands-on-keyboard intrusion involving privilege escalation, credential theft, lateral movement, and multiple layers of persistence.

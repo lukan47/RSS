@@ -1996,7 +1996,7 @@ Tenable: CVE-2026-142748 (NemesIIS) FAQ
 
 Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.
 
-Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,35,full
+Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,36,full
 d96ad5f7b25d,747ae08aa600,2026-12-09 07:04 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management; Server & Workload Protection,Article,CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework,https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework,A list of Tenable plugins for this vulnerability can be found on the individual CVE page for CVE-2026-142748 as they're released,"NemesIIS is an unauthenticated remote code execution vulnerability that Searchlight Cyber says an attacker can trigger with one HTTP request against default installations of IIS with ASP.NET Framework. Proofs-of-concept are public, and researchers report exploitation attempts in the wild.
 
 Key Takeaways
@@ -2149,7 +2149,7 @@ Searchlight Cyber: NemesIIS: Pre-Authentication Remote Code Execution in Microso
 
 Searchlight Cyber: NemesIIS: The Path to RCE in Microsoft IIS
 
-Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,35,full
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats.Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,36,full
 587449646c97,587449646c97,2026-12-08 14:03 UTC,Vulnerabilities & Patching,Tenable,Tenable Cyber Exposure Alerts,Vulnerability Management; Identity Security Posture Management; Server & Workload Protection,Article,Microsoft’s December 2026 Patch Tuesday addresses 1323 CVEs (CVE-2026-145693),https://www.tenable.com/blog/microsofts-december-2026-patch-tuesday-addresses-1323-cves-cve-2026-145693,"102Critical 1221Important 0Moderate 0Low Microsoft addresses 1323 CVEs in the final Patch Tuesday of 2026, with four zero-days, including two that were exploited in the wild","102Critical
 
 1221Important

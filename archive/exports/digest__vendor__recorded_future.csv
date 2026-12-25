@@ -329,7 +329,7 @@ Hunt for web shells, unexpected w3wp.exe child processes, and scheduled tasks yo
 
 Recorded Future connects those steps. Vulnerability Intelligence shows what attackers are exploiting right now. Attack Surface Intelligence shows where you could be exposed and guides each team from triage to a verified fix. Recorded Future MCP brings both into the AI tools your team already uses, so the answer is one question away. When the next critical vulnerability hits, the teams that already know their attack surface can respond in hours instead of weeks.
 
-Learn more about Recorded Future’s Attack Surface Intelligence or request a demo.",first-party,35,full
+Learn more about Recorded Future’s Attack Surface Intelligence or request a demo.",first-party,36,full
 0bfeb07a29a3,0bfeb07a29a3,2026-12-16 00:00 UTC,"Attacks, Breaches & Threat Intel",Recorded Future,Recorded Future,Endpoint Security; Threat Intelligence,Article,HashWhisker: A New Windows RAT with 22 Commands,https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis,"The implant was found in an open directory of mostly public tooling, including modified Ligolo-mp agents, which suggests an operator pairing public tools with custom malware","Executive Summary
 
 Insikt Group identified a new Windows remote-access implant in an open directory that also held agents for the “Ligolo-mp” tunneling framework. The implant, which Insikt Group has named HashWhisker, enables threat actors to remotely control compromised systems, monitor user activity, and exfiltrate files.

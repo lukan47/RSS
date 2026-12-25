@@ -1,8 +1,12 @@
-# CI Overwatch digest: 2026-12-25 21:30 PHT
-54 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-25 21:36 PHT
+67 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Product & Roadmap (54)
+## Product & Roadmap (67)
+### [Liminal's R&D Arm Launches Hashen Protocol With Proprietary MPC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGpVb0FpekhxSWdBY3BsSUpiMlZxZG5LenVabVdOTWZfelJJQkRvaGs1YTBPMGkwamJfQjFwOU90ZTBVSkNSMF9wbjhUYzJ1WDJiYUdiVW8tWkthRDdUczItbk5pU3VyRUZZUDFwVTNJOWpJRU5zdFJzWkdlVW5HUURhdC1YQUJ5eVF3NXJ4dTNUWWJQdDRKejd1NTZWWkVrVC1oYlNwV3g?oc=5)
+2026-12-24 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · aggregator only · no text
+
 ### [Google DeepMind adds security checks between AI agents and their actions](https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/)
 2026-12-23 · Help Net Security
 Evidence: press · single source · full text
@@ -160,6 +164,10 @@ Jimmy is a Security Assurance Analyst at AWS, where he assists with multiple sec
 Logan Moore
 
 Logan is a Compliance Program Manager at AWS where he leads multiple security and compliance initiatives. Logan has over 10 years of experience in information security and holds a Bachelor’s Degree in Information Systems Management from Virginia Polytechnic Institute and State University.
+
+### [Booz Allen Adds Avōq to Federal Lobbying Roster](https://news.google.com/rss/articles/CBMie0FVX3lxTE0zZUV2eThjXzdQUS1mN3pHVTRyc2JPVlkwWmlrU000X29hRnlHMEhoQkFhSnZwT0pYZEd3YmxOd3h3OG1MbnkxZ1k0LTVVQkE4djVFMmppU2d4Y1Zrb2VKb0ZjZFlSZ0I2SjVON0xSTVAzSW5yXzRlY1hvVQ?oc=5)
+2026-12-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Introducing the new rule management experience in the AWS WAF console](https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/)
 2026-12-21 · AWS Security Blog
@@ -1161,6 +1169,24 @@ Claude 3D Builds: Claude 3D Builds is a new artifact type for designing 3D objec
 
 Fast mode: Fast mode is available for Opus 5.6 on Google Cloud and is coming soon to the native Claude Platform. It runs at up to 2.5x the speed and costs $8 per million input tokens and $40 per million output tokens.
 
+### [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
+2026-12-21 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> ” “Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it
+
+“GPT‑6.2 Cyber solves complex problems in significantly less time than previous frontier models, sometimes succeeding where other models had spent days trying before eventually giving up. It is by far the best model we’ve used for long, complex exploit development tasks. What makes GPT‑6.2 Cyber particularly impressive is its breadth of capabilities across mathematics, formal reasoning, cybersecurity, and engineering, while still being able to communicate clearly. The latter is often underrated but is incredibly important when humans and AI conduct research together. This is a truly elite model. We’re amazed by what it can do.”
+
+“GPT‑6.2 Cyber is the most performant cyber model we have ever evaluated. We’re already hard at work using it to secure critical US Government infrastructure.”
+
+“Method is frequently deployed against challenging security workloads such as large application vulnerability research or security architecture refactorization - GPT‑6.2 Cyber has unlocked a new step change in outcomes possible in our system.”
+
+“Security is foundational to everything we build at NETGEAR. Through our partnership with OpenAI, we are excited to deploy NETGEAR’s decades of networking expertise with OpenAI’s advances in frontier AI-powered firmware analysis across our Consumer and Enterprise products, reinforcing our commitment to protecting customers and raising the bar for the industry.”
+
+“Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it. We see an incredible opportunity to proactively strengthen this foundation at every level by pairing Intel’s deep, hardware-level architecture expertise with OpenAI’s advanced model reasoning to create a paradigm shift in firmware security.”
+
+“What impresses me most about OpenAI’s Cyber models is how little direction they need. We can give them a research question and watch them develop hypotheses, run experiments, and come back with working demonstrations of security failures. With GPT‑6.2 Cyber, our security engineers have been able to pursue the ten other leads they never had time to investigate.”
+
 ### [Introducing Sysdig’s CLI Scanner MCP Mode](https://www.sysdig.com/blog/introducing-sysdigs-cli-scanner-mcp-mode)
 2026-12-21 · Falco / Sysdig Blog · Falco / Sysdig
 Evidence: first-party · single source · full text
@@ -1196,24 +1222,6 @@ From “you have vulnerabilities” to “here’s the fix”
 Shift left has always been about bringing security to where the code is written. For most teams, that has meant the earliest stages of the software development lifecycle, and shift-left security has involved scanning every build and blocking what fails. Today, more software is built with AI coding agents, and these tools are where developers spend their time. With MCP mode, Sysdig becomes part of that workflow, so finding and fixing vulnerabilities happens in the same place the code does. Instead of just telling your developers what’s vulnerable, Sysdig works with them to fix the problem inside the tools they already use.
 
 Sysdig’s CLI Scanner MCP Mode is available now. If your team already uses the CLI Scanner, just update to v1.33.0 or later and connect it to your AI coding tool. Request a demo to see it in action, or learn how to set it up today.
-
-### [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)
-2026-12-21 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> ” “Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it
-
-“GPT‑6.2 Cyber solves complex problems in significantly less time than previous frontier models, sometimes succeeding where other models had spent days trying before eventually giving up. It is by far the best model we’ve used for long, complex exploit development tasks. What makes GPT‑6.2 Cyber particularly impressive is its breadth of capabilities across mathematics, formal reasoning, cybersecurity, and engineering, while still being able to communicate clearly. The latter is often underrated but is incredibly important when humans and AI conduct research together. This is a truly elite model. We’re amazed by what it can do.”
-
-“GPT‑6.2 Cyber is the most performant cyber model we have ever evaluated. We’re already hard at work using it to secure critical US Government infrastructure.”
-
-“Method is frequently deployed against challenging security workloads such as large application vulnerability research or security architecture refactorization - GPT‑6.2 Cyber has unlocked a new step change in outcomes possible in our system.”
-
-“Security is foundational to everything we build at NETGEAR. Through our partnership with OpenAI, we are excited to deploy NETGEAR’s decades of networking expertise with OpenAI’s advances in frontier AI-powered firmware analysis across our Consumer and Enterprise products, reinforcing our commitment to protecting customers and raising the bar for the industry.”
-
-“Intel silicon is the foundation of the world’s computing infrastructure, and that foundation is only as secure as the firmware that commands it. We see an incredible opportunity to proactively strengthen this foundation at every level by pairing Intel’s deep, hardware-level architecture expertise with OpenAI’s advanced model reasoning to create a paradigm shift in firmware security.”
-
-“What impresses me most about OpenAI’s Cyber models is how little direction they need. We can give them a research question and watch them develop hypotheses, run experiments, and come back with working demonstrations of security failures. With GPT‑6.2 Cyber, our security engineers have been able to pursue the ten other leads they never had time to investigate.”
 
 ### [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
 2026-12-18 · OpenAI Blog
@@ -3205,6 +3213,14 @@ The Last Seen column has been replaced by the Last Active column. If data was se
 
 On the Agent Status Options table filter, instead of filtering by all agents seen in the last 30 days, you can now select Show Active Agents (those seen in the last 15 minutes) and Show Healthy Agents (those seen in the last 15 minutes to 30 days).
 
+### [Kudelski Group (KUD) Adds Security IP to Axelera AI’s Titania Chiplets](https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVlrRmhzVzE1UlExcEtSTXZhc2FaOEM1YzBxT2NVa25BUTNQTzdPS21XTEtHdWdQREI4WHhlbVNTaXM0UGtnZl9OcHc4SzZFVnV1QkR5M2dxUzN5dUxoSGp1eU5Hdjd0ZElDcS1USDB5NklGdm5tQ3Q4czhJSkMwanYwUWxfeGVic0FINVZzOW8wUkQzUXhlZUpld3pGUlRlSVpoel9MTmV0bUFNZE1lVzJHdUxPN0hkZEpGOXVySkxYd0tnekVHd2RB?oc=5)
+2026-12-16 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · aggregator only · no text
+
+### [Crogl Expands U.S. Military Cyber Defense Work Through Army’s Project Griffin](https://news.google.com/rss/articles/CBMirwFBVV95cUxQYjNMZ1VhQWxMY2xMNWF5SXo4MnpGNjl3WmhDN0lXTVdSUGhNVUFjUFpFSVAzOHp2MTNsZjlhM2R6UDFvWkt5VzlvU2JNc3pZaUVRTWprZVdMWWVZZzZlT3hvTkFHX0J1X3ZfWF9vU1ZxT3hNXzFQZC05WnhzZDlxek1QYjhUQTlmM2lfSHJmQncyYzNGUllyaGlSMXdHaWp6b2pYd2p4aGk5ZjBtQXAw?oc=5)
+2026-12-16 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
 ### [Silverfort’s post-quantum readiness plan and roadmap: A letter from our CISO](https://www.silverfort.com/blog/post-quantum-readiness-plan/)
 2026-12-15 · Silverfort Blog
 Evidence: first-party · single source · full text
@@ -3354,6 +3370,10 @@ Merkle Tree Certificates
 A new certificate format that makes post-quantum certificates practical on the web; browsers and certificate authorities plan support from early 2027
 
 The post Silverfort’s post-quantum readiness plan and roadmap: A letter from our CISO appeared first on Silverfort.
+
+### [Booz Allen Hamilton Holding (BAH) Unveils Cyber Defense Index, Is The Stock Already Pricey?](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm55eU9pUmdtLUNld0hMUmpDMG1ub1FmbkotMElRZGszVmNRNnZSQjFLajV4cS1sd0RrNk9ndlZLTUdQN3ZBVXQxYkdYeDBCNzJVR0lDQ3dReDBJSF9aTDBPdWE0MDE0TmRXdlNiN1RoZzVtc3VPcWx0Y0VIX2cyVFk3ZFhrNWNhQml6dnk2QUdQY0Z5THNGTm5oM20?oc=5)
+2026-12-15 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [Programmable Flow Protection is now generally available](https://blog.cloudflare.com/programmable-flow-protection-ga/)
 2026-12-14 · Cloudflare Blog · Cloudflare
@@ -4107,6 +4127,10 @@ Get started with Cloud Workload Security
 
 Cloud Workload Security is available in open beta to all Cloudflare customers. Set up a Cloudflare One account, deploy the CWS proxy, and start applying policies.
 
+### [EY announces next-gen AI-powered smart contract review tool | EY - Global](https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0Y3YU92MHVxNmEwYnVXcUNQc2FDbVBjN0tsNUlNZVJvTTJXaXdEdzY3SXVlcDNSMjV3cVY2TnFYMVhwRXZHcmNmbFNCR3gxWlhVa0FFekpRM1lFMGNydW1uU0xldGJHQ3E5VXdtODdDYzczUEsxa0Z1cFEzSjlxUHNJUjR5OU1YOVl3UmVpcTN2YWs4MmZic09MYnUzUXJFUWgw?oc=5)
+2026-12-10 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Simplify MSP Operations with the Bitdefender GravityZone Integration for Datto Autotask PSA](https://businessinsights.bitdefender.com/simplify-msp-operations-bitdefender-gravityzone-integration-datto-autotask-psa)
 2026-12-09 · Bitdefender Business Insights · Microsoft Security
 Evidence: first-party · single source · full text
@@ -4226,6 +4250,14 @@ Accenture managing director for cybersecurity in the UK, Oliver Neuberger, urged
 “This means they need to know how they can launch their ‘lifeboats,' keep essential operations running, and recover safely if their critical systems go down,” he added.
 
 “A cyber incident can quickly become a major business crisis, halting production, disrupting supply chains and leaving businesses unable to serve their customers. The consequences are no longer confined to the IT department, and neither is the responsibility for managing them.”
+
+### [Former Optiv cybersecurity consulting business launches AI implementation services](https://news.google.com/rss/articles/CBMivgFBVV95cUxQUHhpZ0hXTWw3Z3BLTlZuT3Nud1lzZTlNSGdtMHBDeTJUMjdRaUVIUjJNWjFXYnRzX2ZDVGRMT0pVNXU1VHN1MXB0VGJQQkJxd1pxa3l3VjNJNVp4UEJVZVBYQUhCVGRya3RoSXNxNC1US2g1cWlTeUFpYzNhMy1LNFNpQXowUWhPTVNJbUZsOGhqa0loRzJIVEFRaXZUb0Frb2M0dkVGNjhOdDVuZFYtWDV2MUdzUmpqSXlzQzlB?oc=5)
+2026-12-09 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
+
+### [HFI expands managed security services through SonicWall collaboration | ChannelPro](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUFxdnhqNUxPZV91anB4ZnNLRTF3TTEwa1RSM1FEYXNBWHh1dGFSZ1dqcFNMN3lFbVNkNU5udlRVdzVac3M5MURwRGRtWEJiUFVjRVFzaUtRSnpTczRucHdwSUxlcnMxSUZyNVluWmc2SzJiU1E1QWlVOGVORk1PRWJWNmwtRkNrREY5YXJJd0dLRHE0eFhScGc3VDhQQ0d4NEJmRHAyNmVXM1JqcTRfWjBOTWg1UkxLX0M4aTBwZnhwdkFvMjZB?oc=5)
+2026-12-09 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
 
 ### [AWS Organizations adds one-time passcode verification for accepting organization invitations](https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/)
 2026-12-08 · AWS Security Blog
@@ -4949,6 +4981,10 @@ Image credits: Eza_Nanda / Peace-loving / Shutterstock.com
 
 Read now: Google Introduces New AI-Powered Scam Detection Features for Android
 
+### [Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?](https://news.google.com/rss/articles/CBMivwFBVV95cUxQTEsyY2FvMGlYRGx1WXg0cjFiM212Uk00V2FxNkJWWnZOX0RGTjc1Znc4RENUNjBSY2V4ZzdOVHJEZFNiUmFQOXJ1RVZqeU5YRWFGN2pWazBCWEhmS2ZLU3ZSMlUyWHA0eU9YN2JFSEJBb3dqdFhHeElyaGtjajNxZGpRbTNnbDVzZFlINncyMUdMMWJHX1Y2RWxiRkRJWnJQekZPWkFpaFpta19uVkZfUFppS3o3UGhITHRDVUxxTQ?oc=5)
+2026-12-02 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
 ### [Claude Managed Agents for Amazon Bedrock is now available in public preview](https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock)
 2026-12-02 · Claude Blog · Anthropic
 Evidence: first-party · single source · full text
@@ -5080,6 +5116,14 @@ Put Green Agent to work in your environment
 Offensive AI frameworks like ARTEX have shown what intrusions at machine speed look like in practice, probing cloud environments around the clock and chaining small exposures before a traditional ticket even reaches the right team. Defending against that pace does not mean rushing risky changes into production. With Green Agent investigating priority Issues, generating tailored Remediation Plans, and connecting into Wiz Workflows, security and development teams can shut down attack paths in the way that makes sense in their environment as soon as risk appears.
 
 Green Agent is now generally available to Wiz customers. To see it in action, request a demo or explore our guided tour.
+
+### [Nebius Expands Enterprise AI Cloud Access, Secures Multiyear GPU Capacity Deal Through Partners](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSEZTZGxxSG9UaFNMb1I2Z21LS3VEUTd1bUdFMzM4Tk01N1NEcFRIV2ZxVnM1bnlRVS0yTDlwQ09pelI2VWRieWhPUTIydXYyT2E1SDRvN1d1NFBpdHZzb0dsZjZLR29MOHp2MkFYSnk0dVMyTXBIMFQwa1RpTndDMkFCRk50b3h3WGdERGJSRkpXOG1SRlRWMzlfelBUYy1wRzhEak1KUF8xdFFtTjFZUkd1YzNLVzIwejNPbDRHSFdYYW9VTWoyZVhUWTNWcGRqY0FoMU95eFBFSmRMUlBLZUc4d3dtZWJOVkhB?oc=5)
+2026-12-01 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
+
+### [Nebius expands enterprise access to its AI Cloud through global partner ecosystem](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMWFRSVMzaTRmUm5pbjB1V0p1ZThmWld1MF84LUJHUTVtSlN2WVVUcWNWZFJRa1lWbTdKcF9FLXFVeFk0SklnOVpVZXBiNTNFNXd6M2N5SWVKQjBsMG5aMF9LeTRxUU0yaXF5S2JjRk4wMEdkS0thcUtPQWYyeG4wTU9zcjEzZUpCZTA1cXZxYXQ2RklSZWVCRlNERjBXdk9INlVUc3ExemF5Qm02eUJ6WERNcnZCX21DSTdlU19LODV4MmxYRFBlNDJVX2RqR3FlN3dyVg?oc=5)
+2026-12-01 · Google News: WWT · WWT
+Evidence: aggregator · aggregator only · no text
 
 ### [Securing the Agentic Endpoint: Wiz Workstation Sensor Enters Public Preview](https://www.wiz.io/blog/wiz-workstation-sensor-public-preview)
 2026-11-30 · Wiz Blog · Wiz
@@ -5215,6 +5259,10 @@ Evidence: first-party · single source · excerpt only
 
 As runtime becomes the standard for cloud security, CrowdStrike extends unified proactive and runtime protection across hybrid and multicloud environments AUSTIN, Texas & LAS VEGAS --(BUSINESS WIRE)--Nov. 30, 2026-- AWS re:Invent 2026 -- CrowdStrike (NASDAQ: CRWD) today announced new Falcon Cloud
 
+### [Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVzg3N3ktQ0Y0Zi0zRC0tTi1NMkI4NS10dXAyNjFkQlpLWFk4cmZGdnM0bnFEZGZrZ25rMHpDdTVyeDlqZVRpTFV0ZUdCVmJ4UUdOT3JfNW81WFJuZ240YVJsLXNjYmZ5NHo1SHNXMkhVUFFvS3RvcllXRHhUX24xcXRHSDF2U0JlRldnUFRLSnNUcUZ4YkZhSGJhMUZNZmZYRnhxaWFDbHhGSjFGcjM0R3EyTGREVW9VT1hGWThUMHZaT2xoYUM4M01wNzlCeXp4dzZNQ1E0anFSQVNJOEE?oc=5)
+2026-11-30 · Google News: Booz Allen Hamilton · Anthropic
+Evidence: aggregator · aggregator only · no text
+
 ### [Claude projects are now in beta on Team and Enterprise plans](https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise)
 2026-11-30 · Claude Blog · Anthropic
 Evidence: first-party · single source · full text
@@ -5260,6 +5308,10 @@ A project uses plan limits faster than a single chat does. Use is billed by wher
 Getting started
 
 Once an Owner turns projects on (opens in new tab) for your organization, open Projects in the sidebar on the web or in the Claude desktop or mobile app, and select New project. The Projects documentation (opens in new tab) covers setup and limits.
+
+### [KPMG rolls out three new AI cybersecurity offerings](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbzhJdW9URDVnWU9KczRTN1BIRUdLb3FUZFdBOFhJRklZV2ZNMlRhek1RZmxrUzVfZWZIeDJqUktLZm9lU2g2SFVDX1B0dFNYQWU5blFFVkl3UmJCeWZ0QzNLdkYtUjVIQTZRdV9xRUFMRzNHVmRSaUFRWkRaUXJBRGN5YWtIOHFXTlVJUEV6c2stZ9IBlwFBVV95cUxOcG1kTmczSmh3SFZ0RzJLNjVxNU8ycG1jRGhnd0EtMnF6dmhETWwtUTEtd1dnUkwzQWNTNkotY2F2ZlJSb0VTYnluRk1zMHBZdzNZX1R6VzQwRktaSVIwR3VybVI1Um5uNExzNWl4UUdTWWdvQi05bU8teDR4NGQ5U1JGVDN0Z2NHVGtjaEdlY0o3clpJNXZZ?oc=5)
+2026-11-27 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
 
 ### [Introducing Wiz ADR: Strengthening Cloud and AI Detection and Response with Application Context](https://www.wiz.io/blog/introducing-wiz-adr)
 2026-11-26 · Wiz Blog · Wiz

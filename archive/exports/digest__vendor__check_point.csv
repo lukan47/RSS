@@ -587,6 +587,409 @@ When foundational mail infrastructure has a blind spot, every organization built
 Curious how prevention-first email security can help close the gaps that authentication checks leave open? Learn more about Check Point email security and see how your team can stop threats like SoftSeal before they reach the inbox.
 
 Sources: Guardio Labs, “SoftSeal” research by Shaked Biner (Dec 14, 2026); The Hacker News (Dec 14, 2026); Cyber Security News (Dec 15, 2026).",first-party,4,full
+ea0ab044b2ca,747ae08aa600,2026-12-16 15:07 UTC,Vulnerabilities & Patching,Check Point,Check Point Research,Vulnerability Management; Identity Security Posture Management; File Security; Endpoint Security,Article,"One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/,The Vulnerability CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP,"Key Findings
+
+A public proof of concept (PoC) for CVE-2026-142748, a pre-authentication remote code execution flaw in IIS and ASP.NET, came out on December 9, 2026. Attackers used it within hours.
+
+Check Point telemetry shows more than 80 organizations and more than 110 IIS servers compromised.
+
+More than one-third of those servers received a follow-on payload. Backdoors, remote access trojans (RATs) and cryptominers.
+
+Many unrelated actors use the same exploit. They focus on long-term access and fast profit: webshells, ASP.NET machineKey theft, credential theft, and mining.
+
+Attackers move from the IIS worker identity to SYSTEM with public “potato” tools, often in minutes.
+
+Some activity overlaps with ARTEX, the AI-powered penetration testing platform we reported in November 2026.
+
+The Vulnerability
+
+CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session token with path traversal to reach a built-in ASP.NET page. The attacker’s code runs while the server compiles that page, inside the w3wp.exe worker process.
+
+Microsoft fixed the flaw in a .NET Framework security update on December 8, 2026. Windows Server 2012 and 2012 R2 receive no fix, because Extended Security Updates have ended. A public exploit called “NemesIIS” (also published as “IISniper”) appeared on GitHub on December 9. Its output marker, NEMESIIS-END, shows up in almost every attack we saw.
+
+If your IIS server was internet-facing and unpatched on December 9, assume someone tried this exploit on it.
+
+Timeline and Scale
+
+The first malicious command in our telemetry ran on December 9, 2026, at 09:14 UTC. Activity continued throughout our 34-hour observation window.
+
+More than 80 organizations and more than 110 servers
+
+A mass validation wave ran on December 9 between 10:42 and 11:02 UTC
+
+Operators came back hours later to deploy tools. One PowerShell stager reached eight servers in eight minutes on December 10
+
+How far did attackers get on each server?
+
+Furthest stage reached
+
+Servers
+
+Payload delivered
+
+42
+
+Webshell, privilege escalation, or credential access
+
+14
+
+Configuration or data theft
+
+14
+
+Validation or reconnaissance only
+
+45
+
+Figure 1 – Newly compromised IIS server per hour
+
+The Attack Chain
+
+Figure 2 – Attack chain process tree
+
+1. Exploitation. Commands run as the IIS application pool identity. The exploit wraps each command and writes its output to %TEMP%\o and errors to %TEMP%\e.
+
+2. Validation. Automated scanners check that the exploit works: whoami, hostname, arithmetic canaries such as set /a N+M, and echo RCE:. Several operators run modified copies of the tool with their own markers (NEMESIIS-<hex>-BEGIN, NEMESIIS-DL:OK, __NEMESIIS_DONE__). The original project does not contain these markers.
+
+3. Triage. Operators run systeminfo and ipconfig, search .NET configuration files for machineKey, list the webroot, and test where they can write.
+
+4. Delivery. The techniques vary widely:
+
+certutil -urlcache, curl, and PowerShell Net.WebClient / Invoke-WebRequest
+
+Payloads written in base64 chunks with echo >> or [IO.File]::AppendAllText, then decoded. Some hide in fake PEM certificate blocks, others in numbered gzip parts
+
+C# source compiled on the victim with csc.exe
+
+sqlps.exe, the signed SQL Server PowerShell host, used to run obfuscated loaders
+
+URLs hidden in integer arrays and decoded with a character shift or XOR
+
+Disposable infrastructure: sslip.io, nip.io, trycloudflare, Cloudflare Workers, filebin, and pastebin
+
+What Attackers Did Next
+
+Persistence That Survives the Patch
+
+Many operators dropped webshells (C#, VB, JScript, and a PHP uploader) with random names in the webroot. More important, about one in four compromised servers saw an attempt to steal ASP.NET machineKeys. Attackers read them from configuration files, from the registry, and with reflection-based dumpers.
+
+Why does this matter? With the machineKey, an attacker can forge ViewState and run code again, even after you patch. Patching alone does not close the door. Rotate the keys.
+
+Data and Credential Theft
+
+web.config, appsettings.json, connection strings, and the IIS applicationHost.config
+
+Bulk theft of web source code and backups, compressed, base64-encoded, and read back through the exploit itself
+
+A cloud credential collector (nc.ps1) served through a Cloudflare Workers relay
+
+SAM and SECURITY registry hive dumps, and cmdkey /list
+
+Privilege Escalation to SYSTEM
+
+The IIS application pool identity holds SeImpersonatePrivilege. That makes SYSTEM one public tool away. We saw SweetPotato downloaded straight from GitHub, PrintSpoofer compiled on the victim, a “potato-oneclick” PowerShell script that picks a technique automatically, EFS named-pipe scripts, and a binary that is most likely a renamed GodPotato.
+
+Lateral Movement
+
+Lateral movement is rare so far. Only a handful of servers show Active Directory or internal network discovery. One exception stands out: a hands-on operator on a GIS (mapping) server escalated to SYSTEM, dumped the SAM hive, and tried to reach internal hosts over SMB.
+
+Spotlight: ARTEX Operators Turn to IIS
+
+In November 2026 we described how criminals abuse ARTEX, a Chinese open-source, AI-powered penetration testing platform, for financially motivated attacks (Hacking on Autopilot: Inside ARTEX Cybercrime Campaigns). Those campaigns targeted web application bugs and exposed credentials. Now we see ARTEX-linked activity exploiting CVE-2026-142748.
+
+On two servers the chain looks like this:
+
+Download avkiller_2d.zip, which contains a tool to stop security products
+
+Wait 60 seconds
+
+Download the FleetAgent V8 RAT (v8agent.exe) and save it as C:\ProgramData\winsvc.exe
+
+Persist with a WinComponent.lnk Startup shortcut, scheduled tasks WinComponent, WinUpdate (SYSTEM), and WinWatchdog (every five minutes), plus Run keys
+
+The scripts print status markers that start with ARTEX-P5-. Our infrastructure tracking adds more. Three servers that delivered payloads in this wave appear in our ARTEX C2 lists. A fourth, which served the fake security RAT, became active at 07:56 UTC on December 9, about 80 minutes before the first exploitation we saw.
+
+We assess with medium to high confidence that ARTEX operators are among the actors exploiting CVE-2026-142748.
+
+Campaigns and Payloads
+
+The shared exploit marker identifies the tool, not the actor. We grouped activity by delivery infrastructure and payload instead. The table shows the clusters with the clearest picture.
+
+Cluster
+
+Delivery
+
+Payload
+
+What it does
+
+ARTEX / FleetAgent V8
+
+avkiller_2d.zip, then v8agent.exe saved as winsvc.exe
+
+FleetAgent V8 RAT (Go)
+
+Command execution, screen capture, remote mouse and keyboard, download and run. Startup shortcut, three scheduled tasks, Run keys
+
+“Astra” Nim backdoor
+
+certutil / curl from 132.243.175[.]158:8008
+
+FinalNimAgent.exe
+
+HTTP and ICMP command and control (C2), command execution, file transfer, screenshots, SAM/SECURITY/SYSTEM export, Invoke-Mimikatz, AMSI tampering, UAC bypasses
+
+S4BI agent
+
+t4.exe, t6.exe, t9.exe from 9.247.136[.]111
+
+Custom post-exploitation agent
+
+Poses as endpoint and sync services. Noise-encrypted HTTPS C2, in-memory BOF loading with a Beacon-compatible API (not Cobalt Strike), shellcode injection, token theft, sleep masking
+
+“Ultra” tunnel
+
+app_windows_amd64.exe from ai4education[.]me
+
+Remote control and pivoting backdoor
+
+TLS or QUIC tunnel on ports 53, 80, and 443; SSH/SFTP, SOCKS5, network scanning, screenshots, self-update
+
+Fake security RAT
+
+svchoost.exe from 151.243.18[.]14:8000
+
+Loader plus in-memory RAT
+
+Poses as Windows security software with a self-signed “Microsoft” certificate. Keylogging, clipboard, screenshots, PowerShell and C# execution, domain and share discovery
+
+sqlps loader
+
+sqlps.exe runs an obfuscated Invoke-Expression loader
+
+Second stage from 38.33.137[.]x (not recovered)
+
+Other researchers report the same loader in a ransomware-linked incident tied to Cobalt Strike
+
+MinerMonitor
+
+install-1.bat (fake PEM block, certutil -decode)
+
+Node.js mining-rig management agent
+
+Chinese-language installer. Scheduled task as SYSTEM; installs and opens OpenSSH Server
+
+/x dropper
+
+iex(irm …) from 149.104.111[.]81
+
+nw2.exe, saved as nwt.exe
+
+Disables Microsoft Defender when it can, tries four ways to run, and reports each install step to a /hit endpoint. The operator tracks success per victim
+
+Mass PowerShell stager
+
+1.ps1 from 45.86.68[.]64
+
+Reached eight servers at eight organizations in eight minutes
+
+Who Is Behind It?
+
+Many actors, one exploit. The activity is mostly cyber crime: access brokering, cryptomining, data and credential theft, and preparation for later intrusions.
+
+ARTEX: medium to high confidence, as described above
+
+Ransomware staging: the sqlps loader matches one that Cynet reports in a ransomware-linked incident. This makes affected servers a likely ransomware entry point
+
+What You Should Do
+
+Apply the December 8 .NET Framework update. If your server was exposed on or after December 9, assume compromise and hunt
+
+Rotate ASP.NET machineKeys and every secret stored in web.config or appsettings.json
+
+Look for w3wp.exe starting cmd.exe, powershell.exe, certutil.exe, sqlps.exe, or csc.exe
+
+Look for %TEMP%\o and %TEMP%\e, the string NEMESIIS, and new .aspx or .php files in webroots
+
+Check the host artifacts listed below
+
+Restrict outbound traffic from IIS servers. Most payloads in this wave came over plain HTTP from bare IP addresses
+
+Plan to move off Windows Server 2012 and 2012 R2
+
+Indicators of Compromise
+
+Network
+
+45.86.68[.]64 91.92.43[.]233 180.71.194[.]241 149.104.111[.]71 149.104.111[.]81 132.243.175[.]158 151.243.18[.]14 177.231.251[.]14 179.43.175[.]22 198.200.58[.]21 45.39.198[.]18 130.94.109[.]54 130.94.67[.]238 182.255.88[.]100 113.20.3[.]196 187.52.43[.]52 203.91.76[.]102 9.247.136[.]111 3.129.60[.]94 38.33.137[.]165 38.33.137[.]169 nemesis-relay.infraestrutura-dab.workers[.]dev collaboration-move-franklin-obligation.trycloudflare[.]com ai4education[.]me microsoftupdateonline[.]com c05.156-246-93-111.sslip[.]io c05.45-39-198-18.sslip[.]io 167-114-187-145.sslip[.]io 179.43.175.22.nip[.]io filebin[.]net/nemesiis2026/
+
+Files (SHA-256)
+
+SHA-256
+
+File
+
+Description
+
+958313a5d79f9746dfc993f86b27f14a5b1afde8828c4ce6b1a250317eb2a93e
+
+v8agent.exe / winsvc.exe
+
+FleetAgent V8 RAT (ARTEX)
+
+7ae476e5512cfc5a1b8e43047ffd4e9d04b0e5d4ba80db5e1c0f3c99f655ebfe
+
+FinalNimAgent.exe
+
+“Astra” Nim backdoor
+
+0e0853bbaffdca5a82f14d6d9bfaa3122c54c83208f6b9130fa05633d0b1af9f
+
+t6.exe
+
+S4BI agent
+
+7e1d841af127bc30b81db2fd3b368cc742f4a0df9344b22310a540ab6bf08e10
+
+t9.exe
+
+S4BI agent
+
+9c3c572b20c822b0b4efc1318656696cd1cb86528596b480f745890c29870194
+
+app_windows_amd64.exe
+
+“Ultra” tunnelling backdoor
+
+97b813c59e049e1b9b65d006260cae06d919d9d6d5891029e85140b506f299b5
+
+svchoost.exe
+
+Loader and RAT posing as Windows security
+
+b67e9477a0abebe0d9eafdb295c6f085dd8f003f368c138e5529f9e3e728ec6a
+
+install-1.bat
+
+MinerMonitor installer
+
+704a34fb8ef86b779877a1880fec1feebb62a189e13c3abf129a3bb0a7df9bee
+
+x
+
+PowerShell dropper for nw2.exe
+
+dca0207142f74af2158a920d0cd994ccfa929c24a46aeb2f8eb55b81da738efc
+
+x (variant)
+
+Same dropper family, per-victim token
+
+241e5259ce7f12e1b92d8cd6c60496ddd027bbb089955830415a561a1bb1119f
+
+nw2.exe / nwt.exe
+
+Final payload of the /x dropper, not analyzed
+
+2d21e9a8eb5c3ce00c1e24486c2553aedc05797c79b63dd7be259a5f1aa063ef
+
+x.ps1
+
+potato-oneclick privilege escalation script
+
+0d9b4aab32a14cc860f21d74b98f2bc32c2a02f4fb710a674bd8e26dd105a990
+
+nc.ps1
+
+Cloud credential collector
+
+252e15d1ecbe64f51a634a0ce8903021c7c46ac0cae695f6dd86f298da064541
+
+install.ps1
+
+c05 proxy agent installer, not analyzed
+
+801da549419de986815f7ae4e2bb2e6b987ee95d673738f33313909c41c6ca67
+
+SdMon.exe
+
+Likely renamed GodPotato
+
+a30e0aa3dc99c1108d1bd79f9b4d3448341b07ac75f827836b2e08d87785553a
+
+(gzip chunks)
+
+Small PE from a hands-on operator, not analyzed
+
+5f05525246432df107cb4360e11ad2a0719834b4987f2b9fd9c701fc8d2e5472
+
+(gzip chunks)
+
+Small PE from a hands-on operator, not analyzed
+
+Host Artifacts
+
+%TEMP%\o, %TEMP%\e, C:\Windows\Temp\o_<6 chars>.txt; strings NEMESIIS-END, NEMESIIS-RCE:
+
+C:\ProgramData\winsvc.exe; WinComponent.lnk in Startup folders; scheduled tasks WinComponent, WinUpdate, WinWatchdog; strings starting ARTEX-P5-
+
+C:\ProgramData\MinerMonitor\; scheduled task MinerMonitorAgent; firewall rule OpenSSH-Server-In-TCP
+
+nwt.exe in %TEMP%, C:\Windows\Temp\, C:\ProgramData\, or C:\Users\Public\
+
+%TEMP%\gp.txt (GodPotato output)
+
+MITRE ATT&CK
+
+Tactic
+
+Technique
+
+Initial Access
+
+T1190 Exploit Public-Facing Application
+
+Execution
+
+T1059.001 PowerShell · T1059.003 Windows Command Shell
+
+Persistence
+
+T1505.003 Web Shell · T1053.005 Scheduled Task · T1547.001 Registry Run Keys / Startup Folder
+
+Privilege Escalation
+
+T1068 Exploitation for Privilege Escalation · T1134.001 Token Impersonation/Theft
+
+Defense Evasion
+
+T1027 Obfuscated Files or Information · T1140 Deobfuscate/Decode · T1127 Trusted Developer Utilities (csc.exe) · T1218 System Binary Proxy Execution (sqlps.exe) · T1562.001 Impair Defenses
+
+Credential Access
+
+T1552.001 Credentials in Files · T1003.002 Security Account Manager
+
+Discovery
+
+T1082 System Information Discovery · T1083 File and Directory Discovery
+
+Lateral Movement
+
+T1021.002 SMB/Windows Admin Shares
+
+Command and Control
+
+T1105 Ingress Tool Transfer · T1090 Proxy
+
+Collection / Exfiltration
+
+T1005 Data from Local System · T1041 Exfiltration Over C2 Channel
+
+Impact
+
+T1496 Resource Hijacking
+
+The post One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS appeared first on Check Point Research.",first-party,36,full
 6dd429f198e3,6dd429f198e3,2026-12-16 13:00 UTC,General Security News,Check Point,Check Point Blog,AI Security,Article,The Year AI Got the Keys: 2026 in AI Security and Eight Predictions for 2027,https://blog.checkpoint.com/ai-security/ai-security-predictions-2027/,Google reported the first case it had seen of attackers fully automating vulnerability discovery and exploitation with no human in the loop,"This is our look back at 2026 in AI security and our eight predictions for 2027, written for security leaders planning the year ahead. One thread runs through almost all of it, and that thread is access. In January, most AI at work still waited for a person to type a question. By December, agents were working for hours at a time with employees’ credentials, changing code and production systems as they went. Nearly every security story of the year came back to that access: who handed it over, who took it, and what agents did with it when nobody was attacking at all.
 
 This interactive needs JavaScript.
@@ -1070,7 +1473,7 @@ Huge focus on the US
 
 In terms of geographic distribution of exploitation our findings show a great focus on the US as can be seen in the attached graph
 
-Check Point Research continues to monitor for exploitation and will update this post as more becomes known.",first-party,35,full
+Check Point Research continues to monitor for exploitation and will update this post as more becomes known.",first-party,36,full
 fbb42a6c8150,414d1dcfa160,2026-12-09 14:00 UTC,"Attacks, Breaches & Threat Intel",Check Point,Check Point Research,Email and Collaboration Security; Network Security; Server & Workload Protection; Threat Intelligence,Article,Caspian Raven Targets Energy and Defense Across the Caucasus,https://research.checkpoint.com/2026/caspian-raven-targets-energy-and-defense-across-the-caucasus/,"A threat actor who already has access to a host can abuse the same capability to maintain remote access, reach Remote Desktop Protocol (RDP) or internal web applications, and...","Key Notes
 
 Check Point Research has been tracking Caspian Raven activity since April 2026. The actor conducts cyber espionage against government entities and organizations in the energy, defense, and aviation sectors. The activity focuses on the broader Caspian region, with observed targets in Armenia, Kazakhstan, Uzbekistan, Türkiye, Georgia, and Azerbaijan.

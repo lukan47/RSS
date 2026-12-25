@@ -137,7 +137,7 @@ The researchers also gave detection pointers for IIS2Bleed. These include 404 re
 
 Protection
 
-For the latest protection updates, please visit the Symantec Protection Bulletin for further information on NemesIIS and IIS2Bleed.",first-party,35,full
+For the latest protection updates, please visit the Symantec Protection Bulletin for further information on NemesIIS and IIS2Bleed.",first-party,36,full
 90f65870d895,90f65870d895,2026-12-09 11:00 UTC,"Attacks, Breaches & Threat Intel",Broadcom / Symantec,Broadcom/Symantec Blog,Endpoint Security; Network Security; Threat Intelligence,Article,"One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",https://www.security.com/threat-intelligence/emperador-ransomware-pivots-affiliate,"The attackers breached the financial institution first, used what they found there to pivot to the second company, and prepared both for encryption at the same time","Lateral movement and delivery
 
 In the first attack we investigated, the attackers ran commands through scheduled tasks, and the output file names and task names matched those from Impacket-style tooling (smbexec, wmiexec and atexec).

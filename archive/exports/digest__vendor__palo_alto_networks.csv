@@ -1916,7 +1916,7 @@ Data
 
 This feature allows a defender to view the issue from an attacker’s perspective to see where the vulnerability sits, how an attacker could exploit it and the potentially affected area. Security teams can then break the path at its weakest link before an attacker uses it.
 
-Figures 1 and 2 show this feature in Cortex Cloud.",first-party,35,full
+Figures 1 and 2 show this feature in Cortex Cloud.",first-party,36,full
 5adaf74a550f,5adaf74a550f,2026-12-09 17:40 UTC,"Attacks, Breaches & Threat Intel",Palo Alto Networks,Palo Alto Unit 42,AI Security; Threat Intelligence; Data Security Posture Management; Identity Security Posture Management,Article,How Agentic AI Is Changing the Healthcare Cyberthreat Landscape,https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/,We recommend: Strong identity management Visibility across connected systems Continuous monitoring Rapid detection and response Rapid threat intelligence sharing among trusted...,"Introduction
 
 Unit 42 tracks how adversaries are using AI agents against healthcare organizations at scale, and how the use of AI in clinical settings is becoming a target.
