@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-25 21:36 PHT
-61 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-26 03:44 PHT
+62 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (61)
+## Policy, Legal & Compliance (62)
 ### [Hong Kong audit regulator requires immediate reporting of significant cyber incidents](https://news.google.com/rss/articles/CBMigwFBVV95cUxOc09SUXR3RWIwS2pkS0VTZjlYcWdHdEwzMUhGMllWM0JkeXpmTmd2bDhBYlJDY3A3VFVSbjk4QlNrVW13VmxlUjA0M2pKcFVUaXRMQXp5RmtVbHdqRjNoWU0zaDlEUENESW1yckV1V0VaeHJ2STBZQTI0TEMwLTh6ZnJsUQ?oc=5)
 2026-12-25 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
@@ -150,14 +150,6 @@ Coordinated police action across borders is vital to recover the proceeds of fra
 ### [NIS2: From implementation to supervisor readiness](https://news.google.com/rss/articles/CBMikgFBVV95cUxNODd6Ni1ySFN3dVR2dEVfRXNzX0M0YlVuekduNkFpc2l0Sl8zelZyd0RfdmoxTzFRb1RSNENnOXZ5OVBmeGZ6SEc0WmxIeDVudDlJN0NFWkJtNE9pWFJvOWlmMlI3VDlPSWQ5a1NfNXRNNTVYeV9Wa21NWGNPUlRXYnExbk1YR0JqbEJOU0gwZWY1dw?oc=5)
 2026-12-23 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
-
-### [Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack](https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/)
-2026-12-23 · Databreaches.net
-Evidence: press · single source · excerpt only
-
-> From the office of Kansas Governor Laura Kelly: Post Date:12/21/2026 11:03 AM TOPEKA – On Monday, December 21, Governor Laura Kelly proclaimed a state of disaster emergency...
-
-From the office of Kansas Governor Laura Kelly: Post Date:12/21/2026 11:03 AM TOPEKA – On Monday, December 21, Governor Laura Kelly proclaimed a state of disaster emergency declaration and issued an executive order in response to the recent AI-driven cyberattack on the Kansas Department of Labor (KDOL). The state of disaster and executive order suspends...
 
 ### [Man pleads guilty to laundering crypto stolen in $190 million heist](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/)
 2026-12-23 · Bleeping Computer
@@ -596,6 +588,10 @@ Evidence: press · 36 sources · full text
 > The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP
 
 The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®
+
+### [Akira Ransomware Takedown: Halcyon on Why It Matters](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5)
+2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft](https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/)
 2026-12-17 · Infosecurity Magazine
@@ -1877,282 +1873,8 @@ The regulator is currently looking at mobile gaming sector and has signalled its
 2026-12-07 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
-### [How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?](https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/)
-2026-12-04 · Aqua Security Blog · Aqua Security
-Evidence: first-party · single source · full text
-
-> How does Aqua Assist complement Aquasec Support
-
-How does Aqua Assist complement Aquasec Support?
-
-Aqua Assist extends the ways you can engage with our Support team. You can explore product guidance independently through the Success portal and, when you need additional assistance, ask Aqua Assist to initiate a new support case directly from the conversation. Describe the issue. Explain the behavior and provide relevant environment details.
-
-Review the guidance. Explore the documentation and initial troubleshooting suggestions.
-
-Request a support case. Ask Aqua Assist to create a case if the issue persists or needs investigation.
-
-Provide initial information. Answer follow-up questions needed to initiate the case.
-
-Continue with Support. Use the Support portal to add logs, screenshots or diagnostic files and continue the investigation.
-
-Aqua Assist can create new cases. To check the status of an existing case, share additional diagnostic information or communicate directly with our Support team, continue through the Support portal.
-
-For urgent production incidents, service outages or Severity 1 issues, continue to contact Support directly through the established support and escalation process.
-
-### [ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program](https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/)
-2026-12-04 · Infosecurity Magazine
-Evidence: press · single source · full text
-
-> The European institution ascends to Top-Level Root (TL-Root), a rank only the US Cybersecurity and Infrastructure Security Agency (CISA) and MITRE have held until now
-
-The European Union Agency for Cybersecurity, ENISA, has reached top-tier status of the Common Vulnerabilities and Exposures (CVE) program, after months of onboarding.
-
-The European institution ascends to Top-Level Root (TL-Root), a rank only the US Cybersecurity and Infrastructure Security Agency (CISA) and MITRE have held until now.
-
-This means ENISA will operate at the highest level of the CVE program’s federated hierarchy and will be responsible for the governance, coordination and operational oversight of its own CVE hierarchy.
-
-This expanded role includes ensuring consistent application of CVE Program rules and processes, supporting the quality and timeliness of vulnerability information and coordinating the resolution of disputes and operational issues.
-
-ENISA will also contribute to the continued development of common CVE Program policies and operational processes within the program’s institutions like the CVE Secretariat and the Council of Roots.
-
-ENISA to Oversee European CVE Authorities
-
-As a TL-Root, ENISA will also be tasked with recruiting, onboarding, training and supporting European CVE Numbering Authorities (CNA), CNAs of Last Resort (CNA-LRs) and Roots within its scope.
-
-CNAs are organizations authorized to assign CVE IDs to vulnerabilities and publish CVE records. This responsibility generally comes with a specific scope.
-
-CNA-LRs act as backups when no other authorized CNA is responsible for assigning a CVE ID to a vulnerability.
-
-Roots are organizations that have a higher level of authority than ordinary CNAs. They typically are responsible for authorizing and managing CNAs, defining or overseeing CNA scopes, ensuring appropriate vulnerability-reporting coverage and supporting the operation and coordination of the CVE ecosystem.
-
-As a TL-Root, ENISA will be able to assume all these roles within its scope.
-
-In an announcement published on December 3, ENISA said this scope includes vulnerabilities that are reported to or observed either by ENISA or a member of the EU Computer Security Incident Response Team (CSIRT) Network and that are not covered by another CNA’s scope.
-
-Juhan Lepassaar, executive director of ENISA, said the new status “puts the EU at the heart of the global CVE Program.”
-
-“By working closely with CISA, MITRE, and our partners worldwide, ENISA reinforces the CVE Program as the trusted global backbone for vulnerability identification while strengthening our ability to address emerging cybersecurity challenges together,” he added.
-
-Nick Andersen, interim director of CISA, stressed that the arrival of ENISA as a TL-Root will help the CVE program in strengthening vulnerability data quality.
-
-“Through the CVE Program's Quality Era, we are focused on ensuring that vulnerability data remains a trusted public resource that supports defenders, researchers, governments, and industry around the world. ENISA’s addition to the TL-Roots will encourage more EU vendors to participate in the CVE Program,” he said.
-
-Building Europe’s CVE Network
-
-ENISA was first named a CNA in 2024 and became a CVE Root in November 2025.
-
-Speaking at VulnCon26 in Scottsdale, Arizona, on April 14, 2026 Nuno Rodrigues Carvalho, head of sector for Incidents and Vulnerability Services at ENISA, revealed that the agency was currently being onboarded by CISA and MITRE to become the third TL-Root.
-
-“We know that the European market is not as big as the US market, but we’d like to have more representatives from the EU within the CVE program,” he told Infosecurity in April.
-
-“We are a very small team, that’s why, to do this, we need more people to work and support, a critical mass to work on and support the CVE program in different tasks, including onboarding national CSIRTs,” he said.
-
-From now, existing European CNAs and Roots eligible to join the ENISA TL-Root hierarchy will have the opportunity to transition voluntarily through a phased and coordinated process.
-
-The announcement was followed by the addition of new European CNAs, including password manager Passbolt.
-
-### [NSA Advises Inventorying Your Cryptography First: Here's How to Start Today](https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/)
-2026-12-04 · Snyk Blog · SentinelOne
-Evidence: first-party · single source · full text
-
-> And as NSA puts it, "adversaries are already collecting encrypted information to decrypt once the capabilities become available
-
-Snyk Code now flags quantum-vulnerable cryptography in the code you write. A new Snyk Labs toolkit maps the cryptography your services inherit, so when an algorithm breaks, you know what's exposed and whether the fix is a config change or an upgrade.
-
-Quantum-vulnerable cryptography hides in two places
-
-On December 2, NSA advised National Security Systems owners, operators, and vendors to immediately accelerate their move to post-quantum cryptography. Frontier AI companies have disclosed discoveries that weaken some cryptographic systems in use today. And as NSA puts it, "adversaries are already collecting encrypted information to decrypt once the capabilities become available."
-
-NSA's first step is to inventory your cryptographic dependencies. That inventory has two halves: the cryptography you write and the cryptography you inherit.
-
-Starting today, Snyk Code covers the first half. A new rule flags the public-key algorithms NSA lists as migration targets across 21 languages, in the IDE, CLI, pull request checks and SCM imports. Additionally, Snyk API & Web adds a check from the outside. It flags web and API targets whose TLS servers don't negotiate post-quantum key exchange, with no code repository required.
-
-The second half is harder. Your services also trust cryptography chosen by TLS libraries, language runtimes and base images. For that, Snyk Labs built a toolkit for your coding agent. You keep a BOM for code and AI, but your cryptography doesn't have one
-
-Security teams have spent years building inventories, and every new one surfaced risk nobody knew they had. When Snyk turned AI-BOM loose on real codebases, the 2026 State of Agentic AI Adoption research found a single AI model can bring in nearly three times as many untracked components.
-
-You keep a BOM for code and AI, but your cryptography doesn't have one
-
-Security teams have spent years building inventories, and every new one surfaced risk nobody knew they had. When Snyk turned AI-BOM loose on real codebases, the 2026 State of Agentic AI Adoption research found a single AI model can bring in nearly three times as many untracked components. e
-
-Inventory
-
-The question it answers
-
-SBOM
-
-What do we ship?
-
-AI-BOM
-
-Which models, agents and datasets do we run?
-
-CryptoBOM
-
-Which math are we trusting, where, and through which library?
-
-Cryptography sits underneath all of it. Every TLS handshake, signed token and certificate check depends on algorithms most teams have never listed. A cryptography bill of materials (CBOM) is the next inventory, and the one NSA advises starting with.
-
-Your container carries more cryptography than it uses
-
-Snyk Labs researchers started with Snyk's own Docker images. Their first discovery was that most images ship three to four separate SSL/TLS implementations, each with its own version and algorithm set. Most services only touch cryptography through TLS. But each of those libraries carries nearly every algorithm it supports. A filesystem scan lists all of them, and reachability analysis narrows that list to the algorithms a service can actually reach
-
-That's harder than it sounds, because most crypto use is implicit. The team didn’t write a line of cryptography code. A Python service makes an HTTPS call, CPython's _ssl module loads libssl, and suddenly your agent's traffic depends on key exchange and signature algorithms no one chose on purpose. Even with standard configs, the reachable set is large, and it hinges on config values and environment details that are hard to find.
-
-The CBOM Agentic Toolkit and the cryptography you inherit
-
-The CBOM Agentic Toolkit is a Snyk Labs experiment of a set of tools that allow your agent to build a CBOM straight from a service's Docker image. It focuses on the algorithms your service can actually reach, not everything that happens to sit on the filesystem.
-
-Our toolkit traces each path from application to use, crypto library, algorithm and compromise scenario:
-
-Scan: One prompt to a coding agent such as Claude Code invokes a skill that lets the agent pull the image and inventory its packages, runtimes and native crypto libraries. It resolves the crypto stacks, probes what actually loads in a sandbox with no network access, traces call sites and hand-rolled crypto, and captures a real TLS ClientHello. The output is a validated CBOM per image.
-
-Explore: A viewer shows the reachable crypto tree, from TLS 1.3 and 1.2 down to certificate verification, with the evidence and paths for every algorithm, and how each fares under a chosen compromise scenario.
-
-Take the example above. An agent image opens an mTLS connection to an LLM gateway. That connection runs through OpenSSL 3.0.2, loaded via CPython, and depends on three algorithms: X25519 for key exchange, AES-128-GCM for encryption and ECDSA P-256 for signature verification. The algorithms are chosen for a reason, but no one understands how they connect.
-
-Why an agent? Mapping a crypto supply chain means following clues across package metadata, shared libraries, runtime behavior and config. Agents turned out to be very good at that, even from just an image.
-
-Run the fire drill before the fire
-
-An inventory is only useful if it tells you what to do next. So the toolkit lets you break things on purpose.
-
-Simulate compromise overlays a scenario on the reachable tree. Pick NSA's call for an immediate move to CNSA 2.0, a cryptographically relevant quantum computer, or SHA-1 chosen-prefix collisions. Every affected path turns red, and each one gets a verdict:
-
-Fallback available: fix it by reconfiguring. In the example, AES-128-GCM can move to AES-256, which CNSA 2.0 requires.
-
-No alternative: the library version you ship can't do better, so you need a package update. In the example, that's X25519 and ECDSA P-256. For key exchange, the upgrade target is a library that supports a hybrid post-quantum group such as X25519MLKEM768, the same group Snyk API & Web checks for on live targets.
-
-Just as useful is what stays grey. The service's random token generation runs through the OS CSPRNG and isn't touched by the scenario. Knowing what you don't need to fix keeps a team from panic-patching.
-
-The lab found the most actionable view groups algorithms by the math they rely on. "What if elliptic curves break?" and "What if RSA breaks?" are questions a CISO can plan around. The answer splits into two lists: config changes for this sprint, and upgrades for the roadmap. That's NSA's steps two and three, assess and triage, with a concrete starting point.
-
-What determines how accurate a CBOM can be
-
-Building the toolkit showed where cryptographic inventory gets its accuracy, and where teams should add context. Four principles guide how to use the result.
-
-Start with static analysis, then confirm with live probing. Static analysis of an image gives a useful approximation of every algorithm a service can negotiate, and that full set is the right scope for risk assessment, because a peer can steer negotiation toward any algorithm that isn't explicitly disallowed. The toolkit adds sandboxed probing of what loads and a captured TLS ClientHello of what the service offers. Probing live connections in your environment completes the picture by confirming what each one negotiates. For TLS key exchange, Snyk API & Web now does this from the outside, testing whether each web and API target selects a post-quantum group.
-
-Pair TLS allow lists with the inventory. Restricting a library to a short list of approved algorithms is a direct and effective control. Because the effective set then lives in configuration, including that configuration in the scan so the inventory reflects it.
-
-Measure completeness with test cases. Much cryptography is implicit, so a CBOM is only as complete as the evidence behind it. The toolkit records the evidence for every algorithm it reports and includes known-answer test cases, so you can score your own scans against containers with known crypto stacks.
-
-Add deployment context, and run it in CI. Deployment details and runtime access sharpen the results. Running the scan in CI keeps each image's inventory current as dependencies change.
-
-Snyk Labs released the toolkit as an experiment so teams can apply these principles. Check what cryptography they are actually using, with resources to build more test cases.
-
-Find out what you're trusting
-
-The CBOM Agentic Toolkit is now available on GitHub. It includes an agent skill that checks which cryptography your software actually uses, plus resources to build on it, such as known-answer test cases for scoring your own scans. Point it at one of your images, see the reachable crypto tree, and run a compromise drill on your own services. You'll need Docker and a coding agent such as Claude Code to run the scan.
-
-Cryptography breaks without warning. Know what you depend on before it does. Want to see what your own services trust? Try the Agentic CBOM toolkit on GitHub.
-
-SNYK LABS EXPERIMENT
-
-Agentic CBOM toolkit on GitHub
-
-Point the Agentic CBOM toolkit at one of your container images to see the reachable crypto tree, then run a compromise drill to find which paths need a config change and which need an upgrade.
-
-Try the Agentic CBOM toolkit on GitHub
-
-### [Risky Bulletin: NSA urges immediate PQC transition](https://risky.biz/RBNEWS642/)
-2026-12-04 · Risky Business News
-Evidence: press · single source · full text
-
-> Risky Bulletin: NSA urges immediate PQC transition 0:00 / 7:45 Subscribe Brought to you by Knocknoc Knocknoc removes the attack surface of your assets
-
-Risky Bulletin Podcast
-
-December 04, 2026
-
-Risky Bulletin: NSA urges immediate PQC transition
-
-Presented by
-
-Catalin Cimpanu
-
-News Editor
-
-Claire Aird
-
-Newsreader
-
-The NSA urges an immediate transition to post quantum algorithms, hackers breach a New Zealand Ministry of Foreign Affairs system, the UK will ban critical infrastructure ransomware payments, and Drupal’s parent company gets hacked.
-
-Your browser does not support the audio element.
-
-Risky Bulletin: NSA urges immediate PQC transition
-
-0:00 / 7:45
-
-Subscribe
-
-Brought to you by Knocknoc
-
-Knocknoc removes the attack surface of your assets.
-
-Show notes
-
-Risky Bulletin: NSA urges immediate PQC transition
-
-### [Turn NSA’s PQC guidance into action with Vectra AI by Campbell Robertson](https://www.vectra.ai/blog/nsa-post-quantum-cryptography-guidance)
-2026-12-04 · Vectra AI Blog · Vectra AI
-Evidence: first-party · single source · full text
-
-> That urgency has broad industry backing: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle have jointly supported the U
-
-Executive summary
-
-The National Security Agency is urging owners, operators and vendors of U.S. National Security Systems (NSS) to immediately accelerate their transition toward post-quantum cryptography (PQC). That urgency has broad industry backing: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle have jointly supported the U.S. government’s call to accelerate migration to the algorithms in NIST’s PQC standards. For every organization protecting sensitive information, this is a reason to examine cryptographic exposure now.
-
-The risk is loss of confidentiality. Adversaries can collect encrypted data today and attempt to decrypt it as capabilities advance, known as “harvest now, decrypt later.” NSA’s announcement points to discoveries disclosed by frontier AI companies alongside the quantum computing threat. While still calling for industry and government to accelerate changes, the NSA clarifies that recent AI advances do not present an immediate and widespread threat to that cryptography.
-
-Vectra AI supports the transition through visibility into at-risk connections and evidence to track migration progress aligned to NSA’s three-step approach supporting identification of non-compliant PQC usage, context to better assess risk, and means of tracking improvements over time.
-
-Step 1: Inventory your cryptographic dependencies
-
-NSA calls on organizations to inventory their cryptographic dependencies. Vectra AI supports this work with visibility into cryptography actively used across monitored networks – including systems without an endpoint agent, helping teams identify connections that need attention as they plan their PQC transition.
-
-The PQC Readiness capabilities bring observed non-PQC activity over TLS and SSH into one view. Every observed non-PQC key exchange is identified, while connection trends reveal how that usage changes over time. The endpoint-pair table identifies the communicating systems and their non-PQC key exchange algorithms, giving teams a concrete baseline for migration planning.
-
-Vectra AI provides the underlying TLS cryptographic metadata within the product using Recall and Advanced Investigations and outside the product using Stream and Investigate API. Network-based visibility helps include unmanaged devices whose communications are monitored, without requiring an agent on each device.
-
-The NSA’s technical advisory also recommends isolating systems that cannot yet be upgraded where practical and using live traffic detection to identify weak, legacy cryptography still in use. Vectra AI’s visibility into observed non-PQC key exchange helps teams identify remaining usage and track changes as migration progresses.
-
-Step 2: Assess risk with asset context
-
-NSA’s risk-assessment step requires understanding what cryptographic exposure means for the organization. That decision depends on the affected systems and the communications they support.
-
-Vectra AI Asset Inventory passively identifies device context, including human-readable names, device type and operating system. Without that context, teams may need to begin with IP address lookups and device identification. With it, they can more readily connect cryptographic exposure to recognizable assets and focus the assessment on the systems involved.
-
-Vectra AI identifies asset characteristics and lets teams further prioritize which assets present risks. Communication partners, inbound and outbound traffic details, active services help explain how a system participates in the environment.
-
-The context gives teams evidence to discuss with system owners when assessing data sensitivity and operational importance. Vectra AI helps make NSA’s risk-assessment guidance actionable by reducing the work needed to understand affected assets and the dependencies that must be considered during migration.
-
-Step 3: Triage, implement and track meaningful changes
-
-NSA recommends planning the transition of deployed systems and tracking quantum-vulnerable systems under applicable requirements. Vectra AI’s custom dashboards support that work with views tailored to the cryptographic activity and network segments that matter to each organization.
-
-Combining the segmentation dashboard’s subnet map with PQC-relevant metadata brings the location of at-risk communications into view. Teams can see where selected cryptographic activity occurs between subnets and keep attention on the parts of the network included in their migration plans.
-
-The AI Assistant helps adapt existing dashboards to their priorities in seconds. A network map can be focused on an at-risk key exchange group, turning a general view of segment connections into a way to track that specific key exchange activity.
-
-All of this context can be exported directly from the console, via API or via MCP into the tools that enable the centralized tracking and monitoring.
-
-As changes are implemented, the focused view helps teams identify where the targeted activity remains and where further investigation is needed. It supports NSA’s emphasis on tracking progress with evidence from the operating environment. Observed changes, considered alongside service activity and monitoring coverage, complement system testing and vendor assurance when validating migration outcomes.
-
-Turn NSA’s urgency into progress in your environment
-
-NSA’s guidance provides a practical structure for addressing a confidentiality risk that extends across industries. The same question applies to a government agency and an enterprise: which communications need stronger protection, and how will you establish that the change took effect?
-
-Vectra AI helps connect that question to the environment you operate. Begin with observed non-PQC usage, use asset context to focus the assessment and carry that evidence through implementation. This gives your team a concrete basis for deciding where to act and tracking the dependencies that remain.
-
-Start with the PQC Readiness dashboard to identify a priority service and build a migration view around it. Acting on the exposure you can observe today supports the work of protecting information that must remain confidential tomorrow.
-
-See our Product Briefing or Demo Video to see how Vectra AI approaches PQC readiness.
-
 ### [Answering the NSA's Post-Quantum Call | How SentinelOne Helps Customers Find Weak Encryption](https://www.sentinelone.com/blog/answering-the-nsa-s-post-quantum-call-how-sentinelone-helps-customers-find-weak-encryption/)
-2026-12-03 · SentinelOne Blog · SentinelOne
+2026-12-04 · SentinelOne Blog · SentinelOne
 Evidence: first-party · single source · full text
 
 > An outside panel of cryptographers found the attack far too costly to threaten those standards and recommended continuing the transition
@@ -2495,6 +2217,280 @@ You are cautioned not to place undue reliance on these forward-looking statement
 
 Any forward-looking statements made in this publication are based on our beliefs and assumptions that we believe to be reasonable as of the date hereof. You should not rely upon forward-looking statements as predictions of future events. Except to the extent required by law, we undertake no obligation to update these forward-looking statements to reflect new information or future events.
 
+### [How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?](https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/)
+2026-12-04 · Aqua Security Blog · Aqua Security
+Evidence: first-party · single source · full text
+
+> How does Aqua Assist complement Aquasec Support
+
+How does Aqua Assist complement Aquasec Support?
+
+Aqua Assist extends the ways you can engage with our Support team. You can explore product guidance independently through the Success portal and, when you need additional assistance, ask Aqua Assist to initiate a new support case directly from the conversation. Describe the issue. Explain the behavior and provide relevant environment details.
+
+Review the guidance. Explore the documentation and initial troubleshooting suggestions.
+
+Request a support case. Ask Aqua Assist to create a case if the issue persists or needs investigation.
+
+Provide initial information. Answer follow-up questions needed to initiate the case.
+
+Continue with Support. Use the Support portal to add logs, screenshots or diagnostic files and continue the investigation.
+
+Aqua Assist can create new cases. To check the status of an existing case, share additional diagnostic information or communicate directly with our Support team, continue through the Support portal.
+
+For urgent production incidents, service outages or Severity 1 issues, continue to contact Support directly through the established support and escalation process.
+
+### [ENISA Joins CISA and MITRE As Top-Level Root in the CVE Program](https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/)
+2026-12-04 · Infosecurity Magazine
+Evidence: press · single source · full text
+
+> The European institution ascends to Top-Level Root (TL-Root), a rank only the US Cybersecurity and Infrastructure Security Agency (CISA) and MITRE have held until now
+
+The European Union Agency for Cybersecurity, ENISA, has reached top-tier status of the Common Vulnerabilities and Exposures (CVE) program, after months of onboarding.
+
+The European institution ascends to Top-Level Root (TL-Root), a rank only the US Cybersecurity and Infrastructure Security Agency (CISA) and MITRE have held until now.
+
+This means ENISA will operate at the highest level of the CVE program’s federated hierarchy and will be responsible for the governance, coordination and operational oversight of its own CVE hierarchy.
+
+This expanded role includes ensuring consistent application of CVE Program rules and processes, supporting the quality and timeliness of vulnerability information and coordinating the resolution of disputes and operational issues.
+
+ENISA will also contribute to the continued development of common CVE Program policies and operational processes within the program’s institutions like the CVE Secretariat and the Council of Roots.
+
+ENISA to Oversee European CVE Authorities
+
+As a TL-Root, ENISA will also be tasked with recruiting, onboarding, training and supporting European CVE Numbering Authorities (CNA), CNAs of Last Resort (CNA-LRs) and Roots within its scope.
+
+CNAs are organizations authorized to assign CVE IDs to vulnerabilities and publish CVE records. This responsibility generally comes with a specific scope.
+
+CNA-LRs act as backups when no other authorized CNA is responsible for assigning a CVE ID to a vulnerability.
+
+Roots are organizations that have a higher level of authority than ordinary CNAs. They typically are responsible for authorizing and managing CNAs, defining or overseeing CNA scopes, ensuring appropriate vulnerability-reporting coverage and supporting the operation and coordination of the CVE ecosystem.
+
+As a TL-Root, ENISA will be able to assume all these roles within its scope.
+
+In an announcement published on December 3, ENISA said this scope includes vulnerabilities that are reported to or observed either by ENISA or a member of the EU Computer Security Incident Response Team (CSIRT) Network and that are not covered by another CNA’s scope.
+
+Juhan Lepassaar, executive director of ENISA, said the new status “puts the EU at the heart of the global CVE Program.”
+
+“By working closely with CISA, MITRE, and our partners worldwide, ENISA reinforces the CVE Program as the trusted global backbone for vulnerability identification while strengthening our ability to address emerging cybersecurity challenges together,” he added.
+
+Nick Andersen, interim director of CISA, stressed that the arrival of ENISA as a TL-Root will help the CVE program in strengthening vulnerability data quality.
+
+“Through the CVE Program's Quality Era, we are focused on ensuring that vulnerability data remains a trusted public resource that supports defenders, researchers, governments, and industry around the world. ENISA’s addition to the TL-Roots will encourage more EU vendors to participate in the CVE Program,” he said.
+
+Building Europe’s CVE Network
+
+ENISA was first named a CNA in 2024 and became a CVE Root in November 2025.
+
+Speaking at VulnCon26 in Scottsdale, Arizona, on April 14, 2026 Nuno Rodrigues Carvalho, head of sector for Incidents and Vulnerability Services at ENISA, revealed that the agency was currently being onboarded by CISA and MITRE to become the third TL-Root.
+
+“We know that the European market is not as big as the US market, but we’d like to have more representatives from the EU within the CVE program,” he told Infosecurity in April.
+
+“We are a very small team, that’s why, to do this, we need more people to work and support, a critical mass to work on and support the CVE program in different tasks, including onboarding national CSIRTs,” he said.
+
+From now, existing European CNAs and Roots eligible to join the ENISA TL-Root hierarchy will have the opportunity to transition voluntarily through a phased and coordinated process.
+
+The announcement was followed by the addition of new European CNAs, including password manager Passbolt.
+
+### [NSA Advises Inventorying Your Cryptography First: Here's How to Start Today](https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/)
+2026-12-04 · Snyk Blog · SentinelOne
+Evidence: first-party · single source · full text
+
+> And as NSA puts it, "adversaries are already collecting encrypted information to decrypt once the capabilities become available
+
+Snyk Code now flags quantum-vulnerable cryptography in the code you write. A new Snyk Labs toolkit maps the cryptography your services inherit, so when an algorithm breaks, you know what's exposed and whether the fix is a config change or an upgrade.
+
+Quantum-vulnerable cryptography hides in two places
+
+On December 2, NSA advised National Security Systems owners, operators, and vendors to immediately accelerate their move to post-quantum cryptography. Frontier AI companies have disclosed discoveries that weaken some cryptographic systems in use today. And as NSA puts it, "adversaries are already collecting encrypted information to decrypt once the capabilities become available."
+
+NSA's first step is to inventory your cryptographic dependencies. That inventory has two halves: the cryptography you write and the cryptography you inherit.
+
+Starting today, Snyk Code covers the first half. A new rule flags the public-key algorithms NSA lists as migration targets across 21 languages, in the IDE, CLI, pull request checks and SCM imports. Additionally, Snyk API & Web adds a check from the outside. It flags web and API targets whose TLS servers don't negotiate post-quantum key exchange, with no code repository required.
+
+The second half is harder. Your services also trust cryptography chosen by TLS libraries, language runtimes and base images. For that, Snyk Labs built a toolkit for your coding agent. You keep a BOM for code and AI, but your cryptography doesn't have one
+
+Security teams have spent years building inventories, and every new one surfaced risk nobody knew they had. When Snyk turned AI-BOM loose on real codebases, the 2026 State of Agentic AI Adoption research found a single AI model can bring in nearly three times as many untracked components.
+
+You keep a BOM for code and AI, but your cryptography doesn't have one
+
+Security teams have spent years building inventories, and every new one surfaced risk nobody knew they had. When Snyk turned AI-BOM loose on real codebases, the 2026 State of Agentic AI Adoption research found a single AI model can bring in nearly three times as many untracked components. e
+
+Inventory
+
+The question it answers
+
+SBOM
+
+What do we ship?
+
+AI-BOM
+
+Which models, agents and datasets do we run?
+
+CryptoBOM
+
+Which math are we trusting, where, and through which library?
+
+Cryptography sits underneath all of it. Every TLS handshake, signed token and certificate check depends on algorithms most teams have never listed. A cryptography bill of materials (CBOM) is the next inventory, and the one NSA advises starting with.
+
+Your container carries more cryptography than it uses
+
+Snyk Labs researchers started with Snyk's own Docker images. Their first discovery was that most images ship three to four separate SSL/TLS implementations, each with its own version and algorithm set. Most services only touch cryptography through TLS. But each of those libraries carries nearly every algorithm it supports. A filesystem scan lists all of them, and reachability analysis narrows that list to the algorithms a service can actually reach
+
+That's harder than it sounds, because most crypto use is implicit. The team didn’t write a line of cryptography code. A Python service makes an HTTPS call, CPython's _ssl module loads libssl, and suddenly your agent's traffic depends on key exchange and signature algorithms no one chose on purpose. Even with standard configs, the reachable set is large, and it hinges on config values and environment details that are hard to find.
+
+The CBOM Agentic Toolkit and the cryptography you inherit
+
+The CBOM Agentic Toolkit is a Snyk Labs experiment of a set of tools that allow your agent to build a CBOM straight from a service's Docker image. It focuses on the algorithms your service can actually reach, not everything that happens to sit on the filesystem.
+
+Our toolkit traces each path from application to use, crypto library, algorithm and compromise scenario:
+
+Scan: One prompt to a coding agent such as Claude Code invokes a skill that lets the agent pull the image and inventory its packages, runtimes and native crypto libraries. It resolves the crypto stacks, probes what actually loads in a sandbox with no network access, traces call sites and hand-rolled crypto, and captures a real TLS ClientHello. The output is a validated CBOM per image.
+
+Explore: A viewer shows the reachable crypto tree, from TLS 1.3 and 1.2 down to certificate verification, with the evidence and paths for every algorithm, and how each fares under a chosen compromise scenario.
+
+Take the example above. An agent image opens an mTLS connection to an LLM gateway. That connection runs through OpenSSL 3.0.2, loaded via CPython, and depends on three algorithms: X25519 for key exchange, AES-128-GCM for encryption and ECDSA P-256 for signature verification. The algorithms are chosen for a reason, but no one understands how they connect.
+
+Why an agent? Mapping a crypto supply chain means following clues across package metadata, shared libraries, runtime behavior and config. Agents turned out to be very good at that, even from just an image.
+
+Run the fire drill before the fire
+
+An inventory is only useful if it tells you what to do next. So the toolkit lets you break things on purpose.
+
+Simulate compromise overlays a scenario on the reachable tree. Pick NSA's call for an immediate move to CNSA 2.0, a cryptographically relevant quantum computer, or SHA-1 chosen-prefix collisions. Every affected path turns red, and each one gets a verdict:
+
+Fallback available: fix it by reconfiguring. In the example, AES-128-GCM can move to AES-256, which CNSA 2.0 requires.
+
+No alternative: the library version you ship can't do better, so you need a package update. In the example, that's X25519 and ECDSA P-256. For key exchange, the upgrade target is a library that supports a hybrid post-quantum group such as X25519MLKEM768, the same group Snyk API & Web checks for on live targets.
+
+Just as useful is what stays grey. The service's random token generation runs through the OS CSPRNG and isn't touched by the scenario. Knowing what you don't need to fix keeps a team from panic-patching.
+
+The lab found the most actionable view groups algorithms by the math they rely on. "What if elliptic curves break?" and "What if RSA breaks?" are questions a CISO can plan around. The answer splits into two lists: config changes for this sprint, and upgrades for the roadmap. That's NSA's steps two and three, assess and triage, with a concrete starting point.
+
+What determines how accurate a CBOM can be
+
+Building the toolkit showed where cryptographic inventory gets its accuracy, and where teams should add context. Four principles guide how to use the result.
+
+Start with static analysis, then confirm with live probing. Static analysis of an image gives a useful approximation of every algorithm a service can negotiate, and that full set is the right scope for risk assessment, because a peer can steer negotiation toward any algorithm that isn't explicitly disallowed. The toolkit adds sandboxed probing of what loads and a captured TLS ClientHello of what the service offers. Probing live connections in your environment completes the picture by confirming what each one negotiates. For TLS key exchange, Snyk API & Web now does this from the outside, testing whether each web and API target selects a post-quantum group.
+
+Pair TLS allow lists with the inventory. Restricting a library to a short list of approved algorithms is a direct and effective control. Because the effective set then lives in configuration, including that configuration in the scan so the inventory reflects it.
+
+Measure completeness with test cases. Much cryptography is implicit, so a CBOM is only as complete as the evidence behind it. The toolkit records the evidence for every algorithm it reports and includes known-answer test cases, so you can score your own scans against containers with known crypto stacks.
+
+Add deployment context, and run it in CI. Deployment details and runtime access sharpen the results. Running the scan in CI keeps each image's inventory current as dependencies change.
+
+Snyk Labs released the toolkit as an experiment so teams can apply these principles. Check what cryptography they are actually using, with resources to build more test cases.
+
+Find out what you're trusting
+
+The CBOM Agentic Toolkit is now available on GitHub. It includes an agent skill that checks which cryptography your software actually uses, plus resources to build on it, such as known-answer test cases for scoring your own scans. Point it at one of your images, see the reachable crypto tree, and run a compromise drill on your own services. You'll need Docker and a coding agent such as Claude Code to run the scan.
+
+Cryptography breaks without warning. Know what you depend on before it does. Want to see what your own services trust? Try the Agentic CBOM toolkit on GitHub.
+
+SNYK LABS EXPERIMENT
+
+Agentic CBOM toolkit on GitHub
+
+Point the Agentic CBOM toolkit at one of your container images to see the reachable crypto tree, then run a compromise drill to find which paths need a config change and which need an upgrade.
+
+Try the Agentic CBOM toolkit on GitHub
+
+### [Risky Bulletin: NSA urges immediate PQC transition](https://risky.biz/RBNEWS642/)
+2026-12-04 · Risky Business News
+Evidence: press · single source · full text
+
+> Risky Bulletin: NSA urges immediate PQC transition 0:00 / 7:45 Subscribe Brought to you by Knocknoc Knocknoc removes the attack surface of your assets
+
+Risky Bulletin Podcast
+
+December 04, 2026
+
+Risky Bulletin: NSA urges immediate PQC transition
+
+Presented by
+
+Catalin Cimpanu
+
+News Editor
+
+Claire Aird
+
+Newsreader
+
+The NSA urges an immediate transition to post quantum algorithms, hackers breach a New Zealand Ministry of Foreign Affairs system, the UK will ban critical infrastructure ransomware payments, and Drupal’s parent company gets hacked.
+
+Your browser does not support the audio element.
+
+Risky Bulletin: NSA urges immediate PQC transition
+
+0:00 / 7:45
+
+Subscribe
+
+Brought to you by Knocknoc
+
+Knocknoc removes the attack surface of your assets.
+
+Show notes
+
+Risky Bulletin: NSA urges immediate PQC transition
+
+### [Turn NSA’s PQC guidance into action with Vectra AI by Campbell Robertson](https://www.vectra.ai/blog/nsa-post-quantum-cryptography-guidance)
+2026-12-04 · Vectra AI Blog · Vectra AI
+Evidence: first-party · single source · full text
+
+> That urgency has broad industry backing: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle have jointly supported the U
+
+Executive summary
+
+The National Security Agency is urging owners, operators and vendors of U.S. National Security Systems (NSS) to immediately accelerate their transition toward post-quantum cryptography (PQC). That urgency has broad industry backing: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle have jointly supported the U.S. government’s call to accelerate migration to the algorithms in NIST’s PQC standards. For every organization protecting sensitive information, this is a reason to examine cryptographic exposure now.
+
+The risk is loss of confidentiality. Adversaries can collect encrypted data today and attempt to decrypt it as capabilities advance, known as “harvest now, decrypt later.” NSA’s announcement points to discoveries disclosed by frontier AI companies alongside the quantum computing threat. While still calling for industry and government to accelerate changes, the NSA clarifies that recent AI advances do not present an immediate and widespread threat to that cryptography.
+
+Vectra AI supports the transition through visibility into at-risk connections and evidence to track migration progress aligned to NSA’s three-step approach supporting identification of non-compliant PQC usage, context to better assess risk, and means of tracking improvements over time.
+
+Step 1: Inventory your cryptographic dependencies
+
+NSA calls on organizations to inventory their cryptographic dependencies. Vectra AI supports this work with visibility into cryptography actively used across monitored networks – including systems without an endpoint agent, helping teams identify connections that need attention as they plan their PQC transition.
+
+The PQC Readiness capabilities bring observed non-PQC activity over TLS and SSH into one view. Every observed non-PQC key exchange is identified, while connection trends reveal how that usage changes over time. The endpoint-pair table identifies the communicating systems and their non-PQC key exchange algorithms, giving teams a concrete baseline for migration planning.
+
+Vectra AI provides the underlying TLS cryptographic metadata within the product using Recall and Advanced Investigations and outside the product using Stream and Investigate API. Network-based visibility helps include unmanaged devices whose communications are monitored, without requiring an agent on each device.
+
+The NSA’s technical advisory also recommends isolating systems that cannot yet be upgraded where practical and using live traffic detection to identify weak, legacy cryptography still in use. Vectra AI’s visibility into observed non-PQC key exchange helps teams identify remaining usage and track changes as migration progresses.
+
+Step 2: Assess risk with asset context
+
+NSA’s risk-assessment step requires understanding what cryptographic exposure means for the organization. That decision depends on the affected systems and the communications they support.
+
+Vectra AI Asset Inventory passively identifies device context, including human-readable names, device type and operating system. Without that context, teams may need to begin with IP address lookups and device identification. With it, they can more readily connect cryptographic exposure to recognizable assets and focus the assessment on the systems involved.
+
+Vectra AI identifies asset characteristics and lets teams further prioritize which assets present risks. Communication partners, inbound and outbound traffic details, active services help explain how a system participates in the environment.
+
+The context gives teams evidence to discuss with system owners when assessing data sensitivity and operational importance. Vectra AI helps make NSA’s risk-assessment guidance actionable by reducing the work needed to understand affected assets and the dependencies that must be considered during migration.
+
+Step 3: Triage, implement and track meaningful changes
+
+NSA recommends planning the transition of deployed systems and tracking quantum-vulnerable systems under applicable requirements. Vectra AI’s custom dashboards support that work with views tailored to the cryptographic activity and network segments that matter to each organization.
+
+Combining the segmentation dashboard’s subnet map with PQC-relevant metadata brings the location of at-risk communications into view. Teams can see where selected cryptographic activity occurs between subnets and keep attention on the parts of the network included in their migration plans.
+
+The AI Assistant helps adapt existing dashboards to their priorities in seconds. A network map can be focused on an at-risk key exchange group, turning a general view of segment connections into a way to track that specific key exchange activity.
+
+All of this context can be exported directly from the console, via API or via MCP into the tools that enable the centralized tracking and monitoring.
+
+As changes are implemented, the focused view helps teams identify where the targeted activity remains and where further investigation is needed. It supports NSA’s emphasis on tracking progress with evidence from the operating environment. Observed changes, considered alongside service activity and monitoring coverage, complement system testing and vendor assurance when validating migration outcomes.
+
+Turn NSA’s urgency into progress in your environment
+
+NSA’s guidance provides a practical structure for addressing a confidentiality risk that extends across industries. The same question applies to a government agency and an enterprise: which communications need stronger protection, and how will you establish that the change took effect?
+
+Vectra AI helps connect that question to the environment you operate. Begin with observed non-PQC usage, use asset context to focus the assessment and carry that evidence through implementation. This gives your team a concrete basis for deciding where to act and tracking the dependencies that remain.
+
+Start with the PQC Readiness dashboard to identify a priority service and build a migration view around it. Acting on the exposure you can observe today supports the work of protecting information that must remain confidential tomorrow.
+
+See our Product Briefing or Demo Video to see how Vectra AI approaches PQC readiness.
+
 ### [How to Understand the NSA’s and Big Tech’s AI Encryption Warnings](https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/)
 2026-12-03 · Wired Security
 Evidence: press · single source · full text
@@ -2562,6 +2558,14 @@ Nicholas DiCola, chief AI security and customers officer at Zero Networks, warne
 "I don't think organizations will be able to run out and replace all cryptography tomorrow. That doesn't mean they can't enact a plan to get there in the near future,” he said. “I think the rumor that AI had cracked RSA 2048 spawned this and rather than wait for that to happen, the NSA is trying to help organizations think about getting ahead of the issue."
 
 The timeline for PQC migration from the National Cyber Security Centre (NCSC) urges large organizations to have a migration plan ready by 2028 and to complete migration by 2035.
+
+### [Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5)
+2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · 10 sources · no text
+
+### [Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGtQSzBJOHR5X3VZTnVGSDFPdGZqMHJmSk9nVklfeUNrZk1USWdPU1Q4WFZ6NmJMRUk0eU9MMUdGQkNDUlBpanJsRjZhcDRMbzBsTEJ3Y2JoRDlyRXYzVXpJTDRRMmZXVWRlQVdvTW11WEhlTl9obTBxa1dBRnMxRUt3UVNKYzJwZEZNUFZOV0FKZkQxOWpnYkhhWHo0VlBCSWZWdE1EelEzRE5pYU11TlRR?oc=5)
+2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
 
 ### [ARTEX is being used by attackers: What the FBI alert means for your Identity Security](https://www.silverfort.com/blog/artex-is-being-used-by-attackers-what-the-fbi-alert-means-for-your-identity-security/)
 2026-12-03 · Silverfort Blog
@@ -3296,10 +3300,6 @@ Ollie Whitehouse, NCSC Chief Technology Officer, said:
 Late on Monday, Anthropic published four papers referring to discoveries made by frontier AI, related to cryptography, including a theoretical advance in the analysis of one of the mathematical problems underpinning standardised post-quantum cryptography.
 
 While this is significant theoretical work, it does not represent a threat to the standardised and deployed lattice-based post-quantum cryptography algorithms ML-KEM and ML-DSA. The research presents a theoretical quantum attack, but the resources needed to turn this into a practical cryptographic attack are enormous and far beyond the capabilities of any realistic future computer.Our advice to organisations remains unchanged.They should continue preparing to migrate to post-quantum cryptography in line with our recommended timelines, including a focus on 2031 for migrating high-priority systems and services. It remains vital to mitigate the future threat quantum computers pose to existing public key cryptography.Organisations should ensure their business plans reflect the investment needed for this transition. This includes developing clear visibility of their data, assets and suppliers, work that will deliver wider cyber security benefits as well as helping to manage the quantum threat.Cryptographic agility should also be an important part of this transition. Organisations designing and managing their own systems should ensure they can readily implement cryptographic changes and other security updates as technologies and threats develop.
-
-### [NCC Group’s AI Assurance Mandate: A Channel Growth Signal](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2VBNzBYUmpGZlB0V3dLZUprRVY1T3R3bGo4NEFmd2ppTkgweDE2T2FsVmt5OTBfT3BEcGlyRGQ3UkF2X2lIOTBYa2hFYU1nM1FsckhjclZ0bXk4eEFoNmJLSkV4cHlKR3FTbHVhY181MzBLbUgwY0NyQnEyZkh4dHljUE5qQ3FhbVlXUC15R0k4RUVC?oc=5)
-2026-11-27 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
 
 ### [Home Office Reprimanded After GDPR Failure at the Border](https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/)
 2026-11-26 · Infosecurity Magazine

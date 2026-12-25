@@ -1,8 +1,136 @@
-# CI Overwatch digest: 2026-12-25 21:36 PHT
-403 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-26 03:44 PHT
+401 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Vulnerabilities & Patching (403)
+## Vulnerabilities & Patching (401)
+### [Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
+2026-12-25 · The Hacker News
+Evidence: press · single source · full text
+
+> Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said
+
+Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.
+
+It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.
+
+"Earlier this morning we detected a deposit processing bug that was exploited to take a small amount of our corporate cash," the exchange's chief security officer, Jeff Lunglhofer, said in a post on X.
+
+The exchange is pursuing the people responsible. "Thanks to everyone helping out on this on Christmas day, of all days," Lunglhofer added.
+
+A deposit service determines when an incoming payment earns a credit to an account, so a flaw there can cost a platform its own money even when no account or system is compromised.
+
+The exchange has not explained how the bug was used or released any technical details of the failure.
+
+On-chain trackers began flagging unusual withdrawals hours before the company spoke. An analyst posting as MLM Onchain wrote in a public post that one entity withdrew about $80 million from Coinbase over a few hours, mostly in the stablecoin USDC, and swapped it for roughly 38,000 ether and 18.7 million DAI, another stablecoin.
+
+In an earlier report, blockchain-tracking service Lookonchain counted more than $86 million withdrawn across 40 wallets it said were possibly owned by the same person, a pattern it called "a bit suspicious" at the time.
+
+A follow-up report put the theft at about $85.6 million, all of it now swapped into 42,454 ether and 18.68 million DAI.
+
+Coinbase has not provided a figure and has not confirmed any connection between the bug and the withdrawals that the trackers flagged.
+
+The company statement was sent in response to an X post circulating the analyst's figures, and Lunglhofer's second statement followed about an hour later. The exchange referred a Cointelegraph inquiry about the withdrawals back to those statements.
+
+Corporate cash is kept separate from customer money on the exchange's books. Its most recent quarterly filing listed $8.6 billion in cash and cash equivalents as of September 30, held separately from $4.46 billion in customer custodial funds.
+
+The company says it is working to recover the money. It has not reported getting any of it back so far.
+
+### [Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
+2026-12-25 · The Hacker News
+Evidence: press · single source · full text
+
+> It opens a connection to the database server that a visitor names before checking the login, and the password is checked only afterward, so a strong password does not block the...
+
+Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.
+
+The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.
+
+Updating the usual way is not yet enough for Docker users. Shortly after 3:30 p.m. UTC today, the image's latest tag still pointed at 6.3.2, an affected release whose standard build installs the driver the attack needs.
+
+The current tags were pushed last week, before the fix existed. Docker Hub counts more than 100 million pulls of the image, a figure for downloads rather than running copies.
+
+No attacks on real installations had been publicly reported by publication time, though the advisory includes a working proof of concept.
+
+The flaw lies in the order in which Adminer does its work. It opens a connection to the database server that a visitor names before checking the login, and the password is checked only afterward, so a strong password does not block the attack.
+
+A NUL byte, a character that marks the end of a text string, placed in the database name does the rest. PHP cuts the connection string at that byte and a closing quote is lost, so the user name the visitor typed is read as connection options, according to the security advisory.
+
+One of those options makes OpenSSL load a file as a program library, and the visitor sends that file in the same request. In the published test, the uploaded file ran a test command as the adminer account inside the official image.
+
+Version 6.3.1 added a NUL check to the plain pgsql driver, but the PDO variant had none. A request parameter lets a visitor pick the PDO path even where both are installed. Version 6.3.4 puts the check in the shared PDO code, which the advisory says covers every PDO driver.
+
+Every Adminer release through 6.3.3 is in the affected range. The published attack needs four things to be true: the pdo_pgsql driver is present, the web server can open a connection out to a host the attacker controls, the temporary directory allows programs to run, and OpenSSL 3.x with engine support is in use.
+
+Both official 6.x Docker builds install that driver. The advisory reports the attack shown on the 6.3.3, 6.3.2, 5.4.2, and 5.0.6 images and, with 6.3.3, on Debian 13 under Apache with mod_php and under nginx with PHP-FPM.
+
+An organization that uses Adminer only for MySQL can still have the PostgreSQL driver installed. Whether the driver is present depends on the PHP runtime, not on which database the team uses.
+
+Code run this way runs as the web server's account, not as root. In the Docker image, that account owns the web directory, so an attacker could change Adminer itself and collect the database logins entered into it, the advisory says. No escape to the Docker host has been demonstrated.
+
+The flaw had no CVE number as of publication time. It is tracked as GHSA-ppcf-545x-q33p and, on the Packagist registry, as PKSA-spqx-vywz-bqz9, and it was reported by a researcher credited as thecasual.
+
+The same release separately fixes GHSA-g58q-jvwr-x3pg, a flaw in which importing a database dump could execute text from a table row as the administrator's own SQL on MySQL and MariaDB.
+
+What to do depends on how Adminer runs:
+
+Replace the deployed PHP file with the 6.3.4 release or later, and look for any old copies kept under other filenames. The 5.x line is inside the affected range, and the project listed no fixed 5.x release at publication time.
+
+Until the update is in place, limit who can access the login page at the network or web server level. "The login-ip plugin does not stop it," the advisory says, and it lists HTTP authentication in front of Adminer and blocking requests with %00 in the query string as options it has not tested.
+
+On Docker, confirm the application version inside the running container and recreate the container rather than only pulling, because the tag listing and the official build manifest still mapped latest to 6.3.2 at the time of the check.
+
+Search web access logs for requests where the db parameter carries %00 and the user name carries sslkey, then trace the maintainer's own tests left.
+
+Treat the update as a first step where a login page was exposed. Patching does not undo earlier tampering, so compare the deployed files with known-good copies and change database logins that were created during an installation that may have been tampered with.
+
+Flaws that fire before Adminer's login check have piled up this year. July brought an unauthenticated code execution flaw through the Microsoft SQL Server driver, whose severity vector today's advisory reuses, and September brought two pre-authentication server-side request forgery flaws in the Elasticsearch and ClickHouse drivers, per the project's advisory record.
+
+Attackers have used Adminer flaws before. An earlier Adminer flaw, a server-side request forgery tracked as CVE-2021-21311, has sat in CISA's Known Exploited Vulnerabilities catalog since September 2025.
+
+### [PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers](https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html)
+2026-12-25 · Security Affairs
+Evidence: press · 4 sources · full text
+
+> ” PaperCut says Anthropic’s researchers spotted the activity through their own detection, then used Claude to find possible exploits and reproduce them in a lab
+
+PaperCut urges customers to disconnect internet-facing servers as it prepares security fixes for AI-assisted attacks due on December 29.
+
+PaperCut is telling customers to pull their servers off the internet before the holidays, five days before it will release the fix. The company announced that security updates for PaperCut NG/MF 26.0.8 and 25.0.15 will arrive on Tuesday, December 29 at 10:00 AM AEDT, which is 23:00 UTC on Monday, December 28. It urges administrators to reserve a maintenance window now, even if they installed the December 10 update.
+
+“We have received confidential briefings from security intelligence groups and Anthropic’s security research lab, that complex AI generated multi-step attacks are currently being developed and used against PaperCut NG/MF.” reads the advisory. “We are aware of targeted exploitation of servers that can be reached from the internet.”
+
+PaperCut says Anthropic’s researchers spotted the activity through their own detection, then used Claude to find possible exploits and reproduce them in a lab. They passed the findings to PaperCut under their coordinated disclosure policy. PaperCut has fixes for the exploit chains found by Anthropic’s lab and by outside experts, and it will name the CVEs when the release ships. It says the chain links several of them.
+
+The announcement itself is unusual. PaperCut pre-announced the release after consulting experts, partners and customers, and it says it isn’t delaying the fix on purpose. It’s still hardening the release, and it won’t give anyone an early copy. The company argues that doing so would put everyone else at risk.
+
+Timing is part of the worry. PaperCut thinks the attack was likely timed to hit when staff are thin, and it points to what happens after patches ship.
+
+“We are aware that attackers across the industry are using advanced AI techniques to reverse engineer patches, so it is important that customers stay up to date with releases in a timely manner.” continues the report. “The industry is finding that within 24 to 48 hours automated bots are reverse engineering and weaponizing fixes. Ensuring customers are prepared is becoming increasingly important.”
+
+This isn’t the first time. PaperCut calls it the second significant AI-assisted attack against its products in a few months, and it says it doesn’t know who’s behind either one. In August, threat actors used hundreds of AI agents against CVE-2026-81578 and CVE-2026-82078, and compromised at least 440 instances in 48 countries.
+
+PaperCut is asking customers to take three steps now: disconnect internet-facing servers, check for signs of an attack, and prepare to install the security update on Tuesday. Taking a server offline is the quickest way to protect it, and it doesn’t require downloading anything.
+
+This warning applies even if a server uses a reverse proxy. If people can still reach PaperCut through the proxy from the internet, the server is still exposed. Changing the port or hiding the server’s address won’t help. Remote access should go through a VPN. Customers should also check servers that aren’t supposed to be online, as many organizations accidentally exposed their ports in August.
+
+PaperCut lists several signs that a server may have been compromised. These include unknown administrator or user accounts, accounts that were created and later deleted, and unexpected changes to scan actions, Site Servers or other settings. Administrators should also look for unknown plugin files in the server’s lib-ext folder, missing or edited server.log files, unexplained restarts, and connections from the Application Server to unfamiliar internet addresses. Any alerts from endpoint or network security tools involving the server should also be investigated.
+
+If a server looks compromised, PaperCut recommends securing current backups, wiping and rebuilding the Application Server, and restoring a clean backup from before the suspicious activity, while following your normal incident procedures. It says its insight into individual environments is limited, so it can’t assess the full scope of a compromise.
+
+Upgrading early won’t cover you. Servers on 26.0.7 or 25.0.14 still need the new release, and PaperCut says it says it plainly: “Those versions don’t include everything in the upcoming release. Until then, take your server off the internet if it can be reached from there.”
+
+Not using every feature gives no protection, and the fixes can’t be backported to version 24 or earlier, so those customers should move to 26 first. PaperCut Hive, Pocket, Mobility Print and Print Deploy aren’t affected.
+
+PaperCut says it’s using AI to simulate attacks against its own products, and that everyone gets the release at the same moment.
+
+“We’re giving the release to every customer at the same time, with no exceptions. Giving it to some customers first would put everyone else at risk.” concludes the report.
+
+Follow me on Twitter: @securityaffairs and Facebook and Mastodon
+
+Pierluigi Paganini
+
+(SecurityAffairs – hacking, newsletter)
+
 ### [In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw](https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/)
 2026-12-25 · SecurityWeek
 Evidence: press · single source · full text
@@ -435,7 +563,7 @@ As of publication, no report of attacks using the technique had surfaced in publ
 
 ### [Frequently asked questions about PaperCut NG/MF zero-day vulnerabilities](https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities)
 2026-12-24 · Tenable Blog · Tenable
-Evidence: first-party · 3 sources · full text
+Evidence: first-party · 4 sources · full text
 
 > Zero-day vulnerabilities in PaperCut NG/MF are being exploited in targeted attacks on internet-facing servers
 
@@ -705,7 +833,7 @@ Evidence: aggregator · aggregator only · no text
 
 ### [PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
 2026-12-24 · The Hacker News
-Evidence: press · 3 sources · full text
+Evidence: press · 4 sources · full text
 
 > PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what...
 
@@ -765,7 +893,7 @@ Evidence: press · single source · no text
 
 ### [PaperCut NG, MF servers targeted in AI-assisted zero-day attacks](https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/)
 2026-12-24 · Bleeping Computer
-Evidence: press · 3 sources · full text
+Evidence: press · 4 sources · full text
 
 > The company says that "complex AI generated multi-step attacks are currently being developed and used," and it is "aware of targeted exploitation of servers
 
@@ -1701,10 +1829,6 @@ Asserted: 2026-12-09
 
 Scope Notes: Microsoft .NET Framework Code Injection Vulnerability | Affected: Microsoft / .NET Framework | Description: Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. | Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. | Due date: 2026-12-12 | Known ransomware campaign use (KEV): Unknown | Notes (KEV): https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-142748
 
-### [Trellix confirms zero-day attack on HX security appliances, urges immediate patching](https://news.google.com/rss/articles/CBMiowFBVV95cUxQVmlaaVZEUUtnQi1ITTlTdFNYNzVBQVVEc2Job0VCVEJObEpVNjNjZDQydHdQTGNKaFFKTWlIZGdNQjd6TUlLRElaWjlubUVtUlozSzBsc19JVENtV2x2WlluNTFlTW5TLVVPQS1TcW1nd2FOZGJXWEo3RW9nMVY5TTJ1R0dRclgwcV82WkNwM093T2ZGaUVHbXJ6MHNQRERkSmZN?oc=5)
-2026-12-24 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
 ### [(Previdian) CVE-2026-159194 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2026-159194)
 2026-12-24 · CIRCL KEV (exploited CVEs)
 Evidence: first-party · single source · full text
@@ -1778,6 +1902,10 @@ Follow me on Twitter: @securityaffairs and Facebook and Mastodon
 Pierluigi Paganini
 
 (SecurityAffairs – hacking, Anthropic)
+
+### [Attackers Exploit Critical Trellix HX Vulnerabilities Before Patches](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUh6RllYdmpCSm9wcXd4R3ZBbExXczZSZC1vdFhXdEo3cnZsd1QxQllaanBqWXM2OXVsZ2k3Rkt6YmVaUFM1M1R0S2h0aVAyV09LRWVxV0RlREZqTGV6WHB0NE9rNmxlQmQ3Q0pWT1hpXzFYWF9jSHVXSS1SWlNGVXNRNG1HUXV5b3M3RWNNN2FWenZOWU9RUVhDZmtiQVNNZFhHb3lhN0xKWk9DV0xFaC00dUxtSzNm0gG-AUFVX3lxTE0yZko0UVljNHQtR2stQVV6VkNtYWlkaVdQbFV2bEJZVFVZZ3NWTTZ0aFk3WEs0eUVmOVNsNGdMbjBmaFdoQWNpN1JfR2VDU2VDNW5TalhPeWJ3ZWptZGhYZGVCcmZzRVZMbGpzN21sUG1tOXdPLTZ5b284ZzJ1dG52VWduaS1rcm9TejRpZjVyZl9wbldKNXJ0NE03b2VNd2FWYlN2VFZzdl9Nb3YxX2F5eEhKZm01TzdWS1BuRVE?oc=5)
+2026-12-23 · Google News: Trellix · Trellix
+Evidence: aggregator · single source · no text
 
 ### [(Shadowserver) CVE-2021-44529 - Confirmed Exploitation](https://vulnerability.circl.lu/vuln/CVE-2021-44529)
 2026-12-23 · CIRCL KEV (exploited CVEs)
@@ -2827,36 +2955,6 @@ In its advisory, ServiceNow says it delivered the fixes to hosted instances. All
 
 “We recommend self-hosted customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so,” the company notes.
 
-### [U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog](https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html)
-2026-12-23 · Security Affairs
-Evidence: press · single source · full text
-
-> 3), is a critical unauthenticated sandbox escape vulnerability affecting the ServiceNow AI Platform
-
-U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog.
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog:
-
-CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability
-
-CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability
-
-The first flaw, tracked as CVE-2026-138442 (CVSS score: 9.3), is a critical unauthenticated sandbox escape vulnerability affecting the ServiceNow AI Platform. Classified as an unsafe reflection issue (CWE-470), it could allow remote attackers without authentication to bypass script sandbox restrictions and execute arbitrary code on vulnerable instances. ServiceNow confirmed that it detected limited exploitation of the vulnerability before deploying security updates. The company did not disclose technical details about the attacks, the number of affected customers, or the identity of the attackers. No specific threat actor has been linked to the exploitation.
-
-The second flaw, tracked as CVE-2026-145459 (CVSS score: 7.0), is a high-severity SQL injection vulnerability (CWE-89) affecting Apple iOS and iPadOS. The issue resides in the MobileBackup component and involves the processing of SQLite databases during backup operations. Processing a specially crafted SQLite database could lead to arbitrary code execution. Apple addressed the vulnerability by restricting the folders in which SQLite databases are processed during backups. The company acknowledged that the flaw may have been exploited in an extremely sophisticated attack targeting specific individuals running iOS versions earlier than 27.3. Apple did not disclose the identity of the attackers or provide details about the operation. Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab were credited with reporting the vulnerability. No specific threat group or commercial spyware operation has been publicly linked to the attacks. The security issue was fixed in iOS 27.3.1 and iPadOS 27.3.1.
-
-According to Binding Operational Directive (BOD) 22-01: Reducing the Significant Risk of Known Exploited Vulnerabilities, FCEB agencies have to address the identified vulnerabilities by the due date to protect their networks against attacks exploiting the flaws in the catalog.
-
-Experts also recommend that private organizations review the Catalog and address the vulnerabilities in their infrastructure.
-
-CISA has ordered U.S. federal civilian agencies to address the ServiceNow AI Platform and Apple iOS and iPadOS vulnerabilities by December 25, 2026.
-
-Follow me on Twitter: @securityaffairs and Facebook and Mastodon
-
-Pierluigi Paganini
-
-(SecurityAffairs – hacking, CISA)
-
 ### [Critical Trellix Vulnerabilities Linked to Zero-Day Attacks](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYS1rSFNCaEgzRWx6S1A1d1pkb2o1RFltbzlRNzFuOVZoWEJCWHdic3hESEJ2VGJqRVRnUHhYMGI5MFV1aFlKaXVnMkZQUUE2OUswWXBqN3lrQ2I1RDFqd2ZNU0dBQ2Y2VWJ5MG9zWVZUVTdLU1FoUGhCUm5GSE9ZcW43TXBZQ3hXZXhGcGtUcUpFWlHSAZgBQVVfeXFMUE85aU0zUUdFbWUtOG1vbmsyeVRJM2NZR3hNZFM4THg1dVM2Y1lMVER3aXdFRG9nVHBxQlpUXzN5UUd5TndNbEU5Q0RXSWR4RzZmTEo0a0J3eEFHVjg1VTVLcjhiajdvRmpVQkx0YlVBdTROSTBLeDJuSmh3RFFmOEV5SWdnTkhhV0ZUbmZTSWNvWWZnS1l4Wkk?oc=5)
 2026-12-23 · Google News: Trellix · Trellix
 Evidence: aggregator · single source · no text
@@ -3030,10 +3128,6 @@ Pietrabella covers four parts of the attack surface: shadow AI, data leakage, pr
 He then lays out a 90-day plan. The first 30 days are for taking inventory and setting rules. The next 30 are for building an approved path with a single control point. The last 30 are for monitoring, testing, and reporting to the board. His advice is to make the secure path the fastest one, so people choose it.
 
 Sweet Security: Proactive runtime security for cloud and AI
-
-### [Booz Allen Hamilton awarded $29M Air Force Life Cycle Management Center Combat Effectiveness, Survivability, and Vulnerability Support task](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSFNCV3RLOGtEX0g0VksybUxLdXdnU01FTXdFZ05zbEJ3YVZ1VTFwVFFlQm5sMDloX3JXM0pkeUhGSVNsaURlNE1Yb2Nja015dzFxRkxnVFdCa3pCaTlLeVFIUG51ZWI0OUQ2dGtTSm51WFJMeHJxbC15VVRmNnR3cEVoc0JWTGdDRHhlTEZnMElsQS1PRnZkclFyTk10d3JyTWJkYzRyNXNtSGVpanZUV1Q2SzlmRlpISnpmZG1BUHlnOXpENlltQ0FXU3pjeldDUlBqSTBjMFdPcjVnYUF1UTRLX3NwR2hZVzd0Z2wtODAxeWM?oc=5)
-2026-12-23 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [Defending against a critical JSON.parse vulnerability in Node.js](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/)
 2026-12-23 · Microsoft Security Blog · Microsoft Security
@@ -4843,36 +4937,6 @@ What the test leaves open is how often this race fires on an unmodified kernel u
 
 The kernel project, the distributors, or the researchers involved have reported no attacks using it.
 
-### [Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html)
-2026-12-19 · The Hacker News
-Evidence: press · single source · full text
-
-> Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and...
-
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.
-
-The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux before build 1.9.3.1039. They have been patched in version 1.9.3 HF5 released earlier this week.
-
-CVE-2026-152070 (CVSS score: 8.8) has been described as an improper authorization vulnerability in the system log collection component that could lead to local privilege escalation. CVE-2026-152079 (CVSS score: 8.8) is an operating system command injection bug that also allows for local privilege escalation.
-
-As previously reported by The Hacker News, their addition to the KEV catalog comes after the Canadian Centre for Cyber Security noted in an advisory that "CVE-2026-152070 and CVE-2026-152079 are exploited in the wild."
-
-There are currently no details on how the vulnerabilities are being exploited or who is behind these efforts. With the latest development, four different flaws in the product have been added to the KEV catalog since September 2026, the other two being CVE-2026-87886 (CVSS score: 7.8) and CVE-2026-87887 (CVSS score: 7.5).
-
-Customers who are running version 1.9.4 are advised to downgrade to version 1.9.3 to apply the hotfix.
-
-Federal Civilian Executive Branch (FCEB) agencies are being recommended to apply the fixes on January 1, 2027, pursuant to Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk.
-
-The development comes as Acronis released fixes for two more high- and one low-severity security vulnerabilities in the Acronis Backup plugin for cPanel and WHM on Friday -
-
-CVE-2026-155513 (CVSS score: 8.8) - Local privilege escalation due to missing authorization
-
-CVE-2026-152080 (CVSS score: 8.8) - Local privilege escalation due to operating system command injection vulnerability
-
-CVE-2026-155514 (CVSS score: 3.3) - Local information disclosure due to time-of-check to time-of-use (TOCTOU) race condition
-
-Patches for the flaws are available in version 1.9.3 HF6 (build 1.9.3.1040). "Before you install this update, update Acronis Cyber Cloud and the protection agent to version C26.11," Acronis said.
-
 ### [Managing vulnerabilities across the software lifecycle on AWS](https://aws.amazon.com/blogs/security/managing-vulnerabilities-across-the-software-lifecycle-on-aws/)
 2026-12-19 · AWS Security Blog
 Evidence: first-party · single source · full text
@@ -5168,70 +5232,6 @@ Evidence: aggregator · 3 sources · no text
 ### [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack)
 2026-12-18 · Dark Reading · Barracuda
 Evidence: press · single source · no text
-
-### [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
-2026-12-18 · The Hacker News
-Evidence: press · 2 sources · full text
-
-> Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released...
-
-Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.
-
-The list of exploited vulnerabilities is below -
-
-CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization and achieve remote code execution.
-
-CVE-2026-146879 (CVSS score: 6.5) - A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials, and create and schedule conferences.
-
-CVE-2026-146868 (CVSS score: 9.9) - An arbitrary file upload vulnerability in the MiCollab Client Service component that could allow an authenticated attacker to upload a specially crafted file due to insufficient validation of uploaded content and execute arbitrary code within the context of the web server.
-
-CVE-2026-146859 (CVSS score: 7.2) - A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input and achieve remote code execution.
-
-CVE-2026-146857 (CVSS score: 7.2) - An SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation and run arbitrary operating system commands.
-
-CVE-2026-155117 (CVSS score: 7.8) - A privilege escalation vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files, and access sensitive information, modify system configuration and application data, and disrupt services.
-
-CVE-2026-155111 (CVSS score: 8.1) - A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration and execute arbitrary code within the context of the web server.
-
-CVE-2026-155112 (CVSS score: 8.8) - A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization and achieve remote code execution.
-
-In addition, Mitel has patched numerous vulnerabilities that it said were identified through internal security testing or reported by security researchers. None of these have been exploited in the wild.
-
-CVE-2026-155121 (CVSS score: 10.0) - A command injection vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox management functions, and achieve remote code execution.
-
-CVE-2026-155120 (CVSS score: 10.0) - A command injection vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization and achieve remote code execution.
-
-CVE-2026-155119 (CVSS score: 9.8) - A command injection vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in a user directory search function and achieve remote code execution.
-
-CVE-2026-155116 (CVSS score: 7.7) - An improper authentication vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an unauthenticated attacker with prior knowledge of specific system information to gain unauthorized access to subscriber voicemail mailboxes due to improper validation of authentication credentials and to access and manage subscriber voicemail content.
-
-CVE-2026-155115 (CVSS score: 5.3) - An arbitrary file upload vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an unauthenticated attacker to upload a specially crafted file due to insufficient validation of uploaded content and place attacker-controlled content on the system.
-
-CVE-2026-155114 (CVSS score: 9.1) - A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper parameter sanitization and achieve remote code execution.
-
-CVE-2026-155104 (CVSS score: 6.7) - A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker with administrative privileges and local access to execute arbitrary commands within the context of the web server due to improper handling of stored conference data and achieve arbitrary code execution.
-
-The issues have been patched in the following versions -
-
-MiCollab 10.3 (10.3.0.18) and earlier - MiCollab 10.3 HF1 (10.3.0.105) or later
-
-MiVoice Business Solution Virtual Instance (MiVB SVI) R2.1.0.9-5 and earlier - MiVB SVI R2.1.0.9-6 or later
-
-"Exploiting these vulnerabilities together can significantly amplify their impact," Mitel said, urging that "customers with affected product versions update to the available solutions and review the additional hardening measures as soon as feasible."
-
-The development comes after Lupovis said it identified a threat actor exploiting flaws in MiCollab with an aim to harvest domain credentials and data.
-
-"Everything the second crew did was in AWV (Audio, Web and Video Conferencing), and it was command injection plus web shells dropped into the conference slides folder," Xavier Bellekens, Lupovis CEO and founder, told The Hacker News via email.
-
-"That is the class Mitel now confirms is exploited in AWV: four command injection CVEs (CVE-2026-146888, 146859, 155111, 155112), plus SQL injection (146857) and hard-coded credentials (146879)."
-
-Lupovis also noted that the threat actor's script hides the command in the uploaded file's name on the conference scheduling upload (vcs_conf_schedule) and then requests web shells written into /slides/ through a path traversal. This like
-
-"Mitel describes CVE-2026-155111 as command injection through pre-staged content and an insecure web server configuration, and CVE-2026-146888 as unauthenticated command injection in AWV," Bellekens added. "Both fit what we saw better than the others, but that is our reading, not Mitel's mapping."
-
-The threat intelligence company said it also detected a different operator attempting command injection through a NuPoint (NPM) DWR call on December 10, 2026. However, it bears noting these are exploitation attempts against its sensors and do not reflect successful exploitation in real-world attacks. According to Mitel, none of the NPM command injection flaws have come under active exploitation.
-
-Given the severity of the vulnerabilities, users are advised to update to the latest versions, close AMW on port 80 as well as 443, and check /home/e-smith/awc/slides/ for unexpected .php, .sh, .log or .out files.
 
 ### [(R1) Stand-alone Security Patch Available for Tenable Enclave Security Versions 1.8.2, 1.9.2, 1.10.0](https://www.tenable.com/security/tns-2026-45)
 2026-12-18 · Tenable Product Security Advisories · Tenable
@@ -24129,6 +24129,26 @@ Snort3: 301787, 301786, 67594, 67593
 
 Note: Due to the relation to CVE-2026-142748 (NemesIIS) the existing coverage was modified to cover both vulnerabilities.
 
+### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
+2026-12-11 · Okta Blog · Okta
+Evidence: first-party · 36 sources · full text
+
+> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
+
+What happened?
+
+Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
+
+Okta’s response
+
+Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
+
+Action for Okta IWA Web Agent Customers
+
+Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
+
+Last Update: December 11, 2026, at 3:49 PM PST
+
 ### [NemesIIS (CVE-2026-142748): Remote code execution in IIS](https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/)
 2026-12-11 · Datadog Security Labs
 Evidence: first-party · 36 sources · full text
@@ -24344,26 +24364,6 @@ ssl[.]aaaaaaaa[.]cyou
 WinRAR SFX + NSSM miner (jer1.exe)
 
 DNS lookup observed during Audisrvv NSSM miner installation
-
-### [Microsoft IIS Security Vulnerability (CVE-2026-105519)](https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/)
-2026-12-11 · Okta Blog · Okta
-Evidence: first-party · 36 sources · full text
-
-> Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS
-
-What happened?
-
-Microsoft released an out-of-band security update for a critical vulnerability, CVE-2026-105519, in IIS.
-
-Okta’s response
-
-Our Security team has reviewed Microsoft’s IIS security advisory (CVE-2026-105519) published on December 10, 2026, and confirmed that neither Okta nor Auth0 production environments are affected. Exploitation relies on specific components and configurations that are not present within our architecture.
-
-Action for Okta IWA Web Agent Customers
-
-Customers who run the Okta IWA Web Agent should apply the latest Microsoft Windows security updates to all Windows servers that host the agent. Since the Okta IWA Web Agent operates on Microsoft IIS (a Windows feature) and relies on the Microsoft .NET Framework and ASP.NET, maintaining host server updates is required to mitigate underlying platform vulnerabilities.
-
-Last Update: December 11, 2026, at 3:49 PM PST
 
 ### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
 2026-12-11 · OpenAI Blog
@@ -27920,7 +27920,7 @@ N2K CyberWire helps you reach the industry’s most influential leaders and oper
 The CyberWire is a production of N2K Networks, your source for strategic workforce intelligence. © N2K Networks, Inc.
 
 ### [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/)
-2026-12-09 · Cloudflare Security · Cloudflare
+2026-12-09 · Cloudflare Blog · Cloudflare
 Evidence: first-party · single source · full text
 
 > We see AI-driven exploitation in our own bug bounty reports, and we know we’re not the only ones
@@ -39687,6 +39687,56 @@ Sam isn’t pretending to know exactly how the future of AI-generated software w
 
 About the series: JFrog’s Leap Frog Leaders celebrates the technology executives shaping what’s next. As part of JFrog’s Built for That campaign, these conversations explore the leadership philosophies, bold decisions, and engineering challenges behind building a more innovative and trusted digital future.
 
+### [Anthropic Puts Claude Mythos 5.2 in AWS GovCloud as Early Users Log 129,000 Verified Flaws](https://news.google.com/rss/articles/CBMidkFVX3lxTE04VnRmS0NqVHdUU3lWdjlsWU45MU50SVJKNnh1dDBWRDFTR25RWE9LeW9haDVJa1dNd3MtRVVKQWMyMDVEb1hvYzZtcXVta3VmWEJQVjNTRTB1MlNwbGdSTVNkY0xIVzZXM3hKMGdYLXB6MENndnc?oc=5)
+2026-11-30 · Google News: Booz Allen Hamilton · Anthropic
+Evidence: aggregator · single source · no text
+
+### [Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
+2026-11-30 · Claude Blog · Microsoft Security
+Evidence: first-party · single source · full text
+
+> This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)
+
+Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
+
+This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
+
+Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
+
+Finding hidden vulnerabilities beneath the surface
+
+Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
+
+When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
+
+Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
+
+“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
+
+What cyber defenders have found with Mythos models
+
+A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
+
+Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
+
+“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
+
+Increasing validation and remediation capacity
+
+Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
+
+As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
+
+Cyber Verification Program now available in AWS GovCloud (US)
+
+To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
+
+CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
+
+Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
+
+Learn more about Anthropic’s solutions for government or read the AWS announcement.
+
 ### [Finding and fixing an 18-year-old vulnerability in server firmware](https://www.anthropic.com/research/server-firmware-vulnerability)
 2026-11-30 · Anthropic Frontier Red Team
 Evidence: first-party · single source · full text
@@ -39751,52 +39801,6 @@ The vulnerability is now fixed in the EDK II reference code on GitHub, and we ha
 
 That time frame is not unique to this flaw. Traditional vulnerability response processes for system firmware are struggling to keep pace with AI-powered vulnerability discovery. New approaches to coordination, testing, mitigation, and security updates are needed to address the growing threat of AI-enabled attacks. Anthropic is investing significantly in proactively hardening foundational system firmware, including through disclosures like this one. As industry-wide discussions about improving firmware security response continue, we will keep working with TianoCore, firmware vendors, and Akrites to help fixes reach machines sooner.
 
-### [Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)
-2026-11-30 · Claude Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US)
-
-Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense through Amazon Bedrock in AWS GovCloud (US).
-
-This is the first time Claude Mythos, Anthropic’s most advanced cybersecurity model, is available in AWS GovCloud (US). It’s also the first region where approved customers can use Mythos with workloads subject to ITAR.
-
-Account owners and admins can apply to give their security teams access through Anthropic’s Cyber Verification Program.
-
-Finding hidden vulnerabilities beneath the surface
-
-Agencies must protect the services they provide from being disrupted by cyber attacks. This includes critical services that support benefit payments, emergency response, and public health.
-
-When code is checked one service at a time, serious vulnerabilities can remain hidden. This includes vulnerabilities stemming from how systems connect and work together. Several weaknesses that look minor on their own can be linked into an exploit chain that allows attackers to access sensitive information, gain control of systems, or disrupt key services.
-
-Claude helps teams know where they are vulnerable and what to fix first. Mythos 5.2 catches more vulnerabilities than our previous models, and is better at reproducing and fixing them.
-
-“Government security teams have told us they want frontier AI for cyber defense without giving up the controls their missions require. With Claude Mythos 5.2 in AWS GovCloud (US), verified defenders can find and fix vulnerabilities faster, on infrastructure built for ITAR workloads and operated by U.S. citizens,” said Alex Martinez, Director of Global Government Solutions Architecture at AWS.
-
-What cyber defenders have found with Mythos models
-
-A subset of organizations in our earlier limited-access program reported they uncovered at least 129,000 verified software vulnerabilities between April and July 2026.
-
-Booz Allen took part in the program. Using Claude Mythos Preview, one analyst reviewed eight production systems across 138 repositories in twelve days. Booz Allen says a review at that scale would otherwise have taken several months with a larger team.
-
-“To ensure U.S. advantage against adversaries, it’s critical that the government can use cyber models to proactively harden against rapidly evolving threats,” said Brad Medairy, president of national cybersecurity at Booz Allen. “Our research shows that vulnerability discovery remains a clear U.S. advantage over other global models — an important differentiator to maintain.”
-
-Increasing validation and remediation capacity
-
-Mythos can find vulnerabilities and draft fixes, but it takes people who know their systems to verify those findings, decide what matters most, and approve each fix.
-
-As the volume of findings grows, so does that work. Validation is the new bottleneck. IT leaders should plan to increase validation and remediation capacity as they speed up discovery.
-
-Cyber Verification Program now available in AWS GovCloud (US)
-
-To keep advanced capabilities in the hands of defenders, access to Mythos 5.2 in AWS GovCloud (US) is limited to verified organizations through the Cyber Verification Program (“CVP”) and additional eligibility requirements. Not every applicant will qualify.
-
-CVP also covers Claude Opus 5.5 and Sonnet 5.5. These models are already generally available in AWS GovCloud (US), and CVP verification adjusts their cyber safeguards so defenders can do more security work.
-
-Claude Mythos 5.2 is available to verified organizations through Amazon Bedrock in AWS GovCloud (US).
-
-Learn more about Anthropic’s solutions for government or read the AWS announcement.
-
 ### [CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers](https://www.infosecurity-magazine.com/news/cisa-alert-danfoss-critical-flaw/)
 2026-11-26 · Infosecurity Magazine
 Evidence: press · 2 sources · full text
@@ -39838,228 +39842,4 @@ The second wave came on November 1-2 and used the same playbook, although this t
 In both campaigns, affected controllers included older Danfoss models that no longer received security updates (AK-SM800 and AK-SC355) and/or newer models running outdated firmware (AK-SM800A).
 
 Retailers in the UK were largely unaffected as Danfoss is a less popular brand in the country. A major industry effort was launched to ensure that legacy flaws from a manufacturer called RDM were patched to improve cyber resilience in the sector, according to Pen Test Partners.
-
-### [Palo Alto Fixes Fragnesia Kernel Bug Chained With PHP2Shell in Firewall Attacks](https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/)
-2026-11-25 · Infosecurity Magazine
-Evidence: press · 37 sources · full text
-
-> Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October
-
-Palo Alto Networks has released PAN-OS fixes for Fragnesia, a Linux kernel privilege escalation flaw that attackers chained with PHP2Shell to gain root access to firewalls.
-
-The vendor published advisory PAN-SA-2026-0015 on November 25, saying it had observed CVE-2026-46300 being exploited against internet-exposed PAN-OS management interfaces.
-
-Palo Alto rated the advisory informational and did not assign a CVSS score.
-
-Exploited Through PHP2Shell
-
-Fragnesia, first disclosed in May, is a kernel bug that lets an attacker with limited access raise their privileges to root. Palo Alto said the only known route to exploiting it on PAN-OS required attackers to first exploit PHP2Shell, the pair of critical PHP flaws disclosed in October.
-
-That first step needed an internet-facing management interface, or a dataplane interface carrying a management profile, the advisory said. Customers already running a PAN-OS build fixed for PHP2Shell were protected against this entry route.
-
-Dream reported in October that a suspected China-nexus actor had chained PHP2Shell and Fragnesia to root 24 Palo Alto firewalls and one internal firewall management server.
-
-Palo Alto's Unit 42 said on October 29 that it had verified the findings and that roughly 0.02% of the company's customer devices worldwide had management interfaces open to the internet and were affected.
-
-Read more on PHP2Shell: Chinese Actor Compromises US Government Network Via Chained PHP2Shell Exploit
-
-Who Needs to Patch Now
-
-Organizations whose management interface could be reached from the internet should install the fix right away and allow access only from trusted internal IP addresses, Palo Alto said. Where access was already limited that way, it said the risk was much lower but still recommended upgrading at the next maintenance window.
-
-Fixed builds covered PAN-OS 10.2, 11.1, 11.2, 12.1 and 12.2, and the advisory said all later releases were also fixed.
-
-The fixes followed Palo Alto's October advisory for CVE-2026-109618, one of the two PHP2Shell flaws, which rated it critical with a CVSS 4.0 score of 9.2 and reported attacks on management interfaces exposed online. It gave a lower score for setups that restricted access to a jump box, a dedicated machine used to administer other systems.
-
-That advisory said GlobalProtect portals, gateways and Clientless VPN were not affected. The exposure covered the management web interface, including its XML API service.
-
-### [Microsoft Perception (formerly Project Perception): When Exploits Move at Machine Speed](https://www.levelblue.com/blogs/levelblue-blog/microsoft-project-perception-when-exploits-move-at-machine-speed)
-2026-11-25 · LevelBlue Blog · LevelBlue
-Evidence: first-party · single source · full text
-
-> (1) GTIG's later 2026 analysis found that zero-day exploitation had risen only marginally
-
-What Microsoft Perception Means for Security Teams
-
-The bottom line
-
-The security problem is becoming a race between exploit speed and response speed. The best available evidence does not show a sudden explosion in zero-days caused by AI. Google Threat Intelligence Group tracked 90 zero-days exploited in the wild in 2025, up from 78 in 2024 but below the record of 100 in 2023. Google notes that its dataset is dynamic and that historical totals may change as earlier exploitation is discovered. The figures used here reflect GTIG's March 2026 retrospective.[1]
-
-GTIG's later 2026 analysis found that zero-day exploitation had risen only marginally. The sharper change was faster weaponization of already disclosed, high-risk vulnerabilities.[2]
-
-That distinction matters. Security teams do not only need a better way to find unknown vulnerabilities. They need to turn threat intelligence into detection, investigation and remediation before an attacker converts public information into a working exploit.
-
-Microsoft Perception is designed for that gap. It coordinates specialized red, blue and green security agents through shared sessions and playbooks in Microsoft Defender. The agents can analyze threat intelligence, map attack paths, investigate incidents, propose detections and prioritize remediation, while people retain control of consequential decisions.[4][5]
-
-Microsoft Perception, formerly Project Perception, became generally available at Microsoft Ignite 2026 on 17 November. The generally available release includes the red, blue and green agents and playbooks announced earlier in the year. Customers should still check the status of individual capabilities: newer functions such as the Web App Pen Test Agent, Risk Reduction Agent, third-party workflow integrations and several additional playbooks remain in preview.[12][13]
-
-The threat is speed
-
-The phrase zero-day often dominates vulnerability discussions, but it can hide the operational problem. Once a vulnerability is disclosed, attackers can compare patches, study public proof-of-concept code and automate scanning across internet-facing systems. The exploit may no longer be a zero-day, but the defender's window can still be measured in hours or days.
-
-Microsoft cited VulnCheck's finding that 29 per cent of exploits in 2025 were launched within one day of CVE publication. The same Microsoft analysis noted that the median time between CVE publication and addition to the US Cybersecurity and Infrastructure Security Agency Known Exploited Vulnerabilities catalogue was only three days in 2026 data through September.[3] A normal monthly patch cycle was never designed for that clock.
-
-AI adds pressure because it can accelerate reconnaissance, vulnerability analysis and exploit development. However, the measured evidence is more precise than the headline. Google found that growth in 2026 was concentrated in the rapid weaponization of high-risk n-days rather than a flood of new zero-days.[2] For defenders, the practical conclusion is unchanged: intelligence, validation, detection and response must be connected much more tightly.
-
-LevelBlue is the preferred partner for Microsoft Security technologies.
-
-Learn More
-
-What Microsoft Perception is
-
-Microsoft Perception is Microsoft's multi-agent system for security operations. It uses sessions to record work, agents to perform specialized tasks and Microsoft-managed playbooks to coordinate those tasks. The output of one agent can become the input for the next, allowing a workflow to progress without an analyst manually copying context between tools.[6]
-
-Agent team
-
-Generally available agents
-
-Role in the workflow
-
-Red
-
-Recon Agent
-
-Maps the environment from an attacker perspective, including attack paths, choke points, valuable assets, configuration issues and excess permissions.
-
-Blue
-
-Triage Agent; Threat Intelligence Agent; Attack Investigation Agent; Detection Authoring Agent
-
-Classifies alerts, extracts threat intelligence, reconstructs attacks and recommends KQL-based detections.
-
-Green
-
-Posture Prioritization Agent
-
-Ranks posture issues and remediation by exposure, exploitability, asset importance and real-world risk.
-
-Source: Microsoft Perception documentation.[5][6]
-
-The categories describe roles, not permission to act without limits. Each agent uses a Microsoft Entra Agent ID and the permissions configured for it. Sessions show inputs, intermediate work, outputs and requests for approval. Administrators can restrict who runs or views an agent, and users can stop a session.[7]
-
-How Defender and Sentinel fit
-
-Microsoft Defender is the primary operating surface. Customers access Perception from the Defender portal, where they can use chat, agents, playbooks and session views. Microsoft describes Security Copilot as an AI-assisted chat interface and Perception as an agentic system in which specialized agents coordinate and act across the environment. The two experiences are complementary and priced separately.[4][9]
-
-Microsoft Sentinel can contribute data and analytics when a workflow needs them. For example, the Detection Authoring Agent activates the Microsoft Sentinel plugin when applicable, alongside Microsoft Defender XDR and Microsoft Threat Intelligence. It checks available tenant tables and existing detections before proposing KQL logic.[8] Sentinel is therefore a possible source of security context, not a universal prerequisite for every Perception workflow and not a product that Perception replaces.
-
-For customers using the unified security operations experience, the potential value is richer context and fewer hand-offs. At Ignite 2026, Microsoft also announced that playbooks can start in Defender or from automated incident triggers. Preview integrations can bring AWS, Okta and Salesforce context into selected workflows. APIs and Model Context Protocol can connect ITSM, SIEM and SOAR tools. The limitation is equally important: an agent cannot reason over telemetry that is missing, delayed, incorrectly scoped or inaccessible to its identity. These capabilities are not all generally available; customers should verify the status of each integration before designing production processes around it.[12][13]
-
-What the Microsoft demo shows
-
-Microsoft's product demo illustrates a Protect against a threat session. A threat intelligence source is analyzed, reconnaissance maps likely attack paths, a web application is tested, new detections are proposed and a remediation plan is produced. The interface also shows a proposed source-code fix moving to a pull request for review. The important idea is continuity: the workflow carries context from intelligence to protection instead of leaving each stage in a separate queue. The Web App Pen Test Agent remains in preview.[9][12]
-
-The demo shows how the operating model is intended to work. It does not prove that every capability is generally available, accurate or safe to run autonomously. Microsoft's own application card warns that agent outputs can be incomplete, inaccurate or outdated and that critical outputs must be validated before action.[7]
-
-Potential customer workflows
-
-Customer goal
-
-Starting input
-
-Potential Perception output
-
-Human decision that remains
-
-Turn intelligence into coverage
-
-Threat intelligence article
-
-TTPs, IOCs, KQL hunting queries and proposed detections
-
-Validate logic, test noise, confirm scope and decide whether to save the rule
-
-Investigate an attack
-
-Defender incident
-
-Verdict, attack story, timeline, affected entities and recommended actions
-
-Confirm the evidence and authorize containment or remediation
-
-Find realistic attack paths
-
-Azure environment and scoped permissions
-
-Attack paths, choke points, coverage gaps and remediation guidance
-
-Validate business context and approve changes to production resources
-
-Reduce triage workload
-
-Security alert
-
-True-positive or false-positive classification with supporting explanation
-
-Sample decisions, correct errors and monitor drift before increasing automation
-
-Sources: Microsoft agent categories, key concepts, and Detection Authoring Agent documentation.[5][6][8]
-
-Governance and human approval
-
-A generally available agentic platform should be governed like privileged automation, not enabled like a dashboard. Microsoft lists Defender portal access, unified role-based access control across relevant Defender workloads and appropriate access for each agent identity as prerequisites. A Security Admin configures agents; a Security Reader can run configured agents and view sessions.[10]
-
-Least privilege must apply to the agent identity as well as the person starting the session. If an identity cannot reach a required scope, results may be incomplete. If it can reach too much, the blast radius of an incorrect decision increases. Approval gates, change control and separation of duties therefore remain part of the security design.
-
-Customers should also distinguish proposals from active controls. The Detection Authoring Agent can prepare a rule and open the custom detection wizard, but saving the rule is what activates it in the tenant. The Recon Agent uses read-only access and does not exploit or modify the resources it assesses. Microsoft manages the current playbooks; customers cannot create, edit or delete them in this release.[6][7][8]
-
-A practical adoption plan
-
-Confirm access and economics. Microsoft Perception is generally available. Microsoft Perception uses consumption-based pricing and can be purchased through pay-as-you-go or an AI Flex Plan. If the organization has an active Microsoft Azure Consumption Commitment, eligible Perception usage counts toward it. Microsoft provides a cost estimator, usage dashboard and budget controls in the Defender portal. The public product page does not publish a single numerical unit price for every agent or workflow so customers should model expected consumption and confirm regional and contractual terms with Microsoft.[9]
-
-Confirm data and regulatory fit. Microsoft states that prompts, session content and outputs are treated as Customer Data and are not used to train foundation models. For tenants whose Customer Data storage location is outside the European Union, prompt evaluation may occur in the United States, United Kingdom, European Union, or Australia and New Zealand depending on locality and GPU availability. Confirm that the product terms and processing arrangements meet the organization's regulatory, contractual and data-handling requirements.[7]
-
-Choose one measurable workflow. Start with a bounded problem such as extracting threat intelligence, triaging a defined alert type or recommending detections. Define the current analyst effort, expected output and acceptable error rate before the first session.
-
-Prepare the data foundation. Confirm that Defender workloads, Sentinel tables where relevant, threat intelligence and exposure data are connected, current and correctly scoped. Missing context will produce incomplete results even when the agent executes successfully.
-
-Design identity and approval boundaries. Create dedicated agent identities, grant only the minimum data and actions required, and decide which outputs remain advisory. Keep production rule activation, code changes and containment behind named approvers until the evidence supports a wider delegation model.
-
-Validate the output. Test KQL against historical data, compare triage verdicts with analyst decisions, confirm attack paths with asset owners and review remediation for operational impact. Treat confidence and reasoning as evidence to examine, not proof.
-
-Measure the outcome. Track time from intelligence to validated detection, false-positive rate, investigation time, accepted recommendations, change failures and cost per completed workflow. Increase autonomy only when the results are stable and auditable.
-
-Where LevelBlue fits
-
-Microsoft Perception does not remove the need for a well-run SOC. It makes telemetry quality, permissions, detection engineering, response authority and continuous human oversight more important because agents can move work through the chain faster.
-
-LevelBlue's Microsoft Security portfolio includes accelerators, implementation and optimization services, and managed security services across Microsoft Defender XDR and Microsoft Sentinel, including 24/7/365 detection, hunting, investigation and response.[11] This work aligns with the operating foundation that agentic security requires: effective data coverage, tuned detections, carefully scoped access and clear escalation paths.
-
-For customers evaluating Perception, the immediate work is readiness. That means identifying the workflows worth automating, validating Defender and Sentinel coverage, defining agent access, documenting approval boundaries and deciding how agent-produced artefacts enter the existing detection and response lifecycle. Those controls matter for both generally available capabilities and any preview functions evaluated separately.
-
-Where this leaves security leaders
-
-The case for Microsoft Perception is not that every security decision should become autonomous. It is that the delay between intelligence, investigation and protection has become a security weakness in its own right.
-
-Customers already using Microsoft Defender can prepare by reviewing unified RBAC and agent scope, improving telemetry and choosing one measurable workflow. Customers using Defender with Microsoft Sentinel can also examine whether their data and detection content are ready to support tenant-aware recommendations. With the platform now generally available, they should still begin with narrow permissions and explicit approval gates, and treat preview-only capabilities as separate adoption decisions.
-
-The goal is not the highest number of agents. It is a shorter, safer path from a credible threat signal to a tested protection, with humans still accountable for the decisions that can affect the business.
-
-Product availability, pricing and capability status were verified against public Microsoft sources on 18 November 2026. Microsoft Perception is generally available, while specific agents, integrations and playbooks that remain in preview may change before their own general availability.
-
-References
-
-1. Google Threat Intelligence Group, "Look What You Made Us Patch: 2025 Zero-Days in Review", 5 March 2026.
-
-2. Google Threat Intelligence Group, "Vulnerability Discovery and Exploitation Trends in the AI Era", 30 September 2026.
-
-3. Microsoft Security Blog, "What exploited vulnerabilities have in common: A data-driven analysis of real-world attacks", 2 November 2026.
-
-4. Microsoft Learn, "What is Perception?", accessed 18 November 2026.
-
-5. Microsoft Learn, "Agent categories in Project Perception", accessed 18 November 2026.
-
-6. Microsoft Learn, "Key concepts in Perception", accessed 18 November 2026.
-
-7. Microsoft Learn, "Application card for Project Perception", accessed 18 November 2026.
-
-8. Microsoft Learn, "Detection Authoring Agent in Microsoft Defender", accessed 18 November 2026.
-
-9. Microsoft Security, "Microsoft Perception", accessed 18 November 2026.
-
-10. Microsoft Learn, "Get started with Project Perception", accessed 18 November 2026.
-
-11. LevelBlue, "LevelBlue Services for Microsoft Security", accessed 5 November 2026.
-
-12. Microsoft Security Blog, "Security for the agentic era, powered by Microsoft Perception", 17 November 2026. 13. Microsoft, "Microsoft Ignite 2026 Book of News", 17 November 2026.
 

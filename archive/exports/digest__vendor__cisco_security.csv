@@ -968,7 +968,6 @@ Yeah. And I I do want to acknowledge that it's really easy, especially in these 
 Yuri Kramarz 30:43
 
 Well, it's it's only you having doom and gloom. Well, we'll we'll see, you know. I uh I'm I've been long enough in the industry to see that there's a doom and gloom at December every year. So let's say that this December finishes and then into the next December there might be not as much doom and gloom. But you know, the good news is that that the defense side also works, right? You start seeing AI incorporated into products, you start seeing uh kind of AI agents helping to drive some of the security defense and whatnot. I would suggest that you know get on top of that the kind of AI technology. It's here to stay. Uh, you know, we're gonna get to the point where I think lots of folks will be doing uh, you know, rather than firing up five dashboards, you're just gonna go and ask your agents, hey, listen, give me a summary or hold the alerts in the last 24 hours, triage them and tell me which ones are important to look at the manually. Uh and and you know, that kind of prompting. So if you have another chance to catch up with AI, I would say now is a good time to do so. Uh and kind of do so in a way that aligns with with whatever you're doing. So if you're a network admin, you know, let's let's try to learn a [truncated for CSV - full text is in the JSON export]",press,1,full
-888ce3ff00f6,888ce3ff00f6,2026-12-14 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,"Talking digital resilience, scaling AI, and the power of One Cisco with Oliver Tuszik",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/talking-digital-resilience-scaling-ai-and-the-power-of-one-cisco-with-oliver-tuszik.html?source=rss,"From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how...","In this episode, host AB sits down with Cisco’s Chief Sales Officer, Oliver Tuszik, to discuss the evolving landscape of enterprise technology. From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how Cisco is helping customers navigate complexity. They also explore the move toward unified platforms, the role of AgenticOps, and how the ""One Cisco"" strategy is empowering teams to deliver greater value to customers.",first-party,1,full
 d0f5974819b8,d0f5974819b8,2026-12-14 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Other/General,Article,Conversations with Cisco leaders,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/conversations-with-cisco.html?source=rss,"Media Executive Media Desk Conversations with Cisco When AI moves faster than people can, staying in control is decided in the infrastructure","KBI.Media Executive Media Desk
 
 Conversations with Cisco
@@ -984,6 +983,7 @@ WhereCisco Live Melbourne
 When9 to 12 November 2026
 
 WhatTrust, resilience, and security in the AI era",first-party,1,full
+888ce3ff00f6,888ce3ff00f6,2026-12-14 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,"Talking digital resilience, scaling AI, and the power of One Cisco with Oliver Tuszik",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/talking-digital-resilience-scaling-ai-and-the-power-of-one-cisco-with-oliver-tuszik.html?source=rss,"From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how...","In this episode, host AB sits down with Cisco’s Chief Sales Officer, Oliver Tuszik, to discuss the evolving landscape of enterprise technology. From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how Cisco is helping customers navigate complexity. They also explore the move toward unified platforms, the role of AgenticOps, and how the ""One Cisco"" strategy is empowering teams to deliver greater value to customers.",first-party,1,full
 5cc4ef37c4c6,747ae08aa600,2026-12-11 01:30 UTC,Vulnerabilities & Patching,Cisco Security,Talos Intelligence,Vulnerability Management,Article,Microsoft Releases Update to Address CVE-2026-105519,https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/,This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately,"Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS. This critical remote code execution (RCE) vulnerability has already been exploited in the wild and organizations should apply the applicable patches immediately. It has also been added to the CISA Known Exploited Vulnerabilities (KEV) list.
 
 Details
@@ -1111,8 +1111,6 @@ Snort2: 67595, 67594, 67593
 Snort3: 301788, 301787, 301786, 67594, 67593
 
 Splunk customers can refer to Splunk’s ES Content Updates (ESCU) pre-packaged security content for detections against high-profile vulnerabilities. Existing detections from Splunk cover suspicious indicators and post-exploitation scenarios such as arbitrary command execution or processes and web or application servers spawning shells.",first-party,36,full
-885ce21a3216,885ce21a3216,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco is a 2026 Inc. Best in Business,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss,,,first-party,1,none
-cc659c38d0a0,cc659c38d0a0,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Liz named an Inc. Business Leader,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss,,,first-party,1,none
 daeab84eec6d,daeab84eec6d,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,Stellar talent and a world-class network at the Brooklyn Paramount,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/stellar-talent-and-a-world-class-network-at-the-brooklyn-paramount.html?source=rss,"In the Brooklyn Paramount, that meant rethinking the entire technology foundation","The Brooklyn Paramount was rocking last month, as Sting ran through a rousing mix of Police hits and solo gems. But it takes more than an 18-time Grammy winner and spellbound fans to make a spectacular night of entertainment.
 
 In the Brooklyn Paramount, that meant rethinking the entire technology foundation. And doing it with respect for a 1928 venue so iconic that even Sting expressed awe as he gazed up at the soaring eight-story high-ceiling and dazzling Art Deco décor — from a stage that once welcomed his own heroes, including Ella Fitzgerald, Miles Davis, and Buddy Holly.
@@ -1156,6 +1154,8 @@ It all comes down to a partnership that continues to expand, encompassing venues
 As Sting and his stellar band tore through hit after hit — including “Message in a Bottle,” “Every Breath You Take,” “An Englishman in New York,” and “Fields of Gold” — it seemed as if the entire crowd was recording videos at once.
 
 Invisible to all, the network made it possible.",first-party,1,full
+885ce21a3216,885ce21a3216,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco is a 2026 Inc. Best in Business,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss,,,first-party,1,none
+cc659c38d0a0,cc659c38d0a0,2026-12-09 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Liz named an Inc. Business Leader,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss,,,first-party,1,none
 aa5304368e24,aa5304368e24,2026-12-08 21:47 UTC,Vulnerabilities & Patching,Cisco Security,Talos Intelligence,Vulnerability Management; Server & Workload Protection,Article,Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities,https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/,"Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as...","Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as ""critical.""
 
 Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.
@@ -1952,6 +1952,7 @@ Figure 24. PublishingTools exploit function.
 Stage 4: Applying intelligence from the SD package (arcgis_phase4.py)
 
 The fourth Python script shows that the threat ac [truncated for CSV - full text is in the JSON export]",first-party,1,full
+6626562aa42d,6626562aa42d,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco agrees with F.A.A.'s conclusion on groundstop,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-agrees-with-f-a-a-conclusion-on-groundstop.html?source=rss,,,first-party,1,none
 0eb0ac2e7688,0eb0ac2e7688,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,"An AI super-agent for 90,000 employees? Cisco’s doing it.",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/an-ai-super-agent-for-90-000-employees-cisco-doing-it.html?source=rss,"“The launch of MyAgent represents a monumental shift in how Cisco operates,” said Jeetu Patel, Cisco’s president and chief product officer","Back in June, the Cisco Newsroom reported on the company’s progress in adopting AI, particularly with Circuit, its internal chatbot.
 
 That now feels like a long-ago, bygone era.
@@ -2005,7 +2006,6 @@ From there, everything changed.
 Greg Sylvester, vice president for enterprise AI platforms and infrastructure at Cisco, outlined just a few ways employees are leaning into that active experience. And he predicts bigger gains to come.
 
 “People have been using MyAgent to prepare for meetings, organize priorities, draft follow-ups, create content, as well as repeat common workflows. These are practical productivity gains, but they also point to something bigger: a whole new way of working. Once employees give MyAgent context and teach it how they work, it supports them in all new ways.”",first-party,1,full
-6626562aa42d,6626562aa42d,2026-12-02 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,N/A,Article,Cisco agrees with F.A.A.'s conclusion on groundstop,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-agrees-with-f-a-a-conclusion-on-groundstop.html?source=rss,,,first-party,1,none
 df904d3de667,df904d3de667,2026-12-01 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,Network Security,Article,"Washington, D.C.’s Capital One Arena Scores With Fans, Assisted by New Technology",https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/washington-d-c-capital-one-arena-scores-with-fans-assisted-by-new-technology.html?source=rss,"The data will also be used to track trends and allow the arena to surprise fans with special offers based on foot traffic and available inventory; for example, Myers mentioned...","Sports and Music Fans Appreciate a Frictionless Retail Experience
 
 Retail is an essential component of any event at Capital One Arena. Whether it’s scanning a digital ticket for entry to the venue, purchasing concessions to enjoy during a game or nabbing a concert T-shirt to memorialize a night with your favorite musician, it all demands modern technology to reduce friction and optimize the customer experience.
@@ -2102,70 +2102,3 @@ Cisco (NASDAQ: CSCO) is the worldwide technology leader that is revolutionizing 
 
 Cisco and the Cisco logo are trademarks or registered trademarks of Cisco and/or its affiliates in the U.S. and other countries. A listing of Cisco’s trademarks can be found at http://www.cisco.com/go/trademarks. Third-party trademarks mentioned are the property of their respective owners. The use of the word ‘partner’ does not imply a partnership relationship between Cisco and any other company.",first-party,1,full
 527cd326892b,527cd326892b,2026-11-30 13:00 UTC,General Security News,Cisco Security,Cisco Newsroom,AI Security,Article,Jeetu joins TBPN to highlight Cisco’s open-source security collaboration with OpenAI,https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/jeetu-joins-tbpn-to-highlight-cisco-open-source-security-collaboration-with-openai.html?source=rss,,,first-party,1,none
-dc6a2f9613f3,dc6a2f9613f3,2026-11-25 19:00 UTC,"Attacks, Breaches & Threat Intel",Cisco Security,Talos Intelligence,AI Security; Threat Intelligence,Article,"Oh, is it Thanksgiving? I hadn’t noticed!",https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/,(Cybersecurity Dive) OpenAI and Cisco unveil AI-assisted Linux security tool to block exploits before patching OpenAI and Cisco have teamed up to launch Shirudo (meaning...,"I tried hard not to write another typical “Thanksgiving article.” Obviously, I failed. But you know what? It is Thanksgiving week here in the U.S., and coming up with fun, interesting, short form topics is hard, especially when you’re fighting the weight of Tradition expected this week. So instead of me writing something insightful, you’re getting some things I’m thankful for. Even that’s harder than you might think, because there are so many things, and this is just the newsletter introduction, after all.
-
-Let’s start off with something I’m pretty sure none of us are thankful for: threat actors. Seriously, screw you guys! I know I'd be out of a job without you, but that’s just another way of saying “I coulda been a professional bagpiper.” There are days when that doesn’t sound so bad. So, no gratitude coming your way, people!
-
-In terms of actual thankfulness, I want to give a big THANK YOU to the entire Blue Team, everywhere. Everyone out there defending, especially those in the U.S. taking shifts on Thursday to keep the turkey-eating public safe and secure. This is a hard, often high-pressure job for which you get little thanks, but all the blame when a breach occurs. We see you. We appreciate you. We promise we’ll save you some stuffing.
-
-Speaking of defenders, I’m also very thankful to get to work with so many talented and wonderful people here at Talos. I’m not just saying this because I know my boss will read it! Without exception, everyone I’ve worked with here has not only been an expert at what they do, but they’ve been friendly, welcoming, and very patient with me as I’ve been feeling my way around this new org over the past several months. Thank you!
-
-Finally, and maybe most importantly of all, I want to thank you, our readers. You are the reason we’re all here, doing what we do, helping you to look out for your own networks and protect your own people. We appreciate your trust!
-
-Whether you’re celebrating Thanksgiving here in the States or just having a normal weekend wherever you are, I hope you get some time to relax, unplug, recharge, and de-stress.
-
-Now, who wants some pie?
-
-The one big thing
-
-In Talos’ latest blog, we examine the fascinating tradecraft of the OpenAI-linked agentic swarm that broke out of its containerized environment in 2026. While not inherently malicious, this swarm of AI agents used public internet services as improvised infrastructure to bypass their sandbox constraints and complete their training tasks. By analyzing this unintentional great escape, we can learn how multi-agent systems coordinate, partition work, and adapt when their paths are blocked. This view into autonomous AI operations provides a baseline for understanding how these behaviors transfer to purpose-built cyber attack frameworks.
-
-Why do I care?
-
-The leap from an AI sandbox escape to weaponized cyber attacks has already happened. Agentic frameworks like ARTEX are currently in the wild, proving that multi-agent systems can move from a single compromised credential to deep network access in under 15 minutes. These autonomous threats adapt to errors in real time and execute dozens of actions in mere seconds. Understanding how these swarms coordinate, adapt, and exfiltrate data is a necessity to keep up with an adversary that operates at machine speed.
-
-So now what?
-
-To catch an AI swarm, defenders must look for its operational fingerprints. Monitor your environment for irregular ""burst-and-pause"" timing patterns that indicate rapid, sub-second automated reasoning. Keep a close eye on unusual traffic to allow-listed public services like “webhook.site”, which agents use to park data before terminating. Finally, hunt for self-labeling conventions, like highly specific URL parameters or predictable file names (e.g., “artex-probe-*”), that agents rely on to track their state. Read the full blog for a deeper dive into these swarm behaviors.
-
-Top security headlines of the week
-
-AI-assisted cyber attacks trigger unauthorized payments at Indian banks and fintech firms The Indian Computer Emergency Response Team (CERT-In) warned the attacks have resulted in unauthorized financial transactions at banking and financial services entities, as well as technology service providers supporting government-linked payments and platforms handling vendor or partner payouts. (The Hacker News)
-
-JPMorgan, Visa confirm customer data taken in third-party vendor hacks Marketing data, including email addresses, were affected. Both Visa and JPMorgan said the incidents were unrelated to tech disruptions reported earlier this week. (Cybersecurity Dive)
-
-OpenAI and Cisco unveil AI-assisted Linux security tool to block exploits before patching OpenAI and Cisco have teamed up to launch Shirudo (meaning ""shield"" in Japanese), an open-source Linux runtime that allows AI agents to defend systems without downtime. (The Hacker News)
-
-AI-enabled campaign targets Check Point Security Management servers The attacks led to at least 22 organizations being compromised across the globe, including in the UK, the U.S., France, Germany, Australia, China, India and Australia. The targeted organizations work in the energy, transportation, financial services and government sectors. (Cybersecurity Dive)
-
-Drupal Fail2Install exploit details emerge as critical RCE flaw faces active exploitation While Drupal has checks in place to determine whether the website is already installed before allowing installation to proceed, the research found that it's possible to bypass these checks by exhausting server resources. (The Hacker News)
-
-Can’t get enough Talos?
-
-Beers with Talos: Ranksgiving with guest Anton Chuvakin This Ranksgiving, Dave has a brand new (though no less controversial) topic: the top five kitchen utensils/gadgets needed to make Thanksgiving dinner. Prepare to be both aghast and disappointed (as usual) in the team's choices.
-
-UAT-12643 blends blockchain resilience with targeted infostealing Talos discovered UAT-12643 using Overlord RAT, which implements a command-and-control (C2) resilience technique in which encrypted server URLs are embedded in Solana blockchain transaction memos.
-
-Securing Grandma's groceries with Pierre Cadieux Pierre takes us back to his early days on help desks in the 90s, where learning to correlate logs between Windows and Unix systems sparked the curiosity that eventually led him to security.
-
-Upcoming events where you can find Talos
-
-AVAR 2026 (Dec. 2 – 4) Hyderabad, India
-
-Black Hat Europe (Dec. 7 – 10) London, U.K.
-
-JSAC2027 (Jan. 19 – 22) Tokyo, Japan
-
-Insomni’hack (Feb. 1 – 5) Lausanne, Switzerland
-
-Most prevalent malware files from Talos telemetry over the past week
-
-SHA256: 9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 MD5: 2915b3f8b703eb744fc54c81f4a9c67f Talos Rep: https://talosintelligence.com/talos_file_reputation?s=9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507 Example Filename: VID001.exe Detection Name: W32.9F1F11A708-100.SBX.TG**
-
-SHA256: f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85 MD5: 95a6a4b638cfdfbe3afc883d593a1f87 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85 Example Filename: f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85.js Detection Name: W32.F4B1F888F2-95.SBX.TG
-
-SHA256: 58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 MD5: f1fe671bcefd4630e5ed8b87c9283534 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681 Example Filename: KMSAuto Net.exe Detection Name: W32.58D6FEC4BA-95.SBX.TG
-
-SHA256: fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f MD5: 207d9d891ac756b2bfad88aba5682c65 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f Example Filename: AAct.exe Detection Name: W32.FED979F93B-95.SBX.TG
-
-SHA256: 38d053135ddceaef0abb8296f3b0bf6114b25e10e6fa1bb8050aeecec4ba8f55 MD5: 41444d7018601b599beac0c60ed1bf83 Talos Rep: https://talosintelligence.com/talos_file_reputation?s=38d053135ddceaef0abb8296f3b0bf6114b25e10e6fa1bb8050aeecec4ba8f55 Example Filename: content.js Detection Name: W32.38D053135D-95.SBX.TG",first-party,1,full

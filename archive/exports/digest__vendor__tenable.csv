@@ -408,7 +408,7 @@ Get more information
 
 PaperCut: Advance notice of PaperCut NG/MF security update
 
-Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats. Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,3,full
+Join Tenable's Research Special Operations (RSO) Team on Tenable Connect for further discussions on the latest cyber threats. Learn more about Tenable One, the Exposure Management Platform for the modern attack surface.",first-party,4,full
 4063aa0e2902,4063aa0e2902,2026-12-23 09:00 UTC,Vulnerabilities & Patching,Tenable,Tenable Blog,Vulnerability Management; Data Security Posture Management; Attack Path Prediction; Cloud Risk Management,Article,Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway,https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway,The critical impact only emerged when they were connected into an exploitable attack path,"Tenable Research uncovered a chain of vulnerabilities in GCP’s API management platform, Apigee, that could have allowed an attacker with routine API proxy-deployment permissions to escape the runtime sandbox, take over a victim’s entire Apigee organization, and ultimately read sensitive data belonging to other GCP customers through shared Google production infrastructure.
 
 Key takeaways
