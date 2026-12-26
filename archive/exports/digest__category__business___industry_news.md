@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-26 03:44 PHT
-58 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-26 10:15 PHT
+57 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Business & Industry News (58)
+## Business & Industry News (57)
 ### [Melbourne Dental Clinic patients warned after two former staff steal private data](https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/)
 2026-12-24 · Databreaches.net · Microsoft Security
 Evidence: press · single source · excerpt only
@@ -625,7 +625,7 @@ Defending the inbox against prompt injection attacks | Microsoft Defender for Of
 
 The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog.
 
-### [Two Alibaba employees in Beijing developed software acquired by US military that nearly entered its system](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOVmUzdEFxT1dpTG95MTBGSWZlR2xjeGNWRzhNYmlKUGlFLU9rZmxCa0tkVHdXVm9DanpZWDF1VjFrcV9rLXBNWDlubDM2ejFFUWFJSktfNF82aFVoU01PbmZqOHllSnV2bGZnTkwtWnkzMUpQVzdaWE5WQ2R2bjNNWmJWTlotNVpjTWxFSTNXd2lIc29zMldBbG0zRFZXT1Iyc3lpS0N5WWpDUTY3b0VCMzVHSHpNSFhXSVBqM0NDaHdHLWhPT2pRczJvNXlqNFhGQ3pHY1VxT08wbHNGSktTZVdzWGVjU05qU2J5OU5VUXQ0Q1Vsd0Z3czd4TFJicHF3T2pCQ2NnLTNFYThEYXY2RENPZXpOQ2JPZ0kycjhiRnJ0TExYbXhTWGZMd0lJcmtlZ1RFOUwxOFV2VUdaOFBqZXBBb2ppc1N5bWxmaFlGejV2UjA5amdKaUhNdTk1VmFJ0gHmAkFVX3lxTFBaNGxoRE1qVW81Ml9NU1g2bWtla1BzdFBGV0xTczd5bWNsMlRqTnJOdENGaE54bzljTDdCbUdhY1BFcjh0QmUwbTJOaG5jdmNpOExBa2dyejFnZ1lFWk1TR3hkZnlfM3lfQ2ZWMnVzQlJlVUdoUTZudEs1aVU3TTBUQnd5VURKc2xuNkE1MTRBZWVRclgyNWpuWGxVTmVaUDZrNHNWNHFsc1lvUlh3cC1rVnhhcmpsNzVYWUQxdHRteERJSm1qbjl1QnM3M1NfLUtoWm1Rcl9OQk9wdkUwY1k5RGFna2kwcy1CUDVqSUIwaDd4dDRxakV4MHpTS3BBMWwzWWMxNXU4bzByQmNEZDI2UU9EYlNsbndBSU5ybzRpc3JNTmcwVjBuN01veTVXS1gwNVBMOXRiSHNyTGhZdURoR0h2a3lNaEwtM2FpRGU4VFZaMm5jRnlJdnR2bXZZcWtFTW1mZFE?oc=5)
+### [Booz Allen Hamilton awarded $85M Air Force VOLARE Digital Aerospace Systems Design IDIQ](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVpycURPQWpUY09sQUJmUlBEV2EwbThQemF2aVE5aGdGWDVqclRvTUVQMG5iNFIzd1pfUFlxZnRVc1FZLXRfUDNnbFNkQjNYeXdCaU9JV083NXM4NWtCeVozVnJKTDRjMUtKcm9CNk13MUR6cVhiSThuTXpTbTlSV093SkVWYjB5NHNra3J1d1JseUdYUV9lQjl3WDBHd2ctcURnVDFSMzhSX1cxQl9NVg?oc=5)
 2026-12-22 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
@@ -913,12 +913,8 @@ Falcon extends industry-leading protection to autonomous AI agents directly with
 2026-12-16 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQ3BteUN1c2FtSUs4dGMwU2QtRFdQckZlbUV6RlhEaDgzcHRlQzlOb0xIbktxZ2NQZDFJdnNncmF0S3FQWVRfamU5dXh0cVFXYjc1d21FdFV5QXd5Tk1NY0J0cXZuREJhTy1OXzFqdVhvd285UVhQYWZXUm9fa05TTWdyMXVhaUgzOWxkdHpmWnVmWDJDU1pQRGJaSXAyZ0hrWjdsaXhEaHRBSUQtTU16YkhlaTVqQ2ttQjFWM3ZZVEhUNkFiR2s0X1I1eGpuRDFYUjcwX3VSOVIzcXB0NHNUNWRKYw?oc=5)
+### [Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSERRZ2RYWmV6YmhmZ3RCLTZhYlVodUVXb3FnbHRvb2hyYVlZaW5vSTdCQVp3N1g2d1dLUmhta0FyRm9Va3dobVZ3VV9fZmNIYlhBYU9SYmJ1YzRVdkxtN04zcEZYeDltOTZoeEhBWjQ5UFY0dTJZYkJ4QXpmQWxjMFlqcmFPRHVFSU5CZlNRX01zNzBJa0RId1lyVkxLanhvNFN4UFZBejlpQ2M?oc=5)
 2026-12-15 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [EY-Parthenon advised Simple Agency Group on its acquisition of BDL](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEZrQnVBVlZYV2ZRd2FoUGRhSTItcXJlSy1HZUFKX0hJdFN1c1JfR0t4MnR5aU5FVXRsMFFkcVA0eXNDaWw0dUZOTGRBdG1hY0JmeFhock1VNzE3NTlkYktWYWpoVFR4ZnFXc01UTDNJLWd0Ty02akEydWR5TXBTb0xMMFF4aHhadFBIQlZ4QnhReUZUOEp5SGpBcmM5STdnWWlKcHk4a1ZtQQ?oc=5)
-2026-12-15 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [NCC Group backed by Panmure Liberum as rising cyber threats fuel earnings growth](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzlROGttTndPOGplNW5NQXlqLU53VC1UbGJVVi1rQTQ5Q3FPbldtMWxMcFdDMlRSRWZjYWRQYzA2RkZqOXNwWVhDTnE2Umg2dFJwcXlzNzMtazBPYldrZTdVb0lYUEZxWFlpNjY3dUFIMHkxTi0xR1AyY1VGOHBWRk5xVzMxVmFt?oc=5)

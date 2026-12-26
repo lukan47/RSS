@@ -1,8 +1,42 @@
-# CI Overwatch digest: 2026-12-26 03:44 PHT
-62 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-26 10:15 PHT
+60 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (62)
+## Policy, Legal & Compliance (60)
+### [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
+2026-12-26 · The Hacker News
+Evidence: press · single source · full text
+
+> "Victims transferred their cryptocurrency after receiving falsified proof of payment and were then asked to pay additional fees or provide personal information before funds...
+
+A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime.
+
+The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance scams, online sextortion, investment fraud, money laundering associated with illegal online gambling, Business Email Compromise (BEC) fraud, and e-commerce fraud.
+
+Coordinated by INTERPOL, authorities blocked approximately 163,000 bank accounts and froze 50 virtual asset wallets. The seized assets include about $132 million in government-backed currency, $8 million in virtual assets, and $2 million in physical assets such as properties and cars.
+
+The fraud and money laundering cases have resulted in hundreds of victims and losses amounting to tens of millions of U.S. dollars. Among other highlights were -
+
+Freezing of about $.6 million in stablecoins by authorities in Palau in relation to suspected scam center activities.
+
+Recovery of $13 million by Cambodian authorities after a Singaporean company was targeted by a BEC scam.
+
+Arrest of three individuals in Nigeria for allegedly running a sophisticated romance and fake investment scam that targeted a victim in the Republic of Korea, causing them to lose over $10,000 worth of virtual assets. Five website domains hosted outside of Nigeria were also seized.
+
+Discovery of a cryptocurrency escrow scam targeting holders of devalued digital tokens.
+
+"The fraud method [...] involved criminals using social engineering techniques to identify victims and entice them to sell their holdings through fake escrow platforms under their control," INTERPOL said.
+
+"Victims transferred their cryptocurrency after receiving falsified proof of payment and were then asked to pay additional fees or provide personal information before funds could be released, leading to financial losses and data theft."
+
+The seventh iteration of Operation HAECHI involved 48 jurisdictions. It was funded by the Korean National Police Agency (KNPA), alongside support from private sector partners Meta and Singapore-based blockchain intelligence firm Uppsala Security. Meta has disabled more than 222,000 user accounts and 11,000 ad accounts for promoting violating content or providing infrastructure to scam networks.
+
+Operation HAECHI-V, which was announced in December 2024, led to the arrest of more than 5,500 suspects involved in financial crimes and the seizure of more than $400 million in virtual assets and government-backed currencies. In September 2025, INTERPOL revealed that over $342 million in government-backed currencies and $97 million in physical and virtual assets were recovered following HAECHI-VI.
+
+"This edition of Operation HAECHI underscores yet again the importance of coordinated police action in recovering the proceeds of fraud," Tomonobu Kaya, director of the INTERPOL Financial Crime and Anti-Corruption Centre, said.
+
+"INTERPOL's secure channels and tools enable authorities to quickly stop fraudulent transfers and follow criminal assets across borders. With the General Assembly's endorsement of the Silver Notice as a permanent capability, member countries now have another powerful means of tracing illicit funds."
+
 ### [Hong Kong audit regulator requires immediate reporting of significant cyber incidents](https://news.google.com/rss/articles/CBMigwFBVV95cUxOc09SUXR3RWIwS2pkS0VTZjlYcWdHdEwzMUhGMllWM0JkeXpmTmd2bDhBYlJDY3A3VFVSbjk4QlNrVW13VmxlUjA0M2pKcFVUaXRMQXp5RmtVbHdqRjNoWU0zaDlEUENESW1yckV1V0VaeHJ2STBZQTI0TEMwLTh6ZnJsUQ?oc=5)
 2026-12-25 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
@@ -588,10 +622,6 @@ Evidence: press · 36 sources · full text
 > The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP
 
 The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time," the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: "The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time." Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. "The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity," a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®
-
-### [Akira Ransomware Takedown: Halcyon on Why It Matters](https://news.google.com/rss/articles/CBMidkFVX3lxTE5DRkZnVG9RODZWOGQ1OEJLWWowSnAxUWlJTldBVk5NVGVHZnByTUxNY1FqWU9Ed003Q3NZaThqdVlWVDlxYmhVc3FuaDZONlFaNUVyS0JzY1hjZ0J0X0tZRkdIZFBmRVV6aDhDTFpQS0NCRDhPbFE?oc=5)
-2026-12-17 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft](https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/)
 2026-12-17 · Infosecurity Magazine
@@ -2558,14 +2588,6 @@ Nicholas DiCola, chief AI security and customers officer at Zero Networks, warne
 "I don't think organizations will be able to run out and replace all cryptography tomorrow. That doesn't mean they can't enact a plan to get there in the near future,” he said. “I think the rumor that AI had cracked RSA 2048 spawned this and rather than wait for that to happen, the NSA is trying to help organizations think about getting ahead of the issue."
 
 The timeline for PQC migration from the National Cyber Security Centre (NCSC) urges large organizations to have a migration plan ready by 2028 and to complete migration by 2035.
-
-### [Booz Allen Hamilton (NYSE:BAH) Jumps 12% as NSA Urges Swift Move to Post-Quantum Cryptography](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0c4TXhVbDBFNjBNT1Exd21PY0NIclVTcm9YZWNnSlR4TXdqR0tNU3NuZU52WEN1UllzX3V3eld2OGlLVURDQjZsbm1CUU5XN0REMkhycXM2b2wxRy12RExOSS0wMTd3Z18wT2w5ZjQzaGExYlcwaGVzUk9WQmNqYkVFV3dwSDl4NE9UYUVBNEh6TFZ3d3lGTDN3OUJuX04zZ2haak5WVWlvUXdGa0FpNGhHYm4taWUwdkJlbzVSU0tJM2s?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · 10 sources · no text
-
-### [Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGtQSzBJOHR5X3VZTnVGSDFPdGZqMHJmSk9nVklfeUNrZk1USWdPU1Q4WFZ6NmJMRUk0eU9MMUdGQkNDUlBpanJsRjZhcDRMbzBsTEJ3Y2JoRDlyRXYzVXpJTDRRMmZXVWRlQVdvTW11WEhlTl9obTBxa1dBRnMxRUt3UVNKYzJwZEZNUFZOV0FKZkQxOWpnYkhhWHo0VlBCSWZWdE1EelEzRE5pYU11TlRR?oc=5)
-2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
-Evidence: aggregator · aggregator only · no text
 
 ### [ARTEX is being used by attackers: What the FBI alert means for your Identity Security](https://www.silverfort.com/blog/artex-is-being-used-by-attackers-what-the-fbi-alert-means-for-your-identity-security/)
 2026-12-03 · Silverfort Blog

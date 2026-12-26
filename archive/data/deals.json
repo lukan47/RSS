@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T19:49:07+00:00",
+ "generated": "2026-12-26T02:21:23+00:00",
  "count": 24,
  "deals": [
   {
@@ -128,7 +128,7 @@
    "target_tracked": "",
    "tracked": true,
    "security_relevant": true,
-   "sources": 4
+   "sources": 5
   },
   {
    "id": "7f02132276",
