@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:52:52.100945+00:00",
+ "generated": "2026-12-26T18:51:04.240361+00:00",
  "tracked": 86,
  "candidates": [
   {
@@ -1815,6 +1815,33 @@
      "link": "https://www.securityweek.com/exaforce-raises-125-million-for-agentic-soc-platform/",
      "source": "SecurityWeek",
      "date": "2026-05-12T17:23:00+00:00"
+    }
+   ]
+  },
+  {
+   "name": "Kali Linux",
+   "score": 2,
+   "signals": [
+    "product news"
+   ],
+   "count": 2,
+   "sources": [
+    "Bleeping Computer"
+   ],
+   "first": "2026-06-30",
+   "last": "2026-12-26",
+   "articles": [
+    {
+     "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+     "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+     "source": "Bleeping Computer",
+     "date": "2026-12-26T09:31:40-05:00"
+    },
+    {
+     "title": "Kali Linux 2026.2 released with 9 new tools, NetHunter updates",
+     "link": "https://www.bleepingcomputer.com/news/linux/kali-linux-20262-released-with-9-new-tools-nethunter-updates/",
+     "source": "Bleeping Computer",
+     "date": "2026-06-30T05:46:00+00:00"
     }
    ]
   },
@@ -7003,27 +7030,6 @@
      "link": "https://thehackernews.com/2026/06/guardfall-exposes-open-source-ai-coding.html",
      "source": "The Hacker News",
      "date": "2026-06-30T19:56:00+00:00"
-    }
-   ]
-  },
-  {
-   "name": "Kali Linux",
-   "score": 1,
-   "signals": [
-    "product news"
-   ],
-   "count": 1,
-   "sources": [
-    "Bleeping Computer"
-   ],
-   "first": "2026-06-30",
-   "last": "2026-06-30",
-   "articles": [
-    {
-     "title": "Kali Linux 2026.2 released with 9 new tools, NetHunter updates",
-     "link": "https://www.bleepingcomputer.com/news/linux/kali-linux-20262-released-with-9-new-tools-nethunter-updates/",
-     "source": "Bleeping Computer",
-     "date": "2026-06-30T05:46:00+00:00"
     }
    ]
   },

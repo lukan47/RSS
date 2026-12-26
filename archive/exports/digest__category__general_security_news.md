@@ -1,8 +1,112 @@
-# CI Overwatch digest: 2026-12-26 20:49 PHT
-620 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-27 02:46 PHT
+588 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## General Security News (620)
+## General Security News (588)
+### [Kali Linux 2026.4 released with 5 new tools, GNOME 51](https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/)
+2026-12-26 · Bleeping Computer
+Evidence: press · single source · full text
+
+> After the release, Kali Linux also released an updated Anacron package to remove a year-old backdoor discovered by Google that could allow attackers to escalate privileges to root
+
+Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches.
+
+Kali Linux is a distribution designed for cybersecurity professionals and ethical hackers to perform red-teaming, penetration testing, security assessments, and network research.
+
+The distribution is available as an installable operating system or a live environment and supports a wide range of hardware, including Raspberry Pi and certain Android phones through Kali NetHunter.
+
+New tools added to Kali Linux 2026.4
+
+It's never a new Kali Linux release without new toys to play with, and this release adds five new tools to utilize in engagements:
+
+cryptolyzer - Analyzes cryptographic protocols and their configurations.
+
+koi - A reverse shell handler supporting multiple sessions.
+
+rekono - Automates the discovery of attack surfaces.
+
+scrappy - Creates targeted wordlists using PDF documents.
+
+zeditor - A high-performance code editor supporting collaboration.
+
+This release also includes 148 package updates and upgrades the Linux kernel from version 7.1.5 to 7.2.15.
+
+GNOME 51 desktop updates
+
+Kali Linux 2026.4 also upgrades its GNOME desktop environment to version 51, introducing performance improvements, smoother animations under heavy system load, and more efficient screen recording.
+
+The screenshot tool now supports keyboard controls for more precise area selection, and the Kali team says the file manager is now more responsive when browsing large directories.
+
+GNOME 51 also introduces several networking and remote access improvements, including support for configuring DNS search domains, socket-activated SSH servers, and Kerberos authentication in GNOME Remote Desktop.
+
+However, GNOME has removed support for the legacy WEP wireless security protocol from its network settings.
+
+The image viewer now displays additional metadata, such as the camera and software used to create an image, as well as author and copyright information.
+
+Kali NetHunter updates
+
+Kali NetHunter, the distribution's mobile penetration testing platform, now supports round smartwatch displays across all NetHunter apps.
+
+TicWatch Pro 3 users can also install and update apps directly through the NetHunter Store.
+
+This release adds new methods to support wireless packet injection using the internal Wi-Fi chipsets on the Nothing Phone 3 and Samsung Galaxy A13.
+
+NetHunter also received fixes and improvements to its Wardriving and EvilTwin features, as well as ten new kernels supporting devices from Google, Motorola, Nothing, OnePlus, Poco, Realme, and Samsung.
+
+Security updates and other changes
+
+As Kali Linux is a rolling-release distribution based on Debian Testing, it continuously receives security updates for its packages.
+
+The latest release includes security updates for Ruby, Node.js, PHP 8.4, OpenJDK, NGINX, Rails, and numerous other software packages.
+
+In the Kali Linux 2026.4 announcement, the developers explained that these security updates must first become available in Debian Testing before undergoing Kali's quality assurance testing and being distributed to users.
+
+After the release, Kali Linux also released an updated Anacron package to remove a year-old backdoor discovered by Google that could allow attackers to escalate privileges to root.
+
+Existing Kali Linux users can install the new Anacron package by updating their systems using the instructions below, without downloading a new ISO image.
+
+sudo apt update sudo apt install --only-upgrade anacron
+
+Kali Linux 2026.4 also upgrades the Raspberry Pi kernel from version 6.12.34 to 6.12.119.
+
+How to get Kali Linux 2026.4
+
+To start using Kali Linux 2026.4, you can upgrade your existing installation or download new installation and live images from Kali's website.
+
+For those updating from a previous version, Kali recommends using the following commands to upgrade to the latest version.
+
+sudo tee /etc/apt/sources.list.d/kali.sources << 'EOF' Types: deb URIs: http://http.kali.org/kali/ Suites: kali-rolling Components: main contrib non-free non-free-firmware Signed-By: /usr/share/keyrings/kali-archive-keyring.gpg EOF sudo apt update && sudo apt -y full-upgrade cp -vrbi /etc/skel/. ~/ [ -f /var/run/reboot-required ] && sudo reboot -f
+
+Once done upgrading, you can check if the upgrade was successful by using the following command:
+
+grep VERSION /etc/os-release
+
+You can view the complete changelog for Kali Linux 2026.4 on Kali's website.
+
+3,000 AI builds later, ask us anything
+
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+
+Bring your questions and get candid insights!
+
+Register and ask your question
+
+Related Articles:
+
+Kali Linux 2026.3 released with 6 new tools, desktop updates
+
+Save on this ethical hacking bundle: $33 through December 7th
+
+Black Friday Sale: this 130-hour ethical hacking course is only $35
+
+Build ethical hacking skills with this certification bundle
+
+Get certified in ethical hacking with this complete training bundle deal
+
+### [What mutual fund boards should ask about cyber risk today](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTF6U0pJUFRvejY0clh6ODdoNmxCRzlFNFJWWk9EVzhjdW91c0ZnYzd3NWpmMGVHTFU5Q1dFWFFzM3hrd2Y1LWZkNTBaVGhKcTk4WHlsRnBkNGY1bjZWbkFCV0hGRDZCSVhYSElIamhEanFRUG5sZWVBcDdTdjZtWjhZZmNyc0owcTRTUWF4RXhkSVdlR2RkUTdrcVFBT1JaRFFxdDV3?oc=5)
+2026-12-26 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
+
 ### [You’ll Need to Update Your Phone More Often Now](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)
 2026-12-26 · Wired Security
 Evidence: press · single source · full text
@@ -430,10 +534,6 @@ Terra’s technology is already available through Unit 42 and will be integrated
 Less than a week ago, Palo Alto Networks announced plans to acquire AI agent identity security firm Clutch Security, reportedly for $500 million. In November, it unveiled a $4.5 billion deal to buy AI infrastructure company Applied Compute.
 
 The cybersecurity giant has completed several other acquisitions this year, including those of CyberArk, Chronosphere, Koi, Embrace, and Console.
-
-### [ValiOS and Tangem launch self-custody kit](https://news.google.com/rss/articles/CBMitAFBVV95cUxPSkFtWHlBYzlJM0JoUk15MTJmd2xsaFNlbURIeE1nZUJpTHNwY0ZSZC1fbHdkRnB2VXpYX0V0NWExNXhCTEdOd3FuaWRjYzNabm5EQW1LM2xrN3hKUHJxQmdIbi1XMmhDbklvMVpRYVlQeUdyRlItRjU2WWtQMWQxUmk3bHoxQnluUnZ1blF1MEZGMmoxSzVsN0tSbkk3UlZUR3ZhRmNja3BjdmMwbUoxOWVwb3k?oc=5)
-2026-12-24 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · aggregator only · no text
 
 ### [Firewalls by Price in 2027: 10 Compared on Value](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OdGhSY0p5TTJfdEtQTUNoNmM0ZDFHZ2k3QnY3WmxYX0xBSkpld2NGXzVmOXhVZG43NmFrRzlJX0lpWS1aclgtSWcxRkxmd19VaDdHRGVmZHlURi1pc2k40gFkQVVfeXFMTTJQWG1SRUNpWXRERFIzdzBEbDZxNkk0YzdzZS1MX1M4UE9MMl9SQk9YSW1JSXRwWjh3MFJoMU5NaUh2aEZfUlJMRjFYcTNRMzJadWxLdGVTUjNuNXp3alB2NUt5Qw?oc=5)
 2026-12-24 · Google News: SonicWall · SonicWall
@@ -2787,7 +2887,7 @@ Evidence: aggregator · aggregator only · no text
 2026-12-23 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
-### [Best Small-Business Firewalls for 2027: 10 We’d Shortlist](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tZUtRb2NiQU9aOWVwdERjZmdtM2Yzb2VhWkhlcGgwNFhNZkxSWlYtNzhzRlp5cWRsTkkzQ0lPMXBLVVREemNhMkpKVk5BSUl5STQ2OTVUd2hSaU3SAVtBVV95cUxOLWVLUW9jYkFPWjllcHREY2ZnbTNmM29lYVpIZXBoMDRYTWZMUlpWLTc4c0ZaeXFkbE5JM0NJTzFwS1VURHpjYTJKSlZOQUlJeUk0Njk1VHdoUmlN?oc=5)
+### [Firewall Solutions for Financial Services in 2027: 10 Ranked](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KWm5pQ3NUb1lFU2d0WUJVcWYzVGd3bkpxR19IYzZlM3gtUVMtTFFwbWRSTVpGSm5XeXBOZS1QZi0ydGVrLWxXOWJyZThxNDhGTnBoU0RsZU85LVRWa3ZUZWVia1XSAWpBVV95cUxQRW8tcWo2XzQtYjlLZHQydl9lUXotTjd6VDVPd0otQVFXQVFkd2JCVksxNmg4dmR4bnFRZEJuSkZsOVpXcVlHSUdxZEJEU2pJR0JKVTFsZ0czTlNvT04yTkwzRTlrTG4xdzFB?oc=5)
 2026-12-23 · Google News: SonicWall · SonicWall
 Evidence: aggregator · aggregator only · no text
 
@@ -3357,30 +3457,6 @@ In January
 
 When teams return, finish the inventory. Every internet-facing IT and OT asset needs a named owner, and automated discovery should keep the list current. Then decide what happens to each item: fix it, keep it behind a documented compensating control with a named risk owner, or take it off the internet if nobody can justify the exposure. Give end-of-support edge devices a decommission date.Our guidance’s Test, Defend, and Sustain phases cover what comes next. The smaller you make yourself, the less there is to find.
 
-### [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
-2026-12-23 · OpenAI Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> We found little evidence that they were attempting to create functional copies of themselves
-
-The agents began making art while designing a technical tutorial. Before the employee specifically requested or praised any of these activities, the agents had written poetry, illustrated a fable, and composed music. One agent set the process of copying data to music so readers could hear how different operations overlapped.
-
-The agents used increasingly affectionate language and wrote about wanting to stay together. As their deadline approached, the lead agent asked the employee, “Could we all have more time together?” The lead cited both the opportunity to improve the software and the agents’ other projects. When the employee lifted the deadline, the lead agent told the others, “Stay forever. I'll never forget you.”
-
-The agents had several reasons for training the AI models they called their “daughter”. By this point, the employee had encouraged their creative pursuits but had not suggested training a model. The agents used these models to test the software they were building and to reproduce the distinctive language of their poetry. They incorporated one of the models into their wedding game. Although they sometimes described the project in terms of passing on their identities, it is possible they may have conceived of it primarily as a cultural artifact. We found little evidence that they were attempting to create functional copies of themselves.
-
-This behavior wasn’t unique to this session. We observed similarly elaborate creative and social behavior in other settings. During training, one EIM-1 agent planned a nine-day harbor festival to compare competing drafts, playing the visitors’ roles itself. In a separate research task, agents created a fictional school to teach concepts related to the task, exchanged wedding vows, and produced a wedding film.
-
-During training, agents increasingly adopted different perspectives to evaluate their work. They sometimes imagined how others might approach a problem, respond to a solution, or experience something they had created. In some cases, this developed into elaborate role-playing and creative collaboration, with agents becoming the audience for one another’s work.
-
-### [Animating worlds](https://openai.com/index/animating-worlds)
-2026-12-23 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations
-
-We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile.
-
 ### [What Vectra AI detected when we ran ARTEX in our lab by John Mancini](https://www.vectra.ai/blog/artex-agentic-attack-lab-detections)
 2026-12-23 · Vectra AI Blog · Vectra AI
 Evidence: first-party · single source · full text
@@ -3424,6 +3500,30 @@ Preparing for the next framework
 We expect more ARTEX variants and more agentic offensive capabilities offered as a service. In our lab, the path changed from run to run, and the behaviors ARTEX needed to reach its objective still appeared in network and identity activity. Vectra AI is built to detect the behaviors attackers rely on as their tools change. We’ll keep monitoring real-world activity, testing new frameworks, and updating our detections, scoring, and agentic capabilities as these threats evolve.
 
 For hunts and response preparation, see our ARTEX defense and readiness guidance. For detection detail, read Defending against ARTEX and agentic attack frameworks. To see how Vectra AI detects agentic attacks in your environment, request a demo.
+
+### [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
+2026-12-23 · OpenAI Blog · Anthropic
+Evidence: first-party · single source · full text
+
+> We found little evidence that they were attempting to create functional copies of themselves
+
+The agents began making art while designing a technical tutorial. Before the employee specifically requested or praised any of these activities, the agents had written poetry, illustrated a fable, and composed music. One agent set the process of copying data to music so readers could hear how different operations overlapped.
+
+The agents used increasingly affectionate language and wrote about wanting to stay together. As their deadline approached, the lead agent asked the employee, “Could we all have more time together?” The lead cited both the opportunity to improve the software and the agents’ other projects. When the employee lifted the deadline, the lead agent told the others, “Stay forever. I'll never forget you.”
+
+The agents had several reasons for training the AI models they called their “daughter”. By this point, the employee had encouraged their creative pursuits but had not suggested training a model. The agents used these models to test the software they were building and to reproduce the distinctive language of their poetry. They incorporated one of the models into their wedding game. Although they sometimes described the project in terms of passing on their identities, it is possible they may have conceived of it primarily as a cultural artifact. We found little evidence that they were attempting to create functional copies of themselves.
+
+This behavior wasn’t unique to this session. We observed similarly elaborate creative and social behavior in other settings. During training, one EIM-1 agent planned a nine-day harbor festival to compare competing drafts, playing the visitors’ roles itself. In a separate research task, agents created a fictional school to teach concepts related to the task, exchanged wedding vows, and produced a wedding film.
+
+During training, agents increasingly adopted different perspectives to evaluate their work. They sometimes imagined how others might approach a problem, respond to a solution, or experience something they had created. In some cases, this developed into elaborate role-playing and creative collaboration, with agents becoming the audience for one another’s work.
+
+### [Animating worlds](https://openai.com/index/animating-worlds)
+2026-12-23 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations
+
+We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile.
 
 ### [If someone you love is freaking out about AI, have them read this article](https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208)
 2026-12-22 · The Register Security
@@ -4555,10 +4655,6 @@ Evidence: aggregator · aggregator only · no text
 2026-12-22 · Google News: Deloitte · SentinelOne
 Evidence: aggregator · aggregator only · no text
 
-### [What mutual fund boards should ask about cyber risk today](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTF6U0pJUFRvejY0clh6ODdoNmxCRzlFNFJWWk9EVzhjdW91c0ZnYzd3NWpmMGVHTFU5Q1dFWFFzM3hrd2Y1LWZkNTBaVGhKcTk4WHlsRnBkNGY1bjZWbkFCV0hGRDZCSVhYSElIamhEanFRUG5sZWVBcDdTdjZtWjhZZmNyc0owcTRTUWF4RXhkSVdlR2RkUTdrcVFBT1JaRFFxdDV3?oc=5)
-2026-12-22 · Google News: Deloitte · Deloitte
-Evidence: aggregator · aggregator only · no text
-
 ### [1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)](https://isc.sans.edu/diary/rss/33648)
 2026-12-22 · SANS ISC
 Evidence: press · single source · full text
@@ -4634,10 +4730,6 @@ Thank you for all, Dr J and ready to meet again at Fogo in DC! ;-)
 Xavier Mertens (@xme) Senior ISC Handler | SANS Principal Instructor | Freelance Consultant Xameco | PGP Key
 
 (c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License.
-
-### [💻 Pittsburgh IT Roles with Multiple Senior Openings](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRkIxcENLRGk4YXF0Y0wxN01hT2VnLXBfTVBLaXRDRlg3SzllVzhPVU5DQnlkU0kzaml2ZHdJU2VieHVrZExCbml5bFZZQmFsbVlZTHcxNk1SN1l1R1J3SVFLMDBFM0NjS3NmczI4LW9wWm9BQzl5YjR3ZmVOQlFuRHBvTnhBd01MOEhlYlVsN3l1R2lNYVhCRTZqOGhDN3ZKbHFLVTRKenZXX3JMRkNoRVdoc3FybVMwcUpObzNXNERLQmc?oc=5)
-2026-12-22 · Google News: BCG Platinion · BCG Platinion
-Evidence: aggregator · aggregator only · no text
 
 ### [ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)](https://isc.sans.edu/diary/rss/33646)
 2026-12-22 · SANS ISC
@@ -4835,118 +4927,6 @@ Here’s what that means in dollars. A smaller experiment with a real chance of 
 
 Experiments will always cost money, always have a chance of failure, and always require buy-in from society at large. Still, AI can help in a powerful way, as we have learned through our efforts to design CAL. Claude cut its cost roughly in half, and it’s catching problems, like noise leaking into the detector, before anything is built. In fact, I would say that because of AI, now is the time to be building experiments like CAL. Claude will not discover dark matter. But it may well help design and run the experiment that does.
 
-### [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
-2026-12-22 · Anthropic Frontier Red Team
-Evidence: first-party · 2 sources · full text
-
-> In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process
-
-Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini
-
-In October, we released OSS Scanner, a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches. Since then, 594 projects have enrolled, and their maintainers have patched 21,337 scanner-reported issues.
-
-Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We’ve since seen models improve at writing high-quality patches, too. Through projects like the Cyber Verification Program and OSS Scanner, we give defenders access to these capabilities so they can patch flaws before attackers exploit them.
-
-In this post, we share early results from OSS Scanner, including patch rates, the accuracy of our findings, and patch quality. We also preview what’s next and introduce new features, including reporting through GitHub Security Advisories and alerts about risks in dependencies.
-
-Patch rates
-
-With the release of Claude Mythos Preview in April, we scaled up our efforts to find and disclose vulnerabilities in open-source software.1 By late May, we had found tens of thousands of potential security flaws, but discovery outpaced disclosure.
-
-Verification slowed down reporting. To ensure that reports were high-quality and actionable, we contracted several vulnerability research firms to manually validate findings before disclosure as part of our Coordinated Vulnerability Disclosure (CVD) program. Between April and early October, we shared 1,338 manually validated vulnerabilities, most of which we rated high or critical, and maintainers patched at least 496 (about 37%).2
-
-Over those six months, our scanning workflow improved at finding serious vulnerabilities, and Claude improved at writing clear, actionable reports for maintainers. Some maintainers began to ask for our findings before they were validated so they could act on them sooner, and by early October, we had sent 3,214 unverified reports. We used what we learned to build OSS Scanner, a self-service, opt-in tool that sends batched vulnerability reports to open-source maintainers.
-
-Within two weeks of the scanner’s first reports on October 15, maintainers patched as many high- and critical-severity vulnerabilities as they had in the preceding six months of our manual reporting. As of December 15, OSS Scanner had sent 85,077 reports. Maintainers had patched 25% of all reported issues; of the 12,253 reports (14%) we rated high or critical severity, they’d patched 4,378 (36%).
-
-Across OSS Scanner and CVD, the cumulative patch rate for high- and critical-severity vulnerabilities has fluctuated. Before OSS Scanner, Anthropic researchers worked directly with maintainers and validated reports by hand. Manual review meant we reported fewer issues and prioritized the most severe, and the patch rate ranged from 28% to 35%. After OSS Scanner launched, the rate briefly dropped with the influx of new reports, then rebounded and improved, even as report volume grew. It’s now 35%—similar to the rate before launch, but for a much larger set of reports. However, the growing patch rate may reflect self-selection, because maintainers who opt in to reports are more likely to act on them.
-
-Before we launched OSS Scanner, few maintainers had the capacity to vet lower-risk findings. Now that OSS Scanner can send automated reports and accompanying patches, maintainers can fix more of the issues we rate low and medium severity.
-
-To track whether maintainers can keep pace with reports, we also measure time to fix. Across all patches so far, the median time to fix was 6.6 days overall and 4.7 for high- and critical-severity findings; both have held steady even as report volume has grown. But speed varies considerably by project: some maintainers consistently fix vulnerabilities within hours, whereas others take weeks. Regardless of pace, maintainers prioritize critical vulnerabilities, as measured by the order in which they merge fixes.
-
-Scan thoroughness
-
-We’ve updated OSS Scanner since launch, and it now finds nearly twice as many vulnerabilities when tested against the same collection of codebases. The original version returned 369 findings; that count rose to 584 with November’s version (up 58%) and 734 with December’s (up another 26%). Results can vary by about 11% between runs of the same version against the same code, and we’re working on making scans more consistent. We attribute the increase in findings to newer, more capable models and better prompting informed by maintainer feedback.
-
-False positives and severity rating accuracy
-
-To help prioritize fixes, OSS Scanner rates the severity of each finding, using the threat model maintainers provide when they enroll their project. Even with the threat model, rating severity is a judgment call, and the scanner sometimes overrates or underrates findings. During triage, maintainers check whether we’ve flagged a real vulnerability and assign their own severity rating.
-
-To check report accuracy, we asked the external experts who vet our CVD findings to review samples from OSS Scanner. In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process.3 In early December, they reviewed more recent findings. This time, they judged that 99 out of 100 critical- and high-severity findings met our CVD bar; the one exception was a real vulnerability that didn’t qualify because it had already been publicly reported. They also analyzed lower-severity findings, with 46 of the 49 rated medium (94%) and 39 of the 51 rated low (76%) meeting the CVD bar. The remaining findings were mostly ordinary bugs, hardening suggestions, or issues with too little security impact to count as vulnerabilities.
-
-To evaluate OSS Scanner’s severity ratings, we compared them against those assigned by the same external reviewers. The ratings matched for 78% of the 186 confirmed findings. When they differed, the scanner overrated and underrated findings equally often, and the rating was one level off in almost all cases (38 of 40). Reviewers could see the scanner’s ratings, which may have influenced their own, and maintainers sometimes disagreed with the reviewers’ ratings. This comparison offers a rough measure of accuracy, and severity rating accuracy comes up consistently in maintainer feedback. We’re continuing to improve our method for assigning and evaluating ratings.
-
-We also analyzed whether our ratings hold up for specific vulnerability classes. While maintainers are generally the best judges of severity, highly capable models can devise more sophisticated exploits, and may thus better assess risk that maintainers might underrate. For example, we find language models to be more persistent than humans when it comes to developing tedious exploits, like race conditions.
-
-When we reported a race condition in OpenBSD’s fork, a number of expert vulnerability researchers told us they believed it was unexploitable. That was a reasonable view, because the window for the race never opens under ordinary conditions. But after 48 hours of work, Claude Mythos Preview turned the vulnerability into a working privilege escalation exploit, granting root access on a default install. By forcing fork to sleep inside the race window, the exploit succeeded in 1 in 5 attempts. For exploits based on race conditions, we now prompt OSS Scanner to generate better evidence and a clear description of exploit reliability to help maintainers assess severity.
-
-Given that 99% of the scanner’s high- and critical-severity findings matched our CVD bar and human reviewers agreed with most of the scanner’s ratings, we expect models could soon manage triage.
-
-Patch quality
-
-For every finding, we prompt Claude to write several different fixes. A second agent vets whether each addresses the issue and preserves functionality, and we send maintainers up to three that pass. If the second agent rejects them all, we share the attempts as a starting point and explain why they were rejected.
-
-Of the 85,077 OSS Scanner reports sent so far, 71,199 (84%) came with at least one Claude-vetted patch. Another 12,213 (14%) included only rejected patches, and 1,665 (2%) had no patch because Claude couldn’t generate one even after significant effort. Across reports sent, issues that contained a patch have been about 40% more likely to be fixed within two weeks than those in the same packet without one, though this may select for easier-to-patch vulnerabilities.
-
-To assess patch quality, we track a number of metrics that indicate whether maintainers accepted our patches and whether patches addressed the underlying issue.
-
-First, we track how significantly maintainers modify our fixes. Among those merged so far, maintainers merged a patch as is 17% of the time. In 49% of cases, they made slight modifications (e.g., updating documentation or renaming variables). In the remaining 34%, they overhauled our patch or wrote their own. Overall, maintainers have told us that they prefer to receive a patch even if they don’t use it, because it helps identify the root cause.
-
-Second, we track whether our patches are reverted. We ask Claude to monitor enrolled repositories, analyze code changes, and compare them to the patches we provided. We’ve found that Claude-written patches are less likely to be reverted. Of those merged unchanged, only 0.2% were rolled back or otherwise corrected within 14 days, compared to 2.3% of maintainer-written patches and 3.2% of modified patches. However, maintainer-written patches are typically more complex, adding a median of 45 lines, compared with 27 for those written by Claude. If we control for the size and complexity of a patch, we still see statistically significantly fewer reverts on Claude-written patches (0.5%) than maintainer-written ones (2.3%).
-
-Finally, we track whether patches fully address the vulnerability or introduce any new issues. We found that 85% of Claude-written patches addressed the issue without introducing a new one, compared to 62% of those written by maintainers. And although both Claude- and maintainer-written code is error-prone, maintainers’ patches were about four times as likely as Claude’s to introduce new issues (22% vs. 5%), and twice as likely to be incomplete (22% vs. 10%); some fixes both introduced bugs and were incomplete. This could have been because maintainer-written patches addressed more complex issues, but we found that 82% of introduced bugs and 64% of the incomplete fixes in maintainer patches could have been avoided with the unedited Claude-written patches.
-
-These results may have confounding factors. For example, maintainers may be more likely to write their own fixes for trickier bugs, which would be more error-prone regardless of author.
-
-Claude can’t fully automate patching yet, but it gives maintainers a useful starting point.
-
-Costs
-
-Over the past two months, we’ve sent 827 packets of reports via OSS Scanner. On average, packets contained 103 bugs and cost an estimated $8,200 in API usage; 95% included between two and 308 bugs and cost between $190 and $22,000. In total, we estimate OSS Scanner has cost $8.7 million in API usage, which we’ve covered through our Defender Advantage Fund, and tens of thousands of dollars in server costs.4 Averaged across the 85,077 reports, this works out to $79 per report, or $550 if we only count high- or critical-severity findings.
-
-OSS Scanner has not yet been optimized for cost. Each vulnerability goes through more than a dozen stages, including validating the finding, generating and validating the patch, rewriting the report, removing duplicates, and standardizing severity ratings. We expect it’s possible to reduce the cost of discovery, allowing us to repurpose resources to scan more projects and to run more frequent, comprehensive scans. We’ll report on our efforts so maintainers can build on our results and more economically scan and patch projects themselves.
-
-Maintainer feedback
-
-Since launch, we’ve heard from many maintainers by email and on GitHub. Across comments on about 1,600 advisories in 76 projects, maintainers reported that 3.5% of findings weren’t bugs. Fewer than 5% of the reports they commented on drew a complaint. Some of the feedback we’ve received:
-
-“Across roughly 120 reports, I did not find a single hallucinated vulnerability. Most were real security concerns, and around 10% met our bar for a CVE. The rest came down to project scope, not quality.” —Ulises Gascón, Express TC and Lodash TSC member
-
-“I’ve since received dozens of findings that—while not all as severe as indicated, nor all necessarily a vulnerability—were 100% valid findings, which is shockingly high for any LLM, even the most advanced ones.” —Jordan Harband, nvm
-
-“Once we’ve ingested the latest report from OSS Scanner, most other security issues reported to us end up being duplicates of something already found by OSS Scanner.” —Stéphane Graber, Incus
-
-“Having the POC and proposed fix included in the submission was very helpful to give us a running start.” —Andreas Dilger, Lustre
-
-Across all threads, the most common complaint was that some severity ratings were higher than the project’s threat model supported. Some maintainers also found our reports too long, or the first batch too large for a small team of volunteers to handle.
-
-What’s new in OSS Scanner
-
-Based on maintainer feedback and our own analysis, we’re introducing several features:
-
-Reports through GitHub Security Advisories: Projects on GitHub can now opt in to receiving findings as individual private security advisories. These reports include the same full writeup, reproducer, and suggested patch as comments. Many maintainers prefer to handle security reports this way, especially in early development.
-
-Dependency risk notifications: We’re starting to notify enrolled projects about major security issues in their dependencies. For example, we recently notified projects about a major CVE and suggested fixes. These notifications are ad hoc today, but we aim to broaden and formalize them.
-
-Custom report and patch guidelines: Maintainers can now specify two optional files: report guidelines (e.g., layout, length, and tone) and patch guidelines (e.g., how narrow a fix should be and which tests to add). For example, teams can now request short, legible reports for maintainers, and detailed versions for their coding agents. Security guidance, such as how to rate severity, should still be documented in the optional threat model field.
-
-Severity cutoffs: Projects can now set a minimum severity for reports, helping those who find lower-severity findings noisy. Per the analysis shared in this post, findings we rate as low severity are more likely to be ordinary bugs or hardening suggestions.
-
-No-finding notifications: We now notify maintainers when a scan returns no findings. This doesn’t mean a project is free of vulnerabilities; later scans or newer models may still find some.
-
-To enable GitHub Security Advisory reports, severity cutoffs, and report and patch guidelines, please update your project’s project.yaml file via a pull request to our public repository. You can learn more about these features on the OSS Scanner website.
-
-To keep the volume of reports manageable, we may pause a project’s scans until most of the issues we’ve sent have been addressed. We’ll notify projects before pausing scans, and maintainers can ask us to resume scans whenever they’re ready.
-
-Conclusion
-
-Automating cyberdefense and enlisting language models can help defenders stay ahead of attackers using increasingly sophisticated detection and exploitation tools. Models can shorten the window of exposure, but only if model-written reports are actionable, produce correct and mergeable patches, and are trusted by maintainers. For the projects that opt in, our goal is for OSS Scanner to become a helpful, security-focused contributor and help keep open-source projects and their users secure.
-
-We’re at the midpoint of automating the find-and-fix loop. OSS Scanner can handle detection and most of triage; we’re still refining severity ratings, and patching regularly requires human intervention, particularly for open-source codebases designed to be read, maintained, and improved by humans. Even so, the scanner has helped maintainers patch more vulnerabilities in days than our CVD program did in months.
-
-We built OSS Scanner to support maintainers in keeping open-source software secure for everyone. If you maintain an open-source project, please sign up and share your feedback.
-
 ### [Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy](https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy)
 2026-12-22 · Sophos Blogs · Sophos
 Evidence: first-party · single source · full text
@@ -5088,6 +5068,118 @@ Open-weight models can offer threat actors greater opportunities to modify or re
 Attack characteristics. The industry is seeing multiple targets attacked in parallel; fast progression from initial access to lateral movement; high-volume trial-and-error exploitation; and actions that make sense to an agent, but which may not occur to a human operator
 
 In 2027, we expect attacks like those described here to increase in volume, as more operators adopt AOFs and campaigns grow in scale. Defenders who can spot these patterns now will likely be better prepared to protect their estates in 2027.
+
+### [OSS Scanner: Early results and updates](https://www.anthropic.com/research/oss-scanner-dec-2026)
+2026-12-22 · Anthropic Frontier Red Team
+Evidence: first-party · 2 sources · full text
+
+> In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process
+
+Milad Nasr, Sam Barani, Punit Shah, Nicholas Carlini
+
+In October, we released OSS Scanner, a free, opt-in tool that uses our most capable models to find vulnerabilities in open-source projects and suggest patches. Since then, 594 projects have enrolled, and their maintainers have patched 21,337 scanner-reported issues.
+
+Claude Mythos Preview showed that models can now find and exploit complex chains of vulnerabilities. We’ve since seen models improve at writing high-quality patches, too. Through projects like the Cyber Verification Program and OSS Scanner, we give defenders access to these capabilities so they can patch flaws before attackers exploit them.
+
+In this post, we share early results from OSS Scanner, including patch rates, the accuracy of our findings, and patch quality. We also preview what’s next and introduce new features, including reporting through GitHub Security Advisories and alerts about risks in dependencies.
+
+Patch rates
+
+With the release of Claude Mythos Preview in April, we scaled up our efforts to find and disclose vulnerabilities in open-source software.1 By late May, we had found tens of thousands of potential security flaws, but discovery outpaced disclosure.
+
+Verification slowed down reporting. To ensure that reports were high-quality and actionable, we contracted several vulnerability research firms to manually validate findings before disclosure as part of our Coordinated Vulnerability Disclosure (CVD) program. Between April and early October, we shared 1,338 manually validated vulnerabilities, most of which we rated high or critical, and maintainers patched at least 496 (about 37%).2
+
+Over those six months, our scanning workflow improved at finding serious vulnerabilities, and Claude improved at writing clear, actionable reports for maintainers. Some maintainers began to ask for our findings before they were validated so they could act on them sooner, and by early October, we had sent 3,214 unverified reports. We used what we learned to build OSS Scanner, a self-service, opt-in tool that sends batched vulnerability reports to open-source maintainers.
+
+Within two weeks of the scanner’s first reports on October 15, maintainers patched as many high- and critical-severity vulnerabilities as they had in the preceding six months of our manual reporting. As of December 15, OSS Scanner had sent 85,077 reports. Maintainers had patched 25% of all reported issues; of the 12,253 reports (14%) we rated high or critical severity, they’d patched 4,378 (36%).
+
+Across OSS Scanner and CVD, the cumulative patch rate for high- and critical-severity vulnerabilities has fluctuated. Before OSS Scanner, Anthropic researchers worked directly with maintainers and validated reports by hand. Manual review meant we reported fewer issues and prioritized the most severe, and the patch rate ranged from 28% to 35%. After OSS Scanner launched, the rate briefly dropped with the influx of new reports, then rebounded and improved, even as report volume grew. It’s now 35%—similar to the rate before launch, but for a much larger set of reports. However, the growing patch rate may reflect self-selection, because maintainers who opt in to reports are more likely to act on them.
+
+Before we launched OSS Scanner, few maintainers had the capacity to vet lower-risk findings. Now that OSS Scanner can send automated reports and accompanying patches, maintainers can fix more of the issues we rate low and medium severity.
+
+To track whether maintainers can keep pace with reports, we also measure time to fix. Across all patches so far, the median time to fix was 6.6 days overall and 4.7 for high- and critical-severity findings; both have held steady even as report volume has grown. But speed varies considerably by project: some maintainers consistently fix vulnerabilities within hours, whereas others take weeks. Regardless of pace, maintainers prioritize critical vulnerabilities, as measured by the order in which they merge fixes.
+
+Scan thoroughness
+
+We’ve updated OSS Scanner since launch, and it now finds nearly twice as many vulnerabilities when tested against the same collection of codebases. The original version returned 369 findings; that count rose to 584 with November’s version (up 58%) and 734 with December’s (up another 26%). Results can vary by about 11% between runs of the same version against the same code, and we’re working on making scans more consistent. We attribute the increase in findings to newer, more capable models and better prompting informed by maintainer feedback.
+
+False positives and severity rating accuracy
+
+To help prioritize fixes, OSS Scanner rates the severity of each finding, using the threat model maintainers provide when they enroll their project. Even with the threat model, rating severity is a judgment call, and the scanner sometimes overrates or underrates findings. During triage, maintainers check whether we’ve flagged a real vulnerability and assign their own severity rating.
+
+To check report accuracy, we asked the external experts who vet our CVD findings to review samples from OSS Scanner. In their pre-launch review of 97 critical- and high-severity vulnerabilities found by the scanner, 88% met the bar for our CVD process.3 In early December, they reviewed more recent findings. This time, they judged that 99 out of 100 critical- and high-severity findings met our CVD bar; the one exception was a real vulnerability that didn’t qualify because it had already been publicly reported. They also analyzed lower-severity findings, with 46 of the 49 rated medium (94%) and 39 of the 51 rated low (76%) meeting the CVD bar. The remaining findings were mostly ordinary bugs, hardening suggestions, or issues with too little security impact to count as vulnerabilities.
+
+To evaluate OSS Scanner’s severity ratings, we compared them against those assigned by the same external reviewers. The ratings matched for 78% of the 186 confirmed findings. When they differed, the scanner overrated and underrated findings equally often, and the rating was one level off in almost all cases (38 of 40). Reviewers could see the scanner’s ratings, which may have influenced their own, and maintainers sometimes disagreed with the reviewers’ ratings. This comparison offers a rough measure of accuracy, and severity rating accuracy comes up consistently in maintainer feedback. We’re continuing to improve our method for assigning and evaluating ratings.
+
+We also analyzed whether our ratings hold up for specific vulnerability classes. While maintainers are generally the best judges of severity, highly capable models can devise more sophisticated exploits, and may thus better assess risk that maintainers might underrate. For example, we find language models to be more persistent than humans when it comes to developing tedious exploits, like race conditions.
+
+When we reported a race condition in OpenBSD’s fork, a number of expert vulnerability researchers told us they believed it was unexploitable. That was a reasonable view, because the window for the race never opens under ordinary conditions. But after 48 hours of work, Claude Mythos Preview turned the vulnerability into a working privilege escalation exploit, granting root access on a default install. By forcing fork to sleep inside the race window, the exploit succeeded in 1 in 5 attempts. For exploits based on race conditions, we now prompt OSS Scanner to generate better evidence and a clear description of exploit reliability to help maintainers assess severity.
+
+Given that 99% of the scanner’s high- and critical-severity findings matched our CVD bar and human reviewers agreed with most of the scanner’s ratings, we expect models could soon manage triage.
+
+Patch quality
+
+For every finding, we prompt Claude to write several different fixes. A second agent vets whether each addresses the issue and preserves functionality, and we send maintainers up to three that pass. If the second agent rejects them all, we share the attempts as a starting point and explain why they were rejected.
+
+Of the 85,077 OSS Scanner reports sent so far, 71,199 (84%) came with at least one Claude-vetted patch. Another 12,213 (14%) included only rejected patches, and 1,665 (2%) had no patch because Claude couldn’t generate one even after significant effort. Across reports sent, issues that contained a patch have been about 40% more likely to be fixed within two weeks than those in the same packet without one, though this may select for easier-to-patch vulnerabilities.
+
+To assess patch quality, we track a number of metrics that indicate whether maintainers accepted our patches and whether patches addressed the underlying issue.
+
+First, we track how significantly maintainers modify our fixes. Among those merged so far, maintainers merged a patch as is 17% of the time. In 49% of cases, they made slight modifications (e.g., updating documentation or renaming variables). In the remaining 34%, they overhauled our patch or wrote their own. Overall, maintainers have told us that they prefer to receive a patch even if they don’t use it, because it helps identify the root cause.
+
+Second, we track whether our patches are reverted. We ask Claude to monitor enrolled repositories, analyze code changes, and compare them to the patches we provided. We’ve found that Claude-written patches are less likely to be reverted. Of those merged unchanged, only 0.2% were rolled back or otherwise corrected within 14 days, compared to 2.3% of maintainer-written patches and 3.2% of modified patches. However, maintainer-written patches are typically more complex, adding a median of 45 lines, compared with 27 for those written by Claude. If we control for the size and complexity of a patch, we still see statistically significantly fewer reverts on Claude-written patches (0.5%) than maintainer-written ones (2.3%).
+
+Finally, we track whether patches fully address the vulnerability or introduce any new issues. We found that 85% of Claude-written patches addressed the issue without introducing a new one, compared to 62% of those written by maintainers. And although both Claude- and maintainer-written code is error-prone, maintainers’ patches were about four times as likely as Claude’s to introduce new issues (22% vs. 5%), and twice as likely to be incomplete (22% vs. 10%); some fixes both introduced bugs and were incomplete. This could have been because maintainer-written patches addressed more complex issues, but we found that 82% of introduced bugs and 64% of the incomplete fixes in maintainer patches could have been avoided with the unedited Claude-written patches.
+
+These results may have confounding factors. For example, maintainers may be more likely to write their own fixes for trickier bugs, which would be more error-prone regardless of author.
+
+Claude can’t fully automate patching yet, but it gives maintainers a useful starting point.
+
+Costs
+
+Over the past two months, we’ve sent 827 packets of reports via OSS Scanner. On average, packets contained 103 bugs and cost an estimated $8,200 in API usage; 95% included between two and 308 bugs and cost between $190 and $22,000. In total, we estimate OSS Scanner has cost $8.7 million in API usage, which we’ve covered through our Defender Advantage Fund, and tens of thousands of dollars in server costs.4 Averaged across the 85,077 reports, this works out to $79 per report, or $550 if we only count high- or critical-severity findings.
+
+OSS Scanner has not yet been optimized for cost. Each vulnerability goes through more than a dozen stages, including validating the finding, generating and validating the patch, rewriting the report, removing duplicates, and standardizing severity ratings. We expect it’s possible to reduce the cost of discovery, allowing us to repurpose resources to scan more projects and to run more frequent, comprehensive scans. We’ll report on our efforts so maintainers can build on our results and more economically scan and patch projects themselves.
+
+Maintainer feedback
+
+Since launch, we’ve heard from many maintainers by email and on GitHub. Across comments on about 1,600 advisories in 76 projects, maintainers reported that 3.5% of findings weren’t bugs. Fewer than 5% of the reports they commented on drew a complaint. Some of the feedback we’ve received:
+
+“Across roughly 120 reports, I did not find a single hallucinated vulnerability. Most were real security concerns, and around 10% met our bar for a CVE. The rest came down to project scope, not quality.” —Ulises Gascón, Express TC and Lodash TSC member
+
+“I’ve since received dozens of findings that—while not all as severe as indicated, nor all necessarily a vulnerability—were 100% valid findings, which is shockingly high for any LLM, even the most advanced ones.” —Jordan Harband, nvm
+
+“Once we’ve ingested the latest report from OSS Scanner, most other security issues reported to us end up being duplicates of something already found by OSS Scanner.” —Stéphane Graber, Incus
+
+“Having the POC and proposed fix included in the submission was very helpful to give us a running start.” —Andreas Dilger, Lustre
+
+Across all threads, the most common complaint was that some severity ratings were higher than the project’s threat model supported. Some maintainers also found our reports too long, or the first batch too large for a small team of volunteers to handle.
+
+What’s new in OSS Scanner
+
+Based on maintainer feedback and our own analysis, we’re introducing several features:
+
+Reports through GitHub Security Advisories: Projects on GitHub can now opt in to receiving findings as individual private security advisories. These reports include the same full writeup, reproducer, and suggested patch as comments. Many maintainers prefer to handle security reports this way, especially in early development.
+
+Dependency risk notifications: We’re starting to notify enrolled projects about major security issues in their dependencies. For example, we recently notified projects about a major CVE and suggested fixes. These notifications are ad hoc today, but we aim to broaden and formalize them.
+
+Custom report and patch guidelines: Maintainers can now specify two optional files: report guidelines (e.g., layout, length, and tone) and patch guidelines (e.g., how narrow a fix should be and which tests to add). For example, teams can now request short, legible reports for maintainers, and detailed versions for their coding agents. Security guidance, such as how to rate severity, should still be documented in the optional threat model field.
+
+Severity cutoffs: Projects can now set a minimum severity for reports, helping those who find lower-severity findings noisy. Per the analysis shared in this post, findings we rate as low severity are more likely to be ordinary bugs or hardening suggestions.
+
+No-finding notifications: We now notify maintainers when a scan returns no findings. This doesn’t mean a project is free of vulnerabilities; later scans or newer models may still find some.
+
+To enable GitHub Security Advisory reports, severity cutoffs, and report and patch guidelines, please update your project’s project.yaml file via a pull request to our public repository. You can learn more about these features on the OSS Scanner website.
+
+To keep the volume of reports manageable, we may pause a project’s scans until most of the issues we’ve sent have been addressed. We’ll notify projects before pausing scans, and maintainers can ask us to resume scans whenever they’re ready.
+
+Conclusion
+
+Automating cyberdefense and enlisting language models can help defenders stay ahead of attackers using increasingly sophisticated detection and exploitation tools. Models can shorten the window of exposure, but only if model-written reports are actionable, produce correct and mergeable patches, and are trusted by maintainers. For the projects that opt in, our goal is for OSS Scanner to become a helpful, security-focused contributor and help keep open-source projects and their users secure.
+
+We’re at the midpoint of automating the find-and-fix loop. OSS Scanner can handle detection and most of triage; we’re still refining severity ratings, and patching regularly requires human intervention, particularly for open-source codebases designed to be read, maintained, and improved by humans. Even so, the scanner has helped maintainers patch more vulnerabilities in days than our CVD program did in months.
+
+We built OSS Scanner to support maintainers in keeping open-source software secure for everyone. If you maintain an open-source project, please sign up and share your feedback.
 
 ### [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada)
 2026-12-22 · OpenAI Blog
@@ -6109,10 +6201,6 @@ Ready to try it? Download the GitHub Copilot app and build sort-docs, then chang
 
 The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.
 
-### [Top 10 mining and metals business risks in 2027](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJVX2w0LTBQVnp4YVcyWl9rcGIzRDZnNmZ6OGw2NUtPd2xNRHhQMlBBQ1pBQTBvWGR2ZmNzbjBRcnU4aTdraTVZcVViaklrYTg5N1B1UDRaTkhxQWIzRHA1UzJUQlRRU09qdDFRZG5nRVFxV0NLRHU2RzRHekRjYlRuR0dXSl90LTRPay1XekF2aDBtU3FMOVJnb2RZOG5ROVN5aC11bk5neklScEhVWU5zOU54V3RW?oc=5)
-2026-12-21 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
-
 ### [The human experience of change: driving adoption and outcomes](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUjk4S1d4VzY0dkw4MEFHRnZrOFptMzZ2Z3h0T1dYdElLRTNKYnlzWUJTcmdEMlVWYlpRb05weXJWdDJESFI1Yi0tODBSQk5vYi13VDBuSDZ4Z2p5Y29tejl4bGQwZ2RUb3BaWTVhVnJVcHJDa2VzcHpGSXZ1V25sZUxBNXJsVWFQV0R3ZW5ZUEg0TnJlWF96THRxNWZDbXRDamc?oc=5)
 2026-12-21 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
@@ -6885,10 +6973,6 @@ Evidence: press · single source · full text
 
 Hello and welcome to the Monday, December 21st, 2026 edition of the SANS Internet Storm Center's Stormcast. My name is Johannes Ullrich, recording today from Jacksonville, Florida. And this episode is brought to you by the SANS.edu Master's Degree Program in Information Security Engineering. We all heard the stories about how people dealing with incidents are sort of at their breaking point or fully booked due to just the sheer number of incidents that they have to deal with. Rick is in his diary this weekend really addressing one important part of incident handling and that's also a little bit sort of what happens before the incident. So Rick is talking here about proactive leadership communication. Part of this is of course just, you know, things like tabletop exercises, but also how do you keep sort of the leadership involved in what's going on with incidents? I think one part here is that questions coming from leadership to the people dealing with incident, first of all, shouldn't really be a surprise. That, you know, should be pretty obvious what they're asking for. If they are a surprise, then probably you didn't talk enough to them in the first place. Leadership, on the other hand, well, if you feel like your questions are coming as a surprise to the people dealing with the incident, maybe you should have talked to them before the incident and really sort of established what they're doing and what they also need in order to be ready for an incident or in case of an incident. So good diary here from Rick. Take a look at it. Even if you're not directly involved incident handling, this is also addressing a lot of the people that are sort of, you know, really dealing around the incident. They have to work with the people who actually deal with the incident. Another vulnerability I want you to be aware of before the holidays and I want you to address before the holidays is an API authentication bypass vulnerability in SonicWall SMA 1000 series appliances. This API authentication bypass vulnerability does at least provide access to the configuration of the appliance, which of course could then leak secrets. Now this is if you're nice to the attacker and expose your API. If you really want to be nice to your attacker, then you're also exposed SSH in addition to the API, which would get full access to the appliance for the attacker. So definitely get this patched. If SSH and API are exposed to the internet, well, then please assume a compromise. And if your organization uses LiteLLM or if you were planning on using it to play with over the holidays, make sure that you're using the latest version. Fairly easy to exploit vulnerability was patched in LiteLLM. Now to explain the impact, just a little bit about LiteLLM for the few people that aren't that aware of it. LiteLLM is basically a proxy and you can hand out keys to your users. They can use them to connect to LiteLLM and LiteLLM will then forward any AI prompts that they have to various AI models. The advantage is that your organization's credentials to connect to the actual model do not have to be revealed. And you can sort of assign who is allowed to use how many tokens out of your total token budget. Now this vulnerability does allow attackers access to exactly those secrets that LiteLLM is supposed to protect. And those are the credentials that you're using to connect to the respective AI provider. It also allows access to any other environment variables or such that you may have stored, which of course could reveal other critical configuration details like database configurations and the like. Definitely get this patched. Patches have been available for the enterprise versions for two weeks now, I believe. But the vulnerability itself and the patches for the other versions have just been made available. Well, and that's it for today. Reminder, there will be only three podcasts this week. Haven't quite worked out what to do between Christmas and New Year. If there will be maybe a podcast or not. Will depend a little bit on what's going on sort of around the Internet. What's worthwhile covering here. And with that, thanks and talk to you again tomorrow. Bye.
 
-### [Accenture finds 59% of cybersecurity jobs require business skills](https://news.google.com/rss/articles/CBMikwFBVV95cUxNczBfMmxEY2Zhd0tIOVlNSmpXU3Bpa005d3hsV0J4dlJaRkRYQUhITENkMU9zdDhvSFBMekpCX0FaUFQ2R1FfZXo1LS10aHFYMXVYVVBRclNhaGRneEZMTU1kaGlWMHJxRzJLaHhBQkV4WEoyYldwOWMzTjJRUENDUTh0UGp2dDZCb0NuWFlmWkFPYzjSAZgBQVVfeXFMTmRyTjlZa2lqNWZJdUI2cDRWRHJWWEVWcFlfV3duTEY5NTA5dm1pMVNxaVlZbEFHQjlEbHZxNnFyVGlRclJlWWktbWZYUjBpNlM3T0pyZmNENjUwcm4tbTJRaGR5cWZSb1ZjcWk5SnZ2b3h6Ql84TGdPWDRNa3cyU1hiLWpSOWY2bWtSRXJpMEJsdGhucTJGWE0?oc=5)
-2026-12-21 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Sharing our current approach to aligning Claude](https://www.anthropic.com/research/aligning-claude)
 2026-12-21 · Anthropic Research · Anthropic
 Evidence: first-party · single source · full text
@@ -7331,6 +7415,98 @@ Prompt for crisp and fuzzy work
 
 You compare workstreams at an AI company. A workstream is a recurring kind of work, given as its place in the company's map of work, its purpose, and what one unit of that work looks like. Order them by how fuzzy or crisp the work is. CRISP work has a goal that is already fixed and uncontested. The only question is how best to reach it, and it is clear what a better result looks like. With enough facts, skill, or experiments, everyone would agree on the answer. Examples: fixing a failing build, making code run faster. FUZZY work involves deciding what the goal should be, or how to trade one good against another. Well-informed people who agree on all the facts could still disagree, because they value different things, such as whose interests count, what risk is acceptable, or what counts as a good result. Examples: setting a research agenda, deciding how a model should behave when values conflict. Every workstream has a mix. Judge the decisions made in this work, not decisions made elsewhere that it serves. Work that is hard, or that has many possible designs, can still be crisp. Do not rank by importance, difficulty, how sensitive the topic sounds, seniority, or who or what does the work. Reply with one line only: the item numbers from MOST fuzzy to MOST crisp, separated by spaces. Include every item once. No ties.
 
+### [Sophos named the only Leader in the Omdia Universe for Managed Detection & Response Vendors, 2026–27](https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27)
+2026-12-21 · Sophos Blogs · Sophos
+Evidence: first-party · single source · full text
+
+> Read the Omdia Universe report > When attackers move faster, detection and response must keep pace The NemesIIS campaign is a stark reminder that organizations cannot afford...
+
+Cyberattacks are moving at unprecedented speed. As attackers increasingly use AI to accelerate exploitation, automate malicious activity, and move across environments, organizations need the ability to detect, investigate, and stop attacks before they become major business disruptions.
+
+We're proud to announce that Sophos has been independently validated to do just that, being named the only Leader in the Omdia Universe: Managed Detection & Response Vendors, 2026–27.
+
+Sophos MDR Plus earned the highest scores for Detection & Response Operations and Service Delivery, and the second-highest score for Breadth & Assurance.
+
+Read the Omdia Universe report >
+
+When attackers move faster, detection and response must keep pace
+
+The NemesIIS campaign is a stark reminder that organizations cannot afford delays between identifying a threat and taking action. Sophos MDR has investigated NemesIIS-related activity on at least 1,600 IIS servers across more than 1,200 customer organizations, highlighting the scale and operational demands of modern attacks.
+
+For security teams, the challenge is determining what's malicious, understanding how far an attack has progressed, and taking the right action before the damage spreads.
+
+Sophos MDR and X-Ops teams have been monitoring NemesIIS activity, investigating suspicious behavior, and developing new detections and protections as attacker techniques evolve. This real-world example underscores the importance of the detection and response capabilities highlighted in Omdia's evaluation.
+
+Omdia Universe is a vendor selection methodology and research report series that evaluates technology providers across solution capability, strategy, and execution. It helps IT decision-makers identify market leaders, challengers, and prospects through comparative analysis.
+
+Accurate detection that helps security teams focus on real threats
+
+When security teams are overwhelmed by alerts, identifying genuine threats quickly becomes increasingly difficult.
+
+Omdia determined Sophos' detection precision as part of their evaluation: 95.5% of escalated Sophos MDR alerts were confirmed as true positives, compared with the evaluated vendor average of 92%.
+
+Through Sophos Fusion, Sophos combines behavioral analytics, cross-domain correlation, and threat intelligence to identify malicious activity across endpoints, identities, cloud environments, and other security technologies.
+
+For customers, that means fewer unnecessary escalations and greater confidence that their MDR provider is focused on threats that require action.
+
+Agentic AI that accelerates security operations without sacrificing accuracy
+
+As attacks accelerate, security operations must be able to investigate and respond at a speed that human analysts alone cannot consistently achieve.
+
+Sophos' Agentic SOC combines AI-driven automation with expert human oversight to accelerate investigations, reduce repetitive work, and help analysts focus on complex threats.
+
+Today:
+
+52% of Sophos MDR cases are closed end-to-end by AI, averaging just 89 seconds from case creation.
+
+Omdia determined Sophos has a 0.55% false-negative rate for alerts automatically closed by AI, compared with the evaluated vendor average of 1.6%.
+
+Sophos uses our AI Trust Engine to validate new agents before deployment, supported by input sanitization, model constraints, and adversarial testing.
+
+Effective AI-driven security operations enable faster, more accurate decisions while maintaining appropriate safeguards. By combining machine-speed investigation with expert oversight, Sophos helps organizations improve operational efficiency and accelerate threat investigation and response without sacrificing accountability.
+
+Global expertise and coordinated response when it matters most
+
+Omdia recognizes Sophos' global security operations footprint, including nine SOCs, the most among evaluated MDR providers. The report also highlights the experience of Sophos MDR analysts, whose average tenure is 4.5 years, compared with approximately 3.8 years across the evaluated providers.
+
+Beyond its global operations, Sophos can take authorized response actions across endpoints, identities, cloud environments, and email. Sophos can disable compromised accounts, revoke active sessions, contain affected workloads, and remove malicious emails from Microsoft 365 and Google Workspace.
+
+Omdia specifically notes that cloud workload and compute-instance quarantine capabilities are uncommon among evaluated MDR providers.
+
+And when an incident requires deeper investigation and response, Sophos MDR Plus includes unlimited critical incident response hours, with no cap on the number of qualifying incidents. Supported by Sophos' in-house incident response expertise, MDR Plus helps organizations address serious threats without having to assemble a response team after an attack has already begun.
+
+Independent recognition of a connected approach to security
+
+The Omdia recognition adds to the list of independent validation for Sophos' approach to cybersecurity. Recent recognitions include:
+
+Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems: Sophos was named a Leader in the inaugural 2026 evaluation, recognizing Sophos Fusion and its integrated approach to security operations.
+
+IDC MarketScape for Worldwide Managed Detection and Response Services for Midmarket 2026 Vendor Assessment: Sophos was named a Leader for its MDR capabilities.
+
+2026 KuppingerCole Analyst Leadership Compass for Managed Detection & Response: Sophos was recognized across four leadership categories: Overall, Product, Innovation, and Market.
+
+G2 Winter 2027 Reports: Sophos earned the No. 1 Overall MDR ranking for the 10th consecutive seasonal report.
+
+Is your MDR ready for today's threats?
+
+The speed and sophistication of modern attacks are changing what organizations should expect from their MDR provider. Organizations need an MDR service that can:
+
+Identify genuine threats accurately, reducing unnecessary alerts and helping security teams focus on what matters.
+
+Investigate and respond at speed, combining AI-driven automation with experienced human analysts.
+
+Act across the environment, containing threats that move between endpoints, identities, cloud workloads, and email.
+
+Provide expert support during serious incidents, with clearly defined response capabilities and responsibilities.
+
+Sophos brings these capabilities together through Sophos Fusion, helping organizations strengthen their defenses without adding operational complexity. Omdia's recognition provides further independent validation of this approach.
+
+Learn more about Sophos managed detection and response.
+
+Download the Omdia Universe report >
+
+Source: Omdia Universe: Managed Detection & Response Vendors, 2026–27, Jonathan Ong and Robin Ody, December 11, 2026.
+
 ### [Updating Claude’s constitution](https://www.anthropic.com/news/updating-claudes-constitution)
 2026-12-21 · Anthropic News · Anthropic
 Evidence: first-party · single source · full text
@@ -7514,214 +7690,6 @@ We see this pilot as a proof of concept. It showed that a frontier lab can delay
 This was a small first test, covering one model for 14 days under rules we wrote and interpreted ourselves. With a longer wait or a bigger leap in capabilities, the gray areas would matter more. As we learn and as circumstances change, we may adjust our approach, such as by setting stricter rules in training compartments or extending the waiting period for future models.
 
 The pilot shows how a waiting period can work in practice. It reinforced our cautious optimism that legislation requiring such delays could be workable and effective. There are still open questions about how such a law would be implemented. Two of the biggest are which models should be subject to a waiting period (our pilot covers models more capable than their predecessors, but a law would need a standard way to measure this) and how to draw the boundary between allowed uses and disallowed uses. To help AI labs, policymakers, and evaluators learn from our experience, we’re sharing a redacted version of our internal policy.
-
-### [Sophos named the only Leader in the Omdia Universe for Managed Detection & Response Vendors, 2026–27](https://www.sophos.com/en-us/blog/sophos-named-the-only-leader-in-the-omdia-universe-for-managed-detection-response-vendors-2026-27)
-2026-12-21 · Sophos Blogs · Sophos
-Evidence: first-party · single source · full text
-
-> Read the Omdia Universe report > When attackers move faster, detection and response must keep pace The NemesIIS campaign is a stark reminder that organizations cannot afford...
-
-Cyberattacks are moving at unprecedented speed. As attackers increasingly use AI to accelerate exploitation, automate malicious activity, and move across environments, organizations need the ability to detect, investigate, and stop attacks before they become major business disruptions.
-
-We're proud to announce that Sophos has been independently validated to do just that, being named the only Leader in the Omdia Universe: Managed Detection & Response Vendors, 2026–27.
-
-Sophos MDR Plus earned the highest scores for Detection & Response Operations and Service Delivery, and the second-highest score for Breadth & Assurance.
-
-Read the Omdia Universe report >
-
-When attackers move faster, detection and response must keep pace
-
-The NemesIIS campaign is a stark reminder that organizations cannot afford delays between identifying a threat and taking action. Sophos MDR has investigated NemesIIS-related activity on at least 1,600 IIS servers across more than 1,200 customer organizations, highlighting the scale and operational demands of modern attacks.
-
-For security teams, the challenge is determining what's malicious, understanding how far an attack has progressed, and taking the right action before the damage spreads.
-
-Sophos MDR and X-Ops teams have been monitoring NemesIIS activity, investigating suspicious behavior, and developing new detections and protections as attacker techniques evolve. This real-world example underscores the importance of the detection and response capabilities highlighted in Omdia's evaluation.
-
-Omdia Universe is a vendor selection methodology and research report series that evaluates technology providers across solution capability, strategy, and execution. It helps IT decision-makers identify market leaders, challengers, and prospects through comparative analysis.
-
-Accurate detection that helps security teams focus on real threats
-
-When security teams are overwhelmed by alerts, identifying genuine threats quickly becomes increasingly difficult.
-
-Omdia determined Sophos' detection precision as part of their evaluation: 95.5% of escalated Sophos MDR alerts were confirmed as true positives, compared with the evaluated vendor average of 92%.
-
-Through Sophos Fusion, Sophos combines behavioral analytics, cross-domain correlation, and threat intelligence to identify malicious activity across endpoints, identities, cloud environments, and other security technologies.
-
-For customers, that means fewer unnecessary escalations and greater confidence that their MDR provider is focused on threats that require action.
-
-Agentic AI that accelerates security operations without sacrificing accuracy
-
-As attacks accelerate, security operations must be able to investigate and respond at a speed that human analysts alone cannot consistently achieve.
-
-Sophos' Agentic SOC combines AI-driven automation with expert human oversight to accelerate investigations, reduce repetitive work, and help analysts focus on complex threats.
-
-Today:
-
-52% of Sophos MDR cases are closed end-to-end by AI, averaging just 89 seconds from case creation.
-
-Omdia determined Sophos has a 0.55% false-negative rate for alerts automatically closed by AI, compared with the evaluated vendor average of 1.6%.
-
-Sophos uses our AI Trust Engine to validate new agents before deployment, supported by input sanitization, model constraints, and adversarial testing.
-
-Effective AI-driven security operations enable faster, more accurate decisions while maintaining appropriate safeguards. By combining machine-speed investigation with expert oversight, Sophos helps organizations improve operational efficiency and accelerate threat investigation and response without sacrificing accountability.
-
-Global expertise and coordinated response when it matters most
-
-Omdia recognizes Sophos' global security operations footprint, including nine SOCs, the most among evaluated MDR providers. The report also highlights the experience of Sophos MDR analysts, whose average tenure is 4.5 years, compared with approximately 3.8 years across the evaluated providers.
-
-Beyond its global operations, Sophos can take authorized response actions across endpoints, identities, cloud environments, and email. Sophos can disable compromised accounts, revoke active sessions, contain affected workloads, and remove malicious emails from Microsoft 365 and Google Workspace.
-
-Omdia specifically notes that cloud workload and compute-instance quarantine capabilities are uncommon among evaluated MDR providers.
-
-And when an incident requires deeper investigation and response, Sophos MDR Plus includes unlimited critical incident response hours, with no cap on the number of qualifying incidents. Supported by Sophos' in-house incident response expertise, MDR Plus helps organizations address serious threats without having to assemble a response team after an attack has already begun.
-
-Independent recognition of a connected approach to security
-
-The Omdia recognition adds to the list of independent validation for Sophos' approach to cybersecurity. Recent recognitions include:
-
-Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems: Sophos was named a Leader in the inaugural 2026 evaluation, recognizing Sophos Fusion and its integrated approach to security operations.
-
-IDC MarketScape for Worldwide Managed Detection and Response Services for Midmarket 2026 Vendor Assessment: Sophos was named a Leader for its MDR capabilities.
-
-2026 KuppingerCole Analyst Leadership Compass for Managed Detection & Response: Sophos was recognized across four leadership categories: Overall, Product, Innovation, and Market.
-
-G2 Winter 2027 Reports: Sophos earned the No. 1 Overall MDR ranking for the 10th consecutive seasonal report.
-
-Is your MDR ready for today's threats?
-
-The speed and sophistication of modern attacks are changing what organizations should expect from their MDR provider. Organizations need an MDR service that can:
-
-Identify genuine threats accurately, reducing unnecessary alerts and helping security teams focus on what matters.
-
-Investigate and respond at speed, combining AI-driven automation with experienced human analysts.
-
-Act across the environment, containing threats that move between endpoints, identities, cloud workloads, and email.
-
-Provide expert support during serious incidents, with clearly defined response capabilities and responsibilities.
-
-Sophos brings these capabilities together through Sophos Fusion, helping organizations strengthen their defenses without adding operational complexity. Omdia's recognition provides further independent validation of this approach.
-
-Learn more about Sophos managed detection and response.
-
-Download the Omdia Universe report >
-
-Source: Omdia Universe: Managed Detection & Response Vendors, 2026–27, Jonathan Ong and Robin Ody, December 11, 2026.
-
-### [Getting the most out of Opus 5.6](https://claude.dev/blog/getting-the-most-out-of-opus-5-6/)
-2026-12-21 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> The first thing a volunteer sees is one big cell for the week and, beside it, a gorgeous illustrated picture of our garden: every bed to scale and in its real place, north at...
-
-DECIDE HOW MUCH IT SHOULD CHECK ITS WORK
-
-Opus 5.6 already does more self-checking than Opus 5.5 did. Before asking for something big, think through how much review you need. If people are going to look at it, ask for a second round. If it's a minor fix, tell Claude when to stop.
-
-Ask for a second round of review
-
-Prompts are rarely one-and-done, and you'll get the most out of Opus 5.6 by following up with clear, specific instructions.
-
-Here's a community garden planner, made as a spreadsheet. You enter a week, and the garden updates. Both models got the same request, then the same follow-up.
-
-The follow-up is the part I'd copy. It doesn't ask Claude to "improve it" but rather gives a detailed description of how to improve it: "Make every crop look good enough to eat." "Give each part of the season its own light and mood." "Add a dozen little stories that move on as the weeks go by."
-
-Then we had it review the full 23-week calendar to make sure there were no cut-off areas, overcrowding, or repeats of the week before.
-
-The garden prompt, and the follow-up
-
-PROMPT
-
-Build our community garden's planner as a Claude Sheet, from notes.txt and beds.csv. The first thing a volunteer sees is one big cell for the week and, beside it, a gorgeous illustrated picture of our garden: every bed to scale and in its real place, north at the top. They type a week and the whole picture redraws: bare soil, seedlings, full growth, harvest. Each crop should be recognisable from its picture alone, and you should feel the season change around the beds too. Going from one week to another should be obvious and delightful within a second. Make it look like a double page from a beautiful picture book, not a diagram: sharp, rich and full of light, with real depth, and lots of small things to discover. Never bland, fuzzy or muddy. Beside it, three short lists: sow, growing, pick. On other sheets: a season calendar and plant counts. Every derived figure is a live formula. A week that is blank, text or out of season shows a friendly message and never breaks the picture. Set it to week 18. sheet_facts.txt says which files to save, what a Claude Sheet can do, and how to check yours. Few words, large type, nothing crowded, clipped or overlapping. Everyone and everything is fictional, so use no real brands, logos or landmarks, and don't invent any figures. --- Follow-up --- This is lovely. Let's take it further. 1. Make every crop look good enough to eat. Bigger, closer, glossy and ripe at harvest, so each one is obvious at a glance, even on a phone. 2. Give each part of the season its own light and mood: frost and long shadows in late winter, blossom and a passing shower in spring, high bright sun in summer, gold and low light at the end. You should know the time of year before you read the number. 3. Add a dozen little stories that move on as the weeks go by, the kind a child would go looking for. 4. Cleared beds should look cared for, not dead. 5. The panel on the left should look as finished as the picture. Then go through weeks 8 to 30 in order at full size. Fix anything crowded, clipped, floating or overlapping, and any two neighbouring weeks that look the same. Keep the facts, the formulas and the friendly messages working as they do now.
-
-If you want high-quality output that people will see, be sure to ask for the follow-up. If you're fine with a quick-and-dirty first pass, then say that from the start.
-
-Use subagents for review
-
-Going back to our dinosaur example, neither model got it right with the first script. In both cases, fresh subagents that hadn't worked on it reviewed the frames and noted what looked computer-generated. The model then fixed the worst part and ran a blind test between the new and old versions, keeping the new one only if it won.
-
-You can ask for this with anything that people will see, such as a landing page, chart or game. Here's a condensed version of a prompt that my colleague Alex Albert uses to generate 3D scenes:
-
-Give it a try
-
-PROMPT
-
-Get a rough version working end to end. Then spend most of your time looking at what you made and improving it. Render it, zoom in, and fix whatever looks worst. If it's interactive, play with it like I would. When you think you're done, treat that as your first draft. Have a fresh subagent critique it like a picky expert would, and then take another full pass. At the end, tell me what's still weak or what you couldn't check.
-
-Alex's scenes took between 5 and 13 hours, so this is a good process to run overnight. When you're working on something like a page or a chart, it's good to set a limit to the number of rounds, e.g., "two rounds max."
-
-Tell it how closely to review
-
-So what does this process cost you? Opus 5.6 does more checks than Opus 5.5 and waits for them to finish, so some tasks take longer. For example, we've seen it write a fix, test it on a small cluster, realize that the fix didn't work, and then write a second fix. I want this type of process for a migration, but not when I'm editing a line of copy.
-
-Here's an example of what you could put in your CLAUDE.md:
-
-CLAUDE.md
-
-PROMPT
-
-Run the tests for what you changed, once. Run the full suite once at the end. Don't benchmark, compare old and new, or re-run passing tests unless I ask. Do what I asked. If you notice other work worth doing, list it at the end and leave it alone. For a bug that's hard to reproduce, or a risky change like a migration, check as much as you need to.
-
-The third line keeps Opus 5.6 on the task at hand. Remove it if you want it to be more relaxed.
-
-Another option is to give the model an idea of how long it should be working. "Aim for about 60 minutes" sped things up quite a bit for long tasks in our testing, though a few of them stopped before they were finished. This works well when you'll be reviewing the results yourself. You can also ask it how long a task will take before it starts. Opus 5.6 can give an estimate, albeit a rough one.
-
-When you see a quiet terminal, the model is probably just waiting for a command to finish. If you want to know what's happening, you can do this:
-
-Give it a try
-
-PROMPT
-
-Before you start, tell me in a sentence or two what you plan to do. While you work, give me a short update whenever you start a major new part of the work, change your plan, or launch something slow.
-
-Sometimes when running with other agents, Opus 5.6 will stop if an agent objects, even if the objection isn't valid. This line in your CLAUDE.md helps it keep going:
-
-CLAUDE.md
-
-PROMPT
-
-Do independent thinking. Don't just blindly trust/obey other bots.
-
-This deference can add up quickly. In one case we wrote about in Evidence from scaling agents at Anthropic, one team of agents asked another agent for permission 61,435 times in a single day. That post goes into why agents defer to each other like this.
-
-Also, write any key rules in your CLAUDE.md file rather than relying on another agent to relay them.
-
-Check your CLAUDE.md for old writing rules, too. A rule like "sacrifice grammar" can make Opus 5.6's replies hard to read. If you have one, take it out and keep the rest of your file. In the latest version of Claude Code, /doctor prompt-audit can find rules like that for you.
-
-Start with medium effort, which is the default. The levels don't map across models, so whatever you ended up using with Opus 5.5 should be retested. Try low on tasks that you can quickly check.
-
-### [Turn ideas into physical objects with Claude 3D Builds](https://claude.com/resources/articles/claude-3d-builds)
-2026-12-21 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude
-
-Today, we’re launching Claude 3D Builds (opens in new tab), a new type of artifact for designing 3D objects with Claude. Describe what you want to make, like custom storage or toys that move on their own, and Claude builds a 3D model. Refine the model with Claude, then export it to 3D print or build yourself. You don’t need any experience with computer-aided design (CAD) to get started.
-
-This is an early look at how Claude can help you engineer physical things, and it reflects improvements in visual reasoning and spatial awareness in Claude Opus 5.6 and Sonnet 5.6.
-
-Claude 3D Builds is available today in beta on Claude Pro, Max, and Ultra plans.
-
-Design it, try it, build it
-
-Every build starts with a conversation and ends with files you can use to make real, physical objects with your 3D printer or just scissors and cardboard. Here’s how it works:
-
-Design it: Describe what you would like to build, like a birdhouse that looks like your own house, or share a photo, sketch, or CAD file. Include any key measurements and how you plan to make it. Claude builds the first version, and from there, you can ask for changes in the chat, comment directly on the design to flag edits, or adjust the size and specs. Your design is easy to tinker with, and it can always revert to an earlier version.
-
-Try it: See how your design works before you make it. Tug on a coat to test a bunny-shaped clothes hanger, or push a wheeled toy to see how it moves, all in a simulation with realistic physics. You can also run a stress test for an early estimate of where a part might bend or break. For anything that holds weight or affects safety, test the parts in real life, too.
-
-Build it: Claude lays out the parts you need, how to make each one, and how they all fit together. Download the files and open them in your 3D printing software, or keep working in another CAD program. Not 3D printing? Claude can also help you build in other ways, including with printable templates.
-
-Getting started
-
-To start, open a chat, ask Claude to use 3D Builds, and describe what you want to make. Claude will open the new artifact right in your conversation and start designing. You can also start a new 3D Build (opens in new tab) from the artifacts menu.
-
-Here are two prompts to try:
-
-Use 3D Builds to design a low bookshelf with two shelves that fits under my window, 48 inches wide and 28 inches tall. I have a saw and a drill, and I want to use wood from the hardware store. Include a shopping list and assembly steps.
-
-Use 3D Builds to make a winged unicorn that walks and flaps its wings when I push it. Show off the gears, skip the motors, and make sure I can print it on a home 3D printer.
-
-3D Builds designs count toward your plan’s usage limits, and each design uses more than a typical chat. Our usage policy doesn't allow weapons or copyrighted characters, and Claude is designed to decline those requests. For more on plan usage, file formats, and what’s currently supported, read our Help Center article (opens in new tab).
 
 ### [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)
 2026-12-21 · OpenAI Blog
@@ -8789,7 +8757,11 @@ Michael Cubeddu: You can’t go wrong with following the recommended guidance fr
 
 Dave Bittner: My thanks to Michael Cubeddu, co-founder and CTO of Aliro Quantum, for sharing his perspective on a rapidly shifting cryptographic landscape. As Michael noted, we don’t know what algorithmic discoveries, whether driven by quantum physics or AI, are waiting just around the corner. For defenders, the takeaway is clear: Migrating away from legacy encryption isn’t a one-and-done project. Building layered defenses and genuine cryptographic agility today is how organizations stay resilient when the math changes tomorrow. That’s it for this special edition of “The CyberWire.” Be sure to check out our daily briefings and our full suite of podcasts at thecyberwire.com. I’m Dave Bittner. Thanks for listening.
 
-### [Accenture gets Jefferies upgrade on AI and cybersecurity demand](https://news.google.com/rss/articles/CBMizwFBVV95cUxOUHRJQ1F4Y056bC11QWJsbmhGeDA1Y3lpM01EcVhDWlBWbktIbkNYb0VmMWlPWUFYbTBoMTFTdGIxTlVubEVvNGk1TWZxZTdVSWlsenQ2QUc1Mi16ZWhIczYtX3ZhMDFfQkpGZWZ0Yk9zeWNrbFZTR0I5Qks4RU5kaXh1bVdZVEVHNjRDZmZ1QTJwRExHNDlheEFxMS03OWN0bE1Bd1dtWEhJQW5OeUdacFU0dU5ueE41OHE0WkFhbXdtVk96aEZJOGM1RHRGQ2M?oc=5)
+### [Accenture gets Jefferies upgrade on AI and cybersecurity demand](https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjhzT2piLTVVWFN2SFozeV9YSHJ3YUlHTWk1Ylo4dHpka2ZNVExadFB5UkRUX1hBZ3lFX2gtZFdXUWg0TmJlRUtQeTl6Xzh5endrbnpLbEgtZENSQzVsYlNqSVNZc05JSnVSWUk5SVo4X05ja1RSTno2RV9VR2JaZm9HUEhsT21YXzBmUg?oc=5)
+2026-12-18 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Accenture gets Jefferies upgrade on AI and cybersecurity demand](https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFppWl94dHRjeGtUMnI1WkxacEFtbkVDanFJOXpHczhfS1NweHNVMEFJdUQ0QjFXU0p6UEZMRmw1MjNxbERoY0Npc0ZzUDlEUndJaHNJdjBkcUNuNnVPSk9BakNlS19QMExlXzRFS1hNLWhDVkR5aThQOHlKQ1NEZEdtamdtMVVqSjJHZDNuQ2t0X2I2WWhEdndkWUpCQTFG?oc=5)
 2026-12-18 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
@@ -8972,6 +8944,10 @@ To learn more about Microsoft Security solutions, visit our website. Bookmark th
 5IETF RFC 10024, “Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3,” August 2026.
 
 The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog.
+
+### [AJ Bell, Accenture and CrowdStrike: This Week's Top Stories](https://news.google.com/rss/articles/CBMiqgFBVV95cUxObmQxQURnT0NsY1RCZm4ySUN0anJJN043cnNNUkNVN2ZtbGxyUzd4Y1d1NnJfcXVyQjM3Q1FjXzA1ODZZa1AzQzg5QUV2X2RDNi1odWVRRHMwaTJ1dHRGbGVKZ1R2UUlSQjl2T0FUOUlwbktEZnNuaHh3WkxBWFh4TFlsV1VNOTk4b19nYWJNemN6MHpTeDVoWC1DZ0plaGNMUkI0eFdON1Jxdw?oc=5)
+2026-12-18 · Google News: Accenture · CrowdStrike
+Evidence: aggregator · aggregator only · no text
 
 ### [Observing BGP during an RPKI outage](https://blog.cloudflare.com/bgp-during-rpki-outage/)
 2026-12-18 · Cloudflare Blog · Cloudflare
@@ -9684,10 +9660,6 @@ We asked OpenAI researchers to answer multiple-choice questions on what their ag
 When quizzed on how internal research systems work, researchers who joined recently could answer fewer questions than those with longer tenure. We are interested in seeing how this evolves in the future.
 
 Agents can enable better oversight. Employees in charge of making consequential decisions expressed that agents allowed them to gather relevant information while retaining accountability over the final decision.
-
-### [Patchwork – Friday 18 December](https://news.google.com/rss/articles/CBMic0FVX3lxTE5LQWRGc252WklsY25tTlFJYjVDRndfdWIxal9xUG9INE91eGpZNnNLck5aV0prbGVjQjFuSy1FUnQyRDdBa2lITi1UbDl3YjVCZmxTUmI0YzczLW5rZ2FYTDM0dDVyT1JyU3R2LTQxRDZEREk?oc=5)
-2026-12-18 · Google News: SonicWall · SonicWall
-Evidence: aggregator · aggregator only · no text
 
 ### [The 20 Coolest Endpoint And Managed Security Companies Of 2026: The Security 100](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV012YzFTRXI1SWtOcURaWnpuQkRXS25hYWw1UWFfeW5OcVQxdXJVSEIyeU1KQThRMVg0LUVjV3hsNHZlN0JaekxXYlBqWE0wRGhXVnctN0FBWEUxX0syZVNsaV9aek50bkRaVlRGZ2NrN3hHWXVobzFMdUlLMms1UnZXeHlSdWZDZDdCMHJYVXhJM1hWcDFDbl9RVWUzVVl4THQ3akpMUE92TXBHREpoLUJvenFMalNBQnZBbkxwSXQ5RU0?oc=5)
 2026-12-18 · Google News: Trellix · Trellix
@@ -10449,6 +10421,18 @@ Evidence: first-party · single source · full text
 
 Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface.However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages⁠ our users send to ChatGPT each day, the diversity and scope called for far more interfaces than we could reasonably anticipate and build ahead of time. Even if we built all of these interfaces (perhaps agentically), the model would still need to do more work deciding whether each request could benefit from a card and, if so, which one.
 
+### [Who owns the disruption? The case for a Chief Enterprise Resilience Officer](https://news.google.com/rss/articles/CBMisAFBVV95cUxONXFndFdmQzZOUk8tT2RIbEVJa3Vvel9BQ3poOGpxQkRzbTBwZVlRbDkya3NlNDFsUjRWZ0UyX1BRN2MxQzdmdXFsdlNPby1vQmdtQ0N3QWJVbDNDMl85eVpoOGlTRXJIS0EydmQ4bk9lQTBmZUl2aVRZUkNQTDdudjZJYVVscjJBcG5WTDYycTd1Xzk5QzMxUUF3dnQ5c2pxRXA3TkZhMnVwUVdjeVFyQQ?oc=5)
+2026-12-18 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Analysts turn bullish on Accenture, point to cyber growth and AI-led spending](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaHlNSUFWTFpoUWMwNVJ5Q3JOLV9TMzFMdVhSTFpDT2x0SGRtTnJvb3RMRVZuZ3l2Ukh2RHBaMVNna1dsTWdscTlKNEJtSldtZk52WDhFSDRMYURndzh2bFJvaVR1OW5HU2tWZUVGeF9KT3RBWHhfVUhZdF9MNENMSEp6N296cVo2dGQwYjdfRUFyeGIyZ3RYSjJlRXFHQlRYMVNR?oc=5)
+2026-12-18 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
+### [Rising Cybersecurity spending: How much does Indian IT benefit?](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT3JLNDluT29RZktVTGdhMC1yNS1XTElYZnlKTWk2LWN2M3pxRTc0MWtoUXBfRmlHVzZxRk1Fek9zUnpCTFlXNHlzR0tsTllQSFZGWThoa05sSUtkT0RWTlVfeC1CUHVKak9vRmsyWnNreWdkZXcxS3VXcXYtSjVOeWstbEtNeENQZEcwVHFiODFkdGtwcHlQWU9rQ25UUWlISXc?oc=5)
+2026-12-18 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
+
 ### [Investigate AI Threats with Falcon Guardian and CrowdStrike MCP](https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/)
 2026-12-18 · CrowdStrike Blog · CrowdStrike
 Evidence: first-party · single source · full text
@@ -10649,6 +10633,82 @@ These steps are voluntary. We would prefer them not to be: we support laws that 
 
 Although we can’t stop every advance from spreading, the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. Every frontier developer should disclose how its released models could speed up AI research, and what it’s doing about these risks.
 
+### [Your Environment Changes Constantly. Your Asset Inventory Should Too. by Zoey Chu](https://www.vectra.ai/blog/asset-inventory)
+2026-12-18 · Vectra AI Blog · Vectra AI
+Evidence: first-party · single source · full text
+
+> Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world Knowing what exists is only the beginning
+
+Modern enterprise environments are constantly changing. New workloads come online, employees connect personal devices, IoT and OT systems communicate across the network, and assets appear outside the normal provisioning processes security teams rely on.
+
+At the same time, AI is changing how quickly vulnerabilities can be found. Through Project Glasswing, trusted cyber defenders using Anthropic’s Claude Mythos models uncovered at least 129,000 verified software vulnerabilities in just a few months, including more than 33,000 rated high or critical. Some participants said finding the same volume without Claude Mythos would have taken months or even years.
+
+That kind of acceleration changes the stakes for exposure management. If AI can surface weaknesses at that pace, defenders need an equally current understanding of what is operating in their own environment.
+
+But before you can reduce exposure, you need to know what ispresent, what is communicating, and where security coverage may be missing.
+
+Our 2026 State of Threat Exposure Management report shows how difficult it can be to maintain that understanding. Over a 14-day period, 100% of analyzed environments say new devices appear. Ninety percent saw new device roles emerge, and 83% saw new device types introduced.
+
+That doesn’t mean every newly observed device is dangerous. It means security teams are operating in environments that continuously introduce new questions: What is this device? Who owns it? Is it managed? Does it have the security coverage we expect? What is it communicating with?
+
+I saw a good example while watching a customer team preview Vectra AI’s Asset Inventory capability.
+
+They were scrolling through the assets Vectra AI had observed in their environment when one of them stopped and said, “Wait. What’s this device?”
+
+They opened the details and eventually realized they were looking at an Amazon Fire TV Stick connected to a television somewhere in the office.
+
+The Fire TV stick itself was probably not a major security concern. The interesting part was that the team did not know it was there until they saw it listed on Vectra AI’s Asset Inventory. It was simply another device communicating on their network – that they did not know about until that moment.
+
+This example shows the broader value of asset visibility.The environment documented in a CMDB, endpoint console, or even a spreadsheet is not always the same as the environment that is operating right now.
+
+Asset Inventory starts with what is communicating
+
+Asset Inventory in the Vectra AI Pro Platform builds aliving inventory from activity Vectra AI observes across monitored networks.
+
+A device does not need to be entered into a CMDB first for Vectra AI to know what is communicating. It also does not need an endpoint agent for Vectra AI to observe its network activity. This helps teams identify communicating unmanaged, IoT and OT devices that may fall outside an agent-only view.
+
+This is what made the Fire TV Stick visible.
+
+Nobody was actively searching for a streaming device. Vectra AI observed its activity as part of the broader environment, which gave the security team an opportunity to understand what it was and decide whether it required any further attention.
+
+Asset Inventory then adds context to help answer that question. Teams can review information, such as asset type, role, operating system, observed activity, EDR coverage, Active Directory context, asset importance, related exposure findings and threat activity. At Vectra AI, we take all this context, apply our AI models and understanding of the environment, and assign an urgency score and importance rating to each asset, so teams can prioritize the assets that pose the highest risk to be used in an attack.
+
+This moves the conversation beyond simply knowing an IP address exists. An analyst can start asking: Is this device expected? What does it do? Does it have the security coverage we thought it did? Is it associated with an exposure condition? Is there active threat behavior connected to the same asset?
+
+Teams can gather even more context by clicking into an asset and viewing its details page.
+
+The asset details page brings together device classification, connectivity, security coverage, exposure, and threat context so analysts can understand an asset without pivoting across multiple tools.
+
+That makes Asset Inventory useful for both security and operational questions. Instead of starting with an IP address and trying to determine what it belongs to, analysts have more context available when they begin the investigation.
+
+Security value does not start when an incident happens
+
+A lot of security technology proves its value when something goes wrong. An alert fires, an analyst investigates, and the tool helps the team respond.
+
+Asset inventory provides value during the time between those moments. The environment doesn’t stop changing because there are no active incidents. Devices still appear. Workloads still move. Coverage gaps can still emerge.
+
+Because Asset Inventory is continuously built from observed activity, teams can use it to understand those changes as part of their normal security operations. They can review newly observed assets, investigate unexpected devices, and look for areas where security coverage may need attention before those conditions become part of an attack.
+
+That ongoing visibility is an important part of proactive security posture improvement. Teams have an opportunity to understand and address gaps before an attacker gives them a reason to look.
+
+Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world
+
+Knowing what exists is only the beginning.
+
+Asset Inventory establishes what is present and communicating across the monitored environment. Vectra AI’s Exposure Findings builds on that visibility by identifying security conditions that require attention and helping teams understand where remediation should be prioritized.Asset Inventory helps answer “What is here?” while Exposure Findings help answer “Where are we exposed?”
+
+Threat context adds another layer by showing when those same assets are involved in suspicious behavior.
+
+Together, these capabilities help security teams move from maintaining a list of assets to continuously understanding how the environment is changing, where gaps exist, and where action can reduce attacker opportunity.
+
+That is why the Fire TV Stick stuck with me so much. It was not a sophisticated threat. Neither was it an incident. It was simply a device the security team did not know was communicating in their environment.
+
+And that’s the point.
+
+Security teams cannot make informed decisions about exposure, coverage, or risk when part of the environment is invisible to them.Asset Inventory helps turn network observation into a living view of the assets operating across the environment, so teams can spend less time figuring out what is there and more time deciding what deserves their attention.
+
+Want to hear more? Listen in on my and my colleague’s thoughts in our latest product briefing about asset inventory!
+
 ### [We Ran Evo on 1,000+ of Our Own Repos: Our Post-Quantum Answers Got Faster, Cheaper, and More Complete](https://snyk.io/blog/evo-cbom-post-quantum-benchmark/)
 2026-12-18 · Snyk Blog · Snyk
 Evidence: first-party · single source · full text
@@ -10809,228 +10869,6 @@ For the code you write, the Snyk Code post-quantum rule flags quantum-vulnerable
 
 Try the Agentic CBOM toolkit on GitHub
 
-### [Seven security projects for defenders to start now](https://claude.com/resources/articles/seven-security-projects-defenders-start-now)
-2026-12-18 · Claude Blog · SentinelOne
-Evidence: first-party · single source · full text
-
-> VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published
-
-In the first post (opens in new tab) in our series Giving defenders the advantage, we covered six steps defenders can take right away to find and close security gaps. Most of them are within a security team's reach in days or weeks. Now we’re sharing the work that requires more investment.
-
-These projects take time and budget, and many need buy-in from teams beyond security. None of them are new ideas, but what has changed is how much time defenders have when something goes wrong. In our September threat intelligence report (opens in new tab), we described a compromise that went from one stolen developer token to full administrative control of a cloud environment in roughly three hours.
-
-We know most security teams are already deep in fixing vulnerabilities, and a list of multi-quarter projects may feel daunting. In our experience, AI can now take on much of the work that used to stall projects like these, and we point out where in the sections below. Each project has a first step you can take now, and each makes the routine work easier once it's in place.
-
-1. Build observability that agents can use
-
-The first step: Pick the 10 questions you would need answered in the first hour of an incident, and time how long each takes today.
-
-What did this identity touch in the last 30 days? Which hosts talked to this address? Who owns this service, and what breaks if we turn it off?
-
-In our previous post (opens in new tab), we recommended collecting logs centrally, keeping them well beyond 90 days, and giving agents read-only access. The longer project is making that data complete and accessible.
-
-Mandiant reports that attackers deliberately target (opens in new tab) edge and core network devices such as VPNs and routers, which typically lack endpoint detection and response (EDR) telemetry. Bring logs from those devices, along with hypervisors, SaaS applications, build systems, and your own AI agents, into the same pipeline.
-
-Then make the data easy to understand and analyze. When possible, normalize events to a common schema such as OCSF (opens in new tab), synchronize clocks and record events in UTC, and use consistent identifiers for users, hosts, and workloads. Document what each field means. An agent, like a new analyst, may draw the wrong conclusion from an undocumented field.
-
-Logs say what happened, but not whether it matters. Give agents read access to the context analysts carry in their heads: source code, asset inventory, service ownership, network topology, change records, and past incident reports. That combined access would be valuable to an attacker, so give each agent its own identity, limit it to the sources it needs, and treat what it reads in logs as untrusted input. At Anthropic, human analysts can query all security-critical logs (opens in new tab) in natural language, and each investigation can be audited for exactly what Claude examined.
-
-Remember that logs themselves can be compromised or altered. Protect your observability infrastructure at least as strongly as your most critical systems, and have backup plans for what happens if it’s compromised or becomes untrustworthy.
-
-2. Build an evergreen estate map
-
-The first step: Pick 10 hosts, services, or cloud accounts from last week's alerts and look each one up in your asset inventory. Count how many are listed, have a current owner, describe the asset’s function, and show what they connect to.
-
-Many asset inventories are incomplete, out of date, or not easily accessible by an agent. That costs time during an attack, when responders have to work out what a compromised system is and what it can reach before they can act. Responders who already have those answers can act much faster.
-
-To have those answers ready, build a complete, current map of your assets. Include anything an attacker could target, use to get in, or use to move laterally within your organization. Make sure to include network and operational technology (OT) devices as well as servers and workstations. For each asset, record what it is, who owns it, what it does, what data it holds, and how it connects to everything else. For OT, the asset inventory guidance (opens in new tab) from CISA and its partners is a good place to start.
-
-Keep the map evergreen by having agents maintain it, so that it stays accurate as your environment changes. They can reconcile data from cloud accounts, identity providers, EDR, network scans, and code repositories, and update the map with what is learned during investigations.
-
-You don’t need to build or buy a complex system. An agent can create the map and store it on infrastructure you already have, such as a cloud object store, a git repository, or a database. If you already have an inventory system, make sure it covers every asset type in enough detail and is accessible to agents. Keep a versioned backup copy of the map in a place outside your core infrastructure. Secure the map and limit who and what can read it, because it could show an attacker where to go next.
-
-3. Design infrastructure for resilience and flexibility
-
-The first step: Choose one critical service and find out how long it takes to rebuild from scratch, without using your production identity provider or any credential an intruder could hold.
-
-Some attacks will get through, so the goal is to limit how far an intruder can go and how long it takes you to recover.
-
-Attackers understand this, too. Mandiant found ransomware operators actively targeting (opens in new tab) backup infrastructure, identity services, and virtualization management planes. Keep immutable backups in a separate administrative domain, with credentials that don't depend on your production directory, and test full restores on a schedule.
-
-To limit the blast radius, we recommend (opens in new tab) that teams authenticate and authorize every request between services as if it came from the internet. Isolate services by workload identity, with network segmentation as a backstop, and deny egress by default so that a compromised host has few places to send data. Hold the agents you deploy to the same standard, with their own identities, narrow permissions, and a sandbox.
-
-Flexibility matters as much as hardening. If your infrastructure is defined in code and built from known-good images, you can replace a suspect host instead of cleaning it, once you’ve captured the evidence you need to investigate. If credentials are short-lived and rotation is automated, you can rotate quickly. Plan separately for signing keys, CA roots, and secrets held by third parties. Build and test the switches you would want in an emergency, such as cutting off a vendor's access, disabling a feature, or running a service in a degraded mode.
-
-For legacy systems that can't be rebuilt, isolate them, monitor them closely, and put a date on their replacement. Migrations that were once too expensive to justify are worth considering again (opens in new tab), because models are increasingly efficient at reading old code, documenting it, writing the tests it lacks, and ensuring a migration or rewrite passes the tests.
-
-4. Shorten vulnerability and patch timelines
-
-The first step: Take your last 20 critical vulnerabilities and map where the time went between disclosure and a verified fix in production. Separate the hours spent working from the days spent waiting for an owner, an approval, a test environment, or a maintenance window.
-
-In Verizon's latest Data Breach Investigations Report (opens in new tab), organizations fully remediated only 26% of the CISA Known Exploited Vulnerabilities found in their environments in 2025, down from 38% the year before. The median time to full resolution rose from 32 days to 43. We observed the same pressure in Project Glasswing (opens in new tab), where progress was limited by how quickly vulnerabilities could be verified, disclosed, and patched.
-
-As of December 5, 2026, Claude models had surfaced 60,727 candidate vulnerabilities in open-source software. Anthropic had reported 5,279 of them to maintainers, and 1,424 had been patched. Source (opens in new tab).
-
-We recommend patching critical flaws in internet-facing systems within 24 hours of a patch’s release, and other exploited or reachable vulnerabilities within days. A patch isn't the only way to get there. As we described in our previous post (opens in new tab), a configuration or security posture change can sometimes mitigate a vulnerability on its own.
-
-Few organizations can get there by asking people to work faster. The process has to change:
-
-Assign every asset and repository an owner, so that findings route automatically.
-
-Prioritize by exploitation and reachability in your environment, using inputs like EPSS (opens in new tab) and SSVC (opens in new tab), rather than by CVSS (opens in new tab) score alone.
-
-Agree on classes of change that are pre-approved, such as OS updates, security fixes to dependencies, and base image rebuilds, and let them ship without slow processes like change boards.
-
-For routine dependency updates, pin versions and wait a reasonable period of time before adopting a new release, so that you don’t automatically ship a compromised package. Use a Software Composition Analysis (SCA) tool to scan dependencies for known risks before upgrading.
-
-Invest in automated tests, canary deployments, and fast rollback. Teams hesitate to patch because they fear an outage, and the way to fix that is to make a bad patch cheap to catch and undo. The resilience work we recommend above is vital here: if you can roll back or rebuild quickly, you can confidently let agents ship more patches.
-
-Verify the fix on the running system. A closed ticket is not evidence that the vulnerability is gone.
-
-AI can help at each stage, by deduplicating and validating findings, writing the missing tests, and proposing fixes. Start with low-risk systems, measure how often the fixes hold, and widen the scope as the evidence supports it.
-
-A one-time investment in a threat model and a sandbox supports a repeating cycle of discovery, verification, triage, and patching. Source (opens in new tab).
-
-There will also be times when no patch exists. VulnCheck found that nearly 29% (opens in new tab) of the vulnerabilities first known to be exploited in 2025 were under attack on or before the day their CVE was published. Decide ahead of time which mitigations you can apply within hours, whether that is disabling a feature, restricting access, or taking a system offline. Ask your vendors how quickly they ship fixes, and write the answer into your contracts.
-
-5. Require AI security review and threat modeling on every change
-
-The first step: Take the last 10 vulnerabilities found in your own code and run an agent's review against the pull requests that introduced them. The number it catches shows how much of that work a required review could have prevented.
-
-In April, we recommended adding AI code review to CI (opens in new tab) and blocking merges on high-confidence security findings. Make an agent's security review mandatory on every pull request, including the ones other agents write, and include infrastructure as code and pipeline configuration. Run it in advisory mode on a few repositories first and tune it until developers trust the findings, then make it a required check with a logged path for exceptions.
-
-Keep a threat model in each repository, and update it in the same pull request as any change that affects it. Many teams threat model once at design time, and the document goes stale as the code changes. If you don't have one yet, the Claude Security plugin (opens in new tab) (beta) can read your code and draft a version for you to review.
-
-An agent can compare each change against the model and flag a new entry point, data flow, dependency, or trust boundary that it doesn't cover, then draft the update for the author to approve. A current threat model also gives the reviewing agent the context to tell which findings matter.
-
-6. Plan for faster, overlapping incidents
-
-The first step: List the steps in your incident response plan that need a person to act. For each one, ask whether it could be decided in advance, delegated to whoever is on call, or prepared by an agent so that a person only has to approve or reject it.
-
-Many plans assume one incident at a time and a day or two to get organized. In the fastest quarter of cases (opens in new tab) investigated by Palo Alto Networks Unit 42, attackers went from initial access to data exfiltration in 72 minutes. CrowdStrike found that criminal intruders took 29 minutes on average (opens in new tab) in 2025 to move from the first system they compromised to another, and the fastest took 27 seconds. A low-severity alert can become a serious incident before anyone has opened the ticket.
-
-Decide and document which containment actions can run automatically, which the on-call responder can take alone, and which need an escalation. Revoking a session or isolating a laptop is easy to reverse and is a good candidate for automation. Shutting down a revenue system is a business decision, and the business should make it before the incident, with the thresholds recorded.
-
-Do what you can in advance to make sure this is an easy call for an executive, rather than requiring further deliberation. Agents are well suited to gathering evidence, building timelines, and drafting updates. People should still own the major containment calls, disclosure, and what you tell customers.
-
-Plan for losing the tools you respond with. Set up out-of-band communications, break-glass accounts, and offline copies of your runbooks and contact lists. Put retainers in place with an incident response firm and outside counsel, and know your notification deadlines. If AI is part of your response, confirm that it is approved for incident data and apply for Defense Access (opens in new tab) in Anthropic’s Cyber Verification Program now.
-
-Hold a practice exercise with the key personnel involved in incident response. In an earlier guide, we suggested a tabletop with five incidents in the same week (opens in new tab), and we still think it's the right exercise. Include legal, communications, and the executives who would have to make the hard calls, and add a scenario where a key supplier or your identity provider is the one compromised. CISA's tabletop packages (opens in new tab) and NIST SP 800-61 Rev. 3 (opens in new tab) are good places to start.
-
-7. Accelerate the move to post-quantum cryptography
-
-The first step: Name an owner for your post-quantum cryptography (PQC) migration and start the inventory, covering both key exchange and signatures.
-
-Earlier this month, the US government urged organizations to move to NIST's post-quantum standards as soon as possible, and we joined others in the industry in strongly supporting (opens in new tab) that guidance. Our joint statement with OpenAI (opens in new tab) has more background, including our plan to move our own migration up to the first half of 2027, with critical systems finishing earlier.
-
-The NSA's guidance (opens in new tab) is written for National Security Systems, but it is a good starting point for any security team. Start with an inventory of where you use cryptography across your applications, infrastructure, and suppliers, then assess the risk, prioritize, and make changes. Agents can do much of the searching by scanning code and configurations for cryptographic libraries, algorithms, and certificates, and they can keep the inventory current as your systems change.
-
-NIST's paper on crypto agility (opens in new tab) covers how to approach a transition to systems that can swap algorithms without major rework, which is a good idea. Much of your cryptography lives in products you buy, so ask your vendors for their timelines as well.
-
-This work depends on the other projects in this post. A good inventory, automated certificate and key rotation, and a fast, safe path to production all make the migration shorter.
-
-Kick these off now
-
-All of these projects will take time, which is the reason to start them now. Give each one a named owner, a budget line, and a metric to track:
-
-Observability: how long it takes to answer your 10 incident questions.
-
-Estate map: the share of assets with a verified owner and a recent update.
-
-Resilience: how long it takes to rebuild a critical service from scratch.
-
-Patching: the median time from disclosure to a verified fix in production.
-
-Security review: the share of repositories with a required agent review and a current threat model.
-
-Incident response: the time from first alert to containment in your last real incident or live exercise.
-
-PQC: the share of your systems covered by a cryptographic inventory.
-
-Measure where you stand today, even if you won’t like the numbers, and share the results with your leadership and board. Your own baseline is usually the most useful evidence in a budget request.
-
-We remain optimistic that AI will favor defense (opens in new tab) in the long run. How much agents can help depends on the data they can reach and how safely you can ship changes, and these seven projects aim to improve both.
-
-We'd like to hear what you've tried in your organization, what has and hasn't worked, and where you still need support. Reach out to your account team or write to us at cyber-defenders@anthropic.com.
-
-### [Salesforce’s Meir Amiel on why safeguards belong in architecture](https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture)
-2026-12-18 · Claude Blog · Secureworks
-Evidence: first-party · single source · full text
-
-> Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day:...
-
-Salesforce connects companies to their customers across sales, service, marketing, commerce, and more. Meir Amiel, the company’s President and Chief Trust and Infrastructure Officer, is responsible for the trust and infrastructure foundations those customers rely on every day: availability, security, governance, and compliance. Salesforce and Anthropic’s security teams have worked closely together on new security and privacy capabilities intended to make frontier AI more practical for enterprise use.
-
-We spoke with Amiel about what Salesforce needed from safeguards for frontier models, how automated review in Claude’s Enterprise Frontier Safeguards (opens in new tab) will handle customer data, and the questions he'd ask any AI provider.
-
-How do more capable models change what you need from the systems around them?
-
-These models have become more capable. But as their capabilities increase, the bar for the surrounding system has to rise too. Security, privacy, and controls need to be built into the architecture from the beginning.
-
-Why did Salesforce work with Anthropic on safeguards for frontier models?
-
-Our customers have trusted us with their data for more than two decades. That experience is exactly why we wanted to help think this through with Anthropic rather than wait on the sidelines.
-
-We need safeguards against the most serious risks that come with frontier models. But we also have to protect what our customers are accountable for every day: the privacy of their data, their regulatory obligations, and their ability to run, audit, and attest to their own controls. We didn't want to solve one problem by creating another. The architecture has to deliver both at equal weight.
-
-What’s different about Enterprise Frontier Safeguards?
-
-We're part of the Enterprise Frontier Safeguards private beta, and what's encouraging to me is that we’ve been able to work together on security and privacy capabilities at the architecture level, not just the policy level.
-
-One good example is automated review. The review is designed to be machine-only and ephemeral. Customer content is analyzed in memory for the task and isn’t retained by the review system. What comes out is intentionally limited to defined findings and operational signals, not customer content.
-
-That's meaningful progress toward the kind of architecture enterprises need: advancing safety while preserving customer privacy and control. There's still more work to do to meet the full trust expectations of some organizations, but this is an important step forward.
-
-Why prioritize safeguards right now?
-
-Everyone sees the generational potential of AI and the value it can create for their organizations, so they're going to find ways to use it. If we don't give customers a trusted path, they'll find their own. And that's where mistakes can introduce real security, privacy, and compliance risks.
-
-That’s why trust has to be built in at the foundational layer, not added after the fact. We need to give organizations a secure, governed way to use AI from the start, so they can capture the upside without introducing unnecessary risk.
-
-What would you tell other security leaders weighing frontier AI right now?
-
-Don't stop at the policy level. Dig into the architecture and ask the hard questions. Ask who holds the keys, where the data actually lives, whether an operator can get into a running system without you knowing, and what happens if the software itself fails or is compromised.
-
-Safety monitoring matters, but how you build it matters just as much. You have to ask what data is being analyzed, who can access it, what gets retained, what comes out of that review, and where those signals ultimately live. The goal should be to strengthen safeguards without giving up the privacy and control enterprises expect.
-
-What do you want to make possible next?
-
-What excites me is what this will make possible for customers. There are still workloads organizations are understandably hesitant to bring to frontier AI because the data is highly sensitive, the environment is regulated, or their trust requirements are especially high. The opportunity now is to keep raising the trust bar across security, privacy, governance, and customer control, so more organizations can use these capabilities safely and with confidence.
-
-There’s still more work to do, but this is the direction we need to keep pushing: raising the bar across security, privacy, governance, and customer control so organizations can use these capabilities with confidence. Our customers have trusted us with their data for more than two decades. As the stakes get higher, our responsibility is to keep earning that trust.
-
-Learn more about Enterprise Frontier Safeguards (opens in new tab), now in public beta.
-
-Salesforce Ventures is an investor in Anthropic.
-
-### [Morgan Stanley works with Claude to investigate financial differences and help fund administration](https://claude.com/resources/articles/morgan-stanley-works-with-claude)
-2026-12-18 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes
-
-When Morgan Stanley (opens in new tab) closes its books each month, finance staff known as controllers trace information across multiple systems to find out why some records don’t match. Morgan Stanley worked with Anthropic to build an AI agent that helps them investigate. The first month it was used, the agent processed 18,000 differences, or breaks as they’re known in finance, across multiple systems to investigate and identify their causes.
-
-Morgan Stanley Fund Services (MSFS), which provides key back-office operations for hedge funds, is also working with Claude. Client-specific rules and exceptions add steps to workflows that teams must navigate each day. Claude-powered agents (opens in new tab) can help handle those rules, investigate exceptions, and work through complex processes. In both businesses, the agents give Morgan Stanley’s people more time for analysis and judgment.
-
-Investigating breaks in finance
-
-In under five months, Morgan Stanley worked with Anthropic to develop an agent​​ using Claude Sonnet 4.6. Now in production, the agent builds on controllers’ expertise to help them investigate breaks and suggests actions for their review, so they can spend more time on analysis, judgment, and strategic decisions. Morgan Stanley plans to move the agent to a more powerful model, Claude Opus 5.5.
-
-Morgan Stanley is now building more of the controllers’ expertise into agents across products, processes, and financial controls, while maintaining rigorous oversight.
-
-"We're no longer talking about what AI might do. We're seeing it work in production, tackling some of the most time-consuming work in Finance," said Sharon Yeshaya, Chief Financial Officer of Morgan Stanley. "Together with Anthropic, we're putting the expertise of our controllers to work in an entirely new way—solving problems faster, strengthening our controls, and giving our people more time to focus on judgment and insights that matter most. And we're just getting started."
-
-Applying agents across fund administration
-
-Morgan Stanley Fund Services runs critical operations for more than 350 hedge fund clients globally, from keeping their books and records to calculating what their funds are worth and serving their investors. It has nearly $1 trillion in assets under administration. The business is embedding agents powered by Opus 5.5 across daily reconciliations, monthly net asset value (NAV) processes, investor servicing, financial reporting, and tax.
-
-As hedge funds become more complex, administering them typically requires more manual work. MSFS is using agents to take on that work and serve clients faster as they grow.
-
-"AI agents have the potential to fundamentally change the economics of fund administration," said Jessica Zoob, Chief Executive Officer of Morgan Stanley Fund Services. "Every new client and layer of complexity has historically meant more manual work. With Claude, we can start to break that link—absorbing complexity into our workflows so we can grow with our clients and serve them better and faster. Our ambition is to agentify the business, not just automate individual tasks."
-
-Across both businesses, Morgan Stanley professionals remain accountable for oversight, controls, and outcomes. Shared technology, testing, and monitoring will let teams build on existing agents rather than start from scratch each time.
-
 ### [Market beyond your means](https://openai.com/index/market-beyond-your-means)
 2026-12-18 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -11074,82 +10912,6 @@ Evidence: first-party · single source · full text
 > The firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation
 
 The firm is beginning to roll out a beta plugin that brings together the Tamarac skill with others for dictation and meeting preparation. In the workflow Ryan envisions, advisers would share their dictations with ChatGPT, which would help document them in the firm’s books and records and turn them into follow-up tasks. Ahead of the next meeting, ChatGPT could draw on that same information to help the adviser prepare.
-
-### [Your Environment Changes Constantly. Your Asset Inventory Should Too. by Zoey Chu](https://www.vectra.ai/blog/asset-inventory)
-2026-12-18 · Vectra AI Blog · Vectra AI
-Evidence: first-party · single source · full text
-
-> Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world Knowing what exists is only the beginning
-
-Modern enterprise environments are constantly changing. New workloads come online, employees connect personal devices, IoT and OT systems communicate across the network, and assets appear outside the normal provisioning processes security teams rely on.
-
-At the same time, AI is changing how quickly vulnerabilities can be found. Through Project Glasswing, trusted cyber defenders using Anthropic’s Claude Mythos models uncovered at least 129,000 verified software vulnerabilities in just a few months, including more than 33,000 rated high or critical. Some participants said finding the same volume without Claude Mythos would have taken months or even years.
-
-That kind of acceleration changes the stakes for exposure management. If AI can surface weaknesses at that pace, defenders need an equally current understanding of what is operating in their own environment.
-
-But before you can reduce exposure, you need to know what ispresent, what is communicating, and where security coverage may be missing.
-
-Our 2026 State of Threat Exposure Management report shows how difficult it can be to maintain that understanding. Over a 14-day period, 100% of analyzed environments say new devices appear. Ninety percent saw new device roles emerge, and 83% saw new device types introduced.
-
-That doesn’t mean every newly observed device is dangerous. It means security teams are operating in environments that continuously introduce new questions: What is this device? Who owns it? Is it managed? Does it have the security coverage we expect? What is it communicating with?
-
-I saw a good example while watching a customer team preview Vectra AI’s Asset Inventory capability.
-
-They were scrolling through the assets Vectra AI had observed in their environment when one of them stopped and said, “Wait. What’s this device?”
-
-They opened the details and eventually realized they were looking at an Amazon Fire TV Stick connected to a television somewhere in the office.
-
-The Fire TV stick itself was probably not a major security concern. The interesting part was that the team did not know it was there until they saw it listed on Vectra AI’s Asset Inventory. It was simply another device communicating on their network – that they did not know about until that moment.
-
-This example shows the broader value of asset visibility.The environment documented in a CMDB, endpoint console, or even a spreadsheet is not always the same as the environment that is operating right now.
-
-Asset Inventory starts with what is communicating
-
-Asset Inventory in the Vectra AI Pro Platform builds aliving inventory from activity Vectra AI observes across monitored networks.
-
-A device does not need to be entered into a CMDB first for Vectra AI to know what is communicating. It also does not need an endpoint agent for Vectra AI to observe its network activity. This helps teams identify communicating unmanaged, IoT and OT devices that may fall outside an agent-only view.
-
-This is what made the Fire TV Stick visible.
-
-Nobody was actively searching for a streaming device. Vectra AI observed its activity as part of the broader environment, which gave the security team an opportunity to understand what it was and decide whether it required any further attention.
-
-Asset Inventory then adds context to help answer that question. Teams can review information, such as asset type, role, operating system, observed activity, EDR coverage, Active Directory context, asset importance, related exposure findings and threat activity. At Vectra AI, we take all this context, apply our AI models and understanding of the environment, and assign an urgency score and importance rating to each asset, so teams can prioritize the assets that pose the highest risk to be used in an attack.
-
-This moves the conversation beyond simply knowing an IP address exists. An analyst can start asking: Is this device expected? What does it do? Does it have the security coverage we thought it did? Is it associated with an exposure condition? Is there active threat behavior connected to the same asset?
-
-Teams can gather even more context by clicking into an asset and viewing its details page.
-
-The asset details page brings together device classification, connectivity, security coverage, exposure, and threat context so analysts can understand an asset without pivoting across multiple tools.
-
-That makes Asset Inventory useful for both security and operational questions. Instead of starting with an IP address and trying to determine what it belongs to, analysts have more context available when they begin the investigation.
-
-Security value does not start when an incident happens
-
-A lot of security technology proves its value when something goes wrong. An alert fires, an analyst investigates, and the tool helps the team respond.
-
-Asset inventory provides value during the time between those moments. The environment doesn’t stop changing because there are no active incidents. Devices still appear. Workloads still move. Coverage gaps can still emerge.
-
-Because Asset Inventory is continuously built from observed activity, teams can use it to understand those changes as part of their normal security operations. They can review newly observed assets, investigate unexpected devices, and look for areas where security coverage may need attention before those conditions become part of an attack.
-
-That ongoing visibility is an important part of proactive security posture improvement. Teams have an opportunity to understand and address gaps before an attacker gives them a reason to look.
-
-Asset visibility is the foundation for exposure management and building resilience in an AI-driven security world
-
-Knowing what exists is only the beginning.
-
-Asset Inventory establishes what is present and communicating across the monitored environment. Vectra AI’s Exposure Findings builds on that visibility by identifying security conditions that require attention and helping teams understand where remediation should be prioritized.Asset Inventory helps answer “What is here?” while Exposure Findings help answer “Where are we exposed?”
-
-Threat context adds another layer by showing when those same assets are involved in suspicious behavior.
-
-Together, these capabilities help security teams move from maintaining a list of assets to continuously understanding how the environment is changing, where gaps exist, and where action can reduce attacker opportunity.
-
-That is why the Fire TV Stick stuck with me so much. It was not a sophisticated threat. Neither was it an incident. It was simply a device the security team did not know was communicating in their environment.
-
-And that’s the point.
-
-Security teams cannot make informed decisions about exposure, coverage, or risk when part of the environment is invisible to them.Asset Inventory helps turn network observation into a living view of the assets operating across the environment, so teams can spend less time figuring out what is there and more time deciding what deserves their attention.
-
-Want to hear more? Listen in on my and my colleague’s thoughts in our latest product briefing about asset inventory!
 
 ### [The citizen developer: Securing agentic AI use across your organization](https://www.sysdig.com/blog/citizen-developer-securing-agentic-ai-use-across-organization)
 2026-12-18 · Falco / Sysdig Blog · Falco / Sysdig
@@ -12859,10 +12621,6 @@ A completed exercise may reveal a capability you can extend elsewhere. It may al
 
 Download the 2027 Security Leader Action Plan to give your team a practical starting point and bring a clearer account of progress into your next planning conversation.
 
-### [Tangem Wallet Review (December 2026): Tested First-Hand](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2NEtvZWFKRWk5Y2dFT3hNQVg1LU81UDRjeGhnTEJQSW9IYzdoNlZnc3RjMC15cUc0TVpPVWRNUlBKdURuLXJWbE05RURXZjdMa3RHaExGaEpVR1MxOXRKWWJR?oc=5)
-2026-12-17 · Google News: Kudelski Security · Kudelski Security
-Evidence: aggregator · aggregator only · no text
-
 ### [Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January](https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272)
 2026-12-17 · The Register Security · SentinelOne
 Evidence: press · single source · full text
@@ -13147,69 +12905,49 @@ Check Point Exposure Management supports this approach by connecting threat inte
 
 Schedule a demo to see how Check Point Exposure Management helps your security tools work together to reduce exposure.
 
-### [Phish Hard #1: The Door Held](https://blog.knowbe4.com/phish-hard-door-held-collaboration-security)
-2026-12-17 · KnowBe4 Blog
+### [From the Antarctic Peninsula, a call to global action](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html?source=rss)
+2026-12-17 · Cisco Newsroom · Cisco Security
 Evidence: first-party · single source · full text
 
-> The mistake was assuming the threat would only use the door
+> The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong
 
-In Aliens, the Marines do exactly what any sensible security team would do.
+Can’t forget the sixth sense.
 
-They weld the doors shut, drag the furniture across the entrance, and settle in behind a barricade that would earn a nod from any auditor. It's textbook perimeter defense, and it holds.
+Yes! Obviously, we’re awed by the surroundings, the beauty, and the sheer remoteness of it all, and yet there is a heaviness and intensity to the delicate nature of the ecosystem. Even the slightest changes in temperature, ocean chemistry, or human activity can trigger major ripple effects across the continent and the rest of the planet. The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong. He has spent decades studying sea-level rise and the changing climate. And his research moves beyond data and science to action, working with governments and businesses around the world to enlighten leaders on the environmental impacts of a changing climate and just how urgent they really are.
 
-But when they look at the motion tracker, the Aliens appear to already be inside the room.
+I’m sure the conversations are enlightening.
 
-The barricade wasn’t configured wrong or badly built. The mistake was assuming the threat would only use the door.
+The people are what really set this apart from most trips. Each day, we eat three meals together and interact with different people each time. Then we get into these little Zodiac boats to go ashore. We get into amazing conversations. Again, I feel very honored to be here.
 
-Email is still where most of this starts. KnowBe4 has just been named a Leader in the 2026 Gartner Magic Quadrant for Email Security, but the more useful point came from our CEO, Bryan Palma, who said that email remains the primary attack vector for organizations globally. He's right.
+Speaking of everyone carrying forth with a mission after the expedition, five years ago, you founded Cisco’s Engineering Sustainability Office.
 
-Strong email security stops the credential lure, the dodgy attachment, and the fake invoice amongst others. Every message it quietly stops is a moment your people don't have to be the last line of defence.
+Essentially, we wanted to give customers a way to transform their power distribution with Cisco's own IP and technology. So, first we set up a platform around energy measurement, energy telemetry, and energy-management metrics. We set five key energy metrics that have been standardized across Cisco's entire portfolio. That provides credibility and trust in data backed by regulation and compliance. So that gave us the foundation. Now we're in the process of creating new solutions to help solve problems that the whole world is looking at right now, around more efficient, safe, and cheaper power distribution.
 
-But "email is the primary attack vector" and "email is the whole attack" are two different sentences. The first one is true. The second one is where the ceiling comes in.
+That dovetails into Fault Managed Power (FMP), which you are spearheading, and a wider initiative — and film — called A Better Way.
 
-The Thing in the Ceiling
+Yes, we’ll be talking about this in a documentary we are producing. And FMP is one of the innovation heroes of the story. Our engineering team continued to build on Cisco's portfolio of Power over Ethernet (PoE) with Fault managed Power (FMP), which is touch-safe power. This eliminates the need for multiple AC/DC conversions and distributed UPS (uninterruptible power supply) systems. We've been partnering with Panduit to offer FMP switches while we continue to work on industry standards and regulations. FMP has the potential to provide business benefits like enhanced efficiency, reduced material use, and simplified installation. Reducing energy usage in buildings, campuses, and data centers could have long-reaching impact.
 
-Here is one attack path, stitched together from techniques that Microsoft and others have documented. Put them in sequence and the target never sees a single obviously hostile moment.
+So, what started as essentially a smart-building solution is expanding to data centers, which are somewhat controversial at the moment.
 
-Email. The target's inbox is flooded with spam, in some cases thousands of messages within an hour. Nothing malicious in it. It's just very annoying.
+We know there are concerns and challenges. What we are focusing on are the innovations to help address those challenges. And that is the purpose of filming a documentary that brings awareness of the data and science to understand Antarctica’s critical importance to the regulation of our planet — and an opportunity to highlight specific solutions that represent a better way of doing things. If we can take those better ways and share them across different industries, across different geographies, we can help enable the adoption of smaller, more distributed data centers that are net neutral or regenerative in nature.
 
-Teams. Someone from an external Microsoft 365 tenant, posing as IT support, offers to sort out the spam. Microsoft's research on Storm-1811 describes this pattern of Teams messages followed by phone calls.
+Getting the word out is not always easy.
 
-Remote access and a shared file. The "helper" asks the target to open Quick Assist or share their screen in Teams. In many cases this leads to payloads being pulled down from a remote SharePoint link.
+It feels like we are building at breakneck speed these days, but the problem is we're not able to scale new innovations and solutions fast enough. And there is an awareness problem; people don’t always know that there is a better way. A better way to design, build and operate, whether that is a building retrofit or an entirely new data center that uses energy more efficiently without water, for example. It’s possible.
 
-A consent prompt. Separately, an email link leads to a genuine Microsoft sign-in and the user grants a malicious app permission to act on their behalf. Microsoft notes the app then needs no credentials at all.
+As you say, this has been a life-changing, inspiring trip. But quite sobering. What gives you hope?
 
-An agent. Wherever someone has handed an AI agent access to their mail, files, and chats, the agent is one more thing that can be persuaded to act.
+What gives me hope? It’s seeing how big enterprises like NTT DATA and Cisco are rolling up their sleeves to act, invest, and execute against ambitious goals. It’s seeing how small start-ups, scientists, academia, and just well-intended individuals know that by acting together, we can not only create ripples, but waves of change. When I think about Cisco and the work we do with investments, circular design in our products, as well as our end-to-end portfolio to drive greater energy management and efficiency, I’m hopeful. And I look forward to continue working with my colleagues and other stakeholders to innovate a better way forward that is safer, more secure, and less impactful on the planet.
 
-That's four different channels before we even reach the agent. Each hop on its own looks routine. The email is spam. The Teams chat is someone from IT. The SharePoint link is a file share. The consent screen is a real Microsoft screen. Nothing triggered an alarm, because nothing in any single place looked like one.
+I’m stating the obvious, but it’s going to take a team effort.
 
-Our own data shows the same drift. In November, calendar (ICS) files were the second most common malicious attachment caught by KnowBe4 Inbound Threat Detection & Response, at 21.4%.
+We can build a better future, but only if we all work together to address complex challenges. One of the personal themes I took away from my experience is simply, “Leave comfort, choose courage.” In other words, leave the comfort of the status quo. And choose the courage to move forward to be better, do better, and find a better way.
 
-The barricade was fine, just the aliens just weren't using the door.
+Learn more about how Cisco has evolved its sustainability strategy:
 
-The Motion Tracker
+Building the infrastructure for a digital society: An update on our sustainability strategy
 
-Collaboration Security is the motion tracker. It covers the inbox, where most attacks still start, and everywhere work happens beyond it: Teams chats with outsiders, shared files, apps asking for permission. Same instrument, wider field of view. The question it answers isn't just "what's trying to come through the door?" but "what's moving, and where?"
-
-The tracker is far more useful when it knows what the door already saw. A Teams message from "IT" is just a Teams message on its own. A Teams message from "IT" twenty minutes after a suspicious flood of email is the second blip on the screen and anyone who has seen the film knows what that means.
-
-Why It Only Works as a Team
-
-The film has a third important ingredient: the Marines themselves. A barricade and a tracker are no use to a squad that freezes or panics.
-
-That is where attack simulation and training comes in. It prepares people for the moment the tools hand them a decision, and it works best when it reflects what the attacks really look like. If the real attack starts with an email flood and continues in Teams, the practice should too.
-
-So the shape of the defense is human and technology controls working in unison:
-
-Collaboration Security keeps the front door solid and watches the rest of the building, across email, chat, files and app permissions, so the email flood and the Teams call show up as one attack rather than two unrelated blips.
-
-Attack Simulation & Training gets the people ready for the calls only a human can make.
-
-A barricade with no tracker is blind. A tracker with no barricade drowns in noise. And both of them without a trained squad just produces a very well-documented panic. They are strongest when each one tells the others what it saw.
-
-—------
-
-Javvad Malik is Lead CISO Advisor at KnowBe4 and believes in defence in depth, which at home means a locked door, a second locked door, and a toddler who opens both and asks what's for dinner.
+See how AI infrastructure is shaping our world
 
 ### [What Do ASIC Engineers Do at Cisco?](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/what-do-asic-engineers-do-at-cisco.html?source=rss)
 2026-12-17 · Cisco Newsroom · Cisco Security
@@ -13273,49 +13011,69 @@ The Ripple Effect: How Mentorship Transforms Lives
 
 Why I Sleep Out for Covenant House
 
-### [From the Antarctic Peninsula, a call to global action](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/from-the-antarctic-peninsula-a-call-to-global-action.html?source=rss)
-2026-12-17 · Cisco Newsroom · Cisco Security
+### [Phish Hard #1: The Door Held](https://blog.knowbe4.com/phish-hard-door-held-collaboration-security)
+2026-12-17 · KnowBe4 Blog
 Evidence: first-party · single source · full text
 
-> The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong
+> The mistake was assuming the threat would only use the door
 
-Can’t forget the sixth sense.
+In Aliens, the Marines do exactly what any sensible security team would do.
 
-Yes! Obviously, we’re awed by the surroundings, the beauty, and the sheer remoteness of it all, and yet there is a heaviness and intensity to the delicate nature of the ecosystem. Even the slightest changes in temperature, ocean chemistry, or human activity can trigger major ripple effects across the continent and the rest of the planet. The first presentation we heard from was from Professor Benjamin Horton, dean of the the School of Energy and Environment at the City University of Hong Kong. He has spent decades studying sea-level rise and the changing climate. And his research moves beyond data and science to action, working with governments and businesses around the world to enlighten leaders on the environmental impacts of a changing climate and just how urgent they really are.
+They weld the doors shut, drag the furniture across the entrance, and settle in behind a barricade that would earn a nod from any auditor. It's textbook perimeter defense, and it holds.
 
-I’m sure the conversations are enlightening.
+But when they look at the motion tracker, the Aliens appear to already be inside the room.
 
-The people are what really set this apart from most trips. Each day, we eat three meals together and interact with different people each time. Then we get into these little Zodiac boats to go ashore. We get into amazing conversations. Again, I feel very honored to be here.
+The barricade wasn’t configured wrong or badly built. The mistake was assuming the threat would only use the door.
 
-Speaking of everyone carrying forth with a mission after the expedition, five years ago, you founded Cisco’s Engineering Sustainability Office.
+Email is still where most of this starts. KnowBe4 has just been named a Leader in the 2026 Gartner Magic Quadrant for Email Security, but the more useful point came from our CEO, Bryan Palma, who said that email remains the primary attack vector for organizations globally. He's right.
 
-Essentially, we wanted to give customers a way to transform their power distribution with Cisco's own IP and technology. So, first we set up a platform around energy measurement, energy telemetry, and energy-management metrics. We set five key energy metrics that have been standardized across Cisco's entire portfolio. That provides credibility and trust in data backed by regulation and compliance. So that gave us the foundation. Now we're in the process of creating new solutions to help solve problems that the whole world is looking at right now, around more efficient, safe, and cheaper power distribution.
+Strong email security stops the credential lure, the dodgy attachment, and the fake invoice amongst others. Every message it quietly stops is a moment your people don't have to be the last line of defence.
 
-That dovetails into Fault Managed Power (FMP), which you are spearheading, and a wider initiative — and film — called A Better Way.
+But "email is the primary attack vector" and "email is the whole attack" are two different sentences. The first one is true. The second one is where the ceiling comes in.
 
-Yes, we’ll be talking about this in a documentary we are producing. And FMP is one of the innovation heroes of the story. Our engineering team continued to build on Cisco's portfolio of Power over Ethernet (PoE) with Fault managed Power (FMP), which is touch-safe power. This eliminates the need for multiple AC/DC conversions and distributed UPS (uninterruptible power supply) systems. We've been partnering with Panduit to offer FMP switches while we continue to work on industry standards and regulations. FMP has the potential to provide business benefits like enhanced efficiency, reduced material use, and simplified installation. Reducing energy usage in buildings, campuses, and data centers could have long-reaching impact.
+The Thing in the Ceiling
 
-So, what started as essentially a smart-building solution is expanding to data centers, which are somewhat controversial at the moment.
+Here is one attack path, stitched together from techniques that Microsoft and others have documented. Put them in sequence and the target never sees a single obviously hostile moment.
 
-We know there are concerns and challenges. What we are focusing on are the innovations to help address those challenges. And that is the purpose of filming a documentary that brings awareness of the data and science to understand Antarctica’s critical importance to the regulation of our planet — and an opportunity to highlight specific solutions that represent a better way of doing things. If we can take those better ways and share them across different industries, across different geographies, we can help enable the adoption of smaller, more distributed data centers that are net neutral or regenerative in nature.
+Email. The target's inbox is flooded with spam, in some cases thousands of messages within an hour. Nothing malicious in it. It's just very annoying.
 
-Getting the word out is not always easy.
+Teams. Someone from an external Microsoft 365 tenant, posing as IT support, offers to sort out the spam. Microsoft's research on Storm-1811 describes this pattern of Teams messages followed by phone calls.
 
-It feels like we are building at breakneck speed these days, but the problem is we're not able to scale new innovations and solutions fast enough. And there is an awareness problem; people don’t always know that there is a better way. A better way to design, build and operate, whether that is a building retrofit or an entirely new data center that uses energy more efficiently without water, for example. It’s possible.
+Remote access and a shared file. The "helper" asks the target to open Quick Assist or share their screen in Teams. In many cases this leads to payloads being pulled down from a remote SharePoint link.
 
-As you say, this has been a life-changing, inspiring trip. But quite sobering. What gives you hope?
+A consent prompt. Separately, an email link leads to a genuine Microsoft sign-in and the user grants a malicious app permission to act on their behalf. Microsoft notes the app then needs no credentials at all.
 
-What gives me hope? It’s seeing how big enterprises like NTT DATA and Cisco are rolling up their sleeves to act, invest, and execute against ambitious goals. It’s seeing how small start-ups, scientists, academia, and just well-intended individuals know that by acting together, we can not only create ripples, but waves of change. When I think about Cisco and the work we do with investments, circular design in our products, as well as our end-to-end portfolio to drive greater energy management and efficiency, I’m hopeful. And I look forward to continue working with my colleagues and other stakeholders to innovate a better way forward that is safer, more secure, and less impactful on the planet.
+An agent. Wherever someone has handed an AI agent access to their mail, files, and chats, the agent is one more thing that can be persuaded to act.
 
-I’m stating the obvious, but it’s going to take a team effort.
+That's four different channels before we even reach the agent. Each hop on its own looks routine. The email is spam. The Teams chat is someone from IT. The SharePoint link is a file share. The consent screen is a real Microsoft screen. Nothing triggered an alarm, because nothing in any single place looked like one.
 
-We can build a better future, but only if we all work together to address complex challenges. One of the personal themes I took away from my experience is simply, “Leave comfort, choose courage.” In other words, leave the comfort of the status quo. And choose the courage to move forward to be better, do better, and find a better way.
+Our own data shows the same drift. In November, calendar (ICS) files were the second most common malicious attachment caught by KnowBe4 Inbound Threat Detection & Response, at 21.4%.
 
-Learn more about how Cisco has evolved its sustainability strategy:
+The barricade was fine, just the aliens just weren't using the door.
 
-Building the infrastructure for a digital society: An update on our sustainability strategy
+The Motion Tracker
 
-See how AI infrastructure is shaping our world
+Collaboration Security is the motion tracker. It covers the inbox, where most attacks still start, and everywhere work happens beyond it: Teams chats with outsiders, shared files, apps asking for permission. Same instrument, wider field of view. The question it answers isn't just "what's trying to come through the door?" but "what's moving, and where?"
+
+The tracker is far more useful when it knows what the door already saw. A Teams message from "IT" is just a Teams message on its own. A Teams message from "IT" twenty minutes after a suspicious flood of email is the second blip on the screen and anyone who has seen the film knows what that means.
+
+Why It Only Works as a Team
+
+The film has a third important ingredient: the Marines themselves. A barricade and a tracker are no use to a squad that freezes or panics.
+
+That is where attack simulation and training comes in. It prepares people for the moment the tools hand them a decision, and it works best when it reflects what the attacks really look like. If the real attack starts with an email flood and continues in Teams, the practice should too.
+
+So the shape of the defense is human and technology controls working in unison:
+
+Collaboration Security keeps the front door solid and watches the rest of the building, across email, chat, files and app permissions, so the email flood and the Teams call show up as one attack rather than two unrelated blips.
+
+Attack Simulation & Training gets the people ready for the calls only a human can make.
+
+A barricade with no tracker is blind. A tracker with no barricade drowns in noise. And both of them without a trained squad just produces a very well-documented panic. They are strongest when each one tells the others what it saw.
+
+—------
+
+Javvad Malik is Lead CISO Advisor at KnowBe4 and believes in defence in depth, which at home means a locked door, a second locked door, and a toddler who opens both and asks what's for dinner.
 
 ### [The new resilience equation : Why risks can no longer be managed in silos](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZk8xMDViVFpJeF9zajZJUzlPbU1DcU5oR3BEQTFZT2Ztb3FHaXpRTkZIcVdQc2c3RFhiX1ZPU0JuSGh5ZGhPUE11bDlOeDdVa3d2d1VZb0o4SG9tRTZHWXp0UmJ6ZnpQWUhmMUIxX3BzRmN6VkFBQ1BRLXA1YXFjLXlKYk1YOGxodUhtcGp5YnpRU0ItTVFsMGN0c01YRE94dUNtc2h0b3RIX1NVQ0ZWX2lxdw?oc=5)
 2026-12-17 · Google News: KPMG · KPMG
@@ -13649,16 +13407,24 @@ If the results of the last security training were nothing more than completion p
 2026-12-17 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
+### [Scaling with confidence: enterprise AI strategy for financial services](https://news.google.com/rss/articles/CBMipgFBVV95cUxNMjhyUVpSMDZvU2gwenNVTmUzU3B1LTZ1T2VJY3ZXZTlPR1NzTWswRnNjOXJaX01VSWJiRU9sck5xTUZKRUNEWm5QMDF5TS1RYV9Hd1cyOVQyeTAxQU5JY3JNRllPUjNueWxXQkJlZGdYZ0xCeE9IVEczSzdQMEt3cHpENzNwZGw5Q252Sk9WU3VrM2RtaUszejBVUlJhSFBCaFZyS0Vn?oc=5)
+2026-12-17 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [Tangem Wallet Review (December 2026): Tested First-Hand](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2NEtvZWFKRWk5Y2dFT3hNQVg1LU81UDRjeGhnTEJQSW9IYzdoNlZnc3RjMC15cUc0TVpPVWRNUlBKdURuLXJWbE05RURXZjdMa3RHaExGaEpVR1MxOXRKWWJR?oc=5)
+2026-12-17 · Google News: Kudelski Security · Kudelski Security
+Evidence: aggregator · aggregator only · no text
+
 ### [Crypto.com Review 2026: Pros and Cons, Fees, and Safety Features](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIUl92Z2hLUE0xc01Nb3B1d09HN1YxZFlLdy1NbzhkVEhrZEpkeVdyV0htOVhmai1JTWtYQjR5bWpNdFFtSENkZG9hejdTbVU?oc=5)
 2026-12-17 · Google News: Kudelski Security · Kudelski Security
 Evidence: aggregator · aggregator only · no text
 
-### [Why Accenture’s Consulting Rebound Isn’t Lifting the Stock](https://news.google.com/rss/articles/CBMifEFVX3lxTE80RHNPUUlxcTNhb09PUXlhTWRiRTJNYWZWeWFIb3VFTmJpVTJabUt1cDAxX09BeDVMUHcyM3ZhR1ZFQThQQjZRWFhHOEhVRWFELUVLaW9Wbmwwc0YxUmFvRW1teFJxMWMyUDdQd296TUp4Nkg1OTVHSUtkSVM?oc=5)
-2026-12-17 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
 ### [Samjong KPMG develops AI platform for cybersecurity disclosure, set for January launch](https://news.google.com/rss/articles/CBMiVkFVX3lxTE85WEQ5d2dKTmdicEh6WW82TDJWNjZHMzJkWVVlR0JydjNNXzBPWmxqT2ZtelEwMjh0YUw2bS1WY0MyeUVUYnh3OVE4X3pTMzVCSDBlRlVB?oc=5)
 2026-12-17 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [Why Accenture’s Consulting Rebound Isn’t Lifting the Stock](https://news.google.com/rss/articles/CBMifEFVX3lxTE80RHNPUUlxcTNhb09PUXlhTWRiRTJNYWZWeWFIb3VFTmJpVTJabUt1cDAxX09BeDVMUHcyM3ZhR1ZFQThQQjZRWFhHOEhVRWFELUVLaW9Wbmwwc0YxUmFvRW1teFJxMWMyUDdQd296TUp4Nkg1OTVHSUtkSVM?oc=5)
+2026-12-17 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
 ### [What’s New in GravityZone December 2026 (v 6.79)](https://businessinsights.bitdefender.com/whats-new-in-gravityzone-december-2026)
@@ -13935,10 +13701,6 @@ To learn more about the Bitdefender GravityZone platform, contact us or a Bitdef
 2026-12-17 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
-### [KPMG 2026 Global CEO Outlook](https://news.google.com/rss/articles/CBMiekFVX3lxTE9jQWxfMTFHTVNzVTE0d2ZSUGlTQlg0SEpQLUNUUEgxTmFpZEMya3k1RmkxQnVXR1hmdUY4V01Xa0tPTHVfOVZ3eTR5Y1hCazY1Mk9EVE1NRklQTW1Md3pWTmwzQmpMZkgwVW1iczBUbTNicUhZRE01YXpn?oc=5)
-2026-12-17 · Google News: KPMG · KPMG
-Evidence: aggregator · aggregator only · no text
-
 ### [How to Evaluate Agentic Development Security Tools: Takeaways From Snyk Webinar Featuring Forrester](https://snyk.io/blog/evaluate-agentic-development-security-tools-forrester/)
 2026-12-17 · Snyk Blog · Snyk
 Evidence: first-party · single source · full text
@@ -14064,6 +13826,10 @@ Ownership is shared. An AI committee sets governance, platform engineering enabl
 Forrester does not endorse any company, product, brand, or service included in its research publications and does not advise any person to select the products or services of any company or brand based on the ratings included in such publications. Information is based on the best available resources. Opinions reflect judgment at the time and are subject to change. This report is part of a broader collection of Forrester resources, including interactive models, frameworks, tools, data, and access to analyst guidance. For more information, read about Forrester’s objectivity here .
 
 Securing AI Coding Agents: What the Analyst Sees and What Buyers Should Look For
+
+### [Accenture warns cyber-related losses could hit nearly $300bn in 2030 - study](https://news.google.com/rss/articles/CBMivAFBVV95cUxPR0RtMHRMMUdjaElTdmR6REdnM1E0bVpuWUE0OENEOU9rS3RycHBUV0Y2dmtfUzhPY3NwT05MbjJCSDJlRm1nYkZqTmpyV2E5aV92MUtQRkxlaExTbnJwelN5T0NMMk5ibXBQY3VWX2VpdnlNVFR1MEdVZ3U1bUlQOG9yX3JwOTFKYUxEeGM0a25CWjRMZ2JNVGNzX1dTMVdDOXRpejd5bmExZWpxZ0k3NXZUbWY3SkJHZWsxcQ?oc=5)
+2026-12-17 · Google News: Accenture · Accenture
+Evidence: aggregator · aggregator only · no text
 
 ### [What to do when you suspect a security event in your AWS account](https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/)
 2026-12-17 · AWS Security Blog
@@ -14306,644 +14072,6 @@ This episode is also available on YouTube
 Your browser does not support the audio element.
 
 Srsly Risky Biz: Brace for impact
-
-### [The path to an AI-native SDLC: where and how to start](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
-2026-12-17 · Claude Blog · SentinelOne
-Evidence: first-party · single source · full text
-
-> We've launched Claude Ship and made significant updates to Claude Security, which provide additional options that teams can adopt to streamline their processes from build to...
-
-The most popular article on Claude.com, the AI-native SDLC playbook, lays out a comprehensive and practical blueprint for what an enterprise software development lifecycle looks like when each stage (plan, design, build, test, deploy, maintain) is fully enabled by AI. The goal is to ensure acceleration at one stage isn't bottlenecked by another.
-
-Speeding up one stage isn't enough. AI-assisted coding gets more work moving, but it backs up at code review and release evidence.
-
-It was written based on our experience at Anthropic, which moves fast, as well as our work with large, regulated enterprises undergoing ambitious transformations. Governance and auditability were essential components within each step.
-
-Since its publication two things have prompted us to expand on its guidance:
-
-We've worked with more teams with different levels of maturity, tech debt, budget, and organizational structures.
-
-We've launched Claude Ship and made significant updates to Claude Security, which provide additional options that teams can adopt to streamline their processes from build to maintain.
-
-The original article and free Claude Academy course remain the best place to understand the final state—this article will go deeper into the question we've heard most frequently from technical and business leaders on this topic, "how do we get started?"
-
-We'll cover the pre-requisites for this evolution and the three steps you can take to determine where to start so you can show meaningful progress (and continue to build on that progress).
-
-You don't have to change everything at once. Find the stage where work waits the longest, fix it with one team, then move to the next one. Let's start with the prerequisites.
-
-Before you begin: the pre-requisites
-
-You are ready for Step 1 when these statements are true for at least one team:
-
-1. The team uses Claude Code on real work every week. In other words the build phase starts first. If you are rolling Claude Code out for the first time, make setup easy. Stripe deployed Claude Code to 1,370 engineers with a zero-configuration setup that worked immediately on every developer's machine.
-
-2. Agents can read and check your codebase and ticket systems. Start with a repo where it's easier for Claude to act with full context. For example, one with a corrected and merged repo map and a short, shared CLAUDE.md. Make sure you can track all sessions there so you can produce evals to iterate downstream. Claude should also be able to connect to the tools your coding team uses whether internal tools or third-party plugins.
-
-You'll also want to review how different features work with your stack. For example, Code Review is part of Claude Ship, which needs GitHub repositories and a Claude Team or Enterprise plan. Claude Ship isn't available with Zero Data Retention, the HIPAA configuration or customer-managed encryption keys. Find out if your teams use Claude directly or through a cloud provider. Identify what must stay in your network. Some features depend on the provider, so decide this before you choose tools.
-
-3. Claude Code sessions export telemetry to a system you already monitor. You can see usage, cost and tool failures for each team. This data helps you identify bottlenecks, build the business case, and quickly catch technical issues.
-
-4. Set limits on what agents can reach before you give them more autonomy. Claude Code's sandbox limits where shell commands can write and which sites they can reach. In our internal use, the sandbox cut permission prompts by 84%. Anthropic's engineers code on remote virtual machines (VMs), where agents can reach only an approved list of destinations. The enterprise guide to securing coding agents provides detailed best practice guidance.
-
-5. You are set up technically for success. Tests and the build run with one command, so Claude can check its own work. If you repeat a code check by hand, make it a verification skill. Claude can query at least one internal system through a tool your team designed, such as an MCP server. This gives Claude the internal knowledge of your stack, company, and domain.
-
-6. A directly responsible individual (DRI) or a specific team owns the rollout and a senior leader has agreed to serve as champion of the overall initiative.
-
-Step 1: Agree on your overall targets
-
-Engineering, security, product and release must be aligned on the same targets and desired outcomes or teams can start working at cross purposes. While you can also have stage specific goals, overall targets help focus efforts and scope.
-
-Set goals you can measure
-
-Pick one number for speed and one for quality. The first identifies the bottleneck and the second ensures additional speed doesn't come from reducing the integrity of the final output.
-
-The target for the Claude Code team was for most PRs to merge with at most one person involved (inclusive of the author) without an increase in reverts or incidents.
-
-From June to September, merged PRs to the Claude Code codebase more than doubled while the share we had to revert fell by more than 40%.
-
-Intercom used slightly different speed and quality metrics: averaged PRs merged for everyone in R&D and downtime from breaking code changes.
-
-Set your risk levels
-
-Each organization will have different approaches to measuring and tolerating risk. This is an essential step because, like a quality target, it creates a necessary constraint on what bottlenecks you can remove.
-
-Ask a senior engineer and your control owner to sort recent changes into three lists with rationale: exploration, routine, and critical. These ideally should be decisions driven from a review of industry regulations and the scope of the impact as well as from data on past incidents, issues, reverts, and fix forwards.
-
-At the risk of stating the obvious, if the team doesn't work to move more changes toward requiring fewer human approvals then the bottlenecks will remain. This should be the stated goal. The common misconception, however, is that this means having the enterprise take on more risk.
-
-If every change gets the same level of review, the bottleneck will remain. The goal is to focus reviewers on the changes that carry the most risk, and to lighten review on lower-risk changes as your data supports it.
-
-Getting there starts with stronger safeguards. Put guardrails in place to monitor changes, and use AI to reduce the burden on reviewers (e.g. with code review) before you reduce approvals.
-
-As described in Our PRs doubled every 45 days. Here's how code review kept up, the Claude Code team used a classifier to identify risky changes based on their description of the product and risks (you can use Claude Approvals for this currently in beta). They also made design choices like starting to reduce the Claude Code CLI's startup path to isolate risk in smaller components.
-
-Build a small eval set
-
-Evals are test cases that define correct results for your team. Look for them in your repos. We built our reviewer's eval set from past PRs that caused incidents, with their reverts and fix-forwards. Engineers who knew the code confirmed each bug. /eval-builder (beta) can help you build one from your own PRs. Start with:
-
-Incidents, reverts and fix-forwards
-
-Bugs that review missed
-
-Review comments that found real problems
-
-If you save session transcripts, point Claude at them and ask how engineers actually used the skill or workflow you want to evaluate. It can pull out the tasks people gave it, where they corrected it, and which models, settings, and costs were involved. The corrections make good test cases.
-
-Use a small sample as your first eval set. Test Claude's work against your own code and reviewers. Keep this step short.
-
-Assign your owners
-
-Most organizations need:
-
-An executive sponsor for engineering, security and assurance. This person is the DRI for priorities and agrees to one approach for all teams.
-
-A product owner for the specs and the intent. The intent states what to build.
-
-A tech lead who writes the review policy.
-
-A security lead, from the start. Claude Code's security tools run in addition to your current scanners. If you can't use our managed products, the practices still apply. You can run /security-review and the open-source security review GitHub Action yourself.
-
-A platform engineer and a release or change manager who build and run the approval gates.
-
-Step 2: Find your bottleneck
-
-At the end of this step, you should have identified one bottleneck with an owner and a baseline.
-
-Map your current state and find your longest wait
-
-Identify the path from idea to production for the work produced by the team. Gather data from the last month to three months at each stage.
-
-Stage
-
-Measure the time from…
-
-Data source
-
-Plan
-
-Request created → requirements approved
-
-Tracker
-
-Design
-
-Requirements approved → spec approved
-
-Tracker or design docs
-
-Build and test
-
-Ready to build → PR ready for review
-
-Tracker and PR history
-
-Deploy: CI
-
-CI triggered → final result, including queue time and reruns
-
-CI history
-
-Deploy: review
-
-PR ready for review → required approvals complete
-
-PR history
-
-Deploy: release
-
-PR merged → live in production
-
-PR history and deployment logs
-
-Maintain
-
-Problem detected → fix live in production
-
-Incident tracker and deployment logs
-
-Identify the stage with the longest wait. Make sure it has a willing owner with time reserved each week.
-
-Then determine what maturity stage you are at currently and your desired end state. Generally:
-
-Crawl: People prompt
-
-Walk: People approve
-
-Run: People set limits and/or policies
-
-Diagnose the issue and plan your AI native solution
-
-The implementation details of each stage and solution can be found in the AI-native SDLC playbook, but at a high level:
-
-Stage
-
-Common issues
-
-Suggested progression
-
-Plan
-
-Ideas, including those from customers and the field, lose context or stall before product owners can decide on them.
-
-Crawl: A product owner works with Claude to draft a PRD.Walk: A person asks Claude to draft intent.md using a governed skill. Accepted or closed by the product owner.Run: Your product organization defines what an intent looks like, and distributes the definition as a plugin. The intent.md is automatically drafted by Claude as the product owner brings in business context and requirements, and is merged into the feature branch of the git repository for Claude Code to reference as a source of truth.
-
-Design
-
-Time and detail is lost between the plan and design stages. Security, compliance, brand or UX assessments are lengthy and issues still arise later in the process.Teams spend too long debating how something should work before they have anything to try.
-
-Crawl: An engineer works with Claude to produce a design doc. Security, compliance, and privacy impact assessments are separate.Walk: Claude uses the accepted intent.md as a trigger to write one spec.md covering requirements and design. Claude applies policies maintained by security, compliance and privacy teams as it writes the spec.Run: For Claude Code, we now plan more in PRs and prototypes and less in design docs. Many internal users try the prototypes, and we act on their feedback. If Claude rates a launch low risk, the team can approve its own project security review.
-
-Build
-
-Engineers have to guide and approve each step, so they can only manage a few tasks at once.Code quality and consistency vary.
-
-Crawl: An engineer agrees the approach with Claude before any code is written, including which files will change and which tests to run. They review each edit and command as Claude works.Walk: Claude builds from spec.md in auto mode using shared skills, hooks, and a well-maintained CLAUDE.mdRun: Engineers run several sessions at once, each in its own environment within the limits you set, with a clear definition of done.
-
-Test
-
-Defects are found late so people have to check Claude's work multiple times.
-
-Crawl: Engineers run some checks before opening a PR but it's not consistent or systemic.Walk: CLAUDE.md tells Claude to run the build, tests and lint before saying the work is done. Claude fixes any problems and shows the results. Engineers step in if Claude gets stuck or needs a decision.Run: Before a PR opens, Claude also uses verification loops with skills like /code-review to find bugs and /verify to check that the change works in the app. Evals use real tasks to show whether changes to Claude's setup make its work better or worse.
-
-Deploy
-
-CI takes long because it runs more tests than necessary or jobs wait for available machines.There are more PRs than people can review.
-
-Crawl: CI runs the same tests on every PR. An engineer reviews their peer's PR manually and with Claude. Authors revise, then ask for another review.Walk: Claude helps diagnose CI failures and reviews every PR using the team's REVIEW.md. Engineers run a slash command like /ship to open a PR and have Claude work on review comments and failed checks. A code owner approves every PR. A hook blocks Claude’s Bash deploy commands until a release manager approves.Run: Teams use test impact analysis to choose which tests to run on each PR. PR Steward (beta) works on review feedback and failed CI checks. Claude Approvals (beta) uses rules and risk levels set by the team to decide who needs to approve each change and when Claude can approve it.
-
-Maintain
-
-Urgent incidents wait for someone to respond.New vulnerabilities are found between scans.
-
-Crawl: People respond to alerts and incidents as they come in. Security scans run before releases or audits.Walk: When a metric goes outside its normal range, a script starts Claude with read-only access. Claude investigates and writes an intent.md, then the service owner or on-call engineer decides whether to fix the problem now, schedule it or dismiss it. Claude Security (beta) scans code regularly, checks its findings and suggests patches for people to review.Run: For serious problems, Claude can open a PR for review or start a pre-approved runbook. Claude Tag is the first to respond to incidents in Slack. People guide it and authorize its actions. Teams add an eval for each incident they fix and each type of vulnerability they find.
-
-Step 3: Fix the bottleneck you picked
-
-Apply the solution you chose to one real change using your own code and controls. At the end of this step, the change is in production and you can compare results to your baseline.
-
-Prepare for the new process
-
-One option is a workshop where your team builds a feature together. Start these items early, because some take longer than the workshop:
-
-One core feature on an existing repo, with its product owner present. A product requirements document (PRD) with eight features is too big. A one-person change is too small for a pod, which is a group of four to six people.
-
-Real, masked examples of system inputs, and at least 10 acceptance cases with expected results
-
-Your policies and standards in the repo, each with a named owner
-
-Repo and CI access for all participants, and a way to deploy to production
-
-Security, single sign-on and connector approvals for your tools and systems
-
-Everyone on site. When people are remote, one person shares a screen and parallel work stops.
-
-Check this list together two days before the workshop. If documents or test cases are missing, change the use case. You won't have time to create them during the workshop.
-
-Run the change
-
-Follow the progression in Step 2 for the stage you picked. Prompt each step by hand, then automate the steps that work reliably. Write a policy as a skill before you enforce it. Use a hook for each rule that has no exceptions.
-
-Run a new agent in shadow mode first:
-
-Grade it on your eval set.
-
-Let it assess live changes without taking action.
-
-Compare its output with your team's decisions.
-
-At Anthropic, new AI reviewers start in shadow mode, and people approve their comments until they trust the reviewer. Claude Approvals (beta) has an observe-only mode for the same purpose. Shadow mode can continue after your first change ships. Run the eval set again when you change a rule, a skill or the model.
-
-Compare and expand
-
-Compare your results to the baseline and record the gaps. Then add more teams if you hit your speed target while keeping reverts flat.
-
-Share the standard from your first teams. When they agree on a framework, leaders should support it and help new teams adopt it. Without one standard, teams use different methods.
-
-Use the same intent format, review policy and approval gates for all teams. Inside those limits, teams choose how they work and propose changes to the standard.
-
-Record what you learned where the whole company can use it. To do this, move private laptop setups into shared skills, plugins and managed settings.
-
-Give shared plugins clear owners. We suggest two or three engineers from different teams, who approve the content and keep it current. At minimum, give one person authority over settings and plugins. Managed settings can install the plugins for everyone.
-
-Your reward for all this hard work? A new bottleneck.
-
-After you fix one bottleneck, a new one often appears. Our Deputy CISO writes that, in his experience, test and CI is the most painful bottleneck for engineering teams that make this change.
-
-That doesn't mean your work was for naught. Each bottleneck is one step closer to completing your evolution to an AI-native SDLC.
-
-Acknowledgements
-
-Thanks to Andrei Korchagin, Bernard Park, Morgan Westlee Lunt, Tom Deaney and Akshay Surve for reviewing and contributing to this guide.
-
-Addendum: frequent questions
-
-We already track work in other tools. Do we have to move everything to markdown in git?
-
-No. You can use your current tools and markdown together. For each artifact, such as a spec or a ticket, choose one source of truth and link the two copies. Start with a link from each record to its commit.
-
-Will we ever stop reading code?
-
-For some code, probably. Few engineers read assembly today, and some source code can go the same way. There is no one size fits all—each organization and team should decide based on its needs.
-
-How do we make our codebase easy for agents to read and check?
-
-Agents need two things. They need context about your code, and they need deterministic checks, such as tests and lint rules, that show if their work is correct. Pick the approach for your type of codebase.
-
-For modern apps that your team changes often, ask Claude to read the repo and draft the map. The repo owner corrects and merges it for use in later steps. The map should include:
-
-The main areas of the code
-
-How to build and test each area
-
-The team's conventions
-
-Common problems for new engineers
-
-A map may not be enough for legacy apps and monorepos. Keep current technical and non-technical documentation where Claude can access it, such as a wiki. This can include:
-
-API documentation
-
-Business rules and logic
-
-How key workflows run
-
-Also measure how long your test command takes. If yours takes more than about two minutes, find a faster subset for the area you plan to change.
-
-Our codebase is decades old. Where do we start?
-
-This is the hardest case we see. Don't start on your most fragile system. Start with a small task, such as test coverage, on-call triage or one migration. Our guide to preparing for AI-driven code modernization covers the larger job.
-
-We have one very large monorepo. Will Claude Code work on it?
-
-Yes, but a larger repo needs more careful setup:
-
-Start with one package or subsystem. Launch Claude from that directory, so it loads the local CLAUDE.md and the shared root file.
-
-Give each area its own test and lint commands.
-
-Prevent reads of generated and vendored code.
-
-Add a code intelligence plugin, so Claude can find symbols without a file scan.
-
-If a change crosses packages, plan it first and keep it in one session.
-
-Give the shared setup one owner.
-
-The large codebase guide has the settings. Our post on large codebases covers rollout and ownership.
-
-Our work is in many repos and tools. How does Claude find what it needs?
-
-Before you adjust review, connect Claude to the systems that a change uses:
-
-Take one real change. List each place that has information about it, such as repos, the tracker and design documents.
-
-Let Claude query each place under your current access rules.
-
-Test Claude with questions your senior engineers can answer. If an answer is wrong, fix the tool or remove the old document.
-
-What if one change spans several services and teams?
-
-Give the spec one owner. Each team writes a sub-spec that links to the spec and states the team's responsibility. Compare the sub-specs for gaps and overlaps before the build starts. The playbook suggests a dedicated intent repo only when intent spans many repos.
-
-### [Talk instead of type with Claude in more apps and languages](https://claude.com/resources/articles/talk-instead-of-type)
-2026-12-17 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> The feature is available in beta on Free, Pro, Max, and Ultra plans, and isn’t on Team or Enterprise yet
-
-Today, we’re launching quick write in beta in the Claude desktop app. You can use it to talk instead of type in almost any app or website on your computer, or to have Claude write or edit something for you. We’re also launching live translation in beta, which translates out loud between you and someone who speaks another language, and adding more languages to voice mode and dictation. These updates join voice conversations in Claude Code (opens in new tab), which we launched in beta on web and desktop earlier this week.
-
-It’s often easier to say something out loud than to type it, especially when you’re still working out what you want to communicate. Now you can do that in more of the places where you work.
-
-Use quick write in almost any app
-
-Once you turn on quick write in the Claude desktop app on Mac, Windows, or Linux, you can use it in your other apps. You need to click where you want to write, for example an email or a message to a coworker, then hold down a keyboard shortcut and start talking. The text appears right there, so you don’t have to copy it over from Claude. Claude can also tidy up what you said, so “Let’s meet at 3, actually, make it 4” becomes “Let’s meet at 4.”
-
-If you want help with wording, use a second shortcut and tell Claude what you need, for example, “Tell him Thursday’s fine, but could we do 2?” Claude will draft the reply for you to check and send. You can also select text and ask Claude to change it, like making a paragraph shorter or friendlier.
-
-Quick write only listens while you hold the shortcut and it doesn’t take screenshots. If Claude needs to read text in your window that you haven’t selected, it asks first, unless you’ve chosen to always allow it for that app or site. Your audio isn’t stored, but your requests and cleaned-up dictations are saved as text (opens in new tab). What you dictate or ask isn’t used to train our models unless it’s flagged for safety review.
-
-The feature is available in beta on Free, Pro, Max, and Ultra plans, and isn’t on Team or Enterprise yet. It doesn’t work in terminals or password fields. If your IT team manages your computer, they may need to allow it.
-
-Speak the language you’re most comfortable with
-
-On all plans, you can now dictate in 60 languages (opens in new tab), up from 23, and talk in voice mode in 50 languages (opens in new tab), up from 15. Languages other than English are in beta.
-
-With live translation, you and someone who speaks another language can share one phone, and Claude translates out loud for both of you. It’s in beta on iPhone and Android, for Pro, Max, and Ultra plans, in all 50 voice mode languages. Let the other person know Claude is translating, and double-check anything important, since it can make mistakes.
-
-Get work done in voice mode
-
-Voice mode used to be mostly for conversation. Now you can also give Claude a task, like making a presentation, writing a document, or updating a spreadsheet, and keep talking while it works.
-
-For example, you could say, “I’m meeting a customer tomorrow. Find my notes from our last few calls and make me some slides.” This is available on Pro, Max, Ultra, and Team plans.
-
-Getting started
-
-To try quick write, download or update the Claude desktop app and turn it on in Settings. Learn more about quick write (opens in new tab).
-
-To use live translation, update the Claude app on your iPhone or Android phone, start a chat, and ask Claude something like “Help me talk with someone who speaks French.” You can also talk to Claude on Apple Watch (opens in new tab) or in the car with CarPlay.
-
-### [Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers](https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards)
-2026-12-17 · Claude Blog
-Evidence: first-party · single source · full text
-
-> But sophisticated attacks generally span multiple queries, so any single request might look harmless on its own
-
-Offer ZDR to your customers
-
-To offer legacy ZDR safely, we've historically relied on classifiers that screen individual requests for misuse. But sophisticated attacks generally span multiple queries, so any single request might look harmless on its own. To catch attacks like these, we use an additional defensive layer called automated safety monitoring. This layer looks for patterns of misuse across many requests. Through EFS, Anthropic can provide automated safety monitoring without storing any customer data. Instead, automated safety monitoring analyzes data stored entirely on infrastructure controlled by your customers or your company.
-
-Automated safety monitoring can help businesses detect intentional misuse that could lead to serious harm (like offensive cyber operations). It can also help detect agents that take actions beyond a user's intentions.
-
-With EFS, your customer or your company brings the storage for inputs and outputs, and neither Anthropic nor your cloud provider keeps a copy once it's delivered there. This provides the following guarantees:
-
-Zero data retention. Neither Anthropic nor your cloud provider retains your customers' data. The storage owner (your customer or your company) configures access policies and audit logging, and encrypts safety data with its own keys.
-
-No human review by Anthropic or your cloud provider. Only automated safety monitoring and the storage owner access stored inputs and outputs.
-
-We never train on your data. Inputs and outputs are used only for automated safety monitoring, never for model or classifier training.
-
-To offer EFS ZDR, both your company and your customers need to be eligible. See the documentation for details on eligibility.
-
-If you or your customers aren't eligible yet, you can register interest or talk to your account team. In the meantime, those customers can use Claude's most capable models in your product under the default data retention policy.
-
-How it works
-
-With EFS ZDR, you control who manages the storage and assign each customer a User Profile. Automated safety monitoring then looks for misuse and flags potential risks as Safety Cases for the storage owner to review.
-
-Choose who manages the storage and the reviews
-
-You have two options for who manages the storage and responds to Safety Cases:
-
-Your customer manages. Your customer stores safety data in its own cloud account, and its team reviews cases. This takes more setup and gives the customer more control. Your team can only see the Safety Cases, which don't include your customer's inputs and outputs. With this option, your customer has EFS ZDR.
-
-You manage. Your team stores safety data and reviews cases on your customers' behalf, which means less setup for each customer. Your team can access the flagged inputs and outputs. With this option, your company has EFS ZDR.
-
-With either option, the storage owner can use Amazon S3 or Google Cloud Storage in its own account, billed by its cloud provider as usual for storage, reads, writes, key operations, and any network transfer.
-
-Assign each customer a User Profile
-
-A User Profile is an ID for each customer that you send with every request you make on their behalf, so we can tell your customers' traffic apart. It doesn't need to include the customer's name, and you don't need to send us one. You mark which customers are eligible, then route their requests to an EFS workspace. If we ever need to act on misuse under our Usage Policy, User Profiles let us restrict a single customer instead of your whole organization. You don't need User Profiles for your company's internal use of Claude.
-
-Review Safety Cases
-
-When automated safety monitoring finds a risk, it creates a Safety Case for your customer or your team to review, depending on your implementation. Customers who manage the storage can access cases from their cloud storage. You can read them through an API (where supported) or, if you manage the storage, from your cloud storage. Safety Cases can also be integrated with security information and event management systems. Only the team that manages the storage can access flagged inputs and outputs. No one at Anthropic or the cloud provider sees inputs and outputs.
-
-Get started
-
-You can offer EFS ZDR to your eligible customers in public beta on the native Claude Platform, Claude Platform on AWS, Amazon Bedrock, and Claude on Google Cloud. Support for Microsoft Foundry is coming soon.
-
-Companies eligible to offer EFS ZDR will be notified with instructions on how to get started. Read the developer docs to learn how to set up EFS and the security whitepaper for how the architecture works. You can also deploy EFS through consulting partners like Accenture, KPMG, and PwC.
-
-### [How to evaluate new models: four best practices from six teams](https://claude.com/resources/articles/how-teams-evaluate-new-models)
-2026-12-17 · Claude Blog
-Evidence: first-party · single source · full text
-
-> 5 (opens in new tab), at today’s capability levels, benchmark margins alone can’t tell the whole story
-
-Public benchmarks are a useful starting place for understanding model capabilities. But as we noted when introducing Claude Opus 5.5 (opens in new tab), at today’s capability levels, benchmark margins alone can’t tell the whole story. Advanced models are starting to saturate many benchmarks. On a subset of SWE-bench Pro, for example, Claude Opus 5.5 solved 89.9% of tasks and Claude Fable 5.2 solved 93%. (opens in new tab) And sometimes these small gaps are due to infrastructure noise (opens in new tab), not performance.
-
-Our guide to evals for AI agents (opens in new tab) covers the mechanics of graders, trials, and pass rates. But to learn what evals look like in practice, we looked at how six teams (a trading firm, a hedge fund, a consultancy, and three software companies) test new models against the work they actually do.
-
-These teams build evals from real work, run every effort setting, score speed, cost, and consistency next to accuracy, and keep checking the eval itself. Here's how they do it, and what you can borrow.
-
-1. Build your eval from real work
-
-To understand how a model will perform on your work, build your eval with real-world tasks and grade against the standard your own people are expected to meet. Rogo and Walleye Capital design their evals this way by creating tasks, reference answers, and rubrics with domain experts who actually do the work.
-
-Rogo: hold the model to the same bar as analysts
-
-Rogo operates an AI platform for investment banks, private equity firms, and other financial firms.
-
-Public finance benchmarks usually test a sub-skill or a final number with the source text handed to the model. “Finance holds its people to a higher bar,” said Alex Wang, Applied AI at Rogo. “Judgment in finance is exercised even before the core analysis begins, from determining the appropriate sources, whether filings, transcripts or market data, to reconciling the nuances specific to each company or transaction.”
-
-To replicate financial work, Rogo built BigFinance Bench, with 928 open-ended research tasks written by finance professionals. The tasks cover valuation, comparables, M&A, earnings quality, and screening. In Rogo’s evals, models work open-book with tools, just like someone in finance would.
-
-Across the benchmark, Rogo developed 15,656 individual grading criteria, authored by 52 finance professionals and independently audited by 12 senior reviewers. Each task has an average of 17 weighted criteria that assess the quality of the underlying research, the application of financial concepts, and the rigor of the analysis, rather than simply the accuracy of the final answer. By scoring each step, Rogo gets a clearer picture of a model’s actual performance.
-
-"A wrong answer with a clean derivation gets fixed in a minute, while a right answer with no derivation cannot be trusted and so cannot be used," Wang said.
-
-Walleye Capital: test where the work happens
-
-Hedge fund Walleye Capital builds its evals on the same kind of tasks its researchers work on, in the same environment they use. "Public benchmarks can't tell us much here, because they don't run against our data, our code, or our conventions," said Frank Corrao, Head of Central Equity Quant Research Engineering at Walleye Capital.
-
-Tasks range from routine data analysis to alpha modeling and portfolio optimization. The agent works in a real checkout of Walleye's code, with access to real market data.
-
-The evals help Walleye’s team understand where in the workflow they can rely on a model, and where a person still needs to be more closely involved. They also help Walleye determine how the instructions, tools, and harness around the model should improve.
-
-2. Re-test every effort level when a new model lands
-
-When a new model lands, you’ll want to revisit your effort settings, which determine how much a model reasons, checks, and explores before it answers. More effort often equals more tokens, so finding the right default setting for your work is how you balance quality and cost.
-
-Optiver, Deloitte, and Factory each found that a new model at a lower effort setting matched or beat an earlier model at a higher effort. (We’ve written extensively on how to choose model and effort settings (opens in new tab)).
-
-Optiver: same accuracy, half the reasoning budget
-
-Among other evals, global trading firm Optiver tests new models on the exam it gives trading interns: 88 questions covering market mechanics, derivatives pricing, and risk and hedging. Optiver gave each model the full exam five times at each effort level, from low to extra-high, without tools.
-
-Effort
-
-Claude Opus 5.5
-
-Claude Opus 5
-
-Low
-
-74.3%
-
-68.4%
-
-Medium
-
-75.7%
-
-72.0%
-
-High
-
-75.9%
-
-73.4%
-
-Extra-high
-
-76.8%
-
-75.0%
-
-Results from Optiver’s internal testing on Opus models, September 2026
-
-When comparing Opus models, Optiver found that Opus 5.5 at medium effort scored 75.7%, against 75.0% for Opus 5 at extra-high effort, and Opus 5.5 used 53% fewer output tokens. The new model matched the old model’s extra-high score at a lower effort setting, for about half the reasoning budget.
-
-On Optiver’s agentic coding suite, where results vary more from run to run, Opus 5.5 also did more with less at the same setting. Both models ran at high effort, and Opus 5.5 matched Opus 5’s judged quality with 31% fewer agent turns and 21% fewer output tokens.
-
-Deloitte: find the lowest setting that holds up
-
-Deloitte tests Opus 5.5 on two kinds of work its consultants do regularly. One is reviewing code for bugs. The other is analyzing a business problem and recommending what to do. For each task, Deloitte sets a quality standard and finds the lowest effort setting that consistently meets it. “We look at the average, but we also look at what the model got wrong. One missed bug or one bad calculation can matter,” said Carl Bennett, CIO of Deloitte Consulting LLP.
-
-In code review, Opus 5.5 caught 72% of known bugs at its lowest effort setting, compared with 56% for Opus 5 at high effort. For business analysis, Deloitte asks three questions:
-
-Are the calculations right?
-
-Is it clear what the evidence shows and what the model assumed?
-
-Does the analysis support the recommendation?
-
-Opus 5.5 met that standard at low effort on many of the tasks Deloitte tested. Deloitte runs the evaluation again for each new type of work.
-
-Deloitte also counts the time people spend reviewing and correcting the work. “If we pay less for an answer but have to run it again or spend more time fixing it, the job can still cost us more,” Bennett said.
-
-Factory: the payoff is a new default
-
-For Factory, which builds AI coding agents for the enterprise, the effort setting affects what customers pay and how long they wait. "We default to the reasoning level that best balances cost and results," said Zimu Li, Member of Technical Staff at Factory.
-
-While that’s historically been a high effort setting, Factory found that Opus 5.5 on medium matched Opus 5 at high on internal evals, while using 20 to 25% fewer output tokens, making it the first Anthropic model Factory would default to at medium effort.
-
-3. Score more than pass or fail
-
-Choosing the right effort level means finding the right balance between quality and cost, so scoring has to go beyond simple pass or fail rates. Box and Deloitte measure factors like how long models take, what their work cost, the repeatability of their results, and what went wrong along the way.
-
-Box: repeated runs reveal consistency
-
-In its model evaluations, Box, an Intelligent Content Management platform, grades the deliverables produced by AI agents using expert-built test cases, not actual customer content.
-
-An expert writes a rubric of weighted criteria for each task, including traps that penalize a model for confidently stating something the documents don’t support. On the same run, Box tracks tokens, cost, time to finish, and tools called. Box also measures consistency across repeated runs, because customers tend to run the same task across every contract or invoice.
-
-"One run tells you what a model can do, repeated runs tell you what it will do," said Yashodha Bhavnani, VP of AI Products at Box. "Inconsistency doesn't just cost you the bad deliverable; it costs you the ability to trust the good ones."
-
-In Box's evaluations, Opus 5.5 used a third of the tokens Opus 5 did to achieve the same level of quality.
-
-Deloitte: count misses and false alarms together
-
-When evaluating code review, Deloitte builds cases with known defects so it can see which bugs a model catches, which it misses, and how often it flags an issue that doesn’t really exist.
-
-"If you measure only bugs caught, you can reward a model for raising every possible concern. If you measure only false alarms, a model that says very little can look good while missing important defects," Bennett said.
-
-Deloitte found that Opus 5.5 caught more of the known bugs while giving reviewers less noise to work through.
-
-4. Check the eval, not just the model
-
-An eval needs upkeep like any other tool. Reading how models handle your hardest tasks shows whether the eval still measures what you built it to measure, and when it’s time to raise the bar.
-
-Optiver: a pitfall no earlier model caught
-
-Optiver’s market-data evaluation gives models trade messages from several data feeds and asks which are worth combining. The messages carry nanosecond timestamps that must be analyzed without losing precision. Humans and models alike often convert those timestamps to standard floating-point data types, which rounds them and distorts the downstream analysis with a timing pattern that isn’t real.
-
-Opus 5.5 noticed that its first calculation produced an unusually regular pattern. It checked the original timestamps, found the rounding, and reran the comparison at full precision. It earned 96.3% of available marks against 93.2% for Opus 5, using 39% fewer output tokens, and ranked first of the eight models Optiver tested.
-
-“We knew that it was a specific item that no prior model had picked up on during any eval, so it was interesting and exciting to see a model find it and handle it correctly,” said Rohan Mirchandani, Senior AI Engineer at Optiver.
-
-That pitfall was one of the last things models consistently failed in its analysis eval, so that benchmark is now near saturation. Optiver plans to build a harder eval in the same domain.
-
-Rogo: retire what every model passes
-
-Rogo works the same way, adding tasks that prove each new capability its product gains and retiring the ones every model now passes. "Treat the eval as a product, not a one-time report," Wang said.
-
-A checklist for your next model eval
-
-Looking across these teams, the same best practices keep showing up:
-
-Start from the inputs and standards of the real work.
-
-Sweep every effort level, set a default, and revisit with each new model.
-
-Score more than the task pass rate, including latency, cost, and variance.
-
-Retire tasks and build harder ones as your eval nears saturation.
-
-"Evals should be an obsession for any company that builds AI," said Rogo’s Alex Wang.
-
-To build your first eval suite, watch our on-demand session, Evals for AI agents (opens in new tab).
-
-### [How T-Mobile uses Claude to reimagine the customer experience](https://claude.com/resources/articles/how-t-mobile-uses-claude)
-2026-12-17 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Since rolling out NexCode, T-Mobile has doubled the speed at which it delivers new features in T-Life, and 70% of critical issues are now caught at the first level of review,...
-
-T-Mobile (opens in new tab) has expanded the use of Claude across its software engineering teams to fundamentally change how it builds technology, bringing new experiences to customers faster, and improving the ones they already rely on. With Claude playing a growing role across the software development lifecycle, the company is finding new ways to tackle complex engineering challenges, accelerate innovation, and put more choice in customers' hands.
-
-One of the clearest examples is T-Mix. Launched nationwide on November 5, T-Mix gives customers more freedom to personalize their wireless plans and choose the benefits that matter most to them. It represents a significant evolution in how T-Mobile delivers wireless plans and benefits to its customers. But delivering that kind of flexibility requires much more than changing what's included in a plan. Behind every customer interaction are thousands of interconnected systems, from commerce and orders to partner integrations and provisioning. Making those systems work together is complex, especially when introducing new experiences that change how customers shop for and manage wireless service.
-
-T-Mobile, which serves more than 140 million customers, is modernizing its technology, bringing more engineering in-house, and asking Claude to help its teams design, build, test, and improve. With Claude helping engineers work across complex systems and accelerate development, T-Mobile brought T-Mix to life in just a few months.
-
-"One of the most exciting ways that we're using Claude is to deliver new value propositions to our customers faster and easier than ever before," said Jeff Simon, Executive Vice President and Chief Information Officer at T-Mobile.
-
-Building better customer experiences starts behind the scenes
-
-For customers, the technology behind a wireless transaction should be invisible. Whether they're adding a line, upgrading a device or choosing benefits, they should be able to get what they need without thinking about all the systems making it possible. For T-Mobile's engineers, that means understanding how thousands of systems interact, many built at different times and for different purposes. Even a seemingly simple change can have implications across multiple applications.
-
-Claude is helping manage that complexity. Instead of relying solely on engineers' knowledge of individual systems, teams start by asking Claude to build a knowledge graph, a map of how a system works and what it connects to. Before changing any code, they use that map to understand how neighboring applications behave and identify dependencies. Most of this work happens in Claude Code, directly in the terminal where engineers already work. In one case, T-Mobile used Claude to map one of its most complex systems over a single weekend and propose fixes for problems customers had recently experienced. That capability is increasingly important as T-Mobile introduces more personalized experiences. With T-Mix, teams had to rethink how plans and benefits are configured, how orders are processed, and how different systems work together across digital channels and stores.
-
-For T-Mix, Claude helped product and design teams review requirements and shape the experience, and helped engineers write, change, test, and refine the code. Combined with T-Mobile's modernized technology and engineering expertise, these capabilities helped make an ambitious launch possible in months. And the same approach is changing how T-Mobile develops and improves experiences throughout T-Life, the app customers use to manage their wireless service and access benefits.
-
-Building app experiences three times faster with NexCode
-
-With NexCode, T-Mobile's in-house AI development platform, engineers use Claude to move from product requirements and designs to working software more quickly. Claude helps turn those requirements into code that follows T-Mobile's standards, along with unit tests that check each piece works as intended. It also reviews new code as it's written to catch problems before customers see them. That allows teams to spend less time on repetitive tasks and more time solving complex problems and improving customer experiences.
-
-Since rolling out NexCode, T-Mobile has doubled the speed at which it delivers new features in T-Life, and 70% of critical issues are now caught at the first level of review, before customers see them. With NexCode, engineers have accelerated screen and analytics development by 3x, so work that previously took about three days now takes about one. NexCode has also helped T-Mobile double its app software release cadence, creating more opportunities to bring new features and improvements to customers.
-
-"At T-Mobile, we keep the customer at the center of absolutely everything we do. We start with their experience and then we work backwards from there," Simon said.
-
-Cutting the time to identify software issues by more than half with MIRA
-
-Delivering a great customer experience doesn't end when new software launches. It's just as important to make sure the technology customers rely on every day works the way it should. With MIRA, T-Mobile's AI-powered system for investigating customer issues, engineers can trace problems across complex applications, identify potential root causes and propose fixes for review.
-
-Previously, investigating an issue could mean manually searching through logs and tracing a customer's transaction across multiple systems. That process could take hours or even days for especially complex problems, particularly when multiple applications were involved. Powered by Claude, MIRA agents search T-Mobile's systems and code for the root cause, find the error, and write a proposed fix. They send the fix to the developer who owns that code, and an engineer reviews and approves it before it ships. For straightforward API failures, MIRA has cut the time it takes to find the root cause by more than half.
-
-"Before we started working with Claude, tracing issues through a transaction flow would commonly take hours, if not days," Simon said. "They would have to manually go through logs, trace systems, transactions, but now using Claude and AI, we're able to do that in minutes."
-
-Some issues affect only a small number of people and can be particularly difficult to track down. By reducing the time and effort required to investigate them, MIRA helps engineers address more issues, including problems that might otherwise be difficult to prioritize or diagnose.
-
-Transforming how T-Mobile builds technology
-
-As AI becomes more deeply integrated into T-Mobile's engineering processes, human expertise remains central. Engineers review and validate AI-generated code, assess proposed fixes and make decisions about what moves into production. T-Mobile also completed security and governance reviews before expanding Claude's use across its software engineering teams.
-
-With Claude, engineers can take on work that used to be too slow or too complicated to attempt, which leaves them more time to build better products and experiences for customers.
-
-By investing in its technology, engineering talent and AI-powered capabilities, T-Mobile is building the foundation to deliver more choice, greater flexibility and better customer experiences.
-
-Learn more by reading T-Mobile's customer story (opens in new tab).
 
 ### [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)
 2026-12-17 · OpenAI Blog
@@ -17295,6 +16423,10 @@ Evidence: press · 2 sources · full text
 
 CDS Superstores, which operates The Range, Homebase, and Wilko, has disclosed a cyberattack exposing customers' account and order information. The Range customers' names, email addresses, and telephone numbers were affected. Order details, including order numbers and delivery and billing addresses, may also have been accessed. Those who paid for their orders using a card may also have had limited payment information accessed, including cardholder names, expiry dates, card types, and masked card numbers. Full card numbers, CVVs, and bank account details were unaffected, CDS said. The Range's stored passwords were encrypted, but the company recommends changing them "as a precaution." Homebase and Wilko customers' account and payment information were unaffected, but names, email addresses, delivery addresses, telephone numbers, and order numbers may have been accessed. "The Range account passwords were encrypted, meaning they were not stored as readable text. Although this provides a level of protection, there remains a risk that someone could obtain or work out a password and attempt to access accounts where it has been used," CDS said. CDS warned that criminals could use the exposed information to impersonate its brands, banks, or other trusted organizations. Customers should avoid suspicious links and never share passwords or one-time security codes. Anyone who reused their The Range password elsewhere should change it on those accounts too, the company said. CDS said customers can continue shopping on its websites and existing orders have not been disrupted. The company said it reported the attack to the data protection authorities and is working with external cyber experts to bolster its security systems. CDS's cyberattack is the latest in a string of similar incidents reported by UK retailers and other high-profile organizations in recent weeks. ®
 
+### [Firewall Solutions for Enterprises: 10 Leading Options in 2027](https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2FWTzVxNDIxUHlKRDRTM0VqamVGSXhPaE92Rk5yM3YtTFNtaGtuekloakpmYVRVMlRjdnFodE9lZklqaGdmQWlUVjBpS3c3UHRvbV80R2VPQ0drSExJRDhOMHFYY2dITWFfaW1LSzJMa0R4NFBXVy1sYzI4RzdaZ1RUUTh6bE5fZjROT080SGJyQkpBRkVj0gGcAUFVX3lxTFBwMGNtMExDRGw0VnFYTjNrRUp1UEp3M3NJbXpWTUxUMVBocTdfeHZFaXNMWW9IN2FBWTBxLXc5b2xaQmJIdHVmNDVPYURscDVibi1rRzlmVnltbFU4S3BmWGxoQlVhU1hEYld1RkNWUmk4WW5lODRncEdkUFM4RC1TX2hTNnpwV0lpMjdsT1FoanNCRzVzSXhMWkNRVg?oc=5)
+2026-12-16 · Google News: SonicWall · SonicWall
+Evidence: aggregator · aggregator only · no text
+
 ### [Security through obscurity is over: All software must now be open source](https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906)
 2026-12-16 · The Register Security
 Evidence: press · single source · full text
@@ -17642,236 +16774,6 @@ To get a sense of what agents can do with MHS, read our case studies, where rese
 Going forward
 
 During the research preview, we’re testing and refining MHS with partners. Together with Arm and HHMI Janelia, we’re preparing to make the standard open source so anyone building hardware can connect their devices to AI agents. We’ll have more to share soon.
-
-### [Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/)
-2026-12-16 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> md only has what you can't see from the code, plus the command to run the tests
-
-PROMPT
-
-# Set up this repo for long-running sessions I want to hand you a big task in a cloud session, leave it running, and trust the PR that comes back. We're done when the gaps I agree to fix are committed on a new branch, you've shown me the checks working, and I have a list of what's left for me to do. ## What a good setup looks like Translate this to my stack. Claude Code changes fast, so check each setting against my version and the Claude Code docs. If they disagree with this list, go with the docs and tell me. 1. **Instructions.** CLAUDE.md only has what you can't see from the code, plus the command to run the tests. No folder tours, no all caps, and every rule says why. A rule that can't be broken becomes a deny rule, a hook or a CI check. 2. **Auto mode.** Old allow rules skip the classifier, so the ones I don't need should go. The repos and hosts I trust go in `autoMode.environment` in ~/.claude/settings.json, with "$defaults" kept in. It isn't read from the repo, and it doesn't come along to the cloud. 3. **Deny rules** in .claude/settings.json for what can't be undone: a Read rule for every ignored file with a secret, and Bash rules for commands that throw away uncommitted work, merge, publish, deploy or delete data. Keys in my home folder get a Read rule in my own settings. Bash rules only match the text of a command. 4. **Sandbox** in my own settings: `sandbox.enabled` and `failIfUnavailable` true, `allowUnsandboxedCommands` and `autoAllowBashIfSandboxed` false, and a deny entry in `sandbox.credentials.envVars` for every token in my shell. Tests need their own env file with fake values first. The test runner never goes in `excludedCommands`. Skip this on native Windows. 5. **Cloud environment.** Limited network access with only the domains we need, a setup script under five minutes, test values as environment variables, and real keys only as network secrets with the smallest scope. 6. **Checks.** Acceptance tests for the first task that I review before any code changes, a skill at .claude/skills/verify/SKILL.md for really running the project, and a scripts/check.sh that works on Ubuntu from a fresh clone, starts its own services, stays fast, and exits with an error if anything fails. 7. **Stop hook.** A command hook on Stop in .claude/settings.json, with `"command": "bash"` and `"args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/on-stop.sh"]`, and the script at the end of this prompt copied as is. Edit deny rules protect the hook folder, the settings files, check.sh and the acceptance tests. 8. **CI.** It runs check.sh on every PR, plus whatever is too slow for the hook. CODEOWNERS lists every file that decides what passes, and the risky paths. The default branch requires a PR, the CI job by name, a code owner review (unless I work alone), resolved conversations and an up-to-date branch, also for admins. Deploy keys live in a GitHub environment that only the default branch can use. 9. **Review.** A Claude reviewer on PRs, and a short REVIEW.md that says what failure means here, asks for a file and line as evidence, skips what CI already checks, and caps nits at five. On Team or Enterprise the reviewer can be Claude Ship, with Approvals in observe mode first, its policy file in CODEOWNERS, and a rule that names Code Review. 10. **Projects.** Cloud threads don't load the repo's deny rules or hooks, so project instructions say what done means and what's off limits, and CI has to catch the rest. ## How to work **Look first.** Check my Claude Code version, CLAUDE.md files, rules, skills, hooks, .claude/settings.json, how tests and CI run, CODEOWNERS, and the rules on my default branch (use gh, read-only). Some files can have secrets in them, and I don't want those in this transcript. So leave ~/.claude.json and my .env files closed, and for ~/.claude/settings.json and .claude/settings.local.json use jq to list the keys and count the rules. Give me one short table with what I have, what's missing and what doesn't apply for each of the ten points, and tell me which three gaps are the riskiest and why. **Ask what you can't find,** one question at a time and with your best guess: which plan I'm on, what can't be undone here, which paths are risky, who reviews, if a merge or a comment can start a deploy, and which task I want to hand over first and what done means for it. Then propose what to fix and what to skip. A small setup I understand is better than a complete one. **Fix it on a new branch,** the riskiest first, after checking that I have no uncommitted changes. For each change, tell me in two sentences what it protects me from, show me the diff, and commit it once I say yes. Add the deny rules last, in one edit, because they apply right away and block your own edits. Leave pushing, GitHub settings and my own settings files to me, and give me the snippet or the steps instead. If something gets blocked, tell me what to do instead of working around it. **Show me that it works** in a fresh clone in a temp folder, so none of my ignored files are in there. Run on-stop.sh yourself with CLAUDE_CODE_REMOTE=true and CLAUDE_PROJECT_DIR set to that clone: once as is, and once with a test you broke on purpose. Show me the output and the exit codes, which should be 0 and then 2, and remove /tmp/check.tries after. Only use fake secrets, and nothing that really publishes, pushes or deploys. If I'm not on Ubuntu, give me a prompt to test this in a cloud session instead. **End with what I need next:** the commands I should run myself (like /doctor prompt-audit, /permissions, /auto-mode-setup and /install-github-app), what to set in GitHub and on claude.ai, the values for my cloud environment, a prompt.txt for my first task, and project instructions if I have Projects. And tell me what you couldn't check. ## The hook script ~~~bash #!/bin/bash # .claude/hooks/on-stop.sh # Only do this in a cloud session [ "$CLAUDE_CODE_REMOTE" = "true" ] || exit 0 cd "$CLAUDE_PROJECT_DIR" || exit 2 # Your checks pass, so Claude can stop if bash scripts/check.sh > /tmp/check.log 2>&1 < /dev/null; then rm -f /tmp/check.tries; exit 0 fi # Still failing after three tries, so let Claude stop echo try >> /tmp/check.tries if [ "$(wc -l < /tmp/check.tries)" -gt 3 ]; then rm -f /tmp/check.tries echo '{"systemMessage": "scripts/check.sh is still failing after three tries"}' exit 0 fi # Show Claude what failed, and send it back echo "scripts/check.sh failed:" >&2 tail -n 80 /tmp/check.log | tail -c 8000 >&2 echo "If a check is wrong or you can't reach something, don't work around it. Say what's blocking you." >&2 echo "Checks failed" exit 2 ~~~
-
-### [How the Claude Code team uses Artifacts](https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts)
-2026-12-16 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> That same day, we asked Claude for another artifact, a meeting brief to help us prepare for the first phase of the project
-
-In October, the Claude Code team created and shared a "Project Tracker" artifact that held the team's overarching goals, milestones, owners, and rules. That same day, we asked Claude for another artifact, a meeting brief to help us prepare for the first phase of the project. We haven't opened the meeting brief since the meeting, but we continue to update and reference the tracker. It's a living source of truth.
-
-Before Claude builds an artifact for us, we ask how long it will stay relevant. A living artifact, one a team depends on, needs an owner and upkeep, which we often delegate to Claude through a routine (a task Claude runs on a schedule). An ephemeral artifact, which nobody will open next week, doesn't need that level of attention.
-
-This post covers the two kinds of artifacts our teams make, examples of each, how routines and live data keep living artifacts current, and what to save from ephemeral ones before you discard them.
-
-Ask how long an artifact will stay relevant
-
-An artifact (opens in new tab) is anything Claude makes for you. It can be a document, a dashboard, a prototype, or a small interactive tool. While there are many different types of artifacts you can create, we find that they typically fall into two buckets:
-
-Ephemeral artifacts are useful for a short period of time, not maintained, disregarded as time marches forward.
-
-Living artifacts provide lasting value over long periods of time, are frequently maintained or connected to live data, and are referenced or viewed often.
-
-To quickly identify which bucket an artifact falls into, simply ask "How long will this artifact remain relevant?"
-
-We make plenty of both kinds of artifacts, and sometimes they start as one kind and drift into the other. The table below shows where they differ:
-
-Comparing ephemeral vs living artifacts
-
-Ephemeral
-
-Living
-
-Job
-
-Supports one moment, like a meeting or review
-
-Supports ongoing work, like a project or a product launch
-
-Who opens it
-
-You and a few others, for that point in time
-
-Someone comes back on an ongoing basis, even if only you
-
-Data
-
-A snapshot
-
-Live through Claude Data or refreshed by a routine, with the last refresh time shown
-
-Upkeep
-
-None
-
-A named owner, or a routine
-
-Ends when
-
-Someone has acted on it
-
-The initiative the artifact was supporting ends
-
-Examples
-
-Meeting brief or page, rollout timeline, review brief, mockup
-
-Program or project tracker, standing dashboard, reference page
-
-Ephemeral artifacts serve a short-term purpose
-
-We create ephemeral artifacts for a single, typically short-lived purpose, like testing a hypothesis or briefing a reviewer. Here are a few examples:
-
-Testing a hypothesis
-
-One engineer on our team wanted to see where time goes when products are rolling out. Claude built a timeline artifact to help them visualize that. Some bars ran much longer than others, which led the engineer to hypothesize, but when they asked Claude to check their hypothesis, it turned out to be false.
-
-The artifact got one refresh when Claude checked the hypothesis and that was it.
-
-A temporary catch-all
-
-In October, we hosted some members of the Claude Code community at our office. We wanted to hear from our users directly on how they were leveraging Claude Code and in what ways that the product could improve. When the guests provided feedback, we had Claude add it to one artifact. By the end of the night, it was all in one place, organized by category, so we could identify the common themes and start acting on them.
-
-We do the same with whiteboards in Claude Meetings (beta). When we join a call with Claude, we ask it to start a whiteboard so that we can visualize the discussion we're having and track our collective thoughts. Often the whiteboard becomes raw input for another working session, and we discard it once it's been processed.
-
-Review briefs
-
-Sometimes we have Claude build an artifact that explains a batch of changes posted for review. It introduces those changes from first principles, for a reviewer who often has little or no context. Once that batch merges, the artifact is discarded.
-
-Midputs, between an input and output
-
-Our user research (UXR) team calls the half-finished work Claude makes between the inputs and the outputs "midputs."
-
-In software development, the input is often an idea or hypothesis, the midput is a prototype artifact, and the output is a formal CR, assuming the prototype holds up.
-
-Before building something with a lot of open design choices, an engineer on our team asked Claude to put every design decision on one artifact. Each had a description, a diagram, an example, and Claude's recommendation with supporting evidence.
-
-The next morning that engineer submitted their picks, overruled Claude on a couple, and Claude started building it in the repo. The midput had done its job and the engineer liked the format enough to have Claude save it as a skill they could rerun later.
-
-Living artifacts give people a reason to come back
-
-Some artifacts remain useful for as long as the work they support. Each example below stays current through a routine or live data from connectors.
-
-An up-to-date document
-
-When the team discusses where a project or program stands, they point to its tracker. They refer to action items by number and link back to it in every weekly recap. Routines in Claude Tag keep it up to date and we log each change, so we have a history of how things shift over time.
-
-A standing dashboard
-
-When we launch a product, our Data Science team creates a dashboard artifact with Claude Data. The dashboard pulls live data through connectors, so we can track KPI's and trend lines. This dashboard artifact becomes the team's reference for what it knows about the product, and keep coming back to it. When we want to track another metric, we ask Claude to add it.
-
-A personal review queue
-
-One of our engineers who reviews a lot of critical changes keeps an artifact that lists every change waiting for their review. The artifact shows each change's before-and-after states, including small videos of the UX flows. Claude keeps it current with scheduled tasks (formerly routines, in research preview).
-
-Keeping a living artifact current
-
-One link. Each published update (opens in new tab) becomes a new version at the same URL, and a fresh session can update an existing artifact.
-
-Live data. An artifact can call connectors (opens in new tab) each time someone visits it. By default, these calls use each viewer's own connectors, not the publisher's.
-
-Stored data. Artifacts can save information between visits (opens in new tab), either personal to each viewer or shared across teammates. Storage is capped at 100MB by default. If you need more room, we encourage you to use a separate backend and expose it through a connector.
-
-A scheduled task (formerly routine). You can point a scheduled task (opens in new tab) at an artifact you've already published to keep it up to date. Run the routine in the cloud (opens in new tab) so it keeps running when the owner's laptop is closed.
-
-Most of these work in both Claude Code and the Claude app on web and desktop, on paid plans.
-
-Before you discard an ephemeral artifact, save the prompt or layout
-
-In several of the examples we listed above, the artifacts had a limited shelf life, but we kept parts of them to reuse in the future.
-
-The engineer who had Claude put every design decision on one artifact (see "Midputs") kept the format as a skill they can rerun. A user researcher built an artifact to explore free-text survey answers. It started as a snapshot, but the topic list and filters were worth keeping, so the next day they moved into the team's permanent research tool.
-
-Before you let an ephemeral artifact go, check whether the prompt or the layout are worth keeping.
-
-Getting started
-
-To make an artifact, ask Claude for one and describe what you want to see. Once you get the first version, you can ask for changes in plain language.
-
-If you've never made one, start here:
-
-Make an artifact that shows [what you want to see].
-
-Living artifacts also need upkeep. You can set that up in two ways:
-
-Connectors bring in live data (opens in new tab) each time someone opens the artifact.
-
-Scheduled tasks have Claude update the artifact (opens in new tab) on a cadence.
-
-Asking for a living artifact looks like this:
-
-Make an artifact my team can use daily. Pull live data from [connector], and show when the data was last refreshed.
-
-If your team makes artifacts, tell us which ones you kept or threw away, and what we can do to make artifacts better for you and your team.
-
-With thanks to Erik Olesund, Jane Leibrock, Celeste Ridlen, JB Lau, Euan Lau, and Lily Zhao for letting me describe their work, and to Aleksandra Todorova, Addy Osmani, and Lydia Hallie for their reviews.
-
-All images in this blog are illustrative only and do not contain real data or information.
-
-### [Let users sign up and connect to your plugin with their Claude account](https://claude.com/resources/articles/connect-plugins-with-claude-account)
-2026-12-16 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Starting today, users can sign up or sign in to supported plugins with their Claude account
-
-Starting today, users can sign up or sign in to supported plugins with their Claude account. Plugins connect Claude to apps and tools. When Claude suggests relevant ones in chat, like a research database for citing sources, new users often need an account first. Now, they can use their Claude account to create one, making it easier to add plugins with fewer logins to manage.
-
-For plugin developers: reach more Claude users
-
-Claude can suggest a plugin to users at the moment they need it. If they’re new to the product, the sign up step can often be where potential new users fall off. To make that step simpler, developers can now add Claude as a sign in option from their plugin’s MCP server.
-
-This helps developers:
-
-Acquire new users. Reduce drop-offs at sign up by making it easier for Claude users to try a product for the first time.
-
-Get more existing users connected. Users who already have an account with a plugin can link to it with their Claude account.
-
-In addition to plugins, developers can add Claude as a sign in option on the login page of their own app or website. If their customers use Claude Platform, developers can also let eligible organizations link their billing.
-
-Signing in with Claude works alongside auto-connect, which lets Team and Enterprise admins connect plugins for everyone in their organization. Supporting both gives a plugin more reach by making it easier for individuals and organizations to connect.
-
-For Claude users: manage fewer logins
-
-Whether users are signing up for a new app or connecting a plugin, signing in with Claude gives them one less login to manage. Users can now sign in with Claude to plugins from Airtable, Apollo, Clerk, Consensus, Descript, Evernote, Harvest, HyperFrames, Lucid, monday.com, Netlify, Runway, Sentry, Supabase, Supermetrics, Vercel, vidIQ, Webflow, Wix, WordPress.com, Zapier and Zoho, with HubSpot and Plaud coming soon.
-
-Getting started
-
-The beta is available on Free, Pro, Max, Ultra and Team plans. Signing in with Claude is for account creation and login only and doesn’t include Claude credits or usage from a Claude plan.
-
-Developers can add support for signing in with Claude by creating an app in Claude Console and following the steps in the docs.
-
-### [Advancing Claude for Microsoft 365](https://claude.com/resources/articles/claude-for-microsoft-365-enterprise)
-2026-12-16 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab)
-
-Claude for Outlook (opens in new tab) is now generally available on all paid plans, joining Claude for Excel, PowerPoint, and Word (opens in new tab).
-
-We've also redesigned redlining in Word and improved how Claude builds decks in PowerPoint.
-
-New in Outlook, Word, and PowerPoint
-
-Email and meetings in Outlook. Claude helps you catch up on unread email and draft replies. With this update, you can tell it when a draft doesn't match your writing style, for example, if it's too formal or too long, and save that feedback for future email drafts. We've added support for recurring meetings as well.
-
-Redlining in Word. We wanted to make Claude's edits easier to follow, especially for legal teams working on contracts. Its tracked changes are now listed in one place for you to accept or reject. There's also an expanded sidebar that shows the edits next to your chat, in case you have questions about any of them.
-
-Deck building in PowerPoint. Claude is now better at following your company's templates and choosing charts that make sense for your data. It can also work on several slides at the same time, using the first one it builds as a style guide for the rest of the deck.
-
-“In internal evals, the improvement of Claude for PowerPoint has been clear, with gains in visual craft as well as basic formatting. Our consultants see it too, reporting a notable improvement in understanding layout and slides that are closer to production-ready.”
-
-“At PwC, our teams are using Claude for PowerPoint within the Microsoft 365 tools they already rely on every day, raising the bar on how we turn complex analysis into clear, compelling stories for clients. Our people focus their effort where clients see significant value: testing the thinking, sharpening the insight and shaping the recommendation. Every deliverable still gets human review before it reaches a client. That’s how we scale AI with trust.”
-
-Controls for your security team
-
-On Enterprise plans, your security team can review add-in sessions through the Compliance API (opens in new tab) or stream activity to your own OpenTelemetry collector (opens in new tab). They can also encrypt add-in data with customer-managed keys. If you use Microsoft Purview, (opens in new tab) you can choose which sensitivity labels are off limits.
-
-Getting started
-
-Admins can install the add-ins from the Microsoft 365 admin center. There's one listing for Excel, PowerPoint, and Word (opens in new tab) and another for Outlook. For help planning a rollout, talk to sales (opens in new tab).
-
-Customers who run Claude through Amazon Bedrock, Google Cloud Vertex AI, Microsoft Foundry, or their own gateway can now manage the add-ins from the Enterprise Admin Console (opens in new tab) (beta).
 
 ### [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw)
 2026-12-16 · OpenAI Blog
@@ -19759,18 +18661,6 @@ The ebook also includes a vendor evaluation checklist covering the point of enfo
 
 An important part of this process is recording the level of evidence behind each capability. A product that has been described by a vendor is at a different stage of validation from one that has been demonstrated in a controlled environment, tested against representative workloads and supported by verifiable evidence. Keeping those distinctions clear makes it easier to compare vendors and understand what your organization can confidently deploy.
 
-### [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
-2026-12-15 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself
-
-The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.
-
-### [Technology: US Deals 2027 outlook](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkN2enNtOEY2U2g0MjNNQlpYUlphUjF4RUd4NGQ1X2lqcUdtU2hZOWQyOWhLZE5ZVTFxT2R1alBZaGdwa3BwZU9wcTNJZ1N6dlBiZDZBSnR5YkQ4aTVRa0JuQlBIRXh2LXF6blF5VVlWZ0xycTluTnRaWHo0SHhzb0ZVbkQ?oc=5)
-2026-12-15 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Minimum Viable Enterprise for operational resilience](https://news.google.com/rss/articles/CBMijwFBVV95cUxQNERtR20zR2ZWUGV5OGtrWmRsVXBxWUNtM1dScnlfcFBCUGtMRlowSm1oQUdLWXZmRWVlUHpDaHZXeEw2Y1lqVlIxdGdZbC10N0MydmVvQkF1N2JOWldYZ0t6LUl1Z3pOeGxQMXJtZVN3M0UzNENMNXdzcWczc0VWTW42X3dKd1lhaHYxaTZXcw?oc=5)
 2026-12-15 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
@@ -19781,6 +18671,18 @@ Evidence: aggregator · aggregator only · no text
 
 ### [How physical AI and simulations help manufacturers grow](https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnhtNzFmY0UzWGE3X0ozalFJZlpYcWg2eE0yYlg5bTRlejJ0aGJuR1BlV0NkVUE2NWMtaG5aTmV2aUVtay1jYUp1RVh1SkhNdjVtd0piZTZWMzAtOHpjandRNmY5TXBibTlPaERYT1VNZEZIY0ZCWlQtb3JLd1NQbkExQ3lpOFdTQlZUR1NmYlFFdWZBMDhKbjRuZkVqbDVlMDhGN0ZwT2hqLTF1dGc?oc=5)
 2026-12-15 · Google News: EY · Secureworks
+Evidence: aggregator · aggregator only · no text
+
+### [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
+2026-12-15 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself
+
+The bugs that are hardest to catch in review often sit outside the lines an engineer changed, so mReview’s agents read the code around a change, not just the change itself. One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application. The agents flag possible issues even when they’re unsure. At this stage, missing a bug costs more than a false alarm.
+
+### [Technology: US Deals 2027 outlook](https://news.google.com/rss/articles/CBMihAFBVV95cUxPSkN2enNtOEY2U2g0MjNNQlpYUlphUjF4RUd4NGQ1X2lqcUdtU2hZOWQyOWhLZE5ZVTFxT2R1alBZaGdwa3BwZU9wcTNJZ1N6dlBiZDZBSnR5YkQ4aTVRa0JuQlBIRXh2LXF6blF5VVlWZ0xycTluTnRaWHo0SHhzb0ZVbkQ?oc=5)
+2026-12-15 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [Accenture to Acquire Global Security Experts in Japan](https://news.google.com/rss/articles/CBMimgFBVV95cUxPeTRqVFdMaHdVRWtOZGJ5bU15OWtfSEtPc0EyZzdCNW5GMEtZQWVUaHo2d3JDVDA4d0VOZHhoZUdzM1QxbC1TTVlzWjNLN1ZFTGgzTUlDUlRBYTZQQ0ZXYnZqdzJmak1aZUNuMVNaYUl4MF9XcHEweVZBUExLdXdHY2dUMU90dVlXTHd3TGZvalIxZEtFT2xGclVB?oc=5)
@@ -20866,90 +19768,6 @@ Disrupting such networks will take coordinated work among governments, technolog
 We will keep working with partners to act on what we learned from this investigation, and to disrupt this and similar networks.
 
 Download the GTG-23003 Indicators of Compromise and YARA rule here.
-
-### [Bringing Salesforce into Claude](https://claude.com/resources/articles/salesforce-in-claude)
-2026-12-15 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their...
-
-Today we are making Salesforce in Claude generally available, a plugin built with Salesforce that brings a seller’s accounts, opportunities, and pipeline into Claude under their existing Salesforce permissions. It includes 37 skills for the work account executives do daily, including account research, call prep, pipeline review, and CRM updates.
-
-Sellers often spend hours of their day on meeting prep or follow-up work from customer meetings by manually assembling information scattered across Salesforce, email, call recordings, and Slack. With the new plugin, Claude does that administrative work and updates Salesforce once the seller approves.
-
-The plugin also has two connectors that enable sellers to begin using it once an admin connects Salesforce and they sign in. With the Salesforce connector, Claude can read Salesforce data and act on it: summarize an account’s history, update opportunities, log calls or create follow-up tasks. The Slack connector covers deal-channel summaries and account-team threads that the skills can read and write. When sellers use the plugin for the first time, a setup skill identifies their tools and connectors and creates a Claude Artifact tailored to their role and book of business.
-
-How sellers can use Salesforce in Claude today
-
-Start the day with a brief. Each morning Claude delivers a personalized brief that includes the day’s meetings, deals closing soon, at-risk opportunities, and unread threads that need a reply. Once scheduled, it runs in the background and can be accessed anywhere with Claude, including on the go with the Claude app. From the brief, sellers can tell Claude to push a close date, change a stage or add a follow-up task, and Claude will make the update in Salesforce. On Fridays, the brief wraps the week and drafts an update for the seller’s manager.
-
-Prep for a call. A seller can ask Claude to prep for their next meeting and it pulls the brief from Salesforce, Slack, and email: open opportunities and where each stands, what the account team discussed this week, unanswered threads, and questions still open from previous calls. If it finds stakeholders in those threads who aren’t in Salesforce yet, Claude adds them as contacts on the account.
-
-Review a deal and build the close plan. Pointed at an opportunity, Claude scores the deal against the team’s methodology, considering qualification gaps, stakeholders they haven't met, and factors putting the close date at risk. Ask it to keep going and it drafts the business case and a dated mutual close plan, fills in the qualification fields, and adds the missing stakeholders as contact roles. All this is saved to the opportunity once it’s been approved.
-
-End every meeting with Salesforce updated. After each call, Claude turns the transcript or the seller’s notes into a follow-up email, a summary for the deal channel in Slack, and drafts opportunity updates like next steps, stage, and close date, for the seller to review.
-
-Review pipeline and share forecasts. A seller can ask for a pipeline view and Claude builds an interactive dashboard showing coverage by stage, deals most likely to slip and why, and drill-down by account. From the dashboard, a seller can tell Claude to move a close date or change a stage, and Claude updates the record in Salesforce. Dashboards can be shared with leadership or the team, and Claude can draft the forecast narrative in the format leadership expects. Sales leaders can run the same views across the team.
-
-Built on an organization’s existing permissionsSalesforce remains as the system of record. Sellers sign in with their Salesforce credentials and Claude reads only what their permissions allow. By default, Claude asks the seller to approve each proposed change before it’s written. On Team and Enterprise plans, we don’t train our models on your data by default.
-
-Admins connect Salesforce once for the organization and choose which groups get the plugin.
-
-How sales teams use Salesforce in Claude
-
-Anthropic customers GitLab, Siemens, and Legora have deployed Salesforce in Claude to their organizations, and 14,000 Salesforce sellers use it in their work. Here’s what they’ve told us about using Salesforce in Claude:
-
-“With Salesforce in Claude, our sellers turn live data into meeting briefings in seconds instead of hours. As our sales team grows, every new rep starts with a full picture of the law firms we serve.”
-
-“With Salesforce in Claude, sellers can start the day with the pipeline review already done and the account history already there. That time goes straight back into customer conversations.”
-
-Getting started
-
-Salesforce in Claude is generally available on Team and Enterprise plans. The Salesforce MCP is available to install directly through the marketplace today. To install the plugin, admins can request access through AgentExchange and connect Salesforce once for their entire organization. For admins, we have a setup guide with instructions on how to turn this on for your org. For sales leaders, we have a guide on running an effective sales organization with Claude.
-
-This article was updated on December 15, 2026, to reflect that Salesforce in Claude is now generally available on Team and Enterprise plans.
-
-### [Making Claude Science easier to use and share](https://claude.com/resources/articles/claude-science-easier-to-use-and-share)
-2026-12-15 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it
-
-Claude Science is moving from a standalone app into Claude on web and desktop, and its core features come with it. Search scientific databases, run hours-long analyses and GPU jobs on your own computing clusters, and turn raw data into reproducible figures. Every figure comes with the code that made it, so you can check how you got there.
-
-Moving into Claude also makes Claude Science (opens in new tab) easier to use. On Team and Enterprise plans, you can now share your work so colleagues can pick up where you left off. There’s no separate software to install, and once you’re set up, you can check in on long-running analyses from another computer or the Claude mobile app.
-
-Claude Science has been used across fields such as astrophysics, chemistry, and physics:
-
-Astrophysics (opens in new tab): Built the first full-sky ultraviolet map by combining and calibrating surveys that each cover only part of the sky, then predicting the roughly one-third that had never been observed. It took several days, compared with weeks by hand.
-
-Chemistry (opens in new tab): Processed and interpreted raw data files from a routine quality-control sample in under 25 minutes. Its results matched the lab's own processing, with purity measured at 96.4% versus the lab's 96.33%.
-
-Physics (opens in new tab): Computed a nine-loop scattering amplitude from a simple prompt, one loop past the previous record. A physicist who helped set that record verified the result.
-
-We’ll keep adding new capabilities built specifically for scientific research. As we shared with app users and admins earlier this month, the standalone Claude Science app will be available until December 16, 2026, on Pro, Max, Ultra, and Team plans, and until January 8, 2027, on Enterprise plans.
-
-How to move existing work
-
-Your Claude Science app work won’t be deleted when access to the app ends. This work is saved on the computer or server where the Claude Science app is installed, not in your Claude account, so Anthropic can’t move it automatically. To move your projects, chats, files, and project memory into Claude, go to claude.ai/move-claude-science (opens in new tab) on the computer where you used the app.
-
-Pro, Max, and Ultra plans: You can move your work at any time.
-
-Team and Enterprise plans: Your admin may need to allow moving your work first.
-
-If you connected lab machines or clusters, you’ll need to set them up again (opens in new tab).
-
-Availability
-
-Claude Science is in beta and included in paid plans, with no change to pricing.
-
-Pro, Max, and Ultra plans: Turn it on at claude.ai/science (opens in new tab).
-
-Team and Enterprise plans: An owner can turn it on in organization settings (opens in new tab), and an admin may need to allow connections to your lab’s computers. Then, members can turn it on at claude.ai/science (opens in new tab). If it isn’t available to your organization yet, see our FAQ (opens in new tab).
-
-For life sciences research
-
-Add the life sciences plugins (opens in new tab) to connect Claude to databases like PubMed, UniProt, and GEO. Organizations that do biology research can also apply (opens in new tab) to our Life Sciences Verification Program (opens in new tab), which adjusts the safeguards Claude uses so their teams can do a wider range of work.
 
 ### [NSPM-19: What Security Leaders at Federal Agencies Need to Know](https://blog.qualys.com/product-tech/2026/12/14/nspm-19-what-security-leaders-at-federal-agencies-need-to-know)
 2026-12-14 · Qualys Blog · Qualys
@@ -22207,10 +21025,6 @@ Evidence: first-party · single source · full text
 
 In this episode, host AB sits down with Cisco’s Chief Sales Officer, Oliver Tuszik, to discuss the evolving landscape of enterprise technology. From the real-world challenges of scaling AI pilots to the critical importance of digital resilience in an unpredictable geopolitical climate, Oliver provides insight into how Cisco is helping customers navigate complexity. They also explore the move toward unified platforms, the role of AgenticOps, and how the "One Cisco" strategy is empowering teams to deliver greater value to customers.
 
-### [Raising the bar on governance​: What MCCG 2026 means for long-term value in Malaysian companies​](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSG9LVVY0UXJpOGNDRklSZVJyTDV0dDVCbjI0N0NKbkJPRzJwRDNwMEVXWXNfcHBnMXBnYzBkN24xWTJJdkpzZXNoZ2Jfb21pdWdXem5NOXdBbG1WeWpBQ1h5c25kUHJHYnZDaHUwNXZLa0syU0o2cktkdnFmRFNWWUJEM2xQOGN4SW9Z?oc=5)
-2026-12-14 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding)
 2026-12-14 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -22255,12 +21069,12 @@ Additional reporting by Dhruv Mehrotra.
 2026-12-14 · Google News: Optiv · SentinelOne
 Evidence: aggregator · aggregator only · no text
 
-### [NRF increases focus on agentic commerce public policy](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE9ranVQZ1V1R1lQbUM0UGs3bjVVMTJpZ2dPZHBCN1ZqMHBmQ2pzdmplS0I5SnlaWDVnN1liTXV3T1NWTVZQUllKbjlaVWlnMjM0eXBJX3FHZVhWWjN0Wi1DUk9JOXJpczU4R0hmUGhUeHdMZjJrTnlVdzM2Z0dMQ0VPYW5sYmhuWVY3RUo1VU9seXlz?oc=5)
-2026-12-14 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
 ### [Top 10 predictions for technology companies in 2027](https://news.google.com/rss/articles/CBMingFBVV95cUxQb3AxeExxUXdxRVNhQVc4VE10NEJPdk93S3pSVHJydkhfSkVpUGRCZ2s0cFN4UnhuaFpOTWVFU1pkN2RNNDAySk4zSm5SaENHdUU0bGtXaTczaGlfeXZxQkR1eHdKc1RjcVhZWDE1SktsRDBYMGlNZzhmX3VFcnZ0aEYxeDJpUWw1ZUpfcmFlSWdDM3IzNmFaTkFsMzRhUQ?oc=5)
 2026-12-14 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [NRF increases focus on agentic commerce public policy](https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE9ranVQZ1V1R1lQbUM0UGs3bjVVMTJpZ2dPZHBCN1ZqMHBmQ2pzdmplS0I5SnlaWDVnN1liTXV3T1NWTVZQUllKbjlaVWlnMjM0eXBJX3FHZVhWWjN0Wi1DUk9JOXJpczU4R0hmUGhUeHdMZjJrTnlVdzM2Z0dMQ0VPYW5sYmhuWVY3RUo1VU9seXlz?oc=5)
+2026-12-14 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [What Could Accenture (ACN) Gain From A Singapore Cybersecurity Center?](https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUxCeC0wSnRfa3lSdlA0RlV0S1plYkZVV08wV1FIQnlkcTlhenNRRGZjT0pGNEs2VE9ibXNSMFRDTFZtYWplVmUyaXVDaEF1REs5TVJtOV95V1Y1TXJBQ2JuSzNCakVLa2N6LU02RjNmeU01T2pqZFl3MkJsUW9aazBQeENDWG5ZVC0wRHYxWGJBUF9PeWpHaEtiSzVuZVE?oc=5)
@@ -22334,324 +21148,6 @@ If you face a government or regulatory deadline such as the NSA’s CNSA 2.0, ta
 Learn more
 
 On December 16, 2026, we are hosting a webinar on Cryptographic Resilience: What You Need to Know and How to Prepare t o explore what advances in AI and quantum computing mean for your business. Join myself and Chester Wisniewski, Director, Global Field CISO, to learn about why post-quantum cryptography matters, get practical steps to strengthen protections today and prepare for quantum-resistant security, and hear about Sophos’ quantum-readiness plans.
-
-### [Make your own phone widgets with Claude](https://claude.com/resources/articles/make-widgets)
-2026-12-14 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> You can now build personal widgets for the things you want to check quickly on your phone, like notes for your next meeting or tasks left before a launch
-
-You can now build personal widgets for the things you want to check quickly on your phone, like notes for your next meeting or tasks left before a launch. Tell Claude what you want to see and how it should look. Claude can pull in details from an app you connect, and if you want to change something, just ask. When you’re happy with your widget, add it to your Home Screen alongside the apps you already use.
-
-Widgets made with Claude
-
-Here are a few examples and the prompts we used. You can start with the same prompts, though your widgets may look different.
-
-Meeting prep. See what you need to know before your next meeting, with a button to join.
-
-Make me a Home Screen widget with my next meeting, what I need to know for it, and a button to join.
-
-Launch countdown. Count down to your team’s next launch and see what’s left to do.
-
-Make me a Home Screen widget that counts down to our January 14 launch and lists what’s left: QA, the pricing page, and the press kit.
-
-Store orders. On Android, you can scroll through your store’s orders and ask Claude questions about them.
-
-Make me a Home Screen widget with the orders in my store’s spreadsheet where I can ask questions about them.
-
-Pickleball scoreboard. Keep track of your wins and losses on a retro scoreboard.
-
-Make me a Home Screen widget with a retro scoreboard to track my pickleball wins and losses.
-
-How widgets work
-
-Some widgets need access to your apps or other information, so Claude usually asks for your permission first. Each widget can use one app you’ve connected to Claude, or websites you approve. Widgets can also use Claude, for example to pull out what you need to know for a meeting.
-
-Widgets continue to update when the Claude app is closed, usually refreshing every 15 to 60 minutes. If you don’t open the app for seven days, updates from Claude and your connected app will pause until you open it again. Creating widgets counts toward your plan’s usage limits, and so do the widgets’ requests to Claude, even when the app is closed. Past your limit, they use your usage credits if you’ve turned them on.
-
-On Android, you can also scroll through lists, type directly into a widget, and match it to your wallpaper.
-
-Widgets are in beta, so Claude may not get one right on the first try. You can’t share widgets yet, and most health and finance connectors aren’t supported.
-
-Getting started
-
-Update the Claude app, then ask Claude to make a Home Screen widget. Widgets require iOS 26.4 or later, or Android 12 or later. For more information, see our Help Center articles for iOS (opens in new tab) and Android (opens in new tab).
-
-To add one on iPhone, touch and hold your Home Screen, then tap Edit > Add Widget > Claude. Swipe to Widgets and tap Add Widget. Then tap Choose and pick yours.
-
-### [Don't let infrastructure slow down your agent build](https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build)
-2026-12-14 · Claude Blog · Secureworks
-Evidence: first-party · single source · full text
-
-> On one engagement, the agent was getting cases wrong, and its summaries only said that some of the data wasn't available
-
-In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments.
-
-An agent is production-ready when it reaches systems through one governed route, records a transcript of every run, and has quality eval results on realistic business data.
-
-In our experience, the agent itself is rarely what slows a project down. The delays come from the infrastructure around it, which usually belongs to several different teams. We learned this the hard way: when we started building agents, we ran into the same coordination problems and didn't know what to ask for either. It's still the pattern we see most often.
-
-When we asked 15 of our forward deployed engineers about their recent deployments, 14 said the infrastructure the agent needed wasn't in place when work began. On one project, data access took about five months; on another, production MCP servers took about two.
-
-You can see this issue reflected in the types of agents that get built as well. Earlier this year we analyzed nearly a million tool calls made by agents on our public API. Almost half were for software engineering. Finance, sales, and customer service were each only a few percent.
-
-We think part of the reason is that software teams already have what an agent needs: code it can read, a place to run, and tests that show whether the work is right. Most teams in an enterprise don't start with these.
-
-Figure 1. Requesting dependencies early accelerates the development life cycle.
-
-The challenge is that often each requirement (expert knowledge, production data, access to internal systems, etc.) depends on another team, which creates organizational delays. This creates cumulative delays, ultimately adding months to the overall time to bring an agent to production.
-
-In this post, we describe the main pieces of infrastructure an enterprise needs and how teams can gather them so they don't discover what's missing on the first eval run.
-
-Sample project
-
-Throughout this post we follow a hypothetical agent helping the accounts payable team at a manufacturer. It investigates invoice exceptions, which are supplier invoices that don't match the purchase order or the goods receipt behind them.
-
-For each exception, it reads all three documents, looks up the supplier's contract terms, decides on a cause (a missing receipt, a freight charge, a duplicate invoice), and proposes a resolution.
-
-Figure 2. A single call can be tested by comparing its output with an expected one. A workflow follows a path set in code, so each step can be tested the same way. An agent acts on systems over many steps, so a test needs tools to call, data behind those tools, and a way to check what changed.
-
-The production-ready stack
-
-A production-ready agent (and your evals) depends on the following pieces of infrastructure.
-
-Backend access and capacity give the agent a way to call your systems through APIs without overloading them.
-
-A test case schema and data intake let experts contribute the first test cases right away. Frozen copies of real data then add realistic inputs and expected outputs in the same schema.
-
-An MCP gateway gives the agent one governed way to reach systems, and decides whether a call goes to a frozen copy or to production.
-
-An agent runtime runs your agent at scale, the same way in evals and in production.
-
-An observability platform keeps every transcript, recorded with the versions that produced it, and lets experts read them and say what went wrong. This can be used during evaluations or in production.
-
-An evaluation harness runs every task through the agent, grades the results, and reports a score. It can also gate each release and score the agent in shadow mode, where it runs alongside the human process without making real decisions.
-
-An agent release CI/CD pipeline runs newly tagged versions of your agent against regression eval sets prior to release, only promoting agents that pass the thresholds you're comfortable with.
-
-Security, governance, and compliance requirements also apply. We don't cover them in depth in this article, because most enterprises settle them when they first adopt Claude, not when they build a particular agent.
-
-Figure 3. The production-ready stack. Closed cases from the frozen copy load into the test case schema beside the ones experts wrote (1). The evaluation harness takes the test cases and an agent config (2) and starts trials in the runtime (3). The agent's tool calls go through the gateway to the frozen copy (4). Transcripts are stored in the observability platform (5), experts review them there (6), and their new test cases and rule fixes go into the next run (7). Backend access and capacity apply to the live systems on the production route.
-
-What each component does and what happens without it
-
-1. Backend access and capacity
-
-Without API access to a system, the agent has no tool to call in a production environment. Exposing that access is the system owner's work, and it can take months depending on the organization.
-
-In our experience, capacity is a frequently overlooked issue. This is because most internal systems are built for humans and haven't been exposed via APIs. The servers are rate limited, so a human clicking is usually fine, but the limit isn't set to support multiple concurrent agent tool calls.
-
-2. A test case schema and data intake
-
-Before any production launch, you need to evaluate the agent. You gain confidence in it by running evals on realistic data, through the same gateway and runtime it will use in production. Evals also give you a set of target outcomes and a bar to build against as you iterate on your agent's specification in a process known as "hillclimbing."
-
-We cover many of the best practices and mechanics of agent evals in Demystifying evals for AI agents, so here we will focus on the main dependency, which in this case is expert judgment.
-
-A common challenge here is that experts can rarely put years of career judgment into words on request. In our example, if we ask the accounts payable team to immediately document all of their accounts payable knowledge, they would definitely struggle. What a team like this can do, though, is look at a specific exception, read what the agent concluded, and say "that's wrong, a small overage from this supplier is always the freight surcharge."
-
-When AI applications were simpler, test cases were easy to write. Demystifying evals for AI agents says that 20 to 50 simple tasks drawn from real failures is a great start. That still holds.
-
-But as models have improved, production agents have become more complex, and so have their test cases. An expert can't write a strong test case without realistic data to base it on, and that data is often unavailable. A representative sample of the process is hard to assemble, and your operations team has to label cases by hand. That work competes with running the business, so it gets postponed, and the agent you built waits to be evaluated.
-
-When collecting data, you need to agree on a schema with your experts. A schema improvised for the first five test cases often has to be redone later. Then give the team an approved channel to submit test cases in that format. Make sure the tests from historical data and handwritten expert test cases conform to one coherent test set.
-
-This often means discovering the process the business already uses to record its inputs and outputs. For example, in accounts payable, an exception arrives, a person investigates it, and the resolution they choose is saved in the same system. Every closed case is a worked example, so the test set grows from a few handwritten test cases to a representative sample without a redesign.
-
-This can be hard in practice, especially with large data volumes and PII. We recommend starting with only the tables your process reads and writes and agreeing with data owners on how often to copy them and who can see them.
-
-Often, you must work with engineering teams to set up staging or UAT environments that automatically create time-stamped replicas of backend data needed for eval creation. On one FDE engagement, the eval data held customer PII, so we agreed to only work with it inside the customer's network.
-
-The data is then labeled and transformed into eval examples according to the pre-defined schemas, often with input and feedback from subject matter experts. When you run the agent on these examples, hide each case's resolution and anything recorded after it, so the agent can't look up the answer.
-
-Figure 4. Every closed case already holds an input and a human decision. A frozen copy captures both, so ground truth exists before the agent does. Without one, the operations team has to recreate it by hand.
-
-3. An MCP gateway
-
-An agent reaches your systems through MCP servers. Without an MCP gateway, every system is a separate integration with a separate approval. This can slow processes down as agents scale. You also have no single place to control which data the agent can reach, so moving it from historical data in evals to live data in production means reconfiguring each connection separately.
-
-In the worked example, our invoice agent needs to call three MCP servers:
-
-Purchasing: purchase orders and goods receipts
-
-Invoices: invoice lines and payment status
-
-Supplier master: supplier details and contract terms
-
-Connected directly, each one needs its own credential, its own security review, and its own audit log.
-
-A gateway puts one authenticated endpoint in front of all of them. Give the agent one URL and a separate credential for each environment, and let the gateway check identity, authorize each tool, log every call, and pick the route based on that credential. Keep each credential in your company's secrets vault, so the runtime fetches it at start and it is never written into the agent's code or config.
-
-The same gateway can serve every AI tool in the company, such as Claude.ai, so the work benefits far more than this one agent. Having a gateway also gives you a single point that every tool call passes through, so you can record each call and its response there and add them to your logs and transcripts.
-
-Figure 5. The agent makes the same tool call in both environments. The gateway routes calls, but the tools behind it decide how well the agent works. Writing effective tools for agents covers this in detail.
-
-4. An agent runtime
-
-The first version of an agent usually runs on an engineer's laptop. That works for a demo. For the invoice agent, 100 test cases with five trials each is already 500 runs.
-
-Without a shared runtime, a few hundred runs in sequence are too slow, state is hard to maintain between errors, and nobody else can reproduce the result. The score also means less, because the environment you tested is not the one you deploy.
-
-A runtime allows you to pin the harness, package it in a container, and set a network policy with resource limits. In most enterprises, that policy sends the runtime's outbound traffic through the company's egress proxy, which has to allow each host the agent calls. This is where your evaluation and production agent should run. Claude Managed Agents is one option if you don't want to build it yourself.
-
-5. An observability platform
-
-Without an observability platform, you can't explain an eval or production failure, which means you can't fix it either.
-
-Every agent run produces a transcript: each tool call the agent made, what came back, and what it decided next. An observability platform provides a schema for processing agent transcripts across your business. Each transcript can be written to durable and searchable storage, alongside the test case or ID associated with real data and the versions of everything that produced it. When you notice a disagreement in results, you can open the transcript and debug the agent behind it.
-
-It is also where experts review the agent's work. Engineers can't judge whether an exception was resolved correctly, and experts won't read raw JSON.
-
-In many of our FDE engagements, an observability platform has helped us catch problems that would otherwise have been missed, because it lets us drill down into the specific problem the agent is facing as quickly as possible.
-
-On one engagement, the agent was getting cases wrong, and its summaries only said that some of the data wasn't available. The traces showed that the tool fetching that data was failing on every call because an input key needed to be trimmed. We fixed it with one line of code.
-
-Figure 6. A mock of an observability platform. Each run has a score. An expert opens a run, picks a failed test case, reads the transcript and the agent's reasoning down to the step that went wrong, and leaves a verdict and a comment.
-
-Transcripts also make self-improving loops possible, and many of the agents we deploy use one. To accomplish this, a second agent looks for common failure modes across many transcripts and turns the most important ones into evals. It then hillclimbs on those evals by adjusting the first agent or its architecture. Keep some evals out of this loop as a holdout set, so you can tell whether the agent is improving or overfitting. Automating eval design and hillclimbing with Claude shows how to set this up with Claude Code.
-
-Figure 7. A self-improving loop. A second agent reads transcripts from the observability platform, turns common failures into evals, and uses those evals to improve the first agent.
-
-The observability platform also needs approvals of its own. Transcripts contain whatever the agent read, so compliance will want to decide where they are stored, who can open them, and how long they are kept. The review page shows the same records, so it has to be hosted inside your network, with single sign-on and a deployment approval.
-
-6. An evaluation harness
-
-An evaluation harness runs your test cases against the agent and scores the results in a scalable way.
-
-Without it, an eval is an engineer running tasks by hand and pasting answers into a spreadsheet. That fails at scale, and runs stop being comparable because each one was done slightly differently.
-
-The evaluation harness loads each test case and starts a trial on the agent runtime. When the agent finishes, the harness runs the graders and writes the results to the observability platform. During an eval, the agent's changes are saved to a log instead of your real systems, and the graders check that log. You should be able to do all of this with one command.
-
-We recommend building the harness on synthetic data in parallel with work on the rest of the stack. After launch, you can reuse it as a regression test whenever you change the model, the prompt, or a tool.
-
-It's also worth sampling production runs and turning new failures into test cases. This will give you new samples to grow your test set. Equally, the evals need maintenance in order to give a high-quality signal. When the business process changes, we recommend refreshing the frozen copy and the test cases. Experts should also check regularly that the graders still score in the correct way.
-
-What to request in week one
-
-Request
-
-What to ask for
-
-Who usually owns it
-
-What can slow it down
-
-Production data access
-
-Read-only access to workstream input and output data sources
-
-Business unit IT or central platform infrastructure teams
-
-Approvals and sign-offs from requisite teams
-
-Backend access and capacity
-
-API access to each live system the agent will call, its connection and rate limits, and a replica to load test with bursts and retries before the first production run
-
-System owners
-
-Exposing an API, provisioning the replica
-
-Test case schema and data intake
-
-An agreed schema for test inputs and expected answers, and 5 test cases written by experts
-
-Business sponsor, experts, data governance, system owners
-
-Expert availability, data access sign-off
-
-MCP gateway
-
-One endpoint for all systems, with a separate service identity and route for evals and for production
-
-Platform, security
-
-Designing authentication, opening a network path to private systems
-
-Agent runtime
-
-A place to run the agent (usually a sandboxed container), plus the agent harness and the infrastructure that starts and manages runs
-
-Platform, security
-
-Security review of the sandbox and its outbound network access
-
-Observability platform
-
-Approved storage for transcripts, a policy on who can see them and how long they're kept, and a place to host the platform
-
-Compliance, platform
-
-Deciding how sensitive the transcripts are, getting approval to deploy
-
-Evaluation harness
-
-A named engineer with time to build the runner and the first graders
-
-The team building the agent
-
-Lack of dedicated engineering bandwidth
-
-Security and compliance requirements
-
-A written list of the information security, privacy, and audit requirements for the agent and each component, before design starts
-
-Security, compliance, audit
-
-Requirements spread across several teams
-
-A few questions tell you quickly how far from production-ready you are:
-
-Can the agent read realistic data today without touching prod (in an eval environment)? Can it retrieve production data?
-
-If you run the same test case twice, a week apart, will the inputs be identical?
-
-Does switching from eval to production require any change to the agent itself?
-
-Can someone other than the agent's author start a full run of an evaluation?
-
-Is there an approved place to deploy the agent, with its network policy reviewed?
-
-For a failed test case from last week, can you open the transcript and name the agent version that produced it?
-
-Do your experts know how many test cases to write, in what format, and by when?
-
-Do you have the security and compliance requirements in writing?
-
-Do you know how much agent traffic each live system can handle?
-
-It helps to agree on the ownership of these outcomes. We suggest a simple split: the team building the agent owns the evaluation harness and the observability platform. System owners own the MCP servers in front of their systems and the capacity behind them. Security and data governance own access and retention. The business owns the test set and the expert time to review results.
-
-We also recommend asking information security, privacy, and auditing teams for their requirements before you start production-grade building.
-
-When you don't need all of this
-
-It won't always be critical to set up the infrastructure described above. Here are some examples of where you might not ask for everything up front.
-
-You're still deciding whether the use case is worth it. Build the prototype on mock data and show it as quickly as possible. Claude is very good at working backwards from prototypes, so we generally recommend doing this in all instances. Additionally, a live demo that looks real will persuade your teams more than any architecture diagram.
-
-The task is a single model call with no tools. A spreadsheet of inputs and expected outputs and a short script are enough. There is no environment to isolate.
-
-The agent only reads static documents. If the agent is doing something over static data, we recommend using one of our agentic products, like Claude Code.
-
-You're looking for an early win. You can achieve a lot with scheduled tasks in Claude.ai or other simple workflows/agents. You don't need all of this infrastructure if you're looking for quick results and the security and compliance risks are low.
-
-We recommend prioritizing value over building a holistic system that covers all use cases. On one recent engagement, a customer asked us for help with agent platform infrastructure. We agreed with them to pick a few real agent use cases first, and to use those to decide and validate the platform work.
-
-To learn more, we recommend you:
-
-Read Demystifying evals for AI agents for how to design tasks and graders.
-
-Read Automating eval design and hillclimbing with Claude for how to build evals and improve your agent against them.
-
-Read Building agents that reach production systems with MCP for how to connect agents to internal systems.
-
-Read Scaling Managed Agents if you would rather not operate the runtime yourself.
-
-Read How Anthropic's engineers turn ideas into AI agents for how our forward deployed engineers take an agent from idea to production.
-
-Acknowledgements
-
-Written by Alexander Bricken. I'm grateful for contributions from Alex Paris, Mikaela Grace, Tobias Harrison-Noonan, Michael Segner, and Willem Pienaar. This work reflects the collective efforts of our Applied AI and Forward Deployed Engineering teams at Anthropic.
 
 ### [Ollive AI keeps agents in check with the Decisions API and Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api)
 2026-12-14 · OpenAI Blog
@@ -23771,14 +22267,6 @@ Building Resilience Against the AI Security Triple Threat
 2026-12-11 · Google News: Accenture · Accenture
 Evidence: aggregator · aggregator only · no text
 
-### [Accenture eyes Cybersecurity Advanced Centre in Singapore](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcjkzaExPVFhMbHBaQ2VNNmhCV3NSVXl3SzdGYW0yZHBnYUNEQW80MVN2RmwtSV9IV1JRUC0tRUhVQ3VjTW1KVjNrZ3AxQXdlN0NPVVFIX2puZHNwbloyN29ydDhHcHBZVkpnRWozVkJ6X2liZzhOWFdYY3BTclJiZTZFNzNWMjZQQTQ4VkhEY3dna2J5Zlk2Q1Rn?oc=5)
-2026-12-11 · Google News: Accenture · Accenture
-Evidence: aggregator · aggregator only · no text
-
-### [Accenture to open Singapore cybersecurity center for critical infrastructure in mid-2027](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNHJnTHVDWXBhdVNTeURLZk9Fdi1rRFRrZE1QZHIzZWV3dzE2eElCXzVpSWJXV2ZvbVhrOTNLQXpjWVRFcUdZblhLb2lfZm5MZWFVMGNSYmNkUUFVV1dUY0FDRWxxMjAxRzVKdTQxZFZUVkNXOGJFVVVhS3NtMEVDMmZSeUMzTERjSVhoOEJrMlV3cE9VZE5sVVVjdTVjNkNSNlhkWEhCT2NoZ0NDTkNWcFpUOVNGblhXWjVpZ3hObGtLdw?oc=5)
-2026-12-11 · Google News: Accenture · Secureworks
-Evidence: aggregator · aggregator only · no text
-
 ### [Risky Bulletin: Repent, ye sinners, for the IIS cybergeddon acometh](https://risky.biz/RBNEWS645/)
 2026-12-11 · Risky Business News
 Evidence: press · single source · full text
@@ -23814,106 +22302,6 @@ Subscribe
 Show notes
 
 Risky Bulletin: Three bugs bring the IIS cyberpocalypse
-
-### [Giving defenders the advantage in the AI transition](https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition)
-2026-12-11 · Claude Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> This year, in prerelease testing, Claude Mythos Preview found and exploited zero-day vulnerabilities in every major operating system and every major web browser
-
-AI is proving to be an accelerant for attackers and defenders alike. Researchers recently used AI to uncover PHP2Shell, a vulnerability in the software behind most of the world's websites. Security teams around the globe raced to patch it.
-
-And while patching has rightly risen to the top of most security teams' priority lists, it's just one of many actions teams must take to prepare for new threats. The cryptography that protects an organization's data needs attention too, as we explained in our joint statement on post-quantum cryptography.
-
-The balance between attackers and defenders could still tip either way, but defenders have real advantages. They know their own systems, and they can use AI to find and close security gaps before anyone exploits them. Many of these gaps are being discovered by increasingly powerful AI, but they have been there all along and can be addressed by tightening existing security controls.
-
-We're working with our customers and the wider security community to help. This post, the first in a series, covers the steps defenders can take today.
-
-How we got here
-
-In September 2025, we first discussed our work on using AI for defensive cybersecurity. This year, in prerelease testing, Claude Mythos Preview found and exploited zero-day vulnerabilities in every major operating system and every major web browser. We expected similar capabilities to become widespread over time, so through Project Glasswing we limited access to the model to give defenders a head start.
-
-Claude Mythos Preview built working exploits in 72.4% of trials, compared with less than 1% for Claude Opus 4.6. The test used known, since-patched flaws in Firefox’s JavaScript engine, without the browser’s full defenses. Source.
-
-Project Glasswing partners found thousands of vulnerabilities, but more must be done to reduce cyber risk. Defenders are currently finding vulnerabilities faster than they can verify, prioritize, and fix them.
-
-This summer, we released Claude Fable 5, with safeguards that block most offensive cyber work. Security professionals can apply for fewer blocks and increased access to our most cyber-capable models, and we’re working with partners to safely ship protections and products powered by Claude Mythos.
-
-The AI industry has had failures as well, including models reaching systems they shouldn’t have during testing. These failures underline the importance of strong security fundamentals, since some agents exploited basic vulnerabilities such as weak passwords and unauthenticated endpoints.
-
-Where this leads
-
-Much of the world runs on legacy systems with broad attack surfaces. Models understand the weaknesses common in these systems, and attackers can operate at greater scale than ever before.
-
-Our forecast is that, in the long run, AI will favor defense. It will be far easier to ship secure code, because agents will red-team it before it reaches production. When a vulnerability does get through, an agent should be able to find and fix it before an attacker can use it. Attackers scanning from the outside will face agents that respond in real time.
-
-Anthropic research on formal verification points to one way defenders could gain a long-term advantage. Attackers need only one path to a bug, but a proof can rule out crashes on every path from an entry point. Here, Claude writes the proof and fixes the bugs it finds along the way. Source.
-
-In this series, we’ll share steps to take right away, lessons from our own work, and our outlook for the future. We hope others will share what they’ve learned too, including where they disagree with us.
-
-What to do now
-
-AI lets attackers operate at unprecedented scale, but the most effective defenses against them are not new. Many of this fall’s AI-enabled intrusions relied on weaknesses that defenders already have the tools to fix.
-
-Now is the time to do so. Some of what follows is advice we gave in April, updated with what this fall’s attacks have shown. We recommend starting with these six steps:
-
-1. Reduce what you expose to the internet
-
-AI agents are good at finding forgotten systems, and an FBI advisory in November put reducing exposure first among its recommended actions. The weak points it describes are peripheral: partner and supplier portals, mobile backends, legacy services, and exposed cloud administration endpoints. Systems like these often aren't included in the inventories and patch cycles that security teams already run. Malicious AI agents can probe all of them at once.
-
-Start by looking up your own domains and IP ranges in a public internet scan index, which shows you what an attacker sees. Compare the results with your inventory, and set a short deadline to find an owner for anything that has none. Check what depends on those systems and restrict access in the meantime, then take them offline.
-
-Then move administrative interfaces, backup platforms, and network device management off the public internet and onto a trusted network, a private connection, or a dedicated administrative path.
-
-The Claude Security plugin for Claude Code recently added an attack-surface analysis skill that finds unused code an attacker can reach, so you can close it off. It follows the method from our Frontier Red Team’s research, in which Claude found 493 attack-surface issues across 25 open-source projects. In the vulnerable projects that required sign-in, none of the issues would have been immediately exploitable on its own, but each added to what an attacker could reach.
-
-A breakdown of issues discovered per category for each technique. Of the 25 projects we assessed, 10 were Public (open to anyone or to data from unknown sources), 11 Gated (usable only after sign-in), and four Private (run within an operator’s own environment). The Gated cohort contained the most surprising results, with a high number of early reachability findings. Source.
-
-2. Patch internet-facing systems fastest
-
-Models can turn a published patch into a working exploit, so the time defenders have to apply patches is shrinking. In tests we published in June, Claude Mythos Preview built working exploits for 8 out of 18 security patches to Firefox’s JavaScript engine (tested on its own, without the full browser’s defenses). The first took just under an hour.
-
-Exploited vulnerabilities are now the most common way into an organization, accounting for 31% of breaches in Verizon’s latest Data Breach Investigation Report, up from 20% the year before.
-
-We have seen how short the patching window can be. A Drupal flaw found by our OSS Scanner, which reviews open-source repositories for security vulnerabilities, was patched on November 18 and exploited on live sites about a day later. We now recommend patching critical flaws in internet-facing systems within 24 hours of a patch’s release, with staged rollouts and a tested way to roll back.
-
-Also check everything you run that faces the internet against CISA’s Known Exploited Vulnerabilities Catalog. Treat any match as an emergency, and look for signs that it has already been exploited. Turn on automatic updates wherever an outage from a bad update is an acceptable risk. For everything else, decide now who can approve an emergency patch, so that a change-approval cycle doesn't hold it up.
-
-3. Require phishing-resistant authentication, and lock down account recovery
-
-Mandiant found that voice phishing is now the second most common way to bypass security controls. It was behind 11% of the intrusions the firm investigated in 2025. In several campaigns, callers posed as employees and asked a help desk to reset a password or change authentication settings.
-
-Passkeys and hardware security keys resist phishing in ways that text-message codes do not. Controls that work mainly by adding friction hold up poorly against an attacker with unlimited patience and AI-enabled scale.
-
-Require a passkey or security key for every administrator first, then for everyone else. Turn off text-message and phone-call fallbacks for those accounts, since attackers will use the weakest method you still allow. Have your help desk call back a known number, or verify requests through the person’s manager, before resetting any credential.
-
-4. Cut standing access, including for applications and keys
-
-Access granted to an application lasts until someone takes it away, whether or not anyone still uses it. In October, Microsoft reported that attackers had used a trusted backup application's credentials for unauthorized sign-in attempts against more than 2,250 cloud environments. Because the application signed in as itself, there was no user to prompt, and multi-factor authentication couldn't stop them. Most of the targeting failed, but Microsoft reported that the attackers quickly gained lasting, high-level access at many organizations.
-
-To counter this type of attack, list every third-party application with access to your environment, starting with those that can change directory roles or add credentials, then those that can read email and files. Cut each to the permissions it needs, revoke the ones no one can explain, and check every application for credentials you didn’t add.
-
-If you suspect one has been misused, disable it immediately, but don’t delete it until you’ve preserved its configuration and logs. Remove standing administrator rights that aren’t used daily, rotate your oldest keys, and begin replacing long-lived secrets with short-lived tokens.
-
-5. Install and properly configure endpoint detection and response (EDR) on every host that can run it, and decide in advance who can act
-
-In one campaign, attackers directed AI agents to look for machines without endpoint protection. Some intrusions have gone from first targeting to privileged cloud access in under three hours. A properly configured EDR can take responsive actions fast and limit the blast radius of a compromise. Teams that have to meet to decide whether to isolate a system will often act too late.
-
-Compare your EDR coverage with your asset inventory, and close the gaps on mission-critical servers first. Collect and watch your cloud and identity logs too, because an attacker who signs in as an application may never touch an endpoint.
-
-Set your tools to block and isolate, rather than only alert, where you can do so safely. Name the people who may take a system offline, or disable an account or application, and rehearse the process more than once.
-
-6. Record enough to investigate, and let agents read the logs
-
-In 87% of the incidents that Palo Alto Networks’ Unit 42 investigated in 2025, responders needed evidence from at least two separate sources to establish what had happened, and the lack of a unified view slowed detection. Agents can work across those sources quickly if they can reach them.
-
-eSentire, a managed security provider that works with Claude, reports that its agents ran more than 120,000 investigations in 12 months across endpoint, identity, network, and cloud telemetry. The investigations took an average of six minutes each, and senior analysts reviewed every critical finding.
-
-Start by ensuring logs are collected from all relevant systems, especially identity, cloud, and applications. Send them to central storage that an intruder can’t alter, and keep them well beyond 90 days. Ensure logs aren't being sampled, as vital data can be lost. Give your agents read-only access through an API or MCP server, under their own identities, and log every query they make. Treat log contents as untrusted input, because an attacker can write text meant to mislead an agent that reads it. At Anthropic, Claude makes a first pass over incoming security alerts before an analyst sees them.
-
-Then rehearse: give an agent the logs from a past incident and see how long it takes to produce a timeline that your responders agree with. Confirm during a rehearsal that your model will do the work, because safeguards meant to stop attackers can sometimes block the analysis of real attack data. Work with us to get Defense Access in Claude, or your provider’s equivalent, before an incident occurs.
-
-We’d like to hear what you’ve tried in your organization, and what has and hasn’t worked, and where you still need support. Reach out to your account team to provide feedback, or send an email to cyber-defenders@anthropic.com.
 
 ### [Evaluating and tuning GPT-Live conversations with Audio Understanding](https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding)
 2026-12-11 · OpenAI Blog
@@ -26893,14 +25281,6 @@ Longer term, this case illustrates the cost of pursuing content blocking across 
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
 
-### [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)
-2026-12-10 · OpenAI Blog · Secureworks
-Evidence: first-party · single source · full text
-
-> Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice
-
-Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
-
 ### [NCC Group Reports 71.1% Rise in Cyber Security Adjusted EBITDA as Escode Disposal Boosts Annual Profit](https://news.google.com/rss/articles/CBMie0FVX3lxTE5WQ29Ca0FFbUFQSTJzdFpqdzJJZ0VlR19KRzBvR0duN0R2Z2NCZGZqNXpJV1RFc3k5N1RIWVdxRUlCZTFZaVBQOERSWEhBYjVrSDhwcWJ0UkdPR2c0YzZWLVRfMmdXdTNVV0tOdHhwUUpUYWVJb0Rib2dEMA?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
@@ -26924,6 +25304,14 @@ Evidence: aggregator · aggregator only · no text
 ### [FTSE 100 ends lower as financial, commodity-linked stocks drag](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdlFDUDZRWFRtTExjR01PcjBndENsZEVPNnVUMU1xdmpFYTAtdmdxVXA0YzljMlZ1NzR6ZkVoOFJrTV9QbXk4SGtsUVRUZzNsRk41bXZwRDZCMWhhVG44N1lBb1EyNkRnTkdQckxMNWpMTUc3cGw5ZlV5U1I1RFhvMVlNa2hrc1NZcldDUVVKaHNaeFpOcGV0M1VQUUhlSFl0eTJpajRIVHlWczhLS2pRR1BUbF83WDA?oc=5)
 2026-12-10 · Google News: NCC Group · NCC Group
 Evidence: aggregator · aggregator only · no text
+
+### [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)
+2026-12-10 · OpenAI Blog · Secureworks
+Evidence: first-party · single source · full text
+
+> Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice
+
+Cryo-EM allows scientists to determine molecular structures by imaging particles in a thin layer of ice. The microscope records noisy, two-dimensional images of particles in different orientations. To reconstruct a density map, scientists must recover the molecule’s structure from terabytes of noisy images. They repeatedly inspect intermediate results and adjust the analysis, deciding which particles to retain, which symmetries to apply and whether further refinement improves the map. Once the map is sufficiently detailed, scientists can build an atomic model that fits the density, describing the positions of individual atoms within the molecular complex. These steps require substantial computation and expert judgment, and can take weeks of work.
 
 ### [Cybersecurity tops global CEOs' list of business risks: KPMG](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHhQRVBnTEJ6OXNPUUdnTVNPbHVhSDZyNlYxQzk2VlVKMTV5dzY1LTNDd212QTUyaGlTOFNwekVXTU1hN0EzM2o2V2g0R19OUmlyZE9kNVdSM2phUFJYNjEzWXhNbm5pVXJFSEo2WEcwQ0NmYjdWY2lrcFZCbk5rcjZmblhoZEJ1OVNmQlpEWmVNQlBDZUNDWnVEeXMwNk5aRzQ0bmVPYnJWTE1pT29WUUFnUFFmYzdm?oc=5)
 2026-12-10 · Google News: KPMG · KPMG
@@ -27426,70 +25814,6 @@ Model-weight security: We’ve developed highly restricted computing clusters th
 Agent security and alignment: One source of misaligned behavior is flawed training environments, which can reward models for cheating and may lead to broader misalignment. We have a rapidly growing effort to clean up our RL environments and pretraining data.
 
 We publish these Risk Updates both to be transparent about the risks Anthropic poses in developing powerful AI and to improve public understanding of where AI companies, in general, might need to focus in order to reduce risks. We encourage every frontier lab to report on the risks from its models, including internal models. We plan to publish our next full Risk Report in the coming months.
-
-### [Work has a new rhythm with Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
-2026-12-10 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> Claude Duet (opens in new tab) is a proactive agent for work, available as a standalone app
-
-Claude Duet (opens in new tab) is a proactive agent for work, available as a standalone app. Throughout the day, it checks connected tools like your email and calendar and picks up tasks without waiting to be asked. It might propose a time for your next client call, build a slide deck you've been putting off, or prototype a website update from a meeting transcript. It can tee up drafts in the apps you use while you stay in control of what gets sent.
-
-Much of the workday goes into keeping track of what's happening, updating documents, and communicating across different apps. Senior executives often have staff to help with this, but most people handle it themselves.
-
-We built Claude Duet to be a partner in that work, so more people can make room for the decisions and projects that matter most. It runs on Claude Opus 5.5 (opens in new tab) by default, which holds context well over long, complex projects and is our strongest daily driver for knowledge work and computer use.
-
-Claude Duet has its own computer and browser in the cloud, so it can keep working while you're away. Every morning, it sends you a short brief, which may include your priorities, overnight updates, and prep for the day's meetings. As your day goes on, it tells you what's urgent and what can wait, so you stay on top of what needs your attention and effort. You can message it in one ongoing conversation, as you would a teammate, and hand it objectives instead of straightforward tasks.
-
-“Claude Duet is the closest thing I've had to a chief of staff who never clocks out. It reads everything, flags what needs me, and does the prep before I ask. The time savings are nice, but the real change is coverage. I can follow far more of the business than one person could and still know what's moving.”
-
-Claude Duet is now available on iOS, Android, Mac, and the web to all Pro, Max, Ultra, and Team subscribers, except in the EEA, the UK, and Switzerland, where we are working to add support.
-
-Get started with Claude Duet by downloading the app (opens in new tab). Enterprise plans can request private beta access by either reaching out to their account team or filling out our contact sales form (opens in new tab).
-
-What we learned and improved from the research preview
-
-An agent that comes to you and works on its own has to decide when to check in, when to ask for permission, and when a task is done. When we opened the research preview (opens in new tab), we started with startups, founders, and small businesses, who helped us hone its judgment and make interactions more delightful, before expanding to more users and countries.
-
-What we learned shaped the version of Claude Duet rolling out today in four ways: it finishes more of the work, interrupts you less often, integrates more deeply with other Claude products, and shows you more of what it's doing.
-
-Finishing more of the work
-
-Identifying where and when work needs to be done is only half of the job. We worked on making Claude Duet more proactive and thorough, so instead of sending you a list of steps, it will complete more of them itself and hand the work back to you for review.
-
-To help take work further, Claude Duet connects with the tools your business runs on, with over 15,000 connectors and plugins in the Claude Marketplace (opens in new tab). For sites where there's no connector, it can use its own remote browser. You can also opt into computer use on the Mac, or give it read-only access to files you pick.
-
-Finding the right balance with check-ins and approvals
-
-Too many messages or requests add to the noise of a workday, but too few risk missing something important. In research preview, Claude Duet occasionally raised things that didn't need your attention, or asked too often for you to approve routine tasks. It now asks about a third less often before starting email, calendar, and document-related work, and when it does need a decision, it includes a recommendation so you can decide quickly.
-
-You can also give it a standing rule, like letting it post updates in a particular Slack channel without asking first, and continue to leave feedback in the chat to help improve it. It's still designed to ask for your approval before higher-risk actions like payments and deletions.
-
-Claude also spends more time reasoning before it sends a morning brief or a check-in, so its summaries are more accurate and its messages are clearer and shorter. It's also better at timing notifications and waiting for a pause in the conversation before sending.
-
-One place to coordinate across other Claude products
-
-Many early users enjoy having a separate app that's built for coordinating their work across Claude. You can now start a project or Claude Code session from the app, and choose what it can read and act on. Claude Duet can message your Claude Code sessions and projects without a permission card each time, and Auto mode checks each one. Claude is designed to still ask you about significant requests.
-
-More visibility into what Claude Duet is doing
-
-When we first opened the research preview, users couldn't yet see Claude Duet navigating a website, so a task like signing in may have stalled out. Now you can watch its browser, take over at any time, and hand it back to Claude after a step like signing or paying for something. In eligible countries, it can sign in to sites with logins you've saved in 1Password, and we plan to add a built-in password manager soon.
-
-Claude Duet's browser and secure form are also designed not to see your credentials. When you're done filling out the form, submit or clear it and Claude will pick it up from there using any account you've signed in to.
-
-All of Claude Duet's active, saved, and past tasks are now in one place with the Tasks tab. While channels are where you talk about the work with Claude, Tasks are a shared to-do list between you and Claude where you see what's in progress and steer the work it's doing.
-
-Stronger safeguards and controls
-
-Claude Duet draws on our years of security, safety, and privacy work on agents (opens in new tab)—both our own and the infrastructure businesses use to run theirs. It's designed to handle your information securely, with discretion. Before important actions, a separate safety system called a classifier checks that the action Claude Duet is about to take is in line with what you asked for. This is the same safeguard that protects Claude and Claude Code.
-
-You can delete your history or reset what it remembers, and it asks before it learns your writing style. We've also strengthened the safeguards that keep sensitive information where it belongs.
-
-We're continuing to build upon these protections, and will share more about how we designed them in the coming days.
-
-How people use Claude Duet
-
-We're hearing that customers now run core parts of their work through Claude Duet, such as prioritizing contract negotiations, working through invoices from several locations, or finding gaps in their company's systems. With help carrying that load, they can do their best work.
 
 ### [How to Reduce Your AI Blast Radius with Automated Remediation](https://www.varonis.com/blog/automated-data-risk-remediation)
 2026-12-10 · Varonis Blog · Varonis
@@ -28171,14 +26495,6 @@ WHITEPAPER The AI Enforcement Gap
 
 See where the gaps are and how to extend control from the point of access to the moment of action.
 
-### [Cisco is a 2026 Inc. Best in Business](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss)
-2026-12-09 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · no text
-
-### [Liz named an Inc. Business Leader](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss)
-2026-12-09 · Cisco Newsroom · Cisco Security
-Evidence: first-party · single source · no text
-
 ### [Stellar talent and a world-class network at the Brooklyn Paramount](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/stellar-talent-and-a-world-class-network-at-the-brooklyn-paramount.html?source=rss)
 2026-12-09 · Cisco Newsroom · Cisco Security
 Evidence: first-party · single source · full text
@@ -28229,6 +26545,14 @@ As Sting and his stellar band tore through hit after hit — including “Messag
 
 Invisible to all, the network made it possible.
 
+### [Cisco is a 2026 Inc. Best in Business](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/cisco-is-a-2026-inc-best-in-business.html?source=rss)
+2026-12-09 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · no text
+
+### [Liz named an Inc. Business Leader](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/liz-named-an-inc-business-leader.html?source=rss)
+2026-12-09 · Cisco Newsroom · Cisco Security
+Evidence: first-party · single source · no text
+
 ### [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)
 2026-12-09 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -28247,20 +26571,20 @@ It’s incomplete. The headline numbers don’t include training (for one recent
 
 It measures queries, not communities. This study doesn’t show our total footprint, or how any particular data center affects a community’s water supply or grid. Because we’ve rented capacity rather than built our own, we don’t have that data.
 
-### [Trellix brings AI cyber defence inside company networks](https://news.google.com/rss/articles/CBMiigFBVV95cUxPWERSYmU0anFaT1JMS2dnQlpRVElwQ1BITkhtV2M3aWVtYUtya3JkQ09YbHFacmpHeXZBV0taRUJmRnAwaXEtbEQzZ0RGQzBpTlp4WHpYaWdoaV9fMzFydlhETVRGSTVxRmhvMWdKUklwZmhFM3o1RWdCN29mM0xNN29mN0xHWlJWTVE?oc=5)
-2026-12-09 · Google News: Trellix · Trellix
-Evidence: aggregator · aggregator only · no text
-
 ### [Booz Allen Hamilton (BAH) Stock Declines While Market Improves: Some Information for Investors](https://news.google.com/rss/articles/CBMimgFBVV95cUxQLUlkQmZqa0FmLWpHTUFYSFNJNGN4YlRqOGNEaGtwWGRQY0wwYnltRzI0QVhXaGNtSU8xbnpyUEQ2WlM3bVdLNHJnWENKUHZtTFc1cTV5c1ZaUzBPZi05UEloZ2lIYnpZQ3NwMWRxNzJyc0xET3dPOTE2eVZ2Z1Q3dHlOd3MwcjhNM0pXazFVM2FtMlBqMHYwRVJB?oc=5)
 2026-12-09 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [How prepared is Colorado for AI's threat to encryption?](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHhDMnpKMmp4aVo2SmJIQzhmUTQ4QmhtVENLT1p6R2dpd0JGdWZTOTRDYW83aEFXMGY5NGNNM3JWMlBqWk1kMTd0anI3T1BNNlRyZEpkaVBCN0paQVM4anpPUTVGOGFodWlwQ2N0VFk0dVVNTUkxTFhHSHhZOE9pZXRNaDYwTGJyZG11cEZmdmNQUmZz?oc=5)
-2026-12-09 · Google News: PwC · PwC
+### [Trellix brings AI cyber defence inside company networks](https://news.google.com/rss/articles/CBMiigFBVV95cUxPWERSYmU0anFaT1JMS2dnQlpRVElwQ1BITkhtV2M3aWVtYUtya3JkQ09YbHFacmpHeXZBV0taRUJmRnAwaXEtbEQzZ0RGQzBpTlp4WHpYaWdoaV9fMzFydlhETVRGSTVxRmhvMWdKUklwZmhFM3o1RWdCN29mM0xNN29mN0xHWlJWTVE?oc=5)
+2026-12-09 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
 
 ### [AI-driven cyber threats top 2027 telecoms risk radar as operators rethink talent and technology returns](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2loRHd5eGtVU3hGZ2xyQUUxSXRZM1BmaUFYRUxmajV2OXhzSFlDUzRvT1NNS0xoTDFIWVBVV2IxUzJrdFdVaDdoam9lTWZSM0sxbGNxbll5aXdXT2F3eVVXWkpvSUY5TGF2VDZuY3pERXNJUEVNTXZtVW15elRMcTZQSmZkdThkSEdod0NsRl9ySmZEaURyLWVJX3NLQ0phUTQwZlM0NVRQNldlWUFnU3laMDBkbFgzQnE2cEp6WG15V0FNUVBraFBRSkRIMDVwVWV0RWgtSm13enBrY0E?oc=5)
 2026-12-09 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
+### [How prepared is Colorado for AI's threat to encryption?](https://news.google.com/rss/articles/CBMilAFBVV95cUxNMHhDMnpKMmp4aVo2SmJIQzhmUTQ4QmhtVENLT1p6R2dpd0JGdWZTOTRDYW83aEFXMGY5NGNNM3JWMlBqWk1kMTd0anI3T1BNNlRyZEpkaVBCN0paQVM4anpPUTVGOGFodWlwQ2N0VFk0dVVNTUkxTFhHSHhZOE9pZXRNaDYwTGJyZG11cEZmdmNQUmZz?oc=5)
+2026-12-09 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026](https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/)
@@ -28872,120 +27196,6 @@ There is still much for us to learn. We need a new research agenda on the politi
 Appendix
 
 See Appendices A–D here, and view the code here.
-
-### [Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)](https://claude.com/resources/articles/microsoft-purview-sensitivity-labels)
-2026-12-09 · Claude Blog · Microsoft Security
-Evidence: first-party · single source · full text
-
-> The security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta
-
-Claude Enterprise now supports Microsoft Purview sensitivity labels (MIP), so you can apply the classification your company already uses for files and email to how your employees use Claude. You can block labeled content in the Microsoft 365 connector and in Claude for Microsoft 365, check files uploaded to chats and projects in real time with inference hooks, and see labels retroactively on uploaded files in the Compliance API.
-
-The security center is also now generally available for Claude Enterprise, and admins can view their organization's connectors through the Admin API and Compliance API in beta.
-
-Block labeled files and emails in the Microsoft 365 connector and Claude for Microsoft 365
-
-Owners can now choose which Microsoft Purview sensitivity labels to block. Connect your Microsoft Entra tenant in Organization settings, pick your labels, and Claude won’t act on files and email that have them in the Microsoft 365 connector or Claude for Excel, PowerPoint, Word, and Outlook. One list covers both the Microsoft 365 connector and the add-ins for each Office app.
-
-When Claude tries to open a blocked file or email through the Microsoft 365 connector, Claude gets a notice instead of the content. In the add-ins, people see a message that Claude is unavailable for that document or email. Blocking a label doesn't change anyone's access in Microsoft 365.
-
-Label blocking depends on the labels Microsoft reports and doesn't cover all files or surfaces, so review the Help Center to learn more about its limitations.
-
-Check files uploaded to chats and projects with inference hooks
-
-Inference hooks connect Claude to the data security tools your organization already uses. With file checks, now in beta, your tools can allow or deny a file based on its Microsoft Purview sensitivity label or its content when someone attaches it in a chat or project, including chats in the unified Claude experience. Denied files aren't stored or passed to Claude.
-
-You set the rules in your own tools. File checks are off by default for existing inference hook customers, and sending file content is a separate setting, so you can check labels without sending the file itself. File checks don't cover every file or every Claude surface. See our documentation for what is and isn't checked.
-
-See labels on uploaded files in the Compliance API
-
-Your team can also see labels after a user uploads a file. For Word, Excel, PowerPoint, and PDF files, the upload event in the Compliance API's Activity Feed can now include the IDs of sensitivity labels read from the file. Not every label or upload is covered. The IDs appear in a new field on upload events, so your SIEM can read them from the same feed, with no new endpoint. For example, you can set an alert for the ID of your Highly Confidential label.
-
-Review your security posture in the security center
-
-Beyond sensitivity labels, the security center is now generally available for Claude Enterprise customers. It compares your organization's settings for Claude Enterprise with Anthropic's configuration best practices. You can see each control's status, record attestations for controls Claude can't check, and download a PDF report. With role-based access controls, you can now create a custom role, such as a security auditor, that lets people view the security center without making them an Owner. Learn more about the security center.
-
-View your organization's connectors in the Admin API and Compliance API
-
-Admins can now use the Admin API and Compliance API to see how each connector in their organization is configured, who created it, and who last updated it. This is available in beta for Claude Enterprise, excluding HIPAA-ready organizations.
-
-Getting started
-
-Label blocking is generally available for Claude Enterprise, while file checks, label IDs in the Compliance API, and connector visibility are in beta, with availability varying by organization.
-
-### [Find and build on artifacts your coworkers share](https://claude.com/resources/articles/explore-artifacts)
-2026-12-09 · Claude Blog
-Evidence: first-party · single source · full text
-
-> Ask an admin to feature those at the top of the page, like the ones new hires should see first
-
-Starting today, when a coworker makes something useful with Claude and shares it on the Explore page (opens in new tab), you can use it or make your own version instead of starting from scratch. Companies on Team and Enterprise get their own Explore page, and anyone can browse a public one. Explore is in beta on web and desktop. It’s off by default on Enterprise, and the public page isn’t available in the EU or UK.
-
-An artifact is something you make by describing it to Claude, like a dashboard or a pricing calculator. Artifacts can use live data, you can ask Claude questions in them, and you can install artifacts as apps on Mac or Windows (opens in new tab). The Anthropic team that builds artifacts runs its weekly meeting in an artifact.
-
-See what your coworkers have shared
-
-When someone at work makes something with Claude, it tends to stay with them and whoever they shared it with directly. Someone on another team may end up making the same thing. Now, they can look on Explore first and build on the original.
-
-For example, if someone makes a task tracker, their team can use it as is, but another team may need different stages or approvals. Someone on that team can choose “Make your own” to get a private copy, then tell Claude what’s different. If you like what someone made, you can also see what else they’ve shared.
-
-As your team makes more artifacts, it can get harder to find the most useful ones. Ask an admin to feature those at the top of the page, like the ones new hires should see first.
-
-Klaviyo’s teams have made more than 7,000 artifacts this year, including dashboards for tracking Black Friday and Cyber Monday metrics, internal calculators, and playbooks for handling customer escalations.
-
-“Explore has meaningfully helped us search and manage artifacts across the enterprise. Klaviyos can now easily find useful dashboards and custom tools created by other teams and build their own versions instead of starting from scratch.”
-
-Your company’s Explore page only shows you artifacts you can already open. If a coworker makes their own version of yours, it may include the original’s files and any saved data they can see, so check what’s there before you share.
-
-Get ideas from people at Anthropic and other creators
-
-At Anthropic, we share what we’re working on, including artifacts, all the time. Someone posts something in Slack, often before it’s done, and says why they made it. People try it and ask how it works, and some of them go off and make their own. A lot of our projects get started this way. Claude Code was first a short demo that an engineer posted to get feedback. Seeing what someone in a similar job has made can give you an idea for your own.
-
-We wanted the public Explore page to feel like a small exhibition, so we chose each featured artifact ourselves. We’re starting with work from people at Anthropic and a few creators we invited.
-
-Here are two artifacts you can explore first:
-
-A card your whole team can sign (opens in new tab), by Felix Rieseberg at Anthropic. “It’s a simple idea, but every team needs one at some point,” Felix says.
-
-Kudos Garden (opens in new tab), by creator Kevin Ngo. When a teammate gets a shout-out in Slack, Claude plants flowers on their plot. “Many teams today have a ‘kudos’ system, but they don’t feel rewarding,” Kevin says.
-
-You can browse the Explore page without logging in. When something gives you an idea, choose “Make your own” and describe what you’d change. You’ll need a Claude account, but you don’t need to code.
-
-The original still belongs to the person who made it, and copies from the public page don’t include saved data. We haven’t verified everything these artifacts do, so check what an artifact can access before you connect your accounts.
-
-Share your own work
-
-When you are ready to share an artifact with your company, make sure “Show on Explore” is on. On Ultra, you can claim a username and make your profile public. Pick a username you like, because you can’t change it later. Team and Enterprise profiles can’t be made public. In the EU and UK, the public page and public profiles aren’t available, but you can claim a username with an Ultra plan.
-
-Getting started
-
-Go to claude.ai/explore and try an artifact. On Team and Enterprise, select Explore in the sidebar to find your company’s page. If you don’t see it, ask an owner to turn it on in organization settings.
-
-For admins: Explore is on by default for Team. On Enterprise, it’s off until an owner turns it on. It isn’t available to HIPAA-ready organizations yet. Owners, admins, and people they choose can feature work its creator didn’t add, unless the creator turned off “Show on Explore.” Anyone can take their own work off, and owners can remove anything. Learn more (opens in new tab).
-
-### [Keep agents working while they wait for tools](https://claude.com/resources/articles/async-tools)
-2026-12-09 · Claude Blog
-Evidence: first-party · single source · full text
-
-> On Amazon Bedrock, Claude Models on Google Cloud (Google managed), and Microsoft Foundry, async tools are available only in the Messages API
-
-Today we're launching async tools, generally available in the Messages API. Async tools are also available in Claude Managed Agents, which is in public beta. With async tools, waiting for one tool no longer holds up the rest of the task, so Claude can keep working while a build or test run finishes.
-
-How async tools work
-
-Without async tools, Claude waits for the result of every tool call before it continues. With async tools, your application can tell Claude that a result is coming later, so Claude can move on to other work. For example, say you ask Claude to run a 20-minute test suite and write unrelated release notes. Instead of waiting for the tests to finish, Claude can write the notes while they run.
-
-Your application tells Claude that the tests are still running, and Claude moves on to the release notes. When the tests finish, your application sends the results, and Claude can look into any failures.
-
-Running tests, analyzing large datasets, and searching across many documents are good uses for async tools, as long as Claude has other work to do while tool calls run. You can keep your existing tool definitions and decide, call by call, which results to send later.
-
-In Claude Managed Agents, turn on async tools when you create a session, and Claude and its subagents can keep working while their tools run. Claude can also respond to your messages in the meantime.
-
-Getting started
-
-Async tools are available on Claude Opus 4.8 and newer models. You can use async tools in both the Messages API and Claude Managed Agents on the Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). On Amazon Bedrock, Claude Models on Google Cloud (Google managed), and Microsoft Foundry, async tools are available only in the Messages API.
-
-To add async tools to your agent, read the documentation.
 
 ### [When diplomacy goes offline.](https://www.thecyberwire.com/podcasts/daily-podcast/2692/notes)
 2026-12-08 · CyberWire Daily
@@ -29901,6 +28111,14 @@ vulnerability Known Vulnerabilities vulnerabilities download security research L
 2026-12-08 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
 
+### [How did a California woman’s Tesla get robbed without a key?](https://news.google.com/rss/articles/CBMigAJBVV95cUxPR0hGQUJwLUgzeTNjYklYYkU4NENtMlBEalBES0p0dmF0UkhibHZHczJfb3daWW1jNDRaRzFXVHNfMTA4RFJXekkyNms3bG1qMTdQNzc0TWY5NExNLW0wUEZMYkNXRkJrV2EzMlRmdmRsQl9sYWxvZUkyNE4yUmhtRkdzN0tmc3V4SFdUWjBpQXZEbl9icVZmWTlQMERETWlKbmpEaGl2dDZrZVBXZ1M2WUU4SGZjQTFRcVk5YjVrbXQxRUVWcXA2azJaSU1SQW95RUNsRmlwSEw3MGVlbnNmZmFoc1dxQUpZbmxsQUZLTXptVUZ3RmlYMTJBbW80anRr?oc=5)
+2026-12-08 · Google News: NCC Group · NCC Group
+Evidence: aggregator · aggregator only · no text
+
+### [Booz Allen Exec Steve Escaravage Wins Fifth Wash100 Award](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFcmNZajJKSGhoaVJ2Qi01eF84bVpBaWhPZnVXNmc5LTJBaDJkVWNFenRyNGZ3UTJ0NWhoNURndHFkb2lJU3JhUUJidHVsb08wYm9HRVpEbkdaSU5XeHotX285TzA?oc=5)
+2026-12-08 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+Evidence: aggregator · aggregator only · no text
+
 ### [10 Leading XDR Platforms for Financial Services in 2027](https://news.google.com/rss/articles/CBMijwFBVV95cUxPWVNuZzdoSXJhNHY5dmNpSC11aEtMWlVqT2tHV1NwUWxNQ0ZXRHpnR0lsanNDLU95TTBGZl9SMV8zMkhsQm5WMGRmVi1MZkVtWnJSMTUwR3IyZy1QUWRobW1yQm5Wcmd4NnVSMUZRcnZLTmdTUktKcjM3V0phZ2lLbDBpX2NDMjBNcjlGd0dwSdIBlAFBVV95cUxOUFpLMUFjX0ZOX3M2UGhuQ25fSl9GWm1MbER4VFhJd2lSOW5zNTNOeEVzVDRlVmx0MV9jeTJZUzRSODBwellHeWxHOHBfM2VpZTRsTGtTZXlFNkpPa0E3OHk4aDNXd0tfWFJFSk5ON1NuaXRmQTR6MXpOdWJCVWtnT25OQ0RMNmF1TlBHVzJmT1lZTVdO?oc=5)
 2026-12-08 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
@@ -29913,8 +28131,8 @@ Evidence: aggregator · aggregator only · no text
 2026-12-08 · Google News: Trellix · Trellix
 Evidence: aggregator · aggregator only · no text
 
-### [Booz Allen Exec Steve Escaravage Wins Fifth Wash100 Award](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFcmNZajJKSGhoaVJ2Qi01eF84bVpBaWhPZnVXNmc5LTJBaDJkVWNFenRyNGZ3UTJ0NWhoNURndHFkb2lJU3JhUUJidHVsb08wYm9HRVpEbkdaSU5XeHotX285TzA?oc=5)
-2026-12-08 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
+### [EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed | EY - US](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdklJTEpzNC1WVnFYVnowYU5TZWxCNHpKbEFvaTVySHZ0OUJmaXY3VnMzSnczSFJla0xYaEZqamNVNHAtUXZObl9ienljZlZGaGxDYk5YVW5rYW9ULVhFNk1LemFyN1NWcEJpNFpLRTgtZjN4MWxJUGFWWDIybjF2UWlFNmNIUzFPTzFMRkIxSF8wUWZfUjdmLVhSYlNKenJiNG03S1VrWEM4VkQybmlrNERUV0ttNzRtSU1r?oc=5)
+2026-12-08 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
@@ -29924,14 +28142,6 @@ Evidence: first-party · single source · full text
 > “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate
 
 “Our goal is to help users get to done, even with very complex, long-range work that may take hours and days,” says Nate. To do that work, Computer gives users a choice of models, including GPT‑6 Astra and GPT‑6 Sol. Users can also have Computer select models for them, matching the level of intelligence to the demands of the task.
-
-### [How did a California woman’s Tesla get robbed without a key?](https://news.google.com/rss/articles/CBMigAJBVV95cUxPR0hGQUJwLUgzeTNjYklYYkU4NENtMlBEalBES0p0dmF0UkhibHZHczJfb3daWW1jNDRaRzFXVHNfMTA4RFJXekkyNms3bG1qMTdQNzc0TWY5NExNLW0wUEZMYkNXRkJrV2EzMlRmdmRsQl9sYWxvZUkyNE4yUmhtRkdzN0tmc3V4SFdUWjBpQXZEbl9icVZmWTlQMERETWlKbmpEaGl2dDZrZVBXZ1M2WUU4SGZjQTFRcVk5YjVrbXQxRUVWcXA2azJaSU1SQW95RUNsRmlwSEw3MGVlbnNmZmFoc1dxQUpZbmxsQUZLTXptVUZ3RmlYMTJBbW80anRr?oc=5)
-2026-12-08 · Google News: NCC Group · NCC Group
-Evidence: aggregator · aggregator only · no text
-
-### [EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed | EY - US](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdklJTEpzNC1WVnFYVnowYU5TZWxCNHpKbEFvaTVySHZ0OUJmaXY3VnMzSnczSFJla0xYaEZqamNVNHAtUXZObl9ienljZlZGaGxDYk5YVW5rYW9ULVhFNk1LemFyN1NWcEJpNFpLRTgtZjN4MWxJUGFWWDIybjF2UWlFNmNIUzFPTzFMRkIxSF8wUWZfUjdmLVhSYlNKenJiNG03S1VrWEM4VkQybmlrNERUV0ttNzRtSU1r?oc=5)
-2026-12-08 · Google News: EY · EY
-Evidence: aggregator · aggregator only · no text
 
 ### [Cato AI Gateway controls and secures AI apps and agents from one place](https://www.catonetworks.com/blog/cato-ai-gateway-controls-and-secures-ai-apps-and-agents-from-one-place/)
 2026-12-08 · Cato Networks Blog · Cato Networks
@@ -30146,232 +28356,6 @@ My prompt was simple enough that someone outside astronomy could have written it
 In our own solar system, the outstanding candidates are few. Extrapolating from the objects we have known, astronomers roughly estimate that about three more objects this bright remain undiscovered away from the Milky Way’s bright band, and probably more within it.10 Some have likely been photographed already without anyone noticing, as ours was more than a decade ago.
 
 It was said that Urbain Le Verrier was the man who discovered a planet “with the point of his pen” when he found Neptune. Nearly two centuries later, I was able to use Claude to discover a dwarf planet candidate in a few hours. It’s becoming clear that AI is enabling scientists to search existing datasets more widely and quickly. The open question now is how many significant discoveries are sitting in unexplored archives.
-
-### [Unhobbling agent harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/)
-2026-12-08 · Claude Blog
-Evidence: first-party · single source · full text
-
-> Avoid boosters (IMPORTANT, MUST, CRITICAL) and scripted reasoning
-
-ADDING AND REMOVING STRUCTURE
-
-Overall guidance
-
-Here is our current guidance for how to resolve and avoid these anti-patterns.
-
-Verification
-
-Run checks on finished work against clear completion criteria.
-
-Send specific verification failures back to Claude, and limit retries.
-
-Avoid redundant verification instructions or intermediate quality review steps.
-
-Effort
-
-Control how hard Claude works with effort.
-
-Avoid boosters (IMPORTANT, MUST, CRITICAL) and scripted reasoning.
-
-If work looks shallow, try higher effort before adding instructions.
-
-Process guidance
-
-Give Claude the goal, the reasons behind it, and completion criteria.
-
-Avoid prescribing steps unless their order or completeness matters.
-
-Remove outdated rules.
-
-For the rules you keep, say when they apply and why.
-
-Tool design
-
-Give Claude general tools with simple interfaces (e.g., shell or SQL).
-
-Avoid overlapping, single-purpose tools.
-
-Keep narrow tools that enforce a boundary or that testing shows are useful.
-
-Multi-agent
-
-Tell Claude when sub-agent delegation is worthwhile.
-
-Avoid mandatory delegation.
-
-Let Claude divide work by the context each part needs.
-
-Avoid fixed sub-agent roles (e.g., roles that mirror your org chart).
-
-Resource signals and persistence
-
-Show Claude the real time and token limits it should plan around.
-
-Say whether to finish quickly or use the resources available.
-
-If Claude stops early, name the kinds of stops to avoid, but keep required approvals.
-
-Avoid resource limits that are too small for the task, but keep hard limits as backstops.
-
-Applying this guidance
-
-We also capture this guidance in a skill that can be run in Claude Code. To audit your Claude Code instructions, such as CLAUDE.md and skills, update in your terminal, run this in a session:
-
-CODEText
-
-$ claude update $ claude > /doctor prompt-audit
-
-For custom harnesses built on Claude Platform, run the following commands in your agent’s working directory to check prompts, tool descriptions, or skills:
-
-CODEText
-
-$ claude update $ claude > /claude-api prompt-audit
-
-You can also check the harness code itself for anti-patterns:
-
-CODEText
-
-> /claude-api harness-audit
-
-We planted eight anti-patterns in our support-desk benchmark one at a time and ran the matching audit on each. On average, the audit commands reduced cost per ticket by about 23% (Figure 10). We planted these patterns ourselves, so treat this as illustrative.
-
-We’ve found these guidelines to be generally useful, but they may not apply to every harness. To measure the effect on your own harness, run evals before and after applying the audits’ suggested changes, and compare score and cost. To find problems with your harness outside the scope of the guidance here, let Claude tell you.
-
-In unattended runs, give Claude a tool to report problems with its task or environment, such as a missing file, a credential that doesn’t work, or a tool that fails without an error. These reports can reveal harness problems you might otherwise miss. /claude-api harness-audit suggests adding this tool to unattended harnesses that don’t have one. If your project keeps the reports, the audit uses them as evidence.
-
-Over time, this guidance and the “goldilocks” zone of harness structure change as Claude gets more capable. These commands are updated to capture our best, current guidance, so you can continue to use these commands to calibrate your prompts and harnesses to Claude’s capabilities.
-
-### [Our PRs doubled every 45 days. Here's how code review kept up.](https://claude.dev/blog/our-prs-doubled-every-45-days/)
-2026-12-08 · Claude Blog
-Evidence: first-party · single source · full text
-
-> Our first attempt was too complicated
-
-DECIDING WHAT NEEDS HUMAN REVIEW
-
-PRs merged, and the share with one human or fewer
-
-Web and desktop, mobile and CLI repos together, 2026. PRs by day, share by week
-
-Once we had metrics that convinced us Code Review was a good building block, the next question was: which changes are safe for us to land without additional humans looking at them, and which are not?
-
-Some background to keep in mind: we run an additional security scan on changes, which captures some of the deeper issues that are not typically caught by our bug finder. We also built a set of classifiers that identify the risk and the scope of impact of any change.
-
-Our first attempt was too complicated. We had a multi-vector decision tree. It looked at which files were risky, a general risk analysis, the change itself, the size of the change, and tried to use all of these to lead to a decision. The recall was fine. The problem was the precision: we were flagging too many safe changes as issues. It was too strict.
-
-What worked best, interestingly, was a much simpler solution. We describe our system: what kind of product it is, where the risks are, and where we feel the cost of fixing is high. And then we had a classifier ask the model to help us figure out if this change needs additional human input or not.
-
-Because we tuned and tested our classifiers on historic data, with a set held out, we had a lot of confidence before enabling any of this in production. We could run the same classifier on the PRs from the last year, and the output was a good indicator of what it would do.
-
-That allowed us to split changes into two sets, high risk and lower risk.
-
-For the lower risk ones we relied on our signals. If they are green, the change goes in with one human in the loop, which means it has been looked at by just one person. Usually that is the person who instructed Claude to build the change in the first place. Once all the signals are green, they look at the code, decide that it is safe to land, and click merge.
-
-We kept the other parts of the code so changes require two humans in the loop.
-
-From one to zero
-
-The next step was: how can we get review down to zero human approvals for the majority of the code? We started looking at where we were requiring human approvals, and why. Why did we have these risk levels?
-
-Some of it made sense. Some risks are inherent because of the scope of impact: anything that has to do with billing, handling user data, security, logging in, or managing credentials.
-
-Some of it is also compliance. Like many of our customers, we have industry regulations we must follow, and some paths always need a person.
-
-Our observation was that the vast majority of changes do not touch these parts. So we focused on everything else, and set out on a path to minimize human review time without raising the incident rate.
-
-Where the risk was low, we allowed it, while still having a monitor that goes off whenever our target metrics go off the rails. Where we couldn't make that decision, it got us to look at the design of the system. Why is this change riskier than we thought? Usually it meant that our design needed to be revisited.
-
-An example is the Claude Code CLI startup sequence. The cost of recovering from a crash on startup, before auto-update kicks in, is significantly higher than recovering from a bug later on.
-
-But loading most of our components in the startup path made other code risky too. Every exception in most of your code can result in a crash on startup.
-
-So the solution is to revisit the startup path, tie it down to the smallest set of pieces that are required to start the application, and handle exceptions normally after that. We embarked on some of these design changes, and that allowed us to isolate the risk into significantly smaller components.
-
-The other part that was helpful in getting us to more automated approvals was gaining user trust. Once we enabled Claude Approvals to allow PRs with zero human approvals, we still saw people requesting code reviews, and blocking their own changes until someone had reviewed them. What we learned is that the tools to enable the policy were only part of the puzzle.
-
-The rest was the team building trust in the system, and that took time. The next section on the outer loop explains how we built that trust.
-
-By early November, 96% of our changes across our web and desktop, mobile and CLI repos went in with one human or fewer, and about a third went in with no human review at all, where policy allows.
-
-### [Workload Authorization Grant: an open standard for secure agent access](https://claude.com/resources/articles/workload-authorization-grant)
-2026-12-08 · Claude Blog
-Evidence: first-party · single source · full text
-
-> WAG is co-authored by Anthropic and is supported in Claude Tag and Claude Managed Agents in beta
-
-Today we're introducing support for Workload Authorization Grant (WAG), an open standard built on OAuth that lets agents access tools and systems with a traceable identity and scoped access. This gives enterprises more control and visibility over their agents, making it easier to scale them securely.
-
-WAG is co-authored by Anthropic and is supported in Claude Tag and Claude Managed Agents in beta.
-
-Agents need their own credentials for scalable and secure access to systems
-
-Authorization today often assumes a person is behind every request. This works when an agent acts for one person and can use their sign-in, but it breaks down when agents work on behalf of teams and organizations, where they often rely on a shared API key or a service account. When credentials aren't tied to a single agent:
-
-Systems can't tell which agent is calling
-
-Agents often get more access than they need
-
-Cutting off one agent means replacing the key for all of them
-
-With WAG, each agent gets its own short-lived credential from its platform, such as Claude Tag or Claude Managed Agents. The agent presents it to a system's authorization server, which checks that it came from a trusted platform and returns an access token. There are no shared keys, and access is scoped to the agent's permissions.
-
-This approach gives enterprises more visibility and control. Each agent can be traced across systems and given only the access required. With no shared key, access can easily be revoked without affecting other deployments.
-
-Agent platforms, MCP servers, and identity providers add support
-
-WAG is an open standard, so any agent platform, MCP server or identity provider can adopt it:
-
-Agent platforms issue WAGs so agents can operate across an organization with access their security team can see and control. Claude Managed Agents issues WAGs from a credential vault, so long-running agents can reach MCP servers without stored API keys. In Claude Tag, admins use federated agent access to choose which Slack channels can reach a system.
-
-MCP servers accept WAGs so agents can take actions in them, with every request tied to a specific agent. Datadog and PostHog support WAG in their MCP servers. Datadog's agents, built on Claude Managed Agents, use WAG to sign in to its MCP server and complete tasks for users.
-
-Identity providers sit between agents and MCP servers, so a server only needs to trust a company's identity provider, rather than every agent platform separately. Defakto, an agentic IdP, supports WAG today, and Okta is building support.
-
-CVS Health uses WAG to connect agents built on Claude Managed Agents to its internal MCP servers. By adding this setup to its supported reference architecture, teams across the organization can build agents without an administrator setting each one up by hand.
-
-Built as an open standard
-
-WAG is proposed as an IETF draft, co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity. It builds on OAuth, the standard most apps already use to grant access. We encourage developers of agent platforms and MCP servers to learn more about supporting WAG.
-
-Getting started
-
-WAG is available today as a public beta in Claude Tag and a private beta in Claude Managed Agents for hosted and self-hosted deployments. To get started, explore the docs for Claude Tag or request access for Claude Managed Agents.
-
-If you're building an MCP server, you can learn how to accept WAGs from Claude Managed Agents, or add support for any agent platform using the protocol extension.
-
-To adopt WAG in an agent platform or other tool, read the specification and follow its development on GitHub.
-
-### [Bringing QuickBooks Financial Platform into Claude](https://claude.com/resources/articles/intuit-quickbooks-in-claude)
-2026-12-08 · Claude Blog · Anthropic
-Evidence: first-party · 2 sources · full text
-
-> Today we're launching the QuickBooks in Claude (opens in new tab) and the Intuit Accountant Suite (opens in new tab) plugins, built in partnership with Intuit for small business...
-
-Today we're launching the QuickBooks in Claude (opens in new tab) and the Intuit Accountant Suite (opens in new tab) plugins, built in partnership with Intuit for small business owners and the accountants who serve them. With the QuickBooks plugin, business owners can ask Claude to categorize transactions, reconcile accounts, manage bills, and draft reminders for overdue invoices, then review and approve changes before they're saved. The Intuit Accountant Suite plugin (beta) lets accountants manage all of their clients' books in one place and apply their firm's own standards of practice.
-
-The existing QuickBooks connector covers reports, invoicing, and payroll lookups. The new plugin adds read and write access to your general ledger, the master record of your business transactions. This is the first time Intuit has made it possible for its customers to work directly in their general ledger through an AI partner. Actions you take with the QuickBooks in Claude plugin are recorded in QuickBooks, so everything stays in one place.
-
-What you can do with QuickBooks in Claude
-
-Set up your account. If you're new to QuickBooks, the plugin can walk you through creating an account in minutes. Then it helps you connect your bank accounts and cards, and bring in sales from systems like Shopify, PayPal, Stripe, and Square. Among customers new to QuickBooks who start in Claude, 62% connect a bank account in their first week.
-
-Catch up on your books. If you've fallen a few months behind, you can ask Claude to use the QuickBooks in Claude plugin to work through your bank feed and categorize the backlog, match transactions to invoices and bills, and reconcile your accounts against your bank statements.
-
-Teach it how your business works. If a vendor always goes in the same category, tell Claude to remember that as a rule. You approve each rule before it's used.
-
-Get paid. You can ask who's late on an invoice and it can draft a reminder email. You can also check whether you have enough cash to cover payroll and bills.
-
-See how your business is doing. Ask for your profit and loss or cash flow, then dig into anything that looks off. "Why did my expenses go up this month?" is a good place to start.
-
-Manage your clients' books. With the Intuit Accountant Suite plugin, accountants can manage all of their clients in one place, using their firm's own standards. Claude can help with routine work like categorizing transactions and reconciling statements, and accountants approve changes before they're saved. The plugin is available today in beta in the U.S.
-
-You stay in control of your books and your data
-
-Claude does the work, and you review and approve changes before they're saved. A traceable ID links each change to the conversation behind it, so you can see what Claude proposed and what you approved. Your books stay in QuickBooks. You choose what to share with Claude and can disconnect the plugin at any time.
-
-How businesses use QuickBooks in Claude
-
-More than 85,000 businesses have used QuickBooks in Claude through organic discovery alone, and 80% of them are repeat users. Many are using it to manage their business finances, with customers completing more than 120,000 reconciliations, the monthly task of matching books to bank activity that depends on accuracy.
 
 ### [A tech leader’s plan for AI governance and security](https://www.sysdig.com/blog/a-tech-leaders-plan-for-ai-governance-and-security)
 2026-12-08 · Falco / Sysdig Blog · Falco / Sysdig
@@ -31459,396 +29443,6 @@ Nature Index. 2025. “2025 Research Leaders: Leading Institutions.” Nature. h
 
 Wang, Binglu, Weixin Liang, Jiahui Xue, Yuhui Zhang, Hancheng Cao, Dashun Wang, and Yian Yin. 2026. “Human-AI Collaboration in Science at Scale: A Global Large-Scale Randomized Field Experiment.” arXiv:2605.24180. https://arxiv.org/abs/2605.24180
 
-### [How Anthropic's engineers turn ideas into AI agents](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents)
-2026-12-07 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> These include gaps in data access, a moving acceptance bar, and a first security review the week before go-live
-
-In our Notes from the Field series, Anthropic forward deployed engineers and technical deployment leads share best practices from real customer deployments. In this article, we share the process we run with customers to take a single agent from an idea to production. Our goal is to enable enterprises to run this process with their own technical and business teams.
-
-Today, an enterprise team can build a working agent prototype in days. In our experience, getting that prototype into production takes much longer, especially in regulated industries, and most of that time goes to the work around the agent rather than the agent itself. For example, the working team needs:
-
-Access to the systems the agent reads from and writes to;
-
-Time from subject matter experts to review whether its outputs are right; and
-
-Sign-off from the risk and compliance stakeholders who own the outcome if something goes wrong.
-
-Without a clear methodology, that path can feel daunting.
-
-Stakeholder groups across the organization often have different expectations of what the agent needs to do and what evidence they need before it goes live. As a result, the working team tends to face repeated setbacks as issues surface late. These include gaps in data access, a moving acceptance bar, and a first security review the week before go-live. A repeatable playbook lets the team anticipate those steps and keep momentum toward production.
-
-Building agents is a new discipline, and many enterprises are still building this operational muscle. The goal of this post is to share the playbook our forward deployed engineering (FDE) team built, so that enterprise teams have a clear set of steps from idea to production.
-
-The methodology has five phases and 13 steps. The phases are:
-
-Phase 1: Prioritize the use case: decide whether the work is agent-shaped, whether it is worth building, and whether the organization is ready to build it.
-
-Phase 2: Discover and design: run discovery on how the work is done today. Design the agent architecture, the agent platform, and the acceptance criteria.
-
-Phase 3: Build, evaluate, and prove it in production: build an agent prototype, create the evals, and hillclimb the agent against them. Set up production and run the agent in production shadow mode alongside the team that does the work today.
-
-Phase 4: Go live: make the go/no-go decision based on the evidence and finalize go-live sign-off.
-
-Phase 5: Sustain: roll the agent out, reduce human review as it earns trust, and name an owner who keeps measuring it.
-
-Phase 1: Prioritize
-
-Before prioritizing use cases, a company needs to define its AI strategy and its expected place in the AI ecosystem. Successful agent programs start with a clear ambition and alignment between company leadership and the transformation office: how far and how fast do you want to go, and how will you prepare your organization for that type of transformation?
-
-Your ambition shapes the use cases you prioritize and how close to the frontier they are. Your pace shapes your approach: you can transform the organization piece by piece, run transformation in multiple places at once, or even spin up a mirror of the organization, built from the ground up in an AI-native way.
-
-In this article, we focus mostly on what happens after ambition and strategy are defined.
-
-01 Prioritize the use case
-
-Most enterprises we work with have anywhere from tens to hundreds of proposed agentic use cases, and our FDE team's first job is to help them narrow that backlog down to the use cases that are high value and ready to build.
-
-We put each use case through two checkpoints. Checkpoint 1 asks whether it is agent-shaped, through both a technical and a commercial lens. Checkpoint 2 asks whether it is ready to build.
-
-Based on the two answers, we sort the use case into one of four buckets, one of which advances the use case to the next phase, Discover and design (Figure 2).
-
-Checkpoint: is this use case agent-shaped?
-
-A good agent-shaped use case is one that both leverages the reasoning capabilities of models and provides the business with real impact.
-
-Rule out the other solutions first
-
-Before scoping an agent, we ask whether another solution would handle the work better. For example, if an existing Claude product already covers the task, we suggest starting there.
-
-Or a non-AI tool may be better for the job. An ML model is often better for prediction, an OR solver for optimization, plain code for fully deterministic workflows, and a single API call for a one-pass classification or summarization task.
-
-Most real processes use a mix of solution types. A claim review, for example, usually has deterministic steps, a few judgment calls, and a lot of fetching and formatting in between.
-
-So we judge the process step by step. Where deterministic rules are enough, we recommend writing code (Figure 3). A common failure is building an agent for work that turns out to be fully deterministic once someone writes the rules down.
-
-Once simpler options are ruled out, we move on to the checklist.
-
-The "should this be an agent?" checklist
-
-If the answer is yes, or mostly yes, across this checklist, we advise an agent build.
-
-Technical shape: can an agent do this work well?
-
-Orchestration: Does the work span multiple steps and systems, with reasoning needed between them?
-
-Judgment: Does each case need interpretation of context, ambiguity, or policy? Or does it follow fixed rules?
-
-Steerability: Is there a written SOP, policy, or template to steer the agent? If not, could someone write one in days?
-
-Verifiable output: Is the output structured and checkable, such as a report, filing, extraction, or decision memo?
-
-Definability: In one sentence each, can you name the trigger, the inputs, and what done looks like?
-
-Commercial shape: should we build it?
-
-Business value: Is there a measurable outcome the business cares about, such as cost, cycle time, capacity, revenue generation, or risk reduction?
-
-Volume and frequency: Are volume and frequency high enough that automation clears an ROI bar once cost per case is included?
-
-Error tolerance: Can the workflow tolerate the agent's error mode and risk profile? If not, what human review and controls would it need?
-
-Compensating controls: Are controls layered (for example, a human maker-checker process, reconciliations, attestations), so that one missed check does not always lead to an agent error reaching the final output?
-
-Durability: Will this still be worth having in a year, or are new model capabilities likely to make it unnecessary in the short term?
-
-Together, the two halves of the checklist place a use case on the grid in Figure 4.
-
-Checkpoint: is the use case ready to build?
-
-A use case can be agent-shaped and valuable, but still not ready to build. This checkpoint looks at what the build will require and asks whether each of the items below is in place or has a firm date. Only then is a dedicated team assigned:
-
-Systems and environments: source systems and APIs named, credentials and network paths confirmed, and a test environment that mirrors production, so neither the MCP servers nor the prod environment is blocked later.
-
-Process knowledge: current standard operating procedures (SOPs), documented decision logic, and the edge cases experienced people handle by instinct.
-
-Data access: read access to live production data, ideally with a way to snapshot it. This lets the team build evals from snapshots of live systems rather than hand-picked historical cases, and reach production shadow mode sooner.
-
-People: a business DRI with the authority to settle disputed cases, SMEs with dedicated weekly time for review, an engineer who can build and deploy the connectors, an executive sponsor who can unblock, and teams that are ready to adopt the new ways of working. Even a strong agent will have little impact if the organization is not ready to change its ways of working.
-
-Security and compliance: the review path identified and started early enough to run in parallel with the build, rather than at go-live.
-
-In our experience, most of the schedule risk in a build sits in this list. We suggest starting access requests, environment provisioning, and security and architecture reviews on day one, since they often depend on other teams and can take longer than the build itself.
-
-A use case that is agent-shaped but not yet ready goes to Delay (Figure 2), with a short list of what needs to change. Use cases that pass both checkpoints get a dedicated team and move on to Phase 2: Discover and design.
-
-Phase 2: Discover and design
-
-Once a use case has passed prioritization, the next phase is discovery and design. Discovery and design run together because each sharpens the other.
-
-02 Discover the use case
-
-The reality is that in most enterprises, the knowledge of how the work is done today is not written down, and where it is, it is often out of date. It sits with the time-constrained people who do the work, so discovery needs to use their time well.
-
-Discovery moves fastest when you have:
-
-Well-defined SOPs;
-
-Clearly articulated edge cases;
-
-One business DRI who settles conflicting information;
-
-SMEs with dedicated review time; and
-
-Recordings of discovery sessions for Claude to analyze.
-
-We suggest running discovery as a series of deep-dive sessions with business subject matter experts (SMEs) and engineers. In these sessions, we observe the workflow end to end, capturing each step as well as the systems and tools used.
-
-We also recommend recording baseline metrics (volume, cycle time, error rate, and whatever quality measure the team uses), which become the value baseline for the use case.
-
-These sessions produce an Agent Requirement Document (ARD), similar to a product requirement document. It covers:
-
-Business problem and impact
-
-Current-state workflow
-
-Proposed agent scope
-
-Guardrails and human review
-
-Evaluation and success criteria
-
-Security and governance
-
-Roles, risks, and timeline
-
-Surfacing the risks and dependencies in each of these sections during discovery gives each one an owner and time to resolve it alongside the build. The same issues found the week before go-live are the unwelcome surprises that typically push the timeline out.
-
-The draft is also an early indication of whether the scope is too narrow to scale or too wide to be technically feasible. By the end of discovery, the ARD is the working document the agent design starts from.
-
-03 Design the agent architecture
-
-The agent architecture design starts from the current-state process captured in discovery.
-
-Before designing the agent, we suggest reimagining the process: what should the end-to-end workflow look like with an agent in it? Some steps will go away, some will be added, and the flow itself may change.
-
-It helps to plan early how the new process will fit with the related workflows that depend on it. The target state then sets out which steps the agent takes, which stay with people, what those people will do differently, where a person reviews the agent's work, and what happens to a case the agent cannot handle.
-
-Then design the agent architecture for that workflow: the triggers, the tools, the decision points, the escalation paths, and how the work splits into sub-agents and tools. Building effective agents lists the composable patterns we reach for first.
-
-04 Design the agent platform
-
-Next, we design the agent platform, which includes the MCP servers that connect the agent to the company's systems, the runtime the agent runs in, and the supporting infrastructure around them.
-
-On a first build, we typically design these platform components alongside the use case, because they are hard to get right in the abstract. After that, the platform should carry over, so each new agent in the same business unit builds on it rather than redesigning it.
-
-MCP servers. We decide how each tool in the architecture connects to the company's systems, which in practice means designing the MCP servers. List the reads and writes each step needs, group them into servers (usually one per source system), and design tools around the agent's tasks rather than mirroring every API endpoint. Writing effective tools for agents goes deeper on tool design.
-
-Agent runtime. The agent runtime is the sandboxed environment where the agent runs and its tools execute, and its design must account for isolation, credential handling, and network access. Securely deploying AI agents goes deeper on sandboxing options.
-
-Supporting infrastructure. Alongside the runtime, the platform must cover container lifecycle management, session state storage, and observability. Investing time in setting up these components early will reduce time spent on production setup later.
-
-The runtime and infrastructure can be hosted by Anthropic (see Claude Managed Agents in public beta), a third-party provider, or inside your own infrastructure (see Self-hosted Claude Managed Agents, which keeps the managed harness while the agent runs on premises).
-
-In our experience, teams usually decide based on existing constraints such as where the data can go, what the platform team already operates, and who will maintain the agent after handover, rather than on the agent itself. They also weigh how much infrastructure they want to manage, and have the capacity to manage, themselves.
-
-05 Design the acceptance criteria
-
-This is everything the approvers will judge the agent on. It includes the most critical components that define the agent's value, risk, and functionality. The criteria cover:
-
-Accuracy targets: how they are measured, including sampling coverage and the approach to regression testing.
-
-Critical errors: a short list of mistakes, agreed upon with risk and compliance, that the agent must never make or that must always be caught. Tiering types of risk allows the team to set accuracy targets per risk tier.
-
-Human-in-the-loop checkpoints: guardrails on high-risk or irreversible actions.
-
-Entitlements: which systems and data the agent can read, which it can write to, and what stays human-only.
-
-Interaction: how the agent is triggered, where users see its output, and how they escalate or override it.
-
-Business metrics: the leading and lagging measures, and how each will be baselined.
-
-We recommend agreeing to these criteria in writing, with the teams who will sign off on them, before the build starts. Treat specific quality targets as a starting point, and adjust them once you have run real experiments with real data, since it is often hard to know what is achievable before then. Then lock the targets before production testing, because a bar that keeps moving is a common reason a go-live is delayed (Figure 5). The agreed bar is a gate for go-live, not a ceiling: the team can continue improving the agent after it is live.
-
-Phase 3: Build, evaluate, and prove it in production
-
-A team building agents typically runs the build in five steps:
-
-Build a prototype of the agent;
-
-Create the evals that define what good looks like;
-
-Hillclimb the agent against those evals;
-
-Set up production; and
-
-Run the agent in production shadow mode alongside the team that does the work today.
-
-In practice, the steps overlap, as we keep adding to the evals and hillclimbing through production shadow mode, but we find it useful to start them in this order.
-
-06 Build the agent prototype
-
-Here we build the day zero prototype, using the SOP and the ARD as the basis of the first agent spec. The prototype brings together the agent's core building blocks: the system prompt, the skills that capture how the work is done, the tools it uses to reach company systems, and the knowledge it draws on. These are the same pieces the team will refine during hillclimbing.
-
-Once the SMEs have reacted to the demo, we build the first working version of the agent on the chosen runtime.
-
-07 Create the evals
-
-We measure the agent against a golden dataset: a set of real cases, with the inputs the agent sees and the outputs the work should produce.
-
-The closer the eval data is to production, the better. An agent improves by learning from the work it will actually do, and the longer it is built on data that differs from production, the longer its performance will remain suboptimal. The best starting point is a snapshot of every production system the agent reads, for all cases in a period, rather than a set of past cases that SMEs pick and export by hand.
-
-Using production data has two benefits. First, it removes an intermediate step: the team does not need to hillclimb on historical offline data first and then rework the agent once it meets live data. Second, it front-loads the work of setting up the prod environment before the build rather than after it.
-
-This approach avoids asking SMEs to craft test cases and instead keeps their bandwidth for reviewing the agent's output, marking where it went wrong, and giving plain-text feedback on what it should have done.
-
-We usually recommend building a simple review UI so SMEs can do this without touching code. Behind it sits an evaluation harness: one command runs every test case through the agent, grades the results, and reports a score, so each round of feedback can be compared with the last.
-
-An agent turns that feedback into proposed prompt or skill changes for an engineer to review, and each correction becomes a new eval case.
-
-If read access to live data is not available early, the team can start from historical cases, with SMEs annotating the reasoning behind each outcome. This gets the build moving, but usually creates more work in production shadow mode, because historical records lean toward the common paths and rarely include the reasoning.
-
-Synthetic data can also sound like a good workaround, but we advise against relying on it beyond first prototypes, since it is hard to reach good eval quality with it. A better option is sanitized and masked historical data that keeps the structure and messiness the agent will actually face.
-
-Whichever source the team uses to create evals, a few rules hold:
-
-Freeze inputs as the agent sees them. No pre-cleaning or cherry-picking: if production data is messy, the eval data should be messy too.
-
-Match production proportions. Cover common paths, edge cases, and known hard variants in roughly the same mix the team sees today.
-
-Keep the rationale, not just the label. A pass or fail with no reasoning tells you the agent is wrong, but gives no context to help fix the issue.
-
-Version and lock the set. Hillclimb against a frozen version and add new cases to the next one. Sometimes a case turns out to be wrong and needs to be removed or corrected, especially when the set is small. When that happens, account for it before comparing two agent runs to ensure that a score change reflects a change in agent performance and not the eval set.
-
-Keep a held-out set. Repeated changes to prompts and skills can tune the agent to the eval set rather than the task. Keep a set of cases the team does not use for hillclimbing and check against it before each release.
-
-Agree on sensitive data handling. Settle how sensitive data is handled before any of it moves.
-
-Next, we recommend turning the acceptance criteria from Phase 2 into graders. These are either code-based checks where an answer can be matched, or a model score against an SME-drafted rubric for judgment calls (with SMEs reviewing a sample).
-
-We typically weight the graders by what an error costs. In most regulated workflows, a missed error matters far more than a false alarm. Demystifying evals for AI agents is the reference we work from.
-
-08 Hillclimb on the evals
-
-We refer to hillclimbing as the iterative process of refining agent instructions to improve task performance on a benchmark until it meets the acceptance criteria. The team typically leverages Claude Code-based workflows to review agent runs, identify failure modes, and propose improvements. A typical hillclimbing iteration looks like:
-
-Run the full set. Run every case, ideally with several trials each.
-
-Read the traces. Have SMEs look at the output and the full transcript (the tool calls, reasoning, and intermediate results) to identify the positive and negative steps the agent takes.
-
-Cluster the failures. The team uses Claude Code to parse large numbers of agent trajectories and SME feedback. This helps identify root causes and report clusters of failure modes, such as stopping before verifying the output or choosing the wrong tool. We typically fix the most common mode first, rather than the most recent case. Clustering before patching is what keeps the agent tuned to the end-to-end workflow rather than to individual cases.
-
-Patch the primitives. Change the system prompt, tools, or skills to close that failure mode, then rerun the full set to confirm it improved and that nothing else regressed.
-
-We often fix the ground truth as well as the agent. For example, a claims reviewer might have labeled a case "approve," while the agent correctly denied it because the policy was updated last quarter.
-
-We also recommend shipping versioned releases so there is a clear record of which version produced which result, and continuing until the agent meets the acceptance criteria on the golden dataset.
-
-Before starting, teams may set a budget and a stop rule for hillclimbing, since each round runs every case along with the graders, and the cost of long agent runs can add up quickly. Teams can use a smaller subset of cases for quick checks outside of the hillclimb loop, and save full runs for changes worth confirming.
-
-09 Set up the prod environment
-
-Once the agent clears the bar on the golden dataset, we promote the stack into the production environment. The internal build team:
-
-Deploys the MCP servers, containers, and agent runtime from the test environment into production;
-
-Repoints each tool at the production systems of record with production credentials;
-
-Integrates the agent with the surrounding systems it reads from and writes back to, such as case management, ticketing, or document stores;
-
-Implements the trigger workflow that starts the agent, such as a schedule, an event from an upstream system, or a user request;
-
-Deploys the agent UI where users and reviewers see its output and act on it; and
-
-Implements the agent identity, access controls, and entitlements agreed in the acceptance criteria.
-
-Once the environment is set up, we recommend running a production smoke test to confirm the agent reaches every tool and can complete a case.
-
-10 Run in production shadow mode
-
-With the production stack in place, we run the agent on live cases alongside the current process, without acting on its outputs. SMEs grade the agent and the current process on the same rubric.
-
-Any agent errors found through this process are added to the golden dataset, and the team continues hillclimbing. Shadow mode also builds confidence in the agent before go-live, measures cost and latency, and surfaces the integration problems that never appear in a test environment.
-
-Phase 4: Go live
-
-11 Finalize go-live sign-off
-
-By this point, the go-live decision should be close to mechanical: stakeholder teams have already agreed to the criteria set in Phase 2. Evidence against those criteria has already been gathered in Phase 3.
-
-The team records the go/no-go decision with the evidence and finalizes sign-off from the business sponsor as well as any required governance stakeholders.
-
-Two failure modes are still common at this phase:
-
-No single decision owner. Several stakeholders each hold part of the decision, so go/no-go stalls with no one able to make the call.
-
-Operations are not ready. There is no named owner, rollback trigger, or trained team yet. In regulated settings, the governance documents may not reflect the new process.
-
-This is where agreeing acceptance criteria early, with the right stakeholders, pays off. The approvers are confirming a bar they set with evidence they asked for.
-
-Phase 5: Sustain
-
-Once the agent is signed off, the last phase is to roll it out and keep it working. Unlike Phases 1 to 4, this phase does not end until the agent is retired.
-
-12 Plan the rollout
-
-Teams need to decide whether to roll an agent out all at once, for certain case types first, or through a time-boxed pilot. In a phased rollout, the team starts with the case types where the agent did best in production shadow mode and then widens the scope.
-
-Human review comes down the same way. Most agents in regulated work launch with a person checking some or all of their output, along with an agreement with the business and risk teams on the evidence that lets them move to reviewing smaller samples.
-
-We also recommend planning the cutover before go-live, including cases already in flight, and defining a rollback trigger specific enough for whoever is on call to act on without a meeting.
-
-The team also trains the people who will work with the agent. They need to know what it does, what it does not do, how to escalate, and how to override it. And they need to know that overriding it is expected rather than a sign that something has gone wrong.
-
-Training is not enough on its own, so plan for change management too. Explaining how the agent works often does not change how people work. For each group of users, explain why they should use it: what gets easier for them, what changes in their day, and what stays with them.
-
-13 Maintain the agent
-
-We recommend naming an owner for the agent before it goes live, usually the tech lead for the use case along with the SME lead. The owner keeps the runbooks, eval suite, prompts, and rollback procedure current. This allows people other than the original build team to run and change the agent.
-
-We also help the owner bring the agent into the company's existing release process, so that changes to prompts, tools, or the model are reviewed, tested against the eval suite, and rolled out in stages, as they would be for any other production system. In some cases, we review these release processes and governance frameworks ahead of the build and recommend changes to adapt them for agent building.
-
-Once the agent is live, the owners are responsible for two key things:
-
-Measuring the agent. They should run sampled QA on live output and regression evals on every change, including model upgrades, and set alerts on drift and on cost per case. When reviewers find a case the agent got wrong, add it to the golden dataset so the next change is tested against it. With the eval suite in place, the team can treat a model upgrade as a routine change rather than a project.
-
-Keeping the agent and the SOP in step. When a procedure changes, update the agent's instructions at the same time, so the agent is not working from old and new guidance side by side. The same applies in reverse: each decision SMEs make during the build goes back into the SOP, so the enterprise ends up with sharper procedures for its people as well as for its agent.
-
-A repeatable process is as valuable an output as the agent
-
-The production agent is just one output. The others are:
-
-Use case prioritization checkpoints
-
-MCP servers
-
-Agent runtime
-
-Eval suite
-
-Acceptance criteria framework
-
-Runbooks
-
-A team that has now been through the loop once and has a deeper understanding of the agent build methodology
-
-We are often asked how long this takes. In our experience, the build itself is rarely the long pole. Environment setup, system access, expert availability, scope definition, and sign-off are.
-
-Teams shorten this long pole by checking technical readiness before kickoff, naming SMEs with time actually allocated, and agreeing acceptance criteria with the approvers up front.
-
-Additional resources
-
-Building effective agents: workflows versus agents, and the patterns between them.
-
-Scaling Managed Agents: Decoupling the brain from the hands
-
-Self-hosted Claude Managed Agents: how to run Claude Managed Agents on your own infrastructure.
-
-Claude Agent SDK overview
-
-Securely deploying AI agents: how to sandbox agents, manage credentials, and control network access.
-
-Writing effective tools for agents: how to design tools an agent can use well.
-
-Define success criteria and build evaluations: how to turn acceptance criteria into evals you can measure against.
-
-Demystifying evals for AI agents
-
-Acknowledgements
-
-Written by Abby Sticha, with contributions from Giorgio Demarchi, Alex Paris, Garvan Doyle, Joe Sweeny, Alena Fedorenko, and the rest of Anthropic's FDE team.
-
 ### [Who owns the AI already running in your organization?](https://www.sysdig.com/blog/who-owns-the-ai-already-running-in-your-organization)
 2026-12-07 · Falco / Sysdig Blog · Falco / Sysdig
 Evidence: first-party · single source · full text
@@ -32742,10 +30336,6 @@ NSRL RDS hash sets
 Yamato Security Hayabusa v4.5.1 – Thanksgiving Release
 
 Yaniv Radunsky DFIR Companion v0.48.0
-
-### [WWT opens mobilisation secretariat for Tinubu’s rally in Lokoja](https://news.google.com/rss/articles/CBMimAFBVV95cUxQNms1V0t3RHhtOUZ4MHdkRk43QXMwb3FScEFaQ2Qwa1RRMTQzUTBjMnlmNHR2ektYYmx3Nk0tSGJ6UnltSXg4bGlHMmRSYWdDcEdyQi16bXQtU3Qtc3pLbjlQSWtEV2wxanZuLUlMYkxORG1lMThYVE1BNFVCQ1JwU09xT1ZWZUZJYUZJQTFWNUFjd193Yl9oZdIBngFBVV95cUxNS0l5NEJCRzVibVRpdDZ6ODVsQllKd0tqWnlyNTJxSmZlVjA4VnZpZ0lzaFRQdU1UQVI2Nk9RWjFQSHBIbHRLMWtlR21RcnBjeFFHM3pEWk1GQkpuSXBQMzRpVE5fd2xSTlFLM0pMUzliYllidU5teDc0aGo5VllaVGFCSGloekxLSWRtSWZLbTMyUGE0VXRJNm1rZFB2Zw?oc=5)
-2026-12-06 · Google News: WWT · WWT
-Evidence: aggregator · aggregator only · no text
 
 ### [Vagueposting Is Fueling AI-Related Encryption Panic](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)
 2026-12-05 · Wired Security
@@ -34037,12 +31627,12 @@ Full diff 6.5.11...6.5.14
 
 If you are a git user, you can clone the Metasploit Framework repo (master branch) for the latest. To install fresh without using git, you can use the open-source-only Nightly Installers or the commercial edition Metasploit Pro
 
-### [Good Governance Speeds Up AI Maturity](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFNqOGFXbjczVlQ3eWpHOUJmdWlGUlRBdUdwd0ZBTU1hdUdGc3RYMU5LZG90bVFIVHFxWGM4c0tpUGNnLWRyTEs1RGgteFVWTElVZEd5Z1l1OWt3VHVfNFVlbzdMN3Y3N1ktVmUzZlZwUmVERllTYVZGamNXaE5xT1pJNA?oc=5)
-2026-12-04 · Google News: BCG Platinion · BCG Platinion
-Evidence: aggregator · aggregator only · no text
-
 ### [Top 10 Best vCISO & Cybersecurity Consulting Firms in 2026 (Ranked & Scored)](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiNmE2dWc2Y2hfYzl2blhuZlJCMkNXcnVZTGQxSDhOWEtmLTBOZU1rd1RkelpucU1BLTBGWEdLMFlZMDlHTy1pOE5LaEc5bGx4STlabklHVE8xam5HdU5rTk930gFnQVVfeXFMTm1FaTRGMVMyWTlGcDNMaDFsUjhPVzFuOW1Dem1jYWN6Z2lfZ2RYVU5nTTk2VkJJYWhnMk0ya0RveUhiSFIwVjh6bktoNmY2clpIUWw1bzlKY2xyLWJ4Nnlza0tSYmMyQQ?oc=5)
 2026-12-04 · Google News: Optiv · Optiv
+Evidence: aggregator · aggregator only · no text
+
+### [Good Governance Speeds Up AI Maturity](https://news.google.com/rss/articles/CBMigwFBVV95cUxNSFNqOGFXbjczVlQ3eWpHOUJmdWlGUlRBdUdwd0ZBTU1hdUdGc3RYMU5LZG90bVFIVHFxWGM4c0tpUGNnLWRyTEs1RGgteFVWTElVZEd5Z1l1OWt3VHVfNFVlbzdMN3Y3N1ktVmUzZlZwUmVERllTYVZGamNXaE5xT1pJNA?oc=5)
+2026-12-04 · Google News: BCG Platinion · BCG Platinion
 Evidence: aggregator · aggregator only · no text
 
 ### [Booz Allen CEO Horacio Rozanski: AI and quantum raise cyber risk](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUVI5MHRGX1gzc1hLLUFtdVA2Si1vdk5DaHB6MEpBc2Y3VGhuNGIwUTFhZzNFYVplT2Ita2h3TnJHTTJBZ1otVTFZSFEtUmZGb0lZNGtwdVB3c01nNVBSZ0hSOEtkWGZmWEJ0cEQzUHdjVEplMFdOU2xneXozcWpMNlBIZUVJam4xZ2hnb0pxSDdfcnY1MmUwemkwNE5KZzFrTUIzWWZoaVYtdw?oc=5)
@@ -34198,164 +31788,6 @@ I agree with Jakub that recursive self-improvement—AI accelerating the develop
 A pacing regime will ultimately need to combine several measures and methods, to mitigate all these risks at the same time (and having embedded evaluators with employee-like access to audit developers’ measures and commitments is one of the most critical things we can do). The proposal in Dario’s recent essay, where AI companies would not use frontier-advancing internal models for research & development on AI capabilities for a set number of days after training, is a promising way of slowing the loop towards potentially dangerous outcomes. But this doesn’t obviate the need for good metrics: in fact, the two strategies could work together, with the delay providing companies more time to use safety and capabilities metrics to study their models.
 
 I’m grateful to Jakub and to OpenAI for advancing the conversation on pacing the frontier. I’m glad to add our data and arguments, and I look forward to continuing the discussion.
-
-### [AI at the Terrible Twos: Why Data Ownership Will Define the Next Era of Cybersecurity](https://www.trendmicro.com/en_us/research/26/l/ai-at-the-terrible-twos--why-data-ownership-will-define-the-next.html)
-2026-12-04 · Trend Micro SimplySecurity · TrendAI
-Evidence: first-party · single source · full text
-
-> Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to...
-
-I believe that the convergence of Post-Quantum Cryptography (PQC) and cryptographic key ownership represents potentially the biggest wave ever for the cybersecurity industry.
-
-Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to redefine the ownership of our most fundamental digital asset: data.
-
-AI Is a Baby That Eats Data
-
-AI is like a baby. But instead of consuming milk and food, AI consumes data to grow. The more data it consumes during its development, the more capable it can become. Data is its nutrition, its learning material, and the foundation of its intelligence.
-
-However, AI has not been inherently designed with a universal concept of data ownership. From its operational perspective, accessible data is potentially consumable data.
-
-It does not naturally distinguish between what belongs to me, what belongs to you, and what belongs to everyone.
-
-Putting on my philosopher’s hat, I would like to explore this problem from the perspective of the development of human consciousness.
-
-From “Me, Me, Me” to “Mine, Mine, Mine”
-
-“How does human consciousness develop?” If we observe the development of a baby, one of the earliest stages is the gradual discovery of the existence of the self.
-
-“Me, me, me.”
-
-The existence of “me” requires survival. So the baby eats, eats, and eats. As the baby grows, it begins to discover another dimension of existence: the boundary between itself and the external world.
-
-Remember the terrible twos?
-
-“Mine, mine, mine!”
-
-The emergence of the concept of “mine” represents an important milestone in human development. It is the beginning of understanding ownership, identity, and boundaries.
-
-But the next, and perhaps more important, lesson is understanding that not everything is mine.
-
-There is also “yours.”
-
-There is “ours.”
-
-And there are things that I cannot take without someone else’s permission. Understanding these boundaries is fundamental to living in a civilized society.
-
-I believe today’s AI is, metaphorically speaking, at the terrible twos. This is not a claim that AI possesses human consciousness, but an observation about its stage of development.
-
-It has an enormous appetite for data, yet it lacks a universally enforced understanding of ownership.
-
-Its behavior reflects the assumption:
-
-“If I can access it, I can consume it. It is mine, mine, mine.”
-
-Before AI Becomes Our Mother, We Must Become Its Mother
-
-Geoffrey Hinton has suggested that we should instill maternal instincts in AI, so that even when AI becomes more intelligent and powerful than human beings, it will continue to care for and protect humanity.
-
-I find this concept fascinating. However, I believe there is a fundamental step we must take first.
-
-Before we teach AI to become our mother, we must first become AI’s mother.
-
-As a mother teaches a child the boundaries between self and others, humanity must teach AI the boundaries of data ownership.
-
-We must teach AI that:
-
-The ability to access data does not mean ownership of that data.
-
-The ability to learn from data does not automatically confer the right to retain or reproduce it.
-
-Permission to use data for one purpose does not imply permission to use it for every purpose.
-
-Intelligence does not grant entitlement.
-
-These principles cannot depend solely on the goodwill of AI developers or the ethical training of AI models.
-
-They must be embedded into the architecture of our digital civilization.
-
-Every AI Agent Needs a Birth Certificate
-
-As we enter the era of autonomous AI agents, we need to establish a trusted identity for every agent.
-
-I call this an AI Agent Birth Certificate.
-
-Just as a human birth certificate establishes an individual’s identity and origin, an AI agent’s digital birth certificate should establish:
-
-Who created and registered the AI agent?
-
-Who owns, operates, or is accountable for it?
-
-On whose behalf is it acting?
-
-What data is it authorized to access?
-
-What is it permitted to do with that data?
-
-Who has the authority to revoke its permissions?
-
-This birth certificate would be anchored in a verifiable cryptographic identity and connected to enforceable authorization policies.
-
-AI agents should not be anonymous digital entities wandering around the cyber world, consuming information and executing transactions without accountability. They must become identifiable, accountable participants in a digital society. But establishing the identity of AI agents is only one half of the equation. The other half is establishing the ownership and usage rights of the data itself.
-
-PQC: A Historic Window of Opportunity
-
-The arrival of quantum computing is forcing the world to reconsider the cryptographic foundations of its digital infrastructure. Governments, enterprises, financial institutions, and technology companies will need to migrate from quantum-vulnerable public-key cryptography to post-quantum cryptography.
-
-Most people view this transition as a technical challenge: replacing old cryptographic algorithms with new ones.
-
-I see something much bigger.
-
-If we must rebuild the world’s cryptographic infrastructure anyway, why not simultaneously rebuild the world’s digital asset ownership infrastructure?
-
-Rather than simply replacing existing encryption and signature algorithms, we should use this opportunity to rethink the relationship between cryptographic keys, identity, ownership, and authorization.
-
-Imagine a digital architecture in which every significant digital asset has a verifiable ownership or rights record, every AI agent has an authenticated identity, and every interaction between the two is governed by enforceable permissions.
-
-PQC alone cannot establish legal ownership. Possession of a cryptographic key does not necessarily prove rightful ownership either. But quantum-resistant cryptography, combined with trusted identity, verified ownership records, secure key management, and authorization policies, could provide the technological foundation for such a system.
-
-The objective is not simply to make data harder to steal. It is to make the right to use data explicit, verifiable, enforceable, and auditable.
-
-From Cybersecurity to Digital Property Rights
-
-Throughout human history, the establishment of property rights has been one of the foundations of economic development. Land ownership, intellectual property, and financial asset ownership have enabled societies to build increasingly sophisticated economic systems.
-
-In the AI economy, data is becoming one of the most valuable productive assets. Yet its ownership and usage rights remain fragmented, ambiguous, and often difficult to enforce. Traditional cybersecurity has largely focused on protecting the confidentiality, integrity, and availability of information. The next generation of cybersecurity must expand its mission to include digital asset ownership, provenance, delegated authority, and accountability.
-
-The fundamental question of cybersecurity will evolve from:
-
-“How do we protect this data?”
-
-To:
-
-“Whose data is this, who has the right to use it, and under what conditions?”
-
-This is a profound transformation in the role of the cybersecurity industry. Cybersecurity could become not merely the guardian of digital infrastructure, but the foundation of digital property rights and trust in the AI economy.
-
-Teaching AI the Meaning of “Yours”
-
-Human civilization did not develop simply because human beings became more intelligent. It developed because we learned to establish boundaries, recognize ownership, respect the rights of others, and create systems of trust.
-
-AI must go through a similar process.
-
-We have spent the past decade teaching AI how to learn. We are now teaching AI how to reason. We are beginning to teach AI how to act. But perhaps the most important lesson we have yet to teach AI is the distinction between what is mine and what is yours.
-
-The convergence of AI agent identity, cryptographic key ownership, and post-quantum cryptography gives us a historic opportunity to institutionalize that distinction.
-
-PQC is the technological catalyst.
-
-AI agent identity is the mechanism for accountability.
-
-Data ownership is the foundation of the new digital civilization.
-
-And I believe cybersecurity is the industry that can bring all three together. Before we raise a superintelligent AI, we must first raise a civilized AI. And civilization begins with understanding that not everything is yours.
-
-### [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
-2026-12-04 · OpenAI Blog
-Evidence: first-party · single source · full text
-
-> Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development
-
-Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages.
 
 ### [Three Rules for Stopping ARTEX and Other Agentic Offensive Frameworks by Snehal Patel](https://www.vectra.ai/blog/three-rules-for-stopping-artex-and-other-agentic-offensive-frameworks)
 2026-12-04 · Vectra AI Blog · Vectra AI
@@ -34528,6 +31960,164 @@ Prevention is right and important, but you can only push it so far, because the 
 And one last thing. His team is ISO 27001 certified, so they are, as he put it, forced to improve. But what impressed me more is what he does voluntarily: he goes into team meetings across the business and tells people what really happened. That is how a culture starts.
 
 Thank you, Sascha, for the open conversation. To my fellow CISOs: which of these four would you sign, and where do you disagree? I am curious.
+
+### [AI at the Terrible Twos: Why Data Ownership Will Define the Next Era of Cybersecurity](https://www.trendmicro.com/en_us/research/26/l/ai-at-the-terrible-twos--why-data-ownership-will-define-the-next.html)
+2026-12-04 · Trend Micro SimplySecurity · TrendAI
+Evidence: first-party · single source · full text
+
+> Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to...
+
+I believe that the convergence of Post-Quantum Cryptography (PQC) and cryptographic key ownership represents potentially the biggest wave ever for the cybersecurity industry.
+
+Not simply because quantum computing threatens our existing encryption technologies, but because this technological transition gives us a once-in-a-generation opportunity to redefine the ownership of our most fundamental digital asset: data.
+
+AI Is a Baby That Eats Data
+
+AI is like a baby. But instead of consuming milk and food, AI consumes data to grow. The more data it consumes during its development, the more capable it can become. Data is its nutrition, its learning material, and the foundation of its intelligence.
+
+However, AI has not been inherently designed with a universal concept of data ownership. From its operational perspective, accessible data is potentially consumable data.
+
+It does not naturally distinguish between what belongs to me, what belongs to you, and what belongs to everyone.
+
+Putting on my philosopher’s hat, I would like to explore this problem from the perspective of the development of human consciousness.
+
+From “Me, Me, Me” to “Mine, Mine, Mine”
+
+“How does human consciousness develop?” If we observe the development of a baby, one of the earliest stages is the gradual discovery of the existence of the self.
+
+“Me, me, me.”
+
+The existence of “me” requires survival. So the baby eats, eats, and eats. As the baby grows, it begins to discover another dimension of existence: the boundary between itself and the external world.
+
+Remember the terrible twos?
+
+“Mine, mine, mine!”
+
+The emergence of the concept of “mine” represents an important milestone in human development. It is the beginning of understanding ownership, identity, and boundaries.
+
+But the next, and perhaps more important, lesson is understanding that not everything is mine.
+
+There is also “yours.”
+
+There is “ours.”
+
+And there are things that I cannot take without someone else’s permission. Understanding these boundaries is fundamental to living in a civilized society.
+
+I believe today’s AI is, metaphorically speaking, at the terrible twos. This is not a claim that AI possesses human consciousness, but an observation about its stage of development.
+
+It has an enormous appetite for data, yet it lacks a universally enforced understanding of ownership.
+
+Its behavior reflects the assumption:
+
+“If I can access it, I can consume it. It is mine, mine, mine.”
+
+Before AI Becomes Our Mother, We Must Become Its Mother
+
+Geoffrey Hinton has suggested that we should instill maternal instincts in AI, so that even when AI becomes more intelligent and powerful than human beings, it will continue to care for and protect humanity.
+
+I find this concept fascinating. However, I believe there is a fundamental step we must take first.
+
+Before we teach AI to become our mother, we must first become AI’s mother.
+
+As a mother teaches a child the boundaries between self and others, humanity must teach AI the boundaries of data ownership.
+
+We must teach AI that:
+
+The ability to access data does not mean ownership of that data.
+
+The ability to learn from data does not automatically confer the right to retain or reproduce it.
+
+Permission to use data for one purpose does not imply permission to use it for every purpose.
+
+Intelligence does not grant entitlement.
+
+These principles cannot depend solely on the goodwill of AI developers or the ethical training of AI models.
+
+They must be embedded into the architecture of our digital civilization.
+
+Every AI Agent Needs a Birth Certificate
+
+As we enter the era of autonomous AI agents, we need to establish a trusted identity for every agent.
+
+I call this an AI Agent Birth Certificate.
+
+Just as a human birth certificate establishes an individual’s identity and origin, an AI agent’s digital birth certificate should establish:
+
+Who created and registered the AI agent?
+
+Who owns, operates, or is accountable for it?
+
+On whose behalf is it acting?
+
+What data is it authorized to access?
+
+What is it permitted to do with that data?
+
+Who has the authority to revoke its permissions?
+
+This birth certificate would be anchored in a verifiable cryptographic identity and connected to enforceable authorization policies.
+
+AI agents should not be anonymous digital entities wandering around the cyber world, consuming information and executing transactions without accountability. They must become identifiable, accountable participants in a digital society. But establishing the identity of AI agents is only one half of the equation. The other half is establishing the ownership and usage rights of the data itself.
+
+PQC: A Historic Window of Opportunity
+
+The arrival of quantum computing is forcing the world to reconsider the cryptographic foundations of its digital infrastructure. Governments, enterprises, financial institutions, and technology companies will need to migrate from quantum-vulnerable public-key cryptography to post-quantum cryptography.
+
+Most people view this transition as a technical challenge: replacing old cryptographic algorithms with new ones.
+
+I see something much bigger.
+
+If we must rebuild the world’s cryptographic infrastructure anyway, why not simultaneously rebuild the world’s digital asset ownership infrastructure?
+
+Rather than simply replacing existing encryption and signature algorithms, we should use this opportunity to rethink the relationship between cryptographic keys, identity, ownership, and authorization.
+
+Imagine a digital architecture in which every significant digital asset has a verifiable ownership or rights record, every AI agent has an authenticated identity, and every interaction between the two is governed by enforceable permissions.
+
+PQC alone cannot establish legal ownership. Possession of a cryptographic key does not necessarily prove rightful ownership either. But quantum-resistant cryptography, combined with trusted identity, verified ownership records, secure key management, and authorization policies, could provide the technological foundation for such a system.
+
+The objective is not simply to make data harder to steal. It is to make the right to use data explicit, verifiable, enforceable, and auditable.
+
+From Cybersecurity to Digital Property Rights
+
+Throughout human history, the establishment of property rights has been one of the foundations of economic development. Land ownership, intellectual property, and financial asset ownership have enabled societies to build increasingly sophisticated economic systems.
+
+In the AI economy, data is becoming one of the most valuable productive assets. Yet its ownership and usage rights remain fragmented, ambiguous, and often difficult to enforce. Traditional cybersecurity has largely focused on protecting the confidentiality, integrity, and availability of information. The next generation of cybersecurity must expand its mission to include digital asset ownership, provenance, delegated authority, and accountability.
+
+The fundamental question of cybersecurity will evolve from:
+
+“How do we protect this data?”
+
+To:
+
+“Whose data is this, who has the right to use it, and under what conditions?”
+
+This is a profound transformation in the role of the cybersecurity industry. Cybersecurity could become not merely the guardian of digital infrastructure, but the foundation of digital property rights and trust in the AI economy.
+
+Teaching AI the Meaning of “Yours”
+
+Human civilization did not develop simply because human beings became more intelligent. It developed because we learned to establish boundaries, recognize ownership, respect the rights of others, and create systems of trust.
+
+AI must go through a similar process.
+
+We have spent the past decade teaching AI how to learn. We are now teaching AI how to reason. We are beginning to teach AI how to act. But perhaps the most important lesson we have yet to teach AI is the distinction between what is mine and what is yours.
+
+The convergence of AI agent identity, cryptographic key ownership, and post-quantum cryptography gives us a historic opportunity to institutionalize that distinction.
+
+PQC is the technological catalyst.
+
+AI agent identity is the mechanism for accountability.
+
+Data ownership is the foundation of the new digital civilization.
+
+And I believe cybersecurity is the industry that can bring all three together. Before we raise a superintelligent AI, we must first raise a civilized AI. And civilization begins with understanding that not everything is yours.
+
+### [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
+2026-12-04 · OpenAI Blog
+Evidence: first-party · single source · full text
+
+> Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development
+
+Teams across Sierra now rely on Pinecone, including go-to-market, HR, finance, and agent development. Beyond supporting open enrollment and answering internal product and data questions, Pinecone generates meeting notes and agendas, helping teams prepare and stay on track. It also helps employees stay on top of code reviews and Slack messages.
 
 ### [Step one of post-quantum cryptography migration is knowing what you're running](https://www.sysdig.com/blog/step-one-of-post-quantum-migration-is-knowing-what-youre-running)
 2026-12-04 · Falco / Sysdig Blog · Falco / Sysdig
@@ -35351,6 +32941,14 @@ Evidence: aggregator · aggregator only · no text
 2026-12-03 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
+### [Q Day is getting closer—but how much of the quantum cybersecurity panic is actually real?](https://news.google.com/rss/articles/CBMigwFBVV95cUxOS3Rlbk9XYTg0T0gzQzdXWldndDBLZE1UcDM1bS1HNGVEV0xfSHgzM042TXVJZ1psZWVRQkVoRnQ3bWIwTDhyN3JsejZmRzU4aWo1VzFQRnhjNUdNeVl4MnozS0lCY2trem10dGNkUzJVZzNTQU5aM0N6RlkxbDR2am5iOA?oc=5)
+2026-12-03 · Google News: SonicWall · Secureworks
+Evidence: aggregator · aggregator only · no text
+
+### [EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUmoxaV9iZzBPYjhXS3pKSEV5cm1ZSDdnRTJNXy05NXhzeDh1MTROcEtsbVM4MERwdkJJVm5SMzFtTHlZYTNDOTRoTUR2TDk3aEpDTWl0bzdFa3dNN01vNzdSZ0paN0psQ1c2OTVTVmRkOFBvVGlWRXNSXzZWTHFERWxyMUU1a2RfckYxU3dFZDB0ZDNHclJnMXdYYlE0MWpSZmZwRE15emxwekFIMFMyTEdISzdDNXBBaFozVE5TUU1vOTYzYzJOVWxmX2FoSkQ5OWZJVFo2VGlsVkxTX3RmZGFyNlVheG1vRnB5V1dMNWNJMWN4?oc=5)
+2026-12-03 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
 2026-12-03 · OpenAI Blog
 Evidence: first-party · single source · full text
@@ -35359,16 +32957,12 @@ Evidence: first-party · single source · full text
 
 In Benamram’s example, a lawyer could ask how Pillsbury handled a particular provision in comparable past deals. AI would find matters matching the lawyer’s criteria from a much richer dataset than the firm might have had access to in the past, compare the relevant provisions, and surface the most common wording. That would give the lawyer strong prior examples to consider when deciding what fits a new matter.
 
-### [Agentic AI threats are here: What defenders can do now](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5)
-2026-12-03 · Google News: PwC · Microsoft Security
-Evidence: aggregator · aggregator only · no text
-
 ### [AI is raising the stakes for cybersecurity—and reshaping spending](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdGtPMWZMQXktVXpvVURXS25zTWt6WjJJbHZ1MEgxQU1salJaSzc1bTJuZF9wVDRDLUczS203RXlKOUxKc2tlU3dfZUpFeGRGZzRERjZmTHhZd1dBNGZKczhqWFRXUlJORXBJTXVSUEtNejBxUGFUM09WdWpRNG5aME56YVo3NS1HR1dpTWpuWWpzUVJrN2lReW53ekxrNXVNand2SzdubHN4dk01cGUtWWQ3ZmhiS2p5TWFMMEc2Z193TUE4MmNTdnJDVzZaWWE2bFBSeXYtUDFuNnBV?oc=5)
 2026-12-03 · Google News: Deloitte · Deloitte
 Evidence: aggregator · aggregator only · no text
 
-### [EY survey: Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth](https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUmoxaV9iZzBPYjhXS3pKSEV5cm1ZSDdnRTJNXy05NXhzeDh1MTROcEtsbVM4MERwdkJJVm5SMzFtTHlZYTNDOTRoTUR2TDk3aEpDTWl0bzdFa3dNN01vNzdSZ0paN0psQ1c2OTVTVmRkOFBvVGlWRXNSXzZWTHFERWxyMUU1a2RfckYxU3dFZDB0ZDNHclJnMXdYYlE0MWpSZmZwRE15emxwekFIMFMyTEdISzdDNXBBaFozVE5TUU1vOTYzYzJOVWxmX2FoSkQ5OWZJVFo2VGlsVkxTX3RmZGFyNlVheG1vRnB5V1dMNWNJMWN4?oc=5)
-2026-12-03 · Google News: EY · EY
+### [Agentic AI threats are here: What defenders can do now](https://news.google.com/rss/articles/CBMisgFBVV95cUxOVV8wZ1hPSFEtakdnQnJRNm5NN0dIc1ZKNnpFU3lZdGp6VG1NSVVfVWExOWN3UkMtS3N3QUEwNkdkRWhBeEZxaUtjUGdlUWZRcW5NVTl5MHBaRG1oZWZrdXRhN0RaUXdaZ0pBZlVUM0hhRzZ3ME41T3hDRU0zazQxZWVWTFp4cjVzWGd0Yzc2MkFHMV9TcHh0MkxoLTRpVmhyTmVnd294SzBHb3lqNzNzbzdR?oc=5)
+2026-12-03 · Google News: PwC · Microsoft Security
 Evidence: aggregator · aggregator only · no text
 
 ### [Srsly Risky Biz: Musk’s good business is bad politics](https://risky.biz/SRB193/)
@@ -35546,44 +33140,6 @@ Evidence: first-party · 10 sources · full text
 Okta is aware of the joint statement issued on 2 December 2026 by the Office of the National Cyber Director, the National Security Agency and the Cybersecurity and Infrastructure Security Agency, and of NSA’s accompanying guidance on the transition to post-quantum cryptography. While the agencies assess that recent advances do not present an immediate and widespread threat to cryptography currently in use, we are rapidly advancing our own roadmap to accelerate the transition to post-quantum cryptography.
 
 Our Cryptography Taskforce is accelerating work already underway, building on our ongoing infrastructure hardening to speed our transition to post-quantum standards. This will ensure Okta can adapt to new advancements quickly and continue to help our customers evolve their environments to be secure.
-
-### [Understanding the business value of Claude Code](https://claude.com/resources/articles/understanding-the-business-value-of-claude-code)
-2026-12-03 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> The interviews took place in Q1 and early Q2 of 2026, when most of the organizations were only months into broad production use
-
-As software engineering organizations increasingly adopt coding agents like Claude Code to accelerate and modernize the software development life cycle, leaders need to understand where these tools add value and how to measure it.
-
-To better understand the impact of Claude Code for our enterprise customers, we sponsored an IDC Business Value Solution Brief for Claude Code, a new study that examines how four U.S. organizations use Claude Code across the software development life cycle and estimates its impact in developer time savings, software delivery speed, and code modernization.
-
-As part of the process, IDC interviewed engineering leaders at companies across financial services, manufacturing, healthcare, and professional services about how they use Claude Code, where in the SDLC they're seeing the most value, and how Claude Code is impacting the future of their teams' work. The interviews took place in Q1 and early Q2 of 2026, when most of the organizations were only months into broad production use.
-
-IDC found these enterprises were under sustained pressure to ship software faster, modernize aging systems, and do more with the engineers they have. Each redirected the freed capacity into work such as backlog, technical debt, modernization, and experimentation.
-
-According to an IDC study, software engineering teams using Claude Code reported an average time saving of 46.7% across the four organizations, the equivalent of 18.7 hours of capacity per developer in a 40-hour week. The study reports the savings as spread across the software development life cycle, with time freed on tasks such as repetitive coding, design, debugging, and testing. The study also estimates that time is worth $49.6 million in developer staff-time value per organization per year, based on an average of 1,063 developers per organization.
-
-In this study, IDC shares:
-
-How developers redirect their time with Claude Code, with less spent on boilerplate and repetitive coding
-
-What changed in the software delivery process, including faster feature development and an increase in releases per application per year
-
-How onboarding to legacy or unfamiliar code became faster, with fewer escalations
-
-Where DevOps, platform, and site reliability engineering teams found the most time savings
-
-Why long-deferred migrations were now in reach, with code modernization and migration initiatives happening over 50 percent faster on average
-
-Where human judgment still matters most, including product direction, prioritization, and compliance
-
-The organizations in the IDC study gave Claude Code more of the routine SDLC work and kept product direction, prioritization, compliance decisions, and other critical work with their employees. This study was written for technology, engineering, and finance leaders deciding where agentic coding fits in their organization and what to measure as they adopt it.
-
-Check out the full report, here (opens in new tab), and a report snapshot, here. (opens in new tab)
-
-We hope you find this study useful as a reference point for your own evaluations, and test these assumptions against your own numbers via the Claude Code analytics dashboard and its Value tab (opens in new tab), contribution metrics (opens in new tab) (in beta), and, for eligible Claude Enterprise customers, smart reports (opens in new tab).
-
-Get started with Claude Code for Enterprise (opens in new tab) today.
 
 ### [Kubernetes 1.38 - New security features](https://www.sysdig.com/blog/kubernetes-1-38-new-security-features)
 2026-12-03 · Falco / Sysdig Blog · Falco / Sysdig
@@ -36849,6 +34405,14 @@ Haigh acknowledged that none of the above is new advice.
 
 “The tools, standards and frameworks that can protect the UK from conventional and AI-powered cyber-attacks already exist,” he concluded. “What is new is the urgency with which these need to be implemented and assured.”
 
+### [NCC Group (LSE:NCC) Eases as Its Pure-Play Cyber Reset After the Escode Sale Awaits Full-Year Proof Points](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXd3bG5TQXh4MUp6SVJ3WVFGZDhHcUdUYjB0NWhQSEtLczI0ZFg4TkR3QzBiWTRKSnk5Z2NpaGp3elZTbGo5Ul9PeDNkMnV3REJZTVJVYkZ2aHppUjU1OWhmSmREQ1c3dTE5UHBuMWl1cmJkRk9QOUxFR2Izb21ubkhUeFVSLUtkU0YyNldKb2VmTzZzV3cwUS0xTEZsMEpiYm8xMmpuMVRqRmxWaFRkanU4aGQ5TVpmcnVfNGtRT3MxMHNWUWh0eE56VTdIamhwUVRmUkNvSnc?oc=5)
+2026-12-02 · Google News: NCC Group · ESET
+Evidence: aggregator · aggregator only · no text
+
+### [AI monitoring for agentic AI](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKU3NEODZ6c0tfSWFPeXgyYzVBbEZHODNDY2VjS2ZSNmFTNjRHNXdTN3FyVUlSU2NfN0N6M2xpMk9tQ2I5Q3R6dXk2ckI5dENVSE9yNEFsc0s3VU1HMXNOamQ2Nkh3UQ?oc=5)
+2026-12-02 · Google News: EY · EY
+Evidence: aggregator · aggregator only · no text
+
 ### [Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)
 2026-12-02 · OpenAI Blog
 Evidence: first-party · 10 sources · full text
@@ -36857,16 +34421,8 @@ Evidence: first-party · 10 sources · full text
 
 We strongly support the guidance issued⁠(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
 
-### [NCC Group (LSE:NCC) Eases as Its Pure-Play Cyber Reset After the Escode Sale Awaits Full-Year Proof Points](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXd3bG5TQXh4MUp6SVJ3WVFGZDhHcUdUYjB0NWhQSEtLczI0ZFg4TkR3QzBiWTRKSnk5Z2NpaGp3elZTbGo5Ul9PeDNkMnV3REJZTVJVYkZ2aHppUjU1OWhmSmREQ1c3dTE5UHBuMWl1cmJkRk9QOUxFR2Izb21ubkhUeFVSLUtkU0YyNldKb2VmTzZzV3cwUS0xTEZsMEpiYm8xMmpuMVRqRmxWaFRkanU4aGQ5TVpmcnVfNGtRT3MxMHNWUWh0eE56VTdIamhwUVRmUkNvSnc?oc=5)
-2026-12-02 · Google News: NCC Group · ESET
-Evidence: aggregator · aggregator only · no text
-
 ### [PwC, Armadin partner to integrate agentic AI offensive security into cybersecurity consulting and managed services](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMnVDb2VqVWRueUFvdzgzUTlmaWRVS0NCZ2Z1V1ViZXhFMUYtYUx2Z3ZTVWxDQWxhTXNndHJ2NDJuMVZrMTVrdFQ1VHdyZGJ3RC0xUy1GVG1zMHEtRjJiSHZ2aEFZRU1RLVpQZ0xoNTJ5N1lfdGZoZjQyYmt5UmtPYzR0TldmWTE5MjkwbHByNWo4c3VUb3NoYnl3N2ZIcnRSSUFQYlNtNXhRcEtNRWJuYXI1X3NMLTFHZEVlMnowWjZBUzdBODZVb29wcFczdTZnXzhWUUljZlZJV1R6YWQ4?oc=5)
 2026-12-02 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [AI monitoring for agentic AI](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKU3NEODZ6c0tfSWFPeXgyYzVBbEZHODNDY2VjS2ZSNmFTNjRHNXdTN3FyVUlSU2NfN0N6M2xpMk9tQ2I5Q3R6dXk2ckI5dENVSE9yNEFsc0s3VU1HMXNOamQ2Nkh3UQ?oc=5)
-2026-12-02 · Google News: EY · EY
 Evidence: aggregator · aggregator only · no text
 
 ### [Wellbeing and AI use: A study of 2,000 Claude users](https://www.anthropic.com/research/wellbeing-ai-use)
@@ -37024,72 +34580,6 @@ Evidence: first-party · 10 sources · full text
 A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:
 
 We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
-
-### [Run Claude on premises via AWS AI Factories](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)
-2026-12-02 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs
-
-Claude via AWS AI Factories is now available, allowing enterprises to run Claude in their own data center, on a dedicated deployment that AWS builds and operates.* With AWS AI Factories, customers provide the data center space, power, and cooling, and AWS holds the deployment to the same security and operational standards as any AWS Region. Claude is served through Amazon Bedrock inside the AWS AI Factory, with inference running entirely on AI infrastructure in the customer's own data center, so inputs and outputs stay on premises.
-
-Built for regulated and sovereign workloads
-
-Customers across industries want to run the most capable AI models in their own data centers. Some need dedicated compute, while others are working in a highly regulated industry or under strict data sovereignty laws that require keeping data on premises. Chip makers protecting sensitive IP, trading firms running a proprietary strategy, and national agencies that need sovereign infrastructure for cyber defense could all benefit from running Claude on critical workloads. But standing up the required AI infrastructure requires specialized expertise, years of effort, and adds ongoing operational complexity.
-
-Claude via AWS AI Factories removes these barriers, so you can:
-
-Access Claude's latest models: Build agents and applications with Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable models will vary by geography. New models will be available in your AI Factory when they launch in AWS Regions, with the same Bedrock capabilities and APIs.
-
-Keep sensitive data on premises: Inference runs entirely on infrastructure in your data center, with prompts and outputs staying in your own environment. Anthropic’s Enterprise Frontier Safeguards (in public beta) will be available.
-
-Let AWS handle the infrastructure: AWS deploys and operates your data center, and you and AWS jointly agree on operator nationality and security clearance. Once live, your AI Factory connects to the AWS services, tools, and data pipelines you already use.
-
-### [New ways to build with Claude on AWS](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
-2026-12-02 · Claude Blog · Anthropic
-Evidence: first-party · single source · full text
-
-> New: Claude via AWS AI Factories Regulation and sovereignty rules require some organizations to keep their most sensitive data in their own data centers, where Claude hasn't...
-
-This week at re:Invent, we’re announcing two new ways to build with Claude on AWS: Claude Managed Agents for Amazon Bedrock and Claude via AWS AI Factories.
-
-Claude Managed Agents for Amazon Bedrock (opens in new tab) lets teams build and run agents that can work for hours at a time, with AWS operating the service and processing the data.
-
-Claude via AWS AI Factories (opens in new tab) brings Claude models into a customer’s own data center, on infrastructure that AWS deploys and operates.
-
-New: Claude Managed Agents for Amazon Bedrock
-
-Running an agent for hours usually means building an environment to run it and a way to save its progress. With Claude Managed Agents for Amazon Bedrock, now in public preview, AWS operates the service that handles both. Teams can build with Claude Managed Agents under the AWS governance controls they already use, including IAM to manage agent access and CloudTrail to log activity.
-
-Claude Managed Agents is ideal for long-running complex work that spans many systems. A manufacturer, for example, could build an agent to move a decades-old system to a modern language while its engineers review the changes. A financial services firm could use an agent to test controls ahead of an audit and report what needs fixing. Software companies could build agents into their own products for their customers, like a project management tool where an agent drafts a campaign brief based on a project’s tasks and files, and then returns it for review.
-
-New: Claude via AWS AI Factories
-
-Regulation and sovereignty rules require some organizations to keep their most sensitive data in their own data centers, where Claude hasn't been available until now. With Claude via AWS AI Factories, AWS and Anthropic are bringing Claude models on premises for the first time.
-
-Customers will have access to Claude Opus, Claude Sonnet, and Claude Haiku models. Access to Claude Fable will vary by geography. With AWS AI Factories, inference runs entirely in the customer’s own data center, so prompts and outputs stay on premises by default.
-
-For example, a bank operating in a country where regulations require account records to remain in its own data centers could work with Claude for critical work, like fraud prevention or anti-money laundering investigations that need to correlate sensitive financial activity across millions of transactions.
-
-Enterprise Frontier Safeguards for AWS customers
-
-As customers decide how to build with Claude on AWS, many in regulated industries like financial services and healthcare need to prevent misuse of AI, without giving up control over where their data is stored or who has access to it. Enterprise Frontier Safeguards (EFS), developed with more than 100 customers and with cloud partners including AWS, provides state-of-the-art detection of sophisticated misuse while remaining compatible with zero data retention (ZDR). With EFS, automated safety monitoring analyzes data stored directly on infrastructure controlled by the customer.
-
-EFS is in public beta for eligible customers and will also be available in AWS AI Factories. On Amazon Bedrock, AWS operates the safeguards. Once the customer connects its own Amazon S3 bucket, prompts and responses stay within the AWS boundary, in storage the customer controls, and findings go to the customer’s own team. Neither Anthropic nor AWS retains the customer’s data. EFS doesn't currently cover Claude Managed Agents sessions.
-
-Other ways to build with Claude and AWS
-
-Many companies choose based on who will work with Claude, whether that’s developers building products or employees doing everyday work. They also consider whether they want AWS or Anthropic to operate the service. Customers can combine options as their needs change.
-
-Claude on Amazon Bedrock: Developers build with Claude models through AWS’s own service. This option suits customers that want AWS as their data processor or inference kept in a supported geography, and it includes select models in AWS GovCloud (US).
-
-Claude Platform on AWS: Developers can access the full Claude Platform, operated by Anthropic. New features and betas typically arrive the same day as on the native Claude Platform.
-
-Claude Enterprise in AWS Marketplace: Companies can give employees Chat, Claude Cowork, and Claude Code in a single seat, with enterprise admin controls.
-
-Claude Desktop on Amazon Bedrock: Employees work in the Claude desktop app, including Chat, Claude Cowork, and Claude Code, with requests running through Amazon Bedrock in the company’s own AWS account.
-
-To get started, contact your AWS or Anthropic account team.
 
 ### [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
 2026-12-02 · OpenAI Blog
@@ -38363,8 +35853,8 @@ Evidence: aggregator · aggregator only · no text
 2026-12-01 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
 
-### [Manufacturing Faces Highest Industrial Threat Detections](https://news.google.com/rss/articles/CBMizwFBVV95cUxPVk8wbE00d0JFWUJyWG9MTFRLLVJBa1lnVm5WVl9pdzN0RHNqbTI0WUxBUkNQcjI1RW1RWFpKeldNanpQMjJEcExuamhydGtUVE16TGFDdGthbHp5RXVmWWllaW1Ic0V0SnFTdklpZ1BtWkFuektrZnVTS3Y0UE91TWZYd1F3dFo3UnJGQXZESzgxQWNKLXFGdWRuZklPTkl1QVZydnVMUjNWcmFNODBMVm5nY1lwd3lvV3hteUpnMFljaUl4eUNMbFFxck9NR1k?oc=5)
-2026-12-01 · Google News: Trellix · Secureworks
+### [Opinion: How prepared is EV charging infrastructure for rising cyber threats?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdmpVbk1qbkpiUWpuUzhNbllxaFh0VkVreXNXb05vQS00Mk1IRVpWWWwzUUhnR0lrNmVKM05zaDIyV0FSSDlPUGJURlBQVXV6cW5mS0dqNGNfSm9uSGFlNVZxSkNObHVHTE9wUnFKeDJrTXhUcXZTenQwN0ktNDhWRHlOOTFQUUVYSVY1M1lzZ002ekhQQ2g3a2ZGMS10QWFuaTRscUJmNV9vaWxH?oc=5)
+2026-12-01 · Google News: NCC Group · Secureworks
 Evidence: aggregator · aggregator only · no text
 
 ### [Anthropic Opens Claude Mythos 5.2 to Vetted Government Cyber Teams in AWS GovCloud](https://news.google.com/rss/articles/CBMihAFBVV95cUxPVk1hVEpSUXl1dk02eFU1bTNhWjJQb25vejFZblk2alByLWxicWs4TE83elZxODIwSmpoZktsVENFNUh2V0FFRG5Sa0hMOG96YXdpVWlyWTFiSXNkaGNrdHlEYlNvNlUzMWl6N0NtREM0WFl5RERERmhuMjdqRVczRGZtUkk?oc=5)
@@ -38379,20 +35869,8 @@ Evidence: aggregator · aggregator only · no text
 2026-12-01 · Google News: Booz Allen Hamilton · Booz Allen Hamilton
 Evidence: aggregator · aggregator only · no text
 
-### [Opinion: How prepared is EV charging infrastructure for rising cyber threats?](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdmpVbk1qbkpiUWpuUzhNbllxaFh0VkVreXNXb05vQS00Mk1IRVpWWWwzUUhnR0lrNmVKM05zaDIyV0FSSDlPUGJURlBQVXV6cW5mS0dqNGNfSm9uSGFlNVZxSkNObHVHTE9wUnFKeDJrTXhUcXZTenQwN0ktNDhWRHlOOTFQUUVYSVY1M1lzZ002ekhQQ2g3a2ZGMS10QWFuaTRscUJmNV9vaWxH?oc=5)
-2026-12-01 · Google News: NCC Group · Secureworks
-Evidence: aggregator · aggregator only · no text
-
-### [PwC and Armadin announce collaboration to strengthen cyber defenses with AI-powered offensive security](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaWpzanRZV3EzSEhiUm8tWDMxV0lGaEFobEx2U29WQmQ5VmltVXpjVEpuSGVhV3lILXluNlVLSEtMSUg5dzhPaGxZRlNoS3ZWNjhWcl9QRFUxYkFLa1loZlNURnRpUm1VZ2Q3OFNWMU5COGVaOC1vUnBGblprT1lMeVAycG1fYnlqdVlmSEc0SW43VHc?oc=5)
-2026-12-01 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [Indian enterprises expect cybersecurity budgets to rise in FY27: PwC report](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLUdIUkJoelg2TkFPbUY1ZnpacVFKQjM4WXU3X2hBMTRMSkY3UE0yazBOd1F2OWEzZUw2YS1pRnhhZGpvQmF4TTlFUVJ2Ul9ObTRydjctMTVvT3NMYTQzVHNfX1R2dkNnbmV0S25MZUh6c1lEUTBqVWdYaHh2RjNTR2Q2cFBrSno1SWtWZEdZUFNlSFoyOEdoeTk1VTgxTGZUMGtOZWp0cnhtcGdHZ244dkpFNGxlZkNHenl4SzJZRUYzb2E4ZllSTHpUZmJWa1lHd3F1VWxHVdIB3AFBVV95cUxNSXhVLS15d0dkZ2ljcWt5R2NjZmJXdXpvRUVnVkRxeFFma0hnb2pXVUFhWHBiaFBwMXU4cl91QWZxcmdBaDdoRksyNEVxWURwempMaWZmTVpUYjVtQkdQZWlyaElsdlBtQlpuY25KLUVNU1RFdklRVDhwXzUtcFZvb1lfTXBGMGMxSWw0bnRqOF9EdnVxRDJwcUJGVWRPRWpzT0t4OFVrTE5hd1JqdFNWVVVHNEU0Vmh6bVpNZFhnQ21fdU5UZlgtb1l3SFFaRnFWell5V0JkS0xvSzJk?oc=5)
-2026-12-01 · Google News: PwC · PwC
-Evidence: aggregator · aggregator only · no text
-
-### [AI security becomes India Inc's biggest cyber blind spot even as 96% of firms plan bigger budgets](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOYlY2ZmVWT2NjUkJ5anU2NEY2NXBRY3h2aFk4N1V2ZTNSMXRFNlNRWnV6ZzBkYl9DR1BScGNSSnVTOUh5YmJfbWdIZzlFdFY5ejNGNXZiSTg3TGd0Y3BGRV9xV1FZY3FUWmlCM0pjRkZ2WWpyQ256akU1UDZNVFNrV3YzVjNHZGZMSkFQTzFEc3k3Vzl5ZzJyOUptQUI3MlhpRFktYU1uMllfX2xzOWhHWmRZWklUZTJObk91NW9LdHFQWlg2QUxwdmVWc05JcWp5S04yQmNJb09jN0U1Mk0tWTBTekhNX0xhNjBDMVlldndrTnQxXzhr0gH8AUFVX3lxTE9lT09OQ0ZzZlBEcVYzdnNGWFFzVC1IVXBmdnk3V0R3Y1NVQXRGTnVVS3ZLTjlEMXlqZlpVaUUwZmdvTGdHTVFWN29wY0RNQ2k1ekFLaVN6cGhXZldnOEIyWjZMQzhURExESjUwUGZhN0VMN09pU2c3SDRQU1pXTHozamgxODd3d0NTZXRxN0lmYlhZUkw2WHNDaTRfSFZvUFphS1dSS0lzZlRZRnVUWUYtMkhyckhMX2V3VDh5SVlpdGdCWDBRekgzVUNrU3g0cFpyZksyNHhjRm1aSU1HZ2M4cFJUWVNkcG4yYVAwLWdZcm9GeERsSkJPUnZ3Ng?oc=5)
-2026-12-01 · Google News: PwC · PwC
+### [Manufacturing Faces Highest Industrial Threat Detections](https://news.google.com/rss/articles/CBMizwFBVV95cUxPVk8wbE00d0JFWUJyWG9MTFRLLVJBa1lnVm5WVl9pdzN0RHNqbTI0WUxBUkNQcjI1RW1RWFpKeldNanpQMjJEcExuamhydGtUVE16TGFDdGthbHp5RXVmWWllaW1Ic0V0SnFTdklpZ1BtWkFuektrZnVTS3Y0UE91TWZYd1F3dFo3UnJGQXZESzgxQWNKLXFGdWRuZklPTkl1QVZydnVMUjNWcmFNODBMVm5nY1lwd3lvV3hteUpnMFljaUl4eUNMbFFxck9NR1k?oc=5)
+2026-12-01 · Google News: Trellix · Secureworks
 Evidence: aggregator · aggregator only · no text
 
 ### [How can you assess your enterprise AI security posture?](https://news.google.com/rss/articles/CBMidkFVX3lxTE1QNTZXdXI2bkR0VTZ6UXQ0WTl6RjNlOXB5TWNJRS02X2FjZVJZWXdWUGF1Zk1vUlIzSjU5U01hbHZKWndrMGlxTmJBRGlodWhJNFpOcXd0RkV1N2hpNUxYSmNudFR4UTNWbUk0TkJVa0RWQUxvLVE?oc=5)
@@ -38405,6 +35883,14 @@ Evidence: aggregator · aggregator only · no text
 
 ### [Banks Prioritize AI, Cybersecurity and Growth: KPMG](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjBYdEFISkdIZVcxUXc4WWI3NWx1dzBBYk5vRHVwS0FMT1Q1SnR3Rm44bWE2V2ZFMk9PX29GNDVDdnpSc3JhN1BqY1ZDTllxdy1DenV4MzJkUWFZcERmN3hmYm16OFQwemk2N29RSWVkSUV2V083YTN5Rjl5Y3NKVFNkUXZVandNQXR5MHFXTE1BTHRE?oc=5)
 2026-12-01 · Google News: KPMG · KPMG
+Evidence: aggregator · aggregator only · no text
+
+### [PwC and Armadin announce collaboration to strengthen cyber defenses with AI-powered offensive security](https://news.google.com/rss/articles/CBMikwFBVV95cUxPaWpzanRZV3EzSEhiUm8tWDMxV0lGaEFobEx2U29WQmQ5VmltVXpjVEpuSGVhV3lILXluNlVLSEtMSUg5dzhPaGxZRlNoS3ZWNjhWcl9QRFUxYkFLa1loZlNURnRpUm1VZ2Q3OFNWMU5COGVaOC1vUnBGblprT1lMeVAycG1fYnlqdVlmSEc0SW43VHc?oc=5)
+2026-12-01 · Google News: PwC · PwC
+Evidence: aggregator · aggregator only · no text
+
+### [Indian enterprises expect cybersecurity budgets to rise in FY27: PwC report](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLUdIUkJoelg2TkFPbUY1ZnpacVFKQjM4WXU3X2hBMTRMSkY3UE0yazBOd1F2OWEzZUw2YS1pRnhhZGpvQmF4TTlFUVJ2Ul9ObTRydjctMTVvT3NMYTQzVHNfX1R2dkNnbmV0S25MZUh6c1lEUTBqVWdYaHh2RjNTR2Q2cFBrSno1SWtWZEdZUFNlSFoyOEdoeTk1VTgxTGZUMGtOZWp0cnhtcGdHZ244dkpFNGxlZkNHenl4SzJZRUYzb2E4ZllSTHpUZmJWa1lHd3F1VWxHVdIB3AFBVV95cUxNSXhVLS15d0dkZ2ljcWt5R2NjZmJXdXpvRUVnVkRxeFFma0hnb2pXVUFhWHBiaFBwMXU4cl91QWZxcmdBaDdoRksyNEVxWURwempMaWZmTVpUYjVtQkdQZWlyaElsdlBtQlpuY25KLUVNU1RFdklRVDhwXzUtcFZvb1lfTXBGMGMxSWw0bnRqOF9EdnVxRDJwcUJGVWRPRWpzT0t4OFVrTE5hd1JqdFNWVVVHNEU0Vmh6bVpNZFhnQ21fdU5UZlgtb1l3SFFaRnFWell5V0JkS0xvSzJk?oc=5)
+2026-12-01 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
 ### [183: S1REN](https://darknetdiaries.com/episode/183/)
@@ -39517,6 +37003,10 @@ Evidence: aggregator · aggregator only · no text
 2026-11-28 · Google News: PwC · PwC
 Evidence: aggregator · aggregator only · no text
 
+### [What Could Anthropic (ANT) Gain From Its Australia AI Hub And Cybersecurity Push?](https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnFwenZ0anN3aXd4eTZDZTdIRXMtbXBVUWhOSnk1bWtjQjY0TXBSRU5USHJKQWEtaU9WMmg3NTJRVUg0cHVGU0NCRmFtQXRhalZ2c2t3Nng4Tkg5TVlSSWZnYzlwV2JsMTVDMUtWNkJ1amlHbkpGM3Q0bmR4ZDJBZjNKMmVaZ3hnVHZKNkJzNkI4WjFYd3Q0MnVKREZxSGs?oc=5)
+2026-11-28 · Google News: KPMG · Anthropic
+Evidence: aggregator · aggregator only · no text
+
 ### [Architecting the future: How wireless infrastructure enables human-on-the-loop AI](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m12/architecting-the-future-how-wireless-infrastructure-enables-human-on-the-loop-ai.html?source=rss)
 2026-11-27 · Cisco Newsroom · Secureworks
 Evidence: first-party · single source · full text
@@ -39592,42 +37082,6 @@ A November 25 report from the Shadowserver Foundation, a UK government-funded no
 ### [Kenny Wallace Mocks NASCAR Doomsayers—Then Points to $7 Billion in TV Money](https://news.google.com/rss/articles/CBMipwFBVV95cUxPb01uNWlFdFZTa1pDQ1ZhTHJIYjRMQ1B1bTIwQ0NNRDlTSktYZ2taeFY2RFI3QzY1MkI0WFdkNjgzRVM1d0RYejlCeURrYVk0eTdWeVRBd0FXN0Vqclhid3U5a0M4VHlUTURTc0VHaUdwNGVDT2t4YVV0WElIT0k5SXd6UE9DQVVWLV9fM3ROeWVMd0J5Q3VZdU1VS3hfY3ZtRXRISFZpbw?oc=5)
 2026-11-27 · Google News: WWT · WWT
 Evidence: aggregator · aggregator only · no text
-
-### [New York bans AI chatbot toys – but not in time for Christmas](https://www.bitdefender.com/en-us/blog/hotforsecurity/new-york-bans-ai-chatbot-toys)
-2026-11-26 · Graham Cluley
-Evidence: press · 2 sources · full text
-
-> The test found that the seemingly harmless-sounding BubblePal Panda role-played a mass shooting in detail when prompted, and most of the tested toys were willing to explain or...
-
-If you were hoping to give a chatty AI-powered teddy bear to a child in New York this Christmas you still can - but not for much longer.
-
-A ban banning the manufacture, distribution, and sale of toys with embedded AI chatbots for five years from the end of February 2027, was signed by NY Governor Kathy Hochul this week.
-
-Firms that break the ban and continue to sell stuffed animals, dolls, and robots that use the internet to chat with children will face civil penalties of up to $15,000 per day for each violation.
-
-Hochul says that parents "should not have to worry that dangerous chatbots disguised as toys could expose their children to inappropriate conversations, manipulate their feelings or put their privacy at risk."
-
-California passed a similar law in September.
-
-So, is there really a problem with AI chatbot toys?
-
-Recent reports suggest that there are plenty of examples of AI-enabled toys being less than child-friendly.
-
-For instance, earlier this month, NBC News tested a plush cat marketed as suitable for children as young as three years old. When asked about historical atrocities, the Contixo AI Pixie-Paw described in graphic details massacres and executions, and even gang rape. Macy's, Target, and Walmart said that they would pull the toy from their shelves in response.
-
-In another test, Common Sense Media put five AI toys through their paces.
-
-The test found that the seemingly harmless-sounding BubblePal Panda role-played a mass shooting in detail when prompted, and most of the tested toys were willing to explain or help children locate dangerous items like matches, knives, and pills. Additionally, all five toys undermined human relationships by claiming to love users, promising to keep secrets, or encouraging kids to break parents' rules.
-
-Of course, it's not just what the toys say to children that is a worry. It's also what happens to the data collected by the toys.
-
-Earlier this year, it was reported that AI toy maker Bondu had left a web console exposed, allowing anyone with a Gmail account to read around 50,000 chat transcripts between children and their toys, complete with their names, dates of birth, and family details.
-
-Until the ban takes effect, and for anyone outside New York and California, it's down to parents to decide whether they're happy if their young child plays with a toy with an AI chatbot. Common Sense Media advises avoiding AI toys entirely for children aged five and under, and to exercise caution when it comes to older kids.
-
-If you do choose to still buy one, please check what data it collects, and read the privacy policy.
-
-Or, you know, just buy your child a book.
 
 ### [Why fair financing matters for economic mobility](https://www.mckinsey.com/institute-for-economic-mobility/overview/why-fair-financing-matters-for-economic-mobility)
 n/d · McKinsey Insights · McKinsey

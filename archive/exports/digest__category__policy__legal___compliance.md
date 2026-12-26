@@ -1,8 +1,8 @@
-# CI Overwatch digest: 2026-12-26 20:49 PHT
-57 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
+# CI Overwatch digest: 2026-12-27 02:46 PHT
+56 articles, grouped by category. Each article: heading with link, date · source · vendor, evidence, summary, then the full article text.
 Evidence flags show where each record came from and how complete it is, not whether the claims are true. first-party = the vendor's or an official body's own feed; press = independent outlet; aggregator = a Google News search result; N sources = distinct feeds covering the story; text = full text saved, excerpt only, or no text saved.
 
-## Policy, Legal & Compliance (57)
+## Policy, Legal & Compliance (56)
 ### [INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects](https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html)
 2026-12-26 · The Hacker News
 Evidence: press · single source · full text
@@ -184,56 +184,6 @@ Coordinated police action across borders is vital to recover the proceeds of fra
 ### [NIS2: From implementation to supervisor readiness](https://news.google.com/rss/articles/CBMikgFBVV95cUxNODd6Ni1ySFN3dVR2dEVfRXNzX0M0YlVuekduNkFpc2l0Sl8zelZyd0RfdmoxTzFRb1RSNENnOXZ5OVBmeGZ6SEc0WmxIeDVudDlJN0NFWkJtNE9pWFJvOWlmMlI3VDlPSWQ5a1NfNXRNNTVYeV9Wa21NWGNPUlRXYnExbk1YR0JqbEJOU0gwZWY1dw?oc=5)
 2026-12-23 · Google News: KPMG · KPMG
 Evidence: aggregator · aggregator only · no text
-
-### [Man pleads guilty to laundering crypto stolen in $190 million heist](https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/)
-2026-12-23 · Bleeping Computer
-Evidence: press · single source · full text
-
-> On 1 August 2022, a swarm of attackers exploited a critical security vulnerability in the Replica smart contract of the Nomad Bridge cross-chain communication system, draining...
-
-A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history.
-
-49-year-old Alexander Gurevich was arrested in May 2025 at Ben Gurion Airport in Tel Aviv while boarding a flight from Israel to Russia, according to court documents.
-
-On 1 August 2022, a swarm of attackers exploited a critical security vulnerability in the Replica smart contract of the Nomad Bridge cross-chain communication system, draining more than $190 million in ETH, USDC, WBTC, and ERC-20 tokens.
-
-The Replica contract was designed to verify message proofs before releasing funds, but an incorrect configuration caused it to accept messages with a correct root hash without checking the related proof, letting attackers submit messages with invalid proofs and cause the contract to release funds.
-
-Blockchain intelligence platform TRM Labs said the vulnerability was very easy to exploit, allowing anyone, including people with no hacking skills or deep blockchain knowledge (including experienced North Korean actors), to join in.
-
-While Gurevich is not believed to have discovered the flaw or developed the exploit code itself, he played a central role in the attack and was identified using information provided by TRM Labs, which also investigated the attack.
-
-Prosecutors said he exploited the Nomad bridge flaw, withdrew about $2.89 million in digital tokens, and tried to conceal the funds' origin by converting them between multiple cryptocurrencies.
-
-As part of the laundering process, Gurevich used OTC brokers, non-custodial exchanges, and offshore bank accounts tied to opaque or fake legal entities, and also converted some of the stolen cryptocurrency to fiat through providers that didn't follow Know Your Customer (KYC) standards.
-
-Israeli news outlets also reported that on August 4, 2022, days after the attack, Gurevich reached out to Nomad Bridge's Chief Technology Officer and admitted he had been probing the platform for security weaknesses, apologizing for the trouble and demanding a $500,000 reward for identifying the vulnerability exploited in the attack.
-
-"On or about Aug. 1, 2022, Gurevich executed four non-authenticated transactions to transfer a total of 103 WBTC (Wrapped Bitcoin) and 300 WETH (Wrapped Ether) from Nomad’s virtual currency address to a virtual currency address controlled by Gurevich. The estimated value of this virtual currency was approximately $2,894,390 at the time of the transactions," the Department of Justice said in a Tuesday press release.
-
-"Shortly after he stole this virtual currency, Gurevich conducted a number of financial transactions to convert the virtual currency to other types of virtual currency, including Bitcoin, and continued to transfer the funds to multiple virtual currency addresses in order to conceal and disguise the nature, location, source, ownership, and control of the proceeds of his unlawful activity."
-
-Gurevich has pleaded guilty to three counts of money laundering related to his exploitation of Nomad Bridge and is scheduled to be sentenced in March 2027, when he faces a maximum penalty of 20 years in prison for each count.
-
-3,000 AI builds later, ask us anything
-
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-
-Bring your questions and get candid insights!
-
-Register and ask your question
-
-Related Articles:
-
-British Scattered Spider hacker sentenced to 6 years in prison
-
-Trezor confirms crypto-stealing implants in three wallets, releases fix
-
-FBI agent stole $2.5 million in crypto from hackers under investigation
-
-Binance says fake job interview led to $6.3 billion crypto heist
-
-Trezor warns of suspected crypto-theft implant in hardware wallet
 
 ### [Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place](https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/)
 2026-12-23 · Wired Security
@@ -449,10 +399,6 @@ Evidence: press · single source · full text
 
 Five people in the US face criminal charges over an alleged scheme to sell security clearance sponsorships to jobseekers hoping to land government work. At the center of the alleged operation were William Scurlock Casselle, Jr., 36, and Mia Charity Brown, 34, who both worked as security specialists at the Naval Facilities Engineering Systems Command Washington. Announcing the charges on Thursday, prosecutors said the pair abused their positions of trust by “fraudulently sponsoring individuals for security-clearance eligibility despite those individuals lacking any legitimate basis to enter the clearance process.” Sponsoring jobseekers for security-clearance eligibility does not mean handing over credentials to access classified files. However, candidates holding security clearances are often seen as more attractive when applying for higher-paying US government work, as the clearance process for box-fresh applicants can take months. Casselle was allegedly the ringleader of the scheme, earning an estimated $675,000, while Brown only took around $13,000. Despite working in the same role as Casselle, Brown appears to have played a supporting role in this alleged operation. As described in the affidavit [PDF], Brown allegedly took instructions from Casselle, including sending out key forms to customers he or others had recruited and initiating security clearance applications on their behalf. Officials said they have identified at least 20 people suspected of working for him as “money bundlers,” although only three were charged this week, all of whom were US government contractors. Mohammad Usman Pirzada, 28, is a US citizen born in Pakistan who worked as a US Army contractor and had held Top Secret clearance since February 2025. Kwame Korankye Tsiboe, 29, is a US citizen born in Ghana who held Secret clearance as a US Air Force contractor. US citizen Monty Terraze Capri Fenner, 31, held Top Secret/Sensitive Compartmented Information (TS/SCI) clearance as a contractor with the National Geospatial-Intelligence Agency (NGA). Prosecutors claim all three worked as recruiters in Casselle’s scheme, taking a cut of the sales before sending the rest to Casselle. Of the three, only Fenner’s alleged receipts from buyers were disclosed, with prosecutors estimating that he took in at least $260,000. According to the affidavit, the scheme ran from at least May 2024 through September 2026 and involved selling security clearance sponsorships at varying prices. The sponsorships on offer included Secret and Top Secret clearances, the latter also available with SCI access. While the Justice Department said buyers paid up to $3,000, its own court filings detail payments of as much as $3,500. A strong social media presence Much of the evidence in the affidavit related to Fenner, who was far from shy when it came to his role as a recruiter, acting somewhat like a social media influencer to attract buyers. Fenner allegedly made various social media posts advertising his offerings, with varying degrees of opacity, mentioning the need to get clearances as well as technical certifications in order to have the best chance of securing “govtech” roles. One post shared in the court documents appeared to show a chat with a happy customer, which Fenner captioned with the words “money well spent.” In another, he boasted about his “$29,556.26 total net income this month in Gov Tech.” He also encouraged viewers to book a call with him via a link in his profile’s bio. However, social media wasn’t the only recruitment tool that the alleged schemers used. One buyer told investigators their hairdresser had referred them to Casselle, while another said they obtained his contact details from an acquaintance at the gym. The investigation began after the Justice Department’s Corporate Whistleblower Awards Program received a tip alleging that Casselle had offered to help someone obtain a security clearance in exchange for money. Court documents included images of SMS and iMessage exchanges obtained during the investigation, showing buyers discussing payments of varying amounts. Investigators identified nearly 60 buyers who paid Casselle directly. Messages and financial records revealed payments made using Apple Pay, Cash App, Navy Federal Credit Union transfers, and Zelle, with some buyers revealing the reason for their payments in the transaction references. One buyer set their reference as “Secret Clearance [their name],” while another set theirs as “for clear TS and SCI.” Investigators identified around 16,000 iMessages and records of approximately 450 calls between Casselle and Fenner, as well as some 5,149 iMessages between Casselle and Brown. In total, investigators identified more than 1,000 individuals allegedly processed for security clearances through the scheme, around 240 of whom were using those clearances in government or contracting jobs, including approximately 180 working for the Department of Defense. Other affected federal agencies include the Department of Justice, the Department of the Interior, the Treasury, the Food and Drug Administration, the Social Security Administration, and the Federal Reserve Board. The Justice Department’s press release ended with a message to anyone who paid for access to a security clearance to self-report to the FBI by January 17, 2027, if they want to be considered for a non-prosecution agreement. “These defendants put a price tag on access to America’s most sensitive, closely held, and classified information,” said US Attorney Jeanine Pirro. “When trusted insiders conspire with outsiders to offer pay-to-play access to America’s national-security clearance system, criminals profit while our national security pays the price. Security clearances are meant to be earned through trust and vetting, not sold to the highest bidder. The charges brought today by my Office and our law enforcement partners should send a message nationwide and beyond: America’s security is not for sale.” ®
 
-### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
-2026-12-18 · Google News: PwC · Deloitte
-Evidence: aggregator · aggregator only · no text
-
 ### [North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI](https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/)
 2026-12-18 · Infosecurity Magazine
 Evidence: press · single source · full text
@@ -510,6 +456,10 @@ Blockchain and crypto companies can deploy the following measures to reduce the 
 Deploy endpoint detection and response (EDR) solutions on all devices that access the company network, including employee-owned devices if permitted for company use
 
 Establish and enforce protocols prohibiting the download and execution of code on company devices and personal devices (if permitted for company use) as part of external hiring processes
+
+### [Deloitte faces class-action lawsuit over US payroll data breach](https://news.google.com/rss/articles/CBMidkFVX3lxTE1rLXliaVl5T3U1WkRma2xyd1ZTRlJxdkstaTVOcm85WVJuTi1DaGpaTE9UUmRJa2lFNmExLUN6M0ExUWtDUzN2S25CZ282RE1FRW5pbk9uVVZ2TjRoTkV1SDZCUjQzaFNBa1pZYzlsQVBGd01kRUE?oc=5)
+2026-12-18 · Google News: Deloitte · Deloitte
+Evidence: aggregator · aggregator only · no text
 
 ### [US Justice Department caught up in AI-powered NemesIIS hacking spree](https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290)
 2026-12-17 · The Register Security
